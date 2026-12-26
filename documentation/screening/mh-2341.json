@@ -1,0 +1,199 @@
+{
+ "issue": "MH-2341",
+ "kind": "sweep",
+ "title": "RS Krivični zakonik (64/17 to 78/26), whole code: within the act, against the Constitution, the ICCPR and the RS laws and by-laws it meets",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "fingerprint": "33c177496e327519b90719509a6aecdbf7416ea7ed0894b4f9dfa5b638c1aa95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS Krivični zakonik čl. 1–416"
+    ],
+    "note": "Read whole, starting from the leads of MH-2314 and then from the pairs certified for the FBiH code. Offences whose conditions cross and whose penalties differ; bars after a conviction in other laws and by-laws against čl. 86 and 88; a law with a set duration (čl. 9 st. 3) against the ICCPR. Pairs settled by special offence, graver form, subsidiarity or a later special law are listed with reasons in the leads file. čl. 321a and 359b carry no candidate: their text is in doubt.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3475",
+     "BIH-3476",
+     "BIH-3477",
+     "BIH-3478",
+     "BIH-3479",
+     "BIH-3480",
+     "BIH-3481",
+     "BIH-3483",
+     "BIH-3484",
+     "BIH-3485",
+     "BIH-3486",
+     "BIH-3487",
+     "BIH-3488",
+     "BIH-3489",
+     "BIH-3490",
+     "BIH-3491",
+     "BIH-3492",
+     "BIH-3493",
+     "BIH-3494",
+     "BIH-3495",
+     "BIH-3496",
+     "BIH-3497",
+     "BIH-3498",
+     "BIH-3499",
+     "BIH-3500",
+     "BIH-3501",
+     "BIH-3525",
+     "BIH-3526",
+     "BIH-3527",
+     "BIH-3528",
+     "BIH-3529",
+     "BIH-3530",
+     "BIH-3531",
+     "BIH-3532",
+     "BIH-3533",
+     "BIH-3534",
+     "BIH-3535",
+     "BIH-3536",
+     "BIH-3537",
+     "BIH-3538",
+     "BIH-3539",
+     "BIH-3540",
+     "BIH-3541",
+     "BIH-3542",
+     "BIH-3543",
+     "BIH-3544",
+     "BIH-3545",
+     "BIH-3546"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "RS Krivični zakonik čl. 190, 244, 361, 375, 379, 392"
+    ],
+    "note": "Only against the RS laws on domestic violence, monuments, nature, weapons and hunting, which are not in corpus/. No issue covers them; the final audit reports them as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS Krivični zakonik: the offences not in the three schedules"
+    ],
+    "note": "The crossing pairs turn on facts of the offence (aim, person, means, consequence); no finite type was written for them. Compared by reading, see semantic. The final customer of čl. 225 is a feature of the schedule, see threshold_grid."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS Krivični zakonik čl. 225, 230, 232–235, 265, 268, 274, 275, 407, 410"
+    ],
+    "note": "Inside one article the higher amount is the narrower rule (settled). The final customer's form of čl. 225 st. 2 crosses both amounts of st. 4.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-kz-225.json",
+     "scripts/discovery/schedules/rs-kz-230.json",
+     "scripts/discovery/schedules/rs-kz-268.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-kz-225 rs-kz-230 rs-kz-268"
+    ],
+    "findings": [
+     "BIH-3482"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS Krivični zakonik: the other offences with amounts"
+    ],
+    "note": "One schedule with all offences overflowed the Lean kernel. In the crossing pairs the amount belongs to one side only or stands beside a fact the grid does not hold; read by hand, see semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Krivični zakonik čl. 1–416"
+    ],
+    "note": "Read for conditions that never hold together: none. Wrong cross-references (čl. 147 st. 1, 414, 46 st. 4 and 6) can be read and are wording slips.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS Krivični zakonik čl. 56 st. 2 tač. 3, čl. 46 st. 1"
+    ],
+    "note": "The single sentence must exceed thirty years and may not exceed it where thirty years is determined for one offence. The other duties of the code were read and can be met.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3524"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Krivični zakonik čl. 1–416"
+    ],
+    "note": "20 definitions, no term defined twice. Six definitions repeat their own term; read, each only explains it, so none is without a meaning. 'Službena tajna' has a definition of its own in čl. 323 st. 6 for that article.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/krivicni-zakonik-republike-srpske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Krivični zakonik čl. 1–416"
+    ],
+    "note": "The code names no domain it means to punish completely; conduct that no offence covers is not punished. The closeness in age of čl. 172 st. 6, 7 is a choice of the legislator, not a case without outcome.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS Krivični zakonik čl. 1–416"
+    ],
+    "note": "One composed version; all amendments up to 78/26 are in force and apply to an act done today. The rules on later and temporary laws (čl. 9) were read against the ICCPR, see semantic.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

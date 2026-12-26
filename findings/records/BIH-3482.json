@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3482",
+  "title": "RS Krivični zakonik: final customer who steals electricity worth 10,000 to 50,000 KM, one to five years (čl. 225 st. 2) vs six months to five years (čl. 225 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 225 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Ako je učinilac djela iz stava 1. ovog člana krajnji kupac, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 225 st. 4",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Ako vrijednost ukradene električne energije, toplotne energije ili prirodnog gasa prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 52 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: a household or firm that is a final customer and takes 20,000 KM of electricity past the meter, without mitigating circumstances. St. 2 asks at least one year because the thief is a final customer; st. 4 gives a minimum of six months because of the value. Eight months is allowed by st. 4 and forbidden by st. 2. The two grounds cross (who the thief is; how much was taken) and pull in opposite directions: the higher value brings a final customer a lower minimum. Above 50,000 KM they collide at the other end as well: st. 4 then gives two to eight years, so seven years is allowed by st. 4 and forbidden by st. 2 (five at most); the grid search (scripts/discovery/schedules/rs-kz-225.json) shows both cases. Doubt: if both grounds are read as cumulative, the higher minimum of st. 2 stays and nothing collides; the article does not say so. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}

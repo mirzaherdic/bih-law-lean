@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3491",
+  "title": "RS Krivični zakonik: helping a person who has killed a highest representative of Republika Srpska to hide: one to five years (čl. 295 st. 1) vs one to eight years (čl. 333 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 295 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Ko učinioca krivičnog djela iz čl. 278. do 294. ovog zakonika krije, daje mu sklonište, hranu, materijal, novac ili druga sredstva, ili mu na drugi način pomaže da bi spriječio ili otežao njegovo otkrivanje ili hvatanje, kazniće se kaznom zatvora od jedne do pet godina."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 333 st. 3",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Ko pruži pomoć učiniocu krivičnog djela za koje je propisana kazna doživotnog zatvora, kazniće se kaznom zatvora od jedne do osam godina."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 281",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "kazniće se kaznom zatvora najmanje deset godina ili kaznom doživotnog zatvora."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 52 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: a person who hides the killer of the President of Republika Srpska (čl. 281, for which life imprisonment is laid down). Seven years is allowed by čl. 333 st. 3 and forbidden by čl. 295 st. 1. The conditions cross: čl. 295 also covers help after offences of čl. 278 to 294 without life imprisonment, čl. 333 st. 3 help after every offence with it, such as aggravated murder. Čl. 333 st. 3 names the fact ('Ko pruži pomoć') and does not grade 'djelo iz stava 1'. Doubt: if čl. 333 is read as one article on help and čl. 295 as its special form for the constitutional offences, the special offence displaces it (docs/method/conflicts.md, BIH-2261) and hiding this killer is punished more mildly than hiding any other. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}

@@ -28083,6 +28083,1118 @@
       "known": []
     },
     {
+      "id": "rs-kz-225",
+      "title": "RS Krivični zakonik čl. 225 and 232: penalty bands by the value, gain, damage or tax",
+      "module": "BihLaw.Discovery.RsKz225",
+      "rules": 6,
+      "features": [
+        {
+          "field": "offence",
+          "kind": "enum",
+          "values": [
+            "struja",
+            "iznuda"
+          ],
+          "article": "čl. 225 st. 1"
+        },
+        {
+          "field": "krajnjiKupac",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 225 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 232 st. 3",
+          "status": "unsupported",
+          "why": "the amount is one alternative beside injury, weapon and group; read by hand"
+        },
+        {
+          "article": "čl. 226 st. 3",
+          "status": "unsupported",
+          "why": "the amount is one alternative beside cultural significance; read by hand"
+        },
+        {
+          "article": "čl. 315 st. 2",
+          "status": "unsupported",
+          "why": "one article, graded in steps by the amount; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 225 st. 1",
+                "čl. 225 st. 4 clause 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 225 st. 4 clause 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 225 st. 1",
+                "čl. 225 st. 4 clause 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 225 st. 4 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 225 st. 4 clause 1",
+                "čl. 225 st. 4 clause 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 225 st. 4 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 225 st. 1",
+                "čl. 225 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 225 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 225 st. 2",
+                "čl. 225 st. 4 clause 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3482",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 225 st. 2",
+                "čl. 225 st. 4 clause 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "offence": "struja",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3482",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 232 st. 1",
+                "čl. 232 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "offence": "iznuda",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 232 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "offence": "iznuda",
+                  "krajnjiKupac": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-kz-230",
+      "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: penalty bands by the value, gain, damage or tax",
+      "module": "BihLaw.Discovery.RsKz230",
+      "rules": 12,
+      "features": [
+        {
+          "field": "offence",
+          "kind": "enum",
+          "values": [
+            "prevara",
+            "ucjena",
+            "povjerenje",
+            "zelenastvo",
+            "odbitak"
+          ],
+          "article": "čl. 230 st. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 235 st. 4",
+          "status": "unsupported",
+          "why": "the amount is one alternative beside an organised group; read by hand: BIH-3485"
+        },
+        {
+          "article": "čl. 234 st. 3",
+          "status": "unsupported",
+          "why": "a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand"
+        },
+        {
+          "article": "čl. 230 st. 2",
+          "status": "unsupported",
+          "why": "the small case also needs an intent; a graver paragraph for st. 1 leaves it alone"
+        },
+        {
+          "article": "čl. 346 st. 3",
+          "status": "unsupported",
+          "why": "one article, graded in steps by the amount; read by hand"
+        },
+        {
+          "article": "čl. 263 st. 3",
+          "status": "unsupported",
+          "why": "one article, graded once by the amount; read by hand"
+        },
+        {
+          "article": "čl. 353 st. 2",
+          "status": "unsupported",
+          "why": "one article, graded in steps by the amount; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 230 st. 1",
+                "čl. 230 st. 3 clause 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 230 st. 3 clause 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 230 st. 1",
+                "čl. 230 st. 3 clause 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 230 st. 3 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 230 st. 3 clause 1",
+                "čl. 230 st. 3 clause 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 230 st. 3 clause 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "prevara"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 233 st. 2 clause 1",
+                "čl. 233 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "ucjena"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 233 st. 2 clause 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "ucjena"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 234 st. 1",
+                "čl. 234 st. 2 clause 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 234 st. 2 clause 1",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3540",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 234 st. 1",
+                "čl. 234 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 234 st. 2 clause 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3540",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 234 st. 2 clause 1",
+                "čl. 234 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 234 st. 2 clause 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "offence": "povjerenje"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 235 st. 1",
+                "čl. 235 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "offence": "zelenastvo"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 235 st. 2",
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "offence": "zelenastvo"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 265 st. 2",
+                "čl. 265 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "offence": "odbitak"
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 265 st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "offence": "odbitak"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-kz-268",
+      "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: penalty bands by the value, gain, damage or tax",
+      "module": "BihLaw.Discovery.RsKz268",
+      "rules": 14,
+      "features": [
+        {
+          "field": "offence",
+          "kind": "enum",
+          "values": [
+            "privatizacija",
+            "kredit",
+            "banka",
+            "podaci",
+            "obrada"
+          ],
+          "article": "čl. 268 st. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 275 st. 2",
+          "status": "unsupported",
+          "why": "the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower"
+        },
+        {
+          "article": "čl. 277 st. 3",
+          "status": "unsupported",
+          "why": "one article, graded in steps by the amount; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 268 st. 1",
+                "čl. 268 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  100001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 268 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 268 st. 1",
+                "čl. 268 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  300001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 268 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 268 st. 3",
+                "čl. 268 st. 4"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  300001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 268 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "offence": "privatizacija"
+                },
+                "point": [
+                  100001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 274 st. 1",
+                "čl. 274 st. 3 clause 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 274 st. 3 clause 1",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 274 st. 1",
+                "čl. 274 st. 3 clause 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 274 st. 3 clause 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 274 st. 3 clause 1",
+                "čl. 274 st. 3 clause 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 274 st. 3 clause 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "offence": "kredit"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 275 st. 1",
+                "čl. 275 st. 2 clause 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "offence": "banka"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 275 st. 2 clause 1",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "offence": "banka"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 407 st. 1",
+                "čl. 407 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 407 st. 2",
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3542",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 407 st. 1",
+                "čl. 407 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 407 st. 3",
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 407 st. 2",
+                "čl. 407 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 407 st. 3",
+              "x_not_y": {
+                "assignment": 3,
+                "features": {
+                  "offence": "podaci"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 410 st. 1",
+                "čl. 410 st. 2"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 410 st. 2",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 410 st. 1",
+                "čl. 410 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  30001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 410 st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 410 st. 2",
+                "čl. 410 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  30001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 410 st. 3",
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "offence": "obrada"
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-odb-32",
       "title": "RS Odluka o izdavanju dozvola, odobrenja i saglasnosti bankama čl. 32 st. 3–4: the largest participation of a bank in one legal person, as shares of its recognised capital",
       "module": "BihLaw.Discovery.RsOdb32",

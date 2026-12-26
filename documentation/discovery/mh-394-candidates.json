@@ -21108,6 +21108,1614 @@
       }
     },
     {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 1",
+        "čl. 225 st. 4 clause 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.settled_c225_1_c225_4_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 1 and čl. 225 st. 4 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = struja, krajnjiKupac = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko suprotno važećim propisima priključi elektroenergetske objekte, uređaje ili instalacije na energetsku mrežu, troši električnu ili toplotnu energiju ili prirodni gas bez propisanih mjernih uređaja ili mimo njih ili na neki drugi način neovlašteno koristi električnu ili toplotnu energiju ili prirodni gas, kazniće se kaznom zatvora od šest mjeseci do tri godine i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako vrijednost ukradene električne energije, toplotne energije ili prirodnog gasa prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = struja, krajnjiKupac = false) both čl. 225 st. 1 and čl. 225 st. 4 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 225 st. 4 clause 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 1",
+        "čl. 225 st. 4 clause 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.settled_c225_1_c225_4_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 1 and čl. 225 st. 4 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko suprotno važećim propisima priključi elektroenergetske objekte, uređaje ili instalacije na energetsku mrežu, troši električnu ili toplotnu energiju ili prirodni gas bez propisanih mjernih uređaja ili mimo njih ili na neki drugi način neovlašteno koristi električnu ili toplotnu energiju ili prirodni gas, kazniće se kaznom zatvora od šest mjeseci do tri godine i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako prelazi 50.000 KM, kaznom zatvora od dvije do osam godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = false) both čl. 225 st. 1 and čl. 225 st. 4 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 225 st. 4 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 4 clause 1",
+        "čl. 225 st. 4 clause 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": false
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.settled_c225_4_k1_c225_4_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 4 clause 1 and čl. 225 st. 4 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako vrijednost ukradene električne energije, toplotne energije ili prirodnog gasa prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako prelazi 50.000 KM, kaznom zatvora od dvije do osam godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = false) both čl. 225 st. 4 clause 1 and čl. 225 st. 4 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 225 st. 4 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 1",
+        "čl. 225 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.settled_c225_1_c225_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 1 and čl. 225 st. 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 0 KM (offence = struja, krajnjiKupac = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko suprotno važećim propisima priključi elektroenergetske objekte, uređaje ili instalacije na energetsku mrežu, troši električnu ili toplotnu energiju ili prirodni gas bez propisanih mjernih uređaja ili mimo njih ili na neki drugi način neovlašteno koristi električnu ili toplotnu energiju ili prirodni gas, kazniće se kaznom zatvora od šest mjeseci do tri godine i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je učinilac djela iz stava 1. ovog člana krajnji kupac, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 0 KM (offence = struja, krajnjiKupac = true) both čl. 225 st. 1 and čl. 225 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 225 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 2",
+        "čl. 225 st. 4 clause 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": true
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.genuine_c225_2_c225_4_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3482",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 2 and čl. 225 st. 4 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = struja, krajnjiKupac = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je učinilac djela iz stava 1. ovog člana krajnji kupac, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako vrijednost ukradene električne energije, toplotne energije ili prirodnog gasa prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = struja, krajnjiKupac = true) both čl. 225 st. 2 and čl. 225 st. 4 clause 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 225 st. 2",
+        "čl. 225 st. 4 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "struja",
+          "krajnjiKupac": true
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.genuine_c225_2_c225_4_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3482",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 225 st. 2 and čl. 225 st. 4 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je učinilac djela iz stava 1. ovog člana krajnji kupac, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 225 st. 4 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako prelazi 50.000 KM, kaznom zatvora od dvije do osam godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = struja, krajnjiKupac = true) both čl. 225 st. 2 and čl. 225 st. 4 clause 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-225",
+      "pair": [
+        "čl. 232 st. 1",
+        "čl. 232 st. 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "iznuda",
+          "krajnjiKupac": false
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz225",
+        "theorem": "BihLaw.Discovery.RsKz225.settled_c232_1_c232_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 225 and 232: čl. 232 st. 1 and čl. 232 st. 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = iznuda, krajnjiKupac = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 232 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist, silom ili prijetnjom prinudi drugog da nešto učini ili ne učini na štetu svoje ili tuđe imovine, kazniće se kaznom zatvora od jedne do pet godina."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 232 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-225: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = iznuda, krajnjiKupac = false) both čl. 232 st. 1 and čl. 232 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 232 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 225 st. 2 depends on who the thief is and st. 4 on the value: their conditions cross (BIH-3482). Not modelled: čl. 232 st. 3 (the amount is one alternative beside injury, weapon and group; read by hand); čl. 226 st. 3 (the amount is one alternative beside cultural significance; read by hand); čl. 315 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 230 st. 1",
+        "čl. 230 st. 3 clause 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "prevara"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c230_1_c230_3_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 230 st. 1 and čl. 230 st. 3 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = prevara)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u namjeri da sebi ili drugome pribavi protivpravnu imovinsku korist dovede neko lice lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time navede da to lice na štetu svoje ili tuđe imovine nešto učini ili ne učini, kazniće se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 3 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana imovinska šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = prevara) both čl. 230 st. 1 and čl. 230 st. 3 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 230 st. 3 clause 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 230 st. 1",
+        "čl. 230 st. 3 clause 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "prevara"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c230_1_c230_3_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 230 st. 1 and čl. 230 st. 3 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = prevara)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u namjeri da sebi ili drugome pribavi protivpravnu imovinsku korist dovede neko lice lažnim prikazivanjem ili prikrivanjem činjenica u zabludu ili ga održava u zabludi i time navede da to lice na štetu svoje ili tuđe imovine nešto učini ili ne učini, kazniće se kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 3 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = prevara) both čl. 230 st. 1 and čl. 230 st. 3 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 230 st. 3 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 230 st. 3 clause 1",
+        "čl. 230 st. 3 clause 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "prevara"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c230_3_k1_c230_3_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 230 st. 3 clause 1 and čl. 230 st. 3 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = prevara)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 3 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist ili je prouzrokovana imovinska šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 230 st. 3 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = prevara) both čl. 230 st. 3 clause 1 and čl. 230 st. 3 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 230 st. 3 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 233 st. 2 clause 1",
+        "čl. 233 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "ucjena"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c233_2_k1_c233_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 233 st. 2 clause 1 and čl. 233 st. 2 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = ucjena)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 233 st. 2 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 233 st. 2 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od jedne do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = ucjena) both čl. 233 st. 2 clause 1 and čl. 233 st. 2 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 233 st. 2 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 234 st. 1",
+        "čl. 234 st. 2 clause 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "povjerenje"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c234_1_c234_2_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3540",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 234 st. 1 and čl. 234 st. 2 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = povjerenje)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko zastupajući imovinske interese nekog lica ili starajući se o njegovoj imovini ne ispuni svoju dužnost ili zloupotrijebi data mu ovlaštenja u namjeri da time pribavi sebi ili drugom imovinsku korist ili da ošteti lice čije imovinske interese zastupa ili o čijoj se imovini stara, kazniće se kaznom zatvora do tri godine ili novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 2 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je ovim djelom pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = povjerenje) both čl. 234 st. 1 and čl. 234 st. 2 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 234 st. 2 clause 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 234 st. 1",
+        "čl. 234 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "povjerenje"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c234_1_c234_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3540",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 234 st. 1 and čl. 234 st. 2 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = povjerenje)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko zastupajući imovinske interese nekog lica ili starajući se o njegovoj imovini ne ispuni svoju dužnost ili zloupotrijebi data mu ovlaštenja u namjeri da time pribavi sebi ili drugom imovinsku korist ili da ošteti lice čije imovinske interese zastupa ili o čijoj se imovini stara, kazniće se kaznom zatvora do tri godine ili novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 2 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = povjerenje) both čl. 234 st. 1 and čl. 234 st. 2 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 234 st. 2 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 234 st. 2 clause 1",
+        "čl. 234 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "povjerenje"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c234_2_k1_c234_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 234 st. 2 clause 1 and čl. 234 st. 2 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = povjerenje)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 2 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je ovim djelom pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 234 st. 2 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = povjerenje) both čl. 234 st. 2 clause 1 and čl. 234 st. 2 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 234 st. 2 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 235 st. 1",
+        "čl. 235 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "zelenastvo"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c235_1_c235_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 235 st. 1 and čl. 235 st. 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = zelenastvo)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 235 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko za davanje novca ili drugih potrošnih stvari na zajam ili za vršenje usluge koju učini nekom licu, primi ili ugovori za sebe ili drugog nesrazmjernu imovinsku korist iskorištavajući njegovo teško imovinsko stanje, teške prilike, nuždu, nedovoljno iskustvo, lakomislenost ili nedovoljnu sposobnost za rasuđivanje oštećenog, kazniće se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 235 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinsku korist u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = zelenastvo) both čl. 235 st. 1 and čl. 235 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 235 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-230",
+      "pair": [
+        "čl. 265 st. 2",
+        "čl. 265 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "odbitak"
+        },
+        "point": [
+          200001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz230",
+        "theorem": "BihLaw.Discovery.RsKz230.settled_c265_2_c265_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 230, 233, 234, 235 and 265: čl. 265 st. 2 and čl. 265 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 200001 KM (offence = odbitak)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 265 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 265 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako iznos obračunatog, a neuplaćenog poreza, odnosno doprinosa iz stava 1. ovog člana prelazi 200.000 KM, učinilac će se kazniti kaznom zatvora od tri do dvadeset godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-230: at iznos koristi, štete, vrijednosti ili obaveze = 200001 KM (offence = odbitak) both čl. 265 st. 2 and čl. 265 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 265 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Čl. 233 st. 1 is left out: it prints 'kaznom zatvora zatvorom od šest mjeseci do pet godina', a doubled word. Not modelled: čl. 235 st. 4 (the amount is one alternative beside an organised group; read by hand: BIH-3485); čl. 234 st. 3 (a guardian or advocate between 10.000 and 20.000 KM keeps st. 2, so no gap; read by hand); čl. 230 st. 2 (the small case also needs an intent; a graver paragraph for st. 1 leaves it alone); čl. 346 st. 3 (one article, graded in steps by the amount; read by hand); čl. 263 st. 3 (one article, graded once by the amount; read by hand); čl. 353 st. 2 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 268 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          100001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c268_1_c268_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 268 st. 1 and čl. 268 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 100001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u postupku privatizacije u namjeri da sebi ili drugom licu pribavi korist, drugome nanese neku štetu ili teže povrijedi prava drugoga, smanji kupoprodajnu cijenu ili omogući kupovinu znatno ispod cijene pravnog lica u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je krivičnim djelom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 100.000 KM, učinilac će se kazniti kaznom zatvora od dvije do dvanaest godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 100001 KM (offence = privatizacija) both čl. 268 st. 1 and čl. 268 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 268 st. 1",
+        "čl. 268 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          300001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c268_1_c268_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 268 st. 1 and čl. 268 st. 4 both apply at iznos koristi, štete, vrijednosti ili obaveze = 300001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u postupku privatizacije u namjeri da sebi ili drugom licu pribavi korist, drugome nanese neku štetu ili teže povrijedi prava drugoga, smanji kupoprodajnu cijenu ili omogući kupovinu znatno ispod cijene pravnog lica u privatizaciji, dajući netačne podatke ili skrivajući podatke o imovini, prihodima, teretima, rashodima i drugim pravima ili činjenicama od uticaja na utvrđivanje stvarne cijene, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 4",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovoga člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 300.000 KM, učinilac će se kazniti kaznom zatvora od tri do dvadeset godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 300001 KM (offence = privatizacija) both čl. 268 st. 1 and čl. 268 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 268 st. 3",
+        "čl. 268 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "offence": "privatizacija"
+        },
+        "point": [
+          300001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c268_3_c268_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 268 st. 3 and čl. 268 st. 4 both apply at iznos koristi, štete, vrijednosti ili obaveze = 300001 KM (offence = privatizacija)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je krivičnim djelom iz st. 1. i 2. ovog člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 100.000 KM, učinilac će se kazniti kaznom zatvora od dvije do dvanaest godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 268 st. 4",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je krivičnim djelom iz stava 1. ovoga člana pribavljena imovinska korist ili prouzrokovana šteta u iznosu koji prelazi 300.000 KM, učinilac će se kazniti kaznom zatvora od tri do dvadeset godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 300001 KM (offence = privatizacija) both čl. 268 st. 3 and čl. 268 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 268 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 274 st. 1",
+        "čl. 274 st. 3 clause 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "kredit"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c274_1_c274_3_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 274 st. 1 and čl. 274 st. 3 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = kredit)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u namjeri da za sebe ili drugog dobije kredit, investiciona sredstva, subvencije ili neku drugu pogodnost, davaocu kredita ili subjektu nadležnom za odobravanje pogodnosti, da neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kazniće se kaznom zatvora do tri godine i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 3 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko djelom iz stava 1. ovog člana dobije sredstva u iznosu koji prelazi 10.000 KM, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = kredit) both čl. 274 st. 1 and čl. 274 st. 3 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 274 st. 3 clause 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 274 st. 1",
+        "čl. 274 st. 3 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "kredit"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c274_1_c274_3_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 274 st. 1 and čl. 274 st. 3 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = kredit)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko u namjeri da za sebe ili drugog dobije kredit, investiciona sredstva, subvencije ili neku drugu pogodnost, davaocu kredita ili subjektu nadležnom za odobravanje pogodnosti, da neistinite ili nepotpune podatke o imovinskom stanju ili druge podatke značajne za dobijanje kredita ili druge pogodnosti, kazniće se kaznom zatvora do tri godine i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 3 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = kredit) both čl. 274 st. 1 and čl. 274 st. 3 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 274 st. 3 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 274 st. 3 clause 1",
+        "čl. 274 st. 3 clause 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "offence": "kredit"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c274_3_k1_c274_3_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 274 st. 3 clause 1 and čl. 274 st. 3 clause 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = kredit)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 3 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko djelom iz stava 1. ovog člana dobije sredstva u iznosu koji prelazi 10.000 KM, kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 274 st. 3 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina i novčanom kaznom."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = kredit) both čl. 274 st. 3 clause 1 and čl. 274 st. 3 clause 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 274 st. 3 clause 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 275 st. 1",
+        "čl. 275 st. 2 clause 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "offence": "banka"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c275_1_c275_2_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 275 st. 1 and čl. 275 st. 2 clause 1 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = banka)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 275 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko se bez odobrenja ili suprotno uslovima pod kojima je ono dato bavi bankarskom djelatnošću, mikrokreditnom djelatnošću ili štednokreditnom djelatnošću, kazniće se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 275 st. 2 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina i novčanom kaznom, ako taj iznos prelazi 50.000 KM, kazniće se kaznom zatvora od dvije do deset godina i novčanom kaznom"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = banka) both čl. 275 st. 1 and čl. 275 st. 2 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 275 st. 2 clause 1 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 407 st. 1",
+        "čl. 407 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "podaci"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c407_1_c407_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3542",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 407 st. 1 and čl. 407 st. 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = podaci)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko neovlašteno izbriše, izmijeni, ošteti, prikrije ili na drugi način učini neupotrebljivim kompjuterski podatak ili program, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do tri godine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = podaci) both čl. 407 st. 1 and čl. 407 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 407 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 407 st. 1",
+        "čl. 407 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "podaci"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c407_1_c407_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 407 st. 1 and čl. 407 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = podaci)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko neovlašteno izbriše, izmijeni, ošteti, prikrije ili na drugi način učini neupotrebljivim kompjuterski podatak ili program, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = podaci) both čl. 407 st. 1 and čl. 407 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 407 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 407 st. 2",
+        "čl. 407 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "offence": "podaci"
+        },
+        "point": [
+          50001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c407_2_c407_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 407 st. 2 and čl. 407 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = podaci)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi 10.000 KM, učinilac će se kazniti kaznom zatvora od šest mjeseci do tri godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 407 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana prouzrokovana šteta u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora od jedne do pet godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 50001 KM (offence = podaci) both čl. 407 st. 2 and čl. 407 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 407 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 410 st. 1",
+        "čl. 410 st. 2"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "obrada"
+        },
+        "point": [
+          10001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c410_1_c410_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 410 st. 1 and čl. 410 st. 2 both apply at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = obrada)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko unese netačan podatak, propusti unošenje tačnog podatka ili na drugi način prikrije ili lažno prikaže podatak i time utiče na rezultat elektronske obrade i prenosa podataka u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kazniće se novčanom kaznom ili kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 10001 KM (offence = obrada) both čl. 410 st. 1 and čl. 410 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 410 st. 2 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 410 st. 1",
+        "čl. 410 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "obrada"
+        },
+        "point": [
+          30001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c410_1_c410_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 410 st. 1 and čl. 410 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 30001 KM (offence = obrada)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ko unese netačan podatak, propusti unošenje tačnog podatka ili na drugi način prikrije ili lažno prikaže podatak i time utiče na rezultat elektronske obrade i prenosa podataka u namjeri da sebi ili drugom pribavi protivpravnu imovinsku korist i time drugom prouzrokuje imovinsku štetu, kazniće se novčanom kaznom ili kaznom zatvora do tri godine."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 30.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 30001 KM (offence = obrada) both čl. 410 st. 1 and čl. 410 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 410 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-kz-268",
+      "pair": [
+        "čl. 410 st. 2",
+        "čl. 410 st. 3"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "offence": "obrada"
+        },
+        "point": [
+          30001
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsKz268",
+        "theorem": "BihLaw.Discovery.RsKz268.settled_c410_2_c410_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Krivični zakonik čl. 268, 274, 275, 407 and 410: čl. 410 st. 2 and čl. 410 st. 3 both apply at iznos koristi, štete, vrijednosti ili obaveze = 30001 KM (offence = obrada)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 10.000 KM, učinilac će se kazniti kaznom zatvora od jedne do osam godina."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Krivični zakonik Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+            "article": "čl. 410 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+            "quote": "Ako je djelom iz stava 1. ovog člana pribavljena imovinska korist koja prelazi iznos od 30.000 KM, učinilac će se kazniti kaznom zatvora od dvije do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-kz-268: at iznos koristi, štete, vrijednosti ili obaveze = 30001 KM (offence = obrada) both čl. 410 st. 2 and čl. 410 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 410 st. 3 is strictly narrower): not a candidate. Readings taken as input: The outcome is the penalty band as printed, without the fine beside it. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both. A paragraph for a higher amount ('koji prelazi 50.000 KM') is strictly narrower than the one for a lower amount or none of the same article: lex specialis, not a lead. Not modelled: čl. 275 st. 2 (the second and third steps stand in clauses the splitter does not divide; read by hand: each higher step is narrower); čl. 277 st. 3 (one article, graded in steps by the amount; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-oik-56",
       "pair": [
         "čl. 56 st. 2",

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3524",
+  "title": "Single prison sentence for joined offences: heavier than each sentence determined but at most thirty years (RS Krivični zakonik čl. 56 st. 2 tač. 3): impossible where thirty years, the longest sentence, is determined for one of them (čl. 46 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 56 st. 2 tač. 3",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "ako je za krivična djela u sticaju utvrdio kazne zatvora, jedinstvena kazna mora biti veća od svake pojedinačno utvrđene kazne, ali ne smije dostići zbir utvrđenih kazni niti preći trideset godina zatvora"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 46 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Kazna zatvora ne može biti kraća od tri mjeseca, ni duža od trideset godina."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines thirty years of prison for the first and five years for the second.",
+    "why_impossible": "the single sentence must be more than thirty years to exceed the first and may not be more than thirty years"
+  },
+  "explanation": "Who: a court that sentences one person for several offences with prison. The single sentence must be heavier than each sentence determined and may not exceed thirty years. Where thirty years, the longest prison sentence, is determined for one offence and any prison sentence for another, nothing is both above thirty and at most thirty. Tač. 1 (life imprisonment determined for one of them) does not apply, and tač. 2 only lets the court impose life imprisonment where thirty years was determined for each of two or more offences that carry life. The same shape is certified for the FBiH code (BIH-2166, BIH-2167). Doubts: (1) a court will impose thirty years, but the text says 'mora biti veća'; (2) the case is rare. Čl. 58 st. 2 lets the court sentence independently only for an offence committed while serving a sentence. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}

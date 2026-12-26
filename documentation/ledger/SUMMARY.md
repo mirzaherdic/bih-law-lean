@@ -12,15 +12,15 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 32 | 159 | 312 | 0 | 0 | 0 | 402 | 524 |
-| finite_case | 16 | 32 | 206 | 230 | 12 | 106 | 301 | 23 | 484 |
-| threshold_grid | 29 | 32 | 221 | 229 | 43 | 163 | 202 | 7 | 511 |
-| dead_rule | 22 | 32 | 99 | 304 | 0 | 0 | 11 | 458 | 457 |
-| impossible_duty | 22 | 32 | 99 | 313 | 0 | 0 | 12 | 448 | 466 |
-| definition_defect | 18 | 0 | 133 | 85 | 0 | 0 | 120 | 570 | 236 |
-| gap | 22 | 32 | 102 | 408 | 0 | 0 | 12 | 350 | 564 |
-| temporal_scope | 21 | 32 | 96 | 448 | 3 | 0 | 34 | 292 | 597 |
-| joint_compliance | 14 | 32 | 221 | 124 | 0 | 34 | 500 | 1 | 391 |
+| semantic | 21 | 32 | 158 | 313 | 0 | 0 | 0 | 402 | 524 |
+| finite_case | 16 | 32 | 205 | 231 | 12 | 106 | 301 | 23 | 484 |
+| threshold_grid | 29 | 32 | 220 | 230 | 43 | 163 | 202 | 7 | 511 |
+| dead_rule | 22 | 32 | 98 | 305 | 0 | 0 | 11 | 458 | 457 |
+| impossible_duty | 22 | 32 | 98 | 314 | 0 | 0 | 12 | 448 | 466 |
+| definition_defect | 18 | 0 | 132 | 86 | 0 | 0 | 120 | 570 | 236 |
+| gap | 22 | 32 | 101 | 409 | 0 | 0 | 12 | 350 | 564 |
+| temporal_scope | 21 | 32 | 95 | 449 | 3 | 0 | 34 | 292 | 597 |
+| joint_compliance | 14 | 32 | 220 | 124 | 0 | 34 | 501 | 1 | 390 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 75 | 74 | 0 | 8 | 29 | 42 | 181 |
-| other | 76 | 160 | 948 | 984 | 19 | 200 | 946 | 1517 | 2168 |
+| other | 76 | 160 | 939 | 992 | 19 | 200 | 947 | 1517 | 2167 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
@@ -59,7 +59,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 36 | 42 | 7 | 16 | 44 | 112 | 81 |
 | fbih | 67 | 72 | 442 | 586 | 13 | 92 | 391 | 657 | 1167 |
-| rs | 9 | 40 | 475 | 496 | 0 | 53 | 131 | 156 | 1020 |
+| rs | 9 | 40 | 466 | 504 | 0 | 53 | 132 | 156 | 1019 |
 | state | 56 | 56 | 275 | 550 | 2 | 92 | 439 | 670 | 937 |
 
 ## Acts with recorded analysis
@@ -567,6 +567,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
+| `rs/krivicni-zakonik-republike-srpske` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `rs/odluka-o-izracunavanju-kapitala-banaka` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -1131,6 +1132,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-2336.json (MH-2336)`
 - `documentation/screening/mh-2338.json (MH-2338)`
 - `documentation/screening/mh-234.json (MH-234)`
+- `documentation/screening/mh-2341.json (MH-2341)`
 - `documentation/screening/mh-2343.json (MH-2343)`
 - `documentation/screening/mh-2344.json (MH-2344)`
 - `documentation/screening/mh-2346.json (MH-2346)`
@@ -1244,4 +1246,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2877.
+Findings named by `searched` entries (new or related): 2927.

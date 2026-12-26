@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3499",
+  "title": "Person convicted of trafficking in adults applying for a post in an RS secondary school: excluded by the admission rulebook (čl. 5 st. 1 tač. 4) vs legal consequences of a conviction only by law (RS Krivični zakonik čl. 86 st. 3), and the school law does not list the offence (Zakon o srednjem obrazovanju i vaspitanju čl. 102 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 5 st. 1 tač. 4",
+      "url": "https://web.archive.org/web/20260113132523id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20postupku%20prijema%20u%20radni%20odnos%20u%20srednj.%20skolama.pdf",
+      "quote": "да није осуђиван правоснажном пресудом за кривична дјела учињена против достојанства личности, морала, службене дужности, трговине људима, злостављања дјетета, полног и другог насиља над дјететом или малољетним лицем, злоупотребе опојних средстава,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 86 st. 3",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Pravne posljedice osude mogu se odrediti samo zakonom i nastupaju po sili zakona kojim su propisane."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 87 st. 2 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "zabrana vršenja određenih poslova ili funkcija u organima Republike Srpske, privrednim društvima i u drugim pravnim licima"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 102 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Rad u školi ne može obavljati lice koje je pravosnažnom presudom osuđivano ili ako je protiv njega pokrenut krivični postupak za krivična djela učinjena protiv službene dužnosti, protiv polnog integriteta, seksualnog zlostavljanja i iskorištavanja djeteta, falsifikovanje javne isprave, nedozvoljena proizvodnja i promet opojnih droga, omogućavanje uživanja opojnih droga"
+    }
+  ],
+  "explanation": "Who: a candidate for a teacher's post, convicted of trafficking in adults for labour (Krivični zakonik čl. 145), who meets every other condition. The minister's rulebook of 2019 demands that the candidate has not been convicted of offences against the dignity of the person, morality, official duty, 'trgovine ljudima' and others. The law bars from work in a school persons convicted of the offences it lists (čl. 102 st. 4); trafficking in adults is not among them. The code lets legal consequences of a conviction be laid down only by a law. So the rulebook excludes a person whom the laws let work. The bylaw stands below both laws, and nothing in it claims to depart from them. BIH-0318 proves the same rulebook against the school law for pending proceedings; this finding is about a final conviction and the code's rule that only a law may lay down the consequence. Doubts: (1) čl. 108 st. 5 of the school law lets the minister regulate the procedure and scoring, which might be read to include general conditions; it does not make the rulebook a law; (2) the general labour law was read for a like condition and has none; (3) such a candidate is rare, but the words 'protiv dostojanstva ličnosti, morala' reach further, though without a chapter of the code by that name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}

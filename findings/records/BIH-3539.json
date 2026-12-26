@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3539",
+  "title": "RS Krivični zakonik: insolvent sole trader who by a false contract moves property away and harms a creditor: one to five years (čl. 254 st. 2) vs a fine or up to one year (čl. 242 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 254 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Lice iz stava 1. ovog člana koje, znajući da je taj subjekt postao nesposoban za plaćanje, a u namjeri da izigra ili ošteti povjerioca, prizna neistinito potraživanje, sastavi lažni ugovor ili nekom drugom prevarnom radnjom ošteti povjerioca, kazniće se kaznom zatvora od jedne do pet godina."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 242 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Kaznom iz stava 1. ovog člana kazniće se i ko uništi, ošteti, prikrije, prividno proda ili učini neupotrebljivom svoju cjelokupnu imovinu ili neki njezin sastavni dio, ili prizna neistinito potraživanje, sastavi lažan ugovor ili nekom drugom radnjom koja za cilj ima prevaru, prividno ili stvarno pogorša svoje imovinsko stanje i time umanji mogućnost ili spriječi namirenje najmanje jednog od svojih povjerilaca."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 242 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 52 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: a sole trader who knows that they cannot pay, and signs a false contract that moves the van of the business to a relative, so that a supplier is left unpaid. A fine is allowed by čl. 242 st. 2 and forbidden by čl. 254 st. 2; three years the other way round. Both name the acknowledged false claim and the false contract. The conditions cross: čl. 242 covers any debtor and needs no insolvency, čl. 254 covers those who act in a business entity for its property. They meet in a sole trader, whose property is both. Doubts: a sole trader is taken to be a 'subjekt privrednog poslovanja', a term this code does not define for čl. 254; čl. 254 st. 2 may be read as the special offence for insolvent businesses. Compare BIH-2246 in the FBiH code. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}

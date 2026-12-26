@@ -210,6 +210,9 @@ import BihLaw.Discovery.Pkopip18s3
 import BihLaw.Discovery.PnpMsPrijava
 import BihLaw.Discovery.Pppnip24
 import BihLaw.Discovery.PpvmsUvoz
+import BihLaw.Discovery.RsKz225
+import BihLaw.Discovery.RsKz230
+import BihLaw.Discovery.RsKz268
 import BihLaw.Discovery.RsOdb32
 import BihLaw.Discovery.RsOik56
 import BihLaw.Discovery.RsOik60

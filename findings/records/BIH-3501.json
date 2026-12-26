@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3501",
+  "title": "RS Krivični zakonik: an offence under a law with a set duration is always punished under that law (čl. 9 st. 3) vs the benefit of a lighter penalty enacted later (Covenant on Civil and Political Rights čl. 15 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 9 st. 3",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Na učinioca krivičnog djela koje je propisano zakonom sa određenim vremenskim trajanjem, primijeniće se taj zakon bez obzira na to kada mu se sudi, osim ako tim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Ako je poslije izvršenja krivičnog djela, a prije donošenja pravosnažne presude, jednom ili više puta izmijenjen zakon, primijeniće se zakon koji je najblaži za učinioca."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Međunarodni pakt o građanskim i političkim pravima",
+      "article": "čl. 15 st. 1",
+      "quote": "Ako poslije izvršenja ovog krivičnog djela zakon predviđa lakšu kaznu, krivac treba da se koristi time.",
+      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+    }
+  ],
+  "explanation": "Who: a court trying an offence laid down by a law passed for a set time. Witness: such a law punishes an act with at least five years; after it a new law punishes the same act with a fine only; the offender, without mitigating circumstances, is tried then. Čl. 9 st. 3 orders the court to apply the first law whenever the trial is held; the Covenant orders that the offender benefit from the lighter penalty, without an exception for temporary laws. No sentence meets both. The Covenant is among the agreements that apply in BiH under Aneks I of the Constitution. Doubts: (1) where the temporary law merely expires and no later law provides a lighter penalty, the words 'zakon predviđa lakšu kaznu' are not met and nothing collides: only a later law on the same act makes the case; (2) the classic justification is that such a law would lose its force near its end; the Covenant does not state the exception, and no decision of the Human Rights Committee was read; (3) no RS law of this kind with penal provisions is in corpus/, so the clash is between rules and has no known case; (4) the European Convention prints no such rule, though the Court reads one into čl. 7 (Scoppola v. Italy (No. 2)), without deciding on temporary laws in the texts read. See BIH-2989 for the like rule in a cantonal law. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "found_in": "MH-2341",
+  "found_at": "2026-12-26"
+}
