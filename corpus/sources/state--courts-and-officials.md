@@ -320,3 +320,18 @@ The rulebook of čl. 369a:
   no such rulebook and no law amending the law on the Attorney's Office. The issues not conclusive are those of "Civil procedure and enforcement laws (MH-85)" above for 2016–2026.
 - **Rules of procedure of the Attorney's Office** (15/24, `https://www.sluzbenilist.ba/page/akt/Q0R5Et8rO7I=`; word search): keep a register of out-of-court settlements ('Pn') and require a special power of attorney for a settlement; no word of the rulebook or of the request of čl. 20a.
 - **If it is adopted later**: ingest it and change the note on čl. 369a in `corpus/notes/state--judiciary.md` and `scripts/corpus/civil_procedure_notes.py`.
+
+## Court of BiH law and Rules of the Constitutional Court (MH-2317)
+
+Built by `scripts/corpus/state_courts.py`, 2026-12-26; what was applied and left out: `meta.json` of each act.
+
+- **Zakon o Sudu BiH**: the Court's page of regulations posts 49/09, 74/09 and 97/09 as PDFs (`https://www.sudbih.gov.ba/Content/Open/102`, `103`, `104`), with Croatian, Serbian and English editions. Retyped copies, not gazette pages:
+  the gazette's site has no act page for the three, and its issue PDFs need a login. The Croatian edition has the same articles, paragraphs, items, numbers and references as the Bosnian one (compared by script and read); čl. 6 st. 2 alone
+  writes 'stavka (1)' for 'prethodnog stava'. The Serbian edition uses an old font and was not compared.
+- **97/09** is a law enacted by the High Representative (Decision 18/09), in force until the Parliamentary Assembly adopts it unchanged. No adopting law is in the act lists.
+- **Date of 49/09**: 22. 6. 2009 after the correction 74/09; the act list prints 22. 7. 2009.
+- **Pravila Ustavnog suda BiH**: gazette pages of 94/14, 47/23 and 41/24, addresses in `meta.json`. The Court's PDF (`https://www.ustavnisud.ba/uploads/documents/pravila-bs_1611132311.pdf`) has the same wording; its pp. 37–43 hold the appeal form as images.
+- **Amendments searched**: act lists of Službeni glasnik BiH 2000–2026 (`gazette_toc.py --gazette bih`). Nothing on the law after 97/09, no other law on the courts of BiH, nothing on the Rules after 41/24.
+  Issues without a readable list: 2000: 25; 2007: 17, 25; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71;
+  2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+- **Not searched**: decisions of the Constitutional Court on the law on the Court of BiH.

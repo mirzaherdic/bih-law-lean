@@ -121,3 +121,35 @@ Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/s
   Brčko enforcement law čl. 268 st. 3 (tač. 4 of st. 1), LINT-00322: item 3 joins two grounds that seem to have been items 3 and 4.
 - **Brčko, old cases**: a case begun before 28/18 goes on under the law of 8/09 (čl. 458), unless its first-instance decision is set aside later (čl. 459).
 - **Brčko enforcement čl. 75** has no text: ended by the Constitutional Court of BiH (U-24/25) on 6. 6. 2026. Do not cite it as in force.
+
+## Zakon o Sudu BiH (MH-2317)
+
+Acts: `state/zakon-o-sudu-bosne-i-hercegovine`
+
+- **Addressees.** 'Sud' is the Court of BiH. A 'secretary' (sekretar, čl. 18 to 20) serves one division or section; the secretary general heads the Joint Secretariat, the registrar the Registry of Sections I and II (čl. 17).
+- **Čl. 24.** The transition period ended on 31. 12. 2012 and st. 5 added a period set by the Transition Council. Do not cite st. 1 to 5 as duties that run today. St. 6 and 7 (immunity and language of international judges) have no end date.
+- **Čl. 22 st. 2** cites čl. 14 st. 1 (sections of the Criminal Division) under the heading of administrative jurisdiction; the English edition cites st. 1 of the same article. Quote the Bosnian text; the reference is probably a slip.
+- **Leads, not findings**:
+  - čl. 7 st. 3 tač. d and čl. 8 st. 2 tač. c both give the Court conflicts of jurisdiction between courts, one under criminal and one under administrative jurisdiction (repetition);
+  - čl. 23 speaks of 'žalba' (st. 1, 3, 4) and 'prigovor' (st. 2) for the same procedure, čl. 9 st. 2 tač. a only of 'prigovor'; compare the 15 days from adoption and the 10 days to decide with the time limits of the Election Law of BiH;
+  - čl. 11 st. 1 tač. b and čl. 10 st. 4 (the president assigns judges) with čl. 13 st. 5 (a judge of another division may be asked);
+  - čl. 19 is headed 'Odjela III. Upravnog odjeljenja', a division that has no sections (čl. 10 st. 3).
+
+## Pravila Ustavnog suda BiH (MH-2317)
+
+Acts: `state/pravila-ustavnog-suda-bosne-i-hercegovine`
+
+- **Terms.** 'Zahtjev' is a request under čl. VI/3.a), VI/3.c), IV/3.f) of the Constitution or Amendment I, 'apelacija' an appeal under čl. VI/3.b). 'Odbaciti' is to reject as inadmissible, 'odbiti' to dismiss on the merits (čl. 58, 59).
+  The request of čl. 68 for the review of a decision is a third thing.
+- **References to the Constitution** ('člana VI/3.a) Ustava') are named in the norm and not in `refs`, which hold articles of the Rules.
+- **Čl. 39** (compulsory postponement of a session) was repealed by 47/23. Čl. 99a (extended term of a judge) was added by 41/24.
+- **Leads, not findings**:
+  - čl. 86 st. 1 (three vice-presidents, from all judges) and čl. 12 st. 1 (two vice-presidents from the judges the entities elect): probably both can hold;
+  - čl. 99a st. 1 (a judge goes on after the term ended because of age) with čl. VI/1.c) of the Constitution (judges serve until 70);
+  - čl. 42 st. 4 and 5 (majority of nine, the president's vote counted twice) with čl. VI/2.a) of the Constitution (a majority of all members is a quorum) and čl. 9 st. 2;
+  - čl. 61 st. 6 cites the decision 'iz stava (4)'; the decision that ends the validity is that of st. 5;
+  - čl. 36 st. 1 and 3 say the same (agenda and chair); st. 5 cites 'alineja b)' for an item;
+  - čl. 42 st. 8 cites st. 1 for the vote; the vote is in st. 7;
+  - čl. 90 st. 3 cites the recusal 'iz stava (2)'; the grounds are in st. 1;
+  - čl. 100 st. 2 tač. d and čl. 105 name the same commission differently;
+  - čl. 97 st. 2 and 3 (immunity from prosecution and detention) with the criminal procedure code of BiH and the Constitution, which says nothing on it.

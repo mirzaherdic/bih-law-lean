@@ -352,4 +352,5 @@ Every section of the source records in this directory and the files that hold it
 | Criminal code of BiH (MH-2313) | `state--criminal-law` |
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
 | Administrative disputes (MH-2316) | `rs`, `brcko` |
+| Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Bankruptcy and liquidation laws (MH-2322) | `rs--insolvency` |
