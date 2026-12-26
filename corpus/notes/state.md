@@ -315,7 +315,7 @@ Acts: `state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj
 
 ## State decision on de minimis aid (MH-2223)
 
-Acts: `state/odluka-o-pravilima-dodjele-pomoci-male-vrijednosti-de-minimis-pomoc` (70/26); no norms yet
+Acts: `state/odluka-o-pravilima-dodjele-pomoci-male-vrijednosti-de-minimis-pomoc` (70/26); norms: MH-2228 (112, every paragraph and item linked; 8 of them on the three forms, Aneks I to III)
 
 - **Whom it binds.** Only the state level: aid of 'davaoci državne pomoći s nivoa Bosne i Hercegovine' (čl. 1 st. 1), applied by the institutions of BiH and legal persons they founded (čl. 21). Not the entities, cantons or Brčko, though čl. 5 tač. a takes over every
   grantor of the law's čl. 3 st. 2. The rules of the Federation are 22/25, those of Republika Srpska 111/20; none is known for Brčko (`corpus/sources/brcko.md`).
@@ -337,3 +337,7 @@ Acts: `state/odluka-o-pravilima-dodjele-pomoci-male-vrijednosti-de-minimis-pomoc
   - čl. 4 st. 2: the grantor secures the separation of activities; in FBiH the recipient (22/25 čl. 4 st. 2);
   - čl. 19 st. 4: yearly data by 30 June; the 15 March of 64/13 čl. 3 is for state aid, which this aid is not (čl. 3 st. 2);
   - čl. 19 st. 2: each level reports to its own ministry, so a grantor learns of aid from another level only from the undertaking's declaration (čl. 18).
+  - **from the extraction (MH-2228), not searched**: čl. 13 joins its items with 'i' after a) and 'ili' after c) but nothing after b), so whether c) and d) do without a) is a reading;
+    čl. 13 tač. b calls a guarantee smaller than 'iznosa iz tačke b)' while being tač. b itself; čl. 14 st. 2 says 'manje od 10 miliona EUR … ili 40 miliona EUR' without the 100.000 EUR per loan of st. 1;
+    čl. 17 st. 2 and 18 st. 2 cite the ceiling of 'člana 6. st. (1) i (2)', though st. 2 sets none (there is one ceiling); the 30 days of čl. 20 have no starting point;
+    čl. 3 st. 1 speaks of a 'fiksni iznos' where čl. 6 sets a ceiling; čl. 19 st. 3 counts aid given through an intermediary as granted on the last day of the quarter, čl. 8 on the day the right is acquired.

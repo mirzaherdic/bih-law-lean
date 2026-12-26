@@ -292,6 +292,8 @@ class CheckNorms(unittest.TestCase):
             line["id"] = line["id"].replace("state/probni-zakon", rel)
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#kriteriji", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog")])))
+        # MH-2228: the forms of the state decision on de minimis aid are "Aneks I" to "Aneks III"
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Aneks I")), "aneks-I")
         # MH-2225: the SBK police collective agreement prints the annex as "Kriterijumi"
         self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Kriterijumi")), "kriterijumi")
 

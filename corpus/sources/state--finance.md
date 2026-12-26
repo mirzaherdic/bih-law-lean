@@ -221,7 +221,7 @@ The act lists show the titles only: which decree replaced which has to be read i
   The PDF of the whole issue is free too (`/page/PdfDownload?BrojIzdanja=70&NivoIzdavanja_FK=1&GodinaIzdanja=2026`): every line was found in it. The Croatian and Serbian editions have the same numbers in every article. The three annexes are images; transcribed.
 - **Services of general economic interest: not published, so not ingested.** The press reports a second decision of the Council of Ministers, on de minimis aid to undertakings that provide such services (adopted on 12 November, 750.000 EUR in any three years; web search, no official text seen).
   Act lists of Službeni glasnik BiH 2026 up to 90/26 (22. 12. 2026), `gazette_toc.py --gazette bih --match 'MINIMIS|POMOĆI|EKONOMSKOG INTERES|EKONOMSKOG ZNA|DRŽAVN\w+ POMO|USLUG\w* OD OP'`: only 70/26. All lists from 70/26 to 90/26 were readable;
-  1/26 and 5/26 were not conclusive and 44/26 is not in the gazette's list of issues (all before July). Look again in MH-2228.
+  1/26 and 5/26 were not conclusive and 44/26 is not in the gazette's list of issues (all before July). Looked for again on 2026-12-26 (MH-2228, `--from 2026 --to 2027`, 'MINIMIS', 'EKONOMSKOG INTERES', 'MALE VRIJEDNOSTI'): still only 70/26, no list of 2027 yet, 1/26 and 5/26 not conclusive. Look again in the next maintenance round.
 - The searches of MH-2196 and MH-2206 missed 70/26 because its title says 'pomoći male vrijednosti', not 'državna pomoć': search with 'MINIMIS' and 'MALE VRIJEDNOSTI' too.
 
 ## Customs policy law (MH-2227)
