@@ -140,4 +140,36 @@ theorem no_conflict_if_consent_required : ¬ GenuineConflict abuseWithConsentOnl
 theorem no_collision_if_two (s : Situation) : ∃ a b : Nat, AbuseBand s a ∧ LewdBand s b :=
   ⟨8, 24, by simp [AbuseBand], by simp [LewdBand]⟩
 
+/-! ## Added after the comparison with the first module
+
+The two witnesses above are open only while both paragraphs are compared whole. If their alternatives are compared one by one, the
+helpless child who could not consent would leave čl. 210d the special rule, and the teacher čl. 208 st. 2 (the first module). The
+case of used immaturity is open either way. -/
+
+/-- A stranger uses the immaturity of a child of 16 and deceives them (čl. 203 st. 7: 'prijevare') into a lewd act. -/
+def deceived : Situation := { unconscious with usesImmaturity := true, usesHelplessness := false }
+
+/-- Čl. 210d st. 3 with the used immaturity alone. -/
+def abuseOfImmaturity : Norm Situation Nat :=
+  { abuse with scope := fun s => OlderChild s ∧ s.usesImmaturity = true }
+
+/-- Čl. 208 st. 2 with the child older than 15 alone. -/
+def lewdOnChild : Norm Situation Nat :=
+  { lewd with scope := fun s =>
+      (s.consent = false ∨ s.forced = true) ∧ s.rapeAttempted = false ∧ OlderChild s }
+
+theorem conflict_deceived : GenuineConflictAt abuse lewd deceived :=
+  conflict_at _ (by simp [abuse, OlderChild, deceived, unconscious]) (by simp [lewd, OlderChild, deceived, unconscious]) rfl
+
+theorem conflict_alternatives : GenuineConflict abuseOfImmaturity lewdOnChild :=
+  ⟨deceived, ⟨⟨by simp [abuseOfImmaturity, OlderChild, deceived, unconscious], by simp [abuseOfImmaturity, abuse]⟩,
+    ⟨by simp [lewdOnChild, OlderChild, deceived, unconscious], by simp [lewdOnChild, lewd]⟩,
+    8, by simp [AbuseBand], by simp [LewdBand, deceived, unconscious]⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := consenting) (by simp [abuseOfImmaturity, OlderChild, consenting, unconscious])
+        (by simp [lewdOnChild, consenting, unconscious]))
+      (not_moreSpecific_of (t := stranger) (by simp [lewdOnChild, OlderChild, stranger, unconscious])
+        (by simp [abuseOfImmaturity, stranger, unconscious]))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
+
 end BihLaw.Findings.Bih2222CrossCheck
