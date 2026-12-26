@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2353 · FBiH and Brčko laws on non-contentious procedure searched; 5 candidates (BIH-3682 to 3686): marriage permission by an associate, Brčko boundaries, detention extension. Follow-ups MH-2456, MH-2457.
 - 2026-12-26 · MH-2355 · Labour laws of Zeničko-dobojski kanton and Kanton Sarajevo searched; 10 candidates (BIH-3717 to 3726)
 - 2026-12-26 · MH-2351 · Bankruptcy and liquidation laws of FBiH and Brčko searched; 13 candidates (BIH-3687 to 3699), three certify batches filed
 - 2026-12-26 · MH-2341 · RS Krivični zakonik (64/17 to 78/26) searched whole: 50 candidates (BIH-3475 to 3501, 3524 to 3546), 43 within the code and 7 against bank, concession, labour dispute and school rules and the ICCPR; three penalty-band schedules; ten certify batches filed

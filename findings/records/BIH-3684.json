@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3684",
+  "title": "Boundary dispute over a surface above the small-claims value, no agreement: the court refers the proposer to a suit and ends the non-contentious proceedings (Brčko Zakon o vanparničnom postupku čl. 169) vs it renews or corrects the boundary in those proceedings whatever the value (Zakon o vlasništvu i drugim stvarnim pravima čl. 189 st. 1, 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+      "article": "čl. 169",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+      "quote": "Ako među sudionicima postoji spor o međašnjoj površini čija vrijednost prelazi vrijednost spora male vrijednosti u parničnom postupku, a ne postignu sporazum u smislu stava 3 člana 168 ovog zakona, sud će predlagača uputiti na parnicu i a vanparnični postupak obustaviti."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+      "article": "čl. 189 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+      "quote": "ili su sporne, onda svaki od susjeda ima pravo da zahtijeva da sud u vanparničnom postupku (postupku uređenja međa) obnovi ili ispravi među."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+      "article": "čl. 189 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+      "quote": "a ukoliko se sporazum ne postigne, prema posljednjem mirnom posjedu, a ako ne uspije utvrditi posljednji mirni posjed - prema pravičnoj ocjeni."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+      "article": "čl. 189 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+      "quote": "Nakon što je sud u postupku uređenja međa obnovio ili ispravio među, zainteresovano lice može u parnici dokazivati vlasništvo i zahtijevati da se u skladu s njim označi međa."
+    }
+  ],
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District. Witness: neighbours dispute a building strip worth more than a small claim and reach no agreement. Čl. 169 orders the court to end the proceedings and send the proposer to a suit; čl. 189 gives each neighbour the right to have the boundary set in the same proceedings, without a limit of value, and sends to a suit only afterwards (st. 6). It cannot do both. Priority as in the companion finding on čl. 168: the property law (11/01) is later, without a clause on contrary laws; the procedure law's rule (5/01) is earlier and narrower. Doubts: (1) čl. 168 and 169 together cover every value, so the later law may simply prevail; (2) čl. 189 st. 1 may be read as giving the right to ask, with the procedure left to the other law; st. 3 and 6 say how the court decides and when a suit follows.",
+  "found_in": "MH-2353",
+  "found_at": "2026-12-26"
+}

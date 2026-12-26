@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1171** (cross-checked: **1171**) · Candidates: **1480** · Rejected: **694**
+Certified: **1171** (cross-checked: **1171**) · Candidates: **1485** · Rejected: **694**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -36095,6 +36095,51 @@ Who: the creditor and the pledgor of a movable, and the court that decides wheth
 - **Republika Srpska**, Закон о стварним правима, čl. 147 st. 4 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip)
   > Ништавне су и одредбе уговора да повјерилац може по својој вољи или по унапријед одређеној цијени отуђити залог или га задржати за себе, осим ако залог има прописану цијену или ако је одређена на основу процјене вјештака.
 
+### BIH-3682 · Permission to marry: a judicial associate may conduct the proceedings and decide (FBiH Zakon o vanparničnom postupku čl. 16 st. 3) vs a single judge decides at first instance and an associate may only take statements outside a hearing (Porodični zakon čl. 313)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the municipal court and its associate. Witness: a minor of 16 asks for permission to marry and an associate of the court makes the ruling. Čl. 16 st. 3 of the procedure law allows it by name ('dozvole za zaključivanje braka'); čl. 313 st. 1 of the family law has the single judge decide in the non-contentious proceedings that the family law governs, permission to marry among them, and st. 2 leaves the associate only the taking of statements. Priority: čl. 16 st. 3 came with 73/05 (published 28. 12. 2005), after the family law was published (20. 6. 2005), and names the matter, so it is later and narrower. Against that, čl. 312 (and čl. 268 st. 2) of the family law put its own rules before those of the procedure law. The rules point opposite ways, as in BIH-1600. Doubts: (1) čl. 312 may be held not to bind the later legislator; (2) čl. 313 may be read as the general rule that čl. 16 st. 1 of the procedure law also has and that gives way to st. 3; the family law's own text has no such reservation; (3) the family law began to apply six months after its entry into force (čl. 388), at about the time of 73/05; the order of dates used here is that of publication and entry into force.
+
+- **Federation of BiH**, Zakon o vanparničnom postupku, čl. 16 st. 3 (Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/45hrv.htm)
+  > U postupcima proglašenja nestalih osoba umrlim i dokazivanja smrti, dozvole za zaključivanje braka, raspravljanja zaostavštine, upravljanja i korištenja zajedničkim stvarima, uređenja međa, čuvanja isprava i sudskoga depozita, kao i u drugim postupcima, ako je to propisano posebnim zakonom, može postupati i odlučivati stručni suradnik.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 313 st. 1 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > U vanparničnom postupku u prvom stepenu odlučuje sudija pojedinac.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 313 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Izjave učesnika u postupku, date van ročišta, može na zapisnik uzeti i stručni saradnik.
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 312 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Vanparnični postupak provodi se prema odredbama Zakona o vanparničnom postupku, ako ovim Zakonom nije drukčije određeno.
+- **Federation of BiH**, Zakon o vanparničnom postupku, čl. 16 st. 1 (Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21) [source](https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf)
+  > U vanparničnom postupku u prvom stupnju odlučuje sudija pojedinac, ako zakonom nije drugačije određeno.
+
+### BIH-3683 · Boundary dispute over a surface not above the small-claims value, no agreement: the court sets the boundary by the stronger right and only then by the last peaceful possession (Brčko Zakon o vanparničnom postupku čl. 168 st. 1) vs by the last peaceful possession (Zakon o vlasništvu i drugim stvarnim pravima čl. 189 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District in proceedings on a boundary. Witness: neighbours dispute a strip of low value and agree on nothing; the entry in the register shows the stronger right up to line A, and one of them has last held the strip in peace up to line B. Čl. 168 st. 1 orders line A, čl. 189 st. 3 line B; the stronger right is left to a later suit (st. 6). Priority: the property law (11/01, in force 14. 10. 2001) is later than the procedure law (5/01) and has no clause on contrary laws; its čl. 210 does not end the procedure law. The procedure law's rule is earlier and narrower (low values only), so later and special point opposite ways. Doubts: (1) čl. 168 and 169 of the procedure law together cover every value, so the two regimes may be seen as equally wide, and then the later one prevails; (2) the exact day of entry into force of 5/01 is not known, but the law was adopted on 30. 4. 2001. The FBiH pair is settled by an express clause (Zakon o stvarnim pravima čl. 371 st. 3), which the Brčko law does not have.
+
+- **Brčko District**, Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 168 st. 1 (Službeni glasnik Brčko distrikta BiH 5/01, 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf)
+  > sud će utvrditi među na temelju jačeg prava, a ako to nije moguće onda na temelju poslednjeg mirnog posjeda.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 189 st. 3 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > Ako se međa ne može uspostaviti u skladu sa odredbom stava 2 ovog člana, sud će obnoviti ili ispraviti među prema sporazumu susjeda čija je međa u pitanju, a ukoliko se sporazum ne postigne, prema posljednjem mirnom posjedu, a ako ne uspije utvrditi posljednji mirni posjed - prema pravičnoj ocjeni.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 189 st. 1 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > ili su sporne, onda svaki od susjeda ima pravo da zahtijeva da sud u vanparničnom postupku (postupku uređenja međa) obnovi ili ispravi među.
+
+### BIH-3684 · Boundary dispute over a surface above the small-claims value, no agreement: the court refers the proposer to a suit and ends the non-contentious proceedings (Brčko Zakon o vanparničnom postupku čl. 169) vs it renews or corrects the boundary in those proceedings whatever the value (Zakon o vlasništvu i drugim stvarnim pravima čl. 189 st. 1, 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District. Witness: neighbours dispute a building strip worth more than a small claim and reach no agreement. Čl. 169 orders the court to end the proceedings and send the proposer to a suit; čl. 189 gives each neighbour the right to have the boundary set in the same proceedings, without a limit of value, and sends to a suit only afterwards (st. 6). It cannot do both. Priority as in the companion finding on čl. 168: the property law (11/01) is later, without a clause on contrary laws; the procedure law's rule (5/01) is earlier and narrower. Doubts: (1) čl. 168 and 169 together cover every value, so the later law may simply prevail; (2) čl. 189 st. 1 may be read as giving the right to ask, with the procedure left to the other law; st. 3 and 6 say how the court decides and when a suit follows.
+
+- **Brčko District**, Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 169 (Službeni glasnik Brčko distrikta BiH 5/01, 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf)
+  > Ako među sudionicima postoji spor o međašnjoj površini čija vrijednost prelazi vrijednost spora male vrijednosti u parničnom postupku, a ne postignu sporazum u smislu stava 3 člana 168 ovog zakona, sud će predlagača uputiti na parnicu i a vanparnični postupak obustaviti.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 189 st. 1 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > ili su sporne, onda svaki od susjeda ima pravo da zahtijeva da sud u vanparničnom postupku (postupku uređenja međa) obnovi ili ispravi među.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 189 st. 3 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > a ukoliko se sporazum ne postigne, prema posljednjem mirnom posjedu, a ako ne uspije utvrditi posljednji mirni posjed - prema pravičnoj ocjeni.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 189 st. 6 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > Nakon što je sud u postupku uređenja međa obnovio ili ispravio među, zainteresovano lice može u parnici dokazivati vlasništvo i zahtijevati da se u skladu s njim označi međa.
+
 ### BIH-3687 · FBiH bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)
 
 Severity: medium · Kind: permission conflict · Scope: intra act
@@ -42775,6 +42820,36 @@ Who: a creditor that holds a movable in pledge. Witness: the pledgor has said no
   > Заложни повјерилац може заложену покретну ствар коју држи даље заложити у границама свог права, на правном основу и на начин одређен за оснивање добровољног заложног права (подзаложно право).
 - **Republika Srpska**, Закон о стварним правима, čl. 153 st. 4 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip)
   > У случају постојања противљења, заложног дужника или залогодавца за давање залога у подзалог, заложни ће повјерилац одговарати и за случајну пропаст и оштећења залога до којих иначе не би дошло.
+
+### BIH-3685 · Health institution to propose a longer detention 30 days before the time set by the court ends (FBiH Zakon o vanparničnom postupku čl. 55), while the court may set any time up to one year (čl. 54 st. 1): with a time shorter than 30 days the moment has passed before the ruling
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the FBiH law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.
+
+- Duty: Zakon o vanparničnom postupku, čl. 55
+- Situation in its scope: a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer
+- Why it cannot be met: the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it
+
+- **Federation of BiH**, Zakon o vanparničnom postupku, čl. 55 (Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21) [source](https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf)
+  > Ako zdravstvena ustanova ocijeni da zadržana osoba treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja.
+- **Federation of BiH**, Zakon o vanparničnom postupku, čl. 54 st. 1 (Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21) [source](https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf)
+  > Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od jedne godine.
+
+### BIH-3686 · Health institution to propose a longer detention 30 days before the time set by the court ends (Brčko Zakon o vanparničnom postupku čl. 52), while the court may set any time up to six months (čl. 51 st. 1): with a time shorter than 30 days the moment has passed before the ruling
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the Brčko law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.
+
+- Duty: Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 52
+- Situation in its scope: a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer
+- Why it cannot be met: the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it
+
+- **Brčko District**, Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 52 (Službeni glasnik Brčko distrikta BiH 5/01, 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf)
+  > Ako zdravstvena ustanova ocijeni da zadržana osoba treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja.
+- **Brčko District**, Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 51 st. 1 (Službeni glasnik Brčko distrikta BiH 5/01, 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf)
+  > Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja, koje ne može biti duže od šest mjeseci.
 
 ### BIH-3690 · FBiH international bankruptcy: jurisdiction over a debtor with an organisational part in the Federation where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2
 

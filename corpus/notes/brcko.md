@@ -114,6 +114,8 @@ Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` 
   at most six months (čl. 51) for one year, an uncollected deposit one year (čl. 203) for three. These are laws of different legal orders: a difference is not a conflict.
 - **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
 - **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.
+- **Searched in MH-2353** (`documentation/leads/mh-2353-non-contentious-procedure.md`): BIH-3683, 3684 (boundaries, čl. 168, 169 vs Zakon o vlasništvu čl. 189; that law has no clause on contrary laws, unlike the FBiH
+  Zakon o stvarnim pravima) and BIH-3686 (čl. 52). Legal capacity (čl. 27, 34, 36) is settled by lex specialis.
 
 ## Defamation, peaceful assembly, choice of entity citizenship (MH-2332)
 

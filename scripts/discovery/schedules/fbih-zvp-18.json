@@ -1,0 +1,134 @@
+{
+ "act_dir": "fbih/zakon-o-vanparnicnom-postupku",
+ "act": "Zakon o vanparničnom postupku",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+ "version": "2/98 with 39/04, 73/05 and 11/21 applied (not an official consolidation)",
+ "id": "fbih-zvp-18",
+ "module": "FbihZvp18",
+ "title": "FBiH Zakon o vanparničnom postupku čl. 18, čl. 42 st. 1, čl. 58 st. 1: time limit for an appeal",
+ "situation": {
+  "name": "Appeal",
+  "doc": "A first-instance ruling in non-contentious proceedings, by the kinds that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "ruling",
+   "kind": "enum",
+   "type": "Ruling",
+   "name": "the kind of ruling",
+   "evidence": {
+    "article": "čl. 18",
+    "quote": "Protiv rješenja donesenog u prvom stupnju"
+   },
+   "values": [
+    {
+     "ctor": "capacity",
+     "label": "ješenja o oduzimanju ili vraćanju poslovne sposobnosti",
+     "evidence": {
+      "article": "čl. 42 st. 1",
+      "quote": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+     }
+    },
+    {
+     "ctor": "detention",
+     "label": "ješenja o zadržavanju u zdravstvenoj ustanovi i puštanju iz ove ustanove",
+     "evidence": {
+      "article": "čl. 58 st. 1",
+      "quote": "Protiv rješenja o zadržavanju u zdravstvenoj ustanovi i puštanju iz ove ustanove"
+     }
+    },
+    {
+     "ctor": "other",
+     "label": "ješenja donesenog u prvom stupnju",
+     "evidence": {
+      "article": "čl. 18",
+      "quote": "Protiv rješenja donesenog u prvom stupnju"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealDays",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "d15",
+    "label": "15 dana"
+   },
+   {
+    "ctor": "d8",
+    "label": "osam dana"
+   },
+   {
+    "ctor": "d3",
+    "label": "tri dana"
+   }
+  ]
+ },
+ "no_domain_why": "čl. 18 gives every first-instance ruling a time limit unless another is set, so none can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 18",
+   "norm": "fbih/zakon-o-vanparnicnom-postupku#cl-18",
+   "given": [],
+   "when": [],
+   "out": "d15",
+   "evidence": "Protiv rješenja donesenog u prvom stupnju može se izjaviti žalba u roku od 15 dana od dana dostavljanja rješenja, ako zakonom nije drugačije određeno.",
+   "unless": [
+    {
+     "field": "ruling",
+     "is": "capacity",
+     "cite": "čl. 42 st. 1",
+     "words": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti",
+     "reading": "the general limit gives way where the law provides otherwise"
+    },
+    {
+     "field": "ruling",
+     "is": "detention",
+     "cite": "čl. 58 st. 1",
+     "words": "Protiv rješenja o zadržavanju u zdravstvenoj ustanovi i puštanju iz ove ustanove",
+     "reading": "the general limit gives way where the law provides otherwise"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 42 st. 1",
+   "norm": "fbih/zakon-o-vanparnicnom-postupku#cl-42-1",
+   "given": [
+    [
+     "ruling",
+     "capacity",
+     "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti žalbu mogu izjaviti osobe koje su učestvovale u postupku u roku od tri dana od dana prijema rješenja."
+  },
+  {
+   "cite": "čl. 58 st. 1",
+   "norm": "fbih/zakon-o-vanparnicnom-postupku#cl-58-1",
+   "given": [
+    [
+     "ruling",
+     "detention",
+     "Protiv rješenja o zadržavanju u zdravstvenoj ustanovi i puštanju iz ove ustanove"
+    ]
+   ],
+   "when": [],
+   "out": "d8",
+   "evidence": "Protiv rješenja o zadržavanju u zdravstvenoj ustanovi i puštanju iz ove ustanove žalbu mogu izjaviti zdravstvena ustanova koja je zadržala duševno bolesnu osobu, zadržana osoba, njen staratelj, odnosno privremeni zastupnik i organ starateljstva i to u roku od osam dana od dana prijema rješenja."
+  }
+ ],
+ "readings": [
+  "A ruling is of one kind: capacity and detention are decided in separate proceedings (chapters II.1 and II.2)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

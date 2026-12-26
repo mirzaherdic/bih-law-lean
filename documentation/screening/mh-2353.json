@@ -1,0 +1,334 @@
+{
+ "issue": "MH-2353",
+ "kind": "sweep",
+ "title": "FBiH and Brčko laws on non-contentious procedure within themselves and against family, inheritance, property and civil procedure law of the same order",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-vanparnicnom-postupku",
+   "fingerprint": "af9319174de2cd2674194de780f33465e40aa116e083cfdfb6c34e7a10bbb87c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "220b67560d8be907871782a7fcb51ad60d599f4d506a29317957d70ba4f2e6a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "PZ čl. 312, 313"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku"
+    ],
+    "note": "Read whole within itself (ZVP = FBiH Zakon o vanparničnom postupku, PZ = Porodični zakon). Čl. 91–145 have no text.",
+    "findings": [
+     "BIH-3682"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZVP-B čl. 1–220 (all)",
+     "Zakon o vlasništvu i drugim stvarnim pravima čl. 189"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself (ZVP-B = Brčko Zakon o vanparničnom postupku). Čl. 88–141 have no text.",
+    "findings": [
+     "BIH-3683",
+     "BIH-3684"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP and ZVP-B against the provisions of the family, inheritance, property, courts, obligations and civil registers laws of the same order that meet them"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Those provisions were found by search and read; the acts were not read whole, and the two laws on civil procedure were searched only. Pairs dropped with reasons in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZVP čl. 45–59, ZVP-B čl. 42–56 (detention of persons with mental illness), against the special laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The laws on persons with mental disorders of both orders are not in corpus/; MH-2456 ingests and compares them.",
+    "issue": "MH-2456"
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZVP čl. 146–153, ZVP-B čl. 142–149 (compensation for expropriated property), against the special laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The laws on expropriation of both orders are not in corpus/, so there is no text to compare with. Within the two acts these chapters were read (first entries)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 18, 42 st. 1, 58 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zvp-18.json",
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku"
+    ],
+    "note": "Time limit for an appeal by kind of ruling: no collision with the clause of čl. 18; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zvp-18"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP-B čl. 16, 39 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zvp-16.json",
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Time limit for an appeal by kind of ruling: the one collision is settled by lex specialis.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only brcko-zvp-16"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZVP and ZVP-B, all other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No further list of cases with one outcome each; time limits to end proceedings differ by proceedings and were compared by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZVP čl. 172, 173",
+     "ZVP-B čl. 168, 169"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The limit is the value of a small claim, set by reference to the law on civil procedure and not as an amount here; up to and above it were compared by hand (complementary)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZVP and ZVP-B, all other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No amounts or ages compared with each other; the periods stand alone."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "ZVP-B čl. 1–220 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; the leftovers (ZVP čl. 26 housing, čl. 209 payment office) keep a reading that can apply.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZVP čl. 54 st. 1, 55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku"
+    ],
+    "note": "Proposal 30 days before the end of a time that may be shorter.",
+    "findings": [
+     "BIH-3685"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZVP-B čl. 51 st. 1, 52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Proposal 30 days before the end of a time that may be shorter.",
+    "findings": [
+     "BIH-3686"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP and ZVP-B, all other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and period read; each can be met or gives way to a special rule (30 days and placement or postponement)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "ZVP-B čl. 1–220 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The tool finds one definition in each act (predlagatelj, predlagač) and a circle that is only the word repeated in the same sentence, for the opponent.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-vanparnicnom-postupku corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "ZVP-B čl. 1–220 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read for duties to decide without a rule; čl. 2 of each law brings in its general part and the law on civil procedure.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "ZVP-B čl. 1–220 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Final provisions read, with the ends of the estate chapters set by the inheritance laws. The earlier versions were not searched as laws of their own.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZVP čl. 1–233 (all)",
+     "ZVP-B čl. 1–220 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2353-non-contentious-procedure.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

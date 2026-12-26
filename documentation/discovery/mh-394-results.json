@@ -4469,6 +4469,66 @@
       "known": []
     },
     {
+      "id": "brcko-zvp-16",
+      "title": "Brčko Zakon o vanparničnom postupku čl. 16, čl. 39 st. 1: time limit for an appeal",
+      "module": "BihLaw.Discovery.BrckoZvp16",
+      "rules": 2,
+      "features": [
+        {
+          "field": "capacity",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 39 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 16",
+                "čl. 39 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "capacity": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 39 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "capacity": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-igre-odobrenje",
       "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
       "module": "BihLaw.Discovery.FbihIgreOdobrenje",
@@ -19684,6 +19744,148 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zvp-18",
+      "title": "FBiH Zakon o vanparničnom postupku čl. 18, čl. 42 st. 1, čl. 58 st. 1: time limit for an appeal",
+      "module": "BihLaw.Discovery.FbihZvp18",
+      "rules": 3,
+      "features": [
+        {
+          "field": "ruling",
+          "kind": "enum",
+          "values": [
+            "capacity",
+            "detention",
+            "other"
+          ],
+          "article": "čl. 18"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [
+        {
+          "rule": "čl. 18",
+          "exception": "čl. 42 st. 1",
+          "when": {
+            "ruling": "capacity"
+          },
+          "reading": "the general limit gives way where the law provides otherwise"
+        },
+        {
+          "rule": "čl. 18",
+          "exception": "čl. 58 st. 1",
+          "when": {
+            "ruling": "detention"
+          },
+          "reading": "the general limit gives way where the law provides otherwise"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 18",
+                "čl. 42 st. 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "ruling": "capacity"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 42 st. 1",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "ruling": "detention"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 18",
+                "čl. 58 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "ruling": "detention"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 58 st. 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "ruling": "capacity"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 18",
+            "čl. 42 st. 1"
+          ],
+          "witness": {
+            "assignment": 0,
+            "features": {
+              "ruling": "capacity"
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 18",
+            "čl. 58 st. 1"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "ruling": "detention"
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
       "known": []
     },
     {

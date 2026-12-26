@@ -3189,6 +3189,58 @@
       }
     },
     {
+      "schedule": "brcko-zvp-16",
+      "pair": [
+        "čl. 16",
+        "čl. 39 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "capacity": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZvp16",
+        "theorem": "BihLaw.Discovery.BrckoZvp16.settled_c16_c39_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o vanparničnom postupku čl. 16, čl. 39 st. 1: čl. 16 and čl. 39 st. 1 both apply at  (capacity = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+            "article": "čl. 16",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+            "quote": "Protiv rješenja Osnovnog suda može se izjaviti žalba Apelacionom sudu u roku od 8 dana od dana dostavljanja rješenja."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+            "article": "čl. 39 st. 1",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+            "quote": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti žalbu mogu izjaviti osobe koje su učestvovale u postupku u roku od tri dana od dana prijema rješenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zvp-16: at  (capacity = true) both čl. 16 and čl. 39 st. 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 39 st. 1 is strictly narrower): not a candidate. Readings taken as input: čl. 16 is not written as giving way to čl. 39 st. 1; the collision is left in and its order is lex specialis. čl. 55 st. 1 (detention, osam dana) has the same limit as čl. 16 and is left out. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-igre-odobrenje",
       "pair": [
         "čl. 8 st. 2",

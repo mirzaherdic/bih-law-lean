@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3685",
+  "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (FBiH Zakon o vanparničnom postupku čl. 55), while the court may set any time up to one year (čl. 54 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+      "article": "čl. 55",
+      "url": "https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf",
+      "quote": "Ako zdravstvena ustanova ocijeni da zadržana osoba treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+      "article": "čl. 54 st. 1",
+      "url": "https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf",
+      "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od jedne godine."
+    }
+  ],
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the FBiH law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.",
+  "found_in": "MH-2353",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
+    "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
+  }
+}

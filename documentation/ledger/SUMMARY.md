@@ -12,15 +12,15 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 32 | 153 | 312 | 0 | 0 | 0 | 408 | 518 |
-| finite_case | 16 | 32 | 200 | 230 | 12 | 110 | 303 | 23 | 478 |
-| threshold_grid | 29 | 32 | 215 | 229 | 43 | 167 | 204 | 7 | 505 |
-| dead_rule | 22 | 32 | 92 | 305 | 0 | 0 | 11 | 464 | 451 |
-| impossible_duty | 22 | 32 | 92 | 314 | 0 | 0 | 12 | 454 | 460 |
-| definition_defect | 18 | 0 | 126 | 86 | 0 | 0 | 122 | 574 | 230 |
-| gap | 22 | 32 | 95 | 409 | 0 | 0 | 12 | 356 | 558 |
-| temporal_scope | 21 | 32 | 90 | 448 | 3 | 0 | 34 | 298 | 591 |
-| joint_compliance | 14 | 32 | 215 | 124 | 0 | 34 | 506 | 1 | 385 |
+| semantic | 21 | 32 | 151 | 314 | 0 | 0 | 0 | 408 | 518 |
+| finite_case | 16 | 32 | 198 | 230 | 12 | 110 | 303 | 25 | 476 |
+| threshold_grid | 29 | 32 | 213 | 229 | 43 | 169 | 204 | 7 | 503 |
+| dead_rule | 22 | 32 | 90 | 305 | 0 | 0 | 11 | 466 | 449 |
+| impossible_duty | 22 | 32 | 90 | 316 | 0 | 0 | 12 | 454 | 460 |
+| definition_defect | 18 | 0 | 124 | 86 | 0 | 0 | 122 | 576 | 228 |
+| gap | 22 | 32 | 93 | 409 | 0 | 0 | 12 | 358 | 556 |
+| temporal_scope | 21 | 32 | 88 | 448 | 3 | 0 | 34 | 300 | 589 |
+| joint_compliance | 14 | 32 | 213 | 124 | 0 | 34 | 508 | 1 | 383 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,7 +39,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | other | 76 | 160 | 908 | 988 | 19 | 208 | 950 | 1541 | 2132 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
-| property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
+| property | 15 | 0 | 87 | 137 | 0 | 22 | 62 | 67 | 239 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 112 | 195 | 1 | 16 | 31 | 63 | 309 |
 
@@ -47,7 +47,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 13 | 56 | 166 | 105 | 0 | 21 | 29 | 50 | 340 |
+| brcko | 13 | 56 | 157 | 107 | 0 | 22 | 30 | 55 | 333 |
 | canton-10 | 7 | 0 | 26 | 57 | 7 | 14 | 66 | 113 | 90 |
 | canton-bosansko-podrinjski | 3 | 0 | 22 | 58 | 7 | 11 | 51 | 78 | 83 |
 | canton-hercegovacko-neretvanski | 9 | 0 | 20 | 39 | 0 | 18 | 52 | 62 | 68 |
@@ -58,7 +58,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-unsko-sanski | 0 | 0 | 21 | 162 | 2 | 14 | 57 | 54 | 183 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
-| fbih | 67 | 72 | 429 | 582 | 13 | 96 | 392 | 669 | 1150 |
+| fbih | 67 | 72 | 420 | 584 | 13 | 97 | 393 | 674 | 1143 |
 | rs | 9 | 40 | 466 | 504 | 0 | 53 | 132 | 156 | 1019 |
 | state | 56 | 56 | 275 | 550 | 2 | 92 | 439 | 670 | 937 |
 
@@ -86,6 +86,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `brcko/zakon-o-upisu-stvarnih-prava-na-nekretninama-u-vlasnistvu-brcko-distrikta-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` | partial | searched | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-visokom-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -558,6 +559,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `fbih/zakon-o-upravnim-sporovima` | searched | searched | not_applicable | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | unsupported |
 | `fbih/zakon-o-ustanovama-socijalne-zastite-federacije-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | partial | not_applicable |
+| `fbih/zakon-o-vanparnicnom-postupku` | partial | searched | unsupported | searched | partial | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-veterinarstvu` | searched | not_applicable | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-vodama` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zastiti-civilnih-zrtava-rata` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -1145,6 +1147,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-2349.json (MH-2349)`
 - `documentation/screening/mh-2350.json (MH-2350)`
 - `documentation/screening/mh-2351.json (MH-2351)`
+- `documentation/screening/mh-2353.json (MH-2353)`
 - `documentation/screening/mh-2355.json (MH-2355)`
 - `documentation/screening/mh-236.json (MH-236)`
 - `documentation/screening/mh-238.json (MH-238)`
@@ -1253,4 +1256,4 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2950.
+Findings named by `searched` entries (new or related): 2955.

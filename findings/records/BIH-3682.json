@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3682",
+  "title": "Permission to marry: a judicial associate may conduct the proceedings and decide (FBiH Zakon o vanparničnom postupku čl. 16 st. 3) vs a single judge decides at first instance and an associate may only take statements outside a hearing (Porodični zakon čl. 313)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+      "article": "čl. 16 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/45hrv.htm",
+      "quote": "U postupcima proglašenja nestalih osoba umrlim i dokazivanja smrti, dozvole za zaključivanje braka, raspravljanja zaostavštine, upravljanja i korištenja zajedničkim stvarima, uređenja međa, čuvanja isprava i sudskoga depozita, kao i u drugim postupcima, ako je to propisano posebnim zakonom, može postupati i odlučivati stručni suradnik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 313 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "U vanparničnom postupku u prvom stepenu odlučuje sudija pojedinac."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 313 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Izjave učesnika u postupku, date van ročišta, može na zapisnik uzeti i stručni saradnik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Porodični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 312",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
+      "quote": "Vanparnični postupak provodi se prema odredbama Zakona o vanparničnom postupku, ako ovim Zakonom nije drukčije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+      "article": "čl. 16 st. 1",
+      "url": "https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf",
+      "quote": "U vanparničnom postupku u prvom stupnju odlučuje sudija pojedinac, ako zakonom nije drugačije određeno."
+    }
+  ],
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the municipal court and its associate. Witness: a minor of 16 asks for permission to marry and an associate of the court makes the ruling. Čl. 16 st. 3 of the procedure law allows it by name ('dozvole za zaključivanje braka'); čl. 313 st. 1 of the family law has the single judge decide in the non-contentious proceedings that the family law governs, permission to marry among them, and st. 2 leaves the associate only the taking of statements. Priority: čl. 16 st. 3 came with 73/05 (published 28. 12. 2005), after the family law was published (20. 6. 2005), and names the matter, so it is later and narrower. Against that, čl. 312 (and čl. 268 st. 2) of the family law put its own rules before those of the procedure law. The rules point opposite ways, as in BIH-1600. Doubts: (1) čl. 312 may be held not to bind the later legislator; (2) čl. 313 may be read as the general rule that čl. 16 st. 1 of the procedure law also has and that gives way to st. 3; the family law's own text has no such reservation; (3) the family law began to apply six months after its entry into force (čl. 388), at about the time of 73/05; the order of dates used here is that of publication and entry into force.",
+  "found_in": "MH-2353",
+  "found_at": "2026-12-26"
+}

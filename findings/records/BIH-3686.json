@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3686",
+  "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (Brčko Zakon o vanparničnom postupku čl. 52), while the court may set any time up to six months (čl. 51 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+      "article": "čl. 52",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+      "quote": "Ako zdravstvena ustanova ocijeni da zadržana osoba treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+      "article": "čl. 51 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+      "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja, koje ne može biti duže od šest mjeseci."
+    }
+  ],
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the Brčko law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.",
+  "found_in": "MH-2353",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
+    "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
+  }
+}

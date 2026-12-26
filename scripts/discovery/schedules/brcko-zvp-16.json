@@ -1,0 +1,74 @@
+{
+ "act_dir": "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+ "version": "5/01 with 36/17 applied (not an official consolidation)",
+ "id": "brcko-zvp-16",
+ "module": "BrckoZvp16",
+ "title": "Brčko Zakon o vanparničnom postupku čl. 16, čl. 39 st. 1: time limit for an appeal",
+ "situation": {
+  "name": "Appeal",
+  "doc": "A first-instance ruling in non-contentious proceedings, by the kinds that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "capacity",
+   "kind": "bool",
+   "name": "the ruling removes or restores legal capacity",
+   "evidence": {
+    "article": "čl. 39 st. 1",
+    "quote": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealDays",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "d8",
+    "label": "8 dana"
+   },
+   {
+    "ctor": "d3",
+    "label": "tri dana"
+   }
+  ]
+ },
+ "no_domain_why": "čl. 16 gives every first-instance ruling a time limit unless another is set, so none can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 16",
+   "norm": "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-16",
+   "given": [],
+   "when": [],
+   "out": "d8",
+   "evidence": "Protiv rješenja Osnovnog suda može se izjaviti žalba Apelacionom sudu u roku od 8 dana od dana dostavljanja rješenja."
+  },
+  {
+   "cite": "čl. 39 st. 1",
+   "norm": "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-39-1",
+   "given": [
+    [
+     "capacity",
+     true,
+     "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Protiv rješenja o oduzimanju ili vraćanju poslovne sposobnosti žalbu mogu izjaviti osobe koje su učestvovale u postupku u roku od tri dana od dana prijema rješenja."
+  }
+ ],
+ "readings": [
+  "čl. 16 is not written as giving way to čl. 39 st. 1; the collision is left in and its order is lex specialis.",
+  "čl. 55 st. 1 (detention, osam dana) has the same limit as čl. 16 and is left out."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

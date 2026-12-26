@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3683",
+  "title": "Boundary dispute over a surface not above the small-claims value, no agreement: the court sets the boundary by the stronger right and only then by the last peaceful possession (Brčko Zakon o vanparničnom postupku čl. 168 st. 1) vs by the last peaceful possession (Zakon o vlasništvu i drugim stvarnim pravima čl. 189 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/01, 36/17",
+      "article": "čl. 168 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vanparnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B05-01%20Zakon%20o%20vanparnic--nom%20postupku.pdf",
+      "quote": "sud će utvrditi među na temelju jačeg prava, a ako to nije moguće onda na temelju poslednjeg mirnog posjeda."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+      "article": "čl. 189 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+      "quote": "Ako se međa ne može uspostaviti u skladu sa odredbom stava 2 ovog člana, sud će obnoviti ili ispraviti među prema sporazumu susjeda čija je međa u pitanju, a ukoliko se sporazum ne postigne, prema posljednjem mirnom posjedu, a ako ne uspije utvrditi posljednji mirni posjed - prema pravičnoj ocjeni."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+      "article": "čl. 189 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+      "quote": "ili su sporne, onda svaki od susjeda ima pravo da zahtijeva da sud u vanparničnom postupku (postupku uređenja međa) obnovi ili ispravi među."
+    }
+  ],
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District in proceedings on a boundary. Witness: neighbours dispute a strip of low value and agree on nothing; the entry in the register shows the stronger right up to line A, and one of them has last held the strip in peace up to line B. Čl. 168 st. 1 orders line A, čl. 189 st. 3 line B; the stronger right is left to a later suit (st. 6). Priority: the property law (11/01, in force 14. 10. 2001) is later than the procedure law (5/01) and has no clause on contrary laws; its čl. 210 does not end the procedure law. The procedure law's rule is earlier and narrower (low values only), so later and special point opposite ways. Doubts: (1) čl. 168 and 169 of the procedure law together cover every value, so the two regimes may be seen as equally wide, and then the later one prevails; (2) the exact day of entry into force of 5/01 is not known, but the law was adopted on 30. 4. 2001. The FBiH pair is settled by an express clause (Zakon o stvarnim pravima čl. 371 st. 3), which the Brčko law does not have.",
+  "found_in": "MH-2353",
+  "found_at": "2026-12-26"
+}
