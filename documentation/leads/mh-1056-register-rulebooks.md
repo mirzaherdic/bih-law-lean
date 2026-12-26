@@ -27,7 +27,7 @@ citizenship 108/12. The state instruction 30/16 on later entry was searched by M
 | BIH-1948 | EB čl. 38 vs 92 | duty_conflict, Cyrillic entries |
 | BIH-1949 | EB čl. 46 st. 2 vs ML čl. 68 st. 2 | permission_conflict, access to the central register |
 
-Decided in MH-1403: BIH-1946 proved; BIH-1947, 1948 and 1949 rejected (`rejected_reason` of each).
+Decided in MH-1403: BIH-1946 proved (certified in MH-1748); BIH-1947, 1948 and 1949 rejected (`rejected_reason` of each).
 
 ## The leads of the corpus note (mechanical, not findings)
 

@@ -2413,6 +2413,7 @@ import BihLaw.Findings.Bih1944
 import BihLaw.Findings.Bih1945
 import BihLaw.Findings.Bih1945CrossCheck
 import BihLaw.Findings.Bih1946
+import BihLaw.Findings.Bih1946CrossCheck
 import BihLaw.Findings.Bih1947
 import BihLaw.Findings.Bih1948
 import BihLaw.Findings.Bih1949
