@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2310 · Cross-check: BIH-2672, BIH-2673 certified (independent boards for the head of the police in Unsko-sanski and Zeničko-dobojski kanton: dismissal after a fine vs KZ FBiH čl. 117 st. 2)
 - 2026-12-26 · MH-2309 · BIH-2667 to 2671 certified: dismissal of a member of the independent board for the head of the police after a fine (Kanton 10, BPK, Posavina, Kanton Sarajevo, Tuzla) against KZ FBiH čl. 117 st. 2, proved a second time
 - 2026-12-26 · MH-2306 · Cross-check of BIH-2662 to 2666 (loss of a post after a conviction vs FBiH Krivični zakon čl. 117 st. 2): 2662, 2663, 2665, 2666 certified; 2664 (disciplinary dismissal after a bribery judgment, Posavina) stays a candidate, the text leaves open whether the penalty is a legal consequence. Lead parked: ŽZH school laws čl. 77 st. 9, čl. 86 st. 9
 - 2026-12-26 · MH-2305 · Cross-check: BIH-2657, 2658, 2659, 2660 and 2661 certified (school workers and heads who lose the post after any conviction, against FBiH KZ čl. 117 st. 2)
