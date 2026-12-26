@@ -3,7 +3,7 @@
   "title": "Notice of late payment of indirect debt at least 30 days before the due date, also when the inability becomes certain later (FBiH Zakon o dugu čl. 31 st. 2)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Obavijest iz stava (2) ovog člana mora sadržavati obrazloženje eventualnog kašnjenja i rok izmirenja tih obaveza."
     }
   ],
-  "explanation": "Proved in MH-1440 (BihLaw.Findings.Bih1999.defect, ImpossibleDuty) on the words as written: the duty holds whenever it is certain before the due date that the debtor cannot pay in full. The notice is due at the latest 30 days before the due date (st. 2) and must explain the delay (st. 3), so it cannot precede the event that causes it. Witness: an enterprise's account is blocked ten days before the instalment is due. impossibleAt proves the failure for every cause that arises in the last 30 days. A debtor who could foresee the delay earlier can give notice of its possibility in time and is not a witness (foreseeable_met). The finding depends on the reading: if the duty holds only where the inability is certain while the 30 days can still be kept, it can always be met (certainInTime_meetable). That is the more sensible rule, but st. 2 does not write the condition, and it would leave a debtor whose inability comes late with no duty to notify (the choice made in BIH-0143). Earlier note: Who: a debtor for whom the Federation borrowed. The duty to notify starts when it is certain that the debtor cannot pay in full on the due date; the last day for it is 30 days before that date. If an enterprise's account is blocked 10 days before the due date, the inability becomes certain then and the last day has passed. Čl. 89 st. 5 fines the enterprise for not acting under čl. 31 st. 2. Doubts: (1) the duty may be read as arising only where the certainty exists 30 days ahead, and then nothing is owed in the witness case; (2) misdemeanour liability needs fault, which the debtor would lack. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "explanation": "Proved in MH-1440 (BihLaw.Findings.Bih1999.defect, ImpossibleDuty) on the words as written: the duty holds whenever it is certain before the due date that the debtor cannot pay in full. The notice is due at the latest 30 days before the due date (st. 2) and must explain the delay (st. 3), so it cannot precede the event that causes it. Witness: an enterprise's account is blocked ten days before the instalment is due. impossibleAt proves the failure for every cause that arises in the last 30 days. A debtor who could foresee the delay earlier can give notice of its possibility in time and is not a witness (foreseeable_met). The finding depends on the reading: if the duty holds only where the inability is certain while the 30 days can still be kept, it can always be met (certainInTime_meetable). That is the more sensible rule, but st. 2 does not write the condition, and it would leave a debtor whose inability comes late with no duty to notify (the choice made in BIH-0143). Earlier note: Who: a debtor for whom the Federation borrowed. The duty to notify starts when it is certain that the debtor cannot pay in full on the due date; the last day for it is 30 days before that date. If an enterprise's account is blocked 10 days before the due date, the inability becomes certain then and the last day has passed. Čl. 89 st. 5 fines the enterprise for not acting under čl. 31 st. 2. Doubts: (1) the duty may be read as arising only where the certainty exists 30 days ahead, and then nothing is owed in the witness case; (2) misdemeanour liability needs fault, which the debtor would lack. Found in MH-1090 (documentation/leads/mh-1090-fbih-debt.md). Cross-check (MH-1777): a second module written without reading this one (BihLaw.Findings.Bih1999CrossCheck) proves the same impossible duty on the same reading: st. 2 obliges the debtor whenever the inability is certain, without the condition that it be certain 30 days ahead, and no article excepts a later cause. Both take the same provisions (st. 2 for the last day, st. 3 for the explanation), the same compliance condition (a notice at least 30 days before the due date and not before the event it must explain) and the same witness class: due on day 100, account blocked and inability certain on day 90; each witness falls under the other's scope. Differences, none of which changes the result: the cross-check counts an inability that becomes certain on the due date itself (the first module only before it); it writes the inability on the due date, the debtor's kind and the notice's two contents (explanation, date of settlement) as fields, where the first module's conduct is the day of the notice; and it states apart, as the one premise no article writes, that a delay can be explained only once its cause has happened. Both prove that a duty limited to an inability certain 30 days ahead could always be met, and that a cause known in time leaves a day for the notice. The second doubt of the earlier note (no fault, so no fine) concerns the sanction and not the duty.",
   "found_in": "MH-1090",
   "found_at": "2026-12-24",
   "defect": {
@@ -44,6 +44,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih1999",
-    "theorem": "BihLaw.Findings.Bih1999.defect"
+    "theorem": "BihLaw.Findings.Bih1999.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1999CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1999CrossCheck.defect",
+      "issue": "MH-1777"
+    }
   }
 }
