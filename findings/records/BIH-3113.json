@@ -3,7 +3,7 @@
   "title": "Child adopted by a citizen of Republika Srpska: a ruling of the ministry on acquiring citizenship (Zakon o državljanstvu RS čl. 31 st. 1) vs entry in the register without a separate decision (čl. 36 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "A couple from Doboj, citizens of Republika Srpska, fully adopt a four-year-old citizen of Ukraine. The child acquires citizenship under čl. 10. Čl. 31 st. 1 has the ministry issue a ruling on every acquisition and frees only descent and birth in the territory from it; adoption is a ground of its own (čl. 5 tač. g). Čl. 36 st. 2 has the registrar enter the citizenship without a separate decision when the conditions of čl. 10 are met. The registrar must wait for the ruling under the one and enter at once under the other. The state law (čl. 39 st. 2) also has the entry made without a separate decision for adoption. Doubts: (1) čl. 36 may be read as the special rule for the register, but it names čl. 10 beside the grounds čl. 31 frees and čl. 31 leaves adoption out; (2) čl. 31 may have forgotten adoption, as čl. 33 st. 1 does not send decisions under čl. 10 to the Ministry of Civil Affairs; that čl. 33 speaks of such decisions at all points the other way. Text: the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette pages (MH-1767; no amending act found). Found in MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
   "found_in": "MH-1765",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3113",
+    "theorem": "BihLaw.Findings.Bih3113.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-2162): BihLaw.Findings.Bih3113.not_genuine (¬ GenuineConflict), from settled: čl. 36 st. 2 is the special rule. Čl. 31 st. 1 speaks of acquisition in general and does not mention adoption; čl. 36 st. 2 names it by its article (čl. 10) among the grounds entered 'bez posebne odluke'. The grounds are different facts and are compared one by one (docs/method/conflicts.md), so adoption is a narrower case of the acquisitions of čl. 31. If čl. 31 prevailed, the words on čl. 10 in čl. 36 would never apply; if čl. 36 prevails, čl. 31 keeps every other case. The same sentence takes in čl. 32 st. 5, čl. 33 st. 1 leaves čl. 10 out of the decisions sent to the Ministry of Civil Affairs, and the state law has the same rule (22/16, čl. 39 st. 2 with čl. 8). With the proviso of čl. 31 written as an exception, čl. 36 is narrower with its whole list too (settled_whole_list). Only the whole list against čl. 31 without the grounds it frees crosses (conflict_if_whole_list), which would let descent and birth, where the articles agree, decide on adoption. That čl. 31 frees two grounds and not adoption is poor drafting, not a contradiction."
 }

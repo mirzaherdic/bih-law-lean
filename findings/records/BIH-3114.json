@@ -3,7 +3,7 @@
   "title": "Child born abroad of one RS and one FBiH parent: the rule applies only to a 'child of čl. 6', and no such child meets čl. 6 (Zakon o državljanstvu RS čl. 8 st. 1 tač. b)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -68,5 +68,10 @@
     "rule_norm": 2,
     "condition": "ako je rođeno u inostranstvu",
     "why_unsatisfiable": "the lead-in limits the rule to a child of čl. 6; with one RS and one FBiH parent and a birth abroad only čl. 6 tač. v is left, and it asks that the child would otherwise have no citizenship, while a child of two citizens of BiH is a citizen of BiH wherever born (state law čl. 6 tač. a)"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3114",
+    "theorem": "BihLaw.Findings.Bih3114.live"
+  },
+  "rejected_reason": "Proved in Lean (MH-2162): BihLaw.Findings.Bih3114.live (¬ DeadRule): as printed the rule has cases. Čl. 8 st. 1 asks that one parent 'ima' (has) the citizenship of Republika Srpska and the other that of the Federation; it does not say 'at the time of birth', as čl. 6, 7, 8 st. 2 and 3 and 9 do. A child born in Vienna to two citizens of Republika Srpska, one of whom became a citizen of the Federation before the child was reported (čl. 29 st. 3), is a child of čl. 6 tač. a, born abroad, with one parent of each entity. The rule is dead only if čl. 8 is also read as of birth (dead_if_at_birth), which the text does not say; and 'inače bez državljanstva' in čl. 6 tač. v, read of the entity citizenship, would give it cases even then (live_if_entity_citizenship). The claim took the reference to čl. 6 at its word, so 'ima' is to be taken at its word too. What remains is a poor reference: a child of čl. 6 already is a citizen, so the literal rule repeats a result, and descent in general was probably meant (live_as_meant). A rule that repeats a result is not a dead rule."
 }
