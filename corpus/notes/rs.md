@@ -237,3 +237,21 @@ Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dob
     capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
     References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
   - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
+
+## Porodični zakon (MH-2319)
+
+Acts: `rs/porodicni-zakon`
+
+- **Which text applied when.** The law applies since 1. 9. 2023. čl. 141 (the child's action to establish paternity) and čl. 149 st. 2 (to contest it) were
+  held unconstitutional in 2025 (U-4/24, 20/25); 61/25 put čl. 141a and a new čl. 149 st. 2 in their place, both without an age limit. čl. 346 was
+  replaced by 27/24, before the Court found its first text unconstitutional (U-50/23, 59/24).
+- Pending cases stay under the earlier law (čl. 343, 344), which is not in the corpus.
+- **Leads, not findings**, read in the text but not searched or decided:
+  - 61/25 čl. 3 st. 1 lets čl. 141a enter into force on 6. 3. 2025, before the publication of 61/25.
+  - čl. 45 st. 1 with čl. 44 st. 2: a marriage without the conditions of čl. 16 is annulled on an action, while čl. 17 calls it null and void.
+  - čl. 47 st. 2 leaves the guardianship authority out of the action in the case of čl. 34; čl. 45 st. 2 gives it that action.
+  - čl. 48 st. 2 and čl. 49: who may sue when the spouse has become capable of judgment.
+  - čl. 36 st. 4 and čl. 37 st. 4: a marriage contrary to the bar stands, and the adoption or guardianship ends.
+  - The start of guardianship: parents of unknown stay for one year (čl. 235 tač. 1); for a child's own work and means the age is 15
+    (čl. 94 st. 2, čl. 237 st. 2, čl. 267 st. 1).
+  - čl. 316 st. 3 gives notaries 60 days from the entry into force to deliver contracts, čl. 327 st. 2 sets no time.

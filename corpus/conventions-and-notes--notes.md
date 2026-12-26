@@ -200,8 +200,10 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
+| Porodični zakon (MH-2319) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
+| Porodični zakon Brčko distrikta BiH (MH-2319) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

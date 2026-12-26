@@ -1,0 +1,751 @@
+# Norms of the Brčko Porodični zakon (23/07), written by hand after reading each article (MH-2319).
+# Format and addressee codes: scripts/corpus/family_norms.py.
+@ brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine
+1.1 | d | LAW | regulates family relations between spouses, parents and children, adoptive parents and adoptees, guardians and wards, and between relatives in a marital, extramarital or adoptive family, and the procedures of the authorities in these relations and guardianship
+1.2 | d | LAW | family relations are: marriage, personal rights and duties of spouses, end of marriage, relations of parents, children and other relatives, adoption, guardianship, maintenance, property relations of spouses, extramarital partners and other relatives, and certain forms of legal protection of the family
+2.1 | d | LAW | the family is the community of life of parents and children and other relatives
+2.2:a | d | relations in the family | rest on the protection of the privacy of family life
+2.2:b | d | relations in the family | rest on equality, mutual help and respect of the family members
+2.2:c | o | P | secure the protection of the child's interests and welfare and bear responsibility for raising, bringing up and educating the child
+2.2:d | o | Brčko District | secure the protection of the family, mother and child in line with the international conventions
+2.2:e | d | relations in the family | rest on guardianship protection of children without parental care and of adults who cannot take care of themselves, their rights, interests and property
+2.3 | c | GA | the Department for Health and Other Services, Subdepartment for Social Protection, is competent as the guardianship authority: for expert help, protection of the rights and interests of the child and other family members, disputes between family members and disturbed family relations
+3.1 | x | spouses and other family members | behave violently in the family
+3.2 | d | LAW | violent behaviour is any behaviour with the features of the criminal offence of family violence under the Criminal Code of the District |  |  |  | Krivični zakon Brčko distrikta BiH
+4.1 | d | LAW | marriage is a legally regulated community of life of a woman and a man
+4.2 | d | LAW | marriage rests on the free decision of the man and the woman to marry, equality of spouses, mutual respect and help
+5.1 | d | LAW | an extramarital union is the community of life of a woman and a man who are not in a marriage or extramarital union with other persons, lasting at least three years, or less if a common child was born in it |  | period_years_min=3
+5.2 | d | LAW | an extramarital union is equal to marriage in the right to mutual maintenance and other property relations, under the conditions and in the way of this Law
+6.1 | o | FS | conclude the marriage by free consent before the competent registrar of the District, as two persons of different sex
+6.2 | d | LAW | the marriage is considered never to have existed | one of the conditions of st. 1 was not met when it was concluded
+7 | p | any person with a legal interest; GA | bring an action to establish whether a marriage exists or not
+8.1 | o | FS | file the application to marry in person with the registry in the District competent by the place of the marriage
+8.2 | o | FS | enclose with the application a birth certificate and a certificate of free marital status of the registrar of the place of birth, not older than thirty days, a certified copy of a valid identification document and, when needed, other documents | born in BiH | document_age_days_max=30 | Uz prijavu iz stava 1 ovog člana lica rođena na teritoriji BiH...druge isprave
+8.2 | o | FS | enclose also the registration of stay issued by the competent authority in BiH | born abroad, except in the states that arose from the republics of the former SFRY |  | dok su lica koja su rođena u inostranstvu
+9.1 | o | R | check from the statements of the persons, and otherwise if needed, whether an impediment (čl. 19 to 26) or a bar (čl. 27 and 28) exists
+9.2 | o | R | tell the applicants orally that they cannot marry and make an official note | an impediment or bar exists
+9.3 | p | applicants for marriage | file an objection with the competent department against the oral notice of st. 2 within 8 days of it |  | deadline_days=8; deadline_from=the oral notice | Lica koja su podnijele...nadležnom odjeljenju
+9.3 | o | competent department (nadležno odjeljenje) | consider the objection at once and issue a decision |  |  | koje je dužno prigovor razmotriti
+10 | o | R | set the day and time of the marriage in agreement with the persons who want to marry
+11.1 | o | R | recommend to the persons who want to marry to inform each other of their state of health, visit a family counselling centre and visit health institutions to learn about family planning, before the day of the marriage
+11.2 | o | R | acquaint the persons who want to marry with the possibility of regulating property relations under čl. 235
+11.3 | o | R | acquaint the persons who want to marry with the possibility of agreeing on the surname under čl. 30 and take their statements on it
+12 | d | LAW | the application to marry is considered withdrawn | one or both spouses do not come on the set day; they do not justify the absence
+13 | o | R | conduct the marriage in a solemn way in a specially designated official room, or at another place agreed with the future spouses
+14 | o | FS; two adult witnesses; R | be present at the marriage |  | count_witnesses=2
+15.1 | p | competent administrative body (nadležni organ uprave) | allow by a decision that the marriage be concluded in the presence of only one future spouse and the proxy of the other | specially justified cases
+15.2 | o | FS | give a certified power of attorney that names exactly the grantor, the proxy, the person the grantor wants to marry and the date of issue | marriage by proxy
+15.3 | d | LAW | the power of attorney of st. 2 is valid for 60 days from its certification |  | period_days=60
+16 | o | R | begin the marriage with a report that the applicants have come and that their documents and statements and those of the witnesses show no impediment (čl. 19 to 26) or bar (čl. 27 and 28)
+17 | o | R | acquaint the future spouses with their rights and duties by reading čl. 29 and 30 and čl. 228 to 230, then ask each whether they consent to marry and how they agreed on the surname | no objection to the registrar's report
+18.1 | d | LAW | the marriage is concluded when the future spouses declare their consent
+18.2 | o | R | declare the marriage concluded | after the consent
+18.3 | o | R | enter the marriage and the statements on the surname taken under čl. 30 in the marriage register
+18.4 | o | R | give the spouses a certificate from the marriage register at once | the spouses, witnesses and registrar have signed the register
+19 | d | LAW | the marriage is not valid | it was not concluded for the community of life of the spouses
+20.1 | d | LAW | the marriage is not valid | the spouse consented in fear caused by a serious threat
+20.2 | d | LAW | the marriage is not valid | the spouse consented in error about the identity or an essential quality of the other spouse
+20.3 | d | LAW | an error about identity exists when the spouse thought they were marrying one person and married another
+20.4 | d | LAW | an error about an essential quality concerns a quality or circumstance that would have deterred the other spouse from marrying had they known it, in particular an extremely dangerous or serious illness, unnatural habit, sexual impotence, pregnancy of the wife by another man, dishonourable occupation or earlier conviction for an offence of dishonourable motives
+21 | x | any person | marry before the earlier marriage has ended
+22 | x | person incapable of judgment because of mental illness, mental underdevelopment or other reasons | marry
+23.1 | x | relatives by blood in the direct line; siblings and half-siblings; uncle and niece; aunt and nephew; children of siblings and of half-siblings | marry each other |  | kinship_degree_max=4
+23.2 | d | LAW | the bars of st. 1 apply also to full adoption
+24 | d | LAW | extramarital kinship is equal to marital kinship in the conditions for a valid marriage
+25.1 | x | father-in-law and daughter-in-law; son-in-law and mother-in-law; stepfather and stepdaughter; stepmother and stepson | marry each other | also when the marriage that created the affinity has ended
+25.2 | p | C | allow the relatives of st. 1 to marry, in non-contentious procedure | justified reasons
+26.1 | x | person under 18 | marry | except with the court's permission under st. 2 | age_under=18
+26.2 | p | C | allow a minor older than 16 to marry, in non-contentious procedure | justified reasons | age_over=16
+27.1 | x | AD; adoptive parent (usvojitelj) | marry each other | during an incomplete adoption
+27.2 | p | C | allow the persons of st. 1 to marry, at their request, in non-contentious procedure | justified reasons
+27.3 | d | LAW | a marriage concluded under st. 2 cannot be annulled
+28.1 | x | W; G | marry each other | during the guardianship
+28.2 | p | C | allow the persons of st. 1 to marry, at their request, in non-contentious procedure | justified reasons
+28.3 | d | LAW | a marriage concluded under st. 2 cannot be annulled
+29.1 | d | SP | are equal in marriage
+29.2 | o | SP | be faithful to each other, respect and help each other
+29.3 | o | SP | decide on the place of residence by agreement
+29.4 | o | SP | decide by agreement and as equals on the birth and raising of common children and on the affairs of the marital or family community
+30.1:a | p | FS | take the surname of one or the other spouse, by agreement when marrying
+30.1:b | p | FS | keep each their own surname, by agreement when marrying
+30.1:c | p | FS | add each the other's surname to their own and agree on the order, by agreement when marrying
+30.1:d | p | FS | agree that one spouse takes the other's surname and adds their own to it
+30.2 | o | SP | declare the surname under st. 1 when marrying |  |  | Bračni partneri su dužni...stavom 1 ovog člana
+30.2 | o | R | enter the spouses' statements on the surname in the marriage register |  |  | a izjave bračnih partnera
+30.3 | o | SP | decide on the child's surname by agreement | they do not have the same surname |  | Ako bračni partneri nemaju isto...prezime djeteta
+30.3 | c | GA | decides on the child's surname | the spouses with different surnames do not agree |  | a ako se o tome ne sporazumiju
+31.1 | d | LAW | marriage ends by the death of a spouse, declaration of a missing spouse as dead, annulment and divorce
+31.2 | d | LAW | the marriage ends on the day the final court decision establishes as the day of death | the missing spouse was declared dead
+31.3 | d | LAW | the marriage ends by annulment or divorce when the judgment becomes final
+32 | o | C | annul the marriage | one of the impediments of čl. 19 to 26 existed when it was concluded
+33.1 | p | spouse who married under the threat | seek the annulment of a marriage concluded in fear caused by a serious threat |  |  | Poništenje braka...zaključio brak
+33.1 | o | spouse who married under the threat | file the action within one year from the day the danger of the threat ended | the spouses lived together during that time | deadline_years=1; deadline_from=the end of the danger that the threat is carried out | Tužba se može podnijeti
+33.2 | p | spouse who consented in error | seek the annulment of a marriage concluded in error |  |  | Poništenje braka...pristao na brak
+33.2 | o | spouse who consented in error | file the action within one year from learning of the error | the spouses lived together during that time | deadline_years=1; deadline_from=learning of the error | Tužba se može podnijeti
+34.1 | p | SP; any person with a legal interest in the annulment; GA | bring an action for annulment for the reasons of čl. 19 and 21
+34.2 | x | C | annul the new marriage concluded during an earlier marriage of one spouse | the earlier marriage ended before the end of the main hearing
+35.1 | p | SP; GA | bring an action for annulment while the reason of čl. 22 lasts
+35.2 | p | spouse whose legal capacity was restored or who had been incapable of judgment | bring, alone, the action for annulment | the reason of čl. 22 has ended
+35.3 | o | spouse whose legal capacity was restored or who had been incapable of judgment | file the action of st. 2 within one year from the end of the incapacity, or from the finality of the decision restoring legal capacity |  | deadline_years=1; deadline_from=the end of the incapacity for judgment, or finality of the decision restoring legal capacity
+36 | p | SP; GA | bring an action for annulment in the cases of čl. 23
+37.1 | p | SP | bring an action for annulment in the cases of čl. 25
+37.2 | p | C | refuse to annul a marriage concluded without its permission between relatives by affinity | important reasons for allowing it existed when it was concluded or arose later
+38.1 | p | GA; minor spouse; parents of the minor spouse | bring an action for annulment of a marriage that a person under 18 concluded without the court's permission | the parents only if they did not enable the marriage by impermissible acts | age_under=18
+38.2 | p | C | refuse the claim for annulment | justified reasons for allowing the marriage before majority existed when it was concluded or arose later
+38.3 | x | any person | have the marriage annulled after the minor spouse has turned 18 | except by the action of that spouse | age_over=18 | Brak se ne može poništiti...godina života
+38.3 | p | spouse who came of age | bring an action for annulment within one year from majority |  | deadline_years=1; deadline_from=majority | ali bračni partner koji je postao
+39 | p | spouse | seek divorce | marital relations are seriously and permanently disturbed
+40.1 | p | SP | file a consensual proposal for divorce for the reasons of čl. 39 | they have common minor or adopted children, or children under prolonged parental right
+40.2 | d | LAW | the consensual proposal is considered an action for divorce | one spouse withdraws from it; the other maintains the proposal to divorce
+41 | p | spouse | keep the surname they had at the time of the divorce | divorce
+42 | o | C | ask the guardianship authority to try to reconcile the spouses and send it a copy of the action or consensual request with all enclosures | an action or consensual request for divorce was received; the spouses have common minor or adopted children or children under prolonged parental right
+43.1 | o | GA | schedule a hearing for the attempt at reconciliation and summon both spouses
+43.2 | x | proxies (opunomoćenici) | represent the spouses at the hearing for reconciliation or attend it
+44.1 | o | GA | try to reconcile the spouses at the hearing and, if needed, recommend them to turn to counselling centres or other institutions
+44.2 | p | GA | set a new hearing | no reconciliation at the hearing; it finds that reconciliation could be reached
+45 | o | GA | seek that the spouses agree on the protection, upbringing and maintenance of their common minor children | they were not reconciled
+46.1 | o | GA | make a record of the hearing with the spouses' statements whether they were reconciled or not and the agreement of čl. 45 if reached |  |  |  | čl. 45
+46.2 | o | parties | sign the record of st. 1 |  |  |  | čl. 46 st. 1
+46.3 | o | GA | carry out the reconciliation procedure within two months and send the record to the court of the divorce action |  | deadline_months=2
+47:a | p | GA | not schedule a hearing for reconciliation | the residence of one spouse has been unknown for at least six months | period_months_min=6
+47:b | p | GA | not schedule a hearing for reconciliation | one spouse is incapable of judgment
+47:c | p | GA | not schedule a hearing for reconciliation | one or both spouses live abroad
+48 | d | LAW | the action is considered withdrawn | the spouses are reconciled before the guardianship authority
+49 | d | LAW | the mother of the child is the woman who gave birth to it
+50.1 | d | LAW | the mother's husband is considered the father of a child born in the marriage or up to 300 days after its end |  | period_days=300
+50.2 | d | LAW | the father of a child born outside marriage is the person who acknowledges it or whose paternity a final judgment establishes
+50.3 | d | LAW | the man who acknowledges the child as his with the mother's consent is considered the father | the child was born in an extramarital union; the decision on the mother's divorce is not final
+51 | d | LAW | maternity or paternity is established by acknowledgement of the parent or a court decision | it cannot be established under čl. 49 and čl. 50 st. 1 and 2
+52.1 | p | person who acknowledges maternity or paternity | acknowledge it before the registrar, the guardianship authority, the court or the 'zapisničar' (as printed)
+52.2 | o | authority that took the acknowledgement | send a copy of the record or decision without delay to the registrar competent for the birth register
+52.3 | o | child who has turned 16 | give consent to the acknowledgement before the authorities of st. 1 | able to understand the meaning of the acknowledgement | age_years_min=16
+53 | p | minor who has turned 16; person of limited legal capacity | acknowledge maternity or paternity | able to understand the meaning of the statement | age_years_min=16
+54.1 | p | person who acknowledges maternity or paternity | acknowledge it after the child's death | only if the child left descendants
+54.2 | p | persons authorised by this Law to bring an action to establish maternity and paternity | seek by an action that the maternity and paternity of the deceased child be established | the child left descendants
+55 | d | LAW | the acknowledgement of maternity and paternity is irrevocable
+56.1 | p | person who acknowledges paternity | acknowledge it before the child's birth
+56.2 | d | LAW | the acknowledgement before birth has legal effect | the child is born alive |  |  | čl. 56 st. 1
+57.1 | o | mother | consent to the entry of the acknowledgement of paternity in the birth register
+57.2 | o | GA | give the consent to the acknowledgement of paternity | the mother is under 16, not alive, declared dead, deprived of legal capacity, or of unknown residence for at least three months | age_under=16; period_months_min=3
+57.3 | o | GA | give the consent to the acknowledgement of paternity | the child is under 16, or older but unable to understand the acknowledgement; the mother cannot consent for the reasons of st. 2 | child_age_under=16
+58.1 | o | R | call the mother at once to give her statement within 15 days | received a statement, record or will on the acknowledgement of paternity without the mother's statement of consent | deadline_days=15
+58.2 | o | R | ask the guardianship authority at once to send within 15 days the child's statement of consent or its own consent | the acknowledgement needs the child's consent or the guardianship authority's consent | deadline_days=15
+59.1 | o | R | inform the person who acknowledged maternity or paternity whether the consent of čl. 57 and 58 was obtained
+59.2 | p | person who acknowledged maternity or paternity | start court proceedings to establish it within the time limits of čl. 60 to 65 | the consent was not given in the set time
+60.1 | p | CH | bring an action to establish maternity and paternity until turning 25 |  | child_age_max=25
+60.2 | o | mother or father who exercises the parental right; G | bring the action in the child's name, the guardian with the consent of the guardianship authority | the child is a minor or without legal capacity
+60.3 | p | minor child | bring the action of st. 1 | acquired legal capacity before majority
+61 | p | woman who considers herself the mother and is not entered in the birth register as the biological mother | bring an action to establish maternity within one year from learning that she is not entered, and at the latest until the child turns 18 | before majority if the minor child acquired legal capacity earlier | deadline_years=1; deadline_from=learning that she is not entered in the birth register as the mother; child_age_max=18
+62 | p | man who considers himself the father | bring an action to establish paternity within one year from learning of the child's birth, and at the latest until the child turns 18 | before majority if the minor child acquired legal capacity earlier | deadline_years=1; deadline_from=learning of the child's birth; child_age_max=18
+63.1 | p | mother | bring an action to establish paternity until the child turns 18 |  | child_age_max=18
+63.2 | p | man who considers himself the father | bring an action to establish paternity within one year from the notice that the consent of čl. 57 was not obtained, and at the latest until the child turns 18 | before majority if the minor child acquired legal capacity earlier | deadline_years=1; deadline_from=receipt of the notice that the consent was not obtained; child_age_max=18
+64.1 | p | GA | bring an action to establish maternity and paternity
+64.2 | o | GA | file the action of st. 1 until the child turns 18 | before majority if the minor child acquired legal capacity earlier | child_age_max=18
+65.1 | o | claimant | bring the action to establish maternity or paternity against the legal heirs | the person considered the mother or father has died
+65.2 | o | claimant | file the action of st. 1 within one year from the death of the person said to be the mother or father, or from the finality of the inheritance decision |  | deadline_years=1; deadline_from=the death, or finality of the inheritance decision
+66.1 | p | CH | contest that the person entered in the birth register is its mother or father | not when maternity or paternity was established by a final judgment
+66.2 | o | CH | file the action of st. 1 until turning 25 |  | child_age_max=25 |  | čl. 66 st. 1
+66.3 | o | guardian for the special case (staratelj za poseban slučaj) | file the action of st. 1 in the child's name | the child is a minor or under parental care after majority
+67.1 | p | woman entered as the mother in the birth register | contest maternity
+67.2 | o | woman entered as the mother in the birth register | file the action within one year from learning the fact that excludes her maternity, and at the latest until the child turns 10 |  | deadline_years=1; deadline_from=learning the fact that excludes maternity; child_age_max=10
+67.3 | p | woman who considers herself the mother | contest the maternity of the woman entered as the mother | she seeks at the same time that her own maternity be established
+67.4 | o | woman who considers herself the mother | file the action within one year from learning that she is the mother, and at the latest until the child turns 10 |  | deadline_years=1; deadline_from=learning that she is the mother; child_age_max=10
+67.5 | p | G | file the action of st. 2 and 4, with the approval of the guardianship authority | the woman is deprived of legal capacity
+68.1 | p | mother's husband | contest the paternity of a child born in the marriage or up to 300 days after its end | considers that he is not the father | period_days=300
+68.2 | p | G | file the action of st. 1 with the approval of the guardianship authority | the husband is fully deprived of legal capacity
+68.3 | o | mother's husband; G | file the action within one year from learning the fact that casts doubt on paternity, and at the latest until the child turns 18 |  | deadline_years=1; deadline_from=learning the fact that casts doubt on paternity; child_age_max=18
+69.1 | p | mother | contest the paternity of a child born in the marriage or up to 300 days after its end |  | period_days=300
+69.2 | p | G | file the action to contest paternity with the approval of the guardianship authority | the mother is deprived of legal capacity
+69.3 | o | mother; G | file the action within one year from the child's birth |  | deadline_years=1; deadline_from=the child's birth
+70.1 | p | man who considers himself the father of a child born in a marriage or up to 300 days after its end | contest the paternity of the mother's husband | he lived with the mother at the time of conception or began living with her before the birth; he seeks by the same action that his paternity be established | period_days=300
+70.2 | o | man who considers himself the father | file the action of st. 1 within one year from learning of the birth, and at the latest until the child turns 18 |  | deadline_years=1; deadline_from=learning of the child's birth; child_age_max=18
+71.1 | p | man who acknowledged paternity | bring an action to contest his own paternity | learned later of a fact that excludes it
+71.2 | o | man who acknowledged paternity | file the action within one year from learning the circumstances, and at the latest within five years from the statement of acknowledgement |  | deadline_years=1; deadline_from=learning the circumstances that exclude paternity; deadline_years_max=5 |  | čl. 71 st. 1
+72.1 | p | man who considers himself the father | contest the paternity of the man who acknowledged the child | he seeks at the same time that his own paternity be established
+72.2 | o | man who considers himself the father | file the action of st. 1 within one year from learning of the acknowledgement of paternity in the birth register |  | deadline_years=1; deadline_from=learning of the acknowledgement in the birth register
+73.1 | x | any person | contest maternity and paternity established by a final court decision
+73.2 | x | any person | contest maternity and paternity after the child's death
+74 | x | any person | establish or contest in court the maternity and paternity of a child conceived by medically assisted reproduction | exceptions in čl. 75
+75.1 | p | woman who gave birth to a child conceived from another woman's egg cell | contest her maternity | the child was conceived by medically assisted reproduction without her written consent
+75.2 | p | mother's husband | contest the paternity of a child born in the marriage or up to 300 days after its end | the child was conceived by medically assisted reproduction with another man's semen without the husband's written consent | period_days=300
+75.3 | o | woman who gave birth; mother's husband | file the action within one year from learning of the conception in the way of st. 1 and 2, and at the latest until the child turns 18 |  | deadline_years=1; deadline_from=learning of the way of conception; child_age_max=18
+76.1 | d | LAW | adoption is a special form of family-law protection of children without parents or without proper parental care, creating a parental or kinship relation
+76.2 | d | LAW | adoption can be incomplete or full
+77 | p | CH | know that it is adopted
+78.1 | d | LAW | adoption can be founded only if it is in the adoptee's interest
+78.2 | x | any person | adopt a relative by blood in the direct line, a brother or a sister
+78.3 | x | G | adopt their ward before the guardianship authority releases them from the duty of guardian
+79.1 | x | any person | adopt a child before three months have passed from its birth |  | waiting_months=3
+79.2 | x | any person | adopt a child of minor parents | except under the exception of the second sentence |  | Ne može se usvojiti dijete maloljetnih roditelja.
+79.2 | p | any person | adopt the child of minor parents after one year from its birth | no prospect that it will be raised in the family of the parents or other close relatives | waiting_years=1 | Izuzetno, ovo se dijete
+79.3 | p | any person | adopt a child of unknown parents after three months from its abandonment |  | waiting_months=3
+80.1 | p | citizen of Bosnia and Herzegovina | be an adoptive parent
+80.2 | p | foreign citizen | be an adoptive parent | specially justified reasons, or the adoption is in the child's best interest; the child cannot be adopted in Bosnia and Herzegovina
+80.3 | x | foreign citizen | adopt under st. 2 without the prior approval of the guardianship authority
+81.1 | p | person aged 25 to 45 and at least 18 years older than the adoptee | adopt |  | age_years_min=25; age_max=45; age_difference_min=18
+81.2 | p | adoptive parents who adopt the same child jointly | adopt also if only one of them meets the conditions of st. 1
+81.3 | p | person older than 45 | be an adoptive parent | personally justified reasons; the age difference from the adoptee is not more than 45 years | age_over=45; age_difference_max=45
+82.1:a | x | person deprived of the parental right | adopt
+82.1:b | x | person of limited legal capacity or deprived of it | adopt
+82.1:c | x | person who does not offer enough certainty that they will exercise parental care properly | adopt
+82.2 | x | person whose spouse has one of the reasons of st. 1 | adopt
+83.1 | o | both parents or the only parent of the child | consent to the adoption | unless this Law provides otherwise
+83.2 | d | LAW | the parent's consent must be express as to the kind of adoption
+84:a | d | LAW | the consent of the adoptee's parent is not needed | the parent is deprived of the parental right
+84:b | d | LAW | the consent of the adoptee's parent is not needed | the parent does not live with the child and has for three months largely neglected its care | period_months=3
+84:c | d | LAW | the consent of the adoptee's parent is not needed | the parent is a minor and unable to understand the adoption
+84:d | d | LAW | the consent of the adoptee's parent is not needed | the parent is of limited legal capacity or deprived of it
+84:e | d | LAW | the consent of the adoptee's parent is not needed | the parent's residence has been unknown for at least six months and in that time the parent does not take care of the child | period_months_min=6
+85.1 | o | G | consent to the adoption of a child under guardianship | not when a minor parent gives the consent
+85.2 | o | guardian for the special case (staratelj za poseban slučaj) | give the consent to the adoption | the guardian is a person employed in the guardianship authority
+86.1 | p | any person | fully adopt a child up to 10 years of age |  | child_age_max=10
+86.2 | p | spouses jointly; stepmother or stepfather of the child | fully adopt a child
+86.3 | p | extramarital partners living in an extramarital union for at least five years | fully adopt a child | specially justified reasons | period_years_min=5
+87.1 | p | any person | incompletely adopt a child until it turns 18 |  | child_age_max=18
+87.2 | o | child older than 10 | consent to its adoption |  | child_age_over=10
+87.3 | p | spouses jointly; one spouse with the consent of the other; stepmother or stepfather of the child | incompletely adopt
+87.4 | p | person who is not married; extramarital partners in an extramarital union of at least five years | incompletely adopt a child | specially justified reasons | period_years_min=5
+88.1 | c | GA | competent for the adoption procedure is the guardianship authority of the child's residence, or of its place of stay if the residence cannot be established
+88.2 | o | person who wants to adopt | file a request with the guardianship authority
+88.3 | x | public | attend the adoption procedure
+89.1 | o | GA | establish from the enclosed evidence, or evidence it obtained ex officio, whether the conditions for the adoption are met
+89.2 | o | GA | obtain ex officio the opinion on the conditions and the suitability of the person who wants to adopt from the guardianship authority of that person's residence and from other organisations and experts
+90.1 | o | parent of the child; spouse of the person who intends to adopt; CH | give their consent before the guardianship authority conducting the procedure, or that of their residence or place of stay
+90.2 | o | GA | send the certified record at once to the authority conducting the procedure | the consent was given before an authority that does not conduct the procedure
+90.3 | o | CH | give its consent without the presence of the parents and the person who wants to adopt it
+91.1 | p | parent | give the consent before the adoption procedure starts | only once the child is three months old | child_age_months_min=3
+91.2 | o | GA | acquaint the parent with the legal consequences of the consent and the adoption before the parent gives the consent
+91.3 | o | GA | take the consent on record and hand the parent a certified copy of the record
+91.4 | d | LAW | the parent whose consent is not needed, and the parent who agreed that adoptive parents unknown to them adopt the child, is not a party to the procedure
+92.1 | o | GA | warn the adoptive parents of the obligations of čl. 77
+92.2 | o | GA | acquaint the child's parents, the adoptive parents and a child older than 10 with the legal consequences of the adoption |  | child_age_over=10
+93.1 | o | GA | place the child, without compensation, in the family of the future adoptive parent for six months, or shorter if in the child's interest, before deciding on the adoption |  | period_months=6
+93.2 | o | GA | personally supervise the child during the placement of st. 1 to establish whether the adoption is in its best interest
+94.1 | o | GA | state in the operative part of the decision the adoptee's name, date and place of birth and citizenship, the name of one parent, the personal number and citizenship of the adoptive parent, the kind of adoption and the adoptee's new name
+94.2 | p | party | appeal against the decision on adoption within eight days of receiving it |  | deadline_days=8; deadline_from=receipt of the decision
+94.3 | d | LAW | the adoption is founded when the decision becomes final
+94.4 | o | GA | send the final decision at once to the competent registrar for entry in the birth register
+95.1 | o | GA | keep a case file on adopted children
+95.2 | d | LAW | data on the adoption are an official secret
+95.3 | o | GA | allow access to the adoption file to the adoptee of age, the adoptive parent and the parent who consented to the adoption under čl. 83
+95.4 | o | GA | allow a minor adoptee access to the file | it finds that this is in the adoptee's interest
+95.5 | x | GA | allow access to the file to a parent deprived of the parental right or a parent who agreed that adoptive parents unknown to them adopt the child
+95.6 | o | Mayor of the District (gradonačelnik) | issue an instruction on keeping the records of adopted persons, on the proposal of the Department for Health and Other Services, within three months of the entry into force |  | deadline_months=3; deadline_from=entry into force
+96.1 | d | LAW | full adoption creates an indissoluble relation of kinship, equal to blood kinship, between the adoptive parent and their relatives and the adoptee and their descendants
+96.2 | o | R | enter the adoptive parents in the birth register as the adoptee's parents | full adoption
+97 | d | LAW | full adoption ends the mutual rights and duties of the adoptee and their relatives by blood | not when a stepmother or stepfather adopts the child
+98.1 | o | AP | decide on the adoptee's name by agreement
+98.2 | d | AD | receives the common surname of the adoptive parents |  |  | Usvojenik dobija zajedničko prezime usvojitelja.
+98.2 | o | AP | decide on the adoptee's surname by agreement | they have no common surname |  | Ako usvojitelji nemaju
+98.3 | c | GA | decides on the adoptee's name | no agreement under st. 1 and 2
+99 | x | any person | contest or establish maternity and paternity after a full adoption
+100.1 | d | LAW | incomplete adoption creates between the adoptive parent and the adoptee and their descendants the rights and duties of parents and children | unless this Law provides otherwise
+100.2 | d | LAW | incomplete adoption does not affect the adoptee's rights and duties towards their parents and other relatives
+101.1 | p | AP | decide on the adoptee's name
+101.2 | d | AD | receives the adoptive parent's surname | unless the adoptive parent decides that the adoptee keeps their own surname or adds the adoptive parent's to it
+101.3 | o | adoptee older than 10 | consent to the change of name |  | child_age_over=10
+102 | p | adoptive parent (usvojitelj) | limit or exclude the adoptee from the right to inherit | under the conditions of the law on inheritance |  |  | Zakon o nasljeđivanju
+103 | p | GA | dissolve an incomplete adoption ex officio or on the proposal of the adoptive parent | justified interests of the minor adoptee require it
+104 | p | GA | dissolve an incomplete adoption at the single or joint request of the adoptive parent and the adoptee of age | justified reasons
+105.1 | p | GA | oblige the adoptive parents by the decision on dissolution to maintain the adoptee | the minor adoptee has no relatives by blood obliged to maintain them, or these are unable to
+105.2 | p | GA | oblige the adoptee of age by the decision on dissolution to maintain the adoptive parent, considering the reasons for the dissolution | the adoptive parent is unable to work and lacks means to live
+105.3 | d | LAW | the maintenance of st. 1 and 2 can be set for at most one year |  | period_years_max=1
+106.1 | d | LAW | the adoption ends when the decision on dissolution becomes final
+106.2 | p | AD | keep the adoptive parent's surname | the adoption was dissolved
+106.3 | o | GA | send the decision on dissolution to the registrar for entry in the birth register within eight days of its finality |  | deadline_days=8; deadline_from=finality of the decision
+107.1 | p | CH | have care for its life, health and development of personality
+107.2 | p | CH | live with its parents |  |  | Dijete ima pravo živjeti sa roditeljima.
+107.2 | p | CH | regularly maintain personal relations and direct contacts with the parent it does not live with |  |  | Ako ne živi s oba roditelja...s kojim ne živi.
+107.2 | p | CH | maintain personal relations and direct contacts with its grandmother and grandfather |  |  | Dijete ima pravo održavati
+107.3 | p | CH | be protected from unlawful interference with its privacy and family
+108.1 | p | CH | express its own opinion and have it respected in line with its age and maturity
+108.2 | p | CH | seek protection of its rights before the competent authority
+108.3 | p | CH | have a special guardian in the cases of this Law
+108.4 | c | GA | appoints the special guardian |  |  | Posebnog staratelja imenuje Organ starateljstva.
+108.4 | c | C | appoints the special guardian | the guardianship authority is competent for the protection of the child's right |  | U slučajevima u kojima
+109.1 | p | CH | education, choice of school and occupation in line with its abilities and inclinations
+109.2 | p | CH | employment that does not harm its health and development
+110 | p | CH | be protected in the family from all forms of violence, abuse, neglect and disregard
+111.1 | o | CH | respect its parents and other family members
+111.2 | o | CH | help its parents
+112.1 | d | LAW | parental care is the set of responsibilities, duties and rights of parents aimed at protecting the personal and property rights and interests
+112.2 | d | LAW | parental care is exercised in the child's best interest
+113.1 | d | P | are jointly and primarily responsible for the development and upbringing of the child
+113.2 | o | P | secure the protection of the child needed for its welfare
+114.1 | d | LAW | parental care can be limited and taken away by a decision of the competent authority, for the reasons and in the way of this Law
+114.2 | x | parent | renounce parental care
+115 | o | P | acquaint the child with its rights and enable it to exercise them
+116.1 | o | P | decide on the child's name by agreement
+116.2 | c | GA | decides on the child's name | the parents do not reach the agreement of st. 1
+117.1 | o | P | take care of the child's life and health
+117.2 | o | P | keep the child, meet its needs and protect it from all forms of vice and delinquency, violence, injury, economic exploitation, sexual abuse and other antisocial phenomena
+117.3 | o | P | control the child's behaviour in line with its age and maturity, to protect its interests
+118 | o | P | bring up the child in the spirit of peace, dignity, tolerance, freedom, equality and solidarity, and promote its right to and responsibility for freedom of thought, conscience and religion
+119.1 | o | P | take care of the education of their children |  |  | Roditelji imaju dužnost
+119.1 | d | education of the child | is directed at the development of the child's personality and abilities, respect of human rights and freedoms, preparation for a responsible life in society and respect of nature |  |  | Obrazovanje treba
+119.2 | o | P | take care of the child's regular primary and secondary schooling
+119.3 | o | P | take care also of the child's higher education, according to their means and the child's abilities
+120.1 | o | P | represent the child | unless this Law provides otherwise
+120.2 | p | minor who has turned 16 | conclude legal transactions by which they acquire rights | unless the law provides otherwise | age_years_min=16 | Maloljetnik koji je...ne određuje drugačije.
+120.2 | x | minor who has turned 16 | conclude transactions by which they dispose of property or assume obligations without the parents' consent |  | age_years_min=16 | Pravne poslove kojima raspolaže
+120.3 | p | minor who earns income by work | dispose of their personal income and earnings |  |  | Maloljetnik koji radom...ličnim dohotkom i zaradom
+120.3 | o | minor who earns income by work | contribute to their own maintenance, upbringing and education |  |  | pri tome dužan
+120.4 | d | LAW | what is to be served on or told to a minor child can validly be served on or told to either parent, or to the parent the child lives with if the parents do not live together
+121.1 | o | P | maintain the child in line with this Law
+121.2 | o | P | secure the living conditions the child needs for its development
+122 | o | P | manage the child's property until its majority, in line with this Law
+123.1 | p | P | live with their child | unless this is not in the child's interest
+123.2 | o | P | maintain personal relations and direct contacts with the child and respect its ties with the other parent | they do not live with the child; unless the court orders otherwise
+124.1 | o | P | take care of the child jointly, by agreement and as equals | unless this Law provides otherwise
+124.2 | d | parent | takes care of the child alone, as a single parent | the other parent died, was declared dead, has been of unknown residence for at least six months, was deprived of parental care, or is of limited legal capacity or deprived of it | period_months_min=6
+124.3 | c | GA | decides a dispute between the parents on the exercise of parental care, the guardianship authority of the child's residence
+125.1 | d | parent the child lives with | exercises parental care | the parents do not live in a family community |  | Ako roditelji ne žive...dijete živi.
+125.1 | p | parent the child lives with | decide alone on the protection of the child's personal, property and other interests, without the other parent's consent | the other parent is prevented, of unknown residence, has long not met the maintenance obligation or is unreachable |  | U slučaju kada je roditelj
+125.2 | p | parent the child does not live with | be informed by the other parent of important matters of the child's life |  |  | Roditelj s kojim dijete ne živi...života djeteta.
+125.2 | p | parent the child does not live with | turn to the guardianship authority, which decides | they disagree with an act or measure of the other parent |  | Ako se ne slaže
+125.3 | o | GA | decide on the placement of the child in another family or an institution | both parents are unable or prevented to take care of it
+125.4 | o | GA | decide in the decision of st. 3 on the responsibilities, duties and rights of each parent towards the child
+125.5 | o | parent the child lives with | inform the guardianship authority and the other parent in advance and in time of a change of residence or stay that affects the other parent's duties
+126 | o | C | issue a new decision on the care of the child, on the action of a parent or at the request of the guardianship authority | changed circumstances require it
+127.1 | o | GA | decide on the further care of the child | the parent the child lived with, or to whom its care and upbringing was entrusted, has died
+127.2 | o | C | decide on the further care of the child, on the action of the parent or the guardianship authority | the child is without legal ground with another person who prevents the parent from exercising parental care
+127.3 | d | LAW | the procedure of st. 1 and 2 is urgent
+128.1 | c | GA | regulates the personal relations and direct contacts of the child with the parent it does not live with
+128.2 | o | GA | respect the parents' agreement in the decision of st. 1 | it is in the child's best interest
+128.3 | d | LAW | the child's personal relations and direct contacts with the parent can be limited or banned only to protect the child's interest
+128.4 | o | GA | decide on the end of the limitation or ban | in the child's interest
+128.5 | o | C | ban, in non-contentious procedure, a parent who does not live with the child from approaching and disturbing it without authority, on the proposal of a parent or the guardianship authority | the child's interest requires it |  | Ako to zahtijeva...uznemirava ga.
+128.5 | o | C | send the decision on the ban to the guardianship authority and the Police of the District |  |  | Rješenje o zabrani...Policiji Brčko distrikta BiH
+128.5 | o | POL | intervene and give assistance | in case of need |  | koja je dužna u slučaju potrebe
+129.1 | p | both parents; parent who takes care of the child alone | temporarily entrust the care and upbringing of the child to an institution or a person who meets the conditions for a guardian, with the prior consent of the guardianship authority
+129.2 | c | GA | decides on entrusting the care and upbringing of the child | the person of st. 1 does not meet the conditions for a guardian
+130.1 | p | GA | decide, at the request of one or both parents or ex officio, on placing the child and entrusting its care and upbringing to another person or institution | needed to protect the child's best interest
+130.2 | o | GA | issue the decision of st. 1 without the parents' consent | the parents are absent, prevented or unable to take care of the child; they have not entrusted it to a person who meets the conditions for a guardian
+130.3 | d | LAW | the placement, care and upbringing under st. 2 can last while the child's interest requires it
+130.4 | d | LAW | an appeal against the decision of st. 2 does not delay its enforcement
+131.1 | o | GA | set the way the child maintains personal relations and direct contacts with its grandparents, on the proposal of the grandparents or the child | unless this is not in the child's interest
+131.2 | o | GA | decide on the personal relations and direct contacts between children who do not live with the same parent, on the proposal of the parent who does not live with the child
+131.3 | p | GA | decide on the child's personal relations and direct contacts with other persons | in the child's interest
+131.4 | o | GA | establish the child's best interest in the decisions of st. 1, 2 and 3
+132.1 | o | competent authority | give the child the advice it needs, acquaint it with the circumstances important for the decision and enable it to express its opinion, in all procedures on parental care and entrusting the child
+132.2 | o | competent authority | take the child's opinion into account in line with its age and maturity
+133.1 | o | GA | take ex officio the measures needed to protect the rights and best interests of the child, from direct knowledge and notices
+133.2 | o | all authorities, organisations and natural persons | inform the guardianship authority without delay of a violation of the child's rights, in particular violence, abuse, sexual abuse and neglect
+133.3 | o | C | inform the guardianship authority of misdemeanour or criminal proceedings on the violation of the child's right and send it the final decision
+133.4 | o | POL | help the guardianship authority ex officio in taking the measures of st. 1
+133.5 | o | GA | hear the minor child on the circumstances important for the decision before taking the measures of st. 1 | the child can understand what it is about |  | Prije preduzimanja mjera...o čemu se radi.
+133.5 | o | GA | give special weight to the opinion of the minor child | measures that separate the child from the parents |  | Mišljenje maloljetnog
+133.6 | d | LAW | the procedure of the preceding paragraphs is urgent
+133.7 | d | LAW | an appeal against the decision does not delay enforcement
+134.1 | o | GA | warn the parents of omissions in the care of the child and help them remove these
+134.2 | o | GA | help the parents settle their social, material and personal circumstances and relations, and refer them to a counselling centre if the child's interest requires it
+135.1 | o | C | take away from a parent, in non-contentious procedure, the right to live with the child and entrust its care and upbringing to another person or institution | the parents or the parent it lives with endanger the child's interest and largely neglect its raising, upbringing and education, or do not prevent the other parent or a member of the community from doing so, or the child's upbringing is greatly disturbed
+135.2 | d | LAW | the measure of st. 1 does not end the other duties, responsibilities and rights towards the child
+135.3 | d | LAW | the measure taking away the right to live with the child is imposed for one year |  | period_years=1
+135.4 | p | C | impose another measure for the child's protection or the same measure again during the measure | it finds that this is in the child's interest
+135.5 | o | C | decide on restoring the parent's right to live with the child, at the parent's request or ex officio, after obtaining the opinion of the guardianship authority
+135.6 | o | C | inform the guardianship authority of the measure of st. 1 |  |  | O izricanju mjere...Organ starateljstva
+135.6 | o | GA | appoint a special guardian to the child for the duration of the measure |  |  | koji će djetetu radi zaštite
+135.7 | d | LAW | an appeal against the decisions of st. 1 and 5 does not delay enforcement
+136.1 | o | C | take away parental care in non-contentious procedure | the parent, by abusing rights, grossly neglecting duties, abandoning the child or not caring for a child they do not live with, clearly endangers its health or morals, or does not protect it from such behaviour of the other parent or another person
+136.2 | d | LAW | abuse of rights exists in particular in physical and mental violence against the child, its sexual exploitation, inducing it to socially unacceptable behaviour and gross violation of its rights in another way
+136.3 | d | LAW | gross neglect of duties exists in particular where the parent does not maintain the child for more than three months, does not keep to earlier measures, or does not prevent the child from using alcohol, drugs or other intoxicants or, under 16, from going out late at night |  | period_months=3; child_age_under=16
+136.4 | p | C | take away parental care also from a parent deprived of the right to live with the child | for one year the parent does not fulfil the remaining obligations and rights and does not create conditions for their restoration | period_years=1
+136.5 | p | C | take away parental care also from a parent who does not create conditions for, or prevents, the personal relations and direct contacts with the other parent
+136.6 | o | GA | appoint a special guardian to the child in the procedure for taking away parental care; the guardian serves also after the measure
+136.7 | d | LAW | the measure ends the obligations and rights of the parent towards the child, except the obligation of maintenance
+136.8 | o | C | restore parental care | the reasons for taking it away have ended
+136.9 | o | C | send the final decision on taking away and restoring parental care to the registrar for entry in the birth register, to the guardianship authority and, if the child has a right in immovables, to the land registry for a note
+137.1 | p | GA | require the parents at any time to account for the management of the child's property and the income used for its needs
+137.2 | p | GA | decide that the parent has the position of a guardian in managing the child's property | to protect the child's property interests
+137.3 | p | GA | require the court to order, in non-contentious procedure, security measures on the parents' property | to protect the child's property interests
+138 | d | LAW | parental care ends when the child acquires legal capacity, is adopted, comes of age or marries before majority
+139.1 | d | LAW | legal capacity is acquired by majority or by marriage before majority
+139.2 | d | LAW | a person comes of age at 18 |  | age_years=18
+139.3 | p | minor older than 16 who became a parent | acquire legal capacity |  | age_over=16
+139.4 | c | C | decides in non-contentious procedure on acquiring legal capacity under st. 3, on the minor's proposal, considering their mental maturity
+139.5 | d | LAW | a minor who has turned 14 acquires limited legal capacity |  | age_years_min=14
+140.1 | p | C | decide in non-contentious procedure that the parent exercises parental care after majority over a child deprived of legal capacity or of limited legal capacity | the parents are able to and agree
+140.2 | o | C | decide in non-contentious procedure on the end of parental care and placing the child under guardianship | the parents are no longer able to take care of the child
+141.1 | d | LAW | guardianship is a form of protection of minors without parental care and of adults who are unable or not in a position to take care of themselves, their rights, interests and obligations
+141.2 | d | LAW | wards are the persons under guardianship
+142 | d | LAW | the purpose of guardianship is to replace parental care, or to protect the personality and interests of adult wards, in particular by treatment and training for an independent life and work
+143 | c | GA | the authority of čl. 2 st. 3 performs the guardianship
+144 | o | GA | perform the guardianship through an appointed guardian or directly through an expert
+145.1 | o | GA | take the measures needed to achieve the purpose of guardianship in the best way
+145.2 | o | GA | use in its decisions and measures all forms of social protection, methods of social and other expert work and the services of social, health, educational and other organisations
+145.3 | p | GA | set up an expert body (physician, pedagogue, lawyer, psychologist, social worker and others) to consider expert questions and make proposals
+146.1 | o | GA | appoint a guardian to the ward | unless it decides to perform the duty directly
+146.2 | d | LAW | a person with the personal qualities and ability for the duty, who gives prior consent, is appointed guardian
+146.3 | o | GA | take into account the wishes of the ward who can express them and of the ward's close relatives in appointing the guardian
+146.4 | o | GA | perform the duty of guardian directly, appointing a person employed in the guardianship authority | the ward's interest and the circumstances require it
+147 | p | GA | appoint the same person guardian of several wards | not contrary to their interests
+148 | o | GA | appoint a guardian to a ward placed in an educational, health or other institution for the tasks of guardianship the institution does not perform within its regular activity
+149.1 | o | GA | set the guardian's duties and rights in the decision on appointment
+149.2 | p | GA | limit the guardian's powers by a decision and decide to perform certain tasks directly | in the ward's interest
+149.3 | p | GA | entrust certain tasks to experts who perform them in its name and under its supervision | it performs the duty of guardian under st. 2
+149.4 | o | GA | acquaint the person it intends to appoint with the significance of guardianship, the rights and duties of the guardian and other important data before the decision
+150:a | x | GA | appoint as guardian a person deprived of parental care
+150:b | x | GA | appoint as guardian a person deprived of legal capacity or of limited legal capacity
+150:c | x | GA | appoint as guardian a person whose interests are contrary to the ward's
+150:d | x | GA | appoint as guardian a person who, given their earlier and present conduct, personal qualities and relations with the ward and the ward's parents, cannot be expected to perform the duty properly
+150:e | x | GA | appoint as guardian a person with whom the ward concluded a contract on lifelong maintenance
+151.1 | o | GA | send the decision on placing under guardianship and on its end to the registrar within 15 days of its finality |  | deadline_days=15; deadline_from=finality of the decision
+151.2 | o | GA | inform the competent land registry for the entry of the guardianship in the land register | the ward has immovable property
+152 | o | G | take conscientious care of the ward's personality, rights, obligations, interests and property, and value the opinion of a ward able to understand what it is about
+153.1 | o | GA | take measures to list, value and hand over the ward's property to the guardian for management | the ward has property
+153.2 | o | commission formed by the guardianship authority | list the property in the presence of the guardian, the ward able to understand it and the holder of the property
+154.1 | p | GA | list and value the person's property and take other measures to secure it before the decision on guardianship | the procedure for placing the person under guardianship has started
+154.2 | p | GA | ask the court for a note in the land register that the procedure has started, before the list and valuation | direct danger to the ward's interest in immovable property
+155.1 | o | G | take, with the help of the guardianship authority, all measures needed to obtain the means for the ward's maintenance and for the measures the authority set in the ward's interest
+155.2:a | d | LAW | the means of st. 1 come from the ward's income
+155.2:b | d | LAW | the means of st. 1 come from the persons obliged to maintain the ward
+155.2:c | d | LAW | the means of st. 1 come from the ward's property
+155.2:d | d | LAW | the means of st. 1 come from social protection received for the ward
+155.2:e | d | LAW | the means of st. 1 come from other sources
+156.1 | o | G | represent the ward
+156.2 | o | GA | represent the ward | it performs the duty of guardian directly, or limited the guardian's powers and decided to represent the ward itself
+157.1 | p | G | perform alone, in the ward's name and for the ward's account, the tasks of regular business and property management
+157.2 | o | G | take the ward's opinion into account in every more important matter | when possible; the ward can understand what it is about
+158.1 | p | G | conclude a legal transaction with the ward | only if the guardianship authority finds that the ward's interests require it and approves it in advance
+158.2 | x | G | bind the ward as a guarantor
+159 | x | G | undertake tasks beyond regular business or management of the ward's property without the prior approval of the guardianship authority
+160.1:a | x | G | alienate or encumber the ward's immovable property without the prior approval of the guardianship authority
+160.1:b | x | G | alienate movables of greater or special personal value or dispose of property rights of greater value without the prior approval of the guardianship authority
+160.1:c | x | G | renounce an inheritance or legacy or refuse a gift without the prior approval of the guardianship authority
+160.1:d | x | G | take other measures set by the law without the prior approval of the guardianship authority
+160.2 | o | GA | set the purpose of the means obtained and supervise their use in the approval of st. 1
+161.1 | o | G | submit to the guardianship authority a report on their work and the state of the ward's property every year and whenever the authority asks for it |  | reports_per_year_min=1 | Staratelj je dužan...zatraži Organ starateljstva.
+161.1 | o | person employed in the guardianship authority who performs the guardianship | submit the report | direct guardianship |  | U slučaju neposrednog
+161.2 | o | G; person of čl. 146 st. 4 | show in the report how they take care of the ward's personality and interests, in particular health, upbringing and education
+161.3 | o | G | state in the report the management and disposal of the ward's property, all income and expenses of the past year and the final state of the property
+161.4 | o | GA | consider the guardian's report conscientiously and take measures to protect the ward's interests if needed
+161.5 | o | GA | check from time to time by personal inspection how the guardian performs the duties
+162.1 | p | G | receive compensation according to the work and commitment in protecting the ward
+162.2 | x | guardian obliged by this Law to maintain the ward | receive the compensation of st. 1
+162.3 | p | GA | set a reward for the guardian of st. 1 | the guardian showed special commitment
+162.4 | p | G | be reimbursed the justified expenses of the duty
+162.5 | o | GA | set the amount of the reimbursement in line with the law on social protection of the District |  |  |  | Zakon o socijalnoj zaštiti Brčko distrikta BiH
+162.6 | o | GA | approve the reward and reimbursement from the means of čl. 155 st. 2, except those of social protection | the satisfaction of the ward's basic needs is not endangered
+163.1 | o | G | answer to the ward for the damage caused by fault in the duty
+163.2 | o | GA | establish the damage and call the guardian to compensate it within a set time |  |  | Organ starateljstva utvrđuje...nadoknadi.
+163.2 | o | GA | compensate the ward directly | the guardian does not compensate the damage in the set time |  | Ukoliko staratelj ne nadoknadi
+163.3 | p | GA | sue the guardian for the amount paid under st. 2 | the guardian caused the damage intentionally or by gross negligence
+163.4 | o | GA | take also the other measures of this Law against the guardian | the guardian's improper work violated the ward's rights
+164 | o | GA | take measures without delay to protect the ward's interests until a new guardian is appointed | the guardian dies, stops performing the duty without leave or is prevented from performing it
+165.1 | o | GA | release the guardian from the duty | the guardian is negligent, abuses the powers or endangers the ward's interests, or another guardian would be more useful for the ward
+165.2 | o | GA | value the opinion of a ward able to understand what it is about when releasing the guardian
+165.3 | o | GA | release the guardian who asks for it within three months of the request |  | deadline_months=3; deadline_from=the guardian's request | Organ starateljstva razriješit će...podnošenja zahtjeva.
+165.3 | o | GA | take at the same time all measures needed to protect the ward's interests |  |  | Organ starateljstva mora istovremeno
+165.4 | o | GA | appoint a new guardian to the ward without delay | the guardian was released
+165.5 | o | guardian whose duty has ended | submit a report and hand over all property to the guardianship authority for management |  |  | Staratelj kome je prestala...Organu starateljstva.
+165.5 | d | LAW | the property is handed over in the presence of the guardianship authority and the ward able to understand it |  |  | Predaja imovine
+166.1 | o | GA | call the guardian to report within a set time on their work and the state of the property and to hand all property over to the ward or parent | the guardianship has ended
+166.2 | o | GA | draw up a record of the handover, made in the presence of the guardian, the ward or parent and the guardianship authority
+167:a | o | GA | place under guardianship a minor whose parents are dead, missing, unknown or of unknown residence for more than three months |  | period_months_min=3
+167:b | o | GA | place under guardianship a minor whose parents were deprived of parental care
+167:c | o | GA | place under guardianship a minor whose parents were deprived of legal capacity, have not yet acquired it or have it limited
+167:d | o | GA | place under guardianship a minor whose parents have for a long time neglected the care and upbringing of the children
+167:e | o | GA | place under guardianship a minor whose parents are absent and unable to take regular care of the child and did not entrust it to a person who the authority found meets the conditions for a guardian
+168.1 | p | GA | entrust the care and upbringing of a minor ward to the guardian, another person or an institution
+168.2 | o | guardian of a minor | take care of the ward's personality as a parent, in particular health, education and training for an independent life and work
+168.3 | o | person or institution of st. 1 | take care of the ward's personality and rights and report to the guardian and the guardianship authority all more important changes in the ward's life, health, upbringing and education
+168.4 | x | person or institution of st. 1 | be released from the duty of care for the minor ward without the prior consent of the guardian or the guardianship authority
+169.1 | p | G | conclude legal transactions in the ward's name and for the ward's account |  |  | Staratelj je ovlašten
+169.1 | o | G | have the approval of the guardianship authority | transactions the guardian cannot conclude alone under this Law |  | Za one pravne poslove
+169.2 | p | minor ward who has turned 14 | conclude alone legal transactions by which they acquire rights | unless the law provides otherwise | age_years_min=14 | Maloljetni štićenik...drugačije.
+169.2 | x | minor ward who has turned 14 | conclude transactions by which they dispose of property or assume obligations without the guardian's approval | unless the law provides otherwise | age_years_min=14 | Pravne poslove kojima
+169.3 | p | minor ward who earns income by work | dispose of the personal income and earnings |  |  | Maloljetni štićenik koji...zaradom.
+169.3 | o | minor ward who earns income by work | contribute to their own maintenance, upbringing and education |  |  | Pri tome je dužan
+170:a | x | G | decide without the approval of the guardianship authority on the choice or change of the minor ward's occupation, the interruption of schooling or employment
+170:b | x | G | take other measures on the ward's personality without the approval of the guardianship authority
+171.1 | d | LAW | guardianship over a minor ends by acquiring legal capacity, adoption or the end of the reasons of čl. 167
+171.2 | o | GA | continue to give social and other protection to a person whose guardianship ended by majority | the person has not become able to live and work independently
+172 | o | guardian with the approval of the guardianship authority; GA | start court proceedings to deprive the person of legal capacity, for a new guardianship | the guardianship ended by majority; the person is unable to take care of their personality, rights and interests because of psychophysical deficiencies
+173.1 | o | C | deprive an adult of legal capacity | because of mental illness, retarded mental development, excessive use of alcohol or drugs, senility or other causes the adult is unable to take care of their rights and interests
+173.2 | o | C | limit an adult's legal capacity | for the causes of st. 1 the adult directly endangers their own or others' rights and interests
+173.3 | o | C | send the final decision on depriving or limiting legal capacity to the guardianship authority without delay |  |  | Pravosnažnu odluku...Organu starateljstva
+173.3 | o | GA | place the person under guardianship within 30 days of receiving the decision |  | deadline_days=30; deadline_from=receipt of the court's decision | koji će u roku
+174 | o | guardian of a person deprived of legal capacity or of limited legal capacity | take special care of the person's personality, considering the causes of the measure, and seek to remove them and to train the person for independent work
+175.1 | d | guardian of a person deprived of legal capacity | has the duties and rights of the guardian of a minor under 14 |  | age_under=14
+175.2 | d | guardian of a person of limited legal capacity | has the duties and rights of the guardian of a minor who has turned 14 |  | age_years_min=14 | Staratelj osobe kojoj...14 godina života
+175.2 | p | GA | set the tasks a person of limited legal capacity may undertake alone | when needed |  | ali Organ starateljstva može
+175.3 | p | ward of limited legal capacity | conclude alone legal transactions by which they acquire rights | unless the law provides otherwise |  | Štićenik kojem...određeno.
+175.3 | x | ward of limited legal capacity | conclude transactions by which they dispose of property or assume obligations without the guardian's consent |  |  | Pravne poslove kojim raspolaže
+175.4 | p | person of limited legal capacity | make statements on personal status alone | unless this Law or a decision of the guardianship authority provides otherwise
+176.1 | o | C | inform the guardianship authority at once that proceedings to deprive a person of or limit legal capacity have started |  |  | Sud kod koga...Organ starateljstva
+176.1 | o | GA | appoint a temporary guardian to that person | if needed |  | koji će, ako je potrebno
+176.2 | d | LAW | the temporary guardian's duty ends when a permanent guardian is appointed or the decision that there is no ground for depriving or limiting legal capacity becomes final
+177.1 | d | LAW | guardianship over persons deprived of legal capacity or of limited legal capacity ends when a court decision in non-contentious procedure restores it
+177.2 | o | C | send the final decision restoring legal capacity at once to the guardianship authority and the registrar
+178.1 | o | GA | appoint a special guardian for certain tasks to an absent person of unknown residence without a representative, to the unknown owner of property that needs care, and in other cases when needed to protect a person's rights and interests
+178.2 | p | authority conducting the procedure | appoint a guardian to the persons of st. 1 | under the conditions set by the law |  | Osobama iz stava 1...vodi postupak.
+178.2 | o | authority conducting the procedure | inform the guardianship authority of it without delay |  |  | Ovaj organ dužan je
+178.3 | d | GA | has towards the guardian appointed under st. 2 all powers as towards a guardian it appointed itself
+179.1 | o | GA | appoint a special guardian to the child in procedures contesting maternity and paternity, taking away the right to live with the child and parental care, for disputes and transactions between the child and its parents, and in other cases of contrary interests set by this Law
+179.2 | o | GA | appoint a special guardian also to a child under the care of only one parent | the interests of the child and of the parent who does not exercise parental care are contrary
+179.3 | o | GA | appoint a special guardian to the ward for disputes and transactions between the ward and the guardian and in other cases of contrary interests
+179.4 | o | GA | appoint a special guardian to each of the minors under the parental care of the same person, or wards of the same guardian, for the procedure or transaction | their interests are contrary
+179.5 | o | parent; guardian; authorities and organisations | inform the guardianship authority | they learn of a case of st. 1 to 4 in their work
+180 | o | GA | take the measures needed to protect the personality, rights and interests of a foreign citizen until the authority of their state decides and takes measures | unless an international treaty provides otherwise; cases of this Law
+181.1 | p | GA | appoint a guardian for certain tasks or a kind of tasks at the request of the person | because of illness, old age or other justified reasons the person is unable to take care of themselves, their rights and interests
+181.2 | o | GA | release the guardian at the request of the person of st. 1
+182 | o | GA | set the scope of the special guardian's duties and rights with regard to the circumstances of each case
+183.1 | c | GA | local competence is set by the residence, or if it cannot be established by the place of stay, of the person to be placed under guardianship or given a special guardian
+183.2 | d | LAW | the residence or stay is that of the time when the conditions for guardianship arose
+184 | d | LAW | the competence of the guardianship authority changes with the ward's residence
+185 | d | LAW | the competence of the guardianship authority does not change | the ward is temporarily outside its area for schooling, professional rehabilitation, social or health protection or similar reasons
+186.1 | o | GA | start and conduct ex officio the procedure for placing under guardianship, appointing a guardian and ending guardianship
+186.2 | d | LAW | the procedure of st. 1 is urgent
+186.3 | o | GA | cooperate with the authorities, organisations and persons of čl. 187 in obtaining the data for the procedure
+187 | o | GA | start the procedure for placing a person under guardianship or another form of protection from direct knowledge or a notice |  |  | Postupak za stavljanje...neposrednog saznanja ili povodom obavijesti
+187:a | o | registrar, judicial and other authorities; health, social, educational and other institutions | inform the guardianship authority | they learn of such a case in their duties
+187:b | o | spouse; relatives; other members of the household; persons with insight into the person's life | inform the guardianship authority of such a case
+188.1 | o | GA | take at once the measures needed to protect the person's personality, rights and interests | it started the procedure of čl. 187
+188.2 | o | GA | order the temporary measures it considers necessary | if needed; the case of st. 1
+188.3 | o | GA | be guided primarily by the ward's interests and the material means available in deciding on measures, applying methods of social and other expert work
+188.4 | o | GA | obtain the opinion of organisations or experts and cooperate with them in setting the measures of st. 3
+189.1 | p | GA | entrust the ward's immovable property in the area of another guardianship authority to its care and authorise it to appoint a special guardian for it
+189.2 | c | GA | the guardianship authority competent for the whole care of the ward approves the disposal of the property of st. 1
+190.1 | o | GA | act under the law on administrative procedure when deciding on placing under guardianship, appointing or releasing a guardian, the scope of the guardian's powers and the ward's rights and interests
+190.2 | p | GA | change its earlier decisions | the ward's interests require it; the rights of third persons are not violated
+191.1 | o | GA | keep records of the persons under guardianship, the measures taken and the wards' property
+191.2 | o | Mayor of the District (gradonačelnik) | issue the instruction on keeping the records and documents of st. 1, on the proposal of the Department for Health and Other Services, within three months of the adoption of this Law |  | deadline_months=3; deadline_from=adoption of the law
+192.1 | o | spouses, extramarital partners, parents, children and other relatives | maintain each other | when this Law provides so
+192.2 | d | social community (društvena zajednica) | gives the family members without provision the means needed for maintenance under the conditions set by law | mutual maintenance cannot be obtained in whole or in part
+192.3 | d | LAW | renouncing the right and duty of maintenance has no legal effect
+193 | o | persons of čl. 192 st. 1 | contribute to mutual maintenance in proportion to their means and the needs of the person maintained
+194 | o | P | maintain a minor child, using all their means and abilities
+195.1 | o | P | secure maintenance after majority to children in regular schooling, according to their means, at the latest until the child turns 26 | the child is in regular schooling | child_age_max=26
+195.2 | o | P | maintain a child of age while the inability lasts | the child is unable to work because of illness or physical or mental deficiencies; it lacks means to live or cannot obtain them from its property
+196 | o | minor child with income from work or property | contribute to its own maintenance and that of the family members it lives with | under the conditions of čl. 198 st. 1
+197 | d | LAW | a parent who does not exercise parental care, or whose parental care was limited or taken away, is not released from the duty to maintain the child
+198.1 | o | child of age | maintain its parents | the parents are unable to work; they lack means to live or cannot obtain them from their property
+198.2 | p | CH | be released from the duty to maintain a parent | the parent, without justified reasons, did not maintain the child when obliged to
+199.1 | o | stepfather; stepmother | maintain their minor stepchildren | the stepchildren cannot obtain maintenance from their parents
+199.2 | o | stepfather; stepmother | maintain their minor stepchildren also after the parent's death | a family community with the stepchildren existed at the time of the death
+199.3 | d | LAW | the stepmother or stepfather is not obliged to maintain the stepchildren | the marriage with the child's parent was annulled or ended by divorce
+200.1 | o | stepchild | maintain the stepfather or stepmother under the conditions of čl. 196 and 198 | these maintained or took care of the stepchild for a longer time
+200.2 | d | LAW | the duty is common to the children and the stepchildren | the stepfather or stepmother has also children of their own
+201.1 | o | grandparents | maintain a minor grandchild |  |  | Nena i djed dužni su izdržavati maloljetnog unuka.
+201.1 | o | grandparents | maintain a grandchild of age under the conditions of čl. 195 |  |  | Obaveza izdržavanja punoljetnog
+201.2 | o | grandchild | maintain the grandparents under the conditions of čl. 196 and 198
+201.3 | o | siblings; half-siblings | maintain minor siblings
+202.1 | d | LAW | the right to maintenance is exercised in the order in which the givers of maintenance are called to inherit
+202.2 | d | LAW | an obligation that falls on several persons together is divided according to their means
+203 | p | spouse | be maintained by the other spouse in proportion to that spouse's means | lacks means to live or cannot obtain them from their property; unable to work or cannot find employment
+204.1 | o | spouse | file the claim for maintenance until the end of the main hearing in the divorce or annulment proceedings |  | deadline_from=until the end of the main hearing in the divorce or annulment proceedings
+204.2 | o | C | acquaint the spouse with the rights of st. 1
+204.3 | p | former spouse | sue for maintenance within one year from the end of the marriage | exceptionally; the conditions of čl. 203 existed at the end of the main hearing in the divorce or annulment proceedings and lasted without a break until the end of the main hearing on maintenance | deadline_years=1; deadline_from=the end of the marriage
+205.1 | p | C | refuse the maintenance claim of the spouse or divorced spouse | the spouse behaved rudely or improperly in the marriage without a serious cause from the other, or the claim would be an obvious injustice to the other
+205.2 | p | C | refuse the maintenance claim of the spouse in annulment proceedings or from an annulled marriage | the obligation would be an obvious injustice to the other spouse
+206 | p | C | refuse the maintenance claim | the spouses fully provided for themselves during a longer separate life, or the end of a short marriage did not put the claimant in a harder material position than at the marriage
+207.1 | p | C | decide that the obligation to maintain the spouse lasts a set time | in particular where the marriage was short or the claimant can obtain means of living in another way in the foreseeable future
+207.2 | p | C | extend the obligation to pay maintenance | justified cases
+207.3 | o | maintained spouse | file the action for extension before the set time expires |  | deadline_from=before the expiry of the time for which maintenance was set
+208 | d | LAW | the right to maintenance ends | the divorced spouse or the spouse of an annulled marriage marries again, enters an extramarital union or becomes unworthy, or a condition of čl. 203 no longer exists
+209.1 | p | extramarital partner who meets the conditions of čl. 5 and 203 | be maintained by the other extramarital partner after the end of the union
+209.2 | o | extramarital partner | file the action for maintenance within one year from the end of the extramarital union |  | deadline_years=1; deadline_from=the end of the extramarital union
+210 | p | C | refuse the maintenance claim of the extramarital partner | the partner behaved rudely or improperly in the union without a serious cause, or the obligation would be an obvious injustice to the other
+211.1 | p | C | decide that the obligation to maintain the extramarital partner lasts a set time | in particular where the claimant can obtain means of living in another way in the foreseeable future
+211.2 | p | C | extend the obligation of maintenance | justified cases
+211.3 | o | maintained extramarital partner | file the action for extension before the set time expires |  | deadline_from=before the expiry of the time for which maintenance was set
+212 | d | LAW | the right to maintenance ends | the maintained extramarital partner marries, enters a new extramarital union or becomes unworthy, or a reason of čl. 203 no longer exists
+213 | o | father of an extramarital child | maintain the child's mother in proportion to his means for three months before and one year after the birth | the mother takes care of the child; she lacks means to live | period_months_before_birth=3; period_years_after_birth=1
+214.1 | o | C | establish the total amount of means needed for maintenance
+214.2 | o | C | take into account the claimant's property, ability to work, possibility of employment, health and other circumstances in establishing their needs
+214.3 | o | C | take into account all income and real possibilities of higher earnings, own needs and legal maintenance obligations in establishing the means of the person obliged
+215.1 | o | C | take into account also the child's age and the needs of its schooling, besides the circumstances of čl. 214 | maintenance is sought for a child
+215.2 | o | C | specially value as a contribution the work and care the parent the child lives with invests in its upbringing and education
+215.3 | x | parent able to work | be released from the duty to maintain a minor child
+216.1 | o | GA | seek that the parents agree on the amount or an increase of the contribution to the child's maintenance | the child's increased needs require it or the parents' better material circumstances allow it
+216.2 | p | P | conclude the agreement of st. 1 before a notary in the form of a notarially processed document |  |  | Sporazum iz stava 1...obrađene isprave.
+216.2 | o | notary (bilježnik) | send the document to the guardianship authority |  |  | Bilježnik je
+216.3 | d | LAW | the agreement of st. 1 and 2 has the force of an enforceable document
+217.1 | p | GA | start and conduct in the name of a minor child the proceedings for maintenance or its increase | the parent the child lives with does not use that right without justified reasons
+217.2 | o | GA | file in the minor child's name the proposal for enforcement of the maintenance decision | the parent does not seek enforcement
+218.1 | o | GA | take part in the proceedings to protect the child's interests | the maintenance of a minor child or a child of age of čl. 195 st. 2 is decided
+218.2 | o | C | inform the guardianship authority of the proceedings, summon it to all hearings and send it all decisions
+219 | o | GA | obtain all data important for the maintenance decision, at the court's request
+220 | o | GA | start and conduct, as the proxy of old and socially endangered persons, the proceedings for their right to maintenance from the relatives obliged by this Law | these persons cannot do it themselves
+221 | o | C | oblige the maintenance debtor to pay future monthly amounts in a set amount of money
+222.1 | p | person maintained; MD | seek that the court increase, lower or end the maintenance set by an earlier final judgment or agreement before the guardianship authority or a notary | the circumstances on which it rests have changed
+222.2 | d | LAW | the rights and obligations of the changed decision cannot act before the request was filed
+223 | p | natural or legal person who had expenses for the maintenance of a person | sue the person legally obliged to maintain that person for those expenses | the expenses were justified
+224 | o | MD | give the new employer the data on the enforceable document on maintenance and the name and address of the person to be paid | the employment ended and new employment began
+225 | o | employer of the maintenance debtor | inform the person maintained at once of the new employment and give the needed information on the debtor
+226.1 | p | C | order ex officio a temporary measure for maintenance | proceedings on the maintenance of a minor child or a child of age under parental care
+226.2 | o | C | order a temporary measure only on the proposal of the person seeking maintenance | other maintenance cases
+226.3 | o | C | order the temporary measure | the facts on which the right to maintenance depends are made probable; in proceedings on maternity or paternity, it is also made probable that the respondent is the child's parent
+227 | p | SP | have marital acquisitions (bračna tekovina) and separate property
+228.1 | d | LAW | marital acquisitions are the property the spouses acquired by work during the marital community and the income from it
+228.2 | d | LAW | gifts of third persons during the marital community are marital acquisitions whichever spouse received them | unless otherwise follows from the purpose of the gift or the circumstances show that the giver wanted to give to one spouse only
+228.3 | d | LAW | winnings from games of chance are marital acquisitions
+228.4 | d | LAW | income from intellectual property earned during the marital community is a marital acquisition
+229.1 | d | SP | are co-owners in equal parts of the marital acquisitions | unless they agreed otherwise
+229.2 | p | FS; SP | regulate their relations on marital acquisitions otherwise by a marriage contract
+229.3 | p | spouse | seek the correction of the entry in the land register | only the other spouse is entered as the owner
+230 | d | LAW | the provisions of property law and the law of obligations apply to marital acquisitions | unless this Law provides otherwise
+231.1 | d | LAW | property a spouse has at the time of the marriage remains their separate property
+231.2 | d | LAW | separate property is also what one spouse acquires during the marital community on a legal ground other than that of čl. 228
+232.1 | p | SP | divide the marital acquisitions by a contract
+232.2 | o | C | divide the marital acquisitions at the request of the spouses or a spouse's creditor, during and after the marriage | the spouses do not conclude the contract of st. 1
+233.1 | p | spouse entrusted with the care and upbringing of the child | receive in the division, besides their part, the things meant for the child's direct use
+233.2 | o | spouse of st. 1 | hand the things over to the other parent or the person entrusted with the child | the decision on entrusting the child is changed
+234 | p | spouse | have the right of first purchase of the thing | the court decided on a division by sale because a physical division is impossible or would considerably reduce the value
+235.1 | p | SP | regulate their property relations by a marriage contract when marrying and during the marital community
+235.2 | o | SP | have the contract drawn up and certified by the competent authority or processed by a notary, for its validity ('pravosnažnost')
+236 | p | G | conclude the marriage contract in the name of a spouse deprived of legal capacity, with the approval of the guardianship authority
+237 | x | SP | agree on applying the law of another state to their property relations
+238.1 | d | LAW | a spouse does not answer for the obligations the other spouse had before the marriage
+238.2 | o | spouse | answer for the obligations of st. 1 with their separate property and their part of the marital acquisitions
+239 | o | SP | answer jointly and severally, with marital acquisitions and separate property, for obligations one spouse assumed for current needs of the community and for obligations both answer for by law
+240.1 | d | LAW | property the extramarital partners acquired by work in an extramarital union that meets the conditions of čl. 5 is their extramarital acquisition
+240.2 | d | LAW | the provisions of this Law on marital acquisitions apply accordingly to the property of st. 1
+241 | o | P | manage the minor child's property in its interest until majority | not the property the minor acquired by work
+242.1 | p | P | use the income from the minor child's property primarily for its maintenance, treatment, upbringing and education | or if another interest of the child requires it
+242.2 | p | P | use the income of st. 1 also to maintain family members in line with čl. 197
+243.1 | p | P | alienate or encumber more valuable things and rights of the minor child, only with the approval of the guardianship authority | for the child's maintenance, treatment, upbringing and education, or another important interest of the child
+243.2 | p | P | take procedural acts before a court or other authorities on the child's property, only with the approval of the guardianship authority
+244.1 | o | mother; father | bear the costs of the pregnancy and birth of an extramarital child in line with their means
+244.2 | o | C | set each parent's share in the costs of st. 1 at the request of a parent | dispute
+245.1 | d | LAW | this part sets the rules by which the courts act in special procedures on relations of parents and children, marital and other matters of this Law
+245.2 | o | C | apply the laws on civil procedure, non-contentious procedure and enforcement procedure in the procedures of st. 1 | unless this Law provides otherwise |  |  | Zakon o parničnom postupku; Zakon o vanparničnom postupku; Zakon o izvršnom postupku
+245.3 | o | C | pay special attention to the need for an urgent settlement in the child's interest, in particular in setting time limits and hearings
+246.1 | o | C | take special care ex officio that the rights and interests of children and other persons unable to take care of themselves are protected
+246.2 | o | GA | appoint a special guardian to the child in all procedures that decide on its rights
+247.1 | o | C | inform the guardianship authority so that it starts the proper procedure | a party is unable to take care of their rights and interests in the procedure; the party is not deprived of legal capacity
+247.2 | o | C | interrupt the procedure until the procedure for depriving of legal capacity ends or the guardianship authority informs it of the discontinuance |  |  | Sud će prekinuti...o obustavi.
+247.2 | p | C | take during the interruption only acts whose delay is dangerous, in particular those that secure or protect the rights of the party unable to take care of them |  |  | Za vrijeme prekida
+247.3 | p | C | appoint a temporary representative to the party in the case of st. 1 |  |  | U slučaju iz stava 1...u postupku.
+247.3 | o | C | inform the guardianship authority of the appointment without delay |  |  | O postavljanju
+248.1 | p | child who has turned 14; person of limited legal capacity | take procedural acts alone as a party or participant | the court finds that they can understand the meaning and legal consequences of their acts | age_years_min=14
+248.2 | o | C | inform a child able to understand it of the procedure and its right to express its opinion | the procedure decides with which parent the child will live, on contacts with the other parent and on parental care |  | Tokom postupka...svoje mišljenje.
+248.2 | o | judge (sudija) | talk informally with the child in or outside the court through the guardianship authority and make a record |  |  | Sudija obavlja
+248.3 | p | legal representative | take acts in the procedure until the persons of st. 1 declare that they take over the case
+248.4 | o | legal representative | represent the persons of st. 1 whom the court finds unable to understand their acts and a child under 14 |  | child_age_under=14
+248.5 | o | C | appoint a special representative to the child | the interests of the child and its legal representative are contrary, or it is otherwise needed to protect the child's interests
+249.1 | d | LAW | a marital dispute is a dispute on the existence, annulment or dissolution of a marriage
+249.2 | d | LAW | disputes on relations of parents and children are those on establishing and contesting maternity or paternity, with which parent the child will live, contacts with the other parent, parental care and the child's maintenance, decided alone or together with others
+249.3 | o | C | take the acts in the procedures of st. 1 and 2 urgently
+249.4 | x | parties | file a revision (revizija) against a second-instance judgment in the disputes of st. 1 and 2
+250 | p | C | postpone a started hearing on the proposal of a party | a piece of evidence that was ordered and is important for the child's interest cannot be taken
+251.1 | p | C | order temporary measures ex officio by a decision for the maintenance and accommodation of minor children | proceedings in marital disputes and on maternity or paternity
+251.2 | p | C | order the temporary measures of st. 1 also in favour of a spouse on that spouse's proposal | marital dispute
+251.3 | d | LAW | an appeal against the decision of st. 1 and 2 does not delay enforcement
+252 | x | public | attend proceedings in marital disputes and disputes on relations of parents and children
+253.1 | x | parties | waive the claim, admit the opponent's claim or settle | marital disputes and disputes on relations of parents and children
+253.2 | x | C | give a judgment by default, on admission or on waiver in the procedure of st. 1
+253.3 | d | LAW | a waiver of the claim has the same effect as withdrawal of the action in the procedure of st. 1
+253.4 | p | C | establish facts the parties did not state and take evidence on facts they admitted | not when a consensual divorce is sought
+254 | x | appellant | state new facts and propose new evidence in the appeal | unless they prove that without fault they could not do so until the end of the first-instance main hearing, and the rights and interests of the child are thereby protected
+255.1 | o | C | decide freely on the costs in status matters, considering the circumstances and the outcome
+255.2 | o | party | deposit in advance, on the court's order, the costs of the evidence they proposed |  |  | Stranka je dužna...predložila.
+255.2 | o | C | pay the costs of DNA analysis from the court's means | dispute on maternity or paternity; the parties do not deposit the set amount |  | Izuzetno ako sud
+255.3 | o | party that lost the case | finally bear the costs of st. 2
+256.1 | o | C | summon the guardianship authority to take part to protect the child's interests | the procedure decides with which parent the child will live, on contacts, on the maintenance of a minor child or a child of age of čl. 195 st. 2 or on other contents of parental care
+256.2 | o | GA | take part in the enforcement and security procedure that carries out the decision of st. 1
+257.1 | o | GA | answer the court's summons and take part in the procedure
+257.2 | p | GA | make its proposal and take other acts to protect the child, in particular state facts the parties did not, propose evidence and file legal remedies
+257.3 | o | C | inform the guardianship authority of the start of the procedure, summon it to the hearing and send it the parties' submissions and decisions, whether it takes part or not | the procedure of čl. 256 st. 1
+258.1 | o | GA | collect data on the personal and family circumstances of the child and the parties at the court's request
+258.2 | o | GA | collect and examine data on the personal, family and property circumstances, in particular whether the shown income is true, at the court's request | the maintenance of a minor child or a child of age of čl. 195 st. 2 is decided
+259.1 | d | LAW | proceedings in marital disputes start by an action
+259.2 | d | LAW | the proceedings start by a consensual proposal | both spouses seek divorce
+259.3 | d | LAW | the spouses are considered to have filed a consensual proposal | one spouse sued for divorce; the other expressly declares by the end of the main hearing that they do not contest the claim
+259.4 | d | LAW | the request is considered an action for divorce | one spouse withdraws from the consensual proposal; the other maintains the request
+260.1 | p | respondent spouse | file with the same court a counterclaim to establish that the marriage does not exist or for its annulment
+260.2 | o | C | decide on the action and the counterclaim by the same judgment, as a rule
+260.3 | p | respondent spouse | file the counterclaim also for reasons for which the action could no longer be filed because the time limit expired
+261.1 | d | LAW | the right to an action in a marital dispute does not lapse and is not limited by other time limits and conditions | unless this Law provides otherwise
+261.2 | d | LAW | the right to an action for annulment or divorce does not pass to the heirs |  |  | Pravo na tužbu...bračnih partnera
+261.2 | p | heirs of the spouse who filed the action | continue the started proceedings to establish that there was a ground for annulment or divorce |  |  | ali nasljednici bračnog
+261.3 | o | heirs of the spouse who filed the action | file the request to continue within 6 months from the spouse's death; afterwards only in a separate case |  | deadline_months=6; deadline_from=the death of the spouse
+261.4 | d | LAW | st. 2 and 3 apply also when a request for a consensual divorce was filed
+262.1 | o | proxy | have in the power of attorney which action they will file | marital dispute
+262.2 | o | SP | state expressly in the power of attorney the reason for the action | action for annulment
+263.1 | p | claimant | withdraw the action for divorce until the end of the main hearing without the respondent's consent, and with it until the proceedings end finally
+263.2 | p | SP | withdraw the consensual proposal for divorce until the proceedings end finally
+263.3 | o | first-instance court | establish by a decision that the judgment is without legal ground and discontinue the proceedings, also when only one spouse withdraws from the consensual proposal | the withdrawal of st. 1 and 2 followed after the first-instance judgment
+264 | p | parties | contest the judgment on a consensual divorce only for essential violations of civil procedure or because the consent was given in error or under force or fraud
+265 | x | C | change, on a proposal to reopen the proceedings or restore the previous state, the part of a final judgment on the end of the marriage | whether or not a party has married again
+266.1 | d | LAW | proceedings to establish or contest maternity or paternity start by an action
+266.2 | p | CH | bring the action before the court of general local jurisdiction or that of its residence or stay
+266.3 | d | court of the claimant's residence | is locally competent | a court in the District has jurisdiction because the claimant's residence is in the District
+267.1 | d | LAW | the parties to proceedings to establish maternity are the child, the woman who considers herself the mother (čl. 61 and čl. 75 st. 3), the man who considers himself the father, the guardianship authority, the heirs of čl. 65 and the woman whose maternity is established
+267.2 | d | LAW | the parties to proceedings to establish paternity are the child, the mother, the man who considers himself the father (čl. 63 st. 2 and čl. 70), the guardianship authority, the heirs of čl. 65 and the man whose paternity is established
+268.1 | d | LAW | the parties to proceedings to contest maternity are the child, the woman entered as the mother, the woman who considers herself the mother (čl. 67 st. 3) and the child's father
+268.2 | d | LAW | the parties to proceedings to contest paternity are the child, the mother, the mother's husband, the man who considers himself the father (čl. 70 and 72) and the man who acknowledged paternity
+269.1 | o | C | return the action to the claimant to add the person who must be a party | the action does not include all persons who must be parties under čl. 267 and 268
+269.2 | o | C | reject the action | the claimant does not add the person within the time the court set, which cannot be longer than eight days | deadline_days_max=8
+270 | d | LAW | all persons in the position of claimant or respondent are indivisible co-litigants
+271 | p | person whose time limit for the action has expired | join the action | one of the claimants filed it in time
+272.1 | o | parent who legally represents the child | represent the child in the case too | the child and that parent together filed the action or are sued by the same action |  | Ako dijete i roditelj...i u parnici
+272.1 | o | GA | appoint a special guardian to the child | contrary interests of the child and the parent in that case |  | ali će Organ starateljstva
+272.2 | o | GA | appoint a special guardian to the child | the parent who represents the child and whose time limit has expired joined the child's action
+272.3 | o | GA | appoint a special guardian to the child | the child and the parent who represents it are opposing parties
+273.1 | p | C | establish the facts of the case also by medical expert evidence
+273.2 | o | C | set in the decision on medical evidence the time by which it is to be taken, considering all circumstances and the urgency
+273.3 | o | C | serve the summons for the medical evidence with the decision of st. 2 on the parties personally |  |  | Poziv za izvođenje
+273.3 | o | C | name in the summons the institution and the time of the medical evidence |  |  | U pozivu mora
+273.4 | o | parties | answer the summons of st. 3 and undergo the medical evidence
+273.5 | o | C | order the judicial police to bring in the party | the party, duly summoned to a DNA analysis, did not come or did not undergo it |  | Ako se stranka...vještačenje.
+273.5 | o | party brought in | bear the costs of being brought in |  |  | Troškove ovog
+273.6 | o | C | assess the significance of it | evidence by other medical methods was not taken because a party did not come or refused it
+274.1 | o | C | order medical evidence at the claimant's cost to establish maternity or paternity | the procedure of čl. 67 st. 3 and čl. 72 st. 1
+274.2 | o | C | refuse the claim in whole | the medical evidence shows that the claimant is not the child's parent
+274.3 | o | C | continue with the claim contesting maternity or paternity and decide on both claims in one judgment | the medical evidence shows that the claimant is the child's parent
+275.1 | o | C | decide with which parent a minor child or a child under parental care after majority will live, in the decision on the non-existence, annulment or dissolution of the marriage, on maternity or paternity, and in other cases of the parents' separate life
+275.2 | p | C | decide in the decision of st. 1 on placing the child and entrusting it to another person or institution | needed to protect the child's best interest
+275.3 | o | C | impose in the decision of st. 1 the measure taking away parental care | it finds the reasons of čl. 136
+276.1 | o | C | ask for the opinion and proposal of the guardianship authority before the decision of čl. 275 st. 1 |  |  | Prije donošenja...Organa starateljstva.
+276.1 | o | GA | take into account the opinion of the person authorised to mediate | divorce of the parents |  | U slučaju razvoda
+276.2 | o | GA | send the opinion and proposal of st. 1 to the court urgently
+276.3 | d | C | is not bound by the parties' claims in the decision of st. 1
+277.1 | o | C | order the person who has the child to hand it over to the parent | if needed
+277.2 | d | LAW | the decision of st. 1 binds the parties, the guardianship authority and the person who has the child
+277.3 | o | C | set a time for handing over the child or order that it be handed over at once
+278 | p | C | accept the parents' agreement on with which parent the child will live, contacts with the other parent and parental care | it finds the agreement in the child's best interest
+279.1 | o | C | decide on the maintenance of a minor child, or a child of age under čl. 195, in the decision on the non-existence, annulment or dissolution of the marriage and on maternity or paternity
+279.2 | o | C | decide on the child's maintenance also in other cases of the parents' separate life
+279.3 | o | C | send the maintenance decision of st. 1 and 2 to the guardianship authority
+280 | p | person with a right to maintenance under this Law; GA | start proceedings on maintenance by a request, the guardianship authority in line with čl. 217 st. 1
+281 | d | LAW | the provisions of the civil procedure law on small claims do not apply to maintenance disputes |  |  |  | Zakon o parničnom postupku
+282.1 | d | LAW | security measures are the temporary measure and the preliminary measure for maintenance
+282.2 | p | C | order the temporary measure before and during the maintenance proceedings
+282.3 | p | C | order the preliminary measure after the finality of a decision ordering maintenance that is not yet enforceable
+282.4 | p | C | order the temporary measure for the maintenance of a minor child or a child of age of čl. 195 st. 2 in every procedure that decides on the child's rights and interests under this Law
+283.1 | p | C | order the temporary measure | the proposer makes probable that a maintenance obligation exists and that without the measure their personal or other important interests are in danger, or the opponent would prevent or considerably hinder the maintenance
+283.2 | p | C | order the preliminary measure | the proposer makes probable that until enforceability their personal or other important interests would be endangered, or the maintenance would be prevented or considerably hindered
+283.3 | d | LAW | danger to the proposer's interests is presumed | the measure is for a minor child or a child of age of čl. 195 st. 2; not for a part of maintenance increased with the greater means of a parent
+283.4 | o | proposer of the security (predlagač osiguranja) | make probable that the person against whom the measure is ordered is the child's parent | the temporary measure is ordered in proceedings on maternity or paternity
+284.1 | o | C | order and carry out ex officio temporary measures for the maintenance of a minor child or a child of age of čl. 195 st. 2 | if needed
+284.2 | p | C | order security measures only on the proposal of the maintenance creditor | other cases
+284.3 | p | GA | propose a security measure | it is authorised by this Law to propose enforcement
+285.1 | p | C | order the opponent by the temporary measure to give maintenance in the amount needed for the proposer's basic needs, or order any other measure of čl. 271 of the civil procedure law |  |  |  | Zakon o parničnom postupku čl. 271
+285.2 | p | C | order the opponent by the preliminary measure to give maintenance in the amount of the maintenance decision or less
+286.1 | o | C | set the duration of the measure in the decision ordering it
+286.2 | o | C | send the decision to the person authorised to start the proceedings and set the time for filing the maintenance action | the temporary measure was ordered before the maintenance proceedings started
+287 | o | C | apply accordingly the civil procedure law in ordering and carrying out security measures |  |  |  | Zakon o parničnom postupku
+288.1 | p | spouses; extramarital partners; all family members | be protected from violent behaviour in the family
+288.2 | o | POL; GA | give protection from violent behaviour
+288.3 | o | all natural and legal persons | inform the Police or the Prosecutor's Office of the District of violent behaviour at once on learning of it
+289.1 | o | POL; Prosecutor's Office of the District (Tužilaštvo) | take all measures of the criminal procedure law of the District at once on receiving a report of family violence |  |  |  | Zakon o krivičnom postupku Brčko distrikta BiH
+290.1:a | x | INS | fail to send a copy of the record of acknowledgement of paternity to the competent registrar without delay |  | fine_min_km=2000; fine_max_km=20000
+290.1:b | x | INS | fail to send the record in the adoption procedure |  | fine_min_km=2000; fine_max_km=20000
+290.1:c | x | INS | fail to send the final decision on adoption to the competent registrar |  | fine_min_km=2000; fine_max_km=20000
+290.1:d | x | INS | fail to send the decision on dissolution of the adoption to the competent registrar |  | fine_min_km=2000; fine_max_km=20000
+290.1:e | x | INS | fail to inform the guardianship authority of a violation of the child's rights, in particular violence, abuse, sexual abuse and neglect |  | fine_min_km=2000; fine_max_km=20000
+290.1:f | x | INS | take away from a parent the right to live with the child |  | fine_min_km=2000; fine_max_km=20000
+290.1:g | x | INS | fail to inform the registrar of the guardianship and its end, or the land registry for the entry of the guardianship |  | fine_min_km=2000; fine_max_km=20000
+290.1:h | x | INS | fail to take measures to protect the ward's interests until a new guardian is appointed |  | fine_min_km=2000; fine_max_km=20000
+290.1:i | x | INS | fail to inform the maintenance claimant of the new employment of the maintenance debtor |  | fine_min_km=2000; fine_max_km=20000
+290.1:j | x | INS | fail to remove the person who behaves violently or threatens to |  | fine_min_km=2000; fine_max_km=20000
+290.2 | x | responsible person | commit a misdemeanour of st. 1 |  | fine_min_km=500; fine_max_km=3000
+291.1 | d | LAW | proceedings without a first-instance decision of the court or guardianship authority by the entry into force are completed under this Law
+291.2 | d | LAW | proceedings on regular and extraordinary legal remedies not decided by the entry into force are completed under the earlier law
+291.3 | d | LAW | the proceedings are conducted under this Law | the first-instance judgment is set aside on a legal remedy
+291.4 | d | LAW | judgments and decisions that became final before the entry into force are enforced under this Law
+292 | p | adoptive parent (usvojitelj) | have an incomplete adoption founded under the Family Law (Službeni glasnik SRBiH 21/79 and 44/89) aligned with this Law | the conditions for full adoption existed when it was founded and exist when the request is filed
+293 | d | LAW | the Family Law of BiH (Službeni list SRBiH 21/79 and 44/89) ceases to apply on the day this Law starts to apply
+294 | d | LAW | enters into force on the eighth day after publication and applies three months after that |  | entry_into_force_days=8; applies_after_months=3

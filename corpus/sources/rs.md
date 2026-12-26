@@ -213,3 +213,16 @@ Notes for later sessions:
   ones; of the later issues only 74/24 and 104/24 were not conclusive.
 - **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
   records of the Register).
+
+## Family law (MH-2319)
+
+`corpus/rs/porodicni-zakon`, built by `scripts/corpus/rs_family.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Porodični zakon | 17/23 (22. 2. 2023) | Assembly's adopted text; gazette pages (the whole issue, text layer), Chamber of Commerce: `infobiz.komorars.ba/wp-content/uploads/2023/03/Broj-017.pdf` |
+| izmjene i dopune | 27/24 (26. 3. 2024), 61/25 (16. 7. 2025) | adopted texts only; no gazette page found |
+| Constitutional Court of RS | U-4/24 (20/25), U-50/23 (59/24) | the Court's PDFs, `ustavnisud.org/database/pdf/U-4_24.pdf` and `U-50_23.pdf` |
+
+- **Amendment check**: act lists 2023 to 124/26 (`gazette_toc.py`): no other amending law; 74/24 and 104/24 were not conclusive.
+- **Not reached**: the Internet Archive and vladars.net were down on the day, so gazette copies of 27/24 and 61/25 may exist there.

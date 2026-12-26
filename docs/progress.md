@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2319 · Family codes of RS (17/23 with 27/24, 20/25, 61/25: 351 articles, 918 norms) and Brčko (23/07: 294 articles, 748 norms) ingested, every paragraph and item read; gap `family` filled; one candidate search filed
 - 2026-12-26 · MH-99 · Misdemeanour bylaws, Tier 1 dependencies only: every delegation in the state, FBiH, RS and Brčko misdemeanour laws and the live findings on them checked; no bylaw is indispensable, nothing ingested. No FBiH bylaw under čl. 105 st. 8 (community work for an unpaid fine) was found in the act lists 2014–2026 (corpus/sources/fbih--criminal-law-and-registers.md).
 - 2026-12-26 · MH-1949 · Certify: BIH-2675, BIH-2677, BIH-2681, BIH-2685, BIH-2686, BIH-2688 proved (suspension of cantonal civil servants on an indictment vs ZKP FBiH čl. 19)
 - 2026-12-26 · MH-1950 · BIH-2680, 2683, 2687, 2690 proved once: suspension, removal or end of contract on an indictment (higher education TK and BPK, police commissioner ZDK, public attorney Posavina) vs čl. 19 of the FBiH ZKP, on the reading of BIH-2146

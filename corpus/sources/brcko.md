@@ -201,3 +201,11 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
 - **Also in the register**: the enforcement law as adopted (39/13) with 47/17, 2/21 and 19/26, and the earlier civil procedure law (8/09, 52/10, 27/14), which still governs cases begun
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
+
+## Family law (MH-2319)
+
+`corpus/brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/brcko_family.py` from the Assembly's register
+(`skupstinabd.ba/3-zakon/ba/`, address in `meta.json`). Read on 2026-12-26.
+
+- The law's folder holds only 23/07 as adopted: a Bosnian and a Serbian PDF; the Croatian page lists none. No amendment, no consolidated text.
+- **Not read**: the gazette page, so the day of publication is not known.
