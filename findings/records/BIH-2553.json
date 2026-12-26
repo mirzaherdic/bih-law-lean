@@ -3,7 +3,7 @@
   "title": "Employer seated in Republika Srpska or the Brčko District with a business unit in the Federation, employee resident in the Federation: the application is filed by the seat of the unit (FBiH rulebook on applications for entry in the unified system of contributions čl. 9 st. 3) vs by the employee's residence (čl. 9 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske i Brčko Distrikta za zaposlenike koji imaju prebivalište u Federaciji podnose prijavu prema prebivalištu zaposlenika."
     }
   ],
-  "explanation": "Situation: a firm seated in Banja Luka has a branch in Sarajevo; an employee of the branch lives in Zenica. St. 3 sends the application to the office of the branch's seat, expressly 'za zaposlenike sa prebivalištem u Federaciji' too; st. 4 sends it to the office of the employee's residence and does not except employers with a branch. Neither rule is narrower: st. 3 also covers employers from outside BiH and employees resident elsewhere, st. 4 also covers employers without a branch. Found by the finite-case search on fbih-pjs-9: genuine. Doubts: (1) 25/17 čl. 1 wrote both paragraphs together, so st. 4 was probably meant for employers without a unit in the Federation; if that reading is taken as fixed by the text, reject; (2) 'a poslovnice imaju' may go only with employers from outside BiH, and then st. 3 meets st. 4 for every employer of Republika Srpska and the District. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "explanation": "Situation: a firm seated in Banja Luka has a branch in Sarajevo; an employee of the branch lives in Zenica. St. 3 sends the application to the office of the branch's seat, expressly 'za zaposlenike sa prebivalištem u Federaciji' too; st. 4 sends it to the office of the employee's residence and does not except employers with a branch. Neither rule is narrower: st. 3 also covers employers from outside BiH and employees resident elsewhere, st. 4 also covers employers without a branch. Found by the finite-case search on fbih-pjs-9: genuine. Doubts: (1) 25/17 čl. 1 wrote both paragraphs together, so st. 4 was probably meant for employers without a unit in the Federation; if that reading is taken as fixed by the text, reject; (2) 'a poslovnice imaju' may go only with employers from outside BiH, and then st. 3 meets st. 4 for every employer of Republika Srpska and the District. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Certify session (MH-1897): rejected.",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled by lex specialis within one act, proved in Lean (MH-1897): BihLaw.Findings.Bih2553.not_genuine (and settled). St. 3 lists its cases, three kinds of employers and two kinds of employees, which are different facts and are compared one by one (docs/method/conflicts.md, MH-1247). One of them is the case of st. 4 with the unit in the Federation added: an employer of Republika Srpska or the District, 'za zaposlenike sa prebivalištem u Federaciji'. There st. 3 is strictly narrower and prevails; otherwise those words, written on the same day as st. 4 (25/17), would do nothing for these employers. St. 4 keeps the employees outside such a unit. 'A poslovnice imaju' cannot go with foreign employers only, since st. 3 has the application filed by the seat of 'te poslovne jedinice'. Compared as a whole, the scopes would cross and the pair be genuine (genuine_if_compared_whole).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2553",
+    "theorem": "BihLaw.Findings.Bih2553.not_genuine"
+  }
 }

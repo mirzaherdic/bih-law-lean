@@ -3,7 +3,7 @@
   "title": "Contribution payer that ends its business through liquidation: deregistration forms for the employees filed on the day of the final decision on the end of business (FBiH rulebook on applications for entry in the unified system of contributions čl. 20 st. 1) vs on the day the petition for liquidation is filed (čl. 20 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "a odjava osiguranja za zaposlenika najkasnije sa danom prestanka rada osiguranika"
     }
   ],
-  "explanation": "Situation: a company files its petition for liquidation on 1 March; the court's decision that ends it becomes final in September. St. 3 has the company file 'obrazac iz stava 1.', the form JS3100 for each employee, on the day of the petition; st. 1 has it file the same form on the day of the final decision. One deregistration per employee cannot be filed on both days. Until 48/16 both limits were seven days from the event; 48/16 made both 'sa danom'. Following st. 3 also deregisters employees who still work during the liquidation, although insured status ends with the deregistration (pension insurance law čl. 16) and the ground of insurance (čl. 19 st. 1, law čl. 14 st. 1) has not ended. Doubts: (1) st. 3 may be the special rule for liquidation, which would settle the pair; against that, st. 1 names the final court decision, which is how a liquidation ends, and its case (business has ended) is not narrower or wider than the case of st. 3 (a petition filed); (2) st. 1 may cover only other ways of ending business; (3) an employee whose work ended earlier is already deregistered and is under neither paragraph. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "explanation": "Situation: a company files its petition for liquidation on 1 March; the court's decision that ends it becomes final in September. St. 3 has the company file 'obrazac iz stava 1.', the form JS3100 for each employee, on the day of the petition; st. 1 has it file the same form on the day of the final decision. One deregistration per employee cannot be filed on both days. Until 48/16 both limits were seven days from the event; 48/16 made both 'sa danom'. Following st. 3 also deregisters employees who still work during the liquidation, although insured status ends with the deregistration (pension insurance law čl. 16) and the ground of insurance (čl. 19 st. 1, law čl. 14 st. 1) has not ended. Doubts: (1) st. 3 may be the special rule for liquidation, which would settle the pair; against that, st. 1 names the final court decision, which is how a liquidation ends, and its case (business has ended) is not narrower or wider than the case of st. 3 (a petition filed); (2) st. 1 may cover only other ways of ending business; (3) an employee whose work ended earlier is already deregistered and is under neither paragraph. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Certify session (MH-1897): rejected.",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled by lex specialis within one act, proved in Lean (MH-1897): BihLaw.Findings.Bih2556.not_genuine (and settled). St. 3 sets the day for 'obrazac iz stava 1', the form a payer hands in because it ends its business, where that happens through liquidation: the conditions of st. 1 and one more. 9/11 čl. 3 added it to an article that already covered the end of business by a final court decision; had st. 1 gone on governing liquidations, the addition would only have ordered the same form twice. St. 1 keeps every other end of business. This rests on the reference 'iz stava 1', not on a clause of priority; read apart, as a rule for any petition, st. 3 would cross st. 1 and the pair be genuine (genuine_if_read_apart). That employees who still work during the liquidation are deregistered is a doubt about the rule itself; čl. 19 st. 1 and čl. 14 st. 1 of the law set only a last day ('najkasnije') and do not clash with an earlier filing.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2556",
+    "theorem": "BihLaw.Findings.Bih2556.not_genuine"
+  }
 }

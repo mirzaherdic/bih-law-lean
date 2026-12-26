@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1897 · BIH-2560 (voluntary pension insurance registered within seven days of the request, with a decision issued later) proved once as an impossible duty; BIH-2552 to 2556 (tax offices, time limits and liquidation within the FBiH rulebook on contribution applications) rejected with theorems
 - 2026-12-26 · MH-1894 · BIH-2545, BIH-2546 (fines above the 10.000 KM limit for a natural person) and BIH-2549 (unregistered worker, tax administration law vs labour law) proved once; BIH-2547 (no collision) and BIH-2548 (settled for the later pension law) rejected with theorems; docs/method/conflicts.md: a fine is dated by the amendment that set its amount
 - 2026-12-26 · MH-1933 · Loss of a post after a conviction against KZ čl. 117 st. 2, rectors and deans: BIH-2655 (ZDK) and BIH-2656 (BPK) proved once; BIH-2654 (KS) rejected, the dismissal is the body's own decision by secret ballot
 - 2026-12-26 · MH-1924 · Cross-check: BIH-2143 (suspect's silence / duty to explain a searched device) and BIH-2145 (čl. 450 st. 1, dead rule) certified

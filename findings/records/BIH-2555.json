@@ -3,7 +3,7 @@
   "title": "Deregistering a pensioner from health insurance: within seven days of the day the ground of insurance ended (FBiH rulebook on applications for entry in the unified system of contributions čl. 19 st. 1, naming the payer of čl. 11) vs within seven days of dispatching the decision on the end of the right (čl. 22 st. 3)",
   "kind": "permission_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -61,7 +61,12 @@
       "quote": "Prava u skladu sa stavom (1) ovog člana prestaju od dana prestanka postojanja uslova za ostvarivanje prava."
     }
   ],
-  "explanation": "Situation: the conditions of a survivor's pension cease on 1 June, and with them the right (pension insurance law čl. 119 st. 2); the pension institute dispatches the decision on 5 June. Čl. 22 st. 3 lets it deregister the person until 12 June; čl. 19 st. 1 ends the time on 8 June. 48/16 rewrote čl. 19 st. 1 with a list of payers by article and left čl. 22 to 24. The same holds for benefit recipients, pupils and students (čl. 24 st. 1 and 2: from the issue of the decision) and parent-carers (st. 3: from finality). Čl. 23 (unemployed persons) agrees with čl. 19. Doubts: (1) the finite-case search on fbih-pjs-19 finds the pairs but reports them settled by lex specialis; against that, čl. 19 st. 1 names each article one by one, and those references would then have no effect; (2) for a decision that ends the right only from its own date the two days nearly coincide. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "explanation": "Situation: the conditions of a survivor's pension cease on 1 June, and with them the right (pension insurance law čl. 119 st. 2); the pension institute dispatches the decision on 5 June. Čl. 22 st. 3 lets it deregister the person until 12 June; čl. 19 st. 1 ends the time on 8 June. 48/16 rewrote čl. 19 st. 1 with a list of payers by article and left čl. 22 to 24. The same holds for benefit recipients, pupils and students (čl. 24 st. 1 and 2: from the issue of the decision) and parent-carers (st. 3: from finality). Čl. 23 (unemployed persons) agrees with čl. 19. Doubts: (1) the finite-case search on fbih-pjs-19 finds the pairs but reports them settled by lex specialis; against that, čl. 19 st. 1 names each article one by one, and those references would then have no effect; (2) for a decision that ends the right only from its own date the two days nearly coincide. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Certify session (MH-1897): rejected.",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in Lean (MH-1897): BihLaw.Findings.Bih2555.not_genuine, with not_genuine_benefits, not_genuine_pupils and not_genuine_carers for čl. 24 st. 1 to 3. All are duties to file by a last day, and filing by the earlier day honours both; a time for performing a duty is no permission to use all of it against a shorter one (as in BIH-0845). If the decision is issued within seven days of the end of the ground, filing on that day meets both (no_collision_if_issued_in_time). If it is issued later, čl. 19 st. 1 cannot be met at all (general_unmeetable_if_issued_late): a defect of that paragraph alone, of the kind recorded in BIH-2561, whose explanation names pensions. The rulebook's times against čl. 14 st. 2 of the law are BIH-2563. Read as a permission to wait, čl. 22 st. 3 would collide, settled or genuine depending on how the list of čl. 19 st. 1 is compared (settled_as_permission, genuine_as_permission_by_article).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2555",
+    "theorem": "BihLaw.Findings.Bih2555.not_genuine"
+  }
 }

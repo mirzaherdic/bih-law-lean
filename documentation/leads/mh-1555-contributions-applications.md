@@ -28,6 +28,8 @@ Paragraphs of R and L are counted by position.
 | BIH-2562 | R čl. 11 st. 3 vs L čl. 13 st. 5 | Pension claimants registered without a law |
 | BIH-2563 | R čl. 22 st. 3, 24 vs L čl. 14 st. 2 | Deregistration counted from the decision |
 
+Decided in MH-1897 (batch 1): BIH-2560 proved once; BIH-2552 to BIH-2556 rejected, each with its theorem in `rejected_reason`.
+
 ## 3. The leads of MH-1554
 
 | Lead | Result |

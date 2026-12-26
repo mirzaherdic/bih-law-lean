@@ -3,7 +3,7 @@
   "title": "Employer seated in the Brčko District, employee resident in the Federation who chose the federal pension institute: the application is filed at the tax office of the employee's residence (FBiH rulebook on applications for entry in the unified system of contributions čl. 9 st. 4) vs at the Orašje office (čl. 9 st. 5)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Obveznici uplate doprinosa sa sjedištem na teritoriji Republike Srpske, Brčko Distrikta i obveznici uplate doprinosa čije sjedište je izvan teritorije Bosne i Hercegovine, a poslovnice imaju na teritoriji Federacije, za zaposlenike sa prebivalištem u Federaciji kao i za zaposlenike koji imaju prebivalište izvan teritorije Federacije podnose prijavu prema sjedištu te poslovne jedinice u Federaciji."
     }
   ],
-  "explanation": "Situation: a firm seated in Brčko, without a business unit in the Federation, employs a worker who lives in Tuzla and has chosen the federal pension institute. St. 4 sends the one application (JS3100) to the tax office of the worker's residence, Tuzla; st. 5 sends it to the Orašje office. 25/17 inserted st. 4 and left the older paragraph on Orašje unchanged as st. 5. Neither is the special rule for the other: st. 4 also covers employers of Republika Srpska and workers who chose nothing, st. 5 also covers workers who live in the District. St. 3 adds a third office where the firm has a unit in the Federation and the worker chose the federal institute (st. 3 vs st. 5). Found by the finite-case search on fbih-pjs-9: both pairs genuine. Doubts: (1) the choice of a pension institute may be thought to concern only workers resident in the District, which would leave st. 5 to them, but st. 5 does not say so; (2) a filing at the wrong office may be passed on, so the practical harm is small. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md.",
+  "explanation": "Situation: a firm seated in Brčko, without a business unit in the Federation, employs a worker who lives in Tuzla and has chosen the federal pension institute. St. 4 sends the one application (JS3100) to the tax office of the worker's residence, Tuzla; st. 5 sends it to the Orašje office. 25/17 inserted st. 4 and left the older paragraph on Orašje unchanged as st. 5. Neither is the special rule for the other: st. 4 also covers employers of Republika Srpska and workers who chose nothing, st. 5 also covers workers who live in the District. St. 3 adds a third office where the firm has a unit in the Federation and the worker chose the federal institute (st. 3 vs st. 5). Found by the finite-case search on fbih-pjs-9: both pairs genuine. Doubts: (1) the choice of a pension institute may be thought to concern only workers resident in the District, which would leave st. 5 to them, but st. 5 does not say so; (2) a filing at the wrong office may be passed on, so the practical harm is small. Text: 73/09 with its fourteen amendments applied by hand, from the Tax Administration's copies, not gazette pages. Leads file: documentation/leads/mh-1555-contributions-applications.md. Certify session (MH-1897): rejected.",
   "found_in": "MH-1555",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "The paragraphs never govern the same employee, proved in Lean (MH-1897): BihLaw.Findings.Bih2552.not_genuine (st. 4 and 5) and not_genuine_unit (st. 3 and 5). St. 5 repeats the words of the law it implements for those who chose the federal institute, and there they are 'osigurana lica sa područja Brčko Distrikta' (law on the unified system čl. 3 tač. 5). The pension insurance law makes insurance depend on an application only for a person employed in the District and resident there (čl. 11 tač. d); residents of the Federation (tač. b) and persons working in a company in the Federation (tač. a) are insured without a choice. So st. 5 covers employees who live and work in the District, st. 4 residents of the Federation, st. 3 the employees of the unit in the Federation. If st. 5 took in everyone registered in the federal system, st. 4 would do nothing for District employers. This is an inference from the two laws, no clause of the rulebook; on the words of st. 5 alone the pair would be genuine (genuine_if_anyone_chooses). The District's own rules on the choice are not in the corpus and were not read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2552",
+    "theorem": "BihLaw.Findings.Bih2552.not_genuine"
+  }
 }
