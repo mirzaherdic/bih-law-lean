@@ -1,0 +1,204 @@
+{
+  "act_dir": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine",
+  "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+  "version": "38/25 (never amended)",
+  "id": "bd-zospi-27",
+  "module": "BdZospi27",
+  "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: the form in which an institution turns down a request",
+  "situation": {
+    "name": "Request",
+    "doc": "A request for access to information before an institution of the District, by whether the institution holds the information and can find who does, whether it stayed unclear after a call to correct it, and whether one of five grounds of refusal of čl. 27 st. 3 is met."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "notHeld",
+      "kind": "bool",
+      "name": "institucija ne posjeduje informaciju i ne može utvrditi vlasnika",
+      "evidence": {
+        "article": "čl. 24 st. 9",
+        "quote": "ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije"
+      }
+    },
+    {
+      "field": "unclear",
+      "kind": "bool",
+      "name": "zahtjev nije ispravljen i ne može se utvrditi o kojoj je informaciji riječ",
+      "evidence": {
+        "article": "čl. 26 st. 3",
+        "quote": "se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ"
+      }
+    },
+    {
+      "field": "sameWithin90",
+      "kind": "bool",
+      "name": "je podnosilac zahtjeva informaciju već dobio, a nije protekao rok od 90 dana",
+      "evidence": {
+        "article": "čl. 27 st. 3 tač. a",
+        "quote": "je podnosilac zahtjeva informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+      }
+    },
+    {
+      "field": "published",
+      "kind": "bool",
+      "name": "informacija je javno objavljena",
+      "evidence": {
+        "article": "čl. 27 st. 3 tač. b",
+        "quote": "je informacija javno objavljena"
+      }
+    },
+    {
+      "field": "notRequest",
+      "kind": "bool",
+      "name": "podnesak se ne smatra zahtjevom u smislu člana 24 stava 6",
+      "evidence": {
+        "article": "čl. 27 st. 3 tač. e",
+        "quote": "se podnesak ne smatra zahtjevom u smislu člana 24 stava 6 ovog zakona"
+      }
+    },
+    {
+      "field": "notInformation",
+      "kind": "bool",
+      "name": "traži se informacija koja se ne smatra informacijom u smislu člana 2",
+      "evidence": {
+        "article": "čl. 27 st. 3 tač. h",
+        "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 2 stava 1 tačke c) ovog zakona"
+      }
+    },
+    {
+      "field": "abuse",
+      "kind": "bool",
+      "name": "očito zloupotrebljava pravo na pristup informaciji",
+      "evidence": {
+        "article": "čl. 27 st. 3 tač. i",
+        "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informaciji"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Form",
+    "doc": "the form in which the request is turned down",
+    "values": [
+      {
+        "ctor": "conclusion",
+        "label": "zaklju"
+      },
+      {
+        "ctor": "decision",
+        "label": "rješenjem"
+      }
+    ]
+  },
+  "no_domain_why": "the grounds listed are not the whole law: a request that is met, and the grounds of čl. 27 st. 3 c, d, f and g, are left out; the gap was read by hand (documentation/leads/mh-2361-gender-equality-and-access-laws.md)",
+  "rules": [
+    {
+      "cite": "čl. 24 st. 9",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-24-9",
+      "given": [
+        [
+          "notHeld",
+          true,
+          "ne posjeduje informaciju"
+        ]
+      ],
+      "when": [],
+      "out": "conclusion",
+      "evidence": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+    },
+    {
+      "cite": "čl. 26 st. 3",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-26-3",
+      "given": [
+        [
+          "unclear",
+          true,
+          "ne može sa sigurnošću utvrditi"
+        ]
+      ],
+      "when": [],
+      "out": "conclusion",
+      "evidence": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+    },
+    {
+      "cite": "čl. 27 st. 3 tač. a",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-27-3-ta",
+      "given": [
+        [
+          "sameWithin90",
+          true,
+          "informaciju već dobio"
+        ]
+      ],
+      "when": [],
+      "out": "decision",
+      "evidence": "je podnosilac zahtjeva informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+    },
+    {
+      "cite": "čl. 27 st. 3 tač. b",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-27-3-tb",
+      "given": [
+        [
+          "published",
+          true,
+          "javno objavljena"
+        ]
+      ],
+      "when": [],
+      "out": "decision",
+      "evidence": "je informacija javno objavljena"
+    },
+    {
+      "cite": "čl. 27 st. 3 tač. e",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-27-3-te",
+      "given": [
+        [
+          "notRequest",
+          true,
+          "podnesak ne smatra zahtjevom"
+        ]
+      ],
+      "when": [],
+      "out": "decision",
+      "evidence": "se podnesak ne smatra zahtjevom u smislu člana 24 stava 6 ovog zakona"
+    },
+    {
+      "cite": "čl. 27 st. 3 tač. h",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-27-3-th",
+      "given": [
+        [
+          "notInformation",
+          true,
+          "ne smatra informacijom"
+        ]
+      ],
+      "when": [],
+      "out": "decision",
+      "evidence": "se traži informacija koja se ne smatra informacijom u smislu člana 2 stava 1 tačke c) ovog zakona"
+    },
+    {
+      "cite": "čl. 27 st. 3 tač. i",
+      "norm": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine#cl-27-3-ti",
+      "given": [
+        [
+          "abuse",
+          true,
+          "očito zloupotrebljava pravo"
+        ]
+      ],
+      "when": [],
+      "out": "decision",
+      "evidence": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informaciji"
+    }
+  ],
+  "readings": [
+    "One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact).",
+    "The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md)."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,366 @@
+{
+ "issue": "MH-2361",
+ "kind": "sweep",
+ "title": "State gender equality law and the access to information laws of FBiH, RS and Brčko: within themselves and against the core acts of the same legal order and of the state",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+   "fingerprint": "eddbb95d1acd6e696a40dd9e4c745fc5ff7dbdca37e30e6c1be029b06bdacb88",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "7d20c74798abda9481a16d5b3515199a9d6c8349cec8546d1c5f779bb6d97529",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-slobodi-pristupa-informacijama",
+   "fingerprint": "6e17cc2c60a1539beabc4daa04e4bddf7598e1965140b898c7094b38f8d450ec",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "8efce2e3b48b58e631cc10e9cfcdc9ffda428194b04debfa929919a9973a3879",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZRS čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini"
+    ],
+    "note": "Read whole and against the articles of the discrimination, misdemeanour, election and criminal laws the leads file lists. Labour-law rules by sex are recorded against the discrimination law already.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3814",
+     "BIH-3815",
+     "BIH-3816",
+     "BIH-3817",
+     "BIH-3818",
+     "BIH-3819",
+     "BIH-3820",
+     "BIH-3821"
+    ],
+    "related": [
+     "BIH-3165",
+     "BIH-3168",
+     "BIH-3183",
+     "BIH-3394",
+     "BIH-3395",
+     "BIH-3396",
+     "BIH-3397",
+     "BIH-3398",
+     "BIH-3399",
+     "BIH-3400"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "Read whole and against the procedure and disputes laws of the same order and the state data protection law, by the articles listed in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3822",
+     "BIH-3823",
+     "BIH-3824"
+    ],
+    "related": [
+     "BIH-3031"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Brčko access law čl. 24 st. 9, 26 st. 3, 27 st. 3 tač. a, b, e, h, i"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bd-zospi-27.json",
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "Form of the answer that turns a request down: ten raw pairs, each disposed of in the leads file (a rejected request never reaches the grounds of refusal). No gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bd-zospi-27"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Brčko access law čl. 1–23, 24 st. 1–8, 10, 25, 26 st. 1, 2, 4, 5, 27 st. 1, 2, 3 tač. c, d, f, g, 28–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "The other grounds of čl. 27 st. 3 refer to further articles and lead to the same decision; no other list of cases with different outcomes."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZRS čl. 1–33 (all)",
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama"
+    ],
+    "note": "No two provisions of one act sort the same cases by several features. Pairs with other laws were read by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZRS čl. 1–33 (all)",
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "triage.py: no group with two threshold conditions of one kind in any of the four acts. The 40 % of ZRS čl. 20 is one condition, read under dead_rule and impossible_duty; time limits and fines are outcomes.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZRS čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini"
+    ],
+    "note": "Every condition read; čl. 20 st. 3 can never hold on the wording of st. 2.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3811"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read. Wrong references have one evident reading (corpus/notes).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZRS čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini"
+    ],
+    "note": "Every duty read; čl. 20 st. 1 cannot be met by a body of three on the intended reading of st. 2.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3812"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and time limit read. Cession by a sole owner (Brčko čl. 24 st. 10) follows the rejected state twin BIH-2111; RS čl. 26 is a spent transitional rule.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZRS čl. 1–33 (all)",
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "No definition found in ZRS (its čl. 9 was read by hand) and the FBiH law, 5 in RS, 17 in Brčko. Three circles are the term met in its own definition or in the name of another law: harmless. No term defined twice.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini corpus/fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine corpus/rs/zakon-o-slobodi-pristupa-informacijama corpus/brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZRS čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini"
+    ],
+    "note": "Čl. 23 st. 3 orders delivery of all court decisions and names no recipient for the courts of Brčko.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3813"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "By reading: the procedure law of each order applies to what the act leaves open (FBiH čl. 25 st. 1, Brčko čl. 5; RS by its own scope).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZRS čl. 1–33 (all)",
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "One version each in force; transitional articles read. ZRS čl. 30 st. 4 ended with the state misdemeanour law. The date of ZRS čl. 30 st. 1 tač. f is open and stated in BIH-3821.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZRS čl. 1–33 (all)",
+     "FBiH access law čl. 1–26 (all)",
+     "RS access law čl. 1–27 (all)",
+     "Brčko access law čl. 1–55 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2361-gender-equality-and-access-laws.md"
+    ],
+    "acts": [
+     "state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini",
+     "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+     "rs/zakon-o-slobodi-pristupa-informacijama",
+     "brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole; ZRS čl. 20 is a single share.",
+    "whole_act": true
+   }
+  ]
+ }
+}

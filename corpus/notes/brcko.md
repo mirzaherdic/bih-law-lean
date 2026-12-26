@@ -155,6 +155,7 @@ Acts: `brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-he
 - **It follows the state law 61/23** with other bodies: second instance by kind of institution (čl. 37: Appeals Commission, Judicial Commission, management board), supervision by the administrative inspection, 60 days for the Basic Court (čl. 30).
 - **Wrong references as printed**: čl. 27 st. 3 tač. d and h and čl. 51 cite numbered paragraphs of čl. 3, 2 and 45, which have none.
 - **To compare inside the act**: čl. 26 st. 4 (extension by 8 days) with čl. 29 st. 3 (appeal when no decision 'u roku od 15 dana'); čl. 29 st. 5 with st. 10 (both 30 days); čl. 20 st. 3 with st. 4; čl. 27 st. 2 with čl. 50.
+- **Searched in MH-2361** (BIH-3824), which decides the comparisons above: `documentation/leads/mh-2361-gender-equality-and-access-laws.md`.
 
 ## Zakon o zaštiti lica s mentalnim poremećajima (MH-2456)
 

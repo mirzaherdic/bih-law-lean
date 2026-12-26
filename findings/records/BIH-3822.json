@@ -1,0 +1,76 @@
+{
+  "id": "BIH-3822",
+  "title": "Copy of one's own file, over ten pages: made only after the person has paid (FBiH Zakon o slobodi pristupa informacijama čl. 14 st. 2, 16) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 14 st. 2",
+      "quote": "obavještenje o mogućnosti umnožavanja informacije i o troškovima umnožavanja, uz napomenu da se umnožavanje informacije omogućava nakon izvršene uplate."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 16 st. 1",
+      "quote": "Cijena se određuje samo za troškove umnožavanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 16 st. 2",
+      "quote": "Za standardnu veličinu fotokopija prvih deset stranica troškovi se ne naplaćuju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+      "article": "čl. 11 st. 3",
+      "quote": "Ako se zahtjev odnosi na ličnu informaciju podnosioca zahtjeva"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 14 st. 5",
+      "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 17 st. 3",
+      "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 53 st. 2",
+      "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
+    }
+  ],
+  "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The Federation's law covers requests for one's own personal information (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the Federation's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The minister's instruction on the costs (čl. 16 st. 1) is not in the corpus; it may contain an exemption. Čl. 25 st. 3 lets no later law restrict the rights of this law; the state law widens them. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "found_in": "MH-2361",
+  "found_at": "2026-12-26"
+}

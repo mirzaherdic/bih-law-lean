@@ -2,6 +2,586 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 26 st. 3",
+        "čl. 27 st. 3 tač. i"
+      ],
+      "witness": {
+        "assignment": 33,
+        "features": {
+          "notHeld": false,
+          "unclear": true,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c26_3_c27_3_i"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 26 st. 3 and čl. 27 st. 3 tač. i both apply at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = false, notInformation = false, abuse = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 26 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. i",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informaciji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = false, notInformation = false, abuse = true) both čl. 26 st. 3 and čl. 27 st. 3 tač. i apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 26 st. 3",
+        "čl. 27 st. 3 tač. h"
+      ],
+      "witness": {
+        "assignment": 34,
+        "features": {
+          "notHeld": false,
+          "unclear": true,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": false,
+          "notInformation": true,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c26_3_c27_3_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 26 st. 3 and čl. 27 st. 3 tač. h both apply at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = false, notInformation = true, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 26 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. h",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 2 stava 1 tačke c) ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = false, notInformation = true, abuse = false) both čl. 26 st. 3 and čl. 27 st. 3 tač. h apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 26 st. 3",
+        "čl. 27 st. 3 tač. e"
+      ],
+      "witness": {
+        "assignment": 36,
+        "features": {
+          "notHeld": false,
+          "unclear": true,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": true,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c26_3_c27_3_e"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 26 st. 3 and čl. 27 st. 3 tač. e both apply at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = true, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 26 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. e",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "se podnesak ne smatra zahtjevom u smislu člana 24 stava 6 ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = false, unclear = true, sameWithin90 = false, published = false, notRequest = true, notInformation = false, abuse = false) both čl. 26 st. 3 and čl. 27 st. 3 tač. e apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 26 st. 3",
+        "čl. 27 st. 3 tač. b"
+      ],
+      "witness": {
+        "assignment": 40,
+        "features": {
+          "notHeld": false,
+          "unclear": true,
+          "sameWithin90": false,
+          "published": true,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c26_3_c27_3_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 26 st. 3 and čl. 27 st. 3 tač. b both apply at  (notHeld = false, unclear = true, sameWithin90 = false, published = true, notRequest = false, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 26 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. b",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "je informacija javno objavljena"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = false, unclear = true, sameWithin90 = false, published = true, notRequest = false, notInformation = false, abuse = false) both čl. 26 st. 3 and čl. 27 st. 3 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 26 st. 3",
+        "čl. 27 st. 3 tač. a"
+      ],
+      "witness": {
+        "assignment": 48,
+        "features": {
+          "notHeld": false,
+          "unclear": true,
+          "sameWithin90": true,
+          "published": false,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c26_3_c27_3_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 26 st. 3 and čl. 27 st. 3 tač. a both apply at  (notHeld = false, unclear = true, sameWithin90 = true, published = false, notRequest = false, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 26 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako podnosilac zahtjeva ne ispravi zahtjev na odgovarajući način, a na osnovu dostavljenog se ne može sa sigurnošću utvrditi o kojoj traženoj informaciji je riječ, institucija Distrikta zaključkom odbacuje zahtjev kao neuredan"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "je podnosilac zahtjeva informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = false, unclear = true, sameWithin90 = true, published = false, notRequest = false, notInformation = false, abuse = false) both čl. 26 st. 3 and čl. 27 st. 3 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 24 st. 9",
+        "čl. 27 st. 3 tač. i"
+      ],
+      "witness": {
+        "assignment": 65,
+        "features": {
+          "notHeld": true,
+          "unclear": false,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c24_9_c27_3_i"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 24 st. 9 and čl. 27 st. 3 tač. i both apply at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = false, notInformation = false, abuse = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 24 st. 9",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. i",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "jedan ili više međusobno povezanih podnosilaca putem jednog ili više funkcionalno povezanih zahtjeva očito zloupotrebljava pravo na pristup informaciji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = false, notInformation = false, abuse = true) both čl. 24 st. 9 and čl. 27 st. 3 tač. i apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 24 st. 9",
+        "čl. 27 st. 3 tač. h"
+      ],
+      "witness": {
+        "assignment": 66,
+        "features": {
+          "notHeld": true,
+          "unclear": false,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": false,
+          "notInformation": true,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c24_9_c27_3_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 24 st. 9 and čl. 27 st. 3 tač. h both apply at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = false, notInformation = true, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 24 st. 9",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. h",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "se traži informacija koja se ne smatra informacijom u smislu člana 2 stava 1 tačke c) ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = false, notInformation = true, abuse = false) both čl. 24 st. 9 and čl. 27 st. 3 tač. h apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 24 st. 9",
+        "čl. 27 st. 3 tač. e"
+      ],
+      "witness": {
+        "assignment": 68,
+        "features": {
+          "notHeld": true,
+          "unclear": false,
+          "sameWithin90": false,
+          "published": false,
+          "notRequest": true,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c24_9_c27_3_e"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 24 st. 9 and čl. 27 st. 3 tač. e both apply at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = true, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 24 st. 9",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. e",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "se podnesak ne smatra zahtjevom u smislu člana 24 stava 6 ovog zakona"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = true, unclear = false, sameWithin90 = false, published = false, notRequest = true, notInformation = false, abuse = false) both čl. 24 st. 9 and čl. 27 st. 3 tač. e apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 24 st. 9",
+        "čl. 27 st. 3 tač. b"
+      ],
+      "witness": {
+        "assignment": 72,
+        "features": {
+          "notHeld": true,
+          "unclear": false,
+          "sameWithin90": false,
+          "published": true,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c24_9_c27_3_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 24 st. 9 and čl. 27 st. 3 tač. b both apply at  (notHeld = true, unclear = false, sameWithin90 = false, published = true, notRequest = false, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 24 st. 9",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. b",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "je informacija javno objavljena"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = true, unclear = false, sameWithin90 = false, published = true, notRequest = false, notInformation = false, abuse = false) both čl. 24 st. 9 and čl. 27 st. 3 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bd-zospi-27",
+      "pair": [
+        "čl. 24 st. 9",
+        "čl. 27 st. 3 tač. a"
+      ],
+      "witness": {
+        "assignment": 80,
+        "features": {
+          "notHeld": true,
+          "unclear": false,
+          "sameWithin90": true,
+          "published": false,
+          "notRequest": false,
+          "notInformation": false,
+          "abuse": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZospi27",
+        "theorem": "BihLaw.Discovery.BdZospi27.genuine_c24_9_c27_3_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: čl. 24 st. 9 and čl. 27 st. 3 tač. a both apply at  (notHeld = true, unclear = false, sameWithin90 = true, published = false, notRequest = false, notInformation = false, abuse = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 24 st. 9",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "Ako institucija Distrikta ne posjeduje informaciju i ne može utvrditi koja institucija Distrikta je vlasnik informacije u roku od osam dana donosi zaključak kojim odbacuje zahtjev zbog nenadležnosti"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+            "article": "čl. 27 st. 3 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+            "quote": "je podnosilac zahtjeva informaciju već dobio, a nije protekao rok od 90 dana računajući od dana podnošenja prethodnog zahtjeva"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zospi-27: at  (notHeld = true, unclear = false, sameWithin90 = true, published = false, notRequest = false, notInformation = false, abuse = false) both čl. 24 st. 9 and čl. 27 st. 3 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: One request is turned down in one form: a conclusion (zaključak) that rejects is not a decision (rješenje) that refuses (Outcomes.exact). The act says nowhere which ground comes first when a request meets two of them, so every pair of facts is admitted; whether two facts can really meet is read by hand for each raw collision (documentation/leads/mh-2361-gender-equality-and-access-laws.md). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bih-pnpi-2",
       "pair": [
         "čl. 2 st. 1",

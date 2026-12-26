@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3813",
+  "title": "Decisions of the courts of Brčko on breaches of the gender equality law: all court decisions are to be delivered, but a recipient is named only for state and entity courts (state Zakon o ravnopravnosti spolova čl. 23 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 23 st. 3",
+      "quote": "Sve odluke nadležnih sudskih organa povodom povrede neke od odredbi ovog Zakona, bit će dostavljene Agenciji za ravnopravnost spolova Bosne i Hercegovine od strane sudova na nivou Bosne i Hercegovine i Gender Centru Federacije Bosne i Hercegovine i Gender centru Republike Srpske od strane sudova u entitetima Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Who: the Basic and the Appellate Court of Brčko. The sentence covers all decisions of the competent courts, then shares out the duty: state courts send theirs to the Agency, courts in the entities to the two gender centres. The District is not an entity and has its own courts; the law applies there and names it where it means it (čl. 30 st. 4, 6). No norm says where, or whether, its courts send a decision. Doubts: (1) the opening words may bind the District's courts, with the Agency, the state's body, as the natural recipient; (2) the Zakon o zabrani diskriminacije čl. 8 st. 1 sends data on discrimination cases from all competent institutions to the Ministry for Human Rights and Refugees, which runs beside this duty: data, not decisions, and another recipient; (3) the drafters may have left the District out on purpose, though 'sve odluke' says otherwise. A gap has no proof predicate and stays a candidate. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "found_in": "MH-2361",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "delivery of all decisions of the competent courts on breaches of this law (čl. 23 st. 3: 'Sve odluke nadležnih sudskih organa')",
+    "domain_norm": 1,
+    "situation": "The Basic Court of Brčko decides a claim for damages for discrimination by sex (čl. 23 st. 2).",
+    "searched": [
+      "Zakon o ravnopravnosti spolova, read whole: čl. 23 st. 3 names state courts and courts in the entities; čl. 30 st. 4 and 6 name Brčko, for misdemeanours only",
+      "Zakon o zabrani diskriminacije čl. 8: data on discrimination cases go to the Ministry for Human Rights and Refugees, not decisions to the Agency"
+    ],
+    "not_discretion": "The law orders delivery ('bit će dostavljene') and leaves nobody a choice of recipient; for the District's courts it is silent."
+  }
+}

@@ -363,3 +363,4 @@ Acts: `fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegov
 - **48/11 left a seam**: against a refusal there is an objection (prigovor) to the head of the body within 8 days, then the administrative dispute (čl. 14 st. 4 and 5), but the decisions of čl. 9 st. 3 and čl. 12 st. 1 must still instruct on an appeal (žalba).
   The law on administrative procedure applies to what it does not settle (čl. 25 st. 1).
 - Čl. 20 tač. 2 makes the index register available by the duties of delivery of tač. 1, which 48/11 čl. 3 deleted. Čl. 25 st. 3 claims precedence over later laws.
+- **Searched in MH-2361** (BIH-3822): `documentation/leads/mh-2361-gender-equality-and-access-laws.md`.

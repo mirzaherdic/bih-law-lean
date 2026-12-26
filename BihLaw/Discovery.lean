@@ -2,6 +2,7 @@ import BihLaw.Discovery.Core
 import BihLaw.Discovery.FeatureDemo
 import BihLaw.Discovery.PermissionDemo
 import BihLaw.Discovery.ShareDemo
+import BihLaw.Discovery.BdZospi27
 import BihLaw.Discovery.BihPcpi2
 import BihLaw.Discovery.BihPnpi2
 import BihLaw.Discovery.BihPpbd10

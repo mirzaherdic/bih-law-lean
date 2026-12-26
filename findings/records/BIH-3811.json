@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3811",
+  "title": "Unequal representation of the sexes in public bodies counts as discrimination (state Zakon o ravnopravnosti spolova čl. 20 st. 3), but representation is already equal when 'one of the sexes' has at least 40 % (st. 2), and one of two sexes always has at least half",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 20 st. 3",
+      "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 20 st. 2",
+      "quote": "Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana."
+    }
+  ],
+  "explanation": "Who: public bodies, parties and public companies, and whoever sues them over the make-up of a body. By st. 2 the sexes are equally represented when one of them has at least 40 %. The members of any body are men and women, so the more numerous sex has at least 50 %: a board of seven men and no woman meets st. 2 to the letter, because men have 100 %. The situation of st. 3 then never arises. What was meant is surely at least 40 % of the less represented sex. Doubts for the certify session: (1) a court may read 'jedan od spolova' in that sense, from the aim of čl. 20 and from čl. 9 tač. b (equally present); the rule then lives, and only the wording is at fault. The Izborni zakon uses the same words in that sense: čl. 4.19 st. 3 goes on to speak of the less represented sex, čl. 2.19 st. 13 sets one third for a board of three; (2) a body with no members at all is left aside. The duty finding on bodies of three rests on the other reading of st. 2: they are alternatives. Text: the official consolidated text 32/10. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "found_in": "MH-2361",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ne postoji ravnopravna zastupljenost iz stava (2) ovog člana",
+    "why_unsatisfiable": "every member is of one of two sexes, so the shares add up to 100 % and one of them is at least 50 %; then one of the sexes has at least 40 % and st. 2 says the representation is equal"
+  }
+}

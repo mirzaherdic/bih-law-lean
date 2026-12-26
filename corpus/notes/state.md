@@ -364,3 +364,4 @@ Acts: `state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini` (32/10, offic
 - **Fines** (čl. 30): legal person 1,000 to 30,000 KM, responsible person and sole trader 100 to 1,000 KM, to the budget of the institutions of BiH, by the misdemeanour bodies of the entities and Brčko until a state law on misdemeanours, which now exists.
 - **Protection** (čl. 23) is that of the Zakon o zabrani diskriminacije, cited as 59/09 without 66/16.
 - **Wrong references as printed**: čl. 27 st. 1 tač. e cites čl. 26 'stav (1)'; čl. 24 st. 1 tač. e opens the items f) to h).
+- **Searched in MH-2361** (BIH-3811 to 3821): `documentation/leads/mh-2361-gender-equality-and-access-laws.md`.

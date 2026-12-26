@@ -41,3 +41,4 @@ Acts: `rs/zakon-o-slobodi-pristupa-informacijama` (20/01, never amended; Cyrilli
 - Čl. 25 st. 1 and 4 give the law precedence over the laws on administration, administrative procedure and administrative disputes, and over later laws. Čl. 26 (guide and register within three months of entry into force) falls before the day the law
   is applied (čl. 27: six months after it).
 - Cyrillic list letters have no `tač.` form: norms on items cite the paragraph.
+- **Searched in MH-2361** (BIH-3823): `documentation/leads/mh-2361-gender-equality-and-access-laws.md`.

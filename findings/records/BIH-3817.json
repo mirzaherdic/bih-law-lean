@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3817",
+  "title": "Domestic violence on the ground of sex: up to three years in prison (FBiH Krivični zakon čl. 222 st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+      "article": "čl. 222 st. 1",
+      "quote": "Ko fizičkim, seksualnim, psihičkim ili ekonomskim nasiljem ugrožava mir, tjelesnu, seksualnu, psihičku ili ekonomsku cjelovitost člana svoje porodice ili domaćinstva ili bliske osobe, nezavisno od toga da li učinitelj dijeli ili je dijelio domaćinstvo sa žrtvom, kaznit će se sa kaznom zatvora do tri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 29",
+      "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 6 st. 3",
+      "quote": "Nasilje po osnovu spola uključuje, ali se ne ograničava, na: a) nasilje koje se dešava u porodici ili domaćinstvu;"
+    }
+  ],
+  "explanation": "Who: the court that sentences a husband who beat and humiliated his wife because she is a woman, without a weapon and without grave injury, no child being present, and so endangered her peace, mental health and bodily integrity. Four years is allowed by the state law and forbidden by the entity code; three months the other way round. With a weapon the code's ceiling stays at three years (st. 2). With grave injury or a child victim it has one to five years (st. 3): there the ceilings agree. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the code's article protects the family and asks for no ground, so it may guard another interest (it stands in the chapter on marriage and family); against that, čl. 6 st. 3 tač. a of the state law counts violence in the family as violence on the ground of sex. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of the Federation by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "found_in": "MH-2361",
+  "found_at": "2026-12-26"
+}

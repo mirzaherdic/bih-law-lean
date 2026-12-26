@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3824",
+  "title": "Copy of one's own file: the institution may charge the person all material costs (Brčko Zakon o slobodi pristupa informacijama čl. 25 st. 3) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+      "article": "čl. 25 st. 3",
+      "quote": "Institucija Distrikta može tražiti od podnosioca zahtjeva naknadu svih materijalnih troškova, kao što su troškovi umnožavanja, skeniranja ili troškovi nosača podataka, kao i za naknadu troškova dostave tražene informacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 14 st. 5",
+      "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 17 st. 3",
+      "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "article": "čl. 53 st. 2",
+      "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
+    }
+  ],
+  "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The District's law lets the institution charge copying, scanning and delivery from the first page and makes no exception for one's own data. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the District's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The charge is a permission: an institution that waives it honours both laws. The mayor's decision on the amounts (čl. 25 st. 5) is not in the corpus. The District's law is the later one (38/25 against 12/25); between a District and a state law the date does not settle the pair. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "found_in": "MH-2361",
+  "found_at": "2026-12-26"
+}

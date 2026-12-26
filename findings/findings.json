@@ -198097,6 +198097,685 @@
     }
   },
   {
+    "id": "BIH-3811",
+    "title": "Unequal representation of the sexes in public bodies counts as discrimination (state Zakon o ravnopravnosti spolova čl. 20 st. 3), but representation is already equal when 'one of the sexes' has at least 40 % (st. 2), and one of two sexes always has at least half",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 20 st. 3",
+        "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 20 st. 2",
+        "quote": "Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana."
+      }
+    ],
+    "explanation": "Who: public bodies, parties and public companies, and whoever sues them over the make-up of a body. By st. 2 the sexes are equally represented when one of them has at least 40 %. The members of any body are men and women, so the more numerous sex has at least 50 %: a board of seven men and no woman meets st. 2 to the letter, because men have 100 %. The situation of st. 3 then never arises. What was meant is surely at least 40 % of the less represented sex. Doubts for the certify session: (1) a court may read 'jedan od spolova' in that sense, from the aim of čl. 20 and from čl. 9 tač. b (equally present); the rule then lives, and only the wording is at fault. The Izborni zakon uses the same words in that sense: čl. 4.19 st. 3 goes on to speak of the less represented sex, čl. 2.19 st. 13 sets one third for a board of three; (2) a body with no members at all is left aside. The duty finding on bodies of three rests on the other reading of st. 2: they are alternatives. Text: the official consolidated text 32/10. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "ne postoji ravnopravna zastupljenost iz stava (2) ovog člana",
+      "why_unsatisfiable": "every member is of one of two sexes, so the shares add up to 100 % and one of them is at least 50 %; then one of the sexes has at least 40 % and st. 2 says the representation is equal"
+    }
+  },
+  {
+    "id": "BIH-3812",
+    "title": "Municipal election commission of three members: the council must secure at least 40 % of each sex (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2), but three members (Izborni zakon čl. 2.12 st. 1) split only 3 to 0 or 2 to 1",
+    "kind": "impossible_duty",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 20 st. 1",
+        "quote": "Državna tijela na svim nivoima organizacije vlasti, i tijela lokalne samouprave … osigurat će i promovirati ravnopravnu zastupljenost spolova u upravljanju, procesu odlučivanja i predstavljanju."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 20 st. 2",
+        "quote": "Ravnopravna zastupljenost spolova postoji u slučaju kada je jedan od spolova zastupljen najmanje u procentu 40% u tijelima iz stava (1) ovog člana."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.12 st. 1",
+        "quote": "Općinska izborna komisija sastoji se od tri, pet ili sedam članova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.12 st. 2",
+        "quote": "Centralna izborna komisija BiH utvrđuje broj članova općinske izborne komisije prema broju registriranih birača i veličini općine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.19 st. 13",
+        "quote": "osim ako se birački odbor sastoji od tri člana pri čemu se ravnopravna zastupljenost smatra postignutom u slučaju kada je jedan od polova zastupljen sa 1/3 od ukupnog broja članova"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 20 st. 3",
+        "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+      }
+    ],
+    "explanation": "Who: the municipal council that appoints the commission (Izborni zakon čl. 2.12 st. 5). Read as it was surely meant, čl. 20 st. 2 asks for at least 40 % of the less represented sex, and st. 3 calls anything less discrimination. In a commission of three the less represented sex has at most one seat, 33.3 %. The number is set by the Central Election Commission (čl. 2.12 st. 2), so the council cannot choose five (2 of 5 is 40 %) or seven (3 of 7). The Izborni zakon saw the problem and accepts one third, but only for polling boards of three (čl. 2.19 st. 13); for commissions it says nothing. The three-member Presidency is in the same position. Doubts: (1) on the literal reading of st. 2 (one of the sexes, whichever) every body meets it, and nothing is impossible: that is the dead-rule finding on st. 3, and the two are alternatives; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures; st. 3 speaks against it; (3) čl. 2.19 st. 13 may be applied by analogy; (4) the Central Election Commission, itself bound by čl. 20, could set five. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The Central Election Commission has set three members for a small municipality; the council appoints the commission.",
+      "why_impossible": "of three members the less represented sex has none or one, at most 33.3 %, which is below the 40 % of st. 2"
+    }
+  },
+  {
+    "id": "BIH-3813",
+    "title": "Decisions of the courts of Brčko on breaches of the gender equality law: all court decisions are to be delivered, but a recipient is named only for state and entity courts (state Zakon o ravnopravnosti spolova čl. 23 st. 3)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 23 st. 3",
+        "quote": "Sve odluke nadležnih sudskih organa povodom povrede neke od odredbi ovog Zakona, bit će dostavljene Agenciji za ravnopravnost spolova Bosne i Hercegovine od strane sudova na nivou Bosne i Hercegovine i Gender Centru Federacije Bosne i Hercegovine i Gender centru Republike Srpske od strane sudova u entitetima Bosne i Hercegovine."
+      }
+    ],
+    "explanation": "Who: the Basic and the Appellate Court of Brčko. The sentence covers all decisions of the competent courts, then shares out the duty: state courts send theirs to the Agency, courts in the entities to the two gender centres. The District is not an entity and has its own courts; the law applies there and names it where it means it (čl. 30 st. 4, 6). No norm says where, or whether, its courts send a decision. Doubts: (1) the opening words may bind the District's courts, with the Agency, the state's body, as the natural recipient; (2) the Zakon o zabrani diskriminacije čl. 8 st. 1 sends data on discrimination cases from all competent institutions to the Ministry for Human Rights and Refugees, which runs beside this duty: data, not decisions, and another recipient; (3) the drafters may have left the District out on purpose, though 'sve odluke' says otherwise. A gap has no proof predicate and stays a candidate. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26",
+    "defect": {
+      "domain": "delivery of all decisions of the competent courts on breaches of this law (čl. 23 st. 3: 'Sve odluke nadležnih sudskih organa')",
+      "domain_norm": 1,
+      "situation": "The Basic Court of Brčko decides a claim for damages for discrimination by sex (čl. 23 st. 2).",
+      "searched": [
+        "Zakon o ravnopravnosti spolova, read whole: čl. 23 st. 3 names state courts and courts in the entities; čl. 30 st. 4 and 6 name Brčko, for misdemeanours only",
+        "Zakon o zabrani diskriminacije čl. 8: data on discrimination cases go to the Ministry for Human Rights and Refugees, not decisions to the Agency"
+      ],
+      "not_discretion": "The law orders delivery ('bit će dostavljene') and leaves nobody a choice of recipient; for the District's courts it is silent."
+    }
+  },
+  {
+    "id": "BIH-3814",
+    "title": "Sexual harassment on the ground of sex that endangers the victim: up to one year in prison (FBiH Krivični zakon čl. 203a st. 2) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_FBiH_izmjene_i_dopune_58_25_bos.pdf",
+        "article": "čl. 203a st. 2",
+        "quote": "Ko spolno uznemirava drugu osobu, kaznit će se kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 5 st. 2",
+        "quote": "Seksualno uznemiravanje je svaki neželjeni oblik verbalnog, neverbalnog ili fizičkog ponašanja spolne prirode kojim se želi povrijediti dostojanstvo osobe ili grupe osoba, ili kojim se postiže takav učinak"
+      }
+    ],
+    "explanation": "Who: the court that sentences a man who for months followed, insulted and touched a woman, a stranger to him, because she is a woman, so that her peace, mental health and bodily integrity were in danger. The state law allows three years; the entity code allows one at most. Three months is allowed by the code and forbidden by čl. 29. The definitions match: unwanted conduct of a sexual nature that offends dignity (čl. 203a st. 1, čl. 5 st. 2). For a dependent or especially vulnerable victim, a family member or acts through communication technology čl. 203a st. 3 has three months to three years, and four years is then allowed by čl. 29 alone. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the entity article describes sexual harassment without them. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of the Federation by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3815",
+    "title": "Sexual harassment on the ground of sex that endangers the victim: a fine or up to one year in prison (RS Krivični zakonik čl. 170 st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "article": "čl. 170 st. 1",
+        "quote": "Ko polno uznemirava drugo lice, kazniće se novčanom kaznom ili kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 5 st. 2",
+        "quote": "Seksualno uznemiravanje je svaki neželjeni oblik verbalnog, neverbalnog ili fizičkog ponašanja spolne prirode kojim se želi povrijediti dostojanstvo osobe ili grupe osoba, ili kojim se postiže takav učinak"
+      }
+    ],
+    "explanation": "Who: the court that sentences a man who for months followed, insulted and touched a woman, a stranger to him, because she is a woman, so that her peace, mental health and bodily integrity were in danger. The state law allows three years; the entity code allows one at most. A fine is allowed by the code and not by čl. 29. The definitions match (čl. 170 st. 4, čl. 5 st. 2). The graver forms leave the clash in place: a dependent or vulnerable victim, up to two years (st. 2); through a computer network, six months to three years (st. 3). Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the entity article describes sexual harassment without them. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of Republika Srpska by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3816",
+    "title": "Sexual harassment on the ground of sex that endangers the victim: up to one year in prison (Brčko Krivični zakon čl. 200a st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/07B14-24%20Zakon%20o%20izmjenama%20i%20dopunama%20Krivic--nog%20zakona%20BD%20BiH.pdf",
+        "article": "čl. 200a st. 1",
+        "quote": "Ko spolno uznemirava drugo lice, kaznit će se kaznom zatvora do jedne godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 5 st. 2",
+        "quote": "Seksualno uznemiravanje je svaki neželjeni oblik verbalnog, neverbalnog ili fizičkog ponašanja spolne prirode kojim se želi povrijediti dostojanstvo osobe ili grupe osoba, ili kojim se postiže takav učinak"
+      }
+    ],
+    "explanation": "Who: the court that sentences a man who for months followed, insulted and touched a woman, a stranger to him, because she is a woman, so that her peace, mental health and bodily integrity were in danger. The state law allows three years; the District's code allows one at most. Three months is allowed by the code and forbidden by čl. 29. The definitions match (čl. 200a st. 3, čl. 5 st. 2). For a dependent or especially vulnerable victim čl. 200a st. 2 has three months to three years. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the District's article describes sexual harassment without them. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and a District law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of the District by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3817",
+    "title": "Domestic violence on the ground of sex: up to three years in prison (FBiH Krivični zakon čl. 222 st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "url": "https://fbihvlada.gov.ba/bs/22-zakon-o-izmjenama-i-dopunama-krivicnog-zakona-federacije-bih",
+        "article": "čl. 222 st. 1",
+        "quote": "Ko fizičkim, seksualnim, psihičkim ili ekonomskim nasiljem ugrožava mir, tjelesnu, seksualnu, psihičku ili ekonomsku cjelovitost člana svoje porodice ili domaćinstva ili bliske osobe, nezavisno od toga da li učinitelj dijeli ili je dijelio domaćinstvo sa žrtvom, kaznit će se sa kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 6 st. 3",
+        "quote": "Nasilje po osnovu spola uključuje, ali se ne ograničava, na: a) nasilje koje se dešava u porodici ili domaćinstvu;"
+      }
+    ],
+    "explanation": "Who: the court that sentences a husband who beat and humiliated his wife because she is a woman, without a weapon and without grave injury, no child being present, and so endangered her peace, mental health and bodily integrity. Four years is allowed by the state law and forbidden by the entity code; three months the other way round. With a weapon the code's ceiling stays at three years (st. 2). With grave injury or a child victim it has one to five years (st. 3): there the ceilings agree. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the code's article protects the family and asks for no ground, so it may guard another interest (it stands in the chapter on marriage and family); against that, čl. 6 st. 3 tač. a of the state law counts violence in the family as violence on the ground of sex. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of the Federation by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3818",
+    "title": "Domestic violence on the ground of sex: a fine or up to three years in prison (RS Krivični zakonik čl. 190 st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "article": "čl. 190 st. 1",
+        "quote": "Ko primjenom nasilja, prijetnjom da će napasti na život ili tijelo, drskim ili bezobzirnim ponašanjem ugrožava spokojstvo, tjelesni integritet ili duševno zdravlje člana svoje porodice ili porodične zajednice, kazniće se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 6 st. 3",
+        "quote": "Nasilje po osnovu spola uključuje, ali se ne ograničava, na: a) nasilje koje se dešava u porodici ili domaćinstvu;"
+      }
+    ],
+    "explanation": "Who: the court that sentences a husband who beat and humiliated his wife because she is a woman, without a weapon and without grave injury, no child being present, and so endangered her peace, mental health and bodily integrity. Four years is allowed by the state law and forbidden by the entity code; a fine is allowed by the code and not by čl. 29. With a weapon the code has six months to five years (st. 2), the range of čl. 29: there nothing collides. With grave injury or a child it has two to ten years (st. 3), and one year or eight years then divide the two laws. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the code's article protects the family and asks for no ground, so it may guard another interest (it stands in the chapter on marriage and family); against that, čl. 6 st. 3 tač. a of the state law counts violence in the family as violence on the ground of sex. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of Republika Srpska by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3819",
+    "title": "Domestic violence on the ground of sex: a fine or up to three years in prison (Brčko Krivični zakon čl. 218 st. 1, 2) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/07B14-24%20Zakon%20o%20izmjenama%20i%20dopunama%20Krivic--nog%20zakona%20BD%20BiH.pdf",
+        "article": "čl. 218 st. 2",
+        "quote": "Ko krivično djelo iz stava 1 ovoga člana počini prema članu porodice s kojime živi u zajedničkom domaćinstvu, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/07B14-24%20Zakon%20o%20izmjenama%20i%20dopunama%20Krivic--nog%20zakona%20BD%20BiH.pdf",
+        "article": "čl. 218 st. 1",
+        "quote": "Ko nasiljem, drskim ili bezobzirnim ponašanjem ugrožava mir, tjelesnu cjelovitost ili duševno zdravlje člana svoje porodice, ili mu nanosi ekonomsku štetu, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 6 st. 3",
+        "quote": "Nasilje po osnovu spola uključuje, ali se ne ograničava, na: a) nasilje koje se dešava u porodici ili domaćinstvu;"
+      }
+    ],
+    "explanation": "Who: the court that sentences a husband who beat and humiliated his wife because she is a woman, without a weapon and without grave injury, no child being present, and so endangered her peace, mental health and bodily integrity. Four years is allowed by the state law and forbidden by the District's code; a fine is allowed by the code and not by čl. 29. With a weapon or before a child the code has three months to three years (st. 3); with grave injury or a child victim one to five years (st. 4), where the ceilings agree. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the code's article protects the family and asks for no ground, so it may guard another interest (it stands in the chapter on marriage and family); against that, čl. 6 st. 3 tač. a of the state law counts violence in the family as violence on the ground of sex. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and a District law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of the District by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3820",
+    "title": "Harassment at work on the ground of sex that damages health: a fine or up to two years in prison (RS Krivični zakonik čl. 210 st. 1) vs six months to five years (state Zakon o ravnopravnosti spolova čl. 29)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "article": "čl. 210 st. 1",
+        "quote": "Ko na radu ili u vezi s radom drugog vrijeđa, ponižava, zlostavlja ili na drugi način uznemirava i time naruši njegovo zdravlje, kazniće se novčanom kaznom ili kaznom zatvora do dvije godine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 29",
+        "quote": "Ko na osnovu spola vrši nasilje, uznemiravanje ili seksualno uznemiravanje kojim se ugrozi mir, duševno zdravlje i tjelesni integritet kaznit će se kaznom zatvora od 6 mjeseci do 5 godina."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 5 st. 1",
+        "quote": "Uznemiravanje je svako neželjeno ponašanje po osnovu spola kojim se želi povrijediti dostojanstvo osobe ili grupe osoba i stvoriti zastrašujuće, neprijateljsko, degradirajuće, ponižavajuće ili uvredljivo okruženje ili kojim se postiže takav učinak."
+      }
+    ],
+    "explanation": "Who: the court that sentences a manager who humiliated and pushed an employee at work for months because she is a woman, until her mental and bodily health suffered. Three years is allowed by the state law and forbidden by the entity code; a fine is allowed by the code and not by čl. 29. The entity offence is prosecuted on the victim's proposal (st. 2), the state one is not made subject to it. Doubts for the certify session: (1) one offence or two: čl. 29 asks for a ground (sex) and for danger to peace, mental health and bodily integrity together; the entity article stands in the chapter on rights from employment and may guard another interest. If the act is two offences, each range bounds its own sentence and nothing collides; the reading taken is one offence described twice: same person, same act, same victim, same harm; (2) whether čl. 29 is the narrower rule: that would not settle a pair of a state and an entity law; (3) courts: offences of state laws are tried by the Court of BiH (Zakon o Sudu BiH čl. 7 st. 1), those of Republika Srpska by its own courts, so which law governs may turn on who prosecutes; no provision read settles it. No mitigating circumstances are assumed, and the witness lies above the ceiling, which mitigation does not lift. Not checked: practice. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3821",
+    "title": "Legal person that publicly presents a woman in a humiliating way because of her sex: fined 1.000 to 30.000 KM (state Zakon o ravnopravnosti spolova čl. 30 st. 1 tač. f) vs 1.500 to 5.000 KM for harassment (state Zakon o zabrani diskriminacije čl. 19 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 30 st. 1",
+        "quote": "Novčanom kaznom od 1.000 KM do 30.000 KM kaznit će se za prekršaj pravna osoba ako:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 30 st. 1 tač. f",
+        "quote": "na uvredljiv, omalovažavajući ili ponižavajući način predstavlja bilo koju osobu javno, s obzirom na spol"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 19 st. 1",
+        "quote": "Pravno lice koje dovede neko lice ili grupu lica u nepovoljan položaj na osnovama nabrojanim u članu 2. (Diskriminacija), stav (1), na način opisan u čl. 3. (Oblici diskriminacije) i 4. (Ostali oblici diskriminacije) ovog zakona, kaznit će se za prekršaj novčanom kaznom u iznosu od 1.500 KM do 5.000 KM."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 4 st. 1",
+        "quote": "Uznemiravanje je svako neželjeno ponašanje uzrokovano nekom od osnova iz člana 2. stav (1) ovog zakona koje ima za cilj ili stvarno predstavlja povredu dostojanstva osobe i stvaranje zastrašujućeg, neprijateljskog, degradirajućeg, ponižavajućeg ili uvredljivog okruženja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zabrani diskriminacije",
+        "gazette": "Službeni glasnik BiH 59/09, 66/16",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+        "article": "čl. 24 st. 1",
+        "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court that fines a television company which in one broadcast mocks a named employee because she is a woman; she had objected, and at work she is now met with ridicule. The gender equality law allows a fine of 20.000 KM, the discrimination law stops at 5.000 KM; 1.200 KM is allowed by the first and too low for the second. For the responsible person the ranges are 100 to 1.000 KM (čl. 30 st. 2) and 700 to 1.500 KM (čl. 19 st. 2), so there the gender law is the milder one. Both bans are the state's, on the same act and the same harm. Priority, for the certify session: (1) čl. 24 st. 1 puts the discrimination law first in proceedings under it; whether misdemeanour proceedings are such is an inference (docs/method/conflicts.md, 'The priority clause of the state discrimination law'); (2) the later date: the discrimination law is 59/09, the last change of the gender law 102/09, of 29. 12. 2009; the consolidated text does not show whether tač. f or the amounts come from it, and 102/09 is not in the corpus. If they are later, date and clause point opposite ways, as in BIH-1600; if they are of 2003, both favour the discrimination law and the pair is settled; (3) specialis: tač. f names sex and publicity, čl. 19 all grounds and any conduct, but asks for an unwanted act that also creates a hostile environment, so the conditions seem to cross; (4) if they are two misdemeanours, nothing collides. The other points of čl. 30 punish failing to take measures, not the act of discrimination, and are not compared. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3822",
+    "title": "Copy of one's own file, over ten pages: made only after the person has paid (FBiH Zakon o slobodi pristupa informacijama čl. 14 st. 2, 16) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+        "article": "čl. 14 st. 2",
+        "quote": "obavještenje o mogućnosti umnožavanja informacije i o troškovima umnožavanja, uz napomenu da se umnožavanje informacije omogućava nakon izvršene uplate."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+        "article": "čl. 16 st. 1",
+        "quote": "Cijena se određuje samo za troškove umnožavanja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+        "article": "čl. 16 st. 2",
+        "quote": "Za standardnu veličinu fotokopija prvih deset stranica troškovi se ne naplaćuju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 32/01, 48/11",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm",
+        "article": "čl. 11 st. 3",
+        "quote": "Ako se zahtjev odnosi na ličnu informaciju podnosioca zahtjeva"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 14 st. 5",
+        "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 17 st. 3",
+        "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 53 st. 2",
+        "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
+      }
+    ],
+    "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The Federation's law covers requests for one's own personal information (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the Federation's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The minister's instruction on the costs (čl. 16 st. 1) is not in the corpus; it may contain an exemption. Čl. 25 st. 3 lets no later law restrict the rights of this law; the state law widens them. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3823",
+    "title": "Copy of one's own file, over ten pages: made only after the person has paid (RS Zakon o slobodi pristupa informacijama čl. 14 st. 2, 16) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о слободи приступа информацијама",
+        "gazette": "Službeni glasnik Republike Srpske 20/01",
+        "url": "http://kozarskadubica.org/uprava/Zakon_o_slobodi_prisupa_informacijama_RS.pdf",
+        "article": "čl. 14 st. 2",
+        "quote": "да се умножавање подносиоцу захтјева обезбјеђује након извршене уплате"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о слободи приступа информацијама",
+        "gazette": "Službeni glasnik Republike Srpske 20/01",
+        "url": "http://kozarskadubica.org/uprava/Zakon_o_slobodi_prisupa_informacijama_RS.pdf",
+        "article": "čl. 16",
+        "quote": "Накнаде се наплаћују само за стварни трошак умножавања … За стандардну величину фотокопија, првих десет страна се не наплаћује."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о слободи приступа информацијама",
+        "gazette": "Službeni glasnik Republike Srpske 20/01",
+        "url": "http://kozarskadubica.org/uprava/Zakon_o_slobodi_prisupa_informacijama_RS.pdf",
+        "article": "čl. 11 st. 3",
+        "quote": "Ако се захтјев односи на личну информацију"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 14 st. 5",
+        "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 17 st. 3",
+        "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 53 st. 2",
+        "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
+      }
+    ],
+    "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The RS law covers requests for personal information made by the person concerned (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the RS law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The minister's instruction on the costs (čl. 16) is not in the corpus; it may contain an exemption. The priority clause of the RS law (čl. 25 st. 1) speaks of laws in force in Republika Srpska; it does not bind the state's lawmaker. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3824",
+    "title": "Copy of one's own file: the institution may charge the person all material costs (Brčko Zakon o slobodi pristupa informacijama čl. 25 st. 3) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+        "article": "čl. 25 st. 3",
+        "quote": "Institucija Distrikta može tražiti od podnosioca zahtjeva naknadu svih materijalnih troškova, kao što su troškovi umnožavanja, skeniranja ili troškovi nosača podataka, kao i za naknadu troškova dostave tražene informacije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 14 st. 5",
+        "quote": "sva komunikacija i djelovanja iz čl. 17. do 24. ovog zakona i člana 36. ovog zakona pružaju se bez naknade."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 17 st. 3",
+        "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o zaštiti ličnih podataka",
+        "gazette": "Službeni glasnik BiH 12/25",
+        "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+        "article": "čl. 53 st. 2",
+        "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
+      }
+    ],
+    "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The District's law lets the institution charge copying, scanning and delivery from the first page and makes no exception for one's own data. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the District's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The charge is a permission: an institution that waives it honours both laws. The mayor's decision on the amounts (čl. 25 st. 5) is not in the corpus. The District's law is the later one (38/25 against 12/25); between a District and a state law the date does not settle the pair. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "found_in": "MH-2361",
+    "found_at": "2026-12-26"
+  },
+  {
     "id": "BIH-3825",
     "title": "Extension of the involuntary placement of an insane offender: the health institution must propose it 15 days before the end (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 34 st. 1) vs is fined if it does not ask for it 'within 30 days before the end' (čl. 54 st. 1 tač. 9)",
     "kind": "duty_conflict",

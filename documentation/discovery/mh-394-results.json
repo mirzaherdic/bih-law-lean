@@ -2,6 +2,594 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "bd-zospi-27",
+      "title": "Brčko Zakon o slobodi pristupa informacijama čl. 24 st. 9, 26 st. 3 and 27 st. 3: the form in which an institution turns down a request",
+      "module": "BihLaw.Discovery.BdZospi27",
+      "rules": 7,
+      "features": [
+        {
+          "field": "notHeld",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 24 st. 9"
+        },
+        {
+          "field": "unclear",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 26 st. 3"
+        },
+        {
+          "field": "sameWithin90",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 3 tač. a"
+        },
+        {
+          "field": "published",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 3 tač. b"
+        },
+        {
+          "field": "notRequest",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 3 tač. e"
+        },
+        {
+          "field": "notInformation",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 3 tač. h"
+        },
+        {
+          "field": "abuse",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 3 tač. i"
+        }
+      ],
+      "assignments": 128,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 26 st. 3",
+                "čl. 27 st. 3 tač. i"
+              ],
+              "witness": {
+                "assignment": 33,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 3",
+                "čl. 27 st. 3 tač. h"
+              ],
+              "witness": {
+                "assignment": 34,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 3",
+                "čl. 27 st. 3 tač. e"
+              ],
+              "witness": {
+                "assignment": 36,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 3",
+                "čl. 27 st. 3 tač. b"
+              ],
+              "witness": {
+                "assignment": 40,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": true,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": true,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 26 st. 3",
+                "čl. 27 st. 3 tač. a"
+              ],
+              "witness": {
+                "assignment": 48,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": true,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 32,
+                "features": {
+                  "notHeld": false,
+                  "unclear": true,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": true,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 24 st. 9",
+                "čl. 27 st. 3 tač. i"
+              ],
+              "witness": {
+                "assignment": 65,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 64,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 24 st. 9",
+                "čl. 27 st. 3 tač. h"
+              ],
+              "witness": {
+                "assignment": 66,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 64,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": true,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 24 st. 9",
+                "čl. 27 st. 3 tač. e"
+              ],
+              "witness": {
+                "assignment": 68,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 64,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": true,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 24 st. 9",
+                "čl. 27 st. 3 tač. b"
+              ],
+              "witness": {
+                "assignment": 72,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": true,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 64,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": true,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 24 st. 9",
+                "čl. 27 st. 3 tač. a"
+              ],
+              "witness": {
+                "assignment": 80,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": true,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 64,
+                "features": {
+                  "notHeld": true,
+                  "unclear": false,
+                  "sameWithin90": false,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "notHeld": false,
+                  "unclear": false,
+                  "sameWithin90": true,
+                  "published": false,
+                  "notRequest": false,
+                  "notInformation": false,
+                  "abuse": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-pcpi-2",
       "title": "State Pravilnik o cijeni putnih isprava čl. 2 tač. a: price of an ordinary passport by its period of validity",
       "module": "BihLaw.Discovery.BihPcpi2",
