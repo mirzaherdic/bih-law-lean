@@ -18,6 +18,8 @@ The rulebook on applications (73/09) is MH-1555.
 | BIH-2550 | ZJS čl. 22 st. 2 vs ZPU čl. 79 st. 2, 76 st. 2 | duty_conflict | appeal in 15 or eight days |
 | BIH-2551 | ZJS čl. 14 st. 1 | impossible_duty | deregistration on the day of a death learnt of later |
 
+BIH-2550 and BIH-2551 were rejected in MH-1895 (`rejected_reason` of each).
+
 The fines of čl. 30 and 31 were raised tenfold and more by 86/15 (in force 7. 11. 2015); no other law was changed with them, and the first five candidates come from that.
 
 ## The leads of the issue
