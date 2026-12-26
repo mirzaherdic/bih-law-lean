@@ -3,7 +3,7 @@
   "title": "Risk premium after the first year of a reduced rate: the percentage fixed once at approval (FBiH Zakon o dugu čl. 52 st. 6) vs a reduction that lasts at most one fiscal year (guarantee rulebook Prilog 2, Član 2 st. 5, Član 3 st. 4, Član 4 st. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Umanjenje premije rizika se primjenjuje najduže za jednu fiskalnu godinu, uz obaveznu reviziju dokumentacije."
     }
   ],
-  "explanation": "Who: the issuer of a guarantee and the debtor who pays the yearly premium. Witness: a canton that meets four fiscal limits gets a federal guarantee for a loan of seven years; the base rate is 0,60% and the full reduction of 30% (Član 2 st. 3) makes it 0,42%, the percentage set when the guarantee is approved. In a later fiscal year, with no new reduction granted, čl. 52 st. 6 has the premium charged with the percentage set at approval, 0,42%; the annex ends the reduction after one fiscal year, so 0,60% is due. The decision on the Guarantee Fund (3/26, VIII st. 1) repeats the rule of the law. The annex has the same limit for enterprises (Član 3 st. 4) and banks (Član 4 st. 5). Čl. 44 of the law lets the minister prescribe how the premium is calculated, not that its percentage changes. Priority: the law is higher, which names the norm to apply but does not settle the pair. Proved in MH-1449 for guarantees of the Federation (čl. 52 speaks of the Federal Ministry; čl. 49 does not extend it to cantons and municipalities). Reading: the 'utvrđeni procenat' is the percentage as approved, with the reduction. If it is the base rate alone and the reduction a step of the yearly account, the collision moves to the year of the reduction: the annex allows 0,42% where the law has the fixed 0,60% charged (conflict_base). A reduction granted again after the review of the documents is left out: the witness is a year without one. The Ministry avoids the conflict only by granting no reduction, which the annex allows ('može'). Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "explanation": "Who: the issuer of a guarantee and the debtor who pays the yearly premium. Witness: a canton that meets four fiscal limits gets a federal guarantee for a loan of seven years; the base rate is 0,60% and the full reduction of 30% (Član 2 st. 3) makes it 0,42%, the percentage set when the guarantee is approved. In a later fiscal year, with no new reduction granted, čl. 52 st. 6 has the premium charged with the percentage set at approval, 0,42%; the annex ends the reduction after one fiscal year, so 0,60% is due. The decision on the Guarantee Fund (3/26, VIII st. 1) repeats the rule of the law. The annex has the same limit for enterprises (Član 3 st. 4) and banks (Član 4 st. 5). Čl. 44 of the law lets the minister prescribe how the premium is calculated, not that its percentage changes. Priority: the law is higher, which names the norm to apply but does not settle the pair. Proved in MH-1449. Čl. 52 speaks of the Federal Ministry; čl. 54 applies it to guarantees of cantons, cities and municipalities too. Reading: the 'utvrđeni procenat' is the percentage as approved, with the reduction. If it is the base rate alone and the reduction a step of the yearly account, the collision moves to the year of the reduction: the annex allows 0,42% where the law has the fixed 0,60% charged (conflict_base). A reduction granted again after the review of the documents is left out: the witness is a year without one. The Ministry avoids the conflict only by granting no reduction, which the annex allows ('može'). Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md). Cross-check (MH-1796): a second formalization, written without the first, proves the same conflict (conflict), and on the other reading the same shift to the first year (conflict_if_base_is_fixed). Differences, none of which removes the conflict: (1) the first limited the law to guarantees of the Federation and overlooked čl. 54, by which čl. 50 to 53 apply to cantons, cities and municipalities too; an error, corrected in the first module in MH-1796 (conflict_canton in the second proves the case of a canton's guarantee); (2) the second writes out the criteria and limits of the reduction for each category of applicant and the days on which the law (26. 6. 2025) and the rulebook (25. 12. 2025) entered into force, which the first leaves to its witness; (3) after the reduction the first requires exactly the base rate, the second only that the rate is not below it, which is enough; (4) the second also considered a percentage fixed at approval as a schedule (reduced for one year, full afterwards), with which both could be met; it is not the text's meaning, since čl. 52 st. 6 has one 'procenat', fixed once and applied every year. The decision 3/26 is a later bylaw of the Government for guarantees of the Federation only; it repeats the law, does not repeal the annex and does not remove the conflict of the annex with the law.",
   "found_in": "MH-1112",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2025",
-    "theorem": "BihLaw.Findings.Bih2025.conflict"
+    "theorem": "BihLaw.Findings.Bih2025.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2025CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2025CrossCheck.conflict",
+      "issue": "MH-1796"
+    }
   }
 }

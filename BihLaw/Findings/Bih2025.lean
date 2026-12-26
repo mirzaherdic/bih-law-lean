@@ -4,13 +4,13 @@ import BihLaw.Defeasible
 /-!
 # BIH-2025: the percentage of the risk premium after the year of a reduction: fixed once (FBiH Zakon o dugu čl. 52 st. 6) vs a reduction for at most one fiscal year (guarantee rulebook, Prilog 2)
 
-Formalized in MH-1449.
+Formalized in MH-1449; the issuers of čl. 54 added in the cross-check (MH-1796).
 
 Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 45/25), čl. 52 st. 6: 'Premija rizika
 proporcionalna je nivou rizika po izdatoj garanciji i iskazuje se u procentu od iznosa duga na koji se izdaje garancija. Procenat premije
 rizika se utvrđuje jednokratno prilikom odobravanja izdavanja garancije, a premija rizika se utvrđuje i naplaćuje godišnje, primjenom
 utvrđenog procenta na ostatak duga koji garancija pokriva.' Čl. 52 speaks of the Federal Ministry of Finance (st. 1), so of guarantees of the
-Federation; čl. 49 extends only čl. 45 to 48 to cantons, cities and municipalities.
+Federation; čl. 54 extends it to the others: 'Odredbe čl. 50. do 53. na odgovarajući način primjenjuju kantoni, gradovi i općine.'
 
 Pravilnik o postupku izdavanja garancija (Službene novine Federacije BiH 98/25), Prilog 2 (applicants without an international credit rating,
 Član 1 st. 1):
@@ -33,8 +33,8 @@ namespace BihLaw.Findings.Bih2025
 
 /-- A guarantee in one fiscal year of its life. Rates are in hundredths of a per cent (0,60 % is 60). -/
 structure GuaranteeYear where
-  /-- Issued by the Federation (čl. 52 st. 1). -/
-  federal : Bool
+  /-- An issued guarantee, of the Federation (čl. 52 st. 1) or of a canton, city or municipality (čl. 54). -/
+  issued : Bool
   /-- The applicant has a valid international credit rating (then Prilog 2 does not apply). -/
   rated : Bool
   /-- The rate of the matrix for the applicant's class and the maturity. -/
@@ -70,12 +70,12 @@ def rulebook (article : String) : Source :=
   { jurisdiction := .fbih, rank := .bylaw, act := "Pravilnik o postupku izdavanja garancija",
     gazette := "Službene novine Federacije BiH 98/25", article := article }
 
-/-- Čl. 52 st. 6 (quoted above). Conditions encoded: a guarantee of the Federation. Compliant: the premium of the year is charged with the
+/-- Čl. 52 st. 6 (quoted above). Conditions encoded: an issued guarantee, of any issuer (čl. 54). Compliant: the premium of the year is charged with the
 percentage fixed at approval. -/
 def fixedOnce (f : Fixed) : Norm GuaranteeYear Rate :=
   { source := law "čl. 52 st. 6"
     enacted := 20250626
-    scope := fun g => g.federal = true
+    scope := fun g => g.issued = true
     deontic := .duty fun g r => r = fixedRate f g }
 
 /-- Prilog 2, Član 2 st. 5 (Član 3 st. 4, Član 4 st. 5). Conditions encoded: no credit rating; a reduction was granted at approval; its fiscal
@@ -96,7 +96,7 @@ def reductionInItsYear : Norm GuaranteeYear Rate :=
 /-- A canton without a rating that meets four fiscal limits, a federal guarantee for a loan of seven years: base rate 0,60 %, reduced by 30 % to
 0,42 %; the second fiscal year after the reduction, none granted again. -/
 def witness : GuaranteeYear :=
-  { federal := true, rated := false, baseRate := 60, reducedRate := some 42, year := 2, renewed := false }
+  { issued := true, rated := false, baseRate := 60, reducedRate := some 42, year := 2, renewed := false }
 
 /-- The guarantee was approved with 0,42 %. The law has every year's premium charged with that percentage; the annex ends the reduction, so
 0,60 % is due. A law and a bylaw, no yielding clause: genuine. -/

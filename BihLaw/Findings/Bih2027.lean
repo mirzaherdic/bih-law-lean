@@ -4,7 +4,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-2027: informing the Government about a requested guarantee when the state aid decision has not arrived: within 90 days (FBiH Zakon o dugu čl. 45 st. 8) vs excepted (guarantee rulebook čl. 7 st. 1)
 
-Formalized in MH-1449.
+Formalized in MH-1449; the condition `aidNeeded` added in the cross-check (MH-1796).
 
 Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 45/25), čl. 45:
 * st. 8: 'Federalno ministarstvo finansija dužno je, u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema potpunog zahtjeva za
@@ -42,6 +42,8 @@ namespace BihLaw.Findings.Bih2027
 structure Request where
   /-- Every document of čl. 5 of the rulebook is filed, in the proper form. -/
   documentsFiled : Bool
+  /-- The state aid body must decide on the guarantee ('ako je primjenjivo', rulebook čl. 6 st. 1 tač. i). -/
+  aidNeeded : Bool
   /-- The decision or opinion of the state aid body has been received. -/
   aidDecision : Bool
   /-- An outside adviser is engaged for the risk assessment, with this many days in the contract. -/
@@ -77,16 +79,16 @@ def within90 (r : Complete) : Norm Request Day :=
     exceptions := [adviserEngaged]
     deontic := .duty fun _ d => 30 ≤ d ∧ d ≤ 90 }
 
-/-- Čl. 7 st. 1, the words from 'izuzev'. Conditions encoded: the documents are complete and the state aid decision has not been received.
+/-- Čl. 7 st. 1, the words from 'izuzev'. Conditions encoded: the documents are complete, a state aid decision is needed and it has not been received.
 Allowed: informing the Government after the 90th day. -/
 def mayWait : Norm Request Day :=
   { source := rulebook "čl. 7 st. 1"
     enacted := 20251225
-    scope := fun q => q.documentsFiled = true ∧ q.aidDecision = false
+    scope := fun q => q.documentsFiled = true ∧ q.aidDecision = false ∧ q.aidNeeded = true
     deontic := .permission fun _ d => 90 < d }
 
 /-- A public enterprise has filed every document; no adviser is engaged; the state aid body has not answered. -/
-def witness : Request := { documentsFiled := true, aidDecision := false, adviserDays := none }
+def witness : Request := { documentsFiled := true, aidNeeded := true, aidDecision := false, adviserDays := none }
 
 /-- The Ministry waits for the state aid body and informs the Government on day 120. The rulebook excepts this case from its 90 days; the law
 does not. A law and a bylaw, no yielding clause: genuine. -/
@@ -94,12 +96,12 @@ theorem conflict : GenuineConflict (within90 .documents) mayWait :=
   ⟨witness, ⟨⟨⟨rfl, fun h => Complete.noConfusion h⟩, fun e he h => by
       cases List.mem_singleton.1 he
       exact Bool.noConfusion (show false = true from h)⟩,
-    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
+    Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩,
     ⟨120, show (90 : Nat) < 120 by decide, show ¬ ((30 : Nat) ≤ 120 ∧ (120 : Nat) ≤ 90) by decide⟩⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- Control: if a request is complete only with the state aid decision, the law's time has not begun where the rulebook's exception applies. -/
 theorem no_conflict_withAidDecision : ¬ GenuineConflict (within90 .withAidDecision) mayWait :=
-  fun ⟨_, ⟨ha, hb, _⟩, _⟩ => Bool.noConfusion ((ha.1.2 rfl).symm.trans hb.1.2)
+  fun ⟨_, ⟨ha, hb, _⟩, _⟩ => Bool.noConfusion ((ha.1.2 rfl).symm.trans hb.1.2.1)
 
 end BihLaw.Findings.Bih2027

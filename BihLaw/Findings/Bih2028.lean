@@ -4,7 +4,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-2028: informing the Government about a requested guarantee when an outside adviser assesses the risk: the 90 days are extended (FBiH Zakon o dugu čl. 45 st. 9) vs at most 90 days (guarantee rulebook čl. 7 st. 1)
 
-Formalized in MH-1449.
+Formalized in MH-1449; the condition `aidNeeded` added in the cross-check (MH-1796).
 
 Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 45/25), čl. 45:
 * st. 8: the Ministry informs the Government 'u roku ne kraćem od 30 dana i ne dužem od 90 dana od dana prijema potpunog zahtjeva';
@@ -34,6 +34,8 @@ namespace BihLaw.Findings.Bih2028
 structure Request where
   /-- Every document of čl. 5 of the rulebook is filed, in the proper form. -/
   documentsFiled : Bool
+  /-- The state aid body must decide on the guarantee ('ako je primjenjivo', rulebook čl. 6 st. 1 tač. i). -/
+  aidNeeded : Bool
   /-- The decision or opinion of the state aid body has been received. -/
   aidDecision : Bool
   /-- An outside adviser is engaged for the risk assessment, with this many days in the contract. -/
@@ -59,9 +61,9 @@ def extended : Norm Request Day :=
     scope := fun q => q.documentsFiled = true ∧ q.adviserDays.isSome = true
     deontic := .permission fun q d => 30 ≤ d ∧ d ≤ 90 + q.adviserDays.getD 0 }
 
-/-- Čl. 7 st. 1, 'izuzev': the state aid decision or opinion has not been received. -/
+/-- Čl. 7 st. 1, 'izuzev': a state aid decision or opinion is needed and has not been received. -/
 def noAidDecision : Exception Request :=
-  { source := rulebook "čl. 7 st. 1", holds := fun q => q.aidDecision = false }
+  { source := rulebook "čl. 7 st. 1", holds := fun q => q.aidNeeded = true ∧ q.aidDecision = false }
 
 /-- Čl. 7 st. 1. Conditions encoded: the request is proper and the documents complete; its own exception. Compliant: day 30 to 90. -/
 def atMost90 : Norm Request Day :=
@@ -72,7 +74,7 @@ def atMost90 : Norm Request Day :=
     deontic := .duty fun _ d => 30 ≤ d ∧ d ≤ 90 }
 
 /-- Every document and the state aid decision are in the file; the adviser's contract gives 60 days. -/
-def witness : Request := { documentsFiled := true, aidDecision := true, adviserDays := some 60 }
+def witness : Request := { documentsFiled := true, aidNeeded := true, aidDecision := true, adviserDays := some 60 }
 
 /-- The Ministry informs the Government on day 120. The law allows it up to day 150; the rulebook's 90 days are over and its one exception does
 not apply. A law and a bylaw, no yielding clause: genuine. -/
@@ -80,7 +82,7 @@ theorem conflict : GenuineConflict extended atMost90 :=
   ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
     ⟨rfl, fun e he h => by
       cases List.mem_singleton.1 he
-      exact Bool.noConfusion (show true = false from h)⟩,
+      exact Bool.noConfusion (show true = false from h.2)⟩,
     ⟨120, show (30 : Nat) ≤ 120 ∧ (120 : Nat) ≤ 90 + 60 by decide, show ¬ ((30 : Nat) ≤ 120 ∧ (120 : Nat) ≤ 90) by decide⟩⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 

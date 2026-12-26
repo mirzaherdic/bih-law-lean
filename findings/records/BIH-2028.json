@@ -3,7 +3,7 @@
   "title": "Informing the Government about a requested guarantee when an outside adviser assesses the risk: the 90 days are extended by the adviser's contract (FBiH Zakon o dugu čl. 45 st. 9) vs at most 90 days (guarantee rulebook čl. 7 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "U slučaju potrebe, nadležni organ izdavaoca garancije može angažovati nezavisne stručnjake, revizore ili druge vanjske savjetnike radi dodatne procjene rizika"
     }
   ],
-  "explanation": "Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Proved in MH-1449. The Ministry could meet both by informing within 90 days; the conflict is that the rulebook makes unlawful what the law allows. Čl. 6 st. 4 of the rulebook refers to čl. 45 st. 5 of the law (engaging the adviser), not to st. 9 (the time). If its silence were read as taking over st. 9, nothing would collide (no_conflict_if_taken_over). Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "explanation": "Who: the Federal Ministry of Finance. Witness: the Ministry engages an outside adviser under čl. 45 st. 5 of the law and čl. 6 st. 4 of the rulebook; the contract gives the adviser 60 days, the state aid decision is in the file, and the Ministry informs the Government on day 120. Čl. 45 st. 9 of the law extends the 90 days by the contract's period, so this is in time; čl. 7 st. 1 of the rulebook has at most 90 days, with one exception (no state aid decision received), and is broken. Čl. 6 st. 4 of the rulebook provides for the adviser and čl. 7 says nothing of the extension. Priority: the law is higher, which does not settle the pair. Proved in MH-1449. The Ministry could meet both by informing within 90 days; the conflict is that the rulebook makes unlawful what the law allows. Čl. 6 st. 4 of the rulebook refers to čl. 45 st. 5 of the law (engaging the adviser), not to st. 9 (the time). If its silence were read as taking over st. 9, nothing would collide (no_conflict_if_taken_over). Found in MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md). Cross-check (MH-1796): a second formalization, written without the first, proves the same conflict, with a contract of 45 days and the Government informed on day 120, and that the law is the norm to apply (law_prevails). It too considered reading čl. 45 st. 9 into čl. 7 st. 1 and rejected it for the same reason: that corrects the rulebook by the higher law and does not show that the texts agree. Differences, none of which removes the conflict: (1) the second requires that the adviser has the expertise and independence of čl. 45 st. 6, which the first leaves to its witness (an adviser engaged under the law); (2) the rulebook's exception is, in the second, a needed state aid decision that has not arrived; the first left out that it must be needed ('ako je primjenjivo', čl. 6 st. 1 i), so a request for which no decision is needed fell under the exception; corrected in the first module in MH-1796, without effect on the witness; (3) the second takes only requests received while the law and the rulebook are in force; the first gives the dates but no condition.",
   "found_in": "MH-1112",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2028",
-    "theorem": "BihLaw.Findings.Bih2028.conflict"
+    "theorem": "BihLaw.Findings.Bih2028.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2028CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2028CrossCheck.conflict",
+      "issue": "MH-1796"
+    }
   }
 }
