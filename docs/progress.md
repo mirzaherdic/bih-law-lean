@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2383 · Cross-check: BIH-3024 (founding of the municipal courts in Srednjobosanski kanton) and BIH-3026 (international agreements of the canton) certified; BIH-3023 (which judicial council) stays a candidate: whether the old name passed to the legal successor is left open by the texts, as for BIH-2369
 - 2026-12-26 · MH-2385 · Cross-check of BIH-2328 and BIH-2329 (release from citizenship, FBiH law vs state law): both certified
 - 2026-12-26 · MH-2375 · BIH-3371, BIH-3372, BIH-3373 (law on foreigners vs the human rights treaties) proved once, each on open terms; rule on fixed bans against treaty freedoms in docs/method/conflicts.md
 - 2026-12-26 · MH-2378 · Certify gathering laws of KS, TK and BPK against the freedom of assembly: BIH-3381, BIH-3382, BIH-3383 (nature parks) and BIH-3385 (foreigners) proved once, each on an open term; cross-check filed.
