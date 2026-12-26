@@ -158,7 +158,7 @@
     "discrimination",
     "public-information"
    ],
-   "issue": null
+   "issue": "MH-2331"
   },
   "assembly-and-defamation": {
    "title": "Ingest and extract norms: public assembly and defamation in RS and Brčko; choice of entity citizenship in Brčko",
@@ -167,7 +167,7 @@
     "obligations",
     "public-information"
    ],
-   "issue": null
+   "issue": "MH-2332"
   },
   "norms-state-fbih-constitutions": {
    "title": "Extract norms: rest of the constitutions of BiH and FBiH, with the High Representative's decisions",
@@ -192,7 +192,7 @@
    "acts": [
     "state/izborni-zakon-bosne-i-hercegovine"
    ],
-   "issue": null
+   "issue": "MH-2330"
   }
  },
  "entries": [
@@ -2273,6 +2273,20 @@
    "state": "inapplicable",
    "basis": "competence",
    "evidence": "regulated by the federal or state core acts in this register; not checked against the cantons' gazettes. Special cantonal rules met there are leads, not core acts"
+  },
+  {
+   "jurisdictions": [
+    "fbih"
+   ],
+   "topic": "company",
+   "title": "Uredba o vršenju ovlaštenja u privrednim društvima sa učešćem državnog kapitala iz nadležnosti Federacije Bosne i Hercegovine",
+   "dir": "fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine",
+   "gap": "company",
+   "issues": [
+    "MH-82",
+    "MH-83"
+   ],
+   "note": "registered under the gap by MH-80"
   }
  ],
  "dependencies": [
@@ -2303,9 +2317,9 @@
    "issue": "MH-2302, MH-2303: stay parked"
   },
   {
-   "act": "bylaws of the company, civil, criminal, misdemeanour and data protection sweeps",
+   "act": "bylaws of the company, civil, criminal, misdemeanour and data protection sweeps (other than those a session has registered)",
    "verdict": "not needed",
-   "decision": "no core provision was found that a bylaw decides; the issues MH-80, 82, 86, 88, 93, 95, 99, 101, 105 and 107 close without ingesting unless their session names one"
+   "decision": "this audit found no core provision that a bylaw decides; MH-80 found one act (the FBiH decree on companies with state capital). The issues MH-82, 86, 88, 93, 95, 99, 101, 105 and 107 close without further ingests unless their session names the core provision"
   }
  ],
  "optional_leads": [
