@@ -5,6 +5,7 @@ Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-tuzlanski--health.md`: health care, health institutions and insurance.
 `corpus/sources/canton-tuzlanski--education.md`: education and research.
+`corpus/sources/canton-tuzlanski--constitution.md`: the Constitution of the canton.
 
 ## Tuzlanski kanton: internal affairs laws (MH-170)
 

@@ -304,6 +304,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o visokom obrazovanju: final articles of 16/22 and the earlier čl. 62 and 28 (MH-735) | `notes/canton-tuzlanski.md` |
 | Zakon o oružju i municiji (MH-1645) | `notes/canton-tuzlanski.md` |
 | Zakon o arhivskoj djelatnosti (MH-2134) | `notes/canton-tuzlanski.md` |
+| Ustav Tuzlanskog kantona (MH-2311) | `notes/canton-tuzlanski--constitution.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |
@@ -313,6 +314,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Police pay decision and police collective agreement (MH-1817) | `notes/canton-unsko-sanski.md` |
 | Rulebook on the permanent police supplement and agreements on the police pay base (MH-1827) | `notes/canton-unsko-sanski.md` |
 | Zakon o arhivskoj djelatnosti (MH-2133) | `notes/canton-unsko-sanski.md` |
+| Ustav Unsko-sanskog kantona (MH-2311) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |

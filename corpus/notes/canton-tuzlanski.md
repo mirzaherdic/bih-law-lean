@@ -3,6 +3,7 @@
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
 for kinds of act in `corpus/conventions/` (the canton's education laws: `corpus/conventions/education.md`, MH-166).
 Each section names its acts' directories under `corpus/`.
+The Constitution of the canton: `corpus/notes/canton-tuzlanski--constitution.md`.
 
 ## Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168)
 

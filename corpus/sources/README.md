@@ -343,3 +343,5 @@ Every section of the source records in this directory and the files that hold it
 | Law on free zones (MH-2256) | `fbih--business`, `rs--finance` |
 | Rulebooks on free zones (MH-2257) | `rs--finance` |
 | FBiH law on dentistry (MH-2281) | `fbih--health-and-pensions` |
+| Tuzlanski kanton: Constitution (MH-2311) | `canton-tuzlanski--constitution` |
+| Unsko-sanski kanton: Constitution (MH-2311) | `canton-unsko-sanski` |

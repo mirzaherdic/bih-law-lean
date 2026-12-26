@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2311 · Constitutions of Unsko-sanski kanton (1/04 consolidated + 11/04; 101 articles, 265 norms) and Tuzlanski kanton (7/97 + Amendments I to LXXXII; 97 articles, 276 norms) ingested and read whole; no legal finding yet. Candidate search: MH-2338. Linter: a misprinted 'Ustava Fedracije' no longer reads as the act's own constitution.
 - 2026-12-26 · MH-99 · Misdemeanour bylaws, Tier 1 dependencies only: every delegation in the state, FBiH, RS and Brčko misdemeanour laws and the live findings on them checked; no bylaw is indispensable, nothing ingested. No FBiH bylaw under čl. 105 st. 8 (community work for an unpaid fine) was found in the act lists 2014–2026 (corpus/sources/fbih--criminal-law-and-registers.md).
 - 2026-12-26 · MH-1949 · Certify: BIH-2675, BIH-2677, BIH-2681, BIH-2685, BIH-2686, BIH-2688 proved (suspension of cantonal civil servants on an indictment vs ZKP FBiH čl. 19)
 - 2026-12-26 · MH-1950 · BIH-2680, 2683, 2687, 2690 proved once: suspension, removal or end of contract on an indictment (higher education TK and BPK, police commissioner ZDK, public attorney Posavina) vs čl. 19 of the FBiH ZKP, on the reading of BIH-2146
