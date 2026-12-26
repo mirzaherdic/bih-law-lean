@@ -1,0 +1,403 @@
+{
+ "issue": "MH-2360",
+ "kind": "sweep",
+ "title": "Find candidates MH-2360: public assembly and defamation laws of RS and Brčko, and Brčko's law on choice of entity citizenship",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-zastiti-od-klevete",
+   "fingerprint": "5eb443f842bef2d9e2ddceddd324b6c1968da30bb509e9550889dd6a15a349b3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-javnom-okupljanju",
+   "fingerprint": "4cbf02e5aa5bcca57be483a1ffef65574f028972126ff2a90da7b8c1138d8f66",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "03c1acaa263ed8cf7d2476bdde8bb719a63d2229f0c4ce426d52121da56e3673",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-mirnom-okupljanju",
+   "fingerprint": "99468d5355088a7feb7054206a55118386046a8895597b828c71466a53a0bbaf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva",
+   "fingerprint": "b47e3cb3a5ff12207b61a577fb2b90d972126a54c68d6ef4dc6cf13e31ef0aa6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "Within the act, against the RS Constitution, the election law, the European Convention and the Covenant, and against the misdemeanour, criminal and administrative procedure laws of RS. Of the other acts only the articles named in the leads file were read. Dropped pairs, with the reason, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-3796",
+     "BIH-3797",
+     "BIH-3798",
+     "BIH-3799",
+     "BIH-3803"
+    ],
+    "related": [
+     "BIH-3322",
+     "BIH-3323",
+     "BIH-3331",
+     "BIH-3378",
+     "BIH-3381",
+     "BIH-3382"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "Within the act, against the election law, the Convention and the Covenant, and the misdemeanour, criminal, administrative procedure and administrative disputes laws of Brčko.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-3800",
+     "BIH-3804"
+    ],
+    "related": [
+     "BIH-3322",
+     "BIH-3338"
+    ],
+    "acts": [
+     "brcko/zakon-o-mirnom-okupljanju"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "Within the act, against the citizenship laws of BiH, the Federation and Republika Srpska, and the Statut.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-3805",
+     "BIH-3806",
+     "BIH-3807",
+     "BIH-3808",
+     "BIH-3809",
+     "BIH-3810"
+    ],
+    "related": [
+     "BIH-2334",
+     "BIH-2336",
+     "BIH-3126",
+     "BIH-3138"
+    ],
+    "acts": [
+     "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "Within each act, against the law on obligations, the criminal code and the criminal procedure law of the same order (Brčko also civil procedure), the Convention čl. 10 and the RS Constitution čl. 25, 26. RS laws on civil procedure and enforcement are not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "rs/zakon-o-zastiti-od-klevete",
+     "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 9 st. 1",
+     "čl. 11",
+     "čl. 30 st. 1, 2"
+    ],
+    "note": "Schedule rs-zjo-30: whether a gathering is reported; one collision, čl. 9 st. 1 with čl. 30 st. 1.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-zjo-30.json",
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "findings": [
+     "BIH-3803"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 11 st. 1",
+     "čl. 12 st. 1, 2"
+    ],
+    "note": "Schedule brcko-zmo-12: whether the police are notified; one overlap (čl. 12 st. 1 a with st. 2), dropped with its reason in the leads file.",
+    "evidence": [
+     "scripts/discovery/schedules/brcko-zmo-12.json",
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-mirnom-okupljanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the other provisions of the two assembly laws"
+    ],
+    "note": "Bans, duties of organisers and stewards, and interruption turn on open terms (danger, public order) or on different acts of one person; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju",
+     "brcko/zakon-o-mirnom-okupljanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "Liability and its exceptions turn on open terms (reasonable, public interest); entity citizenship on the acts of two parents over time. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "rs/zakon-o-zastiti-od-klevete",
+     "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS čl. 9, 13, 14, 25, 27, 31-35; Brčko čl. 11, 15, 16, 29, 30"
+    ],
+    "note": "Notice periods are values of duties, and fines are bounds of a range: not constants that sort cases on one measure. Compared by hand; the lowest fines of Brčko are below the floor of the misdemeanour law.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju",
+     "brcko/zakon-o-mirnom-okupljanju"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the periods and ages of the acts"
+    ],
+    "note": "Time limits for claims, requests and decisions, and the ages 14 and 18, are values compared by hand with those of the other laws.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "rs/zakon-o-zastiti-od-klevete",
+     "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 30 st. 6 with st. 1, 2"
+    ],
+    "note": "Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "findings": [
+     "BIH-3802"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the other conditions of the act"
+    ],
+    "note": "No other condition that an article of the act makes impossible. Čl. 6 is discussed in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "No condition that can never be met. Transitional rules whose time has passed are spent, not dead.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "rs/zakon-o-zastiti-od-klevete",
+     "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-mirnom-okupljanju",
+     "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 13 st. 1 tač. b with st. 2; čl. 27 st. 1 tač. a with st. 2"
+    ],
+    "note": "Read by hand: the ban for a late report has to be made before the latest reports arrive.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "findings": [
+     "BIH-3801"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the other duties of the act"
+    ],
+    "note": "Each can be performed in every situation the rule covers.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "acts": [
+     "rs/zakon-o-javnom-okupljanju"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "The time limits for bans and appeals of the Brčko assembly law (čl. 15, 16) limit powers and do not start before the event they answer.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "acts": [
+     "rs/zakon-o-zastiti-od-klevete",
+     "brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-mirnom-okupljanju",
+     "brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "12 definitions, no term defined twice; one circle ('javni organ', RS defamation law čl. 3) that changes no outcome.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-zastiti-od-klevete corpus/rs/zakon-o-javnom-okupljanju corpus/brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-mirnom-okupljanju corpus/brcko/zakon-brcko-distrikta-bosne-i-hercegovine-o-izboru-i-promjeni-entitetskog-drzavljanstva"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "No matter an act promises to regulate and leaves without an outcome. RS čl. 1 makes assemblies free, so what is not limited is allowed. The child born in Brčko is a gap of the state law, already BIH-2338. RS assembly law čl. 12 breaks off after item đ) in the adopted text: a gap of the source, not judged.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts against each law compared"
+    ],
+    "note": "One version of each act. Dates matter in one pair (Brčko fines: assembly law 29/20, the floor raised by 6/22); both provisions are in force. Brčko assembly law čl. 32 refers to the law 28/12, which is not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "every article (read whole)"
+    ],
+    "note": "No quotas, shares or rules of composition on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2360-assembly-defamation-citizenship.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

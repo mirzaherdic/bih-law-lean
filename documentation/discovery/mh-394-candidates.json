@@ -7226,6 +7226,61 @@
       }
     },
     {
+      "schedule": "brcko-zmo-12",
+      "pair": [
+        "čl. 12 st. 1 tač. a",
+        "čl. 12 st. 2"
+      ],
+      "witness": {
+        "assignment": 11,
+        "features": {
+          "spontaneous": true,
+          "meeting": false,
+          "closedInterest": true,
+          "security": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZmo12",
+        "theorem": "BihLaw.Discovery.BrckoZmo12.genuine_c12_1_a_c12_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Brčko Zakon o mirnom okupljanju čl. 11 st. 1 and čl. 12: čl. 12 st. 1 tač. a and čl. 12 st. 2 both apply at  (spontaneous = true, meeting = false, closedInterest = true, security = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+            "article": "čl. 12 st. 1 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+            "quote": "radi održavanja spontanog mirnog okupljanja"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o mirnom okupljanju",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+            "article": "čl. 12 st. 2",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+            "quote": "Izuzetno od stava 1 tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policiju o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zmo-12: at  (spontaneous = true, meeting = false, closedInterest = true, security = true) both čl. 12 st. 1 tač. a and čl. 12 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 12 st. 1 is the exception to čl. 11 st. 1, although it does not name it: otherwise it would say nothing. Exceptions read: čl. 11 st. 1 unless čl. 12 st. 1 tač. a (Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1.); čl. 11 st. 1 unless čl. 12 st. 1 tač. b (Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1.); čl. 11 st. 1 unless čl. 12 st. 1 tač. c (Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1.); čl. 12 st. 1 tač. b unless čl. 12 st. 2 (St. 2 names st. 1 b) and c) as the rules it is an exception to.); čl. 12 st. 1 tač. c unless čl. 12 st. 2 (St. 2 names st. 1 b) and c) as the rules it is an exception to.). Not modelled: čl. 11 st. 1 (the time limit is a value of the duty, not a condition; read by hand); čl. 11 st. 3 (the same).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "brcko-zvp-16",
       "pair": [
         "čl. 16",
@@ -27345,6 +27400,67 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zdm-72: at navršene godine života u vrijeme pokretanja postupka, odnosno suđenja = 21 godina (joined = true) both čl. 72 st. 2 and čl. 79 st. 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Maloljetnik' in čl. 79 st. 6 is the person who was a juvenile at the time of the offence (čl. 2 st. 3), whatever the age at the trial, as in čl. 72 st. 1. The outcome concerns the provisions named in both paragraphs: čl. 76, 82, 94, 111 and 112, and čl. 81 st. 3. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-zjo-30",
+      "pair": [
+        "čl. 9 st. 1",
+        "čl. 30 st. 1"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "expresses": true,
+          "interests": true,
+          "security": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsZjo30",
+        "theorem": "BihLaw.Discovery.RsZjo30.genuine_c9_1_c30_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3803",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Zakon o javnom okupljanju čl. 9 st. 1 and čl. 30 st. 1, 2: čl. 9 st. 1 and čl. 30 st. 1 both apply at  (expresses = true, interests = true, security = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službeni glasnik Republike Srpske 118/08",
+            "article": "čl. 9 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+            "quote": "Organizator, odnosno njegov zastupnik, dužan je da podnese prijavu za održavanje mirnog okupljanja kada je to ovim zakonom određeno."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o javnom okupljanju",
+            "gazette": "Službeni glasnik Republike Srpske 118/08",
+            "article": "čl. 30 st. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+            "quote": "Drugi javni skupovi su okupljanja građana čija je svrha ostvarivanje državnih, vjerskih, humanitarnih, kulturno-umjetničkih, sportskih i drugih interesa, koja nemaju za cilj ostvarivanje prihoda i ne prijavljuju se."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zjo-30: at  (expresses = true, interests = true, security = false) both čl. 9 st. 1 and čl. 30 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A gathering can be both kinds: čl. 8 looks at what the participants do (express convictions in public), čl. 30 at the purpose. Neither excludes the other. 'Kada je to ovim zakonom određeno' in čl. 9 st. 1 is read as pointing to the exceptions of the act (čl. 11), which names čl. 9 as the rule it departs from. Gatherings of čl. 11 (closed rooms) and events for income (čl. 23) are left out of the situation type for every rule alike. Exceptions read: čl. 30 st. 1 unless čl. 30 st. 2 (St. 2 names st. 1 as the rule it is an exception to.). Not modelled: čl. 9 st. 2 (the time limit is a value of the duty to report, not a condition; read by hand); čl. 25 st. 2 (the time limit is a value of the duty to report, not a condition; read by hand); čl. 30 st. 3 (the time limit is a value of the duty to report, not a condition; read by hand).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

@@ -1,0 +1,223 @@
+{
+ "act_dir": "brcko/zakon-o-mirnom-okupljanju",
+ "act": "Zakon o mirnom okupljanju",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+ "version": "29/20 (corpus/)",
+ "id": "brcko-zmo-12",
+ "module": "BrckoZmo12",
+ "title": "Brčko Zakon o mirnom okupljanju čl. 11 st. 1 and čl. 12: whether the police are notified of a peaceful assembly",
+ "situation": {
+  "name": "Assembly",
+  "doc": "A peaceful assembly in the Distrikt: by whether it is spontaneous, a meeting of an organisation in a closed space, a gathering for economic, religious or like interests without income in a closed space, and whether the organiser finds additional security measures necessary."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "spontaneous",
+   "kind": "bool",
+   "name": "a spontaneous assembly",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. a",
+    "quote": "radi održavanja spontanog mirnog okupljanja"
+   }
+  },
+  {
+   "field": "meeting",
+   "kind": "bool",
+   "name": "a meeting of a party, union, organisation or association in a closed space",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. b",
+    "quote": "radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru"
+   }
+  },
+  {
+   "field": "closedInterest",
+   "kind": "bool",
+   "name": "a gathering for economic, religious, cultural or like interests, without income, in a closed space",
+   "evidence": {
+    "article": "čl. 12 st. 1 tač. c",
+    "quote": "kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru"
+   }
+  },
+  {
+   "field": "security",
+   "kind": "bool",
+   "name": "the organiser finds additional security measures necessary",
+   "evidence": {
+    "article": "čl. 12 st. 2",
+    "quote": "kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice",
+  "doc": "whether the police are notified",
+  "values": [
+   {
+    "ctor": "notified",
+    "label": "dostavlja Policiji obavještenje",
+    "spellings": [
+     "dostavlja Policiji obavještenje",
+     "obavještava Policiju"
+    ]
+   },
+   {
+    "ctor": "notNotified",
+    "label": "ne dostavlja obavještenje"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 11 st. 1",
+   "norm": "brcko/zakon-o-mirnom-okupljanju#cl-11-1",
+   "given": [],
+   "when": [],
+   "unless": [
+    {
+     "field": "spontaneous",
+     "is": true,
+     "cite": "čl. 12 st. 1 tač. a",
+     "words": "radi održavanja spontanog mirnog okupljanja",
+     "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+    },
+    {
+     "field": "meeting",
+     "is": true,
+     "cite": "čl. 12 st. 1 tač. b",
+     "words": "radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru",
+     "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+    },
+    {
+     "field": "closedInterest",
+     "is": true,
+     "cite": "čl. 12 st. 1 tač. c",
+     "words": "kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru",
+     "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+    }
+   ],
+   "out": "notified",
+   "evidence": "Organizator mirnog okupljanja dostavlja Policiji obavještenje o održavanju mirnog okupljanja"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. a",
+   "norm": "brcko/zakon-o-mirnom-okupljanju#cl-12-1-ta",
+   "given": [
+    [
+     "spontaneous",
+     true,
+     "radi održavanja spontanog mirnog okupljanja"
+    ]
+   ],
+   "when": [],
+   "out": "notNotified",
+   "evidence": "radi održavanja spontanog mirnog okupljanja"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. b",
+   "norm": "brcko/zakon-o-mirnom-okupljanju#cl-12-1-tb",
+   "given": [
+    [
+     "meeting",
+     true,
+     "radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "security",
+     "is": true,
+     "cite": "čl. 12 st. 2",
+     "words": "Izuzetno od stava 1 tački b) i c) ovog člana",
+     "reading": "St. 2 names st. 1 b) and c) as the rules it is an exception to."
+    }
+   ],
+   "out": "notNotified",
+   "evidence": "radi održavanja sastanaka, tribina, okruglih stolova ili okupljanja registrovanih političkih stranaka, sindikalnih i drugih organizacija ili udruženja koji se održavaju u zatvorenom prostoru"
+  },
+  {
+   "cite": "čl. 12 st. 1 tač. c",
+   "norm": "brcko/zakon-o-mirnom-okupljanju#cl-12-1-tc",
+   "given": [
+    [
+     "closedInterest",
+     true,
+     "kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "security",
+     "is": true,
+     "cite": "čl. 12 st. 2",
+     "words": "Izuzetno od stava 1 tački b) i c) ovog člana",
+     "reading": "St. 2 names st. 1 b) and c) as the rules it is an exception to."
+    }
+   ],
+   "out": "notNotified",
+   "evidence": "kojem je svrha ostvarivanje privrednih, vjerskih, kulturnih, tradicionalnih, humanitarnih, sportskih, zabavnih i drugih interesa, a koje nema za cilj ostvarivanje prihoda i ako se održava u zatvorenom prostoru"
+  },
+  {
+   "cite": "čl. 12 st. 2",
+   "norm": "brcko/zakon-o-mirnom-okupljanju#cl-12-2",
+   "given": [
+    [
+     "meeting",
+     true,
+     "stava 1 tački b)"
+    ],
+    [
+     "security",
+     true,
+     "kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere"
+    ]
+   ],
+   "when": [],
+   "out": "notified",
+   "evidence": "Izuzetno od stava 1 tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policiju o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja.",
+   "or": [
+    {
+     "given": [
+      [
+       "closedInterest",
+       true,
+       "i c) ovog člana"
+      ],
+      [
+       "security",
+       true,
+       "kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere"
+      ]
+     ],
+     "when": [],
+     "evidence": "Izuzetno od stava 1 tački b) i c) ovog člana organizator mirnog okupljanja obavještava Policiju o održavanju mirnog okupljanja kada smatra da je s obzirom na broj učesnika ili prirodu okupljanja potrebno preduzeti dodatne sigurnosne mjere za osiguranje mirnog okupljanja."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Čl. 12 st. 1 is the exception to čl. 11 st. 1, although it does not name it: otherwise it would say nothing."
+ ],
+ "outside": [
+  {
+   "article": "čl. 11 st. 1",
+   "quote": "najkasnije pet dana prije održavanja mirnog okupljanja",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty, not a condition; read by hand"
+  },
+  {
+   "article": "čl. 11 st. 3",
+   "quote": "najkasnije 48 sati prije održavanja mirnog okupljanja",
+   "status": "unsupported",
+   "why": "the same"
+  }
+ ],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the general rule čl. 11 st. 1 covers every assembly that čl. 12 does not take out"
+}

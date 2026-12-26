@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3804",
+  "title": "Lowest fine for a natural person at a peaceful assembly in the Brčko Distrikt: 20 KM (Brčko Zakon o mirnom okupljanju čl. 29 st. 3, 4, čl. 30) vs no fine for a natural person may be prescribed below 30 KM (Brčko Zakon o prekršajima čl. 12 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+      "article": "čl. 29 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+      "quote": "kaznit će se fizičko lice organizator mirnog okupljanja novčanom kaznom od 20,00 KM do 500,00 KM"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+      "article": "čl. 29 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+      "quote": "Novčanom kaznom od 20,00 KM do 500,00 KM kaznit će se za prekršaj voditelj"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+      "article": "čl. 30",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+      "quote": "Novčanom kaznom od 20,00 KM do 100,00 KM kaznit će se za prekršaj redar"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 12 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 12 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "sud može učiniocu ublažiti novčanu kaznu do visine propisane stavom 4 ovog člana"
+    }
+  ],
+  "explanation": "Who: the court that fines a natural person who organised, led or stewarded an assembly. Witness: a fine of 20 KM for a steward who does not wear the marked vest (čl. 20 st. 3). The assembly law allows it; under the misdemeanour law no fine for a natural person can be prescribed below 30 KM, and even mitigation stops there (st. 3). From 30 KM up the two agree. The fines for legal and responsible persons (500 and 50 KM) are within the limits. Shape of BIH-1776 and BIH-3338. Priority: two laws of one Assembly. The assembly law (29/20) is the narrower and earlier; the floor was 20 KM in the original (24/07 čl. 12 st. 3, read in the Assembly's PDF) and was raised to 30 KM by 6/22, so the assembly law met it when enacted and the later general law left its fines behind. The misdemeanour law has no clause on contrary laws like čl. 113 of the FBiH law, so *specialis* and *posterior* point opposite ways, as in 'The limits of the state misdemeanour law' (docs/method/conflicts.md). Doubt: 'ne može se propisati' speaks to the legislator, and may leave an older law alone; st. 3 makes it the floor for the court too. Text: the misdemeanour law is the original with its amendments applied in corpus/, no official consolidated text. Text: the Assembly's PDF of 29/20 (corpus). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "found_in": "MH-2360",
+  "found_at": "2026-12-26"
+}

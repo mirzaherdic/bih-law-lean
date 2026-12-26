@@ -198360,6 +198360,787 @@
     }
   },
   {
+    "id": "BIH-3796",
+    "title": "Peaceful assembly in Republika Srpska reported late, with no danger to anyone: the police must ban it (RS Zakon o javnom okupljanju čl. 13 st. 1 tač. b) vs only limits necessary in a democratic society (European Convention čl. 11; Covenant čl. 21)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Nadležni organ će rješenjem zabraniti održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1 tač. b",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "nije blagovremeno i uredno prijavljen"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "article": "čl. 21",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu"
+      }
+    ],
+    "explanation": "Who: the police unit that receives a report. Witness: thirty people report, four days before and for no special reason, a silent protest on a square; the police have time to prepare and nobody is in danger. The report was due five days before (čl. 9 st. 2; 48 hours only for specially justified reasons, st. 4), so the law orders the ban ('će rješenjem zabraniti') for lateness alone, beside separate grounds for danger. The treaties allow a ban only where it is necessary. The law has no rule on proportion and none on spontaneous assemblies: a protest called on the day of the event that caused it cannot be reported in time at all. Shape of BIH-3331 and BIH-3378. Not part of the finding: the duty to report, the fine (čl. 31 st. 1 tač. a) and the power, not duty, to stop an unreported assembly (čl. 21 tač. d). Doubts: čl. 5 lets the law limit assemblies only for listed aims, which may guide a court but gives the police no choice; and a legislator may draw a clear line. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3797",
+    "title": "Peaceful assembly in a national or nature park in Republika Srpska: banned unless it promotes nature protection or marks a historic date (RS Zakon o javnom okupljanju čl. 12 tač. v, čl. 13 st. 1 tač. v) vs freedom of assembly, which a law may limit only to protect the safety of people and property (Ustav Republike Srpske čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 12 tač. v",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "u nacionalnim parkovima i zaštićenim parkovima prirode, osim mirnih okupljanja koja imaju za cilj popularizaciju zaštite prirode i čovjekove okoline, kao i obilježavanje značajnih istorijskih datuma"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Nadležni organ će rješenjem zabraniti održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1 tač. v",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "je prijavljen na prostorima na kojima se u skladu sa ovim zakonom ne može održavati"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Građani imaju pravo na mirno okupljanje i javni protest."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Sloboda okupljanja može se zakonom ograničiti samo radi zaštite bezbjednosti ljudi i imovine."
+      }
+    ],
+    "explanation": "Who: the police unit deciding on a reported assembly. Witness: twenty people report in time that they will stand for an hour on the car park of a national park to ask for better pay for its rangers; nobody and nothing is in danger. The law forbids the assembly there and orders the ban; the Constitution allows a law to limit assembly 'samo radi zaštite bezbjednosti ljudi i imovine'. The ban does not depend on any danger, and a gathering of the same size for another purpose is allowed at the same place, so safety is not what it protects. Priority: the Constitution is the higher act of the same legal order; that names the norm to apply and leaves a finding of subordinate illegality. Doubts: (1) čl. 30 st. 2 speaks to the legislator, so whether the police may set the statute aside is another question; the right of st. 1 is exercised directly on the basis of the Constitution (čl. 49 st. 1); (2) čl. 49 of the Constitution has čl. 30 applied in accordance with čl. 8 to 11 of the European Convention, whose list of aims is longer; but nature is not on that list either, and čl. 49 st. 3 prefers the more favourable rule; (3) a park may be called 'imovina' that the ban protects, though the exceptions do not fit that; (4) čl. 12 begins with an exception for places a municipal act names. Other grounds of the law outside the constitutional list (public morals, the constitutional order in čl. 5; a late report in čl. 13 st. 1 tač. b) raise the same question and are noted in the leads file, not in this pair. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3798",
+    "title": "Peaceful assembly in a national or nature park in Republika Srpska: allowed or banned by what it is for (RS Zakon o javnom okupljanju čl. 12 tač. v, čl. 13 st. 1 tač. v) vs freedom of assembly without distinction by opinion (Covenant čl. 21 with čl. 2 st. 1; European Convention čl. 11 with čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 12 tač. v",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "u nacionalnim parkovima i zaštićenim parkovima prirode, osim mirnih okupljanja koja imaju za cilj popularizaciju zaštite prirode i čovjekove okoline, kao i obilježavanje značajnih istorijskih datuma"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Nadležni organ će rješenjem zabraniti održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1 tač. v",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "je prijavljen na prostorima na kojima se u skladu sa ovim zakonom ne može održavati"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "article": "čl. 21",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+        "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Međunarodni pakt o građanskim i političkim pravima",
+        "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
+        "article": "čl. 2 st. 1",
+        "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
+        "quote": "bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 14",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi"
+      }
+    ],
+    "explanation": "Who: the police and twenty people who want to stand for an hour on a car park inside a national park to ask for better pay for its rangers. A group of the same size, place and hour that promotes nature protection or marks an important historic date may meet; this one must be banned. The only difference is what the assembly says. Twin of BIH-3381 and BIH-3382 (Kanton Sarajevo, Tuzlanski kanton). The pair with the Constitution of Republika Srpska is a separate finding, because it needs no open term. Doubts: protection of nature is not among the aims the treaties list but may be drawn from public order, health or the rights of others; whether the aim of an assembly is an 'opinion'; the ban concerns a place, and the assembly may be held elsewhere. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3799",
+    "title": "Election campaign rally in the open in Republika Srpska: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs a report at the latest five days before, or 48 hours for specially justified reasons, and a ban if it is late (RS Zakon o javnom okupljanju čl. 9 st. 2, 4, čl. 13 st. 1 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "dužan je da podnese prijavu za održavanje mirnog okupljanja kada je to ovim zakonom određeno"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Nadležni organ će rješenjem zabraniti održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1 tač. b",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "nije blagovremeno i uredno prijavljen"
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign, and the police. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no special reason, and notifies the police 30 hours before. State law gives it the right to hold the rally without approval, with notice 24 hours before as the only condition. Under the RS law the report is late, and the police must ban the rally. The rally is a 'mirno okupljanje': an organised gathering for the public expression of political convictions (čl. 8 st. 1). The law has no exception for the campaign; čl. 11 exempts only party gatherings in closed rooms. Shape of BIH-3321, 3322 and 3339 to 3343, and stronger than those, since here lateness is a ground of the ban and not only of a fine. Priority: an entity law and a state law; the later or special rule does not settle a pair of two legal orders. Doubt: '24 sata prije' may be read as a minimum that leaves room for a longer notice, though st. 2 is written as the whole condition ('s tim što'). Bans for danger are not part of the finding. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3800",
+    "title": "Election campaign rally in the open in the Brčko Distrikt: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at the latest five days before, or 48 hours for reasons that could not be foreseen, with a fine (Brčko Zakon o mirnom okupljanju čl. 11 st. 1, 3, čl. 29 st. 1 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 11 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "najkasnije pet dana prije održavanja mirnog okupljanja"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 11 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "obavještenje se dostavlja najkasnije 48 sati prije održavanja mirnog okupljanja kada organizator mirnog okupljanja iz naročito opravdanih razloga obavještenje nije mogao dostaviti u roku"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 29 st. 1 tač. a",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "ne dostavi Policiji obavještenje o održavanju mirnog okupljanja u skladu s članom 11 stavom 1 ovog zakona"
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no unforeseen reason, and notifies the police 30 hours before. State law allows the rally, with notice 24 hours before as the only condition; under the Brčko law the notice is late and a party, a legal person, is fined 500 to 5.000 KM. The rally is a 'mirno okupljanje' (čl. 2 tač. a: a gathering in a public place to express common opinions). Čl. 12 st. 1 tač. b exempts only party gatherings in a closed space, and a campaign rally is no spontaneous assembly. Shape of BIH-3322. Priority: laws of the Distrikt must agree with the laws of BiH (Statut čl. 1 st. 4), which names the rule to apply and does not settle a pair of two legal orders. Doubts: '24 sata prije' may be read as a minimum that leaves room for a longer notice, though st. 2 is written as the whole condition ('s tim što'); and the fine may reach only a missing notice, not a late one, although tač. a says 'u skladu s članom 11 stavom 1'. A late notice is no ground for a ban (čl. 15). Text: the Assembly's PDF of 29/20 (corpus). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3801",
+    "title": "Peaceful assembly in Republika Srpska reported less than 24 hours before it begins: the police must ban it as reported late, by a decision made at least 24 hours before (RS Zakon o javnom okupljanju čl. 13 st. 1 tač. b with st. 2)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Nadležni organ će rješenjem zabraniti održavanje mirnog okupljanja, ako:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 1 tač. b",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "nije blagovremeno i uredno prijavljen"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 13 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Rješenje iz stava 1. ovog člana mora se donijeti najkasnije 24 sata prije prijavljenog početka održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "najkasnije 48 sati prije početka održavanja mirnog okupljanja"
+      }
+    ],
+    "explanation": "Who: the police unit that receives the report. Witness: on Friday morning an organiser reports a protest for the same afternoon. The report is not timely (five days, or 48 hours for special reasons), so st. 1 orders the ban; st. 2 says the ban 'mora' be made at least 24 hours before the reported beginning, a moment that passed before the report arrived. Public events are treated alike: čl. 27 st. 1 tač. a with st. 2 (report due seven days before). Čl. 21 tač. d does not close the hole by its words: it lets officers stop an assembly that is not reported or is banned, and this one is reported and not banned. Doubt, and the weakest point: st. 2 may be read as a limit of the power to ban, so that after that moment there is no duty at all; earlier searches read the cantonal time limits so where the ground of the ban was a danger (documentation/leads/mh-1999-public-gatherings.md). Here the ground itself is lateness, and st. 1 then never applies to the latest reports, those it is most plainly meant for. If a late report counts as none, čl. 21 tač. d applies, but the duty of st. 1 remains impossible. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "an assembly is reported six hours before its beginning, so it is not reported in time",
+      "why_impossible": "the decision that bans it must be made at least 24 hours before the reported beginning, and that moment had passed when the report arrived"
+    }
+  },
+  {
+    "id": "BIH-3802",
+    "title": "Other public gatherings in Republika Srpska whose aim is financial gain: the rules on public events apply to them (RS Zakon o javnom okupljanju čl. 30 st. 6), although these gatherings are by definition ones without the aim of income (čl. 30 st. 1)",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 30 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "primjenjuje se i na javne skupove iz stava 2. ovog člana ako im je cilj ostvarivanje finansijske koristi"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "koja nemaju za cilj ostvarivanje prihoda i ne prijavljuju se"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "organizator je dužan da prijavi i druge javne skupove ako karakter ili očekivani broj učesnika javnog skupa nalaže preduzimanje vanrednih mjera obezbjeđenja"
+      }
+    ],
+    "explanation": "St. 1 defines 'drugi javni skupovi' as gatherings that do not have income as their aim. St. 2 takes from them those that need extraordinary security, still 'druge javne skupove'. St. 6 applies the rules on public events to the gatherings of st. 2 'ako im je cilj ostvarivanje finansijske koristi'. A gathering cannot both lack and have that aim, so st. 6 applies to none. Effect: a paid charity concert outside a registered business, which st. 6 seems written for, is neither a public event (čl. 23 st. 1 asks for a registered activity) nor another public gathering. Doubt: the rule is dead only if 'finansijska korist' is always 'prihod'. A gain that is no income (a debt written off, costs saved, gifts to a third person) would leave it a small use; and 'izuzetno od stava 1' in st. 2 may be read as leaving the whole of st. 1, its definition too. The certify session has to settle both readings. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "ako im je cilj ostvarivanje finansijske koristi",
+      "why_unsatisfiable": "the rule reaches only the gatherings of st. 2, which are 'drugi javni skupovi', and st. 1 defines those as gatherings that do not have income as their aim"
+    }
+  },
+  {
+    "id": "BIH-3803",
+    "title": "Organised gathering in Republika Srpska that expresses convictions in public and pursues religious, humanitarian or similar interests without income: must be reported as a peaceful assembly (RS Zakon o javnom okupljanju čl. 9 st. 1) vs is not reported as another public gathering (čl. 30 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 9 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "dužan je da podnese prijavu za održavanje mirnog okupljanja kada je to ovim zakonom određeno"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Drugi javni skupovi su okupljanja građana čija je svrha ostvarivanje državnih, vjerskih, humanitarnih, kulturno-umjetničkih, sportskih i drugih interesa, koja nemaju za cilj ostvarivanje prihoda i ne prijavljuju se."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "svako organizovano okupljanje građana koje se održava radi javnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 11",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Izuzetno od odredbi člana 9. ovog zakona, ne prijavljuju se:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 31 st. 1 tač. a",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "održi javni skup bez prijave, a prijavljivanje je obavezno"
+      }
+    ],
+    "explanation": "Who: the organiser of a gathering in the open. Witness: a small association of believers holds a prayer walk through the town to profess its faith in public; no income, nothing that calls for extraordinary security. It is a peaceful assembly (public expression of 'drugih uvjerenja', čl. 8 st. 1) and must be reported five days before; its purpose is a religious interest, so by čl. 30 st. 1 it is not reported. The fine for an association is 3.000 to 9.000 KM. Neither definition is the narrower: one looks at what the participants do, the other at the purpose; both stand in one act. The finite search of the schedule rs-zjo-30 lists the collision. Twin of BIH-3323 (Tuzlanski kanton). Doubts: (1) čl. 1 names the kinds side by side and 'drugi' may mean whatever is no peaceful assembly; the act does not say so; (2) čl. 9 st. 1 asks for a report 'kada je to ovim zakonom određeno', which may be read as leaving out every case another article exempts, čl. 30 st. 1 too, and then nothing collides; but čl. 11 names čl. 9 as the rule it departs from, and čl. 30 does not. Gatherings that need extraordinary security are reported under both (čl. 30 st. 2). Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3804",
+    "title": "Lowest fine for a natural person at a peaceful assembly in the Brčko Distrikt: 20 KM (Brčko Zakon o mirnom okupljanju čl. 29 st. 3, 4, čl. 30) vs no fine for a natural person may be prescribed below 30 KM (Brčko Zakon o prekršajima čl. 12 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 29 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "kaznit će se fizičko lice organizator mirnog okupljanja novčanom kaznom od 20,00 KM do 500,00 KM"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 29 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "Novčanom kaznom od 20,00 KM do 500,00 KM kaznit će se za prekršaj voditelj"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/20",
+        "article": "čl. 30",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20mirnom%20okupljanju/01B29-20%20Zakon%20o%20mirnom%20okupljanju.pdf",
+        "quote": "Novčanom kaznom od 20,00 KM do 100,00 KM kaznit će se za prekršaj redar"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o prekršajima Brčko distrikta BiH",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+        "article": "čl. 12 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o prekršajima Brčko distrikta BiH",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+        "article": "čl. 12 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "sud može učiniocu ublažiti novčanu kaznu do visine propisane stavom 4 ovog člana"
+      }
+    ],
+    "explanation": "Who: the court that fines a natural person who organised, led or stewarded an assembly. Witness: a fine of 20 KM for a steward who does not wear the marked vest (čl. 20 st. 3). The assembly law allows it; under the misdemeanour law no fine for a natural person can be prescribed below 30 KM, and even mitigation stops there (st. 3). From 30 KM up the two agree. The fines for legal and responsible persons (500 and 50 KM) are within the limits. Shape of BIH-1776 and BIH-3338. Priority: two laws of one Assembly. The assembly law (29/20) is the narrower and earlier; the floor was 20 KM in the original (24/07 čl. 12 st. 3, read in the Assembly's PDF) and was raised to 30 KM by 6/22, so the assembly law met it when enacted and the later general law left its fines behind. The misdemeanour law has no clause on contrary laws like čl. 113 of the FBiH law, so *specialis* and *posterior* point opposite ways, as in 'The limits of the state misdemeanour law' (docs/method/conflicts.md). Doubt: 'ne može se propisati' speaks to the legislator, and may leave an older law alone; st. 3 makes it the floor for the court too. Text: the misdemeanour law is the original with its amendments applied in corpus/, no official consolidated text. Text: the Assembly's PDF of 29/20 (corpus). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3805",
+    "title": "Resident of the Brčko Distrikt who has already changed entity citizenship once: no second change (Brčko law on choice and change of entity citizenship čl. 4 st. 4) vs a change on request without limit (Zakon o državljanstvu BiH čl. 30 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 4 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "Pravo stanovnika Distrikta da promijeni svoje entitetsko državljanstvo može se ostvariti samo jednom po osnovu prebivališta u Distriktu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo."
+      }
+    ],
+    "explanation": "Who: the Department for the Public Registry, through which the request goes. Witness: a woman living in Brčko, a citizen of the Federation, changed to Republika Srpska and now wants the first citizenship back. The state law lets a resident of Brčko change on request and sets no number of times; the Brčko law allows it once. Third of a family: BIH-2336 (FBiH law čl. 28 st. 4) and BIH-3138 (RS law čl. 30 st. 4) have the same limit. The Brčko law counts only changes; an earlier choice (čl. 3) does not use up the right, while under the entity laws it does. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. The entity laws' equal limit does not help: they too must agree with the state law. Doubts: the state law may be read as naming the possibility and leaving its conditions to the laws below, but it names none and leaves no power to set them; and the person may move to an entity and change there (state law čl. 29). Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3806",
+    "title": "Child of parents from Brčko with different entity citizenships, born in one of the entities: the citizenship the parents agree on (Brčko law on choice and change of entity citizenship čl. 6 st. 2) vs that of the entity of birth (Zakon o državljanstvu BiH čl. 28 st. 2 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 6 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "Ako roditelji ili usvojitelji imaju različito entitetsko državljanstvo, dijete stiče entitetsko državljanstvo prema dogovoru roditelja ili usvojitelja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 28 st. 2 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "steći državljanstvo entiteta u kojem je rođeno"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 6 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "Ako roditelji ili usvojitelji ne mogu da postignu dogovor, dijete stiče entitetsko državljanstvo roditelja ili usvojitelja koji je prvi upisao dijete ili je prvi podnio zahtjev za upis."
+      }
+    ],
+    "explanation": "Who: the registrar who enters the child's entity citizenship. Witness: the parents live in Brčko, the mother is a citizen of the Federation, the father of Republika Srpska; the child is born in a hospital in Tuzla, and they agree on Republika Srpska. The Brčko law gives it that citizenship, the state law the Federation's, whatever the parents agree; an agreement counts there only for a birth abroad (tač. b). The FBiH law (čl. 5 st. 1 tač. f) and the RS law (čl. 8 st. 1 tač. a) also go by the entity of birth. The same holds where the parents disagree (čl. 6 st. 3: the parent who acted first) and for a child born in an entity and adopted by two such adopters. A child born in Brčko itself is not part of the finding: the state law has no rule for that case (BIH-2338). The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. The Brčko law was enacted (32/09) when the state law stood in an earlier version; the state text of today is 22/16. Doubts: (1) nothing says outright that a person cannot hold both entity citizenships, and if one could, nothing would collide; but the state law speaks throughout of one (čl. 25, 27 to 30); (2) čl. 6 names no residence of the child or the parents; by čl. 1 st. 1 the law concerns residents of Brčko, and it is read so here. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3807",
+    "title": "Child born abroad to parents from Brčko with different entity citizenships who disagree: the citizenship of the parent who first entered the child or first applied (Brčko law on choice and change of entity citizenship čl. 6 st. 3) vs of the parent who had the child entered at the mission (Zakon o državljanstvu BiH čl. 28 st. 2 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 6 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "dijete stiče entitetsko državljanstvo roditelja ili usvojitelja koji je prvi upisao dijete ili je prvi podnio zahtjev za upis"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 28 st. 2 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "u slučaju sticanja porijeklom, državljanstvo entiteta roditelja koji je u diplomatsko-konzularnom predstavništvu Bosne i Hercegovine upisao dijete u matičnu knjigu rođenih"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 28 st. 2 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "u slučaju sticanja potpunim usvajanjem, državljanstvo entiteta u kojem ima prebivalište u Bosni i Hercegovini"
+      }
+    ],
+    "explanation": "Witness: a child is born in Vienna; the father is a citizen of the Federation, the mother of Republika Srpska, both registered in Brčko, and they do not agree. The mother applies first, at the registry in Brčko; the father then has the child entered at the embassy. By the Brčko law the child is a citizen of Republika Srpska, by the state law of the Federation. An adopted child is a second case: for a child born abroad and living in an entity the state law goes by its residence, the Brčko law by who acted first. Shape of BIH-2334 and BIH-3126. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. Doubts: (1) by descent the case needs two applications by different parents; with one, at the mission, the rules agree; (2) a child entered in one register should not be entered again, which makes the case rare; (3) nothing says outright that a person cannot hold both entity citizenships, but the state law speaks throughout of one (čl. 25, 27 to 30). Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3808",
+    "title": "Child over 14 born abroad and adopted by two adopters with different entity citizenships who agree: acquires the agreed citizenship only with its own consent (Brčko law on choice and change of entity citizenship čl. 6 st. 2) vs as the parents agreed (Zakon o državljanstvu BiH čl. 28 st. 2 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 6 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "s tim da je potreban pristanak djeteta ukoliko je dijete starije od 14 godina života"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 28 st. 2 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "steći državljanstvo entiteta kako je to dogovoreno među roditeljima"
+      }
+    ],
+    "explanation": "Witness: a couple from Brčko, one a citizen of the Federation and one of Republika Srpska, fully adopts a girl of 15 born abroad (state law čl. 8 allows it up to 18). They agree on the Federation; she refuses. The state law gives her the citizenship the parents agreed on ('dijete će … steći'); under the Brčko law she does not acquire it without her consent. Doubts: (1) the state law asks for the consent of a child over 14 in four other places (čl. 11, 12, 19, 22) and not here, which may be a choice or an omission; it may also be read as leaving the point open, and then the Brčko law only adds to it and nothing collides; (2) the state rule says 'među roditeljima', which must be read to cover adopters, as the opening words of st. 2 do; (3) the case is rare. The condition as such protects the child; the finding is only that the two texts give different answers. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3809",
+    "title": "Child who received entity citizenship by the parents' agreement: may change it only from the age of 18 (Brčko law on choice and change of entity citizenship čl. 6 st. 4) vs any citizen registered in Brčko on request (Zakon o državljanstvu BiH čl. 30 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 6 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "može promijeniti svoje entitetsko državljanstvo kada napuni 18 godina života"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/OqRXmg3Johz4nh78h77M8=",
+        "quote": "ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo."
+      }
+    ],
+    "explanation": "Witness: a boy of 16 registered in Brčko was entered as a citizen of Republika Srpska by agreement of his parents; both parents have since become citizens of the Federation and, with his consent, apply for him too. The state law lets a citizen of BiH registered in Brčko change on request and names no age; the FBiH law (čl. 28 st. 2) names none either. The Brčko law opens the change to him 'kada napuni 18 godina', and so not before. Doubts: (1) the bar is read *a contrario* from a permission; the paragraph may only recall that an adult decides alone; but then it would add nothing to čl. 4; (2) 'na svoj zahtjev' in the state law may mean a request only an adult can make; in general a minor acts through his parents; (3) the limit covers only the children of st. 2 and 3, not those whose parents share one entity citizenship, which has no visible reason. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3810",
+    "title": "Request for citizenship of the Federation filed through Brčko and not answered in time: the head of the Brčko department issues a decision that the citizenship is entered without a separate decision (Brčko law on choice and change of entity citizenship čl. 5 st. 4) vs the Federal Ministry decides on it by a decision (FBiH Zakon o državljanstvu čl. 33 tač. b, čl. 37 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon Brčko distrikta Bosne i Hercegovine o izboru i promjeni entitetskog državljanstva",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 32/09",
+        "article": "čl. 5 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva/000%2032-09%20Zakon%20Brc--ko%20distrikta%20BiH%20o%20izboru%20i%20promjeni%20entitetskog%20drz--avljanstva.pdf",
+        "quote": "šef Odjeljenja donosi rješenje kojim potvrđuje da je državljanstvo upisano u matične knjige bez posebnog rješenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 33",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "rješava i donosi rješenja za zahtjeve koji se odnose na sticanje, odnosno prestanak državljanstva Federacije i to:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 33 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "za lica iz člana 28. st. (1), (2) i (5) ovog zakona o izboru i promjeni državljanstva Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o državljanstvu Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 34/16",
+        "article": "čl. 37 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2016/zakoni/10.html",
+        "quote": "O zahtjevu iz člana 34. stav (1) ovog zakona odlučuje se u roku iz stava (1) ovog člana i primjerak rješenja u roku 15 dana dostavlja nadležnom organu Brčko Distrikta BiH"
+      }
+    ],
+    "explanation": "Witness: a resident of Brčko, a citizen of Republika Srpska, asks for the citizenship of the Federation; the Federal Ministry does not answer within 60 days, nor within the 15 days for delivery. Seven days later the head of the Brčko department has to issue a decision confirming that the citizenship is entered without a separate decision. The RS law has a rule that fits (čl. 32 st. 5: after 60 days the person is taken to meet the conditions and is entered without a decision). The FBiH law of 2016 has none: the Federal Ministry decides on every such request, and its čl. 35 refers to the Zakon o upravnom postupku, under which silence counts as a refusal that may be appealed (čl. 216 st. 3). So the person is a citizen of the Federation in the Brčko register and not by the Federation's law. Priority: two legal orders; the Brčko law must agree with the entity laws (its čl. 1 st. 3), which speaks for the FBiH law and does not settle the pair. Doubts: (1) čl. 5 st. 5 has the department tell the applicant if it finds that the citizenship was not entered, so st. 4 may only confirm an entry an entity law already allows, 'u skladu sa zakonima entiteta', and then nothing collides for the Federation; (2) the FBiH law speaks to its own ministry and does not name the Brčko register. Text: the FBiH law is 34/16, later than the Brčko law 32/09. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "found_in": "MH-2360",
+    "found_at": "2026-12-26"
+  },
+  {
     "id": "BIH-3811",
     "title": "Unequal representation of the sexes in public bodies counts as discrimination (state Zakon o ravnopravnosti spolova čl. 20 st. 3), but representation is already equal when 'one of the sexes' has at least 40 % (st. 2), and one of two sexes always has at least half",
     "kind": "dead_rule",

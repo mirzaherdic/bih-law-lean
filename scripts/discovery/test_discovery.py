@@ -1072,6 +1072,7 @@ class Answers(unittest.TestCase):
         ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 1"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
         ("fbih-kz-dijete", "čl. 203 st. 1", "čl. 210d st. 2"): "MH-1311: čl. 203 st. 4 displaces st. 1 for a child over 15; recorded against st. 4",
         ("fbih-kz-dijete-sila", "čl. 203 st. 5", "čl. 210c st. 1"): "MH-1311: čl. 210c st. 3 displaces st. 1 where there is force; recorded against st. 3",
+        ("brcko-zmo-12", "čl. 12 st. 1 tač. a", "čl. 12 st. 2"): "MH-2360: st. 2 binds an organiser who thinks more security is needed; a spontaneous assembly as a rule has none (documentation/leads/mh-2360-assembly-defamation-citizenship.md)",
         ("fbih-kz-268", "čl. 268 st. 1", "čl. 251 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
         ("fbih-kz-268", "čl. 268 st. 2", "čl. 251 st. 1"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2239",
         ("fbih-kz-268", "čl. 268 st. 2", "čl. 251 st. 2"): "MH-1312: the range from 10,000 to 50,000 KM of BIH-2239, in its explanation, not one by one",

@@ -8314,6 +8314,475 @@
       "known": []
     },
     {
+      "id": "brcko-zmo-12",
+      "title": "Brčko Zakon o mirnom okupljanju čl. 11 st. 1 and čl. 12: whether the police are notified of a peaceful assembly",
+      "module": "BihLaw.Discovery.BrckoZmo12",
+      "rules": 5,
+      "features": [
+        {
+          "field": "spontaneous",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 1 tač. a"
+        },
+        {
+          "field": "meeting",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 1 tač. b"
+        },
+        {
+          "field": "closedInterest",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 1 tač. c"
+        },
+        {
+          "field": "security",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 2"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [
+        {
+          "rule": "čl. 11 st. 1",
+          "exception": "čl. 12 st. 1 tač. a",
+          "when": {
+            "spontaneous": true
+          },
+          "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+        },
+        {
+          "rule": "čl. 11 st. 1",
+          "exception": "čl. 12 st. 1 tač. b",
+          "when": {
+            "meeting": true
+          },
+          "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+        },
+        {
+          "rule": "čl. 11 st. 1",
+          "exception": "čl. 12 st. 1 tač. c",
+          "when": {
+            "closedInterest": true
+          },
+          "reading": "Čl. 12 st. 1 lists the assemblies of which the police are not notified: exceptions to the general duty of čl. 11 st. 1."
+        },
+        {
+          "rule": "čl. 12 st. 1 tač. b",
+          "exception": "čl. 12 st. 2",
+          "when": {
+            "security": true
+          },
+          "reading": "St. 2 names st. 1 b) and c) as the rules it is an exception to."
+        },
+        {
+          "rule": "čl. 12 st. 1 tač. c",
+          "exception": "čl. 12 st. 2",
+          "when": {
+            "security": true
+          },
+          "reading": "St. 2 names st. 1 b) and c) as the rules it is an exception to."
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 11 st. 1",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty, not a condition; read by hand"
+        },
+        {
+          "article": "čl. 11 st. 3",
+          "status": "unsupported",
+          "why": "the same"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1 tač. a",
+                "čl. 12 st. 2"
+              ],
+              "witness": {
+                "assignment": 11,
+                "features": {
+                  "spontaneous": true,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "spontaneous": true,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 11 st. 1",
+                "čl. 12 st. 1 tač. c"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 12 st. 1 tač. c",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 1 tač. c",
+                "čl. 12 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": true,
+                  "closedInterest": false,
+                  "security": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 11 st. 1",
+                "čl. 12 st. 1 tač. b"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": true,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 12 st. 1 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 1 tač. b",
+                "čl. 12 st. 2"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": true,
+                  "closedInterest": false,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": true,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 11 st. 1",
+                "čl. 12 st. 1 tač. a"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "spontaneous": true,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 12 st. 1 tač. a",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 12 st. 1 tač. a",
+                "čl. 12 st. 2"
+              ],
+              "witness": {
+                "assignment": 11,
+                "features": {
+                  "spontaneous": true,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "spontaneous": true,
+                  "meeting": false,
+                  "closedInterest": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "spontaneous": false,
+                  "meeting": false,
+                  "closedInterest": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 11 st. 1",
+            "čl. 12 st. 1 tač. c"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "spontaneous": false,
+              "meeting": false,
+              "closedInterest": true,
+              "security": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 12 st. 1 tač. c",
+            "čl. 12 st. 2"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "spontaneous": false,
+              "meeting": false,
+              "closedInterest": true,
+              "security": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 11 st. 1",
+            "čl. 12 st. 1 tač. b"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "spontaneous": false,
+              "meeting": true,
+              "closedInterest": false,
+              "security": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 12 st. 1 tač. b",
+            "čl. 12 st. 2"
+          ],
+          "witness": {
+            "assignment": 5,
+            "features": {
+              "spontaneous": false,
+              "meeting": true,
+              "closedInterest": false,
+              "security": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 11 st. 1",
+            "čl. 12 st. 1 tač. a"
+          ],
+          "witness": {
+            "assignment": 8,
+            "features": {
+              "spontaneous": true,
+              "meeting": false,
+              "closedInterest": false,
+              "security": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "brcko-zus-17",
       "title": "Brčko Zakon o upravnim sporovima čl. 17 st. 2–3: the time limit for the claim that starts an administrative dispute",
       "module": "BihLaw.Discovery.BrckoZus17",
@@ -34722,6 +35191,244 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "rs-zjo-30",
+      "title": "RS Zakon o javnom okupljanju čl. 9 st. 1 and čl. 30 st. 1, 2: whether an organised gathering is reported",
+      "module": "BihLaw.Discovery.RsZjo30",
+      "rules": 3,
+      "features": [
+        {
+          "field": "expresses",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 8 st. 1"
+        },
+        {
+          "field": "interests",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 30 st. 1"
+        },
+        {
+          "field": "security",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 30 st. 2"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [
+        {
+          "rule": "čl. 30 st. 1",
+          "exception": "čl. 30 st. 2",
+          "when": {
+            "security": true
+          },
+          "reading": "St. 2 names st. 1 as the rule it is an exception to."
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 9 st. 2",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+        },
+        {
+          "article": "čl. 25 st. 2",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+        },
+        {
+          "article": "čl. 30 st. 3",
+          "status": "unsupported",
+          "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 30 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "expresses": true,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "expresses": true,
+                  "interests": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3803",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 30 st. 1",
+                "čl. 30 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 30 st. 2",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3802",
+                  "status": "candidate",
+                  "kind": "dead_rule",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 9 st. 1",
+                "čl. 30 st. 1"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "expresses": true,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "expresses": true,
+                  "interests": false,
+                  "security": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "expresses": false,
+                  "interests": true,
+                  "security": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3803",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 30 st. 1",
+            "čl. 30 st. 2"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "expresses": false,
+              "interests": true,
+              "security": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-3803",
+          "role": "found by reading and by this search (MH-2360)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
     },
     {
       "id": "rs-zlp-24",

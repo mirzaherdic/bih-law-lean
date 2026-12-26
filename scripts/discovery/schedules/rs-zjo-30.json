@@ -1,0 +1,159 @@
+{
+ "act_dir": "rs/zakon-o-javnom-okupljanju",
+ "act": "Zakon o javnom okupljanju",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 118/08",
+ "version": "118/08 (corpus/)",
+ "id": "rs-zjo-30",
+ "module": "RsZjo30",
+ "title": "RS Zakon o javnom okupljanju čl. 9 st. 1 and čl. 30 st. 1, 2: whether an organised gathering is reported",
+ "situation": {
+  "name": "Gathering",
+  "doc": "An organised gathering outside čl. 11 (not a meeting of an organisation in a closed room) and not held for income: by whether it expresses convictions or interests in public, whether its purpose is a state, religious, humanitarian, cultural, sports or other interest, and whether it calls for extraordinary security measures."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "expresses",
+   "kind": "bool",
+   "name": "the gathering is held for the public expression of convictions and interests (mirno okupljanje)",
+   "evidence": {
+    "article": "čl. 8 st. 1",
+    "quote": "koje se održava radi javnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa"
+   }
+  },
+  {
+   "field": "interests",
+   "kind": "bool",
+   "name": "the purpose is to pursue state, religious, humanitarian, cultural, sports or other interests without income (drugi javni skup)",
+   "evidence": {
+    "article": "čl. 30 st. 1",
+    "quote": "okupljanja građana čija je svrha ostvarivanje državnih, vjerskih, humanitarnih, kulturno-umjetničkih, sportskih i drugih interesa, koja nemaju za cilj ostvarivanje prihoda"
+   }
+  },
+  {
+   "field": "security",
+   "kind": "bool",
+   "name": "its character or expected number of participants calls for extraordinary security measures",
+   "evidence": {
+    "article": "čl. 30 st. 2",
+    "quote": "ako karakter ili očekivani broj učesnika javnog skupa nalaže preduzimanje vanrednih mjera obezbjeđenja"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Reporting",
+  "doc": "whether the gathering is reported to the police",
+  "values": [
+   {
+    "ctor": "reported",
+    "label": "je dužan da prijavi",
+    "spellings": [
+     "je dužan da prijavi",
+     "dužan je da podnese prijavu"
+    ]
+   },
+   {
+    "ctor": "notReported",
+    "label": "ne prijavljuju se"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 9 st. 1",
+   "norm": "rs/zakon-o-javnom-okupljanju#cl-9-1",
+   "given": [
+    [
+     "expresses",
+     true,
+     "održavanje mirnog okupljanja"
+    ]
+   ],
+   "when": [],
+   "out": "reported",
+   "evidence": "Organizator, odnosno njegov zastupnik, dužan je da podnese prijavu za održavanje mirnog okupljanja kada je to ovim zakonom određeno."
+  },
+  {
+   "cite": "čl. 30 st. 1",
+   "norm": "rs/zakon-o-javnom-okupljanju#cl-30-1",
+   "given": [
+    [
+     "interests",
+     true,
+     "čija je svrha ostvarivanje državnih, vjerskih, humanitarnih, kulturno-umjetničkih, sportskih i drugih interesa"
+    ]
+   ],
+   "when": [],
+   "unless": [
+    {
+     "field": "security",
+     "is": true,
+     "cite": "čl. 30 st. 2",
+     "words": "Izuzetno od stava 1. ovog člana",
+     "reading": "St. 2 names st. 1 as the rule it is an exception to."
+    }
+   ],
+   "out": "notReported",
+   "evidence": "Drugi javni skupovi su okupljanja građana čija je svrha ostvarivanje državnih, vjerskih, humanitarnih, kulturno-umjetničkih, sportskih i drugih interesa, koja nemaju za cilj ostvarivanje prihoda i ne prijavljuju se."
+  },
+  {
+   "cite": "čl. 30 st. 2",
+   "norm": "rs/zakon-o-javnom-okupljanju#cl-30-2",
+   "given": [
+    [
+     "interests",
+     true,
+     "druge javne skupove"
+    ],
+    [
+     "security",
+     true,
+     "karakter ili očekivani broj učesnika javnog skupa nalaže preduzimanje vanrednih mjera obezbjeđenja"
+    ]
+   ],
+   "when": [],
+   "out": "reported",
+   "evidence": "organizator je dužan da prijavi i druge javne skupove ako karakter ili očekivani broj učesnika javnog skupa nalaže preduzimanje vanrednih mjera obezbjeđenja van redovnog vršenja policijskih poslova."
+  }
+ ],
+ "readings": [
+  "A gathering can be both kinds: čl. 8 looks at what the participants do (express convictions in public), čl. 30 at the purpose. Neither excludes the other.",
+  "'Kada je to ovim zakonom određeno' in čl. 9 st. 1 is read as pointing to the exceptions of the act (čl. 11), which names čl. 9 as the rule it departs from.",
+  "Gatherings of čl. 11 (closed rooms) and events for income (čl. 23) are left out of the situation type for every rule alike."
+ ],
+ "outside": [
+  {
+   "article": "čl. 9 st. 2",
+   "quote": "podnosi se najkasnije pet dana prije početka održavanja mirnog okupljanja",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+  },
+  {
+   "article": "čl. 25 st. 2",
+   "quote": "Javna priredba prijavljuje se najkasnije sedam dana prije početka održavanja.",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+  },
+  {
+   "article": "čl. 30 st. 3",
+   "quote": "podnosi se najkasnije pet dana prije početka održavanja javnog skupa",
+   "status": "unsupported",
+   "why": "the time limit is a value of the duty to report, not a condition; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": [
+  {
+   "finding": "BIH-3803",
+   "pair": [
+    "čl. 9 st. 1",
+    "čl. 30 st. 1"
+   ],
+   "role": "found by reading and by this search (MH-2360)"
+  }
+ ],
+ "no_domain_why": "a gathering of neither kind is none that these articles speak of; events for income have their own chapter (čl. 23 to 29)"
+}

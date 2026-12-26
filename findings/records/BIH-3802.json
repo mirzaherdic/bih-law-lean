@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3802",
+  "title": "Other public gatherings in Republika Srpska whose aim is financial gain: the rules on public events apply to them (RS Zakon o javnom okupljanju čl. 30 st. 6), although these gatherings are by definition ones without the aim of income (čl. 30 st. 1)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "article": "čl. 30 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "quote": "primjenjuje se i na javne skupove iz stava 2. ovog člana ako im je cilj ostvarivanje finansijske koristi"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "quote": "koja nemaju za cilj ostvarivanje prihoda i ne prijavljuju se"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "quote": "organizator je dužan da prijavi i druge javne skupove ako karakter ili očekivani broj učesnika javnog skupa nalaže preduzimanje vanrednih mjera obezbjeđenja"
+    }
+  ],
+  "explanation": "St. 1 defines 'drugi javni skupovi' as gatherings that do not have income as their aim. St. 2 takes from them those that need extraordinary security, still 'druge javne skupove'. St. 6 applies the rules on public events to the gatherings of st. 2 'ako im je cilj ostvarivanje finansijske koristi'. A gathering cannot both lack and have that aim, so st. 6 applies to none. Effect: a paid charity concert outside a registered business, which st. 6 seems written for, is neither a public event (čl. 23 st. 1 asks for a registered activity) nor another public gathering. Doubt: the rule is dead only if 'finansijska korist' is always 'prihod'. A gain that is no income (a debt written off, costs saved, gifts to a third person) would leave it a small use; and 'izuzetno od stava 1' in st. 2 may be read as leaving the whole of st. 1, its definition too. The certify session has to settle both readings. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "found_in": "MH-2360",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako im je cilj ostvarivanje finansijske koristi",
+    "why_unsatisfiable": "the rule reaches only the gatherings of st. 2, which are 'drugi javni skupovi', and st. 1 defines those as gatherings that do not have income as their aim"
+  }
+}
