@@ -18,6 +18,15 @@
     {
       "jurisdiction": "state",
       "rank": "law",
+      "act": "Zakon o koncesijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 32/02, 56/04",
+      "article": "čl. 16 tač. e",
+      "url": "https://web.archive.org/web/20070904154235id_/http://www.koncesijebih.ba:80/home/index.php?option=com_content&task=view&id=17&Itemid=30",
+      "quote": "vođenje postupka u slučaju prekršaja iz člana 33."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
       "act": "Zakon o prekršajima",
       "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
       "article": "čl. 27 st. 2",
@@ -34,7 +43,11 @@
       "quote": "podnošenjem zahtjeva za pokretanje prekršajnog postupka nadležnom sudu."
     }
   ],
-  "explanation": "Who: the Concessions Commission of BiH, an authorised body in the sense of čl. 3 st. 1 tač. a, and the officers of a concessionaire. Witness: an officer gives a false statement to obtain approval of a transfer of shares; the Commission fines the officer 5.000 KM. The concessions law gives the Commission the whole range; under the Zakon o prekršajima an authorised body imposes a fine only by a misdemeanour order, and where a range is prescribed only its lowest amount, here 1.000 KM. For more it must ask the court (čl. 26). Both are honoured by a fine of 1.000 KM. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07), the other law (32/02) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Doubts: (1) čl. 33 st. 1 may be read as saying only that the Commission is the body that acts, by the procedure of the misdemeanour law of the day; (2) st. 6 speaks of \"pokretanje postupka u slučaju prekršaja\", which fits proceedings before a court. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
+  "explanation": "Who: the Concessions Commission of BiH, an authorised body in the sense of čl. 3 st. 1 tač. a, and the officers of a concessionaire. Witness: an officer gives a false statement to obtain approval of a transfer of shares; the Commission fines the officer 5.000 KM. The concessions law gives the Commission the whole range; under the Zakon o prekršajima an authorised body imposes a fine only by a misdemeanour order, and where a range is prescribed only its lowest amount, here 1.000 KM. For more it must ask the court (čl. 26). Both are honoured by a fine of 1.000 KM. Priority: one legal order, one rank. The Zakon o prekršajima is later (41/07), the other law (32/02) is special: later and general against earlier and special, which no rule settles (docs/method/conflicts.md, `law_vs_law`). The state law has no clause like čl. 113 st. 2 of the FBiH law that puts it above contrary laws, and no transitional rule that aligns older fines. Decided in MH-1812: čl. 33 st. 1 is read as setting a procedure, not only as naming the body that acts, because čl. 16 tač. e puts the conduct of the proceedings (\"vođenje postupka u slučaju prekršaja iz člana 33\") in the exclusive competence of the Commission, and čl. 33 st. 6, on the right to start them, names no court. This is a reading, not a clause; if the Commission acts in the forms of the misdemeanour law of the day, nothing collides (no_collision_if_names_body). The concessions law calls the Commission an independent regulatory body (čl. 5) and does not say whether it is a legal person; if it were no authorised body, only the courts could fine (čl. 9 of the Zakon o prekršajima) and the clash would be wider (conflict_if_not_authorised). Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
   "found_in": "MH-1478",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2408",
+    "theorem": "BihLaw.Findings.Bih2408.conflict"
+  }
 }

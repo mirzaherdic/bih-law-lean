@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1812 · Certify batch 3 of MH-1478: BIH-2405 to 2408 proved once (on-the-spot fines of the state veterinary and plant protection products laws, veterinary requests to the court and fines by the Concessions Commission against the misdemeanour order of the state Zakon o prekršajima). Decided: the older wording sets a procedure of its own, a reading of each law's words; the other reading is proved as a control in each module.
 - 2026-12-26 · MH-1814 · Firearms against a fleeing vessel: BIH-3208 (Unsko-sanski) added, and it and BIH-0603 (Posavski) proved once on both readings of the ban (conflict, settled_if_general_limit); both stay candidates (MH-1483), cross-check filed
 - 2026-12-26 · MH-1806 · Cross-check: BIH-2034 (foreign and stateless pupils pay in secondary school vs the Brčko Statute) and BIH-2039 (costs of adult secondary education vs the Statute) certified
 - 2026-12-26 · MH-1810 · Certify batch 1 of MH-1478: BIH-2396 to 2400 proved once (fines of the state veterinary, plant health, plant protection products, animal welfare and concessions laws against the limits of čl. 19 of the state Zakon o prekršajima). Decided: čl. 19 reaches the power to fine under an older law, an inference from čl. 1 and 8 st. 2 (docs/method/conflicts.md); the other reading is proved as a control.
