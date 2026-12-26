@@ -52,7 +52,12 @@
     }
   ],
   "explanation": "Who: an authorised organisation and its worker. Witness: an engineer who tests work equipment turns 65 with 30 years of insurance, and the two agree that the contract goes on. The Zakon o radu lets them: the contract ends at that point only 'ako se poslodavac i radnik drugačije ne dogovore'. The same facts are the conditions for an old-age pension (pension law čl. 40), and whoever has met them may not do the work of čl. 4 of the rulebook. The contract may go on, but the work it was made for may not. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) the agreement saves the contract, not a particular job: the parties can change it to other work, and the conflict is with the permission to go on under the same contract; (2) 'uvjete za prestanak radnog odnosa' alone could be read as not met where the parties agree, but the second alternative, 'odnosno uvjete za sticanje prava', is met whatever they agree; (3) Zakon o zaštiti na radu čl. 66 st. 3 and 72 st. 3 (2020, later and special) let the minister prescribe staff conditions; whether that covers taking away what another law allows is for the certify session. The pension law does not bar the work either: a pensioner may be insured again (čl. 84, 117). Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1445",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2379",
+    "theorem": "BihLaw.Findings.Bih2379.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-1787): BihLaw.Findings.Bih2379.not_genuine for 23/21, not_genuine_shorter_hours for 24/21 (no_collision for every worker). Čl. 94 of the Zakon o radu says when a contract of employment ends; 'ako se poslodavac i radnik drugačije ne dogovore' lets the parties agree that it does not end, and says nothing of the work the worker may then do. The rulebooks bar the work of čl. 4 and leave the contract standing. A contract that goes on with other work honours both (honours_both). That a contract made only for the licensed work loses its object is an effect of the bar, not leave given by čl. 94 to do that work. Control: read as leave to go on with the very same work, čl. 94 would collide (collision_if_same_work); its words do not carry that. Whether the bar treats older persons unlawfully is BIH-2380."
 }

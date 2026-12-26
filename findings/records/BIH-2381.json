@@ -30,7 +30,7 @@
       "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
       "article": "čl. 8 st. 1",
       "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
-      "quote": "Zabranjena je diskriminacija radnika kao i lica koje traži zaposlenje, s obzirom na spol, spolno opredjeljenje, bračno stanje, porodične obaveze, starost, invalidnost"
+      "quote": "Zabranjena je diskriminacija radnika kao i lica koje traži zaposlenje, s obzirom na spol, spolno opredjeljenje, bračno stanje, porodične obaveze, starost, invalidnost … zdravstveni status"
     },
     {
       "jurisdiction": "fbih",
@@ -69,8 +69,26 @@
       "quote": "Pravo na novčanu naknadu zbog fizičke onesposobljenosti stiče osiguranik čija je fizička onesposobljenost u iznosu od najmanje 30% nastala kao rezultat povrede na radu ili bolesti uzrokovane radom."
     }
   ],
-  "explanation": "Who: an authorised organisation and a professional who is able to work but has a right from pension and disability insurance. The rulebooks bar whoever meets 'uvjete za sticanje prava iz penzijsko-invalidskog osiguranja', not only the conditions for a pension. The pension law lists five such rights (čl. 4 st. 1), and three of them do not suppose that the person cannot work. Witness: a chemist whose injury at work left a physical impairment of 30 % gets a money compensation 'bez obzira da li je na taj način prouzrokovana invalidnost ili ne' (čl. 67 st. 1, 2) and works on. Under the rulebooks the chemist may not take the measurements. The Zakon o radu forbids a worse position because of disability or state of health in the conditions for employment and the choice of candidates. The other two rights lead to the same result: a worker with changed working capacity, who has a right to be moved to a suitable job (čl. 52, 53), and a widow or widower who meets the conditions for a family pension. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) 'odnosno' after 'uvjete za prestanak radnog odnosa' may mean only the rights that end employment, the old-age and disability pensions; on that narrow reading there is no conflict here, and the certify session has to settle it first; (2) čl. 11 st. 1 of the Zakon o radu ('stvarni i odlučujući uvjet') is an open term; the rulebooks test no ability to do the work. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "explanation": "Proved once in MH-1787 (BihLaw.Findings.Bih2381.conflict for 23/21, conflict_shorter_hours for 24/21), on a reading the text leaves open: that 'uvjete za sticanje prava iz penzijsko-invalidskog osiguranja' covers every right of the insurance. For it: the sentence refers to the pension rules, and the pension law says what 'prava iz penzijskog i invalidskog osiguranja' are, five of them (čl. 4 st. 1), physical impairment and changed working capacity included; the rulebooks do not say 'penzija'. Against it: 'odnosno' ties the words to 'uvjete za prestanak radnog odnosa', each half answering to one of the two fields of law named before, which points to the old-age and disability pensions only; and the wide reading also bars a widow with a family pension and a worker whose right is to be placed in another suitable job (čl. 52, 53), for which no reason is apparent. The words favour the first, the connection and the results the second; neither is excluded, so the reading is an open term. On the narrow reading nothing collides (no_collision_narrow). What would settle it: a decision of the ministry or a court applying the sentence; none is in the corpus. Who: an authorised organisation that chooses a professional for the licensed work. Witness: a chemist whose injury at work left a physical impairment of 30 % has a right to a money compensation 'bez obzira da li je na taj način prouzrokovana invalidnost ili ne' (čl. 67 st. 1, 2), is able to work and would be chosen but for the bar. The Zakon o radu forbids a worse position because of disability or state of health in the conditions for employment and the choice of candidates. A worker with changed working capacity who can do this work is in the same position; a family pension rests on no ground of health and is not claimed. Priority: the Zakon o radu is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Second open term: Zakon o radu čl. 11 st. 1 ('stvarni i odlučujući uvjet'), as in BIH-2380. The state law on discrimination is compared in MH-1789. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
   "status": "candidate",
   "found_in": "MH-1445",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2381",
+    "theorem": "BihLaw.Findings.Bih2381.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "odnosno uvjete za sticanje prava iz penzijsko-invalidskog osiguranja",
+      "article": "Pravilnik 23/21 čl. 12 st. 2, Pravilnik 24/21 čl. 9",
+      "decided_by": "the federal minister issuing or withdrawing the licence, then the court in the administrative dispute",
+      "why": "the words are those of the pension law for all five rights, but 'odnosno' ties them to the conditions for the end of employment; the conflict holds only on the wide reading"
+    },
+    {
+      "term": "stvarni i odlučujući uvjet obavljanja posla, te da je svrha koja se time želi postići opravdana",
+      "article": "Zakon o radu čl. 11 st. 1",
+      "decided_by": "the employer first, then the court in the suit of čl. 12",
+      "why": "whether the nature of the work makes the state of health decisive is a judgment; the rulebooks test no ability to do the work. The conflict holds only if the exception does not"
+    }
+  ]
 }

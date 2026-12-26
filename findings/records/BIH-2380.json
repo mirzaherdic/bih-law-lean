@@ -60,8 +60,20 @@
       "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja"
     }
   ],
-  "explanation": "Who: an authorised organisation that chooses a worker for the licensed work. Witness: two engineers with the same degree, experience and examination apply; one is 66 with 20 years of insurance, the other 50. The rulebook makes the organisation turn the first one down because of the age and the insurance that comes with it. The Zakon o radu forbids putting a job seeker in a worse position because of age ('starost') in the conditions for employment and the choice of candidates. An organisation that follows one breaks the other. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) čl. 11 st. 1 takes out of the ban a difference that is a 'stvarni i odlučujući uvjet' of the job with a justified aim: an open term. The rulebooks give no reason, and they test no ability to work, only the pension conditions; (2) the ground is age together with years of insurance, and 40 years of insurance has no age limit: for that case the discrimination would be indirect (čl. 8 st. 4); (3) čl. 94 of the same law ties the end of the contract to the same age, which shows the law does not treat every such difference as forbidden, though there the parties may agree otherwise. The pair on that agreement is a separate finding of this issue. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "explanation": "Proved once in MH-1787 (BihLaw.Findings.Bih2380.conflict for 23/21, conflict_shorter_hours for 24/21), unless age is a 'stvarni i odlučujući uvjet' of the work with a justified aim (Zakon o radu čl. 11 st. 1, open term); if it is, nothing collides (no_collision_if_requirement). Who: an authorised organisation that chooses a worker for the licensed work. Witness: an engineer of 66 with 20 years of insurance, who has the degree, experience and examination and would be chosen but for the bar. The rulebook makes the organisation turn the engineer down; at 50, with all else equal, the bar would not apply. The Zakon o radu forbids putting a job seeker in a worse position because of age ('starost') in the conditions for employment and the choice of candidates. Priority: the Zakon o radu is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Readings: (1) the refusal is due to age when the same person, younger, would not be barred. 40 years of insurance bar at any age, so that case is outside the claim (not_due_to_age_at_forty_years); it could only be indirect discrimination (čl. 8 st. 4). (2) Čl. 94 of the same law ends the contract at the same age, unless the parties agree otherwise: it is no exception to čl. 8 and no ground to refuse a job seeker, but it shows that the law does not treat every rule tied to this age as forbidden, which a court may weigh under čl. 11. (3) Zakon o zaštiti na radu čl. 66 st. 3 and 72 st. 3 let the minister lay down staff conditions; they name no age and lift no ban. The state law on discrimination is compared in MH-1789. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
   "status": "candidate",
   "found_in": "MH-1445",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2380",
+    "theorem": "BihLaw.Findings.Bih2380.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "stvarni i odlučujući uvjet obavljanja posla, te da je svrha koja se time želi postići opravdana",
+      "article": "Zakon o radu čl. 11 st. 1",
+      "decided_by": "the employer first, then the court in the suit of čl. 12",
+      "why": "whether the nature of the work makes age decisive, and whether the aim is justified, is a judgment; the rulebooks give no reason. The conflict holds only if the exception does not"
+    }
+  ]
 }

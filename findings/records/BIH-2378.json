@@ -17,11 +17,29 @@
     {
       "jurisdiction": "fbih",
       "rank": "bylaw",
+      "act": "Pravilnik o uvjetima koje moraju ispunjavati ovlaštene organizacije za obavljanje stručnih poslova iz oblasti zaštite na radu",
+      "gazette": "Službene novine Federacije BiH 23/21",
+      "article": "čl. 11 st. 5",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20uvjetima20koje20moraju20ispunjavati20ovlaC5A1tene20organizacije20za20obavljanje20struC48Dnih20poslova20iz20oblasti20zaC5A1tite20na20radu.pdf",
+      "quote": "ta lica moraju ispunjavati uvjete propisane u st. (1), (2) i (3) ovog člana, kao i opće uvjete za obavljanje stručnih poslova iz oblasti zaštite na radu iz člana 12. ovog pravilnika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
       "act": "Pravilnik o postupku skraćivanja radnog vremena na poslovima sa povećanim rizikom",
       "gazette": "Službene novine Federacije BiH 24/21",
       "article": "čl. 9",
       "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20skraC487ivanja20radnog20vremena20na20poslovima20sa20poveC487anim20rizikom.pdf",
       "quote": "Poslove iz člana 4. ovog pravilnika ne može obavljati … radnik koji je po osnovu radnog odnosa prijavljen na obavezna osiguranja u entitetu Republika Srpska."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku skraćivanja radnog vremena na poslovima sa povećanim rizikom",
+      "gazette": "Službene novine Federacije BiH 24/21",
+      "article": "čl. 8 st. 5",
+      "url": "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20skraC487ivanja20radnog20vremena20na20poslovima20sa20poveC487anim20rizikom.pdf",
+      "quote": "ta lica moraju ispunjavati uvjete propisane u st. (1), (3) i (4) ovog člana, kao i opće uvjete za izradu stručnog nalaza iz člana 9. ovog pravilnika"
     },
     {
       "jurisdiction": "state",
@@ -33,8 +51,20 @@
       "quote": "Bosna i Hercegovina i entiteti neće ometati punu slobodu kretanja, lica, roba, usluga i kapitala širom Bosne i Hercegovine."
     }
   ],
-  "explanation": "Who: the minister and the authorised organisation, for a professional who is employed in Republika Srpska. Witness: an occupational medicine specialist employed by a health institution in Republika Srpska, whom an authorised organisation wants to engage by contract with that institution (23/21 čl. 11 st. 4, 24/21 čl. 8 st. 2). Those paragraphs name no seat for the health institution, but 23/21 čl. 11 st. 5 and 24/21 čl. 8 st. 5 apply the general conditions to such persons too, so the specialist is shut out because the insurance is in the other entity. A specialist employed by a health institution in the Federation, or in Brčko, is not. A second case is a worker with one part-time job in each entity. The Constitution of BiH forbids the entities to hinder the full freedom of movement of persons and services. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts: (1) whether the bar 'hinders' free movement, or serves the supervision of full-time employment (23/21 čl. 8, 9 ask for full-time staff), is an open term; against the second reading, the rule does not bar a worker with another job in the Federation; (2) čl. I st. 4 states no exception, and no case law on it is in the corpus. The equal treatment side (čl. II st. 4) is left to the comparison with the state law on discrimination. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "explanation": "Proved once in MH-1787 (BihLaw.Findings.Bih2378.conflict for 23/21, conflict_shorter_hours for 24/21), if the bar 'hinders' the movement of persons or services (open term). Who: the federal minister, deciding on the licence of an organisation that names a professional employed in Republika Srpska. Witness: a specialist in occupational medicine has a part-time job at a health institution in each entity, and the organisation engages the specialist by contract with the institution in the Federation (23/21 čl. 11 st. 4, 24/21 čl. 8 st. 2). Persons engaged so must meet the general conditions too (23/21 čl. 11 st. 5, 24/21 čl. 8 st. 5), so the insurance in Republika Srpska alone makes the minister refuse the licence. The same holds for a specialist employed only by a health institution in Republika Srpska, if these paragraphs admit such an institution; they name no seat. A specialist with the second job in the Federation or in Brčko is not barred (not_barred_in_brcko). The Constitution of BiH forbids the entities to hinder the full freedom of movement of persons and services. Priority: the Constitution of BiH is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Readings: (1) whether the bar hinders, or can be justified by the supervision of full-time staff, is for a court; against the justification, the specialist of the witness need not be full-time staff at all, and another job in the Federation is no bar. (2) čl. I st. 4 states no exception, and no case law on it is in the corpus. The equal treatment side is left to the comparison with the state law on discrimination (MH-1789). Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
   "status": "candidate",
   "found_in": "MH-1445",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2378",
+    "theorem": "BihLaw.Findings.Bih2378.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neće ometati punu slobodu kretanja, lica, roba, usluga i kapitala",
+      "article": "Ustav BiH čl. I st. 4",
+      "decided_by": "the court reviewing the refusal, in the end the Constitutional Court of BiH",
+      "why": "the article does not say which conditions for work or a service hinder movement, nor whether a hindrance can be justified; the conflict holds only if refusing the licence for this insurance hinders"
+    }
+  ]
 }

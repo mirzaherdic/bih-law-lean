@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1787 · Certify batch of MH-1445 (FBiH rulebooks 23/21, 24/21 on authorised organisations): BIH-2377 (seat), 2378 (insurance in Republika Srpska), 2380 (age), 2381 (disability, only on the wide reading of 'odnosno') proved once, each on open terms; BIH-2379 rejected (Zakon o radu čl. 94 speaks of the contract, not the job). Cross-check: MH-2186.
 - 2026-12-26 · MH-1780 · State laws on administrative disputes and on conflict of interest searched, within themselves and with the law and the rules of procedure (čl. 32i–32z) of the High Judicial and Prosecutorial Council: 9 candidates (BIH-3156 to 3164), 3 discovery schedules; certify MH-2178, MH-2179
 - 2026-12-26 · MH-1786 · Cross-check of BIH-2022: certified (injury report due in seven days, the inspector's opinion it must contain given later), on the reading that a report without the opinion is not the report of čl. 62
 - 2026-12-26 · MH-1785 · Cross-check of BIH-2015, BIH-2016, BIH-2017, BIH-2020 (FBiH rulebooks on safety at work against the law): all four certified. Filed the ingest of the FBiH law on the federal ministries.

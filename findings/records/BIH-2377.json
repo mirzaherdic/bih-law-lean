@@ -33,8 +33,20 @@
       "quote": "Bosna i Hercegovina i entiteti neće ometati punu slobodu kretanja, lica, roba, usluga i kapitala širom Bosne i Hercegovine."
     }
   ],
-  "explanation": "Who: the federal minister, deciding on an application by a company seated in Republika Srpska or in Brčko. Witness: a company from Banja Luka with the staff, equipment and laboratory the rulebook asks for applies for the licence to test work equipment at employers in the Federation. Under čl. 6 of each rulebook the minister has to refuse for the seat alone, and čl. 7 gives no way round: a branch is considered only when the company or institution of čl. 6 has it. Without the licence the work may not be done (Zakon o zaštiti na radu čl. 64 st. 1, čl. 83 st. 2). The Constitution of BiH forbids the entities to hinder the full freedom of movement of services throughout BiH; the refusal keeps a provider of the other entity out of the market of this one. Priority: the counterpart is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Doubts for the certify session: (1) čl. 6 says 'može se izdati'; read as naming those who alone can get a licence, since otherwise the condition has no effect; (2) whether a condition on the seat 'hinders' the movement of services, or can be justified by supervision, is an open term: čl. I st. 4 states no exception, and no case law on it is in the corpus; (3) the company can found a second company in the Federation, which moves capital, not the service. The rulebooks are one rule in two acts for two licences (čl. 4 of each), so they are one finding. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
+  "explanation": "Proved once in MH-1787 (BihLaw.Findings.Bih2377.conflict for 23/21, conflict_shorter_hours for 24/21), if a refusal for the seat alone 'hinders' the movement of services (open term). Who: the federal minister, deciding on an application by a company seated in Republika Srpska or in Brčko. Witness: a company from Banja Luka with the staff, equipment and laboratory the rulebook asks for applies for the licence to test work equipment at employers in the Federation. Under čl. 6 of each rulebook the minister has to refuse for the seat alone, and čl. 7 gives no way round: a branch is considered only when the company or institution of čl. 6 has it. Without the licence the work may not be done (Zakon o zaštiti na radu čl. 64 st. 1, čl. 83 st. 2). The Constitution of BiH forbids the entities to hinder the full freedom of movement of services throughout BiH. Priority: the Constitution of BiH is of higher rank, which names the norm to apply but does not settle the pair (subordinate illegality); no clause orders them. Readings: (1) 'može se izdati' names those who alone can get a licence: the article states the 'organizacijski uvjeti za izdavanje dozvole', and a licence is withdrawn when the conditions are no longer met (23/21 čl. 21, 24/21 čl. 14). Read as a mere power that leaves other seats open, it collides with nothing (no_collision_if_enabling). (2) Whether the condition hinders, or can be justified by supervision, is for a court: čl. I st. 4 states no exception, and no case law on it is in the corpus. (3) The company can found a second company in the Federation; that moves capital, not the service, and is not counted as a way to honour both. (4) A foreign company is left out, since čl. I st. 4 speaks of movement throughout BiH. The rulebooks are one rule in two acts for two licences (čl. 4 of each), so they are one finding. Text: both rulebooks from facsimiles of the gazette pages on a site that is not the gazette's. Found in MH-1445 (documentation/leads/mh-1445-authorised-organisations-conditions.md).",
   "status": "candidate",
   "found_in": "MH-1445",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2377",
+    "theorem": "BihLaw.Findings.Bih2377.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neće ometati punu slobodu kretanja, lica, roba, usluga i kapitala",
+      "article": "Ustav BiH čl. I st. 4",
+      "decided_by": "the court reviewing the refusal, in the end the Constitutional Court of BiH",
+      "why": "the article does not say which conditions for a service hinder its movement, nor whether a hindrance can be justified; the conflict holds only if the refusal for the seat alone hinders"
+    }
+  ]
 }
