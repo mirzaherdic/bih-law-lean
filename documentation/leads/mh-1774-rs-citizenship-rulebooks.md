@@ -22,6 +22,7 @@ RL against SL is MH-1765, SE and SR against SL MH-1427, GR against SL MH-1414: n
 | BIH-3155 | RE čl. 12 st. 1 vs GR 6 st. 1 | duty_conflict, form of the guarantee (restated in MH-2175: time limit for the court action) | |
 
 MH-2174 proved BIH-3145 to 3151 once.
+MH-2396 certified BIH-3149 and BIH-3151; BIH-3150 stays a candidate (the two modules prove different collisions; state law čl. 9 st. 1 tač. e).
 
 ## Dropped pairs: evidence rulebook within itself
 

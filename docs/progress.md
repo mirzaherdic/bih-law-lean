@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2396 · Cross-check: BIH-3149 and BIH-3151 certified; BIH-3150 stays a candidate (the state law excludes the first witness, and the state rulebook asks for the same proof)
 - 2026-12-26 · MH-2395 · Cross-checks: BIH-3145, 3146, 3147 and 3148 (RS citizenship evidence rulebook 86/14 against the RS citizenship law 59/14) certified by second formalizations; the cross-check of BIH-3146 gained čl. 11 st. 2 and that of BIH-3148 the reading of tač. g that reaches expulsion rulings, both after the comparison.
 - 2026-12-26 · MH-2382 · Law on obligations against money laundering and bankruptcy law: BIH-3391 (savings book to bearer) proved once; BIH-3392 and BIH-3393 rejected (later bankruptcy law prevails; the trustee's choice does not bar rescission)
 - 2026-12-26 · MH-2391 · Cross-check of BIH-3128 to BIH-3132 (release from citizenship, RS law against the BiH law): all five certified, BIH-3131 on an open term

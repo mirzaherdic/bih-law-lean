@@ -3,7 +3,7 @@
   "title": "Foreigner who can support himself or herself from savings: proof only by employment or a constant source of income (RS evidence rulebook 86/14 čl. 6) vs reliable proof of financial resources suffices (Zakon o državljanstvu RS čl. 11 st. 1 tač. z)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "da ima obezbijeđen stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da obezbijedi pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje"
     }
   ],
-  "explanation": "A foreigner with permanent residence in Trebinje has no job and no pension but large savings in a bank. The law gives two ways to meet tač. z: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the ministry finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: a certificate of employment and pay, or proof of 'other constant sources of income'. Savings are not a source of income, so the second way cannot be proved and is left without content of its own (list_proves_constant_income_only). The RS twin of BIH-2351. Doubts: (1) 'други стални извори прихода' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 11 st. 3 leaves the evidence to the minister, which may be read as letting the rulebook narrow the proof but hardly the condition (no_collision_if_rulebook_defines_reliable). Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md); proved in MH-2174.",
+  "explanation": "A foreigner with permanent residence in Trebinje has no job and no pension but large savings in a bank. The law gives two ways to meet tač. z: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the ministry finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: a certificate of employment and pay, or proof of 'other constant sources of income'. Savings are not a source of income, so the second way cannot be proved and is left without content of its own (list_proves_constant_income_only). The RS twin of BIH-2351. Doubts: (1) 'други стални извори прихода' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 11 st. 3 leaves the evidence to the minister, which may be read as letting the rulebook narrow the proof but hardly the condition (no_collision_if_rulebook_defines_reliable). Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md); proved in MH-2174. Cross-check (MH-2396, BihLaw.Findings.Bih3149CrossCheck): a second, independent formalization proves the same collision on the same reading: two ways in tač. z joined by 'ili', a closed list in čl. 6 that proves only a constant income, the same open term ('pouzdan dokaz') taken as given, the same grounds (čl. 11, 13, 17, 28; not čl. 12 and 16), a bylaw against its law. Differences: (1) the first module has the ministry accept tač. z as met, the cross-check has the applicant lodge a document; the colliding cases are the same, savings and no listed proof; (2) the first module puts both ways of tač. z in the law's scope, the cross-check only the second, on which the collision rests; (3) both have the control that savings pass as a constant source of income; the control that čl. 6 defines 'pouzdan dokaz' is only in the first. Neither session takes these readings: the law sets savings beside the 'stalni izvor prihoda', and the second way would be left without effect.",
   "found_in": "MH-1774",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3149",
-    "theorem": "BihLaw.Findings.Bih3149.conflict"
+    "theorem": "BihLaw.Findings.Bih3149.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3149CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3149CrossCheck.conflict",
+      "issue": "MH-2396"
+    }
   },
   "open_terms": [
     {
