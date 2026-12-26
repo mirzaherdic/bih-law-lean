@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3619",
+  "title": "RS: clause of a pledge contract that lets the creditor sell or keep the pledged movable at a price fixed in advance by an expert's appraisal: void (Zakon o obligacionim odnosima čl. 973 st. 1, 2) vs valid (Zakon o stvarnim pravima čl. 147 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 973 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ništava je odredba ugovora o zalozi … kao i odredba da će u tom slučaju poverilac moći po unapred određenoj ceni prodati založenu stvar ili je zadržati za sebe."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 973 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ali, ako je u zalogu data stvar čija je cena propisana, ugovarači se mogu sporazumeti da će poverilac moći prodati založenu stvar po propisanoj ceni ili je po toj zadržati za sebe."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 147 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Ништавне су и одредбе уговора да повјерилац може по својој вољи или по унапријед одређеној цијени отуђити залог или га задржати за себе, осим ако залог има прописану цијену или ако је одређена на основу процјене вјештака."
+    }
+  ],
+  "explanation": "Who: the creditor and the pledgor of a movable, and the court that decides whether the clause is void. Witness: a loan is secured by handing over a painting; the contract says that on default the creditor may keep it at the price an expert set at the conclusion. The painting has no prescribed price. Under the Zakon o obligacionim odnosima čl. 973 st. 1 the clause is void (a price fixed in advance), and the only exception of st. 2, a prescribed price, does not apply. Under the Zakon o stvarnim pravima čl. 147 st. 4 the same clause is outside the nullity, because the price was determined by an expert's appraisal. It cannot be void and valid. Priority: both laws regulate the contract of pledge. Čl. 973 is earlier and narrower (the contract on a pledged movable, čl. 966); čl. 147 is later (2008) and general (movables, immovables and rights). The law on real rights lists the laws that end (čl. 355) and the law on obligations is not among them; čl. 344 st. 1 applies the new law 'ако посебним законом није друкчије одређено', which can be read to keep čl. 973. Doubts: (1) a court may hold that čl. 147 regulates the pledge contract anew and replaces čl. 973 (lex posterior); (2) 'осим ако' in čl. 147 st. 4 only takes the clause out of that nullity and need not validate it against another law, a reading that lets both stand and applies čl. 973; the exception would then have no use for a pledged movable, only for a mortgage or a right. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
+  "found_in": "MH-2350",
+  "found_at": "2026-12-26"
+}

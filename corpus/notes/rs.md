@@ -37,8 +37,7 @@ Acts: `rs/pravilnik-o-uslovima-za-izbor-u-naucno-nastavna-umjetnicko-nastavna-na
 - **Differs from the Federation**: the general limitation period is ten years (čl. 371), five in the Federation; a fax order is a written offer (čl. 40 st. 3); the 17/93 wording has no social property.
 - **Federal words left over**: čl. 277 st. 1 sends the rate of default interest to 'savezni zakon', čl. 690 st. 1 speaks of the 'jedinstveno jugoslovensko tržište'. Read the RS law on default interest before a finding on the rate; it is not in the corpus.
 - **Special law on defamation**: 37/01; read it with čl. 198-200.
-- **Leads for the candidate search**, not checked further: čl. 371 (ten years) equals or exceeds the special periods of čl. 376 to 379, so what čl. 379 adds; čl. 399 st. 1 caps agreed interest between natural persons at the rate on sight deposits;
-  čl. 170 st. 2 still says 'radnik' where st. 1 has 'zaposleni'; čl. 104 st. 2 hands the performance to the 'opština'. And the FBiH leads in `corpus/notes/fbih--obligations.md`.
+- **Searched in MH-2350**: the articles that differ from the FBiH text, and the law against the special laws of RS. The leads kept here before (čl. 371, 399, 170, 104) are answered in `documentation/leads/mh-2350-obligations-rs-brcko.md`.
 
 ## Zakon o poljoprivrednom zemljištu (MH-483)
 

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3615",
+  "title": "RS: mandate given so that the mandatary can satisfy its own claim: it does not end by the principal's bankruptcy (Zakon o obligacionim odnosima čl. 770) vs every mandate on assets of the estate ends when bankruptcy proceedings open (Zakon o stečaju čl. 129 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 770",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Kad je nalog dat da bi nalogoprimac mogao postići ispunjenje nekog svog potraživanja od nalogodavca, nalogodavac ne može odustati od ugovora i nalog ne prestaje ni smrću, ni stečajem nalogodavca ili nalogoprimca"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Republike Srpske 16/16",
+      "article": "čl. 129 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip",
+      "quote": "Nalog o obavljanju poslova stečajnog dužnika koji se odnosi na imovinu koja ulazi u stečajnu masu prestaje otvaranjem stečajnog postupka."
+    }
+  ],
+  "explanation": "Who: a creditor that holds a mandate from its debtor, and the debtor's bankruptcy trustee. Witness: a company owes a supplier and gives it a mandate to sell goods of the company and to keep the price up to the debt; before the sale bankruptcy proceedings are opened over the company; the goods belong to the estate. Čl. 770: the mandate goes on, and the supplier may sell. čl. 129 st. 1: the mandate has ended with the opening, and the supplier may act only until the trustee takes over, to avert damage (st. 2), or in good faith (st. 4). The mandate cannot both have ended and go on. Priority: čl. 768 of the older law already ends a mandate by bankruptcy and čl. 770 is its exception for this one kind of mandate; the bankruptcy law is later and general and repeats the rule without the exception. Čl. 770 is earlier and special. Doubts: (1) the conditions may be held to cross, since čl. 770 also covers mandates on assets outside the estate and čl. 129 all purposes; then the later law settles the pair. (2) The creditor's gain may be open to challenge or barred by the rules on equal satisfaction of creditors; that limits what it may keep, not whether the mandate exists. (3) A court may read čl. 129 as covering only mandates in the principal's interest. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
+  "found_in": "MH-2350",
+  "found_at": "2026-12-26"
+}

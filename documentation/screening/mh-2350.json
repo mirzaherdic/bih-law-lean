@@ -1,0 +1,210 @@
+{
+ "issue": "MH-2350",
+ "kind": "sweep",
+ "title": "Find candidates MH-2350: law on obligations in RS and Brčko, the articles that differ from the FBiH text, and against the special laws of each order",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-obligacionim-odnosima",
+   "fingerprint": "e6772d04fdb8d5b58dff47e067641d9d3bdd412f994d2b0f48f534d0b34ba4e6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-obligacionim-odnosima",
+   "fingerprint": "bc0414bb091570a907fe081237d70a7ba92c2d269d57b17b6bd58d3d56fbbc1f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 711 st. 3, 770, 923 st. 1 (RS and Brčko), čl. 973, 976 (RS)"
+    ],
+    "note": "The law read against the special laws of its own order that regulate the same contract: bankruptcy, real rights, companies, banks, labour, defamation (RS); bankruptcy, liquidation, ownership, companies, enforcement, banks, labour, defamation (Brčko). Of those acts only the articles that touch these contracts were read; they are not judged as a whole. RS laws on enforcement, notaries and default interest are not in the corpus. Dropped pairs, with the reason, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ],
+    "findings": [
+     "BIH-3613",
+     "BIH-3614",
+     "BIH-3615",
+     "BIH-3616",
+     "BIH-3617",
+     "BIH-3618",
+     "BIH-3619",
+     "BIH-3620"
+    ],
+    "related": [
+     "BIH-3356",
+     "BIH-3357",
+     "BIH-3358",
+     "BIH-3359",
+     "BIH-3360",
+     "BIH-3361",
+     "BIH-3362",
+     "BIH-3363",
+     "BIH-3364",
+     "BIH-3365",
+     "BIH-3366",
+     "BIH-3386",
+     "BIH-3387",
+     "BIH-3388",
+     "BIH-3389",
+     "BIH-3390",
+     "BIH-3391"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "Every article that only the RS or the Brčko text has, or whose words differ, read against the rest of the law. The leads the issue named are answered in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the articles with the words of the FBiH text (MH-2069, MH-2080, MH-2094, MH-2097)"
+    ],
+    "note": "The text of these articles is word for word the FBiH one, so the answer of those records holds; compared by script, not searched again. The candidates found there extend to RS and Brčko (BIH-3357 to RS only); no new record. Their explanations say so.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "Rules on conclusion, form, fault and damage that turn on open terms or on the contract; the one group with a finite type (limitation, čl. 371 with 372 to 379) has a general rule that yields by its own words. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the articles with the words of the FBiH text (MH-2069, MH-2080, MH-2094, MH-2097)"
+    ],
+    "note": "The text of these articles is word for word the FBiH one, so the answer of those records holds; compared by script, not searched again. The schedules of those records quote the FBiH articles; no second schedule was written for the same words.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 371 to 379, 399 st. 1, 3, 454, 455 (RS)"
+    ],
+    "note": "Periods counted from different events and an interest rate set by reference to the market: computed values, not constants on one measure. Compared by hand.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions"
+    ],
+    "note": "No amounts, counts or shares that sort cases in the articles that differ; the rest is covered by the four FBiH records.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "The conditions of each article read for parts that cannot hold together: none. Čl. 379 keeps an effect beside čl. 371 (shorter periods become ten years). Čl. 277 st. 1 and 690 st. 1 have words left over from the federation; that is no contradiction of conditions.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "Duties with a time or a document read: each can be met.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 32, 45, 155 and the other definitions the tool lists"
+    ],
+    "note": "18 definitions in the two acts, no term defined twice in one order. The one circle the tool prints (čl. 155, 'šteta' mentions itself) is the defined term as the subject of its own sentence.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-obligacionim-odnosima corpus/brcko/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "No matter that an article promises to regulate and leaves without an outcome. The case of čl. 399 st. 1, 3 between a natural and a legal person falls to freedom of contract (čl. 10). Articles missing in the corpus are a gap of the sources and were not judged.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the law against each special law"
+    ],
+    "note": "The law on obligations (1978, RS amendments to 74/04) is older than every special law compared; both provisions of each candidate govern today. The rule used: a later law settles the pair unless the ZOO rule is the narrower one.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS čl. 1, 2, 10-15, 17-22, 40, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107; Brčko čl. 143, 277, 437, 690, 1104, 1107"
+    ],
+    "note": "No quotas, shares or rules of composition on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2350-obligations-rs-brcko.md"
+    ]
+   }
+  ]
+ }
+}

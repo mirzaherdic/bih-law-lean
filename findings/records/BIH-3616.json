@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3616",
+  "title": "Brčko: insurance contract after the policyholder's bankruptcy: it continues and the insurer may rescind for three months (Zakon o obligacionim odnosima čl. 923 st. 1) vs the bankruptcy trustee alone chooses whether it is performed (Zakon o stečaju čl. 124 st. 1, 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+      "article": "čl. 923 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "osiguranje se nastavlja, ali svaka strana ima pravo da raskine ugovor o osiguranju u roku od tri meseca od otvaranja stečaja"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 124 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Stečajni upravnik može, ako stečajni dužnik ili njegov saugovarač u vrijeme otvaranja stečajnog postupka nisu ispunili ili nisu u potpunosti ispunili dvostrano obavezujući ugovor, umjesto stečajnog dužnika da ispuni ugovor i da zahtijeva ispunjenje od druge strane."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 124 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako stečajni upravnik u roku iz stava 2 ovog člana ne dostavi izjavu, ne može zahtijevati ispunjenje ugovora."
+    }
+  ],
+  "explanation": "The Brčko counterpart of BIH-3392 (FBiH), with the bankruptcy law of this order. Who: an insurer and the bankruptcy trustee of the policyholder. Witness 1: a company with a running property insurance, premium paid in part, goes bankrupt; the trustee chooses performance, pays the rest and demands cover; two months after the opening the insurer rescinds. The insurance rule gives the insurer that right ('svaka strana'); the bankruptcy law lets the trustee demand performance from the other side, who has no choice of its own. The insurer cannot both be free of the contract and be bound to perform it. Witness 2: the insurer calls on the trustee, who does not answer in the 15 days of st. 2. The trustee may no longer demand performance (st. 3), yet the insurance 'continues' until somebody rescinds. Priority: čl. 923 is earlier and special (one contract); the bankruptcy law is later and general, and has its own exceptions for some contracts (lease, work, mandate), none for insurance. čl. 136 st. 1 forbids contract terms that exclude čl. 124 to 135 and says nothing about another law. Doubts: a court may hold that čl. 923 is lex specialis and survives, which settles both witnesses, or that the right to rescind is a term of the contract the trustee chose to perform. A fully paid contract is not a case of čl. 124 and is outside the finding. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md); the finding rests on it. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
+  "found_in": "MH-2350",
+  "found_at": "2026-12-26"
+}

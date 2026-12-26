@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3620",
+  "title": "RS: pledging the pledged movable on to a third person without the pledgor's leave: no right (Zakon o obligacionim odnosima čl. 976 st. 1) vs allowed within the creditor's own right (Zakon o stvarnim pravima čl. 153 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 976 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Zalogoprimac nema pravo da upotrebljava založenu stvar, ili da je preda drugome na upotrebu, ili u zalogu podzaloga, osim ako mu to dozvoli zalogodavac."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 153 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Заложни повјерилац може заложену покретну ствар коју држи даље заложити у границама свог права, на правном основу и на начин одређен за оснивање добровољног заложног права (подзаложно право)."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 153 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "У случају постојања противљења, заложног дужника или залогодавца за давање залога у подзалог, заложни ће повјерилац одговарати и за случајну пропаст и оштећења залога до којих иначе не би дошло."
+    }
+  ],
+  "explanation": "Who: a creditor that holds a movable in pledge. Witness: the pledgor has said nothing about a sub-pledge; the creditor hands the machine to its own bank as a pledge, within its claim. The Zakon o obligacionim odnosima čl. 976 st. 1 denies the right without the pledgor's leave, and under čl. 978 the pledgor may have the thing taken from a creditor who acts with it against the contract and the law. The Zakon o stvarnim pravima čl. 153 st. 1 gives the right without asking for leave; under st. 4 even an objection leads only to stricter liability. The act is forbidden and allowed in the same case. Priority: čl. 976 is earlier and narrower (a pledge that rests on the contract of pledge, čl. 966); čl. 153 is later (2008) and covers a pledged movable whatever the pledge rests on. The law on obligations is not among those that end (čl. 355), and čl. 344 st. 1 yields to a special law. Doubts: (1) the difference in width is small, and a court may treat the two as rules of equal scope; then the later law settles the pair; (2) čl. 344 st. 1 may be read to keep čl. 976 as the special law, which settles it the other way. The rule on use of the thing (čl. 976 st. 1 / 159 st. 2) is not in the finding: both ask for the pledgor's leave. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
+  "found_in": "MH-2350",
+  "found_at": "2026-12-26"
+}

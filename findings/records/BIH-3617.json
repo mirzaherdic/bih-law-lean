@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3617",
+  "title": "Brčko: licensee's bankruptcy: the licensor may rescind the licence contract (Zakon o obligacionim odnosima čl. 711 st. 3) vs the bankruptcy trustee may choose performance and demand it from the other side (Zakon o stečaju čl. 124 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89",
+      "article": "čl. 711 st. 3",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "U slučaju stečaja ili redovne likvidacije sticaoca licence davalac licence može raskinuti ugovor."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 124 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Stečajni upravnik može, ako stečajni dužnik ili njegov saugovarač u vrijeme otvaranja stečajnog postupka nisu ispunili ili nisu u potpunosti ispunili dvostrano obavezujući ugovor, umjesto stečajnog dužnika da ispuni ugovor i da zahtijeva ispunjenje od druge strane."
+    }
+  ],
+  "explanation": "Who: the licensor and the bankruptcy trustee of the licensee. Witness: a producer uses a patent under a licence with a yearly fee; three years of the term are left when bankruptcy proceedings are opened over it; the trustee continues production, declares that the contract will be performed and demands the further use of the patent; the licensor rescinds because of the bankruptcy. Čl. 711 st. 3 allows that without any other ground; čl. 124 st. 1 gives the choice to the trustee and binds the other side to perform. The licensor cannot be both free and bound. Priority: čl. 711 st. 3 is earlier and special (one contract, bankruptcy as its own case); the bankruptcy law is later and general, regulates the effect of bankruptcy on contracts as a whole and has exceptions for some contracts, none for a licence. čl. 136 st. 1 forbids contract terms that exclude čl. 124 to 135, which shows how firm the choice is meant to be, but it does not speak of another law. Doubts: a court may hold that čl. 711 st. 3 is lex specialis and survives; it may read 'može raskinuti' as open only while the trustee has not chosen. A licence that both sides have fully performed (a single fee, paid) is not a case of čl. 124. The case of regular liquidation is outside the finding. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md); the finding rests on it. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
+  "found_in": "MH-2350",
+  "found_at": "2026-12-26"
+}

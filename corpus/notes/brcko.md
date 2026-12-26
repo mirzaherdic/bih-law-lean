@@ -29,6 +29,7 @@ Acts: `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine`, `brck
   čl. 371 (general limitation) has ten years there, five in the SFRJ text.
 - **Norms**: those of the FBiH ingest where the words are the same, so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too; written for the District: čl. 143, 277, 437, 690, 1104, 1107.
 - **Differs from the entities**: čl. 437 and 438 have the SFRJ words (no 29/03, no 39/03); čl. 40 has no st. 3.
+- **Searched in MH-2350**: the articles that differ, and the law against the special laws of the District (`documentation/leads/mh-2350-obligations-rs-brcko.md`).
 
 ## Zakon o prekršajima Brčko distrikta BiH (MH-98)
 
