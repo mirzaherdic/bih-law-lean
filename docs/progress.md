@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1810 · Certify batch 1 of MH-1478: BIH-2396 to 2400 proved once (fines of the state veterinary, plant health, plant protection products, animal welfare and concessions laws against the limits of čl. 19 of the state Zakon o prekršajima). Decided: čl. 19 reaches the power to fine under an older law, an inference from čl. 1 and 8 st. 2 (docs/method/conflicts.md); the other reading is proved as a control.
 - 2026-12-26 · MH-1807 · Cross-check: BIH-2044 and BIH-2045 certified (technical inspection due within 15 days in Kanton Sarajevo, 30 in Županija Posavska, against no inspection before the geodetic survey under the federal survey law)
 - 2026-12-26 · MH-1789 · FBiH rulebooks on authorised organisations and the FBiH labour law searched against the state law on discrimination: 2 candidates (BIH-3165, ban on women working underground; BIH-3183, half-time work for fathers); the state law noted as second counterpart of BIH-2377, 2378, 2380, 2381, not yet proved
 - 2026-12-26 · MH-2180 · FBiH rulebook on the basic medical documentation (61/18, 72/22) ingested: 10 articles and Prilog 1 (22 documents), 55 norms; gazette p. 48 of 72/22 not found, its three items taken from p. 50 and the Croatian text; candidate search filed

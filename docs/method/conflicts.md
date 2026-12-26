@@ -99,7 +99,9 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
 - **A state law earlier than the limit**: a candidate (`law_vs_law`): later general law against earlier special law. **A later one**: settled, special and later.
 - **Date each limit**: the lowest fines of čl. 19 st. 2 (500 KM for a legal person, before 200) and čl. 15d are from 36/14 (20. 5. 2014); čl. 19 st. 3 to 6, 20 and 22 from 41/07.
 - **A bylaw outside the limits**: a candidate (`law_vs_bylaw`).
-- Whether čl. 19, worded for the legislator, reaches the power to fine without such a clause is open (BIH-2396 to 2400).
+- **Čl. 19 is worded for whoever lays a fine down ('može se propisati') but reaches the power to fine under an older law** (MH-1810, BIH-2396 to 2400): čl. 1 speaks to those who decide on misdemeanours;
+  čl. 8 st. 2 treats Poglavlje II, where čl. 19 stands, as the court's general substantive law; and since no law binds later laws, st. 3 would otherwise limit no law. This is an inference, weaker than
+  for the FBiH law: say so in `explanation` and prove the other reading as a control (`no_conflict_if_legislator_only`; the limits of čl. 19 are in `BihLaw/Findings/Bih2396.lean`, not to be opened in the cross-check of BIH-2396 to 2400).
 
 ## The milder later law and misdemeanours
 
