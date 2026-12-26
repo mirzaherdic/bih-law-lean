@@ -4,7 +4,8 @@
   python3 scripts/corpus/state_citizenship.py [--offline] [--only SLUG]
 
 - Zakon o državljanstvu Bosne i Hercegovine: the official consolidated text ('Službeni prečišćeni tekst') of 22/16;
-- Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine: 7/14;
+- Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine: 7/14, with the form of the guarantee
+  (state_citizenship_annex.py, MH-2175);
 - Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva … (evidence): 7/14 (MH-1415);
 - Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva … (records): 7/14 (MH-1415);
 - Pravilnik o postupku prijema u državljanstvo … lica koja se smatraju od naročite koristi … (special benefit): 67/09 (MH-1415);
@@ -28,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_act  # noqa: E402
 import pdf_text  # noqa: E402
 import state_identity_bylaws as pages  # noqa: E402
+from state_citizenship_annex import ANNEXES  # noqa: E402
 from state_citizenship_notes import NOTES  # noqa: E402
 
 LAW = "zakon-o-drzavljanstvu-bosne-i-hercegovine"
@@ -143,6 +145,7 @@ def build(slug: str, offline: bool) -> list[str]:
     articles = split(lines, act["sections"])
     if [a["article"] for a in articles] != [f"čl. {n}" for n in range(1, act["articles"] + 1)]:
         problems.append(f"{slug}: unexpected articles {[a['article'] for a in articles]}")
+    articles += ANNEXES.get(slug, [])
     meta_file = folder / "meta.json"
     old = json.loads(meta_file.read_text(encoding="utf8")) if meta_file.exists() else {}
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

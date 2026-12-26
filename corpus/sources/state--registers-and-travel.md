@@ -148,7 +148,7 @@ every line was found in the free PDF of the whole issue.
 |---|---|---|
 | Zakon o državljanstvu Bosne i Hercegovine (službeni prečišćeni tekst) | 22/16 (`OqRXmg3Johz4nh78h77M8=`) | **Ingested** (50 articles, 160 norms): the Parliamentary Assembly's official consolidated text of 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13 |
 | Zakon o izmjenama i dopunama Zakona o državljanstvu BiH | 87/13 (`Eff8kNOnD6g=`) | Read to match the old and the new article numbers; not ingested, in the consolidated text |
-| Pravilnik o izdavanju garancije u postupku sticanja državljanstva BiH | 7/14 (`OWxnIBCX1CU=`) | **Ingested** (7 articles, 27 norms); the form in the annex is not on the act page |
+| Pravilnik o izdavanju garancije u postupku sticanja državljanstva BiH | 7/14 (`OWxnIBCX1CU=`) | **Ingested** (7 articles, 27 norms); the form in the annex is not on the act page; added as `Prilog` with 6 norms from the pictures in the PDF of the issue (MH-2175) |
 | Pravilnik o preciziranju dokaza o ispunjavanju uvjeta za sticanje državljanstva BiH naturalizacijom i olakšanom naturalizacijom | 7/14 (`KZPVK4yUqBE=`) | Ingested in MH-1415 (below) |
 | Pravilnik o vođenju evidencija o sticanju i prestanku državljanstva BiH | 7/14 (`6EqXm2zVpMA=`) | Ingested in MH-1415 (below) |
 | Pravilnik o postupku prijema u državljanstvo BiH lica koja se smatraju od naročite koristi za BiH | 67/09 (earlier 38/06) | Ingested in MH-1415 (below); 2009 act lists carry no text |

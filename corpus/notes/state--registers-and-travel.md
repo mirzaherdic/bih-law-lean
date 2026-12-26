@@ -138,6 +138,7 @@ Acts: `state/zakon-o-drzavljanstvu-bosne-i-hercegovine`, `state/pravilnik-o-izda
 - **Article numbers.** The law is the official consolidated text of 22/16, which renumbers it. Earlier acts (the guarantee rulebook 7/14, 87/13) cite
   the old numbers: 11a = 12, 12 = 13, 12a = 14, 13 = 15, 14 = 16, 30 = 31, 31 = 32, 33 = 34, 33a–33c = 35–37, 35 = 39, 38 = 42, 43a = 48, 43b = 49 (old =
   new); points '1.', '2.' became 'a)', 'b)'. čl. 1–11 and 19–24 keep their numbers. The rulebook's `refs` name the new ones.
+- **The form of the guarantee** is the entry `Prilog` of the rulebook, transcribed from pictures (MH-2175); norms `#prilog` to `#prilog.6`. It gives two months for the administrative dispute (BIH-3155).
 - **A number the consolidation left behind.** čl. 9 st. 1 tač. f and čl. 10 tač. b name the bilateral agreement 'iz člana 14.'; it is in čl. 16.
 - **Lists.** čl. 28 st. 2 tač. b has items '1)', '2)' and dashes: three norms on tač. b, the item named in `conditions`. čl. 35 st. 1 tač. a and b
   name their items in the action.

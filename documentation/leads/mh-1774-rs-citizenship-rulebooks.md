@@ -3,7 +3,7 @@
 Read whole: the evidence rulebook ("RE", with Prilog 1), the records rulebook ("RR"), the RS citizenship law 59/14 ("RL"), the state law 22/16 ("SL"), the state rulebooks 7/14 on the
 guarantee ("GR"), evidence ("SE") and records ("SR"). By provision: RS ZUP čl. 2 to 4, 124, 125, 156; RS law on tax procedure 78/20 čl. 4, 12; RS law on adult education čl. 13 (search).
 RL against SL is MH-1765, SE and SR against SL MH-1427, GR against SL MH-1414: not repeated. FBiH acts are not compared (separate legal orders).
-**Not in the corpus:** the RS law on administrative disputes, the annex of GR (the state form of the guarantee).
+**Not in the corpus then:** the RS law on administrative disputes, the annex of GR (the state form of the guarantee). Both are now; see the end.
 
 ## Candidates added (11)
 
@@ -19,7 +19,7 @@ RL against SL is MH-1765, SE and SR against SL MH-1427, GR against SL MH-1414: n
 | BIH-3152 | RE čl. 3 st. 1 tač. 1 vs SE 3 a | permission_conflict, language certificate of a faculty | |
 | BIH-3153 | RE čl. 6 vs SE 6 | permission_conflict, fixed-term employment | |
 | BIH-3154 | RE čl. 5 vs RS ZUP 124 st. 3 | duty_conflict, who obtains proof of taxes | BIH-2354, 1845 |
-| BIH-3155 | RE čl. 12 st. 1 vs GR 6 st. 1 | duty_conflict, form of the guarantee | |
+| BIH-3155 | RE čl. 12 st. 1 vs GR 6 st. 1 | duty_conflict, form of the guarantee (restated in MH-2175: time limit for the court action) | |
 
 ## Dropped pairs: evidence rulebook within itself
 
@@ -70,3 +70,9 @@ RL against SL is MH-1765, SE and SR against SL MH-1427, GR against SL MH-1414: n
 
 - `definitions.py` on RE, RR, RL: one definition (RL čl. 37 st. 1), no circle, no term defined twice.
 - `triage.py` on RE and RR: one group, RE čl. 7 (eight years, three years), not eligible: one provision, nothing in the act to compare on a grid.
+
+## Proved once: MH-2175
+
+BIH-3152 to 3155 are proved once. The state form of the guarantee (GR, entry `Prilog`) is now in the corpus. It has no line for the number and date of the consent, so
+the difference BIH-3155 first claimed is none. The forms differ in the time limit for the administrative dispute: two months in GR, 30 days in RE Prilog 1 and
+the RS law on administrative disputes (čl. 15 st. 2). The row 'RE Prilog 1 … vs RL čl. 32 st. 2' above is thereby settled: 30 days and the district court (čl. 5, 15 st. 2) agree.

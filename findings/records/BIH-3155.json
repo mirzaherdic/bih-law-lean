@@ -1,6 +1,6 @@
 {
   "id": "BIH-3155",
-  "title": "Form of the guarantee of citizenship: the form of the state rulebook, with the number and date of the Ministry's consent (state guarantee rulebook 7/14 čl. 6 st. 1) vs the form in the annex of the RS rulebook, whose content leaves them out (RS evidence rulebook 86/14 čl. 12 st. 1)",
+  "title": "Guarantee of citizenship issued by the RS ministry: the form tells the foreigner to sue within two months (state guarantee rulebook 7/14 čl. 6 st. 1 with its annex) vs within 30 days (form of the RS evidence rulebook 86/14 čl. 12 st. 1 with Prilog 1; RS procedure law čl. 198 st. 3 with the RS law on administrative disputes čl. 15 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -16,6 +16,15 @@
       "quote": "Гаранција се издаје на обрасцу формата А4, димензија 210 мм · 290 мм, који се налази у Прилогу 1. овог правилника, који чини његов саставни дио"
     },
     {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о начину прибављања доказа у поступку за стицање држављанства Републике Српске прирођењем и олакшаним прирођењем",
+      "gazette": "Službeni glasnik Republike Srpske 86/14",
+      "article": "Prilog 1",
+      "url": "https://web.archive.org/web/20260106202823id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/muls/PAO/PublishingImages/Pages/Splash/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83%20%D0%BF%D1%80%D0%B8%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0%20%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%20%D1%83%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D0%B7%D0%B0%20%D1%81%D1%82%D0%B8%D1%86%D0%B0%D1%9A%D0%B5%20%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D1%99%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5%20%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D1%92%D0%B5%D1%9A%D0%B5%D0%BC%20%D0%B8%20%D0%BE%D0%BB%D0%B0%D0%BA%D1%88%D0%B0%D0%BD%D0%B8%D0%BC%20%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D1%92%D0%B5%D1%9A%D0%B5%D0%BC.pdf",
+      "quote": "Против ове гаранције није дозвољена жалба, али се може тужбом покренути управни спор пред надлежним окружним судом ___ (назив суда) у року од 30 дана од дана уручења."
+    },
+    {
       "jurisdiction": "state",
       "rank": "bylaw",
       "act": "Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine",
@@ -29,12 +38,34 @@
       "rank": "bylaw",
       "act": "Pravilnik o izdavanju garancije u postupku sticanja državljanstva Bosne i Hercegovine",
       "gazette": "Službeni glasnik BiH 7/14",
-      "article": "čl. 6 st. 1 tač. c",
-      "url": "https://www.sluzbenilist.ba/page/akt/OWxnIBCX1CU=",
-      "quote": "broj akta i datum davanja saglasnosti Ministarstva;"
+      "article": "Prilog",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=7&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+      "quote": "Protiv ove odluke nije dozvoljena žalba, ali se ista može osporavati u upravnom sporu podnošenjem tužbe kod suda ___ (naziv suda) u roku od dva mjeseca od dana uručenja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 198 st. 3",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Кад се против решења може покренути управни спор, у упутству се наводи ком се суду тужба подноси, у ком року"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+      "quote": "Tužba se podnosi u roku od 30 dana od dana dostavljanja upravnog akta stranci koja podnosi tužbu."
     }
   ],
-  "explanation": "The RS ministry issues a guarantee to a foreigner in Banja Luka. It is one of the two bodies the state rulebook names as issuing guarantees (čl. 2 st. 1), so both rulebooks govern the document. The state rulebook leaves the content to the Ministry of Civil Affairs, prints a form and lists its elements, among them the number and date of the act of consent. The RS rulebook prints a form of its own, and neither its list of six elements nor its Annex 1 has a place for them. The guarantee must be on the one form and on the other. Doubts: (1) the state form is not in the corpus (the act page leaves the annex out), so the two may agree but for the name of the entity; the list of čl. 6 st. 1 shows one difference; (2) the consent, with its number and date, is written on the guarantee itself, below its operative part or at its end (state rulebook čl. 6 st. 2), so that in practice the document holds them, and the RS list may be read as naming only what the RS ministry writes. Text: the RS rulebook is read from the gazette pages of 86/14 as the ministry posted them, the state rulebook from the act page of the gazette; no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md).",
+  "explanation": "Formalized and proved in MH-2175 (BihLaw.Findings.Bih3155.conflict : GenuineConflict). The RS ministry issues a guarantee to a foreigner in Banja Luka. It is one of the two bodies the state rulebook names as issuing guarantees (čl. 2 st. 1), so both rulebooks govern the document. Each prints a form that is part of it. The instruction on the remedy in the state form gives two months for the court action, the one in the RS form 30 days; one document cannot say both. The RS form agrees with the laws of Republika Srpska: the instruction must state the time limit, and it is 30 days; against them the state form collides too (conflict_with_law). What the candidate first claimed is no conflict: it rested on the number and date of the Ministry of Civil Affairs' consent, which čl. 6 st. 1 tač. c of the state rulebook lists and the RS list leaves out. The state form, not in the corpus then and transcribed in MH-2175, has no line for them either: the Ministry writes its consent, with number and date, on the finished guarantee (čl. 6 st. 2), and the RS form does not stand in the way (consent_compatible). Decisions on the doubts: (1) the period in the state form could be a pattern to be replaced by the period of the law that governs the action; then nothing collides (no_collision_if_period_is_to_be_adapted). It is not read so: the form leaves blank what is to be filled in, the court among it, and prints the period. (2) The forms differ in other wording too (the rulebook they name, the title); that is not claimed. (3) A party who follows a wrong instruction suffers no harm from it (RS procedure law čl. 198 st. 4), so the defect is one of the forms. Two bylaws of different legal orders, neither giving way in its text, so nothing settles the pair; state law čl. 1 st. 2, which asks entity laws to agree with it, does not name bylaws. Text: the state form is printed in the gazette as pictures and was transcribed by reading; the three language editions agree on the period. Text: the RS rulebook is read from the gazette pages of 86/14 as the ministry posted them, the state rulebook from the act page of the gazette; no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md).",
   "found_in": "MH-1774",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3155",
+    "theorem": "BihLaw.Findings.Bih3155.conflict"
+  }
 }

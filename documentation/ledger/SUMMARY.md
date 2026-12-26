@@ -12,15 +12,15 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 20 | 32 | 183 | 296 | 0 | 0 | 0 | 395 | 531 |
-| finite_case | 15 | 32 | 227 | 226 | 11 | 99 | 294 | 22 | 500 |
-| threshold_grid | 28 | 32 | 242 | 225 | 42 | 154 | 196 | 7 | 527 |
-| dead_rule | 21 | 32 | 119 | 297 | 0 | 0 | 11 | 446 | 469 |
-| impossible_duty | 21 | 32 | 119 | 306 | 0 | 0 | 12 | 436 | 478 |
-| definition_defect | 17 | 0 | 150 | 77 | 0 | 0 | 124 | 558 | 244 |
-| gap | 21 | 32 | 122 | 397 | 0 | 0 | 12 | 342 | 572 |
-| temporal_scope | 20 | 32 | 117 | 436 | 3 | 0 | 35 | 283 | 605 |
-| joint_compliance | 13 | 32 | 243 | 125 | 0 | 35 | 477 | 1 | 413 |
+| semantic | 21 | 32 | 183 | 296 | 0 | 0 | 0 | 394 | 532 |
+| finite_case | 16 | 32 | 227 | 226 | 11 | 99 | 293 | 22 | 501 |
+| threshold_grid | 29 | 32 | 242 | 225 | 42 | 154 | 195 | 7 | 528 |
+| dead_rule | 22 | 32 | 119 | 297 | 0 | 0 | 11 | 445 | 470 |
+| impossible_duty | 22 | 32 | 119 | 306 | 0 | 0 | 12 | 435 | 479 |
+| definition_defect | 18 | 0 | 150 | 77 | 0 | 0 | 124 | 557 | 245 |
+| gap | 22 | 32 | 122 | 397 | 0 | 0 | 12 | 341 | 573 |
+| temporal_scope | 21 | 32 | 117 | 435 | 3 | 0 | 35 | 283 | 605 |
+| joint_compliance | 14 | 32 | 243 | 125 | 0 | 35 | 476 | 1 | 414 |
 | amendment_regression | 4 | 0 | 321 | 3 | 0 | 124 | 442 | 32 | 328 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 75 | 79 | 0 | 8 | 26 | 40 | 186 |
-| other | 67 | 160 | 1076 | 916 | 18 | 185 | 932 | 1496 | 2219 |
+| other | 76 | 160 | 1076 | 915 | 18 | 185 | 929 | 1491 | 2227 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
@@ -60,7 +60,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | canton-zenicko-dobojski | 3 | 0 | 45 | 41 | 7 | 16 | 42 | 106 | 89 |
 | fbih | 67 | 72 | 471 | 565 | 12 | 92 | 386 | 655 | 1175 |
 | rs | 9 | 40 | 522 | 479 | 0 | 46 | 125 | 139 | 1050 |
-| state | 47 | 56 | 313 | 533 | 2 | 90 | 434 | 665 | 949 |
+| state | 56 | 56 | 313 | 532 | 2 | 90 | 431 | 660 | 957 |
 
 ## Acts with recorded analysis
 
@@ -718,7 +718,7 @@ Acts: 926 (894 with extracted norms). Techniques: 10. Pairs: 9260.
 | `state/pravilnik-o-formi-garancije-za-ozbiljnost-ponude-i-izvrsenje-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-internom-premjestaju-i-rasporedjivanju-zaposlenika-u-institucijama-bosne-i-hercegovine` | partial | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/pravilnik-o-izdavanju-diplomatskih-pasosa` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `state/pravilnik-o-izdavanju-garancije-u-postupku-sticanja-drzavljanstva-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `state/pravilnik-o-izdavanju-sluzbenih-pasosa-i-viza` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-izgledu-i-sadrzaju-obrasca-zahtjeva-za-izdavanje-putne-isprave` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-izgledu-i-sadrzaju-putnog-lista` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
