@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00343",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu",
+  "article": "čl. 73",
+  "quote": "(član 53 stav 3)",
+  "target": "čl. 53 st. 3",
+  "target_act": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu",
+  "target_article": "čl. 53",
+  "target_paragraph": 3,
+  "evidence": "brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu čl. 53 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOSigurnostiIZastitiZdravljaRadnikaNaRadu.lint_00343",
+  "found_in": "MH-2325"
+ }
+]

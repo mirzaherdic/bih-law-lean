@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2325 · RS and Brčko laws on strike, safety at work and (RS) peaceful settlement of labour disputes ingested whole: 5 acts, 253 articles, 1,039 norms; core gap employment
 - 2026-12-26 · MH-1957 · Cross-check of four penalty-range conflicts in the FBiH Krivični zakon (sexual offences against children): BIH-2220 to 2223 certified
 - 2026-12-26 · MH-1955 · Cross-check of four FBiH criminal law findings: BIH-2224 (narrowed to one's own child), BIH-2225 and BIH-2226 certified; BIH-2227 stays a candidate (čl. 219 st. 3 may reach only unintended injuries)
 - 2026-12-26 · MH-1958 · Cross-checked BIH-2228, BIH-2229, BIH-2230 and BIH-2236 (FBiH Krivični zakon, penalty ranges): all four certified; BIH-2236 on the pair with čl. 179 st. 2. Corrected the first module of BIH-2229 (user of the child's services needs no earnings of their own).

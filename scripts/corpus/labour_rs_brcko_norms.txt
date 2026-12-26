@@ -1,0 +1,298 @@
+# Norms of the RS (111/08, 23/20) and Brčko (3/06) laws on strike and the RS law on peaceful settlement of labour disputes (91/16),
+# written by hand after reading each article (MH-2325). cite | modality | addressee | action | conditions | values | quote | further
+# refs; codes and '$' lines: labour_rs_brcko_norms.py.
+@ rs/zakon-o-strajku
+1.1 | d | LAW | regulates the procedure of an organised stoppage of work in which workers can protect their professional, economic and social rights and interests
+1.2 | d | strike (štrajk) | is an organised stoppage of work that can be organised in a company, an institution and at another legal person or an entrepreneur (the employer)
+1.3 | p | W; TU | organise a strike in an area, field or branch, or as a general strike for the territory of Republika Srpska | the text names no actor
+1.4 | p | W; TU | organise a strike as a warning strike | it lasts at most one hour; the text names no actor | hours_max=1
+2.1 | p | W | decide freely on taking part in a strike
+2.2 | x | E | prevent workers from organising a strike and taking part in it, or use threats and coercion to end a strike | | | Poslodavac ne može...radi završetka štrajka
+2.2 | x | E | enable higher pay or other more favourable working conditions for workers who do not take part in the strike, on the ground of their not taking part | | | kao i da po osnovu
+3 | d | right to strike in branches or activities of general interest | can be exercised under the special conditions laid down by this Law | | | | čl. 11; čl. 12; čl. 13
+4.1 | c | competent body of the representative trade union; more than half of the employees of the employer | take the decision to start a strike or warning strike at an employer
+4.2 | p | competent body of another trade union | take the decision to start a strike or warning strike at an employer | more than half of the employees of that employer support it
+4.3 | c | competent body of the trade union representative in that area, field or branch | take the decision to start a strike or warning strike in an area, field or branch
+4.4 | c | competent body of the trade union representative at the level of Republika Srpska | take the decision to start a general strike or warning strike
+*5.1 | o | body taking the strike decision (čl. 4) | determine in the decision to start a strike: the workers' demands (a), the time the strike begins (b), the place where it is held (v), the way it is conducted (g) and the composition of the strike committee that represents the workers' interests and conducts the strike in their name (d) | | | Odlukom o stupanju u štrajk utvrđuju se | čl. 4
+5.2 | x | participants in the strike | gather outside the employer's working environment | the strike takes the form of a gathering of workers
+6.1 | o | SC | announce the strike to the employer by delivering the written decision to start it, at the latest seven days before the day set for its beginning | this Law sets no other time limit | deadline_days_min=7 | Štrajkački odbor dužan je...za početak štrajka
+6.1 | o | SC | announce a warning strike to the employer at the latest 24 hours before it begins | this Law sets no other time limit | deadline_hours_min=24 | odnosno 24 časa prije
+6.2 | o | SC | deliver the decision to start a strike in an area, field or branch to the representative employers' association in that area, field or branch | the text names no actor (passive) | | Odluka o stupanju u štrajk u području...u tom području, oblasti ili grani
+*6.2 | o | SC | deliver the decision to start the strike to the Government of Republika Srpska where it is organised in areas, fields or branches within the areas of public administration and defence, compulsory social insurance (O, a), education (R, b) and health care and social work (Q, v) of the classification of activities | the text names no actor (passive) | | odnosno Vladi Republike Srpske
+6.3 | o | SC | deliver the decision to start a general strike to the employers' association representative at the level of Republika Srpska and to the Government of Republika Srpska | the text names no actor (passive)
+7.1 | o | SC; E; negotiating body named by the employer | try to resolve the dispute by agreement from the day the written strike decision is delivered and during the strike | | | Štrajkački odbor i poslodavac...riješe nastali spor
+7.1 | p | SC; E; negotiating body named by the employer | bring the dispute before a special conciliation body, which the parties set up by agreement | | | ili mogu iznijeti spor
+7.2 | p | P | call a representative of a body of Republika Srpska, representatives of the trade union organisation representative at the level of Republika Srpska (where that union is not the organiser of the strike), representatives of the representative employers' association at that level and experts to take part in resolving the dispute | the dispute is not resolved within eight days from the beginning of the strike | deadline_days=8; deadline_from=beginning of the strike | Ako se spor ne riješi...iz pojedinih oblasti
+7.2 | p | P | bring the dispute before a special conciliation body, in line with the law on peaceful settlement of labour disputes | the dispute is not resolved within eight days from the beginning of the strike | deadline_days=8; deadline_from=beginning of the strike | ili mogu iznijeti spor | Zakon o mirnom rješavanju radnih sporova (91/16)
+7.3 | p | P | bring the dispute before arbitration, in line with the law on peaceful settlement of labour disputes | the dispute is not resolved within 30 days from the beginning of the strike | deadline_days=30; deadline_from=beginning of the strike | | Zakon o mirnom rješavanju radnih sporova (91/16)
+9.1 | o | SC; workers taking part in the strike | organise and conduct the strike so that the safety and health of people and the safety of property are not endangered, the causing of direct material damage is prevented and work can continue after the strike ends
+9.2 | x | SC; workers taking part in the strike | prevent the employer from using and disposing of the means with which it carries on its activity
+9.3 | x | SC; workers taking part in the strike | prevent employees who do not take part in the strike from working
+9.4 | o | E | provide the strike committee and the workers taking part in the strike with the use of a suitable room and the necessary administrative, technical and communication services
+10.1 | d | strike (štrajk) | ends by an agreement of the parties to the dispute, by a decision of the arbitration and by a decision of the workers who took the decision to start it
+10.2 | o | participants in the strike | take a new decision on the strike for each new strike
+11.1 | p | W | exercise the right to strike in activities of general interest, or in an activity where a stoppage could, by the nature of the work, endanger the life and health of people or cause damage of large proportions | the special conditions set by this Law are also met | | | čl. 12; čl. 13
+*11.2 | d | activities of general interest (djelatnosti od opšteg interesa) | are the activities an employer carries on in the fields of electricity supply (a), water supply (b), railway traffic (v), air traffic and its control (g), public radio and television services (d), postal traffic (đ), communal activities (e), fire protection (ž), health and veterinary care (z) and social care of children and social protection (i) | | | Djelatnost u smislu stava 1. ovog člana
+11.3 | d | activities of general interest (djelatnosti od opšteg interesa) | are also the activities important for the functioning of the system of public administration and the security of Republika Srpska in line with the law, and the jobs necessary for carrying out obligations set by international treaties in the activities of st. 2
+11.4 | d | duty to meet the special conditions of exercising the right to strike | applies only to the organisational part where the strike is held | a strike in the activities of st. 2 and 3 is organised in one organisational part of the employer
+12.1 | p | workers in the activities of čl. 11 | begin a strike | a minimum of the work process is ensured that keeps people and property safe or is an irreplaceable condition of the life and work of citizens
+12.2 | c | founder of the employer; director of the employer | determine by an act the minimum of the work process and the way of ensuring it | depending on the nature of the activity, the degree of danger to the life and health of people and other circumstances important for the needs of citizens, the employer and others
+12.3 | o | founder of the employer; director of the employer | ask for the opinion of the trade union, or of the works council or the authorised representative of the workers | when determining the minimum of the work process of st. 2
+12.4 | o | director of the employer; SC | name, at the latest five days before the strike begins, the workers who must work during the strike to ensure the minimum of the work process | | deadline_days_min=5
+12.5 | p | E | engage members of the strike committee to ensure the minimum of the work process | at most one third of all members of the committee; not the president of the committee | share_max=1/3
+13 | o | SC | announce a strike in the activities of čl. 11 to the employer at the latest ten days before it begins, by delivering the written decision to start it | the text names no actor (passive) | deadline_days_min=10
+15.1 | o | SC | cooperate with the employer during the strike so that the ensured minimum of the work process is carried out
+15.2 | o | workers named for the minimum of the work process (čl. 12 st. 4) | carry out during the strike the employer's orders that concern carrying out the ensured minimum of the work process
+16.1 | d | organising a strike or taking part in it under the conditions of this Law | is no breach of work discipline
+16.1 | x | E | use the organising of a strike, or taking part in it, as the ground for proceedings to establish a worker's disciplinary and material liability, for removing the worker from work or for terminating the employment contract | the strike meets the conditions of this Law | | ne može biti osnov za pokretanje postupka
+16.2 | d | worker taking part in the strike | has no right to compensation of pay for the time of absence from work because of taking part in the strike | the employer and the strike committee do not agree otherwise
+16.3 | p | worker taking part in the strike | claim compensation of pay for the time of taking part in the strike | the strike is organised solely because of unpaid wages; it lasts no longer than 12 days | duration_days_max=12
+16.4 | p | worker who must work during the strike to ensure the minimum of the work process | claim pay, which must be proportional to the time spent at work
+16.5 | p | workers of st. 2 and 4 | claim pension and disability insurance, health insurance and insurance for unemployment in line with the regulations on those fields
+16.6 | d | organisers of and participants in a strike not organised in line with this Law | have no right to the protection of st. 1, 3 and 5
+17 | x | E | employ new persons to replace the participants in the strike | during a strike organised under the conditions of this Law; none of the cases of items a) to v) is endangered | | U toku štrajka organizovanog
+17..a | p | E | employ new persons to replace the participants in the strike | the safety of persons and property in line with čl. 9 st. 1 is endangered
+17..b | p | E | employ new persons to replace the participants in the strike | the maintenance of the minimum of the work process that ensures the safety of property and persons is endangered
+17..v | p | E | employ new persons to replace the participants in the strike | the performance of international obligations in line with čl. 11 is endangered
+18.1 | d | member of the strike committee or participant in the strike | commits a breach of a work duty for which the measure of terminating the employment contract can be imposed | organises and conducts the strike so that it endangers the safety and health of people or the safety of property, prevents workers who do not take part from working, makes it impossible to continue work after the strike, or prevents the employer from using and disposing of the means of its activity | | | čl. 9
+18.2 | d | worker in the activities of čl. 11 | commits a serious breach of a work duty, for which the measure of terminating the employment contract can be imposed | refuses to carry out the employer's order given to ensure the minimum of the work process | | | čl. 15 st. 2
+19.1 | p | workers who start a strike | set up, from among the workers, strike guards at places before the entrance to or within the grounds of the employer's business premises, to inform workers and the public of the dispute and of the justification of the strikers' demands | by a decision of the competent body of the representative trade union or of the majority of the workers
+19.2 | o | body deciding on the strike guard | deliver the decision on the strike guard to the persons determined in čl. 5 and 12, within the time limit for delivering the written strike decision, as its part or as a separate act during the strike | the text names no actor (passive)
+19.3 | o | body deciding on the strike guard | give reasons in the decision on the strike guard and state in it the number and names of the workers who are its members | the text names no actor
+19.4.a | x | strike guard (štrajkačka straža) | use physical force
+19.4.b | x | strike guard (štrajkačka straža) | set physical obstacles or blockades of the access to work for workers who want to work
+19.4.v | x | strike guard (štrajkačka straža) | threaten or insult workers
+19.4.g | x | strike guard (štrajkačka straža) | prevent the employer from carrying on its activity
+20 | c | Republic Administration for Inspection Affairs (Republička uprava za inspekcijske poslove) | carry out inspection supervision over the application of this Law, in line with the law on inspection affairs | | | | Zakon o inspekcijama Republike Srpske
+21.1 | o | E; SC; representative of the representative or other trade union organising the strike; W | enable the labour inspector to carry out the supervision, inspect the documents and work without hindrance, and provide the data and documents needed for the inspection
+21.2 | o | LI | hand over and deliver the record of the inspection and the actions carried out to the employer, the strike committee and the representative trade union or other trade union organising the strike
+22.1 | p | LIN | postpone by a decision (rješenje) the execution of the employer's decision terminating the employment contract of, or removing from work, a worker, the organiser of the strike or a participant in it, until the final decision of the court | it finds that an act or action of the employer breached a law or other regulation
+22.2 | d | appeal against the decision of st. 1 | does not postpone its execution
+22.3 | p | party to the inspection proceedings | start an administrative dispute against the decision taken on the appeal
+22.4 | o | LIN | deliver the decision of st. 1 to the employer, the strike committee or the representative trade union, and the worker | the text names no actor (passive)
+$ 1000 | 5000 | E | Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kazniće se za prekršaj poslodavac ako
+23.1.a | f | | not enter the conciliation procedure within the time limit set by this Law, or the mediation procedure
+23.1.b | f | | not adopt the act on the minimum of the work process and the way of ensuring it, or not obtain the opinion of the trade union, works council or authorised representative of the workers
+23.1.v | f | | not ensure the minimum of the work process determined by the act of čl. 12 st. 2
+23.1.g | f | | start proceedings to establish a worker's disciplinary and material liability, temporarily remove the worker from work or terminate the employment contract because of organising or taking part in a strike organised in line with the Law
+23.1.d | f | | take on new workers to replace participants in a strike organised under the conditions of this Law | this Law does not provide otherwise
+23.1.đ | f | | prevent workers from taking part in a strike, use threats and measures of coercion to end it, or provide for higher pay or other more favourable working conditions for workers who do not take part | the text cites čl. 2 st. 3; the rule stands in čl. 2 st. 2 | | | čl. 2 st. 2
+23.1.e | f | | not enable the inspector to carry out the supervision or not give insight into the data and documents needed for it
+23.1.ž | f | | act contrary to the inspector's decision postponing the execution of the employer's decision to terminate an employment contract or remove from work a worker, the organiser of the strike or a participant in it
+23.2 | x | RP | commit the misdemeanour of st. 1 | | fine_min_km=500; fine_max_km=2500
+$ 500 | 3000 | representative trade union or other trade union organising the strike | Novčanom kaznom od 500,00 KM do 3.000,00 KM kazniće se za prekršaj reprezentativni sindikat ili drugi sindikat koji organizuje štrajk ako
+24.1.a | f | | take the decision to start a strike contrary to čl. 4
+24.1.b | f | | not enter the conciliation procedure within the time limit set by this Law, or the mediation procedure
+24.1.v | f | | organise or conduct the strike so that the safety and health of people and the safety of property are endangered, direct material damage is caused and work cannot continue after the strike
+24.1.g | f | | prevent workers who do not take part in the strike from working
+24.1.d | f | | not announce a strike in the activities of čl. 11 within the time limit and in the way laid down in čl. 12 | the time limit of the announcement stands in čl. 13 | | | čl. 13
+24.2 | x | responsible person in the representative trade union; responsible person of another organiser of the strike | commit the misdemeanour of st. 1 | | fine_min_km=250; fine_max_km=1500
+25 | o | E | adopt the act of čl. 12 st. 2 within 60 days of the entry into force of this Law | | deadline_days=60; deadline_from=entry into force of this Law
+26 | d | Zakon o štrajku (Službeni glasnik Republike Srpske 10/98) | ceases to be in force when this Law enters into force
+27 | d | LAW | enters into force on the eighth day after its publication | | deadline_days=8; deadline_from=publication
+@ rs/zakon-o-mirnom-rjesavanju-radnih-sporova
+1 | d | LAW | regulates the way and procedure of peaceful settlement of individual and collective labour disputes, the election, rights and duties of arbitrators and conciliators, the founding of bodies for peaceful settlement and other questions important for it
+2.1 | d | procedure of peaceful settlement of labour disputes | is started and conducted in line with this Law | the dispute has not been decided by a final decision of a court
+2.2 | d | peaceful settlement of labour disputes (mirno rješavanje radnih sporova) | is a way of voluntary settlement of labour disputes between the parties with the participation of an arbitrator, a conciliator, the conciliation council and the arbitration commission | this Law does not provide otherwise
+3.1.1 | d | labour dispute (radni spor) | is an individual and a collective labour dispute
+3.1.2 | d | individual labour dispute (individualni radni spor) | is a dispute between a worker and an employer on the exercise of rights and duties at work and arising from work
+3.1.3 | d | collective labour dispute (kolektivni radni spor) | can be a dispute of rights or a dispute of interests
+3.1.4 | d | collective labour dispute of rights (pravni kolektivni radni spor) | is a dispute on the application of a collective agreement in force and of other general acts of the employer
+3.1.5 | d | collective labour dispute of interests (interesni kolektivni radni spor) | is a dispute on concluding, amending or terminating a collective agreement, and on exercising the right to trade-union organisation, the right to strike and other collective rights
+3.1.6 | d | parties to an individual labour dispute | are the worker, or the person whose right at work and in connection with work was breached, and the employer
+3.1.7 | d | parties to a collective labour dispute | are the participants in concluding a collective agreement and other holders of collective rights in line with the law
+3.1.8 | d | arbitrator (arbitar) | is a person who, alone or as a member of the arbitration commission, proposes and draws up an agreement or gives a proposal for ending the labour dispute
+3.1.9 | d | conciliator (miritelj) | is a person who, alone or as a member of the conciliation council, proposes and draws up an agreement and gives proposals and recommendations for ending the labour dispute
+3.1.10 | d | AC | is the body formed to take the final decision on the termination of the employment contract of an elected workers' representative
+3.2 | d | grammatical expressions of the male or female gender in this Law | cover both sexes
+4.1 | c | AG | carry out the peaceful settlement of individual and collective labour disputes
+4.2 | d | AG | is a public institution founded in line with the law
+4.3 | d | G | is the founder of the Agency
+4.4 | d | statute and rulebook on the internal organisation of the Agency | regulate the tasks, the organisation of work and other questions important for the Agency's work
+5..1 | c | AG | carry out peaceful settlement of labour disputes
+5..2 | c | AG | determine the arbitrator or conciliator who acts in a given dispute
+5..3 | c | AG | keep the Register (Imenik) of arbitrators and conciliators
+5..4 | c | AG | educate and professionally train arbitrators and conciliators
+5..5 | c | AG | keep records of the procedures of peaceful settlement of labour disputes
+5..6 | c | AG | carry out other tasks set by law
+6 | d | organs of the Agency | are the managing board and the director
+7.1 | c | G | appoint and dismiss the three members of the managing board | | count=3
+7.2.1 | c | G | appoint one member of the managing board on the proposal of the ministry responsible for labour | after a public competition | count=1
+7.2.2 | c | G | appoint one member of the managing board on the joint proposal of all trade unions representative at the level of Republika Srpska | | count=1
+7.2.3 | c | G | appoint one member of the managing board on the joint proposal of all employers' associations representative at the level of Republika Srpska | | count=1
+7.3 | o | G | see that the composition of the managing board reflects equal representation of the sexes in line with the regulations on gender equality | the text names no actor
+7.4 | x | employees of the Agency | be members of the managing board
+8..1 | c | UO | adopt the statute of the Agency
+8..2 | c | UO | decide on the business of the Agency
+8..3 | c | UO | consider and adopt the report on the business and the annual accounts of the Agency
+8..4 | c | UO | adopt the work programme and the financial plan of the Agency
+8..5 | c | UO | decide on the use of funds, in line with the law and the statute of the Agency
+8..6 | c | UO | carry out other tasks set by the founding act and the statute of the Agency
+9.1 | c | D | manage the work of the Agency, represent it and answer for the lawfulness of its work
+9.2 | c | G | appoint and dismiss the director of the Agency for a period of four years | after a public competition | duration_years=4
+9.3 | d | statute of the Agency | lays down the conditions for appointing and dismissing the director
+10.1 | d | procedure of peaceful settlement of a labour dispute | is started by submitting to the Agency a proposal for peaceful settlement
+10.2 | p | P | submit the proposal singly or jointly
+*10.3 | o | party submitting the proposal | state in the proposal the names, or the name and seat, of the parties to the dispute (1), the subject of the dispute (2) and the documents on it and the names of witnesses, if any (3) | | | Prijedlog sadrži
+10.4 | p | party submitting the proposal; P | propose in the proposal an arbitrator or conciliator from the Register
+10.5 | p | founder of the employer or its legal representative | be included in the procedure of peaceful settlement | in line with the law; at the request of the parties or on the initiative of the arbitrator or conciliator
+11.1 | o | AG | establish, on receiving the proposal, whether it is admissible and in time, in line with the law
+11.2 | o | AG | reject by a conclusion (zaključak) a proposal that is inadmissible or out of time
+11.3 | p | D | certify the agreement submitted, or appoint an arbitrator or conciliator by a decision (rješenje) | the parties submit a proposal of a joint agreement
+11.4 | d | certified agreement of st. 3 | has the force of an enforceable document
+12.1 | o | CA | submit to the Agency a report on the procedure carried out
+12.2 | o | CA | state in the report the facts and evidence found or established in the procedure and give a recommendation for finally resolving the subject of the dispute
+12.3 | o | CA | submit the report to the Agency at the latest within 30 days of receiving or taking over the case | | deadline_days=30; deadline_from=receipt or taking over of the case
+12.4 | o | CA | attach a copy of the concluded agreement to the report | the parties concluded an agreement on peaceful settlement
+12.5 | o | D | take a conclusion (zaključak) discontinuing the procedure of peaceful settlement of the individual labour dispute and referring the parties to judicial protection, in line with the law | no agreement was reached and concluded; on the basis of the report of st. 1
+13 | d | Zakon o opštem upravnom postupku | applies to questions this Law does not regulate | | | | Zakon o opštem upravnom postupku
+14 | c | MIN | lay down by a rulebook the way and procedure of communication between the participants in the procedure of peaceful settlement
+15.1 | o | AG | deliver the proposal and the documents to the other party | one party to an individual labour dispute submitted the proposal
+15.2 | o | OP | state, within eight days of receiving the proposal and the documents, its position on whether the claims of the proposal are founded and justified and on other facts important for the procedure | individual labour dispute | deadline_days=8; deadline_from=receipt of the proposal and documents
+15.3 | c | D | appoint by a decision (rješenje) an arbitrator or conciliator from the Register, on the proposal of the parties or ex officio | after receiving the statement, or after the time limit of st. 2; individual labour dispute
+16.1 | p | CA | schedule, where needed, a hearing on the subject of the dispute within five days of receiving or taking over the case | individual labour dispute | deadline_days=5; deadline_from=receipt or taking over of the case
+16.2 | p | PI | name a representative in the procedure, informing the arbitrator or conciliator at the latest by the day of the scheduled hearing
+16.3 | o | CA | continue the procedure by direct contact with the parties | the parties name no representative within the time limit of st. 2
+17.1 | p | CA | ask for and gather information and other data from the parties or their representatives separately, outside the hearing | individual labour dispute
+17.2 | p | CA | include expert witnesses and other experts who will help to resolve the dispute | with the consent and at the expense of the parties; individual labour dispute
+18.1 | o | CA | draw up in writing, within seven days of the hearing, the proposal of an agreement on peaceful settlement of the individual labour dispute and deliver it to the parties for signature | the parties agree to conclude an agreement | deadline_days=7; deadline_from=hearing held
+18.2 | o | PI | sign the proposal of the agreement within five days of receiving it | they agree with it | deadline_days=5; deadline_from=receipt of the proposal
+18.3 | d | agreement in an individual labour dispute | is deemed concluded when the parties and the arbitrator or conciliator who took part in the procedure sign it
+19.1 | d | parties who do not sign the delivered agreement within the time limit of čl. 18 st. 2 | are deemed not to agree with it
+19.2 | p | D | set by a conclusion (zaključak) an additional time limit for ending the procedure | on a reasoned request of the arbitrator or conciliator
+20 | d | agreement of čl. 18 st. 3 | has the force of an enforceable document
+21.1 | o | AG | deliver the proposal and the documents to the other party | one party to a collective labour dispute of rights submitted the proposal
+21.2 | o | OP | state, within ten days of receiving the proposal, its position on whether the claims of the proposal are founded and justified and on facts important for the procedure | collective labour dispute of rights | deadline_days=10; deadline_from=receipt of the proposal
+21.3 | c | D | appoint by a decision (rješenje) an arbitrator or conciliator from the Register, on the proposal of the parties or ex officio | after the time limit of st. 2; collective labour dispute of rights
+22.1 | o | CA | schedule a hearing on the subject of the dispute within seven days of receiving or taking over the case | collective labour dispute of rights | deadline_days=7; deadline_from=receipt or taking over of the case
+22.2 | o | PC | name a representative in the procedure and inform the arbitrator or conciliator at the latest by the day of the scheduled hearing | collective labour dispute of rights
+22.3 | o | CA | continue the procedure by direct contact with the parties | the parties name no representative within the time limit of st. 2
+23.1 | p | CA | ask for and gather information and other data from the parties' representatives separately, outside the hearing | collective labour dispute of rights
+23.2 | p | CA | include expert witnesses and other experts who will help to resolve the dispute | with the consent and at the expense of the parties; collective labour dispute of rights
+24.1 | o | CA | draw up, within ten days of the hearing, the proposal of an agreement on peaceful settlement of the collective labour dispute of rights and deliver it to the parties for signature | the parties agree to conclude an agreement | deadline_days=10; deadline_from=hearing held
+24.2 | o | PC | sign the proposal of the agreement within seven days of receiving it | they agree with it | deadline_days=7; deadline_from=receipt of the proposal
+24.3 | d | agreement in a collective labour dispute of rights | is deemed concluded when the parties and the arbitrator or conciliator who took part in the procedure sign it
+25.1 | d | parties who do not sign the delivered agreement within the time limit of čl. 24 st. 2 | are deemed not to agree with it
+25.2 | p | D | set by a conclusion (zaključak) additional time limits for ending the procedure | on a reasoned request of the arbitrator or conciliator
+26.1 | o | PC | draw up in writing the agreement reached in the procedure of a collective labour dispute of rights | the text names no actor (passive)
+26.2 | o | CA | draw up individual agreements, which have the force of an enforceable document, on the basis of the agreement of st. 1
+26.3 | c | worker represented in the dispute; E | conclude the individual agreements of st. 2
+27.1 | o | AG | deliver the proposal and the documents to the other party | one party to a collective labour dispute of interests submitted the proposal
+27.2 | o | OP | state its position on the proposal within 15 days of receiving it | collective labour dispute of interests | deadline_days=15; deadline_from=receipt of the proposal
+28.1 | o | D | discontinue the procedure by a conclusion (zaključak) | the other party does not accept the proposal or delivers no answer within the time limit of čl. 27 st. 2
+28.2 | o | D | take the decision (rješenje) appointing the conciliation council | the other party accepts the proposal for peaceful settlement
+29.1 | d | CC | consists of three members, one appointed by each party to the dispute and the third, who presides, by the director of the Agency | | count=3
+29.2 | o | PC; D | appoint the members of the conciliation council from the list of arbitrators and conciliators entered in the Register | the text names no actor (passive)
+29.3 | o | CC | adopt rules on its work and decision-making within three days of being constituted | | deadline_days=3; deadline_from=constitution of the council
+30 | o | CC | end the collective labour dispute of interests within 30 days of being constituted and submit within that time limit a report on its work to the director of the Agency | | deadline_days=30; deadline_from=constitution of the council
+31.1 | d | agreement reached in a collective labour dispute of interests | becomes a part of the collective agreement or other general act that was the subject of the dispute
+31.2 | o | D | discontinue the procedure of peaceful settlement by a conclusion (zaključak), on the basis of the report of the conciliation council | the parties to the collective labour dispute of interests reach no agreement
+32 | o | PC | submit to the Agency a proposal for peaceful settlement of the dispute that arose | collective dispute of rights or of interests; in activities of general interest set by law, or in activities where a stoppage of work could endanger the life and health of people or cause damage of larger proportions | | | Zakon o štrajku (111/08) čl. 11
+33.1 | o | PC | submit the proposal of čl. 32 within five days of the collective dispute arising | | deadline_days=5; deadline_from=the collective dispute arising
+33.2 | o | D | start ex officio the procedure of resolving the dispute in line with this Law | the parties submit no proposal
+34.1 | d | procedure before the arbitration commission | is started on the proposal of the employer where the trade union or the works council withholds consent to terminating the employment contract of an elected workers' representative
+34.2 | o | E | submit the proposal of st. 1 within 15 days of receiving the statement of the trade union or works council | | deadline_days=15; deadline_from=receipt of the statement of the trade union or works council
+35.1 | d | AC | consists of three members, one appointed by each party to the dispute and the third, who presides, by the director of the Agency | | count=3
+35.2 | d | AC | is made up of arbitrators appointed from the list of arbitrators and conciliators entered in the Register
+35.3 | o | AC | adopt rules on its work and decision-making within three days of being constituted | | deadline_days=3; deadline_from=constitution of the commission
+35.4 | o | P; D | see that the composition of the arbitration commission as a rule reflects equal representation of the sexes in line with the regulations on gender equality | the text names no actor
+36.1 | o | AC | take a decision within 15 days of being constituted and submit within that time limit a report on its work to the director of the Agency | | deadline_days=15; deadline_from=constitution of the commission
+36.2 | d | decision of the arbitration commission | is final and binding on the parties to the dispute
+37..1 | p | P | ask the director of the Agency to exclude the arbitrator or conciliator | the arbitrator or conciliator represents a party to the dispute or represented one in the last three years | period_years=3 | | 
+37..2 | p | P | ask the director of the Agency to exclude the arbitrator or conciliator | the arbitrator or conciliator is a relative of a party in the direct line, in the collateral line to the fourth degree or by marriage to the second degree | kinship_degree_max=4; affinity_degree_max=2
+37..3 | p | P | ask the director of the Agency to exclude the arbitrator or conciliator | the arbitrator or conciliator is connected with the parties in any other way that could affect impartiality
+38.1 | o | CA | watch ex officio for the grounds of exclusion during the procedure and inform the director of the Agency of them
+38.2 | c | D | decide by a decision (rješenje) on the exclusion of the arbitrator and conciliator
+39 | o | AG | keep records of the procedures of peaceful settlement of labour disputes
+40 | c | MIN | lay down by a rulebook the content and the way of keeping the records | the text cites the records of čl. 38; they stand in čl. 39 | | | čl. 39
+41.1.1 | d | condition for being appointed arbitrator or conciliator | citizen of Republika Srpska or of Bosnia and Herzegovina | together with the other items of st. 1
+41.1.2 | d | condition for being appointed arbitrator or conciliator | at least the first cycle of legal studies lasting four years with 240 ECTS credits, or an equivalent, and at least three years of work experience in the field of labour and social dialogue | together with the other items of st. 1 | ects_min=240; service_years_min=3
+41.1.3 | d | condition for being appointed arbitrator or conciliator | not sentenced to an unconditional prison sentence longer than six months | together with the other items of st. 1 | prison_months_max=6
+41.2 | o | arbitrator (arbitar) | have passed the bar examination | besides the conditions of st. 1
+42.1 | c | ESS | decide on the public competition by which arbitrators and conciliators are elected
+42.2 | c | competition commission (Konkursna komisija), appointed by the Economic and Social Council | announce the public competition and carry out the procedure
+42.3 | o | competition commission (Konkursna komisija) | determine the proposed list of arbitrators and conciliators and deliver it to the Economic and Social Council | after the procedure is carried out
+43 | o | ESS | take the decision appointing arbitrators and conciliators within 30 days of delivery of the commission's proposal, taking account of territorial representation and gender equality | | deadline_days=30; deadline_from=delivery of the proposal of the commission
+44.1 | d | arbitrators and conciliators | are elected for four years and can be elected again | | duration_years=4
+44.2 | d | term of st. 1 | runs from the day of entry in the Register
+44.3 | c | MIN | lay down by a rulebook the content and the way of keeping the Register
+45 | o | D | take the decision (rješenje) on entry in the Register | on the basis of the Council's decision on appointing the arbitrator and conciliator
+46.1 | o | CA | act responsibly, conscientiously and impartially, taking care that the parties to the dispute have equal rights and duties
+46.2 | o | CA | train professionally in the field of labour relations and social dialogue
+46.3 | o | CA | give a recommendation for finally resolving the subject of the labour dispute
+47.1 | p | CA | claim a reward for the work and compensation of the costs incurred during the procedure
+47.2 | c | G | set by a decision the amount of the reward and of the compensation of costs
+47.3 | o | budget of Republika Srpska | provide the funds of st. 1 | the text names no actor (passive)
+48.1 | p | employed arbitrator or conciliator | take unpaid leave while conducting a procedure of peaceful settlement of a labour dispute | | | Zaposleni arbitar...radnog spora
+48.1 | o | employer of an arbitrator or conciliator | enable the unpaid leave for the time of the procedure | | | a koje je poslodavac
+48.2 | x | employer of an arbitrator or conciliator | put the employed arbitrator or conciliator in an unequal position in exercising rights from work because of performing the duty of arbitrator or conciliator
+49.1 | d | status of arbitrator and conciliator | ends by deletion from the Register
+49.2.1 | d | ground for deleting an arbitrator or conciliator from the Register | it is later established that the conditions of čl. 41 were not met
+49.2.2 | d | ground for deleting an arbitrator or conciliator from the Register | the conditions of čl. 41 items 1) and 3) cease to exist | | | | čl. 41 st. 1 tač. 1; čl. 41 st. 1 tač. 3
+49.2.3 | d | ground for deleting an arbitrator or conciliator from the Register | the term of election has expired | the person is not elected again
+49.2.4 | d | ground for deleting an arbitrator or conciliator from the Register | refusal of professional training | | | | čl. 46 st. 2
+49.2.5 | d | ground for deleting an arbitrator or conciliator from the Register | unprofessional and unconscientious performance of the duties
+49.2.6 | d | ground for deleting an arbitrator or conciliator from the Register | irregular response to the calls of the Agency
+49.2.7 | d | ground for deleting an arbitrator or conciliator from the Register | unjustified delay of the procedure of peaceful settlement
+49.2.8 | d | ground for deleting an arbitrator or conciliator from the Register | the person's own request
+49.2.9 | d | ground for deleting an arbitrator or conciliator from the Register | loss of legal capacity
+49.2.10 | d | ground for deleting an arbitrator or conciliator from the Register | death
+50.1 | o | D | submit to the Economic and Social Council, within 15 days of learning of the circumstances, a request for a decision on deleting the arbitrator and conciliator from the Register | circumstances of čl. 49 st. 2 items 1), 2), 4), 5), 6) and 7) | deadline_days=15; deadline_from=learning of the circumstances
+50.2 | o | D | take the decision (rješenje) deleting the conciliator and arbitrator from the Register within 15 days of learning of the circumstances, and inform the Council | circumstances of čl. 49 st. 2 items 3), 8), 9) and 10) | deadline_days=15; deadline_from=learning of the circumstances
+50.3 | o | D | delete the arbitrator and conciliator from the Register within seven days of delivery of the Council's decision | on the basis of the decision of st. 1 | deadline_days=7; deadline_from=delivery of the decision
+51 | o | D | publish the decision on entry in and deletion from the Register in the Službeni glasnik Republike Srpske | the text names no actor (passive)
+52.1 | o | G | take the decision on the amount of the reward and compensation of costs of arbitrators and conciliators within 60 days of the entry into force of this Law | | deadline_days=60; deadline_from=entry into force of this Law
+52.2.1 | o | MIN | adopt within 60 days of the entry into force of this Law the rulebook on the way and procedure of communication between the participants in the procedure | | deadline_days=60; deadline_from=entry into force of this Law
+52.2.2 | o | MIN | adopt within 60 days of the entry into force of this Law the rulebook on keeping the records of the procedures of peaceful settlement | | deadline_days=60; deadline_from=entry into force of this Law
+52.2.3 | o | MIN | adopt within 60 days of the entry into force of this Law the rulebook on the content and keeping of the Register | | deadline_days=60; deadline_from=entry into force of this Law
+52.3 | d | bylaws adopted under the earlier law | apply until the bylaws of st. 1 and 2 are adopted | they are not contrary to this Law
+53 | d | procedures of peaceful settlement started before this Law entered into force | are ended under the regulations in force until that day
+54 | d | Zakon o mirnom rješavanju radnih sporova (Službeni glasnik Republike Srpske 71/09 and 100/11) | ceases to be in force when this Law enters into force
+55 | d | LAW | enters into force on the eighth day after its publication | | deadline_days=8; deadline_from=publication
+@ brcko/zakon-o-strajku
+1.1 | d | LAW | regulates the procedure in which employees, to protect their economic and social rights, exercise the constitutional right to strike in Brčko District
+1.2 | d | strike (štrajk) | is an organised stoppage of work in an enterprise, in the bodies of Brčko District and at a domestic or foreign legal and natural person who employs workers (the enterprise)
+1.3 | p | W; TU | organise a strike in an enterprise as a whole or in a part of it | the text names no actor
+1.4 | p | W; TU | organise a strike as a general strike on the territory of the District | the text names no actor
+1.5 | p | W; TU | organise a strike as a warning strike | it lasts at most one hour; the text names no actor | hours_max=1
+2.1 | p | W | decide freely on taking part in a strike
+2.2 | d | organising and taking part in a strike organised in line with the law and the collective agreement | is no breach of the employment contract
+3.1 | c | body of the trade union determined by the union's act; majority of the employees of the enterprise or of its part | take the decision to start a strike in an enterprise or a part of it
+3.2 | c | competent body of the Trade Union of Brčko District (Sindikat Brčko distrikta BiH) | take the decision to start a general strike
+4..a | o | body taking the strike decision (čl. 3) | determine in the decision the employees' demands and the body to which they are addressed | | | | čl. 3
+4..b | o | body taking the strike decision (čl. 3) | determine in the decision the time the strike begins | | | | čl. 3
+4..c | o | body taking the strike decision (čl. 3) | determine in the decision the composition of the strike committee | | | | čl. 3
+4..d | o | body taking the strike decision (čl. 3) | determine in the decision the place where the employees gather | the strike takes the form of a gathering of employees | | mjesto okupljanja uposlenika...okupljanjem | čl. 3
+4..d | x | participants in the strike | gather outside the grounds of the enterprise on strike or another closed area | the strike takes the form of a gathering of employees | | s tim što mjesto okupljanja
+5.1 | o | body taking the strike decision (čl. 3) | announce the strike by delivering the decision to start it to the employer at the latest five days before the day it begins | the text names no actor (passive) | deadline_days_min=5 | Štrajk se najavljuje...otpočinjanja štrajka | čl. 3
+5.1 | o | body taking the strike decision (čl. 3) | announce a warning strike by delivering the decision to the employer within 24 hours | the text names no actor and not the moment from which the 24 hours run | deadline_hours=24 | odnosno u roku od 24 sata | čl. 3
+5.2 | o | body taking the decision on a general strike (čl. 3 st. 2) | exhaust the procedure of resolving the dispute by agreement (conciliation and mediation) before taking the decision to start a general strike, the warning procedure being compulsory before the strike is started | the exception of st. 3 does not apply | | | čl. 3 st. 2; čl. 5 st. 3
+5.3 | p | body taking the decision on a general strike (čl. 3 st. 2) | leave out the procedure of conciliation and mediation | there is a justified belief that it is not reasonable to expect the procedure to have the expected effect, or that, because of its slowness or complexity, it would become practically impossible or lose its effectiveness | | | čl. 5 st. 2
+5.4 | o | body taking the decision on a general strike (čl. 3 st. 2) | deliver the decision to start a general strike to the mayor and to the Chamber of Economy of Brčko District | the text names no actor (passive)
+6 | o | body to which the strike is announced (organ kome je najavljen štrajk) | make contact with the strike committee at the latest within 24 hours of receiving the decision, to resolve the dispute by agreement | | deadline_hours=24; deadline_from=receipt of the strike decision | Organ kome je najavljen...rješavanja spora.
+6 | o | P | continue the negotiations without interruption, also during the strike, until all disputed questions are finally resolved | the dispute is not resolved within the 24 hours | | Ako se u tome periodu
+7.1 | o | SC | organise and conduct the strike so that it does not endanger the safety of people and property and public safety
+7.2 | x | SC; employees taking part in the strike | prevent employees who do not take part in the strike from working | | | Štrajkački odbor i uposlenici...da rade
+7.2 | x | SC; employees taking part in the strike | prevent the employer from disposing of the means with which it carries on its activity | | | niti mogu sprječavati
+7.3 | o | SC | cooperate with the employer during the strike to find a common solution of the dispute and prevent events not connected with the demands in the strike decision
+7.4 | o | E | ensure normal conditions for the work of the strike committee, including the necessary means of communication (office, telephone and other)
+8 | x | E | make an employee bear any consequences for organising and taking part in a strike | the strike was conducted in line with this Law and the collective agreement; the text names no actor
+9 | x | E | employ new employees to replace the participants in the strike | during a strike organised under the conditions and in the way set by this Law and the collective agreement
+10 | p | E | reduce the pay of an employee who took part in the strike in proportion to the time of taking part | in line with the collective agreement and bylaws; the text names no actor (passive)
+11.1 | d | strike (štrajk) | ends by a decision of its organiser or by an agreement of the parties to the dispute
+11.2 | o | SC | inform the employees of the conditions under which the dispute was resolved by agreement
+11.3 | o | P | carry out their part of the obligations taken on by the agreement on ending the strike, in the way and within the time limits it sets
+11.4 | d | function of the strike committee | ends when the strike ends in the sense of st. 1
+12.1 | c | LIN | carry out inspection supervision over the application of this Law
+12.2 | c | LIN | take decisions (rješenja) ordering the removal of shortcomings in the application of this Law | the strike is not organised or not conducted in line with this Law
+13 | d | collective agreement | regulates questions on organising a strike, taking part in it and removing its causes that this Law does not specially regulate
+$ 500 | 5000 | enterprise or other legal person | Novčanom kaznom u iznosu od 500 do 5.000 KM kaznit će se za prekršaj preduzeće ili drugo pravno lice
+14.1.a | f | | prevent employees from taking part in a strike contrary to čl. 2
+14.1.b | f | | deny an employee taking part in a strike a right that belongs to the employee in line with čl. 8 and 9
+14.1.c | f | | refuse to respond to negotiations on jointly resolving the disputed questions | | | | čl. 6
+14.2 | x | responsible person in the enterprise or other legal person | commit the misdemeanour of st. 1 | | fine_min_km=100; fine_max_km=500
+14.3 | x | independent entrepreneur (samostalni preduzetnik) | prevent employees from exercising the right to strike, or refuse to respond to negotiations on jointly resolving the disputed questions | | fine_min_km=200; fine_max_km=1000 | | čl. 2; čl. 6
+14.4 | x | ANY | prevent employees who do not take part in the strike from working | | fine_min_km=100; fine_max_km=500
+15 | d | Zakon o štrajku (Službeni glasnik Republike Srpske 10/98) and Zakon o štrajku (Službene novine Federacije BiH 14/00) | cease to apply in the District when this Law enters into force
+16 | d | LAW | enters into force on the eighth day after its publication | | deadline_days=8; deadline_from=publication

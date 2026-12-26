@@ -264,3 +264,15 @@ Built by `scripts/corpus/courts_rs_brcko.py` from the Assembly's register (`skup
 
 The register also holds 19/07, its correction 20/07, 39/09 and 31/11, which the consolidated text covers; it lists nothing later for either act. The gazette has no free act lists to
 check it against, and its pages were not read.
+
+## Strike and safety at work (MH-2325)
+
+Built by `scripts/corpus/labour_rs_brcko.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act, gazette | File in the register | SHA-256 |
+|---|---|---|
+| Zakon o štrajku, 3/06 | folder 'Zakon o s--trajku', '000 03-06 …' | `8f5e3f2495a71ab0bbe36451d560c62ea2d2ef5d7b4a26729207abe6197a1a9c` |
+| Zakon o sigurnosti i zaštiti zdravlja radnika na radu, 20/13 | folder 'Zakon o sigurnosti i zas--titi zdravlja radnika na radu', '000 20-13 …' | `f12b172630cb8ca6ee014a71aafcac17292e284d16db0551c44a2d7073949db1` |
+| 7/21 | the same folder, '001B07-21 …' | `7436ab7b8ef3eee78daadbf16a1cbe75d82c586c5de028f6c89061d54a5010bb` |
+
+- **Amendment check**: the folders hold nothing else. The gazette pages were not read, so the dates of publication are not known.
