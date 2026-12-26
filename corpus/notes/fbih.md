@@ -42,6 +42,17 @@ Acts: `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine`
   čl. 85) are quoted in `conditions` with the body that decides them. Further value keys: `inhabitants_min`,
   `reports_per_year_min`.
 
+## Zakon o federalnim ministarstvima i drugim tijelima federalne uprave (MH-2184)
+
+Acts: `fbih/zakon-o-federalnim-ministarstvima-i-drugim-tijelima-federalne-uprave`
+
+- **What it proves.** An article on a ministry lists fields of work, mostly 'utvrđene zakonom' (čl. 11: 'u zakonu'): it is not by itself an authorisation to supervise. Where a body supervises, the article says so (čl. 9 st. 3, 13, 16 st. 3, 18, 22,
+  23, 27); 61/06 took the inspections out of čl. 9, 10, 14 and 19 (čl. 23a).
+- **Citing.** Paragraphs by position; the points '1.' of čl. 4, 21, 24 and the lines of čl. 30 st. 2 have no `tač.` form. čl. 5 (defence) is deleted.
+- **Norms**: a body's tasks are one `competence` listing them all; 'u sastavu' is a `definition`. Addressee: `Federal Ministry of … (Federalno ministarstvo …)`.
+- **Leads, not findings**: čl. 15 and 16 (48/11, 'koordiniranje') against the FBiH Constitution čl. III.4 b) and c), after the judgment U-29/09 on their earlier wording; geological research both in čl. 18 (Physical Planning),
+  čl. 9 st. 1 (Energy) and čl. 29d; čl. 22 and 23 keep inspections beside čl. 23a (compare 73/14); čl. 6 against the Zakon o unutrašnjim poslovima 81/14; čl. 8 st. 2 still has a Customs Administration.
+
 ## Zakon o inspekcijama FBiH (MH-530)
 
 Acts: `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine`

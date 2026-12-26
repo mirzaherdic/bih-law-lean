@@ -53,6 +53,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `notes/state--registers-and-travel.md` |
 | Dual citizenship treaties (MH-1761) | `notes/state--registers-and-travel.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
+| Zakon o federalnim ministarstvima i drugim tijelima federalne uprave (MH-2184) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |
 | Porodični zakon FBiH (MH-1251) | `notes/fbih.md` |
 | Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |

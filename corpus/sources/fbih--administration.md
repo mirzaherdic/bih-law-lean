@@ -178,3 +178,19 @@ Recipe: `scripts/corpus/fbih_archives.py`.
   addresses, also read as a list): none. A list shows addresses, not contents: a page with the text under a name that does not say so would not be seen.
   No place named here need be tried again; what is left is the printed gazette.
 - Related: Uputstvo o radu pečatoreznice … (16/96, Federal Ministry of Justice), title in the act list only.
+
+## Law on the federal ministries (MH-2184)
+
+`corpus/fbih/zakon-o-federalnim-ministarstvima-i-drugim-tijelima-federalne-uprave`, built by `scripts/corpus/fbih_ministries.py` (URLs and notes in `fbih_ministries_notes.py`). Read on 2026-12-26.
+
+| Gazette | Source | Use |
+|---|---|---|
+| 58/02 (19. 11. 2002), decision of the High Representative of 21. 10. 2002 | `https://www.ohr.int/odluka-kojom-se-proglasava-zakon-o-ministarstvima-federacije-i-drugim-tijelima-federalne-uprave-2/` (Croatian; a browser's User-Agent) | Compared: the same 34 articles as 19/03. In force 'na privremenoj osnovi' until the Parliament adopted it unchanged |
+| 19/03 (13. 5. 2003), law of the Parliament | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/10bos.htm` | The text |
+| 38/05, 2/06, 8/06, 61/06, 48/11 | The same register: `2005/zakoni/29bos.htm`, `2006/zakoni/3bos.htm`, `10bos.htm`, `42bos.htm`, `2011/zakoni/16bos.html` | Applied; the Croatian pages compared |
+| 80/10 (6. 12. 2010), judgment U-29/09 of the Constitutional Court of FBiH | ustavnisudfbih.ba, `pid=86` (no answer; read in the Internet Archive's copy) | Read: čl. 15 and 16 before 48/11 |
+| Unofficial consolidation of the Federal Administration for Inspection Affairs | fuzip.gov.ba, `/wp-content/uploads/2022/10/Zakon_o_federalnim_ministarstvima_…_48_2011.pdf` | Compared only; three differences, in `meta.json` |
+
+- **Amendment check**: act lists of Službene novine FBiH 2002–2026 (`gazette_toc.py --match "FEDERALNIM MINISTARSTV" --match "TIJELIMA FEDERALNE UPRAVE"`): these acts only. Issues 2012/072, 2018/090, 2019/059, 061,
+  2022/004, 005 not conclusive. '52/09', which a Government bill of 2014 cites among this law's gazettes, has no act on it.
+- **Not read**: the gazette pages; the earlier law 8/95, 2/96, 9/96, 48/99, which čl. 33 repealed.
