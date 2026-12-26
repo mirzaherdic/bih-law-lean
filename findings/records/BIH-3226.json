@@ -34,8 +34,12 @@
       "quote": "smatra se dobro koje nije iz proizvodno - prodajnog asortimana obveznika i pojedinačne tržišne vrijednosti manje od 20,00 KM bez PDV-a"
     }
   ],
-  "explanation": "Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift, so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the rulebook's value is without VAT and the law's price does not say, so for things worth between 17,10 and 20 KM net the rulebook is wider; (2) the law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, but not for a condition on origin. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift (words added by 25/25), so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Settled in MH-2212: (1) the rulebook's value is without VAT and the law's price does not say; the witness is below 20 KM either way, and only the case of exactly 20 KM takes the price without VAT. (2) The law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, which the rulebook gives in čl. 13 st. 3 and the witness meets; a condition on where the gift comes from details none of them, and čl. 70 st. 2 lets the Authority only make rules for carrying out the law. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212.",
   "explanation_bs": "Zakon poklon male vrijednosti određuje samo cijenom do 20 KM, a pravilnik isključuje vlastite proizvode i poklon od tačno 20 KM.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3226",
+    "theorem": "BihLaw.Findings.Bih3226.conflict"
+  }
 }

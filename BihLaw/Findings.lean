@@ -3273,12 +3273,17 @@ import BihLaw.Findings.Bih3195
 import BihLaw.Findings.Bih3206
 import BihLaw.Findings.Bih3207
 import BihLaw.Findings.Bih3208
+import BihLaw.Findings.Bih3212
+import BihLaw.Findings.Bih3213
 import BihLaw.Findings.Bih3217
 import BihLaw.Findings.Bih3218
 import BihLaw.Findings.Bih3219
 import BihLaw.Findings.Bih3220
 import BihLaw.Findings.Bih3221
 import BihLaw.Findings.Bih3225
+import BihLaw.Findings.Bih3226
+import BihLaw.Findings.Bih3227
+import BihLaw.Findings.Bih3228
 import BihLaw.Findings.Bih3229
 import BihLaw.Findings.Bih3232
 import BihLaw.Findings.Bih3235

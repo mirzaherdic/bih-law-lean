@@ -21,7 +21,7 @@ Read whole:
 | BIH-3209, 3210 | ZPIO čl. 46: security measures with a missing or reversed condition (inverted_rule) |
 | BIH-3211 | ZPIO čl. 116, 117: a base of exactly 1.000 KM (gap) |
 | BIH-3237 | ZPIO čl. 103 st. 3 with 109 st. 2: one sanction or a fine for each misdemeanour (seen in MH-1809) |
-| BIH-3212, 3213 | ZPDV čl. 5, 9, 20: private use of business assets and services, and the base |
+| BIH-3212, 3213 | ZPDV čl. 5, 9, 20: private use of business assets and services, and the base (proved once, MH-2212; 3213 rests on a price above market value) |
 | BIH-3214 | Registration rulebook čl. 43: the old threshold of 50.000 KM |
 | BIH-3215, 3216, 3230 | VAT refunds with a condition the law does not have: visitors, foreign businesses, first home |
 | BIH-3217, 3219 | Excise: refund for alcohol in medicines; stamps not returned in 180 days |
@@ -29,7 +29,7 @@ Read whole:
 | BIH-3220, 3221 | ZA čl. 23 (domestic tobacco) and čl. 33 (heating oil at petrol stations) |
 | BIH-3222, 3223, 3224 | PPPN: time to pay at an auction, appraisals differing by 10 %, third-party claims |
 | BIH-3225, 3229 | VAT deduction: use up to 5 %, accommodation |
-| BIH-3226, 3227, 3228 | Gifts, own construction work, electricity exchanged with households |
+| BIH-3226, 3227, 3228 | Gifts, own construction work, electricity exchanged with households (proved once, MH-2212) |
 | BIH-3231, 3233, 3234 | Free zones, cross-border transport, special tools for foreign clients |
 | BIH-3232, 3235 | Margin-scheme invoices; commission sale |
 
