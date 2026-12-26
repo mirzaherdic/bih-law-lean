@@ -3,7 +3,7 @@
   "title": "Release from citizenship: citizenship of BiH ends on the day the ruling is served (Zakon o državljanstvu BiH čl. 24 st. 1) vs the entity's decision enters into force two months after it is sent to the Ministry (čl. 32 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu, ukoliko Ministarstvo ne odredi da nisu ispunjeni uslovi iz čl. 9., 10., 11., 12., 13., 14., 21. i 22."
     }
   ],
-  "explanation": "An entity ministry releases a woman from citizenship under čl. 21, serves the ruling on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 24 st. 1 her citizenship ended on 1 March; by čl. 32 st. 2 the decision has no force until 10 May, and the Ministry may still send it back. In April one rule makes her a foreigner, the other a citizen entitled to a passport. The FBiH law has the same pair (BIH-1952); this one binds the bodies of both entities. Doubts: (1) nothing collides if the ruling is served only once it is in force, but no article orders that (no_collision_if_served_in_force); (2) čl. 32 may be read as special for decisions of the entities, but čl. 24 names release, which only the entities decide (čl. 31 st. 2), and čl. 32 also covers rulings not yet served, so neither is narrower (conflict_release_part); if only rulings already served were compared, čl. 32 would be the narrower rule and prevail, as the cross-check of BIH-1952 shows, but the words of čl. 24 on release answer that. The proof counts two months as 59 days, the least they can be. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757.",
+  "explanation": "An entity ministry releases a woman from citizenship under čl. 21, serves the ruling on her on 1 March and sends it to the Ministry of Civil Affairs on 10 March. By čl. 24 st. 1 her citizenship ended on 1 March; by čl. 32 st. 2 the decision has no force until 10 May, and the Ministry may still send it back. In April one rule makes her a foreigner, the other a citizen entitled to a passport. The FBiH law has the same pair (BIH-1952); this one binds the bodies of both entities. Doubts: (1) nothing collides if the ruling is served only once it is in force, but no article orders that (no_collision_if_served_in_force); (2) čl. 32 may be read as special for decisions of the entities, but čl. 24 names release, which only the entities decide (čl. 31 st. 2), and čl. 32 also covers rulings not yet served, so neither is narrower (conflict_release_part); if only rulings already served were compared, čl. 32 would be the narrower rule and prevail, as the cross-check of BIH-1952 shows, but the words of čl. 24 on release answer that. The proof counts two months as 59 days, the least they can be. Text: the state law is the official consolidated text 22/16 (no later amendment found). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); proved in MH-1757. Cross-check (MH-2153, BihLaw.Findings.Bih2320CrossCheck): a second, independent formalization proves the conflict on the same conditions (a ruling that ends citizenship, served on a person whose residence is known; a decision of an entity's authority under čl. 9 to 14, 21 or 22 sent to the Ministry, which does not find the conditions unmet) and the same reading of čl. 32: a decision not in force ends nothing, which is an inference from 'stupa na snagu'. Each witness falls under both articles in the other module too. Differences: (1) the cross-check counts two calendar months exactly, the first module 59 days, the least they can be; neither asks more than the article; (2) the cross-check writes čl. 24 st. 2 and čl. 19 st. 3 (a ruling posted by a mission abroad, renunciation only) as exceptions of čl. 24 st. 1; the first module has the first in the conditions and leaves the second out, which touches no release; (3) in the cross-check every ruling has been served, so what crosses there is naturalisation against renunciation and withdrawal, in the first module also rulings not yet served. The cross-check confirms doubt (2) for this law: among served rulings, the part of čl. 32 on release set against the whole of čl. 24 st. 1 would be the narrower rule and prevail (settled_if_release_is_carved_out). Čl. 24 names release itself, and release set against release has equal conditions, so nothing orders the two (conflict_release). The FBiH twin had a further article for this (FBiH čl. 39 st. 4); here it rests on the word 'otpustom' alone. Čl. 26, which has decisions on the end of citizenship made in accordance with čl. 31 and 32, says how they are made and ranks neither article. None removes the conflict.",
   "found_in": "MH-1414",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2320",
-    "theorem": "BihLaw.Findings.Bih2320.conflict"
+    "theorem": "BihLaw.Findings.Bih2320.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2320CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2320CrossCheck.conflict",
+      "issue": "MH-2153"
+    }
   }
 }
