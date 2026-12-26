@@ -1,0 +1,134 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-17",
+ "module": "StateKz17",
+ "title": "State Krivični zakon čl. 17 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 69)",
+ "situation": {
+  "name": "SecurityMeasure",
+  "doc": "A security measure imposed by a final decision, by its kind in the list of čl. 69."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "measure",
+   "kind": "enum",
+   "type": "MeasureKind",
+   "name": "vrsta mjere sigurnosti",
+   "evidence": {
+    "article": "čl. 69",
+    "quote": "Učinilacima krivičnih djela mogu se izreći ove mjere sigurnosti"
+   },
+   "values": [
+    {
+     "ctor": "psychiatric",
+     "label": "obavezno psihijatrijsko liječenje",
+     "evidence": {
+      "article": "čl. 69",
+      "quote": "obavezno psihijatrijsko liječenje"
+     }
+    },
+    {
+     "ctor": "addiction",
+     "label": "obavezno liječenje od ovisnosti",
+     "evidence": {
+      "article": "čl. 69",
+      "quote": "obavezno liječenje od ovisnosti"
+     }
+    },
+    {
+     "ctor": "occupation",
+     "label": "zabrana vršenja poziva, djelatnosti ili dužnosti",
+     "evidence": {
+      "article": "čl. 69",
+      "quote": "zabrana vršenja poziva, djelatnosti ili dužnosti"
+     }
+    },
+    {
+     "ctor": "objects",
+     "label": "oduzimanje predmeta",
+     "evidence": {
+      "article": "čl. 69",
+      "quote": "oduzimanje predmeta"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Limitation",
+  "doc": "when execution is time-barred",
+  "values": [
+   {
+    "ctor": "fiveYears",
+    "label": "pet godina od dana pravosnažnosti odluke"
+   },
+   {
+    "ctor": "asLong",
+    "label": "onoliko vremena koliko je sud odredio za trajanje te mjere"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every security measure of čl. 69",
+  "evidence": {
+   "article": "čl. 69",
+   "quote": "Učinilacima krivičnih djela mogu se izreći ove mjere sigurnosti"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 17 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-17-2",
+   "given": [
+    [
+     "measure",
+     "psychiatric",
+     "mjere sigurnosti obaveznog psihijatrijskog liječenja"
+    ]
+   ],
+   "when": [],
+   "out": "fiveYears",
+   "evidence": "Zastarjelost izvršenja mjere sigurnosti obaveznog psihijatrijskog liječenja i mjere sigurnosti oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene.",
+   "or": [
+    {
+     "given": [
+      [
+       "measure",
+       "objects",
+       "mjere sigurnosti oduzimanja predmeta"
+      ]
+     ],
+     "when": [],
+     "evidence": "Zastarjelost izvršenja mjere sigurnosti obaveznog psihijatrijskog liječenja i mjere sigurnosti oduzimanja predmeta nastupa kad protekne pet godina od dana pravosnažnosti odluke kojom su te mjere izrečene."
+    }
+   ]
+  },
+  {
+   "cite": "čl. 17 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-17-3",
+   "given": [
+    [
+     "measure",
+     "occupation",
+     "mjere sigurnosti zabrane vršenja poziva, djelatnosti ili dužnosti"
+    ]
+   ],
+   "when": [],
+   "out": "asLong",
+   "evidence": "Zastarjelost izvršenja mjere sigurnosti zabrane vršenja poziva, djelatnosti ili dužnosti nastupa kad protekne onoliko vremena koliko je sud odredio za trajanje te mjere."
+  }
+ ],
+ "readings": [
+  "Čl. 72 st. 2 imposes the treatment for addiction 'u istom trajanju i na isti način' as the psychiatric one; it is read as a rule on imposing, not on limitation (BIH-3563)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

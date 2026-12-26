@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3561",
+  "title": "State Krivični zakon čl. 53 st. 2 tač. a: single long-term imprisonment heavier than each sentence determined but at most 45 years: impossible where 45 years, the longest sentence (čl. 42b st. 1), is determined for one offence",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 53 st. 2 tač. a",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "ako je za krivična djela u sticaju sud utvrdio kazne dugotrajnog zatvora ili dugotrajnog zatvora i zatvora, jedinstvena kazna dugotrajnog zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije preći 45 godina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 42b st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina"
+    }
+  ],
+  "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Same rule as in the FBiH code (BIH-2167, certified). Rare, because it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
+    "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+  }
+}

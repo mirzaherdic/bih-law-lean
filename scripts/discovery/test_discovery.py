@@ -1071,6 +1071,8 @@ class Answers(unittest.TestCase):
         ("fbih-kz-383", "čl. 383 st. 1", "čl. 247 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2242",
         ("fbih-kz-383", "čl. 383 st. 2", "čl. 247 st. 2"): "MH-1312: a higher amount's paragraph displaces the lower one of its article here; recorded for the paragraphs of the amount as BIH-2242",
         ("fbih-kz-383", "čl. 383 st. 3", "čl. 247 st. 2"): "MH-1312: the range over 200,000 KM of BIH-2242, in its explanation, not one by one",
+        ("state-kz-216", "čl. 210 st. 4", "čl. 216 st. 1"): "MH-2345: over 200,000 KM čl. 216 st. 3 displaces its lower paragraphs, and it has the same band as čl. 210 st. 4",
+        ("state-kz-216", "čl. 210 st. 4", "čl. 216 st. 2"): "MH-2345: over 200,000 KM čl. 216 st. 3 displaces its lower paragraphs, and it has the same band as čl. 210 st. 4",
         ("fbih-pls-19", "čl. 19 st. 4", "čl. 21 st. 2"): "MH-1704: collides read literally, but čl. 19 can be read as the act's own remedy for a harmful budget; taken out of BIH-2278, reason in its explanation",
     }
 

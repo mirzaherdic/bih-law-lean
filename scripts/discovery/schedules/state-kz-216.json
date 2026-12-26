@@ -1,0 +1,201 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-216",
+ "module": "StateKz216",
+ "title": "State Krivični zakon čl. 210 and 216: import taxes evaded with a forged document, by the amount",
+ "situation": {
+  "name": "Evasion",
+  "doc": "One evasion of charges due at import, by the amount and whether it meets the basic offence of čl. 210 st. 1 and of čl. 216 st. 1."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos poreza, odnosno dadžbina čije se plaćanje izbjegava",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 210 st. 1",
+    "quote": "a iznos poreza čije se plaćanje izbjegava prelazi iznos od 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "tax",
+   "kind": "bool",
+   "name": "utaja poreza lažnim podacima (čl. 210 st. 1)",
+   "evidence": {
+    "article": "čl. 210 st. 1",
+    "quote": "pružanjem lažnih podataka"
+   }
+  },
+  {
+   "field": "forged",
+   "kind": "bool",
+   "name": "krivotvorena isprava carinskom organu (čl. 216 st. 1)",
+   "evidence": {
+    "article": "čl. 216 st. 1",
+    "quote": "podnese carinskom organu krivotvorenu carinsku ispravu"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Band",
+  "doc": "the penalty band",
+  "values": [
+   {
+    "ctor": "fine3",
+    "label": "novčanom kaznom ili kaznom zatvora do tri godine"
+   },
+   {
+    "ctor": "m6to5",
+    "label": "kaznom zatvora od šest mjeseci do pet godina"
+   },
+   {
+    "ctor": "y1to10",
+    "label": "kaznom zatvora od jedne do deset godina"
+   },
+   {
+    "ctor": "from3b",
+    "label": "najmanje tri godine"
+   }
+  ]
+ },
+ "no_domain_why": "The schedule compares two offences; the act lays down no outcome for every evasion.",
+ "rules": [
+  {
+   "cite": "čl. 210 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-210-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "given": [
+    [
+     "tax",
+     true,
+     "pružanjem lažnih podataka"
+    ]
+   ],
+   "out": "m6to5",
+   "evidence": "Ko izbjegne da plati davanja propisana poreznim zakonodavstvom Bosne i Hercegovine nepružanjem zahtijevanih podataka ili pružanjem lažnih podataka o svojim stečenim oporezivim prihodima ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa obaveza, a iznos poreza čije se plaćanje izbjegava prelazi iznos od 10.000 KM, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+  },
+  {
+   "cite": "čl. 210 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-210-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     50000
+    ]
+   ],
+   "given": [
+    [
+     "tax",
+     true,
+     "krivično djelo iz stava (1) ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ko počini krivično djelo iz stava (1) ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM, ili ko počini krivično djelo iz stava (2) ovog člana, a iskazani iznos povrata ili kredita po osnovu indirektnih poreza prelazi 50.000 KM, kaznit će se kaznom zatvora od jedne do deset godina."
+  },
+  {
+   "cite": "čl. 210 st. 4",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-210-4",
+   "when": [
+    [
+     "gt",
+     "amount",
+     200000
+    ]
+   ],
+   "given": [
+    [
+     "tax",
+     true,
+     "krivično djelo iz stava (1) ovog člana"
+    ]
+   ],
+   "out": "from3b",
+   "evidence": "Ko počini krivično djelo iz stava (1) ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 200.000 KM, ili ko počini krivično djelo iz stava (2) ovog člana, a iskazani iznos povrata ili kredita po osnovu indirektnih poreza prelazi 200.000 KM, kaznit će se kaznom zatvora od najmanje tri godine."
+  },
+  {
+   "cite": "čl. 216 st. 1",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-216-1",
+   "when": [
+    [
+     "gt",
+     "amount",
+     5000
+    ]
+   ],
+   "given": [
+    [
+     "forged",
+     true,
+     "krivotvorenu carinsku ispravu"
+    ]
+   ],
+   "out": "fine3",
+   "evidence": "Ko u namjeri da on ili ko drugi izbjegne plaćanje carine ili drugih dadžbina koje se plaćaju pri uvozu robe, a čiji iznos prelazi 5.000 KM, načini ili podnese carinskom organu krivotvorenu carinsku ispravu, uvjerenje ili drugi dokument koji je lažan, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+  },
+  {
+   "cite": "čl. 216 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-216-2",
+   "when": [
+    [
+     "gt",
+     "amount",
+     20000
+    ]
+   ],
+   "given": [
+    [
+     "forged",
+     true,
+     "obaveza iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "y1to10",
+   "evidence": "Ako obaveza iz stava 1. ovog člana prelazi iznos od 20.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina,"
+  },
+  {
+   "cite": "čl. 216 st. 3",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-216-3",
+   "when": [
+    [
+     "gt",
+     "amount",
+     80000
+    ]
+   ],
+   "given": [
+    [
+     "forged",
+     true,
+     "obaveza iz stava 1. ovog člana"
+    ]
+   ],
+   "out": "from3b",
+   "evidence": "Ako obaveza iz stava 1. ovog člana prelazi iznos od 80.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+  }
+ ],
+ "readings": [
+  "The outcome is the penalty band as printed. Two different bands may overlap: a raw collision means that some sentence is allowed by one and forbidden by the other, not that no sentence meets both.",
+  "A paragraph for a higher amount is strictly narrower than the one for a lower amount of the same article: lex specialis, not a lead.",
+  "VAT and excise due at import are read as 'druge dadžbine koje se plaćaju pri uvozu robe' (čl. 216 st. 1) and as 'davanja propisana poreznim zakonodavstvom' (čl. 210 st. 1).",
+  "Čl. 210 st. 4 prints 'od najmanje tri godine', čl. 216 st. 3 'najmanje tri godine': one band."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

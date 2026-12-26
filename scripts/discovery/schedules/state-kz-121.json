@@ -1,0 +1,151 @@
+{
+ "act_dir": "state/krivicni-zakon-bosne-i-hercegovine",
+ "act": "Krivični zakon Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+ "version": "37/03 with every amending act to 47/23 applied here (no official consolidated text)",
+ "id": "state-kz-121",
+ "module": "StateKz121",
+ "title": "State Krivični zakon čl. 121 st. 1 and 2: time to the deletion of a prison sentence, by its length",
+ "situation": {
+  "name": "Sentence",
+  "doc": "A conviction to prison (not long-term), by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "izrečena kazna zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 121 st. 1 tač. d",
+    "quote": "osuda na kaznu zatvora preko jedne do tri godine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Period",
+  "doc": "the time after which the conviction is deleted",
+  "values": [
+   {
+    "ctor": "y3",
+    "label": "roka od tri godine"
+   },
+   {
+    "ctor": "y5",
+    "label": "roka od pet godina"
+   },
+   {
+    "ctor": "y10",
+    "label": "roka od deset godina"
+   },
+   {
+    "ctor": "y15",
+    "label": "roka od 15 godina"
+   },
+   {
+    "ctor": "y20",
+    "label": "rok od 20 godina"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every conviction to prison",
+  "evidence": {
+   "article": "čl. 121 st. 1",
+   "quote": "osuda se briše po sili zakona kada isteknu sljedeći rokovi"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 121 st. 1 tač. c",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-121-1-tc",
+   "when": [
+    [
+     "le",
+     "years",
+     1
+    ]
+   ],
+   "out": "y3",
+   "evidence": "na kaznu zatvora do jedne godine briše se iz kaznene evidencije po isteku roka od tri godine"
+  },
+  {
+   "cite": "čl. 121 st. 1 tač. d",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-121-1-td",
+   "when": [
+    [
+     "gt",
+     "years",
+     1
+    ],
+    [
+     "le",
+     "years",
+     3
+    ]
+   ],
+   "out": "y5",
+   "evidence": "osuda na kaznu zatvora preko jedne do tri godine briše se iz kaznene evidencije po isteku roka od pet godina"
+  },
+  {
+   "cite": "čl. 121 st. 1 tač. e",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-121-1-te",
+   "when": [
+    [
+     "gt",
+     "years",
+     3
+    ],
+    [
+     "le",
+     "years",
+     5
+    ]
+   ],
+   "out": "y10",
+   "evidence": "osuda na kaznu zatvora preko tri do pet godina briše se iz kaznene evidencije po isteku roka od deset godina"
+  },
+  {
+   "cite": "čl. 121 st. 1 tač. f",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-121-1-tf",
+   "when": [
+    [
+     "gt",
+     "years",
+     5
+    ],
+    [
+     "le",
+     "years",
+     10
+    ]
+   ],
+   "out": "y15",
+   "evidence": "osuda na kaznu zatvora preko pet do deset godina briše se iz kaznene evidencije po isteku roka od 15 godina"
+  },
+  {
+   "cite": "čl. 121 st. 2",
+   "norm": "state/krivicni-zakon-bosne-i-hercegovine#cl-121-2",
+   "when": [
+    [
+     "gt",
+     "years",
+     10
+    ]
+   ],
+   "out": "y20",
+   "evidence": "osuda na kaznu zatvora preko deset godina, ako je protekao rok od 20 godina"
+  }
+ ],
+ "readings": [
+  "Whole years; the bands are stated by one threshold each ('preko' strict, 'do' inclusive), so months between two whole years fall in the same band as the text puts them.",
+  "St. 2 is a power of the court on request, st. 1 deletion by force of law; both are entered by their period only.",
+  "Long-term imprisonment and the offences of st. 4 are never deleted and are outside."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

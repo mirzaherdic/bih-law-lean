@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3582",
+  "title": "State Krivični zakon: an official who for a bribe of over 50,000 KM breaks their duty: one to ten years and a fine (čl. 219b st. 5) vs at least three years for abuse of position (čl. 220 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 219b st. 5",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/KZ_dopuna_31_23_bos.pdf",
+      "quote": "Ko u vršenju službene dužnosti u zakonodavnom, izvršnom, pravosudnom, upravnom ili bilo kojem organu koji se u cijelosti ili djelimično finansira iz javnih sredstava na nivou Bosne i Hercegovine, učini nešto što inače ne bi smio učiniti ili propusti da učini nešto što bi inače bio dužan učiniti, kad ne bi bilo novca … kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 220 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Službena ili odgovorna osoba u institucijama Bosne i Hercegovine, koja iskorištavanjem svog službenog položaja ili ovlaštenja, prekoračivši granice svog službenog ovlaštenja ili ne izvršivši svoje službene dužnosti, pribavi sebi ili drugom kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 220 st. 3",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ako je krivičnim djelom iz stava 1. ovog člana pribavljena imovinska korist u iznosu koji prelazi 50.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 48 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: an official of a ministry of BiH who for 60,000 KM issues an unlawful licence. Čl. 219b st. 5 (31/23) gives one to ten years and a fine, čl. 220 st. 3 at least three years. Two years with a fine are allowed by the one and forbidden by the other; twelve years the other way round. The conditions cross: čl. 219b names the motive and needs no benefit received, čl. 220 st. 3 the amount obtained and any official or responsible person. Same rule as BIH-2260 (FBiH, certified). Doubts: (1) čl. 219b st. 5 may be the special offence for every bought breach of duty; then the later provision is the milder one for large bribes; (2) the bribe may be the price and not a benefit obtained by the abuse, and then only a gain beyond it counts. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

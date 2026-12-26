@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3590",
+  "title": "Laundering the proceeds of an offence committed in both entities: one to eight years (state Krivični zakon čl. 209 st. 1) vs six months to five years (FBiH Krivični zakon čl. 272 st. 1) or one to five years with a fine (RS Krivični zakonik čl. 263 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 209 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/KZ_BiH_izmjene_i_dopune_40_15_bos.pdf",
+      "quote": "a takav novac ili imovinska korist su pribavljeni počinjenjem krivičnog djela: … u inozemstvu ili na teritoriji cijele Bosne i Hercegovine ili na teritoriji dva entiteta … kaznit će se kaznom zatvora u trajanju od jedne do osam godina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 272 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/19.html",
+      "quote": "a takav novac ili imovinska korist su pribavljeni učinjenjem krivičnog djela koje je propisano zakonom u Federaciji, bit će kažnjen kaznom zatvora od šest mjeseci do pet godina"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 263 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+      "quote": "Ko novac ili drugu imovinu za koje zna da su pribavljeni izvršenjem krivičnog djela propisanog zakonima Republike Srpske … kazniće se kaznom zatvora od jedne do pet godina i novčanom kaznom."
+    }
+  ],
+  "explanation": "Who: a person in Mostar who moves through their account money they know comes from a fraud carried out in both entities. The fraud is an offence of the FBiH code and was committed on the territory of two entities, so both čl. 209 st. 1 tač. a) of the state code and čl. 272 st. 1 of the FBiH code apply. Seven years, or eight months, are allowed by one and forbidden by the other. In Republika Srpska čl. 263 st. 1 demands a fine beside prison, which čl. 209 does not lay down. The conditions cross: the state code asks where the first offence was committed, the entity codes under whose law it is one. Priority: a state law and an entity law of the same rank in two legal orders. Neither text says which code a court takes where one act meets both, and no rule of precedence was found in the two codes or in the Zakon o Sudu BiH čl. 7, which gives the Court of BiH the offences of the state code and, under conditions, those of the entities, and lets it settle conflicts of jurisdiction. A difference between codes of two levels is no contradiction by itself (issue MH-2345); this pair is recorded because one act of one person meets both descriptions. Doubts: (1) each code may be read as protecting only its own level, which would part the cases; (2) the choice of court decides the code in practice, so the conflict is one for the person who may be tried under either; (3) if both are applied as two offences, nothing collides, but one act would be punished twice. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

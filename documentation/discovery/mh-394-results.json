@@ -32716,6 +32716,691 @@
       "known": []
     },
     {
+      "id": "state-kz-121",
+      "title": "State Krivični zakon čl. 121 st. 1 and 2: time to the deletion of a prison sentence, by its length",
+      "module": "BihLaw.Discovery.StateKz121",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-kz-144",
+      "title": "State Krivični zakon čl. 144 st. 1 and 2: fixed amounts of the fine for a legal person, by the prison laid down for the offence",
+      "module": "BihLaw.Discovery.StateKz144",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 144 st. 1",
+          "status": "unsupported",
+          "why": "a multiple of a measure (the damage or gain); read by hand against čl. 132 st. 2"
+        },
+        {
+          "article": "čl. 144 st. 2",
+          "status": "unsupported",
+          "why": "a multiple of a measure; read by hand against čl. 132 st. 2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-kz-17",
+      "title": "State Krivični zakon čl. 17 st. 2 and 3: limitation of the execution of a security measure, by its kind (čl. 69)",
+      "module": "BihLaw.Discovery.StateKz17",
+      "rules": 2,
+      "features": [
+        {
+          "field": "measure",
+          "kind": "enum",
+          "values": [
+            "psychiatric",
+            "addiction",
+            "occupation",
+            "objects"
+          ],
+          "article": "čl. 69"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 1,
+              "features": {
+                "measure": "addiction"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-kz-216",
+      "title": "State Krivični zakon čl. 210 and 216: import taxes evaded with a forged document, by the amount",
+      "module": "BihLaw.Discovery.StateKz216",
+      "rules": 6,
+      "features": [
+        {
+          "field": "tax",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 210 st. 1"
+        },
+        {
+          "field": "forged",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 216 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 216 st. 1",
+                "čl. 216 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  20001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 216 st. 2",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 216 st. 1",
+                "čl. 216 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  80001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 216 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 216 st. 2",
+                "čl. 216 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  80001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 216 st. 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  20001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 1",
+                "čl. 210 st. 3"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 210 st. 3",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 1",
+                "čl. 210 st. 4"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 210 st. 4",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 3",
+                "čl. 210 st. 4"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 210 st. 4",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 1",
+                "čl. 216 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 1",
+                "čl. 216 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  20001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 3",
+                "čl. 216 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 1",
+                "čl. 216 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  80001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 3",
+                "čl. 216 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  50001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  80001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3576",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 4",
+                "čl. 216 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 210 st. 4",
+                "čl. 216 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "tax": true,
+                  "forged": true
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "tax": true,
+                  "forged": false
+                },
+                "point": [
+                  200001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "tax": false,
+                  "forged": true
+                },
+                "point": [
+                  20001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "state-prekrsaji-22",
       "title": "State Zakon o prekršajima čl. 22 st. 1: limitation period for prosecuting a misdemeanour",
       "module": "BihLaw.Discovery.StatePrekrsaji22",

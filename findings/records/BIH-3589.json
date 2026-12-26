@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3589",
+  "title": "Trafficking of a foreign citizen in Republika Srpska: at least five years, for a minor at least ten (state Krivični zakon čl. 186 st. 1, 2) vs three to twenty years, for a child five to twenty (RS Krivični zakonik čl. 145 st. 1, 146 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 186 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/KZ_BiH_izmjene_i_dopune_40_15_bos.pdf",
+      "quote": "Ko upotrebom sile ili prijetnjom upotrebe sile ili drugim oblicima prinude … vrbuje, preveze, preda, sakrije ili primi lice u svrhu iskorištavanja tog lica u državi u kojoj to lice nema prebivalište ili čiji nije državljanin kaznit će se kaznom zatvora od najmanje pet godina."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 145 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+      "quote": "Ko silom, prijetnjom ili drugim oblicima prinude … vrbuje, preveze, prebaci, preda, proda, kupi, posreduje u prodaji, sakrije, primi ili drži drugo lice, a u cilju iskorištavanja ili eksploatacije njegovog rada … kazniće se kaznom zatvora od tri do dvadeset godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 186 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/KZ_BiH_izmjene_i_dopune_40_15_bos.pdf",
+      "quote": "lice koje nije navršilo 18 godina života u svrhu iskorištavanja prostitucijom … u državi u kojoj to lice nema prebivalište ili čiji nije državljanin kaznit će se kaznom zatvora od najmanje deset godina"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 146 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+      "quote": "Ko vrbuje, preveze, prebaci, preda, proda, kupi, posreduje u prodaji, sakriva, drži ili prihvati dijete radi iskorištavanja … kazniće se kaznom zatvora od pet do dvadeset godina."
+    }
+  ],
+  "explanation": "Who: a person who in Bijeljina by force receives a citizen of another state for forced labour. Čl. 186 st. 1 of the state code covers victims outside their own state and starts at five years; čl. 145 st. 1 of the RS code covers every victim and starts at three. Four years are allowed by the one and forbidden by the other. For a victim of 16 (a child under both: RS čl. 123 st. 1 tač. 7) seven years are within čl. 146 st. 1 and below the ten of čl. 186 st. 2. The FBiH code has the same bands as the state code (čl. 210a st. 1, 2). The state rule is the narrower one by the victim, but the two stand in different legal orders. Priority: a state law and an entity law of the same rank in two legal orders. Neither text says which code a court takes where one act meets both, and no rule of precedence was found in the two codes or in the Zakon o Sudu BiH čl. 7, which gives the Court of BiH the offences of the state code and, under conditions, those of the entities, and lets it settle conflicts of jurisdiction. A difference between codes of two levels is no contradiction by itself (issue MH-2345); this pair is recorded because one act of one person meets both descriptions. Doubts: (1) each code may be read as protecting only its own level, which would part the cases; (2) the choice of court decides the code in practice, so the conflict is one for the person who may be tried under either; (3) if both are applied as two offences, nothing collides, but one act would be punished twice. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

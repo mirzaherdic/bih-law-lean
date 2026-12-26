@@ -200526,6 +200526,1778 @@
       }
     }
   },
+  "state-kz-121": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c121_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c121_1_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c121_1_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c121_1_f": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c121_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c121_1_c c121_1_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c121_1_c c121_1_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c121_1_c c121_1_f": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c121_1_c c121_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c121_1_d c121_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c121_1_d c121_1_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c121_1_d c121_1_f": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c121_1_d c121_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                2
+              ]
+            ]
+          }
+        ],
+        "c121_1_e c121_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c121_1_e c121_1_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c121_1_e c121_1_f": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c121_1_e c121_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ],
+        "c121_1_f c121_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c121_1_f c121_1_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c121_1_f c121_1_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c121_1_f c121_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c121_2 c121_1_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c121_2 c121_1_d": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c121_2 c121_1_e": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c121_2 c121_1_f": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "state-kz-144": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c144_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c144_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c144_1 c144_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c144_2 c144_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "state-kz-17": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c17_2": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c17_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "incl": {
+        "c17_2 c17_3": [
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          }
+        ],
+        "c17_3 c17_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              []
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "points": [
+            []
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "state-kz-216": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 2"
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 210 st. 3"
+            ]
+          ]
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                10001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                10001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 210 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 216 st. 2",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                50001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 3",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 210 st. 4",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 2",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 2",
+              "čl. 210 st. 4"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 3",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                200001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 2",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                20001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 1",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 210 st. 3",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 2"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 1",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 2",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 2",
+              "čl. 216 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 210 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 210 st. 3"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 1"
+            ],
+            [
+              [
+                80001
+              ],
+              "čl. 216 st. 3",
+              "čl. 216 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ],
+        "c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                200001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                200001
+              ]
+            ]
+          }
+        ],
+        "c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          }
+        ],
+        "c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c210_1 c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c210_1 c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c210_1 c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_1 c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c210_1 c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                10001
+              ]
+            ]
+          }
+        ],
+        "c210_3 c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_3 c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ],
+        "c210_3 c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_3 c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_3 c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                50001
+              ]
+            ]
+          }
+        ],
+        "c210_4 c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_4 c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_4 c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                200001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_4 c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                200001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c210_4 c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                200001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_1 c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_1 c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_1 c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_1 c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_1 c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                5001
+              ]
+            ]
+          }
+        ],
+        "c216_2 c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_2 c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          }
+        ],
+        "c216_2 c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          }
+        ],
+        "c216_2 c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_2 c216_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                20001
+              ]
+            ]
+          }
+        ],
+        "c216_3 c210_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_3 c210_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_3 c210_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                80001
+              ]
+            ]
+          }
+        ],
+        "c216_3 c216_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c216_3 c216_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      }
+    }
+  },
   "bpk-zoo-28": {
     "text": {
       "overlaps": [

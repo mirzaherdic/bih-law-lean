@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3588",
+  "title": "Terrorist act in Republika Srpska to seriously intimidate the population: at least five years (state Krivični zakon čl. 201 st. 1) vs at least eight years (RS Krivični zakonik čl. 299 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 201 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "Ko počini teroristički čin s ciljem ozbiljnog zastrašivanja stanovništva … kaznit će kaznom zatvora najmanje pet godina."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 299 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+      "quote": "Ko u cilju ozbiljnog zastrašivanja građana ili prisiljavanja organa vlasti Republike Srpske da nešto izvrše ili ne izvrše … izvrši jedno od sljedećih djela koje može nanijeti ozbiljnu štetu Republici Srpskoj: … kazniće se kaznom zatvora najmanje osam godina."
+    }
+  ],
+  "explanation": "Who: a person who in Banja Luka sets off a bomb in a railway station to seriously intimidate the population, without a death. The state code starts at five years, the RS code at eight. Six years are allowed by the one and forbidden by the other. With a death the RS code adds life imprisonment (čl. 299 st. 3), the state code at least eight years (čl. 201 st. 2). The RS code asks that the act can do serious harm to Republika Srpska, the state code to a state or an international organisation; a large attack can do both. Priority: a state law and an entity law of the same rank in two legal orders. Neither text says which code a court takes where one act meets both, and no rule of precedence was found in the two codes or in the Zakon o Sudu BiH čl. 7, which gives the Court of BiH the offences of the state code and, under conditions, those of the entities, and lets it settle conflicts of jurisdiction. A difference between codes of two levels is no contradiction by itself (issue MH-2345); this pair is recorded because one act of one person meets both descriptions. Doubts: (1) each code may be read as protecting only its own level, which would part the cases; (2) the choice of court decides the code in practice, so the conflict is one for the person who may be tried under either; (3) if both are applied as two offences, nothing collides, but one act would be punished twice. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

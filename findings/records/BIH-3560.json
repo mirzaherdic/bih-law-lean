@@ -1,0 +1,63 @@
+{
+  "id": "BIH-3560",
+  "title": "State Krivični zakon čl. 53 st. 2 tač. b: single prison sentence heavier than each sentence determined, below their sum and at most 20 years, in full years and months (čl. 42 st. 1, 2): no such sentence for 20 years and two years, nor for one year and one month",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 53 st. 2 tač. b",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "ako je za krivična djela u sticaju sud utvrdio kazne zatvora, jedinstvena kazna zatvora mora biti veća od svake pojedine utvrđene kazne, ali ne smije dostignuti zbir utvrđenih kazni niti preći dvadeset godina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 42 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 42 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Kazna zatvora izriče se na pune godine i mjesece, a do šest mjeseci i na pune dane."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 53 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "pa će za sva krivična djela izreći jedinstvenu kaznu dugotrajnog zatvora, jedinstvenu kaznu zatvora ili jedinstvenu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 53 st. 2 tač. c",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dostići zbir pojedinačnih kazni zatvora"
+    }
+  ],
+  "explanation": "Who: the Court of BiH when it sentences one person for several offences at once. Witness 1: 20 years for one offence and two years for another: the single sentence must be over 20 years and may not be over 20 years. Tač. c) (long-term imprisonment) needs two sentences of more than ten years. Witness 2: one year and one month: the sentence must lie between 12 and 13 months, but above six months prison is imposed only in full months. Same rule and same witnesses as in the FBiH code (BIH-2166, certified). Doubts: (1) a court will probably impose 20 years and absorb the smaller sentence, but the text says 'mora biti veća'; (2) in witness 2 it could determine the second sentence differently, but the item applies to the sentences once determined. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
+    "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
+  }
+}

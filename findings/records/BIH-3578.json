@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3578",
+  "title": "State Krivični zakon: leading a witness in criminal proceedings to a false statement by force, threat or a gift: six months to five years (čl. 236 st. 1) vs one to ten years (čl. 241 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 236 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ko svjedoka ili vještaka u sudskom, prekršajnom, upravnom ili disciplinskom postupku pred institucijama Bosne i Hercegovine, silom, prijetnjom ili drugim oblikom prisile, ili obećanjem dara ili kakve druge koristi navede na lažan iskaz, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 241 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ko koristi fizičku silu, prijetnju, zastrašivanje ili obećava, nudi ili daje nedopuštenu korist, kako bi naveo na davanje lažnog iskaza ili spriječio davanje iskaza ili izvođenje dokaza u krivičnom postupku koji se vodi po zakonu Bosne i Hercegovine, kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 48 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: a person who by threats gets a witness before the Court of BiH to testify falsely in a criminal trial. Čl. 236 st. 1 gives six months to five years, čl. 241 st. 1 one to ten. Eight months, or eight years, are allowed by one and forbidden by the other. The conditions cross: čl. 236 covers every 'sudski' procedure and needs that the false statement was given ('navede'); čl. 241 needs a criminal procedure and only the aim. Both in the wording of 2003. Doubt: čl. 241 may be the special rule for criminal procedure; but the attempt it punishes also falls outside čl. 236, and čl. 236 names the judicial procedure without excepting the criminal one. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

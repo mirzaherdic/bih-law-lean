@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3576",
+  "title": "State Krivični zakon: evading more than 20,000 KM of VAT or excise at import with a forged document: six months to five years as tax evasion (čl. 210 st. 1) vs one to ten years as customs fraud (čl. 216 st. 2); over 80,000 KM one to ten years vs at least three",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 210 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "Ko izbjegne da plati davanja propisana poreznim zakonodavstvom Bosne i Hercegovine nepružanjem zahtijevanih podataka ili pružanjem lažnih podataka o svojim stečenim oporezivim prihodima ili o drugim činjenicama koje su od uticaja na utvrđivanje iznosa obaveza, a iznos poreza čije se plaćanje izbjegava prelazi iznos od 10.000 KM, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 216 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ko u namjeri da on ili ko drugi izbjegne plaćanje carine ili drugih dadžbina koje se plaćaju pri uvozu robe, a čiji iznos prelazi 5.000 KM, načini ili podnese carinskom organu krivotvorenu carinsku ispravu, uvjerenje ili drugi dokument koji je lažan"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 216 st. 2",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ako obaveza iz stava 1. ovog člana prelazi iznos od 20.000 KM, učinilac će se kazniti kaznom zatvora od jedne do deset godina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 210 st. 3",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
+      "quote": "Ko počini krivično djelo iz stava (1) ovog člana, a iznos obaveze čije se plaćanje izbjegava prelazi 50.000 KM … kaznit će se kaznom zatvora od jedne do deset godina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 216 st. 3",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Ako obaveza iz stava 1. ovog člana prelazi iznos od 80.000 KM, učinilac će se kazniti kaznom zatvora najmanje tri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 48 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    }
+  ],
+  "explanation": "Who: an importer who submits a forged invoice to the customs office and so does not pay 30,000 KM of VAT. Čl. 216 covers customs duty 'ili drugih dadžbina koje se plaćaju pri uvozu' and gives one to ten years above 20,000 KM; čl. 210 st. 1 covers taxes of BiH evaded by false data and gives six months to five years between 10,000 and 50,000 KM. Eight years, or eight months, are allowed by one and forbidden by the other. At 100,000 KM it is one to ten years (čl. 210 st. 3) against at least three (čl. 216 st. 3); above 200,000 KM both start at three. The conditions cross: čl. 216 also covers customs duty and needs a forged document and only the intent; čl. 210 also covers taxes inside the country, other false data and silence, and needs the evasion. Found by the schedule state-kz-216. 8/10 replaced čl. 210 and left čl. 216. Doubts: (1) čl. 216 may be the special offence for import charges; for the limb of other import charges with a forged document it is, by its means and place, but it needs no evasion; (2) whether VAT at import is one of the 'dadžbine koje se plaćaju pri uvozu' is read from the words. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "found_in": "MH-2345",
+  "found_at": "2026-12-26"
+}

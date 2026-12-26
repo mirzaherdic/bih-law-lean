@@ -1,0 +1,192 @@
+{
+ "issue": "MH-2345",
+ "kind": "sweep",
+ "title": "State Krivični zakon (37/03 to 47/23), general and special part, within the act, against the state laws that refer to it and against the FBiH and RS codes where the same act falls under both",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/krivicni-zakon-bosne-i-hercegovine",
+   "fingerprint": "50b1861f7dcdf2849f283f7cc97c0d52351cd0a14a5a711863f334088f09b735",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "Read whole and compared within the act: offences whose conditions cross and whose bands differ, and two limits for one mitigation. Then the state laws that refer to the code or bar convicted persons, and the FBiH and RS codes where the same person and act fall under both (terrorism, trafficking, laundering). Pairs settled by a subsidiarity clause, by a narrower rule or by čl. 54 are dropped with the reason in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3559",
+     "BIH-3562",
+     "BIH-3564",
+     "BIH-3565",
+     "BIH-3566",
+     "BIH-3568",
+     "BIH-3569",
+     "BIH-3570",
+     "BIH-3571",
+     "BIH-3572",
+     "BIH-3573",
+     "BIH-3574",
+     "BIH-3577",
+     "BIH-3578",
+     "BIH-3579",
+     "BIH-3580",
+     "BIH-3581",
+     "BIH-3582",
+     "BIH-3583",
+     "BIH-3584",
+     "BIH-3585",
+     "BIH-3586",
+     "BIH-3587",
+     "BIH-3588",
+     "BIH-3589",
+     "BIH-3590"
+    ],
+    "related": [
+     "BIH-3567",
+     "BIH-3575",
+     "BIH-3576"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "Only against the state Zakon o krivičnom postupku and the Zakon o izvršenju krivičnih sankcija as a whole: read only where they meet the code; their norms are not extracted and their own candidate search is open.",
+    "issue": "MH-96"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 1–252 except čl. 17, 121, 122, 144, 210, 216"
+    ],
+    "note": "The crossing pairs turn on facts of the offence (aim, person, means, consequence); no finite type was written for them. Compared by reading, see semantic. The articles left out are searched with their amounts, see threshold_grid."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 17, 121 st. 2, 144, 210, 216"
+    ],
+    "note": "Čl. 121 and 144: no overlap and no gap between the steps. Čl. 17: a gap for treatment for addiction. Čl. 210 with 216: the bands cross for VAT or excise evaded at import; two further collisions are settled by reading and listed as reviewed in scripts/discovery/test_discovery.py.",
+    "evidence": [
+     "scripts/discovery/schedules/state-kz-17.json",
+     "scripts/discovery/schedules/state-kz-121.json",
+     "scripts/discovery/schedules/state-kz-144.json",
+     "scripts/discovery/schedules/state-kz-216.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-kz-17 state-kz-121 state-kz-144 state-kz-216"
+    ],
+    "findings": [
+     "BIH-3563",
+     "BIH-3576"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakon čl. 132, 219b–224"
+    ],
+    "note": "The amount is a multiple of the damage or gain (čl. 132) or one alternative beside a fact (čl. 219b–224). Read by hand, see BIH-3562 and BIH-3582."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "Read for conditions that never hold together: none. Wrong cross-references (čl. 1 st. 12, 53 st. 3–5, 193 st. 4) leave the rule readable.",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "The rules for the single sentence (čl. 53 st. 2 tač. a, b) cannot be met at their upper limits. The other duties (measures, confiscation, reporting) can be met.",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3560",
+     "BIH-3561"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "15 definitions and one alias: no term defined twice; the circles the tool prints are self-mentions (Vojno lice, Imovina, Krivično djelo) that leave no term without a meaning.",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/krivicni-zakon-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 14–19, 69, 72"
+    ],
+    "note": "Čl. 17 sets a period of limitation for each safety measure but not for obligatory treatment for addiction. Elsewhere the act names no domain it means to regulate completely: what no offence covers is not punished (čl. 3).",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3563"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakon čl. 1–252"
+    ],
+    "note": "One consolidated version; čl. 4 settles the change of a law after the act. In two places a later amendment added a rule beside an older one that stayed in force (čl. 170 beside čl. 161–163; čl. 193a st. 2).",
+    "evidence": [
+     "documentation/leads/mh-2345-state-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3567",
+     "BIH-3575"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}
