@@ -1,0 +1,367 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "27/14 čl. 1",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "expect": "(1) Odredbe o izuzeću",
+  "text": "(1) Glavni tužilac odlučuje o izuzeću zamjenika glavnog tužioca i tužilaca. O izuzeću glavnog tužioca odlučuje kolegij Tužilaštva."
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 1",
+  "article": "čl. 34",
+  "paragraph": 3,
+  "old": "tužilac",
+  "new": "glavni tužilac"
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 1",
+  "article": "čl. 34",
+  "paragraph": 4,
+  "old": "tužilac",
+  "new": "glavni tužilac"
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 2,
+  "old": "u omot i zapečatiti.",
+  "new": "u omot i zapečatiti, osoba od koje se privremeno oduzimaju predmeti i dokumentacija može na omot staviti svoj pečat i potpis.",
+  "inserts": [
+   "osoba od koje se privremeno oduzimaju predmeti i dokumentacija može na omot staviti svoj pečat i potpis"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "27/14 čl. 3",
+  "article": "čl. 71",
+  "paragraph": 2,
+  "expect": "(2) O otvaranju",
+  "text": "(2) O otvaranju zapečaćenog omota iz člana 68 stava 2 ovog zakona, tužilac je dužan obavijestiti lice ili preduzeće od koga su predmeti oduzeti, sudiju za prethodni postupak i branioca. Zapečaćeni omot će se otvoriti, a spisi i isprave pregledati i popisati i u slučaju da se neka od pozvanih osoba ne odazove."
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 4",
+  "article": "čl. 119",
+  "paragraph": 2,
+  "old": "ovog zakona bila preduzeta.",
+  "new": "ovog zakona bila preduzeta. Pribavljene informacije i podaci iz ovog stava smatraju se službenom tajnom.",
+  "inserts": [
+   "Pribavljene informacije i podaci iz ovog stava smatraju se službenom tajnom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 5",
+  "article": "čl. 121",
+  "paragraph": 1,
+  "old": "Ako su radnje",
+  "new": "(1) Ako su radnje",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/14 čl. 5",
+  "article": "čl. 121",
+  "after": 1,
+  "text": "(2) Pribavljeni podaci ili dokazi iz stava 1 ovog člana smatraju se službenom tajnom.",
+  "inserts": [
+   "Pribavljeni podaci ili dokazi iz stava 1 ovog člana smatraju se službenom tajnom"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "27/14 čl. 6",
+  "article": "čl. 138",
+  "paragraph": 1,
+  "expect": "(1) Kad izrekne",
+  "text": "(1) Kada izrekne presudu na kaznu zatvora, sud može optuženom odrediti, odnosno produžiti pritvor uzimajući u obzir sve okolnosti vezane za izvršenje krivičnog djela, odnosno ličnost počinioca. U ovom slučaju donosi se posebno rješenje, a žalba protiv rješenja ne zadržava njegovo izvršenje."
+ },
+ {
+  "op": "replace_article",
+  "by": "27/14 čl. 7",
+  "article": "čl. 232",
+  "expect": "(1) Tužilac može da povuče",
+  "paragraphs": [
+   "(1) Tužilac može povući optužnicu bez prethodnog odobrenja suda do njenog potvrđivanja.\nNakon potvrđivanja optužnice, pa do početka glavnog pretresa, tužilac može povući optužnicu obrazloženu prijedlogom, samo uz odobrenje sudije za prethodno saslušanje i to iz važnih razloga.",
+   "(2) U slučaju iz stava 1 ovog člana, sudija za prethodno saslušanje rješenjem odobrava povlačenje optužnice, o čemu se obavještavaju osumnjičeni, odnosno optuženi i branilac, kao i oštećeni."
+  ],
+  "inserts": [
+   "(1) Tužilac može povući optužnicu bez prethodnog odobrenja suda do njenog potvrđivanja.\nNakon potvrđivanja optužnice, pa do početka glavnog pretresa, tužilac može povući optužnicu obrazloženu prijedlogom, samo uz odobrenje sudije za prethodno saslušanje i to iz važnih razloga.",
+   "(2) U slučaju iz stava 1 ovog člana, sudija za prethodno saslušanje rješenjem odobrava povlačenje optužnice, o čemu se obavještavaju osumnjičeni, odnosno optuženi i branilac, kao i oštećeni."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 8",
+  "article": "čl. 305",
+  "paragraph": 2,
+  "old": "(2) Na pismenu",
+  "new": "(5) Na pismenu",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/14 čl. 8",
+  "article": "čl. 305",
+  "after": 1,
+  "text": "(2) Da li će se održati pretres odlučuje Apelacioni sud u sjednici vijeća."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/14 čl. 8",
+  "article": "čl. 305",
+  "after": 2,
+  "text": "(3) Pretres pred Apelacionim sudom održat će se samo ako je potrebno da se zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja izvedu novi dokazi ili ponove već ranije izvedeni dokazi i ako postoje opravdani razlozi da se predmet ne vrati prvostepenom sudu na ponovni glavni pretres."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/14 čl. 8",
+  "article": "čl. 305",
+  "after": 3,
+  "text": "(4) Na pretres pred Apelacionim sudom pozivaju se optuženi i njegov branilac, tužilac, oštećeni, zakonski zastupnici i opunomoćenici oštećenog, kao i oni svjedoci i vještaci za koje sud odluči da se saslušaju.",
+  "renumber": "Dosadašnji stav 2 postaje stav 5."
+ },
+ {
+  "op": "replace_article",
+  "by": "27/14 čl. 9",
+  "article": "čl. 306",
+  "expect": "Apelacioni sud ispituje",
+  "paragraphs": [
+   "Apelacioni sud ispituje presudu u onom dijelu u kojem se pobija žalbom, a po službenoj dužnosti da li je na štetu optuženog povrijeđen Krivični zakon."
+  ],
+  "inserts": [
+   "Apelacioni sud ispituje presudu u onom dijelu u kojem se pobija žalbom, a po službenoj dužnosti da li je na štetu optuženog povrijeđen Krivični zakon."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "27/14 čl. 10",
+  "article": "čl. 310",
+  "expect": "(1) Apelacioni sud može",
+  "paragraphs": [
+   "(1) Apelacioni sud može odbaciti žalbu kao neblagovremenu ili kao nedopuštenu ili odbiti žalbu kao neosnovanu i potvrditi prvostepenu presudu ili preinačiti prvostepenu presudu, ili ukinuti ovu presudu i uputiti predmet prvostepenom sudu na ponovno suđenje ili odrediti održavanje pretresa pred Apelacionim sudom.",
+   "(2) Pretres pred Apelacionim sudom mora se održati ako je u istom krivičnom predmetu presuda već jednom bila ukinuta."
+  ],
+  "inserts": [
+   "(1) Apelacioni sud može odbaciti žalbu kao neblagovremenu ili kao nedopuštenu ili odbiti žalbu kao neosnovanu i potvrditi prvostepenu presudu ili preinačiti prvostepenu presudu, ili ukinuti ovu presudu i uputiti predmet prvostepenom sudu na ponovno suđenje ili odrediti održavanje pretresa pred Apelacionim sudom.",
+   "(2) Pretres pred Apelacionim sudom mora se održati ako je u istom krivičnom predmetu presuda već jednom bila ukinuta."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "27/14 čl. 11",
+  "article": "čl. 315",
+  "expect": "(1) Apelacioni sud će",
+  "paragraphs": [
+   "(1) Apelacioni sud će, uvažavajući žalbu, rješenjem ukinuti prvostepenu presudu i vratiti predmet na ponovno suđenje ako utvrdi da:\na) postoji bitna povreda odredaba krivičnog postupka, osim u slučaju iz člana 314 stava 1 ovog zakona,\nb) je zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja potrebno odrediti novi glavni pretres pred prvostepenim sudom.",
+   "(2) Apelacioni sud može narediti da se novi glavni pretres održi pred drugim sudijom, odnosno pred potpuno izmijenjenim vijećem.",
+   "(3) Apelacioni sud može i samo djelimično ukinuti prvostepenu presudu, ako se pojedini dijelovi presude mogu izdvojiti bez štete za pravilno suđenje.",
+   "(4) Ako se optuženi nalazi u pritvoru, Apelacioni sud će ispitati postoje li još razlozi za pritvor i donijet će rješenje o produženju ili ukidanju pritvora. Žalba protiv ovog rješenja ne odgađa njegovo izvršenje."
+  ],
+  "inserts": [
+   "(1) Apelacioni sud će, uvažavajući žalbu, rješenjem ukinuti prvostepenu presudu i vratiti predmet na ponovno suđenje ako utvrdi da:\na) postoji bitna povreda odredaba krivičnog postupka, osim u slučaju iz člana 314 stava 1 ovog zakona,\nb) je zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja potrebno odrediti novi glavni pretres pred prvostepenim sudom.",
+   "(2) Apelacioni sud može narediti da se novi glavni pretres održi pred drugim sudijom, odnosno pred potpuno izmijenjenim vijećem.",
+   "(3) Apelacioni sud može i samo djelimično ukinuti prvostepenu presudu, ako se pojedini dijelovi presude mogu izdvojiti bez štete za pravilno suđenje.",
+   "(4) Ako se optuženi nalazi u pritvoru, Apelacioni sud će ispitati postoje li još razlozi za pritvor i donijet će rješenje o produženju ili ukidanju pritvora. Žalba protiv ovog rješenja ne odgađa njegovo izvršenje."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "27/14 čl. 12",
+  "article": "čl. 316",
+  "expect": "U obrazloženju presude",
+  "paragraphs": [
+   "(1) U obrazloženju presude, odnosno rješenja kojim se ukida prvostepena presuda, Apelacioni sud treba ocijeniti žalbene navode.",
+   "(2) Kada se prvostepena presuda ukida zbog bitnih povreda odredaba krivičnog postupka, u obrazloženju treba navesti koje su odredbe povrijeđene i u čemu se povrede sastoje.",
+   "(3) Kada se prvostepena presuda ukida zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja, navest će se u čemu se sastoje nedostaci u utvrđivanju činjeničnog stanja, odnosno zašto su novi dokazi i činjenice važni i od uticaja za donošenje pravilne odluke."
+  ],
+  "inserts": [
+   "(1) U obrazloženju presude, odnosno rješenja kojim se ukida prvostepena presuda, Apelacioni sud treba ocijeniti žalbene navode.",
+   "(2) Kada se prvostepena presuda ukida zbog bitnih povreda odredaba krivičnog postupka, u obrazloženju treba navesti koje su odredbe povrijeđene i u čemu se povrede sastoje.",
+   "(3) Kada se prvostepena presuda ukida zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja, navest će se u čemu se sastoje nedostaci u utvrđivanju činjeničnog stanja, odnosno zašto su novi dokazi i činjenice važni i od uticaja za donošenje pravilne odluke."
+  ]
+ },
+ {
+  "op": "renumber_article",
+  "by": "27/14 čl. 14",
+  "article": "čl. 317a",
+  "to": "čl. 317b"
+ },
+ {
+  "op": "insert_article",
+  "by": "27/14 čl. 13",
+  "after": "čl. 317",
+  "article": {
+   "article": "čl. 317a",
+   "heading": "Dostavljanje odluke Apelacionog suda i postupanje prvostepenog suda",
+   "paragraphs": [
+    "(1) Apelacioni sud će vratiti sve spise sudu prvog stepena s dovoljnim brojem ovjerenih prepisa svoje odluke radi dostave strankama i drugim zainteresovanim licima.",
+    "(2) Prvostepeni sud kome je predmet upućen na suđenje, uzet će za osnovu raniju optužnicu.\nAko je presuda prvostepenog suda djelimično ukinuta, prvostepeni sud će za osnovu uzeti samo onaj dio optužbe koji se odnosi na ukinuti dio presude.",
+    "(3) Na novom glavnom pretresu, stranke i branilac mogu isticati nove činjenice i iznositi nove dokaze.",
+    "(4) Prvostepeni sud je dužan da izvede sve procesne radnje i raspravi sva sporna pitanja na koja je ukazao Apelacioni sud u svojoj odluci. Iskazi saslušanih svjedoka i vještaka i pisani nalaz i mišljenje bit će prihvaćeni kao dokazni materijal ukoliko su ti svjedoci i vještaci prilikom svjedočenja bili unakrsno ispitani od suprotne stranke ili branioca, ili nisu bili unakrsno ispitani od suprotne stranke ili branioca iako im je to bilo omogućeno, kao i u slučaju ako je to ovim zakonom drugačije određeno, te ukoliko je riječ o dokazu iz člana 261 stava 2 tačke e) ovog zakona.",
+    "(5) Pri izricanju nove presude prvostepeni sud je vezan zabranom propisanom u članu 307 ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/14 čl. 15",
+  "article": "čl. 324a",
+  "after": 4,
+  "text": "(5) U postupku nepravog ponavljanja krivičnog postupka ne primjenjuju se odredbe člana 304 ovog zakona.",
+  "inserts": [
+   "U postupku nepravog ponavljanja krivičnog postupka ne primjenjuju se odredbe člana 304 ovog zakona"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "27/14 čl. 16",
+  "article": "čl. 334",
+  "paragraph": 2,
+  "old": "djelatnosti ili dužnosti ili",
+  "new": "djelatnosti ili dužnosti, zabranu upravljanja motornim vozilima ili",
+  "inserts": [
+   "zabranu upravljanja motornim vozilima"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "3/19 čl. 1",
+  "article": "čl. 84",
+  "expect": "(1) Svjedok ima",
+  "paragraphs": [
+   "(1) Svjedok ima pravo da ne odgovara na pojedina pitanja kada je vjerovatno da će ga odgovor na ta pitanja izložiti krivičnom gonjenju.",
+   "(2) Svjedok koji koristi pravo iz stava 1 ovog člana, odgovorit će na ta pitanja ako glavni tužilac pismeno izjavi da neće preduzeti krivično gonjenje svjedoka za radnje koje svjedok navede u svome iskazu. Primjerak pismene izjave glavnog tužioca uručit će se svjedoku.",
+   "(3) Izjavu iz stava 2 ovog člana glavni tužilac može dati pod uslovom da je iskaz svjedoka od važnosti za sprečavanje, otkrivanje i dokazivanje težeg krivičnog djela druge osobe za koje je propisana kazna zatvora deset i više godina, kao i za krivična djela iz stava 4 ovog člana.",
+   "(4) Izjavu iz stava 2 ovog člana glavni tužilac može dati u postupku koji se vodi zbog:\na) krivičnih djela protiv države (glava XV),\nb) krivičnih djela protiv čovječnosti i vrijednosti zaštićenih međunarodnim pravom propisanih Krivičnim zakonom Bosne i Hercegovine,\nc) krivičnih djela terorizma (glava XVIII),\nd) krivičnih djela: Protivpravno lišenje slobode (član 176); Otmica (član 177); Spolni odnos s nemoćnim licem (201 stav 1); Spolni odnos zloupotrebom položaja (202.); Prinuda na spolni odnos (203), Spolni odnos s djetetom (204 stav 1); Bludne radnje (205 stav 2); Iskorištavanje djeteta ili maloljetnika radi pornografije (član 208); Pranje novca (član 265); Porezna utaja (član 267); Udruživanje radi počinjenja krivičnih djela (334); Organizovani kriminal (336); Primanje dara i drugih oblika koristi (član 374); Davanje poklona i drugih oblika koristi (član 375); Primanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376); Davanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376a); Zloupotreba položaja ili ovlaštenja (član 377); Nezakonito pogodovanje (377a); Pronevjera (član 378); Prevara u službi (član 379); Protivzakonito oslobođenje lica kome je oduzeta sloboda (član 385); Oštećenje računarskih podataka i programa (387) i Računarska sabotaža (392).",
+   "(5) U izjavi iz stava 2 ovog člana će se naznačiti da se ona odnosi samo na radnje svjedoka koje čine krivično djelo s propisanom manjom kaznom od kazne koja je propisana za krivično djelo u odnosu na koje se daje iskaz ili povodom kojeg se vodi postupak i da se ne može odnositi na krivična djela za koja je propisana kazna zatvora deset godina ili teža kazna.",
+   "(6) Sud će rješenjem utvrditi da li je izjava glavnog tužioca iz stava 2 ovog člana u skladu sa stavovima 3, 4 i 5 ovog člana i odrediti advokata za savjetnika svjedoku za vrijeme saslušanja.",
+   "(7) Nakon sto Sud donese rješenje iz stava 6 ovog člana glavni tužilac će pozvati svjedoka da da svoj iskaz. Prije saslušanja svjedok će dati pismenu izjavu da će kao svjedok, u krivičnom postupku dati istinit iskaz i da neće prešutjeti ništa što mu je poznato o krivičnom djelu iz stavova 3 i 4 o kojem daje iskaz i njegovom počiniocu. Svjedok će se upozoriti da ako odbije svjedočenje da će biti krivično gonjen zbog krivičnog djela za koje je dobio imunitet.",
+   "(8) Nakon što svjedok da iskaz, Glavni tužilac će donijeti rješenje o imunitetu svjedoka za krivično djelo koje proizilazi iz iskaza svjedoka datog u skladu sa stavom 2 ovog člana. U rješenju će biti naveden činjenični opis i pravna kvalifikacija krivičnog djela za koja se neće preduzeti krivično gonjenje svjedoka.",
+   "(9) Ako svjedok, u toku krivičnog postupka, ne postupi u skladu s stavom 7 ovog člana, glavni tužilac će donijeti rješenje kojim se uskraćuje svjedoku davanje imuniteta za krivično djelo na koje se odnosio iskaz svjedoka iz stava 2 ovog člana. Tužilac će uskratiti imunitet i u slučaju da se radnje koje je svjedok naveo u svom iskazu odnose na krivična djela za koja se ne može dati imunitet u smislu stavova 3, 4 i 5 ovog člana. U tim slučajevima, iskaz svjedoka s odgovorima na pitanja iz stava 1 ovog člana izdvojit će se iz spisa predmeta i čuvati odvojeno, te se ne može koristiti u krivičnom postupku protiv svjedoka.",
+   "(10) U slučaju da glavni tužilac ne donese rješenje iz stava 8 ovog člana iskaz svjedoka sa odgovorima na pitanja iz stava 1 ovog člana izdvojit će se iz spisa predmeta i čuvati odvojeno, te se ne može koristiti u krivičnom postupku protiv svjedoka.",
+   "(11) Protiv svjedoka iz stava 2 ovog člana može se preduzeti krivično gonjenje za krivično djelo davanja lažnog iskaza.",
+   "(12) Imovinskopravni zahtjev oštećenog iz krivičnog djela za koje je svjedok dobio imunitet, pada na teret budžetskih sredstava."
+  ],
+  "inserts": [
+   "(1) Svjedok ima pravo da ne odgovara na pojedina pitanja kada je vjerovatno da će ga odgovor na ta pitanja izložiti krivičnom gonjenju.",
+   "(2) Svjedok koji koristi pravo iz stava 1 ovog člana, odgovorit će na ta pitanja ako glavni tužilac pismeno izjavi da neće preduzeti krivično gonjenje svjedoka za radnje koje svjedok navede u svome iskazu. Primjerak pismene izjave glavnog tužioca uručit će se svjedoku.",
+   "(3) Izjavu iz stava 2 ovog člana glavni tužilac može dati pod uslovom da je iskaz svjedoka od važnosti za sprečavanje, otkrivanje i dokazivanje težeg krivičnog djela druge osobe za koje je propisana kazna zatvora deset i više godina, kao i za krivična djela iz stava 4 ovog člana.",
+   "(4) Izjavu iz stava 2 ovog člana glavni tužilac može dati u postupku koji se vodi zbog:\na) krivičnih djela protiv države (glava XV),\nb) krivičnih djela protiv čovječnosti i vrijednosti zaštićenih međunarodnim pravom propisanih Krivičnim zakonom Bosne i Hercegovine,\nc) krivičnih djela terorizma (glava XVIII),\nd) krivičnih djela: Protivpravno lišenje slobode (član 176); Otmica (član 177); Spolni odnos s nemoćnim licem (201 stav 1); Spolni odnos zloupotrebom položaja (202.); Prinuda na spolni odnos (203), Spolni odnos s djetetom (204 stav 1); Bludne radnje (205 stav 2); Iskorištavanje djeteta ili maloljetnika radi pornografije (član 208); Pranje novca (član 265); Porezna utaja (član 267); Udruživanje radi počinjenja krivičnih djela (334); Organizovani kriminal (336); Primanje dara i drugih oblika koristi (član 374); Davanje poklona i drugih oblika koristi (član 375); Primanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376); Davanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376a); Zloupotreba položaja ili ovlaštenja (član 377); Nezakonito pogodovanje (377a); Pronevjera (član 378); Prevara u službi (član 379); Protivzakonito oslobođenje lica kome je oduzeta sloboda (član 385); Oštećenje računarskih podataka i programa (387) i Računarska sabotaža (392).",
+   "(5) U izjavi iz stava 2 ovog člana će se naznačiti da se ona odnosi samo na radnje svjedoka koje čine krivično djelo s propisanom manjom kaznom od kazne koja je propisana za krivično djelo u odnosu na koje se daje iskaz ili povodom kojeg se vodi postupak i da se ne može odnositi na krivična djela za koja je propisana kazna zatvora deset godina ili teža kazna.",
+   "(6) Sud će rješenjem utvrditi da li je izjava glavnog tužioca iz stava 2 ovog člana u skladu sa stavovima 3, 4 i 5 ovog člana i odrediti advokata za savjetnika svjedoku za vrijeme saslušanja.",
+   "(7) Nakon sto Sud donese rješenje iz stava 6 ovog člana glavni tužilac će pozvati svjedoka da da svoj iskaz. Prije saslušanja svjedok će dati pismenu izjavu da će kao svjedok, u krivičnom postupku dati istinit iskaz i da neće prešutjeti ništa što mu je poznato o krivičnom djelu iz stavova 3 i 4 o kojem daje iskaz i njegovom počiniocu. Svjedok će se upozoriti da ako odbije svjedočenje da će biti krivično gonjen zbog krivičnog djela za koje je dobio imunitet.",
+   "(8) Nakon što svjedok da iskaz, Glavni tužilac će donijeti rješenje o imunitetu svjedoka za krivično djelo koje proizilazi iz iskaza svjedoka datog u skladu sa stavom 2 ovog člana. U rješenju će biti naveden činjenični opis i pravna kvalifikacija krivičnog djela za koja se neće preduzeti krivično gonjenje svjedoka.",
+   "(9) Ako svjedok, u toku krivičnog postupka, ne postupi u skladu s stavom 7 ovog člana, glavni tužilac će donijeti rješenje kojim se uskraćuje svjedoku davanje imuniteta za krivično djelo na koje se odnosio iskaz svjedoka iz stava 2 ovog člana. Tužilac će uskratiti imunitet i u slučaju da se radnje koje je svjedok naveo u svom iskazu odnose na krivična djela za koja se ne može dati imunitet u smislu stavova 3, 4 i 5 ovog člana. U tim slučajevima, iskaz svjedoka s odgovorima na pitanja iz stava 1 ovog člana izdvojit će se iz spisa predmeta i čuvati odvojeno, te se ne može koristiti u krivičnom postupku protiv svjedoka.",
+   "(10) U slučaju da glavni tužilac ne donese rješenje iz stava 8 ovog člana iskaz svjedoka sa odgovorima na pitanja iz stava 1 ovog člana izdvojit će se iz spisa predmeta i čuvati odvojeno, te se ne može koristiti u krivičnom postupku protiv svjedoka.",
+   "(11) Protiv svjedoka iz stava 2 ovog člana može se preduzeti krivično gonjenje za krivično djelo davanja lažnog iskaza.",
+   "(12) Imovinskopravni zahtjev oštećenog iz krivičnog djela za koje je svjedok dobio imunitet, pada na teret budžetskih sredstava."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "3/19 čl. 1",
+  "article": "čl. 84",
+  "field": "heading",
+  "text": "(Pravo svjedoka da ne odgovara na pojedina pitanja)"
+ },
+ {
+  "op": "replace_article",
+  "by": "3/19 čl. 2",
+  "article": "čl. 117",
+  "expect": "Istražne radnje",
+  "paragraphs": [
+   "Istražne radnje iz člana 116 stava 2 ovog zakona mogu se odrediti za krivična djela:\na) protiv države (glava XV),\nb) terorizma (glava XVIII),\nc) Otmica (član 177); Iskorištavanje djeteta ili maloljetnika radi pornografije (član 208); Neovlaštena proizvodnja i stavljanje u promet opojnih droga (član 232); Pranje novca (član 265); Udruživanje radi počinjenja krivičnih djela (334); Organizovani kriminal (336); Primanje dara i drugih oblika koristi (član 374); Davanje poklona i drugih oblika koristi (član 375); Primanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376); Davanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376a); Zloupotreba položaja ili ovlaštenja (član 377); Nezakonito pogodovanje (377a); Oštećenje računarskih podataka i programa (387); Računarska prevara (389) i Računarska sabotaža (392),\nd) krivična djela za koje je propisana kazna zatvora najmanje pet godina ili teža kazna."
+  ],
+  "inserts": [
+   "Istražne radnje iz člana 116 stava 2 ovog zakona mogu se odrediti za krivična djela:\na) protiv države (glava XV),\nb) terorizma (glava XVIII),\nc) Otmica (član 177); Iskorištavanje djeteta ili maloljetnika radi pornografije (član 208); Neovlaštena proizvodnja i stavljanje u promet opojnih droga (član 232); Pranje novca (član 265); Udruživanje radi počinjenja krivičnih djela (334); Organizovani kriminal (336); Primanje dara i drugih oblika koristi (član 374); Davanje poklona i drugih oblika koristi (član 375); Primanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376); Davanje nagrade ili drugog oblika koristi za trgovinu uticajem (član 376a); Zloupotreba položaja ili ovlaštenja (član 377); Nezakonito pogodovanje (377a); Oštećenje računarskih podataka i programa (387); Računarska prevara (389) i Računarska sabotaža (392),\nd) krivična djela za koje je propisana kazna zatvora najmanje pet godina ili teža kazna."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "3/19 čl. 2",
+  "article": "čl. 117",
+  "field": "heading",
+  "text": "(Krivična djela za koja se mogu odrediti posebne istražne radnje)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/19 čl. 3",
+  "article": "čl. 118",
+  "paragraph": 3,
+  "expect": "(3) Istražne radnje",
+  "text": "(3) Istražne radnje iz člana 116 stava 2 tačke od a) do d) i tačka g) ovog zakona, mogu trajati do mjesec dana, a ako one daju rezultate i postoji razlog da se nastavi sa njihovim provođenjem radi prikupljanja dokaza, mogu se na obrazložen prijedlog tužioca produžiti za još mjesec dana, s tim da mjere iz tačaka od a) do c) mogu trajati ukupno najduže šest mjeseci za krivična djela za koja se može izreći kazna zatvora najmanje pet godina ili teža kazna, a za ostala krivična djela najduže četiri mjeseca. Mjere iz tačaka d) i g) mogu trajati ukupno najduže tri mjeseca za krivična djela za koja se može izreći kazna zatvora najmanje pet godina ili teža kazna, a za ostala krivična djela najduže dva mjeseca. Izuzetno, u odnosu na krivično djelo organizovanog kriminala i krivična djela terorizma, istražne radnje iz člana 116 stava 2 tačke od a) do d) i tačka g) ovog zakona, ako one daju rezultate i postoji razlog da se nastavi sa njihovim provođenjem radi prikupljanja dokaza, mogu se na obrazložen prijedlog tužioca produžiti još tri mjeseca. Prijedlog za radnju iz člana 116 stava 2 tačka f) ovog zakona se može odnositi samo na jednokratni akt, a zahtjev za svaku narednu radnju protiv iste osobe mora sadržavati razloge koji opravdavaju njenu upotrebu. Primjena radnje iz člana 116 stava 2 tačka e) ovog zakona traje koliko je potrebno da se prikupe dokazi, a najduže godinu dana za krivična djela za koja se može izreći kazna zatvora najmanje pet godina, a za ostala krivična djela šest mjeseci."
+ },
+ {
+  "op": "replace_article",
+  "by": "3/19 čl. 4",
+  "article": "čl. 225",
+  "expect": "(1) Tužilac okončava",
+  "paragraphs": [
+   "(1) Tužilac okončava istragu kad nađe da je stanje stvari dovoljno razjašnjeno da se može podići optužnica ili obustaviti istraga. Okončanje istrage će se zabilježiti u spisu.",
+   "(2) Ako se istraga ne završi u roku od šest mjeseci od donošenja naredbe o sprovođenju istrage, tužilac će obavijestiti Glavnog tužioca o razlozima neokončanja istrage. Glavni tužilac će odmah, a najkasnije u roku od 30 dana, odrediti novi rok za okončanje istrage koji ne može biti duži od šest mjeseci, odnosno koji ne može biti duži od jedne godine za krivična djela za koja se može izreći kazna zatvora u trajanju od 10 godina ili teža kazna, te naložiti preduzimanje potrebnih mjera da bi se istraga okončala.",
+   "(3) Ukoliko istragu nije bilo moguće završiti u roku iz stava 2 ovog člana, tužilac će o razlozima zbog kojih istraga nije završena, u roku od osam dana obavijestiti glavnog tužioca.",
+   "(4) Ukoliko istraga nije okončana u rokovima propisanim stavom 2 ovog člana, osumnjičeni, ukoliko je ispitan i oštećeni, mogu podnijeti pritužbu uredu Glavnog tužioca zbog dužine trajanja istrage. Ukoliko glavni tužilac utvrdi da je pritužba osnovana, preduzet će potrebne mjere i odmah, a najkasnije u roku od 30 dana, odrediti novi rok koji ne može biti duži od šest mjeseci u kojem se istraga mora okončati, o čemu će obavijestiti podnosioca pritužbe.",
+   "(5) Optužnica se ne može podići ako osumnjičeni nije bio ispitan."
+  ],
+  "inserts": [
+   "(1) Tužilac okončava istragu kad nađe da je stanje stvari dovoljno razjašnjeno da se može podići optužnica ili obustaviti istraga. Okončanje istrage će se zabilježiti u spisu.",
+   "(2) Ako se istraga ne završi u roku od šest mjeseci od donošenja naredbe o sprovođenju istrage, tužilac će obavijestiti Glavnog tužioca o razlozima neokončanja istrage. Glavni tužilac će odmah, a najkasnije u roku od 30 dana, odrediti novi rok za okončanje istrage koji ne može biti duži od šest mjeseci, odnosno koji ne može biti duži od jedne godine za krivična djela za koja se može izreći kazna zatvora u trajanju od 10 godina ili teža kazna, te naložiti preduzimanje potrebnih mjera da bi se istraga okončala.",
+   "(3) Ukoliko istragu nije bilo moguće završiti u roku iz stava 2 ovog člana, tužilac će o razlozima zbog kojih istraga nije završena, u roku od osam dana obavijestiti glavnog tužioca.",
+   "(4) Ukoliko istraga nije okončana u rokovima propisanim stavom 2 ovog člana, osumnjičeni, ukoliko je ispitan i oštećeni, mogu podnijeti pritužbu uredu Glavnog tužioca zbog dužine trajanja istrage. Ukoliko glavni tužilac utvrdi da je pritužba osnovana, preduzet će potrebne mjere i odmah, a najkasnije u roku od 30 dana, odrediti novi rok koji ne može biti duži od šest mjeseci u kojem se istraga mora okončati, o čemu će obavijestiti podnosioca pritužbe.",
+   "(5) Optužnica se ne može podići ako osumnjičeni nije bio ispitan."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "3/19 čl. 4",
+  "article": "čl. 225",
+  "field": "heading",
+  "text": "(Okončanje istrage)"
+ },
+ {
+  "op": "replace_article",
+  "by": "3/19 čl. 5",
+  "article": "čl. 226",
+  "expect": "(1) Kad u toku istrage",
+  "paragraphs": [
+   "(1) Kad u toku istrage tužilac nađe da postoji dovoljno dokaza iz kojih proizlazi osnovana sumnja da je osumnjičeni učinio krivično djelo, pripremit će i uputiti optužnicu sudiji za prethodno saslušanje u roku od 30 dana od dana kada je okončanje istrage zabilježeno u spisu.",
+   "(2) Ukoliko tužilac ne uputi optužnicu u roku iz stava 1 ovog člana, dužan je u roku od osam dana, o razlozima zbog koji optužnica nije podignuta, obavijestiti glavnog tužioca koji će preduzeti mjere da tužilac, u roku koji ne može biti duži od 30 dana, podigne optužnicu.",
+   "(3) Ako tužilac u roku iz stava 2 ovog člana ne podigne optužnicu obavijestit će o tome Glavnog tužioca, osumnjičenog i oštećenog. Osumnjičeni i oštećeni imaju pravo u roku od osam dana od prijema obavijesti podnijeti pritužbu glavnom tužiocu. Ukoliko glavni tužilac utvrdi da je pritužba osnovana, preduzet će potrebne mjere i odrediti novi rok koji ne može biti duži od 15 dana za podizanje optužnice, o čemu će obavijestiti podnosioca pritužbe. Ako tužilac i nakon obavezujućeg uputstva glavnog tužioca ne podigne optužnicu, smatrat će se da je tužilac odustao od krivičnog gonjenja i o tome je dužan, u roku od 15 dana obavijestiti glavnog tužioca, osumnjičenog i oštećenog.",
+   "(4) Nakon podizanja optužnice, osumnjičeni, odnosno optuženi i branilac, imaju pravo uvida u sve spise i dokaze.",
+   "(5) Nakon podizanja optužnice, stranke ili branilac mogu predlagati sudiji za prethodno saslušanje preduzimanje radnji u skladu s članom 223 ovog zakona."
+  ],
+  "inserts": [
+   "(1) Kad u toku istrage tužilac nađe da postoji dovoljno dokaza iz kojih proizlazi osnovana sumnja da je osumnjičeni učinio krivično djelo, pripremit će i uputiti optužnicu sudiji za prethodno saslušanje u roku od 30 dana od dana kada je okončanje istrage zabilježeno u spisu.",
+   "(2) Ukoliko tužilac ne uputi optužnicu u roku iz stava 1 ovog člana, dužan je u roku od osam dana, o razlozima zbog koji optužnica nije podignuta, obavijestiti glavnog tužioca koji će preduzeti mjere da tužilac, u roku koji ne može biti duži od 30 dana, podigne optužnicu.",
+   "(3) Ako tužilac u roku iz stava 2 ovog člana ne podigne optužnicu obavijestit će o tome Glavnog tužioca, osumnjičenog i oštećenog. Osumnjičeni i oštećeni imaju pravo u roku od osam dana od prijema obavijesti podnijeti pritužbu glavnom tužiocu. Ukoliko glavni tužilac utvrdi da je pritužba osnovana, preduzet će potrebne mjere i odrediti novi rok koji ne može biti duži od 15 dana za podizanje optužnice, o čemu će obavijestiti podnosioca pritužbe. Ako tužilac i nakon obavezujućeg uputstva glavnog tužioca ne podigne optužnicu, smatrat će se da je tužilac odustao od krivičnog gonjenja i o tome je dužan, u roku od 15 dana obavijestiti glavnog tužioca, osumnjičenog i oštećenog.",
+   "(4) Nakon podizanja optužnice, osumnjičeni, odnosno optuženi i branilac, imaju pravo uvida u sve spise i dokaze.",
+   "(5) Nakon podizanja optužnice, stranke ili branilac mogu predlagati sudiji za prethodno saslušanje preduzimanje radnji u skladu s članom 223 ovog zakona."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "3/19 čl. 5",
+  "article": "čl. 226",
+  "field": "heading",
+  "text": "(Podizanje optužnice)"
+ },
+ {
+  "op": "insert_article",
+  "by": "16/20 čl. 1",
+  "after": "čl. 205",
+  "article": {
+   "article": "čl. 205a",
+   "heading": "(Primjena audio-video linka u slučaju javne opasnosti)",
+   "paragraphs": [
+    "(1) U svim procesnim situacijama u kojima Zakon o krivičnom postupku predviđa prisustvo učesnika u postupku, u slučaju postojanja neposrednog zdravstvenog rizika po učesnike u postupku ili druge javne opasnosti koja prijeti opstanku građana, prisustvo svih učesnika u postupku obezbjeđuje se putem audio-video linka, tehnički odobrenog od strane Visokog sudskog i tužilačkog vijeća Bosne i Hercegovine.",
+    "(2) Rješenje o upotrebi audio-video linka iz stava 1 ovog člana donosi predsjednik vijeća ili sudija koji zakazuje ročište.",
+    "(3) Rješenje o upotrebi audio-video linka u toku istrage donosi postupajući tužilac, uz prethodnu saglasnost glavnog tužioca."
+   ]
+  }
+ }
+]

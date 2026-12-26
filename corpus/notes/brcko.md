@@ -77,3 +77,12 @@ Acts: `brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`
   - čl. 276 st. 1 names a person authorised to mediate, whom no other provision of the law creates.
   - čl. 249 st. 4 bars revision in marital disputes and disputes on parents and children.
   - čl. 284 lets the court order security measures ex officio only for children, čl. 226 st. 2 and čl. 251 are to be read with it.
+
+## Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324)
+
+Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` (5/01, 36/17); 382 norms, every paragraph and list item linked.
+
+- **It follows the FBiH law 2/98 article by article** with other numbers (FBiH čl. 91–145 are čl. 88–141 here, both ended by an inheritance law) and some other time limits: appeal 8 days (čl. 16) for 15, detention
+  at most six months (čl. 51) for one year, an uncollected deposit one year (čl. 203) for three. These are laws of different legal orders: a difference is not a conflict.
+- **Wrong references as printed**: čl. 45 cites čl. 43 (the notice is in čl. 44), čl. 203 st. 2 cites čl. 202 (the decision is in čl. 203 st. 1), čl. 219 st. 2 'iz stava 1. ovog stava'.
+- **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.

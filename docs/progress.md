@@ -3,6 +3,8 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-26 · MH-2319 · Family codes of RS (17/23 with 27/24, 20/25, 61/25: 351 articles, 918 norms) and Brčko (23/07: 294 articles, 748 norms) ingested, every paragraph and item read; gap `family` filled; one candidate search filed
+- 2026-12-26 · MH-92 · Criminal procedure codes of the state, RS and Brčko and their laws on the execution of criminal sanctions ingested (six acts, 1,964 articles; FBiH's were in the corpus): amendments applied to Brčko 33/13, RS 53/12 and RS 63/18; norms are MH-93
+- 2026-12-26 · MH-2324 · FBiH Zakon o vanparničnom postupku (2/98 with 39/04, 73/05, 11/21; 246 articles, 444 norms) and the Brčko law (5/01 with 36/17; 220 articles, 382 norms) ingested and read whole; the parts on the estate ended with the inheritance laws and have no text. Candidate search: MH-2353
 - 2026-12-26 · MH-2323 · Ingested the RS Zakon o doprinosima (114/17 with eight amending laws to 114/25, 132/22 included, which the register lacked): 38 articles, 128 norms, every paragraph and item read; jbig2.py reads regions of unknown length (the Tax Administration's scans). Candidate search filed.
 - 2026-12-26 · MH-2315 · Brčko criminal code (19/20, 3/24, 14/24; 439 articles, 1,187 norms), Brčko law on children and juveniles in criminal proceedings (44/11; 850 norms) and the RS law (13/10, 61/13, 68/20; 887 norms) ingested and extracted in full; registered under the core gap criminal-procedure; one lint entry (LINT-00336)
 - 2026-12-26 · MH-2317 · Law on the Court of BiH (49/09, 74/09, 97/09) and Rules of the Constitutional Court of BiH (94/14, 47/23, 41/24) ingested; 514 norms, every paragraph and item read; candidate search filed as MH-2346

@@ -90,6 +90,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
 | Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
 | Poslovnik Ustavnog suda Federacije BiH (MH-1735) | `notes/fbih--courts.md` |
+| Zakon o vanparničnom postupku (MH-2324) | `notes/fbih--courts.md` |
 | Zakon o prekršajima (MH-939) | `notes/fbih--criminal-law.md` |
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
@@ -214,6 +215,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
 | Porodični zakon Brčko distrikta BiH (MH-2319) | `notes/brcko.md` |
+| Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

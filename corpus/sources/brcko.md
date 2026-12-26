@@ -187,6 +187,14 @@ The search went by file names; some name no subject ('Zaključak'). Files are no
 
 The folder holds no later act and no consolidated text. The District's gazette has no free act lists to check it against.
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku Brčko distrikta BiH**, 33/13 (official consolidated text), 27/14, 3/19, 16/20. **Ingested** from the Assembly's
+  register of laws (its file name says 34/13), compared with the Prosecutor's Office of BiH's copies (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BDBiH_precisceni_tekst_33_13_bos.pdf` and others).
+- **Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu BiH**, 31/11. **Ingested** from the Assembly's register; no second copy found.
+- **Amendments**: the register lists no others (read 2026-12-25). The gazette itself (bdcentral.net) was not reachable.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Civil procedure and enforcement laws (MH-85)
 
 Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
@@ -227,3 +235,15 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 - The law's folder holds only 23/07 as adopted: a Bosnian and a Serbian PDF; the Croatian page lists none. No amendment, no consolidated text.
 - **Not read**: the gazette page, so the day of publication is not known.
+
+## Non-contentious procedure (MH-2324)
+
+`corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/noncontentious.py`. Read on 2026-12-26.
+
+| Gazette | File in the Assembly's register | SHA-256 |
+|---|---|---|
+| 5/01 | folder 'Zakon o vanparnic--nom postupku Brc--ko Distrikta BiH', '01B05-01 …' | `71eb634f8cffe6797a95a91106b77ebd06fd25735e7ebda01847f5b92076585c` |
+| 36/17 | the same folder, '02B36-17 …' | `c459c2a997dcf377719fc52f27bf9f58fb03082cb94e98922575547f9414b31f` |
+
+- The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
+- **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.
