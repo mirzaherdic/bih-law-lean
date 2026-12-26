@@ -106348,7 +106348,7 @@
     "title": "Arbitration over a municipal budget in Zapadnohercegovački kanton: the body is formed by the canton's Ministry of Finance (ŽZH Zakon o lokalnoj samoupravi čl. 27 st. 2) vs by the Federal Ministry of Finance (FBiH Zakon o principima lokalne samouprave čl. 19 st. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -106370,12 +106370,17 @@
         "quote": "Arbitražu će u roku od mjesec dana vršiti tijelo koje će formirati Federalno ministarstvo finansija, čiji je nalaz obavezujući."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a third of the councillors of a municipality in the canton asks for arbitration within seven days, because they hold that an item of the adopted budget endangers the work of the municipality (the same condition in čl. 27 st. 1 and čl. 19 st. 1). One body arbitrates, and its finding binds; the federal law has the Federal Ministry of Finance form it, the cantonal law the canton's Ministry. If both were formed, two findings would bind on one budget. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1958.conflict): every request for arbitration made in time collides, whoever makes it. The doubt whether the canton may organise the procedure for its own municipalities is settled by 49/06 itself: it speaks of every municipality and city of the Federation (čl. 3), orders the cantons to bring their laws into line with it (čl. 58 st. 2), and leaves nothing in čl. 19 to cantonal law. The Unsko-sanski and Posavina laws repeat the federal rule. The composition of the body is BIH-1959.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a third of the councillors of a municipality in the canton asks for arbitration within seven days, because they hold that an item of the adopted budget endangers the work of the municipality (the same condition in čl. 27 st. 1 and čl. 19 st. 1). One body arbitrates, and its finding binds; the federal law has the Federal Ministry of Finance form it, the cantonal law the canton's Ministry. If both were formed, two findings would bind on one budget. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1958.conflict): every request for arbitration made in time collides, whoever makes it. The doubt whether the canton may organise the procedure for its own municipalities is settled by 49/06 itself: it speaks of every municipality and city of the Federation (čl. 3), orders the cantons to bring their laws into line with it (čl. 58 st. 2), and leaves nothing in čl. 19 to cantonal law. The Unsko-sanski and Posavina laws repeat the federal rule. The composition of the body is BIH-1959. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1958CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on one body with one binding finding and so one ministry that forms it, on the federal law binding the canton, and on čl. 58 st. 4 of 49/06 not reaching the law of 2009. Differences, none of which removes the conflict: (1) the witness is a request of the mayor in the second, of nine of 25 councillors in the first; (2) the second writes the adoption of the budget as a condition, the first puts it in the situation; (3) the second also has a requester with no right to ask, for whom neither norm applies.",
     "found_in": "MH-1380",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1958",
-      "theorem": "BihLaw.Findings.Bih1958.conflict"
+      "theorem": "BihLaw.Findings.Bih1958.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1958CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1958CrossCheck.conflict",
+        "issue": "MH-1751"
+      }
     }
   },
   {
@@ -106383,7 +106388,7 @@
     "title": "Members of the body that arbitrates over a municipal budget in Zapadnohercegovački kanton: three, one each from the canton's Ministry of Finance, the council and the mayor (ŽZH Zakon o lokalnoj samoupravi čl. 27 st. 3) vs also the Federal Ministry of Finance, an independent expert and the association of municipalities and cities (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -106405,12 +106410,17 @@
         "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: arbitration is asked for over the budget of a municipality in the canton. Whoever forms the body must appoint, under the federal law, members from the Federal Ministry, the association and an independent expert too; under the cantonal law the body consists of three named members. No one body has both compositions: both articles say of whom the body consists ('činit će'). The amending law 11/17 took the independent experts out of čl. 27. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1959.conflict). Reading: the cantonal list is complete. It counts its members ('jedan … jedan … jedan'), and the amendment 11/17 struck 'dva nezavisna eksperta iz oblasti financija' from it, which would change nothing if others could still be appointed. If it named only the least the body must have, nothing would collide (no_collision_if_minimum). The pair collides whichever ministry forms the body (that is BIH-1958).",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: arbitration is asked for over the budget of a municipality in the canton. Whoever forms the body must appoint, under the federal law, members from the Federal Ministry, the association and an independent expert too; under the cantonal law the body consists of three named members. No one body has both compositions: both articles say of whom the body consists ('činit će'). The amending law 11/17 took the independent experts out of čl. 27. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1959.conflict). Reading: the cantonal list is complete. It counts its members ('jedan … jedan … jedan'), and the amendment 11/17 struck 'dva nezavisna eksperta iz oblasti financija' from it, which would change nothing if others could still be appointed. If it named only the least the body must have, nothing would collide (no_collision_if_minimum). The pair collides whichever ministry forms the body (that is BIH-1958). Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1959CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on the federal composition (at least one from each ministry, the council and the mayor, one expert, one representative of the association, nobody else) and on the cantonal list as complete with three members. Differences, none of which removes the conflict: (1) the first rests the completeness of the cantonal list also on 11/17, which struck the two independent experts from it (checked in the cross-check against the recorded amendment), the second on 'jedan … jedan … jedan' alone; (2) the first proves that nothing collides if the cantonal list is only a minimum (no_collision_if_minimum), the second that each of the three missing sources is enough for the collision, even if the federal list were open to others (sukob_i_otvoreno); (3) the second had given the cantonal norm the date of the law of 2009, corrected to that of 11/17; no proof uses it.",
     "found_in": "MH-1380",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1959",
-      "theorem": "BihLaw.Findings.Bih1959.conflict"
+      "theorem": "BihLaw.Findings.Bih1959.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1959CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1959CrossCheck.conflict",
+        "issue": "MH-1751"
+      }
     }
   },
   {
@@ -106517,7 +106527,7 @@
     "title": "Decision on a municipality's temporary financing in Unsko-sanski kanton: taken by the municipal council (USK Zakon o lokalnoj samoupravi čl. 58 st. 3) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -106548,12 +106558,17 @@
         "quote": "Odredbe člana 32. i čl. od 34. do 37. ovog zakona shodno primjenjuju kantoni, gradovi, općine i vanbudžetski fondovi."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1407 (BihLaw.Findings.Bih1962.conflict). Witness: a municipality in the canton reaches the start of 2026 without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the mayor. Reading of 'shodno' (the same for BIH-1961, 1962, 1963): čl. 35 to 37 of the budget law set the Parliament, which adopts the budget, against the Government, which informs it (čl. 36 st. 4) and proposes amendments to it (čl. 37 st. 2); in a municipality these are the council and the mayor, the executive organ (49/06 čl. 14). The history of the provision confirms it: until 7/25 čl. 35 st. 2 said 'Parlament', in a municipality the council, and the mayor of Mostar needed an exception ('Izuzetno', čl. 35a, 35b) to take the decision for 2014 and 2015; 7/25 čl. 1 put 'Vlada' in its place and left čl. 38 as it was. So the laws agreed until 2025 (agreed_before_2025) and collide since. If 'shodno' left the organ to the law on local self-government, nothing would collide (no_collision_if_organ_left_open). The bill's reasons for 7/25 were not read. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; čl. 105 of the budget law names the federal rule as the one to apply, which makes this subordinate illegality, not a settled pair. No budget law of the canton is in the corpus; one with a clause like čl. 102 of the Zapadnohercegovački law would settle the matter within the canton, as in BIH-1961.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1407 (BihLaw.Findings.Bih1962.conflict). Witness: a municipality in the canton reaches the start of 2026 without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the mayor. Reading of 'shodno' (the same for BIH-1961, 1962, 1963): čl. 35 to 37 of the budget law set the Parliament, which adopts the budget, against the Government, which informs it (čl. 36 st. 4) and proposes amendments to it (čl. 37 st. 2); in a municipality these are the council and the mayor, the executive organ (49/06 čl. 14). The history of the provision confirms it: until 7/25 čl. 35 st. 2 said 'Parlament', in a municipality the council, and the mayor of Mostar needed an exception ('Izuzetno', čl. 35a, 35b) to take the decision for 2014 and 2015; 7/25 čl. 1 put 'Vlada' in its place and left čl. 38 as it was. So the laws agreed until 2025 (agreed_before_2025) and collide since. If 'shodno' left the organ to the law on local self-government, nothing would collide (no_collision_if_organ_left_open). The bill's reasons for 7/25 were not read. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; čl. 105 of the budget law names the federal rule as the one to apply, which makes this subordinate illegality, not a settled pair. No budget law of the canton is in the corpus; one with a clause like čl. 102 of the Zapadnohercegovački law would settle the matter within the canton, as in BIH-1961. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1962CrossCheck.conflict). The two agree on the condition (no budget at the start of the year), on 'shodno' as putting the council in the place of the Parliament and the mayor in that of the Vlada, on one organ taking the decision, and on čl. 105 of the budget law as not settling a pair of two legal orders. Differences, none of which removes the conflict: (1) the second writes the limit of three months, the same in both laws, as a condition, the first leaves it out; (2) the second encodes čl. 105 as an overrides clause, the first only describes it; (3) the second had dated the federal rule 2014 and read čl. 35a and 35b without the history of čl. 35 st. 2; the first is right that 'Vlada' stands there only since 7/25 čl. 1 (checked in the amendment record), so the laws collide since 8. 2. 2025, and the second was corrected; (4) the second did not consider that 'shodno' may leave the organ open; its reading is the same as the first's, reached from the text of čl. 35 and 38 alone.",
     "found_in": "MH-1380",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1962",
-      "theorem": "BihLaw.Findings.Bih1962.conflict"
+      "theorem": "BihLaw.Findings.Bih1962.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1962CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1962CrossCheck.conflict",
+        "issue": "MH-1751"
+      }
     }
   },
   {
@@ -106561,7 +106576,7 @@
     "title": "Decision on a municipality's temporary financing in Kanton Sarajevo: taken by the municipal council (KS Zakon o lokalnoj samoupravi čl. 43 st. 5) vs by the executive (FBiH Zakon o budžetima čl. 35 st. 2 with čl. 38)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -106592,12 +106607,17 @@
         "quote": "Odredbe člana 32. i čl. od 34. do 37. ovog zakona shodno primjenjuju kantoni, gradovi, općine i vanbudžetski fondovi."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1407 (BihLaw.Findings.Bih1963.conflict). Witness: a municipality in the canton reaches the start of 2026 without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the mayor. Reading of 'shodno' (the same for BIH-1961, 1962, 1963): čl. 35 to 37 of the budget law set the Parliament, which adopts the budget, against the Government, which informs it (čl. 36 st. 4) and proposes amendments to it (čl. 37 st. 2); in a municipality these are the council and the mayor, the executive organ (49/06 čl. 14). The history of the provision confirms it: until 7/25 čl. 35 st. 2 said 'Parlament', in a municipality the council, and the mayor of Mostar needed an exception ('Izuzetno', čl. 35a, 35b) to take the decision for 2014 and 2015; 7/25 čl. 1 put 'Vlada' in its place and left čl. 38 as it was. So the laws agreed until 2025 (agreed_before_2025) and collide since. If 'shodno' left the organ to the law on local self-government, nothing would collide (no_collision_if_organ_left_open). The bill's reasons for 7/25 were not read. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; čl. 105 of the budget law names the federal rule as the one to apply, which makes this subordinate illegality, not a settled pair. 'U skladu sa zakonom' in čl. 43 st. 5 says how the council decides; it does not hand the choice of the organ to another law, because the same sentence names the organ. If it did, the pair would be settled for the budget law (settled_if_it_yields). The cantonal law is of 1997 (official consolidated text 22/00). Čl. 58 st. 4 of 49/06 did not end this paragraph: 49/06 does not say who takes the decision. No budget law of the canton is in the corpus.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md); proved in MH-1407 (BihLaw.Findings.Bih1963.conflict). Witness: a municipality in the canton reaches the start of 2026 without a budget and needs the decision on temporary financing. The cantonal law has the council take it, the federal law the mayor. Reading of 'shodno' (the same for BIH-1961, 1962, 1963): čl. 35 to 37 of the budget law set the Parliament, which adopts the budget, against the Government, which informs it (čl. 36 st. 4) and proposes amendments to it (čl. 37 st. 2); in a municipality these are the council and the mayor, the executive organ (49/06 čl. 14). The history of the provision confirms it: until 7/25 čl. 35 st. 2 said 'Parlament', in a municipality the council, and the mayor of Mostar needed an exception ('Izuzetno', čl. 35a, 35b) to take the decision for 2014 and 2015; 7/25 čl. 1 put 'Vlada' in its place and left čl. 38 as it was. So the laws agreed until 2025 (agreed_before_2025) and collide since. If 'shodno' left the organ to the law on local self-government, nothing would collide (no_collision_if_organ_left_open). The bill's reasons for 7/25 were not read. Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; čl. 105 of the budget law names the federal rule as the one to apply, which makes this subordinate illegality, not a settled pair. 'U skladu sa zakonom' in čl. 43 st. 5 says how the council decides; it does not hand the choice of the organ to another law, because the same sentence names the organ. If it did, the pair would be settled for the budget law (settled_if_it_yields). The cantonal law is of 1997 (official consolidated text 22/00). Čl. 58 st. 4 of 49/06 did not end this paragraph: 49/06 does not say who takes the decision. No budget law of the canton is in the corpus. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1963CrossCheck.conflict). The two agree on the condition (no budget at the start of the year), on 'shodno' as putting the council in the place of the Parliament and the mayor in that of the Vlada, on 'u skladu sa zakonom' as saying how the council decides and not giving way on the organ, on čl. 43 st. 5 as not ended by 49/06, and on čl. 105 of the budget law as not settling a pair of two legal orders. Differences, none of which removes the conflict: (1) the second limits the cantonal norm to municipalities, since čl. 43 st. 5 names the Općinsko vijeće and čl. 54 applies the law to Grad Sarajevo only 'shodno' and if nothing else is provided; the first speaks of a municipality or city. The narrower scope is the right one for what is certified: for Grad Sarajevo the collision is not shown. The first module's witness is a municipality; (2) the second writes the limit of three months, the same in both laws, as a condition; (3) the second encodes čl. 105 as an overrides clause, the first only describes it; (4) the second had dated the federal rule 2014 and read čl. 35a and 35b without the history of čl. 35 st. 2; the first is right that 'Vlada' stands there only since 7/25 čl. 1 (checked in the amendment record), so the laws collide since 8. 2. 2025, and the second was corrected.",
     "found_in": "MH-1380",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1963",
-      "theorem": "BihLaw.Findings.Bih1963.conflict"
+      "theorem": "BihLaw.Findings.Bih1963.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1963CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1963CrossCheck.conflict",
+        "issue": "MH-1751"
+      }
     }
   },
   {
@@ -106694,7 +106714,7 @@
     "title": "Representative of the association of municipalities and cities in the body that arbitrates over a municipal budget in Unsko-sanski kanton: only if the municipality is a member (USK Zakon o lokalnoj samoupravi čl. 33 st. 3) vs always (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -106716,12 +106736,17 @@
         "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
       }
     ],
-    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton that is not a member of the association; arbitration over its budget is asked for. The Federal Ministry, which forms the body under both laws, must appoint the association's representative under the federal law and, under the cantonal law, form the body without one. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1966.conflict) for a unit outside the association; for a member the two lists agree (no_collision_for_member). Reading: 'čine' says of whom the body consists, so the clause 'ukoliko je … član tog Saveza' leaves the representative out for a non-member. If the clause only said when the representative is required and left the appointment free otherwise, nothing would collide (no_collision_if_optional). Membership is a choice under both laws (49/06 čl. 13 st. 2, 51 st. 1; cantonal čl. 21 st. 1 tač. f, 89 st. 4); whether a municipality of the canton is outside the association today was not checked, so the case may be rare.",
+    "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton that is not a member of the association; arbitration over its budget is asked for. The Federal Ministry, which forms the body under both laws, must appoint the association's representative under the federal law and, under the cantonal law, form the body without one. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1966.conflict) for a unit outside the association; for a member the two lists agree (no_collision_for_member). Reading: 'čine' says of whom the body consists, so the clause 'ukoliko je … član tog Saveza' leaves the representative out for a non-member. If the clause only said when the representative is required and left the appointment free otherwise, nothing would collide (no_collision_if_optional). Membership is a choice under both laws (49/06 čl. 13 st. 2, 51 st. 1; cantonal čl. 21 st. 1 tač. f, 89 st. 4); whether a municipality of the canton is outside the association today was not checked, so the case may be rare. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1966CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on the federal composition, on 'ukoliko' as qualifying only the association's representative, on 'čine' as giving the whole composition, so that a unit outside the association has a body without that representative, and on no collision for a member (clan_nema_sukoba, no_collision_for_member). Differences, none of which removes the conflict: (1) the witness is a request of the mayor in the second, of the council in the first; (2) the first proves that nothing collides if the clause leaves the appointment free for a non-member (no_collision_if_optional); the second names this reading and rejects it because the clause would then do nothing. Neither checked whether a municipality of the canton is outside the association today.",
     "found_in": "MH-1380",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih1966",
-      "theorem": "BihLaw.Findings.Bih1966.conflict"
+      "theorem": "BihLaw.Findings.Bih1966.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih1966CrossCheck",
+        "theorem": "BihLaw.Findings.Bih1966CrossCheck.conflict",
+        "issue": "MH-1751"
+      }
     }
   },
   {

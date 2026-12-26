@@ -3,7 +3,7 @@
   "title": "Arbitration over a municipal budget in Zapadnohercegovački kanton: the body is formed by the canton's Ministry of Finance (ŽZH Zakon o lokalnoj samoupravi čl. 27 st. 2) vs by the Federal Ministry of Finance (FBiH Zakon o principima lokalne samouprave čl. 19 st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Arbitražu će u roku od mjesec dana vršiti tijelo koje će formirati Federalno ministarstvo finansija, čiji je nalaz obavezujući."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a third of the councillors of a municipality in the canton asks for arbitration within seven days, because they hold that an item of the adopted budget endangers the work of the municipality (the same condition in čl. 27 st. 1 and čl. 19 st. 1). One body arbitrates, and its finding binds; the federal law has the Federal Ministry of Finance form it, the cantonal law the canton's Ministry. If both were formed, two findings would bind on one budget. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1958.conflict): every request for arbitration made in time collides, whoever makes it. The doubt whether the canton may organise the procedure for its own municipalities is settled by 49/06 itself: it speaks of every municipality and city of the Federation (čl. 3), orders the cantons to bring their laws into line with it (čl. 58 st. 2), and leaves nothing in čl. 19 to cantonal law. The Unsko-sanski and Posavina laws repeat the federal rule. The composition of the body is BIH-1959.",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a third of the councillors of a municipality in the canton asks for arbitration within seven days, because they hold that an item of the adopted budget endangers the work of the municipality (the same condition in čl. 27 st. 1 and čl. 19 st. 1). One body arbitrates, and its finding binds; the federal law has the Federal Ministry of Finance form it, the cantonal law the canton's Ministry. If both were formed, two findings would bind on one budget. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1958.conflict): every request for arbitration made in time collides, whoever makes it. The doubt whether the canton may organise the procedure for its own municipalities is settled by 49/06 itself: it speaks of every municipality and city of the Federation (čl. 3), orders the cantons to bring their laws into line with it (čl. 58 st. 2), and leaves nothing in čl. 19 to cantonal law. The Unsko-sanski and Posavina laws repeat the federal rule. The composition of the body is BIH-1959. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1958CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on one body with one binding finding and so one ministry that forms it, on the federal law binding the canton, and on čl. 58 st. 4 of 49/06 not reaching the law of 2009. Differences, none of which removes the conflict: (1) the witness is a request of the mayor in the second, of nine of 25 councillors in the first; (2) the second writes the adoption of the budget as a condition, the first puts it in the situation; (3) the second also has a requester with no right to ask, for whom neither norm applies.",
   "found_in": "MH-1380",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1958",
-    "theorem": "BihLaw.Findings.Bih1958.conflict"
+    "theorem": "BihLaw.Findings.Bih1958.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1958CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1958CrossCheck.conflict",
+      "issue": "MH-1751"
+    }
   }
 }

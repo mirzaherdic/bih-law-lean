@@ -3,7 +3,7 @@
   "title": "Representative of the association of municipalities and cities in the body that arbitrates over a municipal budget in Unsko-sanski kanton: only if the municipality is a member (USK Zakon o lokalnoj samoupravi čl. 33 st. 3) vs always (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton that is not a member of the association; arbitration over its budget is asked for. The Federal Ministry, which forms the body under both laws, must appoint the association's representative under the federal law and, under the cantonal law, form the body without one. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1966.conflict) for a unit outside the association; for a member the two lists agree (no_collision_for_member). Reading: 'čine' says of whom the body consists, so the clause 'ukoliko je … član tog Saveza' leaves the representative out for a non-member. If the clause only said when the representative is required and left the appointment free otherwise, nothing would collide (no_collision_if_optional). Membership is a choice under both laws (49/06 čl. 13 st. 2, 51 st. 1; cantonal čl. 21 st. 1 tač. f, 89 st. 4); whether a municipality of the canton is outside the association today was not checked, so the case may be rare.",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: a municipality in the canton that is not a member of the association; arbitration over its budget is asked for. The Federal Ministry, which forms the body under both laws, must appoint the association's representative under the federal law and, under the cantonal law, form the body without one. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1966.conflict) for a unit outside the association; for a member the two lists agree (no_collision_for_member). Reading: 'čine' says of whom the body consists, so the clause 'ukoliko je … član tog Saveza' leaves the representative out for a non-member. If the clause only said when the representative is required and left the appointment free otherwise, nothing would collide (no_collision_if_optional). Membership is a choice under both laws (49/06 čl. 13 st. 2, 51 st. 1; cantonal čl. 21 st. 1 tač. f, 89 st. 4); whether a municipality of the canton is outside the association today was not checked, so the case may be rare. Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1966CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on the federal composition, on 'ukoliko' as qualifying only the association's representative, on 'čine' as giving the whole composition, so that a unit outside the association has a body without that representative, and on no collision for a member (clan_nema_sukoba, no_collision_for_member). Differences, none of which removes the conflict: (1) the witness is a request of the mayor in the second, of the council in the first; (2) the first proves that nothing collides if the clause leaves the appointment free for a non-member (no_collision_if_optional); the second names this reading and rejects it because the clause would then do nothing. Neither checked whether a municipality of the canton is outside the association today.",
   "found_in": "MH-1380",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1966",
-    "theorem": "BihLaw.Findings.Bih1966.conflict"
+    "theorem": "BihLaw.Findings.Bih1966.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1966CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1966CrossCheck.conflict",
+      "issue": "MH-1751"
+    }
   }
 }

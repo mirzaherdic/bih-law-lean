@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1751 · Cross-check of BIH-1958, BIH-1959, BIH-1962, BIH-1963 and BIH-1966: all five certified (arbitration over municipal budgets in ŽZH and USK, temporary financing in USK and KS)
 - 2026-12-26 · MH-1752 · Cross-check: BIH-1950 (dead rule, naturalisation čl. 8 st. 1 tač. d) and BIH-1952 (day citizenship ends on release) certified; BIH-1953 (guarantee of a foreign citizenship vs čl. 17) stays a candidate: whether the guarantee is the special rule is open, both readings proved and recorded
 - 2026-12-26 · MH-2144 · Srednjobosanski kanton rulebook on the assessment of primary school pupils (5/10 with 7/16 and 7/20) ingested, 38 articles, 158 norms; compared with the primary school law: 7 candidates (BIH-3102 to 3108); filed MH-2147, MH-2148.
 - 2026-12-26 · MH-2133 · Archive laws of Bosansko-podrinjski, Unsko-sanski and Zeničko-dobojski kanton: 476 norms; BIH-3096 candidate, BIH-3097 rejected (settled); follow-ups MH-2138, MH-2139

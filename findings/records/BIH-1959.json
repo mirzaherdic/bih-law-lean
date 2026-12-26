@@ -3,7 +3,7 @@
   "title": "Members of the body that arbitrates over a municipal budget in Zapadnohercegovački kanton: three, one each from the canton's Ministry of Finance, the council and the mayor (ŽZH Zakon o lokalnoj samoupravi čl. 27 st. 3) vs also the Federal Ministry of Finance, an independent expert and the association of municipalities and cities (FBiH Zakon o principima lokalne samouprave čl. 19 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Arbitražno tijelo činit će predstavnici Federalnog ministarstva finansija, kantonalnog ministarstva finansija, općinskog vijeća i općinskog načelnika/ce, nezavisni ekspert iz oblasti finansija i predstavnik Saveza općina i gradova Federacije Bosne i Hercegovine."
     }
   ],
-  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: arbitration is asked for over the budget of a municipality in the canton. Whoever forms the body must appoint, under the federal law, members from the Federal Ministry, the association and an independent expert too; under the cantonal law the body consists of three named members. No one body has both compositions: both articles say of whom the body consists ('činit će'). The amending law 11/17 took the independent experts out of čl. 27. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1959.conflict). Reading: the cantonal list is complete. It counts its members ('jedan … jedan … jedan'), and the amendment 11/17 struck 'dva nezavisna eksperta iz oblasti financija' from it, which would change nothing if others could still be appointed. If it named only the least the body must have, nothing would collide (no_collision_if_minimum). The pair collides whichever ministry forms the body (that is BIH-1958).",
+  "explanation": "Found in MH-1380 (documentation/leads/mh-1380-local-self-government.md). Witness: arbitration is asked for over the budget of a municipality in the canton. Whoever forms the body must appoint, under the federal law, members from the Federal Ministry, the association and an independent expert too; under the cantonal law the body consists of three named members. No one body has both compositions: both articles say of whom the body consists ('činit će'). The amending law 11/17 took the independent experts out of čl. 27. The cantonal law is of 2009 (amended 2011, 2017), later than 49/06, so čl. 58 st. 4 of 49/06, which ended the contrary provisions standing when it entered into force (7. 9. 2006), does not reach it. Text: 3/09 with 18/11 and 11/17 applied in this project; no official consolidated text.  Priority: a federal and a cantonal act, so neither the later nor the special rule settles the pair; the federal act prevails as the higher one, which makes this subordinate illegality. Proved in MH-1407 (BihLaw.Findings.Bih1959.conflict). Reading: the cantonal list is complete. It counts its members ('jedan … jedan … jedan'), and the amendment 11/17 struck 'dva nezavisna eksperta iz oblasti financija' from it, which would change nothing if others could still be appointed. If it named only the least the body must have, nothing would collide (no_collision_if_minimum). The pair collides whichever ministry forms the body (that is BIH-1958). Cross-check (MH-1751): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1959CrossCheck.conflict). The two agree on the conditions of st. 1 (an adopted budget, a request by the mayor, the council or a third of the councillors who hold that a position endangers the unit's work, within seven days, counted in both from the adoption, although neither law says from when), on the federal composition (at least one from each ministry, the council and the mayor, one expert, one representative of the association, nobody else) and on the cantonal list as complete with three members. Differences, none of which removes the conflict: (1) the first rests the completeness of the cantonal list also on 11/17, which struck the two independent experts from it (checked in the cross-check against the recorded amendment), the second on 'jedan … jedan … jedan' alone; (2) the first proves that nothing collides if the cantonal list is only a minimum (no_collision_if_minimum), the second that each of the three missing sources is enough for the collision, even if the federal list were open to others (sukob_i_otvoreno); (3) the second had given the cantonal norm the date of the law of 2009, corrected to that of 11/17; no proof uses it.",
   "found_in": "MH-1380",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1959",
-    "theorem": "BihLaw.Findings.Bih1959.conflict"
+    "theorem": "BihLaw.Findings.Bih1959.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1959CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1959CrossCheck.conflict",
+      "issue": "MH-1751"
+    }
   }
 }
