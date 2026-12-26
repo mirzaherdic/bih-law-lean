@@ -1,0 +1,894 @@
+[
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 196",
+  "paragraph": 1,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 197",
+  "paragraph": 1,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 197",
+  "paragraph": 2,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 198",
+  "paragraph": 1,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "čl. 198",
+  "paragraph": 2,
+  "old": "dugotrajnog",
+  "new": "doživotnog",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 1",
+  "article": "*",
+  "field": "part",
+  "old": "DUGOTRAJNOG",
+  "new": "DOŽIVOTNOG",
+  "count": 3,
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 2",
+  "article": "čl. 14",
+  "after": 3,
+  "text": "(4) U sjedištu i van sjedišta Ustanova Ministarstvo može osnovati posebno odjeljenje za obuku zaposlenih radnika Ustanova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 5,
+  "expect": "(4) Odjeljenja",
+  "text": "(5) Odjeljenja iz st. 2. i 4. ovog člana osniva i ukida ministar."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 3",
+  "article": "čl. 16",
+  "paragraph": 7,
+  "old": "prema njima ostale bezuspješne",
+  "new": "prema njima ostale bezuspješne, kao i prema zatvorenicima kojima je izrečena kazna doživotnog zatvora",
+  "inserts": [
+   "kao i prema zatvorenicima kojima je izrečena kazna doživotnog zatvora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 4",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "2) najmanje tri godine radnog iskustva na rukovodećim radnim mjestima u tom stepenu obrazovanja na poslovima izvršenja krivičnih i prekršajnih sankcija ili pravosuđa, poslije završenog prvog ciklusa studija u trajanju od četiri godine sa ostvarenih najmanje 240 ECTS bodova ili ekvivalentom,",
+  "new": "2) najmanje tri godine radnog iskustva na rukovodećim radnim mjestima u tom stepenu obrazovanja na poslovima izvršenja krivičnih i prekršajnih sankcija, pravosuđa, uprave ili drugim rukovodećim poslovima u tom stepenu obrazovanja poslije završenog prvog ciklusa studija u trajanju od četiri godine sa ostvarenih najmanje 240 ECTS bodova ili ekvivalentom,",
+  "inserts": [
+   "2) najmanje tri godine radnog iskustva na rukovodećim radnim mjestima u tom stepenu obrazovanja na poslovima izvršenja krivičnih i prekršajnih sankcija, pravosuđa, uprave ili drugim rukovodećim poslovima u tom stepenu obrazovanja poslije završenog prvog ciklusa studija u trajanju od četiri godine sa ostvarenih najmanje 240 ECTS bodova ili ekvivalentom,"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30",
+  "article": {
+   "article": "čl. 30a",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) Izbor direktora i zamjenika direktora Ustanove vrši se putem javnog konkursa, koji objavljuje i sprovodi Ministarstvo.",
+    "(2) Izbor pomoćnika direktora Ustanove i ostalih zaposlenih u Ustanovama vrši se putem javnog konkursa, koji objavljuje i sprovodi Ustanova.",
+    "(3) Konkurs iz st. 1. i 2. ovog člana sadrži opšte i posebne uslove za obavljanje poslova radnog mjesta koje se oglašava, spisak obavezne dokumentacije kojom se dokazuje ispunjavanje opštih i posebnih uslova, način i rok za podnošenje prijava i druge podatke potrebne za sprovođenje konkursa.",
+    "(4) Konkurs iz stava 1. ovog člana objavljuje se u najmanje jednom dnevnom listu, ʼSlužbenom glasniku Republike Srpskeʼ i na internet stranici Ministarstva, odnosno Ustanove, a konkurs iz stava 2. ovog člana se objavljuje u najmanje jednom dnevnom listu i na internet stranici Ministarstva, odnosno Ustanove.",
+    "(5) Konkurs ostaje otvoren 15 dana od dana posljednjeg objavljivanja iz stava 4. ovog člana."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30a",
+  "article": {
+   "article": "čl. 30b",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) Za sprovođenje postupka za izbor direktora i zamjenika direktora Ustanove ministar rješenjem imenuje komisiju za izbor, koju čine tri člana iz reda državnih službenika Ministarstva.",
+    "(2) Za sprovođenje postupka za izbor pomoćnika direktora i ostalih zaposlenih u Ustanovama, direktor Ustanove rješenjem imenuje komisiju za izbor, koju čine tri člana koja su zaposlena u Ustanovama.",
+    "(3) Komisije za izbor iz st. 1. i 2. ovog člana biraju predsjedavajućeg između svojih članova i donose poslovnik o radu većinom glasova."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30b",
+  "article": {
+   "article": "čl. 30v",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) U slučaju postojanja sukoba interesa (srodnik po krvi u pravoj liniji, u pobočnoj liniji do četvrtog stepena zaključno, bračni supružnik ili vanbračni partner ili srodnik po tazbini do drugog stepena zaključno, pa i onda kada je brak prestao, pristrasnost po bilo kojoj osnovi), a koji može dovesti u pitanje objektivnost i nepristrasnost rada, članovi komisija iz člana 30b. st. 1. i 2. ovog zakona kod kojih se utvrdi sukob interesa ne mogu učestvovati u radu ovih komisija.",
+    "(2) Članovi komisija iz člana 30b. st. 1. i 2. ovog zakona koji saznaju za okolnosti koje ih dovode u sukob interesa ili kandidat koji smatra da kod člana ovih komisija postoji sukob interesa, podnose ministru, odnosno direktoru Ustanove obrazložen zahtjev za utvrđivanje postojanja sukoba interesa.",
+    "(3) O postojanju sukoba interesa članova komisije iz člana 30b. stav 1. ovog zakona odlučuje ministar rješenjem protiv kojeg nije dozvoljena žalba, ali se može pokrenuti upravni spor kod nadležnog suda.",
+    "(4) O postojanju sukoba interesa članova komisije iz člana 30b. stav 2. ovog zakona odlučuje direktor Ustanove rješenjem protiv kojeg se može izjaviti prigovor ministru u roku od osam dana.",
+    "(5) Ukoliko se utvrdi postojanje sukoba interesa iz stava 1. ovog člana, zamjena člana vrši se po istom postupku po kom se član i imenuje, u skladu sa zakonom.",
+    "(6) Sastav komisija iz člana 30b. st. 1. i 2. ovog zakona i spisak prijavljenih kandidata objavljuju se na internet stranici Ministarstva, odnosno Ustanove, najkasnije tri dana prije zakazanog intervjua."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30v",
+  "article": {
+   "article": "čl. 30g",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) Uz prijavu na javni konkurs iz člana 30a. st. 1. i 2. ovog zakona podnosilac prijave dostavlja dokaze o ispunjavanju uslova iz člana 30. ovog zakona, osim dokaza iz člana 30. stav 1. tačka 1) podt. 3. i 4. ovog zakona.",
+    "(2) Dokaz iz člana 30. stav 1. tačka 1) podtačka 3. ovog zakona dostavlja samo predloženi kandidat, a dokaz iz člana 30. stav 1. tačka 1) podtačka 4. ovog zakona pribavlja Ministarstvo, odnosno Ustanova, po službenoj dužnosti.",
+    "(3) Komisije iz člana 30b. st. 1. i 2. ovog zakona vrše pregled dostavljenih prijava kandidata, provjeravaju i utvrđuju ispunjavanje uslova javnog konkursa.",
+    "(4) Neblagovremene, nerazumljive i nepotpune prijave ili prijave kandidata koji ne ispunjavaju uslove propisane javnim konkursom, na prijedlog Komisije iz člana 30b. stav 1. ovog zakona, odbacuje ministar zaključkom protiv koga je dozvoljena posebna žalba.",
+    "(5) Žalba iz stava 4. ovog člana podnosi se ministru u roku od tri dana od dana prijema zaključka i ona odgađa izvršenje zaključka.",
+    "(6) Neblagovremene, nerazumljive i nepotpune prijave ili prijave kandidata koji ne ispunjavaju uslove propisane javnim konkursom, na prijedlog komisije iz člana 30b. stav 2. ovog zakona, odbacuje direktor Ustanove zaključkom protiv koga je dozvoljena posebna žalba.",
+    "(7) Žalba iz stava 6. ovog člana podnosi se direktoru Ustanove u roku od tri dana od dana prijema zaključka i ona odgađa izvršenje zaključka."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30g",
+  "article": {
+   "article": "čl. 30d",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) U postupku izbora, komisije iz člana 30b. st. 1. i 2. ovog zakona sprovode ulazni intervju sa svim kandidatima koji ispunjavaju uslove.",
+    "(2) Na ulaznom intervjuu, svaki član komisije pojedinačno vrši bodovanje kandidata u skladu sa sljedećim kriterijumima:\n1) vrsta poslova na kojima je kandidat radio, osim u slučaju kada se radni odnos zasniva sa pripravnikom,\n2) sposobnost i opredijeljenost kandidata za obavljanje poslova na koje je konkurisao,\n3) poznavanje normi kojima se uređuje postupak izvršenja krivičnih i prekršajnih sankcija.",
+    "(3) Po okončanju postupka bodovanja u skladu sa stavom 2. ovog člana, komisija iz člana 30b. stav 1. ovog zakona sačinjava listu uspješnih kandidata, koju sa kompletnom dokumentacijom dostavlja ministru i predlaže najuspješnijeg kandidata sa liste za direktora, odnosno zamjenika direktora Ustanove.",
+    "(4) Po okončanju postupka bodovanja u skladu sa stavom 2. ovog člana, komisija iz člana 30b. stav 2. ovog zakona sačinjava listu uspješnih kandidata, koju sa kompletnom dokumentacijom dostavlja direktoru i predlaže najuspješnijeg kandidata sa liste za pomoćnika direktora i ostala radna mjesta u Ustanovi."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30d",
+  "article": {
+   "article": "čl. 30đ",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) Na osnovu prijedloga komisije iz člana 30b. stav 1. ovog zakona ministar donosi rješenje o postavljenju direktora i zamjenika direktora Ustanove.",
+    "(2) Obavještenje sa rješenjem iz stava 1. ovog člana dostavlja se svim kandidatima koji su pristupili ulaznom intervjuu.",
+    "(3) Protiv rješenja o postavljenju iz stava 1. ovog člana može se izjaviti žalba ministru u roku od 15 dana od dana prijema rješenja.",
+    "(4) Rješenje ministra kojim je odlučeno o žalbi iz stava 3. ovog člana je konačno i protiv njega se može pokrenuti upravni spor.",
+    "(5) Na osnovu prijedloga Komisije iz člana 30b. stav 2. ovog zakona, direktor Ustanove, uz saglasnost ministra, donosi rješenje o postavljenju pomoćnika direktora Ustanove.",
+    "(6) Na osnovu prijedloga Komisije iz člana 30b. stav 2. ovog zakona direktor Ustanove donosi rješenje o prijemu u radni odnos za ostala radna mjesta u Ustanovi.",
+    "(7) Obavještenje sa rješenjem iz st. 5. i 6. ovog člana dostavlja se svim kandidatima koji su pristupili ulaznom intervjuu.",
+    "(8) Protiv rješenja iz st. 5. i 6. ovog člana može se izjaviti žalba ministru u roku od 15 dana od dana prijema rješenja.",
+    "(9) Rješenje ministra kojim je odlučeno o žalbi iz stava 8. ovog člana je konačno i protiv njega se može pokrenuti upravni spor."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30đ",
+  "article": {
+   "article": "čl. 30e",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "(1) Za lica koja se prijavljuju na javni konkurs za zasnivanje radnog odnosa u Ustanovama na poslove službe obezbjeđenja, osim za radno mjesto pomoćnik direktora Ustanove u službi obezbjeđenja, a koja ispunjavaju uslove konkursa, prije ulaznog intervjua iz člana 30d. stav 2. ovog zakona vrši se provjera psihofizičkih sposobnosti kandidata, propisana članom 59. stav 3. ovog zakona.",
+    "(2) Provjera psihofizičkih sposobnosti kandidata iz stava 1. ovog člana je eliminatorna i ulaznom intervjuu pristupaju samo kandidati koji ostvare zadovoljavajući rezultat na toj provjeri.",
+    "(3) Izuzetno od člana 30d. stav 2. ovog zakona, bodovanje kandidata koji se prijavljuju za poslove službe obezbjeđenja vrši se na način da se broju bodova ostvarenih na ulaznom intervjuu dodaju bodovi ostvareni na provjeri psihofizičkih sposobnosti.",
+    "(4) Nakon sprovedenog ulaznog intervjua Komisija iz člana 30b. stav 2. ovog zakona sačinjava listu uspješnih kandidata na osnovu ukupnog broja bodova iz stava 3. ovog člana, koju sa kompletnom dokumentacijom dostavlja direktoru i predlaže prijem najuspješnijeg kandidata."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 5",
+  "after": "čl. 30e",
+  "article": {
+   "article": "čl. 30ž",
+   "section": "1a. Postupak sprovođenja javnog konkursa za rad u Ustanovama",
+   "paragraphs": [
+    "Postupak za sprovođenje javnog konkursa za izbor direktora, zamjenika direktora i pomoćnika direktora Ustanove i ostalih zaposlenih u Ustanovama, način podnošenja prijava, utvrđivanje sukoba interesa članova Komisije, rad Komisije za izbor, postupak bodovanja, kao i predlaganja kandidata za izbor direktora, zamjenika direktora Ustanove i ostalih zaposlenih u Ustanovama detaljnije se propisuje pravilnikom koji donosi ministar."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 6",
+  "after": "čl. 43",
+  "article": {
+   "article": "čl. 43a",
+   "paragraphs": [
+    "(1) U slučaju razrješenja direktora i zamjenika direktora Ustanove iz člana 42. stav 1. ovog zakona, rješenje o postavljenju vršioca dužnosti direktora i zamjenika direktora Ustanove donosi ministar, bez sprovođenja postupka javne konkurencije.",
+    "(2) U slučaju razrješenja pomoćnika direktora Ustanove iz člana 43. stav 1. ovog zakona, rješenje o postavljenju vršioca dužnosti pomoćnika direktora Ustanove, uz saglasnost ministra, donosi direktor Ustanove, bez sprovođenja postupka javne konkurencije.",
+    "(3) Mandat vršioca dužnosti iz st. 1. i 2. ovog člana traje najduže šest mjeseci, s tim što se u opravdanim slučajevima taj rok može produžiti za još šest mjeseci."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 7",
+  "article": "čl. 57",
+  "paragraph": 2,
+  "expect": "(2) ",
+  "text": "(2) Pripadnicima službe obezbjeđenja izdaje se službena legitimacija kojom dokazuju službenu funkciju i pravo nošenja oružja i uniforme."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 7",
+  "article": "čl. 57",
+  "paragraph": 3,
+  "expect": "(3) ",
+  "text": "(3) Pravo na službenu legitimaciju, osim pripadnika službe obezbjeđenja iz stava 2. ovog člana ima direktor Ustanove, zamjenik direktora Ustanove i inspektori u Ministarstvu."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 7",
+  "article": "čl. 57",
+  "paragraph": 4,
+  "expect": "(4) ",
+  "text": "(4) Pravilnik o službenoj legitimaciji pripadnika službe obezbjeđenja iz stava 2. ovog člana donosi ministar."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 8",
+  "article": "čl. 98",
+  "after": 3,
+  "text": "(4) Posjeta iz stava 1. ovog člana, na zajednički prijedlog službe tretmana i službe obezbjeđenja, može se odobriti zatvoreniku koji izdržava kaznu doživotnog zatvora, najviše dva puta u klasifikacionom periodu, u trajanju do dva sata, ako je prethodno najmanje dva puta uzastopno bio klasifikovan u najbolju klasifikaciono-stimulativnu grupu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 9",
+  "article": "čl. 105",
+  "after": 3,
+  "text": "(4) Direktor Ustanove, uz saglasnost ministra, donosi akt o sistematizaciji radnih mjesta za zatvorenike u kojem je za svako radno mjesto utvrđena kategorija svih poslova i radnih zadataka na kojima rade zatvorenici."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 10",
+  "article": "čl. 140",
+  "after": 9,
+  "text": "(10) Zatvorenicima kojima je izrečena kazna doživotnog zatvora ne mogu se odobravati pogodnosti koje se koriste van kruga Ustanove."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 11",
+  "article": "čl. 142",
+  "after": 9,
+  "text": "(10) Za zatvorenike kojima je odlukom nadležnog organa na osnovu zakona kojim se uređuje amnestija pravosnažno izrečena kazna zatvora umanjena, kriterijumi u vezi sa dijelom izdržane kazne zatvora iz st. 1, 2. i 3. ovog člana primjenjuju se u odnosu na preostali dio kazne zatvora koji zatvorenik izdržava."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 11",
+  "article": "čl. 142",
+  "paragraph": 11,
+  "old": "(10) Pogodnosti koje se",
+  "new": "(11) Pogodnosti koje se",
+  "inserts": [],
+  "renumber": "Dosadašnji stav 10. postaje stav 11."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 12",
+  "article": "čl. 148",
+  "after": 3,
+  "text": "(4) Zatvorenik koji izdržava kaznu doživotnog zatvora može nakon najmanje pet godina izdržane kazne doživotnog zatvora ministru podnijeti molbu za premještaj u drugu Ustanovu koja u svom sastavu ima odjeljenje sa posebnim režimom izvršenja kazne zatvora."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 12",
+  "article": "čl. 148",
+  "after": 4,
+  "text": "(5) Protiv rješenja kojim je odlučeno o molbi iz stava 4. ovog člana nije dozvoljena žalba."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 12",
+  "article": "čl. 148",
+  "after": 5,
+  "text": "(6) Ako je molba zatvorenika za premještaj iz stava 4. ovog člana odbijena, nova molba se može podnijeti nakon isteka dvije godine od dana donošenja odluke o prethodnoj molbi."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "after": 5,
+  "text": "(6) Direktor Ustanove u kojoj zatvorenik izdržava kaznu doživotnog zatvora može iz razloga bezbjednosti ili organizacije izvršenja kazne zatvora podnijeti prijedlog za premještaj u odjeljenje sa posebnim režimom izvršenja kazne zatvora druge Ustanove koja u svom sastavu ima ovo odjeljenje, o čemu rješenjem odlučuje ministar."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "after": 6,
+  "text": "(7) Protiv rješenja iz stava 6. ovog člana nije dozvoljena žalba."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "after": 7,
+  "text": "(8) Ako je prijedlog direktora Ustanove iz stava 6. ovog člana odbijen, novi prijedlog može se podnijeti nakon jedne godine od dana prijema rješenja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "after": 8,
+  "text": "(9) Ustanova iz koje se vrši premještaj zatvorenika dostavlja Ustanovi u koju se zatvorenik premješta lični list zatvorenika, zdravstveni karton, lične stvari sa zatvoreničkog depozita, novčani depozit i drugu dokumentaciju."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "paragraph": 10,
+  "old": "(6) Troškove premještaja snosi",
+  "new": "(10) Troškove premještaja snosi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 13",
+  "article": "čl. 149",
+  "paragraph": 11,
+  "old": "(7) Ustanova u koju",
+  "new": "(11) Ustanova u koju",
+  "inserts": [],
+  "renumber": "Dosadašnji st. 6. i 7. postaju st. 10. i 11."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 14",
+  "article": "čl. 150",
+  "after": 4,
+  "text": "(5) Nakon što prestanu razlozi za privremeni premještaj zatvorenika iz st. 1. i 2. ovog člana, direktor Ustanove u koju je zatvorenik privremeno premješten podnosi ministru prijedlog za premještaj u Ustanovu iz koje je zatvorenik privremeno premješten."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 14",
+  "article": "čl. 150",
+  "after": 5,
+  "text": "(6) O prijedlogu iz stava 5. ovog člana odlučuje ministar rješenjem, protiv kojeg nije dozvoljena žalba."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 15",
+  "article": "čl. 152",
+  "paragraph": 3,
+  "expect": "(3) ",
+  "text": "(3) Molbu zatvorenika za prekid izdržavanja kazne zatvora sa pratećom dokumentacijom, izvještaj o ponašanju i vladanju, koji sadrži podatke o zatvoreniku i podatke o ukupnoj bezbjednosnoj situaciji u vezi sa zatvorenikom, kao i mišljenje o osnovanosti i opravdanosti molbe, Ustanova dostavlja Ministarstvu u roku od tri dana od dana prijema molbe."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 15",
+  "article": "čl. 152",
+  "after": 10,
+  "text": "(11) Zatvoreniku koji izdržava kaznu doživotnog zatvora ne može se odobriti prekid izdržavanja kazne zatvora."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 16",
+  "article": "čl. 153",
+  "paragraph": 3,
+  "old": "kazne zatvora,",
+  "new": "kazne zatvora, odbija ili izbjegava prijem rješenja o opozivu prekida izdržavanja kazne zatvora,",
+  "inserts": [
+   "odbija ili izbjegava prijem rješenja o opozivu prekida izdržavanja kazne zatvora,"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 17",
+  "article": "čl. 186",
+  "paragraph": 5,
+  "old": "raniju osuđivanost",
+  "new": "raniju osuđivanost i podatak da li se protiv zatvorenika vodi drugi krivični postupak",
+  "inserts": [
+   "i podatak da li se protiv zatvorenika vodi drugi krivični postupak"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 18",
+  "article": "čl. 189",
+  "after": 7,
+  "text": "(8) Ukoliko je molba iz stava 5. ovog člana odbijena, zatvorenik može putem Ustanove izjaviti žalbu ministru u roku od tri dana od dana prijema rješenja."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 18",
+  "article": "čl. 189",
+  "paragraph": 9,
+  "old": "(8) Nakon isteka odobrenog",
+  "new": "(9) Nakon isteka odobrenog",
+  "inserts": [],
+  "renumber": "Dosadašnji stav 8. postaje stav 9."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 2,
+  "expect": "(2) ",
+  "text": "(2) Ukoliko Komisija, razmatrajući prijedlog direktora, utvrdi okolnosti iz stava 1. ovog člana, donosi rješenje o opozivu uslovnog otpusta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "after": 2,
+  "text": "(3) Rješenje iz stava 2. ovog člana dostavlja se Ustanovi, koja ga uručuje zatvoreniku."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "after": 3,
+  "text": "(4) Na rješenje iz stava 2. ovog člana zatvorenik može, putem Ustanove, izjaviti žalbu ministru u roku od tri dana od dana prijema rješenja."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 5,
+  "old": "(3) Ako se zatvorenik",
+  "new": "(5) Ako se zatvorenik",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 6,
+  "old": "(4) Rješenje o opozivu",
+  "new": "(6) Rješenje o opozivu",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 7,
+  "old": "(5) Na rješenje o",
+  "new": "(7) Na rješenje o",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 8,
+  "old": "(6) Žalba na rješenje",
+  "new": "(8) Žalba na rješenje",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 9,
+  "old": "(7) Po prijemu rješenja",
+  "new": "(9) Po prijemu rješenja",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 10,
+  "old": "(8) Kao preostali dio",
+  "new": "(10) Kao preostali dio",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 11,
+  "old": "(9) U slučaju da",
+  "new": "(11) U slučaju da",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 19",
+  "article": "čl. 190",
+  "paragraph": 12,
+  "old": "(10) Ukoliko zatvorenik odbije",
+  "new": "(12) Ukoliko zatvorenik odbije",
+  "inserts": [],
+  "renumber": "Dosadašnji st. 3, 4, 5, 6, 7, 8, 9. i 10. postaju st. 5, 6, 7, 8, 9, 10, 11. i 12."
+ },
+ {
+  "op": "replace_article",
+  "by": "55/23 čl. 20",
+  "article": "čl. 196",
+  "expect": "Odredbe čl. 72.",
+  "paragraphs": [
+   "Odredbe čl. 72. do 196. ovog zakona primjenjuju se i na izvršenje kazne doživotnog zatvora, osim ako ovim zakonom ili drugim zakonom nije drugačije propisano."
+  ],
+  "inserts": [
+   "Odredbe čl. 72. do 196. ovog zakona primjenjuju se i na izvršenje kazne doživotnog zatvora, osim ako ovim zakonom ili drugim zakonom nije drugačije propisano."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "55/23 čl. 21",
+  "article": "čl. 197",
+  "paragraph": 1,
+  "expect": "(1) ",
+  "text": "(1) Kazna doživotnog zatvora izvršava se u odjeljenju sa posebnim režimom izvršenja kazne zatvora iz člana 14. stav 2. tačka 5) ovog zakona."
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 22",
+  "article": "čl. 198",
+  "paragraph": 1,
+  "old": ", dok ne počnu koristiti pogodnosti koje se koriste van kruga Ustanove",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 23",
+  "article": "čl. 223",
+  "paragraph": 5,
+  "old": "u zdravstvenoj ustanovi",
+  "new": "u zdravstvenoj ustanovi izrečena uz kaznu zatvora",
+  "inserts": [
+   "izrečena uz kaznu zatvora"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n12) Pravilnik o službenoj legitimaciji i znački pripadnika službe obezbjeđenja (član 57. stav 4),",
+  "new": "",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n13) ",
+  "new": "\n12) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n14) ",
+  "new": "\n13) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n15) ",
+  "new": "\n14) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n16) ",
+  "new": "\n15) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n17) ",
+  "new": "\n16) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n18) ",
+  "new": "\n17) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n19) ",
+  "new": "\n18) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n20) ",
+  "new": "\n19) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n21) ",
+  "new": "\n20) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n22) ",
+  "new": "\n21) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n23) ",
+  "new": "\n22) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n24) ",
+  "new": "\n23) ",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "55/23 čl. 24",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "\n25) ",
+  "new": "\n24) ",
+  "inserts": [],
+  "renumber": "Dosadašnje t. 13), 14), 15), 16), 17), 18), 19), 20), 21), 22), 23), 24) i 25) postaju t. 12), 13), 14), 15), 16), 17), 18), 19), 20), 21), 22), 23) i 24)."
+ },
+ {
+  "op": "insert_article",
+  "by": "55/23 čl. 25",
+  "after": "čl. 236",
+  "article": {
+   "article": "čl. 236a",
+   "paragraphs": [
+    "Ministar će u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti sljedeće propise:\n1) Pravilnik o sprovođenju javnog konkursa u Ustanovama za izvršenje krivičnih i prekršajnih sankcija (član 30ž),\n2) Pravilnik o službenoj legitimaciji pripadnika službe obezbjeđenja (član 57. stav 4)."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "29/26 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "mjere bezbjednosti obaveznog psihijatrijskog liječenja i čuvanja u zdravstvenoj ustanovi i obaveznog liječenja od zavisnosti",
+  "new": "mjere bezbjednosti obaveznog psihijatrijskog liječenja i čuvanja u zdravstvenoj ustanovi, obaveznog liječenja od zavisnosti i obaveznog psihosocijalnog tretmana",
+  "inserts": [
+   "mjere bezbjednosti obaveznog psihijatrijskog liječenja i čuvanja u zdravstvenoj ustanovi, obaveznog liječenja od zavisnosti i obaveznog psihosocijalnog tretmana"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/26 čl. 2",
+  "article": "čl. 22",
+  "paragraph": 3,
+  "old": "direktor Ustanove",
+  "new": "direktor Ustanove, uz saglasnost ministra",
+  "inserts": [
+   "uz saglasnost ministra"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/26 čl. 3",
+  "article": "čl. 26",
+  "after": 6,
+  "text": "(7) Doktori medicine koji rade u zdravstvenoj službi mogu obavljati zdravstvenu djelatnost sa punim radnim vremenom u kazneno-popravnoj ustanovi do navršenih 68 godina života."
+ },
+ {
+  "op": "insert_article",
+  "by": "29/26 čl. 4",
+  "after": "čl. 37",
+  "article": {
+   "article": "čl. 37a",
+   "paragraphs": [
+    "(1) Zaposleni u ustanovi može biti privremeno upućen u Ministarstvo na radno mjesto koje odgovara njegovoj stručnoj spremi, uz njegovu saglasnost, zbog potreba posla ili povećanog obima poslova, ako se o tome sporazumiju rukovodioci organa.",
+    "(2) Zaposleni iz stava 1. ovog člana može biti upućen u Ministarstvo za vrijeme dok traju razlozi za upućivanje, a najduže jednu godinu.",
+    "(3) Prava, obaveze i odgovornosti iz radnog odnosa zaposleni iz stava 1. ovog člana ostvaruje u Ustanovi iz koje je upućen."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/26 čl. 5",
+  "article": "čl. 43a",
+  "after": 3,
+  "text": "(4) Izuzetno, ukoliko ne bude postavljen vršilac dužnosti iz stava 2. ovog člana, ministar, s ciljem održavanja kontinuiteta rukovođenja u Ustanovi, postavlja vršioca dužnosti pomoćnika direktora Ustanove do okončanja javnog konkursa za izbor pomoćnika direktora."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/26 čl. 5",
+  "article": "čl. 43a",
+  "after": 4,
+  "text": "(5) Lice koje je postavljeno za vršioca dužnosti u skladu sa ovim članom mora ispunjavati uslove radnog mjesta propisane Zakonom."
+ },
+ {
+  "op": "insert_article",
+  "by": "29/26 čl. 6",
+  "after": "čl. 44",
+  "article": {
+   "article": "čl. 44a",
+   "paragraphs": [
+    "Pripadniku službe obezbjeđenja – policajcu ustanove lični koeficijent za ostvarivanje prava na penziju utvrđuje se na osnovu pet godišnjih plata koje su najpovoljnije za pripadnika službe obezbjeđenja – policajca."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "29/26 čl. 7",
+  "article": "čl. 53",
+  "expect": "Zaposleni u Ustanovi udal",
+  "paragraphs": [
+   "Zaposleni se udaljava iz Ustanove u slučaju:\n1) ako se nalazi na izdržavanju kazne zatvora zbog počinjenog krivičnog djela ili je osuđen na kaznu zatvora koja se izvršava u prostorima u kojima osuđeni stanuje (kućni zatvor) ili mu je određen pritvor, ili\n2) ako je potvrđena optužnica za krivično djelo učinjeno u vršenju njegovih poslova i zadataka."
+  ],
+  "inserts": [
+   "Zaposleni se udaljava iz Ustanove u slučaju:\n1) ako se nalazi na izdržavanju kazne zatvora zbog počinjenog krivičnog djela ili je osuđen na kaznu zatvora koja se izvršava u prostorima u kojima osuđeni stanuje (kućni zatvor) ili mu je određen pritvor, ili\n2) ako je potvrđena optužnica za krivično djelo učinjeno u vršenju njegovih poslova i zadataka."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "29/26 čl. 8",
+  "article": "čl. 54",
+  "expect": "Zaposleni se udaljava iz ",
+  "paragraphs": [
+   "Zaposleni se može udaljiti iz Ustanove u slučaju:\n1) ako je potvrđena optužnica za krivično djelo za koje se može izreći kazna zatvora u trajanju od najmanje tri godine, ili\n2) ako je pokrenut disciplinski postupak zbog teže povrede radne dužnosti, do završetka disciplinskog postupka, ako bi njegovo prisustvo na radu štetilo interesima Ustanove ili ometalo vođenje disciplinskog postupka."
+  ],
+  "inserts": [
+   "Zaposleni se može udaljiti iz Ustanove u slučaju:\n1) ako je potvrđena optužnica za krivično djelo za koje se može izreći kazna zatvora u trajanju od najmanje tri godine, ili\n2) ako je pokrenut disciplinski postupak zbog teže povrede radne dužnosti, do završetka disciplinskog postupka, ako bi njegovo prisustvo na radu štetilo interesima Ustanove ili ometalo vođenje disciplinskog postupka."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/26 čl. 9",
+  "article": "čl. 65",
+  "paragraph": 2,
+  "old": "Odjeljenje za nadzor nad radom Ustanova",
+  "new": "Odjeljenje za nadzor",
+  "inserts": []
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/26 čl. 9",
+  "article": "čl. 65",
+  "paragraph": 4,
+  "expect": "(4) ",
+  "text": "(4) Nadzor nad radom Ustanova u vezi sa kontrolom radnih odnosa, pored ovlašćenih organa za vršenje nadzora, po posebnom ovlašćenju ministra, vrše zaposleni u Resoru za izvršenje krivičnih i prekršajnih sankcija Ministarstva."
+ },
+ {
+  "op": "insert_article",
+  "by": "29/26 čl. 10",
+  "after": "čl. 65",
+  "article": {
+   "article": "čl. 65a",
+   "paragraphs": [
+    "Poslove inspektora u Resoru za izvršenje krivičnih i prekršajnih sankcija može obavljati lice koje, osim opštih uslova propisanih za zasnivanje radnog odnosa u republičkom organu uprave na radnom mjestu državnog službenika, mora da ispunjava i posebne uslove, i to: završen prvi ciklus studija sa najmanje 240 ECTS bodova ili ekvivalent smjera propisanog Pravilnikom o unutrašnjoj organizaciji i sistematizaciji radnih mjesta Ministarstva, najmanje dvije godine radnog iskustva poslije završenog prvog ciklusa studija sa najmanje 240 ECTS bodova ili ekvivalenta na poslovima izvršenja krivičnih i prekršajnih sankcija, pravosuđa ili uprave i položen stručni ispit za rad u republičkim organima uprave."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "29/26 čl. 11",
+  "after": "čl. 227",
+  "article": {
+   "article": "čl. 227a",
+   "paragraphs": [
+    "(1) Mjera bezbjednosti obaveznog psihosocijalnog tretmana izrečena uz kaznu zatvora izvršava se u Ustanovama, u skladu sa Krivičnim zakonikom Republike Srpske.",
+    "(2) Psihosocijalni tretman sprovodi u Ustanovi tim stručnjaka prijemnog odjeljenja, koji utvrđuje prijedlog programa postupanja u skladu sa članom 85. stav 1. Zakona, uz potrebne preglede specijaliste psihijatrije, koga angažuje Ustanova.",
+    "(3) Svrha sprovođenja psihosocijalnog tretmana je otklanjanje i sprečavanje daljeg nasilnog ponašanja zatvorenika, a cilj sprovođenja psihosocijalnog tretmana je podsticati zatvorenika da prepozna svoje nasilno ponašanje, prihvati odgovornost za takvo ponašanje i da usvoji obrasce nenasilnog ponašanja.",
+    "(4) Sud određuje trajanje mjere bezbjednosti iz stava 1. ovog člana, koje ne može biti kraće od šest mjeseci niti duže od dvije godine, računajući od dana pravosnažnosti odluke.",
+    "(5) Kada se završi trajanje mjere bezbjednosti iz stava 1. ovog člana u toku izdržavanja kazne zatvora, Ustanova putem izvještaja obavještava nadležni sud koji je izrekao mjeru, organ unutrašnjih poslova i organ socijalnog staranja nadležan po mjestu prebivališta, odnosno boravišta zatvorenika.",
+    "(6) Ukoliko zatvorenik nakon otpuštanja na uslovni otpust ne nastavi sa izvršavanjem mjere iz stava 1. ovog člana u drugoj odgovarajućoj ustanovi koju odredi sud, uslovni otpust se opoziva."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "29/26 čl. 12",
+  "article": "čl. 228",
+  "expect": "Nadzor nad zakonitošću iz",
+  "paragraphs": [
+   "Nadzor nad zakonitošću izvršavanja mjera bezbjednosti iz člana 222. stav 1, člana 226. stav 1. i člana 227a. stav 1. ovog zakona vrši Ministarstvo."
+  ],
+  "inserts": [
+   "Nadzor nad zakonitošću izvršavanja mjera bezbjednosti iz člana 222. stav 1, člana 226. stav 1. i člana 227a. stav 1. ovog zakona vrši Ministarstvo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "29/26 čl. 13",
+  "article": "čl. 243",
+  "expect": "(1) U Ustanovama se izvrš",
+  "paragraphs": [
+   "(1) U Ustanovama se mogu izvršavati kazne zatvora i mjere pritvora izrečene od Suda Bosne i Hercegovine, Osnovnog suda i Apelacionog suda Brčko Distrikta Bosne i Hercegovine.",
+   "(2) Sud Bosne i Hercegovine, Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine dužni su, prije upućivanja lica na izdržavanje kazne zatvora, tražiti saglasnost ministra, kojom se određuje Ustanova u koju se lice upućuje na izdržavanje kazne zatvora, u skladu sa Pravilnikom o upućivanju osuđenih i kažnjenih lica na izdržavanje kazne zatvora (‘Službeni glasnik Republike Srpske’, broj 77/19).",
+   "(3) Sud Bosne i Hercegovine, Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine dužni su, prije donošenja rješenja o određivanju pritvora ili premještaja pritvorenika u Ustanove, tražiti saglasnost ministra, kojom se određuje pritvorska jedinica u koju se pritvoreno lice može primiti.",
+   "(4) Rješenje o premještaju zatvorenika Ministarstva pravde Bosne i Hercegovine i Pravosudne komisija Brčko Distrikta Bosne i Hercegovine donosi se uz saglasnost ministra, kojom se određuje u koju Ustanovu se zatvorenik može premjestiti na izdržavanje kazne zatvora u Republici Srpskoj.",
+   "(5) Na izvršenje kazne zatvora i mjere pritvora koje je izrekao Sud Bosne i Hercegovine primjenjuje se Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera – Prečišćeni tekst (‘Službeni glasnik BiH’, broj 22/16).",
+   "(6) Na izvršenje kazne zatvora i mjere pritvora koje je izrekao Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine primjenjuje se Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko Distrikta Bosne i Hercegovine (‘Službeni glasnik Brčko Distrikta BiH’, broj 31/11).",
+   "(7) Sredstva potrebna za izvršenje kazne zatvora i mjere pritvora iz stava 1. ovog člana obezbjeđuju se u skladu sa sporazumom sa Ministarstvom pravde Bosne i Hercegovine i Pravosudnom komisijom Vlade Brčko Distrikta Bosne i Hercegovine."
+  ],
+  "inserts": [
+   "(1) U Ustanovama se mogu izvršavati kazne zatvora i mjere pritvora izrečene od Suda Bosne i Hercegovine, Osnovnog suda i Apelacionog suda Brčko Distrikta Bosne i Hercegovine.",
+   "(2) Sud Bosne i Hercegovine, Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine dužni su, prije upućivanja lica na izdržavanje kazne zatvora, tražiti saglasnost ministra, kojom se određuje Ustanova u koju se lice upućuje na izdržavanje kazne zatvora, u skladu sa Pravilnikom o upućivanju osuđenih i kažnjenih lica na izdržavanje kazne zatvora (‘Službeni glasnik Republike Srpske’, broj 77/19).",
+   "(3) Sud Bosne i Hercegovine, Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine dužni su, prije donošenja rješenja o određivanju pritvora ili premještaja pritvorenika u Ustanove, tražiti saglasnost ministra, kojom se određuje pritvorska jedinica u koju se pritvoreno lice može primiti.",
+   "(4) Rješenje o premještaju zatvorenika Ministarstva pravde Bosne i Hercegovine i Pravosudne komisija Brčko Distrikta Bosne i Hercegovine donosi se uz saglasnost ministra, kojom se određuje u koju Ustanovu se zatvorenik može premjestiti na izdržavanje kazne zatvora u Republici Srpskoj.",
+   "(5) Na izvršenje kazne zatvora i mjere pritvora koje je izrekao Sud Bosne i Hercegovine primjenjuje se Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera – Prečišćeni tekst (‘Službeni glasnik BiH’, broj 22/16).",
+   "(6) Na izvršenje kazne zatvora i mjere pritvora koje je izrekao Osnovni sud i Apelacioni sud Brčko Distrikta Bosne i Hercegovine primjenjuje se Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko Distrikta Bosne i Hercegovine (‘Službeni glasnik Brčko Distrikta BiH’, broj 31/11).",
+   "(7) Sredstva potrebna za izvršenje kazne zatvora i mjere pritvora iz stava 1. ovog člana obezbjeđuju se u skladu sa sporazumom sa Ministarstvom pravde Bosne i Hercegovine i Pravosudnom komisijom Vlade Brčko Distrikta Bosne i Hercegovine."
+  ]
+ }
+]

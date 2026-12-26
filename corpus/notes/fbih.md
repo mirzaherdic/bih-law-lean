@@ -21,6 +21,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--foreign-exchange.md`: implementing acts of the law on foreign exchange (the law itself: finance).
 `corpus/notes/fbih--office-work-and-archives.md`: office work (kancelarijsko poslovanje), archival material, the archivist exam..
 `corpus/notes/fbih--trade-and-tourism.md`: catering, free zones.
+`corpus/notes/fbih--insolvency.md`: bankruptcy and liquidation.
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 

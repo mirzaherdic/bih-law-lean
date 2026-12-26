@@ -222,6 +222,18 @@ binds the bodies of every legal order (čl. 4 tač. i, čl. 6 st. 1).
 - **RS act lists without a body heading**: `gazette_toc.py --gazette rs` reports 145 issues of 1992–2003 and 33 of 2004–2026 as unchecked because their pages list the titles without the line in capitals that names the issuing body.
   The titles are there: search the page text itself before calling such an issue unread.
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku BiH**, Službeni glasnik BiH 3/03 to 65/18. **Ingested** from the Parliamentary Assembly's unofficial
+  consolidated text of March 2023 (`parlament.ba`, lawId 1198; deleted words struck through, `struck_text.py`). The Prosecutor's Office of
+  BiH keeps 3/03, most amending laws and its own unofficial consolidated text to 65/18 as PDFs with a text layer
+  (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_BiH_preciscena_nezvanicna_verzija_65_18_S.pdf`; lists: `tuzilastvobih.gov.ba/?opcija=sadrzaj&kat=4&id=37` to `45`).
+- **Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera**, 22/16, official consolidated text. **Ingested** from the gazette's
+  free act page (`sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=`), compared with the same office's copy of the gazette pages.
+- **Amendments**: none after 65/18 and 22/16 in the act lists 2003–2026 (inconclusive issues in `meta.json`). 90/24, sometimes named as an
+  amendment of the procedure law, amends the Council of Ministers' decision on the costs of criminal procedure (44/05); not ingested.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Data protection bylaws: the dependency check (MH-105)
 
 Tier 1 check of what the state Zakon o zaštiti ličnih podataka 12/25 leaves to a bylaw, 2026-12-26. Taken in only where a provision of the law cannot be decided without the bylaw. Act lists of Službeni glasnik BiH 2025–2026, by title and by

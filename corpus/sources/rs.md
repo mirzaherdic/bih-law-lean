@@ -192,6 +192,18 @@ Notes for later sessions:
 - **Same folder, not needed so far**: the state guarantee rulebook 7/14 (a scan) and the dual citizenship treaties with Croatia, Sweden and Yugoslavia.
 - **Do not use**: `muls/media/Aktuelnosti/Documents/zakon o drzavljanstvu RS 1.pdf` on vladars.net is the repealed law of 1999 (35/99).
 
+## Criminal procedure and execution of sanctions (MH-92)
+
+- **Zakon o krivičnom postupku RS**, 53/12, 91/17, 66/18, 15/21. **Ingested** from the National Assembly's files of the adopted laws
+  (`narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/`; full URLs in `meta.json`), 53/12 in Cyrillic, the amending
+  laws in Latin. The Word file of 53/12 has no paragraph numbers in its text; they come from the Prosecutor's Office of BiH's copy of the gazette
+  pages (`tuzilastvobih.gov.ba/files/docs/Zakon_o_krivicnom_postupku_RS_53_12.pdf`). The same office has 15/21 with a text layer and 91/17, 66/18 as scans.
+- **Zakon o izvršenju krivičnih i prekršajnih sankcija RS**, 63/18, 55/23, 29/26. **Ingested** from the Assembly's files. OHR's English
+  translation of 63/18 (`ohr.int/ohr-dept/legal/laws-of-bih/pdf/New2021/RS_63-18.pdf`) served to check the numbering. The copy at
+  advokat-prnjavorac.com is a web page, not the law.
+- **Amendments**: no others in the act lists 2012–2026 (inconclusive issues in `meta.json`). 98/13 and 44/16 amend the earlier law on execution of sanctions.
+- Recipe: `scripts/corpus/criminal_procedure_laws.py`. The bylaws under both laws were not looked for.
+
 ## Misdemeanour law (MH-98)
 
 `corpus/rs/zakon-o-prekrsajima-republike-srpske`, built by `scripts/corpus/rs_misdemeanours.py`. Read on 2026-12-26.
@@ -219,3 +231,18 @@ every act on the code: the Constitutional Court of BiH's overview of its rulings
 | Legal order | Act | Source | Status |
 |---|---|---|---|
 | rs | Krivični zakonik Republike Srpske: the amendments MH-584 did not have | The High Representative's decision 12/23 of 27 April 2023 (čl. 321a): `ohr.int/odluka-kojom-se-donosi-zakon-o-dopuni-krivicnog-zakonika-republike-srpske/` (the fetcher's user agent works, a browser's gets 406; no parallel requests). Constitutional Court of BiH: U-21/23 (`ustavnisud.ba/uploads/odluke/_bs/U-21-23-1401076.pdf`, Službeni glasnik BiH 9/24: čl. 280a repealed), U-7/25 (36/25: the law 19/25 on čl. 278a set aside), U-20/26 (communiqué of the 176th plenary session: čl. 359b not in conformity) | **Ingested whole**, `scripts/corpus/rs_criminal_code.py`: 435 articles, 173 edits; 1,605 norms, written by hand in `scripts/corpus/rs_criminal_code_norms/`. Open: the decision U-20/26 and a publication of čl. 321a in the RS gazette |
+
+## Courts and the Constitutional Court (MH-2318)
+
+Built by `scripts/corpus/courts_rs_brcko.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Zakon o sudovima Republike Srpske | 37/12 (27. 4. 2012), 44/15, 100/17 | the National Assembly's adopted texts (`narodnaskupstinars.net`, zip files; addresses in `meta.json`) |
+| Zakon o Ustavnom sudu Republike Srpske | 104/11 (21. 10. 2011) | the same |
+| correction of that law | 92/12 | OHR's English translation (`ohr.int`, `RS_92-12.pdf`) only |
+
+- **Not found**: gazette pages of any of these, so the adopted texts are not compared with them.
+- **Amendment check**: act lists 2011–2026 (`gazette_toc.py`), to 124/26: no other amending act. The lists of 14 issues could not be read (50, 80, 108/12; 39, 105/14; 75, 99/16;
+  55, 110/18; 113/20; 3/21; 116/22; 74, 104/24).
+- **Constitutional Court of RS**: U-6/13 (14/14) and U-101/14 (39/16), `ustavnisud.org/database/pdf/U-6_13.pdf`, `U-101_14.pdf`; 44/15 and 100/17 have since replaced or deleted what they struck.
