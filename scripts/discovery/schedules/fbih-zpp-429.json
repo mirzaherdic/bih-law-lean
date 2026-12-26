@@ -1,0 +1,140 @@
+{
+ "act_dir": "fbih/zakon-o-parnicnom-postupku",
+ "act": "Zakon o parničnom postupku",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+ "version": "53/03 with 73/05, 19/06 and 98/15 applied by hand (not an official consolidation)",
+ "id": "fbih-zpp-429",
+ "module": "FbihZpp429",
+ "title": "FBiH Zakon o parničnom postupku čl. 429, 430, 432: small claims procedure or the ordinary one, by the amount claimed",
+ "situation": {
+  "name": "MoneyClaim",
+  "doc": "A money claim as it stands in the first-instance proceedings, by its amount and by whether the dispute is one of those čl. 430 leaves out."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos tužbenog zahtjeva",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 429 st. 1",
+    "quote": "sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 5.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "excluded",
+   "kind": "bool",
+   "name": "spor o nekretnini, iz radnih odnosa ili zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 430",
+    "quote": "Ne smatraju se sporovima male vrijednosti, u smislu odredaba ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Procedure",
+  "doc": "the procedure that applies",
+  "values": [
+   {
+    "ctor": "small",
+    "label": "male vrijednosti"
+   },
+   {
+    "ctor": "ordinary",
+    "label": "redovnom postupku",
+    "spellings": [
+     "redovnom postupku",
+     "Ne smatraju se sporovima male vrijednosti"
+    ]
+   }
+  ]
+ },
+ "no_domain_why": "that a claim above 5.000 KM from the start follows the ordinary procedure is said by no article of the chapter and follows from čl. 428; a domain would assume it",
+ "rules": [
+  {
+   "cite": "čl. 429 st. 1",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-429-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "Sporovi male vrijednosti, u smislu odredaba ovog zakona, jesu sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 5.000 KM.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 430",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 430",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-430",
+   "given": [
+    [
+     "excluded",
+     true,
+     "sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda"
+    ]
+   ],
+   "when": [],
+   "out": "ordinary",
+   "evidence": "Ne smatraju se sporovima male vrijednosti, u smislu odredaba ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+  },
+  {
+   "cite": "čl. 432 st. 1",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-432-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "ordinary",
+   "evidence": "Ako tužilac preinači tužbeni zahtjev tako da vrijednost predmeta spora prelazi iznos od 5.000 KM, postupak će se dovršiti prema odredbama ovog zakona o redovnom postupku."
+  },
+  {
+   "cite": "čl. 432 st. 2",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-432-2",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "smanji tužbeni zahtjev tako da više ne prelazi iznos od 5.000 KM daljnji postupak provest će se prema odredbama ovog zakona o postupku u sporovima male vrijednosti.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 430",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Čl. 432 speaks of a change of the claim; the amount is the one after the change.",
+  "Čl. 430 has no words on the ordinary procedure; that it follows is the reading of \"ne smatraju se\"."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "BIH-3334",
+  "title": "Second appeal, breach of the right to be heard found again but facts and law right: the appeal court may not remit, alter or uphold (FBiH Zakon o parničnom postupku čl. 224 st. 2, 229 tač. 1, 226)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 224 st. 2",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Prvostepena presuda se povodom žalbe može ukinuti i predmet vratiti prvostepenom sudu na ponovno odlučivanje samo jednom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 217 st. 3",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Ako drugostepeni sud ocijeni da bi prvostepenu presudu trebalo ponovo ukinuti nakon što je ona već jednom ukinuta povodom žalbe, dužan je zakazati raspravu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 227 st. 1",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "rješenjem ukinuti prvostepenu presudu i predmet vratiti istom prvostepenom sudu radi održavanja nove glavne rasprave ako utvrdi da postoji jedan od sljedećih razloga iznesenih u žalbi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 229 tač. 1",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "ako je utvrdio da postoji povreda odredaba parničnog postupka, osim u slučajevima iz člana 227. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 226",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Drugostepeni sud će presudom odbiti žalbu kao neosnovanu i potvrditi prvostepenu presudu kad ustanovi da ne postoje razlozi zbog kojih se presuda pobija"
+    }
+  ],
+  "explanation": "Addressee: the court of second instance. A judgment set aside once on appeal is given again, and again with a breach of čl. 227 st. 1 tač. 2 to 5. Remittal is barred (čl. 224 st. 2) and a hearing is ordered (čl. 217 st. 3), but no article says how that hearing ends when it confirms the facts and the law of the judgment. Altering for a breach excludes the cases of čl. 227 (čl. 229 tač. 1), and tač. 2 to 5 need other facts or wrong law. Upholding needs that the ground of appeal does not exist (čl. 226), yet it does. The outcomes of čl. 227 st. 2 to 4 are for other breaches. The bar and čl. 227 st. 1 themselves are not a conflict: čl. 224 st. 2 is a limit on the power to remit. Čl. 217 st. 3, 224 st. 2 and the present čl. 227 are of 98/15; čl. 226 and 229 tač. 1 are of 53/03 and were not adapted. Doubts: (1) 'slučajevi iz člana 227.' may mean only cases in which čl. 227 may still be applied, which opens čl. 229 tač. 1; (2) a court may say that its own hearing cured the breach and uphold. A gap has no proof predicate and stays a candidate. Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).",
+  "explanation_bs": "Kad je presuda već jednom ukinuta, a povreda iz člana 227. stav 1. se ponovi, predmet se ne može vratiti. Ako rasprava potvrdi činjenice i pravo, zakon ne kaže kako drugostepeni sud odlučuje.",
+  "found_in": "MH-2024",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "every admissible appeal against a judgment of first instance, on which the court of second instance must decide (čl. 217 st. 1, 5 and 224 st. 1)",
+    "domain_norm": 1,
+    "situation": "A judgment was set aside once. The new judgment is given by a judge who had to be excluded (čl. 227 st. 1 tač. 4), and the appeal says so. The appeal court holds its hearing and finds the same facts and the same law.",
+    "searched": [
+      "Zakon o parničnom postupku čl. 203 to 236 whole: čl. 224, 226, 227, 227a, 228 and 229 list the outcomes",
+      "čl. 217 st. 3: orders the hearing, not its outcome",
+      "čl. 237 to 267 (extraordinary remedies): other courts and other judgments"
+    ],
+    "not_discretion": "Čl. 226, 227 and 229 each say 'će' and tie the outcome to a finding; čl. 224 st. 1 lists the kinds of decision but gives no choice between them."
+  }
+}

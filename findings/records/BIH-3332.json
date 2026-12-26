@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3332",
+  "title": "Rent claim that arises on the occasion of enforcement: exclusively competent is the court where the premises lie (FBiH Zakon o parničnom postupku čl. 42 st. 1) vs the court in whose area the enforcing court lies (čl. 45)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 42 st. 1",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "te u sporovima iz zakupnih ili najamnih odnosa na nekretnini, ili iz ugovora o korištenju stana ili poslovnih prostorija, isključivo je nadležan sud na čijem se području nalazi nekretnina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 45",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Za suđenje u sporovima koji nastaju u toku i u povodu sudskog ili administrativnog izvršnog postupka, odnosno u toku i u povodu stečajnog postupka, mjesno je isključivo nadležan sud na čijem se području nalazi sud koji provodi izvršni ili stečajni postupak"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 19 st. 2",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Sud se može proglasiti po službenoj dužnosti mjesno nenadležnim samo kad postoji isključiva mjesna nadležnost nekog drugog suda"
+    }
+  ],
+  "explanation": "Addressees: the municipal courts and the claimant who must choose one. Witness: a landlord enforces unpaid rent for premises in the area of court X on a trustworthy document against the money claims of a tenant who lives in the area of court Y. Y is the enforcing court (Zakon o izvršnom postupku čl. 136 st. 1); the tenant objects and the proposal becomes a claim (čl. 50 st. 4). The dispute is one from a lease of real estate, so only X may try it (čl. 42 st. 1); it arose in and on the occasion of court enforcement, so only Y may (čl. 45). One court tries one dispute, and each of the two excludes the other. Priority: one act, both articles of 53/03, no clause between them. Lex specialis: the conditions cross; čl. 42 also covers leases without enforcement, čl. 45 also covers disputes not about real estate. Doubts: (1) 'u povodu izvršnog postupka' may mean only suits about the enforcement itself (a third party's objection, damages), not a claim into which the proposal turned; (2) a court may treat čl. 45 as the special rule because it names a procedural stage. The bankruptcy arm of čl. 45 is left out: the later bankruptcy law has its own rule (čl. 16 st. 4). Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).",
+  "explanation_bs": "Za spor iz zakupa nekretnine nastao u povodu izvršnog postupka član 42. daje isključivu nadležnost sudu mjesta nekretnine, a član 45. isključivo sudu izvršenja. Kad to nije isti sud, obje odredbe ne mogu biti poštovane.",
+  "found_in": "MH-2024",
+  "found_at": "2026-12-26"
+}

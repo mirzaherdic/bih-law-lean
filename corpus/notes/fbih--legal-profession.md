@@ -23,22 +23,22 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 
 ## Zakon o parničnom postupku (MH-1981)
 
-`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; 1591 norms (MH-2019, MH-2021, MH-2022, MH-2023; every paragraph and list item linked); search: MH-2024. Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
+`corpus/fbih/zakon-o-parnicnom-postupku` (53/03, 73/05, 19/06, 98/15): 496 articles; 1591 norms (MH-2019, MH-2021, MH-2022, MH-2023; every paragraph and list item linked); searched in MH-2024 (`documentation/leads/mh-2024-civil-procedure.md`: BIH-3332 to 3334). Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/fbih--environment.md`.
 
 - **Old cases**: 98/15 čl. 106 keeps the text before 98/15 for cases with a first-instance decision given before 31. 12. 2015. It is in no article of the corpus.
 - **Paragraph 1 without a number**: in čl. 25, 73, 87, 114, 124, 164, 224, 225, 244, 298, 330 and 337 the first paragraph has no "(1)"; it is st. 1, and its norms are cited on the article (`čl. 25`).
-- **References 98/15 left wrong** (read while ingesting; the linter does not see them; to be weighed in the candidate search):
+- **References 98/15 left wrong** (read while ingesting; the linter does not see them; weighed in MH-2024: wrong references, no findings):
   čl. 209 st. 2 tač. 4 cites 'član 3. stav 3. ZPP', and čl. 3 has two paragraphs; čl. 237 st. 5, 241 st. 2 and 247 st. 4, 5 speak of the revision 'iz stava 3.' of čl. 237
   where the party must name the legal question, which is the revision of st. 4 (st. 3 is the Supreme Court's own leave); čl. 460 (spent) cites čl. 217 st. 3, now st. 4.
 - 'Osoba'/'lice', 'dopuštena'/'dozvoljena', 'neblagovremen'/'nepravovremen' name one thing: 98/15 has its own vocabulary.
-- **Seen while extracting čl. 1–121** (unchecked, for MH-2024): čl. 74 st. 2 lets a counterclaim be filed after the preparatory hearing if 'tuženi' consents, though the defendant is the one who files it (the plaintiff seems meant);
+- **Seen while extracting čl. 1–121** (weighed in MH-2024): čl. 74 st. 2 lets a counterclaim be filed after the preparatory hearing if 'tuženi' consents, though the defendant is the one who files it (the plaintiff seems meant);
   čl. 52 st. 3 asks for a written, signed agreement only for 'sporazum iz stava 2.', not for the agreement of st. 1; čl. 112 st. 4 lets the court postpone ('odgoditi') a hearing of its own motion only in cases this law provides for,
   in the article on adjournment ('odlaganje'), while the postponement is in čl. 111.
-- **Seen while extracting čl. 122–235** (unchecked, for MH-2024): čl. 227 st. 1 and 227a st. 1 order the second-instance court to annul and return the case without a limit, while čl. 224 st. 2 allows that only once and
+- **Seen while extracting čl. 122–235** (weighed in MH-2024): čl. 227 st. 1 and 227a st. 1 order the second-instance court to annul and return the case without a limit, while čl. 224 st. 2 allows that only once and
   čl. 217 st. 3 then orders a trial before the second-instance court (e.g. a judgment given twice without a main trial, čl. 227 st. 1 tač. 3); čl. 221 ends its list of čl. 209 st. 2 tač. 2, 3, 8, 9, 12 and 13 with
   'koje se odnose na stranačku sposobnost i zastupanje', which fits tač. 8 only; čl. 208 st. 3 lets a judgment on admission or waiver be challenged for 'zabluda', st. 4 speaks of 'bitna zabluda'; the time limit for an appeal runs
   'od dana donošenja presude' in čl. 203 st. 1 and from the first day after it in čl. 185 st. 3; čl. 159 excludes any appeal against the decisions on experts of čl. 152, while čl. 153 st. 5 excludes only a separate one against the decision on their exclusion.
-- **Seen while extracting čl. 236–356** (unchecked, for MH-2024):
+- **Seen while extracting čl. 236–356** (weighed in MH-2024):
   - Revision: čl. 240 st. 1 tač. 1 and 3 allow it only for breaches committed before the second-instance court and čl. 241 st. 1 adds only substantive law of the court's own motion, while čl. 249 st. 2, 3 and
     čl. 265 st. 2 also act on breaches in the first-instance proceedings. čl. 254 st. 3 allows it 'uvijek' against a decision rejecting an appeal; čl. 254 st. 2 ties it to the value of čl. 237.
   - Submissions: čl. 334 st. 1 takes one sent by e-mail as signed once it names the sender; st. 4 demands a qualified electronic signature. čl. 325 st. 9 extends st. 1 to 7 to the time limit for a claim and to limitation, not st. 8 (a court without jurisdiction).
@@ -47,7 +47,7 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
   - Security: čl. 282 st. 2 delivers the appeal to the 'protivnik osiguranja' also where that person is the appellant. čl. 279 st. 5 speaks of measures of the court's own motion, which čl. 268 to 278 (a proposal) do not provide for.
   - Proxies (for MH-1982): čl. 301 st. 1 is a closed list; čl. 301b and 247 st. 2 make a revision without an advocate, or a person with the judicial examination, inadmissible; čl. 306 lets an associate or trainee replace the advocate only before the first-instance court.
   - Reopening: čl. 263 st. 4 sends the appeal against a refusal to a panel of the same second-instance court; the law names no appeal route for a rejection by the single judge under čl. 261a.
-- **Seen while extracting čl. 357–461** (unchecked, for MH-2024):
+- **Seen while extracting čl. 357–461** (weighed in MH-2024):
   - Exclusion: čl. 357 st. 1 tač. 2 joins 'bračni, odnosno vanbračni supružnik' and 'srodnik po tazbini' without 'ili'. A request submitted in time is measured to the end of the trial (čl. 358 st. 1), while čl. 358 st. 2 lets a remedy or the reply to it name a judge.
     čl. 442 st. 1 speaks of the reasons for 'izuzeće' of čl. 357, which since 98/15 separates exclusion (st. 1) from recusal (st. 2).
   - Audio records: čl. 375c st. 1 orders every recording to be transcribed within eight days, while st. 3 and 4 let the parties ask for a transcript within the same eight days; čl. 375c st. 2 lacks a word before 'mora sadržavati'.

@@ -1,0 +1,174 @@
+{
+ "act_dir": "fbih/zakon-o-parnicnom-postupku",
+ "act": "Zakon o parničnom postupku",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+ "version": "53/03 with 73/05, 19/06 and 98/15 applied by hand (not an official consolidation)",
+ "id": "fbih-zpp-203",
+ "module": "FbihZpp203",
+ "title": "FBiH Zakon o parničnom postupku čl. 203, 422, 426, 433: the time limit for an appeal against a judgment of first instance",
+ "situation": {
+  "name": "Appeal",
+  "doc": "An appeal against a first-instance decision on the claim, by the kinds of dispute that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "bill",
+   "kind": "bool",
+   "name": "mjenični ili čekovni spor",
+   "evidence": {
+    "article": "čl. 203 st. 1",
+    "quote": "U mjeničnim i čekovnim sporovima taj rok je 15 dana."
+   }
+  },
+  {
+   "field": "labour",
+   "kind": "bool",
+   "name": "parnica iz radnih odnosa",
+   "evidence": {
+    "article": "čl. 422",
+    "quote": "Rok za podnošenje žalbe na presudu odnosno rješenje iz radnih odnosa je 15 dana."
+   }
+  },
+  {
+   "field": "possession",
+   "kind": "bool",
+   "name": "parnica zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 426 st. 4",
+    "quote": "Protiv rješenja donesenih u parnicama zbog smetanja posjeda revizija nije dopuštena."
+   }
+  },
+  {
+   "field": "small",
+   "kind": "bool",
+   "name": "spor male vrijednosti",
+   "evidence": {
+    "article": "čl. 433 st. 1",
+    "quote": "Presuda ili rješenje kojim se završava spor male vrijednosti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealLimit",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "thirtyDays",
+    "label": "30 dana"
+   },
+   {
+    "ctor": "fifteenDays",
+    "label": "15 dana"
+   }
+  ]
+ },
+ "no_domain_why": "every first-instance judgment falls under čl. 203 st. 1 unless a shorter limit is set, so no kind of dispute can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 203 st. 1 sentence 1",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-203-1",
+   "given": [],
+   "when": [],
+   "out": "thirtyDays",
+   "evidence": "Protiv presude donesene u prvom stepenu stranke mogu podnijeti žalbu u roku od 30 dana od dana donošenja presude, odnosno, ako se presuda dostavlja u skladu s odredbama ovog zakona o dostavi, 30 dana nakon dostave prepisa presude, ako u ovom zakonu nije određen drugi rok",
+   "unless": [
+    {
+     "field": "bill",
+     "is": true,
+     "cite": "čl. 203 st. 1",
+     "words": "U mjeničnim i čekovnim sporovima taj rok je 15 dana.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "labour",
+     "is": true,
+     "cite": "čl. 422",
+     "words": "Rok za podnošenje žalbe na presudu odnosno rješenje iz radnih odnosa je 15 dana.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "possession",
+     "is": true,
+     "cite": "čl. 426 st. 2",
+     "words": "Rok za podnošenje žalbe je 15 dana.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "small",
+     "is": true,
+     "cite": "čl. 433 st. 3",
+     "words": "stranke mogu podnijeti žalbu u roku od 15 dana",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 203 st. 1 sentence 2",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-203-1.2",
+   "given": [
+    [
+     "bill",
+     true,
+     "U mjeničnim i čekovnim sporovima"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "U mjeničnim i čekovnim sporovima taj rok je 15 dana."
+  },
+  {
+   "cite": "čl. 422",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-422",
+   "given": [
+    [
+     "labour",
+     true,
+     "iz radnih odnosa"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za podnošenje žalbe na presudu odnosno rješenje iz radnih odnosa je 15 dana."
+  },
+  {
+   "cite": "čl. 426 st. 2",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-426-2",
+   "given": [
+    [
+     "possession",
+     true,
+     "Rok za podnošenje žalbe"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za podnošenje žalbe je 15 dana."
+  },
+  {
+   "cite": "čl. 433 st. 3",
+   "norm": "fbih/zakon-o-parnicnom-postupku#cl-433-3",
+   "given": [
+    [
+     "small",
+     true,
+     "Protiv prvostepene presude odnosno rješenja iz stava 1. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Protiv prvostepene presude odnosno rješenja iz stava 1. ovog člana, stranke mogu podnijeti žalbu u roku od 15 dana."
+  }
+ ],
+ "readings": [
+  "Čl. 426 st. 2 stands in chapter XXVIII, on suits for disturbance of possession, so its limit is for those suits.",
+  "The kinds may meet (a small claim on a bill of exchange); čl. 430 keeps labour and possession suits out of the small claims, which the grid does not assume.",
+  "The limits are compared as limits, whatever day starts them (čl. 185 st. 3, 203 st. 1, 324)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

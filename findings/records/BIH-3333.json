@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3333",
+  "title": "Incomplete claim that the claimant does not send back in the time set by the court: deemed withdrawn (FBiH Zakon o parničnom postupku čl. 336 st. 3) vs rejected by a ruling (čl. 67 st. 1 tač. 8 with čl. 66)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 336 st. 3",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Smatrat će se da je podnesak povučen ako ne bude vraćen sudu u određenom roku, a ako bude vraćen bez ispravke odnosno dopune, odbacit će se."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 67 st. 1 tač. 8",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "da tužilac u roku koji je sud odredio nije otklonio nedostatke iz člana 66. ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 66",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "sud će radi otklanjanja tih nedostataka poduzeti potrebne radnje predviđene odredbama čl. 295. i 336. ovog zakona"
+    }
+  ],
+  "explanation": "Addressee: the court of first instance. Witness: a claim lacks an element of čl. 53; the judge returns it with a time limit of eight days (čl. 66, 336 st. 1); the claimant never sends it back. Čl. 336 st. 3 says it is deemed withdrawn, and keeps rejection for one sent back uncorrected. Čl. 67 st. 1 tač. 8 orders a ruling rejecting the claim whenever the defects were not removed in time, which is also so here. A claim is either withdrawn or rejected. It matters: a rejected claim filed again within three months keeps the interruption of limitation (Zakon o obligacionim odnosima čl. 390 st. 1), a withdrawn one does not (čl. 389 st. 1); on withdrawal the claimant pays the costs under čl. 390 st. 1 of this law. Priority: one act, both of 53/03, no clause between them. Lex specialis: the conditions cross; čl. 67 covers only claims but every failure to remove a defect (also those of čl. 295), čl. 336 st. 3 covers every submission but only the one not sent back. Doubt: čl. 66 calls in čl. 336 whole, so its st. 3 may be read as the special rule for the claim not returned, leaving tač. 8 the rest. Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).",
+  "explanation_bs": "Za nepotpunu tužbu koja nije vraćena sudu u roku član 336. stav 3. kaže da se smatra povučenom, a član 67. stav 1. tačka 8. da se odbacuje rješenjem. Posljedice za zastaru i troškove su različite.",
+  "found_in": "MH-2024",
+  "found_at": "2026-12-26"
+}

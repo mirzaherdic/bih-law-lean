@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2024 · FBiH Zakon o parničnom postupku searched within itself and against the FBiH laws that lean on it: 3 candidates (BIH-3332 to 3334); the leads of the issue decided
 - 2026-12-26 · MH-2084 · the Covenant and the European Convention with its protocols searched within themselves and against the FBiH criminal procedure and the FBiH and state misdemeanour laws: 4 candidates (BIH-3367 to 3370), certify issue MH-2371
 - 2026-12-26 · MH-2086 · Kanton Sarajevo Constitution, Assembly: BIH-2997 (now duty_conflict), 2998, 2999, 3000, 3006 proved once
 - 2026-12-26 · MH-2088 · Kanton Sarajevo laws against its Constitution, batch 3: BIH-3007, 3008 proved once; BIH-3009 rejected (lex specialis inside one act); BIH-3004 stays a competence candidate

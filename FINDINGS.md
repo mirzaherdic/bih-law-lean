@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1101** (cross-checked: **1101**) · Candidates: **1320** · Rejected: **671**
+Certified: **1101** (cross-checked: **1101**) · Candidates: **1323** · Rejected: **671**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -32957,6 +32957,55 @@ Who: the police station deciding on a reported assembly. Witness: 50 people repo
   > Zabranit će se održavanje mirnog okupljanja, ako:
 - **Canton Tuzlanski**, Zakon o javnom okupljanju, čl. 10 st. 4 (Službene novine Tuzlanskog kantona 1/12, 11/15) [source](https://muptk.ba/media/dokumenti-Zakoni/Zakon-o-javnom-okupljanju-TK/1%2012%20Zakon%20o%20javnom%20okupljanju%20TK.pdf)
   > podnosi se najkasnije sedam dana prije početka održavanja mirnog okupljanja
+
+### BIH-3332 · Rent claim that arises on the occasion of enforcement: exclusively competent is the court where the premises lie (FBiH Zakon o parničnom postupku čl. 42 st. 1) vs the court in whose area the enforcing court lies (čl. 45)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressees: the municipal courts and the claimant who must choose one. Witness: a landlord enforces unpaid rent for premises in the area of court X on a trustworthy document against the money claims of a tenant who lives in the area of court Y. Y is the enforcing court (Zakon o izvršnom postupku čl. 136 st. 1); the tenant objects and the proposal becomes a claim (čl. 50 st. 4). The dispute is one from a lease of real estate, so only X may try it (čl. 42 st. 1); it arose in and on the occasion of court enforcement, so only Y may (čl. 45). One court tries one dispute, and each of the two excludes the other. Priority: one act, both articles of 53/03, no clause between them. Lex specialis: the conditions cross; čl. 42 also covers leases without enforcement, čl. 45 also covers disputes not about real estate. Doubts: (1) 'u povodu izvršnog postupka' may mean only suits about the enforcement itself (a third party's objection, damages), not a claim into which the proposal turned; (2) a court may treat čl. 45 as the special rule because it names a procedural stage. The bankruptcy arm of čl. 45 is left out: the later bankruptcy law has its own rule (čl. 16 st. 4). Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).
+
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 42 st. 1 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > te u sporovima iz zakupnih ili najamnih odnosa na nekretnini, ili iz ugovora o korištenju stana ili poslovnih prostorija, isključivo je nadležan sud na čijem se području nalazi nekretnina
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 45 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Za suđenje u sporovima koji nastaju u toku i u povodu sudskog ili administrativnog izvršnog postupka, odnosno u toku i u povodu stečajnog postupka, mjesno je isključivo nadležan sud na čijem se području nalazi sud koji provodi izvršni ili stečajni postupak
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 19 st. 2 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Sud se može proglasiti po službenoj dužnosti mjesno nenadležnim samo kad postoji isključiva mjesna nadležnost nekog drugog suda
+
+### BIH-3333 · Incomplete claim that the claimant does not send back in the time set by the court: deemed withdrawn (FBiH Zakon o parničnom postupku čl. 336 st. 3) vs rejected by a ruling (čl. 67 st. 1 tač. 8 with čl. 66)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the court of first instance. Witness: a claim lacks an element of čl. 53; the judge returns it with a time limit of eight days (čl. 66, 336 st. 1); the claimant never sends it back. Čl. 336 st. 3 says it is deemed withdrawn, and keeps rejection for one sent back uncorrected. Čl. 67 st. 1 tač. 8 orders a ruling rejecting the claim whenever the defects were not removed in time, which is also so here. A claim is either withdrawn or rejected. It matters: a rejected claim filed again within three months keeps the interruption of limitation (Zakon o obligacionim odnosima čl. 390 st. 1), a withdrawn one does not (čl. 389 st. 1); on withdrawal the claimant pays the costs under čl. 390 st. 1 of this law. Priority: one act, both of 53/03, no clause between them. Lex specialis: the conditions cross; čl. 67 covers only claims but every failure to remove a defect (also those of čl. 295), čl. 336 st. 3 covers every submission but only the one not sent back. Doubt: čl. 66 calls in čl. 336 whole, so its st. 3 may be read as the special rule for the claim not returned, leaving tač. 8 the rest. Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).
+
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 336 st. 3 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Smatrat će se da je podnesak povučen ako ne bude vraćen sudu u određenom roku, a ako bude vraćen bez ispravke odnosno dopune, odbacit će se.
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 67 st. 1 tač. 8 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > da tužilac u roku koji je sud odredio nije otklonio nedostatke iz člana 66. ovog zakona
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 66 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > sud će radi otklanjanja tih nedostataka poduzeti potrebne radnje predviđene odredbama čl. 295. i 336. ovog zakona
+
+### BIH-3334 · Second appeal, breach of the right to be heard found again but facts and law right: the appeal court may not remit, alter or uphold (FBiH Zakon o parničnom postupku čl. 224 st. 2, 229 tač. 1, 226)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Addressee: the court of second instance. A judgment set aside once on appeal is given again, and again with a breach of čl. 227 st. 1 tač. 2 to 5. Remittal is barred (čl. 224 st. 2) and a hearing is ordered (čl. 217 st. 3), but no article says how that hearing ends when it confirms the facts and the law of the judgment. Altering for a breach excludes the cases of čl. 227 (čl. 229 tač. 1), and tač. 2 to 5 need other facts or wrong law. Upholding needs that the ground of appeal does not exist (čl. 226), yet it does. The outcomes of čl. 227 st. 2 to 4 are for other breaches. The bar and čl. 227 st. 1 themselves are not a conflict: čl. 224 st. 2 is a limit on the power to remit. Čl. 217 st. 3, 224 st. 2 and the present čl. 227 are of 98/15; čl. 226 and 229 tač. 1 are of 53/03 and were not adapted. Doubts: (1) 'slučajevi iz člana 227.' may mean only cases in which čl. 227 may still be applied, which opens čl. 229 tač. 1; (2) a court may say that its own hearing cured the breach and uphold. A gap has no proof predicate and stays a candidate. Text: the corpus's consolidation, not an official one. Found in MH-2024 (documentation/leads/mh-2024-civil-procedure.md).
+
+- Intended domain: every admissible appeal against a judgment of first instance, on which the court of second instance must decide (čl. 217 st. 1, 5 and 224 st. 1)
+- declared in: Zakon o parničnom postupku, čl. 224 st. 2
+- Situation with no applicable outcome: A judgment was set aside once. The new judgment is given by a judge who had to be excluded (čl. 227 st. 1 tač. 4), and the appeal says so. The appeal court holds its hearing and finds the same facts and the same law.
+- Provisions read: Zakon o parničnom postupku čl. 203 to 236 whole: čl. 224, 226, 227, 227a, 228 and 229 list the outcomes; čl. 217 st. 3: orders the hearing, not its outcome; čl. 237 to 267 (extraordinary remedies): other courts and other judgments
+- Why not silence or a discretion: Čl. 226, 227 and 229 each say 'će' and tie the outcome to a finding; čl. 224 st. 1 lists the kinds of decision but gives no choice between them.
+
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 224 st. 2 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Prvostepena presuda se povodom žalbe može ukinuti i predmet vratiti prvostepenom sudu na ponovno odlučivanje samo jednom
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 217 st. 3 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Ako drugostepeni sud ocijeni da bi prvostepenu presudu trebalo ponovo ukinuti nakon što je ona već jednom ukinuta povodom žalbe, dužan je zakazati raspravu
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 227 st. 1 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > rješenjem ukinuti prvostepenu presudu i predmet vratiti istom prvostepenom sudu radi održavanja nove glavne rasprave ako utvrdi da postoji jedan od sljedećih razloga iznesenih u žalbi
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 229 tač. 1 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > ako je utvrdio da postoji povreda odredaba parničnog postupka, osim u slučajevima iz člana 227. ovog zakona
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 226 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Drugostepeni sud će presudom odbiti žalbu kao neosnovanu i potvrditi prvostepenu presudu kad ustanovi da ne postoje razlozi zbog kojih se presuda pobija
 
 ### BIH-3336 · Court for the administrative dispute over the ban of a peaceful assembly: the municipal court (Kanton 10 Zakon o mirnom okupljanju čl. 16 st. 5) vs the cantonal court (FBiH Zakon o upravnim sporovima čl. 5)
 
