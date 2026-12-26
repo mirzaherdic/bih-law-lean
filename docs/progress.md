@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1756 · Administrative fees laws of the FBiH and Zapadnohercegovački kanton: BIH-2314, 2315 (GenuineConflict) and 2316 (ImpossibleDuty) proved once; cross-check issue filed
 - 2026-12-26 · MH-1753 · Cantonal laws on local self-government, batch 3: BIH-1964, 1965, 1973 proved once (review of a harmful decision, primary schools suspended, mayor elected by the council); BIH-1972 rejected with a theorem (consent to entrusted tasks)
 - 2026-12-26 · MH-1751 · Cross-check of BIH-1958, BIH-1959, BIH-1962, BIH-1963 and BIH-1966: all five certified (arbitration over municipal budgets in ŽZH and USK, temporary financing in USK and KS)
 - 2026-12-26 · MH-1752 · Cross-check: BIH-1950 (dead rule, naturalisation čl. 8 st. 1 tač. d) and BIH-1952 (day citizenship ends on release) certified; BIH-1953 (guarantee of a foreign citizenship vs čl. 17) stays a candidate: whether the guarantee is the special rule is open, both readings proved and recorded
