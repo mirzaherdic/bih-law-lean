@@ -3,7 +3,7 @@
   "title": "Entrusting professional tasks ('stručni poslovi') of the municipality to a local community (mjesna zajednica) in Unsko-sanski kanton: only on the mayor's proposal (USK Zakon o lokalnoj samoupravi čl. 45 st. 1) vs by a decision of the council (FBiH Zakon o principima lokalne samouprave čl. 30)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Odlukom vijeća jedinice lokalne samouprave može se svim ili pojedinim mjesnim zajednicama povjeriti obavljanje određenih poslova iz izvornog djelokruga lokalne samouprave, uz osiguranje za to potrebnih sredstava."
     }
   ],
-  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1968.conflict); awaits the cross-check. Witness: on a councillor's proposal and with the funds secured, the council entrusts a local community with delivering the data for the payment of communal fees, the first example of the cantonal article; the mayor has not proposed it. The federal law lets the council decide; the cantonal law only on the mayor's proposal. The conflict is limited to the 'stručni poslovi' of the cantonal article: other tasks, such as the upkeep of a playground (the witness of MH-1380), are outside it (no_collision_other_task). 'a na prijedlog načelnika' is read as a condition: as a description of the usual course it would add nothing to the mayor's general power to propose decisions (49/06 čl. 15 st. 1 alineja 4; USK čl. 27), and then nothing would collide (no_collision_if_usual_course). The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: 49/06 čl. 30 names the council and not who proposes, so the canton may be read as regulating the procedure only; against it, the condition lets the mayor stop a decision the federal law leaves to the council.",
+  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1968.conflict). Witness: on a councillor's proposal and with the funds secured, the council entrusts a local community with delivering the data for the payment of communal fees, the first example of the cantonal article; the mayor has not proposed it. The federal law lets the council decide; the cantonal law only on the mayor's proposal. The conflict is limited to the 'stručni poslovi' of the cantonal article: other tasks, such as the upkeep of a playground (the witness of MH-1380), are outside it (no_collision_other_task). 'a na prijedlog načelnika' is read as a condition: as a description of the usual course it would add nothing to the mayor's general power to propose decisions (49/06 čl. 15 st. 1 alineja 4; USK čl. 27), and then nothing would collide (no_collision_if_usual_course). The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: 49/06 čl. 30 names the council and not who proposes, so the canton may be read as regulating the procedure only; against it, the condition lets the mayor stop a decision the federal law leaves to the council. Cross-check (MH-1754): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1968CrossCheck.conflict). The two agree on the scope (professional tasks of direct interest for citizens' rights and obligations from the municipality's own sphere; other tasks are outside), on the federal conditions (the council's decision and the funds), on 'a na prijedlog načelnika' as a condition of the transfer, and on 'prenijeti' and 'povjeriti' as one thing (čl. 45 st. 2 speaks of 'povjerenih poslova iz stava 1'); each proves that nothing collides if the proposal is only the usual course. Each module's witness falls under the other's conditions. Differences, none of which removes the conflict: (1) the first describes the entrusting itself, the second also the case that nothing is entrusted, which the cantonal article then leaves alone; (2) the first joins 'stručni' and 'od neposrednog interesa' in one condition, the second has two; both witnesses are examples the cantonal article lists (data for communal fees; the keeping of records); (3) the second also weighed čl. 15 of the cantonal law (entrusting tasks to institutions, companies and other legal persons the municipality founded): it is the general rule beside čl. 45 and opens no way round the proposal; and 49/06 čl. 8 st. 2 (own powers not limited except as the constitution and law provide), which gives neither article priority. The doubt that the canton only regulates procedure stays as written above; both sessions read the text the same way.",
   "found_in": "MH-1380",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1968",
-    "theorem": "BihLaw.Findings.Bih1968.conflict"
+    "theorem": "BihLaw.Findings.Bih1968.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1968CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1968CrossCheck.conflict",
+      "issue": "MH-1754"
+    }
   }
 }

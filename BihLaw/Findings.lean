@@ -2440,10 +2440,15 @@ import BihLaw.Findings.Bih1965
 import BihLaw.Findings.Bih1966
 import BihLaw.Findings.Bih1966CrossCheck
 import BihLaw.Findings.Bih1967
+import BihLaw.Findings.Bih1967CrossCheck
 import BihLaw.Findings.Bih1968
+import BihLaw.Findings.Bih1968CrossCheck
 import BihLaw.Findings.Bih1969
+import BihLaw.Findings.Bih1969CrossCheck
 import BihLaw.Findings.Bih1970
+import BihLaw.Findings.Bih1970CrossCheck
 import BihLaw.Findings.Bih1971
+import BihLaw.Findings.Bih1971CrossCheck
 import BihLaw.Findings.Bih1972
 import BihLaw.Findings.Bih1973
 import BihLaw.Findings.Bih1974

@@ -3,7 +3,7 @@
   "title": "When a local community (mjesna zajednica) in Unsko-sanski kanton becomes a legal person: on entry in the municipal register by the mayor's ruling (USK Zakon o lokalnoj samoupravi čl. 41 st. 1) vs as founded by the council's decision (FBiH Zakon o principima lokalne samouprave čl. 27)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Mjesna zajednica ima svojstvo pravnog lica u okviru prava i dužnosti utvrđenih statutom i odlukom o osnivanju."
     }
   ],
-  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1967.conflict); awaits the cross-check. Witness: the council founded a local community as the municipality's statute lays down, its decision is in force, and the mayor has not issued the ruling on entry. A bank asked to open its account must treat it as a legal person under the federal law and may not yet do so under the cantonal law. If the municipality's statute makes the entry a step of the founding (49/06 čl. 26 st. 3 leaves the procedure to it), nothing is founded before the entry and nothing collides (no_collision_if_entry_is_part_of_founding); after the entry both laws agree. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: the federal article says that a local community is a legal person ('ima'), without saying from when; read as silent on the moment, it would let the canton fill that in. It is read here as giving the status to every founded local community without a further condition. The Posavina (čl. 33) and Zapadnohercegovački (čl. 34) laws have the register without making legal personality depend on it.",
+  "explanation": "Found in MH-1380; formalized and proved in MH-1408 (BihLaw.Findings.Bih1967.conflict). Witness: the council founded a local community as the municipality's statute lays down, its decision is in force, and the mayor has not issued the ruling on entry. A bank asked to open its account must treat it as a legal person under the federal law and may not yet do so under the cantonal law. If the municipality's statute makes the entry a step of the founding (49/06 čl. 26 st. 3 leaves the procedure to it), nothing is founded before the entry and nothing collides (no_collision_if_entry_is_part_of_founding); after the entry both laws agree. The cantonal law is of 2011, later than 49/06, so čl. 58 st. 4 of 49/06 (contrary provisions ended on 7. 9. 2006) does not reach it. Priority: a federal and a cantonal law, so neither the later nor the special rule settles the pair; the federal one prevails as the higher, which makes this subordinate illegality. Doubt: the federal article says that a local community is a legal person ('ima'), without saying from when; read as silent on the moment, it would let the canton fill that in. It is read here as giving the status to every founded local community without a further condition. The Posavina (čl. 33) and Zapadnohercegovački (čl. 34) laws have the register without making legal personality depend on it. Cross-check (MH-1754): the second formalization, made without sight of the first, proves the same conflict (BihLaw.Findings.Bih1967CrossCheck.conflict). The two agree on the conditions (a local community founded by the council in the procedure of the municipality's statute, within the rights and duties of its statute and the founding decision), on 'čime ista stiče' as acquisition by the entry and not before, on reading 'ima' as giving the status to every founded community, and on neither law giving way. Each module's witness falls under the other's conditions. Differences, none of which removes the conflict: (1) the first writes as a field of its own that a municipality's statute can make the entry a step of the founding, and proves that then nothing collides; the second has the founding completed under that statute as one condition, with the same effect; (2) the second proves that nothing collides if čl. 27 leaves the moment to the rules on entry (no_collision_if_moment_open), which the first states only as a doubt; (3) the second writes the framework of rights and duties, and that the municipality lies in the canton, as conditions, the first has them in its conduct and situation types. On the doubt about 'ima' both sessions read the text the same way, the second for two further reasons: the cantonal law itself calls the body a 'mjesna zajednica' before the entry ('upis mjesne zajednice'), so a founded community without the status exists under it; and the federal law sends the procedure of founding to the municipality's statute (čl. 26 st. 3), not to a cantonal law.",
   "found_in": "MH-1380",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1967",
-    "theorem": "BihLaw.Findings.Bih1967.conflict"
+    "theorem": "BihLaw.Findings.Bih1967.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1967CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1967CrossCheck.conflict",
+      "issue": "MH-1754"
+    }
   }
 }

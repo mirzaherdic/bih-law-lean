@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1754 · Cross-check of BIH-1967 to BIH-1971 (local communities in the Unsko-sanski and Zapadnohercegovački laws on local self-government against the federal framework law 49/06: legal personality, entrusted tasks, election procedure, organs): all five proved a second time (GenuineConflict) and certified; differences recorded in each explanation
 - 2026-12-26 · MH-1755 · Cross-check of BIH-1974 (who decides on a municipality's temporary financing, Zeničko-dobojski kanton): certified
 - 2026-12-26 · MH-1756 · Administrative fees laws of the FBiH and Zapadnohercegovački kanton: BIH-2314, 2315 (GenuineConflict) and 2316 (ImpossibleDuty) proved once; cross-check issue filed
 - 2026-12-26 · MH-1753 · Cantonal laws on local self-government, batch 3: BIH-1964, 1965, 1973 proved once (review of a harmful decision, primary schools suspended, mayor elected by the council); BIH-1972 rejected with a theorem (consent to entrusted tasks)
