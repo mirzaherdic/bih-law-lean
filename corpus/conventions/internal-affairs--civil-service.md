@@ -288,3 +288,7 @@ Part of `corpus/conventions/internal-affairs.md`, which names the other parts; m
   `gift_max_km`, `gift_over_km`, `gifts_year_same_giver_max_km`, `movables_over_km`, `ownership_km_min`, `income_per_year_over_km`, `public_support_per_year_over_km`,
   `contract_value_per_year_over_km`, `capital_percent_below`, `budget_funding_per_year_over_km` (`budget_funding_sport_…`), `offices_max`, `report_after_years`,
   `deadline_month_day`, `quorum`, `lookback_years`, `months_below`, `opposition_votes_min`.
+- State law on the Council of Ministers (MH-2128, with its authentic interpretation 94/07 and the decision on the Appeals Council 75/18; Bosnian): `Council of Ministers (Vijeće ministara)`, `chair of the Council
+  of Ministers (predsjedavajući Vijeća ministara)`, `deputy chair of the Council of Ministers (…)`, `member of the Council of Ministers (član …)`, `Presidency of BiH (…)`, `House of Representatives (…)`, `Appeals Council
+  (Žalbeno vijeće pri Vijeću ministara)`. Appointments and removals are `competence`, with an `obligation` for a deadline; when an office starts or a body's composition is a `definition`. Value keys:
+  `quorum_fraction_over` ('1/2'), `majority`, `votes_per_constituent_people_min`, `consensus_period_days`, `sessions_per_week_min`, `missed_sessions`, `quorum_members`, `votes_min`, `rotation_months`, `term_years`.

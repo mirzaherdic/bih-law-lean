@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-2128 · Norms of the state law on the Council of Ministers (200) and the decision on its Appeals Council (27) extracted, every paragraph and list item linked; the High Representative's authentic interpretation 94/07 ingested as an act of its own (34 norms); leads in corpus/notes/state.md
 - 2026-12-25 · MH-1740 · BIH-2294, 2295, 2296, 2297 proved (FBiH law on municipal mayors 19/08: dismissal by the council in Kanton Sarajevo, day of early elections, pay after office, mayor of a city of several municipalities in Unsko-sanski kanton); BIH-3087 added and proved (council of such a city, USK čl. 18 st. 1 vs Izborni zakon čl. 13.10 st. 1). BIH-2298, 2299 stay candidates (gaps)
 - 2026-12-26 · MH-2127 · FBiH law on seals: the Internet Archive's lists of saved pages read, base text 2/94 not in them (corpus/sources/fbih--administration.md); BIH-2292 stays a candidate
 - 2026-12-25 · MH-2091 · Srednjobosanski kanton bylaws of 2/26 on allowances, official travel and the flat payment ingested (285 norms) and compared with the law on pay and fees: 8 candidates (BIH-3088 to BIH-3095)

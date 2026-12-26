@@ -251,7 +251,7 @@ Recipe: `scripts/corpus/state_council_of_ministers.py`. L = the Ministry of Just
 |---|---|---|---|
 | Zakon o Vijeću ministara BiH | 38/02 to 24/08 | parlament.ba, `lawId=1192`, unofficial consolidated text of November 2022 | **Ingested**; three struck-through passages taken out |
 | | 30/03, 42/03, 81/06 (appointments), 76/07, 24/08 | L | Compared with the consolidated text |
-| | 81/07, 94/07 (High Representative: amendments, authentic interpretation) | ohr.int, URLs in `meta.json`; 94/07 is worded in Croatian there | Compared; 94/07 is described in `meta.json` notes, not ingested |
+| | 81/07, 94/07 (High Representative: amendments, authentic interpretation) | ohr.int, URLs in `meta.json`; 94/07 is worded in Croatian there | Compared; 94/07 is ingested as its own act (MH-2128) |
 | | 81/06, the second law of that issue (Direkcija za ekonomsko planiranje) | not found | Not read |
 | Odluka o formiranju Žalbenog vijeća pri Vijeću ministara BiH | 75/18, 20/19, 24/24 | sluzbenilist.ba, `/page/akt/3rT20ohz4nh78h774X2R4=`, `qmuSohz4nh78h77tnJ1vw=`, `AQBB34x8KSs=` | **Ingested**, amendments applied |
 | Earlier decisions on a Žalbeno vijeće | 12/01, 35/03, 73/07 | act lists only, no text | Not read; 73/07 ended by 75/18 čl. 10 st. 3 |
@@ -259,3 +259,14 @@ Recipe: `scripts/corpus/state_council_of_ministers.py`. L = the Ministry of Just
 - **The law does not found the Appeals Council**; the decision does, on the ground of čl. 22 st. 1 of the law and čl. 215 of the Zakon o upravnom postupku.
 - The Zakon o upravi (32/02, 102/09, 72/17; parlament.ba `lawId=1150`) was searched for the Appeals Council: it does not mention it. Not ingested.
 - **Not ingested**: the Council of Ministers' rules of procedure (22/03 and later); the Appeals Council's own rules (decision čl. 9, 10), not looked for.
+
+## Authentic interpretation of the amendments to the law on the Council of Ministers (MH-2128)
+
+Recipe: `scripts/corpus/state_council_of_ministers_interpretation.py`; page: ohr.int, URL in the act's `meta.json`.
+
+| Act | Gazette | Where | Use |
+|---|---|---|---|
+| Odluka o donošenju Autentičnog tumačenja Zakona o izmjenama i dopunama Zakona o Vijeću ministara BiH | 94/07 | ohr.int, the site's local-language page, worded in Croatian | **Ingested**: recitals, decision, 19 points |
+
+- **Not read**: the gazette page of 94/07, and the Bosnian and Serbian wordings, which were not looked for.
+- ohr.int refuses (406) a bare `Mozilla/5.0` user agent and answers one that names a client.

@@ -180,6 +180,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Srednjobosanski kanton law on pay and fees in the bodies of government (MH-2078, 12/25; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Its bylaws of 2/26 (MH-2091; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | State conflict of interest law (MH-1779, the Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH 18/24; Bosnian) | `conventions/internal-affairs--civil-service.md` |
+| State law on the Council of Ministers (MH-2128, with its authentic interpretation 94/07 and the decision on the Appeals Council 75/18; Bosnian) | `conventions/internal-affairs--civil-service.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |
 | Labour bylaws (MH-70) | `conventions/labour.md` |
 | Representativeness and peaceful settlement of labour disputes (MH-1000, the FBiH laws 103/21 and 49/21) | `conventions/labour.md` |

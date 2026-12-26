@@ -10,8 +10,6 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o ministarstvima i drugim organima uprave BiH (MH-479) | `notes/state.md` |
 | Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
 | Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
-| Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state.md` |
-| Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state.md` |
 | Zakon o prekršajima BiH (MH-1466) | `notes/state.md` |
 | Zakon o komunikacijama (MH-1659) | `notes/state.md` |
 | Zakon o državnoj službi u institucijama BiH (MH-1516) | `notes/state.md` |
@@ -19,15 +17,18 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
 | Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH (MH-1779) | `notes/state.md` |
 | Zakon o zaštiti ličnih podataka (MH-1424) | `notes/state.md` |
-| Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state.md` |
 | Zakon o upravnim sporovima BiH (MH-1778) | `notes/state.md` |
 | State indirect tax laws: VAT, excise, procedure, enforced collection, system (MH-1808) | `notes/state.md` |
 | Zakon o Vijeću ministara BiH and the decision on its Appeals Council (MH-2116) | `notes/state.md` |
+| Norms of the law on the Council of Ministers, its authentic interpretation and the decision on the Appeals Council (MH-2128) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
+| Zakon o Visokom sudskom i tužilačkom vijeću BiH (MH-1431) | `notes/state--judiciary.md` |
+| Pravilnik VSTV-a BiH u vezi s izvještavanjem o imovini i interesima (MH-1795) | `notes/state--judiciary.md` |
+| Poslovnik Visokog sudskog i tužilačkog vijeća BiH (MH-1790, MH-1794) | `notes/state--judiciary.md` |
 | Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
