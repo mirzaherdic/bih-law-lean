@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00337",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-upravnim-sporovima",
+  "article": "čl. 65",
+  "quote": "(član 37. stav 3.)",
+  "target": "čl. 37 st. 3",
+  "target_act": "rs/zakon-o-upravnim-sporovima",
+  "target_article": "čl. 37",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-upravnim-sporovima čl. 37 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOUpravnimSporovima.lint_00337",
+  "found_in": "MH-2316"
+ }
+]

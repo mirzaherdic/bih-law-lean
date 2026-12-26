@@ -1,0 +1,65 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "63/11 čl. 1",
+  "article": "čl. 14",
+  "paragraph": 4,
+  "expect": "Pod uslovima iz st. 2. i 3.",
+  "text": "Pod uslovima iz st. 2. i 3. ovog člana o odgađanju izvršenja upravnog akta protiv kojeg je podnesena tužba može odlučiti nadležni sud kome je tužba podnesena, ako to u pisanoj formi zatraži tužilac. Sud može odgoditi izvršenje upravnog akta u trajanju do 60 dana, računajući od dana donošenja odluke o odgađanju."
+ },
+ {
+  "op": "replace",
+  "by": "63/11 čl. 2",
+  "article": "čl. 18",
+  "old": "u kom obliku se",
+  "new": "u kom obimu se"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "63/11 čl. 2",
+  "article": "čl. 18",
+  "after": 1,
+  "text": "Uz tužbu se dostavlja konačan upravni akt u originalu, odnosno ovjerenom prepisu ili ovjerenoj fotokopiji."
+ },
+ {
+  "op": "replace",
+  "by": "63/11 čl. 3",
+  "article": "čl. 24",
+  "paragraph": 2,
+  "old": "a najduže u roku od 30 dana",
+  "new": "a ovaj rok ne može biti kraći od osam, ni duži od 30 dana"
+ },
+ {
+  "op": "replace",
+  "by": "63/11 čl. 4",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "old": "st. 2. i 3.",
+  "new": "stav 2."
+ },
+ {
+  "op": "replace_article",
+  "by": "63/11 čl. 5",
+  "article": "čl. 49",
+  "expect": "U upravnim sporovima svaka",
+  "paragraphs": [
+   "Troškovi u upravnim sporovima su izdaci učinjeni povodom upravnog spora, od njegovog pokretanja do završetka.",
+   "Svaka stranka po nalogu suda unaprijed polaže iznos potreban za podmirenje troškova koji će nastati usljed preduzimanja određenih radnji stranke.",
+   "Troškovi postupka obuhvataju nagradu za rad advokata i drugih lica kojima Zakon o parničnom postupku priznaje pravo na nagradu.",
+   "Sud odlukom kojom okončava postupak u upravnom sporu odlučuje ko snosi troškove postupka i koliko oni iznose."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "63/11 čl. 6",
+  "after": "čl. 49",
+  "article": {
+   "article": "čl. 49a",
+   "paragraphs": [
+    "Stranka koja izgubi spor dužna je da protivnoj stranki nadoknadi troškove spora.",
+    "Ako stranka djelimično uspije u sporu, sud može, s obzirom na postignuti uspjeh, odrediti da svaka stranka podmiruje svoje troškove ili da jedna stranka nadoknadi drugoj srazmjeran dio troškova.",
+    "Stranka koja je pokrenula spor pred sudom zbog ’ćutanja administracije‘ ne plaća troškove spora i u slučaju da ne uspije u sporu."
+   ]
+  }
+ }
+]
