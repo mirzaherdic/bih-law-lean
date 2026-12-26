@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1772 · State records of citizenship: BIH-2357 (two deputy ministers), 2358 (day citizenship ended), 2360 (personal number in the central record) proved once; BIH-2356 and 2359 rejected with theorems. The Uputstvo 27/00 is read as in force where the records rulebook 7/14 is silent.
 - 2026-12-26 · MH-1770 · Cross-check: BIH-1986, 1988 certified; BIH-1987 rejected (settled for the budget law by the later priority clause); first modules of 1987, 1988 corrected to that rule
 - 2026-12-26 · MH-1771 · BIH-2349 to 2355 proved once (state rulebooks on evidence for naturalisation 7/14 and on persons of special benefit 67/09, and the FBiH rulebook 85/16, against the citizenship laws and the ZUP): six conflicts and one impossible duty; two cross-check issues filed.
 - 2026-12-26 · MH-1765 · RS citizenship law (59/14) searched within itself and against the state law, and the dual citizenship treaties against the state law, the FBiH rulebook 85/16 and RS law čl. 3: 34 candidates (BIH-3111 to 3144), among them returned emigrants (čl. 13), sentences passed outside RS and who decides on renunciation; one FBiH twin (BIH-3137)

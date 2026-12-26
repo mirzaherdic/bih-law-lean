@@ -70,3 +70,9 @@ state ZUP čl. 1 to 4, 127, 159, 200, 289; law on ministries čl. 15, 20; law on
 
 - `definitions.py` on EV, RE, SB, UP: no definition, no circle, no term defined twice.
 - `triage.py` on the same: two groups, EV čl. 7 (eight years, three years) and UP čl. 1 (a date), both not eligible: nothing in the act to compare on a grid.
+
+## Does the Uputstvo 27/00 still govern? (MH-1772)
+
+Read as in force except where a later act of its rank regulates the same thing. No act list shows a repeal, and čl. 46 of the citizenship law (end of earlier rules) comes from the laws before
+it. RE 7/14 displaces it for the content of the records of the three groups in RE čl. 2, if the two records are one (BIH-2356, rejected). RE does not touch the giving out of data (UP čl. 5, 7: BIH-2357)
+or persons outside RE čl. 2 (BIH-2360), so there the Uputstvo stands.

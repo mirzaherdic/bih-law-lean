@@ -3,7 +3,7 @@
   "title": "Record of the Ministry's consents to naturalisation: content without the personal number (state records rulebook 7/14 čl. 9) vs the record contains it if assigned (Zakon o državljanstvu BiH čl. 35 st. 3 with čl. 36)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A foreigner with permanent residence, to whom a personal number was assigned as such (law on personal numbers čl. 30), is naturalised by the Federal Ministry, and the Ministry of Civil Affairs records its consent. The law has the records of čl. 36, this one among them, contain the personal number if there is one. The rulebook lists the content of this record without it, while its lists for the other three records (čl. 7, 8, 10) each have 'JMB ako je određen'. Read as closed, the list leaves out what the law orders. Doubts: (1) nothing in čl. 9 forbids a further entry, so an official can add the number and obey both, unless the list is closed ('sadrži sljedeće podatke'); (2) the omission may be a slip. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2359",
+    "theorem": "BihLaw.Findings.Bih2359.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1772): BihLaw.Findings.Bih2359.not_genuine, with both_honoured: the Ministry enters the data of čl. 9 and the personal number. The reading: čl. 9 says what the record contains and has no word that excludes a further datum; the Ministry's instruction 27/00 čl. 2 st. 3 shows how such a ban is written ('ne mogu unositi drugi podaci'); the list ends with 'eventualne primjedbe'; and the law's order (čl. 35 st. 3 with čl. 36) applies without a bylaw. The three neighbouring lists (čl. 7, 8, 10) name the number, so its absence may be meant, but an omission is no prohibition. Were the list closed, the conflict would be genuine (conflict_if_closed); not taken."
 }

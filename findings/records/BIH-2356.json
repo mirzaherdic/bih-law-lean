@@ -3,7 +3,7 @@
   "title": "Record of a person of special benefit: only the twelve data of the instruction on the central record (state rulebook 67/09 čl. 6 with Uputstvo 27/00 čl. 2 st. 3) vs also sex, former name, residence and date of acquisition (state records rulebook 7/14 čl. 7)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "The Council of Ministers admits a conductor as a person of special benefit and the Ministry of Civil Affairs enters the case. The rulebook 67/09 has the records of these persons kept under the instruction 27/00, which lists twelve data in čl. 3 (one parent, no sex, former name, residence or date of acquisition) and forbids any other. The records rulebook 7/14 puts the same persons into its record of acquisition and prescribes those further data. Neither names the other: 7/14 is the later act on the content of the Ministry's records, 67/09 the narrower one on these persons, so posterior and specialis point opposite ways. Doubts: (1) the central record and the record of 7/14 may be two records, and then both can be obeyed; 67/09 čl. 6 st. 1 speaks of 'evidencije' of these persons without a second one; (2) the instruction may have lost force when the Ministry regulated its records anew in 2014; no act list shows its repeal; (3) all are acts of state bodies below the law, 67/09 of the Council of Ministers and the two others of the Ministry. Text: 67/09 and 27/00 are each quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2356",
+    "theorem": "BihLaw.Findings.Bih2356.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-1772): BihLaw.Findings.Bih2356.not_genuine, on either reading of the records. (1) If the central record ('knjiga državljana', instruction 27/00 čl. 2 st. 1) and the electronic record of the rulebook 7/14 (čl. 6) are two records, both acts are obeyed, since the ban of čl. 2 st. 3 speaks of the central record only (both_honoured). (2) If they are one, the contents collide (collide_if_one), but the rulebook 7/14 is the later act and prevails (settled_if_one). Both are bylaws of state bodies and neither was issued under the other. The rulebook 67/09 is not the narrower act: čl. 2 of 7/14 lists three different groups and tač. c names exactly these persons; different facts in a list are compared one by one (docs/method/conflicts.md, 'Two fine ranges for one act'). Compared whole, the list would make 67/09 narrower and the conflict genuine (conflict_if_list_whole); not taken. The instruction is not repealed expressly; it gives way to 7/14 only for the content of the records that rulebook regulates."
 }

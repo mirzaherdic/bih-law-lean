@@ -25,7 +25,11 @@
       "quote": "ili kad joj ga nadležno diplomatsko-konzularno predstavništvo Bosne i Hercegovine u inostranstvu uputi poštom."
     }
   ],
-  "explanation": "A citizen living in Vienna renounces citizenship. The embassy posts the ruling on 3 March and it is served on 10 March. By the law citizenship ends on 3 March. The rulebook has the Ministry record the day of the end and says in brackets which day that is: the day the ruling was served, or published. The two bracketed days follow čl. 24 of the law, the general rule; čl. 19 st. 3 is the special rule for renunciation and is missing. A record of 10 March is false under the law, one of 3 March is not what the rulebook names. The FBiH pair on the same day is BIH-2324. Doubts: (1) the bracket may be read as examples; (2) 'datum dostave' may be read loosely as the day of dispatch; (3) čl. 24 st. 1 also names renunciation and the day of service, so the law itself needs the special rule to be read first. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "A citizen living in Vienna renounces citizenship. The embassy posts the ruling on 3 March and it is served on 10 March. By the law citizenship ends on 3 March. The rulebook has the Ministry record the day of the end and says in brackets which day that is: the day the ruling was served, or published. The two bracketed days follow čl. 24 of the law, the general rule; čl. 19 st. 3 is the special rule for renunciation and is missing. A record of 10 March is false under the law, one of 3 March is not what the rulebook names. The FBiH pair on the same day is BIH-2324. Proved in MH-1772. Doubts: (1) the bracket may be read as examples, and then the day of posting may be entered (apart_if_examples); not taken, as the bracket closes with two days; (2) 'datum dostave' may be read as the day of dispatch (apart_if_dispatch); not taken, as serving means handing over (ZUP čl. 73 st. 1); (3) čl. 24 st. 1 also names renunciation and the day of service, so the law itself needs the special rule to be read first. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2358",
+    "theorem": "BihLaw.Findings.Bih2358.conflict"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "BIH-2360",
-  "title": "Personal number of a citizen by birth in the central record of citizens: entered (Uputstvo 27/00 čl. 3 with čl. 1) vs entered in records of citizenship only where a law expressly says so (state Zakon o jedinstvenom matičnom broju čl. 18)",
+  "title": "Personal number of a citizen by birth, or naturalised after 1 January 2006, in the central record of citizens: entered (Uputstvo 27/00 čl. 3 with čl. 1) vs entered in records of citizenship only where a law expressly says so (state Zakon o jedinstvenom matičnom broju čl. 18)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -34,7 +34,11 @@
       "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u ličnu kartu, izvod iz matične knjige rođenih, vjenčanih i umrlih, radnu knjižicu, zdravstvenu legitimaciju, putnu ispravu, vozačku dozvolu, oružani list, evidenciju o državljanstvu"
     }
   ],
-  "explanation": "The instruction has the Ministry enter the personal number of every person in the central record, and says that this is the record of all citizens of BiH. The later law on personal numbers allows the number in a record of citizenship only where a law expressly provides for it. The citizenship law does so in čl. 35 st. 3 for the records of čl. 35 and 36: persons admitted under a treaty or as of special benefit, persons naturalised between 1992 and 2006, ends of citizenship, consents and later entries. A record of a person who is a citizen by birth is none of these, so for that person no law provides for the number. Doubts: (1) despite čl. 1 the title limits the record to naturalised persons, and for many of them čl. 35 st. 3 applies; (2) whether the instruction is still in force after the records rulebook 7/14; no act list shows its repeal. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "The instruction has the Ministry enter the personal number of every person in the central record, and says that this is the record of all citizens of BiH. The later law on personal numbers allows the number in a record of citizenship only where a law expressly provides for it. The citizenship law does so in čl. 35 st. 3 for the records of čl. 35 and 36: persons admitted under a treaty or as of special benefit, persons naturalised between 1992 and 2006, ends of citizenship, consents and later entries. Someone naturalised by the Federal Ministry in 2010 is in none of the Ministry's records of citizens listed there, nor is a citizen by birth, so no law provides for their number in the central record. Proved in MH-1772 with the person naturalised in 2010 as witness, so that the conflict also holds if the title limits the record to naturalised persons (conflict_naturalised); the first claim named only citizens by birth. Doubts: (1) the file on the Ministry's consent to that naturalisation (čl. 36) does hold the number; it is read as another record than the central one, as are the records of the entities (čl. 35 st. 2); (2) whether the instruction is still in force: no act list shows its repeal, and the records rulebook 7/14 regulates only the records of the three groups in its čl. 2, so it does not displace the instruction for others; (3) no other law ordering the number in this record was found by a word search of the state laws in corpus/. Text: 27/00 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page and its paragraphs are counted by position. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2360",
+    "theorem": "BihLaw.Findings.Bih2360.conflict"
+  }
 }
