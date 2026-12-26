@@ -47,6 +47,10 @@ bars BIH-3299 to 3311 fall together, except the dismissal in KS čl. 109 st. 14 
 
 None of the amendments touched čl. 58 or 59 of the civil service law, or čl. 19 of the ZKP (edit lists in `scripts/corpus/amendments/`).
 
+**Batch 3 (MH-2335)**: BIH-3312 to 3315 proved, on the reading of BIH-2146; the shared norms are in `BihLaw/Findings/Bih3312.lean`. Weakest points: in BIH-3312 *specialis* helps the
+civil service law only if the times of čl. 19 are what it orders ('nastupaju') and not a condition of its application, otherwise the later ZKP settles the pair (proved as a control);
+the power of čl. 59 st. 2 is read as depending on the proceedings, as its opening words say; BIH-3315 stands or falls with the decree (BIH-1392).
+
 ## Dropped
 
 - **Parts of the listed provisions**: KS weapons law čl. 11 st. 4 tač. d for offences punishable by five years or more (the laws meet only at a maximum of exactly
