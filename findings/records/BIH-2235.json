@@ -3,7 +3,7 @@
   "title": "FBiH Krivični zakon: official who refuses someone the use of their language because of their nationality, fine or up to one year (čl. 177 st. 3) vs one to eight years (čl. 177 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Ko na osnovu razlike u rasi, boji kože, narodnosnoj ili etničkoj pripadnosti, vjeri, političkom ili drugom uvjerenju, spolu, spolnoj sklonosti, jeziku, obrazovanju, društvenom položaju ili socijalnom porijeklu, uskrati ili ograniči građanska prava utvrđena međunarodnim ugovorom, Ustavom, zakonom"
     }
   ],
-  "explanation": "An official returns a citizen's submission written in the citizen's own language, because of the citizen's nationality. Čl. 177 st. 2 with st. 1 allows three years (one to eight, for an official who denies a civil right on such a ground); st. 3 forbids more than one year (a fine or up to one year, for an official who denies the use of a language). Formalized in MH-1618 (BihLaw.Findings.Bih2235.conflict). The conditions cross: st. 3 names no ground and covers an official who only cannot read the script; st. 2 covers every other right. Doubts: (1) if every denial of a language were made 'na osnovu razlike u … jeziku', st. 3 would lie inside st. 2 and prevail as special (settled_if_always_discriminatory); st. 1 asks for the reason of the denial, not its object, so this is not taken. (2) St. 3 may be meant to cover every denial of language, whatever the reason; the act does not say so, and an official would then risk less (one year) than anyone else under st. 1 (six months to five years). One refusal of one right in one article is read as one offence; were they two (čl. 54), nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text).",
+  "explanation": "An official returns a citizen's submission written in the citizen's own language, because of the citizen's nationality. Čl. 177 st. 2 with st. 1 allows three years (one to eight, for an official who denies a civil right on such a ground); st. 3 forbids more than one year (a fine or up to one year, for an official who denies the use of a language). Formalized in MH-1618 (BihLaw.Findings.Bih2235.conflict). The conditions cross: st. 3 names no ground and covers an official who only cannot read the script; st. 2 covers every other right. Doubts: (1) if every denial of a language were made 'na osnovu razlike u … jeziku', st. 3 would lie inside st. 2 and prevail as special (settled_if_always_discriminatory); st. 1 asks for the reason of the denial, not its object, so this is not taken. (2) St. 3 may be meant to cover every denial of language, whatever the reason; the act does not say so, and an official would then risk less (one year) than anyone else under st. 1 (six months to five years). One refusal of one right in one article is read as one offence; were they two (čl. 54), nothing would collide (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 49 st. 1); as two duties only, overlapping ranges would not collide. The witness sentence is above a ceiling, so mitigation (čl. 50, 51) does not touch it. Text: the Krivični zakon as rebuilt in corpus/ (36/03 with the amending acts to 58/25 applied; no official consolidated text). Cross-check (MH-1961, BihLaw.Findings.Bih2235CrossCheck.conflict, conflict_on_each_reading): both prove the conflict on the same facts, the first with three years of prison, the second with five. Differences: (1) the second writes out the conditions of st. 3 (an institution, a citizen, exercising rights or addressing a body, contrary to the language rules) and of st. 1 (the right laid down by law; it cites Zakon o upravnom postupku FBiH čl. 168 st. 1 and Zakon o krivičnom postupku FBiH čl. 9 st. 2), which the first puts in one field and its comments; it also has the responsible person of a company, who falls under st. 2 only. (2) The second separates language from script, and this narrows doubt (1): a script is not among the differences of st. 1, so even if every denial of a language were one 'na osnovu razlike u … jeziku', st. 3 would still reach the refusal of a script for another reason and the conditions would cross. St. 3 would prevail as special only if it did not reach the script (settled_if_refusal_is_distinction_and_no_script); the first's settled_if_always_discriminatory supposes that denials of a script are discriminatory too. (3) Only the first proves the control for two offences. No difference removes the conflict; doubt (2) stays. The second module was written and built before the first was opened, but committed only after it, unchanged.",
   "found_in": "MH-1311",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2235",
-    "theorem": "BihLaw.Findings.Bih2235.conflict"
+    "theorem": "BihLaw.Findings.Bih2235.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2235CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2235CrossCheck.conflict",
+      "issue": "MH-1961"
+    }
   }
 }

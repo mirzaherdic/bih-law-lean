@@ -2798,10 +2798,14 @@ import BihLaw.Findings.Bih2229CrossCheck
 import BihLaw.Findings.Bih2230
 import BihLaw.Findings.Bih2230CrossCheck
 import BihLaw.Findings.Bih2231
+import BihLaw.Findings.Bih2231CrossCheck
 import BihLaw.Findings.Bih2232
+import BihLaw.Findings.Bih2232CrossCheck
 import BihLaw.Findings.Bih2233
+import BihLaw.Findings.Bih2233CrossCheck
 import BihLaw.Findings.Bih2234
 import BihLaw.Findings.Bih2235
+import BihLaw.Findings.Bih2235CrossCheck
 import BihLaw.Findings.Bih2236
 import BihLaw.Findings.Bih2236CrossCheck
 import BihLaw.Findings.Bih2237
