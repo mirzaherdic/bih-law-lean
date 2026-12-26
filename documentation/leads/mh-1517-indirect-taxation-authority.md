@@ -21,7 +21,7 @@ Not in the corpus: the Authority's rulebook on disciplinary and material liabili
 | BIH-2455 | permission_conflict | Fine for a serious breach: up to six months (ZU čl. 60 st. 2 tač. a) vs execution time-barred two months after the decision is final (čl. 62 st. 5) |
 | BIH-2456 | permission_conflict | Customs-sealed vehicle at the border: search by the Border Police (ZGK čl. 33 st. 4) vs none without the Authority's officers present (ZU čl. 14) |
 
-Certify issue: MH-1847. Already recorded: BIH-2117 (ZU čl. 49 st. 3 against the law on access to information).
+Certify issue: MH-1847: both rejected, no collision (`BihLaw/Findings/Bih2455.lean`, `Bih2456.lean`). Already recorded: BIH-2117 (ZU čl. 49 st. 3 against the law on access to information).
 
 ## Inside the law
 
