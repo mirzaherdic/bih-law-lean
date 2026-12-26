@@ -116,6 +116,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Pravilnik o podnošenju prijava za upis u Jedinstveni sistem doprinosa (MH-1554) | `notes/fbih--finance.md` |
 | Zakon o Jedinstvenom sistemu registracije, kontrole i naplate doprinosa (MH-1542) | `notes/fbih--finance.md` |
 | Zakon o deviznom poslovanju (MH-1869) | `notes/fbih--finance.md` |
+| Zakon o porezu na dobit: norms (MH-75) | `notes/fbih--finance.md` |
 | Implementing acts of the Zakon o deviznom poslovanju (MH-1875) | `notes/fbih--foreign-exchange.md` |
 | Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama (MH-514, MH-515) | `notes/fbih--health.md` |
 | Zakon o apotekarskoj djelatnosti (MH-802) | `notes/fbih--health.md` |
@@ -195,6 +196,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Decree on the purpose and criteria of state aid: norms (MH-2222) | `notes/rs.md` |
 | Закон о слободним зонама Републике Српске (MH-2256) | `notes/rs.md` |
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
+| Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
+| Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

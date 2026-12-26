@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-75 · Norms of the last seven tax laws (2,682; every provision read against its norms): RS tax procedure 654, profit tax 276, income tax 445; FBiH profit tax 304; Brčko Tax Administration 481, profit tax 216, income tax 306. Leads for MH-77 in the notes, among them RS income tax čl. 44: no tax set for 30 to 40 million KM
 - 2026-12-26 · MH-1943 · Cross-check: BIH-2166, BIH-2167, BIH-2168, BIH-2169 certified (FBiH Krivični zakon: single sentence for joined offences čl. 54 st. 2 a and b; fine of a legal person čl. 148 vs 136; admonition ban čl. 61 st. 5)
 - 2026-12-26 · MH-1897 · BIH-2560 (voluntary pension insurance registered within seven days of the request, with a decision issued later) proved once as an impossible duty; BIH-2552 to 2556 (tax offices, time limits and liquidation within the FBiH rulebook on contribution applications) rejected with theorems
 - 2026-12-26 · MH-1894 · BIH-2545, BIH-2546 (fines above the 10.000 KM limit for a natural person) and BIH-2549 (unregistered worker, tax administration law vs labour law) proved once; BIH-2547 (no collision) and BIH-2548 (settled for the later pension law) rejected with theorems; docs/method/conflicts.md: a fine is dated by the amendment that set its amount

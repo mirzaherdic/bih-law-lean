@@ -210,3 +210,20 @@ Acts: `rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-s
   - 54/21 čl. 9 applies the same criteria (investment in the zone's first year, 100 workers in its first two years) to a change of the boundaries of a zone already at work;
   - 54/21 čl. 5: items 1) and 2) are joined by a comma only, čl. 4 by 'или'; čl. 7 'најмање 50%', the law čl. 14 st. 1 'прелазити најмање 50%';
   - 87/21 čl. 2 tač. 6 asks for the founder's stamp without exception, the form's footnote not from natural persons; the law čl. 19 st. 5 lets the founder manage the zone itself, 87/21 čl. 3 st. 1 knows only a report through the managing company.
+
+## Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
+
+Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dobit`, `rs/zakon-o-porezu-na-dohodak`
+
+- Conventions: `corpus/conventions/tax.md`, the MH-75 entry. In the procedure law čl. 34, paragraph (6) is printed inside the line of paragraph (5), so
+  its norm sits on `čl. 34 st. 5`. Čl. 48 st. 3 prints 'od dana otpočinjanja' where 'do dana' is meant; the norm reads it as the latest day and says so.
+- Leads for the candidate search (MH-77), read in the text but not searched or decided:
+  - Procedure law: a change of the main place of business is reported by the end of the year (čl. 34 st. 5) or within eight days (čl. 35 st. 3, 4). A
+    return may be amended within one year (čl. 48 st. 2) or, 'izuzetno', until limitation (st. 6). A certificate is due in eight days, silence counts as
+    refusal after 15 (čl. 17 st. 2, 4). Collection ends when the taxpayer is deleted from the register (čl. 64 st. 3), a ground čl. 65 does not list.
+    Čl. 112 st. 2 tač. 3 fines conduct in a field control but names documents for an office control. Čl. 117 st. 1 tač. 1 fines the debtor's debtor and
+    speaks of 'svom dužniku' and 'njegovog dužnika', the reverse of čl. 69 st. 1 tač. 3.
+  - Income tax: **čl. 44 sets no tax for an income over 30,000,000 and up to 40,000,000 KM** (tač. 4 ends at 30, tač. 5 starts at 40 million). A net
+    capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
+    References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
+  - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.

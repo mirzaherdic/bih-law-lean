@@ -1,0 +1,21 @@
+# Notes on single acts: Brčko District
+
+Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions for kinds of act in
+`corpus/conventions/`. Each section names its acts' directories under `corpus/`.
+
+## Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
+
+Acts: `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-porezu-na-dobit`, `brcko/zakon-o-porezu-na-dohodak`
+
+- Conventions: `corpus/conventions/tax.md`, the MH-75 entry. Items the source breaks or prints inside another line keep their norm on the paragraph or
+  article: profit tax čl. 3 tač. e (it breaks before 'd) ovog člana'); income tax čl. 3 st. 1 e, 6 m, 14 st. 4 c and d, 16 st. 2 g and h, 16 st. 3 a, 16 st. 6 i.
+- Leads for the candidate search (MH-77), read in the text but not searched or decided:
+  - Tax administration law: an appeal does not suspend execution (čl. 45 st. 3) or does (čl. 47 st. 3; the first is any assessment decision, the second one under čl. 46 st. 4: read both
+    whole). An objection is decided in eight days (čl. 43 st. 6) and the assessment decision is due eight days from receipt of the objection (čl. 44
+    tač. b). Foreign currency is converted at the Central Bank's rate (čl. 56 st. 1) or that of the competent bank (st. 5). Čl. 74 st. 1 tač. a
+    refers to čl. 19 st. 2 tač. f, which does not exist (the duty is in čl. 9 st. 2 tač. f). Čl. 73 st. 9 speaks of pledges 'iz stava 5', which concerns
+    deferral. Čl. 61 st. 8 excepts from st. 4; the deletion of the mortgage is in st. 5.
+  - Profit tax: čl. 3 tač. e sends withholding tax to čl. 25 to 27; its rules are in čl. 28 onwards. Čl. 29 st. 2 tač. b cites 'člana 7 stava 1', but
+    čl. 7 numbers no paragraph. The exception in čl. 8 st. 3 tač. e ('osim ako … nisu uključene u platu') looks inverted.
+  - Income tax: čl. 21 st. 3 taxes a transfer without consideration 'u skladu s' čl. 6 tač. f, which exempts gifts and inheritance; čl. 24 st. 2 bases
+    the tax on prizes 'u skladu s' čl. 6 tač. j and čl. 7 tač. j, which st. 1 excludes.

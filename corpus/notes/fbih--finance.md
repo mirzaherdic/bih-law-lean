@@ -356,3 +356,10 @@ Act: `fbih/zakon-o-deviznom-poslovanju` (47/10 with 35/26; text: `corpus/sources
 - **Penal provisions** (čl. 58 to 64): one norm per conduct with the first-named persons' range; the responsible person's, entrepreneur's and natural
   person's ranges are norms on their own paragraphs.
 - **Amounts left to the Government** (čl. 43, 44, 45, 53): in the Uredba 91/26, not ingested (MH-1870).
+
+## Zakon o porezu na dobit: norms (MH-75)
+
+Acts: `fbih/zakon-o-porezu-na-dobit`
+
+- Conventions: `corpus/conventions/tax.md`, the MH-75 entry. Leads for MH-77, not decided: čl. 58 st. 2 tač. e fines a missing overview of transactions
+  under čl. 49 st. 4, but the duty is in st. 3; a company seated and managed in RS or Brčko is neither resident nor non-resident under čl. 5.
