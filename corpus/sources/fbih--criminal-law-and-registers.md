@@ -96,6 +96,28 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
 - **Earlier law**: 31/06, 37/10, repealed by čl. 113; not ingested (`…/2006/zakoni/24bos.pdf`).
 - **Bylaws seen in the act lists, not ingested**: 50/07 and 44/08 (misdemeanour records), 105/14 (form of the request to open proceedings).
 
+## Misdemeanour bylaws: the dependency check (MH-99)
+
+Tier 1 check of what the four misdemeanour laws (state, FBiH, RS, Brčko) leave to a bylaw, 2026-12-26. A bylaw is taken in only where a core provision or a live finding cannot be decided without it. **None qualifies; nothing was ingested.**
+Act lists, titles only (`gazette_toc.py`, patterns on misdemeanours, records of fines, community work, deprivation of liberty, police warning, educational measures, rights of detained persons): Službeni glasnik BiH 2007–2026,
+Službene novine FBiH 2006–2026 (from 2014 also every act of the Federal Ministry of Justice), Službeni glasnik RS 2014–2026. Brčko: the list of bylaws of the Judicial Commission on the judicial portal; the District's gazette has no free act lists.
+
+| Core provision | Bylaw | Decision |
+|---|---|---|
+| State čl. 37 st. 6; FBiH čl. 99 st. 5; RS čl. 226 st. 3; Brčko čl. 83 st. 3 (content and keeping of the misdemeanour record) | BiH 43/18 (before it 25/09); FBiH 50/07, 44/08; RS 21/19; Brčko: none on the list | Not needed: what is entered and when a sanction is deleted stands in the laws (state čl. 37, 38, FBiH čl. 99, 100, RS čl. 226, 227, Brčko čl. 83, 84). See BIH-3035 below |
+| FBiH čl. 105 st. 8 (procedure and conditions of deprivation of liberty for an unpaid fine and of community work) | **none found** | Nothing to ingest. The law itself sets who orders the work, on what circumstances, and what follows when it is done or not (st. 1 to 7). It gives no measure of work for an amount of fine. The time limit of six months ran out in February 2015 |
+| Brčko čl. 92 st. 7 (closer rules on community work) | none on the list. The Judicial Commission's Pravilnik o vrsti i uslovima rada za opće dobro na slobodi (4/12) is another act: its basis is čl. 60 of the law on the execution of criminal sanctions, and čl. 1 limits it to the criminal sanction | Nothing to ingest; čl. 92 st. 1 to 6 decide as the FBiH law does |
+| RS čl. 74 st. 6 (police warning to a minor) | Pravilnik 32/17 (117/10 was under the earlier law) | Not needed: conditions, who gives the warning, its content and the notice are in čl. 74 st. 1 to 5. Text not read (login) |
+| RS čl. 98 st. 1, čl. 242 (record of educational measures) | Uputstvo 2/15 | Not needed: a register; access and deletion are in čl. 98 st. 2 to 4. Text not read |
+| RS čl. 10 st. 3 (document on the rights of the accused and detained) | Pravilnik 72/14 | Not needed: a form; the rights are in čl. 10 st. 1. Text not read |
+| State čl. 28 st. 7, čl. 35 st. 1; FBiH čl. 55 st. 7; RS čl. 149 st. 8; Brčko čl. 35 st. 7, čl. 42 st. 1, čl. 59 st. 4 (forms of the order, the request and the decision) | BiH 5/10; FBiH 15/14, 105/14; others not found | Not needed: forms; the laws list their contents. Texts not read |
+
+- **Live findings** that cite these laws (102, with the rejected ones), by their explanations: none waits for a bylaw outside `corpus/`. BIH-2401 and BIH-2402 rest on the VAT rulebook, BIH-3035 on rulebook 55/15, both in `corpus/`.
+- **BIH-3035** (who adopts the rulebook on the state record: the Minister or the Council of Ministers) is decided by the two laws. For its first doubt: rulebook 43/18, adopted by the Minister on čl. 37, defines in čl. 2 st. (1) a) the record as the one that the Agency
+  'tehnički vodi i održava', so the Minister regulated the Agency's own record. Čl. 1 to 5 were read on `https://www.sluzbenilist.ba/page/akt/L5Hz07OxZQ0=` (free); the site stopped answering before the rest was read. Not in `corpus/`: a finding may not cite it before it is ingested.
+- **Seen, not implementing these laws**: FBiH 90/15 (police warning, issued by the Federal Ministry of the Interior; the FBiH misdemeanour law calls for no such act), the Indirect Taxation Authority's instructions on *ne bis in idem* 64/16 and 66/21, FBiH 80/07 (entering data in the register of fines). Texts not read.
+- **Issues whose act list was not conclusive**: FBiH 2012/072, 2018/090, 2019/059, 061, 2022/004, 005; RS 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104; for the state 66 issues of 2007 to 2026 (rerun the command to list them).
+
 ## FBiH family law (MH-1251)
 
 `corpus/fbih/porodicni-zakon-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_family.py`. Read on 2026-12-24.
