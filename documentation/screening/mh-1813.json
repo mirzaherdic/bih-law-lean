@@ -1,0 +1,361 @@
+{
+ "issue": "MH-1813",
+ "kind": "sweep",
+ "title": "Find candidates: the state laws on VAT, excise, indirect tax procedure, enforced collection and the indirect taxation system, within themselves, against each other and their bylaws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "057925db565a5b29e1d6a858c18ae5b4b7a0ed88c0d0da3b19ad033149040a0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+   "fingerprint": "6fa3bf332f133394bc298a0a8bd88848d3d313c875cdbd02ef979dd1c0d212e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+   "fingerprint": "cfa5ed79a8e6011c73e584c5ab9e30d3bb37aa66376a9de2248b09cfd34a9777",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "b97e9ee6544fb200053e5e0739edbfeb75d32493e3e88256f72a473fca12ce76",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini",
+   "fingerprint": "52f3d7ab6e1be1e4dfdf1abcc658cfa844dc84a1b1e9b32082f1361cd91e5914",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "6d47121937940d3d8c6e09a939b21bc71e68318f2ecda4ae710bf6086047d9ac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+   "fingerprint": "08b6ef6810ba41a6c2053a0acee01896262fea1d7b1c45a6bd5b5e0e075225d1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+   "fingerprint": "e806e290c62e8ab4be7e9fc5f2162f33e0b41e1f60e4ebae388d236ddf045814",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+   "fingerprint": "beeb294c1e63098c1a5158e0959d85964fc88d6aece7dd891decae6b0b6d6fd4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+   "fingerprint": "2103b864760189210d075b3e4ca875433085a0b1a230f23aaf583a08f8048999",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "88b2eb9f58d0e696173bf85649367a83999295f45a9b4079a50cca6d47ed619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "Every article of the eleven acts read: each law within itself, the five laws against each other, each rulebook within itself and against its law. Dropped pairs with reasons in the leads file. Fines, limitation and misdemeanour procedure are MH-1809, whose leads for this issue are answered in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ],
+    "findings": [
+     "BIH-3209",
+     "BIH-3210",
+     "BIH-3212",
+     "BIH-3213",
+     "BIH-3214",
+     "BIH-3215",
+     "BIH-3216",
+     "BIH-3217",
+     "BIH-3218",
+     "BIH-3219",
+     "BIH-3221",
+     "BIH-3222",
+     "BIH-3224",
+     "BIH-3225",
+     "BIH-3226",
+     "BIH-3227",
+     "BIH-3228",
+     "BIH-3229",
+     "BIH-3230",
+     "BIH-3231",
+     "BIH-3232",
+     "BIH-3233",
+     "BIH-3234",
+     "BIH-3235",
+     "BIH-3237"
+    ],
+    "related": [
+     "BIH-0495",
+     "BIH-0496",
+     "BIH-0497",
+     "BIH-0498",
+     "BIH-0499",
+     "BIH-0500",
+     "BIH-0501",
+     "BIH-0502",
+     "BIH-0503",
+     "BIH-0504",
+     "BIH-0505",
+     "BIH-0506",
+     "BIH-0507",
+     "BIH-0508",
+     "BIH-0509",
+     "BIH-0510",
+     "BIH-0511",
+     "BIH-0512",
+     "BIH-0513",
+     "BIH-0539",
+     "BIH-0544",
+     "BIH-1698",
+     "BIH-2112",
+     "BIH-2401",
+     "BIH-2402",
+     "BIH-2600",
+     "BIH-3203",
+     "BIH-3206"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "The categories of these acts (taxable or not, kind of taxpayer, kind of goods or supply) turn on open terms (business purpose, ancillary, own use) or sort norms of a law and its rulebook together; a schedule takes one act. Compared by reading (see semantic).",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPIO čl. 116 st. 3",
+     "ZPIO čl. 117 st. 3"
+    ],
+    "note": "Bases for the sanction: one value, exactly 1.000 KM, in no class; the same when counted in fening. BIH-3211 covers both articles.",
+    "evidence": [
+     "scripts/discovery/schedules/zpio-116-3.json",
+     "scripts/discovery/schedules/zpio-117-3.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zpio-116-3",
+     "python3 scripts/discovery/run.py --search --only zpio-117-3"
+    ],
+    "findings": [
+     "BIH-3211"
+    ],
+    "acts": [
+     "state/zakon-o-postupku-indirektnog-oporezivanja"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPIO čl. 115 st. 3"
+    ],
+    "note": "No overlap and no gap between the classes by unpaid amount.",
+    "evidence": [
+     "scripts/discovery/schedules/zpio-115-3.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zpio-115-3"
+    ],
+    "acts": [
+     "state/zakon-o-postupku-indirektnog-oporezivanja"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "The other amounts, percentages and days are single limits, not classes, or meet a different limit in another act (law against rulebook), or are percentages of a computed value (PPPN čl. 67 st. 5 and 6, a unit the grid does not take). Compared by reading: see semantic and gap.",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "Conditions and exceptions of every article read for a case in which they can hold. ZA čl. 23 st. 4 cannot apply to tobacco products.",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ],
+    "findings": [
+     "BIH-3220"
+    ],
+    "related": [
+     "BIH-0538"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "Every duty with a time limit or a required document read for a case in which it cannot be met; none found. The nearest, a tax invoice that must and may not show VAT, is a conflict of two norms (BIH-3232).",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "definitions.py on the five laws: 40 definitions, 6 circles (Faktura, Propisi, Propisan, Porez, pravno lice, Upravni odbor: each names itself, harmless), 4 pairs: \"obveznik\" ZPDV čl. 12 (complementary cases), \"poreski obveznik\" ZPDV čl. 12 and 71 (BIH-0147, already recorded), two ZPDV/ZA pairs (different taxes).",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-porezu-na-dodatu-vrijednost corpus/state/zakon-o-akcizama-u-bosni-i-hercegovini corpus/state/zakon-o-postupku-indirektnog-oporezivanja corpus/state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza corpus/state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ],
+    "acts": [
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the six rulebooks, every definition"
+    ],
+    "note": "definitions.py on the six rulebooks: 55 definitions, 3 circles, all in the control rulebook (čl. 3 st. 4 and 5, čl. 7: each names itself, harmless), 2 pairs: \"kontrolirano lice\" (čl. 43 is only a heading over rights and duties) and \"Zakona\" in two rulebooks (each names its own law).",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost corpus/state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini corpus/state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino corpus/state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza corpus/state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza corpus/state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza"
+    ],
+    "acts": [
+     "state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost",
+     "state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini",
+     "state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino",
+     "state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza",
+     "state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza",
+     "state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "Read for cases of an express domain without an outcome.",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ],
+    "findings": [
+     "BIH-3211",
+     "BIH-3223"
+    ],
+    "related": [
+     "BIH-0448"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "note": "Transitional and final provisions and the order of the acts read: ZPIO (89/05) is later than ZPDV (9/05) and ZSI and has a priority clause (čl. 2 st. 2), which settles the pairs listed in the leads file; the provisions of the candidates are in force together. The five-year term of ZSI čl. 26 st. 2 concerns only the first director.",
+    "evidence": [
+     "documentation/leads/mh-1813-indirect-tax-laws.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "The one rule on parts of a whole (ZSI čl. 21 st. 4, distribution of revenue) divides what is left after each step, so its parts always add up; the Board (čl. 16) has fixed members."
+   }
+  ]
+ }
+}

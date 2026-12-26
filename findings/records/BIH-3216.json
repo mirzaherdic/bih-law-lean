@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3216",
+  "title": "VAT refund to a foreign business for a year in which it paid less than 100 KM of VAT in BiH: due under the law (Zakon o PDV čl. 53 st. 1 and 2) vs no claim may be made under the rulebook (Pravilnik o primjeni Zakona o PDV čl. 94 st. 5 and 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 53 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Svaki obveznik koji nema uspostavljeno poslovanje u Bosni i Hercegovini ima pravo na povrat ulaznog poreza koji mu je obračunat na promet dobara i usluga"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 94 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Zahtjev za povrat PDV podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 94 st. 6",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka"
+    }
+  ],
+  "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on legal services bought in Sarajevo in 2026 and nothing else, and meets every condition of čl. 53 st. 2. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a quarter (more than 800 KM) or the year (at least 100 KM). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law's right is 'under the conditions and in the manner laid down by this law', and the Authority regulates conditions and manner; a minimum amount is common in such schemes. Small sums, so low severity. Compare BIH-0502 (other conditions of the same rulebook). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon svakom stranom obvezniku daje pravo na povrat, a pravilnik ne dopušta zahtjev za iznose ispod 100 KM godišnje.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

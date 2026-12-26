@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3232",
+  "title": "Dealer in second-hand goods who sells under the margin scheme: may not show VAT on the invoice (Zakon o PDV čl. 47 st. 9) vs issues a tax invoice (Pravilnik o primjeni Zakona o PDV čl. 85 st. 4, čl. 106), which must state the VAT rate and amount (čl. 107 st. 1 tač. i)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 47 st. 9",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "ne mogu na ispostavljenim fakturama iskazati PDV ili navesti bilo koji podatak na osnovu kojeg se može PDV obračunati"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 85 st. 4",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Poreska faktura se izdaje u skladu sa članom 106. Pravilnika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 107 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Poreska faktura iz predhodnog člana mora sadržavati najmanje sljedeće podatke:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 107 st. 1 tač. i",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "PDV stopu i ukupan iznos PDV-a"
+    }
+  ],
+  "explanation": "Who: used-car dealers, art and antique dealers. Witness: a dealer sells for 12.000 KM a used car bought from a private person for 10.000 KM and taxes the margin. The law forbids any mention of VAT on the invoice, or of data from which it can be computed; the rulebook's article on these dealers sends them to čl. 106, and a tax invoice of čl. 106 must state the rate and the total VAT. No invoice satisfies both. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 85 st. 4 may be meant for the dealer's sales under the general rules, which st. 2 of the article also mentions, but the article is about sales under the special conditions and st. 4 has no such limit; (2) čl. 107 may be read as asking for the VAT amount only where VAT is charged separately; (3) čl. 47 st. 10 of the law lets the Authority regulate these dealers' invoicing, but only to apply st. 9, not against it. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon preprodavcu zabranjuje da na fakturi iskaže PDV, a pravilnik ga upućuje na poresku fakturu koja mora sadržavati stopu i iznos PDV-a.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

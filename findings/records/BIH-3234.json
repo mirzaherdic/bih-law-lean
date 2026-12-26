@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3234",
+  "title": "Special tool made in BiH for a foreign client and kept at the producer's: a taxed supply of goods located in BiH (Zakon o PDV čl. 14 st. 2 tač. 3, čl. 27 tač. 1) vs treated like the export of the products made with it (Pravilnik o primjeni Zakona o PDV čl. 2a st. 1 and 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 14 st. 2 tač. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "gdje se dobra nalaze u trenutku isporuke, ako se dobra isporučuju bez otpreme, odnosno prijevoza"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 27 st. 1 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "izvoz dobara iz Bosne i Hercegovine od strane ili u ime prodavca"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 2a st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Sporedni prometi imaju isti PDV tretman kao i osnovni promet koji vrši isti porezni obveznik."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 2a st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "smatra se i promet specijalnih alata, nastao između obveznika iz BiH koji je izradio ili nabavio alat i stranog lica - vlasnika alata, neovisno o načinu i momentu plaćanja od strane vlasnika alata"
+    }
+  ],
+  "explanation": "Who: makers of car and machine parts who produce with moulds owned by foreign clients. Witness: a firm in Tešanj makes a mould, invoices it to a German client for 60.000 KM in May and keeps it to make parts for export for five years. When ownership passes the mould is in BiH and is not dispatched, so the law places the supply in BiH, and it is not an export, which is what čl. 27 tač. 1 frees: 17 % is due. The rulebook treats the supply as ancillary to the export of the parts, so at the zero rate, on condition that the tool is exported when no longer needed. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the principle of main and ancillary supplies is accepted in VAT law and the rulebook says it applies 'in accordance with the law', but the law has no such rule; (2) one may hold that the client never gets power to dispose of the tool in BiH, so that there is no supply of goods yet. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Alat za stranog naručioca ostaje u BiH pa po zakonu nije izvoz, a pravilnik ga oporezuje kao sporedni promet uz izvoz dijelova.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3227",
+  "title": "Own construction work worth up to 10.000 KM a year by a firm without full deduction: a taxed supply of services (Zakon o PDV čl. 9 st. 1 tač. 3) vs taxed only above 10.000 KM per property and year (Pravilnik o primjeni Zakona o PDV čl. 19a)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 9 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Prometom usluga uz naknadu smatra se i:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 9 st. 1 tač. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "pružanje usluga koje poreski obveznik vrši u svrhe njegovog poslovanja, kada PDV na takvu uslugu, da je pruža drugi poreski obveznik, ne bi bilo moguće u potpunosti odbiti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 19a",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "primjenjuje se na građevinske radove i bilo koje vrste renoviranja ili adaptacije nepokretne imovine čija vrijednost po nepokretnoj imovini prelazi 10.000 KM u jednoj kalendarskoj godini"
+    }
+  ],
+  "explanation": "Who: banks, clinics, schools and others that cannot deduct all input tax and have their own staff do building work. Witness: a private clinic's own staff renovate two rooms, worth 8.000 KM. The law counts this as a supply for consideration, whatever its value; the rulebook applies the rule to works above 10.000 KM, so no VAT is accounted for. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the rulebook does not say 'samo'; the limit follows a contrario from the scope it gives; (2) on the same reasoning it would leave out every service other than building, which may not be meant; (3) čl. 70 st. 2 lets the Authority make rules for carrying out the law. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon oporezuje vlastite usluge bez praga, a pravilnik to pravilo primjenjuje na građevinske radove tek preko 10.000 KM.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3221",
+  "title": "Heating oil kept in the registered store of a petrol station: may be sold at the station (Zakon o akcizama čl. 33 st. 1) vs must be delivered by tanker to the buyer's address (čl. 33 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "Promet lož-ulja (ekstra lako i lako specijalno EL i LS) može se vršiti na benzinskim pumpama, u za to posebno predviđenom skladištu izdvojenom od mjesta predviđenog za snabdijevanje pogonskim gorivom motornih vozila"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 33 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "Držalac skladišta za prodaju lož-ulja iz stava (1) ovog člana dužan je lož-ulje dostavljati autocisternama na adresu kupca"
+    }
+  ],
+  "explanation": "Who: petrol stations that sell heating oil, and buyers of small quantities. Witness: a buyer comes to the station with two canisters; the oil is in the separate registered store. St. 1 allows the sale there; st. 4 obliges the keeper of a store 'of st. 1' to deliver by tanker to the buyer's address, so handing it over at the pump breaks it. The rulebook takes the first side: sale at stations by certified dispensers (Pravilnik o primjeni Zakona o akcizama čl. 55 st. 2, čl. 57 st. 4). Priority: two paragraphs of one article. Doubts: (1) st. 4 may be meant for the independent stores of st. 1 only, but it says 'store of st. 1' without that limit, and st. 1 calls the station's place a store too; (2) it may only say how oil is to be delivered when it is delivered. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Stav 1. dopušta prodaju lož-ulja na pumpi, a stav 4. držaocu skladišta iz stava 1. nalaže dostavu autocisternom na adresu kupca.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

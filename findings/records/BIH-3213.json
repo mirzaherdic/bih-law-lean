@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3213",
+  "title": "Service for private purposes at reduced consideration: VAT base is the amount of the consideration (Zakon o PDV čl. 20 st. 7) vs the market value (Pravilnik o primjeni Zakona o PDV čl. 22 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Osnovica za promet usluga iz člana 9. ovog zakona je iznos naknade za izvršene usluge."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 22 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Poreznu osnovicu kod prometa usluga iz člana 9. Zakona čini tržišna vrijednost pruženih usluga"
+    }
+  ],
+  "explanation": "Who: a taxable person that serves its owners or staff cheaply. Witness: a garage repairs an employee's car for 100 KM; the market price is 300 KM. The law's rule for the services of čl. 9 sets the base at 100 KM, the rulebook at 300 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 20 st. 8 of the law sets market value whenever the consideration is below it or absent; if that general rule prevails over st. 7, law and rulebook agree and the defect lies between st. 7 and st. 8. St. 7 is the narrower rule, so it should prevail; but for a service given free it then yields a base of nothing, which suggests st. 8 was meant to apply. The certify session has to settle this first. (2) čl. 22 st. 3 of the rulebook narrows st. 8 (BIH-0496). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Za usluge iz čl. 9 zakon određuje osnovicu prema naknadi, a pravilnik prema tržišnoj vrijednosti.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -305561,5 +305561,367 @@
         }
       ]
     }
+  },
+  "zpio-117-3": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c117_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c117_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c117_3_a c117_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c117_3_b c117_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              1000
+            ]
+          ]
+        }
+      ]
+    },
+    "fening": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c117_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c117_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c117_3_a c117_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c117_3_b c117_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              100000
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "zpio-116-3": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c116_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c116_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c116_3_a c116_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c116_3_b c116_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              1000
+            ]
+          ]
+        }
+      ]
+    },
+    "fening": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c116_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c116_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c116_3_a c116_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c116_3_b c116_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              100000
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "zpio-115-3": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c115_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c115_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c115_3_a c115_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c115_3_b c115_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                1001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    },
+    "fening": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c115_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c115_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c115_3_a c115_3_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c115_3_b c115_3_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                100001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

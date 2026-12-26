@@ -251,8 +251,8 @@ Acts: `state/zakon-o-porezu-na-dodatu-vrijednost`, `state/zakon-o-akcizama-u-bos
   - enforced collection: čl. 16 st. 2 and čl. 22 st. 2 cite čl. 14 st. 5, the grounds are in st. 6; čl. 16 st. 2 cites čl. 66 st. (6) of the procedure law, which has two paragraphs;
   - system: čl. 34 st. 4, and the VAT law čl. 2, cite čl. 21 st. 3 (i), now st. 4;
   - procedure: čl. 126 st. 3 cites čl. 105 for security measures (they are in čl. 46 and 95).
-- **Leads, not findings** (read at extraction, not searched):
-  - fines, limitation and the course of misdemeanour procedure: MH-1809;
+- **Leads, not findings** (read at extraction; answered in `documentation/leads/mh-1813-indirect-tax-laws.md`):
+  - fines, limitation and the course of misdemeanour procedure: MH-1809 (done: `documentation/leads/mh-1809-indirect-tax-misdemeanours.md`, which also lists what it saw for MH-1813);
   - system law: director's term of five years in čl. 26 st. 2, four in čl. 11;
   - procedure law čl. 46 st. 4 tač. b asks for a justified suspicion that the debtor 'će … ispuniti' the obligation, the reverse of the sense;
   - VAT law čl. 68 has a review by the Authority within 60 days, then an appeal to a 'Osnovni sud za prekršaje' and the 'Vrhovni sud'; the procedure law has its own appeal (čl. 137 and on);

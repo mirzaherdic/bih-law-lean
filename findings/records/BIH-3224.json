@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3224",
+  "title": "Third party's claim to seized property lodged after the sale order but before the sale ends: may be lodged (Zakon o postupku prinudne naplate indirektnih poreza čl. 8 st. 1) vs too late, at the latest until the sale order is issued (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 41 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "Treća strana, koja smatra da zapljena narušava njeno pravo vlasništva ili neko drugo pravo ili pak smatra da ima pravo da namiri svoja potraživanja prije UIO, može podnijeti zahtjev za potraživanje treće strane UIO."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 41 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Zahtjev se može podnijeti nakon pljenidbe imovine, a najkasnije do izdavanja naloga za prodaju iste."
+    }
+  ],
+  "explanation": "Who: owners of things seized at a debtor's. Witness: a leasing company learns of the seizure of its machine from the notice of the auction, after the sale order, and claims it five days before the sale. The law gives the claim without a time limit, and has the enforcement of that thing suspended (st. 2); the rulebook no longer admits it. The sale order is served on the debtor and known holders of rights (rulebook čl. 69 st. 4), so an owner unknown to the Authority may learn of it only from the notice. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the Authority may issue regulations for carrying out enforced collection (law čl. 23 st. 3), and a time limit may be such a rule; (2) the owner keeps the civil action before the court (rulebook čl. 39, 40). Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon trećoj strani daje zahtjev bez roka, a pravilnik ga prima samo do izdavanja naloga za prodaju.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

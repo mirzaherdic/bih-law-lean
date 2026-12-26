@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3231",
+  "title": "Electricity, gas or water supplied to a user of a free zone: exempt as goods delivered within the zone (Zakon o PDV čl. 30 st. 1 tač. 2 podtač. c) vs taxed under the general rules (Pravilnik o primjeni Zakona o PDV čl. 60 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Sljedeće se oslobađa od plaćanja PDV-a:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 30 st. 1 tač. 2 podtač. c",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "isporučena unutar slobodne zone i slobodnih skladišta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Dobrima se smatraju i voda, električna energija, plin, toplotna energija ili slično."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 60 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Oslobađanje iz stava (1) ovog člana ne odnosi se na dobra čija se isporuka vrši putem prijenosnog i distributivnog sistema upotrebom energetskih vodova i cjevovoda (gas, električna energija, energija za grijanje ili hlađenje i voda)."
+    }
+  ],
+  "explanation": "Who: suppliers of energy and water and producers in free zones. Witness: a supplier delivers electricity to a factory in the Vogošća free zone. Electricity is goods by the law's definition and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the exemption holds only while the goods are not released into free circulation (čl. 30 st. 3), and power is used up at once; (2) čl. 70 st. 2 lets the Authority set criteria for exemptions; (3) the user deducts the tax, so the effect is on cash flow. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon oslobađa dobra isporučena unutar slobodne zone, a struja i plin su dobra. Pravilnik ih izuzima od oslobađanja.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

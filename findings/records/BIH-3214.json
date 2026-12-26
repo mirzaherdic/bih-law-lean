@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3214",
+  "title": "Taxpayer whose VAT number was withdrawn, with a yearly turnover between 50.000 and 100.000 KM: must apply for its return (Pravilnik o registraciji i upisu u Jedinstveni registar čl. 43 st. 4) vs is not a taxable person below 100.000 KM (Zakon o PDV čl. 44 st. 1, čl. 57 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 51/12, 68/16",
+      "article": "čl. 43 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=",
+      "quote": "dužan je Odsjeku za podršku podnijeti zahtjev za vraćanje oduzetog identifikacionog broja, ukoliko ostvari oporezivi promet, u kalendarskoj godini, veći od 50.000,00 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 57 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "prelazi ili je vjerovatno da će preći prag od 100.000 KM dužno je dase registrira prema ovom zakonu kao poreski obveznik"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 44 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "u prethodnoj godini ne prelazi ili nije vjerovatno da će preći iznos određen članom 57. stav 1. ovog zakona nije obveznik u smislu odredbi ovog zakona"
+    }
+  ],
+  "explanation": "Who: a small trader whose number was withdrawn under st. 3 because its turnover was not above 50.000 KM. Witness: next year it reaches 70.000 KM and expects no more. The rulebook obliges it to apply for the number, 'with proof that the threshold is passed'; under the law it is not a taxable person and may stay out. The law's threshold was raised to 100.000 KM (80/23) and the rulebook (51/12, 68/16) kept the old figure. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 44 st. 2 of the law excludes from st. 1 a person 'previously registered, that is, whose turnover was above' the amount; a person whose number was withdrawn was registered before, and on a wide reading stays a taxable person whatever its turnover. Čl. 62 st. 1 lets registration end below the threshold, which speaks against that; (2) in formal terms the registration may still exist while only the number is withdrawn. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Pravilnik i dalje traži povrat oduzetog broja kada promet pređe 50.000 KM, iako je zakonski prag od 2023. godine 100.000 KM.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,126 @@
+{
+  "act_dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+  "act": "Zakon o postupku indirektnog oporezivanja",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 89/05, 100/13",
+  "version": "89/05 with 100/13 applied (project consolidation; 100/13 does not touch this article)",
+  "id": "zpio-115-3",
+  "module": "Zpio1153",
+  "title": "Zakon o postupku indirektnog oporezivanja čl. 115 st. 3 tač. a and b: class of the misdemeanour (unpaid tax) by the base for the sanction",
+  "situation": {
+    "name": "Offence",
+    "doc": "A misdemeanour of čl. 115 st. 1 without the aggravating circumstances of tač. c, by the base for the sanction."
+  },
+  "measures": [
+    {
+      "field": "base",
+      "name": "osnovica za sankciju",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 115 st. 3 tač. a",
+        "quote": "za neplaćene iznose do 1.000 KM"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Class",
+    "doc": "the class of the misdemeanour, on which st. 4 makes the fine depend",
+    "values": [
+      {
+        "ctor": "light",
+        "label": "lakši prekršaj"
+      },
+      {
+        "ctor": "serious",
+        "label": "teži prekršaj"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every misdemeanour of st. 1 without the circumstances of tač. c: st. 3 sorts each of them into a class",
+    "evidence": {
+      "article": "čl. 115 st. 3",
+      "quote": "Prekršaj iz stava (1) ovog člana može biti lakši, teži ili teški"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 115 st. 3 tač. a",
+      "norm": "state/zakon-o-postupku-indirektnog-oporezivanja#cl-115-3-ta",
+      "when": [
+        [
+          "le",
+          "base",
+          1000
+        ]
+      ],
+      "out": "light",
+      "evidence": "lakši prekršaj - za neplaćene iznose do 1.000 KM"
+    },
+    {
+      "cite": "čl. 115 st. 3 tač. b",
+      "norm": "state/zakon-o-postupku-indirektnog-oporezivanja#cl-115-3-tb",
+      "when": [
+        [
+          "gt",
+          "base",
+          1000
+        ]
+      ],
+      "out": "serious",
+      "evidence": "teži prekršaj - za neplaćene iznose veće od 1.000 KM"
+    }
+  ],
+  "readings": [
+    "'manja od' is strictly below and 'veća od' strictly above; 'do' includes the amount (MH-508).",
+    "The class 'teški' (tač. c) applies whatever the base, on circumstances that are not a measure; the grid covers offences without them."
+  ],
+  "outside": [
+    {
+      "article": "čl. 115 st. 3 tač. c",
+      "quote": "teški prekršaj bez obzira na visinu neplaćenog iznosa",
+      "status": "unsupported",
+      "why": "the gravest class depends on concealment, false documents or irregular books, not on the base: open facts, no threshold of this measure"
+    }
+  ],
+  "variants": [
+    {
+      "name": "fening",
+      "kind": "reading",
+      "unit": "fening",
+      "doc": "the same bands with the base counted in fening",
+      "rules": [
+        {
+          "cite": "čl. 115 st. 3 tač. a",
+          "norm": "state/zakon-o-postupku-indirektnog-oporezivanja#cl-115-3-ta",
+          "when": [
+            [
+              "le",
+              "base",
+              100000
+            ]
+          ],
+          "out": "light",
+          "evidence": "lakši prekršaj - za neplaćene iznose do 1.000 KM"
+        },
+        {
+          "cite": "čl. 115 st. 3 tač. b",
+          "norm": "state/zakon-o-postupku-indirektnog-oporezivanja#cl-115-3-tb",
+          "when": [
+            [
+              "gt",
+              "base",
+              100000
+            ]
+          ],
+          "out": "serious",
+          "evidence": "teži prekršaj - za neplaćene iznose veće od 1.000 KM"
+        }
+      ]
+    }
+  ],
+  "known": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3222",
+  "title": "Buyer at an auction of seized goods who pays the rest of the price after five days but within five working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs loses the deposit only after five working days (čl. 73 st. 8 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 71 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "U periodu od najkasnije 5 dana, odnosno 15 dana ukoliko se radi o nepokretnoj imovini, kupac imovine plaća razliku između deponovanog iznosa i prodajne cijene."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 70 st. 2 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "depozit zadržava UIO, ako učesnik na aukciji ne ispuni obavezu plaćanja cijene koju ponudi u toku aukcije"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 73 st. 8 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "ako to ne učini najmanje u toku sljedećih 5, odnosno 15 radnih dana, gubi pravo na povrat depozita"
+    }
+  ],
+  "explanation": "Who: buyers at auctions of the Authority. Witness: auction on Thursday 5 November 2026; the buyer pays on Wednesday 11 November, the sixth calendar day and the fourth working day. By čl. 71 st. 5 and čl. 70 st. 2 tač. h (which names the day of the auction as the start) the time ended on Tuesday, and the deposit is kept; by čl. 73 st. 8 tač. b the deposit is lost only if payment is not made within five working days. For real estate the same with 15 days. Priority: one rulebook, no order. Doubts: (1) 'radnih' can be read with 15 only; (2) čl. 73 st. 8 tač. b is a warning given by the chair, not the time limit itself. The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Rok za doplatu cijene je 5 (15) dana u čl. 70 i 71, a 5 (15) radnih dana u čl. 73, pa kupac istog dana i kasni i ne kasni.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

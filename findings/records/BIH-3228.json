@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3228",
+  "title": "Electricity a supplier exchanges with a household that has solar panels: an exchange taxed on the value of what is supplied (Zakon o PDV čl. 4 st. 3 tač. 7, čl. 20 st. 4) vs not an exchange, taxed only on the net difference (Pravilnik o primjeni Zakona o PDV čl. 10 st. 2, čl. 22 st. 9)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 4 st. 3 tač. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "razmjena dobara za druga dobra ili usluge"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Pri razmjeni dobara i usluga, osnovicom se smatra vrijednost dobara ili usluga koje supredmet razmjene."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 10 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "ne smatra međusobna isporuka električne energije unutar distributivnog sistema, kada se ona vrši između poreznog obveznika i lica koje nije porezni obveznik"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 22 st. 9",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "čini pozitivna razlika između vrijednosti električne energije isporučene od strane poreznog obveznika licu koje nije porezni obveznik i vrijednosti električne energije koju je isporučilo lice koje nije porezni obveznik tom poreznom obvezniku"
+    }
+  ],
+  "explanation": "Who: electricity suppliers and households that produce power for themselves. Witness: in a month the supplier delivers power worth 100 KM to a household and receives power worth 80 KM. Electricity is goods (law čl. 4 st. 2) and goods given for goods are a taxed exchange, whose base is the value of the goods: 100 KM. The rulebook says this is not an exchange and taxes 20 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the household 'stores' its power in the grid, on the rulebook's view, so no goods may change hands; (2) if the supplier credits the power as payment, čl. 20 st. 3 (consideration in goods: market value) gives the same base of 100 KM; (3) 'vrijednost dobara koje su predmet razmjene' does not say whose goods, but not the difference. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon razmjenu dobara oporezuje na punu vrijednost, a pravilnik kod struje iz vlastitih solarnih elektrana samo na razliku.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -15,12 +15,12 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | semantic | 18 | 34 | 140 | 282 | 0 | 0 | 0 | 379 | 474 |
 | finite_case | 13 | 34 | 191 | 205 | 10 | 59 | 319 | 22 | 443 |
 | threshold_grid | 24 | 34 | 206 | 198 | 42 | 129 | 214 | 6 | 462 |
-| dead_rule | 19 | 34 | 80 | 296 | 0 | 0 | 11 | 413 | 429 |
-| impossible_duty | 19 | 34 | 80 | 305 | 0 | 0 | 12 | 403 | 438 |
-| definition_defect | 17 | 0 | 106 | 94 | 0 | 0 | 85 | 551 | 217 |
-| gap | 19 | 34 | 83 | 383 | 0 | 0 | 12 | 322 | 519 |
+| dead_rule | 19 | 34 | 75 | 301 | 0 | 0 | 11 | 413 | 429 |
+| impossible_duty | 19 | 34 | 75 | 310 | 0 | 0 | 12 | 403 | 438 |
+| definition_defect | 17 | 0 | 106 | 91 | 0 | 0 | 85 | 554 | 214 |
+| gap | 19 | 34 | 78 | 388 | 0 | 0 | 12 | 322 | 519 |
 | temporal_scope | 18 | 34 | 71 | 441 | 0 | 0 | 36 | 253 | 564 |
-| joint_compliance | 11 | 34 | 208 | 134 | 0 | 37 | 428 | 1 | 387 |
+| joint_compliance | 11 | 34 | 201 | 130 | 0 | 37 | 439 | 1 | 376 |
 | amendment_regression | 3 | 0 | 286 | 3 | 0 | 117 | 412 | 32 | 292 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -41,7 +41,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
-| taxes | 2 | 56 | 80 | 185 | 1 | 16 | 19 | 61 | 323 |
+| taxes | 2 | 56 | 58 | 193 | 1 | 16 | 30 | 64 | 309 |
 
 ## By legal order
 
@@ -60,7 +60,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | canton-zenicko-dobojski | 3 | 0 | 43 | 40 | 5 | 13 | 40 | 96 | 86 |
 | fbih | 58 | 128 | 395 | 551 | 11 | 82 | 373 | 642 | 1132 |
 | rs | 0 | 40 | 314 | 484 | 0 | 46 | 116 | 140 | 838 |
-| state | 44 | 24 | 294 | 534 | 2 | 67 | 411 | 614 | 896 |
+| state | 44 | 24 | 272 | 542 | 2 | 67 | 422 | 617 | 882 |
 
 ## Acts with recorded analysis
 
@@ -686,7 +686,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | searched |
 | `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `state/pravila-o-postupku-registracije-korisnika-na-portalu-javnih-nabavki` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/pravilnik-o-akciznim-markicama-za-duhanske-preradjevine-alkoholna-pica-vocnu-prirodnu-rakiju-kahvu-i-vino` | searched | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `state/pravilnik-o-cijeni-putnih-isprava` | partial | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje` | partial | unsupported | limited | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
@@ -701,7 +701,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | `state/pravilnik-o-izgledu-i-sadrzaju-zahtjeva-za-izdavanje-putne-isprave-za-izbjeglice` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-izgledu-i-sadrzaju-zahtjeva-za-izdavanje-putne-isprave-za-lica-bez-drzavljanstva-i-putnog-lista-za-strance` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-izgledu-zajednickog-pasosa-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/pravilnik-o-kontroli-i-ogranicenoj-provjeri-indirektnih-poreza` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `state/pravilnik-o-medicinskim-sredstvima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `state/pravilnik-o-nacinu-dostavljanja-podataka-i-razmjene-podataka-o-izdatim-putnim-ispravama-izmedju-centralnog-registra-i-nadleznih-organa` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-nacinu-odredjivanja-jedinstvenog-maticnog-broja-stranim-drzavljanima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -721,16 +721,16 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | `state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-pracenju-postupaka-javnih-nabavki` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-preciziranju-dokaza-o-ispunjavanju-uvjeta-za-sticanje-drzavljanstva-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
+| `state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava` | searched | partial | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
-| `state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/pravilnik-o-provodjenju-postupka-prinudne-naplate-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-provodjenju-zajednicke-nabavke-centralizovane-nabavke-i-uspostavljanju-centralnog-nabavnog-organa` | searched | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-provodjenju-zakona-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-putnoj-ispravi-za-izbjeglice` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva` | partial | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/pravilnik-o-putnom-listu-za-stranca` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
+| `state/pravilnik-o-registraciji-i-upisu-u-jedinstveni-registar-obveznika-indirektnih-poreza` | searched | partial | partial | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `state/pravilnik-o-registru-ugovora-o-koncesijama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/pravilnik-o-ulasku-i-boravku-stranaca` | searched | partial | limited | searched | partial | searched | searched | searched | not_applicable | pending |
@@ -777,7 +777,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | `state/uputstvo-za-pripremu-modela-tenderske-dokumentacije-i-ponuda` | pending | partial | partial | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/ustav-bosne-i-hercegovine` | partial | pending | pending | partial | partial | searched | partial | partial | partial | not_applicable |
 | `state/zakon-o-agenciji-za-identifikacione-dokumente-evidenciju-i-razmjenu-podataka-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
-| `state/zakon-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | pending | pending | stale | pending | partial | pending | pending |
+| `state/zakon-o-akcizama-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | stale | partial | partial | not_applicable | pending |
 | `state/zakon-o-azilu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | searched |
 | `state/zakon-o-centralnoj-banci-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/zakon-o-drzavljanstvu-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | unsupported |
@@ -795,14 +795,14 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 | `state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini` | partial | unsupported | partial | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-placama-i-naknadama-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `state/zakon-o-policijskim-sluzbenicima-bosne-i-hercegovine` | partial | pending | pending | pending | pending | partial | pending | partial | pending | pending |
-| `state/zakon-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | pending | pending | partial | pending | partial | pending | pending |
-| `state/zakon-o-postupku-indirektnog-oporezivanja` | partial | partial | partial | pending | pending | partial | pending | partial | pending | pending |
-| `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | partial | partial | partial | pending | pending | stale | pending | partial | pending | pending |
+| `state/zakon-o-porezu-na-dodatu-vrijednost` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
+| `state/zakon-o-postupku-indirektnog-oporezivanja` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
+| `state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza` | partial | partial | partial | partial | partial | stale | partial | partial | not_applicable | pending |
 | `state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-prekrsajima` | partial | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `state/zakon-o-putnim-ispravama-bosne-i-hercegovine` | partial | not_applicable | searched | searched | searched | partial | partial | partial | not_applicable | pending |
 | `state/zakon-o-radu-u-institucijama-bosne-i-hercegovine` | partial | stale | stale | stale | stale | searched | stale | stale | not_applicable | pending |
-| `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini` | partial | partial | partial | pending | pending | partial | pending | partial | pending | pending |
+| `state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | not_applicable | pending |
 | `state/zakon-o-slobodi-pristupa-informacijama-na-nivou-institucija-bosne-i-hercegovine` | searched | searched | not_applicable | searched | partial | searched | searched | searched | not_applicable | not_applicable |
 | `state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti` | pending | partial | partial | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/zakon-o-sprecavanju-sukoba-interesa-u-institucijama-na-nivou-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
@@ -992,6 +992,7 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 - `documentation/screening/mh-1800.json (MH-1800)`
 - `documentation/screening/mh-1805.json (MH-1805)`
 - `documentation/screening/mh-1809.json (MH-1809)`
+- `documentation/screening/mh-1813.json (MH-1813)`
 - `documentation/screening/mh-1814.json (MH-1814)`
 - `documentation/screening/mh-1816.json (MH-1816)`
 - `documentation/screening/mh-1817.json (MH-1817)`
@@ -1162,4 +1163,4 @@ Acts: 853 (819 with extracted norms). Techniques: 10. Pairs: 8530.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2557.
+Findings named by `searched` entries (new or related): 2586.

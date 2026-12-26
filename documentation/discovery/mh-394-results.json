@@ -35902,6 +35902,152 @@
       "known": []
     },
     {
+      "id": "zpio-115-3",
+      "title": "Zakon o postupku indirektnog oporezivanja čl. 115 st. 3 tač. a and b: class of the misdemeanour (unpaid tax) by the base for the sanction",
+      "module": "BihLaw.Discovery.Zpio1153",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 115 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "the gravest class depends on concealment, false documents or irregular books, not on the base: open facts, no threshold of this measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zpio-116-3",
+      "title": "Zakon o postupku indirektnog oporezivanja čl. 116 st. 3 tač. a and b: class of the misdemeanour (returns not filed) by the base for the sanction",
+      "module": "BihLaw.Discovery.Zpio1163",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 116 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "the gravest class depends on concealment, false documents or irregular books, not on the base: open facts, no threshold of this measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                1000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                100000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zpio-117-3",
+      "title": "Zakon o postupku indirektnog oporezivanja čl. 117 st. 3 tač. a and b: class of the misdemeanour (refund improperly obtained) by the base for the sanction",
+      "module": "BihLaw.Discovery.Zpio1173",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 117 st. 3 tač. c",
+          "status": "unsupported",
+          "why": "the gravest class depends on concealment, false documents or irregular books, not on the base: open facts, no threshold of this measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                1000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "fening",
+          "kind": "reading",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                100000
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-insp-152",
       "title": "ŽZH Zakon o inspekcijama čl. 152 st. 3, čl. 141 st. 7 tač. a–c and čl. 141a st. 4: whether an appeal suspends a temporary ban on work, by the ground of the ban",
       "module": "BihLaw.Discovery.ZzhInsp152",

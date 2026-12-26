@@ -1,0 +1,46 @@
+{
+  "id": "BIH-3220",
+  "title": "Payment of excise on domestic tobacco products after the first sale (Zakon o akcizama čl. 23 st. 4): applies only to stamped goods 'not subject to' st. 3, but st. 3 takes in every tobacco product for which stamps are taken (čl. 22 st. 1 tač. c)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 23 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "U slučajevima iz člana 22. stav (1) tač. c) i d) ovog zakona, za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "U slučajevima iz člana 22. stav (1) tač. b) i c) i kod uvoza akciznih proizvoda iz tačke d) ovog zakona, poreski obveznik dužan je platiti akcizu u roku propisanom za plaćanje uvoznih dažbina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 22 st. 1 tač. c",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "preuzimanja akciznih markica za duhanske prerađevine"
+    }
+  ],
+  "explanation": "Who: domestic producers of cigarettes and other tobacco products. St. 3 has excise paid within the time limit for import duties 'in the cases of čl. 22 st. 1 tač. b and c', and tač. c is every taking of stamps for tobacco products, imported or not; the words 'on import' stand only before tač. d (spirits and wine). St. 4 then deals with tač. c and d 'for products not subject to payment under st. 3'. For tobacco there is no such product, so st. 4 never applies to it, although it names tač. c. A domestic producer is left with the time limit for import duties, which no import starts. Doubts: (1) 'kod uvoza' can be read over tač. c as well, which gives both paragraphs their evident sense (imports / domestic goods); (2) the rulebook (čl. 25) does so in practice. The dead part is the mention of tač. c, not the whole paragraph. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Stav 3. obuhvata sve slučajeve iz tačke c), pa se stav 4. na duhanske prerađevine nikad ne može primijeniti iako ih navodi.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana",
+    "why_unsatisfiable": "for the cases of tač. c the condition needs a tobacco product with stamps that is not subject to st. 3, while st. 3 covers all cases of čl. 22 st. 1 tač. c without limiting them to imports"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3212",
+  "title": "Private use of a business asset by its owner or staff: a supply of goods (Zakon o PDV čl. 5 st. 1), taxed on the purchase price of the goods (čl. 20 st. 6), and a supply of services (čl. 9 st. 1 tač. 1), taxed on the consideration for the service (čl. 20 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Kada dobra koja čine dio njegove poslovne imovine poreski obveznik koristi u privatne svrhe ili u privatne svrhe svojih zaposlenika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "takva upotreba ili raspolaganje smatra se prometom dobara izvršenim uz naknadu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 9 st. 1 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "upotreba dobara koja čine dio poslovne imovine, za vanposlovnu upotrebu poreskog obveznika, zaposlenih ili drugih lica, kada je PDV na takva dobra moguće u potpunosti ili djelimično odbiti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "U slučaju prometa dobara iz čl. 5. i 6. ovog zakona, osnovicom se smatra nabavna cijena tih ili sličnih dobara u momentu prometa, bez PDV-a."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Osnovica za promet usluga iz člana 9. ovog zakona je iznos naknade za izvršene usluge."
+    }
+  ],
+  "explanation": "Who: a taxable person that deducted VAT on an asset. Witness: a building firm's excavator, bought for 80.000 KM with VAT deducted, is used one weekend at the owner's house, for which 500 KM is charged. Čl. 5 st. 1 says such use ('koristi u privatne svrhe') is a supply of goods, so the base is the purchase price; čl. 9 says the same use is a supply of services, so the base is 500 KM. One use, one base to be declared. Priority: one act, and neither rule is narrower: both cover use of business assets for private purposes on which VAT is deductible. Doubts: (1) the usual reading, as in the EU directive, gives čl. 5 the final taking of goods and čl. 9 their temporary use, but čl. 5 says 'uses' beside 'disposes of'; (2) čl. 8 st. 1 defines services as what is not a supply of goods under čl. 4 to 7, which could give čl. 5 precedence and leave čl. 9 tač. 1 without cases: weigh whether a dead rule is the better description; (3) čl. 20 st. 8 may raise the service's base to market value, still not the purchase price. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Privatno korištenje poslovnog dobra zakon smatra i prometom dobara (osnovica: nabavna cijena) i prometom usluga (osnovica: naknada).",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

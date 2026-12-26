@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3230",
+  "title": "Buyer of a first home who sells it within five years of the VAT refund: keeps the refund under the law (Zakon o PDV čl. 54a st. 1 and 4) vs may not sell and must repay it with interest (Pravilnik o primjeni Zakona o PDV čl. 105a st. 14 and 15)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 54a st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "ima pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 54a st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Ako se naknadnim provjerama UIO ili organa iz stava 3. ovog člana utvrdi postupanje suprotno odredbama ovog člana, UIO će naknadno obračunati i naplatiti PDV."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 105a st. 14",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "ne može otuđiti nabavljeni stan prije isteka roka od 5 (pet) godina računajući od dana kada mu je rješenje kojim je odobren povrat uručeno"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 105a st. 15",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "obračunati, prijaviti i jednokratno platiti PDV na Jedinstveni račun kojeg vodi UIO i to u iznosu koji je jednak ukupnom iznosu odobrenog povrata PDV-a uvećanom za pripadajući iznos kamate"
+    }
+  ],
+  "explanation": "Who: people who buy a first home and get the VAT back. Witness: a buyer receives the refund in January 2027 and sells the flat in 2029 to move for work. The law ties the refund to the purchase, says nothing on later sale, and has VAT collected afterwards only for conduct 'contrary to this article'. The rulebook forbids the sale for five years and orders repayment with interest. It relies on 'čl. 54a st. 4 of the law', which has no such ban. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 54a st. 5 lets the Board regulate conditions and manner of the refund, and holding the home may be such a condition; (2) the law is silent rather than permissive: the clash is between an unconditional right and a condition added to it, as in the certified BIH-0503 on the caps of the same article. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon ne zabranjuje prodaju prvog stana, a pravilnik je zabranjuje pet godina i traži povrat novca s kamatom.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

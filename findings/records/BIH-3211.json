@@ -1,0 +1,78 @@
+{
+  "id": "BIH-3211",
+  "title": "Misdemeanour with a base for the sanction of exactly 1.000 KM: neither minor ('manja od 1.000 KM') nor serious ('veća od 1.000 KM') for returns not filed and refunds improperly obtained (Zakon o postupku indirektnog oporezivanja čl. 116 st. 3, čl. 117 st. 3), so no fine is laid down",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 116 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Prekršaj iz stava (1) ovog člana može biti lakši, teži ili teški"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 116 st. 3 tač. a",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "lakši prekršaji - kada je osnovica za sankcije manja od 1.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 116 st. 3 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "teži prekršaji - kada je osnovica za sankcije veća od 1.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 117 st. 3 tač. a",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "lakši prekršaj - kada je osnovica za sankcije manja od 1.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 117 st. 3 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "teži prekršaj - kada je osnovica za sankcije veća od 1.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 115 st. 3 tač. a",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "lakši prekršaj - za neplaćene iznose do 1.000 KM"
+    }
+  ],
+  "explanation": "Who: taxpayers and the Authority. Found by the schedules zpio-116-3 and zpio-117-3 (checkGaps: one value, 1.000 KM; the same counted in fening); zpio-115-3 has no hole, because čl. 115 says 'do 1.000 KM'. The class decides the fine (50 % against 100 to 150 % of the base, st. 4 of each article), so for a base of 1.000,00 KM no fine is laid down. Left to this issue by MH-1809. Doubts: (1) one exact amount, rare in practice; (2) čl. 115 suggests the minor class was meant and doubt favours the offender, but a sanction may not be found by analogy. A gap has no proof predicate and stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Za osnovicu od tačno 1.000 KM prekršaj iz čl. 116 i 117 nije ni lakši ni teži, pa kazna nije propisana. Član 115 to rješava riječju 'do'.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "every misdemeanour of čl. 116 st. 1 (and čl. 117 st. 1) without the circumstances of tač. c: st. 3 sorts it into a class",
+    "domain_norm": 1,
+    "situation": "A trader filed no return for a month; the tax that should have been declared is 1.000,00 KM; no concealment and no false documents.",
+    "searched": [
+      "Zakon o postupku indirektnog oporezivanja čl. 103 to 128, whole: no residual class",
+      "schedules zpio-115-3, zpio-116-3 and zpio-117-3 (scripts/discovery/schedules/)"
+    ],
+    "not_discretion": "The class follows from the amount alone; čl. 111 lets the Authority grade the fine within a class, not choose the class."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3226",
+  "title": "Business gift worth exactly 20 KM, or taken from the giver's own range: a gift of small value, not taxed (Zakon o PDV čl. 5 st. 2 tač. 2, st. 3) vs only a thing outside the giver's range and worth less than 20 KM (Pravilnik o primjeni Zakona o PDV čl. 13 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 5 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Poklonima male vrijednosti, u smislu stava 2. tačke 2. ovog člana, smatraju se pokloni čija pojedinačna cijena ne prelazi 20,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 5 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Izuzetno od odredbe stava 1. ovog člana, ne smatra se prometom dobara uz naknadu:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 13 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "smatra se dobro koje nije iz proizvodno - prodajnog asortimana obveznika i pojedinačne tržišne vrijednosti manje od 20,00 KM bez PDV-a"
+    }
+  ],
+  "explanation": "Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift, so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the rulebook's value is without VAT and the law's price does not say, so for things worth between 17,10 and 20 KM net the rulebook is wider; (2) the law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, but not for a condition on origin. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon poklon male vrijednosti određuje samo cijenom do 20 KM, a pravilnik isključuje vlastite proizvode i poklon od tačno 20 KM.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

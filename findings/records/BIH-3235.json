@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3235",
+  "title": "Goods handed to a commission agent for sale: the owner's VAT liability arises on dispatch to the agent (Zakon o PDV čl. 4 st. 3 tač. 2, čl. 18 st. 1 tač. 1) vs in the period in which the owner receives the agent's account of the sale (Pravilnik o primjeni Zakona o PDV čl. 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 4 st. 3 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "isporuka dobara po ugovoru na osnovu kojeg se plaća provizija pri prodaji ili kupovini dobara"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 18 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Poreska obaveza na promet dobara nastaje u momentu:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 18 st. 1 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "otpreme ili početka prijevoza dobara primaocu ili trećem licu, po nalogu isporučioca, primaoca ili trećeg lica o kojem se radi"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Kod komisione prodaje prometom dobara smatraju se obje transakcije:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 6 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Obaveza obračunavanja i plaćanja PDV-a za komitenta nastaje istekom obračunskog perioda u kojem je primio obračun komisionara o prodaji dobra."
+    }
+  ],
+  "explanation": "Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises on dispatch, so it belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 38 st. 2 of the law computes tax on supplies shown in invoices of the period, and the owner may invoice only after the account; but čl. 17 st. 1 takes the earliest event; (2) with no agreed price at handover the base is unknown until the sale, which explains the rulebook's rule. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Po zakonu obaveza komitenta nastaje otpremom dobra komisionaru, a po pravilniku tek kada primi obračun o prodaji.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

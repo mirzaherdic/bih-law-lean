@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3225",
+  "title": "Purchase used up to 5 % for taxable supplies: proportional deduction of input tax (Zakon o PDV čl. 33 st. 1 and 2) vs treated as wholly for untaxed purposes, so nothing is deducted (Pravilnik o primjeni Zakona o PDV čl. 63 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "može da koristi pravo na odbitak srazmjernog dijela tog ulaznog poreza"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 33 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Srazmjerni dio ulaznog poreza odgovara onom dijelu prometa dobara i usluga s pravom na odbitak ulaznog poreza u ukupnom prometu u koji nije uključen PDV."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 63 st. 4",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Ako će se isporuka kod primatelja u beznačajnom dijelu koristiti (do 5 %) za oporezive svrhe, smatra se da je isporuka u cijelosti obavljena u neoporezive svrhe."
+    }
+  ],
+  "explanation": "Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxable turnover buys a computer system for 1.000.000 KM plus 170.000 KM of VAT, used for all its business. The law lets it deduct 4 % (6.800 KM); the rulebook treats the purchase as wholly for untaxed purposes and denies it. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the law has the Authority fix the deductible share where the amount is negligible (čl. 33 st. 6), but only on the basis of the taxpayer's statement and for lack of data; (2) čl. 36 st. 5 of the law ignores corrections under five per cent, another matter. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon daje srazmjeran odbitak i za mali udio oporezive upotrebe, a pravilnik ga za udio do 5% ukida.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3233",
+  "title": "International passenger flight from a BiH airport: the part flown over BiH is taxed (Zakon o PDV čl. 15 st. 2 tač. 2) vs no BiH part is determined for cross-border air, river and sea transport (Pravilnik o primjeni Zakona o PDV čl. 21 st. 4 tač. d)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 15 st. 2 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "odredbe ovog zakona primjenjuju se samo na onaj dio prijevoza izvršen u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 21 st. 4 tač. d",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "kod prekograničnog pomorskog, riječnog i vazdušnog prevoza putnika i robe ne utvrđuje se dionica puta u BiH"
+    }
+  ],
+  "explanation": "Who: airlines and other carriers. Witness: a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies to the part in BiH, so the share for the BiH part belongs in the base; the rulebook has no such part determined, so nothing is declared. The law's exemptions for international transport (čl. 28) cover supplies to carriers, not tickets, and čl. 27 tač. 2 covers transport linked to exports and imports of goods. For buses the rulebook does split the route (čl. 21 st. 4 tač. a). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) 'no part is determined' could mean that the whole is taxed, which departs from the law the other way; the opening words of st. 4 (BiH is the place of transport carried out wholly in BiH) speak for no tax at all; (2) čl. 16 lets the Authority fix the place of supply in specified cases, but only for the services of čl. 15 st. 2 tač. 4 and the hire of vehicles; (3) čl. 70 st. 2 lets it set criteria for exemptions; (4) a treaty on air services may exempt tickets (not searched). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon oporezuje dio međunarodnog prevoza izvršen u BiH, a pravilnik za vazdušni, riječni i pomorski prevoz taj dio ne utvrđuje.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

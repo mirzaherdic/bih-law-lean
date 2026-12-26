@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3215",
+  "title": "VAT refund to a visitor who takes home goods worth 200 KM or less: due under the law (Zakon o PDV čl. 54 st. 1) vs refused under the rulebook, which asks for more than 200 KM (Pravilnik o primjeni Zakona o PDV čl. 100 st. 1 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Fizička lica koja nemaju stalno mjesto prebivališta u Bosni i Hercegovini imaju pravo na povrat PDV-a na robu koju kupe u Bosni i Hercegovini i iznesu je izvan Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 100 st. 1 tač. c",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "je ukupna vrijednost dobara sa PDV iskazana na obrascu \"PDV-SL-2\" veća od 200 (dvjesto) KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 100 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Ako su ispunjeni uslovi iz stava 1. ovog člana Uprava ovjerava original obrazac"
+    }
+  ],
+  "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys shoes for 150 KM and takes them out the same day. The law gives the right to the refund and excepts only oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law leaves 'conditions and manner of the refund' to the Authority (čl. 54 st. 2); a minimum value may be such a condition, though it takes the right away from most small purchases. The certified BIH-0502 and BIH-0503 treat like limits on refunds as conflicts. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon daje pravo na povrat bez najmanjeg iznosa, a pravilnik ga daje samo za kupovinu preko 200 KM.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

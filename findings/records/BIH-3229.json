@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3229",
+  "title": "Hotel accommodation on a business trip: input tax may not be deducted (Zakon o PDV čl. 32 st. 6 tač. 2) vs the ban covers only accommodation for business entertainment (Pravilnik o primjeni Zakona o PDV čl. 63 st. 9)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 32 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Obveznik ne može ostvariti pravo na odbitak ulaznog poreza na:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 32 st. 6 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "izdatke za poslovne zabave i smještaj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 63 st. 9",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Smještaj u smislu člana 32. stav 6. tačka 2. Zakona, odnosi se samo na smještaj za poslovne zabave."
+    }
+  ],
+  "explanation": "Who: every firm that sends staff on business trips. Witness: a firm pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the whole question is how 'za poslovne zabave i smještaj' is read: as two kinds of expense (entertainment, and accommodation) or as one (entertainment and the accommodation that goes with it). On the second reading the rulebook only explains the law and there is no conflict; tač. 4 of the same paragraph names representation separately, which speaks for the first. The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon ne dopušta odbitak na izdatke za poslovne zabave i smještaj, a pravilnik zabranu smještaja svodi na smještaj za poslovne zabave.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "BIH-3209",
+  "title": "Security demanded before registration: allowed when the Authority has a justified suspicion that the taxpayer WILL fulfil its obligations (Zakon o postupku indirektnog oporezivanja čl. 46 st. 4 tač. b), against the purpose of the measures, to secure payment that would otherwise not be made (čl. 46 st. 1)",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 46 st. 4 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "zahtjev odgovarajuće garancije kao uslova za dozvolu registracije ili davanje dozvola ili prednosti po zakonima o indirektnim porezima u slučajevima kada UIO ima opravdanu sumnju da će obveznik indirektnih poreza ispuniti svoje obaveze"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 46 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Da bi se osiguralo plaćanje iznosa duga po osnovu indirektnih poreza, UIO može preduzeti privremene mjere osiguranja ako postoji razumna vjerovatnoća da se na drugi način plaćanje neće izvršiti"
+    }
+  ],
+  "explanation": "Who: a person applying for registration, a licence or a benefit, and the Indirect Taxation Authority. As printed, a guarantee may be demanded of a person the Authority suspects will meet its obligations, and point b gives no basis for demanding it of a person it suspects will not. The purpose in st. 1 is the opposite. The word 'ne' is missing. Doubts: (1) everyone will read the meant sense, and 'opravdana sumnja' itself points to it; (2) the text is the Authority's typeset copy of 89/05, not compared with the gazette page, so the slip may be the copy's; compare it before relying on this. The kind has no proof predicate and stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Prema tekstu, garancija se može tražiti kada UIO sumnja da će obveznik ispuniti obaveze, a svrha mjera (st. 1) je osiguranje plaćanja koje se inače neće izvršiti. Nedostaje riječ 'ne'.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26",
+  "defect": {
+    "purpose_norm": 2,
+    "purpose": "Da bi se osiguralo plaćanje iznosa duga po osnovu indirektnih poreza",
+    "rule_norm": 1,
+    "situation": "an applicant for registration whom the Authority has good reason to expect to pay everything on time, and another whom it has good reason to expect not to pay",
+    "why_inverted": "the condition is met by the applicant expected to pay, from whom no security is needed, and not by the one expected not to pay, whose payment the measure exists to secure"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3217",
+  "title": "Refund of excise on alcohol used to make medicines, when it was bought from a dealer who is not an excise payer: due under the law (Zakon o akcizama čl. 31 st. 2) vs only for purchases from an excise payer (Pravilnik o primjeni Zakona o akcizama čl. 50 st. 3 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 31 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "Preduzetnik i pravna lica koja koriste alkohol za proizvodnju lijekova i/ili u medicinske svrhe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 31 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "imaju pravo na povrat uplaćenog iznosa akcize"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 50 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "vrši se na osnovu pismenog zahtjeva preduzetnika i/ili pravnog lica, i uz isti se prilažu sljedeći dokazi"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 50 st. 3 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "da je nabavka izvršena od poreznog obveznika iz člana 13. Zakona"
+    }
+  ],
+  "explanation": "Who: makers of medicines, cosmetics and cleaning products, hospitals and pharmacies. Witness: a maker of medicines buys alcohol from a wholesaler, who bought it from the importer; the excise was paid at import and is stated on the invoice. The law gives the user a refund of the excise paid; the rulebook asks for proof that the purchase was made from the producer or importer. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). The law leaves conditions to the Board for heating fuel (čl. 31 st. 6 speaks of the refund 'on the basis of the consumption norm per square metre'), not for alcohol. Doubts: (1) st. 6 may be read as leaving the conditions of every refund to the Board; (2) a wholesaler's buyer has paid the excise only within the price, and 'uplaćeni iznos akcize' may mean excise paid to the Authority by the claimant's own supplier; (3) the point may only be a way of proving that excise was paid. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Zakon korisniku alkohola za lijekove daje povrat plaćene akcize, a pravilnik traži da je alkohol kupljen neposredno od obveznika akcize.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26"
+}

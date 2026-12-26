@@ -1,0 +1,48 @@
+{
+  "id": "BIH-3210",
+  "title": "Six-month limit on security measures: does not apply once the circumstances that justified the measure have ceased (Zakon o postupku indirektnog oporezivanja čl. 46 st. 5 tač. b), against the rule that measures are strictly proportionate to their purpose and limited in time (čl. 46 st. 3)",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 46 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Mjere osiguranja prestat će najkasnije šest mjeseci od dana njihovog preduzimanja, izuzev u slučajevima kada:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 46 st. 5 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "prestanu okolnosti koje su bile osnov za preduzimanje mjera osiguranja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 46 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Mjere osiguranja strogo su srazmjerne svrsi definiranoj u ovom članu i ograničene su na vrijeme"
+    }
+  ],
+  "explanation": "Who: a taxpayer whose property is under a security measure. St. 5 ends every measure after six months 'at the latest', except in the listed cases; tač. b lists the case in which the reasons for the measure have ceased. Read as written, a measure without any remaining reason is freed from the time limit, while one whose reasons persist ends. What was meant is that such a measure ends earlier. Tač. c (replacement by another security) has the same form. St. 3 states the purpose limit in the article itself. Doubts: (1) an exception from 'at the latest six months' can be read as 'ends at another moment, namely then', which fits the purpose; (2) st. 3 would oblige the Authority to end the measure anyway. No proof predicate: stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation_bs": "Mjere prestaju najkasnije za šest mjeseci, izuzev kada prestanu okolnosti zbog kojih su određene. Doslovno, rok ne važi upravo za mjeru koja više nema razloga.",
+  "found_in": "MH-1813",
+  "found_at": "2026-12-26",
+  "defect": {
+    "purpose_norm": 3,
+    "purpose": "Mjere osiguranja strogo su srazmjerne svrsi definiranoj u ovom članu i ograničene su na vrijeme",
+    "rule_norm": 2,
+    "situation": "a prohibition on disposing of property ordered on 1 March because the owner was selling everything; in April the owner lodges proof of solvency and the danger is over; it is now October",
+    "why_inverted": "the exception takes the measure out of the six-month limit exactly because its grounds are gone, so a measure with no purpose left is the one with no end date"
+  }
+}

@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1022** (cross-checked: **1022**) · Candidates: **1305** · Rejected: **633**
+Certified: **1022** (cross-checked: **1022**) · Candidates: **1333** · Rejected: **633**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -19014,6 +19014,19 @@ Who: the Indirect Taxation Authority, an authorised body in the sense of čl. 3 
 - **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 2 st. 2 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
   > U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona.
 
+### BIH-3229 · Hotel accommodation on a business trip: input tax may not be deducted (Zakon o PDV čl. 32 st. 6 tač. 2) vs the ban covers only accommodation for business entertainment (Pravilnik o primjeni Zakona o PDV čl. 63 st. 9)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+Who: every firm that sends staff on business trips. Witness: a firm pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the whole question is how 'za poslovne zabave i smještaj' is read: as two kinds of expense (entertainment, and accommodation) or as one (entertainment and the accommodation that goes with it). On the second reading the rulebook only explains the law and there is no conflict; tač. 4 of the same paragraph names representation separately, which speaks for the first. The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 32 st. 6 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Obveznik ne može ostvariti pravo na odbitak ulaznog poreza na:
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 32 st. 6 tač. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > izdatke za poslovne zabave i smještaj
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 63 st. 9 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Smještaj u smislu člana 32. stav 6. tačka 2. Zakona, odnosi se samo na smještaj za poslovne zabave.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -31490,6 +31503,243 @@ Rests on a human determination: 'prikladna i proporcionalna' (čl. 8 st. 1), dec
 - **Canton Unsko-sanski**, Zakon o policijskim službenicima Unsko-sanskog kantona, čl. 30 st. 2 (Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst) [source](https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf)
   > Upotreba vatrenog oružja nije dozvoljena prema maloljetniku, osim ako je to jedini način odbrane od izravnog napada ili opasnosti.
 
+### BIH-3212 · Private use of a business asset by its owner or staff: a supply of goods (Zakon o PDV čl. 5 st. 1), taxed on the purchase price of the goods (čl. 20 st. 6), and a supply of services (čl. 9 st. 1 tač. 1), taxed on the consideration for the service (čl. 20 st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a taxable person that deducted VAT on an asset. Witness: a building firm's excavator, bought for 80.000 KM with VAT deducted, is used one weekend at the owner's house, for which 500 KM is charged. Čl. 5 st. 1 says such use ('koristi u privatne svrhe') is a supply of goods, so the base is the purchase price; čl. 9 says the same use is a supply of services, so the base is 500 KM. One use, one base to be declared. Priority: one act, and neither rule is narrower: both cover use of business assets for private purposes on which VAT is deductible. Doubts: (1) the usual reading, as in the EU directive, gives čl. 5 the final taking of goods and čl. 9 their temporary use, but čl. 5 says 'uses' beside 'disposes of'; (2) čl. 8 st. 1 defines services as what is not a supply of goods under čl. 4 to 7, which could give čl. 5 precedence and leave čl. 9 tač. 1 without cases: weigh whether a dead rule is the better description; (3) čl. 20 st. 8 may raise the service's base to market value, still not the purchase price. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 5 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Kada dobra koja čine dio njegove poslovne imovine poreski obveznik koristi u privatne svrhe ili u privatne svrhe svojih zaposlenika
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 5 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > takva upotreba ili raspolaganje smatra se prometom dobara izvršenim uz naknadu
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 9 st. 1 tač. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > upotreba dobara koja čine dio poslovne imovine, za vanposlovnu upotrebu poreskog obveznika, zaposlenih ili drugih lica, kada je PDV na takva dobra moguće u potpunosti ili djelimično odbiti
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 20 st. 6 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > U slučaju prometa dobara iz čl. 5. i 6. ovog zakona, osnovicom se smatra nabavna cijena tih ili sličnih dobara u momentu prometa, bez PDV-a.
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 20 st. 7 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Osnovica za promet usluga iz člana 9. ovog zakona je iznos naknade za izvršene usluge.
+
+### BIH-3213 · Service for private purposes at reduced consideration: VAT base is the amount of the consideration (Zakon o PDV čl. 20 st. 7) vs the market value (Pravilnik o primjeni Zakona o PDV čl. 22 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: a taxable person that serves its owners or staff cheaply. Witness: a garage repairs an employee's car for 100 KM; the market price is 300 KM. The law's rule for the services of čl. 9 sets the base at 100 KM, the rulebook at 300 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 20 st. 8 of the law sets market value whenever the consideration is below it or absent; if that general rule prevails over st. 7, law and rulebook agree and the defect lies between st. 7 and st. 8. St. 7 is the narrower rule, so it should prevail; but for a service given free it then yields a base of nothing, which suggests st. 8 was meant to apply. The certify session has to settle this first. (2) čl. 22 st. 3 of the rulebook narrows st. 8 (BIH-0496). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 20 st. 7 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Osnovica za promet usluga iz člana 9. ovog zakona je iznos naknade za izvršene usluge.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 22 st. 2 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Poreznu osnovicu kod prometa usluga iz člana 9. Zakona čini tržišna vrijednost pruženih usluga
+
+### BIH-3214 · Taxpayer whose VAT number was withdrawn, with a yearly turnover between 50.000 and 100.000 KM: must apply for its return (Pravilnik o registraciji i upisu u Jedinstveni registar čl. 43 st. 4) vs is not a taxable person below 100.000 KM (Zakon o PDV čl. 44 st. 1, čl. 57 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a small trader whose number was withdrawn under st. 3 because its turnover was not above 50.000 KM. Witness: next year it reaches 70.000 KM and expects no more. The rulebook obliges it to apply for the number, 'with proof that the threshold is passed'; under the law it is not a taxable person and may stay out. The law's threshold was raised to 100.000 KM (80/23) and the rulebook (51/12, 68/16) kept the old figure. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 44 st. 2 of the law excludes from st. 1 a person 'previously registered, that is, whose turnover was above' the amount; a person whose number was withdrawn was registered before, and on a wide reading stays a taxable person whatever its turnover. Čl. 62 st. 1 lets registration end below the threshold, which speaks against that; (2) in formal terms the registration may still exist while only the number is withdrawn. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Pravilnik o registraciji i upisu u Jedinstveni registar obveznika indirektnih poreza, čl. 43 st. 4 (Službeni glasnik BiH 51/12, 68/16) [source](https://www.sluzbenilist.ba/page/akt/2aEb0HD87is=)
+  > dužan je Odsjeku za podršku podnijeti zahtjev za vraćanje oduzetog identifikacionog broja, ukoliko ostvari oporezivi promet, u kalendarskoj godini, veći od 50.000,00 KM
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 57 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > prelazi ili je vjerovatno da će preći prag od 100.000 KM dužno je dase registrira prema ovom zakonu kao poreski obveznik
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 44 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > u prethodnoj godini ne prelazi ili nije vjerovatno da će preći iznos određen članom 57. stav 1. ovog zakona nije obveznik u smislu odredbi ovog zakona
+
+### BIH-3215 · VAT refund to a visitor who takes home goods worth 200 KM or less: due under the law (Zakon o PDV čl. 54 st. 1) vs refused under the rulebook, which asks for more than 200 KM (Pravilnik o primjeni Zakona o PDV čl. 100 st. 1 tač. c)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a private person living abroad. Witness: a visitor from Zagreb buys shoes for 150 KM and takes them out the same day. The law gives the right to the refund and excepts only oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law leaves 'conditions and manner of the refund' to the Authority (čl. 54 st. 2); a minimum value may be such a condition, though it takes the right away from most small purchases. The certified BIH-0502 and BIH-0503 treat like limits on refunds as conflicts. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 54 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Fizička lica koja nemaju stalno mjesto prebivališta u Bosni i Hercegovini imaju pravo na povrat PDV-a na robu koju kupe u Bosni i Hercegovini i iznesu je izvan Bosne i Hercegovine
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 100 st. 1 tač. c (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > je ukupna vrijednost dobara sa PDV iskazana na obrascu "PDV-SL-2" veća od 200 (dvjesto) KM
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 100 st. 2 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Ako su ispunjeni uslovi iz stava 1. ovog člana Uprava ovjerava original obrazac
+
+### BIH-3217 · Refund of excise on alcohol used to make medicines, when it was bought from a dealer who is not an excise payer: due under the law (Zakon o akcizama čl. 31 st. 2) vs only for purchases from an excise payer (Pravilnik o primjeni Zakona o akcizama čl. 50 st. 3 tač. b)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: makers of medicines, cosmetics and cleaning products, hospitals and pharmacies. Witness: a maker of medicines buys alcohol from a wholesaler, who bought it from the importer; the excise was paid at import and is stated on the invoice. The law gives the user a refund of the excise paid; the rulebook asks for proof that the purchase was made from the producer or importer. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). The law leaves conditions to the Board for heating fuel (čl. 31 st. 6 speaks of the refund 'on the basis of the consumption norm per square metre'), not for alcohol. Doubts: (1) st. 6 may be read as leaving the conditions of every refund to the Board; (2) a wholesaler's buyer has paid the excise only within the price, and 'uplaćeni iznos akcize' may mean excise paid to the Authority by the claimant's own supplier; (3) the point may only be a way of proving that excise was paid. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 31 st. 2 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > Preduzetnik i pravna lica koja koriste alkohol za proizvodnju lijekova i/ili u medicinske svrhe
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 31 st. 2 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > imaju pravo na povrat uplaćenog iznosa akcize
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 50 st. 3 (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > vrši se na osnovu pismenog zahtjeva preduzetnika i/ili pravnog lica, i uz isti se prilažu sljedeći dokazi
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 50 st. 3 tač. b (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > da je nabavka izvršena od poreznog obveznika iz člana 13. Zakona
+
+### BIH-3219 · Excise on stamps a domestic producer took more than 180 days ago and has not returned: due only after the goods are first sold or delivered (Zakon o akcizama čl. 23 st. 4) vs due as own consumption when the 180 days end (Pravilnik o primjeni Zakona o akcizama čl. 24 st. 3, čl. 25 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: domestic producers of spirits, wine and tobacco. Witness: a winery takes stamps on 1 February, puts them on bottles that mature in its cellar, and by October has sold none. Under the law the excise is paid by the tenth day after the month of the first sale; the rulebook treats stamps not returned within 180 days as goods used by the producer and has the excise paid in September. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the law's own case of own consumption (čl. 22 st. 1 tač. g) speaks of use of goods, and the rulebook widens it by a fiction; čl. 25 st. 3 of the law leaves the handling of stamps to the Board, which may cover this; (2) 'nisu vraćene' may be meant only of unused stamps (Pravilnik o akciznim markicama čl. 22 st. 2 asks for the return of unused and damaged ones), and then stamped bottles in the cellar are outside it; unused stamps older than 180 days remain in conflict with the law. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 23 st. 4 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > poreski obveznik dužan je akcizu platiti u roku od deset dana po isteku mjeseca u kojem je došlo do izdavanja računa proizvođača pri prvoj prodaji ili u trenutku isporuke proizvoda
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 24 st. 3 (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > Korištenjem akciznih proizvoda iz stava (1) tačka c) ovog člana smatra se i količina akciznih markica koje nisu vraćene u roku od 180 dana od dana preuzimanja akciznih markica.
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 25 st. 3 (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > porezni obveznik je dužan platiti u roku od deset dana po isteku mjeseca u kojem je nastala obaveza obračunavanja akcize
+
+### BIH-3220 · Payment of excise on domestic tobacco products after the first sale (Zakon o akcizama čl. 23 st. 4): applies only to stamped goods 'not subject to' st. 3, but st. 3 takes in every tobacco product for which stamps are taken (čl. 22 st. 1 tač. c)
+
+Severity: medium · Kind: dead rule · Scope: intra act
+
+Who: domestic producers of cigarettes and other tobacco products. St. 3 has excise paid within the time limit for import duties 'in the cases of čl. 22 st. 1 tač. b and c', and tač. c is every taking of stamps for tobacco products, imported or not; the words 'on import' stand only before tač. d (spirits and wine). St. 4 then deals with tač. c and d 'for products not subject to payment under st. 3'. For tobacco there is no such product, so st. 4 never applies to it, although it names tač. c. A domestic producer is left with the time limit for import duties, which no import starts. Doubts: (1) 'kod uvoza' can be read over tač. c as well, which gives both paragraphs their evident sense (imports / domestic goods); (2) the rulebook (čl. 25) does so in practice. The dead part is the mention of tač. c, not the whole paragraph. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- Condition no situation meets: za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana
+- in: Zakon o akcizama u Bosni i Hercegovini, čl. 23 st. 4
+- Why: for the cases of tač. c the condition needs a tobacco product with stamps that is not subject to st. 3, while st. 3 covers all cases of čl. 22 st. 1 tač. c without limiting them to imports
+
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 23 st. 4 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > U slučajevima iz člana 22. stav (1) tač. c) i d) ovog zakona, za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 23 st. 3 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > U slučajevima iz člana 22. stav (1) tač. b) i c) i kod uvoza akciznih proizvoda iz tačke d) ovog zakona, poreski obveznik dužan je platiti akcizu u roku propisanom za plaćanje uvoznih dažbina.
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 22 st. 1 tač. c (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > preuzimanja akciznih markica za duhanske prerađevine
+
+### BIH-3221 · Heating oil kept in the registered store of a petrol station: may be sold at the station (Zakon o akcizama čl. 33 st. 1) vs must be delivered by tanker to the buyer's address (čl. 33 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: petrol stations that sell heating oil, and buyers of small quantities. Witness: a buyer comes to the station with two canisters; the oil is in the separate registered store. St. 1 allows the sale there; st. 4 obliges the keeper of a store 'of st. 1' to deliver by tanker to the buyer's address, so handing it over at the pump breaks it. The rulebook takes the first side: sale at stations by certified dispensers (Pravilnik o primjeni Zakona o akcizama čl. 55 st. 2, čl. 57 st. 4). Priority: two paragraphs of one article. Doubts: (1) st. 4 may be meant for the independent stores of st. 1 only, but it says 'store of st. 1' without that limit, and st. 1 calls the station's place a store too; (2) it may only say how oil is to be delivered when it is delivered. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 33 st. 1 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > Promet lož-ulja (ekstra lako i lako specijalno EL i LS) može se vršiti na benzinskim pumpama, u za to posebno predviđenom skladištu izdvojenom od mjesta predviđenog za snabdijevanje pogonskim gorivom motornih vozila
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 33 st. 4 (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > Držalac skladišta za prodaju lož-ulja iz stava (1) ovog člana dužan je lož-ulje dostavljati autocisternama na adresu kupca
+
+### BIH-3224 · Third party's claim to seized property lodged after the sale order but before the sale ends: may be lodged (Zakon o postupku prinudne naplate indirektnih poreza čl. 8 st. 1) vs too late, at the latest until the sale order is issued (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 41 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: owners of things seized at a debtor's. Witness: a leasing company learns of the seizure of its machine from the notice of the auction, after the sale order, and claims it five days before the sale. The law gives the claim without a time limit, and has the enforcement of that thing suspended (st. 2); the rulebook no longer admits it. The sale order is served on the debtor and known holders of rights (rulebook čl. 69 st. 4), so an owner unknown to the Authority may learn of it only from the notice. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the Authority may issue regulations for carrying out enforced collection (law čl. 23 st. 3), and a time limit may be such a rule; (2) the owner keeps the civil action before the court (rulebook čl. 39, 40). Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o postupku prinudne naplate indirektnih poreza, čl. 8 st. 1 (Službeni glasnik BiH 89/05, 62/11) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs)
+  > Treća strana, koja smatra da zapljena narušava njeno pravo vlasništva ili neko drugo pravo ili pak smatra da ima pravo da namiri svoja potraživanja prije UIO, može podnijeti zahtjev za potraživanje treće strane UIO.
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 41 st. 2 (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > Zahtjev se može podnijeti nakon pljenidbe imovine, a najkasnije do izdavanja naloga za prodaju iste.
+
+### BIH-3225 · Purchase used up to 5 % for taxable supplies: proportional deduction of input tax (Zakon o PDV čl. 33 st. 1 and 2) vs treated as wholly for untaxed purposes, so nothing is deducted (Pravilnik o primjeni Zakona o PDV čl. 63 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxable turnover buys a computer system for 1.000.000 KM plus 170.000 KM of VAT, used for all its business. The law lets it deduct 4 % (6.800 KM); the rulebook treats the purchase as wholly for untaxed purposes and denies it. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the law has the Authority fix the deductible share where the amount is negligible (čl. 33 st. 6), but only on the basis of the taxpayer's statement and for lack of data; (2) čl. 36 st. 5 of the law ignores corrections under five per cent, another matter. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 33 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > može da koristi pravo na odbitak srazmjernog dijela tog ulaznog poreza
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 33 st. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Srazmjerni dio ulaznog poreza odgovara onom dijelu prometa dobara i usluga s pravom na odbitak ulaznog poreza u ukupnom prometu u koji nije uključen PDV.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 63 st. 4 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Ako će se isporuka kod primatelja u beznačajnom dijelu koristiti (do 5 %) za oporezive svrhe, smatra se da je isporuka u cijelosti obavljena u neoporezive svrhe.
+
+### BIH-3228 · Electricity a supplier exchanges with a household that has solar panels: an exchange taxed on the value of what is supplied (Zakon o PDV čl. 4 st. 3 tač. 7, čl. 20 st. 4) vs not an exchange, taxed only on the net difference (Pravilnik o primjeni Zakona o PDV čl. 10 st. 2, čl. 22 st. 9)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: electricity suppliers and households that produce power for themselves. Witness: in a month the supplier delivers power worth 100 KM to a household and receives power worth 80 KM. Electricity is goods (law čl. 4 st. 2) and goods given for goods are a taxed exchange, whose base is the value of the goods: 100 KM. The rulebook says this is not an exchange and taxes 20 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the household 'stores' its power in the grid, on the rulebook's view, so no goods may change hands; (2) if the supplier credits the power as payment, čl. 20 st. 3 (consideration in goods: market value) gives the same base of 100 KM; (3) 'vrijednost dobara koje su predmet razmjene' does not say whose goods, but not the difference. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 4 st. 3 tač. 7 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > razmjena dobara za druga dobra ili usluge
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 20 st. 4 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Pri razmjeni dobara i usluga, osnovicom se smatra vrijednost dobara ili usluga koje supredmet razmjene.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 10 st. 2 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > ne smatra međusobna isporuka električne energije unutar distributivnog sistema, kada se ona vrši između poreznog obveznika i lica koje nije porezni obveznik
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 22 st. 9 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > čini pozitivna razlika između vrijednosti električne energije isporučene od strane poreznog obveznika licu koje nije porezni obveznik i vrijednosti električne energije koju je isporučilo lice koje nije porezni obveznik tom poreznom obvezniku
+
+### BIH-3230 · Buyer of a first home who sells it within five years of the VAT refund: keeps the refund under the law (Zakon o PDV čl. 54a st. 1 and 4) vs may not sell and must repay it with interest (Pravilnik o primjeni Zakona o PDV čl. 105a st. 14 and 15)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: people who buy a first home and get the VAT back. Witness: a buyer receives the refund in January 2027 and sells the flat in 2029 to move for work. The law ties the refund to the purchase, says nothing on later sale, and has VAT collected afterwards only for conduct 'contrary to this article'. The rulebook forbids the sale for five years and orders repayment with interest. It relies on 'čl. 54a st. 4 of the law', which has no such ban. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 54a st. 5 lets the Board regulate conditions and manner of the refund, and holding the home may be such a condition; (2) the law is silent rather than permissive: the clash is between an unconditional right and a condition added to it, as in the certified BIH-0503 on the caps of the same article. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 54a st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > ima pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 54a st. 4 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Ako se naknadnim provjerama UIO ili organa iz stava 3. ovog člana utvrdi postupanje suprotno odredbama ovog člana, UIO će naknadno obračunati i naplatiti PDV.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 105a st. 14 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > ne može otuđiti nabavljeni stan prije isteka roka od 5 (pet) godina računajući od dana kada mu je rješenje kojim je odobren povrat uručeno
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 105a st. 15 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > obračunati, prijaviti i jednokratno platiti PDV na Jedinstveni račun kojeg vodi UIO i to u iznosu koji je jednak ukupnom iznosu odobrenog povrata PDV-a uvećanom za pripadajući iznos kamate
+
+### BIH-3231 · Electricity, gas or water supplied to a user of a free zone: exempt as goods delivered within the zone (Zakon o PDV čl. 30 st. 1 tač. 2 podtač. c) vs taxed under the general rules (Pravilnik o primjeni Zakona o PDV čl. 60 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: suppliers of energy and water and producers in free zones. Witness: a supplier delivers electricity to a factory in the Vogošća free zone. Electricity is goods by the law's definition and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the exemption holds only while the goods are not released into free circulation (čl. 30 st. 3), and power is used up at once; (2) čl. 70 st. 2 lets the Authority set criteria for exemptions; (3) the user deducts the tax, so the effect is on cash flow. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 30 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Sljedeće se oslobađa od plaćanja PDV-a:
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 30 st. 1 tač. 2 podtač. c (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > isporučena unutar slobodne zone i slobodnih skladišta
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 4 st. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Dobrima se smatraju i voda, električna energija, plin, toplotna energija ili slično.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 60 st. 3 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Oslobađanje iz stava (1) ovog člana ne odnosi se na dobra čija se isporuka vrši putem prijenosnog i distributivnog sistema upotrebom energetskih vodova i cjevovoda (gas, električna energija, energija za grijanje ili hlađenje i voda).
+
+### BIH-3232 · Dealer in second-hand goods who sells under the margin scheme: may not show VAT on the invoice (Zakon o PDV čl. 47 st. 9) vs issues a tax invoice (Pravilnik o primjeni Zakona o PDV čl. 85 st. 4, čl. 106), which must state the VAT rate and amount (čl. 107 st. 1 tač. i)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: used-car dealers, art and antique dealers. Witness: a dealer sells for 12.000 KM a used car bought from a private person for 10.000 KM and taxes the margin. The law forbids any mention of VAT on the invoice, or of data from which it can be computed; the rulebook's article on these dealers sends them to čl. 106, and a tax invoice of čl. 106 must state the rate and the total VAT. No invoice satisfies both. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 85 st. 4 may be meant for the dealer's sales under the general rules, which st. 2 of the article also mentions, but the article is about sales under the special conditions and st. 4 has no such limit; (2) čl. 107 may be read as asking for the VAT amount only where VAT is charged separately; (3) čl. 47 st. 10 of the law lets the Authority regulate these dealers' invoicing, but only to apply st. 9, not against it. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 47 st. 9 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > ne mogu na ispostavljenim fakturama iskazati PDV ili navesti bilo koji podatak na osnovu kojeg se može PDV obračunati
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 85 st. 4 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Poreska faktura se izdaje u skladu sa članom 106. Pravilnika.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 107 st. 1 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Poreska faktura iz predhodnog člana mora sadržavati najmanje sljedeće podatke:
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 107 st. 1 tač. i (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > PDV stopu i ukupan iznos PDV-a
+
+### BIH-3233 · International passenger flight from a BiH airport: the part flown over BiH is taxed (Zakon o PDV čl. 15 st. 2 tač. 2) vs no BiH part is determined for cross-border air, river and sea transport (Pravilnik o primjeni Zakona o PDV čl. 21 st. 4 tač. d)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: airlines and other carriers. Witness: a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies to the part in BiH, so the share for the BiH part belongs in the base; the rulebook has no such part determined, so nothing is declared. The law's exemptions for international transport (čl. 28) cover supplies to carriers, not tickets, and čl. 27 tač. 2 covers transport linked to exports and imports of goods. For buses the rulebook does split the route (čl. 21 st. 4 tač. a). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) 'no part is determined' could mean that the whole is taxed, which departs from the law the other way; the opening words of st. 4 (BiH is the place of transport carried out wholly in BiH) speak for no tax at all; (2) čl. 16 lets the Authority fix the place of supply in specified cases, but only for the services of čl. 15 st. 2 tač. 4 and the hire of vehicles; (3) čl. 70 st. 2 lets it set criteria for exemptions; (4) a treaty on air services may exempt tickets (not searched). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 15 st. 2 tač. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > odredbe ovog zakona primjenjuju se samo na onaj dio prijevoza izvršen u Bosni i Hercegovini
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 21 st. 4 tač. d (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > kod prekograničnog pomorskog, riječnog i vazdušnog prevoza putnika i robe ne utvrđuje se dionica puta u BiH
+
+### BIH-3234 · Special tool made in BiH for a foreign client and kept at the producer's: a taxed supply of goods located in BiH (Zakon o PDV čl. 14 st. 2 tač. 3, čl. 27 tač. 1) vs treated like the export of the products made with it (Pravilnik o primjeni Zakona o PDV čl. 2a st. 1 and 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: makers of car and machine parts who produce with moulds owned by foreign clients. Witness: a firm in Tešanj makes a mould, invoices it to a German client for 60.000 KM in May and keeps it to make parts for export for five years. When ownership passes the mould is in BiH and is not dispatched, so the law places the supply in BiH, and it is not an export, which is what čl. 27 tač. 1 frees: 17 % is due. The rulebook treats the supply as ancillary to the export of the parts, so at the zero rate, on condition that the tool is exported when no longer needed. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the principle of main and ancillary supplies is accepted in VAT law and the rulebook says it applies 'in accordance with the law', but the law has no such rule; (2) one may hold that the client never gets power to dispose of the tool in BiH, so that there is no supply of goods yet. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 14 st. 2 tač. 3 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > gdje se dobra nalaze u trenutku isporuke, ako se dobra isporučuju bez otpreme, odnosno prijevoza
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 27 st. 1 tač. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > izvoz dobara iz Bosne i Hercegovine od strane ili u ime prodavca
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 2a st. 1 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Sporedni prometi imaju isti PDV tretman kao i osnovni promet koji vrši isti porezni obveznik.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 2a st. 2 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > smatra se i promet specijalnih alata, nastao između obveznika iz BiH koji je izradio ili nabavio alat i stranog lica - vlasnika alata, neovisno o načinu i momentu plaćanja od strane vlasnika alata
+
+### BIH-3235 · Goods handed to a commission agent for sale: the owner's VAT liability arises on dispatch to the agent (Zakon o PDV čl. 4 st. 3 tač. 2, čl. 18 st. 1 tač. 1) vs in the period in which the owner receives the agent's account of the sale (Pravilnik o primjeni Zakona o PDV čl. 6 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises on dispatch, so it belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) čl. 38 st. 2 of the law computes tax on supplies shown in invoices of the period, and the owner may invoice only after the account; but čl. 17 st. 1 takes the earliest event; (2) with no agreed price at handover the base is unknown until the sale, which explains the rulebook's rule. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 4 st. 3 tač. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > isporuka dobara po ugovoru na osnovu kojeg se plaća provizija pri prodaji ili kupovini dobara
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 18 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Poreska obaveza na promet dobara nastaje u momentu:
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 18 st. 1 tač. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > otpreme ili početka prijevoza dobara primaocu ili trećem licu, po nalogu isporučioca, primaoca ili trećeg lica o kojem se radi
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 6 st. 1 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Kod komisione prodaje prometom dobara smatraju se obje transakcije:
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 6 st. 3 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Obaveza obračunavanja i plaćanja PDV-a za komitenta nastaje istekom obračunskog perioda u kojem je primio obračun komisionara o prodaji dobra.
+
 ### BIH-3236 · Values of the pay coefficients of BPK police officers and the amount of their travel allowance: set by a special law (BPK Zakon o policijskim službenicima čl. 107 st. 1) vs set by the Government's decree itself (BPK Uredba o plaćama, naknadama i platnoj listi policijskih službenika čl. 8, 17 st. 2)
 
 Severity: medium · Kind: duty conflict · Scope: law vs bylaw · Proven once: `BihLaw.Findings.Bih3236.conflict`, awaiting its cross-check
@@ -31506,6 +31756,17 @@ Found in MH-1819, deciding BIH-2411. Čl. 107 st. 1 of the BPK police officials 
   > utvrđuje nadležni organ propisom iz člana 107. ovog Zakona
 - **Canton Bosansko-podrinjski**, Zakon o policijskim službenicima Bosansko-podrinjskog kantona Goražde, čl. 141 (Službene novine Bosansko-podrinjskog kantona Goražde 13/19, 7/20 – ispravka, 2/21 – ispravka, 11/21) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-11-21.pdf)
   > Vlada Kantona donijet će uredbe o: … plaćama, naknadama i platnoj listi (član 107).
+
+### BIH-3237 · One act that is several indirect tax misdemeanours: a fine for each of them (Zakon o postupku indirektnog oporezivanja čl. 109 st. 2) vs one sanction only, under the rule with the gravest (čl. 103 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: whoever fines a taxpayer. Witness: with one act a firm issues an invoice that lacks the prescribed content and carries a wrong identification number: a breach of the invoicing duty (čl. 122 st. 2 tač. b, fixed fine 1.000 KM) and of the duty on identification numbers (čl. 122 st. 1 tač. b, fixed fine 500 KM). By čl. 109 st. 2 a fine is imposed for each, 1.000 and 500 KM; by čl. 103 st. 3 only the rule with the greater sanction applies, 1.000 KM. Priority: one law, one text of 89/05, neither article refers to the other; čl. 103 is headed as principles and čl. 109 as the assessment of gravity, which ranks neither. Doubts: (1) čl. 103 st. 3 may mean one breach described in two rules (one misdemeanour), and čl. 109 st. 2 truly different misdemeanours; its words, 'isto činjenje' and 'prekršaj više od jednog propisa', reach the second case too, and čl. 109 names 'one act' expressly; (2) čl. 103 st. 2 has the principle of proportionality, for the single sanction. BIH-3206 sets čl. 103 st. 3 against the state Zakon o prekršajima čl. 21 and left this pair to MH-1813. Seen first in MH-1809. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 109 st. 2 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Ako je počinilac prekršaja jednom radnjom ili propustom ili s više radnji ili propusta počinio više prekršaja koji su razvrstani na lakše, teže i teške, u slučajevim novčanog kažnjavanja, za svaki prekršaj će se izreći kazna u granicama koje su za taj prekršaj određene.
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 103 st. 3 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Odgovorno lice ne može za isto činjenje ili nečinjenje biti sankcionirano za prekršaj više od jednog propisa sankcija. U slučaju da činjenje ili nečinjenje može biti prekršaj više od jednog propisa sankcija, primjenjuje se propis za najveću sankciju.
 
 ### BIH-3238 · Night work and work on state holidays of a Srednjobosanski kanton police officer: basic salary raised by 35% (police collective agreement 7/25 čl. 38 st. 1 tač. a, b) vs by 15% to 20%, more only by a Government decree (police pay law čl. 17 st. 3, 5)
 
@@ -37744,6 +38005,155 @@ Who: whoever fines a taxpayer. Witness: with one act the taxpayer issues an invo
   > Izrečena jedinstvena novčana kazna iz stava (1) ovog člana mora biti veća od svake pojedine utvrđene novčane kazne, ali ne smije preći zbir utvrđenih novčanih kazni.
 - **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 2 st. 2 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
   > U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona.
+
+### BIH-3209 · Security demanded before registration: allowed when the Authority has a justified suspicion that the taxpayer WILL fulfil its obligations (Zakon o postupku indirektnog oporezivanja čl. 46 st. 4 tač. b), against the purpose of the measures, to secure payment that would otherwise not be made (čl. 46 st. 1)
+
+Severity: low · Kind: inverted rule · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a person applying for registration, a licence or a benefit, and the Indirect Taxation Authority. As printed, a guarantee may be demanded of a person the Authority suspects will meet its obligations, and point b gives no basis for demanding it of a person it suspects will not. The purpose in st. 1 is the opposite. The word 'ne' is missing. Doubts: (1) everyone will read the meant sense, and 'opravdana sumnja' itself points to it; (2) the text is the Authority's typeset copy of 89/05, not compared with the gazette page, so the slip may be the copy's; compare it before relying on this. The kind has no proof predicate and stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- Stated purpose: Da bi se osiguralo plaćanje iznosa duga po osnovu indirektnih poreza
+- in: Zakon o postupku indirektnog oporezivanja, čl. 46 st. 1
+- Rule: Zakon o postupku indirektnog oporezivanja, čl. 46 st. 4 tač. b
+- Situation: an applicant for registration whom the Authority has good reason to expect to pay everything on time, and another whom it has good reason to expect not to pay
+- Why it works against the purpose: the condition is met by the applicant expected to pay, from whom no security is needed, and not by the one expected not to pay, whose payment the measure exists to secure
+
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 46 st. 4 tač. b (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > zahtjev odgovarajuće garancije kao uslova za dozvolu registracije ili davanje dozvola ili prednosti po zakonima o indirektnim porezima u slučajevima kada UIO ima opravdanu sumnju da će obveznik indirektnih poreza ispuniti svoje obaveze
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 46 st. 1 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Da bi se osiguralo plaćanje iznosa duga po osnovu indirektnih poreza, UIO može preduzeti privremene mjere osiguranja ako postoji razumna vjerovatnoća da se na drugi način plaćanje neće izvršiti
+
+### BIH-3210 · Six-month limit on security measures: does not apply once the circumstances that justified the measure have ceased (Zakon o postupku indirektnog oporezivanja čl. 46 st. 5 tač. b), against the rule that measures are strictly proportionate to their purpose and limited in time (čl. 46 st. 3)
+
+Severity: low · Kind: inverted rule · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a taxpayer whose property is under a security measure. St. 5 ends every measure after six months 'at the latest', except in the listed cases; tač. b lists the case in which the reasons for the measure have ceased. Read as written, a measure without any remaining reason is freed from the time limit, while one whose reasons persist ends. What was meant is that such a measure ends earlier. Tač. c (replacement by another security) has the same form. St. 3 states the purpose limit in the article itself. Doubts: (1) an exception from 'at the latest six months' can be read as 'ends at another moment, namely then', which fits the purpose; (2) st. 3 would oblige the Authority to end the measure anyway. No proof predicate: stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- Stated purpose: Mjere osiguranja strogo su srazmjerne svrsi definiranoj u ovom članu i ograničene su na vrijeme
+- in: Zakon o postupku indirektnog oporezivanja, čl. 46 st. 3
+- Rule: Zakon o postupku indirektnog oporezivanja, čl. 46 st. 5 tač. b
+- Situation: a prohibition on disposing of property ordered on 1 March because the owner was selling everything; in April the owner lodges proof of solvency and the danger is over; it is now October
+- Why it works against the purpose: the exception takes the measure out of the six-month limit exactly because its grounds are gone, so a measure with no purpose left is the one with no end date
+
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 46 st. 5 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Mjere osiguranja prestat će najkasnije šest mjeseci od dana njihovog preduzimanja, izuzev u slučajevima kada:
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 46 st. 5 tač. b (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > prestanu okolnosti koje su bile osnov za preduzimanje mjera osiguranja
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 46 st. 3 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Mjere osiguranja strogo su srazmjerne svrsi definiranoj u ovom članu i ograničene su na vrijeme
+
+### BIH-3211 · Misdemeanour with a base for the sanction of exactly 1.000 KM: neither minor ('manja od 1.000 KM') nor serious ('veća od 1.000 KM') for returns not filed and refunds improperly obtained (Zakon o postupku indirektnog oporezivanja čl. 116 st. 3, čl. 117 st. 3), so no fine is laid down
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: taxpayers and the Authority. Found by the schedules zpio-116-3 and zpio-117-3 (checkGaps: one value, 1.000 KM; the same counted in fening); zpio-115-3 has no hole, because čl. 115 says 'do 1.000 KM'. The class decides the fine (50 % against 100 to 150 % of the base, st. 4 of each article), so for a base of 1.000,00 KM no fine is laid down. Left to this issue by MH-1809. Doubts: (1) one exact amount, rare in practice; (2) čl. 115 suggests the minor class was meant and doubt favours the offender, but a sanction may not be found by analogy. A gap has no proof predicate and stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- Intended domain: every misdemeanour of čl. 116 st. 1 (and čl. 117 st. 1) without the circumstances of tač. c: st. 3 sorts it into a class
+- declared in: Zakon o postupku indirektnog oporezivanja, čl. 116 st. 3
+- Situation with no applicable outcome: A trader filed no return for a month; the tax that should have been declared is 1.000,00 KM; no concealment and no false documents.
+- Provisions read: Zakon o postupku indirektnog oporezivanja čl. 103 to 128, whole: no residual class; schedules zpio-115-3, zpio-116-3 and zpio-117-3 (scripts/discovery/schedules/)
+- Why not silence or a discretion: The class follows from the amount alone; čl. 111 lets the Authority grade the fine within a class, not choose the class.
+
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 116 st. 3 (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > Prekršaj iz stava (1) ovog člana može biti lakši, teži ili teški
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 116 st. 3 tač. a (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > lakši prekršaji - kada je osnovica za sankcije manja od 1.000 KM
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 116 st. 3 tač. b (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > teži prekršaji - kada je osnovica za sankcije veća od 1.000 KM
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 117 st. 3 tač. a (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > lakši prekršaj - kada je osnovica za sankcije manja od 1.000 KM
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 117 st. 3 tač. b (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > teži prekršaj - kada je osnovica za sankcije veća od 1.000 KM
+- **BiH (state)**, Zakon o postupku indirektnog oporezivanja, čl. 115 st. 3 tač. a (Službeni glasnik BiH 89/05, 100/13) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf)
+  > lakši prekršaj - za neplaćene iznose do 1.000 KM
+
+### BIH-3216 · VAT refund to a foreign business for a year in which it paid less than 100 KM of VAT in BiH: due under the law (Zakon o PDV čl. 53 st. 1 and 2) vs no claim may be made under the rulebook (Pravilnik o primjeni Zakona o PDV čl. 94 st. 5 and 6)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on legal services bought in Sarajevo in 2026 and nothing else, and meets every condition of čl. 53 st. 2. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a quarter (more than 800 KM) or the year (at least 100 KM). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law's right is 'under the conditions and in the manner laid down by this law', and the Authority regulates conditions and manner; a minimum amount is common in such schemes. Small sums, so low severity. Compare BIH-0502 (other conditions of the same rulebook). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 53 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Svaki obveznik koji nema uspostavljeno poslovanje u Bosni i Hercegovini ima pravo na povrat ulaznog poreza koji mu je obračunat na promet dobara i usluga
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 94 st. 5 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > Zahtjev za povrat PDV podnosi se samo za iznose PDV-a veće od 800 konvertibilnih maraka.
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 94 st. 6 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka
+
+### BIH-3218 · Losses above the allowed norm: listed among the quantities free of excise (Pravilnik o primjeni Zakona o akcizama čl. 30 st. 1 tač. f), although the same rulebook charges excise exactly on losses above the norm (čl. 24 st. 1 tač. b)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: producers of excise goods. Witness: a brewery loses 2 % of its bottled beer in the store against a norm of 0,50 %. For the 1,50 % above the norm čl. 24 has excise charged, while čl. 30 has the same quantity recorded among the quantities 'not taxable'. What was meant is the loss up to the norm. The rule is reversed, but the rulebook has no express purpose clause, so it is recorded as two duties on the record of one quantity (taxed / untaxed) and not as inverted_rule. Priority: one act, same condition, no order between them. Doubts: (1) čl. 30 is only about records; a producer could enter the quantity there and still pay, which would honour both, and then this is a drafting error without a conflict; (2) the law (čl. 22 st. 1 tač. f) makes clear that the excess is taxed. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 30 st. 1 (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > obveznici akcize moraju obezbijediti podatke o isporučenim, odnosno upotrijebljenim neoporezivim količinama, kako slijedi
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 30 st. 1 tač. f (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > skladišni i transportni kalo, rastur, kvar i lom kod proizvođača veći od normativa utvrđenog u članu 24. ovog Pravilnika
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 24 st. 1 (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > Akciza se obračunava u skladu sa članom 22. stav (1) tačke e), f) i g) Zakona, u trenutku
+- **BiH (state)**, Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini, čl. 24 st. 1 tač. b (Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf)
+  > rashodovanja (kala, rastura, kvara i loma) iznad količine određene u stavu (2) ovog člana
+- **BiH (state)**, Zakon o akcizama u Bosni i Hercegovini, čl. 22 st. 1 tač. f (Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs)
+  > rashodovanja (kalo, rastur, kvar i lom), iznad količine određene aktom Upravnog odbora
+
+### BIH-3222 · Buyer at an auction of seized goods who pays the rest of the price after five days but within five working days: too late (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) vs loses the deposit only after five working days (čl. 73 st. 8 tač. b)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: buyers at auctions of the Authority. Witness: auction on Thursday 5 November 2026; the buyer pays on Wednesday 11 November, the sixth calendar day and the fourth working day. By čl. 71 st. 5 and čl. 70 st. 2 tač. h (which names the day of the auction as the start) the time ended on Tuesday, and the deposit is kept; by čl. 73 st. 8 tač. b the deposit is lost only if payment is not made within five working days. For real estate the same with 15 days. Priority: one rulebook, no order. Doubts: (1) 'radnih' can be read with 15 only; (2) čl. 73 st. 8 tač. b is a warning given by the chair, not the time limit itself. The same pair of day counts in čl. 26 and 28 of this rulebook is the certified BIH-0509. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 71 st. 5 (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > U periodu od najkasnije 5 dana, odnosno 15 dana ukoliko se radi o nepokretnoj imovini, kupac imovine plaća razliku između deponovanog iznosa i prodajne cijene.
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 70 st. 2 tač. e (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > depozit zadržava UIO, ako učesnik na aukciji ne ispuni obavezu plaćanja cijene koju ponudi u toku aukcije
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 73 st. 8 tač. b (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > ako to ne učini najmanje u toku sljedećih 5, odnosno 15 radnih dana, gubi pravo na povrat depozita
+
+### BIH-3223 · Seized property on which the debtor's appraisal differs from the Authority's by exactly 10 %: no rule on whose appraisal sets the sale value (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 67 st. 5 'niža za 10%', st. 6 'veća od 10%')
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: debtors in enforced collection. St. 5 gives the debtor's figure when the difference is 'niža za 10%', st. 6 an independent expert when it is 'veća od 10%'. If 'niža za' means 'lower than', a difference of exactly 10 % has no rule; if it is taken letter by letter ('lower by 10 %'), every smaller difference has none. On either reading a counter-appraisal lodged in time under st. 4 is left without an outcome. The grid tool has no percentages, so this was found by reading. Doubts: (1) which valuation the 10 % is counted from is not said either; (2) practice will read the paragraphs as complementary. A gap has no proof predicate and stays a candidate. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- Intended domain: every counter-appraisal the debtor may lodge in time (čl. 67 st. 4), whatever the difference
+- declared in: Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 67 st. 4
+- Situation with no applicable outcome: The Authority values a machine at 10.000 KM; the debtor's expert, in time, at 11.000 KM: a difference of exactly 10 %.
+- Provisions read: Pravilnik (Službeni glasnik BiH 35/20) čl. 67 whole and čl. 1 to 95; Zakon o postupku prinudne naplate indirektnih poreza čl. 16: no rule on appraisals
+- Why not silence or a discretion: St. 3 makes the Authority's appraisal the sale value until a counter-appraisal is lodged; st. 5 and 6 then decide by the size of the difference and leave the Authority no choice.
+
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 67 st. 4 (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > dužnik može dostaviti suprotnu procjenu vještaka u vezi procijenjene vrijednosti imovine u roku od 10 dana od dana prijema obavijesti o procjeni
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 67 st. 5 (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > Ako je razlika između procjene koju je izvršila UIO ili stalni sudski vještak i procjene koju je vršio dužnikov vještak niža za 10%, onda se za prodajnu vrijednost uzima vrijednost koju je odredio dužnikov vještak.
+- **BiH (state)**, Pravilnik o provođenju postupka prinudne naplate indirektnih poreza, čl. 67 st. 6 (Službeni glasnik BiH 35/20) [source](https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=)
+  > Ako je razlika u procjeni veća od 10%, onda procjenu vrši vještak sa javne liste stalnih sudskih vještaka za određenu oblast
+
+### BIH-3226 · Business gift worth exactly 20 KM, or taken from the giver's own range: a gift of small value, not taxed (Zakon o PDV čl. 5 st. 2 tač. 2, st. 3) vs only a thing outside the giver's range and worth less than 20 KM (Pravilnik o primjeni Zakona o PDV čl. 13 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift, so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the rulebook's value is without VAT and the law's price does not say, so for things worth between 17,10 and 20 KM net the rulebook is wider; (2) the law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, but not for a condition on origin. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 5 st. 3 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Poklonima male vrijednosti, u smislu stava 2. tačke 2. ovog člana, smatraju se pokloni čija pojedinačna cijena ne prelazi 20,00 KM.
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 5 st. 2 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Izuzetno od odredbe stava 1. ovog člana, ne smatra se prometom dobara uz naknadu:
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 13 st. 1 (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > smatra se dobro koje nije iz proizvodno - prodajnog asortimana obveznika i pojedinačne tržišne vrijednosti manje od 20,00 KM bez PDV-a
+
+### BIH-3227 · Own construction work worth up to 10.000 KM a year by a firm without full deduction: a taxed supply of services (Zakon o PDV čl. 9 st. 1 tač. 3) vs taxed only above 10.000 KM per property and year (Pravilnik o primjeni Zakona o PDV čl. 19a)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Who: banks, clinics, schools and others that cannot deduct all input tax and have their own staff do building work. Witness: a private clinic's own staff renovate two rooms, worth 8.000 KM. The law counts this as a supply for consideration, whatever its value; the rulebook applies the rule to works above 10.000 KM, so no VAT is accounted for. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the rulebook does not say 'samo'; the limit follows a contrario from the scope it gives; (2) on the same reasoning it would leave out every service other than building, which may not be meant; (3) čl. 70 st. 2 lets the Authority make rules for carrying out the law. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).
+
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 9 st. 1 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > Prometom usluga uz naknadu smatra se i:
+- **BiH (state)**, Zakon o porezu na dodatu vrijednost, čl. 9 st. 1 tač. 3 (Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs)
+  > pružanje usluga koje poreski obveznik vrši u svrhe njegovog poslovanja, kada PDV na takvu uslugu, da je pruža drugi poreski obveznik, ne bi bilo moguće u potpunosti odbiti
+- **BiH (state)**, Pravilnik o primjeni Zakona o porezu na dodatu vrijednost, čl. 19a (Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26) [source](https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf)
+  > primjenjuje se na građevinske radove i bilo koje vrste renoviranja ili adaptacije nepokretne imovine čija vrijednost po nepokretnoj imovini prelazi 10.000 KM u jednoj kalendarskoj godini
 
 ### BIH-3239 · Meal allowance of a Srednjobosanski kanton police officer: 1% of the latest published average net pay (decree on allowances 13/26 čl. 14 st. 1; police collective agreement 7/25 čl. 41 st. 1) vs 1% of the average last published before the canton's Budget was adopted (police pay law čl. 24 st. 2)
 
