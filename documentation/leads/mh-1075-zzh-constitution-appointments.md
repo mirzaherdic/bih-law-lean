@@ -27,7 +27,7 @@ Since then the laws on the courts (MH-1368) and on the Council (MH-1431) are in 
 | BIH-1565 | Ustav ŽZH čl. 21 st. 4 vs Izborni zakon čl. 13.5 st. 4 | duty_conflict | who gets a list's seats |
 | BIH-1566 | Ustav ŽZH čl. 19 vs Izborni zakon čl. 13.3 tač. 2 | duty_conflict | 23 deputies against 25–30 |
 | BIH-1567 | Ustav ŽZH čl. 62 st. 2 vs Izborni zakon čl. 13.10 st. 2 | duty_conflict | majority against proportion |
-| BIH-1568 | BiH Constitution čl. III st. 3 tač. b vs Ustav ŽZH čl. 79a | permission_conflict | measures against acts of the State; proved once in MH-1433, with the reach of the measures an open term |
+| BIH-1568 | BiH Constitution čl. III st. 3 tač. b vs Ustav ŽZH čl. 79a | permission_conflict | measures against acts of the State; proved once in MH-1433, with the reach of the measures an open term; cross-checked in MH-1773, stays a candidate on that reading |
 | BIH-1569 | ZDS čl. 2 st. 1 vs Ustav ŽZH čl. 85b | duty_conflict | last census against that of 1991 |
 | BIH-1570 | ZIM čl. 18 vs FBiH appointments law čl. 1 st. 2 | duty_conflict | the federal law shut out; root of the next two |
 | BIH-1571 | FBiH appointments law čl. 6 st. 1 vs ZIM čl. 4 | permission_conflict | six months against three |
