@@ -2524,6 +2524,7 @@ import BihLaw.Findings.Bih2020
 import BihLaw.Findings.Bih2020CrossCheck
 import BihLaw.Findings.Bih2021
 import BihLaw.Findings.Bih2022
+import BihLaw.Findings.Bih2022CrossCheck
 import BihLaw.Findings.Bih2023
 import BihLaw.Findings.Bih2025
 import BihLaw.Findings.Bih2026
