@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2364 · BIH-3316 to BIH-3320 (state civil service, police and indirect taxation laws against the Social Charter čl. 8 st. 2) rejected: the Charter binds the state, not the employer (not_genuine), as in MH-1996; the direct reading is proved settled for each ground.
 - 2026-12-26 · MH-2365 · FBiH law on civil procedure: BIH-3332 (two exclusive venues for a rent suit born of an enforcement) and BIH-3333 (incomplete claim not sent back: withdrawn or rejected) proved once; gap BIH-3334 narrowed and kept as a candidate
 - 2026-12-26 · MH-2362 · Cross-check of BIH-2674, 2676, 2678, 2679 (suspension or dismissal of school staff on an indictment against FBiH ZKP čl. 19): all four certified.
 - 2026-12-26 · MH-2363 · Cross-check: BIH-2689 certified; BIH-2682 and BIH-2684 stay candidates (čl. 19 ZKP may itself give the day of the suspension; 'donosi odluku' may be a power)

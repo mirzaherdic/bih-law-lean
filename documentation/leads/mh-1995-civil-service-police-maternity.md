@@ -9,6 +9,9 @@ until the end of the leave is unlawful, on any ground; the Dodatak names as exce
 - **FBiH and cantonal laws: none.** No act has a rule of its own on the dismissal of a pregnant woman, but each sends to a labour law with a full ban (čl. 60), or, in Posavina's civil service law, leaves that law to apply by its own čl. 1. See "Why the FBiH laws give no candidate".
 - **RS and Brčko: not searched.** Their civil service and police laws are not in `corpus/`. Their labour laws were compared in MH-1970.
 
+**Decided in MH-2364**: BIH-3316 to 3320 are rejected, as BIH-2791 and 2792 were. The Charter binds the state only, so it forbids an employer nothing; `docs/method/conflicts.md`, "A treaty that binds only the state".
+Point 2 of the doubts (an ending by law) and the dates of each provision are in the modules.
+
 ## Grounds sorted (decision table, by hand)
 
 | Ground | Charter | In |
