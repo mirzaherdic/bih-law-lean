@@ -2470,8 +2470,11 @@ import BihLaw.Findings.Bih1982
 import BihLaw.Findings.Bih1984
 import BihLaw.Findings.Bih1985
 import BihLaw.Findings.Bih1986
+import BihLaw.Findings.Bih1986CrossCheck
 import BihLaw.Findings.Bih1987
+import BihLaw.Findings.Bih1987CrossCheck
 import BihLaw.Findings.Bih1988
+import BihLaw.Findings.Bih1988CrossCheck
 import BihLaw.Findings.Bih1989
 import BihLaw.Findings.Bih1990
 import BihLaw.Findings.Bih1991

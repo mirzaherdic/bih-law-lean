@@ -90,7 +90,7 @@ Two laws of one legal order and rank, each with a clause that it applies where o
   back and the finding stays.
 - **Only a clause on contrary laws counts.** An order to align other laws, or an article that says which bodies act, is none. Where only the earlier law has a clause, nothing changes: a later law
   without one stays a finding (BIH-1600).
-- BIH-1987 and BIH-1988 were proved before this rule, with both clauses at full strength; their cross-check applies it.
+- Applied in MH-1770 to the budget law (102/13 čl. 105) against the courts law (38/05): BIH-1987 settled for the budget law, BIH-1988 certified (the courts law's norm is the narrower).
 
 ## The limits of the state misdemeanour law
 

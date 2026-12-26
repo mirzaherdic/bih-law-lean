@@ -1,9 +1,9 @@
 import BihLaw.Defeasible
 
 /-!
-# BIH-1987: taking appropriated money from a court during the year: the Government may (FBiH budget law čl. 59 st. 3) vs only the legislature (FBiH courts law čl. 71 st. 2)
+# BIH-1987 (rejected): taking appropriated money from a court during the year: the Government may (FBiH budget law čl. 59 st. 3) vs only the legislature (FBiH courts law čl. 71 st. 2)
 
-Formalized in MH-1429. "B": Zakon o budžetima u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 102/13 … 6/26; čl. 59 and 105 are
+Formalized in MH-1429; priority corrected and rejected in MH-1770 (cross-check: `Bih1987CrossCheck.lean`). "B": Zakon o budžetima u Federaciji Bosne i Hercegovine (Službene novine Federacije BiH 102/13 … 6/26; čl. 59 and 105 are
 those of 102/13). "S": Zakon o sudovima u Federaciji Bosne i Hercegovine (38/05 … 85/21; čl. 71 is that of 38/05).
 
 * B čl. 59 st. 3: 'Izuzetno, u okviru odobrenog budžeta preraspodjela sredstava dozvoljena je između budžetskih korisnika o čemu odlučuje
@@ -22,9 +22,11 @@ korisnici'; S čl. 68 st. 4: 'Sredstva za rad svakog suda iskazuju se posebno u 
 For cantonal and municipal courts the same follows by B čl. 66 ('shodno'). The witness is the Supreme Court of the Federation.
 
 **Priority.** B is the later act and B čl. 105 applies it over contrary laws. S čl. 80 st. 2: 'U slučaju da je ovaj Zakon u suprotnosti sa
-drugim zakonima u Federaciji primjenjivat će se ovaj Zakon.' S also speaks only of courts. Two clauses of one rank point to their own acts and
-nothing orders the clauses. S čl. 80 st. 3 (52/14, after B) excepts from st. 2 only the Supreme Court's special jurisdiction, so
-Parliament left st. 2 standing beside B čl. 105. Without S čl. 80 st. 2 the budget law would prevail (`settled_without_clause_of_courts_law`).
+drugim zakonima u Federaciji primjenjivat će se ovaj Zakon.' Between two such clauses
+only the later counts (`docs/method/conflicts.md`, "Two laws that each claim priority"): B čl. 105 speaks of the other laws it found in force, S with
+its clause among them. S čl. 80 st. 3 (52/14, after B) only added an exception to st. 2 and did not enact it again, so the clause keeps its date of
+2005. S čl. 71 st. 2 is not strictly narrower (`not_special`). So the pair is settled for the budget law (`settled_for_budget_law`, `not_genuine`).
+The conflict was first proved with both clauses at full strength, the reading not taken (`genuine_if_clauses_cancel`).
 -/
 
 namespace BihLaw.Findings.Bih1987
@@ -68,14 +70,15 @@ def governmentMay : Norm Move Decision :=
     deontic := .permission fun _ d => d = .movedByGovernment ∨ d = .notMoved }
 
 /-- S čl. 71 st. 2 (quoted above). Condition: the amount of a court's budget is to be lowered. Compliant: only the legislature lowers it. S
-čl. 80 st. 2 gives it priority over other laws. -/
+čl. 80 st. 2 gives it priority over other laws, but not over B, whose own clause is later. -/
 def onlyLegislature : Norm Move Decision :=
   { source :=
       { jurisdiction := .fbih, rank := .law, act := "Zakon o sudovima u Federaciji Bosne i Hercegovine",
         gazette := "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21", article := "čl. 71 st. 2" }
     enacted := 20050712
     scope := fun s => s.donor = .court
-    overrides := fun src => src.act ≠ "Zakon o sudovima u Federaciji Bosne i Hercegovine"
+    overrides := fun src => src.act ≠ "Zakon o sudovima u Federaciji Bosne i Hercegovine" ∧
+      src.act ≠ "Zakon o budžetima u Federaciji Bosne i Hercegovine"
     deontic := .duty fun _ d => d ≠ .movedByGovernment }
 
 /-- On the Ministry of Finance's proposal, 100.000 KM is to go from the Supreme Court's appropriations to a ministry. -/
@@ -86,18 +89,11 @@ def witness : Move :=
 theorem clause_for_budget_law : PrevailsBy .express governmentMay onlyLegislature :=
   Or.inr ⟨by show _ ≠ _; decide, rfl, rfl⟩
 
-/-- S čl. 80 st. 2 points to the courts law. -/
-theorem clause_for_courts_law : PrevailsBy .express onlyLegislature governmentMay :=
-  Or.inr ⟨by show _ ≠ _; decide, rfl, rfl⟩
-
-theorem unsettled : ¬ Settled governmentMay onlyLegislature ∧ ¬ Settled onlyLegislature governmentMay :=
-  ⟨fun h => h.2 .express clause_for_courts_law, fun h => h.2 .express clause_for_budget_law⟩
-
-/-- The Government may decide to move the Supreme Court's money to a ministry (B čl. 59 st. 3), a decision that only the legislature may
-take (S čl. 71 st. 2). Each law claims priority over the other. -/
-theorem conflict : GenuineConflict governmentMay onlyLegislature :=
-  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl rfl,
-    .movedByGovernment, Or.inl rfl, fun h => h rfl⟩, unsettled⟩
+/-- The two articles do collide: the Government may decide to move the Supreme Court's money to a ministry (B čl. 59 st. 3), a decision that only the
+legislature may take (S čl. 71 st. 2). -/
+theorem collision : Collide governmentMay onlyLegislature witness :=
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl rfl,
+    .movedByGovernment, Or.inl rfl, fun h => h rfl⟩
 
 /-- Control: money taken from another user than a court is outside the courts law. -/
 theorem apart_for_other_users (s : Move) (h : s.donor = .other) : ¬ Collide governmentMay onlyLegislature s :=
@@ -114,22 +110,36 @@ theorem not_special : ¬ MoreSpecific onlyLegislature governmentMay ∧ ¬ MoreS
   ⟨not_moreSpecific_of (t := { witness with withinApprovedBudget := false }) rfl (fun h => Bool.noConfusion h.2.1),
     not_moreSpecific_of (t := { witness with donor := .other }) ⟨rfl, rfl, rfl⟩ (fun h => User.noConfusion h)⟩
 
-/-- Without S čl. 80 st. 2 the later budget law, with its clause, would prevail. -/
-theorem settled_without_clause_of_courts_law :
-    Settled governmentMay { onlyLegislature with overrides := fun _ => False } := by
-  refine ⟨⟨.posterior, rfl, rfl, rfl, by decide, by decide, by decide⟩, ?_⟩
-  intro β hp
+/-- No rule but a clause of the courts law that reaches the budget law points to the courts law. -/
+theorem only_the_clause (ov ov' : Source → Prop) (hov : ¬ ov governmentMay.source) (β : Basis) :
+    ¬ PrevailsBy β { onlyLegislature with overrides := ov } { governmentMay with overrides := ov' } := by
+  intro hp
   cases β with
   | specialis => exact not_special.1 hp.2.2
-  | posterior => exact absurd hp.2.2.2.2 (by decide)
+  | posterior => exact absurd hp.2.2.2.2 (show ¬ (20140102 : Nat) < 20050712 by decide)
   | express =>
     cases hp with
     | inl h => exact h
-    | inr h => exact h.1
+    | inr h => exact hov h.1
   | superior =>
     rcases hp.1 with h | h | h
-    · exact absurd h.2 (by decide)
+    · exact absurd h.2 (show ¬ Rank.law.Above .law by decide)
     · exact Jurisdiction.noConfusion h.1
     · exact h
+
+/-- The later budget law, with the later clause, prevails: the Government may decide. -/
+theorem settled_for_budget_law : Settled governmentMay onlyLegislature :=
+  ⟨⟨.express, rfl, clause_for_budget_law⟩, only_the_clause _ _ (fun h => h.2 rfl)⟩
+
+/-- So the collision is no genuine conflict, in this or any other situation. -/
+theorem not_genuine : ¬ GenuineConflict governmentMay onlyLegislature :=
+  fun ⟨_, h⟩ => not_genuine_of_settled (Or.inl settled_for_budget_law) h
+
+/-- The reading not taken: S čl. 80 st. 2 at full strength, also against the later clause. The clauses then point opposite ways. -/
+theorem genuine_if_clauses_cancel :
+    GenuineConflict governmentMay
+      { onlyLegislature with overrides := fun src => src.act ≠ "Zakon o sudovima u Federaciji Bosne i Hercegovine" } :=
+  ⟨witness, collision, fun h => h.2 .express (Or.inr ⟨by show _ ≠ _; decide, rfl, rfl⟩),
+    fun h => h.2 .express clause_for_budget_law⟩
 
 end BihLaw.Findings.Bih1987

@@ -3,7 +3,7 @@
   "title": "Reallocation inside a court's budget on the court's request: the Ministry of Justice must carry it out and then only notifies the Ministry of Finance (FBiH courts law čl. 71 st. 6) vs only on a decision of the minister of finance (FBiH budget law čl. 59 st. 1, 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -61,11 +61,16 @@
       "quote": "U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon."
     }
   ],
-  "explanation": "Formalized and proved in MH-1429 (BihLaw.Findings.Bih1988.conflict : GenuineConflict); awaits the cross-check. Found in MH-1082. The Supreme Court of the Federation asks to move 5 % of one position of its budget to another, and the minister of finance refuses the decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13, later) claims it over laws that contradict it (čl. 105) and the courts law, the special one for courts, claims it over other laws in the Federation (čl. 80 st. 2; st. 3, which only excepts the Supreme Court's special jurisdiction, was inserted by 52/14, after the budget law). Doubts: (1) if the finance minister gives the decision both are honoured (meet_if_minister_decides); the conflict is the case in which the minister does not, which the budget law leaves open to the minister ('može se izvršiti … na osnovu rješenja') and the courts law does not reckon with; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; none of the Federation is in the corpus, so the conflict holds for a year whose law has no such terms for courts (apart_if_execution_law_allows). Text: both laws with their amendments applied in the corpus (no official consolidated text).",
+  "explanation": "Formalized and proved in MH-1429 (BihLaw.Findings.Bih1988.conflict : GenuineConflict); proved a second time, independently, in MH-1770 (BihLaw.Findings.Bih1988CrossCheck.conflict). Found in MH-1082. The Supreme Court of the Federation asks to move 5 % of one position of its budget to another, and the minister of finance refuses the decision. The Ministry of Justice must grant the request and report the reallocation as carried out (courts law čl. 71 st. 6); the budget law forbids any reallocation other than on its own terms, and those require the finance minister's decision (čl. 59 st. 1, 5). The two ceilings of 10 % (per position; of the user's total) can be met together and are not the conflict. Priority is open: the budget law (102/13) is later and claims priority over laws that contradict it (čl. 105); the courts law claims it too (čl. 80 st. 2), but between the two only the later clause counts (docs/method/conflicts.md, 'Two laws that each claim priority'). The courts law is however strictly narrower: a court is a budget user (budget law čl. 2 tač. 9), and čl. 71 governs only the requests of courts. Lex specialis points to the courts law, lex posterior and the clause to the budget law. Doubts: (1) if the finance minister gives the decision both are honoured (meet_if_minister_decides); the conflict is the case in which the minister does not, which the budget law leaves open to the minister ('može se izvršiti … na osnovu rješenja') and the courts law does not reckon with; (2) čl. 59 st. 5 lets the yearly budget execution law set other terms; the conflict holds for a year whose law has no such terms for courts (apart_if_execution_law_allows). The laws for 2025 (čl. 17) and 2026 (čl. 18) have none: they too ask for the decision of the minister of finance, once a quarter. Text: both laws with their amendments applied in the corpus (no official consolidated text). Cross-check (MH-1770): the same conditions (a court's request, no position lowered by more than 10 %), the same duty and prohibition, the same witness class (no decision of the minister of finance). Differences: (a) the first module rested on both priority clauses at full strength; it was corrected to the later clause alone and lex specialis, and the second proves the conflict whatever the clauses say (genuine_whatever_the_clauses). (b) The written filing (čl. 71 st. 5) is a condition in the first and part of the situation type in the second. (c) The first has the terms of the budget execution law as an exception, the second none, since the laws in the corpus have no terms for courts. None removes the conflict.",
   "found_in": "MH-1082",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih1988",
-    "theorem": "BihLaw.Findings.Bih1988.conflict"
+    "theorem": "BihLaw.Findings.Bih1988.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1988CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1988CrossCheck.conflict",
+      "issue": "MH-1770"
+    }
   }
 }

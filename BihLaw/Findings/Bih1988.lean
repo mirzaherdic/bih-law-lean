@@ -23,13 +23,15 @@ st. 4), while S leaves nobody a choice: the ministry of justice 'dužno je udovo
 request and then of the reallocation as carried out. If the minister of finance gives the decision, both are honoured
 (`meet_if_minister_decides`).
 
-**The budget execution law.** B čl. 59 st. 5 also lets reallocation follow the yearly budget execution law. That law is not in the corpus, so
-its terms are an exception in the model, and the witness is a case for which it has none. If it lets courts reallocate without the minister,
+**The budget execution law.** B čl. 59 st. 5 also lets reallocation follow the yearly budget execution law. Its
+terms are an exception in the model, and the witness is a case for which it has none. (The laws for 2025, čl. 17, and 2026, čl. 18, in the corpus since
+MH-1843, ask for the minister's decision too and have no terms for courts.) If it lets courts reallocate without the minister,
 nothing collides in that year (`apart_if_execution_law_allows`).
 
-**Priority.** As in BIH-1987: B is later and has čl. 105 ('… primjenjivat će se ovaj zakon'); S has čl. 80 st. 2 ('U slučaju da je ovaj Zakon u
-suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon') and is the special law for courts. The clauses point
-opposite ways.
+**Priority** (corrected in MH-1770 to `docs/method/conflicts.md`, "Two laws that each claim priority"). B čl. 105 ('… primjenjivat će se ovaj
+zakon') and S čl. 80 st. 2 ('U slučaju da je ovaj Zakon u suprotnosti sa drugim zakonima u Federaciji primjenjivat će se ovaj Zakon') each claim
+priority; between these two laws only the later clause, B's, counts. B is also the later law. But S čl. 71 is strictly narrower: a court is a budget
+user, and S speaks of courts' requests only. *Lex specialis* points to S, *lex posterior* and the clause to B, so nothing decides.
 -/
 
 namespace BihLaw.Findings.Bih1988
@@ -59,14 +61,15 @@ inductive Outcome where
   deriving DecidableEq, Repr
 
 /-- S čl. 71 st. 6 with st. 4 and 5 (quoted above). Conditions: a court's request, properly filed, that lowers no position by more than 10 %.
-Compliant: it is granted and carried out. S čl. 80 st. 2 gives it priority over other laws. -/
+Compliant: it is granted and carried out. S čl. 80 st. 2 gives it priority over other laws, but not over B, whose own clause is later. -/
 def grantRequest : Norm Request Outcome :=
   { source :=
       { jurisdiction := .fbih, rank := .law, act := "Zakon o sudovima u Federaciji Bosne i Hercegovine",
         gazette := "Službene novine Federacije BiH 38/05, 22/06, 63/10, 72/10 (ispravka), 7/13, 52/14, 85/21", article := "čl. 71 st. 6" }
     enacted := 20050712
     scope := fun s => s.court = true ∧ s.properlyFiled = true ∧ 10 * s.amount ≤ s.position
-    overrides := fun src => src.act ≠ "Zakon o sudovima u Federaciji Bosne i Hercegovine"
+    overrides := fun src => src.act ≠ "Zakon o sudovima u Federaciji Bosne i Hercegovine" ∧
+      src.act ≠ "Zakon o budžetima u Federaciji Bosne i Hercegovine"
     deontic := .duty fun _ o => o = .carriedOut }
 
 /-- B čl. 59 st. 5 with st. 1 (quoted above). It binds every reallocation on a budget user's request, courts included. Compliant: carried out
@@ -93,16 +96,16 @@ def witness : Request :=
   { court := true, properlyFiled := true, position := 100000, total := 5000000, amount := 5000, ministerDecided := false,
     executionLawAllows := false }
 
-/-- S čl. 80 st. 2 points to the courts law. -/
-theorem clause_for_courts_law : PrevailsBy .express grantRequest onlyOnMinistersDecision :=
-  Or.inr ⟨by show _ ≠ _; decide, rfl, rfl⟩
+/-- *Lex specialis* points to the courts law: the budget law also governs the requests of other users. -/
+theorem special_courts_law : PrevailsBy .specialis grantRequest onlyOnMinistersDecision :=
+  ⟨rfl, rfl, fun _ _ => trivial, { witness with court := false }, trivial, fun h => Bool.noConfusion h.1⟩
 
 /-- B čl. 105 points to the budget law. -/
 theorem clause_for_budget_law : PrevailsBy .express onlyOnMinistersDecision grantRequest :=
   Or.inr ⟨by show _ ≠ _; decide, rfl, rfl⟩
 
 theorem unsettled : ¬ Settled grantRequest onlyOnMinistersDecision ∧ ¬ Settled onlyOnMinistersDecision grantRequest :=
-  ⟨fun h => h.2 .express clause_for_budget_law, fun h => h.2 .express clause_for_courts_law⟩
+  ⟨fun h => h.2 .express clause_for_budget_law, fun h => h.2 .specialis special_courts_law⟩
 
 theorem witness_governed : onlyOnMinistersDecision.applies witness := by
   refine ⟨trivial, fun e he => ?_⟩
@@ -111,7 +114,7 @@ theorem witness_governed : onlyOnMinistersDecision.applies witness := by
   | tail _ h => cases h
 
 /-- The court's request must be granted and carried out (S čl. 71 st. 6); without the finance minister's decision no reallocation may be
-carried out (B čl. 59 st. 1, 5). Each law claims priority over the other. -/
+carried out (B čl. 59 st. 1, 5). The courts law is the special one, the budget law the later one with the clause that counts. -/
 theorem conflict : GenuineConflict grantRequest onlyOnMinistersDecision :=
   ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, by decide⟩, witness_governed,
     fun _ ⟨h1, h2⟩ => Bool.noConfusion (h2 h1).1⟩, unsettled⟩
