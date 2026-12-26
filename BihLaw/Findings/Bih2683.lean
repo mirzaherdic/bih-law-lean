@@ -36,6 +36,8 @@ namespace BihLaw.Findings.Bih2683
 /-- The commissioner and the state of the criminal proceedings. -/
 structure Commissioner where
   indictmentConfirmed : Bool
+  /-- the criminal proceedings have ended: the measure lasts only until then (added in the cross-check, MH-2337) -/
+  proceedingsEnded : Bool
   /-- the convicting judgment is given, final or not -/
   convicted : Bool
   /-- the longest prison term prescribed for the offence, in years; 0 where a fine is the only main punishment -/
@@ -63,11 +65,11 @@ def zkp (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
     gazette := "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20", article }
 
-/-- čl. 53 st. 1 with st. 2 (quoted above). Condition: the indictment is confirmed, whatever the offence. Compliant: the commissioner is suspended, because of the proceedings or on another ground
+/-- čl. 53 st. 1 with st. 2 (quoted above). Conditions: the indictment is confirmed, whatever the offence, and the proceedings have not ended. Compliant: the commissioner is suspended, because of the proceedings or on another ground
 that is given. -/
 def suspend : Norm Commissioner Decision :=
   { source := cantonalSource
-    scope := fun s => s.indictmentConfirmed = true
+    scope := fun s => s.indictmentConfirmed = true ∧ s.proceedingsEnded = false
     deontic := .duty fun s d => d = .becauseOfProceedings ∨ (d = .onOtherGround ∧ s.otherGround = true) }
 
 /-- ZKP čl. 19: when consequences of the proceedings have begun. Up to five years or a fine: with the convicting judgment. Otherwise: with the
@@ -88,7 +90,7 @@ def notBefore (isConsequence : Prop) : Norm Commissioner Decision :=
     deontic := .duty fun _ d => d ≠ .becauseOfProceedings }
 
 def witness : Commissioner :=
-  { indictmentConfirmed := true, convicted := false, maxPrisonYears := 1, detained := false, restrictedByCourt := false, otherGround := false }
+  { indictmentConfirmed := true, proceedingsEnded := false, convicted := false, maxPrisonYears := 1, detained := false, restrictedByCourt := false, otherGround := false }
 
 theorem unsettled (r : Prop) : ¬ Settled suspend (notBefore r) ∧ ¬ Settled (notBefore r) suspend :=
   unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)
@@ -97,7 +99,7 @@ theorem unsettled (r : Prop) : ¬ Settled suspend (notBefore r) ∧ ¬ Settled (
 no detention, no ban by the court, no judgment and no other ground of suspension. The cantonal law orders the suspension; under ZKP čl. 19 such a consequence begins only on the day of the convicting judgment. -/
 theorem conflict : GenuineConflict suspend (notBefore True) :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl rfl,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩,
       ⟨⟨trivial, rfl⟩, fun e he => by
         cases List.mem_singleton.1 he
         exact fun hx => hx.elim Bool.false_ne_true Bool.false_ne_true⟩,
@@ -117,7 +119,7 @@ theorem no_collision_with_other_ground (s : Commissioner) (h : s.otherGround = t
 /-- Offences punishable by more than five years never collide: the canton waits for the confirmed indictment, and from then on čl. 19 lets the consequence begin. -/
 theorem no_collision_heavier (s : Commissioner) (hy : 5 < s.maxPrisonYears) : ¬ Collide suspend (notBefore True) s := by
   intro ⟨ha, hb, _⟩
-  have hi : s.indictmentConfirmed = true := ha.1
+  have hi : s.indictmentConfirmed = true := ha.1.1
   have h := hb.1.2
   simp [begun, Nat.not_le.2 hy, hi] at h
 

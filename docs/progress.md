@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2337 · BIH-2680, 2683, 2690 cross-checked and certified (suspension on a confirmed indictment vs čl. 19 of the FBiH ZKP); BIH-2687 stays a candidate: čl. 26 st. 2 of the Posavina law names no day, so čl. 19 may supply it
 - 2026-12-26 · MH-2339 · Cross-check: BIH-2675, 2677, 2681 (civil servants suspended when criminal proceedings start, USK, KS, TK, against ZKP FBiH čl. 19) certified; differences in each explanation
 - 2026-12-26 · MH-2336 · Other bars because of started criminal proceedings (civil service, schools, police, boards, weapons, founders in ten cantons; notaries in the Federation) compared with čl. 19 of the FBiH ZKP: 37 candidates (BIH-3424 to 3460); federal laws later than the ZKP settled, SBK fire protection čl. 105 and HNK police officials čl. 127 dropped (documentation/leads/mh-2336-bars-on-indictment.md)
 - 2026-12-26 · MH-2301 · Labour law of Zapadnohercegovački kanton: BIH-3291 to 3298 proved once (3292 and 3293 on open terms; 3294 rests on reading 'može' as a choice, 3297 on comparing čl. 165 group by group); federal twin of BIH-3298 added as BIH-3423

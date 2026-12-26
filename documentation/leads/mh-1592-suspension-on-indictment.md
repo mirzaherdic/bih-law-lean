@@ -74,3 +74,9 @@ threshold with two outcomes and no overlap or gap.
 - **The FBiH Zakon o državnoj službi čl. 59 st. 1 tač. a itself** (29/03), and its adoption as cantonal law in SBK, ZDK and HNK (the takeover laws and the
   HNK decree). MH-1298 dropped the federal suspensions as 'special and later' than the ZKP; the civil service law was published before it (29/03 against
   35/03), so for that law the order in time has to be checked. Not compared here.
+
+## Cross-check of batch 3 (MH-2337)
+
+BIH-2680, 2683 and 2690 certified; BIH-2687 stays a candidate. The difference is the day the cantonal rule names. A rule that starts at the confirmed indictment sets a day
+čl. 19 excludes for the lesser offences. A rule that says only 'ako je pokrenut kazneni postupak', with no day and no 'odmah', can be read with čl. 19, which then gives the day, and
+nothing collides. That reading has to be weighed for every provision of this group that names only the start of the proceedings. 'Odmah' speaks against it.

@@ -61,6 +61,8 @@ structure Person where
   namedOffence : Bool
   /-- the longest prison term prescribed for the offence, in years; 0 where a fine is the only main punishment -/
   maxPrisonYears : Nat
+  /-- the criminal proceedings have ended: the measure lasts only until then (added in the cross-check, MH-2337) -/
+  proceedingsEnded : Bool
   /-- the convicting judgment is given, final or not -/
   convicted : Bool
   /-- the institution has learned of the indictment (st. 10: 'po saznanju') -/
@@ -88,9 +90,9 @@ def zkp (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
     gazette := "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20", article }
 
-/-- The case of st. 3: the indictment is confirmed, for a named offence or for another one punishable by more than five years. -/
+/-- The case of st. 3: the indictment is confirmed and the proceedings have not ended ('do okončanja krivičnog postupka'), for a named offence or for another one punishable by more than five years. -/
 def Charged (s : Person) : Prop :=
-  s.indictmentConfirmed = true ∧ (s.namedOffence = true ∨ 5 < s.maxPrisonYears)
+  s.indictmentConfirmed = true ∧ s.proceedingsEnded = false ∧ (s.namedOffence = true ∨ 5 < s.maxPrisonYears)
 
 /-- The measure is taken, because of the proceedings or on another ground that is given. -/
 def Taken (s : Person) (d : Decision) : Prop :=
@@ -146,7 +148,7 @@ theorem no_decision {s : Person} (ho : s.otherGround = false) (d : Decision) : �
 
 /-- A person with the indictment confirmed for forging a document (Krivični zakon FBiH čl. 373 st. 1, a fine or up to three years), a named offence. -/
 def charged (c : Capacity) : Person :=
-  { capacity := c, indictmentConfirmed := true, namedOffence := true, maxPrisonYears := 3, convicted := false, institutionKnows := true,
+  { capacity := c, indictmentConfirmed := true, proceedingsEnded := false, namedOffence := true, maxPrisonYears := 3, convicted := false, institutionKnows := true,
     detained := false, restrictedByCourt := false, otherGround := false }
 
 theorem unsettled_tk (n : Norm Person Decision) (a : String) (hs : n.source = tk a) (hy : ∀ x, ¬ n.yields x) (r : Prop) :
@@ -158,19 +160,19 @@ court, no judgment and no other ground for a suspension. St. 3 names the offence
 convicting judgment. -/
 theorem conflict : GenuineConflict (suspendEmployee (tk "čl. 59 st. 3")) (notBefore True) :=
   ⟨charged .employee,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_tk _ _ rfl (fun _ h => h) True⟩
 
 /-- The same for an office holder, a dean for example, whom the appointing body must suspend (st. 7). -/
 theorem conflict_office_holder : GenuineConflict (suspendOfficeHolder (tk "čl. 59 st. 7")) (notBefore True) :=
   ⟨charged .officeHolder,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_tk _ _ rfl (fun _ h => h) True⟩
 
 /-- The same for a person who teaches under a contract for services: the institution, once it knows, must end the contract (st. 10). -/
 theorem conflict_contractor : GenuineConflict (endContract (tk "čl. 59 st. 10")) (notBefore True) :=
   ⟨charged .contractor,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, ⟨rfl, Or.inl rfl⟩, rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, ⟨rfl, rfl, Or.inl rfl⟩, rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_tk _ _ rfl (fun _ h => h) True⟩
 
 /-! ## Controls (for each cantonal norm `n`) -/

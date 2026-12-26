@@ -36,19 +36,19 @@ by the court, no judgment and no other ground for a suspension. St. 3 names the 
 convicting judgment. -/
 theorem conflict : GenuineConflict (suspendEmployee (bpk "čl. 59 st. 3")) (notBefore True) :=
   ⟨charged .employee,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_bpk _ _ rfl (fun _ h => h) True⟩
 
 /-- The same for an office holder (st. 7). -/
 theorem conflict_office_holder : GenuineConflict (suspendOfficeHolder (bpk "čl. 59 st. 7")) (notBefore True) :=
   ⟨charged .officeHolder,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, Or.inl rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_bpk _ _ rfl (fun _ h => h) True⟩
 
 /-- The same for a person engaged under another contract, which must be ended (st. 10). -/
 theorem conflict_contractor : GenuineConflict (endContract (bpk "čl. 59 st. 10")) (notBefore True) :=
   ⟨charged .contractor,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, ⟨rfl, Or.inl rfl⟩, rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, ⟨rfl, rfl, Or.inl rfl⟩, rfl⟩, notBefore_applies (by decide) rfl rfl rfl, no_decision rfl⟩,
     unsettled_bpk _ _ rfl (fun _ h => h) True⟩
 
 /-- The reading not taken, for any paragraph of this act: a measure of the employer outside čl. 19. -/

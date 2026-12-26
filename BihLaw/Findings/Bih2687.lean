@@ -21,6 +21,9 @@ Hercegovine ("ZKP", Službene novine Federacije BiH 35/03 to 74/20), an unoffici
 **Is the removal a 'posljedica pokretanja postupka'?** Yes, as decided for BIH-2146 to 2148: it follows from the state of the proceedings alone, without an assessment of the service's
 interest, and lasts until they end. The provision even uses the words of čl. 19, 'pokrenut kazneni postupak'.
 
+**When the removal begins** (cross-check, MH-2337). St. 2 names no day and does not say 'odmah'. Čl. 19 is written for rules of just this kind and gives the day, so st. 2 can also be read with it: removed,
+but from the convicting judgment. Then nothing collides (`Bih2687CrossCheck.no_collision_if_zkp_sets_the_day`). `conflict` rests on the other reading, that st. 2 applies from the start of the proceedings.
+
 **Full pay.** Unlike in BIH-2146 to 2148 the attorney loses no pay. Čl. 19 asks for a 'ograničenje određenih prava', not for a loss of money: the attorney may not perform the office. The ZKP itself
 treats a ban on official duties as a restriction of the accused, which a court orders where the circumstances call for it (čl. 140a st. 1 tač. a). This makes the finding somewhat weaker than the others. On the reading **not** taken (no
 limitation of rights because the pay is kept, or a measure of the service outside čl. 19) nothing collides (`no_conflict_if_no_limitation`).
@@ -40,6 +43,8 @@ structure Attorney where
   /-- criminal proceedings are started ('pokrenut kazneni postupak') -/
   started : Bool
   indictmentConfirmed : Bool
+  /-- the criminal proceedings have ended: the measure lasts only until then (added in the cross-check, MH-2337) -/
+  proceedingsEnded : Bool
   /-- the convicting judgment is given, final or not -/
   convicted : Bool
   /-- the longest prison term prescribed for the offence, in years; 0 where a fine is the only main punishment -/
@@ -68,10 +73,10 @@ def zkp (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
     gazette := "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20", article }
 
-/-- čl. 26 st. 2 (quoted above). Conditions: criminal proceedings started, or the dismissal procedure started. Compliant: the attorney is removed from the service on a ground that is given. -/
+/-- čl. 26 st. 2 (quoted above). Conditions: criminal proceedings started and not ended (st. 5: 'do okončanja postupka'), or the dismissal procedure started. Compliant: the attorney is removed from the service on a ground that is given. -/
 def remove : Norm Attorney Decision :=
   { source := cantonalSource
-    scope := fun s => s.started = true ∨ s.dismissalProcedure = true
+    scope := fun s => (s.started = true ∧ s.proceedingsEnded = false) ∨ s.dismissalProcedure = true
     deontic := .duty fun s d =>
       (d = .becauseOfProceedings ∧ s.started = true) ∨ (d = .becauseOfDismissalProcedure ∧ s.dismissalProcedure = true) }
 
@@ -93,7 +98,7 @@ def notBefore (isLimitation : Prop) : Norm Attorney Decision :=
     deontic := .duty fun _ d => d ≠ .becauseOfProceedings }
 
 def witness : Attorney :=
-  { started := true, indictmentConfirmed := true, convicted := false, maxPrisonYears := 1, dismissalProcedure := false, detained := false,
+  { started := true, indictmentConfirmed := true, proceedingsEnded := false, convicted := false, maxPrisonYears := 1, dismissalProcedure := false, detained := false,
     restrictedByCourt := false }
 
 theorem unsettled (r : Prop) : ¬ Settled remove (notBefore r) ∧ ¬ Settled (notBefore r) remove :=
@@ -104,7 +109,7 @@ reading of 'pokrenut'. There is no detention, no ban by the court, no judgment a
 judgment. -/
 theorem conflict : GenuineConflict remove (notBefore True) :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl (Or.inl rfl),
+    ⟨Norm.applies_of_no_exceptions rfl (Or.inl ⟨rfl, rfl⟩),
       ⟨⟨trivial, rfl⟩, fun e he => by
         cases List.mem_singleton.1 he
         exact fun hx => hx.elim Bool.false_ne_true Bool.false_ne_true⟩,
@@ -134,10 +139,10 @@ theorem no_collision_in_detention (s : Attorney) (h : s.detained = true) : ¬ Co
 
 /-- A heavier offence before the indictment is confirmed, on the reading that proceedings can be 'pokrenut' earlier: the removal then collides with the first
 sentence of čl. 19 too. The witness of `conflict` does not need this reading. -/
-theorem collision_heavier_before_indictment (s : Attorney) (hs : s.started = true) (hy : 5 < s.maxPrisonYears)
+theorem collision_heavier_before_indictment (s : Attorney) (hs : s.started = true) (he : s.proceedingsEnded = false) (hy : 5 < s.maxPrisonYears)
     (hi : s.indictmentConfirmed = false) (hd : s.detained = false) (hr : s.restrictedByCourt = false) (hp : s.dismissalProcedure = false) :
     Collide remove (notBefore True) s :=
-  ⟨Norm.applies_of_no_exceptions rfl (Or.inl hs),
+  ⟨Norm.applies_of_no_exceptions rfl (Or.inl ⟨hs, he⟩),
     ⟨⟨trivial, by simp [begun, Nat.not_le.2 hy, hi]⟩, fun e he => by
       cases List.mem_singleton.1 he
       exact fun hx => hx.elim (fun h => Bool.false_ne_true (hd.symm.trans h)) (fun h => Bool.false_ne_true (hr.symm.trans h))⟩,
