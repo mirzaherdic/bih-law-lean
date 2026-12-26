@@ -3,7 +3,7 @@
   "title": "Register of exam candidates: the ministry enters each candidate's personal number (FBiH Pravilnik o postupku polaganja i sadržaju posebnog stručnog ispita za matičara čl. 21 st. 1) vs the number is entered in records only where a law expressly prescribes it (state Zakon o jedinstvenom matičnom broju čl. 18 st. 1)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Samo ako je to zakonom izričito propisano, JMB se upisuje u … druge evidencije i javne isprave građana."
     }
   ],
-  "explanation": "The rulebook makes the Federal Ministry of the Interior enter the personal number (JMB) of everyone who sat the registrar's exam in a register (čl. 20, 21). The state number law allows the number in records of citizens only where a law expressly prescribes it. The FBiH law on registers (čl. 10) names the exam and the certificate, no register and no number; its st. 4 lets the minister prescribe the procedure and content of the exam and the form of the certificate, which is no express rule on the number. Entering it meets the rulebook and breaks the number law. The candidate was first set against the state data protection law (čl. 54 st. 1, čl. 8 st. 3). Those paragraphs say what a law is to lay down and speak to the lawmaker; they forbid the ministry nothing by themselves, so the pair was changed. Čl. 18 st. 1 has no time for alignment. Same shape as BIH-3034. Doubts: (1) čl. 20 of the number law ('služi kao osnov za upisivanje JMB u sve druge javne isprave i evidencije') is read as saying from which document the number is copied, not as a general permission, which would leave 'samo' in čl. 18 st. 1 without effect (control no_collision_if_card_suffices); (2) a law not in the corpus may prescribe the number for this register. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md), formalized in MH-1769.",
+  "explanation": "The rulebook makes the Federal Ministry of the Interior enter the personal number (JMB) of everyone who sat the registrar's exam in a register (čl. 20, 21). The state number law allows the number in records of citizens only where a law expressly prescribes it. The FBiH law on registers (čl. 10) names the exam and the certificate, no register and no number; its st. 4 lets the minister prescribe the procedure and content of the exam and the form of the certificate, which is no express rule on the number. Entering it meets the rulebook and breaks the number law. The candidate was first set against the state data protection law (čl. 54 st. 1, čl. 8 st. 3). Those paragraphs say what a law is to lay down and speak to the lawmaker; they forbid the ministry nothing by themselves, so the pair was changed. Čl. 18 st. 1 has no time for alignment. Same shape as BIH-3034. Doubts: (1) čl. 20 of the number law ('služi kao osnov za upisivanje JMB u sve druge javne isprave i evidencije') is read as saying from which document the number is copied, not as a general permission, which would leave 'samo' in čl. 18 st. 1 without effect (control no_collision_if_card_suffices); (2) a law not in the corpus may prescribe the number for this register. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md), formalized in MH-1769. Cross-check (MH-2167): a second module, written without sight of the first, proves the same conflict on the same witness and the same conditions: a person with a personal number who sat the exam, and no law that expressly prescribes the number for this register. The second also searched the federal laws in corpus/ on administration, civil servants and registers for the number and found it prescribed only for the registers themselves (law on registers čl. 12, 22, 23, 26, 35), not for the exam. Differences, none of which removes the conflict: (1) the absence of such a law is a condition of the prohibition in the second, an exception in the first, with the same result; (2) the second did not consider čl. 20 of the number law; compared afterwards, the first module's reading is right: čl. 20 says which document the number is taken from, and as a general permission it would empty 'samo' in čl. 18 st. 1 of the same law.",
   "found_in": "MH-1424",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2348",
-    "theorem": "BihLaw.Findings.Bih2348.conflict"
+    "theorem": "BihLaw.Findings.Bih2348.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2348CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2348CrossCheck.conflict",
+      "issue": "MH-2167"
+    }
   }
 }

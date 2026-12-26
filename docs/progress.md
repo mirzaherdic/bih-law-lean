@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2167 · Cross-check: BIH-2342, 2344, 2345, 2348 certified; BIH-2343 (fingerprint of a mother without documents) proved twice, stays a candidate: whether the cantonal police laws reach her is open
 - 2026-12-26 · MH-2165 · BIH-3128 to 3134 (release and renunciation, RS citizenship law vs the state citizenship law) proved once, with the readings that would remove each clash as controls; BIH-3131 rests on an open term
 - 2026-12-26 · MH-2170 · Cross-check: BIH-2349, BIH-2350, BIH-2351, BIH-2352 certified (state and FBiH citizenship rulebooks against the citizenship laws)
 - 2026-12-26 · MH-2094 · FBiH law on obligations, licence to allotment (čl. 686–896) searched within itself, against the general part and (čl. 747, 748) the bills law; 5 candidates (BIH-3386 to 3390), 3 schedules
