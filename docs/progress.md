@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2328 · Norms of the rest of the RS Constitution: 402 new (465 in all), every paragraph and item read, norms_partial removed; the deletion markers '(brisan Amandmanom …)' are read as deleted; follow-up candidate search filed
 - 2026-12-26 · MH-2327 · Constitutions of BiH and FBiH and the High Representative's three decisions on the latter: all norms extracted (738 new); candidate search filed as MH-2357
 - 2026-12-26 · MH-2330 · Norms of the rest of the state election law: 1239 new norms (1286 in all, 307 of 307 articles, every paragraph and item read), norms_partial removed; candidate search filed as MH-2359
 - 2026-12-26 · MH-2326 · Labour laws of Zeničko-dobojski kanton (1/17, 7/24, 24/25; 17 articles, 30 norms) and Kanton Sarajevo (19/00; 16 articles, 38 norms) ingested with all norms; whether the Sarajevo law still governs is recorded as open

@@ -286,6 +286,30 @@ Acts: `rs/krivicni-zakonik-republike-srpske`
   (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
 - **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
 
+## Ustav Republike Srpske (MH-63, MH-2328)
+
+Act: `rs/ustav-republike-srpske` (465 norms: 63 of MH-63, the rest of MH-2328)
+
+- **Citing**: paragraphs have no numbers and are cited by position. Items printed "1." (čl. 70, 90, 102, 115 st. 1) are further norms on the paragraph, with the item in `action`; items "1)" are `tač. 1`. The dashed lists of
+  čl. 5, 64 and 70 st. 6 are one norm each (`coverage.jsonl`). Čl. 70 st. 3 and 4 are one sentence, its norm on st. 4; čl. 70 st. 7 to 15 are part a) of Amendment LXXXII, st. 16 to 23 part b).
+- **Rights**: a right or freedom of a person is a `permission` of its holder; "je nepovrediv", "jamči se", "zajamčena je", "je slobodno" a `definition`; "zakonom se može" a `permission` of the National Assembly;
+  "uređuje se zakonom" a `definition`. Čl. 49 st. 4 (applies to everyone) and st. 5 (in line with Articles 8 to 11 of the European Convention) are `conditions` of the norms they widen or limit: st. 4 where the norm speaks of citizens, st. 5 on the freedom itself.
+- **Deleted**: čl. 47, 86, 95, 98, 99, 101, 105 to 107 and 138 hold only the source's marker ("(brisan Amandmanom C)") and have no norm. Čl. 80 st. 3 tač. 2 and čl. 68 tač. 16 are deleted too.
+- **Entry `Amandman XCI`** (two transitional paragraphs) has no id form, so no norm: the Constitutional Commission follows the principles of the document; after the next municipal elections the National Assembly and the
+  Council of Peoples regulate the final manner of electing the Council's members.
+- **Leads for the candidate search, read but not searched or decided**:
+  - čl. 15 st. 4 (detention by another body for up to three days) beside the time limits of the RS Zakon o krivičnom postupku;
+  - čl. 18 st. 3 and 4: no trial in absentia, then trial in absentia in cases set by law; compare the same code;
+  - čl. 70 st. 10 and 20: one-week and one-month limits with no starting event; čl. 70 st. 9 (one chair or deputy chair) and st. 8 (more than one) name no result where the club does not vote;
+  - čl. 72 st. 5 counts 60 days from the decision on *shortening* the term, also where the Assembly was dissolved (st. 7);
+  - čl. 80 st. 4 and 5 and čl. 83 st. 4 (two Vice-Presidents) beside čl. 83 st. 1 (one, at the first elections) and čl. 85, 87 to 89 (the Vice-President in the singular);
+  - čl. 85 st. 2, 87 st. 2, 88 st. 2 and 89 st. 2 extend čl. 85 to 89, though čl. 86 is deleted;
+  - čl. 92 st. 1 and 3 (deputy prime ministers, "potpredsjednici") beside st. 6 (two "zamjenici" from among the ministers); st. 4 and 5, the composition before and after the implementation of Annex 7;
+  - čl. 94 st. 6 (dismissal by a majority of all deputies) beside st. 13 (a majority of those present in war); čl. 94 st. 12 (the President dismisses the Prime Minister alone);
+  - čl. 113 st. 2 and 4 and čl. 16 st. 2: laws that exclude the appeal or the administrative dispute;
+  - čl. 116 st. 1 and 3, čl. 117 and 118 beside the RS law on the Constitutional Court; čl. 121a, 126, 127, 129 and 130 beside the Zakon o VSTV (BIH-2365, 2367 and 2369 are already recorded);
+  - čl. 9 (Sarajevo as the capital) and čl. 4 (Federal Republic of Yugoslavia) as provisions overtaken by later facts.
+
 ## Zakon o doprinosima (MH-2323)
 
 Acts: `rs/zakon-o-doprinosima`
