@@ -25,9 +25,11 @@ def norm(article: str, nid: str, quote: str, **extra) -> dict:
 class Repealed(unittest.TestCase):
     def test_deleted_article_forms(self):   # MH-79: Brčko Zakon o preduzećima prints "Član brisan odredbama …"
         for text in ["(brisano)", "(брисано)", "brisan.", "Briše se.", "(ne primjenjuje se)", "Član brisan odredbama člana 23 Zakona o izmjenama Zakona o preduzećima.",
-                     "Članak 72 brisan Zakonom o izmjenama i dopunama Zakon o zdravstvenom osiguranju (MH-125)"]:
+                     "Članak 72 brisan Zakonom o izmjenama i dopunama Zakon o zdravstvenom osiguranju (MH-125)",
+                     "(brisan Amandmanom C)", "(brisan na osnovu tačke 7. Amandmana LVII)"]:   # RS Constitution, MH-2328
             self.assertTrue(check_norms.REPEALED.match(text), text)
         self.assertFalse(check_norms.REPEALED.match("Član 5. se briše iz registra."))
+        self.assertFalse(check_norms.REPEALED.match("(brisan Amandmanom C) Vlada ima predsjednika."))
         self.assertFalse(check_norms.REPEALED.match("Član 5 brisanjem iz registra prestaje članstvo."))
 
 
@@ -345,6 +347,17 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("no norm for Prilog tač. 1.1.1", "\n".join(self.run_check(lines[:-1])))
         self.assertIn("Prilog has no tač. 1.2", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Prilog tač. 1.2")])))
         self.assertIn("quote is not verbatim", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], quote="Rampa")])))
+
+    def test_amendment_and_operative_text(self):   # MH-2327: "Amandman CX" and "odluka" of the High Representative's decisions
+        entries = [{"article": "odluka", "heading": "", "paragraphs": ["Donosi se amandman."]},
+                   {"article": "Amandman CX", "heading": "", "paragraphs": ["Federacija i kantoni postupaju lojalno."]}]
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + entries))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("odluka", "odluka", "Donosi se amandman."), norm("Amandman CX", "amandman-CX", "postupaju lojalno")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("#amandman-CX", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], id=f"{rel}#amandman-CXI")])))
 
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""

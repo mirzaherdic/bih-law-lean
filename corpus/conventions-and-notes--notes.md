@@ -28,6 +28,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
+| Ustav Bosne i Hercegovine (MH-2327) | `notes/state--constitution.md` |
 | Krivični zakon Bosne i Hercegovine (MH-2313) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
@@ -86,6 +87,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
+| Ustav Federacije BiH and the High Representative's decisions on it (MH-2327) | `notes/fbih--constitution.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
 | Zakon o postupku pred Ustavnim sudom Federacije BiH (MH-1723) | `notes/fbih--courts.md` |
@@ -209,6 +211,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
+| Ustav Republike Srpske (MH-63, MH-2328) | `notes/rs.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
