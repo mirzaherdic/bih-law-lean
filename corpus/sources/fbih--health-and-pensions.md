@@ -217,6 +217,18 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   not passed; the Wayback captures of the first were used. The Ministry's list page `mz.ks.gov.ba/propisi/propisi-ministarstva?page=3` shows each act's files.
 - **Amendments**: none other in the act lists 2010–2026 (`--match 'PRIVATNE PRAKSE' --match 'PRIVATNU PRAKSU'`; the six usual issues not conclusive).
 
+## FBiH law on records in health care (MH-2168)
+
+`corpus/fbih/zakon-o-evidencijama-u-oblasti-zdravstva`, Službene novine FBiH 37/12, built by `scripts/corpus/fbih_health_records.py`. Probed on 2026-12-26.
+
+- **Text used**: gazette pages of the Federal Ministry of Health, `https://fmoh.gov.ba/uploads/files/Zakon_o_evidencijama_oblasti_zdravstva_37_12.pdf`
+  (SHA-256 `c440039ca8e7…`): Unicode text layer, all three language versions. The page of the law (`/zakoni/16/…`) links nothing else.
+  The scan on lkhnzk.org was not needed.
+- **Amendments**: none in the act lists 2012–2026 (the six usual issues not conclusive). Rulebooks seen there, **not read**: 61/18 (3. 8. 2018),
+  two (basic medical documentation; individual report forms), each amended in 72/22 (9. 9. 2022).
+  A search engine lists the second under `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/fmz-pravilnik-o-obliku-i-nacinu-vodenja-obrazaca-sl-n-61-18-.pdf`;
+  the address answered with an HTML page.
+
 ## The law on the basics of social protection, civilian victims of war and families with children (MH-1536)
 
 `corpus/fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom`, built by `scripts/corpus/fbih_social_protection.py`. Probed on 2026-12-24.

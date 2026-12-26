@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2168 · FBiH Zakon o evidencijama u oblasti zdravstva (37/12) ingested: 77 articles, 214 norms, all read; no amendment 2012-2026; the law itself gives the hospital no ground to receive the parents' data from the registrar (doubt 1 of BIH-2347 updated); rulebooks 61/18, 72/22 and a candidate search filed
 - 2026-12-26 · MH-1783 · State law on the High Judicial and Prosecutorial Council, batch 1: BIH-2362 (evidence secret from the judge), 2364, 2365 (pay stopped after a first-instance conviction), 2366 to 2368 (mandate ended by conviction or lost capacity) proved once; BIH-2361 and 2363 rejected with theorems. Čl. 93 of that law is read as not reaching the constitutions or the Statute of Brčko.
 - 2026-12-26 · MH-1782 · Cross-check: BIH-2012 and 2013 certified (48 months to pass the safety examination vs the FBiH law on safety at work); BIH-2014 left a candidate (whether the examination is a protective measure of the employer is open)
 - 2026-12-26 · MH-1781 · Cross-check of BIH-2009, BIH-2010, BIH-2011 (FBiH rulebook 34/21 on safety work vs the law on safety at work): all three certified, BIH-2009 and BIH-2010 on an open term

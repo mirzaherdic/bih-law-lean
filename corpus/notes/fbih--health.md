@@ -150,3 +150,19 @@ Act: `fbih/pravilnik-o-uvjetima-za-obavljanje-privatne-prakse-grupne-privatne-pr
 - **Leads, not findings.** Čl. 4 st. 2 and 55 (66/15) let health workers without an approval found a group practice; the law, čl. 169 st. 1, speaks of those 'koji obavljaju privatnu praksu'.
   Čl. 5 st. 1 opens contracts with institutions to every approved health worker; the law, čl. 170 st. 1, to those with high education. Čl. 61 st. 1 gives the decision to the ministry, the
   law, čl. 165 st. 1, to the cantonal minister. Čl. 13 st. 4 (a second and third dentist) stands beside čl. 168 st. 3 of the law and čl. 30 of the law on dentistry. Čl. 28 (above).
+
+## Law on records in health care (MH-2168)
+
+Act: `fbih/zakon-o-evidencijama-u-oblasti-zdravstva`
+
+- **All 77 articles extracted** by `scripts/corpus/fbih_health_records_norms.py` (rerun it after a rebuild). Paragraphs are cited by position. The contents of a record (čl. 9–34),
+  of the documentation (čl. 39, 42), the forms (čl. 54) and the reports (čl. 56) are one norm naming every item, with a `covered` record; penal items are one norm each.
+- **Addressees.** Those of MH-125; `health care provider (zdravstvene ustanove i nosioci privatne prakse)` where the text names both, and `health care provider and other legal and
+  natural persons doing health care work (izvještajne jedinice)` for the reporting units of čl. 6. A passive provision has a condition saying that it names no body.
+- **Parents' data at a birth (BIH-2347).** The record of deliveries (čl. 19) names no identity data of the parents. The basic documentation holds the patient's own identity data and the
+  'ime roditelja' (čl. 39 st. 1 a), taken from the examination, the patient's documents or a statement of the patient or the person accompanying (čl. 40). No provision has the
+  hospital receive data from the registrar. The form 'Prijava porođaja' is named (čl. 54 st. 3 item 2 i); its content is in the rulebook 61/18, 72/22 (čl. 55), not read.
+- **References as printed.** Čl. 56 st. 3 ('iz stava 1.', the list is in st. 2), čl. 63 st. 3 ('izvještaje iz stava 1.', st. 1 names none), čl. 72 st. 1 ('član 34. stav 2.', the rulebook is in st. 3).
+- **Leads, not findings.** Čl. 64 st. 1 keeps the health file 10 years after discharge from hospital, though it is opened in primary care and follows the patient for life (čl. 43). Čl. 57 st. 2
+  and 63 (secrecy, guarding from access) have no fine in čl. 70 and 71. Čl. 70 st. 1 item 5 cites the documentation up to čl. 52 and item 6 the forms as 'čl. 53. i 54.' (čl. 53 is on the books).
+  Čl. 69 st. 1: 'bez odgađanja' and at the latest 15 days. Čl. 63 st. 5 (release from secrecy) to compare with the laws on patients' rights and on personal data (12/25).
