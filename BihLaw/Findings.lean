@@ -1812,6 +1812,7 @@ import BihLaw.Findings.Bih1545CrossCheck
 import BihLaw.Findings.Bih1546
 import BihLaw.Findings.Bih1546CrossCheck
 import BihLaw.Findings.Bih1547
+import BihLaw.Findings.Bih1547CrossCheck
 import BihLaw.Findings.Bih1548
 import BihLaw.Findings.Bih1549
 import BihLaw.Findings.Bih1549CrossCheck
