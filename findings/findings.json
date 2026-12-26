@@ -126982,9 +126982,13 @@
         "quote": "bez ispunjavanja uslova iz člana 9. stav (1) tač. b), c), f), i) i j)"
       }
     ],
-    "explanation": "A foreigner was expelled from BiH with a permanent ban on entry, was then recognised as a refugee, and has lived in BiH for five years since. The expulsion was never lifted. The rulebook says that it does not affect the naturalisation. The law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 9 st. 1; tač. d, the condition on expulsion, stays, so while the measure is in force they do not meet it. The body may naturalise under the one and may not under the other. Tač. d is read as it was meant (no such measure in force); as printed no one meets it (BIH-2321). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; the asylum law does not say so in the articles read, and the aliens law bars only its execution against the ban on return (čl. 108 st. 2); (2) čl. 49 of the law has the Ministry specify the evidence for čl. 12, which may be read as covering this rule, though it waives a condition and not a proof. The FBiH pair is a candidate of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A foreigner overstayed a visa, was expelled with a ban on entry, asked for asylum before leaving and was recognised as a refugee; they have lived in BiH in that status for five years. The ban counts from the day of leaving (aliens law čl. 105 st. 6), so it has not begun to run and the decision still stands. The rulebook says that it does not affect the naturalisation. The law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 9 st. 1; tač. d, the condition on expulsion, stays. The body may pass over the measure under the one and may not under the other. Tač. d is read as it was meant (no such measure in force); as printed no one meets it (BIH-2321). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; then nothing collides (no_collision_if_measure_ended). No article found in the aliens or the asylum law says so: they put off or bar its execution (aliens law čl. 108 st. 2, 109, 110 st. 4), not its validity; (2) čl. 49 of the law has the Ministry specify the evidence for čl. 12, but this rule takes away a condition and not a proof. The FBiH pair is BIH-2350. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2349",
+      "theorem": "BihLaw.Findings.Bih2349.conflict"
+    }
   },
   {
     "id": "BIH-2350",
@@ -127022,9 +127026,13 @@
         "quote": "bez ispunjavanja uvjeta iz člana 8. stav (1) tač. b), c), f), i) i j) ovog zakona"
       }
     ],
-    "explanation": "The FBiH twin of the state pair of the same content (state evidence rulebook 7/14 čl. 7 st. 2). A recognised refugee living in Sarajevo, expelled with a permanent ban before the status was recognised, applies to the Federal Ministry. The FBiH rulebook repeats the state rulebook: the earlier expulsion does not affect the naturalisation. The FBiH law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 8 st. 1 and leaves tač. d, no expulsion still in force. Unlike tač. i, j and l of čl. 8, tač. d does not refer to a regulation of BiH, so the state rulebook does not enter the law through it (compare BIH-1942). Tač. d is read as it was meant; as printed no one meets it (BIH-1950). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; (2) čl. 48 of the law lets the minister regulate the evidence, though this rule waives a condition. Text: the rulebook is 85/16 with 38/22 and 26/25; the law is 34/16 (no amending act found). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "The FBiH twin of BIH-2349. A foreigner overstayed a visa, was expelled with a ban on entry, asked for asylum before leaving and was recognised as a refugee; they have lived in Sarajevo in that status for five years and apply to the Federal Ministry. The ban counts from the day of leaving (state aliens law čl. 105 st. 6), so the decision still stands. The FBiH rulebook says, as the state one does, that the earlier expulsion does not affect the naturalisation. The FBiH law frees refugees and stateless persons from tač. b, c, f, i and j of čl. 8 st. 1 and leaves tač. d, no expulsion still in force. Unlike tač. i, j and l of čl. 8, tač. d does not refer to a regulation of BiH, so the state rulebook does not enter the law through it (compare BIH-1942). Tač. d is read as it was meant; as printed no one meets it (BIH-1950), and the rulebook reads it so too (čl. 24 st. 3 tač. b, which čl. 27 st. 2 tač. b applies to these applicants). Doubts: (1) the grant of the status may be read as ending the earlier expulsion; then nothing collides (no_collision_if_measure_ended), but no article found in the aliens or the asylum law says so; (2) čl. 48 of the law lets the minister regulate the procedure and the evidence, though this rule takes away a condition. Text: the rulebook is 85/16 with 38/22 and 26/25; the law is 34/16 (no amending act found). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2350",
+      "theorem": "BihLaw.Findings.Bih2350.conflict"
+    }
   },
   {
     "id": "BIH-2351",
@@ -127053,9 +127061,21 @@
         "quote": "da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje;"
       }
     ],
-    "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second. The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. Savings are not a source of income, so the foreigner cannot prove the second way, which is left without content of its own. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included; (2) čl. 49 of the law has the Ministry specify the evidence, which may be read as letting it narrow the proof but hardly the condition. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the body finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. All three belong to the first way (list_proves_constant_income_only), so the foreigner cannot prove the second. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 49 of the law has the Ministry specify the evidence, so the list may be read as saying what 'pouzdan dokaz' is; then nothing collides (no_collision_if_rulebook_defines_reliable). That reading is not taken because it leaves the law's second way without a case of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2351",
+      "theorem": "BihLaw.Findings.Bih2351.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+        "article": "čl. 9 st. 1 tač. i",
+        "decided_by": "the entity authority that decides on the application, with the Ministry of Civil Affairs, under review by the court",
+        "why": "the law does not say which proof is reliable or how much is enough; the theorem takes as given that the savings and the bank's proof of them are found to do"
+      }
+    ]
   },
   {
     "id": "BIH-2352",
@@ -127093,9 +127113,13 @@
         "quote": "Odluke o odbijanju prijave za sticanje ili otpust ili odluke da se oduzme državljanstvo BiH, moraju sadržavati razloge u pisanoj formi."
       }
     ],
-    "explanation": "A scientist asks for citizenship as a person of special benefit and the Council of Ministers refuses. The rulebook frees the decision from reasons and has the Ministry only inform the applicant. The law says that decisions refusing an application for citizenship must contain written reasons and names no exception; čl. 34 st. 2 opens an administrative dispute against them, which reasons serve. Doubts: (1) the first sentence of čl. 34 st. 1 speaks of the bodies of čl. 31 st. 1 and 2, not of the Council of Ministers of st. 3; the second sentence speaks of decisions without naming a body; (2) 'posebno obrazloženje' may be read as a special statement of reasons beyond the ordinary one; (3) the procedure law (ZUP čl. 200 st. 3 and 4) lets a regulation excuse the reasons of a discretionary decision in the public interest, but the citizenship law is the special law and a law. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A scientist asks for citizenship as a person of special benefit and the Council of Ministers refuses. The rulebook frees the decision from reasons and has the Ministry only inform the applicant. The law says that decisions refusing an application for citizenship must contain written reasons and names no exception; čl. 34 st. 2 opens an administrative dispute against them, which reasons serve. Doubts: (1) the first sentence of čl. 34 st. 1 speaks of the bodies of čl. 31 st. 1 and 2, not of the Council of Ministers of st. 3. The second sentence, on reasons, names no body and is read as covering every refusal; limited to those bodies it would not collide (no_collision_if_only_named_bodies); (2) 'posebno obrazloženje' may be read as a special statement of reasons beyond the ordinary one (no_collision_if_only_special_reasons); the sentence draws it from the discretion and st. 5 leaves the applicant a notice, so it is read as the reasons of the decision; (3) the procedure law (ZUP čl. 200 st. 3 and 4) lets a regulation excuse the reasons of a discretionary decision in the public interest, but that is an exception from its own duty, not from čl. 34 of the citizenship law. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2352",
+      "theorem": "BihLaw.Findings.Bih2352.conflict"
+    }
   },
   {
     "id": "BIH-2353",
@@ -127133,9 +127157,21 @@
         "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva;"
       }
     ],
-    "explanation": "A footballer who lives in Germany and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. The rulebook has every applicant enclose proof of a registered stay in BiH; the footballer has none. The rulebook itself does not ask it of persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c). Doubts: (1) the law frees from an approved permanent stay of three years, and a short registered stay is less than that, so the rulebook may be read as adding a formality and not the condition; (2) acquisition under čl. 15 is discretionary ('može'); (3) a stay can be registered on a visit. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page; a Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2353",
+      "theorem": "BihLaw.Findings.Bih2353.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "od naročite koristi za Bosnu i Hercegovinu",
+        "article": "čl. 15",
+        "decided_by": "the Council of Ministers, by consensus (čl. 31 st. 3)",
+        "why": "decided in the single case; the rulebook's criteria (čl. 2) are themselves open"
+      }
+    ]
   },
   {
     "id": "BIH-2354",
@@ -127173,9 +127209,13 @@
         "quote": "Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba."
       }
     ],
-    "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (proved): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay. The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but it concerns čl. 9, 10, 12 and 14 of the law. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page; the procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, 34/21, 63/23, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (certified): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay, and its čl. 49 on bylaws about proofs does not name čl. 15. Were the rulebook given the place of a special law, the pair would be settled (settled_if_rulebook_counts_as_law). The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but for the other grounds. Persons proposed by the Presidency need not enclose the proof (čl. 5 st. 2) and are outside. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides (apart_if_both_may_be_done); ZUP čl. 128 st. 2 and čl. 289 st. 1 tač. 5 speak against that; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2354",
+      "theorem": "BihLaw.Findings.Bih2354.conflict"
+    }
   },
   {
     "id": "BIH-2355",
@@ -127213,13 +127253,17 @@
         "quote": "Ako se u pojedinačnim slučajevima naturalizacija lica smatra od naročite koristi za Bosnu i Hercegovinu, lice može steći državljanstvo BiH"
       }
     ],
-    "explanation": "A stateless scientist asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). No state issues such proof to someone it does not regard as its citizen. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups, and here no item is for a stateless person; (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+    "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
     "found_in": "MH-1427",
     "found_at": "2026-12-25",
     "defect": {
       "duty_norm": 1,
       "situation": "a stateless person whose naturalisation would be of special benefit to Bosnia and Herzegovina files the request of čl. 4",
       "why_impossible": "the list asks for proof of the citizenship of the country of origin; a stateless person is by definition regarded by no state as its citizen, so no state can issue that proof"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2355",
+      "theorem": "BihLaw.Findings.Bih2355.defect"
     }
   },
   {

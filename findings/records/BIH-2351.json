@@ -25,7 +25,19 @@
       "quote": "da ima osiguran stalni izvor prihoda u iznosu koji omogućava egzistenciju ili da je u stanju da osigura pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje;"
     }
   ],
-  "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second. The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. Savings are not a source of income, so the foreigner cannot prove the second way, which is left without content of its own. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included; (2) čl. 49 of the law has the Ministry specify the evidence, which may be read as letting it narrow the proof but hardly the condition. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "A foreigner with permanent residence in Tuzla has no job and no pension but large savings in a bank. The law gives two ways to meet tač. i: a constant source of income, or reliable proof of financial resources for one's own support. The savings meet the second, if the body finds the bank's proof reliable and the sum enough (open term, taken as given). The rulebook repeats both ways and then lists what proves them: permanent employment, a pension, or 'other constant sources of income'. All three belong to the first way (list_proves_constant_income_only), so the foreigner cannot prove the second. The FBiH citizenship rulebook 85/16 čl. 24 st. 1 tač. h has the same list. Doubts: (1) 'drugi stalni izvori prihoda' may be read widely, interest or a yearly withdrawal included (no_collision_if_savings_count_as_income); (2) čl. 49 of the law has the Ministry specify the evidence, so the list may be read as saying what 'pouzdan dokaz' is; then nothing collides (no_collision_if_rulebook_defines_reliable). That reading is not taken because it leaves the law's second way without a case of its own. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2351",
+    "theorem": "BihLaw.Findings.Bih2351.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "pouzdan dokaz o finansijskim izvorima za sopstveno izdržavanje",
+      "article": "čl. 9 st. 1 tač. i",
+      "decided_by": "the entity authority that decides on the application, with the Ministry of Civil Affairs, under review by the court",
+      "why": "the law does not say which proof is reliable or how much is enough; the theorem takes as given that the savings and the bank's proof of them are found to do"
+    }
+  ]
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1771 · BIH-2349 to 2355 proved once (state rulebooks on evidence for naturalisation 7/14 and on persons of special benefit 67/09, and the FBiH rulebook 85/16, against the citizenship laws and the ZUP): six conflicts and one impossible duty; two cross-check issues filed.
 - 2026-12-26 · MH-1765 · RS citizenship law (59/14) searched within itself and against the state law, and the dual citizenship treaties against the state law, the FBiH rulebook 85/16 and RS law čl. 3: 34 candidates (BIH-3111 to 3144), among them returned emigrants (čl. 13), sentences passed outside RS and who decides on renunciation; one FBiH twin (BIH-3137)
 - 2026-12-26 · MH-1769 · BIH-2342, 2343, 2344, 2345, 2348 proved once (FBiH registers vs the state data protection and personal number laws), BIH-2346 rejected, BIH-2347 waits for the health records law (MH-2168); rules for the 2025 data protection law in docs/method/conflicts.md
 - 2026-12-26 · MH-1763 · Cross-check of BIH-1978, BIH-1979, BIH-1980, BIH-1981 (FBiH rulebook on the registrars' exam): second formalizations made blind, all four proved again and certified; differences in each explanation.

@@ -34,7 +34,19 @@
       "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva;"
     }
   ],
-  "explanation": "A footballer who lives in Germany and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. The rulebook has every applicant enclose proof of a registered stay in BiH; the footballer has none. The rulebook itself does not ask it of persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c). Doubts: (1) the law frees from an approved permanent stay of three years, and a short registered stay is less than that, so the rulebook may be read as adding a formality and not the condition; (2) acquisition under čl. 15 is discretionary ('može'); (3) a stay can be registered on a visit. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page; a Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
   "found_in": "MH-1427",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2353",
+    "theorem": "BihLaw.Findings.Bih2353.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "od naročite koristi za Bosnu i Hercegovinu",
+      "article": "čl. 15",
+      "decided_by": "the Council of Ministers, by consensus (čl. 31 st. 3)",
+      "why": "decided in the single case; the rulebook's criteria (čl. 2) are themselves open"
+    }
+  ]
 }

@@ -34,12 +34,16 @@
       "quote": "Ako se u pojedinačnim slučajevima naturalizacija lica smatra od naročite koristi za Bosnu i Hercegovinu, lice može steći državljanstvo BiH"
     }
   ],
-  "explanation": "A stateless scientist asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). No state issues such proof to someone it does not regard as its citizen. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups, and here no item is for a stateless person; (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "defect": {
     "duty_norm": 1,
     "situation": "a stateless person whose naturalisation would be of special benefit to Bosnia and Herzegovina files the request of čl. 4",
     "why_impossible": "the list asks for proof of the citizenship of the country of origin; a stateless person is by definition regarded by no state as its citizen, so no state can issue that proof"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2355",
+    "theorem": "BihLaw.Findings.Bih2355.defect"
   }
 }
