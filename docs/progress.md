@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1806 · Cross-check: BIH-2034 (foreign and stateless pupils pay in secondary school vs the Brčko Statute) and BIH-2039 (costs of adult secondary education vs the Statute) certified
 - 2026-12-26 · MH-1810 · Certify batch 1 of MH-1478: BIH-2396 to 2400 proved once (fines of the state veterinary, plant health, plant protection products, animal welfare and concessions laws against the limits of čl. 19 of the state Zakon o prekršajima). Decided: čl. 19 reaches the power to fine under an older law, an inference from čl. 1 and 8 st. 2 (docs/method/conflicts.md); the other reading is proved as a control.
 - 2026-12-26 · MH-1807 · Cross-check: BIH-2044 and BIH-2045 certified (technical inspection due within 15 days in Kanton Sarajevo, 30 in Županija Posavska, against no inspection before the geodetic survey under the federal survey law)
 - 2026-12-26 · MH-1789 · FBiH rulebooks on authorised organisations and the FBiH labour law searched against the state law on discrimination: 2 candidates (BIH-3165, ban on women working underground; BIH-3183, half-time work for fathers); the state law noted as second counterpart of BIH-2377, 2378, 2380, 2381, not yet proved

@@ -110326,7 +110326,7 @@
     "title": "Schooling of foreign and stateless pupils: they pay the costs of education (Zakon o obrazovanju u osnovnim i srednjim školama čl. 61) vs education is an equal right of every person in the District, primary and secondary free (Statut čl. 15 st. 1)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -110357,12 +110357,17 @@
         "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
       }
     ],
-    "explanation": "Who: foreign and stateless pupils of schools founded by the Brčko District, and those schools. Witness: a stateless pupil attends a District secondary school and no treaty or agreement covers the pupil. Čl. 61 has the pupil pay the costs of education; the Statute makes secondary education free and gives 'svako lice u Distriktu' the equal right to education, without a condition of citizenship. The pupil cannot be charged and not charged. Priority: the Statute is higher and is the norm to apply (statute_prevails), which does not settle the pair. Proved in MH-1468. Readings: (1) čl. 61 stands in the chapter on enrolling in secondary school, so it may reach secondary pupils only; that question left BIH-0352 (the same article against the state framework law) a candidate. Here the conflict is proved on both readings (conflict, conflict_general), since the Statute makes both levels free. (2) 'međunarodnim ugovorima, sporazumima ili drugim aktima' is read as acts of the kind listed, as in čl. 16 of the law. If the Statute were such an act, čl. 61 would yield to it, but would then charge nobody in the District's schools. (3) The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Čl. 10 st. 2 of the same law also calls secondary education in District schools free of any fees for attending. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md).",
+    "explanation": "Who: foreign and stateless pupils of schools founded by the Brčko District, and those schools. Witness: a stateless pupil attends a District secondary school and no treaty or agreement covers the pupil. Čl. 61 has the pupil pay the costs of education; the Statute makes secondary education free and gives 'svako lice u Distriktu' the equal right to education, without a condition of citizenship. The pupil cannot be charged and not charged. Priority: the Statute is higher and is the norm to apply (statute_prevails), which does not settle the pair. Proved in MH-1468. Readings: (1) čl. 61 stands in the chapter on enrolling in secondary school, so it may reach secondary pupils only; that question left BIH-0352 (the same article against the state framework law) a candidate. Here the conflict is proved on both readings (conflict, conflict_general), since the Statute makes both levels free. (2) 'međunarodnim ugovorima, sporazumima ili drugim aktima' is read as acts of the kind listed, as in čl. 16 of the law. If the Statute were such an act, čl. 61 would yield to it, but would then charge nobody in the District's schools. (3) The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Čl. 10 st. 2 of the same law also calls secondary education in District schools free of any fees for attending. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md). Cross-check (MH-1806): a second formalization, written and built before the first was opened, proves the same conflict on the same conditions: a foreign national or stateless person, a school founded by the District, secondary education, no treaty, agreement or similar act providing otherwise; čl. 61 has the pupil pay, the Statute has the pupil not pay. Differences, none of which removes the conflict: (1) the second takes čl. 61 for secondary education only, by its place in the law and čl. 8 st. 3, and the first proves both readings of its reach; certification rests on the secondary level, where both prove it, and the doubt that keeps BIH-0352 a candidate does not matter here; (2) the proviso is an exception in the first module and a negated condition in the second, with the same effect; (3) the first's witness is stateless, the second's a foreign national; each falls under the other's norms. On 'ili drugim aktima' both came to the same reading independently. The second also proves what the other reading gives: if the Statute were such an act, čl. 61 would yield to it and the pair would be settled (settled_if_statute_is_other_act). That reading is not taken: the Statute frees every person, so čl. 61 would oblige nobody in a District school (empty_if_statute_is_other_act), and a proviso that always applies would leave the rule without effect there; čl. 16 of the law names the acts meant, conventions, treaties and agreements. It is an inference from the text, not a clause. The state framework law čl. 17 st. 2 makes secondary education in public institutions free 'u skladu sa zakonom', which refers back to the competent law and is not taken as such an act either. A pupil whom a treaty, or another act on such pupils, frees is outside čl. 61, and nothing collides (no_collision_if_exempt).",
     "found_in": "MH-1462",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih2034",
-      "theorem": "BihLaw.Findings.Bih2034.conflict"
+      "theorem": "BihLaw.Findings.Bih2034.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2034CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2034CrossCheck.conflict",
+        "issue": "MH-1806"
+      }
     }
   },
   {
@@ -110590,7 +110595,7 @@
     "title": "Costs of adult secondary education: the participants may be made to bear them (Zakon o obrazovanju odraslih čl. 57 st. 3) vs secondary education is free (Statut čl. 15 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -110630,12 +110635,17 @@
         "quote": "Osnovno obrazovanje je obavezno i besplatno. Srednjoškolsko obrazovanje je besplatno"
       }
     ],
-    "explanation": "Who: adults who acquire secondary education in a school founded by the Brčko District, and those schools. Witness: an employed adult of 30 with only primary education, not sent by the employment service, enrols in a District school's programme for acquiring secondary education (čl. 9 st. 2 tač. b). Čl. 57 st. 3 names the participants first among those who bear the costs, and čl. 51 st. 2 tač. c has the contract state the tuition; the Statute says secondary education is free. Priority: the Statute is higher, which does not settle the pair. Proved in MH-1468 as a permission_conflict (the candidate was a duty_conflict): čl. 57 st. 3 lists alternative bearers, so nobody must charge the learner, as BIH-0378 found within the act. An employer may pay, or the budget (čl. 58 st. 2 'mogu se osigurati'), and then both are honoured; what collides is that the law lets the school charge the learner. Exceptions encoded: persons sent by the employment service (čl. 57 st. 2) and persons under 18 (st. 4). Reading: the Statute's 'srednjoškolsko obrazovanje' is taken as written, for whoever acquires it: čl. 15 names 'svako lice' and no age or way of attending, and the school law calls what adults acquire 'srednje obrazovanje' (čl. 12 st. 2, 3). If the Statute meant the regular schooling of the young only, nothing would collide (no_collision_regularOnly). The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md).",
+    "explanation": "Who: adults who acquire secondary education in a school founded by the Brčko District, and those schools. Witness: an employed adult of 30 with only primary education, not sent by the employment service, enrols in a District school's programme for acquiring secondary education (čl. 9 st. 2 tač. b). Čl. 57 st. 3 names the participants first among those who bear the costs, and čl. 51 st. 2 tač. c has the contract state the tuition; the Statute says secondary education is free. Priority: the Statute is higher, which does not settle the pair. Proved in MH-1468 as a permission_conflict (the candidate was a duty_conflict): čl. 57 st. 3 lists alternative bearers, so nobody must charge the learner, as BIH-0378 found within the act. An employer may pay, or the budget (čl. 58 st. 2 'mogu se osigurati'), and then both are honoured; what collides is that the law lets the school charge the learner. Exceptions encoded: persons sent by the employment service (čl. 57 st. 2) and persons under 18 (st. 4). Reading: the Statute's 'srednjoškolsko obrazovanje' is taken as written, for whoever acquires it: čl. 15 names 'svako lice' and no age or way of attending, and the school law calls what adults acquire 'srednje obrazovanje' (čl. 12 st. 2, 3). If the Statute meant the regular schooling of the young only, nothing would collide (no_collision_regularOnly). The Statute is applied to District schools only, because čl. 15 st. 2 allows private ones. Found in MH-1462 (documentation/leads/mh-1462-brcko-statute.md). Cross-check (MH-1806): a second formalization, written and built before the first was opened, proves the same conflict on the same conditions: an adult in the programme for acquiring secondary education at a public school of the District, 18 or older (čl. 57 st. 4) and not sent by the employment service (st. 2); the law allows the costs to be put on the participant, the Statute does not. Differences, none of which removes the conflict: (1) the conduct is who bears the costs (participant, employer, employment service, budget, other) in the second, and whether the learner is charged in the first; both leave the case of another payer without a collision; (2) the first writes out both limbs of the definition of an adult (čl. 2 p), the second only 'starija od 17 godina'; the persons over 15 without primary education whom it leaves out are under 18 and excepted by st. 4, or over 17 and covered; (3) the first encodes the Statute for primary education too, which čl. 57 st. 3 does not reach; (4) the first makes not being a regular pupil a condition, the second takes only participants in adult education as its situations. Both read 'srednjoškolsko obrazovanje' as written, for whoever acquires it, and the second gives further grounds in the adult education law: adult education is an equal part of the education system (čl. 2 o), schools of the regular system carry it out (čl. 9 st. 4, čl. 13 st. 2 a) and its certificates have the same force (čl. 54 st. 2). The narrower reading, on which nothing collides, has no support in the words of čl. 15 st. 1.",
     "found_in": "MH-1462",
     "found_at": "2026-12-24",
     "lean": {
       "module": "BihLaw.Findings.Bih2039",
-      "theorem": "BihLaw.Findings.Bih2039.conflict"
+      "theorem": "BihLaw.Findings.Bih2039.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2039CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2039CrossCheck.conflict",
+        "issue": "MH-1806"
+      }
     }
   },
   {

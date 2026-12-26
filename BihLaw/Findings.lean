@@ -2542,10 +2542,12 @@ import BihLaw.Findings.Bih2031
 import BihLaw.Findings.Bih2032
 import BihLaw.Findings.Bih2033
 import BihLaw.Findings.Bih2034
+import BihLaw.Findings.Bih2034CrossCheck
 import BihLaw.Findings.Bih2035
 import BihLaw.Findings.Bih2036
 import BihLaw.Findings.Bih2037
 import BihLaw.Findings.Bih2039
+import BihLaw.Findings.Bih2039CrossCheck
 import BihLaw.Findings.Bih2042
 import BihLaw.Findings.Bih2043
 import BihLaw.Findings.Bih2044
