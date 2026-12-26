@@ -202,3 +202,21 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 | Odluka on processing that needs an impact assessment (the Agency); Odluka on states with an adequate level of protection (Council of Ministers) | 70/25; 84/26 | Found in the act lists, not ingested (MH-105) |
 
 - **Amendments**: act lists 2025–2026 (`gazette_toc.py --gazette bih --match 'LICNIH PODATAKA'`, 2026-12-25) show none. Not checked: 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+## Data protection laws (MH-104)
+
+Searched on 2026-12-26 for a law on personal data below the state level: **none found**, so nothing was ingested. The state Zakon o zaštiti ličnih podataka 12/25 ("Personal data protection law (MH-1424)" above)
+binds the bodies of every legal order (čl. 4 tač. i, čl. 6 st. 1).
+
+| Legal order | Read by title | Result |
+|---|---|---|
+| State | Act lists of Službeni glasnik BiH 2025–2026; not readable: 2025: 19, 27, 55, 61, 80; 2026: 1, 5 | no amendment of 12/25 |
+| FBiH | Act lists of Službene novine FBiH 1996–2026 (2,651 issues); not readable: 72/12, 90/18, 59/19, 61/19, 4/22, 5/22 | no law; rulebooks of single bodies only |
+| RS | Act lists of Službeni glasnik RS 1992–2026 (3,357 issues), also the raw text of each page; the National Assembly's list of adopted laws ('ličnih podataka', 'podataka o ličnosti', 'podataka') | no law; rulebooks of single bodies only |
+| Brčko | The Assembly's register of laws (`skupstinabd.ba`) | no law |
+
+- **Patterns** (folded titles): ličnih / osobnih podataka, podaci o ličnosti, podataka o osobama / licima, zaštita … podataka, privatnost. A rule on personal data inside a law with another title is not found this way.
+- **Rulebooks met on the way** (titles only, texts not read; leads for MH-105): RS: Ministry of the Interior 78/09; Insurance Agency 66/10, 61/16 and a new one, 116/25; Ministry of Education and Culture 40/17, 89/21;
+  Agency for the management of seized property 66/17; Republic Public Prosecutor's Office 73/26. FBiH: Civil Service Agency 33/13, 101/17; Ministry of Health 3/14 (donors and recipients of organs).
+- **RS act lists without a body heading**: `gazette_toc.py --gazette rs` reports 145 issues of 1992–2003 and 33 of 2004–2026 as unchecked because their pages list the titles without the line in capitals that names the issuing body.
+  The titles are there: search the page text itself before calling such an issue unread.

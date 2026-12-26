@@ -10,6 +10,7 @@ Every section of the source records in this directory and the files that hold it
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Company laws (MH-79) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Company bylaws: the dependency check (MH-80) | `fbih--business` |
+| Data protection laws (MH-104) | `state` |
 | Public procurement laws (MH-110) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
 | Public procurement bylaws (MH-111) | `state--finance` |
 | Banking and AML laws (MH-117) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |

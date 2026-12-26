@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-104 · No FBiH, RS or Brčko law on personal data exists in the act lists (FBiH 1996-2026, RS 1992-2026) or the registers of laws; the state law 12/25 was ingested by MH-1424; closed without new acts
 - 2026-12-26 · MH-2299 · Tier 1 inventory: finite register of core acts in 14 legal orders (scripts/backlog/tier1-register.json), coverage.py lists the remainder for MH-239, ten core gaps added, 21 bounded batches approved
 - 2026-12-26 · MH-1935 · Loss of a post after a conviction vs the FBiH Krivični zakon, police and education inspection: BIH-2662 to 2666 proved once
 - 2026-12-26 · MH-1936 · Independent board members of seven cantons dismissed after a conviction (internal affairs laws of K10, BPK, Posavina, KS, TK, USK, ZDK) vs KZ čl. 117 st. 2: BIH-2667 to 2673 proved once on one shared model; cross-checks filed
