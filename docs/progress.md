@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1828 · BIH-2085, BIH-2086, BIH-2087 cross-checked and certified: building-land fees that three cantons let municipalities spend on environmental protection, against the closed list of the FBiH law on building land (čl. 63 st. 3)
 - 2026-12-26 · MH-1823 · Certify batch of MH-1489: BIH-2417 (a period first vs a temporary ban at once) and BIH-2418 (institution's small economic activity without court entry) both rejected with theorems (not_genuine): one decision can honour both; the inspection law's ban needs a breach of a regulation, which the decree's čl. 11 removes. No cross-check to file.
 - 2026-12-26 · MH-2254 · Constitutions of Kanton 10 and of the Posavina canton searched: 29 candidates (BIH-3252 to 3280), 21 in Kanton 10 and 8 in Posavina, most twins of findings on parallel constitutions; certify batches MH-2260 to MH-2266
 - 2026-12-26 · MH-2242 · State law on free zones (99/09) ingested from two FIPA copies compared word by word (gazette page not free): 21 articles, 66 norms, every paragraph and item linked; leads noted, not searched; filed MH-2255 (candidate search) and MH-2256 (FBiH and RS laws)

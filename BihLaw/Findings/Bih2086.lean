@@ -32,7 +32,8 @@ namespace BihLaw.Findings.Bih2086
 
 open BihLaw
 
-/-- Money of which the municipality disposes. -/
+/-- Money of which a municipality in Srednjobosanski kanton disposes, collected for town building land
+in an urban area (the cantonal chapter covers only 'urbana područja', čl. 86 st. 1). -/
 inductive Money where
   /-- 'naknada za uređenje gradskog građevinskog zemljišta' -/
   | developmentFee

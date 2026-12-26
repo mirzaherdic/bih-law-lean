@@ -32,7 +32,8 @@ namespace BihLaw.Findings.Bih2087
 
 open BihLaw
 
-/-- Money of which the municipality disposes. -/
+/-- Money of which a municipality in Kanton 10 disposes, collected for town building land
+in an urban area (the cantonal chapter covers only 'urbana područja', čl. 88 st. 1). -/
 inductive Money where
   /-- 'naknada za uređenje gradskog građevinskog zemljišta' -/
   | developmentFee

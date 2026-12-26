@@ -32,7 +32,7 @@ namespace BihLaw.Findings.Bih2085
 
 open BihLaw
 
-/-- Money of which the municipality disposes. -/
+/-- Money of which a municipality in Unsko-sanski kanton disposes, collected for town building land. -/
 inductive Money where
   /-- 'naknada za uređenje gradskog građevinskog zemljišta' -/
   | developmentFee
