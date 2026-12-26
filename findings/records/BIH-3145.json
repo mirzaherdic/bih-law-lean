@@ -3,7 +3,7 @@
   "title": "Stateless persons and refugees: no guarantee of citizenship (RS evidence rulebook 86/14 čl. 11 st. 1) vs a valid guarantee among the conditions the law does not free them from (Zakon o državljanstvu RS čl. 11 st. 1 tač. k with čl. 16 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "bez ispunjavanja uslova iz člana 11. stav 1. t. b), v), đ), z) i i) ovog zakona"
     }
   ],
-  "explanation": "A recognised refugee who has lived in Banja Luka for six years applies for citizenship without a guarantee. The rulebook says that he does not obtain one. The law frees refugees and stateless persons from tač. b, v, đ, z and i of čl. 11 st. 1; the guarantee of tač. k is not in that list, so without it he does not meet the conditions, and citizenship acquired without the conditions of čl. 16 may be withdrawn (čl. 26 tač. v). The rulebook frees citizens of states with a dual citizenship treaty in the same sentence, whom tač. đ frees from giving up their citizenship and tač. k does not mention (conflict_treaty_state). The RS twin of BIH-2317 (state guarantee rulebook against the state law). Doubts: (1) the guarantee serves only the end of another citizenship (rulebook čl. 10 st. 1), which these persons need not give up, so tač. k may be read as following tač. đ, and then nothing collides (no_collision_if_k_follows_dj); but the list names the points it frees from, and the rulebook itself has refugees prove tač. d and e, which the list leaves out as it leaves out k (čl. 7 st. 1); (2) čl. 16 st. 4 leaves the evidence to the minister, which may be read as covering who needs a guarantee. Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md); proved in MH-2174.",
+  "explanation": "A recognised refugee who has lived in Banja Luka for six years applies for citizenship without a guarantee. The rulebook says that he does not obtain one. The law frees refugees and stateless persons from tač. b, v, đ, z and i of čl. 11 st. 1; the guarantee of tač. k is not in that list, so without it he does not meet the conditions, and citizenship acquired without the conditions of čl. 16 may be withdrawn (čl. 26 tač. v). The rulebook frees citizens of states with a dual citizenship treaty in the same sentence, whom tač. đ frees from giving up their citizenship and tač. k does not mention (conflict_treaty_state). The RS twin of BIH-2317 (state guarantee rulebook against the state law). Doubts: (1) the guarantee serves only the end of another citizenship (rulebook čl. 10 st. 1), which these persons need not give up, so tač. k may be read as following tač. đ, and then nothing collides (no_collision_if_k_follows_dj); but the list names the points it frees from, and the rulebook itself has refugees prove tač. d and e, which the list leaves out as it leaves out k (čl. 7 st. 1); (2) čl. 16 st. 4 leaves the evidence to the minister, which may be read as covering who needs a guarantee. Text: the rulebook is read from the gazette pages of 86/14 as the ministry posted them; the RS law is 59/14 in the National Assembly's adopted text, compared with the gazette (MH-1767); no amending act was found for either. Found in MH-1774 (documentation/leads/mh-1774-rs-citizenship-rulebooks.md); proved in MH-2174. Cross-check (MH-2395, BihLaw.Findings.Bih3145CrossCheck): a second formalization, written without the first, proves the same conflict on the same conditions: a refugee or stateless person with five years of residence in that status who has no valid guarantee, tač. k kept because čl. 16 st. 1 does not name it, and the same exemption of the rulebook. Each witness falls under both norms of the other module. Differences: (1) the first compares whether the body passes over the missing guarantee, the second whether the person acquires citizenship, with the other kept conditions and čl. 11 st. 2 written out and required by both norms; the witness meets them, so they remove nothing; (2) the second takes only the claim's group for the law's norm; the minor children of čl. 16 st. 2 and the citizens of treaty states (conflict_treaty_state) are only in the first; (3) the second writes čl. 43 (procedures begun before the law) as an exception, which the first leaves out; the witness applied later. Both weigh doubt (1) alike: the list names tač. đ and not tač. k, and no word ties the two (control no_conflict_if_guarantee_falls_too). On doubt (2), čl. 16 st. 4 lets the minister regulate how proofs are obtained, not free anyone from a condition of the law. The state twin BIH-2317 was certified on the same reading.",
   "found_in": "MH-1774",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3145",
-    "theorem": "BihLaw.Findings.Bih3145.conflict"
+    "theorem": "BihLaw.Findings.Bih3145.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3145CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3145CrossCheck.conflict",
+      "issue": "MH-2395"
+    }
   }
 }
