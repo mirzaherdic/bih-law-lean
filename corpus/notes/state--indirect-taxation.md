@@ -111,8 +111,8 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
 
 Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt
 
-- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl.
-  244–287 are left to MH-2248, 288–341 to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
+- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), čl. 244–287 (MH-2248), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`;
+  čl. 288–341 are left to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
   until no article is missing. Conventions: `corpus/conventions/tax.md`.
 - **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
   čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
@@ -143,3 +143,11 @@ Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovi
   - čl. 452 is put off by čl. 566 st. 2, while the time limits of čl. 448 whose breach its st. 2 leaves open to penalties have applied since 1. 8. 2022.
 - **Printed so, kept in the norms of MH-2247**: čl. 207 st. 4 'uvjeti i kriterijumi iz stava (1) ovog člana', though st. 1 states only the form and content of the application; čl. 455 st. 5 'stava (2) tačka a) ove odluke', read as of that
   article; čl. 465 st. 5 tač. b 'preko više različitih izvoznih carinskih ureda' (of export), where the item speaks of another customs office of exit; čl. 447 st. 2 tač. b names no subject, read as the goods.
+- **Leads of MH-2248, not searched** (seen while extracting):
+  - čl. 277a st. 2 tač. b lets the MRN be supplied by the transit/security accompanying document, not by the plain transit accompanying document, which čl. 280 st. 4 and 5 expect to be presented;
+  - čl. 279 st. 1 asks for the goods and the MRN, st. 3 dispenses with the goods and the accompanying document; st. 2 and 4 both give the recording of incidents to the same authority, st. 2 only where the procedure can continue;
+  - čl. 282 st. 4 to 6 give 3 (at most 6), 6 and 12 days for the results of the check; čl. 284 st. 1 makes the office of departure ask for them after six days 'u skladu sa članom 282. stav (4) … ili (5)', without the 12 days of st. 6;
+  - čl. 284 st. 7 (35 days from the start of the inquiry) with st. 6 and 8 (28 days from the sending of each request): the two replies one after the other take longer than 35 days;
+  - čl. 275 st. 1 allows only sealed goods or goods with the alternative measures of čl. 274; čl. 261 st. 1 makes electronic formalities compulsory, čl. 262 st. 1 tač. c lets the authority accept paper without any condition.
+- **Printed so, kept in the norms of MH-2248**: čl. 265 st. 4 'dokumenta iz stava (1) tačka b)', though the documents are in st. 2 tač. b (both in `refs`); čl. 246 st. 2 'člana 7. stav (3)' and čl. 279 st. 2 'člana 10.', articles not kept in
+  the excerpt; čl. 284 st. 1 'u roku od šest dana', read as the period after which the office asks, not as a time limit of its own.

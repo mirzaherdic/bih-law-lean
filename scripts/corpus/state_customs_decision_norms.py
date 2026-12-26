@@ -43,6 +43,13 @@ WHO = form.WHO | {
     "PN": "customs office where the declaration is lodged (prijavni carinski ured)", "DP": "customs office of departure (polazni carinski ured)",
     "EX": "customs office of export (izvozni carinski ured)", "XO": "customs office of exit (izlazni carinski ured)",
     "X452": "čl. 448 to 452 of this Decision",
+    "CD": "customs office of destination (odredišni carinski ured)", "CT": "customs office of transit (provozni carinski ured)",
+    "CG": "customs office of guarantee (garantni carinski ured)", "GR": "guarantor (jemac)",
+    "NEAR": "customs authority nearest to the place where the means of transport is (najbliži carinski organ)",
+    "HT": "holder of the transit procedure (korisnik postupka provoza)",
+    "IH": "person who intends to be the holder of the transit procedure (lice koje namjerava biti korisnik postupka provoza)",
+    "FX": "person operating the fixed transport installation (lice koje upravlja fiksnom prijevoznom instalacijom)",
+    "TP": "transit procedure (postupak provoza)", "SEC": "individual security (pojedinačno osiguranje)",
     "TS": "declaration for temporary storage (deklaracija za privremeni smještaj)",
     "BAG": "controls and customs formalities on baggage (kontrole i carinske formalnosti)",
 }
@@ -60,7 +67,7 @@ def spell_out(text: str) -> str:
 
 def refs_of(text: str, number: str, st: str | None) -> list[str]:
     """The provisions of the decision the quoted words cite, those of the law, then the annexes."""
-    text = spell_out(text)
+    text = re.sub(r"\b(\d+)a\b", r"99\1", spell_out(text))   # 'člana 277a.': the form reads digits only (MH-2248)
     marks = list(form.CITED.finditer(text))
     law = [text[m.end():].startswith(" Zakona") for m in marks]
     for i in range(len(marks) - 2, -1, -1):   # 'članom 45. stav (3) i članom 47. stav (2) Zakona': both
@@ -71,7 +78,8 @@ def refs_of(text: str, number: str, st: str | None) -> list[str]:
         if is_law:
             rest = rest[:m.start()] + "#" + rest[m.end():]
     annexes = [f"Prilog {n}" for n in re.findall(r"\bPrilog\w* (\d+)\.(?! do)", text)]
-    return list(dict.fromkeys(own_refs(rest, number, st) + names + annexes))
+    found = dict.fromkeys(own_refs(rest, number, st) + names + annexes)
+    return [re.sub(r"čl\. 99(\d{3})\b", r"čl. \1a", r) for r in found]
 
 
 def number_of(provision: str) -> int:
