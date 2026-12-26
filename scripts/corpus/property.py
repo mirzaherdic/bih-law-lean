@@ -127,6 +127,9 @@ FBIH_PROPERTY_NOTES = [
     COURT + "čl. 53 st. 2 and, in st. 3, the words 'u kojem slučaju ta isprava mora biti notarski obrađena'; čl. 82 "
     "st. 2; čl. 147 st. 5; čl. 190 st. 1 in the words 'u formi notarski obrađene isprave'; čl. 278 st. 2 in the words 'mora biti u "
     "obliku notarski obrađene isprave i'; and čl. 305 st. 2 are not in conformity with the FBiH Constitution." + COURT_SOURCE,
+    "Constitutional Court of FBiH, U-69/14 of 23. 3. 2016 (Narodne novine Hercegbosanske županije 7/16 of 3. 11. "
+    "2016, read 2026-12-26, MH-1822): čl. 363 st. 1 and 3 do not breach the right to local self-government of Livno; "
+    "no provision changed.",
 ]
 FBIH_INHERITANCE_NOTES = [
     "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 80/14 (1 October 2014, from "

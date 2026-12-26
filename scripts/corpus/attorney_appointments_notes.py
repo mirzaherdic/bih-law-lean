@@ -129,6 +129,10 @@ ACTS = {
             "178) found čl. 8, 9, 10 and 30 of 1/96, and the name 'županija' in most articles, not in conformity, "
             "and čl. 11 in conformity; čl. 8, 9 and 30 were deleted (2000, 2003), while the name 'županija' "
             "stands in the text and is kept as published.",
+            "Constitutional Court of FBiH, ruling U-27/11 of 2. 2. 2012 (Narodne novine ŽZH 6/12 of 23. 3. 2012, read "
+            "2026-12-26, MH-1822): the request against čl. 22 and čl. 26 i) of 1/96 was rejected because they were no "
+            "longer in force (Amendments XLIX and L, 17/11). It repeats that the name 'županija' in cantonal "
+            "constitutions, this one among them, is not in conformity with the FBiH Constitution.",
             "Čl. 29a (Amendment XXVIII) stands after čl. 29, so in the chapter on the legislature, though it is about the Government. Articles deleted without renumbering (8, 9, 30-37, 52, 60, 75) are empty entries under 'repealed'. The first chapter is numbered '1.' and not 'I.'.",
             "Kept as printed: 'bili kojoj' in čl. 21 st. 2; 'zamjenik predsjednika' in čl. 63 st. 1 b); 'obavljanje drugi poslova' in čl. 69; 'Županije zapadnohercegovačke' in the amendments; the colon at the end of čl. 58 st. 3 and čl. 58a st. 3; 'žalbe', 'stavka 3. ovog članka' and other references as they stand.",
         ],

@@ -81,6 +81,36 @@ a text layer and was not read.
 **Could not be read** on the Court's pages: most judgments of 2011 to 2016, and 122 numbers other pages cite. MH-1480 (next section) read part of
 them elsewhere. pid 669 and 912: the archive kept only the site's bot check.
 
+## Judgments still not read after MH-1480 (MH-1822, 2026-12-26)
+
+**Sites.** The Court's site still does not answer. Read and searched instead: the whole archive of Narodne novine Hercegbosanske županije (1996 to 2025) and of Narodne
+novine Županije Zapadnohercegovačke (every issue open to guests, 1/96 to 27/25; `corpus/SOURCES.md`), and by OCR the scans MH-1480 had to leave out: Zenica-Doboj 1998 and
+1999, Una-Sana 1995 to 2000 and later scans, and the Kanton 10 issues without a text layer. Of the 117 scanned issues, 109 were searched by their list of contents (first and last pages, some in full) and
+8, whose list the OCR did not catch, page by page: no judgment in them. Kanton 10 has no issue of 2000 and 2021 online; its register of 2000 names no judgment.
+
+**The list was too long.** 31 of its 112 numbers are not judgments of this Court to look for: 14 belong to the Constitutional Court of BiH or of the RS (or are a letter's file number), 17
+are requests joined to a case that was decided, and read, under another number (`documentation/maintenance/mh-1822-not-cases.tsv`, from the pages that cite them).
+
+**Read:** 12 judgments and a ruling, 6 of them from the list, with address, operative part and act in `documentation/maintenance/mh-1822-judgments.tsv`. Two (U-7/02, U-21/02) MH-1152 had already fetched.
+
+- **U-12/99** (48/00), one of the four to look for first. Its operative part is quoted in the decision U 39/00 of the Constitutional Court of BiH (Bilten 2001). It finds the use of the names 'županija',
+  'župan', 'guverner' and 'zamjenik guvernera' in the Constitution of Hercegovina-Neretva not in conformity. It is about names and gives no other, so the text stays; the act's note lists the articles.
+- **U-69/14** (Livno): čl. 363 st. 1 and 3 of the FBiH Zakon o stvarnim pravima do not breach local self-government. Noted there.
+- **U-27/11** (ruling of 2. 2. 2012): the request against čl. 22 and 26 i) of the Constitution of Zapadnohercegovački kanton was rejected, because Amendments XLIX and L had changed them. Noted there.
+- The others concern acts not in `corpus/` (the forest laws of Kanton 10 and Zapadnohercegovački kanton, both in conformity), municipal and cantonal decisions, and drafts before the Council for vital interests.
+
+No text changed, so there is no delta report and the ledger entries stay.
+
+**What the other three are about**, from judgments that cite them: U-24/98 the Constitution of Kanton 10 (not in `corpus/`), whose Assembly decided on 12. 10. 1999 to appeal against it and U-11/97 (NN HBŽ 11/99); U-29/98 the name
+'Hercegbosanska županija'; U-13/99 the name 'županija' in the constitution of a canton, not said which (U-27/11). None of the searched gazettes printed them.
+The yearly lists of the Assembly of Hercegovina-Neretva name U-12/99 (Službene novine HNK 8/00, p. 69), so that issue has the full judgment.
+
+**Still not read:** 75 numbers, `documentation/maintenance/mh-1152-not-read.tsv`. Free copies of whole issues of the gazettes of Sarajevo and Hercegovina-Neretva were not found. What is left needs the Court's site, a request to the Court or a
+subscription to Službene novine FBiH; searching the free gazettes again will not help.
+
+**OCR without installing anything:** `apt-get download` of `tesseract-ocr`, `tesseract-ocr-hrv`, `poppler-utils` and what they depend on, `dpkg -x` into a folder under `$TMPDIR`, then `LD_LIBRARY_PATH`, `TESSDATA_PREFIX` and
+`PATH` set to it. 130 dpi reads a gazette page as well as 200 for searching, in about 3 seconds. The Zenica-Doboj register of 1998 on zdk.ba is a truncated file.
+
 ## Judgments the Court's pages do not have (MH-1480, 2026-12-25)
 
 **Where they were found.** The Court's site still does not answer and the Internet Archive has no new page of it. But a judgment on a canton's or
@@ -98,7 +128,7 @@ same as before (`documentation/maintenance/mh-1480.md`), so ledger entries stay.
 (health care čl. 53, tax administration čl. 50, the veterans' laws, fire protection čl. 114). The other judgments concern municipal decisions,
 collective agreements, or laws that are replaced or not ingested.
 
-**Still not read:** 112 numbers, `documentation/maintenance/mh-1152-not-read.tsv`. The Court's list of judgments not carried out (2011 to 2019; address in
+**Still not read** then (now: MH-1822, above): 112 numbers, `documentation/maintenance/mh-1152-not-read.tsv`. The Court's list of judgments not carried out (2011 to 2019; address in
 `corpus/sources/fbih.md`) names the subject of 20 of them: last column. First to look for: **U-24/98, U-29/98** (3/99), **U-12/99** (48/00) and **U-13/99**
 (15/00), on the name 'županija' and other features of cantons; the state court refused the appeal against U-12/99 (42/01, p. 885). U-25/98 is read: it found
 the names 'županija' and 'župan' in the Constitution of the Posavina canton (not ingested) not in conformity.
@@ -168,7 +198,7 @@ reading on 16 December 2026: MH-1153 (applied, above).
 
 Not checked, for the next round:
 
-- **Judgments of the Constitutional Court of FBiH** on other ingested acts: done in MH-1152 and MH-1480 (above), except those listed there as not read: MH-1822.
+- **Judgments of the Constitutional Court of FBiH** on other ingested acts: done in MH-1152 and MH-1480 (above), except those listed there as not read (MH-1822: 75 left).
 - Issues whose page lists no act and whose PDF is not free. BiH: 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61,
   80/25; 1, 5/26, and those of the earlier rounds. RS: 74, 104/24. Treaties: 9/02, 6/03, 1, 3, 4/13, 9/22.
 - Amending acts known and still without a free text: RS 103/25 (two price lists) and the correction 55/09 of the
