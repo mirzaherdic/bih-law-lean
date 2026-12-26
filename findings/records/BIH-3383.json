@@ -77,9 +77,51 @@
       "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
       "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
       "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. II st. 2",
+      "quote": "se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. II st. 6",
+      "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
     }
   ],
-  "explanation": "Found in MH-2085. Who: the police and twenty people who want to stand for an hour on a car park inside a protected nature park to ask for better pay for its rangers. A group of the same size, at the same place and hour, that promotes nature protection or marks an important historic date may meet; this one may not, and the notified assembly must be banned. The only difference is what the assembly says, and its effect on nature is the same. The treaties give the right without distinction by opinion and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) Protection of nature is not among the aims the texts list; it may be drawn from public order, health or the rights of others. (3) Whether the aim of an assembly is an 'opinion' or 'svaka druga okolnost'. (4) The assembly may be held elsewhere; the ban concerns the place. (5) The case needs a protected nature park in the canton, which the text of the law presupposes; no list of parks was read. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Found in MH-2085; formalized and proved in MH-2378 (BihLaw.Findings.Bih3383.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant čl. 21 on the like term 'potrebna' (conflict_covenant) and against čl. 14 of the Convention, if the difference by purpose is discrimination (conflict_discrimination). Who: the police and twenty residents of a village inside a protected nature park who notify, in time, an assembly of one hour by day on the village car park, to ask for a bus line. A group of the same size, at the same place and hour, that promotes nature protection or marks an important historic date may meet (nature_protection_may); this one must be banned, although its effect on nature is the same. The witness replaces the one of the candidate (better pay for the park's rangers), whose aim may itself count as promoting nature protection. Doubts: (1) Necessity is for the courts. That the ban is fixed proves nothing by itself, since a legislator may draw a clear line (the same answer as for BIH-3337); if it is necessary nothing collides (no_collision_if_necessary). Against the ban speaks Lashmankin and Others v. Russia (57818/09), §§ 434 to 442, where a general ban on assemblies at certain places was not necessary, as nothing showed why single cases could not be examined, and General Comment 37 of the Human Rights Committee, §§ 22, 38, 48, 53 (limits neutral as to content; blanket restrictions presumptively disproportionate). For it: people do harm sensitive nature and the law may want few of them there. No judgment on nature parks was found. (2) Protection of nature is not among the aims the texts list; it would have to be drawn from public order, health or the rights of others; this is part of the open term. (3) Whether the purpose of an assembly is an opinion or another status, and whether the difference has a sufficient reason, is the open term of čl. 14 (no_collision_if_no_discrimination); the main theorem does not need it. (4) The assembly may be held outside the park. The freedom is read as including the choice of the place (Lashmankin, § 405); if not, nothing collides (no_collision_if_place_not_protected). (5) The case needs a protected nature park in the canton, which the law presupposes; no list of parks was read, so whether there is one today is not verified. Čl. 138 st. 2 of the FBiH law on nature protection allows in a nature park what does not endanger its essential features. (6) Assemblies in elections follow the state election law and are left out, as is the political activity of foreigners (Convention čl. 16; no_collision_if_foreign_political). The Convention applies directly and has priority over all other law (Ustav BiH čl. II st. 2); that names the norm to apply and does not cure the cantonal rule (freedom_superior). Texts of the treaties: unofficial Bosnian translations, compared with the English of the articles used, which agree in substance. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+    },
+    {
+      "term": "potrebna u jednom demokratskom društvu",
+      "article": "čl. 21",
+      "decided_by": "the court; internationally the Human Rights Committee",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it"
+    },
+    {
+      "term": "bez diskriminacije",
+      "article": "čl. 14",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3383",
+    "theorem": "BihLaw.Findings.Bih3383.conflict"
+  }
 }

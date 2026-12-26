@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2378 · Certify gathering laws of KS, TK and BPK against the freedom of assembly: BIH-3381, BIH-3382, BIH-3383 (nature parks) and BIH-3385 (foreigners) proved once, each on an open term; cross-check filed.
 - 2026-12-26 · MH-2361 · State gender equality law and the access to information laws of FBiH, RS and Brčko searched: 14 candidates (BIH-3811 to 3824); schedule bd-zospi-27
 - 2026-12-26 · MH-2381 · FBiH law on obligations, licence, travel and allotment: BIH-3388, 3389 proved once; BIH-3386, 3387, 3390 rejected with Lean proofs
 - 2026-12-26 · MH-2379 · Gatherings laws of USK, ZDK and TK: BIH-3321, 3322, 3324, 3325 proved once (cross-check MH-2498); BIH-3323 rejected ('drugi oblici okupljanja' exclude peaceful assemblies); BIH-3326 stays a candidate with the question of BIH-0381

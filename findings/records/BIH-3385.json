@@ -1,6 +1,6 @@
 {
   "id": "BIH-3385",
-  "title": "Foreigner who wants to hold or speak at a peaceful assembly in Kanton Sarajevo: only after approval by the police (KS Zakon o javnom okupljanju čl. 18 st. 1, 2) vs freedom of assembly and expression without distinction by national origin (Covenant čl. 21, 19, 2, 26; European Convention čl. 11, 14)",
+  "title": "Foreigner who wants to hold or speak at a peaceful assembly in Kanton Sarajevo: only after approval by the police (KS Zakon o javnom okupljanju čl. 18 st. 1, 2) vs freedom of assembly without distinction by national origin (Covenant čl. 21, 2; European Convention čl. 11, 14)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -46,26 +46,8 @@
       "jurisdiction": "state",
       "rank": "law",
       "act": "Međunarodni pakt o građanskim i političkim pravima",
-      "article": "čl. 19 st. 2",
-      "quote": "2. Svako lice ima pravo na slobodu izražavanja; ovo pravo bez obzira na granice, podrazumijeva slobodu iznalaženja, primanja i širenja informacija i ideja svih vrsta, u usmenom, pismenom, štampanom ili umjetničkom obliku, ili na bilo koji način po slobodnom izboru.",
-      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
-      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Međunarodni pakt o građanskim i političkim pravima",
       "article": "čl. 2 st. 1",
       "quote": "1. Države članice ovog pakta obavezuju se da poštuju i garantiraju svim licima koja se nalaze na njihovoj teritoriji i koja potpadaju pod njihovu nadležnost, prava priznata ovim paktom bez obzira naročito na rasu, boju, spol, jezik, vjeru, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, imovno stanje, rođenje ili svaku drugu okolnost.",
-      "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
-      "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Međunarodni pakt o građanskim i političkim pravima",
-      "article": "čl. 26",
-      "quote": "Sva su lica jednaka pred zakonom i imaju pravo bez ikakve diskriminacije na podjednaku zaštitu zakona. U tom smislu, zakon mora da zabranjuje svaku diskriminaciju i da osigura svim licima podjednaku i uspješnu zaštitu protiv svake diskriminacije, naročito u pogledu rase, boje, spola, jezika, vjere, političkog ili drugog uvjerenja, nacionalnog ili socijalnog porijekla, imovnog stanja, rođenja ili svakog drugog stanja.",
       "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
       "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
     },
@@ -95,9 +77,42 @@
       "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status.",
       "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
       "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. II st. 2",
+      "quote": "se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
     }
   ],
-  "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in Sarajevo who is asked, two days before, to say a few words at an assembly already notified by citizens. A citizen needs nothing to speak, and gives only a notice to organise (čl. 10). The foreigner may do either 'samo nakon' a request, five days before, and an approval; without them the speech is forbidden, whatever it says. For political assemblies only the Covenant is compared, since the Convention's čl. 16 lets states limit the political activity of foreigners; for others, such as one for a playground, the Convention stands too, unless that also counts as political. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) An approval is not a ban: it can be refused only on the grounds of čl. 16 (čl. 18 st. 3). The conflict is clearest for the speaker who learns of the invitation less than five days before, as čl. 18 has no shorter period for special reasons. (3) Citizenship must count as 'nacionalno porijeklo' or another status; a difference with a good reason may be no discrimination. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Found in MH-2085; formalized and proved in MH-2378 (BihLaw.Findings.Bih3385.conflict : GenuineConflict), if the restriction is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant čl. 21 on the like term 'potrebna' (conflict_covenant, also for a political assembly) and against čl. 14 of the Convention, if the difference by citizenship is discrimination (conflict_discrimination). Who: a foreigner with permanent residence in Sarajevo who is asked the day before to say a few words at a peaceful assembly for a playground, already notified by citizens. A citizen needs nothing to speak (citizen_free), and gives only a notice to organise (čl. 10). The foreigner may do either 'samo nakon' a request, five days before, and an approval; so here only silence honours čl. 18 (only_silence_when_late). Doubts: (1) Necessity is for the courts. That the rule is fixed proves nothing by itself (the same answer as for BIH-3337); if it is necessary nothing collides (no_collision_if_necessary). Against it speak General Comment 37 of the Human Rights Committee, § 5 ('citizens and non-citizens alike') and § 73 (approval must work like notice), and General Comment 15, § 7 (no discrimination between aliens and citizens in these rights). No judgment on such a rule was found. (2) An approval is no ban: it is refused only on the grounds of čl. 16 (čl. 18 st. 3), and with five days or more that way is open (approval_open_in_time); if the freedom is met wherever an approval can still be asked for, nothing collides (no_collision_if_approval_enough). The witness is therefore one who learns of it too late; čl. 18 has no shorter time for special reasons, and the witness is late even under the 48 hours of čl. 10 st. 4 (late_on_both_readings). (3) Citizenship must count as a ground of čl. 14, and a difference with a sufficient reason is no discrimination (no_collision_if_no_discrimination); the main theorem does not need it. (4) Čl. 16 of the Convention allows limits on the political activity of foreigners (no_collision_if_political); the European Court applies it only to activities that directly affect the political process (Perinçek v. Switzerland, Grand Chamber, 27510/08, § 122), and a playground is no such matter. The Covenant has no such article. (5) Speaking is read as part of the assembly (Lashmankin and Others v. Russia, 57818/09, § 405). (6) Čl. 35 fines the organiser without approval and does not name a speaker who is not the organiser; the speech is still not allowed. The freedom of expression (Covenant čl. 19) and equality before the law (čl. 26) are not needed for the proof and were taken out of the finding. The Convention applies directly and has priority over all other law (Ustav BiH čl. II st. 2); that names the norm to apply and does not cure the cantonal rule (freedom_superior). Texts of the treaties: unofficial Bosnian translations, compared with the English of the articles used, which agree in substance. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+    },
+    {
+      "term": "potrebna u jednom demokratskom društvu",
+      "article": "čl. 21",
+      "decided_by": "the court; internationally the Human Rights Committee",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to whoever applies it"
+    },
+    {
+      "term": "bez diskriminacije",
+      "article": "čl. 14",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3385",
+    "theorem": "BihLaw.Findings.Bih3385.conflict"
+  }
 }

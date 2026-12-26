@@ -66,6 +66,16 @@ BIH-3374, 3375 and 3376 are proved once. Necessity stays an open term, as in BIH
 | Bans for dissolved organisations and persons under a court measure | Follow a court decision. |
 | ŽP čl. 16 st. 4, 17 st. 1: appeal impossible after a late ban (left here by MH-2036) | It concerns an effective remedy (Convention čl. 13), not an article of this issue. Not searched. |
 
+## Certified: gatherings (MH-2378)
+
+BIH-3381, 3382, 3383 and 3385 are proved once, each on an open term. The first doubt has the answer of BIH-3337 (MH-2367): a fixed ban is presumed neither necessary nor unnecessary; the proof supposes that it is not
+necessary for the witness. BIH-3330 (hours of TK) and BIH-3378, 3380 and 3331 (late notice) are of the same kind and should get the same answer.
+
+- Nature parks: the witness is now a village inside the park whose residents ask for a bus line; better pay for rangers may itself promote nature protection.
+- KS čl. 18: the witness is asked the day before, so the way through an approval is closed. Covenant čl. 19 and 26 were dropped as not needed.
+- Read in English: Covenant čl. 2, 21; Convention čl. 11, 14, 16; General Comments 15 and 37; Lashmankin and Others v. Russia (57818/09) §§ 405, 431–442; Perinçek v. Switzerland (27510/08) §§ 118–123.
+- Not verified: whether a protected nature park exists today in KS, TK or BPK.
+
 ## Dropped: associations and defamation
 
 - **ZUF čl. 3 st. 3** (no part in election campaigns): the aim is equal elections, the necessity is open; see BIH-1791.
