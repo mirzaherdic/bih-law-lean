@@ -1,4 +1,4 @@
-# Sources: Srednjobosanski kanton: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws
+# Sources: Srednjobosanski kanton: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws, police allowances
 
 Part of `corpus/sources/canton-srednjobosanski.md`, which names the other parts; moved here word for word.
 
@@ -68,3 +68,26 @@ Recipe: `scripts/corpus/sbk_pay_bylaws.py`. Searched on 2026-12-25.
 - **Amendment check**: the texts of 3/26 to 15/26 were searched for the titles and for '2/26' and corrections. None amends, corrects or ends the three acts. 12/26 (item 882) amends only the separate travel decree of police officers (1/19, 6/25).
 - **Made under the allowances decree**: 14/26 (item 1153, 3. 12. 2026) sets the table of the daily transport allowance from 1. 1. 2027. Not ingested.
 - **Not ingested**: the earlier decrees they end (allowances 3/12 to 9/25, whose table still applies in 2026; travel 8/18, 3/25), the police travel decree, the Croatian and Serbian editions (not compared).
+
+## SBK: police allowances: the Government's decree and the police collective agreement (MH-2217)
+
+Recipe: `scripts/corpus/sbk_police_allowances.py`. Searched on 2026-12-26, for the act that sets the compensation of police officers for weekend work (BIH-2050): **no act found sets one.**
+
+| Act | Issue | Status |
+|---|---|---|
+| Uredba o načinu ostvarivanja prava na naknade i dodatke na platu policijskih službenika (police pay law čl. 31) | 13/26 (13. 11. 2026, item 951, pp. 3922–3926) | **Ingested**, Bosnian edition |
+| The same title, the first decree under čl. 31 | 14/11 (21. 12. 2011, item 557, pp. 1438–1443; Government, 12. 12. 2011, Broj: 01-02-648/11), 10/14 (item 364), 9/19, 5/22, 10/25; ended by 13/26 | Read, **not ingested** (below) |
+| Kolektivni ugovor za policijske službenike u Ministarstvu unutrašnjih poslova | 7/25 (30. 5. 2025, item 792, pp. 2854–2863) | **Ingested**, with its annex |
+| Sporazum o produženju važenja of that agreement | 8/26 (27. 7. 2026, item 714, p. 2574) | **Ingested** |
+| The earlier police collective agreement | 3/22 (item 276), extended by 6/23 | Read, not ingested (expired; čl. 38 on the increases is the same) |
+| Pravilnik o plaćama i naknadama (police pay law čl. 29) | none | **Not found** |
+| Pravilnik o uvećanju osnovne plate policijskog službenika za noćni rad i rad u vrijeme državnih praznika (čl. 17 st. 4), and its amendment, which čl. 3 st. (2) of 13/26 names | none | **Not found**; its title covers night work and state holidays, not weekends |
+| A minister's bylaw under čl. 99 st. 5 of the police officials law | none | **Not found** |
+
+- **13/26**: `https://www.sbk-ksb.gov.ba/images/NOVINE/Binder1%20sluzbene%20novine%2013-26.pdf` (SHA-256 `7c86275b…5be41b1`), 0-based pages 184 to 188.
+- **7/25**: `https://www.sbk-ksb.gov.ba/media/documents/novine%207-25.pdf` (SHA-256 `7af8002d…646fd54`), 0-based pages 169 to 178.
+- **8/26**: `https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%208-26.pdf` (SHA-256 `98845d86…f24ee57`), 0-based page 205; the Croatian text, page 319, has the end date 31. 7. 2027 where the Bosnian has 31. 7. 2026.
+- **14/11**: the Ministry's scan `https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/uredba-o-naknadama-i-dodacima-na-platu-policijskih-sluzbenika.pdf` (9 pages, no text layer, read by eye; 10/14 is on its last two pages). Čl. 2: the allowances 'propisani su Zakonom o plaćama …'; čl. 3 lists those of the pay law, with overtime, night work and state holidays and **without weekend work**; the increase for night work and holidays is left to the minister's rulebook. Čl. 22 ended the Government's decree on police pay 9/07, 5/08, 1/09 as a whole. Applied from 1. 10. 2011. The amendments read (10/14, 9/19, 5/22, 10/25) concern illness, death and transport.
+- **Where the rest was looked for**: the texts of the issues of 2013 to 15/26 on the Government's site (about 225 files to 13/26, then 14/26 and 15/26); the Ministry's pages 'Zakoni', 'Pravilnici' and 'Ostalo' (`https://www.mupsbk-ksb.gov.ba/zakoni/?prikaz=zakoni`) and the site's list of uploaded files, searched for 'plat', 'pravilnik', 'naknad', 'kolektiv'.
+- **What could not be read**: the issues of 2012 and most of 2013 are on no free official site (of 2013 only 1, 2, 4 and 5 are posted); parts II and III of 2/17 have no text layer. A minister's rulebook under čl. 29 or 17 st. 4 may be there, or never have been published.
+- **Amendment check**: 14/26 and 15/26 hold no act on the decree or the agreement.

@@ -323,3 +323,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on the federal ministries (MH-2184) | `fbih--administration` |
 | Law on the system of state aid (MH-2196) | `state--finance` |
 | Decrees on state aid (MH-2207) | `rs--finance`, `brcko` |
+| SBK: police allowances: the Government's decree and the police collective agreement (MH-2217) | `canton-srednjobosanski--government-and-pay` |

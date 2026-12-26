@@ -6,7 +6,7 @@ MH-197). Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/canton-srednjobosanski--education.md`: education laws and rulebooks.
-`corpus/notes/canton-srednjobosanski--government-and-pay.md`: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws.
+`corpus/notes/canton-srednjobosanski--government-and-pay.md`: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws, police allowances.
 
 ## Police officials law (MH-197)
 

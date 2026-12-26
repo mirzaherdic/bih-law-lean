@@ -1,4 +1,4 @@
-# Notes on single acts: Srednjobosanski kanton / Kanton Središnja Bosna: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws
+# Notes on single acts: Srednjobosanski kanton / Kanton Središnja Bosna: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws, police allowances
 
 Part of `corpus/notes/canton-srednjobosanski.md`, which names the other parts; moved here word for word.
 
@@ -59,3 +59,12 @@ Acts: `canton-srednjobosanski/uredba-o-naknadama-koje-nemaju-karakter-plate-i-do
 - **Slips printed**: allowances čl. 16 st. 2, travel čl. 10 st. 4 and čl. 16 st. 4; said in the norms' conditions.
 - **Citing**: čl. 2 st. (10) (allowances) and čl. 5 st. (1) (travel) hold a second, unnumbered paragraph; it is cited by the number before it. The decision's paragraphs are cited by position.
 - **Compared**: `documentation/leads/mh-2091-sbk-pay-bylaws.md`.
+
+## Police allowances: the decree and the police collective agreement (MH-2217)
+
+Acts: `canton-srednjobosanski/uredba-o-nacinu-ostvarivanja-prava-na-naknade-i-dodatke-na-platu-policijskih-sluzbenika` (13/26, in force 30. 10. 2026), `canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona` (7/25), `canton-srednjobosanski/sporazum-o-produzenju-vazenja-kolektivnog-ugovora-za-policijske-sluzbenike` (8/26). Articles only: no norms are extracted yet.
+
+- **Weekend work** has no allowance in the pay law, the decree or the agreement; the decree lists the pay law's allowances only (čl. 2, 3, 8). What that means for čl. 99 st. 5 of the police officials law: BIH-2050.
+- **Night work and state holidays**: the pay law gives 15 to 20%, more only by a Government decree in line with the agreement (čl. 17 st. 3 to 5); the agreement gives 35% (čl. 38); the decree of 13/26 sets no figure and refers to a minister's rulebook that was not found.
+- **Citing**: two articles of the decree are 'čl. 24'; name the heading too ('Prijelazni period primjene', 'Prestanak važenja ranijih propisa'). Čl. 3 st. (2) cites 'tačke d)' of a list printed with dashes: the fourth, on overtime, night work and holidays.
+- **Term of the agreement**: from 1. 5. 2025 for a year and 90 days, then from 1. 8. 2026 to 31. 7. 2027 (Croatian edition; the Bosnian prints 2026). The 90 days after 30. 4. 2026 end on 29. 7. 2026.

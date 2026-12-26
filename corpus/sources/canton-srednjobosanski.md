@@ -4,7 +4,7 @@ Records of the sources of particular acts of Srednjobosanski kanton / Kanton Sre
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-srednjobosanski--education.md`: education.
-`corpus/sources/canton-srednjobosanski--government-and-pay.md`: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws.
+`corpus/sources/canton-srednjobosanski--government-and-pay.md`: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws, police allowances.
 
 ## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977)
 
@@ -64,7 +64,7 @@ Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corp
 | Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Ingested in MH-773** (below, 'SBK: interior law'); in MH-197 not: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
 | Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona | 11/11, amended 5/14, 6/19, 8/26 | **Ingested in MH-977** (below, 'SBK: police pay law') |
 | Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
-| The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws) |
+| The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws), but for the decree on allowances 13/26 (MH-2217) |
 
 Files:
 
@@ -140,8 +140,9 @@ readings `scripts/corpus/sbk_readings/zakon-o-placama-i-naknadama-policijskih-sl
 
 - **The Ministry's file does not show 6/19 and 8/26**: they were found through the citations of the law in the later issues.
 - **Amendment check**: 12/26 and 13/26 cite '11/11, 5/14, 6/19 i 8/26'; 14/26 (18. 12. 2026, the newest issue) has no act on the law.
-- **Seen, not ingested**: the Government's decrees on the allowances (1/19, 9/19, 5/22, 6/25, 10/25, 12/26, 13/26), the canton's
-  collective agreement (7/25) and the laws on the execution of the budget, which set the base and the point of čl. 8 (1/26, 9/26).
+- **Ingested in MH-2217**: the Government's decree on the allowances (13/26) and the police collective agreement (7/25, 8/26);
+  `corpus/sources/canton-srednjobosanski--government-and-pay.md`, 'SBK: police allowances'.
+- **Seen, not ingested**: the earlier acts of that decree (9/19, 5/22, 10/25), the police travel decree (1/19, 6/25, 12/26) and the laws on the execution of the budget, which set the base and the point of čl. 8 (1/26, 9/26).
 
 ### SBK: spatial planning and construction (MH-199)
 
