@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3206",
+  "title": "One act that breaks two rules on indirect taxes: sanctioned under one of them only, the gravest (Zakon o postupku indirektnog oporezivanja čl. 103 st. 3) vs a fine is fixed for each misdemeanour and the single fine must be higher than each (state Zakon o prekršajima čl. 21)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 103 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Odgovorno lice ne može za isto činjenje ili nečinjenje biti sankcionirano za prekršaj više od jednog propisa sankcija. U slučaju da činjenje ili nečinjenje može biti prekršaj više od jednog propisa sankcija, primjenjuje se propis za najveću sankciju."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 21 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Ukoliko okrivljeni, jednom ili sa više radnji, počini više prekršaja, novčana kazna bit će utvrđena za svaki pojedini prekršaj, a onda će se izreći jedinstvena novčana kazna"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 21 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Izrečena jedinstvena novčana kazna iz stava (1) ovog člana mora biti veća od svake pojedine utvrđene novčane kazne, ali ne smije preći zbir utvrđenih novčanih kazni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: whoever fines a taxpayer. Witness: with one act the taxpayer issues an invoice that lacks prescribed content and carries a wrong identification number: a breach of the invoicing duty (čl. 122 st. 2 tač. b, fixed fine 1.000 KM) and of the duty on identification numbers (čl. 122 st. 1 tač. b, fixed fine 500 KM). Under čl. 103 st. 3 only the graver rule applies: 1.000 KM. Under čl. 21 the fine must be more than 1.000 KM and at most 1.500 KM. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubts: (1) čl. 103 st. 3 may mean only one breach described in several rules, which is one misdemeanour, while čl. 21 joins several (docs/method/conflicts.md, \"Two fine ranges for one act\"); its words ('isto činjenje', 'prekršaj više od jednog propisa sankcija') go further; (2) čl. 109 st. 2 of the procedure law itself has a fine imposed for each misdemeanour committed by one act; whether the two fit together is left to MH-1813. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

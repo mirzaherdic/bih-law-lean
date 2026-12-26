@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3205",
+  "title": "Time to contest a VAT fine: 60 days to ask the Indirect Taxation Authority for a review (Zakon o PDV čl. 68 st. 2) vs eight days to ask for a decision of the court, after which the order is final (state Zakon o prekršajima čl. 28 st. 1 tač. l, čl. 31 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 68 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Zahtjev za reviziju rješenja od strane UIO podnosi se u roku od 60 dana od dana donošenja rješenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 68",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Kada obveznik od službenika primi rješenje koje: … predstavlja rješenje kojim mu se nameće određena administrativna kazna"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 28 st. 1 tač. l",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam dana od dana uručenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 31 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "smatrat će se da je okrivljeni prihvatio odgovornost propuštanjem, i prekršajni nalog postat će konačan i izvršan."
+    }
+  ],
+  "explanation": "Who: a taxpayer fined for a VAT misdemeanour with a fixed amount, for example 300 KM. Witness: the taxpayer contests the fine on the thirtieth day. The VAT law still allows a request for review, and after it an appeal to the misdemeanour court within another 60 days (st. 6); under the Zakon o prekršajima liability counts as accepted after eight days, the order is final and cannot be contested. Priority: one legal order, one rank. The provision of the VAT law stands as it did in 9/05 (read in the Authority's Croatian copy; in čl. 67 only st. 3 is newer, from 20/25), so it is earlier and special; the Zakon o prekršajima is later and general: no rule settles that (docs/method/conflicts.md, `law_vs_law`). Doubts: (1) the situation needs one act to be both: a 'rješenje kojim se nameće administrativna kazna' and a misdemeanour order; since čl. 26 an authorised body fines only by an order, so the fine of čl. 67 reaches the taxpayer in that form or not at all; if čl. 68 covers only other decisions, nothing collides; (2) the procedure law (89/05) gives 15 days for an appeal (čl. 136), but yields to other rules of the indirect tax laws. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

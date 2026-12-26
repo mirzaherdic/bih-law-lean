@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3194",
+  "title": "Indirect tax misdemeanour in the fourth or fifth year after it was committed: liability lasts five years (Zakon o postupku indirektnog oporezivanja čl. 113 st. 1) vs no law may set more than three years for prosecuting a tax misdemeanour (state Zakon o prekršajima čl. 22 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 113 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Odgovornosti za prekršaje indirektnih poreza ugasit će se u slučaju smrti lica koje je prekršilo propis indirektnih poreza ili istekom perioda od pet godina od dana kada je počinjen prekršaj."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 22 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Zakonom se mogu za određene prekršaje u oblasti poreza, carina, finansija, rada i zaštite na radu odrediti duži rokovi od rokova iz stava (1) ovog člana, ali ne duži od tri godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 22 st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "za prekršaje za koje je propisana novčana kazna u iznosu većem od 3.000,00 KM kad proteknu dvije godine od dana kada je prekršaj izvršen."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: the Indirect Taxation Authority and a taxpayer. Witness: a tax return with false data is discovered four years after it was filed, and nothing was done in the case before. Under the procedure law the liability lasts until the fifth year, so a sanction may still be imposed; under the Zakon o prekršajima prosecution is barred after two years, or three at most where a law sets a longer period for tax misdemeanours. Not prosecuting after the shorter period honours both only by giving up what the procedure law allows. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Čl. 22 st. 2 speaks of tax misdemeanours itself, which makes it hard to say that the Zakon o prekršajima left them to the older law. Doubts: (1) čl. 113 st. 1 says when liability ends, and the power to impose a sanction until then is inferred from it and from st. 2 ('zastarjelost za izricanje sankcija'); (2) čl. 22 st. 2 is worded for the legislator; if a period of five years cannot stand, either three years or the period of st. 1 applies, and the witness is barred under both. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

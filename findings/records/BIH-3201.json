@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3201",
+  "title": "Fine for a legal person that issues no invoice or keeps no copy: 300 KM (Zakon o PDV čl. 67 st. 1 tač. 11, also tač. 4, 12, 13) vs no less than 500 KM for a legal person (state Zakon o prekršajima čl. 19 st. 2, as replaced by 36/14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 67 st. 1 tač. 11",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "ne ispostavi fakturu ili ne sačuva primjerak fakture, u skladu s članom 55. st. 1. i 2. ovog zakona, bit će novčano kažnjen u iznosu od 300 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 67 st. 1 tač. 13",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "ne vodi i ne čuva knjige u skladu s članom 56. ovog zakona, podliježe novčanoj kazni u rasponu od 300 KM do 10.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Poreski obveznik je svako lice koje samostalno obavlja privrednu djelatnost."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "a pravnom licu u najmanjem iznosu od 500,00 KM."
+    }
+  ],
+  "explanation": "Who: whoever fines a company registered for VAT. Witness: it issues no invoice; the VAT law fixes the fine at 300 KM for every taxable person, a legal person included (čl. 12 st. 1); no fine below 500 KM may be prescribed for a legal person. Tač. 4 (no return) and the last case of tač. 12 fix 300 KM too; tač. 13 (books) begins at 300 KM. An increase by half for a repeated offence (st. 4) gives 450 KM, still below. Points 2, 3, 6 and 8 to 10 set a percentage 'a minimalno' 100 KM; čl. 19 st. 6 allows percentages and names no lowest amount, so they are left out. Before 36/14 (in force 20. 5. 2014) the limit was 200 KM. Priority: one legal order, one rank. The provision of the VAT law stands as it did in 9/05 (read in the Authority's Croatian copy; in čl. 67 only st. 3 is newer, from 20/25), so it is earlier and special; the Zakon o prekršajima is later and general: no rule settles that (docs/method/conflicts.md, `law_vs_law`). Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides; (2) the procedure law fines the same omissions with fixed amounts of 500 or 1.000 KM (čl. 120, 122) and orders the gravest rule applied (čl. 103 st. 3); for tač. 13 the graver rule, by its upper end, is the VAT law's own range, so the witness with the books (a fine of 300 KM) is the safer one, though 500 KM and more would honour both there. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

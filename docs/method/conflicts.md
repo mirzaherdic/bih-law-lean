@@ -103,6 +103,9 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
 - **Čl. 19 is worded for whoever lays a fine down ('može se propisati') but reaches the power to fine under an older law** (MH-1810, BIH-2396 to 2400): čl. 1 speaks to those who decide on misdemeanours;
   čl. 8 st. 2 treats Poglavlje II, where čl. 19 stands, as the court's general substantive law; and since no law binds later laws, st. 3 would otherwise limit no law. This is an inference, weaker than
   for the FBiH law: say so in `explanation` and prove the other reading as a control (`no_conflict_if_legislator_only`; the limits of čl. 19 are in `BihLaw/Findings/Bih2396.lean`, not to be opened in the cross-check of BIH-2396 to 2400).
+- **Tax and customs fines** (MH-1809): čl. 19 st. 6 is special. It allows a multiple of the tax or a percentage or multiple of the value of the goods for every kind of offender, names no lowest amount and stops at 200.000 KM. A percentage of turnover is
+  neither, so st. 3 and 5 apply (BIH-3196, 3197).
+- **The indirect tax procedure law** (89/05) has a clause on contrary laws (čl. 2 st. 2) but is earlier than this law, which has none: a candidate, as under "Two laws that each claim priority" (BIH-3194 to 3198, 3202, 3203).
 
 ## The milder later law and misdemeanours
 

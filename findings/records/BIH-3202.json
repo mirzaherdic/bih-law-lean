@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3202",
+  "title": "Indirect Taxation Authority imposes the fine for a tax misdemeanour itself, by its own decision and anywhere in the range (Zakon o postupku indirektnog oporezivanja čl. 125 st. 1, čl. 127 st. 5) vs an authorised body may only issue a misdemeanour order with a fixed, calculated or lowest fine and must otherwise ask the court (state Zakon o prekršajima čl. 26, čl. 27 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 127 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Organi nadležni za izricanje sankcija su ovlaštene organizacione jedinice UIO."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 125 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Postupak sankcioniranja u vezi s pitanjima indirektnih poreza pokreće se po službenoj dužnosti dostavljanjem rješenja nadležnog organa počiniocu prekršaja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 115 st. 4 tač. c",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "za teški prekršaj - iznos od 150% do 200% od neplaćenog iznosa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 27 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Prekršajni nalog se može izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči da izrekne minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 26 st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "podnošenjem zahtjeva za pokretanje prekršajnog postupka nadležnom sudu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: the Indirect Taxation Authority, an authorised body in the sense of čl. 3 st. 1 tač. a, and a taxpayer. Witness: a false return hides 50.000 KM of tax; after its own procedure the Authority imposes 90.000 KM (180 %). The procedure law lets it (čl. 111 has it place the percentage by criteria). Under the Zakon o prekršajima the Authority may impose only the lowest amount, 75.000 KM, by an order; for more it must file a request with the misdemeanour court. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). For the Zakon o prekršajima: čl. 1 governs how authorised bodies act on misdemeanours laid down by all laws of BiH; čl. 42 st. 6 and čl. 44 st. 2 count on court decisions for misdemeanours of indirect taxes; and čl. 68 of the law on the Authority (89/05) let it conduct the misdemeanour procedure 'na način reguliran posebnim zakonima' only until the entity misdemeanour laws were aligned with the Zakon o prekršajima BiH (then 20/04). When that alignment was complete was not established. If čl. 68 is read as ending the special procedure, the pair is settled for the Zakon o prekršajima. Other doubt: whether the sanctions of čl. 103–128 are misdemeanour fines at all or administrative sanctions of their own kind; the law calls the acts 'prekršaji', čl. 105 st. 3 the procedure 'prekršajni postupak', but čl. 105 st. 2 speaks of an 'upravna sankcija'. Same shape as BIH-2408 and BIH-2813. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3199",
+  "title": "Fine of 50 or 100 % of the VAT not charged, not paid or wrongly deducted, with no ceiling, raised by half for a repeated offence (Zakon o PDV čl. 67 st. 1 and 4) vs a tax fine may not exceed 200.000 KM (state Zakon o prekršajima čl. 19 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 67 st. 1 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "ne obračuna i ne plati PDV na osnovicu u skladu s članom 20. ovog zakona bit će novčano kažnjen u iznosu koji odgovara iznosu od 50% od neobračunatog ili neplaćenog iznosa, a minimalno u iznosu od 100 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 67 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Kazne koje su propisane st. 1. i 2. ovog člana povećavaju se za 50%:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Za prekršaj iz oblasti poreza i carina, novčane kazne mogu se propisati u višestrukom iznosu poreske ili carinske obaveze koja je trebalo da bude plaćena, ili kao procenat ili višestruki iznos vrijednosti robe koja je predmet prekršaja, ali ne u iznosu većem od 200.000,00 KM."
+    }
+  ],
+  "explanation": "Who: whoever fines a VAT payer. Witness: a company does not charge or pay 500.000 KM of VAT; the fine is 250.000 KM, fixed by the formula. Under čl. 19 st. 6 it may not exceed 200.000 KM. Points 1, 3, 5 to 10, 12 and 14 of st. 1 have the same shape (50 or 100 % of an amount, no ceiling), and st. 2 lays the same fine on the authorised person of a legal person. With the increase of st. 4 the ceiling is passed from 266.667 KM of unpaid tax. Priority: one legal order, one rank. The provision of the VAT law stands as it did in 9/05 (read in the Authority's Croatian copy; in čl. 67 only st. 3 is newer, from 20/25), so it is earlier and special; the Zakon o prekršajima is later and general: no rule settles that (docs/method/conflicts.md, `law_vs_law`). The percentage as such is lawful: čl. 19 st. 6 allows it, for every kind of offender. Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides; (2) the later procedure law (89/05) punishes unpaid tax more heavily (čl. 115) and orders the gravest rule applied where one act falls under several (čl. 103 st. 3), so its rule, which passes the same ceiling, may apply instead. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

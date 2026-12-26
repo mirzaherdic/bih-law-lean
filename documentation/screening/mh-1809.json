@@ -1,0 +1,331 @@
+{
+ "issue": "MH-1809",
+ "kind": "sweep",
+ "title": "Find candidates: fines, limitation periods and procedure of the state indirect tax laws against the state Zakon o prekršajima",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+   "fingerprint": "6fa3bf332f133394bc298a0a8bd88848d3d313c875cdbd02ef979dd1c0d212e9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-porezu-na-dodatu-vrijednost",
+   "fingerprint": "057925db565a5b29e1d6a858c18ae5b4b7a0ed88c0d0da3b19ad033149040a0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-indirektnog-oporezivanja",
+   "fingerprint": "cfa5ed79a8e6011c73e584c5ab9e30d3bb37aa66376a9de2248b09cfd34a9777",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+   "fingerprint": "b97e9ee6544fb200053e5e0739edbfeb75d32493e3e88256f72a473fca12ce76",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini",
+   "fingerprint": "52f3d7ab6e1be1e4dfdf1abcc658cfa844dc84a1b1e9b32082f1361cd91e5914",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-prekrsajima",
+   "fingerprint": "66a57c8c49f8e303acc01f91ee5f98d1e997c2107a5867ae34e354a52a38eb12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 19, 20, 22 against the excise law, the VAT law and the laws on indirect tax procedure, enforced collection and the indirect taxation system"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Closes the deferral of MH-1478. The misdemeanour provisions of the five laws read against the whole ZP, each lead of the issue answered in the leads file. The system law has no fines, limitation periods or misdemeanour procedure.",
+    "findings": [
+     "BIH-3194",
+     "BIH-3196",
+     "BIH-3197",
+     "BIH-3198",
+     "BIH-3199",
+     "BIH-3200",
+     "BIH-3201"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 4, 5, 21, 25, 26–34, 40 against ZPIO čl. 103–128 (with 9, 36–40); ZPDV čl. 67, 68, 79; ZA čl. 41, 42; ZPN čl. 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Procedure, concurrence, interruption, orders, remedies and collection. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3195",
+     "BIH-3202",
+     "BIH-3203",
+     "BIH-3204",
+     "BIH-3205",
+     "BIH-3206",
+     "BIH-3207"
+    ],
+    "related": [
+     "BIH-2401",
+     "BIH-2402",
+     "BIH-2408",
+     "BIH-2813",
+     "BIH-3169"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "The rest of the ordinary reading of the five laws; what was seen for it is listed in the leads file.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 19 st. 2–6 and 26, 27 against ZPIO čl. 103–128 (with 9, 36–40); ZPDV čl. 67, 68, 79; ZA čl. 41, 42; ZPN čl. 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "The categories (kind of offender, form of the act) sort norms of two acts; a schedule takes the provisions of one act. Compared by reading (see semantic)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Categories within the five laws.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZP čl. 19 st. 2–6, 22 st. 2, 25 st. 3, 40 st. 2 against ZPIO čl. 103–128 (with 9, 36–40); ZPDV čl. 67, 68, 79; ZA čl. 41, 42; ZPN čl. 22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Limits of one act on the amounts and periods of another, and fines computed as a percentage of the tax or turnover: not one schedule. Compared by reading (see semantic)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Classes of misdemeanours by amount (ZPIO čl. 115–117) and the other thresholds of the five laws.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Not screened here: this issue compares two groups of acts. ZP within itself: MH-1478.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Not screened here: this issue compares two groups of acts. ZP within itself: MH-1478.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "definitions.py was run on the five laws (40 definitions, 6 circles, 4 pairs) only to look for a term shared with ZP; its questions were not answered here.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Not screened here; a base of exactly 1.000 KM in ZPIO čl. 116 st. 3 and 117 st. 3 was seen and left to that issue.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZP čl. 19 st. 2 (36/14), 19 st. 3–6, 21, 22, 25–32, 40 (41/07) against the dates of ZPIO čl. 103–128 (with 9, 36–40); ZPDV čl. 67, 68, 79; ZA čl. 41, 42; ZPN čl. 22",
+     "ZPIO čl. 2 st. 2",
+     "Zakon o Upravi za indirektno oporezivanje čl. 68"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Dates of each penal provision read in the amending acts: all are earlier than the limit they meet. The 300 KM fines were within the limits until 20. 5. 2014. Čl. 68 of the law on the Authority, a transitional rule on procedure, is a doubt in BIH-3202 and 3203.",
+    "findings": [
+     "BIH-3200",
+     "BIH-3201"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Transitional provisions of the five laws.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the five indirect tax laws within themselves, against each other and their bylaws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1809-indirect-tax-misdemeanours.md"
+    ],
+    "note": "Shares and composition rules of the five laws (system law čl. 16, 21) not screened here; the penal provisions have none.",
+    "issue": "MH-1813",
+    "acts": [
+     "state/zakon-o-akcizama-u-bosni-i-hercegovini",
+     "state/zakon-o-porezu-na-dodatu-vrijednost",
+     "state/zakon-o-postupku-indirektnog-oporezivanja",
+     "state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza",
+     "state/zakon-o-sistemu-indirektnog-oporezivanja-u-bosni-i-hercegovini"
+    ]
+   }
+  ]
+ }
+}

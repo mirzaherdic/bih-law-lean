@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3195",
+  "title": "Limitation for an indirect tax misdemeanour after the authority acts or the case goes to the prosecutor: suspended, with no outer limit (Zakon o postupku indirektnog oporezivanja čl. 113 st. 2, čl. 105 st. 4) vs it always runs out after twice the period, whatever interrupts it (state Zakon o prekršajima čl. 25 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 113 st. 2 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "podnošenjem predmeta organu nadležnom za postupanje u krivičnim predmetima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 105 st. 4",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Dostavljanje predmeta tužilaštvu obustavit će rok zastarjelosti koji će se nastaviti ako i kada se predmet vrati UIO."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 25 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Svakim prekidom zastarjelost počinje ponovo teći, ali bez obzira na prekide, zastarjelost u svakom slučaju nastaje kada protekne dva puta onoliko vremena koliko je predviđeno u čl. 22. i 23. ovog Zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: the Indirect Taxation Authority and the taxpayer. Witness: one year after the offence the Authority sends the case to the prosecutor, who returns it six years later for lack of grounds. Under the procedure law one year of five has run, so the misdemeanour procedure goes on (čl. 105 st. 1 tač. c, st. 4). Under the Zakon o prekršajima the time runs out in every case after twice the period of čl. 22: four years, or six if a law had set the longest period allowed; seven have passed. The case is thus barred whichever period is right, so this does not depend on the finding on čl. 113 st. 1. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). The effect of a single act differs too: suspension keeps the time already run, interruption starts the period anew. Doubt: čl. 25 speaks of interruption only; it could be said to leave a suspension provided by a special law aside, but 'u svakom slučaju' argues against that. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

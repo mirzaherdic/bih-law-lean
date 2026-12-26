@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3198",
+  "title": "Fine for unpaid indirect tax above 200.000 KM: 100 to 150 % of the unpaid amount, 150 to 200 % for the gravest form, with no ceiling (Zakon o postupku indirektnog oporezivanja čl. 115 st. 4, also čl. 116, 117, 119) vs a tax fine may not exceed 200.000 KM (state Zakon o prekršajima čl. 19 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 115 st. 4 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "za teži prekršaj - iznos od 100% do 150% od neplaćenog iznosa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 115 st. 3 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "teži prekršaj - za neplaćene iznose veće od 1.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Za prekršaj iz oblasti poreza i carina, novčane kazne mogu se propisati u višestrukom iznosu poreske ili carinske obaveze koja je trebalo da bude plaćena, ili kao procenat ili višestruki iznos vrijednosti robe koja je predmet prekršaja, ali ne u iznosu većem od 200.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: whoever fines a taxpayer for tax not paid in time. Witness: a company does not pay 300.000 KM of VAT, without concealment. The offence is 'teži', so the fine is at least 300.000 KM; under čl. 19 st. 6 a fine for a tax misdemeanour set as a multiple of the tax due may not exceed 200.000 KM. No amount honours both once the unpaid tax passes 200.000 KM (133.333 KM for the gravest form, 150 %). The same percentages without a ceiling stand in čl. 116 st. 4 (returns), 117 st. 4 (refunds) and 119 st. 5 (false data). Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Čl. 19 st. 6 is itself the rule for tax fines, so it is less general than the rest of čl. 19. Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides; (2) čl. 112 halves the sanction for a taxpayer who cooperates, does not appeal and pays in time; the witness is one who does not. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

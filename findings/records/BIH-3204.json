@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3204",
+  "title": "Taxpayer who contests a VAT fine: the burden of proving the decision wrong lies on the taxpayer (Zakon o PDV čl. 68 st. 13) vs presumed innocent until liability is proved (state Zakon o prekršajima čl. 5 st. 1 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 68 st. 13",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Teret dokazivanja da je rješenje UIO pogrešno leži na podnisiocu žalbe."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 68",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Kada obveznik od službenika primi rješenje koje: … predstavlja rješenje kojim mu se nameće određena administrativna kazna"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 68 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "obveznik koji je zahtijevao reviziju može se žaliti Osnovnom sudu za prekršaje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 5 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "se smatraju nevinim dok se ne dokaže njihova odgovornost u skladu sa zakonom"
+    }
+  ],
+  "explanation": "Who: a taxpayer who takes a decision imposing a fine to the misdemeanour court. Witness: neither side can prove whether an invoice was issued. Under the VAT law the appeal fails, because the appellant has not shown that the decision is wrong; under the Zakon o prekršajima the taxpayer is not liable, because liability was not proved. Priority: one legal order, one rank. The provision of the VAT law stands as it did in 9/05 (read in the Authority's Croatian copy; in čl. 67 only st. 3 is newer, from 20/25), so it is earlier and special; the Zakon o prekršajima is later and general: no rule settles that (docs/method/conflicts.md, `law_vs_law`). The Convention (čl. 6 st. 2) points the same way as the Zakon o prekršajima; it was not taken as a norm here. Doubts: (1) st. 1 tač. 2 calls the sanction an 'administrativna kazna', not a misdemeanour fine; the only penalties the VAT law has are the misdemeanour fines of čl. 67 (and 79), and the appeal goes to a court for misdemeanours; (2) the procedure law (89/05, čl. 128, 136–140) has its own appeal against fines and may have displaced čl. 68, although čl. 136 yields to other rules of the indirect tax laws. Compare BIH-3169. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

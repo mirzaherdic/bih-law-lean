@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3203",
+  "title": "Taxpayer who contests a fine of the Indirect Taxation Authority: an appeal within the Authority that does not stay its execution (Zakon o postupku indirektnog oporezivanja čl. 128 st. 1 and 3) vs a request for a decision of the court, which makes the sanction void (state Zakon o prekršajima čl. 32 st. 2, čl. 5 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 128 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Podnošenje žalbe protiv rješenja ne odgađa njegovo izvršenje, niti obustavlja obračunavanje zatezne kamate."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 128 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Protiv rješenja o izrečenoj sankciji može se podnijeti žalba samostalno, u skladu s odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Ako okrivljeni zahtijeva sudsko odlučivanje, sankcije određene u prekršajnom nalogu smatrat će se ništavnim."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Svako ko je okrivljen da je počinio prekršaj ima pravo zahtijevati da o njegovoj odgovornosti za počinjeni prekršaj odluči sud ukoliko je zahtjev podnesen u roku koji je propisan zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Who: a taxpayer fined by the Authority. Witness: it is fined 1.000 KM (a fixed fine, čl. 122 st. 4 tač. b, which an order could impose too) and contests it five days later. Under the procedure law it appeals to the body that decided and then to the director (čl. 138, 139), the fine is executed meanwhile and interest runs; a court comes in only by an administrative dispute after that, which does not stay the execution either unless a guarantee is given (čl. 140). Under the Zakon o prekršajima the accused has the right to a decision of the court on liability, and from the request on the sanction is void. The fine cannot be both executed and void. Priority: one legal order, one rank. The procedure law (89/05; 100/13 changed only čl. 10, 11 and 52) is earlier and special, and says that it applies where other laws are contrary to it (čl. 2 st. 2). The Zakon o prekršajima is later (41/07) and general and has no such clause. Specialis and the clause point to the procedure law, posterior to the Zakon o prekršajima; an earlier law's clause does not settle a pair with a later law (docs/method/conflicts.md, \"Two laws that each claim priority\", \"The limits of the state misdemeanour law\"). Doubts: (1) čl. 32 speaks of a sanction in a misdemeanour order, and the Authority's decision is not called one; the clash rests on čl. 26, by which an authorised body can fine in no other form; (2) čl. 68 of the law on the Authority (89/05) allowed the special procedure only until the entity misdemeanour laws were aligned; if that ended it, the pair is settled for the Zakon o prekršajima. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}

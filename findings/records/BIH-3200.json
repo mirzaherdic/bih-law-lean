@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3200",
+  "title": "Fine for a legal person that files no excise return in time: 300 KM (Zakon o akcizama čl. 41 st. 2) vs no less than 500 KM for a legal person (state Zakon o prekršajima čl. 19 st. 2, as replaced by 36/14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 41 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "Novčanom kaznom u iznosu od 300 KM kaznit će se za prekršaj pravno lice i preduzetnik ako ne podnesu prijavu akcize u roku iz člana 27. ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 19 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "a pravnom licu u najmanjem iznosu od 500,00 KM."
+    }
+  ],
+  "explanation": "Who: whoever fines a company that did not file its excise return. The excise law fixes the fine at 300 KM; under čl. 19 st. 2 no fine below 500 KM may be prescribed for a legal person. When the excise law was adopted (49/09) the lowest fine for a legal person was 200 KM (41/07); 36/14 raised it to 500 KM, in force 20. 5. 2014. The acts that amended čl. 41 later (49/14 čl. 5, 60/14 čl. 2, 91/17 čl. 8) left st. 2 as it was; 50/22 did not touch the article. For a sole trader (preduzetnik) 300 KM is within the limits. Priority: one legal order, one rank. The excise provision (49/09) is earlier than the limit (36/14) and special, the limit later and general: no rule settles that (docs/method/conflicts.md, \"The limits of the state misdemeanour law\"). Doubts: (1) čl. 19 is worded for whoever lays the fine down (\"može se propisati\"); it is read as reaching the power to fine under an older law (MH-1810, BIH-2396 to 2400), which is an inference and not a clause; if it speaks to the legislator only, nothing collides; (2) if the date of 41/07 counted for čl. 19 st. 2, the excise law would be later and special, and the pair settled; (3) the procedure law fines a late return for any indirect tax with 500 or 1.000 KM (čl. 120), which meets the limit; the later excise law is special against it, but čl. 103 st. 3 of the procedure law orders the gravest rule applied. Text: corpus/state; the Zakon o prekršajima is an unofficial consolidated text of the Parliamentary Assembly. Leads: documentation/leads/mh-1809-indirect-tax-misdemeanours.md.",
+  "found_in": "MH-1809",
+  "found_at": "2026-12-26"
+}
