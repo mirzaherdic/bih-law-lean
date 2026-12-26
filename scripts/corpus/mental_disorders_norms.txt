@@ -1,0 +1,106 @@
+# Norms on detention and involuntary placement in the FBiH and Brčko laws on persons with mental disorders, written by hand after reading each article (MH-2456).
+# cite | modality | addressee | action | conditions | values | quote | refs; codes: mental_disorders_norms.py.
+@ fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama
+3 | d | dobrovoljni smještaj (voluntary placement) | is the placement of a person with mental disorders in a health institution with his or her consent | | | 10. Dobrovoljni smještaj
+3 | d | prisilno zadržavanje (detention) | is the placement of a person with severe mental disorders in a health institution from the psychiatrist's decision to detain without consent until the court's decision on involuntary placement | | | 11. Prisilno zadržavanje
+3 | d | prisilni smještaj (involuntary placement) | is the placement of a person with severe mental disorders in a health institution without his or her consent, or of a child, a minor or a person deprived of legal capacity without the consent of the legal representative, under the conditions and procedure of chapter V | | | 12. Prisilni smještaj
+10.1 | c | C | decides on every involuntary placement without consent
+10.2 | d | LAW | procedures under this Law are urgent
+10.3 | o | H | inform the commission for the protection of persons with mental disorders of every case of deprivation of liberty | the case is one of st. 1
+14.2 | d | LAW | involuntary placement of the persons of st. 1 (children with behavioural disorders, persons with bodily or mental damage or illness) follows this Law
+21.1 | p | H | place a person in the institution at his or her request or that of a third person, with the person's written consent | the person can understand the purpose and consequences of the placement and make a free decision; the text names no actor
+21.2 | d | voluntary placement of a minor, or of an adult unable to consent | is made on the written consent of the legal representative | | | | čl. 8 st. 4; čl. 8 st. 5
+22.1 | p | H | place a person with severe mental disorders in the institution without his or her consent, by the procedure for detention and involuntary placement | because of the disorder the person seriously and directly endangers his or her own life, health or safety, or that of others; the text names no actor
+22.2 | p | H | place a child, a minor or a person deprived of legal capacity in the institution without the consent of the legal representative | the reasons of st. 1
+23.1 | o | H | admit the person of čl. 22 on the referral of a doctor of medicine who is not employed in the institution and has examined the person | | | | čl. 22; čl. 12 st. 1
+24 | p | POL | bring a person to the competent health institution without the prior examination of čl. 23 st. 1 | reasonable suspicion that the person may directly endanger his or her own life or health or that of others; especially urgent cases | | | čl. 23 st. 1
+25.1 | o | P | examine the admitted person at once, to establish whether there are reasons for detention | the person was admitted under čl. 23 or 24 | | | čl. 22; čl. 23; čl. 24
+25.2 | o | P | release the person and enter the reasoned decision in the medical file | the psychiatrist finds no reasons for detention | | | čl. 22
+26.1 | o | P | make a decision on detention, entered with reasons in the medical file | the psychiatrist finds the reasons for detention of čl. 22 | deadline_hours=72 | | čl. 22
+26.2 | o | P | tell the detained person the decision, its reasons and aims, and the person's rights and duties
+27.1 | o | H | deliver to the court of its area a notice of the detention with the medical file and the reasons | the institution has detained a person of čl. 22 | deadline_hours=24; deadline_from=the decision on detention | | čl. 22
+27.2 | o | H | deliver the notice also to the issuer of the referral, the legal representative, the centre for social work and the commission | | deadline_hours=24; deadline_from=the decision on detention | | čl. 27 st. 1
+28.1 | d | LAW | the procedure of čl. 26 and 27 applies also to a voluntarily placed person who withdraws the consent, or in whom the conditions of čl. 22 have arisen, and to a person who came to be in the institution in another way | | | | čl. 22; čl. 26; čl. 27
+28.2 | d | time limit for the notice of detention | runs from the withdrawal of the consent | the case of st. 1 | deadline_hours=24
+29.1 | c | C | decides on involuntary placement in non-contentious procedure
+29.2 | d | LAW | the public is excluded from the procedure | the court does not decide otherwise
+30.1 | o | C | make a ruling opening the procedure ex officio and appoint an attorney for the person | the court receives the notice of detention or learns of the detention in another way; the person has not appointed one and the protection of rights is not ensured in another way
+30.2 | o | C | examine all circumstances that matter for the ruling and hear all persons who know essential facts
+30.3 | o | C | hear the person | it is possible and will not harm the person's health
+31.1 | o | C | obtain the written opinion of a psychiatrist from the list of permanent court experts, not employed in the institution, on whether involuntary placement is necessary | before the decision on involuntary placement or release | | Prije donošenja odluke...neophodan.
+31.2 | o | psychiatrist of čl. 31 st. 1 (court expert) | give the written opinion after examining the person in person
+32.1 | o | C | make a ruling deciding whether the person may be detained further or is to be released | the procedure has ended | deadline_days=3
+32.2 | o | C | inform the centre for social work of the decision
+33.1 | o | C | set the duration of the detention, which may not exceed six months | the court decides that the admitted person is to be detained | duration_months_max=6
+33.2 | o | H | deliver to the court, as needed, reports on changes in the health of the detained person
+34.1 | o | H | propose to the court a ruling extending the placement, 15 days before the placement ends | the institution judges that the person should stay after the end of the placement set by the court | deadline_days=15; deadline_from=before the end of the placement
+34.2 | p | C | set the extension in intervals no longer than six months | | duration_months_max=6
+35.1 | o | C | make the ruling on extended placement by the same procedure as the first ruling
+35.2 | o | C | make the ruling on extended placement at the latest by the end of the placement set before
+36.1 | o | C | serve the ruling on the person, the legal representative, the close relative in the same household, the attorney, the centre for social work, the commission and the institution | the text names no actor
+37.1 | p | H; detained person; guardian or temporary representative; centre for social work (centar za socijalni rad) | appeal against the ruling on involuntary placement or on release | | deadline_days=8; deadline_from=receipt of the ruling
+37.2 | d | appeal (žalba) | does not stay enforcement | the court does not decide otherwise for justified reasons
+37.3 | o | C | send the appeal with the file to the second-instance court without delay | | | Prvostepeni sud...drugostepenom sudu
+37.3 | o | C2 | decide on the appeal | | deadline_days=3; deadline_from=receipt of the appeal | koji je dužan da donese
+38 | o | H | release a voluntarily placed person as other health institutions do, but detain the person under čl. 28 where the conditions of čl. 22 have arisen | | | | čl. 22; čl. 28
+39 | o | H | release the person at once when the time of placement set in the ruling has ended | the text names no actor
+40 | o | C | decide on release before the time set has ended, ex officio or on the proposal of the detained person, the guardian, the institution or the commission | the court finds that the person's health has improved so much that the reasons for placement have ceased
+41.1 | o | H | transfer the person to a social institution by the procedure of the regulations on social protection | the person is to be released, cannot take care of himself or herself and has nobody obliged and able to do so; the text names no actor
+42 | p | H | allow an involuntarily placed person to leave the institution temporarily, for recovery or medical therapy | the person is not placed in execution of a security measure and did not commit an offence in a state of insanity
+44.1 | o | court in non-contentious procedure (nadležni sud u vanparničnom postupku) | order the involuntary placement of a person found in criminal proceedings to have committed an offence in a state of insanity
+44.2 | d | involuntary placement of an insane offender | is carried out in a special health institution under the Agreement of čl. 43a | | | | čl. 43a
+44.3 | d | LAW | čl. 22 to 37 apply to the placement of the persons of st. 1 | | | | čl. 22; čl. 37
+54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not notify the court of the detention within 24 hours of the decision on detention | fine_min_km=5000; fine_max_km=15000; deadline_hours=24 | 8. o prisilnom zadržavanju | čl. 27 st. 1
+54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not ask the court, within 30 days before the end of the placement, for a ruling on the extended placement of an insane person | fine_min_km=5000; fine_max_km=15000; deadline_days=30 | 9. u roku od 30 dana | čl. 34 st. 1
+54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not release the person at the end of the placement set by the court | fine_min_km=5000; fine_max_km=15000 | 10. ne otpusti | čl. 39
+54.1 | o | legal person (pravna osoba) | pay a fine of 5.000 to 15.000 KM | it does not release the person on a ruling ordering early release | fine_min_km=5000; fine_max_km=15000 | 11. ne otpusti | čl. 40
+54.2 | o | responsible person in the legal person (odgovorna osoba u pravnoj osobi) | pay a fine of 500 to 3.000 KM for the misdemeanours of st. 1 | | fine_min_km=500; fine_max_km=3000 | | čl. 54 st. 1
+@ brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima
+3..m | d | dobrovoljni smještaj (voluntary placement) | is the placement of a person with mental disorders in a health institution with his or her consent
+3..n | d | prisilno zadržavanje (detention) | is the placement of a person with severe mental disorders in a health institution from the decision of the family doctor or the competent psychiatrist to detain without consent until the court's decision on involuntary placement
+3..o | d | prisilni smještaj (involuntary placement) | is the placement of a person with severe mental disorders in a health institution without consent, under the conditions and procedure of this Law
+7.5 | c | C | decides on every involuntary placement without consent
+7.6 | d | LAW | procedures under this Law are urgent
+7.7 | o | H | inform the commission for the protection of persons with mental disorders of every case of restriction of freedoms
+10.2 | d | LAW | involuntary placement of the persons of st. 1 follows this Law
+16.1 | p | H | place a person in the institution with his or her written consent or request, on a referral | the person can understand the purpose and consequences of the placement and decide; the text names no actor
+17.1 | p | H | place a person in the institution without consent, by the procedure for detention and involuntary placement | because of the disorder the person seriously and directly endangers his or her own life, health or safety, or that of others; the person absolutely needs hospital care; the text names no actor
+17.2 | p | H | place a child, a minor or a person deprived of legal capacity in the institution without the consent of the legal representative | the reasons of st. 1
+18.1 | o | H | admit the person of čl. 17 on the referral of a doctor of medicine who is not employed in the service and has examined the person | | | | čl. 17; čl. 9 st. 1
+19 | o | POL | bring the person to a health institution | reasonable suspicion that the person may directly endanger his or her own life or health or that of others; especially urgent cases
+20.1 | o | P | examine the admitted person at once, to establish whether there are reasons for detention | the person was admitted under čl. 17 | | | čl. 17
+20.2 | o | P | not detain the person and enter the reasoned decision in the medical file | the psychiatrist finds no reasons for detention
+20.3 | o | P | make a decision on detention, entered with reasons in the medical file | the psychiatrist finds reasons for detention
+20.4 | o | P | tell the detained person the decision, its reasons and aims, and the person's rights and duties
+21.1 | o | H | deliver to the court of its area a notice of the detention with the medical file and the reasons | the institution has detained a person of čl. 17 | deadline_hours=24; deadline_from=the decision on detention | | čl. 17
+21.2 | o | H | deliver the notice also to the issuer of the referral, the legal representative and the commission | | deadline_hours=24; deadline_from=the decision on detention | | čl. 21 st. 1
+22.1 | d | LAW | the procedure of čl. 20 st. 3 and 4 applies also to a voluntarily placed person who withdraws the consent while the conditions for involuntary placement have arisen, and to a person who came to be in the institution in another way | | | | čl. 20 st. 3; čl. 20 st. 4
+22.2 | d | time limit for the notice of detention | runs from the withdrawal of the consent | the case of st. 1 | deadline_hours=24
+23.1 | c | C | decides on involuntary placement in non-contentious procedure
+23.6 | o | C | make a ruling opening the procedure ex officio and appoint an attorney for the person | the court receives the notice of detention or learns of the detention in another way; the person has not appointed one and the protection of rights is not ensured in another way
+23.7 | o | C | examine all circumstances that matter for the ruling and hear all persons who know essential facts
+23.8 | o | C | hear the person | it is possible and will not harm the person's health
+23.9 | o | C | obtain the written opinion of a psychiatrist from the list of permanent court experts, not employed in the institution, on whether involuntary placement is necessary | before the decision on involuntary placement or release
+23.11 | o | psychiatrist of čl. 23 st. 9 (court expert) | give the written opinion after examining the person in person
+23.12 | o | C | make a ruling deciding whether the person may be detained further or is to be released | the procedure has ended | deadline_days=3
+23.13 | o | C | inform the guardianship body of the decision
+24.1 | o | C | set the duration of the involuntary placement, which may not exceed six months | the court decides that the detained person is to be placed in the institution | duration_months_max=6
+24.2 | o | H | deliver to the court, as needed, reports on changes in the health of the detained person
+25 | o | H | propose to the court a ruling extending the placement, 7 days before the placement ends | the institution finds that the person should stay after the end of the placement set by the court | deadline_days=7; deadline_from=before the end of the placement
+25 | d | extension of involuntary placement (produženje prisilnog smještaja) | may not be longer than six months | | duration_months_max=6 | produženju prisilnog smještaja koji
+26.1 | o | C | make the ruling on extended placement by the same procedure as the first ruling
+26.2 | o | C | make the ruling on extended placement at the latest by the end of the placement set before
+27 | o | C | serve the ruling on the person, the legal representative, the close relative in the same household, the attorney, the guardianship body and the institution | the text names no actor
+28.1 | p | H; detained person; guardian (staratelj); guardianship body (organ starateljstva) | appeal against the ruling on involuntary placement or on release | | deadline_days=8; deadline_from=receipt of the ruling
+28.2 | d | appeal (žalba) | does not stay enforcement of the ruling | the court does not decide otherwise for justified reasons
+28.3 | o | C | send the appeal with the file to the second-instance court without delay | | | Prvostepeni sud...drugostepenom sudu
+28.3 | o | C2 | decide on the appeal | | deadline_days=3; deadline_from=receipt of the appeal | koji je dužan da donese
+29.3 | o | H | release the person at once when the time of placement set in the ruling has ended | the text names no actor
+29.4 | p | C | decide on release before the time set has ended, ex officio on the proposal of the responsible doctor, or at the request of the detained person, the guardian or the commission
+29.5 | p | H | release the person before the end of the time set by the court, at the request of the detained person, the guardian or the commission | the person's health has improved so much that the reasons for placement have ceased; the text names no actor | | Prisilno smješteno lice...prisilni smještaj.
+29.5 | o | H | inform the court of the decision on early release | | | O ovoj odluci
+31 | p | H | allow an involuntarily placed person temporary absence or leave | a need for medical treatment or socialisation to prepare the person for release
+41..h | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not notify the court of the detention within 24 hours of the decision on detention | fine_min_km=2000; fine_max_km=10000; deadline_hours=24 | | čl. 21; čl. 22
+41..i | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not ask the court, within 7 days before the end of the placement, for a ruling on extended placement | fine_min_km=2000; fine_max_km=10000; deadline_days=7 | | čl. 25
+41..j | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not release the person at the end of the placement set by the court | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 3
+41..k | o | legal person (pravno lice) | pay a fine of 2.000 to 10.000 KM | it does not release the person on a ruling ordering early release | fine_min_km=2000; fine_max_km=10000 | | čl. 29 st. 4; čl. 29 st. 5

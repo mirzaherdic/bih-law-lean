@@ -155,3 +155,12 @@ Acts: `brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-he
 - **It follows the state law 61/23** with other bodies: second instance by kind of institution (čl. 37: Appeals Commission, Judicial Commission, management board), supervision by the administrative inspection, 60 days for the Basic Court (čl. 30).
 - **Wrong references as printed**: čl. 27 st. 3 tač. d and h and čl. 51 cite numbered paragraphs of čl. 3, 2 and 45, which have none.
 - **To compare inside the act**: čl. 26 st. 4 (extension by 8 days) with čl. 29 st. 3 (appeal when no decision 'u roku od 15 dana'); čl. 29 st. 5 with st. 10 (both 30 days); čl. 20 st. 3 with st. 4; čl. 27 st. 2 with čl. 50.
+
+## Zakon o zaštiti lica s mentalnim poremećajima (MH-2456)
+
+Acts: `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` (12/06); 48 norms, only on detention, placement, extension, release, appeal and their fines.
+
+- **It goes before the law on non-contentious procedure** (čl. 42–56) where both have a rule: later and narrower. The extension is proposed 7 days, not 30, before the end (čl. 25).
+- **Printed as in the source:** čl. 34 st. 4 cites 'člana 48' (the act has 43 articles; LINT-00352); čl. 41 tač. g cites čl. 17 for čl. 16; čl. 20 st. 1 cites čl. 17 for čl. 18 and 19; čl. 3 has two items 'z)';
+  čl. 38 st. 2 has the commission sit 'jedanput mjesečno a najmanje jedanput u šest mjeseci'.
+- **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3827 (čl. 25 with čl. 24). Not searched: čl. 32 and 33 against the criminal laws; the articles outside placement.

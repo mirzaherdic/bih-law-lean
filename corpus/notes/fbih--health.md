@@ -213,3 +213,13 @@ Act: `fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije`
   - The file of a user of a mental health centre is a health file (čl. 4 st. 1 a 8), with parts entered by a social worker, a psychologist, a nurse and an occupational therapist; čl. 43 st. 3 of the law lets only the authorised doctor enter data in a health file.
   - Čl. 4 st. 5 leaves the content of the book on trade in and consumption of narcotic drugs to the pharmacy law 40/10, whose čl. 50 and 51 regulate a 'knjiga evidencije o prijemu i izdavanju opojnih droga' of pharmacies; production is not covered.
   - Čl. 9 st. 1 sets no time limit for the alignment. The doctor's order for a nurse's intervention (72/22 p. 54) is not named in čl. 4.
+
+## Zakon o zaštiti osoba sa duševnim smetnjama (MH-2456)
+
+Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 14/13); 54 norms, only on detention, placement, extension, release, appeal and their fines.
+
+- **It goes before the law on non-contentious procedure** (ZVP čl. 45–59) where both have a rule: later and narrower. Six months, not one year (čl. 33); extension proposed 15 days, not 30, before the end (čl. 34).
+  What it leaves open, the ZVP fills (seven days for the whole procedure, consent before witnesses).
+- **Paragraphs carry no numbers** and are cited by position; items are '1.', '2.', so their norms stay on the paragraph.
+- **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days), BIH-3826.
+- **Not searched:** čl. 43a and 44 (insane offenders) against the criminal laws; the articles outside placement.

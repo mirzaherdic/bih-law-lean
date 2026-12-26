@@ -372,3 +372,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on free access to information (MH-2331) | `fbih--administration`, `rs--administration`, `brcko` |
 | Law on gender equality (MH-2331) | `state` |
 | Public assembly and defamation in RS and Brčko, entity citizenship in Brčko (MH-2332) | `several--public-order` |
+| Law on persons with mental disorders (MH-2456) | `fbih--health-records`, `brcko` |

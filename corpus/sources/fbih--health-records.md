@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: rulebooks on report forms and documentation in health care
+# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -29,3 +29,18 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
   three items stand in Bosnian on the contents page of the annex (p. 50) and in Croatian on p. 49, and are taken from there. The title is in the act list ('PRAVILNIK O DOPUNAMA PRAVILNIKA …').
 - **Instruction of čl. 9 st. 2**: seen, not read: `https://www.zzjzfbih.ba/wp-content/uploads/2020/01/Instruckija-na-Pravilnik-o-obl.-i-sadr.-osnove-medicinske-dokumentacije.pdf`.
 - **Act lists** 2018–2026: no other amendment; the same issues not conclusive (2018/090, 2019/059, 061, 2022/004, 005).
+
+## Law on persons with mental disorders (MH-2456)
+
+`corpus/fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama`, built by `scripts/corpus/mental_disorders.py`. Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| 37/01 (15. 8. 2001) | Federal Ministry of Health, `https://fmoh.gov.ba/uploads/files/Zakon_o_zastiti_osoba_s_dusevnim_smetnjama__37-01.pdf` (SHA-256 `4abc9b7d2095…`), a retyped copy | **base text**, slips repaired where the register confirms them |
+| 37/01 | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/19%20bos.htm` and `19%20hrv.htm` | compared by word: 42 small differences (`meta.json`); gave back the sentence of čl. 37 the ministry's copy lacks |
+| 40/02 (21. 8. 2002) | register `2002/zakoni/38_bos.htm`; the ministry's Croatian copy `…__40-02.pdf` (`1270b01b93fe…`) | applied from the register |
+| 52/11 (12. 8. 2011), 14/13 (20. 2. 2013) | register `2011/zakoni/22bos.html`, `2013/zakoni/8.html`; gazette pages `Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf` (`f45d5d138292…`, YU font), `Izmjene_Zakon_Dus_bolesnici_14_13.pdf` (`0bf273ac1b96…`) | applied from the register; each inserted text found on the gazette page |
+
+- **Not found**: gazette pages of 37/01 and 40/02; the consolidated text 14/13 čl. 7 orders.
+- **Not ingested**: the instruction on forms under this law, 53/01 (the ministry's `Uputstvo_o_sadrzaju_obrazaca…__53-01.pdf`), changed by 77/19; the rulebook on the federal commission, 44/13.
+- **Act lists** 1998–2026: no other amendment; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.

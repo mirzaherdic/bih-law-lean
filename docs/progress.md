@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2456 · FBiH (37/01 to 14/13) and Brčko (12/06) laws on persons with mental disorders ingested and compared with detention in non-contentious procedure: BIH-3685 and 3686 fall (the special laws set 15 and 7 days); 3 candidates (BIH-3825 to 3827), parked outside Tier 1
 - 2026-12-26 · MH-2369 · FBiH Zakon o obligacionim odnosima, general part: BIH-3356 (set-off of recognised claims for injury) and BIH-3357 (limitation, three years or one) proved once; BIH-3358 rejected ('Ali' makes čl. 296 st. 5 an exception)
 - 2026-12-26 · MH-2367 · Certify public gathering laws: BIH-3337, BIH-3344, BIH-3345 proved once (cross-check filed); BIH-3349, BIH-3350 rejected.
 - 2026-12-26 · MH-2366 · Cantonal gathering laws vs federal and state law: BIH-3336, BIH-3338 to 3343 proved once (court for a banned assembly, lowest fine, election rallies); cross-checks filed

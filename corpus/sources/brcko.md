@@ -304,3 +304,14 @@ Built by `scripts/corpus/labour_rs_brcko.py` from the Assembly's register (`skup
 
 - **Text**: Assembly's register, folder 'Zakon o slobodi pristupa informacijama u Brc--ko distriktu BiH', '01B38-25 …', the only file in the folder; SHA-256 `f13d7bbfe7c08db78609aa9e0aa5e987c8de1ea2f09ac238da111eb8eeaa5b36`.
 - **Not read**: the gazette page, so the day of publication is not known; the register's title in the Tier 1 list ('… Brčko distrikta …') differs from the law's own.
+
+## Law on persons with mental disorders (MH-2456)
+
+Read on 2026-12-26; built by `scripts/corpus/mental_disorders.py --only brcko`.
+
+| Text | Source | SHA-256 | Use |
+|---|---|---|---|
+| 12/06, Bosnian | Assembly's register: `https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf` | `8485c1b937a0…` | whole text |
+
+- **Amendments**: the register's folder holds this one file. The District's gazette has no free act lists, so nothing else could be checked.
+- **Not found**: the gazette pages and the day of publication.

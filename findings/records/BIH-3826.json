@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3826",
+  "title": "Health institution to propose an extension 15 days before the end of an involuntary placement (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 34 st. 1), while the court may set any time up to six months (čl. 33 st. 1): with a time shorter than 15 days that day lies before the ruling",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+      "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+      "article": "čl. 34 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+      "quote": "Ako zdravstvena ustanova procjeni da prisilno smještena osoba treba ostati smještena i nakon isteka trajanja prisilnog smještaja određenog u rješenju suda, dužna je da 15 dana prije isteka toga vremena predloži sudu donošenje rješenja o produženju prisilnog smještaja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti osoba sa duševnim smetnjama",
+      "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+      "article": "čl. 33 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+      "quote": "Ako sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od šest mjeseci."
+    }
+  ],
+  "explanation": "Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). The special law's own form of BIH-3685: it sets a longest time and no shortest one, so a ruling for ten days is lawful, and the 15th day before its end lies before the ruling. Doubts: (1) '15 dana prije isteka' can be read as 'as soon as it finds so' where 15 days are not left; (2) times under 15 days may be rare.",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a court orders placement for ten days and the institution finds, after five of them, that the person must stay longer",
+    "why_impossible": "the 15th day before the end of a placement of ten days lies five days before the placement was ordered, so no proposal can be made on it"
+  },
+  "status": "candidate",
+  "found_in": "MH-2456",
+  "found_at": "2026-12-26"
+}

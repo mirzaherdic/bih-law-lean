@@ -1,0 +1,395 @@
+{
+ "issue": "MH-2456",
+ "kind": "sweep",
+ "title": "FBiH and Brčko laws on persons with mental disorders: involuntary placement within themselves and against detention in non-contentious procedure",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+   "fingerprint": "26f17085db5242fe20e0582be4bc6bb1e689b4d614154416b30673207adde89c",
+   "coverage": {
+    "paragraphs_unread": 109,
+    "paragraphs_ambiguous": 2,
+    "items_unread": 24,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "All articles were read; norms were extracted only for detention, placement, extension, release, appeal and their fines (norms_partial). The rest of the act was not searched."
+  },
+  {
+   "dir": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+   "fingerprint": "67ec46a75ce1956b14e9ab620b4502b1ead9a900dabbc3c5a1031163f99c0adc",
+   "coverage": {
+    "paragraphs_unread": 96,
+    "paragraphs_ambiguous": 1,
+    "items_unread": 57,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "All articles were read; norms were extracted only for detention, placement, extension, release, appeal and their fines (norms_partial). The rest of the act was not searched."
+  },
+  {
+   "dir": "fbih/zakon-o-vanparnicnom-postupku",
+   "fingerprint": "af9319174de2cd2674194de780f33465e40aa116e083cfdfb6c34e7a10bbb87c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "220b67560d8be907871782a7fcb51ad60d599f4d506a29317957d70ba4f2e6a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama"
+    ],
+    "note": "Read against each other (ZZO = FBiH Zakon o zaštiti osoba sa duševnim smetnjama): the time for proposing an extension and its fine.",
+    "findings": [
+     "BIH-3825"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Read against each other (ZZL = Brčko Zakon o zaštiti lica s mentalnim poremećajima): the duty and its fine agree; dropped pairs in the leads file."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZVP čl. 45–59, ZVP-B čl. 42–56 (detention of persons with mental illness), against the special laws"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+     "fbih/zakon-o-vanparnicnom-postupku",
+     "brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every matter compared; where they differ the special law is later and narrower, or both can be met. So ZVP čl. 55 and ZVP-B čl. 52 give way (BIH-3685, 3686 fall).",
+    "replaces": [
+     "MH-2353"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "One procedure with one outcome for each step; no list of cases with an outcome each."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Time limits only, each for its own step. The two periods that meet (15 and 30 days before the end) are measured to a day that depends on the ruling and were compared by hand."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Every condition read; each can hold."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 33 st. 1, 34 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama"
+    ],
+    "note": "Proposal 15 days before the end of a time that may be shorter.",
+    "findings": [
+     "BIH-3826"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZZL čl. 24 st. 1, 25"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Proposal 7 days before the end of a time that may be shorter.",
+    "findings": [
+     "BIH-3827"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the other provisions of ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "the other provisions of ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Every duty and period read; each can be met (72 hours to decide and 24 hours after consent is withdrawn: the decision can come sooner)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 1–58 (all)",
+     "ZZL čl. 1–43 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "The tool finds 14 and 25 definitions, no circle and no term defined twice. ZZL čl. 3 tač. n names the family doctor next to the psychiatrist, čl. 20 the psychiatrist only: a definition, not a power.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Read for steps without a rule; the law on non-contentious procedure fills what they leave open (seven days for the whole procedure, costs)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "Dates of the special laws and their amendments set against the procedure laws: the special laws are later (2001, 2011 against 1998; 2006 against 2001). ZZO čl. 55, 56 and 56a are past."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 3 tač. 10–12, 10, 21–42, 44, 54 st. 1 tač. 8–11",
+     "ZZL čl. 3 tač. m–o, 7 st. 5–7, 16–31, 41 tač. h–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "note": "No several duties on parts of one whole."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZZO and ZZL, the other articles (rights, consent, research, secrecy, force, commissions, offenders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2456-mental-disorders.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama",
+     "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima"
+    ],
+    "issue": "MH-239",
+    "note": "Read for the ingest, not searched; the acts are outside Tier 1, no issue covers it, so the final audit reports it as not searched."
+   }
+  ]
+ }
+}

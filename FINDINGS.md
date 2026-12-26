@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1176** (cross-checked: **1176**) · Candidates: **1631** · Rejected: **702**
+Certified: **1176** (cross-checked: **1176**) · Candidates: **1634** · Rejected: **702**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -38139,6 +38139,19 @@ Who: the bankruptcy judge, who sets both hearings in the ruling opening the proc
 - **Republika Srpska**, Zakon o stečaju, čl. 101 st. 5 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
   > Izvještajno i ispitno ročište mogu se održati istovremeno.
 
+### BIH-3825 · Extension of the involuntary placement of an insane offender: the health institution must propose it 15 days before the end (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 34 st. 1) vs is fined if it does not ask for it 'within 30 days before the end' (čl. 54 st. 1 tač. 9)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). Who: a health institution that holds an insane offender whose placement should go on. Čl. 44 st. 3 applies čl. 34 to that placement. Čl. 34 st. 1 has the institution propose the extension 15 days before the end; čl. 54 st. 1 tač. 9 fines it 5.000 to 15.000 KM (and the responsible person 500 to 3.000 KM) if it does not ask the court 'u roku od 30 dana prije isteka', and cites čl. 34 st. 1. How it arose: in 37/01 both said 30 days; 52/11 čl. 13 changed čl. 34 to 15 days and 52/11 čl. 24, which reworked čl. 54, changed the amounts and two other items and left item 9 (read on the gazette page). Witness: the proposal is made on the 15th day before the end, as čl. 34 says; if item 9 means the 30th day at the latest, the institution is fined for it. Priority: one act, so neither provision is later or higher; item 9 names the case but only sanctions čl. 34. Doubts: (1) 'u roku od 30 dana prije isteka' can be read as 'at any time within the last 30 days'; the 15th day is then in time and nothing collides, and a penal provision is read narrowly; (2) as item 9 only sanctions čl. 34 st. 1, it may be held to follow its new period; (3) whether čl. 34 fixes one day or only the latest day: if the latest, a proposal on the 30th day meets both under either reading of item 9. In the Brčko law of the same model both provisions say 7 days.
+
+- **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 34 st. 1 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf)
+  > Ako zdravstvena ustanova procjeni da prisilno smještena osoba treba ostati smještena i nakon isteka trajanja prisilnog smještaja određenog u rješenju suda, dužna je da 15 dana prije isteka toga vremena predloži sudu donošenje rješenja o produženju prisilnog smještaja.
+- **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 54 st. 1 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zastiti_osoba_s_dusevnim_smetnjama__37-01.pdf)
+  > 9. u roku od 30 dana prije isteka trajanja prisilnog smještaja ne zatraži od suda donošenje rješenja o produženom prisilnom smještaju neuračunljive osobe (član 34. stav 1.),
+- **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 44 st. 3 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf)
+  > Na prisilni smještaj osobe iz stava 1. ovog člana primjenjuju se odredbe čl. od 22. do čl. 37. Zakona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -44805,7 +44818,7 @@ Who is affected: persons who turn 18 in a prison for juveniles, and the prison a
 
 Severity: low · Kind: impossible duty · Scope: intra act
 
-Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the FBiH law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the FBiH Zakon o zaštiti osoba sa duševnim smetnjama, now in corpus/, sets its own time. Its čl. 34 st. 1 has the extension proposed 15 days before the end of a placement of at most six months (čl. 33 st. 1), in the same non-contentious procedure (čl. 29). It is later (37/01, 52/11 against 2/98; 11/21 did not touch čl. 45 to 59 of this law) and narrower, so for a placement it governs the 30 days of čl. 55 give way and this finding falls. What could remain is a detention under čl. 45 that the special law does not cover; its čl. 22 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3826). To be rejected by the certify batch with a proof that the pair is settled.
 
 - Duty: Zakon o vanparničnom postupku, čl. 55
 - Situation in its scope: a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer
@@ -44820,7 +44833,7 @@ Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The
 
 Severity: low · Kind: impossible duty · Scope: intra act
 
-Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) the Brčko law on the protection of persons with mental disorders is not in corpus/ and was not read, and it may govern the matter.
+Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), now in corpus/, sets its own time. Its čl. 25 has the extension proposed 7 days before the end of a placement of at most six months (čl. 24 st. 1), in the same non-contentious procedure (čl. 23). It is later (12/06 against 5/01; 36/17 did not touch čl. 42 to 56 of this law) and narrower, so for a placement it governs the 30 days of čl. 52 give way and this finding falls. What could remain is a detention under čl. 42 that the special law does not cover; its čl. 17 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3827). To be rejected by the certify batch with a proof that the pair is settled.
 
 - Duty: Zakon o vanparničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 52
 - Situation in its scope: a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer
@@ -45189,6 +45202,36 @@ Who: a debtor with cross-border business and its creditors. Čl. 255 st. 1 gives
   > Sud Republike Srpske isključivo je nadležan za sprovođenje stečajnog postupka protiv stečajnog dužnika čije je poslovno djelovanje na području Republike Srpske.
 - **Republika Srpska**, Zakon o stečaju, čl. 255 st. 2 (Službeni glasnik Republike Srpske 16/16) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stecaju_la.zip)
   > Poslovno djelovanje stečajnog dužnika je u mjestu u kojem je registrovan njegov organizacioni dio.
+
+### BIH-3826 · Health institution to propose an extension 15 days before the end of an involuntary placement (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 34 st. 1), while the court may set any time up to six months (čl. 33 st. 1): with a time shorter than 15 days that day lies before the ruling
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). The special law's own form of BIH-3685: it sets a longest time and no shortest one, so a ruling for ten days is lawful, and the 15th day before its end lies before the ruling. Doubts: (1) '15 dana prije isteka' can be read as 'as soon as it finds so' where 15 days are not left; (2) times under 15 days may be rare.
+
+- Duty: Zakon o zaštiti osoba sa duševnim smetnjama, čl. 34 st. 1
+- Situation in its scope: a court orders placement for ten days and the institution finds, after five of them, that the person must stay longer
+- Why it cannot be met: the 15th day before the end of a placement of ten days lies five days before the placement was ordered, so no proposal can be made on it
+
+- **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 34 st. 1 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf)
+  > Ako zdravstvena ustanova procjeni da prisilno smještena osoba treba ostati smještena i nakon isteka trajanja prisilnog smještaja određenog u rješenju suda, dužna je da 15 dana prije isteka toga vremena predloži sudu donošenje rješenja o produženju prisilnog smještaja.
+- **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 33 st. 1 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf)
+  > Ako sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od šest mjeseci.
+
+### BIH-3827 · Health institution to propose an extension 7 days before the end of an involuntary placement (Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 25), while the court may set any time up to six months (čl. 24 st. 1): with a time shorter than 7 days that day lies before the ruling
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). The special law's own form of BIH-3686: it sets a longest time and no shortest one, so a ruling for five days is lawful, and the 7th day before its end lies before the ruling. Doubts: (1) '7 dana prije isteka' can be read as 'as soon as it finds so' where 7 days are not left; (2) times under 7 days may be rare.
+
+- Duty: Zakon o zaštiti lica s mentalnim poremećajima, čl. 25
+- Situation in its scope: a court orders placement for five days and the institution finds, after three of them, that the person must stay longer
+- Why it cannot be met: the 7th day before the end of a placement of five days lies two days before the placement was ordered, so no proposal can be made on it
+
+- **Brčko District**, Zakon o zaštiti lica s mentalnim poremećajima, čl. 25 (Službeni glasnik Brčko distrikta BiH 12/06) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf)
+  > Ako zdravstvena ustanova utvrdi da prisilno smješteno lice treba ostati smješteno i nakon isteka trajanja prisilnog smještaja određenog u rješenju suda, dužna je da 7 dana prije isteka toga vremena predloži sudu donošenje rješenja o produženju prisilnog smještaja koji ne može biti duži od šest mjeseci.
+- **Brčko District**, Zakon o zaštiti lica s mentalnim poremećajima, čl. 24 st. 1 (Službeni glasnik Brčko distrikta BiH 12/06) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf)
+  > Ako sud odluči da se zadržano lice smjesti u zdravstvenu ustanovu odredit će i vrijeme trajanja prisilnog smještaja koje ne može biti duže od šest mjeseci.
 
 ## Rejected candidates
 
@@ -45899,7 +45942,7 @@ Who: a debtor with cross-border business and its creditors. Čl. 255 st. 1 gives
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **175** · reference to a deleted provision: **45** · repeated word: **67**
+Total: broken reference to another act: **3** · broken internal reference: **176** · reference to a deleted provision: **45** · repeated word: **67**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -45971,6 +46014,12 @@ broken internal reference: 4
 repeated word: 1
 
 - LINT-00059 (probable, repeated word) čl. 184: “nije nije”. 'nije nije' in čl. 184 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOVlasnistvuIDrugimStvarnimPravima.lint_00059`
+
+### corpus/brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima
+
+broken internal reference: 1
+
+- LINT-00352 (certain, broken internal reference) čl. 34: “člana 48 ovog zakona” → čl. 48. brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima has 43 numbered articles, čl. 1 to čl. 43, and no čl. 48 (article list: brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima/articles.jsonl). Lean: `BihLaw.Lint.Generated.BrckoZakonOZastitiLicaSMentalnimPoremecajima.lint_00352`
 
 ### corpus/brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine
 

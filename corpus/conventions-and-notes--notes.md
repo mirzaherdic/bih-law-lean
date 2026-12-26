@@ -136,6 +136,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Law on dentistry (MH-2281) | `notes/fbih--health.md` |
 | Rulebook on individual report forms in health care (MH-2176) | `notes/fbih--health.md` |
 | Rulebook on the basic medical documentation (MH-2180) | `notes/fbih--health.md` |
+| Zakon o zaštiti osoba sa duševnim smetnjama (MH-2456) | `notes/fbih--health.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/fbih--insolvency.md` |
 | The four bankruptcy and liquidation laws of FBiH and Brčko: candidate search (MH-2351) | `notes/fbih--insolvency.md` |
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
@@ -235,6 +236,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Courts and review of legal acts (MH-2318) | `notes/brcko.md` |
 | Strike and safety at work in Brčko District (MH-2325) | `notes/brcko.md` |
 | Zakon o slobodi pristupa informacijama u Brčko distriktu BiH (MH-2331) | `notes/brcko.md` |
+| Zakon o zaštiti lica s mentalnim poremećajima (MH-2456) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

@@ -1,0 +1,40 @@
+{
+  "title": "Zakon o zaštiti osoba sa duševnim smetnjama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_zastiti_osoba_s_dusevnim_smetnjama__37-01.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/38_bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2011/zakoni/22bos.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/8.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/19%20bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/19%20hrv.htm",
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_izmjenama_Zakona_o_zastiti_osoba_s_dusevnim_smetnjama__40-02.pdf",
+    "https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf",
+    "https://fmoh.gov.ba/uploads/files/Izmjene_Zakon_Dus_bolesnici_14_13.pdf"
+  ],
+  "fetched_at": "2026-12-26T20:28:29Z",
+  "consolidated": false,
+  "articles": 66,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 37/01 (15. 8. 2001), in force the day after publication (čl. 58).",
+    "Not an official consolidated text: 37/01 with 40/02 (21. 8. 2002), 52/11 (12. 8. 2011) and 14/13 (20. 2. 2013), applied by scripts/corpus/mental_disorders.py (amend.py). 14/13 čl. 7 orders the Parliament's legislative commissions to make a consolidated text: none was found on the pages of the Ministry of Health and the Government's register.",
+    "Text of 37/01: the Federal Ministry of Health's PDF, a retyped copy and not gazette pages; the gazette pages were not found. It was compared word by word with the Bosnian page of the Government's register. Slips of the copy that the register confirms were repaired, and the sentence of čl. 37 'Žalba ne zadržava izvršenje, ako sud iz opravdanih razloga drukčije ne odredi.', missing in the copy, was put back from the register, whose Bosnian and Croatian pages both have it.",
+    "40/02: the register's Bosnian page, read next to the ministry's Croatian copy. 52/11 and 14/13: the register's pages; every full text they insert was found on the gazette pages the ministry posted.",
+    "52/11 shortened the longest placement from one year to six months (čl. 33) and moved the proposal for an extension from 30 to 15 days before the end (čl. 34 st. 1). It left čl. 54 st. 1 tač. 9 alone, which still fines a proposal not made 'u roku od 30 dana prije isteka'; the gazette page agrees.",
+    "Paragraphs carry no numbers; they are cited by position, as the act does.",
+    "Printed as in the sources: 'stava 2. ovog zakona' (čl. 20 st. 3, for 'ovog člana'), 'organičiti' (čl. 11 st. 4), 'na njen, zahtjev' (čl. 21 st. 1), 'od 22. do čl. 37. Zakona' (čl. 44 st. 3), 'iz člana 44. Zakona' (čl. 44a). Čl. 40 'njenog staratelja zdravstvene ustanove': 52/11 inserts the last two words with no comma.",
+    "The act lists of Službene novine FBiH 1998 to 2026 on sluzbenilist.ba (gazette_toc.py --match DUSEVN --match MENTALN, read 26. 12. 2026) list 37/01, 40/02, 52/11 and 14/13 and no other act on this law. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive. 82/17 names a working group for changes to laws on persons with mental disorders; no such change of this law is listed.",
+    "Not searched: decisions of the Constitutional Courts on this law.",
+    "Words in which the ministry's copy of 37/01 (first) and the Government's register (second) differ, after the repairs named above: čl. 2: unapredjivanje / unaprjedjivanje; čl. 2: lijecenja / lijecenje; čl. 2: unapredjivanjem / unaprjedjivanjem; čl. 3: upotrijebljeni / uporabljeni; čl. 3: znacenje svog / znacnje svojega; čl. 3: konzultativnu / konzulativnu; čl. 3: saglasnost / suglasnost; čl. 3: postupku / postuku; čl. 4: unaprijedjivanje / unaprjedjivanje; čl. 5: unaprijedjivanje / unaprjedjivanje; čl. 6: dusevnim / dusevni; čl. 8: prilaze / –; čl. 8: ovoga / ovog; čl. 9: – / se; čl. 11: ostvarivati / ostvariti; čl. 11: interesu / inetresu; čl. 13: zdravstvenoj / zdavstvenoj; čl. 14: ovog / ovoga; čl. 15: dusevnim / dudevnim; čl. 15: navedenih / navednih; čl. 16: ministarstvo / ministrastvo; čl. 16: rezultati / retzultati; čl. 17: djelatnosti / djelatnost; čl. 17: oni mogli / one mogle; čl. 17: krivicnog / kaznenog; čl. 17: pet / 5; čl. 21: i / ili; čl. 21: zdravstvenoj ustanovi / zdravstvenu ustanovu; čl. 26: saopstiti / priopciti; čl. 26: s / sa; čl. 26: njenog / njezinog; čl. 27: – / i; čl. 28: njen / njezin; čl. 28: obavjestenja / obavijestenja; čl. 30: njenih / njezinih; čl. 37: pustanju / pustanja; čl. 41: brinuti / brinuto; čl. 43: lijecenja / ljecenja; čl. 45: izdvajanja / izdvajanje; čl. 50: ovog / ovoga; čl. 51: ovog / ovoga; čl. 54: ne / na.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-zastiti-osoba-sa-dusevnim-smetnjama.json; every inserted text was found in the amending act's page): 40/02 čl. 1: replace_article čl. 16; 52/11 čl. 1: replace čl. 2; 52/11 čl. 1: replace čl. 2; 52/11 čl. 2: replace čl. 3; 52/11 čl. 3: insert_paragraph čl. 5; 52/11 čl. 4: insert_article čl. 5a; 52/11 čl. 5: replace čl. 11; 52/11 čl. 5: replace čl. 11; 52/11 čl. 6: replace čl. 15; 52/11 čl. 6: replace čl. 15; 52/11 čl. 6: replace čl. 15; 52/11 čl. 7: replace čl. 16; 52/11 čl. 7: replace čl. 16; 52/11 čl. 8: replace čl. 20; 52/11 čl. 8: replace čl. 20; 52/11 čl. 8: replace_paragraph čl. 20; 52/11 čl. 8: insert_paragraph čl. 20; 52/11 čl. 9: replace_article čl. 21; 52/11 čl. 10: replace čl. 22; 52/11 čl. 10: replace čl. 22; 52/11 čl. 11: replace čl. 26; 52/11 čl. 12: replace čl. 33; 52/11 čl. 13: replace čl. 34; 52/11 čl. 13: replace čl. 34; 52/11 čl. 13: insert_paragraph čl. 34; 52/11 čl. 14: insert_paragraph čl. 36; 52/11 čl. 15: replace čl. 40; 52/11 čl. 15: replace čl. 40; 52/11 čl. 16: replace čl. 42; 52/11 čl. 17: set_title čl. 43; 52/11 čl. 18: replace_article čl. 43; 52/11 čl. 19: insert_article čl. 43a; 52/11 čl. 19: insert_article čl. 43b; 52/11 čl. 20: replace_article čl. 44; 52/11 čl. 21: insert_article čl. 44a; 52/11 čl. 22: replace čl. 46; 52/11 čl. 23: replace čl. 53; 52/11 čl. 24: replace čl. 54; 52/11 čl. 24: replace čl. 54; 52/11 čl. 24: replace čl. 54; 52/11 čl. 24: replace čl. 54; 14/13 čl. 1: replace čl. 3; 14/13 čl. 2: insert_paragraph čl. 5a; 14/13 čl. 3: replace čl. 41; 14/13 čl. 3: replace čl. 41; 14/13 čl. 4: replace čl. 52; 14/13 čl. 5: insert_article čl. 52a; 14/13 čl. 5: insert_article čl. 52b; 14/13 čl. 5: insert_article čl. 52c; 14/13 čl. 6: insert_article čl. 56a."
+  ],
+  "norms_partial": "MH-2456: only the provisions on detention, involuntary placement, its extension, release, appeal and their fines have norms (mental_disorders_norms.txt), for the comparison with the law on non-contentious procedure; the rest of the act was read, not extracted.",
+  "published": {
+    "issue": "37/01",
+    "date": "2001-08-15",
+    "source": "act list of Službene novine FBiH 37/01 on sluzbenilist.ba (gazette_toc.py, MH-2456)"
+  },
+  "paragraphs_by_position": true
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00352",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+  "article": "čl. 34",
+  "quote": "člana 48 ovog zakona",
+  "target": "čl. 48",
+  "target_act": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima",
+  "target_article": "čl. 48",
+  "target_paragraph": null,
+  "evidence": "brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima has 43 numbered articles, čl. 1 to čl. 43, and no čl. 48 (article list: brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOZastitiLicaSMentalnimPoremecajima.lint_00352",
+  "found_in": "MH-2456"
+ }
+]
