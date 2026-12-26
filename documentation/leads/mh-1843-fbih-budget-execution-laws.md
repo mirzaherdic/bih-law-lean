@@ -20,6 +20,9 @@ ways, as in BIH-1582, so such a pair is left open. D and the pay laws have no su
 | BIH-2480 | BEL26 čl. 49 st. 4 / D čl. 50 st. 3: returning a deposit from the Guarantee Fund | the Fund may hold no deposits in 2026 |
 | BIH-2481 | BEL25 čl. 44 st. 7, čl. 46 st. 1 / D čl. 10 st. 1: treasury bills due in the next year | the bills may only refinance older debt |
 
+**Decided in MH-1860**: BIH-2476, BIH-2477 and BIH-2481 proved once, cross-check filed. BIH-2478, BIH-2479 and BIH-2480 rejected as settled for BEL26: of two clauses that each claim priority the
+later counts (`docs/method/conflicts.md`, "Two laws that each claim priority"), so čl. 53 and B čl. 105 do not cancel out as "Priority" above says; D has no such clause and is the earlier law.
+
 ## Read and dropped
 
 Article numbers are those of BEL26; BEL25 has the same rule under the same number or up to three lower, unless said otherwise.

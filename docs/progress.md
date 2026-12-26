@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1860 · FBiH budget execution laws 2025 and 2026: BIH-2476, 2477 (first-quarter plan due before the law) and BIH-2481 (treasury bills due in the next year) proved, cross-check filed; BIH-2478, 2479, 2480 rejected (settled for the 2026 law); recheck of BIH-1582, 1584, 1587 filed
 - 2026-12-26 · MH-2281 · FBiH law on dentistry (37/12) ingested, 69 articles, 221 norms; the second employed dentist of the private practice rulebook čl. 13 st. 4 is candidate BIH-3290 (certify MH-2286; search of the law MH-2285)
 - 2026-12-26 · MH-1865 · BIH-2495 to 2498 proved (SBK and ZDK budget execution laws 2026: late salary decision, police holiday allowance, police overtime); cross-check filed
 - 2026-12-26 · MH-1857 · Certify, state Zakon o državnoj službi, batch 1: BIH-2482 (new advertisement after an annulled one) and BIH-2483 (refused oath) proved once; BIH-2486 (stay of the disciplinary procedure) and BIH-2488 (return after acquittal) rejected with theorems
