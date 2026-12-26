@@ -12,15 +12,15 @@ Acts: 906 (874 with extracted norms). Techniques: 10. Pairs: 9060.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 32 | 190 | 284 | 0 | 0 | 0 | 379 | 527 |
-| finite_case | 16 | 32 | 240 | 204 | 10 | 70 | 312 | 22 | 492 |
-| threshold_grid | 27 | 32 | 255 | 198 | 42 | 136 | 210 | 6 | 512 |
-| dead_rule | 22 | 32 | 126 | 298 | 0 | 0 | 11 | 417 | 478 |
-| impossible_duty | 22 | 32 | 126 | 307 | 0 | 0 | 12 | 407 | 487 |
-| definition_defect | 20 | 0 | 156 | 89 | 0 | 0 | 87 | 554 | 265 |
-| gap | 22 | 32 | 129 | 385 | 0 | 0 | 12 | 326 | 568 |
-| temporal_scope | 21 | 32 | 123 | 437 | 0 | 0 | 36 | 257 | 613 |
-| joint_compliance | 14 | 32 | 253 | 128 | 0 | 34 | 444 | 1 | 427 |
+| semantic | 22 | 32 | 189 | 284 | 0 | 0 | 0 | 379 | 527 |
+| finite_case | 17 | 32 | 239 | 204 | 10 | 70 | 312 | 22 | 492 |
+| threshold_grid | 28 | 32 | 254 | 198 | 42 | 136 | 210 | 6 | 512 |
+| dead_rule | 23 | 32 | 126 | 297 | 0 | 0 | 11 | 417 | 478 |
+| impossible_duty | 23 | 32 | 126 | 306 | 0 | 0 | 12 | 407 | 487 |
+| definition_defect | 21 | 0 | 156 | 89 | 0 | 0 | 87 | 553 | 266 |
+| gap | 23 | 32 | 129 | 384 | 0 | 0 | 12 | 326 | 568 |
+| temporal_scope | 22 | 32 | 123 | 436 | 0 | 0 | 36 | 257 | 613 |
+| joint_compliance | 15 | 32 | 253 | 127 | 0 | 34 | 444 | 1 | 427 |
 | amendment_regression | 4 | 0 | 315 | 3 | 0 | 122 | 430 | 32 | 322 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,7 +30,7 @@ Acts: 906 (874 with extracted norms). Techniques: 10. Pairs: 9060.
 | administrative-procedure | 9 | 0 | 28 | 27 | 0 | 4 | 12 | 10 | 64 |
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 64 | 13 | 0 | 1 | 2 | 3 | 7 | 77 |
-| constitutions | 28 | 0 | 127 | 29 | 0 | 8 | 25 | 43 | 184 |
+| constitutions | 37 | 0 | 124 | 24 | 0 | 8 | 25 | 42 | 185 |
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
 | elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
@@ -59,7 +59,7 @@ Acts: 906 (874 with extracted norms). Techniques: 10. Pairs: 9060.
 | canton-zapadnohercegovacki | 20 | 0 | 52 | 92 | 2 | 29 | 103 | 152 | 164 |
 | canton-zenicko-dobojski | 3 | 0 | 63 | 40 | 5 | 15 | 38 | 96 | 106 |
 | fbih | 67 | 72 | 505 | 547 | 11 | 83 | 380 | 645 | 1191 |
-| rs | 0 | 40 | 431 | 484 | 0 | 46 | 119 | 140 | 955 |
+| rs | 9 | 40 | 428 | 479 | 0 | 46 | 119 | 139 | 956 |
 | state | 63 | 56 | 369 | 530 | 2 | 68 | 428 | 614 | 1018 |
 
 ## Acts with recorded analysis
@@ -611,7 +611,7 @@ Acts: 906 (874 with extracted norms). Techniques: 10. Pairs: 9060.
 | `rs/uputstvo-za-procjenu-postojanja-javnog-interesa-kod-samoinicijativne-ponude` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/uredba-o-medicinskom-vjestacenju-u-penzijskom-i-invalidskom-osiguranju` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/uredba-o-pedagoskim-normativima-za-srednje-obrazovanje` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
-| `rs/ustav-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
+| `rs/ustav-republike-srpske` | stale | stale | stale | stale | stale | stale | stale | stale | stale | unsupported |
 | `rs/zakon-o-agenciji-za-bankarstvo-republike-srpske` | searched | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/zakon-o-bankama-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-drzavljanstvu-republike-srpske` | searched | unsupported | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
