@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3052",
+  "title": "Work-based residence after a change of post within the same legal person, proof of a pending work permit only: ends 30 days after the permit (state Zakon o strancima čl. 67 st. 3, 4) vs does not end (rulebook čl. 36 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 67 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "U roku od 30 dana od dana prestanka važenja radne dozvole prestaje važiti i odobrenje privremenog boravka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 67 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "promijeni radno mjesto unutar istog pravnog lica, te u roku iz stava (3) ovog člana Službi dostavi novu radnu dozvolu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 36 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "promijeni radno mjesto unutar istog pravnog lica ili promijeni poslodavca, ako u roku od 30 dana od dana prestanka važenja prethodno izdate radne dozvole Službi dostavi novu radnu dozvolu ili dokaz o pokrenutom postupku za izdavanje nove radne dozvole"
+    }
+  ],
+  "explanation": "A foreigner changes post within the same legal person; within 30 days after the old work permit ends the foreigner has no new permit yet, gives the Service proof that the procedure for one has begun and applies for extension in time. Under the law the residence ends (čl. 67 st. 3, čl. 93 st. 1 tač. g), because for a change of post only a new permit saves it (st. 4); proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says the residence does not end. Doubt: a timely application for extension lets the foreigner stay until the decision (čl. 82 st. 7), so the difference is in the residence itself and in the decision on its end (čl. 93 st. 5), not always in the presence in BiH.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

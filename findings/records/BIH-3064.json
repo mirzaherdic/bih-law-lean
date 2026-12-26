@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3064",
+  "title": "Identity card for a foreigner under 18 with permanent residence: issued to every such foreigner (state Zakon o strancima čl. 94 st. 1) vs issued to a foreigner who has turned 18 (rulebook čl. 89 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 94 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Strancu kojem je odobren stalni boravak nadležni organ u mjestu u kojem ima prebivalište izdaje ličnu kartu za stranca."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 94 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "Stranac je dužan podnijeti zahtjev za izdavanje lične karte za stranca nadležnom organu u roku od osam dana od dana prijema odluke o određenom jedinstvenom matičnom broju (JMB)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 89 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "Lična karta za strance izdaje se strancu koji je navršio 18 godina života sa rokom važenja od pet godina računajući od dana izdavanja."
+    }
+  ],
+  "explanation": "A sixteen-year-old is given permanent residence and applies for the identity card within eight days of the personal number. The law has the card issued to a foreigner with permanent residence and obliges the foreigner to apply, with no age; the rulebook has it issued to one who has turned 18. Doubt: the conflict rests on reading čl. 89 st. 3 a contrario, as naming who gets the card; read as fixing only how long an adult's card is valid, it says nothing about minors and nothing collides. No other provision of the rulebook deals with the card of a minor (čl. 85 to 91), and čl. 87 st. 3 repeats the duty to apply without an age.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

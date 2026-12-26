@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3055",
+  "title": "Child under 14 applying for permanent residence without criminal-record certificates: a condition whose lack means refusal (state Zakon o strancima čl. 79 st. 1 tač. g, h, 88 st. 1 tač. a) vs not submitted (rulebook čl. 73 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 79 st. 1 tač. g",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "što se dokazuje potvrdom koju je izdao nadležni organ države porijekla, a koja nije starija od šest mjeseci od dana podnošenja zahtjeva"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 88 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "nisu ispunjeni uslovi za odobrenje stalnog boravka iz člana 79. (Uslovi za odobrenje stalnog boravka) ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 73 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "Dokaz iz stava (1) tač. h) i i) ovog člana ne dostavlja se za maloljetnike do 14 godina života."
+    }
+  ],
+  "explanation": "A twelve-year-old with five years of temporary residence applies for permanent residence without the certificates of the state of origin and of BiH. The law says the condition is proved by those certificates, makes no exception for age (it makes one, by age, for the language examination in čl. 79 st. 6) and orders refusal when the conditions are not met; the rulebook does not have them submitted. Doubts: the material condition (no proceedings, no conviction) is met by a child who cannot be prosecuted, so only the prescribed proof is missing; and the Ministry may prescribe evidence (čl. 104 st. 1). The same question for temporary residence is a separate finding, because the law's conditions and grounds of refusal are other provisions.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

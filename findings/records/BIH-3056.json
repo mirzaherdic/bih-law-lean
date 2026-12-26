@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3056",
+  "title": "Family reunification of a child under six with foreigners whose temporary residence is shorter than a year: outside the persons the law lists (state Zakon o strancima čl. 50 st. 1 tač. b, 84 st. 1 tač. a) vs may be approved (rulebook čl. 28 st. 10)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 50 st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "stranca kojem je odobren privremeni boravak u BiH godinu dana ili duže i koji ima osnovane izglede za odobrenje stalnog boravka u BiH"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 84 st. 1 tač. a",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "i posebne uslove propisane ovim zakonom za svaki osnov privremenog boravka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 28 st. 10",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "Izuzetno od člana 50. stava (1) tačka b) Zakona, djetetu stranca koje nije navršilo šest godina života kada stiče pravo na obrazovanje, a čiji roditelji stranci borave u BiH po osnovu odobrenog privremenog boravka u trajanju kraćem od jedne godine, može se odobriti privremeni boravak po osnovu spajanja porodice"
+    }
+  ],
+  "explanation": "A four-year-old child of two foreigners with temporary residence of nine months, on a ground that does not lead to permanent residence, applies for residence for family reunification. The law requires a sponsor with residence of a year or more and founded prospects of permanent residence, and orders refusal when the special conditions of the ground are not met; the rulebook states an exception to čl. 50 st. 1 tač. b of the law itself. A bylaw cannot make an exception to its law. Doubts: čl. 81 of the law gives a child of foreigners with approved residence a residence of its own, but only on an application within 180 days of birth or up to the first birthday, so not here; the rulebook relies on the Convention on the Rights of the Child, which is not in the corpus and could itself require the residence.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

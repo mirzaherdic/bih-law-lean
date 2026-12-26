@@ -1,0 +1,309 @@
+{
+ "issue": "MH-1729",
+ "kind": "sweep",
+ "title": "State rulebook on the entry and stay of foreigners within itself and against the aliens law, the administrative procedure law and the border control law",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "state/pravilnik-o-ulasku-i-boravku-stranaca",
+   "fingerprint": "0ce02008743ca2d2ad4cf91b9458a13cefe21865571fc26992c71c8dadd0691e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all) within itself"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Read whole within itself; pairs settled by a special rule of the same act are in the leads file.",
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik (all) against the aliens law (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Every article compared with the articles of the law it cites or repeats; dropped pairs with reasons in the leads file. The certificate of identity (čl. 34 st. 3): see impossible_duty.",
+    "findings": [
+     "BIH-3049",
+     "BIH-3050",
+     "BIH-3051",
+     "BIH-3052",
+     "BIH-3053",
+     "BIH-3054",
+     "BIH-3055",
+     "BIH-3056",
+     "BIH-3057",
+     "BIH-3058",
+     "BIH-3060",
+     "BIH-3062",
+     "BIH-3063",
+     "BIH-3064",
+     "BIH-3065",
+     "BIH-3066",
+     "BIH-3069"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik čl. 4, 50 st. 9, 75, 77, 79, 80 against the state law on administrative procedure"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Only the provisions of that law named in the leads file were read.",
+    "findings": [
+     "BIH-3059",
+     "BIH-3061",
+     "BIH-3068"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik čl. 6 against the border control law čl. 45"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Children crossing the border.",
+    "findings": [
+     "BIH-3067"
+    ],
+    "related": [
+     "BIH-1705"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 28 st. 1, 13, 76 st. 6, 84 st. 5 against the asylum law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Asylum law searched by words where the Pravilnik names refugees and asylum seekers; the rest of it was not read. Nothing found."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 27 st. 1 tač. i, st. 11, 12"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-pubs-27.json",
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Extension at a unit of the Service, and evidence the Service finds needed, with the age of 14: the general duty meets its two exceptions, and the special rule settles both; no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-pubs-27"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik čl. 1–26, 28–97"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Grounds of residence and lists of documents turn on open conditions and on conditions of the law cited by reference; no closed list of features sorts them. Read by hand under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 27 st. 11 with st. 1 tač. i, st. 12"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-pubs-27.json",
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Age of 14 for the criminal-record certificate; every raw collision is settled by the special rule.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-pubs-27"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pravilnik čl. 6, 11, 20, 21, 28, 38, 50, 73"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "The other groups triage.py marks as comparable. Čl. 6, 38 and 50 repeat one limit; čl. 11, 20, 21 and 28 hold periods of different events or the ages of documents; čl. 73 counts single and total absences in months with exclusions in days. Read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik čl. 1–5, 7–10, 12–19, 22–26, 29–37, 39–49, 51–72, 74–97"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "At most one threshold of a kind in an article, with nothing to compare on a grid (triage.py)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Every condition read. The nearest is čl. 80 st. 1 tač. c, a late application for permanent residence, for which the law has no time limit: reason in the leads file.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–33, 35–97"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Every period and duty to submit a document read."
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik čl. 34 st. 3 with aliens law čl. 58 st. 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "Who receives the certificate of identity: already recorded, left to MH-1725. The rest of čl. 34 read, nothing found.",
+    "related": [
+     "BIH-1893"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all), aliens law čl. 6"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "definitions.py: 31 definitions, one of them in the Pravilnik (čl. 85, a heading); no term is defined twice, and the three circles are in the law, where a word is used in its ordinary sense inside its own definition.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/pravilnik-o-ulasku-i-boravku-stranaca corpus/state/zakon-o-strancima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "No provision states an express domain it leaves partly without an outcome; čl. 27 st. 1 tač. i, 11, 12 also on the grid.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all), with the amendments 83/22 and 57/24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "One version is in force. The provisions of the candidates from 57/24 (among them čl. 29, 29a, 50, 73) are later than the aliens law's amendment 63/23 or repeat it, and all acts compared are in force together; the border control law (7/25) is later than čl. 6.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pravilnik čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1729-entry-and-stay-rulebook.md"
+    ],
+    "acts": [
+     "state/pravilnik-o-ulasku-i-boravku-stranaca"
+    ],
+    "note": "No several duties on parts of one whole; the five employed BiH citizens for each foreigner (čl. 41, 63) are one ratio.",
+    "whole_act": true
+   }
+  ]
+ }
+}

@@ -470,6 +470,116 @@
       }
     },
     {
+      "schedule": "bih-pubs-27",
+      "pair": [
+        "čl. 27 st. 1 tač. i",
+        "čl. 27 st. 11"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "extension": false,
+          "needed": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPubs27",
+        "theorem": "BihLaw.Discovery.BihPubs27.settled_c27_1_i_c27_11"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "State Pravilnik o ulasku i boravku stranaca čl. 27 st. 1 tač. i, 11, 12: čl. 27 st. 1 tač. i and čl. 27 st. 11 both apply at godine života stranca = 0 godina (extension = false, needed = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o ulasku i boravku stranaca",
+            "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+            "article": "čl. 27 st. 1 tač. i",
+            "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+            "quote": "potvrdu koju je izdao nadležni organ države porijekla da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o ulasku i boravku stranaca",
+            "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+            "article": "čl. 27 st. 11",
+            "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+            "quote": "Dokazi iz stava (1) tačke i) i stava (10) ovog člana ne dostavljaju se za maloljetnike do 14 godina života."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pubs-27: at godine života stranca = 0 godina (extension = false, needed = false) both čl. 27 st. 1 tač. i and čl. 27 st. 11 apply and fix different outcomes. Priority: settled by lex specialis (čl. 27 st. 11 is strictly narrower): not a candidate. Readings taken as input: St. 1 tač. i is the general rule; its duty stands in the lead-in of the list. 'do 14 godina života' is read as up to and including 14 (le); read as below 14 the only change is the single year 14, and no rule turns on it. St. 12 exempts from the duty 'osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni': its own exception, a condition of the rule. Not modelled: čl. 27 st. 10 (another certificate (of the BiH authority), which st. 11 lifts for the same children and st. 12 does not touch; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-pubs-27",
+      "pair": [
+        "čl. 27 st. 1 tač. i",
+        "čl. 27 st. 12"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "extension": true,
+          "needed": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihPubs27",
+        "theorem": "BihLaw.Discovery.BihPubs27.settled_c27_1_i_c27_12"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "State Pravilnik o ulasku i boravku stranaca čl. 27 st. 1 tač. i, 11, 12: čl. 27 st. 1 tač. i and čl. 27 st. 12 both apply at godine života stranca = 0 godina (extension = true, needed = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o ulasku i boravku stranaca",
+            "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+            "article": "čl. 27 st. 1 tač. i",
+            "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+            "quote": "potvrdu koju je izdao nadležni organ države porijekla da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "bylaw",
+            "act": "Pravilnik o ulasku i boravku stranaca",
+            "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+            "article": "čl. 27 st. 12",
+            "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+            "quote": "Ukoliko stranac podnosi zahtjev za produženje privremenog boravka u BiH kod nadležne organizacione jedinice Službe, izuzima se od obaveze pribavljanja dokaza iz stava (1) tač. f), h) i i) ovog člana, osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pubs-27: at godine života stranca = 0 godina (extension = true, needed = false) both čl. 27 st. 1 tač. i and čl. 27 st. 12 apply and fix different outcomes. Priority: settled by lex specialis (čl. 27 st. 12 is strictly narrower): not a candidate. Readings taken as input: St. 1 tač. i is the general rule; its duty stands in the lead-in of the list. 'do 14 godina života' is read as up to and including 14 (le); read as below 14 the only change is the single year 14, and no rule turns on it. St. 12 exempts from the duty 'osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni': its own exception, a condition of the rule. Not modelled: čl. 27 st. 10 (another certificate (of the BiH authority), which st. 11 lifts for the same children and st. 12 does not touch; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bih-zospi-26",
       "pair": [
         "čl. 26 st. 5",

@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **948** (cross-checked: **948**) · Candidates: **1221** · Rejected: **616**
+Certified: **948** (cross-checked: **948**) · Candidates: **1242** · Rejected: **616**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -17778,6 +17778,60 @@ The twin of BIH-1565 (Zapadnohercegovački kanton) and BIH-1826 (Hercegovačko-n
 - **Federation of BiH**, Ustav Federacije Bosne i Hercegovine, čl. V.5 st. 4 (Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)) [source](https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf)
   > Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste.
 
+### BIH-3050 · Foreigner with temporary residence who applies in BiH for residence on another ground: may stay until the final decision (state Zakon o strancima čl. 82 st. 7) vs must leave BiH when the residence expires (rulebook 25/16 čl. 25 st. 4)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+An adult foreigner has lived in BiH for three years on family reunification and, while that residence runs, applies in BiH for residence on another ground (čl. 50 st. 7); it expires before the final decision. The law lets every foreigner who applied on the territory of BiH for approval or extension stay until the final decision (also čl. 83 st. 2: the certificate of the application makes the stay possible); the rulebook orders the foreigner to leave when the residence expires. Doubts: (1) the rulebook may be meant only for a foreigner who has not yet applied; its words 'traži odobrenje' do not say so, and it goes on to send the application to the ordinary places of filing; (2) whether such an application may be filed inside BiH: čl. 82 st. 3 limits only the application for the first residence, and a national of a visa-free state may file even that one in BiH. Čl. 76 st. 5 (research) and čl. 90 (changed application) are further cases of a new ground inside BiH.
+
+- **BiH (state)**, Zakon o strancima, čl. 82 st. 7 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranac koji je podnio zahtjev za odobrenje ili produženje privremenog boravka na teritoriji BiH može ostati u BiH do donošenja konačne odluke o njegovom zahtjevu.
+- **BiH (state)**, Zakon o strancima, čl. 50 st. 7 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > može podnijeti zaseban zahtjev za odobrenje privremenog boravka po nekom drugom osnovu ako ispunjava uslove propisane ovim zakonom
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 25 st. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > U slučaju da stranac traži odobrenje privremenog boravka po nekom drugom osnovu istekom važnosti privremenog boravka dužan je napustiti teritoriju BiH
+
+### BIH-3051 · Lecturer at a seminar, exhibitor at a fair or competitor at a sports event working in BiH up to 90 days: without a certificate of registration of work (state Zakon o strancima čl. 77 st. 1, 3) vs only after obtaining it (rulebook čl. 50 st. 1, 6)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A foreigner comes to BiH as a lecturer at an organised professional seminar and has no certificate. The law lets the foreigner work (čl. 77 st. 1 tač. h) and takes tač. h, i and l out of the duty to have the certificate first; the rulebook imposes it on every foreigner of čl. 77 st. 1 and forbids starting work without it. Čl. 58 and 59 of the rulebook even list the documents for the certificate of lecturers and exhibitors, citing čl. 77 st. 3 of the law. Doubt: the exception could be read as taking those three groups out of the permission to work, not out of the certificate; st. 1, which permits their work, does not mention a certificate, and that reading would leave their permission in st. 1 without effect. Čl. 50 of the rulebook is in the text of 57/24.
+
+- **BiH (state)**, Zakon o strancima, čl. 77 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranci iz stava (1) ovog člana, izuzev stranaca iz stava (1) tač. h), i) i l) ovog člana, mogu raditi u BiH bez radne dozvole, uz prethodno pribavljenu potvrdu o prijavi rada.
+- **BiH (state)**, Zakon o strancima, čl. 77 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > mogu raditi u BiH bez radne dozvole do 90 dana u godini dana ako obavljaju poslove kao
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 50 st. 1 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Stranac iz člana 77. stav (1) Zakona može raditi u BiH bez radne dozvole, na osnovu prethodno pribavljene potvrde o prijavi rada
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 50 st. 6 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Stranac iz st. (1) i (5) ovog člana dužan je prije početka rada pribaviti potvrdu o prijavi rada. Stranac ne može početi raditi u BiH prije nego mu je izdata potvrda o prijavi rada.
+
+### BIH-3060 · Absences of a foreigner especially useful to BiH, present under 90 days in one of the residences: not counted against continuity (state Zakon o strancima čl. 79 st. 3 tač. b) vs counted (rulebook čl. 73 st. 9)
+
+Severity: high · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner recommended by an entity government as especially useful was in BiH only 80 days during one of the five yearly residences, away for special reasons. The law does not count such absences and sets the 90-day condition only for the spouse or family of a BiH citizen (tač. a); the rulebook repeats that condition for the especially useful foreigner. With the absences counted, continuity over five years is lost (more than 10 months in all) and permanent residence is refused. Doubt: the law's condition stands at the end of tač. a, before 'ili', and could be thought to belong to both; the structure of the list speaks against it. Čl. 73 of the rulebook is in the text of 57/24.
+
+- **BiH (state)**, Zakon o strancima, čl. 79 st. 3 tač. b (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > strancu koji u posljednjih pet godina boravi u BiH po osnovu privremenog boravka koji se uračunava u stalni boravak i smatra se naročito korisnim za BiH, što dokazuje preporukom institucije BiH, vlade entiteta ili Brčko Distrikta BiH
+- **BiH (state)**, Zakon o strancima, čl. 79 st. 3 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > pod uslovom da stranac tokom svakog odobrenog privremenog boravka boravi najmanje 90 dana na teritoriji BiH ili
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 73 st. 9 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > pod uslovom da stranac tokom svakog odobrenog privremenog boravka boravi najmanje 90 dana na teritoriji BiH.
+
+### BIH-3067 · Foreign child under 14 crossing the border with a school trip or an event group without the parents' certified consent: consent required (state Zakon o strancima čl. 17 st. 3, border control law čl. 45 st. 2) vs deemed given by the list (rulebook čl. 6 st. 4)
+
+Severity: high · Kind: permission conflict · Scope: law vs bylaw
+
+A twelve-year-old foreigner crosses the border with a teacher on a school trip, is on the list of participants certified by the school, and has no consent or power of attorney from the parents. The border control law requires the certified consent of both parents, and the aliens law a certified power of attorney for the person accompanying the child or the parents' consent; the rulebook deems the consent to exist because the child is on the list (tač. b; for a sports or cultural event tač. c asks for a list that nobody certifies). Doubt: the rulebook may be read as fixing how the parents' consent is proved, on the assumption that parents agreed to the trip; the certified consent of the border control law is a document, which a school list is not. The border control law (7/25) is later than this rule (25/16). BIH-1705 is another question (whose consent the two laws require).
+
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 45 st. 2 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > kada putuje u pratnji drugog lica koje mu nije roditelj ili zakonski zastupnik, mora imati ovjerenu saglasnost oba roditelja
+- **BiH (state)**, Zakon o strancima, čl. 17 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > uz potpisanu i ovjerenu punomoć roditelja, zakonskog zastupnika ili staratelja, ili mora imati saglasnost roditelja
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 6 st. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Smatra se da stranac maloljetnik posjeduje saglasnost zakonskog zastupnika ako
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -29575,6 +29629,179 @@ Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A health
 - **BiH (state)**, Zakon o zabrani diskriminacije, čl. 24 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
   > U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.
 
+### BIH-3049 · Leader of a group on a joint travel document leaving BiH without the group: never (state Zakon o strancima čl. 17 st. 2) vs in exceptional cases with the consent of the Service (rulebook 25/16 čl. 7 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+The leader of a group travelling on a joint travel document must leave early in an exceptional case, and the Service consents. The law forbids the leader to leave without the group and gives an exception only to a member of the group ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države'); the rulebook allows it. Doubt: the leader may be read as a member of the group too, so that the law's exception for private reasons covers the leader; but the law states the ban on the leader after that exception and without one.
+
+- **BiH (state)**, Zakon o strancima, čl. 17 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Vođa grupe mora imati ličnu putnu ispravu i ne može napustiti BiH bez grupe.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 7 st. 3 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Vođa grupe ne može napustiti BiH bez grupe, osim u izuzetnim slučajevima i uz saglasnost Službe.
+
+### BIH-3052 · Work-based residence after a change of post within the same legal person, proof of a pending work permit only: ends 30 days after the permit (state Zakon o strancima čl. 67 st. 3, 4) vs does not end (rulebook čl. 36 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner changes post within the same legal person; within 30 days after the old work permit ends the foreigner has no new permit yet, gives the Service proof that the procedure for one has begun and applies for extension in time. Under the law the residence ends (čl. 67 st. 3, čl. 93 st. 1 tač. g), because for a change of post only a new permit saves it (st. 4); proof of a pending procedure is enough only for a change of employer (st. 5). The rulebook merges the two cases and says the residence does not end. Doubt: a timely application for extension lets the foreigner stay until the decision (čl. 82 st. 7), so the difference is in the residence itself and in the decision on its end (čl. 93 st. 5), not always in the presence in BiH.
+
+- **BiH (state)**, Zakon o strancima, čl. 67 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > U roku od 30 dana od dana prestanka važenja radne dozvole prestaje važiti i odobrenje privremenog boravka.
+- **BiH (state)**, Zakon o strancima, čl. 67 st. 4 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > promijeni radno mjesto unutar istog pravnog lica, te u roku iz stava (3) ovog člana Službi dostavi novu radnu dozvolu.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 36 st. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > promijeni radno mjesto unutar istog pravnog lica ili promijeni poslodavca, ako u roku od 30 dana od dana prestanka važenja prethodno izdate radne dozvole Službi dostavi novu radnu dozvolu ili dokaz o pokrenutom postupku za izdavanje nove radne dozvole
+
+### BIH-3053 · Extension of a visa refused while the visa still runs: stay in the period of the visa (state Zakon o strancima čl. 26 st. 1, 47 st. 2) vs leave BiH within at most three days of receiving the decision (rulebook čl. 20 st. 8)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A foreigner applies for an extension 20 days before the visa expires, as the law requires (before expiry), and is refused seven days later, with 13 days of the visa left. The visa still approves the stay in its period, and refusing an extension is not a ground on which the law annuls or revokes a visa (čl. 39); the rulebook has the refusal set a period to leave of at most three days from its receipt. Doubt: the rule may be meant only for a foreigner whose visa has expired by then; its text counts from receipt of the decision and makes no exception.
+
+- **BiH (state)**, Zakon o strancima, čl. 47 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Vizni boravak je boravak stranca u BiH u periodu navedenom u vizi.
+- **BiH (state)**, Zakon o strancima, čl. 26 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > odobrenje za namjeravani boravak na teritoriji BiH u roku određenom u vizi
+- **BiH (state)**, Zakon o strancima, čl. 36 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Zahtjev za produženje vize podnosi se Službi prije isteka važenja vize i odobrenja za boravak odobrenog na osnovu izdate vize.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 20 st. 8 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > ostavlja se rok u kojem je stranac dužan napustiti teritoriju BiH koji ne može biti duži od tri dana od dana prijema odluke po zahtjevu za produženje vize
+
+### BIH-3056 · Family reunification of a child under six with foreigners whose temporary residence is shorter than a year: outside the persons the law lists (state Zakon o strancima čl. 50 st. 1 tač. b, 84 st. 1 tač. a) vs may be approved (rulebook čl. 28 st. 10)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A four-year-old child of two foreigners with temporary residence of nine months, on a ground that does not lead to permanent residence, applies for residence for family reunification. The law requires a sponsor with residence of a year or more and founded prospects of permanent residence, and orders refusal when the special conditions of the ground are not met; the rulebook states an exception to čl. 50 st. 1 tač. b of the law itself. A bylaw cannot make an exception to its law. Doubts: čl. 81 of the law gives a child of foreigners with approved residence a residence of its own, but only on an application within 180 days of birth or up to the first birthday, so not here; the rulebook relies on the Convention on the Rights of the Child, which is not in the corpus and could itself require the residence.
+
+- **BiH (state)**, Zakon o strancima, čl. 50 st. 1 tač. b (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > stranca kojem je odobren privremeni boravak u BiH godinu dana ili duže i koji ima osnovane izglede za odobrenje stalnog boravka u BiH
+- **BiH (state)**, Zakon o strancima, čl. 84 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > i posebne uslove propisane ovim zakonom za svaki osnov privremenog boravka
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 28 st. 10 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Izuzetno od člana 50. stava (1) tačka b) Zakona, djetetu stranca koje nije navršilo šest godina života kada stiče pravo na obrazovanje, a čiji roditelji stranci borave u BiH po osnovu odobrenog privremenog boravka u trajanju kraćem od jedne godine, može se odobriti privremeni boravak po osnovu spajanja porodice
+
+### BIH-3057 · Extension of family residence for an unmarried adult child of BiH citizens, neither at school nor incapable of work: not a member of the close family (state Zakon o strancima čl. 50 st. 4 tač. b, 5) vs may be approved (rulebook čl. 28 st. 16)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A healthy unmarried 22-year-old child of two BiH citizens, living with them without income and not at school, asks to extend the residence approved for family reunification. The law counts an adult child as close family only while in regular schooling up to 26 or when incapable, lets the residence be extended under the same conditions as it was approved, and orders refusal when the special conditions are not met (čl. 84 st. 1 tač. a); the rulebook lets it be extended. Doubt: 'pod istim uslovima' may be read as the conditions at the time of approval, when the child was a minor; but the condition that the applicant is close family is not met at the extension.
+
+- **BiH (state)**, Zakon o strancima, čl. 50 st. 4 tač. b (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > djeca do 18 godina ili punoljetna izdržavana djeca koja su na redovnom školovanju do 26 godina ili poslovno ili radno nesposobna punoljetna djeca
+- **BiH (state)**, Zakon o strancima, čl. 50 st. 5 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > može se produžiti pod istim uslovima pod kojim je boravak odobren
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 28 st. 16 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Produženje prethodno odobrenog privremenog boravka može se odobriti punoljetnom djetetu čija su oba roditelja državljani BiH ako punoljetno dijete nije u braku, a živi u zajedničkom domaćinstvu sa roditeljima i nema vlastitih izvora prihoda
+
+### BIH-3058 · First residence of a pupil who needs a visa and has no Visa D: applied for outside BiH through a mission (state Zakon o strancima čl. 82 st. 2, 3) vs filed in person at the Service's premises (rulebook čl. 29 st. 2, 29a st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A parent wants a first temporary residence for a minor who is enrolled in a school in BiH, is a national of a state that needs a visa and has not entered with a Visa D. The law lets the Service's unit receive the application only from a holder of a Visa D or a visa-free national, and has every other filed through the mission abroad; an application filed otherwise is rejected (čl. 85 st. 1 tač. a). The rulebook has the application of a pupil in primary or secondary school filed in person at the premises of the Service's unit and names no mission. Doubt: the general rule of the rulebook (čl. 25 st. 2, filing at a mission abroad) may be read into čl. 29 and 29a; their text names only the Service's premises, and is the special rule. Both are in the text of 57/24.
+
+- **BiH (state)**, Zakon o strancima, čl. 82 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Zahtjev za odobrenje prvog privremenog boravka na teritoriji BiH stranac podnosi nadležnoj organizacionoj jedinici Službe samo ako je
+- **BiH (state)**, Zakon o strancima, čl. 82 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Po pravilu, zahtjev za odobrenje prvog privremenog boravka stranac podnosi izvan BiH posredstvom DKP-a BiH.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 29 st. 2 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Zahtjev se podnosi lično u prostorijama organizacione jedinice Službe.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 29a st. 2 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Zahtjev se podnosi lično u prostorijama organizacione jedinice Službe.
+
+### BIH-3059 · Certificate of registration of work refused: a separate written ruling (state Zakon o upravnom postupku čl. 163 st. 3, 197 st. 2) vs the reason told orally and an official note (rulebook on foreigners čl. 50 st. 9)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+An employer asks for a certificate of registration of work and the Service's unit finds that the work is not of the kind in čl. 77 of the aliens law. The law on administrative procedure, which applies unless the aliens law provides otherwise (it does not: čl. 77 st. 6 only says who issues the certificate), requires a ruling on the refusal, in writing and served on the party; the rulebook has the reason told orally and noted in the file. Without a ruling the applicant has nothing to appeal, although silence would count as a refusal (čl. 163 st. 3). Doubts: (1) whether the certificate is a certificate of facts (čl. 162 st. 6, čl. 163) or a permission; in the second case the refusal is a decision on a right and čl. 197 st. 2 applies directly; (2) the rulebook does not say that no ruling is made, only how the reason is told, so an authority could do both.
+
+- **BiH (state)**, Zakon o upravnom postupku, čl. 163 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Uvjerenje, odnosno druga isprava stranci se izdaje, odnosno rješenje o odbijanju zahtjeva donosi i stranci dostavlja u roku od osam dana od dana podnošenja zahtjeva
+- **BiH (state)**, Zakon o upravnom postupku, čl. 197 st. 2 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Rješenje se donosi pismeno. Izuzetno, u slučajevima predviđenim ovim zakonom, rješenje se može donijeti i usmeno.
+- **BiH (state)**, Zakon o strancima, čl. 4 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > primjenjuju se odredbe zakona kojim se uređuje oblast upravnog postupka BiH, osim ako ovim zakonom nije drugačije propisano
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 50 st. 9 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Podnosiocu zahtjeva se usmeno saopštava razlog neizdavanja potvrde o prijavi rada o čemu se sačinjava službena zabilješka u spisu predmeta.
+
+### BIH-3061 · Residence application with a formal defect: not rejected for that alone, a period to correct it first (state Zakon o upravnom postupku čl. 60 st. 1) vs rejected by conclusion (rulebook on foreigners čl. 79 st. 1 tač. e, 80 st. 1 tač. f)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+An application for residence is unsigned. The law on administrative procedure forbids rejecting it for that alone and has the authority set a period to correct it; the rulebook orders the application rejected if it contains a formal defect of čl. 60. The aliens law does not list formal defects among the grounds of rejection (čl. 85). Doubt: the reference to čl. 60 may take in its whole procedure, so that rejection follows only when the defect was not corrected in the period set; the rulebook's words make the defect itself the ground.
+
+- **BiH (state)**, Zakon o upravnom postupku, čl. 60 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Ako podnesak sadrži koji formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti.
+- **BiH (state)**, Zakon o strancima, čl. 4 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > primjenjuju se odredbe zakona kojim se uređuje oblast upravnog postupka BiH, osim ako ovim zakonom nije drugačije propisano
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 79 st. 1 tač. e (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > ako zahtjev sadrži koji formalni nedostatak iz člana 60. Zakona o upravnom postupku
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 80 st. 1 tač. f (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > ako zahtjev sadrži koji formalni nedostatak iz člana 60. Zakona o upravnom postupku
+
+### BIH-3062 · Residence application filed late but while the visa or residence still runs, the fine paid: not rejected (state Zakon o strancima čl. 85 st. 2) vs rejected as untimely (rulebook čl. 79 st. 1 tač. c)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A foreigner asks for an extension ten days before the residence expires, after the time limit of at least 15 days (čl. 82 st. 5), and has paid the fine. The law says that such an application is not rejected; the rulebook orders every untimely application rejected and does not repeat the exception. Doubt: 'neblagovremeno' may be read through the law, as untimely and not saved by čl. 85 st. 2; the law itself calls the late application one filed against the time limits (st. 1 tač. c) and needs an exception to save it.
+
+- **BiH (state)**, Zakon o strancima, čl. 85 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > neće se odbaciti ako je zahtjev podnesen u roku važenja vize za dugoročni boravak (Viza D), bezviznog režima ili privremenog boravka i ako je stranac platio novčanu kaznu za prekršaj
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 79 st. 1 tač. c (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > ako je zahtjev podnesen neblagovremeno
+
+### BIH-3064 · Identity card for a foreigner under 18 with permanent residence: issued to every such foreigner (state Zakon o strancima čl. 94 st. 1) vs issued to a foreigner who has turned 18 (rulebook čl. 89 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+A sixteen-year-old is given permanent residence and applies for the identity card within eight days of the personal number. The law has the card issued to a foreigner with permanent residence and obliges the foreigner to apply, with no age; the rulebook has it issued to one who has turned 18. Doubt: the conflict rests on reading čl. 89 st. 3 a contrario, as naming who gets the card; read as fixing only how long an adult's card is valid, it says nothing about minors and nothing collides. No other provision of the rulebook deals with the card of a minor (čl. 85 to 91), and čl. 87 st. 3 repeats the duty to apply without an age.
+
+- **BiH (state)**, Zakon o strancima, čl. 94 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Strancu kojem je odobren stalni boravak nadležni organ u mjestu u kojem ima prebivalište izdaje ličnu kartu za stranca.
+- **BiH (state)**, Zakon o strancima, čl. 94 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > Stranac je dužan podnijeti zahtjev za izdavanje lične karte za stranca nadležnom organu u roku od osam dana od dana prijema odluke o određenom jedinstvenom matičnom broju (JMB)
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 89 st. 3 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Lična karta za strance izdaje se strancu koji je navršio 18 godina života sa rokom važenja od pet godina računajući od dana izdavanja.
+
+### BIH-3065 · Visa at the border for an urgent professional reason without travel health insurance: refused (state Zakon o strancima čl. 31 st. 2, 37 st. 1 tač. a) vs insurance not needed when it cannot be obtained at the crossing (rulebook čl. 14 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+A technician must enter at once for an unforeseeable professional reason, applies for a visa at the border and has no travel health insurance, which is not sold at that crossing. The law requires proof of the insurance for a Visa C, exempts only holders of diplomatic passports and professional groups that already have it, and orders refusal when the conditions of čl. 31 are not met; the rulebook does not require it. Where the reason is humanitarian, in the interest of BiH or an international obligation, the law itself allows a visa (čl. 37 st. 3), so the witness has none of these. Doubts: čl. 34 st. 7 lists the conditions of a visa at the border and does not name the insurance; if that list is complete, čl. 31 does not apply there and nothing collides (čl. 34 st. 6 departs only from st. 1 and 2 of its own article); the Ministry regulates the issue of visas at the border (čl. 40 st. 6), which does not say that it may lift a condition of the law The law's own rule on the visa at the border (čl. 34 st. 6) opens it for professional reasons 'Izuzetno od st. (1) i (2) ovog člana', which departs from who issues the visa, not from čl. 31.
+
+- **BiH (state)**, Zakon o strancima, čl. 31 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > podnosilac zahtjeva dužan je, osim dokaza o putnom zdravstvenom osiguranju
+- **BiH (state)**, Zakon o strancima, čl. 31 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > od obaveze dostavljanja dokaza o putnom zdravstvenom osiguranju izuzeti su nosioci diplomatskih pasoša, a mogu se izuzeti i profesionalne grupe, kao što su pomorci, koje već imaju putno zdravstveno osiguranje
+- **BiH (state)**, Zakon o strancima, čl. 37 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > ne ispunjava uslove za izdavanje vize iz člana 31. (Uslovi za izdavanje vize) ovog zakona
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 14 st. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Ako se zahtjev za vizu podnosi na granici, stranac ne mora imati putničko zdravstveno osiguranje ako takvo osiguranje nije moguće pribaviti na tom graničnom prelazu ili iz humanitarnih razloga.
+
+### BIH-3066 · Blue card application inside BiH, work in another place than the employer's seat: the Service's unit by the employer's seat (state Zakon o strancima čl. 73 st. 2) vs the unit where the foreigner works (rulebook čl. 25 st. 1)
+
+Severity: medium · Kind: competence · Scope: law vs bylaw
+
+An employer with its seat in Sarajevo applies in BiH for a blue card for an expert who will work in Banja Luka. The law sends the application to the unit by the employer's seat; the rulebook makes the unit in whose area the foreigner works competent to receive and decide every application for residence based on work. The blue card is a residence based on work without a work permit in both acts (law, Odjeljak D; rulebook čl. 38). Doubt: čl. 38 of the rulebook is the special article on the blue card and says nothing on the place, so the law's rule could be thought to govern unaided; čl. 25 st. 1 makes no exception for it.
+
+- **BiH (state)**, Zakon o strancima, čl. 73 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > na teritoriji BiH organizacionoj jedinici Službe prema sjedištu poslodavca
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 25 st. 1 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > osim u slučaju privremenog boravka po osnovu rada u BiH, kada je za prijem i rješavanje zahtjeva nadležna organizaciona jedinica Službe na čijem je području stranac radno angažovan
+
+### BIH-3069 · Lowest amount of means a foreign student must have: set by the Council of Ministers (state Zakon o strancima čl. 40 st. 2) vs 400 KM a month set by the Ministry's rulebook (čl. 30 st. 1 tač. c)
+
+Severity: medium · Kind: competence · Scope: law vs bylaw
+
+The law gives the Council of Ministers, on the Ministry's proposal, the bylaw that sets the lowest amount of means a foreigner needs for subsistence in BiH, every year for the next one; the Ministry's rulebook itself fixes 400 KM a month for a student. Doubts: (1) the Council's power stands in the part of the law on entry and visas (čl. 40, technical questions of the entry of foreigners) and may not cover residence, although its words speak of a foreigner's subsistence in BiH without limit; (2) the Ministry prescribes the evidence for residence (čl. 104 st. 1), and the amount may be thought part of it; (3) the Council's decision on the amount is not in the corpus, so whether the two amounts differ was not checked. The conflict claimed is one of competence, not of amounts.
+
+- **BiH (state)**, Zakon o strancima, čl. 40 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > donosi podzakonski propis kojim se utvrđuje najmanji iznos sredstava potreban za izdržavanje stranca u BiH
+- **BiH (state)**, Zakon o strancima, čl. 141 st. 2 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > kojim se utvrđuje najmanji iznos sredstava potreban za izdržavanje stranca, svake godine do 31. decembra za sljedeću godinu
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 30 st. 1 tač. c (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > dokaz o obezbjeđenim sredstvima potrebnim za izdržavanje za tekuću akademsku godinu u iznosu od 400,00 KM mjesečno
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -35556,6 +35783,60 @@ Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A public
   > pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno - istorijskog naslijeđa od značaja za Federaciju;
 - **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 151 st. 2 tač. 7 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
   > u pravnim licima i državnim organima i drugim institucijama kojima je povjereno na upravljanje područje prirodnog i kulturno-istorijskog naslijeđa od značaja za kanton, općinu i grad;
+
+### BIH-3054 · Child under 14 applying for temporary residence without criminal-record certificates: a condition whose lack means refusal (state Zakon o strancima čl. 49 st. 1 tač. g, 84 st. 1 tač. a) vs not submitted (rulebook čl. 27 st. 11)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+A ten-year-old child applies for a first temporary residence and submits everything but the certificate of the state of origin. The law makes the certificate a condition for every foreigner, without an exception for age, and orders refusal when the general conditions are not met; under the rulebook it is not submitted for children under 14. Doubts: the Ministry may prescribe the evidence to be filed with the application (čl. 104 st. 1), which some will read as covering this; and a child below the age of criminal responsibility cannot have such a record, so the condition may be taken as met by law. The law itself lists the certificate, and exempts from it only on an extension (čl. 49 st. 3).
+
+- **BiH (state)**, Zakon o strancima, čl. 49 st. 1 tač. g (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > potvrdu koju je izdao nadležni organ države porijekla da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo
+- **BiH (state)**, Zakon o strancima, čl. 84 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > ne ispunjava opće uslove za odobrenje privremenog boravka iz člana 49. (Opći uslovi za odobrenje boravka) ovog zakona
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 27 st. 11 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Dokazi iz stava (1) tačke i) i stava (10) ovog člana ne dostavljaju se za maloljetnike do 14 godina života.
+
+### BIH-3055 · Child under 14 applying for permanent residence without criminal-record certificates: a condition whose lack means refusal (state Zakon o strancima čl. 79 st. 1 tač. g, h, 88 st. 1 tač. a) vs not submitted (rulebook čl. 73 st. 3)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+A twelve-year-old with five years of temporary residence applies for permanent residence without the certificates of the state of origin and of BiH. The law says the condition is proved by those certificates, makes no exception for age (it makes one, by age, for the language examination in čl. 79 st. 6) and orders refusal when the conditions are not met; the rulebook does not have them submitted. Doubts: the material condition (no proceedings, no conviction) is met by a child who cannot be prosecuted, so only the prescribed proof is missing; and the Ministry may prescribe evidence (čl. 104 st. 1). The same question for temporary residence is a separate finding, because the law's conditions and grounds of refusal are other provisions.
+
+- **BiH (state)**, Zakon o strancima, čl. 79 st. 1 tač. g (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > što se dokazuje potvrdom koju je izdao nadležni organ države porijekla, a koja nije starija od šest mjeseci od dana podnošenja zahtjeva
+- **BiH (state)**, Zakon o strancima, čl. 88 st. 1 tač. a (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > nisu ispunjeni uslovi za odobrenje stalnog boravka iz člana 79. (Uslovi za odobrenje stalnog boravka) ovog zakona
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 73 st. 3 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Dokaz iz stava (1) tač. h) i i) ovog člana ne dostavlja se za maloljetnike do 14 godina života.
+
+### BIH-3063 · Decision on an application filed at a mission abroad: taken over in person or by a representative (state Zakon o strancima čl. 83 st. 3) vs delivered with the foreigner personally present (rulebook čl. 77 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+A foreigner applied through a mission and sends a representative with a power of attorney to take over the notice and the residence permit there. The law allows it, and so does st. 1 of the same article of the rulebook, which names the mission too; st. 2 has the decision delivered with the foreigner personally present. Doubts: st. 2 may govern only decisions that refuse the application, st. 1 being about approved ones (its text says 'odluka po zahtjevu', any decision); the permit may have to be put into the passport, which does not itself require the holder to be there.
+
+- **BiH (state)**, Zakon o strancima, čl. 83 st. 3 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > koju stranac preuzima lično ili putem punomoćnika, odnosno zakonski zastupnik za poslovno nesposobno lice, u organizacionoj jedinici Službe ili DKP-u BiH
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 77 st. 2 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > Ako je zahtjev predat izvan BiH putem DKP-a BiH odluka po zahtjevu dostavlja se uz lično prisutstvo stranca u službenim prostorijama DKP-a BiH.
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 77 st. 1 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > stranac preuzima lično ili putem punomoćnika, odnosno zakonskog zastupnika za poslovno nesposobnog stranca, u organizacionoj jedinici Službe ili DKP BiH
+
+### BIH-3068 · Several foreigners, or several requests of one foreigner, on the same facts and legal basis: one procedure possible (state Zakon o upravnom postupku čl. 118 st. 1, 2) vs always separate procedures (rulebook on foreigners čl. 4)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Two parents and a child apply for residence on the same facts and the same legal basis and ask for one procedure. The law on administrative procedure lets the authority conduct one procedure and lets parties pursue several requests in it; it applies because the aliens law provides nothing else. The rulebook has the Service conduct every procedure without joining. Doubts: st. 1 gives the authority a choice ('može'), and a rulebook that tells the authority always to choose separate procedures may be read as using it; st. 2 speaks of what the parties may do, which is the stronger ground.
+
+- **BiH (state)**, Zakon o upravnom postupku, čl. 118 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > može se pokrenuti i voditi jedan postupak i onda kad je riječ o pravima i obavezama više stranaka
+- **BiH (state)**, Zakon o upravnom postupku, čl. 118 st. 2 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > jedna ili više stranaka mogu u jednom postupku ostvarivati i više različitih zahtjeva
+- **BiH (state)**, Zakon o strancima, čl. 4 st. 1 (Službeni glasnik BiH 88/15, 34/21, 63/23) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs)
+  > primjenjuju se odredbe zakona kojim se uređuje oblast upravnog postupka BiH, osim ako ovim zakonom nije drugačije propisano
+- **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
+  > vodi bez spajanja stvari u jedan postupak i u svakom postupku donosi pojedinačnu odluku
 
 ## Rejected candidates
 

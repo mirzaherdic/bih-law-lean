@@ -1,0 +1,130 @@
+{
+ "act_dir": "state/pravilnik-o-ulasku-i-boravku-stranaca",
+ "act": "Pravilnik o ulasku i boravku stranaca",
+ "jurisdiction": "state",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+ "version": "25/16 as amended by 83/22 and 57/24 (corpus text)",
+ "id": "bih-pubs-27",
+ "module": "BihPubs27",
+ "title": "State Pravilnik o ulasku i boravku stranaca čl. 27 st. 1 tač. i, 11, 12: whether the certificate of the state of origin that the applicant has no criminal record is filed, by age and kind of application",
+ "situation": {
+  "name": "ResidenceApplication",
+  "doc": "An application for temporary residence: the applicant's age, whether it asks for an extension at a unit of the Service in BiH, and whether the Service finds the certificate needed."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "godine života stranca",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 27 st. 11",
+    "quote": "za maloljetnike do 14 godina života"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "extension",
+   "kind": "bool",
+   "name": "extension asked at a unit of the Service in BiH",
+   "evidence": {
+    "article": "čl. 27 st. 12",
+    "quote": "stranac podnosi zahtjev za produženje privremenog boravka u BiH kod nadležne organizacione jedinice Službe"
+   }
+  },
+  {
+   "field": "needed",
+   "kind": "bool",
+   "name": "the Service finds the evidence needed",
+   "evidence": {
+    "article": "čl. 27 st. 12",
+    "quote": "kada Služba procijeni da su navedeni dokazi potrebni"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Certificate",
+  "doc": "whether the certificate is filed",
+  "values": [
+   {
+    "ctor": "required",
+    "label": "dužan priložiti"
+   },
+   {
+    "ctor": "notRequired",
+    "label": "ne dostavljaju se",
+    "spellings": [
+     "ne dostavljaju se",
+     "izuzima se od obaveze pribavljanja"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every application for approval or extension of temporary residence",
+  "evidence": {
+   "article": "čl. 27 st. 1",
+   "quote": "Uz zahtjev za odobrenje i zahtjev za produženje privremenog boravka stranac je dužan priložiti"
+  }
+ },
+ "readings": [
+  "St. 1 tač. i is the general rule; its duty stands in the lead-in of the list.",
+  "'do 14 godina života' is read as up to and including 14 (le); read as below 14 the only change is the single year 14, and no rule turns on it.",
+  "St. 12 exempts from the duty 'osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni': its own exception, a condition of the rule."
+ ],
+ "rules": [
+  {
+   "cite": "čl. 27 st. 1 tač. i",
+   "norm": "state/pravilnik-o-ulasku-i-boravku-stranaca#cl-27-1-ti",
+   "given": [],
+   "when": [],
+   "out": "required",
+   "evidence": "potvrdu koju je izdao nadležni organ države porijekla da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo"
+  },
+  {
+   "cite": "čl. 27 st. 11",
+   "norm": "state/pravilnik-o-ulasku-i-boravku-stranaca#cl-27-11",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "age",
+     14
+    ]
+   ],
+   "out": "notRequired",
+   "evidence": "Dokazi iz stava (1) tačke i) i stava (10) ovog člana ne dostavljaju se za maloljetnike do 14 godina života."
+  },
+  {
+   "cite": "čl. 27 st. 12",
+   "norm": "state/pravilnik-o-ulasku-i-boravku-stranaca#cl-27-12",
+   "given": [
+    [
+     "extension",
+     true,
+     "stranac podnosi zahtjev za produženje privremenog boravka u BiH kod nadležne organizacione jedinice Službe"
+    ],
+    [
+     "needed",
+     false,
+     "osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni"
+    ]
+   ],
+   "when": [],
+   "out": "notRequired",
+   "evidence": "Ukoliko stranac podnosi zahtjev za produženje privremenog boravka u BiH kod nadležne organizacione jedinice Službe, izuzima se od obaveze pribavljanja dokaza iz stava (1) tač. f), h) i i) ovog člana, osim u slučaju kada Služba procijeni da su navedeni dokazi potrebni."
+  }
+ ],
+ "outside": [
+  {
+   "article": "čl. 27 st. 10",
+   "quote": "potvrdu da se protiv njega ne vodi krivični postupak i da nije kažnjavan za krivično djelo izdatu od nadležnog organa u BiH",
+   "status": "unsupported",
+   "why": "another certificate (of the BiH authority), which st. 11 lifts for the same children and st. 12 does not touch; read by hand"
+  }
+ ],
+ "known": []
+}

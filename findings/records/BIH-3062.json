@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3062",
+  "title": "Residence application filed late but while the visa or residence still runs, the fine paid: not rejected (state Zakon o strancima čl. 85 st. 2) vs rejected as untimely (rulebook čl. 79 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 85 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "neće se odbaciti ako je zahtjev podnesen u roku važenja vize za dugoročni boravak (Viza D), bezviznog režima ili privremenog boravka i ako je stranac platio novčanu kaznu za prekršaj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 79 st. 1 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "ako je zahtjev podnesen neblagovremeno"
+    }
+  ],
+  "explanation": "A foreigner asks for an extension ten days before the residence expires, after the time limit of at least 15 days (čl. 82 st. 5), and has paid the fine. The law says that such an application is not rejected; the rulebook orders every untimely application rejected and does not repeat the exception. Doubt: 'neblagovremeno' may be read through the law, as untimely and not saved by čl. 85 st. 2; the law itself calls the late application one filed against the time limits (st. 1 tač. c) and needs an exception to save it.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

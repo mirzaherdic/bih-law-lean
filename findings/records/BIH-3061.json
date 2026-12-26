@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3061",
+  "title": "Residence application with a formal defect: not rejected for that alone, a period to correct it first (state Zakon o upravnom postupku čl. 60 st. 1) vs rejected by conclusion (rulebook on foreigners čl. 79 st. 1 tač. e, 80 st. 1 tač. f)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 60 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Ako podnesak sadrži koji formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o strancima",
+      "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs",
+      "quote": "primjenjuju se odredbe zakona kojim se uređuje oblast upravnog postupka BiH, osim ako ovim zakonom nije drugačije propisano"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 79 st. 1 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "ako zahtjev sadrži koji formalni nedostatak iz člana 60. Zakona o upravnom postupku"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o ulasku i boravku stranaca",
+      "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+      "article": "čl. 80 st. 1 tač. f",
+      "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+      "quote": "ako zahtjev sadrži koji formalni nedostatak iz člana 60. Zakona o upravnom postupku"
+    }
+  ],
+  "explanation": "An application for residence is unsigned. The law on administrative procedure forbids rejecting it for that alone and has the authority set a period to correct it; the rulebook orders the application rejected if it contains a formal defect of čl. 60. The aliens law does not list formal defects among the grounds of rejection (čl. 85). Doubt: the reference to čl. 60 may take in its whole procedure, so that rejection follows only when the defect was not corrected in the period set; the rulebook's words make the defect itself the ground.",
+  "found_in": "MH-1729",
+  "found_at": "2026-12-25"
+}

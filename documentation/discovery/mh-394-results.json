@@ -398,6 +398,119 @@
       "known": []
     },
     {
+      "id": "bih-pubs-27",
+      "title": "State Pravilnik o ulasku i boravku stranaca čl. 27 st. 1 tač. i, 11, 12: whether the certificate of the state of origin that the applicant has no criminal record is filed, by age and kind of application",
+      "module": "BihLaw.Discovery.BihPubs27",
+      "rules": 3,
+      "features": [
+        {
+          "field": "extension",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 12"
+        },
+        {
+          "field": "needed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 27 st. 12"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 27 st. 10",
+          "status": "unsupported",
+          "why": "another certificate (of the BiH authority), which st. 11 lifts for the same children and st. 12 does not touch; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 27 st. 1 tač. i",
+                "čl. 27 st. 11"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "extension": false,
+                  "needed": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 27 st. 11",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "extension": false,
+                  "needed": false
+                },
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 27 st. 1 tač. i",
+                "čl. 27 st. 12"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "extension": true,
+                  "needed": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 27 st. 12",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "extension": false,
+                  "needed": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bih-puio-19e",
       "title": "Rulebook on disciplinary and material liability in the Indirect Taxation Authority (6/20) čl. 19 tač. e, čl. 22: class of the breach of unjustified absence, by its length",
       "module": "BihLaw.Discovery.BihPuio19e",
