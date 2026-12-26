@@ -1,0 +1,187 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-625",
+ "module": "FbihZoo625",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 625 and 626: who bears the risk of the thing made, by who gave the material",
+ "situation": {
+  "name": "ThingMade",
+  "doc": "A thing made under a contract for work and destroyed or damaged by chance before the handover, by who gave the material and whether the customer was in delay in receiving it."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "material",
+   "kind": "enum",
+   "type": "MaterialFrom",
+   "name": "who gave the material",
+   "evidence": {
+    "article": "čl. 625 st. 1",
+    "quote": "U slučaju kad je poslenik dao materijal za izradu stvari a stvar bude oštećena ili propadne iz ma kog uzroka pre predaje naručiocu, rizik snosi poslenik"
+   },
+   "values": [
+    {
+     "ctor": "worker",
+     "label": "poslenik dao materijal",
+     "evidence": {
+      "article": "čl. 625 st. 1",
+      "quote": "U slučaju kad je poslenik dao materijal za izradu stvari a stvar bude oštećena ili propadne iz ma kog uzroka pre predaje naručiocu, rizik snosi poslenik"
+     }
+    },
+    {
+     "ctor": "customer",
+     "label": "on dao materijal",
+     "evidence": {
+      "article": "čl. 626 st. 1",
+      "quote": "Rizik slučajne propasti ili oštećenja stvari snosi naručilac ako je on dao materijal za izradu."
+     }
+    },
+    {
+     "ctor": "both",
+     "label": "bitan deo materijala",
+     "evidence": {
+      "article": "čl. 601 st. 2",
+      "quote": "Ali ugovor ostaje ugovor o delu ako se naručilac obavezao dati bitan deo materijala potreban za izradu stvari."
+     }
+    }
+   ]
+  },
+  {
+   "field": "delay",
+   "kind": "bool",
+   "name": "the customer is in delay in receiving the thing",
+   "evidence": {
+    "article": "čl. 625 st. 3",
+    "quote": "Ako je naručilac pao u docnju zbog neprimanja ponuđene stvari, rizik slučajne propasti ili oštećenja stvari prelazi na njega."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "RiskBearer",
+  "doc": "who bears the risk of accidental destruction or damage",
+  "values": [
+   {
+    "ctor": "contractor",
+    "label": "rizik snosi poslenik"
+   },
+   {
+    "ctor": "customer",
+    "label": "snosi naručilac",
+    "spellings": [
+     "prelazi na njega"
+    ]
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every thing made under a contract for work and destroyed or damaged by chance before the handover, whoever gave the material",
+  "evidence": {
+   "article": "čl. 626 st. 1",
+   "quote": "Rizik slučajne propasti ili oštećenja stvari snosi naručilac ako je on dao materijal za izradu."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 625 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-625-1",
+   "given": [
+    [
+     "material",
+     "worker",
+     "poslenik dao materijal"
+    ]
+   ],
+   "when": [],
+   "out": "contractor",
+   "evidence": "U slučaju kad je poslenik dao materijal za izradu stvari a stvar bude oštećena ili propadne iz ma kog uzroka pre predaje naručiocu, rizik snosi poslenik",
+   "or": [
+    {
+     "given": [
+      [
+       "material",
+       "both",
+       "dao materijal za izradu stvari"
+      ]
+     ],
+     "when": [],
+     "evidence": "U slučaju kad je poslenik dao materijal za izradu stvari a stvar bude oštećena ili propadne iz ma kog uzroka pre predaje naručiocu, rizik snosi poslenik"
+    }
+   ],
+   "unless": [
+    {
+     "field": "delay",
+     "is": true,
+     "cite": "čl. 625 st. 3",
+     "words": "Ako je naručilac pao u docnju zbog neprimanja ponuđene stvari",
+     "reading": "st. 3 moves the risk of st. 1 to the customer in delay ('prelazi na njega'), so it is an exception to st. 1"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 625 st. 3",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-625-3",
+   "given": [
+    [
+     "delay",
+     true,
+     "naručilac pao u docnju"
+    ]
+   ],
+   "when": [],
+   "out": "customer",
+   "evidence": "Ako je naručilac pao u docnju zbog neprimanja ponuđene stvari, rizik slučajne propasti ili oštećenja stvari prelazi na njega."
+  },
+  {
+   "cite": "čl. 626 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-626-1",
+   "given": [
+    [
+     "material",
+     "customer",
+     "on dao materijal"
+    ]
+   ],
+   "when": [],
+   "out": "customer",
+   "evidence": "Rizik slučajne propasti ili oštećenja stvari snosi naručilac ako je on dao materijal za izradu.",
+   "or": [
+    {
+     "given": [
+      [
+       "material",
+       "both",
+       "dao materijal za izradu"
+      ]
+     ],
+     "when": [],
+     "evidence": "Rizik slučajne propasti ili oštećenja stvari snosi naručilac ako je on dao materijal za izradu."
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "'Dao materijal' is read as also met by a party that gave a part of the material: čl. 601 st. 2 names contracts for work in which the customer gives 'bitan deo materijala', so the rest comes from the contractor, and neither čl. 625 nor 626 says 'all the material'. The collision at 'both' rests on this reading."
+ ],
+ "outside": [
+  {
+   "article": "čl. 625 st. 2",
+   "quote": "Ako je naručilac pregledao izvršeni rad i odobrio ga, smatra se da mu je stvar predata",
+   "status": "unsupported",
+   "why": "the approved thing counts as handed over, so it is outside the situation (before the handover)"
+  },
+  {
+   "article": "čl. 626 st. 2",
+   "quote": "poslenik ima pravo na naknadu samo ako je stvar propala ili bila oštećena posle dolaska naručioca u docnju",
+   "status": "unsupported",
+   "why": "the remuneration, another outcome than the risk; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

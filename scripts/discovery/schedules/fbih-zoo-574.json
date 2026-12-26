@@ -1,0 +1,95 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-574",
+ "module": "FbihZoo574",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 574 st. 1 and 575: is the lessor liable for a defect of the leased thing",
+ "situation": {
+  "name": "LeaseDefect",
+  "doc": "A material defect of a leased thing, by whether the lessee knew of it at the conclusion of the contract and whether the lessor claimed that the thing has no defects."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "known",
+   "kind": "bool",
+   "name": "the defect was known to the lessee at the conclusion of the contract, or could not have remained unknown",
+   "evidence": {
+    "article": "čl. 574 st. 1",
+    "quote": "Zakupodavac ne odgovara za nedostatke zakupljene stvari koji su u času zaključenja ugovora bili poznati zakupcu ili nisu mogli ostati nepoznati."
+   }
+  },
+  {
+   "field": "claimed",
+   "kind": "bool",
+   "name": "the lessor claimed that the thing has no defects",
+   "evidence": {
+    "article": "čl. 575",
+    "quote": "Zakupodavac odgovara za sve nedostatke zakupljene stvari, ako je tvrdio da ona nema nikakvih nedostataka."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "LessorLiability",
+  "doc": "the lessor's liability for the defect",
+  "values": [
+   {
+    "ctor": "free",
+    "label": "ne odgovara"
+   },
+   {
+    "ctor": "liable",
+    "label": "odgovara za sve nedostatke"
+   }
+  ]
+ },
+ "no_domain_why": "the general liability of čl. 573 covers every other defect, minor ones left out (st. 2, an open term); read by hand",
+ "rules": [
+  {
+   "cite": "čl. 574 st. 1",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-574-1",
+   "given": [
+    [
+     "known",
+     true,
+     "poznati zakupcu"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Zakupodavac ne odgovara za nedostatke zakupljene stvari koji su u času zaključenja ugovora bili poznati zakupcu ili nisu mogli ostati nepoznati."
+  },
+  {
+   "cite": "čl. 575",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-575",
+   "given": [
+    [
+     "claimed",
+     true,
+     "tvrdio da ona nema nikakvih nedostataka"
+    ]
+   ],
+   "when": [],
+   "out": "liable",
+   "evidence": "Zakupodavac odgovara za sve nedostatke zakupljene stvari, ako je tvrdio da ona nema nikakvih nedostataka."
+  }
+ ],
+ "readings": [
+  "Čl. 575 does not name čl. 574 and is not written as an exception to it; its heading ('Proširenje odgovornosti') may make it one. The collision is left in."
+ ],
+ "outside": [
+  {
+   "article": "čl. 574 st. 2",
+   "quote": "zakupodavac odgovara za nedostatak zakupljene stvari koji je zakupcu usled krajnje nepažnje ostao nepoznat",
+   "status": "unsupported",
+   "why": "rests on gross negligence and intent, open terms; an express exception ('Ali') to st. 1"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

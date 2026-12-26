@@ -1,0 +1,180 @@
+{
+ "issue": "MH-2080",
+ "kind": "sweep",
+ "title": "FBiH Zakon o obligacionim odnosima, sale to carriage (čl. 456 to 685), within itself and against the general part (čl. 16 to 453)",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "fingerprint": "557965ef236e71c52319a327e7ba7ddd06ae3f595af5558fabe90d5d31ee6333",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 456 to 685",
+     "čl. 16 to 453 (only against čl. 456 to 685)"
+    ],
+    "note": "Every article of čl. 456 to 685 and 16 to 453 read; each rule on a single contract compared with its own chapter, the neighbouring chapters it applies and the general rule on the same subject. The leads the issue named and every pair dropped, with the reason, are in the leads file. The general part within itself is MH-2069.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ],
+    "findings": [
+     "BIH-3359",
+     "BIH-3360",
+     "BIH-3361",
+     "BIH-3362",
+     "BIH-3363",
+     "BIH-3364",
+     "BIH-3365",
+     "BIH-3366"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 574 st. 1, 575",
+     "čl. 618 st. 3, 620 st. 4",
+     "čl. 625, 626 st. 1, 601 st. 2",
+     "čl. 677 st. 3, 678"
+    ],
+    "note": "Four feature schedules, every assignment searched by Lean: one raw collision in each, no gap in the risk schedule (the only one with a domain). Each hit reread against the articles and added. The hits had been read first; the search confirms them and shows no further one among the rules of the schedules.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoo-574.json",
+     "scripts/discovery/schedules/fbih-zoo-618.json",
+     "scripts/discovery/schedules/fbih-zoo-625.json",
+     "scripts/discovery/schedules/fbih-zoo-677.json",
+     "BihLaw/Discovery/FbihZoo574.lean",
+     "BihLaw/Discovery/FbihZoo618.lean",
+     "BihLaw/Discovery/FbihZoo625.lean",
+     "BihLaw/Discovery/FbihZoo677.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoo-574 fbih-zoo-618 fbih-zoo-625 fbih-zoo-677"
+    ],
+    "findings": [
+     "BIH-3361",
+     "BIH-3362",
+     "BIH-3363",
+     "BIH-3366"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the other provisions of čl. 456 to 685"
+    ],
+    "note": "Most cases turn on what a party knew or had to know, on reasonable periods or on the contract, open terms with several lawful outcomes each; not put into a schedule, read by hand only.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 636, 637, 639",
+     "čl. 546 st. 2, 3",
+     "čl. 562 st. 2",
+     "čl. 583 st. 2"
+    ],
+    "note": "Not searched by the tool. Čl. 636, 637, 639: percentages of a price change are no unit of the schedules, and the outcome is a computed difference; BIH-3364 was found by reading. Čl. 546: a count of instalments and an eighth of the price, no unit for either. Čl. 562: one threshold with no second rule. Čl. 583: the shorter period is named without a number.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the periods for notice and loss of a right: čl. 481, 482, 500, 507, 515, 528, 531, 532, 559, 597, 615, 616, 644, 645, 674"
+    ],
+    "note": "Periods counted from different events (contract, handover, discovery, notice), so computed dates; compared by hand (BIH-3365).",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 456 to 685"
+    ],
+    "note": "Read: no conditions that exclude each other. Checked closely: čl. 532 st. 3, which always ends after čl. 531 for the contractual right but has a case for the statutory right (čl. 533 st. 4); čl. 684 st. 1 on free carriage against the definition of the carrier (čl. 648 st. 2).",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 456 to 685"
+    ],
+    "note": "Read: every duty can be met in its cases. Checked closely: čl. 466 (the price 'as where it is not determined', recorded as the conflict BIH-3359), čl. 528 st. 2 (payment together with the declaration, or deposit with the court), čl. 559 (handover agreed for later than a year, the lender can still perform), čl. 667 (receipt confirmed on handover).",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 456 to 685"
+    ],
+    "note": "The tool finds 9 definitions in the whole act, of which čl. 462 st. 3 (razumna cena), 567 st. 2 (upotreba) and 648 st. 2 (prevozilac) stand here; no term defined twice and no circle. Čl. 479 (when a defect exists), 631 (građevina) and 634 st. 2 (nepredviđeni radovi) were read by hand: each term has one definition.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 456 to 685"
+    ],
+    "note": "Read: three cases without a rule of their own (contractor late without fault, rent of a lease of no set duration, carriage interrupted by the consignor) have an outcome in the general part (čl. 133, 138, 263, 314). The missing articles (čl. 540, 542, 551, 552, 557) are a gap of the sources and were not judged.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 456 to 685",
+     "čl. 16 to 453 (only against čl. 456 to 685)"
+    ],
+    "note": "One act in one version. 29/03 changed čl. 437 only and 42/11 a word of čl. 374 (meta.json); neither is in a candidate. The provisions of every candidate govern at the same time. The articles the RBiH acts 2/92 and 13/93 reworded are not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2080-obligations-sale-to-carriage.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole: čl. 677 st. 2 and 5 and 647 st. 1 divide a debt in proportion by one rule each, with no floors or quotas."
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3361",
+  "title": "Lease: the lessor is not liable for a defect the lessee knew of (čl. 574 st. 1) vs is liable for all defects if it claimed that there are none (čl. 575)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "article": "čl. 574 st. 1",
+      "quote": "Zakupodavac ne odgovara za nedostatke zakupljene stvari koji su u času zaključenja ugovora bili poznati zakupcu ili nisu mogli ostati nepoznati."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "article": "čl. 575",
+      "quote": "Zakupodavac odgovara za sve nedostatke zakupljene stvari, ako je tvrdio da ona nema nikakvih nedostataka."
+    }
+  ],
+  "explanation": "Who is affected: lessors and lessees under this law (leases regulated by special provisions are outside the chapter, čl. 568). Situation: the lessor claims that the thing has no defects, but it has one the lessee knows of, or could not have failed to notice, when the contract is concluded. Čl. 574 st. 1 frees the lessor from liability for it; čl. 575 makes it liable for 'all' defects. Neither is narrower: čl. 574 applies without any claim of the lessor, čl. 575 also to unknown defects, and neither names the other. The grid search (scripts/discovery/schedules/fbih-zoo-574.json) finds the same point. NOT in conflict: unknown defects, and leases in which the lessor claimed nothing. Doubts: (1) the heading of čl. 575 ('Proširenje odgovornosti za materijalne nedostatke') suggests that it widens the liability of čl. 573 and 574, so it may be the exception; (2) for sale the law solves the same case expressly and more narrowly (čl. 480 st. 3: only defects the buyer 'could easily notice'), which suggests that a defect actually known stays outside; the text of čl. 575 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+  "found_in": "MH-2080",
+  "found_at": "2026-12-26"
+}

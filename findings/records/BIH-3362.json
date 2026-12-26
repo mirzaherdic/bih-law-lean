@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3362",
+  "title": "Contract for work: an insignificant defect whose removal is too costly, the customer may choose rescission (čl. 618 st. 3) vs may not rescind (čl. 620 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "article": "čl. 618 st. 3",
+      "quote": "Ako uklanjanje nedostatka zahteva preterane troškove, poslenik može odbiti da ga izvrši, ali u tom slučaju naručiocu pripada, po njegovom izboru, pravo na sniženje naknade ili raskid ugovora, kao i pravo na naknadu štete."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "article": "čl. 620 st. 4",
+      "quote": "Kad se radi o neznatnom nedostatku, naručilac se ne može koristiti pravom na raskid ugovora."
+    }
+  ],
+  "explanation": "Who is affected: customers and contractors under a contract for work and, through čl. 641, under a building contract. Situation: the work has a small defect, duly notified, which can be removed only at excessive cost, and the contractor refuses to remove it. Čl. 618 st. 3 gives the customer, 'at its choice', a reduction of the remuneration or rescission; čl. 620 st. 4 bars rescission for an insignificant defect. The case is common: cost is most often excessive when the defect is small. Neither is narrower: čl. 618 st. 3 covers every defect, čl. 620 st. 4 also defects that are cheap to remove. The grid search (scripts/discovery/schedules/fbih-zoo-618.json) finds the same point. NOT in conflict: reduction of the remuneration and damages, which both leave. Doubts: (1) čl. 620 st. 4 can be read as a limit on every rescission because of defects (as čl. 131 in the general part), then it is an exception to čl. 618 st. 3 too; (2) or, by its place after st. 3, only as a limit on the rescission of čl. 620 st. 3, then čl. 618 st. 3 stands; the text says neither; (3) both 'preterani troškovi' and 'neznatan nedostatak' are open terms that a court decides. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+  "found_in": "MH-2080",
+  "found_at": "2026-12-26"
+}

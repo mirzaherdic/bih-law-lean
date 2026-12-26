@@ -13047,6 +13047,246 @@
       }
     },
     {
+      "schedule": "fbih-zoo-574",
+      "pair": [
+        "čl. 574 st. 1",
+        "čl. 575"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "known": true,
+          "claimed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo574",
+        "theorem": "BihLaw.Discovery.FbihZoo574.genuine_c574_1_c575"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3361",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 574 st. 1 and 575: čl. 574 st. 1 and čl. 575 both apply at  (known = true, claimed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 574 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Zakupodavac ne odgovara za nedostatke zakupljene stvari koji su u času zaključenja ugovora bili poznati zakupcu ili nisu mogli ostati nepoznati."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 575",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Zakupodavac odgovara za sve nedostatke zakupljene stvari, ako je tvrdio da ona nema nikakvih nedostataka."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-574: at  (known = true, claimed = true) both čl. 574 st. 1 and čl. 575 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 575 does not name čl. 574 and is not written as an exception to it; its heading ('Proširenje odgovornosti') may make it one. The collision is left in. Not modelled: čl. 574 st. 2 (rests on gross negligence and intent, open terms; an express exception ('Ali') to st. 1).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-618",
+      "pair": [
+        "čl. 618 st. 3",
+        "čl. 620 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "excessive": true,
+          "insignificant": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo618",
+        "theorem": "BihLaw.Discovery.FbihZoo618.genuine_c618_3_c620_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3362",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 618 st. 3 and 620 st. 4: čl. 618 st. 3 and čl. 620 st. 4 both apply at  (excessive = true, insignificant = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 618 st. 3",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako uklanjanje nedostatka zahteva preterane troškove, poslenik može odbiti da ga izvrši, ali u tom slučaju naručiocu pripada, po njegovom izboru, pravo na sniženje naknade ili raskid ugovora, kao i pravo na naknadu štete."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 620 st. 4",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Kad se radi o neznatnom nedostatku, naručilac se ne može koristiti pravom na raskid ugovora."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-618: at  (excessive = true, insignificant = true) both čl. 618 st. 3 and čl. 620 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Preterani troškovi' and 'neznatan nedostatak' are open terms, taken here as facts of the case; neither implies the other. The outcome is the state of the right to rescind, so the permission and the prohibition are two fixed values. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-625",
+      "pair": [
+        "čl. 625 st. 1",
+        "čl. 626 st. 1"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "material": "both",
+          "delay": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo625",
+        "theorem": "BihLaw.Discovery.FbihZoo625.genuine_c625_1_c626_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3363",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 625 and 626: čl. 625 st. 1 and čl. 626 st. 1 both apply at  (material = both, delay = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 625 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "U slučaju kad je poslenik dao materijal za izradu stvari a stvar bude oštećena ili propadne iz ma kog uzroka pre predaje naručiocu, rizik snosi poslenik"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 626 st. 1",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Rizik slučajne propasti ili oštećenja stvari snosi naručilac ako je on dao materijal za izradu."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-625: at  (material = both, delay = false) both čl. 625 st. 1 and čl. 626 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Dao materijal' is read as also met by a party that gave a part of the material: čl. 601 st. 2 names contracts for work in which the customer gives 'bitan deo materijala', so the rest comes from the contractor, and neither čl. 625 nor 626 says 'all the material'. The collision at 'both' rests on this reading. Exceptions read: čl. 625 st. 1 unless čl. 625 st. 3 (st. 3 moves the risk of st. 1 to the customer in delay ('prelazi na njega'), so it is an exception to st. 1). Not modelled: čl. 625 st. 2 (the approved thing counts as handed over, so it is outside the situation (before the handover)); čl. 626 st. 2 (the remuneration, another outcome than the risk; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-677",
+      "pair": [
+        "čl. 677 st. 3",
+        "čl. 678"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "oneContract": true,
+          "chosen": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo677",
+        "theorem": "BihLaw.Discovery.FbihZoo677.genuine_c677_3_c678"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3366",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 677 st. 3 and 678: čl. 677 st. 3 and čl. 678 both apply at  (oneContract = true, chosen = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 677 st. 3",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Isto važi i kad se za izvršenje prevoza neke pošiljke obaveže jednim istim ugovorom više prevozilaca koji će učestvovati u prevozu jedan za drugim."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 678",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Kad u izvršenju prevoza iste pošiljke učestvuju jedan za drugim nekoliko prevozilaca koje je odredio pošiljalac, svaki od njih odgovara samo za svoj deo prevoza."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-677: at  (oneContract = true, chosen = true) both čl. 677 st. 3 and čl. 678 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Isto važi' in čl. 677 st. 3 takes over st. 2: each carrier is a party 'sa pravima i dužnostima solidarnog dužnika', liable for the whole. That the consignor chose the carriers does not exclude that they bound themselves by one contract; čl. 678 does not say so. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zor-38",
       "pair": [
         "čl. 38 st. 3",

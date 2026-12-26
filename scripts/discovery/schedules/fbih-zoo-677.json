@@ -1,0 +1,89 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-677",
+ "module": "FbihZoo677",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 677 st. 3 and 678: liability of several carriers one after another",
+ "situation": {
+  "name": "SuccessiveCarriers",
+  "doc": "Several carriers who carry one consignment one after another, by whether they undertook it by one contract and whether the consignor chose them."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "oneContract",
+   "kind": "bool",
+   "name": "the carriers undertook the carriage by one and the same contract",
+   "evidence": {
+    "article": "čl. 677 st. 3",
+    "quote": "Isto važi i kad se za izvršenje prevoza neke pošiljke obaveže jednim istim ugovorom više prevozilaca koji će učestvovati u prevozu jedan za drugim."
+   }
+  },
+  {
+   "field": "chosen",
+   "kind": "bool",
+   "name": "the carriers were chosen by the consignor",
+   "evidence": {
+    "article": "čl. 678",
+    "quote": "Kad u izvršenju prevoza iste pošiljke učestvuju jedan za drugim nekoliko prevozilaca koje je odredio pošiljalac, svaki od njih odgovara samo za svoj deo prevoza."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "CarrierLiability",
+  "doc": "for what each carrier is liable",
+  "values": [
+   {
+    "ctor": "joint",
+    "label": "Isto važi"
+   },
+   {
+    "ctor": "ownPart",
+    "label": "samo za svoj deo prevoza"
+   }
+  ]
+ },
+ "no_domain_why": "carriers neither chosen by the consignor nor bound by one contract fall under čl. 677 st. 1 and 2 (the first carrier stays liable, the second joins by taking over the consignment note); read by hand",
+ "rules": [
+  {
+   "cite": "čl. 677 st. 3",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-677-3",
+   "given": [
+    [
+     "oneContract",
+     true,
+     "jednim istim ugovorom više prevozilaca"
+    ]
+   ],
+   "when": [],
+   "out": "joint",
+   "evidence": "Isto važi i kad se za izvršenje prevoza neke pošiljke obaveže jednim istim ugovorom više prevozilaca koji će učestvovati u prevozu jedan za drugim."
+  },
+  {
+   "cite": "čl. 678",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-678",
+   "given": [
+    [
+     "chosen",
+     true,
+     "koje je odredio pošiljalac"
+    ]
+   ],
+   "when": [],
+   "out": "ownPart",
+   "evidence": "Kad u izvršenju prevoza iste pošiljke učestvuju jedan za drugim nekoliko prevozilaca koje je odredio pošiljalac, svaki od njih odgovara samo za svoj deo prevoza."
+  }
+ ],
+ "readings": [
+  "'Isto važi' in čl. 677 st. 3 takes over st. 2: each carrier is a party 'sa pravima i dužnostima solidarnog dužnika', liable for the whole.",
+  "That the consignor chose the carriers does not exclude that they bound themselves by one contract; čl. 678 does not say so."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

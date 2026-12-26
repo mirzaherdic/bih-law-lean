@@ -15561,6 +15561,476 @@
       "known": []
     },
     {
+      "id": "fbih-zoo-574",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 574 st. 1 and 575: is the lessor liable for a defect of the leased thing",
+      "module": "BihLaw.Discovery.FbihZoo574",
+      "rules": 2,
+      "features": [
+        {
+          "field": "known",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 574 st. 1"
+        },
+        {
+          "field": "claimed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 575"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 574 st. 2",
+          "status": "unsupported",
+          "why": "rests on gross negligence and intent, open terms; an express exception ('Ali') to st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 574 st. 1",
+                "čl. 575"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "known": true,
+                  "claimed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "known": true,
+                  "claimed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "known": false,
+                  "claimed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3361",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-618",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 618 st. 3 and 620 st. 4: may the customer rescind the contract for work because of a defect",
+      "module": "BihLaw.Discovery.FbihZoo618",
+      "rules": 2,
+      "features": [
+        {
+          "field": "excessive",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 618 st. 3"
+        },
+        {
+          "field": "insignificant",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 620 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 618 st. 3",
+                "čl. 620 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "excessive": true,
+                  "insignificant": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "excessive": true,
+                  "insignificant": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "excessive": false,
+                  "insignificant": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3362",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-625",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 625 and 626: who bears the risk of the thing made, by who gave the material",
+      "module": "BihLaw.Discovery.FbihZoo625",
+      "rules": 3,
+      "features": [
+        {
+          "field": "material",
+          "kind": "enum",
+          "values": [
+            "worker",
+            "customer",
+            "both"
+          ],
+          "article": "čl. 625 st. 1"
+        },
+        {
+          "field": "delay",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 625 st. 3"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [
+        {
+          "rule": "čl. 625 st. 1",
+          "exception": "čl. 625 st. 3",
+          "when": {
+            "delay": true
+          },
+          "reading": "st. 3 moves the risk of st. 1 to the customer in delay ('prelazi na njega'), so it is an exception to st. 1"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 625 st. 2",
+          "status": "unsupported",
+          "why": "the approved thing counts as handed over, so it is outside the situation (before the handover)"
+        },
+        {
+          "article": "čl. 626 st. 2",
+          "status": "unsupported",
+          "why": "the remuneration, another outcome than the risk; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 625 st. 1",
+                "čl. 626 st. 1"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "material": "both",
+                  "delay": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "material": "worker",
+                  "delay": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "material": "customer",
+                  "delay": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3363",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 625 st. 1",
+                "čl. 625 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "material": "worker",
+                  "delay": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "material": "worker",
+                  "delay": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "material": "customer",
+                  "delay": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 625 st. 1",
+                "čl. 626 st. 1"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "material": "both",
+                  "delay": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "material": "worker",
+                  "delay": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "material": "customer",
+                  "delay": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3363",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 625 st. 1",
+            "čl. 625 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "material": "worker",
+              "delay": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-677",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 677 st. 3 and 678: liability of several carriers one after another",
+      "module": "BihLaw.Discovery.FbihZoo677",
+      "rules": 2,
+      "features": [
+        {
+          "field": "oneContract",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 677 st. 3"
+        },
+        {
+          "field": "chosen",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 678"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 677 st. 3",
+                "čl. 678"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "oneContract": true,
+                  "chosen": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "oneContract": true,
+                  "chosen": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "oneContract": false,
+                  "chosen": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3366",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zor-38",
       "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
       "module": "BihLaw.Discovery.FbihZor38",

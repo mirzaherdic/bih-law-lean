@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2080 · FBiH Zakon o obligacionim odnosima, sale to carriage (čl. 456-685) searched within itself and against the general part: 8 candidates (BIH-3359 to 3366), four discovery schedules; dropped pairs in documentation/leads/mh-2080-obligations-sale-to-carriage.md
 - 2026-12-26 · MH-2108 · Cross-check of BIH-2287 (prosecution of ministers of Hercegovačko-neretvanski kanton): second module proves the conflict on the same reading of čl. 8 of the law on immunity; ZKP čl. 223 on the other reading removes it, so the finding stays a candidate
 - 2026-12-26 · MH-2103 · Cross-check of BIH-2285: proved a second time, kept a candidate: čl. 11 of the FBiH law on juveniles (7/14) may be a later priority clause that settles the pair
 - 2026-12-26 · MH-2101 · Constitution of Srednjobosanski kanton, batch 1: BIH-3019, BIH-3021, BIH-3022 proved once; BIH-3020 rejected ('odnosno zamjenici' is a case of its own)
