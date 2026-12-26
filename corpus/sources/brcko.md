@@ -239,3 +239,15 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 - The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
 - **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.
+
+## Courts and review of legal acts (MH-2318)
+
+Built by `scripts/corpus/courts_rs_brcko.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act | Gazette | File |
+|---|---|---|
+| Zakon o sudovima Brčko distrikta BiH | 18/20, official consolidated text | '05B18-20 …' |
+| Zakon o postupku ocjene usklađenosti pravnih akata Brčko Distrikta BiH | 20/10 | '000 20-10 … - Nalog Supervizora' |
+
+The register also holds 19/07, its correction 20/07, 39/09 and 31/11, which the consolidated text covers; it lists nothing later for either act. The gazette has no free act lists to
+check it against, and its pages were not read.

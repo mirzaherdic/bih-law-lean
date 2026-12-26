@@ -39371,7 +39371,7 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **166** · reference to a deleted provision: **45** · repeated word: **62**
+Total: broken reference to another act: **3** · broken internal reference: **167** · reference to a deleted provision: **45** · repeated word: **62**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -40269,6 +40269,12 @@ broken internal reference: 2
 reference to a deleted provision: 1
 
 - LINT-00065 (probable, reference to a deleted provision) čl. 335: “члана 331. овог закона” → čl. 331. rs/zakon-o-stvarnim-pravima čl. 331 reads only '(брисано)'. Deleted by 95/11 čl. 8 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStvarnimPravima.lint_00065`
+
+### corpus/rs/zakon-o-sudovima-republike-srpske
+
+broken internal reference: 1
+
+- LINT-00338 (probable, broken internal reference) čl. 100: “člana 27. tačka ž) ovog zakona” → čl. 27 st. 1 tač. ž. rs/zakon-o-sudovima-republike-srpske čl. 27 st. 1 (čl. 27 has a single paragraph) lists 7 lettered points (a, b, v, g, d, đ, e) and no point ž. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske.lint_00338`
 
 ### corpus/rs/zakon-o-upravnim-sporovima
 

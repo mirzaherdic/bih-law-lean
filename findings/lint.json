@@ -4434,5 +4434,24 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonOUpravnimSporovima.lint_00337",
   "found_in": "MH-2316"
+ },
+ {
+  "id": "LINT-00338",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-sudovima-republike-srpske",
+  "article": "čl. 100",
+  "quote": "člana 27. tačka ž) ovog zakona",
+  "target": "čl. 27 st. 1 tač. ž",
+  "target_act": "rs/zakon-o-sudovima-republike-srpske",
+  "target_article": "čl. 27",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "ž"
+  },
+  "evidence": "rs/zakon-o-sudovima-republike-srpske čl. 27 st. 1 (čl. 27 has a single paragraph) lists 7 lettered points (a, b, v, g, d, đ, e) and no point ž. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske.lint_00338",
+  "found_in": "MH-2318"
  }
 ]
