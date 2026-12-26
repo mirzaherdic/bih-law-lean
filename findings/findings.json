@@ -160093,20 +160093,41 @@
         "act": "Ustav Srednjobosanskog kantona",
         "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
         "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
-        "article": "čl. 38 st. 4",
-        "quote": "dvotrećinska većina glasova odgovarajućeg kluba jednog od konstitutivnih naroda Skupštine Kantona može proglasiti da je riječ o pitanju s liste vitalnih nacionalnih interesa"
+        "article": "čl. 39 st. 3",
+        "quote": "Ako Ustavni sud Federacije Bosne i Hercegovine odluči da se radi o vitalnom nacionalnom interesu konstitutivnog naroda, zakon, drugi propis ili akt smatra se neprihvaćenim"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "constitution",
+        "act": "Ustav Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+        "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+        "article": "čl. V.7b st. 5",
+        "quote": "U slučaju da Ustavni sud odluči da se ne radi o vitalnom interesu, zakon, propis ili akt se smatra usvojenim/usvaja se prostom većinom glasova."
       }
     ],
-    "explanation": "Addressee: the Assembly deciding with which majority a proposal passes. Witness: a cantonal law on communal services that touches none of the eight named interests; two thirds of one people's club declare it a vital interest. Under čl. 38 st. 1 the question is thereby on the list and needs a majority in every club; under the federal list as it reads since 79/22 it cannot be on it, and the ordinary majority of čl. 37 decides. Until 2022 the two lists agreed; the canton's was last written by Amendment XXIX (8/03). Kanton Sarajevo's Constitution (čl. 21a) refers to the federal list and has no such pair. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the reference 'član IV.5.17.a' is read as one to čl. IV.A.17a as it stands today; read as fixed at the text of 2002, the lists stay identical; (2) čl. V.7a tač. 4 and V.7b let a club declare that a question is one 'sa liste', which presupposes the list and does not extend it, and the Constitutional Court of the Federation has the last word (čl. V.7b st. 2); (3) stricter protection in the canton could be seen as an addition, but čl. V.7a tač. 1 says 'identična'. Related: BIH-1820, BIH-2999, BIH-3000 (other rules of the same procedure). Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+    "explanation": "Addressee: the Constitutional Court of the Federation, which decides finally whether an act of the Assembly concerns a vital interest, and the Assembly, which must then treat the act as adopted or not. Witness: a cantonal law on communal services has the majority of all deputies; two thirds of one people's club declare it a vital interest and the club votes against; the Court finds that it touches none of the eight named interests. Under čl. 38 st. 1 the club's view itself puts the question on the list, so the law fails (čl. 39 st. 3); under the federal list as it reads since 79/22 it is not on it, and the law is adopted (čl. V.7b st. 5). NOT AT THE VOTE: the candidate placed the clash at the vote in the Assembly, but čl. V.7b st. 1 asks a majority in every club once two thirds of a club 'odluči' that an act concerns a vital interest, in the same words as čl. 39 st. 1 (theorem same_vote). The texts part only at the final decision. THE READING IT RESTS ON: 'identična je listi sadržanoj u članu IV.5.17.a. ovog ustava' follows čl. IV.A.17a as amended. The reference is to an article of the same Constitution, in the present tense and without a date; where that Constitution fixed a text it said so (čl. IV.A.18 tač. 1 before 2022: interests 'definisana u Amandmanu XXXVII'); and a list kept as it was in 2002 would not be identical to the one the article holds. This is an inference: Amendment CXVI does not mention the cantons and speaks of the House of Peoples only. Read as fixed at the text of 2002, the lists are the same and nothing collides (no_conflict_if_fixed). Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply (federal_prevails) but does not remove the collision. Other doubts: (1) čl. V.7b st. 2 has the Court decide whether an act concerns 'vitalni interes' without naming the list; it is read with čl. V.7a tač. 1, the only definition for the cantons; (2) the Court may in practice weigh the interest for itself also under čl. 38 st. 1; the words 'ako tako smatra' leave it nothing to weigh; (3) stricter protection in the canton is no permitted addition, as tač. 1 says 'identična'. Čl. 38 was last written by Amendment XXIX (8/03), when the two lists agreed. Kanton Sarajevo's Constitution (čl. 21a) refers to the federal list and has no such pair. Related: BIH-1820, BIH-2999, BIH-3000. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md. Proved once in MH-2101.",
     "found_in": "MH-2083",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3019",
+      "theorem": "BihLaw.Findings.Bih3019.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "odnosi li se zakon, drugi propis ili akt na vitalni nacionalni interes konstitutivnog naroda",
+        "article": "čl. 39 st. 2",
+        "decided_by": "the Constitutional Court of the Federation of BiH",
+        "why": "whether an act touches an interest as wide as 'identitet jednog konstitutivnog naroda' is weighed in each case; the theorem assumes that it touches none of the eight named ones"
+      }
+    ]
   },
   {
     "id": "BIH-3020",
     "title": "Two deputy chairs, without the chair, claim a vital interest in the Assembly of Srednjobosanski kanton: the claim must come from the chair and the deputies (Constitution of the canton čl. 38 st. 2) vs from any two of the chair and the deputies (FBiH Constitution čl. V.7a tač. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -160139,7 +160160,12 @@
     ],
     "explanation": "Addressee: the Assembly. Witness: both deputy chairs claim that a law is on the list, the chair does not, and no club declares it by two thirds; the law has a majority of all deputies but not of one club. Two of the three leaders claim it, so čl. V.7a tač. 2 asks a majority in every club and the law is not adopted; čl. 38 st. 2 is met only when the chair is among those who claim, so čl. 37 applies and the law is adopted. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Main doubt, which decides the pair: 'odnosno zamjenici' may stand as a second case of its own ('or the deputies'), and then the two texts agree; it is read here as the plural of 'zamjenik' beside the chair, because čl. 32 st. 4 lets the canton have one deputy or two. Second doubt: čl. 38 st. 4 covers 'jedan od zamjenika' and says nothing of two without the chair; whether its procedure then applies is open, but the witness has no two thirds in any club, so the outcome is the same. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
     "found_in": "MH-2083",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3020",
+      "theorem": "BihLaw.Findings.Bih3020.no_conflict"
+    },
+    "rejected_reason": "No collision (theorem BihLaw.Findings.Bih3020.no_conflict, MH-2101): 'odnosno zamjenici predsjedavajućeg' in čl. 38 st. 2 is read as a case of its own, the claim of the deputies without the chair. St. 2 then covers every claim by more than one of the three, exactly the cases of čl. V.7a tač. 2 (same_cases), and st. 4 the claim of one alone ('predsjedavajući … ili jedan od zamjenika'), as tač. 4 does. This is an inference, not a clause. Grounds: if one deputy beside the chair is enough, 'odnosno zamjenici' would add nothing as a mere plural; if all three were needed, a claim by two would have only st. 4, which is written for one; čl. V.4 requires the canton's Constitution to conform to the federal one, whose mechanism čl. 38 takes over; and a contradiction should not be found by choosing the reading that makes it. The words alone do not exclude the other readings: the Croatian edition has 'i zamjenik predsjedatelja … odnosno zamjenici predsjedatelja' without a comma. On either of them the two deputies' claim does collide (conflict_on_other_readings)."
   },
   {
     "id": "BIH-3021",
@@ -160186,9 +160212,13 @@
         "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
       }
     ],
-    "explanation": "The twin of BIH-1565 (Zapadnohercegovački kanton) and BIH-1826 (Hercegovačko-neretvanski kanton), both certified; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (second sentence of st. 2, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes, which fix how many are taken from the top, or the candidates' own votes; on the second the texts still differ on the seats left, which the law gives by the order of the list. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13, and the units of the entities must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b), which names the norm to apply. Čl. 28 st. 1 ('u skladu s Ustavom i zakonom') speaks of the election by the voters and is not read as making čl. 29 give way. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+    "explanation": "The twin of BIH-1565 (Zapadnohercegovački kanton) and BIH-1826 (Hercegovačko-neretvanski kanton), both certified, whose model of the list and of the election law it uses. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Readings of 'prema broju dobivenih glasova': the party's votes, which fix how many are taken from the top (theorem conflict); or the candidates' own votes, where the two agree among those over 20 % but still collide on the seats left, which the law gives by the order of the list (conflict_votes_reading). Replacements collide too (second sentence of st. 2, čl. 13.6 st. 1): when the seated candidate leaves and another one is over 20 %, the Constitution calls the first left on the list, the law the one over 20 % (replacement_conflict). Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13, and the units of the entities must comply with the decisions of the State's institutions (Ustav BiH čl. III st. 3 tač. b), which names the norm to apply. Čl. 28 st. 1 ('u skladu s Ustavom i zakonom') speaks of the election by the voters and names the Constitution beside the law; it is not read as making čl. 29 give way. The federal Constitution has the same rule as čl. 29 (čl. V.5 st. 4). Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md. Proved once in MH-2101.",
     "found_in": "MH-2083",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3021",
+      "theorem": "BihLaw.Findings.Bih3021.conflict"
+    }
   },
   {
     "id": "BIH-3022",
@@ -160235,9 +160265,21 @@
         "quote": "Osim ako nije drugačije predviđeno ovim zakonom, krivični i parnični postupak protiv osoba navedenih u članu 3. ovog zakona vodi se prema važećem Zakonu o krivičnom i Zakonu o parničnom postupku."
       }
     ],
-    "explanation": "Addressee: the prosecutor who has evidence that a minister committed an offence by an act in office. Witness: evidence that a minister took a bribe for a decision of the ministry. ZKP čl. 18 obliges the prosecutor to prosecute; čl. 57 forbids it. A neighbour of BIH-2287 (Hercegovačko-neretvanski kanton), where the Assembly's approval lifts the bar; here nothing does, so ZKP čl. 223 (prosecution that needs a prior approval), which is the main doubt there, does not fit these words. Civil liability is left out: the law on immunity grants it too. Priority: two legal orders; the canton's Constitution against laws of the Federation, and no provision read says which goes first. Doubts: (1) ZKP čl. 18 gives way where 'zakonom … drugačije propisano'; a cantonal constitution is not a 'zakon' in the ordinary sense, but if it counted the ZKP would give way itself; (2) whether čl. 8 of the law on immunity, which ends earlier 'proceduralne zabrane krivičnog gonjenja' against persons who had immunity, reaches a cantonal constitution (see BIH-1861, BIH-2287); (3) whether taking a bribe is an act 'u vršenju svoje funkcije'; any offence by an official act, such as an unlawful decision, serves as well; (4) the president and the deputy president of the canton and the deputy of the Government named in čl. 57 no longer exist (8/03), so the witness is a minister. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+    "explanation": "Addressee: the prosecutor who has evidence that a minister committed an offence by an act in office. Witness: a minister knowingly signed an unlawful decision of the ministry that gave public money to a relative's firm. ZKP čl. 18 obliges the prosecutor to prosecute; čl. 57 forbids it. The federal law on immunity (19/03) gives members of cantonal governments immunity from civil liability only (čl. 3 st. 2) and has criminal proceedings against them run under the ZKP (čl. 5). DECIDED TOGETHER WITH BIH-2287 (Hercegovačko-neretvanski kanton): there the Assembly's approval lifts the bar, ZKP čl. 223 gives effect to prescribed approvals, and the finding rests on čl. 8 of the law on immunity having ended the approval. Čl. 57 knows no approval, so čl. 223 does not fit and this finding does not depend on how far čl. 8 reaches: whether or not čl. 8 ended the bar for the federal prosecutor, a law of the Federation cannot delete a provision of a canton's constitution, which the Assembly amends (Ustav Federacije čl. V.6), and čl. 57 still forbids in the canton's order. THE READING IT RESTS ON: čl. 57 is not one of the 'druge okolnosti koje isključuju krivično gonjenje' of ZKP čl. 231 st. 3. Those general words do not bring back a criminal immunity that the law made for this subject withholds. If they did, the federal law would give way itself and nothing would collide (no_conflict_if_excluding_circumstance); the text does not exclude that. If čl. 8 deleted čl. 57 altogether, nothing collides either (no_conflict_if_deleted). Because these are real alternatives, a cross-check that proves the conflict on the first reading only does not by itself make the finding certain. Other doubts: (1) ZKP čl. 18 gives way where 'zakonom … drugačije propisano'; a cantonal constitution is no 'zakon', but if it counted as one the pair would be settled for čl. 57 (settled_if_constitution_is_law); (2) a cantonal constitution may have no power to bind the prosecutor in criminal procedure; then its provision is the defective one, but the texts still collide; (3) the president and deputy president of the canton and the deputy head of the Government named in čl. 57 no longer exist (8/03), so the witness is a minister. Civil liability is left out: the law on immunity excludes it too. The federal Constitution gives immunity from criminal liability to the deputies (čl. V.7 st. 8), not to cantonal ministers. Priority: two legal orders; no provision read says which goes first. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md. Proved once in MH-2101.",
     "found_in": "MH-2083",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3022",
+      "theorem": "BihLaw.Findings.Bih3022.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "postoje dokazi da je učinjeno krivično djelo",
+        "article": "čl. 18",
+        "decided_by": "the prosecutor, then the court that confirms or rejects the indictment",
+        "why": "whether the facts and evidence gathered show an offence is weighed in each case"
+      }
+    ]
   },
   {
     "id": "BIH-3023",

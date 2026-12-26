@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2101 · Constitution of Srednjobosanski kanton, batch 1: BIH-3019, BIH-3021, BIH-3022 proved once; BIH-3020 rejected ('odnosno zamjenici' is a case of its own)
 - 2026-12-26 · MH-2102 · BIH-3023, 3024, 3026 proved once (BIH-3024 restated from competence to duty_conflict); BIH-3025 reviewed, stays a competence candidate (Srednjobosanski kanton Constitution)
 - 2026-12-26 · MH-2099 · BIH-2277 rejected (Kanton 10: the municipal council's secretary is not an 'općinski službenik' of čl. VI.6 of the FBiH Constitution, as in BIH-1975); no cross-check needed
 - 2026-12-26 · MH-2085 · Treaty rights (Covenant, European Convention, Protocols 4, 7, 12) against the laws on foreigners, associations, defamation and the ten cantonal gathering laws: 13 candidates, BIH-3371 to BIH-3385 without 3379 and 3384; none against the defamation law and six gathering laws.

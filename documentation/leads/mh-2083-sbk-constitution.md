@@ -65,3 +65,6 @@ BIH-3020 depends on how 'odnosno' in čl. 38 st. 2 is read, BIH-3023 on whether 
 ## Certify batches
 
 MH-2101: BIH-3019 to BIH-3022. MH-2102: BIH-3023 to BIH-3026.
+
+MH-2101: BIH-3019, 3021 and 3022 proved once. BIH-3020 rejected: 'odnosno zamjenici' in čl. 38 st. 2 is read as the deputies' own case, so the two texts open the vote by clubs in the same cases.
+BIH-3019 parts at the Constitutional Court's final decision, not at the vote in the Assembly.

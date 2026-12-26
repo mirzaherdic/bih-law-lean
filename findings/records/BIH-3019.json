@@ -39,11 +39,32 @@
       "act": "Ustav Srednjobosanskog kantona",
       "gazette": "Službene novine Srednjobosanskog kantona 1/97, 5/97, 6/97, 2/98, 7/98 – ispravka, 8/98, 10/2000, 8/03, 2/04, 14/04",
       "url": "https://skupstina.sabor.sbk-ksb.gov.ba/media/attachments/2024/07/10/ustav-sbk-bs1.pdf",
-      "article": "čl. 38 st. 4",
-      "quote": "dvotrećinska većina glasova odgovarajućeg kluba jednog od konstitutivnih naroda Skupštine Kantona može proglasiti da je riječ o pitanju s liste vitalnih nacionalnih interesa"
+      "article": "čl. 39 st. 3",
+      "quote": "Ako Ustavni sud Federacije Bosne i Hercegovine odluči da se radi o vitalnom nacionalnom interesu konstitutivnog naroda, zakon, drugi propis ili akt smatra se neprihvaćenim"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 18/03, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (amendments I–CIX; 18/03's Amendment LXXXVIII was deleted by Amendment XC, 63/03); not applied: 32/07 (correction of čl. VI.C st. 7), amendments CX–CXXX (79/22, correction 80/22) and CXXXI (31/23), ingested as their own acts",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. V.7b st. 5",
+      "quote": "U slučaju da Ustavni sud odluči da se ne radi o vitalnom interesu, zakon, propis ili akt se smatra usvojenim/usvaja se prostom većinom glasova."
     }
   ],
-  "explanation": "Addressee: the Assembly deciding with which majority a proposal passes. Witness: a cantonal law on communal services that touches none of the eight named interests; two thirds of one people's club declare it a vital interest. Under čl. 38 st. 1 the question is thereby on the list and needs a majority in every club; under the federal list as it reads since 79/22 it cannot be on it, and the ordinary majority of čl. 37 decides. Until 2022 the two lists agreed; the canton's was last written by Amendment XXIX (8/03). Kanton Sarajevo's Constitution (čl. 21a) refers to the federal list and has no such pair. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the reference 'član IV.5.17.a' is read as one to čl. IV.A.17a as it stands today; read as fixed at the text of 2002, the lists stay identical; (2) čl. V.7a tač. 4 and V.7b let a club declare that a question is one 'sa liste', which presupposes the list and does not extend it, and the Constitutional Court of the Federation has the last word (čl. V.7b st. 2); (3) stricter protection in the canton could be seen as an addition, but čl. V.7a tač. 1 says 'identična'. Related: BIH-1820, BIH-2999, BIH-3000 (other rules of the same procedure). Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md.",
+  "explanation": "Addressee: the Constitutional Court of the Federation, which decides finally whether an act of the Assembly concerns a vital interest, and the Assembly, which must then treat the act as adopted or not. Witness: a cantonal law on communal services has the majority of all deputies; two thirds of one people's club declare it a vital interest and the club votes against; the Court finds that it touches none of the eight named interests. Under čl. 38 st. 1 the club's view itself puts the question on the list, so the law fails (čl. 39 st. 3); under the federal list as it reads since 79/22 it is not on it, and the law is adopted (čl. V.7b st. 5). NOT AT THE VOTE: the candidate placed the clash at the vote in the Assembly, but čl. V.7b st. 1 asks a majority in every club once two thirds of a club 'odluči' that an act concerns a vital interest, in the same words as čl. 39 st. 1 (theorem same_vote). The texts part only at the final decision. THE READING IT RESTS ON: 'identična je listi sadržanoj u članu IV.5.17.a. ovog ustava' follows čl. IV.A.17a as amended. The reference is to an article of the same Constitution, in the present tense and without a date; where that Constitution fixed a text it said so (čl. IV.A.18 tač. 1 before 2022: interests 'definisana u Amandmanu XXXVII'); and a list kept as it was in 2002 would not be identical to the one the article holds. This is an inference: Amendment CXVI does not mention the cantons and speaks of the House of Peoples only. Read as fixed at the text of 2002, the lists are the same and nothing collides (no_conflict_if_fixed). Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply (federal_prevails) but does not remove the collision. Other doubts: (1) čl. V.7b st. 2 has the Court decide whether an act concerns 'vitalni interes' without naming the list; it is read with čl. V.7a tač. 1, the only definition for the cantons; (2) the Court may in practice weigh the interest for itself also under čl. 38 st. 1; the words 'ako tako smatra' leave it nothing to weigh; (3) stricter protection in the canton is no permitted addition, as tač. 1 says 'identična'. Čl. 38 was last written by Amendment XXIX (8/03), when the two lists agreed. Kanton Sarajevo's Constitution (čl. 21a) refers to the federal list and has no such pair. Related: BIH-1820, BIH-2999, BIH-3000. Text: the cantonal Constitution was read in the Assembly's own edition (2014), which does not say who consolidated it, not in the gazette. Lead: documentation/leads/mh-2083-sbk-constitution.md. Proved once in MH-2101.",
   "found_in": "MH-2083",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3019",
+    "theorem": "BihLaw.Findings.Bih3019.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "odnosi li se zakon, drugi propis ili akt na vitalni nacionalni interes konstitutivnog naroda",
+      "article": "čl. 39 st. 2",
+      "decided_by": "the Constitutional Court of the Federation of BiH",
+      "why": "whether an act touches an interest as wide as 'identitet jednog konstitutivnog naroda' is weighed in each case; the theorem assumes that it touches none of the eight named ones"
+    }
+  ]
 }
