@@ -1,0 +1,90 @@
+{
+ "act_dir": "canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu",
+ "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+ "jurisdiction": "canton-srednjobosanski",
+ "canton_name": "Srednjobosanski",
+ "rank": "law",
+ "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+ "version": "15/12 as published; no amendment found (corpus/)",
+ "id": "sbk-zzpv-153",
+ "module": "SbkZzpv153",
+ "title": "SBK Zakon o zaštiti od požara i vatrogastvu čl. 153 st. 1 and čl. 148 st. 1 tač. g: which inspectors supervise fire protection in a protected area of heritage",
+ "situation": {
+  "name": "HeritagePlace",
+  "doc": "A place where fire protection measures are supervised: by whether it lies in a protected area of natural or cultural heritage and whether it belongs to an institution entrusted with managing such an area."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "inArea",
+   "kind": "bool",
+   "name": "the place lies in a protected area of natural or cultural heritage",
+   "evidence": {
+    "article": "čl. 153 st. 1",
+    "quote": "u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa"
+   }
+  },
+  {
+   "field": "managed",
+   "kind": "bool",
+   "name": "the place is held by an institution entrusted with managing such an area",
+   "evidence": {
+    "article": "čl. 148 st. 1 tač. g",
+    "quote": "kojima je povjereno na upravljanje područje prirodnoga i kulturno-historijskoga naslijeđa"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Inspectorate",
+  "doc": "the inspectors who supervise the fire protection measures",
+  "values": [
+   {
+    "ctor": "heritage",
+    "label": "inspektori iz te oblasti"
+   },
+   {
+    "ctor": "interior",
+    "label": "Kantonalno Ministarstvo unutrašnjih poslova"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 153 st. 1",
+   "norm": "canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu#cl-153-1",
+   "given": [
+    [
+     "inArea",
+     true,
+     "u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa"
+    ]
+   ],
+   "when": [],
+   "out": "heritage",
+   "evidence": "u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa nadzor obavljaju inspektori iz te oblasti"
+  },
+  {
+   "cite": "čl. 148 st. 1 tač. g",
+   "norm": "canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu#cl-148-1-tg",
+   "given": [
+    [
+     "managed",
+     true,
+     "kojima je povjereno na upravljanje"
+    ]
+   ],
+   "when": [],
+   "out": "interior",
+   "evidence": "u pravnim licima i organima uprave i drugim institucijama kojima je povjereno na upravljanje područje prirodnoga i kulturno-historijskoga naslijeđa značajnog za Kanton i općinu"
+  }
+ ],
+ "readings": [
+  "Each supervision is read as given to one inspectorate; if both may be competent there is no collision (BIH-3084, doubt 2).",
+  "The supervision 'u pravnim licima' that manage an area is read as taking in both the area they manage and their other premises; čl. 153 st. 1 also takes in areas nobody manages. So neither rule is the narrower one."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the act names no class of places that both rules share out: a place outside protected areas and held by nobody who manages one is inspected under the other items of čl. 148"
+}

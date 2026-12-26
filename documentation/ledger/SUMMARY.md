@@ -12,15 +12,15 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 35 | 133 | 265 | 0 | 0 | 0 | 367 | 451 |
-| finite_case | 13 | 35 | 181 | 192 | 10 | 57 | 308 | 22 | 421 |
-| threshold_grid | 24 | 35 | 197 | 185 | 43 | 126 | 202 | 6 | 441 |
-| dead_rule | 19 | 35 | 67 | 287 | 0 | 0 | 11 | 399 | 408 |
-| impossible_duty | 19 | 35 | 67 | 297 | 0 | 0 | 11 | 389 | 418 |
-| definition_defect | 17 | 0 | 94 | 84 | 0 | 0 | 81 | 542 | 195 |
-| gap | 19 | 35 | 67 | 375 | 0 | 0 | 11 | 311 | 496 |
-| temporal_scope | 18 | 35 | 63 | 420 | 0 | 0 | 35 | 247 | 536 |
-| joint_compliance | 11 | 35 | 195 | 133 | 0 | 38 | 405 | 1 | 374 |
+| semantic | 18 | 35 | 132 | 265 | 0 | 0 | 0 | 368 | 450 |
+| finite_case | 13 | 35 | 180 | 193 | 10 | 57 | 308 | 22 | 421 |
+| threshold_grid | 24 | 35 | 196 | 186 | 43 | 126 | 202 | 6 | 441 |
+| dead_rule | 19 | 35 | 66 | 287 | 0 | 0 | 11 | 400 | 407 |
+| impossible_duty | 19 | 35 | 66 | 297 | 0 | 0 | 11 | 390 | 417 |
+| definition_defect | 17 | 0 | 93 | 84 | 0 | 0 | 81 | 543 | 194 |
+| gap | 19 | 35 | 66 | 375 | 0 | 0 | 11 | 312 | 495 |
+| temporal_scope | 18 | 35 | 62 | 420 | 0 | 0 | 35 | 248 | 535 |
+| joint_compliance | 11 | 35 | 194 | 134 | 0 | 38 | 405 | 1 | 374 |
 | amendment_regression | 3 | 0 | 280 | 3 | 0 | 117 | 383 | 32 | 286 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
 | labour | 8 | 24 | 61 | 76 | 0 | 7 | 18 | 36 | 169 |
-| other | 76 | 120 | 659 | 802 | 14 | 153 | 826 | 1360 | 1657 |
+| other | 76 | 120 | 650 | 805 | 14 | 153 | 826 | 1366 | 1651 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 140 | 0 | 15 | 33 | 72 | 200 |
 | property | 15 | 0 | 85 | 133 | 0 | 20 | 60 | 57 | 233 |
@@ -53,7 +53,7 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 | canton-hercegovacko-neretvanski | 9 | 0 | 20 | 35 | 0 | 15 | 53 | 58 | 64 |
 | canton-posavski | 0 | 0 | 34 | 45 | 3 | 8 | 57 | 123 | 79 |
 | canton-sarajevo | 0 | 40 | 29 | 65 | 2 | 20 | 63 | 91 | 134 |
-| canton-srednjobosanski | 3 | 8 | 42 | 59 | 3 | 10 | 61 | 94 | 112 |
+| canton-srednjobosanski | 3 | 8 | 33 | 62 | 3 | 10 | 61 | 100 | 106 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
 | canton-unsko-sanski | 0 | 8 | 31 | 158 | 1 | 11 | 52 | 39 | 197 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 93 | 2 | 28 | 102 | 147 | 161 |
@@ -221,6 +221,7 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 | `canton-srednjobosanski/zakon-o-srednjoj-skoli` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | partial |
 | `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-tuzlanski/pravilnik-o-postupku-upisa-u-registar-pravnih-i-fizickih-lica-koja-se-bave-razvojem-tehnologija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -950,6 +951,7 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 - `documentation/screening/mh-1727.json (MH-1727)`
 - `documentation/screening/mh-1729.json (MH-1729)`
 - `documentation/screening/mh-173.json (MH-173)`
+- `documentation/screening/mh-1732.json (MH-1732)`
 - `documentation/screening/mh-1735.json (MH-1735)`
 - `documentation/screening/mh-1737.json (MH-1737)`
 - `documentation/screening/mh-1739.json (MH-1739)`
@@ -1119,4 +1121,4 @@ Acts: 818 (783 with extracted norms). Techniques: 10. Pairs: 8180.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2403.
+Findings named by `searched` entries (new or related): 2420.

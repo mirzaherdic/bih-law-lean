@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **948** (cross-checked: **948**) · Candidates: **1242** · Rejected: **616**
+Certified: **948** (cross-checked: **948**) · Candidates: **1259** · Rejected: **616**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -29802,6 +29802,167 @@ The law gives the Council of Ministers, on the Ministry's proposal, the bylaw th
 - **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 30 st. 1 tač. c (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
   > dokaz o obezbjeđenim sredstvima potrebnim za izdržavanje za tekuću akademsku godinu u iznosu od 400,00 KM mjesečno
 
+### BIH-3070 · Pay for passive duty of a municipal fire unit: fixed at 10% for each hour (Srednjobosanski kanton fire protection law čl. 112 st. 1) vs set by the pay regulation of the municipality according to its means (FBiH fire protection law čl. 112 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A municipality in the canton with small means sets 5% for each hour in its regulation on pay. The federal law, as replaced by 77/25 (in force 16. 10. 2025), leaves the amount to that regulation; the cantonal law gives the firefighter 10%. Judgment U-54/23 of the Constitutional Court of FBiH (4. 4. 2024, Službene novine SBK 6/24) found that čl. 112 and 114 of the cantonal law violated the right to local self-government of Općina Travnik, so for Travnik the cantonal rule is in doubt; the example takes another municipality. Doubts: (1) a municipality that chooses 10% obeys both, so the collision is between a permission and a command; (2) the federal text may be read as leaving room for a cantonal law, since it names the regulation of the canton too, but that names each unit's own regulation; for the canton's own unit there is no collision; (3) the judgment may be read as ending the articles for all municipalities.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 112 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > pripada 10% naknade za svaki sat pasivnog dežurstva
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 112 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > pripada naknada za svaki sat pasivnog dežurstva
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 112 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Visina naknade iz stavka (1) ovog članka utvrđuje se propisom o plaćama i naknadama državnih službenika i namještenika kantona, općine i grada u ovisnosti od materijalnih mogućnosti.
+
+### BIH-3071 · Pay of a municipal fire unit's commander and firefighters: increased by 30% (Srednjobosanski kanton fire protection law čl. 114 st. 1, 2) vs increased by up to 30% according to the municipality's means (FBiH fire protection law čl. 114 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A municipality in the canton raises the pay of its firefighters by 15% because it cannot afford more. The federal law, as replaced by 77/25 (in force 16. 10. 2025), allows it; the cantonal law requires 30%. Judgment U-54/23 of the Constitutional Court of FBiH (4. 4. 2024, Službene novine SBK 6/24) found that čl. 112 and 114 of the cantonal law violated the right to local self-government of Općina Travnik, so for Travnik the cantonal rule is in doubt; the example takes another municipality. Doubts: (1) 30% obeys both, so the collision is between a permission and a command; (2) a canton may be free to be more generous to workers, but here it spends the money of the municipality, which is what the Court objected to; for the canton's own unit there is no collision.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 114 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > utvrđuje se kao za državne službenike i namještenike, uvećan za 30%
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 114 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Radna mjesta iz stava (1) ovoga člana za koja pripada uvećanje plaće za 30%, odnosno do 20% utvrđuju se pravilnikom o plaćama i naknadama organa uprave za civilnu zaštitu Kantona i općine
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 114 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > određuje se kao za državne službenike i namještenike, uvećana do 30%
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 114 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Radna mjesta iz stavka (1) ovog članka za koja pripada uvećanje plaće do 30% odnosno do 20% utvrđuju se propisom kojim se reguliraju plaće i naknade državnih službenika i namještenika u Federaciji, kantonu, općini i gradu u ovisnosti od materijalnih mogućnosti.
+
+### BIH-3072 · Later tests of a built-in fire alarm and extinguishing system by the firm that installed it: only the first test after installation is closed to it (Srednjobosanski kanton fire protection law čl. 48 st. 2) vs it may not test at all (FBiH fire protection law čl. 47 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). An authorised firm installed the system in a building in the canton; another firm did the first test. A year later the owner engages the installer for the regular test. The cantonal law closes only the first test to the installer, so by the contrary inference this one is allowed; the federal law forbids it. Doubts: (1) the cantonal permission is only inferred from 'prvo', and a stricter federal ban can be obeyed without breaking the cantonal text; (2) the federal st. 2 may speak only of the test before first use (st. 1), and then the two laws say the same.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 48 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > prvo ispitivanje nakon ugradnje ne može obaviti pravno lice koje je ugradilo sistem aktivne zaštite od požara
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 47 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > ispitivanje ne može vršiti pravno lice koje je ugradilo sistem aktivne zaštite od požara
+
+### BIH-3073 · Fire protection elaborate of a building project made by a natural person: allowed when a legal person checks it (Srednjobosanski kanton fire protection law čl. 31 st. 3) vs made by registered legal persons (FBiH fire protection law čl. 31 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A self-employed engineer makes the elaborate for a hotel in the canton and an authorised company checks and certifies it. The cantonal law allows it; the federal law names only legal persons registered for the activity. Doubts: (1) 'mogu raditi pravna lica' may be read as not excluding others, but a list of who may do a regulated job is normally closed; (2) the check by a legal person may be taken as making the elaborate that person's own.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 31 st. 3 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Elaborat može raditi pravno lice … i fizičko lice, s tim da njegove projekte kontroliše i potvrdu izdaje pravno lice registovano i ovlašteno za te poslove.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 31 st. 3 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Elaborat mogu raditi pravna lica koja su registrirana za tu djelatnost, i koja ispunjavaju uslove za projektovanje
+
+### BIH-3074 · Fire on a building of a Federation institution: put out only on request and in the presence of its authorised person (Srednjobosanski kanton fire protection law čl. 90 st. 2) vs the unit must go at once on its own initiative, whoever owns the property (FBiH fire protection law čl. 92 with čl. 90 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). At night a passer-by reports a fire in a regional office of a federal body in the canton; nobody from the body has called or is there. Under the federal law the commander must go and put it out at once: the exception of čl. 90 st. 2 covers only institutions of BiH and military objects. The cantonal law adds institutions of the Federation to the exception, so the unit must wait for the request and the authorised person. The cantonal čl. 92 repeats the federal duty, but its own čl. 90 st. 2 is the special rule within that law. Doubts: (1) 'na zahtjev i uz prisustvo' may regulate only the way of working on the site and not the duty to go; st. 1, on embassies, has the same purpose in clearer words; (2) necessity would excuse a commander who saves lives.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 90 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Gašenje požara na objektima institucija Bosne i Hercegovine te Federacije i vojnim objektima i prostorima obavlja se na zahtjev i uz prisustvo ovlaštenoga lica institucije Bosne i Hercegovine, Federacije
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 92 st. 1 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > dužan je odmah samoinicijativno organizirati izlazak jedinice, odnosno ispostave na mjesto požara i pristupiti njegovom gašenju i spašavanju ljudi i materijalnih dobara ugroženih požarom, bez obzira na to o čijim se ljudskim životima i materijalnim dobrima radi.
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 90 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Gašenje požara na objektima institucija Bosne i Hercegovine i vojnim objektima i prostorima obavlja se na zahtjev i uz prisustvo ovlaštene osobe institucije Bosne i Hercegovine, odnosno ovlaštenog lica Oružanih snaga Bosne i Hercegovine.
+
+### BIH-3078 · May a person without the exam for leader of a firefighting action be appointed commander of a professional fire unit (Srednjobosanski kanton fire protection law): no, the exam is a condition of the post (čl. 75 st. 2, 4), or yes, with three months to pass it (čl. 106 st. 2 tač. b)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3039, MH-1727); it is recorded for the canton because it is a separate law. A municipality appoints a person who meets every condition except the exam. Čl. 75 makes the exam a condition and čl. 157 tač. i fines the head of the body who appoints without it; čl. 106 gives three months after the appointment. Doubts: (1) čl. 106 may be the special rule on the time of the exam; čl. 75 and the fine have no reservation, and čl. 106 itself first says 'prije postavljenja'; (2) the outer limit may serve only appointments made before the exam could be held.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 75 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > kao i položen ispit za rukovodioca akcije gašenja požara
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 75 st. 4 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Starješina vatrogasne jedinice ima zamjenika koji mora ispunjavati iste uvjete u pogledu stručne spreme te druge uvjete predviđene za starješinu jedinice iz stava (2) ovoga člana.
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 106 st. 2 tač. b (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ispit polažu prije postavljenja na radno mjesto starješine jedinice ili zamjenika starješine, a najkasnije u roku od tri mjeseca od dana postavljenja na to radno mjesto
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 157 tač. i (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ako za starješinu ili zamjenika starješine profesionalne vatrogasne jedinice postavi lice koje ne ispunjava uvjete iz člana 75. ovoga zakona;
+
+### BIH-3079 · Who pays for the professional training of a municipal fire unit (Srednjobosanski kanton fire protection law): the federal and cantonal civil protection administrations jointly (čl. 129 st. 5) or the municipality (čl. 135 st. 1 tač. b)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3040, MH-1727); it is recorded for the canton because it is a separate law. The training that a municipal unit holds for its own firefighters falls under čl. 129 st. 3, so its costs are met by the two administrations; čl. 135 puts the training of the same unit on the municipality, whose budget must plan it (st. 2). A cantonal law cannot in any case bind the federal administration to pay beyond the federal law. Doubts: (1) 'osiguravaju' may mean only the programmes the administrations run; (2) all can pay a share if neither rule names the only payer.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 129 st. 5 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Sredstva za troškove stručnog osposobljavanja i usavršavanja iz stavova (2) i (3) ovoga člana osiguravaju zajednički Federalna uprava za civilnu zaštitu i Kantonalna uprava za civilnu zaštitu.
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 129 st. 3 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > dužna je u okviru svoje redovne djelatnosti organizovati i stalno provoditi stručno osposobljavanje, uvježbavanje i kondiciranje vatrogasaca svoje jedinice
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 135 st. 1 tač. b (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > organizovanje, pripremanje i materijalno opremanje te stručnu obuku i osposobljavanje profesionalne vatrogasne jedinice koju osniva općina;
+
+### BIH-3080 · Who pays a municipal fire unit sent to help another municipality by the cantonal civil protection staff (Srednjobosanski kanton fire protection law): the municipality that asked for help (čl. 123 st. 3) or the canton (čl. 134 st. 1 tač. f)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3042, MH-1727); it is recorded for the canton because it is a separate law. Municipality A asks for help and the cantonal staff engages the professional unit of municipality B. Čl. 123 puts the compensation on A within 30 days; čl. 134 has the canton finance 'naknade za učešće' of that unit. Doubts: (1) čl. 134 may be the narrower and special rule, but it also reaches engagements nobody asked for, so the scopes cross; (2) 'naknade za učešće' may be another payment than that of čl. 123; (3) čl. 134 may name only a budget source.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 123 st. 3 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Naknade i troškove iz stava (1) ovoga člana snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na svome području
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 134 st. 1 tač. f (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > naknade za učešće općinskih profesionalnih vatrogasnih jedinica u slučaju pružanja pomoći drugim općinama u gašenju požara, koje angažuje Kantonalni štab civilne zaštite;
+
+### BIH-3082 · Fine for a legal person that does not check the built-in fire alarm and extinguishing system (Srednjobosanski kanton fire protection law): 5,000 to 15,000 KM (čl. 155 st. 1 tač. o) or 3,000 to 10,000 KM (čl. 156 st. 1 tač. f)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3044, MH-1727); it is recorded for the canton because it is a separate law. A company neither maintains nor checks the alarm and sprinkler system of its building, which is a 'sistem aktivne zaštite od požara' by čl. 2 tač. v. A fine of 12,000 KM is allowed by the first rule and forbidden by the second, 4,000 KM the reverse. The scopes cross: čl. 48 also covers smoke extraction and gas detection, čl. 49 also other devices and 'druga institucija'. Doubts: (1) 'stalna tehnička kontrola' and the regular testing may be two acts and two offences; here čl. 49 sets no number of tests, which brings them closer than in the federal law; (2) a rule on concurrence of offences may choose one range; none is in this act.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 48 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > obavljati njegovu stalnu tehničku kontrolu
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 49 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > dužan je osigurati redovno ispitivanje njihove ispravnosti i funkcionalnosti
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 155 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Novčanom kaznom u iznosu od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 155 st. 1 tač. o (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ne obavlja njegovu stalnu tehničku kontrolu [stav (1) člana 48. ovoga zakona];
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 156 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Novčanom kaznom u iznosu od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 156 st. 1 tač. f (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ako uređaje za dojavu i gašenje požara ne održava u ispravnom stanju niti obavlja kontrolu njihove ispravnosti (član 49. ovoga zakona);
+
+### BIH-3083 · Fine for a legal person that does not maintain installations that can cause a fire (Srednjobosanski kanton fire protection law): 5,000 to 15,000 KM for the general measures (čl. 155 st. 1 tač. d) or 3,000 to 10,000 KM (čl. 156 st. 1 tač. g)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3045, MH-1727); it is recorded for the canton because it is a separate law. A company does not maintain the electrical installation of the building it owns and works in: a general measure left undone and a breach of čl. 51. A fine of 12,000 KM is allowed by the first and forbidden by the second; 4,000 KM the reverse. The groups cross: čl. 26 st. 2 also binds users, čl. 51 also managers of residential buildings. Doubts: (1) čl. 156 names one measure and čl. 155 all ten, so čl. 156 may be the special rule; (2) tač. d may mean only a failure to carry out the measures as a whole.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 26 st. 1 tač. h (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > održavanje i kontrola ispravnosti uređaja i instalacija čija neispravnost može utjecati na nastanak i širenje požara;
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 26 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Opće mjere iz stava (1) ovoga člana dužni su provoditi svi vlasnici i korisnici građevina i prostora koje koriste u svome radu.
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 51 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > dužni su održavati u ispravnom stanju postrojenja, uređaje, električne, plinske, ventilacijske i druge instalacije te dimnjake i ložišta koji mogu prouzročiti nastajanje i širenje požara
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 155 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Novčanom kaznom u iznosu od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 155 st. 1 tač. d (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ako ne provodi opće mjere za zaštitu od požara [stav (2) člana 26. ovoga zakona];
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 156 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Novčanom kaznom u iznosu od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 156 st. 1 tač. g (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ako instalacije iz člana 51. ovoga zakona ne održava u ispravnom stanju;
+
+### BIH-3085 · Fire service trainees: a person older than 25 may not be taken on (Srednjobosanski kanton fire protection law čl. 108 st. 2) vs no different treatment by age in access to employment (state Zakon o zabrani diskriminacije čl. 2, 3, 6)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The cantonal twin of BIH-3048 (FBiH law, MH-1727). A healthy person of 27 who meets every other condition applies for a trainee post in a municipal unit. The municipal body must refuse and its head is fined for taking the person on; the state law forbids worse treatment because of age in access to employment. Doubts: (1) čl. 5 of the state law excepts measures with an objective and reasonable justification, and an age that by the nature of the work is a real and determining requirement; the fire law gives no reason for the limit; (2) čl. 24 st. 1 of the state law decides which law applies in proceedings under it, not for the body that hires. Same shape as BIH-2380.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 108 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > koje ispunjava uvjete iz stava (2) člana 105. ovoga zakona i koje nije starije od 25 godina života
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 157 tač. p (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > ako za vatrogasca pripravnika primi lice koje ne ispunjava uvjete iz stava (2) člana 108. ovoga zakona;
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 2 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > Diskriminacijom će se, u smislu ovog zakona, smatrati svako različito postupanje uključujući svako isključivanje, ograničavanje ili davanje prednosti utemeljeno na stvarnim ili pretpostavljenim osnovama … starosna dob
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 3 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > Neposredna diskriminacija je svako različito postupanje po osnovama određenim članom 2. ovog zakona
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 6 st. 1 tač. a (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > zapošljavanja, rada i radnih uslova, uključujući pristup zaposlenju, zanimanju i samozapošljavanju
+- **BiH (state)**, Zakon o zabrani diskriminacije, čl. 24 st. 1 (Službeni glasnik BiH 59/09, 66/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs)
+  > U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -35837,6 +35998,100 @@ Two parents and a child apply for residence on the same facts and the same legal
   > primjenjuju se odredbe zakona kojim se uređuje oblast upravnog postupka BiH, osim ako ovim zakonom nije drugačije propisano
 - **BiH (state)**, Pravilnik o ulasku i boravku stranaca, čl. 4 (Službeni glasnik BiH 25/16, 83/22, 57/24) [source](https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=)
   > vodi bez spajanja stvari u jedan postupak i u svakom postupku donosi pojedinačnu odluku
+
+### BIH-3075 · Commander of a professional fire unit in post in December 2012 with schooling one degree too low: may stay up to two years from the cantonal law, December 2014 (Srednjobosanski kanton fire protection law čl. 163 st. 2) vs up to two years from the federal law, October 2011 (FBiH fire protection law čl. 174 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A commander in post since 2008 with the VI degree, where both laws ask for the VII, is still there on 1. 6. 2013. By the federal law (published 12. 10. 2009, in force on the eighth day) the leave to stay ended in October 2011; the cantonal law (in force 15. 12. 2012) allows the post until December 2014. Unlike a period for performing a duty (BIH-1638), this is a permission in terms ('mogu ostati'). Doubts: (1) historic: both periods are over; (2) a person who stayed after October 2011 was in post against the federal law, and the cantonal rule may cover only persons lawfully in post.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 163 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > mogu ostati na tom radnom mjestu do stjecanja odgovarajućeg stepena školske spreme, a najduže dvije godine od dana stupanja na snagu ovoga zakona
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 174 st. 2 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > mogu ostati na tom radnom mjestu, do sticanja odgovarajućeg stepena školske spreme, a najduže dvije godine od dana stupanja na snagu ovog zakona
+
+### BIH-3076 · Canton, municipalities, voluntary societies and legal persons to organise their fire units under the Srednjobosanski kanton fire protection law within one year of the entry into force of the federal law (čl. 159 st. 1, 3): the year ended in October 2010, before the cantonal law existed (December 2012)
+
+Severity: low · Kind: impossible duty · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The federal law 64/09 was published on 12. 10. 2009 and entered into force on 20. 10. 2009; the year ended in October 2010. The cantonal law was published on 7. 12. 2012 and entered into force on 15. 12. 2012. Nobody could organise a unit under it in time. The federal čl. 170 has the same period counted from itself, which could be met. Same shape as BIH-1716. Doubts: (1) the text may only recall the federal period for units already organised under the federal law; it still commands organisation under 'ovoga zakona'; (2) no fine is tied to the period.
+
+- Duty: Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 159 st. 1
+- Situation in its scope: a municipality in the canton on 15 December 2012, when the cantonal law entered into force, with its fire unit of 2009 not yet organised under that law
+- Why it cannot be met: the one year runs from the entry into force of the federal law (20 October 2009) and ended in October 2010, more than two years before the duty to organise the unit under the cantonal law existed
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 159 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > organizovati u skladu s odredbama članova od 63. do 67. i člana 71. ovoga zakona, u roku od jedne godine od dana stupanja na snagu federalnog Zakona
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 159 st. 3 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > organizovat će se u skladu s ovim zakonom najkasnije u roku od jedne godine od dana stupanja na snagu federalnog Zakona
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 165 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Ovaj zakon stupa na snagu osmoga dana od dana objavljivanja u "Službenim novinama Srednjobosanskog kantona".
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 176 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije BiH".
+
+### BIH-3077 · Civil protection bodies of the canton and the municipalities to adopt their rulebooks for the tasks given by the Srednjobosanski kanton fire protection law within eight months of the entry into force of the federal law (čl. 160 st. 1): the period ended in June 2010, before the cantonal law existed (December 2012)
+
+Severity: low · Kind: impossible duty · Scope: cross jurisdiction
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The eight months from 20. 10. 2009 ended in June 2010; the tasks that the rulebooks must cover were given 'ovim zakonom' only on 15. 12. 2012. Same shape as the finding on čl. 159 before this one; the federal čl. 171 st. 1 has the period from itself. Doubt: a body with a rulebook made in time under the federal law could be said to have met it, but not for tasks which only the cantonal law gave.
+
+- Duty: Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 160 st. 1
+- Situation in its scope: the municipal civil protection service on 15 December 2012, when the cantonal law gave it its tasks, with no rulebook covering them
+- Why it cannot be met: the eight months run from the entry into force of the federal law (20 October 2009) and ended in June 2010, before the cantonal law gave the tasks that the rulebook must cover
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 160 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > koji su ovim zakonom stavljeni u njihovu nadležnost, u roku od osam mjeseci od dana stupanja na snagu federalnog Zakona
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 165 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Ovaj zakon stupa na snagu osmoga dana od dana objavljivanja u "Službenim novinama Srednjobosanskog kantona".
+- **Federation of BiH**, Zakon o zaštiti od požara i vatrogastvu, čl. 176 (Službene novine Federacije BiH 64/09, 77/25) [source](https://fucz.gov.ba/download/42100/)
+  > Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije BiH".
+
+### BIH-3081 · Who pays for damage from the use of an owner's water supply when the leader of the action comes from another municipality (Srednjobosanski kanton fire protection law): the municipality where the fire was (čl. 124 st. 3) or the one whose leader gave the order (čl. 125 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3043, MH-1727); it is recorded for the canton because it is a separate law. A unit of municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order falls under čl. 99 st. 1 tač. g, so A pays, and under čl. 101 st. 1 tač. b, so B pays. Doubts: (1) čl. 101 may be the owner's duty and čl. 99 the leader's power, with čl. 125 left for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 99 st. 1 tač. g (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > narediti korištenje vode iz obližnjeg bunara, cisterne, rezervoara i sl. koji pripadaju pravnim licima, državnim organima, samostalnim radnjama i pojedincima;
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 124 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > na osnovu naredbi koje se donose u skladu s tačkama e), g), h), i) i k) stava (1) člana 99. ovoga zakona
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 124 st. 3 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Naknadu štete iz stava (2) ovoga člana plaća općina, grad, odnosno kanton na čijem je području gašen požar
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 101 st. 1 tač. b (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > upotrebu njihovih zaliha vode za gašenje požara.
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 125 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > naknadu štete koja nastane na njegovim materijalnim dobrima koja su korištena prilikom izvođenja vatrogasne intervencije prema članu 101. ovoga zakona
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 125 st. 2 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > Naknadu stvarne štete, prema mjesnim prilikama, plaća općina ili Kanton čiji je rukovodilac akcije gašenja požara naredio korištenje sredstava
+
+### BIH-3084 · Who inspects fire protection in protected areas of natural and cultural heritage (Srednjobosanski kanton fire protection law): the inspectors of that field (čl. 153 st. 1) or the cantonal ministry of the interior (čl. 148 st. 1 tač. g)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3047, MH-1727); it is recorded for the canton because it is a separate law. A public company manages a protected nature park. Čl. 153 gives the supervision of fire measures in the park to the inspectors of nature or heritage; čl. 148 gives it to the ministry of the interior, because the company manages the area. Doubts: (1) čl. 153 may cover the area and čl. 148 the manager as an institution, and then nothing collides; (2) both can inspect unless each competence is exclusive; (3) čl. 153 may be the special rule.
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 153 st. 1 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa nadzor obavljaju inspektori iz te oblasti prema propisima kojima su uređene inspekcije u tim oblastima
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 148 st. 1 tač. g (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > u pravnim licima i organima uprave i drugim institucijama kojima je povjereno na upravljanje područje prirodnoga i kulturno-historijskoga naslijeđa značajnog za Kanton i općinu;
+
+### BIH-3086 · Special fire conditions set by the ministry of the interior 'in the procedure of issuing the location permit' (Srednjobosanski kanton fire protection law čl. 36): the canton's planning law of 2014 knows no location permit, only the urban planning consent and the location information
+
+Severity: low · Kind: dead rule · Scope: law vs law
+
+Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A company wants to build a petrol store in the canton. The ministry of the interior sets special conditions only in the procedure for a 'lokacijska dozvola' under a special law. The planning law 11/14 has two acts before the building permit, the urbanistička saglasnost and the lokacijska informacija, and neither it nor the construction law 10/14 nor any FBiH act in the corpus uses the term. Doubts: (1) a court may read the old word as the consent, which by čl. 69 st. 1 tač. c of 11/14 takes in the consents prescribed by other rules; (2) the canton's earlier planning law was not read, so whether the rule ever had a case is not known.
+
+- Condition no situation meets: U postupku izdavanja lokacijske dozvole prema posebnom zakonu
+- in: Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 36
+- Why: the planning law 11/14 provides only the urban planning consent and the location information (čl. 67), and the construction law 10/14 only the building and use permits, so no such procedure can be opened
+
+- **Canton Srednjobosanski**, Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona, čl. 36 (Službene novine Srednjobosanskog kantona 15/12) [source](https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf)
+  > U postupku izdavanja lokacijske dozvole prema posebnom zakonu, kantonalno Ministarstvo unutrašnjih poslova utvrđuje posebne uvjete građenja iz oblasti zaštite od požara
+- **Canton Srednjobosanski**, Zakon o prostornom uređenju, čl. 67 st. 1 (Službene novine Srednjobosanskog kantona 11/14, 1/25) [source](https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf)
+  > Urbanističku saglasnost izdaju općinska služba ili Ministarstvo.
+- **Canton Srednjobosanski**, Zakon o prostornom uređenju, čl. 67 st. 4 (Službene novine Srednjobosanskog kantona 11/14, 1/25) [source](https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf)
+  > ne izdaje se urbanistička saglasnost, nego Ministarstvo ili općinska služba izdaju lokacijsku informaciju
 
 ## Rejected candidates
 

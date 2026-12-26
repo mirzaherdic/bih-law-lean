@@ -1,0 +1,179 @@
+{
+ "issue": "MH-1732",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in the law on fire protection and firefighting (15/12), within itself and against the FBiH law (64/09, 77/25), the canton's planning, construction and administration laws and the state law against discrimination",
+ "date": "2026-12-25",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu",
+   "fingerprint": "6046782d62b257168615f8edfe19df7a98b2864641114e42f2fb8c24093d6691",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "Every article read and compared within the act, with the whole FBiH law and with the provisions of the other laws that the leads file names. Those laws were read in the named articles only.",
+    "findings": [
+     "BIH-3070",
+     "BIH-3071",
+     "BIH-3072",
+     "BIH-3073",
+     "BIH-3074",
+     "BIH-3075",
+     "BIH-3078",
+     "BIH-3079",
+     "BIH-3080",
+     "BIH-3081",
+     "BIH-3082",
+     "BIH-3083",
+     "BIH-3084",
+     "BIH-3085"
+    ],
+    "related": [
+     "BIH-1886",
+     "BIH-1638",
+     "BIH-2380"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 148 st. 1 tač. g",
+     "čl. 153 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md",
+     "scripts/discovery/schedules/sbk-zzpv-153.json"
+    ],
+    "note": "The inspectors of a protected area and of its manager were searched by the schedule: a place that is both collides, and neither rule is the narrower. The other lists of the act were compared by reading.",
+    "findings": [
+     "BIH-3084"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only sbk-zzpv-153"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 47 st. 1 tač. a",
+     "čl. 112 st. 1",
+     "čl. 114 st. 1",
+     "čl. 148 st. 1 tač. b, c, d",
+     "čl. 155",
+     "čl. 156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "No grid run. A schedule holds one act and one legal order, so the percentages of čl. 112 and 114 cannot be set against the federal law there; litres, cubic metres and megawatts are no unit of the grid; the bottled gas of čl. 148 has one bound and no second body in this act. The figures and the fines were read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "Conditions and in-text references read. Čl. 36 is tied to a location permit that the canton's planning law does not know.",
+    "findings": [
+     "BIH-3086"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "Time limits read with what starts them (čl. 19, 99, 106, 108, 123, 159 to 163).",
+    "findings": [
+     "BIH-3076",
+     "BIH-3077"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "definitions.py: 26 definitions, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-zastiti-od-pozara-i-vatrogastvu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "Objects of inspection, financing and appeals read against their outcomes. The fire watch between 2,000 and 5,000 litres (čl. 47) is covered by the federal law directly.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–165 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "One version, in force since 15. 12. 2012; the federal čl. 112 and 114 in their text since 16. 10. 2025. The norms of every candidate are in force together, except that the periods of BIH-3075 are both over. Judgment U-54/23 is weighed in BIH-3070 and 3071.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 136 st. 2",
+     "čl. 136 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1732-sbk-fire-protection.md"
+    ],
+    "note": "No tool run. The shares were read by hand and agree with the federal čl. 137."
+   }
+  ]
+ }
+}

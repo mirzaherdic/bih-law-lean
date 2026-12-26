@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3070",
+  "title": "Pay for passive duty of a municipal fire unit: fixed at 10% for each hour (Srednjobosanski kanton fire protection law čl. 112 st. 1) vs set by the pay regulation of the municipality according to its means (FBiH fire protection law čl. 112 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 112 st. 1",
+      "quote": "pripada 10% naknade za svaki sat pasivnog dežurstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 112 st. 1",
+      "quote": "pripada naknada za svaki sat pasivnog dežurstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 112 st. 3",
+      "quote": "Visina naknade iz stavka (1) ovog članka utvrđuje se propisom o plaćama i naknadama državnih službenika i namještenika kantona, općine i grada u ovisnosti od materijalnih mogućnosti."
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A municipality in the canton with small means sets 5% for each hour in its regulation on pay. The federal law, as replaced by 77/25 (in force 16. 10. 2025), leaves the amount to that regulation; the cantonal law gives the firefighter 10%. Judgment U-54/23 of the Constitutional Court of FBiH (4. 4. 2024, Službene novine SBK 6/24) found that čl. 112 and 114 of the cantonal law violated the right to local self-government of Općina Travnik, so for Travnik the cantonal rule is in doubt; the example takes another municipality. Doubts: (1) a municipality that chooses 10% obeys both, so the collision is between a permission and a command; (2) the federal text may be read as leaving room for a cantonal law, since it names the regulation of the canton too, but that names each unit's own regulation; for the canton's own unit there is no collision; (3) the judgment may be read as ending the articles for all municipalities.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

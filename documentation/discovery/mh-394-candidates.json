@@ -20926,6 +20926,66 @@
       }
     },
     {
+      "schedule": "sbk-zzpv-153",
+      "pair": [
+        "čl. 153 st. 1",
+        "čl. 148 st. 1 tač. g"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "inArea": true,
+          "managed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.SbkZzpv153",
+        "theorem": "BihLaw.Discovery.SbkZzpv153.genuine_c153_1_c148_1_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3084",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "SBK Zakon o zaštiti od požara i vatrogastvu čl. 153 st. 1 and čl. 148 st. 1 tač. g: čl. 153 st. 1 and čl. 148 st. 1 tač. g both apply at  (inArea = true, managed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+            "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+            "article": "čl. 153 st. 1",
+            "url": "https://web.archive.org/web/20260110142920id_/https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+            "quote": "u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa nadzor obavljaju inspektori iz te oblasti"
+          },
+          {
+            "jurisdiction": "canton:Srednjobosanski",
+            "rank": "law",
+            "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+            "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+            "article": "čl. 148 st. 1 tač. g",
+            "url": "https://web.archive.org/web/20260110142920id_/https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+            "quote": "u pravnim licima i organima uprave i drugim institucijama kojima je povjereno na upravljanje područje prirodnoga i kulturno-historijskoga naslijeđa značajnog za Kanton i općinu"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on sbk-zzpv-153: at  (inArea = true, managed = true) both čl. 153 st. 1 and čl. 148 st. 1 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Each supervision is read as given to one inspectorate; if both may be competent there is no collision (BIH-3084, doubt 2). The supervision 'u pravnim licima' that manage an area is read as taking in both the area they manage and their other premises; čl. 153 st. 1 also takes in areas nobody manages. So neither rule is the narrower one. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "state-zds-65",
       "pair": [
         "čl. 65 st. 2 tač. a",

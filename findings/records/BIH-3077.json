@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3077",
+  "title": "Civil protection bodies of the canton and the municipalities to adopt their rulebooks for the tasks given by the Srednjobosanski kanton fire protection law within eight months of the entry into force of the federal law (čl. 160 st. 1): the period ended in June 2010, before the cantonal law existed (December 2012)",
+  "kind": "impossible_duty",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 160 st. 1",
+      "quote": "koji su ovim zakonom stavljeni u njihovu nadležnost, u roku od osam mjeseci od dana stupanja na snagu federalnog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 165",
+      "quote": "Ovaj zakon stupa na snagu osmoga dana od dana objavljivanja u \"Službenim novinama Srednjobosanskog kantona\"."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 176",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The eight months from 20. 10. 2009 ended in June 2010; the tasks that the rulebooks must cover were given 'ovim zakonom' only on 15. 12. 2012. Same shape as the finding on čl. 159 before this one; the federal čl. 171 st. 1 has the period from itself. Doubt: a body with a rulebook made in time under the federal law could be said to have met it, but not for tasks which only the cantonal law gave.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the municipal civil protection service on 15 December 2012, when the cantonal law gave it its tasks, with no rulebook covering them",
+    "why_impossible": "the eight months run from the entry into force of the federal law (20 October 2009) and ended in June 2010, before the cantonal law gave the tasks that the rulebook must cover"
+  }
+}

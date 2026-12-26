@@ -27794,6 +27794,91 @@
       "known": []
     },
     {
+      "id": "sbk-zzpv-153",
+      "title": "SBK Zakon o zaštiti od požara i vatrogastvu čl. 153 st. 1 and čl. 148 st. 1 tač. g: which inspectors supervise fire protection in a protected area of heritage",
+      "module": "BihLaw.Discovery.SbkZzpv153",
+      "rules": 2,
+      "features": [
+        {
+          "field": "inArea",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 153 st. 1"
+        },
+        {
+          "field": "managed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 148 st. 1 tač. g"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 153 st. 1",
+                "čl. 148 st. 1 tač. g"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "inArea": true,
+                  "managed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "inArea": true,
+                  "managed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "inArea": false,
+                  "managed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3084",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "state-prekrsaji-22",
       "title": "State Zakon o prekršajima čl. 22 st. 1: limitation period for prosecuting a misdemeanour",
       "module": "BihLaw.Discovery.StatePrekrsaji22",

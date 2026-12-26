@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3081",
+  "title": "Who pays for damage from the use of an owner's water supply when the leader of the action comes from another municipality (Srednjobosanski kanton fire protection law): the municipality where the fire was (čl. 124 st. 3) or the one whose leader gave the order (čl. 125 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 99 st. 1 tač. g",
+      "quote": "narediti korištenje vode iz obližnjeg bunara, cisterne, rezervoara i sl. koji pripadaju pravnim licima, državnim organima, samostalnim radnjama i pojedincima;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 124 st. 1",
+      "quote": "na osnovu naredbi koje se donose u skladu s tačkama e), g), h), i) i k) stava (1) člana 99. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 124 st. 3",
+      "quote": "Naknadu štete iz stava (2) ovoga člana plaća općina, grad, odnosno kanton na čijem je području gašen požar"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 101 st. 1 tač. b",
+      "quote": "upotrebu njihovih zaliha vode za gašenje požara."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 125 st. 1",
+      "quote": "naknadu štete koja nastane na njegovim materijalnim dobrima koja su korištena prilikom izvođenja vatrogasne intervencije prema članu 101. ovoga zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 125 st. 2",
+      "quote": "Naknadu stvarne štete, prema mjesnim prilikama, plaća općina ili Kanton čiji je rukovodilac akcije gašenja požara naredio korištenje sredstava"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3043, MH-1727); it is recorded for the canton because it is a separate law. A unit of municipality B puts out a fire in municipality A under its own leader, who orders the use of a neighbour's water tank. The order falls under čl. 99 st. 1 tač. g, so A pays, and under čl. 101 st. 1 tač. b, so B pays. Doubts: (1) čl. 101 may be the owner's duty and čl. 99 the leader's power, with čl. 125 left for what čl. 99 does not name; no words say so; (2) the case needs a leader from another municipality.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

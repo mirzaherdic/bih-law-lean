@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3073",
+  "title": "Fire protection elaborate of a building project made by a natural person: allowed when a legal person checks it (Srednjobosanski kanton fire protection law čl. 31 st. 3) vs made by registered legal persons (FBiH fire protection law čl. 31 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 31 st. 3",
+      "quote": "Elaborat može raditi pravno lice … i fizičko lice, s tim da njegove projekte kontroliše i potvrdu izdaje pravno lice registovano i ovlašteno za te poslove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 31 st. 3",
+      "quote": "Elaborat mogu raditi pravna lica koja su registrirana za tu djelatnost, i koja ispunjavaju uslove za projektovanje"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A self-employed engineer makes the elaborate for a hotel in the canton and an authorised company checks and certifies it. The cantonal law allows it; the federal law names only legal persons registered for the activity. Doubts: (1) 'mogu raditi pravna lica' may be read as not excluding others, but a list of who may do a regulated job is normally closed; (2) the check by a legal person may be taken as making the elaborate that person's own.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

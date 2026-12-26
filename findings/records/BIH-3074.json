@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3074",
+  "title": "Fire on a building of a Federation institution: put out only on request and in the presence of its authorised person (Srednjobosanski kanton fire protection law čl. 90 st. 2) vs the unit must go at once on its own initiative, whoever owns the property (FBiH fire protection law čl. 92 with čl. 90 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 90 st. 2",
+      "quote": "Gašenje požara na objektima institucija Bosne i Hercegovine te Federacije i vojnim objektima i prostorima obavlja se na zahtjev i uz prisustvo ovlaštenoga lica institucije Bosne i Hercegovine, Federacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 92 st. 1",
+      "quote": "dužan je odmah samoinicijativno organizirati izlazak jedinice, odnosno ispostave na mjesto požara i pristupiti njegovom gašenju i spašavanju ljudi i materijalnih dobara ugroženih požarom, bez obzira na to o čijim se ljudskim životima i materijalnim dobrima radi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 90 st. 2",
+      "quote": "Gašenje požara na objektima institucija Bosne i Hercegovine i vojnim objektima i prostorima obavlja se na zahtjev i uz prisustvo ovlaštene osobe institucije Bosne i Hercegovine, odnosno ovlaštenog lica Oružanih snaga Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). At night a passer-by reports a fire in a regional office of a federal body in the canton; nobody from the body has called or is there. Under the federal law the commander must go and put it out at once: the exception of čl. 90 st. 2 covers only institutions of BiH and military objects. The cantonal law adds institutions of the Federation to the exception, so the unit must wait for the request and the authorised person. The cantonal čl. 92 repeats the federal duty, but its own čl. 90 st. 2 is the special rule within that law. Doubts: (1) 'na zahtjev i uz prisustvo' may regulate only the way of working on the site and not the duty to go; st. 1, on embassies, has the same purpose in clearer words; (2) necessity would excuse a commander who saves lives.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

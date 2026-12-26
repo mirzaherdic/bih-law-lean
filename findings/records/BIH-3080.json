@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3080",
+  "title": "Who pays a municipal fire unit sent to help another municipality by the cantonal civil protection staff (Srednjobosanski kanton fire protection law): the municipality that asked for help (čl. 123 st. 3) or the canton (čl. 134 st. 1 tač. f)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 123 st. 3",
+      "quote": "Naknade i troškove iz stava (1) ovoga člana snosi općina i grad, odnosno kanton koji su tražili pomoć u gašenju požara na svome području"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 134 st. 1 tač. f",
+      "quote": "naknade za učešće općinskih profesionalnih vatrogasnih jedinica u slučaju pružanja pomoći drugim općinama u gašenju požara, koje angažuje Kantonalni štab civilne zaštite;"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3042, MH-1727); it is recorded for the canton because it is a separate law. Municipality A asks for help and the cantonal staff engages the professional unit of municipality B. Čl. 123 puts the compensation on A within 30 days; čl. 134 has the canton finance 'naknade za učešće' of that unit. Doubts: (1) čl. 134 may be the narrower and special rule, but it also reaches engagements nobody asked for, so the scopes cross; (2) 'naknade za učešće' may be another payment than that of čl. 123; (3) čl. 134 may name only a budget source.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

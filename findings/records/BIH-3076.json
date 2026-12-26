@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3076",
+  "title": "Canton, municipalities, voluntary societies and legal persons to organise their fire units under the Srednjobosanski kanton fire protection law within one year of the entry into force of the federal law (čl. 159 st. 1, 3): the year ended in October 2010, before the cantonal law existed (December 2012)",
+  "kind": "impossible_duty",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 159 st. 1",
+      "quote": "organizovati u skladu s odredbama članova od 63. do 67. i člana 71. ovoga zakona, u roku od jedne godine od dana stupanja na snagu federalnog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 159 st. 3",
+      "quote": "organizovat će se u skladu s ovim zakonom najkasnije u roku od jedne godine od dana stupanja na snagu federalnog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 165",
+      "quote": "Ovaj zakon stupa na snagu osmoga dana od dana objavljivanja u \"Službenim novinama Srednjobosanskog kantona\"."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 176",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The federal law 64/09 was published on 12. 10. 2009 and entered into force on 20. 10. 2009; the year ended in October 2010. The cantonal law was published on 7. 12. 2012 and entered into force on 15. 12. 2012. Nobody could organise a unit under it in time. The federal čl. 170 has the same period counted from itself, which could be met. Same shape as BIH-1716. Doubts: (1) the text may only recall the federal period for units already organised under the federal law; it still commands organisation under 'ovoga zakona'; (2) no fine is tied to the period.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a municipality in the canton on 15 December 2012, when the cantonal law entered into force, with its fire unit of 2009 not yet organised under that law",
+    "why_impossible": "the one year runs from the entry into force of the federal law (20 October 2009) and ended in October 2010, more than two years before the duty to organise the unit under the cantonal law existed"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3084",
+  "title": "Who inspects fire protection in protected areas of natural and cultural heritage (Srednjobosanski kanton fire protection law): the inspectors of that field (čl. 153 st. 1) or the cantonal ministry of the interior (čl. 148 st. 1 tač. g)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 153 st. 1",
+      "quote": "u zaštićenim područjima prirodnoga i kulturno-historijskoga naslijeđa nadzor obavljaju inspektori iz te oblasti prema propisima kojima su uređene inspekcije u tim oblastima"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 148 st. 1 tač. g",
+      "quote": "u pravnim licima i organima uprave i drugim institucijama kojima je povjereno na upravljanje područje prirodnoga i kulturno-historijskoga naslijeđa značajnog za Kanton i općinu;"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3047, MH-1727); it is recorded for the canton because it is a separate law. A public company manages a protected nature park. Čl. 153 gives the supervision of fire measures in the park to the inspectors of nature or heritage; čl. 148 gives it to the ministry of the interior, because the company manages the area. Doubts: (1) čl. 153 may cover the area and čl. 148 the manager as an institution, and then nothing collides; (2) both can inspect unless each competence is exclusive; (3) čl. 153 may be the special rule.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

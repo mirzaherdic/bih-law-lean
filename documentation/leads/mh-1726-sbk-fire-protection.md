@@ -7,6 +7,8 @@ the two laws were not weighed.
 **Read again in MH-1731 on the published text** (15/12, found then; the leads were first taken from the text sent to the vote). Every lead below stands on
 the published wording unless it says otherwise.
 
+**Tested in MH-1732:** the result of every lead is in [mh-1732-sbk-fire-protection.md](mh-1732-sbk-fire-protection.md).
+
 ## Pay (judgment U-54/23)
 
 1. **Passive duty, 10%.** SBK čl. 112 st. (1) fixes 10% for each hour. FBiH čl. 112 st. (3), since 77/25 (in force 16. 10. 2025), leaves the amount to the regulation on

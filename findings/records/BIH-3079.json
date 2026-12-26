@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3079",
+  "title": "Who pays for the professional training of a municipal fire unit (Srednjobosanski kanton fire protection law): the federal and cantonal civil protection administrations jointly (čl. 129 st. 5) or the municipality (čl. 135 st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 129 st. 5",
+      "quote": "Sredstva za troškove stručnog osposobljavanja i usavršavanja iz stavova (2) i (3) ovoga člana osiguravaju zajednički Federalna uprava za civilnu zaštitu i Kantonalna uprava za civilnu zaštitu."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 129 st. 3",
+      "quote": "dužna je u okviru svoje redovne djelatnosti organizovati i stalno provoditi stručno osposobljavanje, uvježbavanje i kondiciranje vatrogasaca svoje jedinice"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 135 st. 1 tač. b",
+      "quote": "organizovanje, pripremanje i materijalno opremanje te stručnu obuku i osposobljavanje profesionalne vatrogasne jedinice koju osniva općina;"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3040, MH-1727); it is recorded for the canton because it is a separate law. The training that a municipal unit holds for its own firefighters falls under čl. 129 st. 3, so its costs are met by the two administrations; čl. 135 puts the training of the same unit on the municipality, whose budget must plan it (st. 2). A cantonal law cannot in any case bind the federal administration to pay beyond the federal law. Doubts: (1) 'osiguravaju' may mean only the programmes the administrations run; (2) all can pay a share if neither rule names the only payer.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

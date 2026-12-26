@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3071",
+  "title": "Pay of a municipal fire unit's commander and firefighters: increased by 30% (Srednjobosanski kanton fire protection law čl. 114 st. 1, 2) vs increased by up to 30% according to the municipality's means (FBiH fire protection law čl. 114 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 114 st. 1",
+      "quote": "utvrđuje se kao za državne službenike i namještenike, uvećan za 30%"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 114 st. 2",
+      "quote": "Radna mjesta iz stava (1) ovoga člana za koja pripada uvećanje plaće za 30%, odnosno do 20% utvrđuju se pravilnikom o plaćama i naknadama organa uprave za civilnu zaštitu Kantona i općine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 114 st. 1",
+      "quote": "određuje se kao za državne službenike i namještenike, uvećana do 30%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 114 st. 2",
+      "quote": "Radna mjesta iz stavka (1) ovog članka za koja pripada uvećanje plaće do 30% odnosno do 20% utvrđuju se propisom kojim se reguliraju plaće i naknade državnih službenika i namještenika u Federaciji, kantonu, općini i gradu u ovisnosti od materijalnih mogućnosti."
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A municipality in the canton raises the pay of its firefighters by 15% because it cannot afford more. The federal law, as replaced by 77/25 (in force 16. 10. 2025), allows it; the cantonal law requires 30%. Judgment U-54/23 of the Constitutional Court of FBiH (4. 4. 2024, Službene novine SBK 6/24) found that čl. 112 and 114 of the cantonal law violated the right to local self-government of Općina Travnik, so for Travnik the cantonal rule is in doubt; the example takes another municipality. Doubts: (1) 30% obeys both, so the collision is between a permission and a command; (2) a canton may be free to be more generous to workers, but here it spends the money of the municipality, which is what the Court objected to; for the canton's own unit there is no collision.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

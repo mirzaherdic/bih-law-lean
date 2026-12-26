@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3072",
+  "title": "Later tests of a built-in fire alarm and extinguishing system by the firm that installed it: only the first test after installation is closed to it (Srednjobosanski kanton fire protection law čl. 48 st. 2) vs it may not test at all (FBiH fire protection law čl. 47 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 48 st. 2",
+      "quote": "prvo ispitivanje nakon ugradnje ne može obaviti pravno lice koje je ugradilo sistem aktivne zaštite od požara"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "article": "čl. 47 st. 2",
+      "quote": "ispitivanje ne može vršiti pravno lice koje je ugradilo sistem aktivne zaštite od požara"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). An authorised firm installed the system in a building in the canton; another firm did the first test. A year later the owner engages the installer for the regular test. The cantonal law closes only the first test to the installer, so by the contrary inference this one is allowed; the federal law forbids it. Doubts: (1) the cantonal permission is only inferred from 'prvo', and a stricter federal ban can be obeyed without breaking the cantonal text; (2) the federal st. 2 may speak only of the test before first use (st. 1), and then the two laws say the same.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

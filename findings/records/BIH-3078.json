@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3078",
+  "title": "May a person without the exam for leader of a firefighting action be appointed commander of a professional fire unit (Srednjobosanski kanton fire protection law): no, the exam is a condition of the post (čl. 75 st. 2, 4), or yes, with three months to pass it (čl. 106 st. 2 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 75 st. 2",
+      "quote": "kao i položen ispit za rukovodioca akcije gašenja požara"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 75 st. 4",
+      "quote": "Starješina vatrogasne jedinice ima zamjenika koji mora ispunjavati iste uvjete u pogledu stručne spreme te druge uvjete predviđene za starješinu jedinice iz stava (2) ovoga člana."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 106 st. 2 tač. b",
+      "quote": "ispit polažu prije postavljenja na radno mjesto starješine jedinice ili zamjenika starješine, a najkasnije u roku od tri mjeseca od dana postavljenja na to radno mjesto"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 157 tač. i",
+      "quote": "ako za starješinu ili zamjenika starješine profesionalne vatrogasne jedinice postavi lice koje ne ispunjava uvjete iz člana 75. ovoga zakona;"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3039, MH-1727); it is recorded for the canton because it is a separate law. A municipality appoints a person who meets every condition except the exam. Čl. 75 makes the exam a condition and čl. 157 tač. i fines the head of the body who appoints without it; čl. 106 gives three months after the appointment. Doubts: (1) čl. 106 may be the special rule on the time of the exam; čl. 75 and the fine have no reservation, and čl. 106 itself first says 'prije postavljenja'; (2) the outer limit may serve only appointments made before the exam could be held.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}

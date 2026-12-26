@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3086",
+  "title": "Special fire conditions set by the ministry of the interior 'in the procedure of issuing the location permit' (Srednjobosanski kanton fire protection law čl. 36): the canton's planning law of 2014 knows no location permit, only the urban planning consent and the location information",
+  "kind": "dead_rule",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 36",
+      "quote": "U postupku izdavanja lokacijske dozvole prema posebnom zakonu, kantonalno Ministarstvo unutrašnjih poslova utvrđuje posebne uvjete građenja iz oblasti zaštite od požara"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "article": "čl. 67 st. 1",
+      "quote": "Urbanističku saglasnost izdaju općinska služba ili Ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "article": "čl. 67 st. 4",
+      "quote": "ne izdaje se urbanistička saglasnost, nego Ministarstvo ili općinska služba izdaju lokacijsku informaciju"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). A company wants to build a petrol store in the canton. The ministry of the interior sets special conditions only in the procedure for a 'lokacijska dozvola' under a special law. The planning law 11/14 has two acts before the building permit, the urbanistička saglasnost and the lokacijska informacija, and neither it nor the construction law 10/14 nor any FBiH act in the corpus uses the term. Doubts: (1) a court may read the old word as the consent, which by čl. 69 st. 1 tač. c of 11/14 takes in the consents prescribed by other rules; (2) the canton's earlier planning law was not read, so whether the rule ever had a case is not known.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "U postupku izdavanja lokacijske dozvole prema posebnom zakonu",
+    "why_unsatisfiable": "the planning law 11/14 provides only the urban planning consent and the location information (čl. 67), and the construction law 10/14 only the building and use permits, so no such procedure can be opened"
+  }
+}

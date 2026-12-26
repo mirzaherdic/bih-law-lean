@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1732 · SBK law on fire protection and firefighting (15/12) searched, within itself and against the FBiH law (64/09, 77/25) and related laws; every lead of MH-1726 has a result; 17 candidates (BIH-3070 to 3086), schedule sbk-zzpv-153; follow-ups MH-2125, MH-2126
 - 2026-12-26 · MH-2111 · Archive laws of the Bosansko-podrinjski (11/03), Unsko-sanski (6/99 with 10/03) and Zeničko-dobojski kanton (4/06) ingested, transcribed by hand; two of them found the archive as a public institution, Goražde's names no form
 - 2026-12-25 · MH-1729 · State rulebook on the entry and stay of foreigners searched against the aliens law: 21 candidates (BIH-3049 to 3069), one discovery schedule; certify batches MH-2119 to MH-2122
 - 2026-12-25 · MH-1737 · Srednjobosanski kanton, issue 15/12 (7. 12. 2012): the secondary school law now has čl. 64 as replaced by it (458 norms; čl. 1 st. (2) of the amending law, the Ministry's power to regulate assessment, stays outside the act); the law on the ministries (item 473) read from the issue instead of an extract (wording of čl. 8, 9, 14, 16, 25, no rule; `published` set). What MH-855 left out because of čl. 64 was read: no candidate. 13 findings no longer call 15/12 missing. 17/12 still not found.

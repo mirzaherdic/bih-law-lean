@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3082",
+  "title": "Fine for a legal person that does not check the built-in fire alarm and extinguishing system (Srednjobosanski kanton fire protection law): 5,000 to 15,000 KM (čl. 155 st. 1 tač. o) or 3,000 to 10,000 KM (čl. 156 st. 1 tač. f)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 48 st. 1",
+      "quote": "obavljati njegovu stalnu tehničku kontrolu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 49",
+      "quote": "dužan je osigurati redovno ispitivanje njihove ispravnosti i funkcionalnosti"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 155 st. 1",
+      "quote": "Novčanom kaznom u iznosu od 5.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravno lice"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 155 st. 1 tač. o",
+      "quote": "ne obavlja njegovu stalnu tehničku kontrolu [stav (1) člana 48. ovoga zakona];"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 156 st. 1",
+      "quote": "Novčanom kaznom u iznosu od 3.000,00 KM do 10.000,00 KM kaznit će se za prekršaj pravno lice i druga institucija"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu Srednjobosanskog kantona",
+      "gazette": "Službene novine Srednjobosanskog kantona 15/12",
+      "url": "https://kucz.sbk-ksb.gov.ba/wp-content/uploads/2024/05/ZAKON-KSB-O-ZOP-i-VATROGASTVU.pdf",
+      "article": "čl. 156 st. 1 tač. f",
+      "quote": "ako uređaje za dojavu i gašenje požara ne održava u ispravnom stanju niti obavlja kontrolu njihove ispravnosti (član 49. ovoga zakona);"
+    }
+  ],
+  "explanation": "Found in MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). The same pair stands in the federal law (BIH-3044, MH-1727); it is recorded for the canton because it is a separate law. A company neither maintains nor checks the alarm and sprinkler system of its building, which is a 'sistem aktivne zaštite od požara' by čl. 2 tač. v. A fine of 12,000 KM is allowed by the first rule and forbidden by the second, 4,000 KM the reverse. The scopes cross: čl. 48 also covers smoke extraction and gas detection, čl. 49 also other devices and 'druga institucija'. Doubts: (1) 'stalna tehnička kontrola' and the regular testing may be two acts and two offences; here čl. 49 sets no number of tests, which brings them closer than in the federal law; (2) a rule on concurrence of offences may choose one range; none is in this act.",
+  "found_in": "MH-1732",
+  "found_at": "2026-12-25"
+}
