@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2348 · Laws on courts of RS and Brčko, the law on the RS Constitutional Court and the Brčko law on review of legal acts searched; 12 candidates (BIH-3601 to 3612); leads of MH-2318 decided
 - 2026-12-26 · MH-2349 · RS Zakon o doprinosima searched within itself and against the income tax, tax procedure, pension, health and labour laws: 10 candidates (BIH-3591 to 3600).
 - 2026-12-26 · MH-2346 · Law on the Court of BiH and Rules of the Constitutional Court of BiH searched against the Constitution, election, Council, civil procedure and enforcement laws; 12 candidates (BIH-3547 to BIH-3558)
 - 2026-12-26 · MH-2342 · Bosnian text of Amendments XLVI-XLVIII to the Constitution of Bosansko-podrinjski kanton (8/04, items 398-399, p. 663) searched on the official sites, not found; no change to the act; handed back for a copy of the page

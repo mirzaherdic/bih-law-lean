@@ -1,0 +1,232 @@
+{
+ "issue": "MH-2348",
+ "kind": "sweep",
+ "title": "Courts and constitutional review in RS and Brčko: the two laws on courts, the law on the RS Constitutional Court and the Brčko review law, within themselves and against constitutions, the state law on the Council and the procedure laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-sudovima-republike-srpske",
+   "fingerprint": "0f95235429a03eedb46506f340504b7601dbea10ad80df24170dab92de26b997",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-ustavnom-sudu-republike-srpske",
+   "fingerprint": "8fe1b8a5e548418cce6aa438b9d842d5bf949549d4586f434febecb39dd0c1f4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-sudovima-brcko-distrikta-bih",
+   "fingerprint": "a23e1b2c91c05ec59963095643ac79451f52826717695a7d43342df420caa60e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih",
+   "fingerprint": "a42de21674b20cf0ba5cbcf2cb8f0480e69506878225d8aa6f6f94fc9b7ad89b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZS RS čl. 1–102, 54a, 100a",
+     "ZUSt čl. 1–79",
+     "ZS BD čl. 1–76",
+     "review law čl. 1–55"
+    ],
+    "note": "Every article read, within the acts and against the constitutions, the state law on the Council and the procedure laws in the corpus (articles, settled and dropped pairs: leads file). Laws on civil procedure and enforcement of RS are not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ],
+    "findings": [
+     "BIH-3601",
+     "BIH-3602",
+     "BIH-3603",
+     "BIH-3604",
+     "BIH-3605",
+     "BIH-3606",
+     "BIH-3607",
+     "BIH-3608",
+     "BIH-3609",
+     "BIH-3610",
+     "BIH-3611",
+     "BIH-3612"
+    ],
+    "related": [
+     "BIH-2284",
+     "BIH-2285",
+     "BIH-2372",
+     "BIH-2376",
+     "BIH-1817"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZS RS čl. 30–35",
+     "ZS BD čl. 21, 22"
+    ],
+    "note": "Kinds of case sorted among the courts in items under letters and in dashes, which the schedule tool cannot cite. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of ZS RS and ZS BD",
+     "ZUSt čl. 1–79",
+     "review law čl. 1–55"
+    ],
+    "note": "Organs and competences each sorted by one provision.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZS RS čl. 30 tač. a, 31 st. 1 tač. a",
+     "ZS BD čl. 10 st. 2"
+    ],
+    "note": "Ten-year line in items the tool cannot cite. Read by hand: 'do deset' and 'veća od deset' meet without gap or overlap.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of ZS RS and ZS BD",
+     "ZUSt čl. 1–79",
+     "review law čl. 1–55"
+    ],
+    "note": "The other numbers (years of experience, majorities, days) stand once each for their case.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS RS čl. 1–102, 54a, 100a",
+     "ZUSt čl. 1–79",
+     "ZS BD čl. 1–76",
+     "review law čl. 1–55"
+    ],
+    "note": "Read: no condition contradicts itself. Transitional rules are spent or wait for čl. 99 ZS RS; that is not emptiness in their words.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS RS čl. 1–102, 54a, 100a",
+     "ZUSt čl. 1–79",
+     "ZS BD čl. 1–76",
+     "review law čl. 1–55"
+    ],
+    "note": "Every duty read with what starts its time limit; all can be met.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS RS čl. 68 st. 1, 86 st. 1",
+     "ZUSt čl. 15 st. 2",
+     "ZS BD čl. 64 st. 1",
+     "review law čl. 3 st. 4"
+    ],
+    "note": "The tool lists eight entries, no term defined twice in one legal order and no circle.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-sudovima-republike-srpske corpus/rs/zakon-o-ustavnom-sudu-republike-srpske corpus/brcko/zakon-o-sudovima-brcko-distrikta-bih corpus/brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS RS čl. 1, 26–35",
+     "ZS BD čl. 1, 21, 22",
+     "ZUSt čl. 1",
+     "review law čl. 1, 2"
+    ],
+    "note": "The express domains read against the rules: every municipality has a court, every kind of case a first-instance court, every matter of review a deciding body.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZS RS čl. 95–102",
+     "ZUSt čl. 77–79",
+     "ZS BD čl. 74–76",
+     "review law čl. 55"
+    ],
+    "note": "Order of the acts established where the files allow it (leads file and explanations). Open: which amending act wrote čl. 21 st. 3 ZS BD. The norms of every candidate are in force together today.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZS RS čl. 1–102, 54a, 100a",
+     "ZUSt čl. 1–79",
+     "ZS BD čl. 1–76",
+     "review law čl. 1–55"
+    ],
+    "note": "No quotas or shares on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2348-courts-rs-brcko.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

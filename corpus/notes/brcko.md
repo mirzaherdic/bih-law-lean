@@ -129,10 +129,7 @@ Acts: `brcko/zakon-o-sudovima-brcko-distrikta-bih`, `brcko/zakon-o-postupku-ocje
 
 - **Conventions**: as in the FBiH law on courts (`corpus/notes/fbih--courts.md`). In the courts law the lines '(1)' to '(4)' of čl. 21 are its paragraphs; dashes and items
   printed '1.' sit on the paragraph as further norms.
-- **Leads for the candidate search, not searched or decided.** Courts law čl. 21 st. 3 gives the Basic Court 'sporove za ocjenu statutarnosti i zakonitosti', while review law čl. 2 gives
-  the review to the Appellate Court. Courts law čl. 23 st. 2, 3 has every court start proceedings before the Constitutional Court of BiH; review law čl. 52 st. 2, 3 names the
-  Appellate Court. Review law čl. 27 tač. e does not accept an initiative, čl. 33 st. 3 rejects it. Courts law čl. 50 st. 2 lets associates decide cases: the
-  Constitutional Court of RS struck a like rule there (U-6/13).
+- **Searched in MH-2348** (BIH-3601 to 3608, 3610): `documentation/leads/mh-2348-courts-rs-brcko.md` decides the leads noted here before.
 
 ## Strike and safety at work in Brčko District (MH-2325)
 

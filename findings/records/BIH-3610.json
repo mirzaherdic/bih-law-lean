@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3610",
+  "title": "Evaluation of judges in Brčko District: how often and by whom set by the law on courts (Zakon o sudovima Brčko distrikta čl. 42 st. 2, 4) vs by the procedure the High Judicial and Prosecutorial Council lays down (Zakon o VSTV čl. 17 tač. 22)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 42 st. 4",
+      "quote": "Ocjenjivanje rezultata rada sudija vrši predsjednik suda."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 42 st. 2",
+      "quote": "Novoizabrane sudije ocjenjuju se jednom godišnje za prve tri godine mandata"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 17 tač. 22",
+      "quote": "utvrđuje proceduru i kriterije za ocjenjivanje rada sudija i tužilaca"
+    }
+  ],
+  "explanation": "Who lays down the procedure for evaluating judges. The state law gives the Council both the procedure and the criteria; the District's law leaves it the criteria (st. 1) and fixes itself how often judges are evaluated and by whom. If the Council's act sets another interval or evaluator, a court president cannot follow both; that act is not in the corpus. Priority: Statut čl. 1 st. 4. Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Doubt: 'procedura' may mean the course of one evaluation, without its frequency or the evaluator. Same question as BIH-2376 (Federation). Recorded as competence: no proof predicate, stays a candidate. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

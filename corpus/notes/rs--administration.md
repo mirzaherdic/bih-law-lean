@@ -28,11 +28,8 @@ Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republik
 - **Which courts work.** Čl. 26 to 29 name courts that begin work only when the Government finds that the conditions exist (čl. 99); čl. 100 and 100a then change the areas of the others.
   The norms' conditions say so. Whether any has begun was not read.
 - **Čl. 10, 65, 66 (lay judges)** apply only to proceedings under the earlier procedure laws (čl. 95).
-- **Leads for the candidate search, not searched or decided.** Courts law: čl. 28 tač. b still lists Zvornik and Srebrenica beside tač. e (čl. 100a st. 1 explains it); čl. 29 tač. d
-  prints 'Okružni sud' among the commercial courts; čl. 28 tač. đ puts the Basic Court in Kozarska Dubica under 'uslovi iz
-  člana 99', but čl. 99 st. 1 does not list it (čl. 26 st. 1 tač. u); čl. 100 st. 1, 5 and 8 cite čl. 27 by labels that no longer fit since 100/17 (tač. b, ž, e for a, e, đ; LINT-00338); what the binding view of čl. 54a leaves of
-  čl. 3. Constitutional Court law: the Council's time for admissibility is 'jedna sedmica' in čl. 20 st. 2 and seven days in čl. 61 st. 2 (the same length); čl. 15 st. 3 (70 years) and čl. 5, 68
-  and 69 against the Constitution; čl. 20 st. 5 ('usvojen – biće usvojen').
+- **Searched in MH-2348** (BIH-3609, 3611, 3612): `documentation/leads/mh-2348-courts-rs-brcko.md` decides the leads noted here before. Wrong references of the courts law: čl. 28 tač. đ (čl. 99),
+  čl. 29 tač. d ('Okružni sud'), čl. 100 st. 1, 5 and 8 (LINT-00338).
 
 ## Zakon o slobodi pristupa informacijama RS (MH-2331)
 

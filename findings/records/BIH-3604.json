@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3604",
+  "title": "Judge of a Brčko court who causes damage by a decision or other act in office through gross negligence: the District may claim the compensation back (Zakon o sudovima čl. 67 st. 2) vs no civil liability for acts and opinions in office (Statut Brčko distrikta čl. 74)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 67 st. 2",
+      "quote": "Brčko distrikt BiH može zahtijevati da predsjednik, sudije, službenici i namještenici izvrše naknadu plaćenog iznosa za štetu samo ukoliko je šteta prouzrokovana namjerno ili iz krajnje nepažnje."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.), 40/26 (Amandman I)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 74",
+      "quote": "ne mogu biti krivično ni građanskopravno odgovorni za djela počinjena i mišljenja izražena u vršenju svojih dužnosti"
+    }
+  ],
+  "explanation": "Who: the District and a judge. Witness: the District has paid damages for harm that a judge caused by an unlawful act in office through gross negligence, and within six months (st. 3) claims the sum from the judge. The law allows the claim; the Statute says that judges cannot be liable under civil law for acts done and opinions expressed in office. Priority: the Statute stands above the District's laws (čl. 40 st. 1), so the pair is an unlawful subordinate rule; scope law_vs_law because there is no scope for a constitution inside one order. For court staff čl. 67 st. 2 stays good: čl. 74 does not name them. Doubts: (1) the claim for reimbursement may be seen as an internal claim of the employer and not as civil liability; (2) immunity may be read as not covering intent, which leaves gross negligence. Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

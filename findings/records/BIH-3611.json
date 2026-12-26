@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3611",
+  "title": "Appointment as a judge in Republika Srpska with a bar examination passed in another state after 1992: possible once the certificate is recognised (Zakon o sudovima RS čl. 36 tač. g) vs not possible, save for service as judge or prosecutor in BiH from 1992 to 2004 (Zakon o VSTV čl. 21 tač. d, e)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sudovima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 44/15, 100/17",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_sudovima_0.zip",
+      "article": "čl. 36 tač. g",
+      "quote": "ili u nekoj drugoj državi, pod uslovom da je uvjerenje o položenom pravosudnom ispitu nostrifikovano u skladu sa zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 21 tač. d",
+      "quote": "da ima položen pravosudni ispit u Bosni i Hercegovini ili Socijalističkoj Federativnoj Republici Jugoslaviji"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 21",
+      "quote": "Osoba mora zadovoljiti sljedeće uslove kako bi mogla biti imenovana na dužnost sudije ili tužioca"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 21 tač. e",
+      "quote": "da ima položen pravosudni ispit u periodu između 6.4.1992. i 31.3.2004. u nekoj od država koja je ranije bila dio Socijalističke Federativne Republike Jugoslavije"
+    }
+  ],
+  "explanation": "Who: a candidate for judge of a court of Republika Srpska, and the Council, which appoints. Witness: a citizen of BiH with a law degree from Banja Luka passed the bar examination in Serbia in 2015 and had the certificate recognised. The law of Republika Srpska allows the appointment; the state law requires an examination passed in BiH or in the former SFRY, or one passed between 6. 4. 1992 and 31. 3. 2004 in a state of the former SFRY together with service as judge or prosecutor in BiH in that time. Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2012) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Doubts: (1) 'može da bude imenovano' in the law on courts may be read as the general conditions of that law only, to which the state law adds its own, so that one who meets both is appointed; the clause on other states then has no use after 2004 save for case (e); (2) if a law on recognition made the certificate equal to one of BiH, čl. 21 tač. d could be met; no such law was found in the corpus. Text of the law on courts: the National Assembly's adopted texts, not compared with gazette pages. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

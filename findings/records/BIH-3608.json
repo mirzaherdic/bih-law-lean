@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3608",
+  "title": "Complaint about the work of a judge in Brčko: the court conducts the disciplinary proceedings (Zakon o sudovima Brčko distrikta čl. 68 st. 1) vs the Office of the Disciplinary Counsel and the Council's commissions (Zakon o VSTV čl. 60 st. 1, čl. 64 st. 2)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 68 st. 1",
+      "quote": "Pritužba na rad sudije ima karakter disciplinske prijave i sud će po ovoj prijavi sprovesti postupak u skladu sa Zakonom o visokom sudskom i tužilačkom vijeću BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 60 st. 1",
+      "quote": "Disciplinski postupak vode"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 64 st. 2",
+      "quote": "Ured disciplinskog tužioca postupa po pritužbama ili na vlastitu inicijativu i odgovoran je za procjenu pravne valjanosti pritužbi"
+    }
+  ],
+  "explanation": "Who acts on a complaint about a judge. The District's law says that the court conducts the proceedings; under the state law the Office of the Disciplinary Counsel assesses complaints and starts proceedings, and two commissions of the Council conduct them, with no part for the judge's court. Doubt, a strong one: the court is to act 'u skladu sa Zakonom o visokom sudskom i tužilačkom vijeću', which can be read as passing the complaint on to that Office; then nothing is left of the collision. Priority: Statut čl. 1 st. 4. Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Recorded as competence: no proof predicate, stays a candidate. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

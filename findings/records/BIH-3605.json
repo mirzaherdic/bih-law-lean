@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3605",
+  "title": "Judge of a Brčko court whose decision causes damage through gross negligence: the District may claim the compensation back (Zakon o sudovima čl. 67 st. 2) vs no liability in civil proceedings for decisions given in office (Zakon o VSTV čl. 87 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 67 st. 2",
+      "quote": "Brčko distrikt BiH može zahtijevati da predsjednik, sudije, službenici i namještenici izvrše naknadu plaćenog iznosa za štetu samo ukoliko je šteta prouzrokovana namjerno ili iz krajnje nepažnje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 87 st. 1",
+      "quote": "niti može odgovarati u građanskom postupku za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    }
+  ],
+  "explanation": "Who: the District and a judge. Witness: a judge gives an unlawful decision through gross negligence, the District pays the damage and claims the sum from the judge in court. The District's law allows the claim, the state law excludes the judge's liability in civil proceedings for decisions given in office. Damage by other acts than opinions and decisions is outside čl. 87 st. 1. Priority: laws of the District must agree with the laws of BiH (Statut čl. 1 st. 4). Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Doubts: a claim for reimbursement may be seen as an internal claim of the employer; čl. 87 st. 2 (immunity does not stop inquiries in civil proceedings) could be read to narrow st. 1. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3603",
+  "title": "Small claims in the Basic Court of Brčko District: decided by a court associate to whom the president assigns them (Zakon o sudovima čl. 50 st. 2) vs tried by a single judge (Zakon o parničnom postupku čl. 13 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 50 st. 2",
+      "quote": "Stručni saradnik postupa i odlučuje u prvom stepenu u određenim vanparničnim i izvršnim stvarima i sporovima male vrijednosti koje mu dodijeli predsjednik suda."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+      "article": "čl. 13 st. 1",
+      "quote": "U prvostepenom postupku i postupku po prijedlogu za ponavljanje postupka sudi sudija pojedinac."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+      "article": "čl. 421",
+      "quote": "u postupku u sporovima male vrijednosti primjenjivat će se ostale odredbe ovog zakona"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 10 st. 1",
+      "quote": "u određenim slučajevima predviđenim zakonom mogu suditi i stručni saradnici"
+    }
+  ],
+  "explanation": "Who: the Basic Court, its president, an associate and the parties to a small claim. Witness: the president assigns a small claim to an associate. The law on courts then has the associate decide it; the law on civil procedure has a single judge try every first-instance case, and its chapter on small claims has no rule on associates, so its general rules apply (čl. 421). Čl. 10 st. 1 of the law on courts allows associates to try cases where a law says so, which čl. 50 st. 2 does. Priority: same order and rank. The law on civil procedure (28/18) is later than 19/07, 39/09 and 31/11; the consolidated text 18/20 enacts nothing. It is not clear which law is special: čl. 50 st. 2 for who decides small claims, čl. 13 for the composition of the court in civil procedure. If the later law counts, the pair is settled for the single judge. The same question arises for inheritance cases, a non-contentious matter ('postupak provodi sudija pojedinac', Zakon o nasljeđivanju čl. 205 st. 2, 36/17). The Constitutional Court of Republika Srpska struck a like rule there (U-6/13); that is another legal order and decides nothing here. Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}

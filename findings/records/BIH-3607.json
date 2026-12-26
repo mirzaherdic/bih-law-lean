@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3607",
+  "title": "Pay of a judge of a Brčko court after a disciplinary measure: may be cut by up to 50 percent for up to a year (Zakon o VSTV čl. 58 st. 1 tač. c) vs may not be reduced during the mandate (Zakon o sudovima Brčko distrikta čl. 72 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 25/04, 93/05, 48/07, 15/08, 63/23, 9/24, 50/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
+      "article": "čl. 58 st. 1 tač. c",
+      "quote": "smanjenje plaće ili naknade za iznos do 50 posto, na period do jedne godine"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o sudovima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/20 (prečišćeni tekst: 19/07, 39/09, 31/11)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20sudovima%20Brc--ko%20Distrikta%20BiH/05B18-20%20Zakon%20o%20sudovima%20BD%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 72 st. 3",
+      "quote": "Plaće, beneficije i druge naknade nosiocima sudijske funkcije se ne mogu umanjivati tokom trajanja njihovog mandata."
+    }
+  ],
+  "explanation": "Who: a judge of a Brčko court found responsible for a disciplinary offence, and the one who pays the salary. Witness: a disciplinary commission of the Council cuts the pay by 30 percent for six months. The state law allows the cut; the District's law forbids any reduction during the mandate and makes no exception. Čl. 58 was changed by 63/23 (2023), after the District's law. Čl. 81 st. 1 of the state law (payment suspended after a first-instance conviction) meets the same ban. Priority: laws of the District must agree with the laws of BiH (Statut čl. 1 st. 4). Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Doubt: čl. 72 st. 3 may be read as a guarantee against the lawmaker and the Government, not against a disciplinary measure; its words make no such difference. Like case: BIH-1817 (constitution of a canton against that of the Federation). Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "found_in": "MH-2348",
+  "found_at": "2026-12-26"
+}
