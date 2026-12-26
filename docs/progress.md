@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1746 · Cross-check of BIH-1941 (citizenship rulebook čl. 15 vs registers law čl. 6 st. 2), BIH-1943 (end of citizenship entered on finality vs on service) and BIH-1945 (certificate of residence in Brčko from a resident of the Federation): all three certified
 - 2026-12-26 · MH-1745 · Certify: printed forms against articles in the office work rulebooks of the FBiH and Zapadnohercegovački kanton. BIH-2300 to 2304 proved once (format marks 'A-3' against A-4; later acts in the journal, columns 3 to 5 against column 6, with the doubt about lex specialis kept open and proved as controls); BIH-2305 left a candidate with its own certify issue.
 - 2026-12-26 · MH-2137 · Srednjobosanski kanton rulebook on the assessment of secondary school pupils (4/13) ingested: 36 articles, 204 norms; compared with the secondary school law; 4 candidates (BIH-3098 to BIH-3101)
 - 2026-12-26 · MH-1743 · Cross-check of BIH-1924 to BIH-1927 (office-work rulebooks of the FBiH and Zapadnohercegovački kanton): all four proved a second time (GenuineConflict) and certified; differences recorded in each explanation

@@ -3,7 +3,7 @@
   "title": "Resident of the Federation entered in the registers of Brčko who chooses Federation citizenship must enclose a certificate of residence in Brčko (FBiH Zakon o državljanstvu čl. 34 st. 1 with čl. 28 st. 5)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,7 @@
       "quote": "Državljani mogu prijaviti samo jedno prebivalište na teritoriji Bosne i Hercegovine."
     }
   ],
-  "explanation": "Formalized and proved in MH-1402 (BihLaw.Findings.Bih1945.defect : ImpossibleDuty); awaits the cross-check. A woman born and entered in Brčko has always lived in Tuzla and has never chosen an entity citizenship. čl. 28 st. 5 gives her the citizenship of the Federation on request because she resides there. čl. 34 st. 1 names the requests of st. 5 beside those of st. 1 and 2 and has one list of enclosures for all three, with a certificate of residence in Brčko, which fits only the persons of st. 1 and 2. A citizen can register only one residence (state Zakon o prebivalištu i boravištu državljana čl. 4 st. 4), so none can be issued to her. The proof lets a certificate also state a former residence, the reading most favourable to the law; the witness never had one in Brčko. The rulebook asks her instead for proof of residence in the Federation (čl. 65 st. 2 tač. c) and leaves out the certificate for Brčko. Decision on the doubt: read as asking each group for proof of the residence its own paragraph requires, as the rulebook does, the duty can be met (meetable_if_distributed); the text is read as written, because it names st. 5 expressly, joins the list by 'i' and marks alternatives elsewhere in the same sentence ('ili') but none for residence, and a bylaw cannot change what the law lists. The finding rests on this reading. In practice the rulebook's reading spares the applicant. Text: the citizenship law is 34/16 (no amending act found); the rulebook is 85/16 with 38/22 and 26/25; the residence law is 32/01 with 56/08 and 58/15. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "explanation": "Formalized and proved in MH-1402 (BihLaw.Findings.Bih1945.defect : ImpossibleDuty). A woman born and entered in Brčko has always lived in Tuzla and has never chosen an entity citizenship. čl. 28 st. 5 gives her the citizenship of the Federation on request because she resides there. čl. 34 st. 1 names the requests of st. 5 beside those of st. 1 and 2 and has one list of enclosures for all three, with a certificate of residence in Brčko, which fits only the persons of st. 1 and 2. A citizen can register only one residence (state Zakon o prebivalištu i boravištu državljana čl. 4 st. 4), so none can be issued to her. The proof lets a certificate also state a former residence, the reading most favourable to the law; the witness never had one in Brčko. The rulebook asks her instead for proof of residence in the Federation (čl. 65 st. 2 tač. c) and leaves out the certificate for Brčko. Decision on the doubt: read as asking each group for proof of the residence its own paragraph requires, as the rulebook does, the duty can be met (meetable_if_distributed); the text is read as written, because it names st. 5 expressly, joins the list by 'i' and marks alternatives elsewhere in the same sentence ('ili') but none for residence, and a bylaw cannot change what the law lists. The finding rests on this reading. In practice the rulebook's reading spares the applicant. Text: the citizenship law is 34/16 (no amending act found); the rulebook is 85/16 with 38/22 and 26/25; the residence law is 32/01 with 56/08 and 58/15. Found in MH-1056 (documentation/leads/mh-1056-register-rulebooks.md). Cross-check (MH-1746): the second formalization, made without sight of the first, proves the same impossible duty (BihLaw.Findings.Bih1945CrossCheck.defect). The two agree on the scope (requests under čl. 28 st. 1, 2 and 5), on what complying means (enclosing a certificate of residence in Brčko that can be issued to the applicant), on the provision that makes it impossible (one registered residence, state law čl. 4 st. 4), on counting a former residence in Brčko in favour of the law, and on the witness (a person always resident in Tuzla, entered in Brčko, without an entity citizenship). Both read the certificate as required of all three groups, and both prove that the rulebook's version of the list could be met. Differences, none of which removes the defect: (1) the second also models the other enclosures, which can be met; (2) it adds a residence outside Bosnia and Herzegovina to the possible places; (3) it raises one more reading, by which the certificate of citizenship alone would do and the rest of the list belong only to the passport (meetable_if_alternative). That reading is not taken: applicants under st. 1 and 2 would then prove nothing of the residence that is their condition, and the rulebook, čl. 65 st. 1, puts the choice inside one item (tač. b) and the proof of residence in an item of its own (tač. d).",
   "found_in": "MH-1056",
   "found_at": "2026-12-24",
   "defect": {
@@ -62,6 +62,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih1945",
-    "theorem": "BihLaw.Findings.Bih1945.defect"
+    "theorem": "BihLaw.Findings.Bih1945.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih1945CrossCheck",
+      "theorem": "BihLaw.Findings.Bih1945CrossCheck.defect",
+      "issue": "MH-1746"
+    }
   }
 }
