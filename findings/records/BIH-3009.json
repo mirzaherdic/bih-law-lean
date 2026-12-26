@@ -3,7 +3,7 @@
   "title": "Agreements that give Kanton Sarajevo grants or free aid: the premier concludes them and only informs the Assembly (Ustav Kantona Sarajevo čl. 41 st. 3) vs the Assembly approves agreements in international cooperation (čl. 18 st. 1 tač. k, 29 st. 1 tač. e)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-2064 (documentation/leads/mh-2064-ks-constitution-government.md). Addressee: the premier. Witness: a foreign city offers the canton a grant for a hospital and the premier signs the agreement without asking the Assembly, then reports it. Čl. 41 st. 3 frees such agreements from the Assembly's verification and asks only for a report; čl. 29 st. 1 tač. e) says consent 'mora' be obtained for contracts in international cooperation and makes no exception, and čl. 18 tač. k) has the Assembly approve their conclusion. Doubts, serious ones: (1) st. 3 lifts only 'verifikacija iz prethodnog stava', which comes after signature (st. 2), while čl. 29 asks for consent before it, so the premier can meet both by obtaining the consent: then nothing collides; the report would however have little purpose if the Assembly had already consented; (2) čl. 41 st. 3 is the special rule for grants (1996), čl. 29 tač. e) the general and later one (Amendment XXXII, 28/04), and čl. 41 was amended at the same time (XL) and keeps st. 3: lex specialis may settle the pair. The consent of the two Parliaments (Ustav Federacije BiH čl. V.2 st. 3) is not lifted by čl. 41 st. 3, which speaks only of the Assembly: silence, no pair. Text: these words of the canton's Constitution stand in the Assembly's retyped copy (text of 1996 and Amendments XIV to XLII), not on a gazette page seen by the project.",
   "found_in": "MH-2064",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No conflict on either reading of čl. 41 st. 3, proved in Lean (MH-2088): BihLaw.Findings.Bih3009.not_genuine. (1) Wide reading: for grants the report takes the place of the Assembly's approval. Then st. 3 is the special rule. It covers only the agreements in international cooperation that give the canton grants or free aid, while čl. 29 st. 1 tač. e) and čl. 18 st. 1 tač. k) cover all agreements in that field; all three stand in one act and no clause points the other way, so lex specialis settles both pairs (settled_consent, settled_approval). That čl. 29 tač. e) was written in 2004 (Amendment XXXII) changes nothing: provisions of one act are not ordered by date. (2) Narrow reading: st. 3 lifts only the verification 'iz prethodnog stava', after conclusion, and leaves the prior consent. Then the premier obtains the consent and reports, and both are met (no_collision_narrow). Which reading is right is left open. The consent to contracts 'veće vrijednosti' is a separate ground, which st. 3 does not mention; it is read as standing beside st. 3 (no_collision_value). This is an inference from the words 'verifikaciji iz prethodnog stava'.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3009",
+    "theorem": "BihLaw.Findings.Bih3009.not_genuine"
+  }
 }
