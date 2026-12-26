@@ -2,7 +2,8 @@
 
 Text: čl. 63 and 73–75 of the FBiH Zakon o građevinskom zemljištu as in 67/05, `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine-67-05`
 (ZGZ-05); the other articles from the act itself. JP: Zakon o pripadnosti javnih prihoda. Continues `mh-1197-building-land.md`. Everything here
-concerns facts before the judgment (94/18, 23. 11. 2018); the day the provisions ceased to apply is not in `corpus/`.
+concerns facts before the judgment (94/18, 23. 11. 2018). The provisions applied at least until its publication: a law found unconstitutional is not applied from that day (Zakon o postupku pred
+Ustavnim sudom FBiH čl. 40 st. 1), or up to six months later if the Court so ordered (st. 3), which is not known (MH-1835).
 
 ## What 67/05 said on this fee
 
@@ -36,3 +37,8 @@ Sarajevo (čl. 45), Una-Sana (čl. 59), Zenica-Doboj (čl. 59, 120) and Zapadna 
 - Within ZGZ-05: čl. 63 st. 2 (bases of the fees kept separate) against čl. 65 st. 2 and 73 st. 1 (nearly the same list of benefits for the rent of allotted land and for the fee for use):
   'razgraničeni' can be met by separate criteria for each fee. Čl. 73 st. 4 against čl. 83 st. 4: the latter is the special rule for other building land. Čl. 75 st. 1 against st. 3:
   who owes the fee and who reimburses it are two questions. Čl. 74 names no base for its percentage: a flaw of drafting that fits no recorded kind.
+
+## Settled in MH-1835
+
+- BIH-2433, 2434, 2435 and 2437 proved once, BIH-2436 rejected; the readings are in the findings and modules (not to be opened before a cross-check's own module is committed).
+- BIH-2438, 2439 are left to the next certify issue (at most five per issue).
