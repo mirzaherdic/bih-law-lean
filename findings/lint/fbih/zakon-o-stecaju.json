@@ -1,0 +1,47 @@
+[
+ {
+  "id": "LINT-00340",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 39",
+  "quote": "podatke podatke",
+  "target": "'podatke' twice",
+  "word": "podatke",
+  "paragraph": 2,
+  "offset": 605,
+  "evidence": "'podatke podatke' in čl. 39 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00340",
+  "found_in": "MH-2321"
+ },
+ {
+  "id": "LINT-00341",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 56",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 4,
+  "offset": 21,
+  "evidence": "'ovog ovog' in čl. 56 st. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00341",
+  "found_in": "MH-2321"
+ },
+ {
+  "id": "LINT-00342",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-stecaju",
+  "article": "čl. 162",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 6,
+  "offset": 183,
+  "evidence": "'se se' in čl. 162 st. 6, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00342",
+  "found_in": "MH-2321"
+ }
+]

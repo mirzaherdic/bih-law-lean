@@ -175,3 +175,14 @@ Act: `canton-sarajevo/zakon-o-arhivskoj-djelatnosti` (50/16, as published; 275 n
 - **References that do not fit**, each in the norm's `conditions`: čl. 27 st. 6 cites st. 1, which sets no period; čl. 41 st. 2 cites čl. 44 for the parent tasks of čl. 45; čl. 50 st. 1 g) cites čl. 15 st. 2 g) for duties of čl. 20 st. 1 d).
 - **30 days in čl. 19 st. 2**: the period of the consent or of the destruction and sale; the text allows both.
 - Leads for the candidate search: `documentation/leads/mh-2115-archive-laws-ks-sbk.md`.
+
+## Zakon o radu u Kantonu Sarajevo (MH-2326)
+
+Act: `canton-sarajevo/zakon-o-radu-u-kantonu-sarajevo` (38 norms)
+
+- **Whether it governs today is open.** It carries out the FBiH law 43/99, 32/00, which 26/16 čl. 183 ended. 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list shows a repeal,
+  and the labour ministry lists the law. A finding that cites it states this doubt.
+- 'Federalni zakon' is the law 43/99 in the text; its rules on trainees, leave and paid absence have to be compared with 26/16 by content, not number.
+- Čl. 10 and 11 (conciliation council): the FBiH law 49/21 čl. 10 leaves the council of a canton to a cantonal regulation, and čl. 33 applies the federal rules until one is adopted.
+- Leads, not findings: čl. 6 gives 30 to 45 working days of leave; the federal čl. 47 has at most 30, longer only by a collective agreement. Čl. 15 fines only the employer that is a legal person, and no breach of čl. 3, 5 or 9.
+- Dash lists: one norm per case of čl. 7, one norm with a review record for čl. 1 and čl. 6 st. 2.
