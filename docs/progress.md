@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2202 · BIH-3202 to 3205 rejected with Lean proofs: čl. 68 of the law on the Indirect Taxation Authority (89/05) ended its own misdemeanour procedure once the state Zakon o prekršajima applied; the other reading is proved as a control
 - 2026-12-26 · MH-2264 · BIH-3264, 3265, 3271, 3275 proved once (Kanton 10 and Posavina constitutions: immunity of ministers and judges, detention of deputies), on the models of BIH-3022, 2374 and 2286; 3265 and 3275 rest on the reading left open for BIH-2374
 - 2026-12-26 · MH-2226 · State law on customs misdemeanours (28/22) searched within itself, against the state Zakon o prekršajima (all settled for 28/22) and against the indirect tax procedure law: 15 candidates (BIH-3405 to 3419)
 - 2026-12-26 · MH-2266 · BIH-3278, 3279 proved once (Kanton 10, Posavina: institution names in Latin only vs the cantons' own constitutions); BIH-3280 rejected (council secretary not one of the 'općinski dužnosnici')

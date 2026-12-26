@@ -21,7 +21,7 @@ These laws within themselves, against each other and their bylaws are MH-1813.
 - **ZA** čl. 41 st. 2 and 3 are from 49/09: later than 41/07, earlier than 36/14. 49/14 čl. 5, 60/14 čl. 2 and 91/17 čl. 8 changed other parts of čl. 41 (st. 1 tač. j, m, n; st. 5); 50/22 none. Read on the act pages
   and the Authority's copies. So only the lowest fine of ZP čl. 19 st. 2 (36/14) can collide with it.
 - **Zakon o Upravi za indirektno oporezivanje čl. 68** (89/05): the Authority conducts misdemeanour procedure 'na način reguliran posebnim zakonima' until the entity misdemeanour laws are fully aligned with the one of BiH.
-  Read as ending the special procedure, it would settle BIH-3202 and BIH-3203 for ZP. When the alignment was complete was not established.
+  Read as ending the special procedure, it would settle BIH-3202 and BIH-3203 for ZP. When the alignment was complete was not established. **Settled in MH-2202**: read so, and BIH-3202 to 3205 rejected (grounds: `BihLaw/Findings/Bih3202.lean`).
 
 ## Candidates added (14)
 
