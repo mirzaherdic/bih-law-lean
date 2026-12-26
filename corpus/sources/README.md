@@ -361,5 +361,7 @@ Every section of the source records in this directory and the files that hold it
 | Bankruptcy and liquidation laws (MH-2321) | `fbih--insolvency`, `brcko` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
+| Kanton Sarajevo: labour law (MH-2326) | `canton-sarajevo` |
+| Zeničko-dobojski kanton: labour law (MH-2326) | `canton-zenicko-dobojski` |
 | Law on free access to information (MH-2331) | `fbih--administration`, `rs--administration`, `brcko` |
 | Law on gender equality (MH-2331) | `state` |

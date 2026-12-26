@@ -293,3 +293,12 @@ Act: `canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona` (272 norms, read 
 - **Amendments** are named in `conditions` ('as replaced by Amendment …'). Transitional articles say 'transitional'. Lists with dashes or skipped letters are norms on the paragraph with '(item x))'.
 - **The office of president of the canton is abolished**, but čl. 48 st. 1 and čl. 92–94, 98 still name it. Čl. 47 has no text: Amendment XXXIII deleted Amendment III and st. 2 and is silent on the first st. 1.
 - **Leads for the candidate search** (MH-2343): čl. 48 st. 1; čl. 34 st. 1; čl. 67–87 (municipalities, their courts); čl. 73 (first term of one year); čl. 62 beside 85. Printed slips: `meta.json` notes.
+
+## Zakon o radu (MH-2326)
+
+Act: `canton-zenicko-dobojski/zakon-o-radu-zenicko-dobojskog-kantona` (30 norms)
+
+- A short law under the FBiH law 26/16: exam of trainees, paid absence, supervision, fines. Part four (conciliation council, čl. 8–10) ended with 7/24 čl. 21; čl. 1 c) still names it.
+- Leads, not findings: čl. 7 has the employer set the length of the absence of čl. 6 only, and nothing says so for čl. 6a (24/25). Čl. 6 st. (2) gives absence for a death in the immediate family without a number of days; the federal čl. 53 has seven days a year.
+  Čl. 6a st. (3) and (4) speak of an employer seated outside the canton, st. (2) of one 'to whom this law applies'. Čl. 13 fines the employer who does not enable the absence of čl. 6 and 6a, not a breach of čl. 4.
+- Čl. 13 st. (1): two norms per item, the fine and the fine for a repeated misdemeanour.
