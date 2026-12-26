@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1627 · BIH-1324 rejected with the FBiH law on civil procedure (čl. 125 st. 3): the employer may disprove deemed employment under the Kanton 10 law too (Bih1324.not_genuine); rule on 'smatra se' without a proviso added to docs/method/conflicts.md
 - 2026-12-26 · MH-304 · Ingest: state **Okvirni zakon o registraciji poslovnih subjekata u BiH** (42/04, never amended; 23 articles) from the Bosnian PDF on the courts' register of business entities (bizreg.pravosudje.ba, new official source), `scripts/corpus/company.py --only state-registration`; compared word by word with the FIPA copy (faulty, not used) and the register's Croatian edition; registered in the core gap `company`.
 - 2026-12-26 · MH-98 · RS and Brčko misdemeanour laws ingested (248 and 98 articles; amendments to 90/23 and 6/22 applied); registered in the Tier 1 gap
 - 2026-12-26 · MH-1934 · Loss of a post after a conviction vs the FBiH Krivični zakon, school workers and heads (KS, USK, ZDK): BIH-2657 to 2661 proved once; a measure a body must take counts as a legal consequence (čl. 117 st. 3), and USK preschool law čl. 71 st. 5 does not replace čl. 70 st. 1 tač. e

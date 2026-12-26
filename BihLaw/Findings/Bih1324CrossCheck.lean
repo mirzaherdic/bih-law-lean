@@ -23,7 +23,12 @@ not turn on whether the person was a worker at all (a contract of another kind, 
 of the cantonal 'smatra se' an open term and proves the conflict only if the consequence stands against the employer's proof; this module
 assumes that reading, so `conflict` holds only on it. The general rule read since then points the other way: "ne treba dokazivati činjenice
 čije postojanje zakon pretpostavlja, ali je dopušteno dokazivati nepostojanje tih činjenica, ako zakonom nije drukčije određeno" (FBiH
-Zakon o upravnom postupku, čl. 158 st. 3; the law on civil procedure is not in `corpus/`). The finding stays a candidate.
+Zakon o upravnom postupku, čl. 158 st. 3; the law on civil procedure was not in `corpus/` then).
+
+**Rejected in MH-1627.** The FBiH Zakon o parničnom postupku (53/03, 73/05, 19/06, 98/15), read since, has the same rule for the court:
+"Činjenice čije postojanje zakon pretpostavlja ne treba dokazivati, ali se može dokazivati da te činjenice ne postoje, ako zakonom nije što
+drugo određeno" (čl. 125 st. 3). The cantonal law excludes no proof, so the presumption yields to it, and the reading this module assumes is
+not taken. `conflict` below shows only what would follow from it; the reasons and `not_genuine` are in `BihLaw.Findings.Bih1324`.
 
 **Exception, in both laws.** Čl. 27 st. 1 and 5: a director may work without employment, under another contract.
 

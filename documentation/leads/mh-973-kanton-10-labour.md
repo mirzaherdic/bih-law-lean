@@ -31,6 +31,7 @@ kept a candidate on the doubt of BIH-0054.
   service) as such another law. Whether a cantonal *general* labour law is one was open. Decided in
   MH-1001: it is not, in either direction (reasons in `BihLaw/Findings/Bih1320.lean`); the clause covers special laws. BIH-1320, 1321, 1323 and 1324 are proved on that, and
   BIH-1325 is rejected for a reason of its own (K10 čl. 19 st. 1).
+  BIH-1324 was rejected in MH-1627: the rules of procedure admit the employer's proof (FBiH Zakon o parničnom postupku čl. 125 st. 3).
 
 ## Differences read and dropped (K10 against FBiH)
 

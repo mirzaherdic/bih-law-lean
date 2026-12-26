@@ -64,6 +64,15 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
   Charter is another matter: state čl. 34, a ban by reason, leaves grounds the Charter forbids (BIH-2791, 2792), and so does RS
   čl. 37 st. 7 on probation (BIH-2824).
 
+## 'Smatra se' with and without a proviso on proof
+
+One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):
+
+- **The missing proviso alone is no conflict.** Facts a law presumes may be disproved 'ako zakonom nije što drugo određeno' (FBiH Zakon o parničnom postupku čl. 125 st. 3; Zakon o upravnom postupku
+  čl. 158 st. 3): write that rule as an `Exception` of the norm without the proviso. This is an inference: say so, and keep the fixed consequence as the reading not taken.
+- **It does not reach** a law that excludes the proof ('ne može se dokazivati suprotno', FBiH Zakon o bankama čl. 210 st. 3), or a 'smatra se' that classes or defines something (night work, a type of contract).
+- In another legal order read that order's own procedure law first.
+
 ## Čl. 113 of the FBiH misdemeanour law
 
 The FBiH Zakon o prekršajima (63/14, 19/25) limits fines and protective measures (čl. 12, 22, 28–34) and says: "U slučaju da su drugi
