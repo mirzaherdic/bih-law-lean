@@ -3,7 +3,7 @@
   "title": "Stateless person of special benefit must enclose proof of the citizenship of the country of origin (state rulebook 67/09 čl. 4 st. 2 tač. b)",
   "kind": "impossible_duty",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Ako se u pojedinačnim slučajevima naturalizacija lica smatra od naročite koristi za Bosnu i Hercegovinu, lice može steći državljanstvo BiH"
     }
   ],
-  "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2355CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same impossible duty on the same reading of tač. b. Same conditions: anyone who files the request, with no exception for a stateless person. Same compliance condition: a proof that the applicant is a citizen of the country of origin, which can exist only if that country regards them as one (aliens law čl. 6 tač. b and c). Same witness: a person stateless from birth who lives in another country; each is a case of the other module. Differences, none of which removes the defect: (1) the cross-check encodes the whole list, tač. a to f, the first module tač. b only; the other papers can be enclosed and play no part in the proof; (2) the cross-check allows several countries of origin for a person with several citizenships, the first has one; (3) the readings not taken differ in form: in the first the proof is asked only of those who are citizens of the country of origin, in the cross-check a paper on the stateless status is enough; under both everyone can comply; (4) the cross-check also tries proof of a citizenship once held: it would help a person who lost one, not the witness (defect_even_if_former_counts). No error was found in either module. Certified on the reading that tač. b, which names no alternative while tač. c does, is asked of every applicant.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "defect": {
@@ -44,6 +44,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih2355",
-    "theorem": "BihLaw.Findings.Bih2355.defect"
+    "theorem": "BihLaw.Findings.Bih2355.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2355CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2355CrossCheck.defect",
+      "issue": "MH-2171"
+    }
   }
 }

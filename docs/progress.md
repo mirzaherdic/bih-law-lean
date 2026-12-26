@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2171 · Cross-check of BIH-2353, BIH-2354 and BIH-2355 (state rulebook 67/09 on citizenship for persons of special benefit): all three certified.
 - 2026-12-26 · MH-2167 · Cross-check: BIH-2342, 2344, 2345, 2348 certified; BIH-2343 (fingerprint of a mother without documents) proved twice, stays a candidate: whether the cantonal police laws reach her is open
 - 2026-12-26 · MH-2165 · BIH-3128 to 3134 (release and renunciation, RS citizenship law vs the state citizenship law) proved once, with the readings that would remove each clash as controls; BIH-3131 rests on an open term
 - 2026-12-26 · MH-2170 · Cross-check: BIH-2349, BIH-2350, BIH-2351, BIH-2352 certified (state and FBiH citizenship rulebooks against the citizenship laws)

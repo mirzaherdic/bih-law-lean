@@ -3,7 +3,7 @@
   "title": "Person of special benefit registered in Bosnia and Herzegovina: the applicant must enclose proof of the registered stay (state rulebook 67/09 čl. 4 st. 2 tač. d) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba."
     }
   ],
-  "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, 34/21, 63/23, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (certified): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay, and its čl. 49 on bylaws about proofs does not name čl. 15. Were the rulebook given the place of a special law, the pair would be settled (settled_if_rulebook_counts_as_law). The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but for the other grounds. Persons proposed by the Presidency need not enclose the proof (čl. 5 st. 2) and are outside. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides (apart_if_both_may_be_done); ZUP čl. 128 st. 2 and čl. 289 st. 1 tač. 5 speak against that; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, 34/21, 63/23, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (certified): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay, and its čl. 49 on bylaws about proofs does not name čl. 15. Were the rulebook given the place of a special law, the pair would be settled (settled_if_rulebook_counts_as_law). The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but for the other grounds. Persons proposed by the Presidency need not enclose the proof (čl. 5 st. 2) and are outside. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides (apart_if_both_may_be_done); ZUP čl. 128 st. 2 and čl. 289 st. 1 tač. 5 speak against that; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2354CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same conflict on the same readings: the ex officio duty takes the proof off the applicant (procedure law čl. 128 st. 2 and čl. 289 st. 1 tač. 5), and the rulebook is not the special law of čl. 2 and 3. Same conditions: a request not proposed by the Presidency, a stay on the official record of the aliens law. Each witness (a doctor, a coach, both with a registered stay) is a case of the other module. Differences, none of which removes the conflict: (1) the cross-check writes čl. 2 of the procedure law (a special law) as an exception that does not hold in the witness; the first module writes it as a yielding clause and also proves the result of the reading not taken; (2) the conduct is one choice of who brings the proof in the cross-check, and two acts, asking the applicant and obtaining the data, in the first; (3) on doubt (2) the cross-check adds procedure law čl. 4 st. 3: its rules hold also where the decision is discretionary. No error was found in either module. Certified on those readings.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2354",
-    "theorem": "BihLaw.Findings.Bih2354.conflict"
+    "theorem": "BihLaw.Findings.Bih2354.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2354CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2354CrossCheck.conflict",
+      "issue": "MH-2171"
+    }
   }
 }

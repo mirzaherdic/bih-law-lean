@@ -3,7 +3,7 @@
   "title": "Person of special benefit who has no stay in Bosnia and Herzegovina: proof of a registered stay must be enclosed (state rulebook 67/09 čl. 4 st. 2 tač. d) vs citizenship without the condition of residence (Zakon o državljanstvu BiH čl. 15)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva;"
     }
   ],
-  "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+  "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2353CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same conflict on the same readings: čl. 15 asks for no stay at all, and the rulebook's list is a demand. Same conditions: a request not proposed by the Presidency, no registered stay, the special benefit left to the Council of Ministers (the same open term). Each witness (a footballer, a scientist, both abroad and never registered in BiH) is a case of the other module. Differences, none of which removes the conflict: (1) the cross-check writes out that a request is filed, that the other conditions of čl. 9 st. 1 are met and that no ground of st. 2 stands against it; the first module leaves them out of both norms, as they are the same under both; (2) the first has the lack of a registered stay as a condition of the rulebook's norm, the cross-check in what complying means (no proof exists without a stay); (3) the conduct is what the body passes over in the first, acquiring citizenship with or without the proof in the second; (4) only the first proves the result of the narrower reading in doubt (1). Against that reading the cross-check adds čl. 33 of the law, which lets an applicant who lives abroad file through a diplomatic or consular mission. No error was found in either module. Certified on those readings.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2353",
-    "theorem": "BihLaw.Findings.Bih2353.conflict"
+    "theorem": "BihLaw.Findings.Bih2353.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2353CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2353CrossCheck.conflict",
+      "issue": "MH-2171"
+    }
   },
   "open_terms": [
     {

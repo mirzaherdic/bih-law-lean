@@ -128009,7 +128009,7 @@
     "title": "Person of special benefit who has no stay in Bosnia and Herzegovina: proof of a registered stay must be enclosed (state rulebook 67/09 čl. 4 st. 2 tač. d) vs citizenship without the condition of residence (Zakon o državljanstvu BiH čl. 15)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -128040,12 +128040,17 @@
         "quote": "da ima odobren stalni boravak na teritoriji Bosne i Hercegovine najmanje tri godine prije podnošenja zahtjeva;"
       }
     ],
-    "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+    "explanation": "A footballer who lives in Germany, has never registered a stay in BiH and is wanted for the national team applies. The law frees persons of special benefit from the one condition of čl. 9 that concerns residence and sets no other. Where it replaces that condition by a lesser stay it says so (čl. 10 tač. c, 11, 12, 14). The rulebook has every applicant enclose proof of a registered stay in BiH, except persons proposed by the Presidency (čl. 5 st. 2 takes over only tač. a, b and c); the footballer has none. The theorem takes as given that the Council of Ministers finds the naturalisation of special benefit (open term). Doubts: (1) the law may be read as freeing only from an approved permanent stay of three years and as silent on a shorter one; then nothing collides (no_collision_if_only_long_stay_waived); (2) the procedure law (ZUP čl. 128 st. 3) has a request without a proof decided all the same, so the item may be read as no bar; it is read as a demand, since the Ministry completes the file with it (čl. 3 st. 2); (3) acquisition under čl. 15 is discretionary ('može'), and the clash is about what may be passed over, not about a right; (4) a stay can be registered on a visit, which would meet the rulebook. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. A Croatian copy differs at the end of the same list. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2353CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same conflict on the same readings: čl. 15 asks for no stay at all, and the rulebook's list is a demand. Same conditions: a request not proposed by the Presidency, no registered stay, the special benefit left to the Council of Ministers (the same open term). Each witness (a footballer, a scientist, both abroad and never registered in BiH) is a case of the other module. Differences, none of which removes the conflict: (1) the cross-check writes out that a request is filed, that the other conditions of čl. 9 st. 1 are met and that no ground of st. 2 stands against it; the first module leaves them out of both norms, as they are the same under both; (2) the first has the lack of a registered stay as a condition of the rulebook's norm, the cross-check in what complying means (no proof exists without a stay); (3) the conduct is what the body passes over in the first, acquiring citizenship with or without the proof in the second; (4) only the first proves the result of the narrower reading in doubt (1). Against that reading the cross-check adds čl. 33 of the law, which lets an applicant who lives abroad file through a diplomatic or consular mission. No error was found in either module. Certified on those readings.",
     "found_in": "MH-1427",
     "found_at": "2026-12-25",
     "lean": {
       "module": "BihLaw.Findings.Bih2353",
-      "theorem": "BihLaw.Findings.Bih2353.conflict"
+      "theorem": "BihLaw.Findings.Bih2353.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2353CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2353CrossCheck.conflict",
+        "issue": "MH-2171"
+      }
     },
     "open_terms": [
       {
@@ -128061,7 +128066,7 @@
     "title": "Person of special benefit registered in Bosnia and Herzegovina: the applicant must enclose proof of the registered stay (state rulebook 67/09 čl. 4 st. 2 tač. d) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -128092,12 +128097,17 @@
         "quote": "Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba."
       }
     ],
-    "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, 34/21, 63/23, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (certified): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay, and its čl. 49 on bylaws about proofs does not name čl. 15. Were the rulebook given the place of a special law, the pair would be settled (settled_if_rulebook_counts_as_law). The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but for the other grounds. Persons proposed by the Presidency need not enclose the proof (čl. 5 st. 2) and are outside. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides (apart_if_both_may_be_done); ZUP čl. 128 st. 2 and čl. 289 st. 1 tač. 5 speak against that; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+    "explanation": "A foreign doctor whose stay is registered in Sarajevo applies to the Ministry of Civil Affairs and encloses no proof of it. The rulebook puts that proof on the applicant. Registrations of stay are an official record under the aliens law (88/15, 34/21, 63/23, čl. 128 st. 1 tač. o), and the procedure law makes the official obtain data from the records of another body. The parallel of BIH-1845 (certified): the burden stands in a bylaw, and ZUP čl. 2 lets only a special law regulate a question of procedure differently; the citizenship law does not say who proves the stay, and its čl. 49 on bylaws about proofs does not name čl. 15. Were the rulebook given the place of a special law, the pair would be settled (settled_if_rulebook_counts_as_law). The later evidence rulebook 7/14 čl. 2 has the same kind of proof obtained ex officio, but for the other grounds. Persons proposed by the Presidency need not enclose the proof (čl. 5 st. 2) and are outside. Doubts: (1) if the body may obtain the data and still ask for the proof, nothing collides (apart_if_both_may_be_done); ZUP čl. 128 st. 2 and čl. 289 st. 1 tač. 5 speak against that; (2) the decision is taken by the Council of Ministers, though the Ministry conducts the procedure (čl. 3 st. 2). Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The procedure law is read in the Parliamentary Assembly's unofficial consolidated text (August 2016). Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2354CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same conflict on the same readings: the ex officio duty takes the proof off the applicant (procedure law čl. 128 st. 2 and čl. 289 st. 1 tač. 5), and the rulebook is not the special law of čl. 2 and 3. Same conditions: a request not proposed by the Presidency, a stay on the official record of the aliens law. Each witness (a doctor, a coach, both with a registered stay) is a case of the other module. Differences, none of which removes the conflict: (1) the cross-check writes čl. 2 of the procedure law (a special law) as an exception that does not hold in the witness; the first module writes it as a yielding clause and also proves the result of the reading not taken; (2) the conduct is one choice of who brings the proof in the cross-check, and two acts, asking the applicant and obtaining the data, in the first; (3) on doubt (2) the cross-check adds procedure law čl. 4 st. 3: its rules hold also where the decision is discretionary. No error was found in either module. Certified on those readings.",
     "found_in": "MH-1427",
     "found_at": "2026-12-25",
     "lean": {
       "module": "BihLaw.Findings.Bih2354",
-      "theorem": "BihLaw.Findings.Bih2354.conflict"
+      "theorem": "BihLaw.Findings.Bih2354.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2354CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2354CrossCheck.conflict",
+        "issue": "MH-2171"
+      }
     }
   },
   {
@@ -128105,7 +128115,7 @@
     "title": "Stateless person of special benefit must enclose proof of the citizenship of the country of origin (state rulebook 67/09 čl. 4 st. 2 tač. b)",
     "kind": "impossible_duty",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -128136,7 +128146,7 @@
         "quote": "Ako se u pojedinačnim slučajevima naturalizacija lica smatra od naročite koristi za Bosnu i Hercegovinu, lice može steći državljanstvo BiH"
       }
     ],
-    "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771.",
+    "explanation": "A scientist born stateless asks for citizenship as a person of special benefit. The law speaks of a person ('lice'), not of a citizen of another state. The rulebook has every applicant enclose proof of the citizenship of the country of origin and, for persons proposed by the Presidency too, makes no exception (čl. 5 st. 2). A stateless person is one whom no state regards as its citizen (aliens law čl. 6 tač. b), and their country of origin is that of habitual residence (tač. c), so no such proof can exist. Doubts: (1) the item may be read as asking for the proof only where there is a citizenship; then everyone can comply (possible_if_only_from_citizens). BIH-1940, a list for refugees and stateless persons, was rejected on such a reading, but there each paper belonged to one of two named groups; here no group is named and no item is for a stateless person, while tač. c of the same list does write its alternatives ('odnosno'); (2) such a person may use čl. 12 of the law after five years. Text: the rulebook 67/09 is quoted from a copy on the site of the Ministry of Internal Affairs of Kanton Sarajevo, not compared with the gazette page. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md); proved in MH-1771. Cross-check (MH-2171): the second module (BihLaw.Findings.Bih2355CrossCheck) was written and built before the first was opened; its commit followed a moment after, because the first commit command failed, and the file was not changed in between. It proves the same impossible duty on the same reading of tač. b. Same conditions: anyone who files the request, with no exception for a stateless person. Same compliance condition: a proof that the applicant is a citizen of the country of origin, which can exist only if that country regards them as one (aliens law čl. 6 tač. b and c). Same witness: a person stateless from birth who lives in another country; each is a case of the other module. Differences, none of which removes the defect: (1) the cross-check encodes the whole list, tač. a to f, the first module tač. b only; the other papers can be enclosed and play no part in the proof; (2) the cross-check allows several countries of origin for a person with several citizenships, the first has one; (3) the readings not taken differ in form: in the first the proof is asked only of those who are citizens of the country of origin, in the cross-check a paper on the stateless status is enough; under both everyone can comply; (4) the cross-check also tries proof of a citizenship once held: it would help a person who lost one, not the witness (defect_even_if_former_counts). No error was found in either module. Certified on the reading that tač. b, which names no alternative while tač. c does, is asked of every applicant.",
     "found_in": "MH-1427",
     "found_at": "2026-12-25",
     "defect": {
@@ -128146,7 +128156,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih2355",
-      "theorem": "BihLaw.Findings.Bih2355.defect"
+      "theorem": "BihLaw.Findings.Bih2355.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih2355CrossCheck",
+        "theorem": "BihLaw.Findings.Bih2355CrossCheck.defect",
+        "issue": "MH-2171"
+      }
     }
   },
   {
