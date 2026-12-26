@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2305 · Cross-check: BIH-2657, 2658, 2659, 2660 and 2661 certified (school workers and heads who lose the post after any conviction, against FBiH KZ čl. 117 st. 2)
 - 2026-12-26 · MH-2304 · Cross-check: BIH-2655 certified; BIH-2656 proved twice but left a candidate (whether the council is bound to dismiss, and whether KZ čl. 117 reaches a dismissal by decision, stay open)
 - 2026-12-26 · MH-2300 · Cross-check: BIH-2545, BIH-2546, BIH-2549 proved a second time and certified (fines of the contributions-system law over the limit for natural persons; two fine ranges for an unregistered worker)
 - 2026-12-26 · MH-2202 · BIH-3202 to 3205 rejected with Lean proofs: čl. 68 of the law on the Indirect Taxation Authority (89/05) ended its own misdemeanour procedure once the state Zakon o prekršajima applied; the other reading is proved as a control
