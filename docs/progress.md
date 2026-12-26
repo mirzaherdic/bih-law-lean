@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1852 · Cross-check: BIH-2104 (foreign children left out of kindergarten co-financing) and BIH-2105 (halving in August 2026, dead rule) certified; BIH-2106 (household with a craft or company) proved twice but stays a candidate: the text leaves open whether čl. 164 of the social protection law authorises the bar
 - 2026-12-26 · MH-1838 · Pay rules of the Bosansko-podrinjski kanton police collective agreement: BIH-2441, 2442, 2444, 2450 proved once; BIH-2443 rejected (the agreement gives way where the federal law gives more)
 - 2026-12-26 · MH-1851 · Indirect Taxation Authority's disciplinary rulebook, batch 2: BIH-2460, 2461, 2463, 2468 proved in Lean; BIH-2464 rejected (settled by čl. 58 st. 1 of the law on the Authority); BIH-2467 left a candidate (whether čl. 57 st. 4 delegates the make-up of the damages commissions)
 - 2026-12-26 · MH-1846 · Cross-check: BIH-2095, BIH-2096 (FBiH Porodični zakon, interim maintenance čl. 249 vs 376) certified

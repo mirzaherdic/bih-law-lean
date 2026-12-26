@@ -24,17 +24,22 @@
       "quote": "vrši se za period od 01. septembra 2026. godine, do 30. augusta 2027. godine"
     }
   ],
-  "explanation": "The Programme co-finances places from 1 September 2026 to 30 August 2027, and halves the co-financing in August 2026. That month is over before the first payment under the Programme, so the halving never applies. As printed, the full amount is due for August 2027, the only August of the period. Proved in Lean in MH-1530 (Bih2105.defect, DeadRule): the halving reduces 'sufinansiranje po djetetu', which the paragraph just before it allows for the period only, so its conditions are a day of August 2026 and co-financing under this Programme, and they never hold together. Doubts: (1) August 2027 was probably meant, and a reader may correct the year as an evident slip; the rule would then live (live_if_2027), but that corrects the text, and no correction was published; (2) the rule might be meant for August 2026 under the preceding programme (2025/2026), which is not in the corpus; read as reaching co-financing under any programme it would live (live_if_any_programme), but the paragraph names no other programme and the act limits itself to 2026/27. Text: 16/26, no correction found in the act lists up to 50/26. Found in MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md).",
+  "explanation": "The Programme co-finances places from 1 September 2026 to 30 August 2027, and halves the co-financing in August 2026. That month is over before the first payment under the Programme, so the halving never applies. As printed, the full amount is due for August 2027, the only August of the period. Proved in Lean in MH-1530 (Bih2105.defect, DeadRule): the halving reduces 'sufinansiranje po djetetu', which the paragraph just before it allows for the period only, so its conditions are a day of August 2026 and co-financing under this Programme, and they never hold together. Doubts: (1) August 2027 was probably meant, and a reader may correct the year as an evident slip; the rule would then live (live_if_2027), but that corrects the text, and no correction was published; (2) the rule might be meant for August 2026 under the preceding programme (2025/2026), which is not in the corpus; read as reaching co-financing under any programme it would live (live_if_any_programme), but the paragraph names no other programme and the act limits itself to 2026/27. Text: 16/26, no correction found in the act lists up to 50/26. Found in MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md). Cross-check (MH-1852): certified. The second formalization (BihLaw.Findings.Bih2105CrossCheck.defect, DeadRule) was written from the claim and the articles, built and committed (cb4761106) before the first module and this explanation were opened. Both read the same two joined conditions, a day of August 2026 and co-financing under this Programme, which is given from 1 September 2026 to 30 August 2027 only, and both prove that with 2027 the rule would be live. Differences, none of which gives the rule a case: (1) the first uses the calendar dates of BihLaw.Temporal, the second its own date, where any month may have up to 31 days, which admits more days and still finds none; (2) the second adds that the Programme's other conditions are met, the first has a field for co-financing under the Programme; (3) the first also proves the rule live if it reached co-financing under any programme (live_if_any_programme), the second rejects that reading in words for the same reason: the sentence names no other programme and the act is for 2026/27.",
   "defect": {
     "rule_norm": 1,
     "condition": "U mjesecu augustu 2026. godine",
     "why_unsatisfiable": "co-financing under the Programme is given only for the period from 1 September 2026 to 30 August 2027; no day of August 2026 lies in it, so no co-financing under the Programme exists in that month that could be halved"
   },
-  "status": "candidate",
+  "status": "certified",
   "found_in": "MH-1528",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2105",
-    "theorem": "BihLaw.Findings.Bih2105.defect"
+    "theorem": "BihLaw.Findings.Bih2105.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2105CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2105CrossCheck.defect",
+      "issue": "MH-1852"
+    }
   }
 }
