@@ -219,3 +219,15 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 ## Administrative disputes (MH-2316)
 
 `corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.
+
+## Non-contentious procedure (MH-2324)
+
+`corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/noncontentious.py`. Read on 2026-12-26.
+
+| Gazette | File in the Assembly's register | SHA-256 |
+|---|---|---|
+| 5/01 | folder 'Zakon o vanparnic--nom postupku Brc--ko Distrikta BiH', '01B05-01 …' | `71eb634f8cffe6797a95a91106b77ebd06fd25735e7ebda01847f5b92076585c` |
+| 36/17 | the same folder, '02B36-17 …' | `c459c2a997dcf377719fc52f27bf9f58fb03082cb94e98922575547f9414b31f` |
+
+- The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
+- **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.
