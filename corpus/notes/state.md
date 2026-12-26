@@ -22,6 +22,19 @@ The Izborni zakon BiH numbers its articles per chapter and is cited so ("član 1
 `čl. 9.12a` (suffix letters in Latin lower case), norms ids `#cl-1.5-2`, `#cl-1.1a-t9`; `part` joins the chapter and sub-chapter
 titles (`POGLAVLJE 9 - … / Potpoglavlje A - …`), and `scripts/corpus/election_law.py` builds it (MH-243).
 
+**Norms of the whole law (MH-2330)**: every paragraph and list item of the 307 articles; MH-243's 47 norms are unchanged.
+
+- **Items**: an item with a rule of its own has its norm (`#cl-11.8a-2-ta`, or a further norm of the paragraph, `#cl-19.8-1.4`, where the item is not cited by a label).
+  Items that only list grounds, documents or contents are in one norm's action or conditions, with a `covered` line in
+  `coverage.jsonl`. Items nested in a lettered item (čl. 10.8a, 11.8a) are further norms on that item.
+- **Values**: `threshold_percent`, `share_min_percent`, `count_*` (mandates), `voters_min`/`voters_max` (size classes),
+  `deadline_days_before`/`deadline_hours_before` (counted back from `deadline_from`), `amount_per_voter_km`, `fine_min_km`/`fine_max_km`.
+- **Annulled text**: čl. 12.3 is printed, but the Constitutional Court annulled it (U-14/12); its norms' conditions say so.
+- **Cross-references that miss their target**, kept as printed: čl. 7.2a st. 1 (čl. 1.8 st. 6 does not exist); čl. 3.8 st. 4
+  (items of "stav (2)" are in st. 3); čl. 11.8a st. 2 (cites čl. 10.1 and 10.8, not 11.1 and 11.8); čl. 19.9 item 1 (čl. 1.8 st. 4;
+  the rule is in st. 1) and item 9 ("član 3 stav (1)"). `refs` keeps the printed target too, except for
+  čl. 3.8 st. 4, whose items are referred to where they stand.
+
 ## Zakon o zabrani diskriminacije (MH-1788)
 
 Act: `state/zakon-o-zabrani-diskriminacije` (59/09, 66/16)

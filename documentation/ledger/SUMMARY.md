@@ -12,16 +12,16 @@ Acts: 910 (875 with extracted norms). Techniques: 10. Pairs: 9100.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 18 | 35 | 192 | 285 | 0 | 0 | 0 | 380 | 530 |
-| finite_case | 13 | 35 | 243 | 205 | 10 | 70 | 312 | 22 | 496 |
-| threshold_grid | 24 | 35 | 258 | 199 | 42 | 136 | 210 | 6 | 516 |
-| dead_rule | 19 | 35 | 127 | 301 | 0 | 0 | 11 | 417 | 482 |
-| impossible_duty | 19 | 35 | 127 | 310 | 0 | 0 | 12 | 407 | 491 |
-| definition_defect | 17 | 0 | 160 | 89 | 0 | 0 | 87 | 557 | 266 |
-| gap | 19 | 35 | 130 | 388 | 0 | 0 | 12 | 326 | 572 |
-| temporal_scope | 18 | 35 | 124 | 440 | 0 | 0 | 36 | 257 | 617 |
-| joint_compliance | 11 | 35 | 254 | 131 | 0 | 34 | 444 | 1 | 431 |
-| amendment_regression | 3 | 0 | 316 | 3 | 0 | 124 | 432 | 32 | 322 |
+| semantic | 19 | 35 | 192 | 285 | 0 | 0 | 0 | 379 | 531 |
+| finite_case | 14 | 35 | 242 | 205 | 10 | 70 | 312 | 22 | 496 |
+| threshold_grid | 25 | 35 | 258 | 198 | 42 | 136 | 210 | 6 | 516 |
+| dead_rule | 20 | 35 | 127 | 300 | 0 | 0 | 11 | 417 | 482 |
+| impossible_duty | 20 | 35 | 127 | 309 | 0 | 0 | 12 | 407 | 491 |
+| definition_defect | 18 | 0 | 160 | 89 | 0 | 0 | 87 | 556 | 267 |
+| gap | 20 | 35 | 130 | 387 | 0 | 0 | 12 | 326 | 572 |
+| temporal_scope | 19 | 35 | 124 | 439 | 0 | 0 | 36 | 257 | 617 |
+| joint_compliance | 12 | 35 | 254 | 130 | 0 | 34 | 444 | 1 | 431 |
+| amendment_regression | 4 | 0 | 316 | 3 | 0 | 123 | 432 | 32 | 323 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -32,7 +32,7 @@ Acts: 910 (875 with extracted norms). Techniques: 10. Pairs: 9100.
 | company | 0 | 64 | 13 | 0 | 1 | 2 | 3 | 7 | 77 |
 | constitutions | 10 | 24 | 107 | 41 | 0 | 8 | 25 | 45 | 182 |
 | education | 10 | 0 | 121 | 290 | 19 | 62 | 166 | 402 | 421 |
-| elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
+| elections | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 14 | 0 | 35 | 228 | 13 | 26 | 106 | 38 | 277 |
 | labour | 8 | 24 | 75 | 80 | 0 | 7 | 22 | 44 | 187 |
@@ -60,7 +60,7 @@ Acts: 910 (875 with extracted norms). Techniques: 10. Pairs: 9100.
 | canton-zenicko-dobojski | 3 | 0 | 63 | 40 | 5 | 15 | 38 | 96 | 106 |
 | fbih | 58 | 96 | 493 | 553 | 11 | 83 | 380 | 646 | 1200 |
 | rs | 0 | 40 | 440 | 484 | 0 | 46 | 120 | 140 | 964 |
-| state | 44 | 56 | 381 | 542 | 2 | 70 | 428 | 617 | 1023 |
+| state | 54 | 56 | 380 | 536 | 2 | 69 | 428 | 615 | 1026 |
 
 ## Acts with recorded analysis
 
@@ -640,7 +640,7 @@ Acts: 910 (875 with extracted norms). Techniques: 10. Pairs: 9100.
 | `state/administrativni-sporazum-za-sprovodjenje-sporazuma-izmedju-bosne-i-hercegovine-i-savezne-republike-jugoslavije-o-socijalnom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `state/drugi-fakultativni-protokol-uz-medjunarodni-pakt-o-gradjanskim-i-politickim-pravima-ciji-je-cilj-ukidanje-smrtne-kazne` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `state/evropska-socijalna-povelja-revidirana` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
-| `state/izborni-zakon-bosne-i-hercegovine` | searched | pending | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `state/izborni-zakon-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | stale |
 | `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/konvencija-mor-broj-183-o-zastiti-materinstva` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
