@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2386 · Cross-check: BIH-3112 certified; BIH-3111 and BIH-3144 stay candidates on readings the text leaves open
 - 2026-12-26 · MH-2384 · Cross-check: BIH-3019 (vital interests, SBK) and BIH-3021 (seats of a list, SBK) certified; BIH-3022 (prosecution of a minister, SBK) proved twice but stays a candidate: ZKP čl. 231 st. 3 leaves open a reading on which nothing collides
 - 2026-12-26 · MH-2383 · Cross-check: BIH-3024 (founding of the municipal courts in Srednjobosanski kanton) and BIH-3026 (international agreements of the canton) certified; BIH-3023 (which judicial council) stays a candidate: whether the old name passed to the legal successor is left open by the texts, as for BIH-2369
 - 2026-12-26 · MH-2385 · Cross-check of BIH-2328 and BIH-2329 (release from citizenship, FBiH law vs state law): both certified
