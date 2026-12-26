@@ -3,7 +3,7 @@
   "title": "Resident of the Brčko Distrikt who has already changed entity citizenship once: no second change (FBiH Zakon o državljanstvu čl. 28 st. 4) vs a change on request without limit (Zakon o državljanstvu BiH čl. 30 st. 1)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo."
     }
   ],
-  "explanation": "A man living in Brčko without a declared entity citizenship chose the citizenship of the Federation, later changed it to that of Republika Srpska, and now wants the Federation's back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The FBiH law allows it once on the basis of residence in Brčko and so refuses him. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to the Federation and change there under čl. 27. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-1760 on the reading that the state law sets no condition but the request; if it leaves the conditions to the entities (doubt 1), nothing collides, which the module also proves. The first change collides with nothing. The RS citizenship law (59/14 čl. 30 st. 4) has the same limit for a change to the citizenship of Republika Srpska; it does not affect this case. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "A man living in Brčko without a declared entity citizenship chose the citizenship of the Federation, later changed it to that of Republika Srpska, and now wants the Federation's back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The FBiH law allows it once on the basis of residence in Brčko and so refuses him. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to the Federation and change there under čl. 27. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-1760 on the reading that the state law sets no condition but the request; if it leaves the conditions to the entities (doubt 1), nothing collides, which the module also proves. The first change collides with nothing. The RS citizenship law (59/14 čl. 30 st. 4) has the same limit for a change to the citizenship of Republika Srpska; it does not affect this case. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md). Cross-check (MH-2159): a second module, written without the first, proves the same conflict on the same reading and with the same witness class (a citizen of an entity, registered in Brčko, who has already used the right on the basis of that residence and asks again); each module's witness meets the other's conditions. Differences, none of which removes the conflict: it writes BiH citizenship out as a condition, which the first has in its type of person; it keeps an earlier change and an earlier choice (čl. 28 st. 1) apart, where the first counts uses; the request is part of the conduct, in the first a condition. A witness who only changed before, and never chose, collides as well. Doubt (1) stays a doubt of reading: both sessions found no condition but the request in the words of čl. 30 st. 1. Read since: the law of the Brčko Distrikt on the choice and change of entity citizenship (32/09 čl. 4 st. 4) has the same limit ('samo jednom po osnovu prebivališta u Distriktu'), so the limit is common to the laws below the state law; that law too must agree with the state law (its čl. 1 st. 3) and settles nothing.",
   "found_in": "MH-1414",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2336",
-    "theorem": "BihLaw.Findings.Bih2336.conflict"
+    "theorem": "BihLaw.Findings.Bih2336.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2336CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2336CrossCheck.conflict",
+      "issue": "MH-2159"
+    }
   }
 }
