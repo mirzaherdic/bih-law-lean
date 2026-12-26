@@ -15,6 +15,14 @@ offences punishable by up to five years or a fine, only on the day of the convic
 The other reading (only rights a person already has, or a condition of the post outside čl. 19) stays as doubt (1) in every finding. If a certifying session takes it, all
 bars BIH-3299 to 3311 fall together, except the dismissal in KS čl. 109 st. 14 (BIH-3301). A refusal on another ground honours both laws, so each witness meets every other condition.
 
+**Decision of MH-2333 (batch 1): yes, confirmed.** BIH-3299, 3300, 3301, 3310 and 3311 proved once on it; batch 2 (BIH-3302 to 3309) takes the same reading. The added ground: KZ čl. 121 st. 1
+says that convicted persons 'mogu sticati sva prava, osim onih koja su im **ograničena** … nastupanjem pravne posljedice osude', so in the language of the code a right still to be acquired can be
+'ograničeno'. The shared parts are in `BihLaw/Findings/Bih3299.lean` (`Reading`), with the two other readings as controls, which differ:
+
+- **Only rights already held** (`heldRight`): the bars on candidates and applicants fall. What stays: the dismissal in KS čl. 109 st. 14, and the **withdrawal** of an approval or weapon already held on
+  the same condition, which MH-1947 had not compared: KS weapons law čl. 28 st. 1 and čl. 51 st. 1 (now in BIH-3310), ŽZH čl. 54 st. 1 (now in BIH-3311). Look for such provisions in the other weapons laws (MH-2336).
+- **Outside čl. 19** (`outside`, a condition of the post or permit, or a law čl. 19 does not reach): everything falls, the withdrawals and the dismissal too.
+
 ## Candidates
 
 | Id | Order | Provision | Who |
