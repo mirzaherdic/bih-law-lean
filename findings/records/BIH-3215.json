@@ -32,10 +32,23 @@
       "article": "čl. 100 st. 2",
       "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
       "quote": "Ako su ispunjeni uslovi iz stava 1. ovog člana Uprava ovjerava original obrazac"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 102 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "plaćeni PDV se vraća ako, u roku od tri mjeseca od dana izdavanja računa, prodavcu od koga je kupljeno dobro dostavi ovjeren original obrasca"
     }
   ],
-  "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys shoes for 150 KM and takes them out the same day. The law gives the right to the refund and excepts only oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law leaves 'conditions and manner of the refund' to the Authority (čl. 54 st. 2); a minimum value may be such a condition, though it takes the right away from most small purchases. The certified BIH-0502 and BIH-0503 treat like limits on refunds as conflicts. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys unused shoes for 150 KM, takes them out the same day and shows the goods, the invoice and the signed form. The law gives the right to the refund and excepts only mineral oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission (paying the refund is lawful), rulebook čl. 100 st. 1 with st. 2 and čl. 102 st. 1 a contrario as a duty not to pay where one of tač. a to e fails. The decisive reading: the law leaves the UIO to regulate 'bliže … uslovi i način povrata' (čl. 54 st. 2), taken here as working out the law's conditions and the procedure, as in the certified BIH-0502 and BIH-0503. If 'uslovi' covered a minimum value, there would be no contradiction. Controls: no collision above 200 KM with the other points met, nor for tobacco, alcohol and mineral oils. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
   "explanation_bs": "Zakon daje pravo na povrat bez najmanjeg iznosa, a pravilnik ga daje samo za kupovinu preko 200 KM.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3215",
+    "theorem": "BihLaw.Findings.Bih3215.conflict"
+  }
 }

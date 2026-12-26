@@ -41,10 +41,23 @@
       "article": "čl. 60 st. 3",
       "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
       "quote": "Oslobađanje iz stava (1) ovog člana ne odnosi se na dobra čija se isporuka vrši putem prijenosnog i distributivnog sistema upotrebom energetskih vodova i cjevovoda (gas, električna energija, energija za grijanje ili hlađenje i voda)."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 30 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "priznaje se samo pod uslovom da određena dobra nisu puštena u slobodan promet"
     }
   ],
-  "explanation": "Who: suppliers of energy and water and producers in free zones. Witness: a supplier delivers electricity to a factory in the Vogošća free zone. Electricity is goods by the law's definition and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: (1) the exemption holds only while the goods are not released into free circulation (čl. 30 st. 3), and power is used up at once; (2) čl. 70 st. 2 lets the Authority set criteria for exemptions; (3) the user deducts the tax, so the effect is on cash flow. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Who: suppliers of energy and water and producers in free zones. Witness: a waterworks delivers water by pipe to a plant in a free zone, which puts it into drinks made there for export. Water is goods by the law's definition (čl. 4 st. 2) and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the places of čl. 30 st. 1 tač. 2 podtač. a to d are alternatives; the law is read as a permission not to charge VAT, rulebook čl. 60 st. 3 as a duty to charge it. The exemption holds only while the goods are not released into free circulation (čl. 30 st. 3): whether energy used up at once in the zone counts as released is open, so the witness is water that leaves BiH in the product; if it does count, electricity and heat drop out and the conflict stays for water and gas built into exported goods. The decisive reading: čl. 70 st. 2 lets the UIO set 'kriterije u vezi s oslobađanjima', taken as criteria for applying the exemption, not leave to remove goods the law names; otherwise there would be no contradiction. A user with a full deduction gets the tax back, so for it the effect is on cash flow. Controls: no collision for goods released into free circulation, nor for goods brought in by other means. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
   "explanation_bs": "Zakon oslobađa dobra isporučena unutar slobodne zone, a struja i plin su dobra. Pravilnik ih izuzima od oslobađanja.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3231",
+    "theorem": "BihLaw.Findings.Bih3231.conflict"
+  }
 }

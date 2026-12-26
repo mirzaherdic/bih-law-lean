@@ -34,8 +34,12 @@
       "quote": "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka"
     }
   ],
-  "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on legal services bought in Sarajevo in 2026 and nothing else, and meets every condition of čl. 53 st. 2. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a quarter (more than 800 KM) or the year (at least 100 KM). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Doubts: the law's right is 'under the conditions and in the manner laid down by this law', and the Authority regulates conditions and manner; a minimum amount is common in such schemes. Small sums, so low severity. Compare BIH-0502 (other conditions of the same rulebook). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on services bought in Sarajevo in 2026 and nothing else, meets every condition of čl. 53 st. 2 and claims for the whole year. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a year (at least 100 KM) or a shorter period (more than 800 KM). Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission to grant the refund; 'pod uslovima i na način propisan ovim zakonom' points to the law's own conditions, which name no least amount. The decisive reading: the UIO regulates 'bliže … uslovi i način povrata' (čl. 53 st. 4), taken as in BIH-0502 as working out those conditions and the procedure. If 'uslovi' covered a least amount, there would be no contradiction; such amounts are common in refund schemes. Controls: a claim for an admitted amount, exactly 100 KM for a year included, meets no refusal here. Small sums, so low severity. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
   "explanation_bs": "Zakon svakom stranom obvezniku daje pravo na povrat, a pravilnik ne dopušta zahtjev za iznose ispod 100 KM godišnje.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3216",
+    "theorem": "BihLaw.Findings.Bih3216.conflict"
+  }
 }
