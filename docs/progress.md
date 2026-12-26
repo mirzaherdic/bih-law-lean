@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2367 · Certify public gathering laws: BIH-3337, BIH-3344, BIH-3345 proved once (cross-check filed); BIH-3349, BIH-3350 rejected.
 - 2026-12-26 · MH-2366 · Cantonal gathering laws vs federal and state law: BIH-3336, BIH-3338 to 3343 proved once (court for a banned assembly, lowest fine, election rallies); cross-checks filed
 - 2026-12-26 · MH-2347 · Brčko criminal code and the Brčko and RS laws on children and juveniles searched: 61 candidates (BIH-3621 to 3681); certification MH-2445
 - 2026-12-26 · MH-2354 · RS bankruptcy law (16/16) and liquidation law (82/19) searched, also against the company and registration laws: 9 candidates (BIH-3710 to 3716, 3794, 3795; four on voluntary liquidation of companies, čl. 338–355 of the company law), 2 schedules (rs-zlp-24, rs-zlp-51), record mh-2354.json
