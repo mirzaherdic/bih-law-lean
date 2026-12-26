@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00344",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-strajku",
+  "article": "čl. 23",
+  "quote": "(član 2. stav 3.)",
+  "target": "čl. 2 st. 3",
+  "target_act": "rs/zakon-o-strajku",
+  "target_article": "čl. 2",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-strajku čl. 2 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOStrajku.lint_00344",
+  "found_in": "MH-2325"
+ }
+]

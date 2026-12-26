@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2325 · RS and Brčko laws on strike, safety at work and (RS) peaceful settlement of labour disputes ingested whole: 5 acts, 253 articles, 1,039 norms; core gap employment
 - 2026-12-26 · MH-2313 · State Krivični zakon (37/03, thirteen amending acts to 47/23 applied) ingested: 312 articles, 1074 norms, all read; 32/07 (adoption of 54/04) not found as text; search filed as MH-2345
 - 2026-12-26 · MH-303 · Ingest the RS **Закон о привредним друштвима** (127/08 with 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25): 482 articles in Cyrillic, 291 edits, compared with the gazette pages of 127/08 and five amending laws (100/17 and 45/25 only against the Assembly's adopted texts); core act of the Tier 1 gap 'company'. Nothing filed (MH-81 extracts its norms)
 - 2026-12-26 · MH-2314 · RS **Krivični zakonik** (`corpus/rs/krivicni-zakonik-republike-srpske`) ingested whole, 64/17 with every amendment to 78/26 (173 edits; 435 articles) and all norms extracted (1,605; every paragraph and item read). New against the excerpt of MH-584: the High Representative's decision 12/23 (čl. 321a) and the BiH Constitutional Court's U-21/23 (čl. 280a repealed), U-7/25 (čl. 278a) and U-20/26 (čl. 359b not in conformity; decision not yet read). Leads: `documentation/leads/mh-2314-rs-criminal-code.md`.

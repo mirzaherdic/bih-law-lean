@@ -542,6 +542,8 @@ def folder(act: dict) -> Path:
 
 def reader(act: dict):
     """Turns a downloaded page of this act or of its amending acts into lines."""
+    if callable(act.get("reader")):   # the act's own reader (labour_rs_brcko.py, MH-2325)
+        return act["reader"]
     if act.get("dash_hyphens") or act.get("compounds"):
         read = reader({k: v for k, v in act.items() if k not in ("dash_hyphens", "compounds")})
 

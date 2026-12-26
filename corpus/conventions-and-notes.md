@@ -192,6 +192,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on safety at work (MH-1087, the FBiH rulebooks 23/21, 34/21, 83/21 and 42/25 under the law 79/20) | `conventions/labour.md` |
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) | `conventions/labour.md` |
 | Treaties on maternity protection (MH-1970) | `conventions/labour.md` |
+| Strike, safety at work and labour disputes in RS and Brčko (MH-2325) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) | `conventions/legal-profession.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |

@@ -39371,7 +39371,7 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **164** · reference to a deleted provision: **43** · repeated word: **61**
+Total: broken reference to another act: **3** · broken internal reference: **170** · reference to a deleted provision: **43** · repeated word: **61**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -39416,6 +39416,12 @@ reference to a deleted provision: 4 · repeated word: 1
 - LINT-00062 (certain, reference to a deleted provision) čl. 227: “članovima 192-200 ovog Zakona” → čl. 192. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 192 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00062`
 - LINT-00063 (certain, reference to a deleted provision) čl. 227: “članovima 192-200 ovog Zakona” → čl. 200. brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu čl. 200 was repealed by 2/12 čl. 90 (Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH, applied from 1 July 2012 by its čl. 91), which reads 'Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i prava na zemljištu (Službeni glasnik Brčko distrikta BiH, brojevi: 11/01, 1/03, 14/03, 19/07 i 2/08).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00063`
 - LINT-00064 (probable, repeated word) čl. 244: “može može”. 'može može' in čl. 244, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonORegistruZemljistaIPravaNaZemljistu.lint_00064`
+
+### corpus/brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu
+
+broken internal reference: 1
+
+- LINT-00343 (probable, broken internal reference) čl. 73: “(član 53 stav 3)” → čl. 53 st. 3. brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu čl. 53 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.BrckoZakonOSigurnostiIZastitiZdravljaRadnikaNaRadu.lint_00343`
 
 ### corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -40264,6 +40270,12 @@ broken internal reference: 2
 - LINT-00040 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 2. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00040`
 - LINT-00041 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 3. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00041`
 
+### corpus/rs/zakon-o-strajku
+
+broken internal reference: 1
+
+- LINT-00344 (probable, broken internal reference) čl. 23: “(član 2. stav 3.)” → čl. 2 st. 3. rs/zakon-o-strajku čl. 2 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOStrajku.lint_00344`
+
 ### corpus/rs/zakon-o-stvarnim-pravima
 
 reference to a deleted provision: 1
@@ -40275,6 +40287,15 @@ reference to a deleted provision: 1
 reference to a deleted provision: 1
 
 - LINT-00080 (probable, reference to a deleted provision) čl. 194: “члана 165. став 2. овог закона” → čl. 165. rs/zakon-o-uredjenju-prostora-i-gradjenju čl. 165 reads only '(брисано)'. Deleted by 84/19 čl. 21 (Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOUredjenjuProstoraIGradjenju.lint_00080`
+
+### corpus/rs/zakon-o-zastiti-na-radu
+
+broken internal reference: 4
+
+- LINT-00345 (probable, broken internal reference) čl. 66: “(član 55. stav 3.)” → čl. 55 st. 3. rs/zakon-o-zastiti-na-radu čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00345`
+- LINT-00346 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 18 st. 6. rs/zakon-o-zastiti-na-radu čl. 18 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00346`
+- LINT-00347 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 50 st. 4. rs/zakon-o-zastiti-na-radu čl. 50 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00347`
+- LINT-00348 (probable, broken internal reference) čl. 71: “člana 8. stav 2, člana 13. stav 4, člana 15. stav 2, člana 18. stav 6, člana 48. stav 3, člana 50. stav 4, člana 53. stav 2. i člana 55. stav 2. ovog zakona” → čl. 55 st. 2. rs/zakon-o-zastiti-na-radu čl. 55 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOZastitiNaRadu.lint_00348`
 
 ### corpus/rs/zakon-o-zdravstvenoj-zastiti
 

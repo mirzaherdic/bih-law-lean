@@ -72,3 +72,12 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `age_years_max` of a finding, `workers_min`, `area_m2_min`, `rooms_min`, `accuracy_mg`, `deadline_date` ('01-15' for 15 January of each year).
 - Treaties on maternity protection (MH-1970): the addressee is the one the treaty commands: `contracting state (zemlja potpisnica)`, `member state of the ILO (članica)`, `state party (država članica)`, and
   `employer (poslodavac)` or `woman worker (žena)` where the text speaks of them directly. The appendix of the Charter is cited `Dodatak`, id `#dodatak`. Value key: `leave_weeks`.
+
+- Strike, safety at work and labour disputes in RS and Brčko (MH-2325) use the addressees of MH-69, MH-1000 and MH-1078, in `labour_rs_brcko_norms.py` (`WHO`), and add
+  `strike committee (štrajkački odbor)`, `Agency for Peaceful Settlement of Labour Disputes (Agencija)`, `director of the Agency`, `arbitration commission
+  (arbitražna komisija)`, `occupational medicine service (služba medicine rada)`, `workers' safety representative (povjerenik, predstavnik radnika)` and `committee for safety at
+  work at the employer (Odbor)`. A list of 'prava i dužnosti' is an `obligation` or a `permission` by the nature of each item, and `conditions` says the text calls it both.
+  The cases in which an inspector must forbid work and the conditions of a licence are `definition`, one per item. Where an amending law renumbered the articles
+  without the references, `quote` keeps the printed number and `refs` gives the number in force. Value keys: `deadline_days_min` (at least so many days before),
+  `deadline_hours`, `deadline_hours_min`, `deadline_working_days`, `duration_days_min`, `duration_days_max`, `hours_max`, `workplaces_min`, `waiting_years`, `profession_years_min`,
+  `prison_months_max`, `share_max`.

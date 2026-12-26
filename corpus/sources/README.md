@@ -5,7 +5,7 @@ Every section of the source records in this directory and the files that hold it
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
 | Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs`, `brcko`, `several` |
-| Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
+| Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs--labour`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Company laws (MH-79) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
@@ -349,3 +349,5 @@ Every section of the source records in this directory and the files that hold it
 | Unsko-sanski kanton: Constitution (MH-2311) | `canton-unsko-sanski` |
 | Criminal code of BiH (MH-2313) | `state--criminal-law` |
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
+| Strike and safety at work (MH-2325) | `brcko` |
+| Strike, safety at work and labour disputes (MH-2325) | `rs--labour` |

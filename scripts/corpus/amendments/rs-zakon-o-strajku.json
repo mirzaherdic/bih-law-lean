@@ -1,0 +1,163 @@
+[
+ {
+  "op": "replace",
+  "by": "23/20 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "socijalnih prava.",
+  "new": "socijalnih prava i interesa.",
+  "inserts": [
+   "i interesa"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/20 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 2,
+  "expect": "(2) Štrajk je",
+  "text": "(2) Štrajk je organizovani prekid rada, koji se može organizovati u privrednom društvu, ustanovi i kod drugog pravnog lica ili preduzetnika (u daljem tekstu: poslodavac)."
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 3,
+  "old": "u grani ili djelatnosti",
+  "new": "u području, oblasti ili grani"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/20 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 3,
+  "expect": "(3) Odluku",
+  "text": "(3) Odluku o stupanju u štrajk ili štrajk upozorenja u području, oblasti ili grani donosi nadležni organ sindikata kojem je utvrđena reprezentativnost u tom području, oblasti ili grani."
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 4,
+  "old": "većinskog sindikata Republike",
+  "new": "sindikata na nivou Republike"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/20 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "expect": "(2) Odluka",
+  "text": "(2) Odluka o stupanju u štrajk u području, oblasti ili grani dostavlja se reprezentativnom udruženju poslodavaca u tom području, oblasti ili grani, odnosno Vladi Republike Srpske, ukoliko se štrajk organizuje u područjima, odnosno oblastima ili granama u okviru područja:\na) O – Javna uprava i odbrana; obavezno socijalno osiguranje,\nb) R – Obrazovanje i\nv) Q – Djelatnosti zdravstvene zaštite i socijalnog rada, u skladu sa propisom kojim se uređuje klasifikacija djelatnosti."
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 3,
+  "old": "udruženju poslodavaca Republike",
+  "new": "udruženju poslodavaca na nivou Republike",
+  "inserts": [
+   "na nivou Republike"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/20 čl. 4",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "expect": "(2) Ako se spor",
+  "text": "(2) Ako se spor ne riješi u roku od osam dana od početka štrajka, strane u sporu mogu pozvati da u rješavanju spora učestvuje predstavnik organa Republike i predstavnici reprezentativne organizacije sindikata na nivou Republike ako sindikat nije organizator štrajka, predstavnici reprezentativnog udruženja poslodavaca na nivou Republike, kao i stručnjaci iz pojedinih oblasti, ili mogu iznijeti spor pred posebno tijelo za mirenje, u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova."
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 4",
+  "article": "čl. 7",
+  "paragraph": 3,
+  "old": "arbitražu.",
+  "new": "arbitražu, u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova.",
+  "inserts": [
+   "u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "23/20 čl. 5",
+  "article": "čl. 8",
+  "expect": "(1) Arbitraža",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "23/20 čl. 6",
+  "article": "čl. 14",
+  "expect": "(1) U djelatnostima",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "23/20 čl. 7",
+  "article": "čl. 20",
+  "expect": "Inspekcijski",
+  "paragraphs": [
+   "Inspekcijski nadzor nad primjenom ovog zakona vrši Republička uprava za inspekcijske poslove, u skladu sa zakonom kojim se uređuju inspekcijski poslovi."
+  ],
+  "inserts": [
+   "Inspekcijski nadzor nad primjenom ovog zakona vrši Republička uprava za inspekcijske poslove, u skladu sa zakonom kojim se uređuju inspekcijski poslovi."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 8",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "(član 7. stav 1. i član 14. st. 1. i 2.)",
+  "new": "(član 7. stav 1.)",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 8",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "(član 7. stav 1. i član 14. st. 1. i 2.)",
+  "new": "(član 7. stav 1.)",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 2",
+  "article": "*",
+  "old": "reprezentativnog većinskog ",
+  "new": "reprezentativnog ",
+  "count": 3,
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 2",
+  "article": "*",
+  "old": "reprezentativnom većinskom ",
+  "new": "reprezentativnom ",
+  "count": 4,
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "23/20 čl. 2",
+  "article": "*",
+  "old": "reprezentativni većinski ",
+  "new": "reprezentativni ",
+  "count": 1,
+  "inserts": []
+ },
+ {
+  "op": "absent",
+  "by": "23/20 čl. 2",
+  "pattern": "(?i)većinsk"
+ }
+]

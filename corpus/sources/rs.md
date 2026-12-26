@@ -6,6 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
+`corpus/sources/rs--labour.md`: labour, strike, safety at work and labour disputes.
 
 ## Administrative procedure bylaws (MH-58)
 
@@ -13,20 +14,6 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 |---|---|---|---|
 | RS ZOUP čl. 37a (66/18) | Single administrative point (Vlada Republike Srpske) | Not found | **Not available**: Službeni glasnik RS needs a subscription (no free act lists), vladars.rs is unreachable and its archived Ministry of Administration and Local Self-Government files (Wayback CDX, `/Ministarstva/muls/`) hold none; web searches find only Serbia's 2023 decree of a similar name |
 | RS ZOUP čl. 276v (66/18) | Manner of reporting administrative cases (ministry for administration) | Not found | **Not available**, as above |
-
-## Labour bylaws (MH-68, MH-257)
-
-| Law, provision | Bylaw (issuing body) | Found | Status |
-|---|---|---|---|
-| RS Zakon o radu čl. 35 st. 8 | Правилник о обрасцима уговора о раду (Minister of Labour) | Službeni glasnik Republike Srpske 9/22 (repeals 77/18). The Ministry's list links `Pravilnik-Ugovor-o-radu-2022.pdf`; a letterhead PDF is also indexed at the Ministry's `Documents/` path (Cyrillic filename) | **Not ingested** (MH-257). vladars.net and vladars.rs do not answer from the runner, and the Wayback Machine has no capture of either PDF (CDX, 2026-12-14). The act is four articles plus three contract forms; the forms would not be ingested. A commercial consolidation was not used |
-| RS Zakon o radu čl. 47 st. 2 | Правилник о регистрацији уговора о раду ван просторија послодавца и уговора о раду кућног помоћног особља | Službeni glasnik Republike Srpske 18/16 | **Ingested** from the Ministry's gazette page (Wayback Machine) |
-| RS Zakon o radu čl. 67 st. 8 | Правилник о вођењу евиденција о присуству радника на раду | Službeni glasnik Republike Srpske 40/16 | **Ingested** (Wayback); attendance form not on the posted pages |
-| RS Zakon o radu čl. 103 st. 2 | Правилник о пословима на које не може бити распоређен млађи радник | Službeni glasnik Republike Srpske 86/16 | **Ingested** (Wayback); annex of hazards not on the posted page |
-| RS Zakon o radu čl. 119 st. 6 | Pravilnik on the medical certificate of temporary inability to work (Minister of Health) | Health ministry, not the labour ministry's list | Left to a health-insurance sweep |
-| RS Zakon o radu čl. 126 st. 5 | Правилник о садржају писменог обрачуна плате | Službeni glasnik Republike Srpske 18/22, amended 65/22 | **Ingested** (Wayback); 65/22 applied (1 edit); form not ingested |
-| RS Zakon o radu čl. 212 st. 2 | Правилник о упису синдикалних организација и удружења послодаваца у Регистар | Službeni glasnik Republike Srpske 31/16 | **Ingested** (Wayback); forms not ingested |
-| RS Zakon o radu čl. 255 st. 2 | Правилник о регистрацији колективних уговора | Službeni glasnik Republike Srpske 40/16 | **Ingested** (Wayback); forms not ingested |
-| RS Zakon o radu čl. 260 st. 1 | Правилник о радној књижици | Službeni glasnik Republike Srpske 31/16 | **Ingested** (Wayback); forms not ingested |
 
 ## Education bylaws (MH-143)
 

@@ -201,3 +201,15 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
 - **Also in the register**: the enforcement law as adopted (39/13) with 47/17, 2/21 and 19/26, and the earlier civil procedure law (8/09, 52/10, 27/14), which still governs cases begun
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
+
+## Strike and safety at work (MH-2325)
+
+Built by `scripts/corpus/labour_rs_brcko.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.
+
+| Act, gazette | File in the register | SHA-256 |
+|---|---|---|
+| Zakon o štrajku, 3/06 | folder 'Zakon o s--trajku', '000 03-06 …' | `8f5e3f2495a71ab0bbe36451d560c62ea2d2ef5d7b4a26729207abe6197a1a9c` |
+| Zakon o sigurnosti i zaštiti zdravlja radnika na radu, 20/13 | folder 'Zakon o sigurnosti i zas--titi zdravlja radnika na radu', '000 20-13 …' | `f12b172630cb8ca6ee014a71aafcac17292e284d16db0551c44a2d7073949db1` |
+| 7/21 | the same folder, '001B07-21 …' | `7436ab7b8ef3eee78daadbf16a1cbe75d82c586c5de028f6c89061d54a5010bb` |
+
+- **Amendment check**: the folders hold nothing else. The gazette pages were not read, so the dates of publication are not known.
