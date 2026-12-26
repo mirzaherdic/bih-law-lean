@@ -118,6 +118,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Anti-discrimination law (MH-1788, the state Zakon o zabrani diskriminacije) | `conventions/equality.md` |
 | Rulebook on data on discrimination (MH-1791, 51/23) | `conventions/equality.md` |
 | Family law (MH-1251, the FBiH Porodični zakon) | `conventions/family.md` |
+| The family codes of RS and Brčko (MH-2319) | `conventions/family.md` |
 | Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) | `conventions/family.md` |
 | Foster care bylaws (MH-1568, 31/18 and 35/18) | `conventions/family.md` |
 | Training programme of foster carers (MH-1573) | `conventions/family.md` |

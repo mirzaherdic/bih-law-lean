@@ -211,11 +211,13 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs.md` |
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
+| Porodični zakon (MH-2319) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/brcko.md` |
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
+| Porodični zakon Brčko distrikta BiH (MH-2319) | `notes/brcko.md` |
 | Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
 | Courts and review of legal acts (MH-2318) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |

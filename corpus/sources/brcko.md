@@ -241,6 +241,14 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 `corpus/brcko/zakon-o-upravnim-sporovima-brcko-distrikta-bosne-i-hercegovine` (MH-254, `scripts/corpus/brcko_zus.py`): on 2026-12-26 the register's folder still held only 4/00 and 1/01. The District's gazette has no free act lists to check it against.
 
+## Family law (MH-2319)
+
+`corpus/brcko/porodicni-zakon-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/brcko_family.py` from the Assembly's register
+(`skupstinabd.ba/3-zakon/ba/`, address in `meta.json`). Read on 2026-12-26.
+
+- The law's folder holds only 23/07 as adopted: a Bosnian and a Serbian PDF; the Croatian page lists none. No amendment, no consolidated text.
+- **Not read**: the gazette page, so the day of publication is not known.
+
 ## Non-contentious procedure (MH-2324)
 
 `corpus/brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine`, built by `scripts/corpus/noncontentious.py`. Read on 2026-12-26.

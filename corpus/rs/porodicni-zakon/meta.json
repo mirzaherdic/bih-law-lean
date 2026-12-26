@@ -1,0 +1,40 @@
+{
+  "title": "Porodični zakon",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+  "source_urls": [
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_porodicnog_zakona_la.zip",
+    "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_izmjeni_i_dopuni_porodicnog_zakona_0.zip",
+    "https://infobiz.komorars.ba/wp-content/uploads/2023/03/Broj-017.pdf",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/porodicni-zakon",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-porodicnog-zakona-0",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjeni-i-dopuni-porodicnog-zakona",
+    "http://www.ustavnisud.org/database/pdf/U-50_23.pdf",
+    "http://www.ustavnisud.org/database/pdf/U-4_24.pdf"
+  ],
+  "fetched_at": "2026-12-26T12:23:45Z",
+  "consolidated": false,
+  "articles": 351,
+  "notes": [
+    "Law of the National Assembly of Republika Srpska, adopted on 8 February 2023 (Broj 02/1-021-96/23), Službeni glasnik RS 17/23 of 22 February 2023, in force since 1 September 2023 (čl. 349). It repealed the Porodični zakon 54/02, 41/08, 63/14 and 56/19 (čl. 348).",
+    "Not an official consolidated text: the Assembly's adopted text of 17/23 was compared word by word, with case and punctuation, with the gazette pages (posted by the Chamber of Commerce of RS), and 27/24 (26 March 2024) and 61/25 (16 July 2025) were applied by hand-written edits. No gazette page of 27/24 or 61/25 was found: their text is that of the Assembly's adopted laws.",
+    "Constitutional Court of RS, U-4/24 of 26 February 2025 (20/25): čl. 141 and čl. 149 st. 2 are not in line with the Constitution. 61/25 added čl. 141a and rewrote čl. 149; čl. 141 is kept without text. 61/25 čl. 3 st. 1 says that čl. 141a enters into force on 6 March 2025, before 61/25 itself was published.",
+    "Constitutional Court of RS, U-50/23 of 26 June 2024 (59/24): čl. 346 as in 17/23 was unconstitutional while in force. 27/24 čl. 26 had already replaced it, so it changes nothing here. The gazette pages of 20/25 and 59/24 were not read, only the Court's PDFs.",
+    "Amendment check: act lists of the gazette 2023 to 124/26 (gazette_toc.py) show only 17/23, 27/24 and 61/25 for this law; the lists of 74/24 and 104/24 were not conclusive. 61/25 čl. 1 itself lists 17/23, 27/24, 59/24 and 20/25.",
+    "As published: čl. 270 st. 3 'poništen ili razveden ili poništen' (27/24); čl. 34 st. 3 cites st. 1 for the court's decision of st. 2; čl. 136 cites čl. 128 st. 3 for the mother's statement of st. 1 and 2; čl. 193 st. 4 'socijalne zaštitu'; čl. 304 st. 2 'ovog člana ovog člana'.",
+    "59 corrections to the gazette's wording and 40 edits of the amending laws applied by scripts/corpus/rs_family.py (amend.py); every inserted text was found in the amending law's adopted text, and in its gazette page where one was found."
+  ],
+  "published": {
+    "issue": "17/23",
+    "date": "2023-02-22",
+    "source": "act list of Službeni glasnik Republike Srpske 17/2023 on online.slglasnik.org (gazette_toc.py, MH-2319)"
+  },
+  "repealed": {
+    "čl. 141": {
+      "by": "20/25 (Ustavni sud RS U-4/24)",
+      "footnote": "Utvrđuje se da član 141. i član 149. stav 2. Porodičnog zakona („Službeni glasnik Republike Srpske“ broj 17/23 i 27/24) nisu u saglasnosti sa Ustavom Republike Srpske."
+    }
+  }
+}

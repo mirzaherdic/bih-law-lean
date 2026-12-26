@@ -316,3 +316,21 @@ Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republik
   člana 99', but čl. 99 st. 1 does not list it (čl. 26 st. 1 tač. u); čl. 100 st. 1, 5 and 8 cite čl. 27 by labels that no longer fit since 100/17 (tač. b, ž, e for a, e, đ; LINT-00338); what the binding view of čl. 54a leaves of
   čl. 3. Constitutional Court law: the Council's time for admissibility is 'jedna sedmica' in čl. 20 st. 2 and seven days in čl. 61 st. 2 (the same length); čl. 15 st. 3 (70 years) and čl. 5, 68
   and 69 against the Constitution; čl. 20 st. 5 ('usvojen – biće usvojen').
+
+## Porodični zakon (MH-2319)
+
+Acts: `rs/porodicni-zakon`
+
+- **Which text applied when.** The law applies since 1. 9. 2023. čl. 141 (the child's action to establish paternity) and čl. 149 st. 2 (to contest it) were
+  held unconstitutional in 2025 (U-4/24, 20/25); 61/25 put čl. 141a and a new čl. 149 st. 2 in their place, both without an age limit. čl. 346 was
+  replaced by 27/24, before the Court found its first text unconstitutional (U-50/23, 59/24).
+- Pending cases stay under the earlier law (čl. 343, 344), which is not in the corpus.
+- **Leads, not findings**, read in the text but not searched or decided:
+  - 61/25 čl. 3 st. 1 lets čl. 141a enter into force on 6. 3. 2025, before the publication of 61/25.
+  - čl. 45 st. 1 with čl. 44 st. 2: a marriage without the conditions of čl. 16 is annulled on an action, while čl. 17 calls it null and void.
+  - čl. 47 st. 2 leaves the guardianship authority out of the action in the case of čl. 34; čl. 45 st. 2 gives it that action.
+  - čl. 48 st. 2 and čl. 49: who may sue when the spouse has become capable of judgment.
+  - čl. 36 st. 4 and čl. 37 st. 4: a marriage contrary to the bar stands, and the adoption or guardianship ends.
+  - The start of guardianship: parents of unknown stay for one year (čl. 235 tač. 1); for a child's own work and means the age is 15
+    (čl. 94 st. 2, čl. 237 st. 2, čl. 267 st. 1).
+  - čl. 316 st. 3 gives notaries 60 days from the entry into force to deliver contracts, čl. 327 st. 2 sets no time.

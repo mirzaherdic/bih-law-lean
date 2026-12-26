@@ -15,6 +15,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Other value keys: `age_years_min`, `age_under`, `age_over`, `age_max`, `age_difference_min`, `age_difference_max`, `kinship_degree_max`,
   `period_days`, `period_months`, `period_months_min`, `period_months_max`, `period_years`, `period_years_max`, `waiting_months`, `waiting_days`,
   `fine_min_km`, `fine_max_km`.
+- The family codes of RS and Brčko (MH-2319) use the same addressees with both words for spouses, `spouses (bračni partneri / supružnici)`, and `Minister of Health and Social Welfare (…)`,
+  `Ministry of Health and Social Welfare (…)`, `mayor (…) or delegated councillor (…)`, `notary (notar)`, `Police of the Brčko District (…)`. They are written in
+  `scripts/corpus/family_norms_<rs|brcko>.txt` and built by `family_norms.py`. An authority's competence to decide is a `competence`; a revision that is
+  always allowed is a `permission` of the parties. Other value keys: `deadline_years_max` (the outer limit), `child_age_months_min`, `document_age_days_max`,
+  `share_of_average_net_salary_min`, `share_of_debtor_income_max`.
 - Foster care law (MH-1548, the FBiH Zakon o hraniteljstvu) uses `centre for social work (centar)`, `foster carer (hranitelj)`, `potential foster carer (…)`,
   `person who wants to be a foster carer`, `applicant for foster care`, `foster family (…)`, `kinship foster carer (…)`, `single foster carer (hranitelj samac)`, `person in foster care (hranjenik)`,
   `individual plan manager (…)`, `cantonal ministry competent for social protection (…)`. A limit on the number of persons placed is a `prohibition` with `count_max`, its exception a
