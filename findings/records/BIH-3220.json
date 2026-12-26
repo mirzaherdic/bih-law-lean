@@ -3,7 +3,7 @@
   "title": "Payment of excise on domestic tobacco products after the first sale (Zakon o akcizama čl. 23 st. 4): applies only to stamped goods 'not subject to' st. 3, but st. 3 takes in every tobacco product for which stamps are taken (čl. 22 st. 1 tač. c)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -42,5 +42,10 @@
     "rule_norm": 1,
     "condition": "za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana",
     "why_unsatisfiable": "for the cases of tač. c the condition needs a tobacco product with stamps that is not subject to st. 3, while st. 3 covers all cases of čl. 22 st. 1 tač. c without limiting them to imports"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3220",
+    "theorem": "BihLaw.Findings.Bih3220.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2211): BihLaw.Findings.Bih3220.not_dead. St. 4 names two cases, stamps for tobacco (tač. c) and stamps for spirits and wine (tač. d), and one is enough: domestic spirits and wine are never in st. 3, on any reading of it. The tobacco case alone is empty only if st. 3 takes in every taking of tobacco stamps (tobacco_case_empty_if_all). The act shows that st. 3 means imports: it sets the time limit for import duties, which a domestic producer does not have; st. 4 itself names tač. c among cases that can be outside st. 3; čl. 46a st. 2, on tobacco products, speaks of payment 'na način propisan članom 23. st. (3) i (4)'; and 50/22 čl. 2 deleted the separate paragraph that had tobacco excise paid when the stamps are taken. Read so, the tobacco case is live (tobacco_case_live), and čl. 25 st. 1 of the rulebook, as changed by 85/22, applies the import time limit to imported tobacco products. What remains is loose wording: 'kod uvoza' stands only before tač. d."
 }

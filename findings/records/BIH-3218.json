@@ -3,7 +3,7 @@
   "title": "Losses above the allowed norm: listed among the quantities free of excise (Pravilnik o primjeni Zakona o akcizama čl. 30 st. 1 tač. f), although the same rulebook charges excise exactly on losses above the norm (čl. 24 st. 1 tač. b)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -55,5 +55,10 @@
   "explanation": "Who: producers of excise goods. Witness: a brewery loses 2 % of its bottled beer in the store against a norm of 0,50 %. For the 1,50 % above the norm čl. 24 has excise charged, while čl. 30 has the same quantity recorded among the quantities 'not taxable'. What was meant is the loss up to the norm. The rule is reversed, but the rulebook has no express purpose clause, so it is recorded as two duties on the record of one quantity (taxed / untaxed) and not as inverted_rule. Priority: one act, same condition, no order between them. Doubts: (1) čl. 30 is only about records; a producer could enter the quantity there and still pay, which would honour both, and then this is a drafting error without a conflict; (2) the law (čl. 22 st. 1 tač. f) makes clear that the excess is taxed. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
   "explanation_bs": "Gubici iznad normativa vode se kao neoporezive količine, a isti pravilnik upravo na njih obračunava akcizu. Trebalo je pisati 'do normativa'.",
   "found_in": "MH-1813",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3218",
+    "theorem": "BihLaw.Findings.Bih3218.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-2211): BihLaw.Findings.Bih3218.not_genuine. Čl. 30 stands in the chapter on records and asks the producer to have data on certain quantities; čl. 24 st. 1 tač. b has excise charged on the loss above the norm. A producer who enters the excess loss among those data and charges the excise on it breaks neither (both_met). That čl. 30 calls the listed quantities 'neoporezive' does not exempt them: the Board adopted it under čl. 26 st. 2 of the law (content of the records), exemptions are listed in čl. 30 of the law and have their own item (tač. a), and tač. f itself refers to čl. 24. Only if tač. f were a rule that the excess is not taxed would there be a conflict, and then with čl. 22 st. 1 tač. f of the law (conflict_with_law_if_classified). What remains is a drafting slip, 'veći od normativa' for 'do normativa'. It fits no defect kind: inverted_rule needs an express purpose clause, which the rulebook does not have. The form of the excise return is not in corpus/ and was not read."
 }
