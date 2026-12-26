@@ -3,7 +3,7 @@
   "title": "Organisation that lost its licence for safety at work and meets all conditions again: no new application for 12 months (FBiH rulebook 23/21 čl. 21 st. 3) vs the minister issues the licence to whoever meets the conditions (Zakon o zaštiti na radu čl. 64 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Dozvolu iz stava (1) ovog člana federalni ministar će oduzeti: … ako ne postupi u skladu sa obavezama propisanim u stavu (3) ovog člana."
     }
   ],
-  "explanation": "Who: a company or institution whose licence was withdrawn for one of the reasons of čl. 21 st. 1 tač. b to e. Witness: an organisation that sent its yearly documentation late, lost the licence, and three months later applies with proof of staff, equipment and premises. Under the law the minister issues the licence to whoever meets the conditions, and čl. 64 st. 4 attaches no waiting time to a withdrawal. The rulebook bars the application for 12 months, which is a sanction the law does not know. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2015.conflict). Readings it rests on: (1) čl. 64 st. 1 gives no discretion ('izdaje dozvolu'), so an organisation that meets the conditions may ask for and obtain the licence; (2) the ban is not one of the 'drugi uvjeti' the minister may set (čl. 66 st. 3): the rulebook does not write it among its conditions, which are proved with the application (čl. 18 st. 2), but in the article on withdrawal, as a consequence of the breach that shuts out the application itself, and spares the organisation that lost the licence for not meeting the conditions (tač. a). A reader who takes 'drugi uvjeti' widely enough to hold the ban finds no conflict. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "explanation": "Who: a company or institution whose licence was withdrawn for one of the reasons of čl. 21 st. 1 tač. b to e. Witness: an organisation that sent its yearly documentation late, lost the licence, and three months later applies with proof of staff, equipment and premises. Under the law the minister issues the licence to whoever meets the conditions, and čl. 64 st. 4 attaches no waiting time to a withdrawal. The rulebook bars the application for 12 months, which is a sanction the law does not know. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved in MH-1443 (BihLaw.Findings.Bih2015.conflict) and a second time, independently, in MH-1785 (BihLaw.Findings.Bih2015CrossCheck.conflict). Readings it rests on: (1) čl. 64 st. 1 gives no discretion ('izdaje dozvolu'), so an organisation that meets the conditions may ask for and obtain the licence; (2) the ban is not one of the 'drugi uvjeti' the minister may set (čl. 66 st. 3): the rulebook does not write it among its conditions, which are proved with the application (čl. 18 st. 2), but in the article on withdrawal, as a consequence of the breach that shuts out the application itself, and spares the organisation that lost the licence for not meeting the conditions (tač. a). A reader who takes 'drugi uvjeti' widely enough to hold the ban finds no conflict. Cross-check (MH-1785): the same conditions (a company or institution, all conditions met, a withdrawal on a ground of tač. b to e, fewer than 12 full months since the decision) and the same readings (1) and (2), reached separately. Differences: (a) the second names the seat, staff, technical and other conditions one by one, the first has one field; (b) in the first the conduct is to apply and obtain the licence, in the second to file the application, which is what čl. 21 st. 3 forbids; (c) the second proves that nothing collides if the ban were one of the 'drugi uvjeti' (no_conflict_if_condition). That reading is not taken: the words of čl. 21 st. 3 forbid the filing, not the issue, and stand outside the parts on conditions. None removes the conflict. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
   "found_in": "MH-1094",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2015",
-    "theorem": "BihLaw.Findings.Bih2015.conflict"
+    "theorem": "BihLaw.Findings.Bih2015.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2015CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2015CrossCheck.conflict",
+      "issue": "MH-1785"
+    }
   }
 }

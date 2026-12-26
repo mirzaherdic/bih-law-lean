@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1785 · Cross-check of BIH-2015, BIH-2016, BIH-2017, BIH-2020 (FBiH rulebooks on safety at work against the law): all four certified. Filed the ingest of the FBiH law on the federal ministries.
 - 2026-12-26 · MH-1784 · BIH-2369, 2372, 2373, 2374 proved once (state law on the Judicial Council against the constitutions of RS, FBiH and ZZH and the Statute of Brčko); BIH-2375 rejected
 - 2026-12-26 · MH-2168 · FBiH Zakon o evidencijama u oblasti zdravstva (37/12) ingested: 77 articles, 214 norms, all read; no amendment 2012-2026; the law itself gives the hospital no ground to receive the parents' data from the registrar (doubt 1 of BIH-2347 updated); rulebooks 61/18, 72/22 and a candidate search filed
 - 2026-12-26 · MH-1783 · State law on the High Judicial and Prosecutorial Council, batch 1: BIH-2362 (evidence secret from the judge), 2364, 2365 (pay stopped after a first-instance conviction), 2366 to 2368 (mandate ended by conviction or lost capacity) proved once; BIH-2361 and 2363 rejected with theorems. Čl. 93 of that law is read as not reaching the constitutions or the Statute of Brčko.

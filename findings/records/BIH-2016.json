@@ -3,7 +3,7 @@
   "title": "Authorised organisation that did not report a change at once: the minister withdraws the licence (FBiH rulebook 23/21 čl. 21 st. 1 tač. e with čl. 19 st. 3) vs the grounds of withdrawal the law lists, which leave it out (Zakon o zaštiti na radu čl. 64 st. 2, 4)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Dozvola iz stava (1) ovog člana se izdaje na određeno vrijeme u trajanju od četiri godine."
     }
   ],
-  "explanation": "Who: an authorised organisation that still meets every condition. Witness: one engineer is replaced by another equally qualified, and seven months later the organisation has not reported it. Čl. 64 st. 4 of the law lists when the minister withdraws the licence; its tač. e covers only the yearly documentation and report of st. 3. The rulebook repeats the list but puts into tač. e also the duty to report every change at once, which only the rulebook sets. So it orders the withdrawal of a licence the law gives for four years. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved once in MH-1443 (BihLaw.Findings.Bih2016.conflict), with a change not reported for seven months, late on every meaning of 'odmah'. Readings it rests on: (1) the law's list is closed: it has no general clause, the licence has a fixed term, and čl. 66 st. 3 lets the minister regulate the conditions and how they are established, not the loss of the licence; (2) tač. c and d of the law do not cover the case: they are about how the professional tasks are done, as found in supervision or by the inspection, and a notice to the Ministry is no such task; (3) 'st. (3) i (4)' in the rulebook means that breach of either duty suffices. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
+  "explanation": "Who: an authorised organisation that still meets every condition. Witness: one engineer is replaced by another equally qualified, and seven months later the organisation has not reported it. Čl. 64 st. 4 of the law lists when the minister withdraws the licence; its tač. e covers only the yearly documentation and report of st. 3. The rulebook repeats the list but puts into tač. e also the duty to report every change at once, which only the rulebook sets. So it orders the withdrawal of a licence the law gives for four years. Priority: the law is of higher rank and names the norm to apply, but a rulebook contrary to its law stays a finding (subordinate illegality); no clause of either act orders them. Proved in MH-1443 (BihLaw.Findings.Bih2016.conflict) and a second time, independently, in MH-1785 (BihLaw.Findings.Bih2016CrossCheck.conflict), with a change not reported for seven months, late on every meaning of 'odmah'. Readings it rests on: (1) the law's list is closed: it has no general clause, the licence has a fixed term, and čl. 66 st. 3 lets the minister regulate the conditions and how they are established, not the loss of the licence; (2) tač. c and d of the law do not cover the case: they are about how the professional tasks are done, as found in supervision or by the inspection, and a notice to the Ministry is no such task; (3) 'st. (3) i (4)' in the rulebook means that breach of either duty suffices. Cross-check (MH-1785): the same conditions (a licence within its four years, a change never reported, none of the grounds a to e of the law) and the same witness class. The second adds a ground for reading (1): under čl. 12 and 13 of the Zakon o upravnom postupku (2/98, 48/99, 61/22) a final decision by which a party acquired a right may be annulled, revoked or changed only in the cases that law or another law ('drugim zakonom') provides, so a rulebook cannot add one; no appeal lies against the licence (čl. 65 st. 1), so it is final once issued. Differences: (a) the first asks for withdrawal exactly on the listed grounds; the second has the list, and the cases other laws provide (as in the law on administrative procedure), as exceptions to the four-year term. The first leaves those cases out; they are absent in both witnesses. (b) The first also takes in the yearly duty of čl. 19 st. 4, where the acts agree. (c) Both leave out a change reported late, for which the meaning of 'odmah' would matter (the second had it as an open term when it was committed; taken out after the comparison, the proof is unchanged). None removes the conflict. Text: 79/20 as adopted (the Parliament of FBiH's PDF); the rulebook from a facsimile of the gazette pages on a site that is not the gazette's. Found in MH-1094 (documentation/leads/mh-1094-safety-rulebooks.md).",
   "found_in": "MH-1094",
   "found_at": "2026-12-24",
   "lean": {
     "module": "BihLaw.Findings.Bih2016",
-    "theorem": "BihLaw.Findings.Bih2016.conflict"
+    "theorem": "BihLaw.Findings.Bih2016.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2016CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2016CrossCheck.conflict",
+      "issue": "MH-1785"
+    }
   }
 }
