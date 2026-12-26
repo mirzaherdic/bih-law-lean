@@ -28,3 +28,13 @@ Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
   15,000 KM for a legal person. The place of the paragraphs changed with 29/16 (old st. 3 to 6 are st. 4 to 7).
 - **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
   speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.
+
+## Law on obligations applied in the District (MH-2320)
+
+`corpus/brcko/zakon-o-obligacionim-odnosima`: the SFRJ law to 57/89 without the articles in `meta.json` `excerpt`; every ingested article has its norms (2367).
+
+- **Which law applies is an inference**, not the words of an act: `corpus/sources/brcko.md` (MH-2320) gives the grounds. A finding on this law must state it.
+- **It is not the text of a BiH body**: the ekavian text of a Serbian Government body, without the articles SRJ 31/93 reworded. A missing article is a gap of the sources, not of the law. Never take its wording from the RS act:
+  čl. 371 (general limitation) has ten years there, five in the SFRJ text.
+- **Norms**: those of the FBiH ingest where the words are the same, so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too; written for the District: čl. 143, 277, 437, 690, 1104, 1107.
+- **Differs from the entities**: čl. 437 and 438 have the SFRJ words (no 29/03, no 39/03); čl. 40 has no st. 3.

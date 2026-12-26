@@ -237,3 +237,18 @@ Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dob
     capital loss is deducted from income (čl. 41), while čl. 40 st. 4, 5 let a loss on investment property cover only gains of the same kind.
     References that miss: čl. 39 st. 8 (to st. 5; the price of securities is in st. 7), čl. 71 tač. 1 (to čl. 10 st. 10; the rulebook is in st. 12).
   - Profit tax: čl. 61 tač. 2 refers to čl. 12a st. 8; the depreciation rulebook is in st. 9.
+
+## Zakon o obligacionim odnosima (MH-2320)
+
+`corpus/rs/zakon-o-obligacionim-odnosima`: the whole law (čl. 1-1109) without the articles in `meta.json` `excerpt`; every ingested article has its norms (2479).
+
+- **It is not the text of a BiH body.** The base is the ekavian text of a Serbian Government body, which stands for the RS law because RS 17/93 made the changes of SRJ 31/93; 74/04 applied. Say so in a finding, and do not
+  certify one that turns on a single word without the gazette.
+- **A missing article is a gap of the sources, not of the law**: čl. 3-9, 180, 233, 437, 438, 864, 983, 1099-1103 and 1105; `meta.json` says for each whether it is deleted or unknown. 39/03 (evidently čl. 437, 438) was not found.
+- **Norms**: where an article has the words of the FBiH ingest its norms are the FBiH ones with the RS id (MH-2010, MH-2026 to MH-2029), so `corpus/notes/fbih--obligations.md` ("Reading čl. …") holds here too. Written for RS are the norms of the articles the FBiH
+  ingest leaves out: čl. 1, 2, 10-15, 17-22, 40 st. 3, 49, 51, 55, 75, 80, 84, 95, 97, 98, 103, 104, 142, 143, 155, 170, 171, 174, 184, 210, 220, 277, 289, 319, 371, 395, 399, 452, 454, 455, 540, 542, 551, 552, 557, 690, 713, 724, 728, 897, 1088, 1104, 1107.
+- **Differs from the Federation**: the general limitation period is ten years (čl. 371), five in the Federation; a fax order is a written offer (čl. 40 st. 3); the 17/93 wording has no social property.
+- **Federal words left over**: čl. 277 st. 1 sends the rate of default interest to 'savezni zakon', čl. 690 st. 1 speaks of the 'jedinstveno jugoslovensko tržište'. Read the RS law on default interest before a finding on the rate; it is not in the corpus.
+- **Special law on defamation**: 37/01; read it with čl. 198-200.
+- **Leads for the candidate search**, not checked further: čl. 371 (ten years) equals or exceeds the special periods of čl. 376 to 379, so what čl. 379 adds; čl. 399 st. 1 caps agreed interest between natural persons at the rate on sight deposits;
+  čl. 170 st. 2 still says 'radnik' where st. 1 has 'zaposleni'; čl. 104 st. 2 hands the performance to the 'opština'. And the FBiH leads in `corpus/notes/fbih--obligations.md`.

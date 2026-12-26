@@ -201,3 +201,16 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
 - **Also in the register**: the enforcement law as adopted (39/13) with 47/17, 2/21 and 19/26, and the earlier civil procedure law (8/09, 52/10, 27/14), which still governs cases begun
   before 28/18 (its čl. 458, 462). Not ingested.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
+
+## Law on obligations (MH-2320)
+
+Read on 2026-12-26; built by `scripts/corpus/rs_brcko_obligations.py --only brcko`. The Assembly's register has no law on obligations (MH-2299).
+
+| Text | Source | SHA-256 | Use |
+|---|---|---|---|
+| SFRJ law to 57/89 with SRJ 31/93, ekavian | Anti-Corruption Council of the Government of Serbia: `http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf` | `6bb8b53ddf74b3c6e8cb865c7297ca8c8dc43c022276e2f5c33f45c44b1ee635` | **the base text**, without the articles 31/93 reworded |
+| Supervisory Order of 4. 8. 2006 and its two addenda | `https://www.ohr.int/supervisory-order-abolishing-entity-legislation-within-brcko-district-and-declaring-the-inter-entity-boundary-line-to-be-of-no-further-legal-significance-within-the-district/` | page | which law applies: par. 1, 2, 5(a) and the Annex |
+| Decisions of the District's courts, a lawyer's collection | `https://advokat-prnjavorac.com/Brcko-distrikt-sudska-praksa.html`, `https://advokat-prnjavorac.com/sudska-praksa-Brcko-distrikt-BiH.html` | page | they cite the law by its SFRJ gazettes alone |
+
+- **Which text applies is an inference**: entity laws ended (par. 1), this law is not in the Annex, SFRJ laws are left open (par. 5(a)), and the courts cite Službeni list SFRJ 29/78, 39/85, 45/89, 57/89. No act that says it in terms was found.
+- **Not found**: a copy of the law to 57/89 without later amendments, so the articles SRJ 31/93 reworded are missing (`meta.json`, `excerpt`).
