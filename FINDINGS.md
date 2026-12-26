@@ -39371,13 +39371,19 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **167** · reference to a deleted provision: **45** · repeated word: **62**
+Total: broken reference to another act: **3** · broken internal reference: **168** · reference to a deleted provision: **45** · repeated word: **65**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
 broken internal reference: 1
 
 - LINT-00322 (certain, broken internal reference) čl. 268: “stava 1, tački 2, 3 i 4 i stava 2 ovog člana” → čl. 268 st. 1 tač. 4. brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine čl. 268 st. 1 lists 3 numbered points (1, 2, 3) and no point 4. Lean: `BihLaw.Lint.Generated.BrckoZakonOIzvrsnomPostupkuBrckoDistriktaBosneIHercegovine.lint_00322`
+
+### corpus/brcko/zakon-o-likvidacionom-postupku
+
+broken internal reference: 1
+
+- LINT-00339 (probable, broken internal reference) čl. 49: “stava 1 tačke b) ovog člana” → čl. 49 st. 1 tač. b. brcko/zakon-o-likvidacionom-postupku čl. 49 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.BrckoZakonOLikvidacionomPostupku.lint_00339`
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -40112,6 +40118,14 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00249 (probable, broken internal reference) čl. 10: “člana 1. stav (2) ovog zakona” → čl. 1 st. 2. fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr.lint_00249`
+
+### corpus/fbih/zakon-o-stecaju
+
+repeated word: 3
+
+- LINT-00340 (probable, repeated word) čl. 39: “podatke podatke”. 'podatke podatke' in čl. 39 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00340`
+- LINT-00341 (probable, repeated word) čl. 56: “ovog ovog”. 'ovog ovog' in čl. 56 st. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00341`
+- LINT-00342 (probable, repeated word) čl. 162: “se se”. 'se se' in čl. 162 st. 6, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOStecaju.lint_00342`
 
 ### corpus/fbih/zakon-o-sumama
 

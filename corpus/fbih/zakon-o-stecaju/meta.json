@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o stečaju",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 53/21, 19/25",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/15BOS.htm",
+    "https://fbihvlada.gov.ba/bs/11-zakon-o-dopunama-zakona-o-stecaju",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20stecaju%20bos.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/B%20Zakon%20o%20dopunama%20Zakona%20o%20ste%C4%8Daju.pdf"
+  ],
+  "fetched_at": "2026-12-26T12:21:55Z",
+  "consolidated": false,
+  "articles": 301,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH; not an official consolidated text: 53/21 with čl. 75a and 75b added by 19/25 čl. 1.",
+    "Text: the Government of FBiH's register of laws, Bosnian edition, not the gazette pages. Compared word by word with the Parliament's PDF of the adopted law: 30 differences, all in spacing, punctuation, a repeated title and capitals in the signatures. 19/25 compared with the Parliament's PDF: only 'upravnikje' (čl. 75a st. 1) for 'upravnik je', kept as printed.",
+    "Rule outside the law's own text: 19/25 čl. 2 obliges bankruptcy trustees appointed before it took effect to attend the compulsory training of čl. 75a within six months of its entry into force (the eighth day after publication, čl. 3).",
+    "Repeals the Zakon o stečajnom postupku 29/03, 32/04, 42/06, 52/18 (čl. 298); procedures started before end under the law then in force (čl. 296 st. 1), and its bylaws apply until new ones are adopted (čl. 297 st. 2). None of these is in the corpus.",
+    "Kept as printed: čl. 295 has no title; čl. 81 st. (11), (15), (16) and (17) cite paragraphs (8), (12), (13) and (14), two short of the ones meant (Brčko's law cites 10, 14, 15 and 16); čl. 93 st. (1) tač. d cites čl. 147 for related persons (čl. 146); čl. 162 st. (12) cites st. (10) for (11); čl. 249 st. (4) cites čl. 145 for 144; čl. 246 st. (1) cites čl. 191 and čl. 261 st. (2) tač. c čl. 244.",
+    "53/21 was published on 7. 7. 2021 (in force 15. 7. 2021, čl. 299), 19/25 on 14. 3. 2025 (in force 22. 3. 2025). The act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --match STEČAJ --match LIKVIDAC, read 26. 12. 2026) show no other act that amends this law. Issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-stecaju.json; every inserted text was found in the amending act's page): 19/25 čl. 1: insert_article čl. 75a; 19/25 čl. 1: insert_article čl. 75b."
+  ],
+  "published": {
+    "issue": "53/21",
+    "date": "2021-07-07",
+    "source": "act list of Službene novine FBiH 53/21 on sluzbenilist.ba (gazette_toc.py, MH-2321)"
+  }
+}

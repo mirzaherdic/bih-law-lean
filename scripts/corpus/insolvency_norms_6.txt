@@ -1,0 +1,237 @@
+@ fbih/zakon-o-likvidacionom-postupku
+1 | d | LAW | regulates the liquidation procedure before the competent courts in the Federation in the liquidation of legal persons
+2 | d | liquidation procedure (likvidacioni postupak) | is conducted over legal persons and serves the full satisfaction of all creditors of the legal person by realising its property | | | Likvidacioni postupak...njegove imovine
+2 | d | LAW | the members of the legal person are satisfied from the remaining property in proportion to their share | property values remain after the creditors are satisfied | | Ukoliko nakon
+3 | c | court competent for the bankruptcy procedure under the Zakon o stečajnom postupku | conducts the liquidation procedure
+4.1 | o | C | conduct the liquidation procedure | a decision of the competent state body imposed on the legal person the measure of a permanent ban on its activity; the text names no actor (passive) | | Likvidacioni postupak provodi se...djelatnosti pravnog lica
+4.1 | o | representative of the competent body (zastupnik nadležnog organa) | submit to the competent court the proposal to open the liquidation procedure | the case of item 1 (permanent ban on activity) | | U ovom slučaju zastupnik
+4.1 | o | C | conduct the liquidation procedure | a final court decision established that the entry in the court register or the founding of the legal person is void; the text names no actor (passive) | | 2. kada je...pravnog lica
+4.1 | o | court that established the nullity (sud koji je utvrdio ništavost) | forward the decision to the competent liquidation court | the case of item 2 | | U ovom slučaju sud...likvidacionom sudu
+4.1 | o | liquidation court (likvidacioni sud) | start the liquidation procedure ex officio | the case of item 2 | | koji, po službenoj
+4.1 | o | C | conduct the liquidation procedure | the Zakon o privrednim društvima requires it; the text names no actor (passive) | | 3. u slučajevima...likvidacioni postupak
+4.1 | o | founder authorised to represent (osnivač ovlašten za zastupanje); body authorised to represent the company (organ ovlašten za zastupanje) | submit the proposal to start the liquidation procedure | the case of item 3 | | U ovom slučaju osnivač...likvidacionog postupka
+4.1 | p | every founder authorised to represent; every member of the body authorised to represent | submit the proposal alone | the case of item 3 | | Pri tome...taj prijedlog
+4.1 | o | founder authorised to represent (osnivač ovlašten za zastupanje); persons acting for the body authorised to represent | answer personally for every damage to third persons from the late submission of the proposal | the case of item 3 | | Osnivač ovlašten za zastupanje lica
+4.2 | o | C | publish the decision to conduct the liquidation procedure on {PUB} | the text names no actor (passive)
+5 | d | bodies of the liquidation procedure (organi likvidacionog postupka) | are the liquidation judge and the liquidator
+6 | o | C | appoint as liquidator, as a rule, a member of the legal person's previous body of representation | the text names no actor (passive) | | Za likvidatora...pravnog lica
+6 | p | C | appoint another suitable person as liquidator | there are signs that an orderly liquidation through the previous members of the body of representation would not be secured | | Sud može
+7.1 | o | L | present to the liquidation judge the list of the property and obligations of the legal person | | | Likvidator je...pravnog lica
+7.1 | d | list of property and obligations (popis imovine i obaveza) | is made up of all property values and all obligations, with the rights of third persons on the objects and the names of the creditors | | | Popis se sastoji
+7.2 | o | members of the body authorised to represent the legal person (članovi organa ovlaštenog za zastupanje) | cooperate and give information | none of them is appointed as liquidator
+7.3 | o | L | guarantee the correctness and completeness of the data by a statement before the competent court
+8.1 | p | C | determine compulsory measures under čl. 10 and 62 of the Zakon o stečajnom postupku | an earlier member of the body authorised to represent is the liquidator; the liquidator does not fulfil the obligations of čl. 7 st. 1 | | | čl. 7 st. 1
+8.2 | p | C | determine compulsory measures under čl. 10 and 62 of the Zakon o stečajnom postupku | at the liquidator's proposal; the liquidator is not a member of the body authorised to represent; the members do not fulfil the obligations of čl. 7 st. 2 and 3
+9.1 | o | L | take possession of the property of the legal person without delay | | | Likvidator je dužan...pravnog lica
+9.1 | o | L | realise the property of the legal person, with the authority to do so | | | On je ovlašten...pravnog lica
+9.1 | o | L | take into account the rights of third persons on the objects and rights of the property | the text names no actor (passive) | | Prava trećih
+9.2 | o | L | submit the proposal to open the bankruptcy procedure within 15 days | the conditions for the bankruptcy procedure are fulfilled | deadline_days=15
+9.3 | o | L | answer for all damage to the creditors or members of the legal person from the late submission of the proposal
+10.1 | o | L | settle first and in advance, from the property of the legal person, the costs and fees of the court, the fees and expenses of the liquidator's administration and its necessary costs
+10.2 | d | LAW | the fees of the administration are determined under the regulation adopted under čl. 237 of the Zakon o stečajnom postupku
+11.1 | o | L | satisfy the creditors' claims in proportion to their shares in the claims as soon as sufficient means are available
+11.2 | o | L | set a time limit of 15 days for creditors | their claims, without an enforceable title, are disputed | deadline_days=15 | Ukoliko su...od 15 dana
+11.2 | o | L | keep back in the distribution the amount falling on that obligation | the creditor proves within the time limit that a lawsuit was filed | | Ako povjerilac
+11.3 | d | LAW | the creditor's claim is not taken into account in the distribution | the creditor does not fulfil the obligation of st. 2 within the time limit
+12 | o | L | answer personally for a culpable breach of the obligation to realise the property as well as possible and to divide the amount collected equally
+13 | o | L | render account of the liquidator's acts and hand over the written confirmations to the court for checking, at its request but at the latest when the distribution ends
+14 | o | C | relieve the liquidator of the office and close the procedure | the full distribution of the property is proved | | Nakon dokaza...zaključuje postupak
+14 | o | C | announce the closing of the procedure publicly in {PUB} | the text names no actor (passive) | | Zaključenje postupka
+15 | o | C | order the deletion of the legal person from all public registers | the closing of the liquidation procedure is final
+16 | d | LAW | the provisions of the Zakon o privrednim društvima on the liquidation procedure that are contrary to this Law cease to be in force on the day this Law takes effect
+17 | d | LAW | this Law takes effect on the day after its publication in Službene novine Federacije BiH | | effective_days=1
+@ brcko/zakon-o-likvidacionom-postupku
+1 | d | LAW | regulates the liquidation procedure over legal persons before the Basic Court of Brčko District
+2.1 | d | liquidation procedure (likvidacioni postupak) | serves the full satisfaction of all creditors of the legal person by realising its property
+2.2 | d | LAW | the remaining property of the legal person is divided among the members in proportion to their ownership shares | the liquidation procedure is carried out and the creditors are satisfied
+3 | c | Basic Court (Osnovni sud Brčko distrikta BiH) | conducts the liquidation procedure
+4.1 | d | LAW | the provisions of the Zakon o stečaju apply accordingly to the liquidation procedure | this Law does not provide otherwise
+4.2.a | d | LAW | the provisions of the Zakon o stečaju on the restructuring and reorganisation of the debtor do not apply in the liquidation procedure
+4.2.b | d | LAW | the provisions of the Zakon o stečaju on the creditors' assembly and committee do not apply in the liquidation procedure
+4.2.c | d | LAW | the provisions of the Zakon o stečaju on contesting legal acts do not apply in the liquidation procedure
+4.2.d | d | LAW | the provisions of the Zakon o stečaju on the hearing for the main distribution do not apply in the liquidation procedure
+*5 | d | kinds of the liquidation procedure (vrste likvidacionog postupka) | are the compulsory procedure, the voluntary procedure, the procedure ex officio and the procedures determined by other laws
+6.1 | o | C | start the compulsory liquidation procedure | a final decision of the competent body or a court decision banned the legal person's activity for not fulfilling the conditions, and it does not fulfil them or change the activity within the time limit of the measure, or a permanent ban was imposed; the text names no actor (passive)
+6.2 | o | competent body that imposed the ban (nadležni organ) | start the proposal for the compulsory liquidation procedure
+6.3 | o | competent body that started the procedure for the ban (nadležni organ) | submit the proposal for the compulsory liquidation procedure | the court imposed the ban on activity on the legal person
+7.1 | d | voluntary liquidation procedure (dobrovoljni likvidacioni postupak) | is conducted on the basis of a decision on the end of the legal person adopted by its authorised body determined by a special law, the founding act or the statute
+7.2 | p | C | conduct the voluntary liquidation procedure as a regular or as a shortened liquidation procedure | the text names no actor (passive)
+7.3 | p | member of the legal person (član pravnog lica); person authorised to represent the legal person (lice ovlašteno za zastupanje) | submit the proposal to start the voluntary liquidation procedure | in accordance with the decision of st. 1
+8 | d | liquidation procedure ex officio (likvidacioni postupak po službenoj dužnosti) | starts by delivering to the liquidation court the final decision of the registration court establishing the end of the company after the time for which it was founded or for not harmonising with the Zakon o preduzećima, or when a final court decision establishes that the entry of the founding is void
+9 | o | persons determined by the other law (lica određena tim zakonom) | submit the proposal to start the liquidation procedure | another law provides for starting it
+10 | d | bodies of the liquidation procedure (organi likvidacionog postupka) | are the liquidation judge and the liquidation trustee
+11..a | o | liquidation judge (likvidacioni sudija) | conduct and manage the liquidation procedure from the submission of the proposal to open it until it is closed
+11..b | o | liquidation judge (likvidacioni sudija) | exercise in that procedure the rights and obligations under this Law
+11..c | o | liquidation judge (likvidacioni sudija) | supervise the legality of the work of the liquidation trustee
+11..d | o | liquidation judge (likvidacioni sudija) | relieve the liquidation trustee of duty under čl. 15
+12.1 | p | C | appoint as liquidation trustee members of the management of the legal person registered as authorised to represent | at the proposal of the person who submitted the proposal to open the procedure
+12.2 | o | C | appoint the liquidation trustee from the list of bankruptcy trustees | the proposer did not propose a person
+13.1 | d | LAW | the liquidation trustee becomes the person authorised to represent the legal person on the day the decision opening the procedure and appointing the trustee is published
+13.2 | o | C | publish the decision of st. 1 on the court's notice board and website, and a notice of its adoption in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH | the text names no actor (passive)
+13.3 | o | registration court (registarski sud) | enter in the register the mark "u likvidaciji" with the firm or name of the legal person and the liquidation trustee as the person authorised to represent | after the opening of the liquidation procedure; the text names no actor (passive)
+14.1.a | o | LT | deliver to the court the list of property at once and at the latest within 30 days | | deadline_days=30; deadline_from=appointment of the trustee
+14.1.b | o | LT | deliver to the court the list of creditors at once and at the latest within 30 days | | deadline_days=30; deadline_from=appointment of the trustee
+14.1.c | o | LT | deliver to the court the opening balance sheet at once and at the latest within 30 days | | deadline_days=30; deadline_from=appointment of the trustee
+14.1.d | o | LT | deliver to the court the Tax Administration's certificate of settled tax obligations, at most 15 days old, at once and at the latest within 30 days | the proposer did not deliver it | deadline_days=30; deadline_from=appointment of the trustee; document_age_days_max=15
+14.1.e | o | LT | deliver to the court the Indirect Taxation Authority's certificate of settled indirect tax obligations, at most 15 days old, at once and at the latest within 30 days | the proposer did not deliver it | deadline_days=30; deadline_from=appointment of the trustee; document_age_days_max=15
+14.1.f | o | LT | deliver to the court the Central Bank's confirmation of the state of the business account, at most eight days old, at once and at the latest within 30 days | the proposer did not deliver it | deadline_days=30; deadline_from=appointment of the trustee; document_age_days_max=8
+14.2 | o | LT | guarantee by a written statement the correctness and completeness of the data | when delivering the list of property, the opening balance sheet and the list of creditors to the court
+14.3 | o | LT | take possession of the property of the liquidation debtor, realise it and, after the distribution, deliver to the court the report on it with the documents on the distribution and the satisfaction of the creditors
+*15 | p | C | relieve the appointed liquidation trustee | the trustee does not fulfil the obligations of čl. 14, does not deliver reports, does not realise the property, delays individual acts without ground or gives incorrect data, or in other cases by the court's assessment
+16.1 | p | LT | receive an appropriate compensation of costs and a reward for the work | the trustee is not a member of the management of the company
+16.2 | o | C | determine the compensation of costs and the reward under the rulebook on rewards and fees of liquidation trustees | | | Naknadu troškova...likvidacione upravnike
+16.2 | c | MJ | adopts the rulebook on rewards and fees of liquidation trustees | | | s Pravilnikom
+17 | o | LT | render account of the trustee's acts and hand over the written confirmations to the court for checking, at its request but at the latest when the distribution ends
+18 | o | LT | answer for damage caused to the members of the legal person in performing the duty, under the general rules on liability for damage and within the limitation periods of the Zakon o obligacionim odnosima
+19.1 | x | CRS; members of the legal person | contest the acts of the liquidation trustee | the legal person is deleted from the register; the text names no actor (passive) | | Nakon što...likvidacionog upravnika
+19.1 | p | CRS | demand that the liquidation trustee compensate them for the damage caused by the trustee's acts in the liquidation procedure | the legal person is deleted from the register | | ali povjerioci
+19.2 | o | LT | answer for damage caused in the liquidation procedure intentionally or through gross negligence, up to five times the reward received | | liability_reward_multiple=5
+19.3 | o | members of the legal person (članovi pravnog lica) | answer jointly for the damage, up to the property paid out to them or remaining after the closing of the procedure | the liability of the liquidation trustee does not suffice; the procedure is not the shortened voluntary one
+19.4 | d | LAW | it is not taken as damage if the creditor does not lodge in time a claim the liquidation trustee did not know of and could not have known of
+19.5 | d | LAW | the creditor's claim on the liquidation trustee becomes time-barred within the periods of the Zakon o obligacionim odnosima
+20.1 | c | Basic Court (Osnovni sud Brčko distrikta BiH) | conducts the liquidation procedure | the seat of the legal person is in the territory of Brčko District
+20.2 | p | persons authorised by this Law (lica ovlaštena ovim zakonom) | submit the proposal to open the liquidation procedure according to its kind
+20.3 | d | LAW | the liquidation procedure and all procedures in which the liquidation debtor is a party are urgent
+20.4 | x | parties to the liquidation procedure | submit a proposal for restitution or for reopening the procedure or file a revision | the text names no actor
+21.1 | d | LAW | decisions in the liquidation procedure are adopted as a decision (rješenje) or a conclusion (zaključak)
+21.2 | d | conclusion (zaključak) | gives the order to carry out individual acts
+22.1 | p | participants in the liquidation procedure | appeal against a decision within eight days | this Law does not provide otherwise; the text names no actor (passive) | deadline_days=8
+22.2 | d | LAW | the time limit for the appeal of persons with a legal interest starts after five working days from the publication of the notice of the court's decision in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH | | period_working_days=5
+22.3 | d | LAW | the time limit for the appeal runs from the delivery of the decision | this Law requires the decision to be delivered to certain persons
+22.4 | x | participants in the liquidation procedure | appeal or object against a conclusion | the text names no actor (passive)
+23.1 | d | LAW | the liquidation procedure starts by submitting a proposal to the court
+23.2 | o | P | submit the proposal to start the procedure on the prescribed form | the text names no actor (passive) | | Prijedlog za pokretanje...na obrascu
+23.2 | c | MJ | prescribes the form of the proposal | | | koji će propisati
+24.1.a | o | P | deliver to the court with the proposal the decision on the end of the legal person | one of the documents of the items is delivered
+24.1.b | o | P | deliver to the court with the proposal the final decision of the competent body banning the activity | one of the documents of the items is delivered
+24.1.c | o | P | deliver to the court with the proposal the final decision of the competent registration court establishing the end | one of the documents of the items is delivered
+24.1.d | o | P | deliver to the court with the proposal the final decision of the competent body establishing the end | one of the documents of the items is delivered
+24.2.a | o | P | deliver with the proposal a current extract from the court register | the text names no actor (passive)
+24.2.b | o | P | deliver with the proposal the Tax Administration's certificate of settled tax obligations, at most 15 days old | the text names no actor (passive) | document_age_days_max=15
+24.2.c | o | P | deliver with the proposal the Indirect Taxation Authority's certificate of settled indirect tax obligations, at most 15 days old | the text names no actor (passive) | document_age_days_max=15
+24.2.d | o | P | deliver with the proposal the Central Bank's confirmation of the state of the business account, at most eight days old | the text names no actor (passive) | document_age_days_max=8
+24.2.e | o | P | deliver with the proposal the financial reports on the business | the text names no actor (passive)
+25.1 | o | C | call on the proposer by a decision to put in order and supplement the proposal within 15 days | the proposer does not deliver the proposal in accordance with čl. 23 and 24 | deadline_days=15; deadline_from=receipt of the decision
+25.2 | o | C | reject the proposal by a decision | the proposer does not act under st. 1
+25.3 | p | C | change its decision | documents fulfilling the conditions of čl. 23 and 24 are attached to the appeal
+26.1 | o | P | pay the advance the court determines to cover the costs of the liquidation procedure
+26.2 | o | liquidation judge (likvidacioni sudija) | reject the proposal to start the liquidation procedure by a decision | the proposer does not pay the advance within 15 days | deadline_days=15; deadline_from=receipt of the call to pay
+27.1 | o | C | adopt the decision opening the liquidation procedure and appoint the liquidation trustee | the court considered the proposal and found it founded
+27.2.a | o | C | state in the opening decision the firm, seat, registration number and tax number of the legal person and the mark "u likvidaciji" | the text names no actor
+27.2.b | o | C | state in the opening decision the name and address of the liquidation trustee | the text names no actor
+27.2.c | o | C | call in the opening decision on the creditors to lodge their claims with the court within 30 days, warning that the procedure is closed if no creditor lodges a claim | the text names no actor | deadline_days=30; deadline_from=publication of the decision in the official gazettes
+27.2.d | o | C | order in the opening decision that the liquidation trustee act under čl. 14 | the text names no actor
+27.2.e | o | C | order in the opening decision that the court register note the opening with the mark "u likvidaciji", delete the other persons authorised to represent and enter the liquidation trustee | the text names no actor
+27.2.f | o | C | state in the opening decision the place, day and time of the hearing for examining claims | the text names no actor
+27.2.g | o | C | state in the opening decision the costs of the procedure | the text names no actor
+27.3 | o | C | publish the operative part of the decision in {PUB} | the text names no actor (passive)
+27.4 | o | liquidation judge (likvidacioni sudija) | deliver the decision to the court register ex officio
+28.1 | d | LAW | all procedures in which the liquidation debtor is a party are interrupted on the day of the decision opening the liquidation procedure
+28.2 | d | LAW | the powers of the persons authorised to represent end on the day of the decision opening the liquidation procedure
+29.1 | o | C | call on the liquidation trustee by a conclusion to act under čl. 14 within an additional 15 days | the trustee does not act within the time limit and under čl. 14 | additional_days=15
+29.2 | o | C | deliver the conclusion of st. 1 to the address of the seat of the legal person
+29.3 | o | C | adopt the decision discontinuing the liquidation procedure | the liquidation trustee does not act within the additional time limit either | | Ukoliko likvidacioni...likvidacionog postupka
+29.3 | d | LAW | the legal consequences of the opening stay in force | the liquidation procedure is discontinued | | U slučaju obustave
+30.1 | o | LT | declare at the hearing for examining claims whether the trustee acknowledges or disputes the claim
+30.2 | o | C | refer the creditor to the possibility of a lawsuit to establish that the claim is founded | the liquidation trustee disputed the claim | | Ukoliko je prijava...osnovanosti potraživanja
+30.2 | o | CR | start the lawsuit within 30 days | the liquidation trustee disputed the claim | deadline_days=30; deadline_from=hearing for examining claims | Parnicu je dužan
+31 | o | C | close the liquidation procedure | no creditor lodges a claim within the time limit; at the proposal of the liquidation trustee, who states and guarantees that the liquidation debtor has no obligations
+32.1 | o | LT | take possession of the property of the legal person without delay and realise it, with the authority to do so | | | Likvidacioni upravnik...unovčenje imovine
+32.1 | o | LT | take into account the rights of third persons on the objects and rights of the property | the text names no actor (passive) | | Prava trećih
+32.2 | o | LT | have real property and movables of considerable value assessed by an authorised court expert | before the realisation of the property
+33.1 | o | LT | sell real property without encumbrances by public auction, public collection of offers and direct agreement
+33.2 | o | LT | conclude with the buyer a contract of sale of the real property processed by a notary and bring the buyer into possession
+33.3 | o | LT | sell the real property under čl. 34 | it is not sold in the way of st. 1; the text names no actor (passive)
+34.1 | o | LT | realise real property encumbered with a right of separate satisfaction by public auction, public collection of offers and direct agreement | the text names no actor (passive)
+34.2 | o | LT | publish in the notice of sale the value of the real property and the way and conditions of sale
+34.3 | x | LT | sell the real property below 1/2 of the assessed value at the first public sale and below 1/3 at the second | the text names no actor | first_sale_min_share=1/2; second_sale_min_share=1/3
+34.4 | d | LAW | the sale procedure is not discontinued if the encumbered real property is not realised at two public sales
+34.5 | o | LT | lower the lowest price at each next public sale by 10% of the previous value | the real property could not be realised at the price of st. 3; the text names no actor (passive) | reduction_percent=10
+34.6 | o | LT | have the consent of the creditor with a right of separate satisfaction to sell encumbered real property | the text names no actor
+34.7 | o | C | order the deletion of the encumbrances by a decision after the sale | at the proposal of the liquidation trustee; the real property is encumbered
+35.1 | o | LT | conclude before a notary the contract of sale with the buyer who offers and pays the highest price, transfer the rights on the real property and bring the buyer into possession
+35.2 | o | C | order the deletion of the encumbrances by a decision | at the proposal of the liquidation trustee; the real property is encumbered
+35.3 | d | LAW | čl. 33 to 35 st. 1 and 2 apply accordingly to the sale of ships, aircraft and rights entered in public records
+36.1 | o | LT | determine the security (deposit) for the sale, at most 10% of the assessed value of the object and at most 50,000 KM | | deposit_percent_max=10; deposit_km_max=50000
+36.2 | x | LT | return the deposit to a buyer who won the auction and accepted the price but did not pay it within the time limit | the text names no actor
+37 | o | LT | realise movables without encumbrances by public auction, public collection of offers and direct agreement | the movable is in the trustee's possession
+38.1 | p | LT | realise movables with a right of separate satisfaction by public auction, public collection of offers and direct agreement | the movable is in the trustee's possession; the creditor with the right consents to that way of realisation
+38.2 | p | LT | collect or otherwise realise a claim the liquidation debtor assigned or pledged to secure a right
+38.3 | o | LT | give the creditor with a right of separate satisfaction, at the creditor's request, information on the state of the movable or allow the creditor to look at it | the trustee has the right to realise it under st. 1
+38.4 | o | LT | give the creditor with a right of separate satisfaction, at the creditor's request, information on the claim | the trustee is authorised to collect it under st. 2
+38.5 | p | LT | allow the creditor to inspect the debtor's books and business documents instead of giving information
+39.1 | o | LT | inform the creditor with a right of separate satisfaction how the trustee intends to dispose of the movable | before disposing to a third person of a movable or right the trustee is authorised to realise under čl. 38
+39.2 | o | LT | give the creditor the opportunity to propose within eight days a more favourable realisation, presenting a concrete offer and the buyer's ability to pay | | deadline_days=8
+39.3 | o | LT | use the possibility of realisation the creditor named or realise the movable so as not to harm the creditor | the creditor proposes a more favourable possibility within the time limit of st. 2 or in good time before the disposal
+39.4 | p | SC | take over the movable as a way of realisation | it is not contrary to the interests of other creditors; the text names the way of realisation in the passive
+40.1 | o | LT | use the proceeds of a movable with a right of separate satisfaction first for the costs of the liquidation procedure and the rest without delay for the creditors with that right | the text names no actor (passive)
+40.2 | o | SC | pay the amount needed for the costs of the liquidation procedure | the liquidation trustee transferred the movable to the creditor
+40.3 | d | LAW | the tax is added to the costs of realisation | the realisation of st. 2 burdens the liquidation estate with tax
+41.1 | o | LT | compensate from the liquidation estate the loss of value of the creditor's share | at the proposal of the creditor with a right of separate satisfaction; the trustee is authorised to realise the thing and deliberately delays it after the hearing; the text names no actor (passive)
+41.2 | p | CRS | demand that the liquidation trustee compensate them for the damage | damage was paid to the creditor with a right of separate satisfaction from the liquidation estate for the reasons of st. 1
+42.1 | p | SC | realise the movable or claim with a right of separate satisfaction | the creditor has the movable in possession, or the liquidation trustee left the claim to the creditor to realise
+42.2 | o | SC | realise movables in accordance with čl. 38
+42.3 | p | liquidation judge (likvidacioni sudija) | determine a time limit within which the creditor must realise the movable, after which the liquidation trustee acquires the right to realise it | at the trustee's request; after hearing the creditor
+43.1 | o | LT | settle first the costs of the liquidation procedure from the liquidation estate
+43.2 | o | C | refer the creditor to start a lawsuit within 30 days to prove that the claim is founded | the claim, without an enforceable title, is disputed; at the proposal of the liquidation trustee | deadline_days=30; deadline_from=hearing
+43.3 | o | LT | secure the means for a possible payment of the obligation | the creditor starts the lawsuit within the time limit; sufficient means are available
+43.4 | x | LT | carry out the distribution until the lawsuits end with final effect | there are not sufficient means for the security
+43.5 | d | LAW | the creditor's claim is not taken into account in the distribution | the creditor does not start the lawsuit of st. 2 within the time limit
+43.6 | o | LT | satisfy in full the claims of all creditors after realising the property | the liquidation estate suffices for all claims
+44.1 | o | LT | hand over the remaining property or rights to the members of the legal person in proportion to their ownership shares or by their decision on the division | they remain after the costs of the procedure and the full satisfaction of the creditors; the text names no actor (passive)
+44.2 | o | LT | hand over the real property to the members under the special law on the acquisition of ownership of real property in Brčko District by foreign legal persons | the members are foreign natural or legal persons; the rest of the liquidation estate is real property; the text names no actor (passive)
+44.3 | o | LT | realise the property and hand over the rest of the liquidation estate under st. 1 | the conditions of the special law for acquiring rights on real property are not fulfilled
+45.1 | o | LT | submit at once, and at the latest within 15 days, the proposal that the liquidation procedure be discontinued and the bankruptcy procedure started | the trustee establishes from the claims lodged that the property does not suffice for all the creditors' claims | deadline_days=15; deadline_from=day the trustee learned of it
+45.2 | o | C | decide by a decision on the proposal of the liquidation trustee | after the creditors present at the hearing state their position
+45.3 | x | participants in the liquidation procedure | appeal against the decision | the text names no actor (passive)
+45.4 | o | LT | answer for the damage caused to the creditors or members of the legal person by not submitting, or submitting late, the proposal to open the bankruptcy procedure
+46 | o | LT | deliver to the court the proposal of the way of distribution and, after the distribution, the report on all acts with the evidence of the satisfaction of the creditors and the report on the costs of the procedure
+47.1 | o | C | adopt the decision closing the liquidation procedure and relieving the liquidation trustee, and order the deletion of the business entity from the court register | the report of čl. 46 is submitted
+47.2 | o | C | publish the decision closing the procedure on the court's notice board, and a notice of its adoption in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH, noting that the decision is on the notice board for 30 days without interruption | the text names no actor (passive) | publication_days=30
+48 | o | C | deliver the decision closing the liquidation procedure to the register of business entities for the deletion | the decision is final
+49.1 | d | LAW | the shortened voluntary liquidation procedure starts by submitting the proposal to conduct the voluntary procedure in the shortened way
+49.2.a | o | P | attach the decision on voluntary liquidation in the shortened procedure | the proposal is that of st. 1; the text names no actor (passive)
+49.2.b | o | P | attach the notarised statement of the partners, members or shareholders that all obligations to creditors, including workers, are settled and that they agree to the shortened procedure | the proposal is that of st. 1; the text names no actor (passive)
+49.2.c | o | P | attach a current extract from the court register | the proposal is that of st. 1; the text names no actor (passive)
+49.2.d | o | P | attach the Central Bank's confirmation, at most eight days old | the proposal is that of st. 1; the text names no actor (passive) | document_age_days_max=8
+49.2.e | o | P | attach the Tax Administration's certificate of settled tax obligations, at most 15 days old | the proposal is that of st. 1; the text names no actor (passive) | document_age_days_max=15
+49.2.f | o | P | attach the Indirect Taxation Authority's certificate of settled indirect tax obligations, at most 15 days old | the proposal is that of st. 1; the text names no actor (passive) | document_age_days_max=15
+49.2.g | o | P | attach the last financial report drawn up and presented under the law on accounting and audit | the proposal is that of st. 1; the text names no actor (passive)
+49.2.h | o | P | attach the statement of the partners, members or shareholders on the list of property with evidence and a proposal to divide it by ownership shares | the proposal is that of st. 1; the text names no actor (passive)
+49.2.i | o | P | attach the proof of payment for publishing the notice of the opening and closing in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH | the proposal is that of st. 1; the text names no actor (passive)
+49.2.j | o | P | attach the act of the competent body authorising the person who will act and receive documents in the shortened procedure | the proposal is that of st. 1; the text names no actor (passive)
+49.3 | c | MJ | prescribes by a rulebook the form of the proposal and the form of the statement for the shortened voluntary liquidation procedure
+50.1 | o | C | adopt the decision opening and at the same time closing the liquidation procedure and, once it is final, order the deletion of the company from the register | the court establishes that the conditions of čl. 49 are fulfilled
+50.2 | o | C | publish the decision of st. 1 on the court's notice board, and a notice of its adoption in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH, noting that the decision is on the notice board for 30 days without interruption | the text names no actor (passive) | publication_days=30
+50.3 | p | CRS; other persons with a legal interest (druga lica koja imaju pravni interes) | appeal within 30 days | | deadline_days=30; deadline_from=publication in the official gazette
+50.4 | o | C | set aside the decision in full and publish this on the court's notice board, with a notice in Službeni glasnik BiH and Službeni glasnik Brčko distrikta BiH | an appeal is filed against the decision of st. 1 | publication_days=30
+51.1 | o | C | continue the procedure under the rules of the regular liquidation procedure | the proposer pays the advance for the costs of the procedure at the court's call
+51.2 | o | C | call by a decision on the persons who stated their interest in the appeal to advance the costs of the procedure | the proposer does not pay the advance
+51.3 | o | C | reject the proposal to start the liquidation procedure by a decision | none of the persons called pays the advance
+52.1 | o | persons who gave the certified statement of čl. 49 st. 2 tač. b) | answer without limit and jointly for the obligations of the legal person for three years after its deletion from the register | | liability_years=3
+52.2 | o | registration court (registarski sud) | enter in the register, when deleting the company, the names, personal numbers and addresses of its members who are natural persons, or the name, seat and number of legal persons, with their unlimited joint liability for its obligations | the company ends in the shortened procedure; the text names no actor (passive)
+53.1 | o | persons authorised to act in the shortened procedure | divide the liquidation estate among the members by ownership shares once the decision of čl. 50 st. 1 is final | the text names no actor (passive)
+53.2 | d | LAW | the division follows the members' decision on the division of the liquidation estate | the members adopted one
+54.1 | o | C | call by a notice within 15 days on the liquidation debtor to inform the court of the property, and on its creditors to lodge their claims with the legal ground, both within 30 days from the publication of the notice | the decision establishing the end, or the nullity of the entry of the founding, was delivered to the liquidation court | deadline_days=15; deadline_from=receipt of the decision; response_days=30
+54.2 | o | C | adopt the decision that the liquidation procedure is not conducted and order the deletion of the business entity from the court register once it is final | the debtor does not inform the court of property within the time limit of st. 1, or informs that there is none or that it is of negligible value; no claims are lodged
+54.3 | o | C | publish the decision on the court's notice board and website | the text names no actor (passive) | | Rješenje se...stranici suda
+54.3 | d | LAW | the publication of the decision has the effect of its delivery to the liquidation debtor | | | Objava ovog
+55.1 | p | members of the business entity (članovi poslovnog subjekta) | ask the court to transfer to them the rest of the liquidation estate in proportion to their ownership share | the end of the entity was established ex officio
+55.2 | o | members of the business entity (članovi poslovnog subjekta) | answer to the creditors for the obligations of the entity without limit and jointly with their property | the rest of the liquidation estate was transferred to them
+55.3 | d | LAW | the liability of st. 2 ends three years from the publication of the decision of čl. 54 | | liability_years=3
+55.4 | o | liquidation court (likvidacioni sud) | deliver to the registration court the final decision of čl. 54 st. 2 | | | Nakon pravosnažnosti...registarskom sudu
+55.4 | o | registration court (registarski sud) | delete the business entity from the court register on the basis of the decision | | | koji će na osnovu
+55.5 | d | LAW | the rest of the liquidation estate not transferred to the members becomes the property of Brčko District | a special regulation does not provide otherwise
+56.1 | o | C | continue the liquidation procedure under the general provisions of this Law | the court establishes that the conditions for closing of čl. 54 st. 2 are not fulfilled; the text names no actor for the continuation
+56.2 | o | C | call on the creditors who lodged claims to pay jointly within 15 days the advance for the costs of the procedure | before the procedure continues under the general provisions | deadline_days=15
+56.3 | o | C | reject the claims lodged and end the procedure under čl. 54 | the creditors do not pay the advance within the time limit; the text names no actor (passive)
+56.4 | p | CR | recover the advanced costs in the satisfaction from the liquidation estate, before the claims lodged | the creditor advanced the costs of the procedure
+57.1 | o | persons keeping the archive material | keep the books and documents of the business entity deleted because of liquidation under the rules on archive material | the text names no actor (passive)
+57.2 | d | LAW | the costs of archiving are satisfied from the liquidation estate
+57.3 | o | LT | hand over the archive material to the member with the largest ownership share or to another member | the liquidation debtor has no means for the costs of archiving
+57.4 | p | interested person (zainteresovano lice) | inspect the business books and documents of the business entity at the person's own cost
+58..a | o | MJ | adopt within six months the rulebook on the forms of the proposals to start the liquidation procedure and the shortened voluntary procedure and of the members' statement | | deadline_months=6; deadline_from=entry into force of this Law
+58..b | o | MJ | adopt within six months the rulebook on the fees and rewards of the liquidation trustee | | deadline_months=6; deadline_from=entry into force of this Law
+59 | d | LAW | liquidation procedures begun before this Law took effect are ended under the law in force when they were started
+60 | d | LAW | the Zakon o stečaju, prinudnom poravnanju i likvidaciji u Brčko distriktu BiH ceases to be in force with the entry into force of this Law
+61 | d | LAW | this Law takes effect on the eighth day from its publication in Službeni glasnik Brčko distrikta BiH | | effective_days=8
