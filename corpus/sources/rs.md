@@ -4,6 +4,7 @@ Records of the sources of particular acts of Republika Srpska (`rs`): one sectio
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
+`corpus/sources/rs--insolvency.md`: bankruptcy and liquidation.
 `corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 

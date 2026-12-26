@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Ingests the RS insolvency laws (MH-2322): Zakon o stečaju 16/16, Zakon o likvidacionom postupku 82/19.
 
+The text is the National Assembly's adopted Latin text (.doc in a ZIP), compared word by word, then with case and punctuation,
+with the gazette page and corrected to it (`rs_education.build`). The .doc of 16/16 loses its Word list numbers: they are taken from
+the gazette page. Neither law has been amended (act lists 2016 to 2026). Sources: `corpus/sources/rs--insolvency.md`.
+--offline reads the originals already in `raw/`. The norms are built by `rs_insolvency_norms.py`: run it after a rebuild.
+
   python3 scripts/corpus/rs_insolvency.py [--offline] [--compare] [--only SLUG]
 """
 import argparse
@@ -12,8 +17,23 @@ import rs_education  # noqa: E402
 
 ASSEMBLY = "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/"
 LIST = "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/"
-NOTES_STECAJ = []
-NOTES_LIKVIDACIJA = []
+NOTES_STECAJ = [
+    "In force since the eighth day after publication on 2 March 2016 (čl. 296). It replaced the Zakon o stečajnom postupku (67/02 to 26/10; čl. 295), "
+    "which still governs the procedures started under it (čl. 293 st. 1).",
+    "No amending law: the act lists of Službeni glasnik RS 2016 to 2026 (issue 124, read on 2026-12-26) name none. Inconclusive "
+    "lists: 75, 99 (2016), 55, 110 (2018), 113 (2020), 3 (2021), 116 (2022), 74, 104 (2024). "
+    "Decisions of the Constitutional Court on this law were not searched.",
+    "Slips of the gazette kept as published: čl. 45 st. 8 'ispunjenje', čl. 57 st. 8 and čl. 58 st. 8 'ovog zakona' for a paragraph of the same article, "
+    "čl. 67 st. 8 'upravi spor', čl. 99 st. 2 tač. 4 (30 days, and the end of another sentence: 'kazniće se novčanom kaznom za prekršaj').",
+    "References that do not fit, kept as published: listed in corpus/notes/rs.md (MH-2322).",
+]
+NOTES_LIKVIDACIJA = [
+    "In force since the eighth day after publication on 4 October 2019 (čl. 62). It replaced the Zakon o likvidacionom postupku 64/02 (čl. 61).",
+    "No amending law: the act lists of Službeni glasnik RS 2019 to 2026 (issue 124, read on 2026-12-26) name none; inconclusive: 113 (2020), 3 (2021), "
+    "116 (2022), 74, 104 (2024). The Constitutional Court of RS did not accept an initiative against čl. 11 and 12 (decision of 31 March 2021, "
+    "ustavnisud.org, id 4003); other decisions were not searched.",
+    "Slips of the gazette kept as published: čl. 8 st. 4 'obavljanje djelatnosti', heading of čl. 12 'prekulzivnosti', čl. 42 'zakasnjelog', čl. 59 'šest mjeseca'.",
+]
 
 # (article, the adopted text's words, the gazette's words): the gazette page is the published text. Every pair was read (MH-2322)
 GAZETTE_16_16 = [

@@ -276,3 +276,14 @@ Acts: `rs/krivicni-zakonik-republike-srpske`
 - **Stale references, as printed**: čl. 46 st. 4 and 6 (st. 5 for st. 3); čl. 64 st. 5 (čl. 63 st. 1 for čl. 62 st. 1); čl. 147 st. 1 (čl. 144, now stalking, 145 for čl. 145, 146); čl. 297 st. 1
   (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
 - **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
+
+## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
+
+Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
+
+- **Norms**: every paragraph and list item, written by hand in `scripts/corpus/rs_insolvency_norms/`; change them there and run `rs_insolvency_norms.py`. Conventions: `corpus/conventions/insolvency--rs.md`.
+- **References that do not fit, as printed** (bankruptcy law; in brackets what the subject suggests): čl. 52 st. 5 (čl. 34 'stav 5'; the article has only items); čl. 87 st. 1 (čl. 21 st. 3, on hearing the debtor);
+  čl. 92 st. 1 (čl. 186 to 195; realisation is in čl. 157 to 165); čl. 112 st. 7 (st. 3; the request is in st. 5); čl. 130 st. 2 (čl. 127 st. 2; čl. 129); čl. 151 st. 8 (audit of st. 6; st. 5); čl. 172 st. 6 (st. 2 and 4;
+  st. 5); čl. 183 st. 4 (čl. 128, employment contracts; čl. 182) and st. 18 (čl. 190, 191); čl. 241 st. 1 (čl. 186; čl. 240); čl. 256 st. 2 tač. 3 (čl. 239); čl. 273 st. 2 (čl. 267 st. 1 tač. 4; čl. 269 st. 4).
+  Each norm says what is printed; `refs` keep the printed number.
+- **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. A search lead, not yet a finding.
