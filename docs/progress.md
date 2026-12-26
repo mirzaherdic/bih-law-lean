@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2398 · Cross-check: BIH-3403 (age bar for the licensed work against the state discrimination law) certified; BIH-3401 and BIH-3402 proved twice, stay candidates (whether the seat or the entity of insurance is a ground of čl. 2 is open); BIH-3404 proved twice on the wide reading of the rulebooks only, stays a candidate
 - 2026-12-26 · MH-2401 · Cross-check of BIH-3196, 3197, 3198, 3199, 3201 (indirect tax fines against the limits of the state misdemeanour law, čl. 19): all five certified; differences in each explanation
 - 2026-12-26 · MH-2403 · Cross-check of BIH-3154 and BIH-3155 (RS rulebook on evidence for citizenship, state guarantee form): both certified
 - 2026-12-26 · MH-2400 · Cross-check: BIH-3194, BIH-3195 (indirect tax misdemeanours: limitation of five years and its suspension against the state misdemeanour law) certified; the first module gained three conditions of the procedure law (responsibility, a pending criminal case, an earlier sanction).
