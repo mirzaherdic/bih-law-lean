@@ -312,3 +312,28 @@ Acts: `state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj
 - **64/13** is older than the amendment 39/20 of the law. The Council asks for corrections within 15 days (čl. 2 st. 5), the grantor corrects within 15 (st. 6). Yearly data by 15 March through the implementing body (čl. 3).
 - **Rules of procedure**: seven members for a session (čl. 11) and seven votes for a decision (čl. 15).
 - **Leads, not searched**: 4/17 čl. 22 puts the rules in force on the day of adoption (8. 11. 2016), before publication (20. 1. 2017) (MH-2220); the 90 days of 64/13 čl. 4 st. 1 run after the recovery decision, those of the law (čl. 18 st. 3) before it.
+
+## State decision on de minimis aid (MH-2223)
+
+Acts: `state/odluka-o-pravilima-dodjele-pomoci-male-vrijednosti-de-minimis-pomoc` (70/26); no norms yet
+
+- **Whom it binds.** Only the state level: aid of 'davaoci državne pomoći s nivoa Bosne i Hercegovine' (čl. 1 st. 1), applied by the institutions of BiH and legal persons they founded (čl. 21). Not the entities, cantons or Brčko, though čl. 5 tač. a takes over every
+  grantor of the law's čl. 3 st. 2. The rules of the Federation are 22/25, those of Republika Srpska 111/20; none is known for Brčko (`corpus/sources/brcko.md`).
+- **It repeals nothing** and has no transitional provision.
+- **Ceilings compared** (aid to one undertaking):
+
+  | | State 70/26 | FBiH 22/25 | RS 111/20 (de minimis) |
+  |---|---|---|---|
+  | General | 300.000 EUR in BiH (čl. 6 st. 1) | 300.000 EUR in BiH (čl. 8 st. 1) | 200.000 EUR in RS (čl. 7 st. 1) |
+  | Road haulage | no separate ceiling | no separate ceiling | 100.000 EUR (čl. 7 st. 2) |
+  | Period | any three years, counted back from each grant (čl. 9) | the same (čl. 9) | current and two previous fiscal years (čl. 8 st. 2 and 3) |
+  | Services of general economic interest | none published; čl. 16 st. 1 refers to one | 500.000 EUR (27/18 čl. 12) | 500.000 EUR (services decree 111/20 čl. 13 st. 1) |
+
+- **Leads, not searched** (MH-2229):
+  - čl. 22 puts it in force on the day of adoption (2. 7. 2026), before publication (22. 9. 2026), as 4/17 does;
+  - aid counted over all of BiH (state and FBiH) next to the RS ceiling counted in RS: after 250.000 EUR from a state institution, čl. 7 of the RS decree alone leaves 200.000 EUR; RS čl. 16 st. 1 counts aid under 'other decrees' towards its own ceiling;
+  - čl. 16 st. 1 allows cumulation up to the ceilings of a bylaw on services of general economic interest that the state had not published;
+  - čl. 20: 30 days to answer the State Aid Council, as in RS (čl. 15); FBiH 20 working days or longer (22/25 čl. 20);
+  - čl. 4 st. 2: the grantor secures the separation of activities; in FBiH the recipient (22/25 čl. 4 st. 2);
+  - čl. 19 st. 4: yearly data by 30 June; the 15 March of 64/13 čl. 3 is for state aid, which this aid is not (čl. 3 st. 2);
+  - čl. 19 st. 2: each level reports to its own ministry, so a grantor learns of aid from another level only from the undertaking's declaration (čl. 18).

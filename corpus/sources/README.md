@@ -327,5 +327,6 @@ Every section of the source records in this directory and the files that hold it
 | State bylaws on state aid (MH-2206) | `state--finance` |
 | Decrees on state aid (MH-2207) | `rs--finance`, `brcko` |
 | SBK: police allowances: the Government's decree and the police collective agreement (MH-2217) | `canton-srednjobosanski--government-and-pay` |
+| State decisions on de minimis aid (MH-2223) | `state--finance` |
 | Customs policy law (MH-2227) | `state--finance` |
 | Decision implementing the customs policy law (MH-2236) | `state--finance` |

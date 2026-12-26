@@ -24,6 +24,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Norms of the law on the Council of Ministers, its authentic interpretation and the decision on the Appeals Council (MH-2128) | `notes/state.md` |
 | Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state.md` |
 | State bylaws on state aid (MH-2206) | `notes/state.md` |
+| State decision on de minimis aid (MH-2223) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |

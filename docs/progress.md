@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2223 · State decision on de minimis aid 70/26 ingested (22 articles, 3 annexes): binds only the state level, repeals nothing, 300.000 EUR in three years as FBiH 22/25 (RS 111/20: 200.000). The reported decision on services of general economic interest is not in the act lists to 90/26. Filed MH-2228 (norms), MH-2229 (candidates).
 - 2026-12-26 · MH-2236 · Ingested an excerpt of the decision implementing the state customs policy law (13/19 with nine amending acts to 28/26): 320 articles, 75 edits, the chapters whose articles the law 28/22 fines; 2 lint entries; extraction (5 parts) and candidate search filed
 - 2026-12-26 · MH-1822 · 13 more judgments and rulings of the Constitutional Court of FBiH read (Kanton 10 and Zapadnohercegovački gazettes, bulletin of the Court of BiH); U-12/99 on the names 'županija' and 'guverner' noted in the HNK Constitution; 31 of the 112 unread numbers were not judgments of the Court, 75 remain
 - 2026-12-26 · MH-2232 · State Zakon o carinskoj politici (58/15), part 1: 311 norms of čl. 1 to 70, every paragraph and list item linked; one builder for the three parts (scripts/corpus/state_customs_policy_norms.py)
