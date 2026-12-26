@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3463",
+  "title": "Detention of a judge in Unsko-sanski kanton: the police may arrest and the court may order detention on the grounds of the law alone (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 146 st. 1, 148 st. 1) vs no judge may be detained or deprived of liberty without prior approval of the president of the cantonal court (Constitution of the canton čl. V.C.8 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Policijski organ može osobi oduzeti slobodu ako postoje osnovi sumnje da je ta osoba počinila krivično djelo i ako postoji bilo koji razlog predviđen u članu 146. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 146 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako postoji osnovana sumnja da je određena osoba učinila krivično djelo pritvor joj se može odrediti:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 148 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Pritvor se određuje rješenjem suda, a na prijedlog tužitelja."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. V.C.8 st. 2",
+      "quote": "Sudac suda u Kantonu ne može biti pritvoren ni lišen slobode bez predhodnog odobrenja predsjednika najvišeg suda Kantona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. V.C.8 st. 3",
+      "quote": "Predsjednik najvišeg suda Kantona ne može biti pritvoren ni lišen slobode bez predhodnog odobrenja sjednice tog suda."
+    }
+  ],
+  "explanation": "The question of BIH-1861, BIH-2286 (both certified) and BIH-3271 for judges instead of deputies; no other constitution read in this project has this rule for judges. Addressee: the police, the prosecutor and the court. Witness: a municipal judge suspected of taking a bribe is about to flee; the police find the judge at night, and the president of the cantonal court has approved nothing. ZKP čl. 153 st. 1 allows the arrest at once, čl. V.C.8 st. 2 forbids it before the approval. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest. The state law on the High Judicial and Prosecutorial Council protects a judge from arrest only for opinions and decisions in office (čl. 87 st. 1) and knows no approval by a court president. Priority: two legal orders and no clause of either yields. Doubts: (1) whether a cantonal constitution can bind federal bodies in criminal procedure; unlike čl. 25 st. 2 of the Posavina Constitution, čl. V.C.8 does not name the bodies it addresses; (2) whether čl. V.C.14 st. 3 and VI.17 st. 3 (immunity set by a law of the Federation) take the approval away; the federal law on immunity (čl. 3) does not name judges. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "found_in": "MH-2338",
+  "found_at": "2026-12-26"
+}

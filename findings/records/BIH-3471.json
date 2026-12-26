@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3471",
+  "title": "Candidacy in Tuzlanski kanton of a person indicted for a grave breach of humanitarian law who appears before the court: allowed (Izborni zakon BiH čl. 1.4 st. 1, 1.6 st. 1, 1.7) vs forbidden (Constitution of the canton čl. 91)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.4 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Svaki državljanin Bosne i Hercegovine sa navršenih osamnaest (18) godina života ima pravo da glasa i da bude biran (u daljnjem tekstu: biračko pravo), u skladu s odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.6 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je na izdržavanju kazne izrečene od Međunarodnog suda za ratne zločine u bivšu Jugoslaviji, i nijedna osoba koja je pod optužnicom Suda, a koja se nije povinovala naredbi da se pojavi pred Sudom, ne može biti upisana u Centralni birački spisak, niti može biti kandidat"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je na izdržavanju kazne koju je izrekao sud Bosne i Hercegovine, sud Republike Srpske ili sud Federacije Bosne i Hercegovine i sud Distrikta Brčko ili koja se nije povinovala naredbi da se pojavi pred sudom"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "constitution",
+      "act": "Ustav Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 7/97, 3/99; Službene novine Tuzlanskog kantona 13/99, 10/00, 14/02, 6/04, 10/04",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_7-1997.pdf",
+      "article": "čl. 91",
+      "quote": "nijedna osoba koja je optužena od strane suda, za teško kršenje međunarodnog humanitarnog prava, ne može se kandidovati ili vršiti bilo koju izbornu ili drugu javnu funkciju."
+    }
+  ],
+  "explanation": "The pair of the finding on čl. X.8 of the Constitution of Unsko-sanski kanton, on another case: here the bar for the convicted ends with the sentence, as in the state law, but the bar for the indicted covers also those who obey the court. Addressee: the election authority that certifies the lists. Witness: a person indicted before a court of the Federation for a war crime comes to every hearing, is not convicted, and stands for the Assembly of the canton. The state law bars only persons serving a sentence and persons who did not obey the order to appear (čl. 1.6 st. 1 for the International Tribunal, čl. 1.7 for the domestic courts). Doubts: (1) the right to stand follows from čl. 1.4 st. 1, which refers only to the conditions of the election law; a further bar set by a canton could be read as an addition; (2) 'od strane suda' does not say which court; both articles of the state law are cited so that the pair holds for either; (3) an indictment is raised by the prosecutor and confirmed by the court, so 'optužena od strane suda' is read as a confirmed one; (4) for appointed offices čl. 1.4 grants nothing, so the finding is limited to elected ones. Priority: different legal orders. Text: the canton's Constitution of 7/97 with its 82 amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "found_in": "MH-2338",
+  "found_at": "2026-12-26"
+}

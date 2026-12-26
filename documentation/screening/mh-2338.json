@@ -1,0 +1,205 @@
+{
+ "issue": "MH-2338",
+ "kind": "sweep",
+ "title": "Unsko-sanski and Tuzlanski kanton: find candidates in their constitutions, within themselves, against the FBiH Constitution and laws, state laws and the cantons' own laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+   "fingerprint": "c73061f21cc6030384a3548798d5fc1446e92d7d152692daeea698902b5cc974",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/ustav-tuzlanskog-kantona",
+   "fingerprint": "52af90fd805115884f4bbc51b2e57e777558b342cfa2033bf972c37cba94c918",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "Every article of both constitutions read and compared within the act, with the findings on parallel constitutions and with the federal and state provisions the leads file names. Of the cantons' own laws the USK law on local self-government was read whole, the others only by keyword.",
+    "findings": [
+     "BIH-3461",
+     "BIH-3462",
+     "BIH-3463",
+     "BIH-3464",
+     "BIH-3465",
+     "BIH-3466",
+     "BIH-3467",
+     "BIH-3468",
+     "BIH-3469",
+     "BIH-3470",
+     "BIH-3471",
+     "BIH-3472",
+     "BIH-3473",
+     "BIH-3474"
+    ],
+    "related": [
+     "BIH-0390",
+     "BIH-1389",
+     "BIH-1421",
+     "BIH-1565",
+     "BIH-1809",
+     "BIH-1826",
+     "BIH-1827",
+     "BIH-1861",
+     "BIH-2286",
+     "BIH-2297",
+     "BIH-2374",
+     "BIH-3019",
+     "BIH-3021",
+     "BIH-3022",
+     "BIH-3024",
+     "BIH-3255",
+     "BIH-3263",
+     "BIH-3264",
+     "BIH-3265",
+     "BIH-3267",
+     "BIH-3271",
+     "BIH-3272",
+     "BIH-3273",
+     "BIH-3275",
+     "BIH-3277"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "The categories (office, body, level of government) each name one competent body or outcome; no two provisions of an act sort the same cases by several features.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "The numbers (30 and 35 deputies, 11 to 31 councillors, two thirds, days, years) are single conditions or outcomes; no two provisions of an act sort the same cases by an amount. The pairs across acts were compared by hand, see semantic.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "Conditions and in-text references read. USK chapter X names the president of the canton and čl. V.B.9, which no longer exist: transitional rules of 1995, spent. USK čl. V.A.16 st. 5 has the condition of st. 4 (BIH-3461).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "Every time limit read with what starts it (first session, formation of the Government, seven days for the chairs, amendments); none asks for something that cannot be done in time.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "definitions.py: one definition (TK čl. 87), 3 aliases, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/ustav-unsko-sanskog-kantona corpus/canton-tuzlanski/ustav-tuzlanskog-kantona"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "Offices and procedures read against their outcomes: a Government not confirmed, a deadlock over a vital interest, a refused amendment. USK čl. V.A.16 gives no outcome where the Court finds no vital interest; FBiH čl. V.7b st. 5 gives it, and the cause is the misprint of BIH-3461.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. I.1–X.14 (all)",
+     "TK čl. 1–91 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "The norms of every candidate are in force together today. The amendments that matter (USK 3/03 and 11/04, TK 14/02 and 6/04, FBiH 79/22) are named in the notes, the explanations or the leads file.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK čl. IV.5",
+     "USK čl. V.A.2",
+     "USK čl. V.C.14",
+     "USK čl. VI.3",
+     "USK čl. VI.16",
+     "TK čl. 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2338-usk-tk-constitutions.md"
+    ],
+    "note": "The shares of the peoples follow the structure of the population or the census of 1991, whose numbers are not in the corpus. No tool searched them; read by hand, they ask for reflection of one structure and do not contradict each other."
+   }
+  ]
+ }
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2338 · Constitutions of Unsko-sanski and Tuzlanski kanton searched: 14 candidates (BIH-3461 to 3474), 9 in USK and 5 in TK, most twins of findings on parallel constitutions; certify batch MH-2422
 - 2026-12-26 · MH-2265 · Certify batch, constitutions of Kanton 10 and the Posavina canton: **BIH-3272, 3267, 3277 proved once** (3267 and 3277 restated from competence to duty_conflict, as BIH-3024: a court is founded once, by one law; 3267 also for the cantonal court); **BIH-3260, 3266, 3276 reviewed and kept as competence**, as their twins BIH-1562/1818 and 1862.
 - 2026-12-26 · MH-2340 · BIH-2685, 2686, 2688 cross-checked and certified (cantonal civil servants suspended at once when criminal proceedings start vs čl. 19 of the FBiH ZKP)
 - 2026-12-26 · MH-2337 · BIH-2680, 2683, 2690 cross-checked and certified (suspension on a confirmed indictment vs čl. 19 of the FBiH ZKP); BIH-2687 stays a candidate: čl. 26 st. 2 of the Posavina law names no day, so čl. 19 may supply it

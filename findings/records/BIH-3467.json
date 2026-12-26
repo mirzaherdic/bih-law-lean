@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3467",
+  "title": "Prosecution of a municipal councillor in Unsko-sanski kanton for an act in office: no criminal liability (Constitution of the canton čl. VI.9 st. 2) vs the prosecutor must prosecute, and the law on immunity does not name councillors (FBiH Zakon o krivičnom postupku čl. 18; Zakon o imunitetu čl. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. VI.9 st. 2",
+      "quote": "Članovi općinskog vijeća ne podliježu krivično pravnoj ni građansko pravnoj odgovornosti za radnje koje čine u okviru svojih dužnosti u općinskom vijeću."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "article": "čl. 18",
+      "quote": "Tužilac je dužan poduzeti krivično gonjenje ako postoje dokazi da je učinjeno krivično djelo, osim ako zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "article": "čl. 3 st. 1",
+      "quote": "Članovi Predstavničkog doma i delegati u Domu naroda, kao i članovi kantonalnih zakonodavnih tijela, neće biti krivično ili građanski odgovorni za bilo koji postupak izvršen u okviru njihovih dužnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o imunitetu Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03",
+      "url": "https://web.archive.org/web/20230625195043/http://www.fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/5bos.htm",
+      "article": "čl. 2",
+      "quote": "Ovim zakonom se utvrđuju osobe koje imaju pravo pozvati se na svoj imunitet u odbrani u krivičnom i parničnom postupku"
+    }
+  ],
+  "explanation": "Of the kind of BIH-3022 and BIH-3264 (ministers). Only this canton's Constitution, of those read, gives municipal councillors such an immunity. Addressee: the prosecutor who has evidence that a councillor committed an offence by an act in the council. Witness: a councillor takes money and in return votes for, and signs as rapporteur, the sale of municipal land below its price. ZKP čl. 18 obliges the prosecutor to prosecute; čl. VI.9 st. 2 excludes criminal liability. The federal law on immunity determines who may invoke immunity in criminal proceedings (čl. 2) and lists members of the federal Parliament and of the cantons' assemblies (čl. 3 st. 1), not municipal councillors. Doubts: (1) ZKP čl. 18 gives way where 'zakonom … drugačije propisano'; a cantonal constitution is not a 'zakon' in the ordinary sense, but the certify session must say so; (2) whether an act of corruption is one 'u okviru svojih dužnosti'; (3) an exclusion of liability may mean that there is no criminal offence, so that the condition of čl. 18 fails: criminal law is regulated by the Federation, which is why the canton's text is not read so here; (4) čl. 2 may be read as a list for that law only. Priority: two legal orders; no provision read says which goes first. St. 1 (opinions and votes) is left out. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "found_in": "MH-2338",
+  "found_at": "2026-12-26"
+}

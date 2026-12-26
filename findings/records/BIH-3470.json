@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3470",
+  "title": "Candidacy in Unsko-sanski kanton of a person who has served a sentence of the International Tribunal for the former Yugoslavia: allowed (Izborni zakon BiH čl. 1.4 st. 1, 1.6 st. 1) vs forbidden to anyone convicted or indicted by it (Constitution of the canton čl. X.8)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.4 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Svaki državljanin Bosne i Hercegovine sa navršenih osamnaest (18) godina života ima pravo da glasa i da bude biran (u daljnjem tekstu: biračko pravo), u skladu s odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.6 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je na izdržavanju kazne izrečene od Međunarodnog suda za ratne zločine u bivšu Jugoslaviji, i nijedna osoba koja je pod optužnicom Suda, a koja se nije povinovala naredbi da se pojavi pred Sudom, ne može biti upisana u Centralni birački spisak, niti može biti kandidat"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. X.8",
+      "quote": "Ni jedna osoba osuđena ili optužena od strane Međunarodnog suda za bivšu Jugoslaviju ne može biti kandidirana, izabrana ili imenovana na bilo koju izbornu ili neku drugu javnu funkciju u kantonu."
+    }
+  ],
+  "explanation": "Addressee: the election authority that certifies the lists for the Assembly of the canton and for its municipal councils. Witness: a person convicted by the Tribunal has served the sentence and stands for the Assembly. The state law gives every adult citizen the right to be elected in accordance with its own provisions, and its bar covers only those serving a sentence and those indicted who did not obey the order to appear; the canton's Constitution bars everyone convicted or indicted, for ever. Doubts: (1) čl. 1.6 is a prohibition; that whoever is outside it may stand follows from čl. 1.4 st. 1 ('u skladu s odredbama ovog zakona'), not from its own words; a further condition set by a canton could be read as an addition, but čl. 1.4 st. 1 refers only to conditions of the election law; (2) for appointed offices čl. 1.4 grants nothing, so the finding is limited to elected ones; (3) čl. X.8 stands among the transitional provisions, without a time limit. Priority: different legal orders. The Constitution of Zapadnohercegovački kanton (čl. 84) has the narrower bar of the state law. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "found_in": "MH-2338",
+  "found_at": "2026-12-26"
+}

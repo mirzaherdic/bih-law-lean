@@ -159,6 +159,4 @@ Act: `canton-unsko-sanski/ustav-unsko-sanskog-kantona` (official consolidated te
 - **Norms** use the words of the constitutions of the Srednjobosanski and Posavski cantons and of Kanton 10 wherever the texts agree.
 - **Čl. V.A.16 st. (4) and (5)** give the same case two results: the Court finds a vital interest, and the act fails (4) or is adopted (5). Printed so in 3/03 and in 1/04; the norms keep both.
 - **Gaps in the text**: čl. VI.6 has no lead-in to its list; chapter X still names the president of the canton (abolished in 2003) and refers to a čl. V.B.9 that no longer exists. Misprints kept: `meta.json`.
-- **Leads for the candidate search, not findings**: čl. V.A.16 st. (5) against st. (4) and FBiH Constitution čl. IV.A.6.18a (the Tuzlanski text, čl. 26c st. 4, has 'ne radi'); čl. V.C.8 st. (1) and (2) (immunity of judges, no arrest without the court president's
-  approval) beside čl. V.C.14 st. (3) and the Zakon o VSTV čl. 87, as BIH-3265 and 3275; čl. V.A.4 st. (2) (closed lists) beside the Izborni zakon, as BIH-3021 and 3273; čl. V.A.14 (says it is identical to the federal list, but
-  lacks 'organizacija organa javne vlasti' and keeps the last item) beside Amendment CXVI, as BIH-3019; čl. VI.5 st. (1), (4); čl. VIII.1 (who proposes amendments).
+- **Candidate search** done in MH-2338: `documentation/leads/mh-2338-usk-tk-constitutions.md` says what became of each lead.
