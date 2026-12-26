@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3597",
+  "title": "Health contribution of social protection beneficiaries: paid from the budget of the local self-government unit (RS Zakon o doprinosima čl. 20 st. 2) vs secured from the budget of the Republic (Zakon o obaveznom zdravstvenom osiguranju čl. 103 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 20 st. 2",
+      "quote": "Za lica iz člana 8. stav 1. tačka 4) ovog zakona uplata doprinosa vrši se transferom sredstava iz budžeta jedinice lokalne samouprave putem nadležnih organa, odnosno, službi za socijalni rad."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20obaveznom%20zdravstvenom%20osiguranju_la.zip",
+      "article": "čl. 103 st. 3",
+      "quote": "iz budžeta Republike obezbjeđuju se sredstva za doprinos za obavezno zdravstveno osiguranje za lica za koja je u skladu sa posebnim propisima obezbijeđen status osiguranog lica u obaveznom zdravstvenom osiguranju"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 8 st. 1 tač. 4",
+      "quote": "lice koje je korisnik prava u skladu sa zakonom kojim se uređuje prava iz oblasti socijalne zaštite"
+    }
+  ],
+  "explanation": "Who: the municipality and the Republic, for one contribution. Witness: a person insured only because they receive a right under the social protection law. The law on contributions has their health contribution paid from the municipal budget. The health insurance law has the money for the contributions of persons whose insured status rests on special regulations come from the budget of the Republic; its čl. 15 tač. 17 names rights in social protection among those grounds, and čl. 50 tač. 9 speaks of social protection beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike'. Čl. 20 st. 2 is narrower and earlier (114/17); čl. 103 st. 3 is broader and later (93/22), so the two rules of priority point opposite ways. Doubt: čl. 103 st. 2 says contributions are paid as the regulations on contributions lay down, which may leave čl. 20 st. 2 in place; and the Republic could provide the money and the municipality transfer it. The RS law on social protection, which may divide the costs, is not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "found_in": "MH-2349",
+  "found_at": "2026-12-26"
+}

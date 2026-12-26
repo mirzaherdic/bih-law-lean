@@ -1,0 +1,267 @@
+{
+ "issue": "MH-2349",
+ "kind": "sweep",
+ "title": "RS Zakon o doprinosima (114/17 to 114/25) within itself and against the income tax, tax procedure, pension insurance, health insurance and labour laws",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-doprinosima",
+   "fingerprint": "fa492359c0291efdebba2062528f838b0df19f37e0670fb09b864c505176cef4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-porezu-na-dohodak",
+   "fingerprint": "bc90898ccc5b4e23eda1d51cd242aa28f9ed387d9411840e7f763f2b4ae5fbfa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-poreskom-postupku-republike-srpske",
+   "fingerprint": "790d32a4fc08278ec3a8bd8fdf101b3c970d9b367dcfeaff04be462ba661abff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+   "fingerprint": "3081ffa25bffdb2d77f9c1a15a2aefe8d44c59f3d98ac927d98b30be7b58ee80",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+   "fingerprint": "855a919398063e0fbfa05a81bf5a251852fc05dbd9d648f2afb957aad324f22c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-radu",
+   "fingerprint": "e983319d3f33c950d4171c71723b02525da13db8f688a277d571223a13623646",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "The law read whole within itself. Every dropped pair and the leads of MH-2323, with what settles them, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "findings": [
+     "BIH-3591",
+     "BIH-3592",
+     "BIH-3593",
+     "BIH-3594",
+     "BIH-3595",
+     "BIH-3598"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZPD čl. 1–10, 14–16, 46–74",
+     "ZPP čl. 1–3, 34, 37, 38, 40–43, 45–51, 60, 81, 112–125",
+     "ZPIO čl. 1–32, 34, 152–158",
+     "ZOZO čl. 1–27, 50, 85, 86, 103, 108",
+     "ZOR čl. 2, 5, 111, 112, 120–128, 204–207"
+    ],
+    "note": "Only the provisions that meet the law on contributions, found by reading and by a word search for contributions; the five laws are not judged within themselves.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima",
+     "rs/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-penzijskom-i-invalidskom-osiguranju",
+     "rs/zakon-o-obaveznom-zdravstvenom-osiguranju",
+     "rs/zakon-o-radu"
+    ],
+    "findings": [
+     "BIH-3596",
+     "BIH-3597"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 3–8 with čl. 10–16v, 18, 19, 22"
+    ],
+    "note": "Obligors sorted into categories, with base, rate and payer in other articles than the category; a schedule needs the outcome in the quote of its rule, so none was written and no search was run. The categories were compared by reading (semantic).",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 10a, 11–16a, 22"
+    ],
+    "note": "Bases as shares of the average wage or the lowest wage (measures of outside data, compared with each other) and rates: not searched by a tool. scripts/bulk/triage.py finds three groups, none eligible. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 6 tač. 1, 7 st. 2 tač. 4",
+     "čl. 16v",
+     "čl. 23–25"
+    ],
+    "note": "One age limit (26), one daily amount and single due days: each stands once for its subject, or for two groups told apart by schooling.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "Every condition read. Čl. 22 st. 2 tač. 5 looked empty and is not (leads file); čl. 16 st. 3 is spent, not dead.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "Every duty read with what starts it. The published average wage of the previous year is a fact outside the text (leads file).",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "The tool lists two definitions (čl. 9 st. 1, 17), no circle, no term defined twice. By reading: čl. 9 st. 1 and the health law's čl. 14 st. 1 refer to each other, harmless because the insurance laws list the insured.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-doprinosima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "For each obligor of čl. 3 to 8 the base, rate, payer and due day were looked up. Two have none for one of them.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "findings": [
+     "BIH-3599",
+     "BIH-3600"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "One text, all amendments in force by 1. 1. 2026; the dates of the amended provisions are in the explanations. Čl. 31a and 16 st. 3 are transitional. The norms of every candidate govern at the same time.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–33"
+    ],
+    "note": "No shares of one whole, quotas or composition rules: the rates of čl. 22 are separate contributions on one base, with no total laid down.",
+    "evidence": [
+     "documentation/leads/mh-2349-rs-contributions.md"
+    ],
+    "acts": [
+     "rs/zakon-o-doprinosima"
+    ]
+   }
+  ]
+ }
+}

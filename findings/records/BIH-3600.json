@@ -1,0 +1,61 @@
+{
+  "id": "BIH-3600",
+  "title": "Who pays the contributions of an entrepreneur or a self-employed professional: no provision names a payer (RS Zakon o doprinosima čl. 17 only the one who pays out income; čl. 18 and 19 name other obligors, not čl. 3 st. 1 tač. 6 or čl. 6 tač. 7 and 8)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuje se sistem obaveznih doprinosa"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 17",
+      "quote": "Uplatilac doprinosa u smislu ovog zakona je isplatilac prihoda (primanja) koji predstavlja osnov za plaćanje doprinosa u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 18 tač. 1",
+      "quote": "obveznik doprinosa iz člana 3. tačka 5), člana 4. tačka 3), člana 5. t. 1), 2), 3), 4), 5) i 6) i člana 6. tačka 2) ovog zakona"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 3 st. 1 tač. 6",
+      "quote": "koje obavlja preduzetničku djelatnost ili samostalno zanimanje kao osnovno zanimanje, pod uslovom da nije korisnik prava na penziju"
+    }
+  ],
+  "explanation": "Who: a baker or a lawyer in sole practice. Their base is a share of the average wage (čl. 11), owed whether or not anyone pays them (čl. 24 st. 4), so there is no payment of income that is the basis of the contribution and no 'isplatilac' under čl. 17. Čl. 18 lists the obligors who pay personally, including farmers and those who rent rooms, and leaves out čl. 3 st. 1 tač. 6 and the two items 110/24 added (čl. 6 tač. 7 and 8). Čl. 19 names other payers for other persons. The duties to report and pay fall on the payer (čl. 23, 24), so on the text nobody has them. Doubt: a self-employed person may be read as the one who pays out income to themselves, which is surely the practice; and čl. 49 st. 2 of the tax procedure law has the taxpayer settle the obligation unless another person is made responsible, which may be the residual rule if 'poreski obveznik' there is the obligor of the contribution (čl. 2 tač. 1 and 5 count contributions as taxes). If that rule applies, this is no gap. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "found_in": "MH-2349",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "the system of compulsory contributions (čl. 1), with a chapter on who pays them (IV, čl. 17 to 20)",
+    "domain_norm": 1,
+    "situation": "a self-employed person (čl. 3 st. 1 tač. 6) with no employer and no one who pays out the income on which the contribution is reckoned: no provision of the law names the payer",
+    "searched": [
+      "Zakon o doprinosima čl. 3 to 6, 11, 17 to 20, 23 to 27",
+      "Zakon o penzijskom i invalidskom osiguranju čl. 154, 156 and Zakon o obaveznom zdravstvenom osiguranju čl. 103 st. 2, which send back to the law on contributions",
+      "Zakon o poreskom postupku čl. 2, 37, 41, 49",
+      "Zakon o porezu na dohodak čl. 59, 61 (st. 3: a natural person who pays another is a payer only with an independent activity)"
+    ],
+    "not_discretion": "No body may choose the payer: čl. 27 leaves the minister only the conditions and manner of calculating, reporting and paying. The law's own list in čl. 18 shows that it means to name those who pay personally. The possible residual rule, čl. 49 st. 2 of the tax procedure law, is named in the explanation as the doubt on which this candidate turns."
+  }
+}

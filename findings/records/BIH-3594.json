@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3594",
+  "title": "Health contribution base of a person who rents rooms or an apartment as their main occupation: 30% of the average gross wage (RS Zakon o doprinosima čl. 11 tač. 3) vs at least 70% of it (čl. 11 tač. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 11 tač. 3",
+      "quote": "za lica koja su obveznici doprinosa iz člana 5. tačka 5) i člana 6. t. 7) i 8) ovog zakona osnovica doprinosa iznosi 30% od prosječne bruto plate u Republici za prethodnu godinu"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 11 tač. 1",
+      "quote": "za lica koja obavljaju preduzetničku djelatnost iznosi najmanje 70% prosječne bruto plate u Republici za prethodnu godinu"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 5 tač. 5",
+      "quote": "koje samostalno obavlja ugostiteljsku djelatnost pružanjem usluga smještaja, ishrane i pića u apartmanu, kući za odmor i sobi za iznajmljivanje koje je upisano u registar za obavljanje te djelatnosti kod nadležne organizacije"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 3 st. 1 tač. 6",
+      "quote": "koje obavlja preduzetničku djelatnost ili samostalno zanimanje kao osnovno zanimanje, pod uslovom da nije korisnik prava na penziju"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "article": "čl. 14 st. 2",
+      "quote": "Preduzetničke djelatnosti, u smislu ovog zakona, su sve privredne djelatnosti utvrđene klasifikacijom djelatnosti"
+    }
+  ],
+  "explanation": "Who: the person who pays their own contributions. Witness: a host who rents a registered apartment to tourists, has no employment and no pension, and lives from it. Under čl. 5 tač. 5 they are an obligor of the health contribution, on a base of 30% of the average gross wage (čl. 11 tač. 3). Čl. 3 st. 2 takes the notion of entrepreneurial activity from čl. 14 st. 2 of the income tax law: every economic activity of the classification that a natural person carries on by providing services on the market for profit. So as their main occupation it is also čl. 3 st. 1 tač. 6, again with a health contribution, on a base of at least 70%. One base for one health contribution cannot be both. The conditions cross: tač. 5 of čl. 5 also takes in a host for whom letting is not the main occupation, tač. 6 of čl. 3 every other entrepreneur. The entrepreneurs' item was rewritten by 110/24 (in force 1. 1. 2025), čl. 5 tač. 5 is from 114/17; 110/24 čl. 3 kept the 30% base for čl. 5 tač. 5. Doubt: čl. 5 tač. 5 may be meant as the whole regime for hosts, with čl. 3 left to other entrepreneurs; and čl. 16 st. 2 of the Zakon o obaveznom zdravstvenom osiguranju makes the earlier ground (čl. 15 tač. 3, main occupation) exclude the later one (tač. 10, hosts), which would point to 70%, but it orders grounds of insurance, not bases. The words of čl. 14 st. 2 'za čije obavljanje nije potrebna druga forma organizovanja' also have to be read for hosts. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "found_in": "MH-2349",
+  "found_at": "2026-12-26"
+}

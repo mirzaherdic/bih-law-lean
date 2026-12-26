@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3596",
+  "title": "Pension contribution rate for a worker whose insurance period counts with increased duration: 18.5% (RS Zakon o doprinosima čl. 22 st. 1 tač. 1) vs a rate increased in proportion to the degree of increase (Zakon o penzijskom i invalidskom osiguranju čl. 155)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 22 st. 1 tač. 1",
+      "quote": "za penzijsko i invalidsko osiguranje iznosi 18,5%"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+      "article": "čl. 155",
+      "quote": "Stopa doprinosa za osiguranika kome se staž osiguranja računa sa uvećanim trajanjem uvećava se srazmjerno stepenu uvećanja staža."
+    }
+  ],
+  "explanation": "Who: the employer. Witness: a miner whose twelve months of work count as fifteen (a degree of increase of 25%). The pension law increases the rate in proportion, so above 18.5% (to 23.125% on that degree). The law on contributions sets the rate at 18.5%; its exceptions in čl. 22 st. 2 name other persons only, and no article mentions increased duration. Čl. 155 is the narrower rule and is from 134/11; čl. 22 st. 1 tač. 1 is the general one and is later (114/17, in force 1. 1. 2018): lex specialis and lex posterior point opposite ways. Čl. 154 of the pension law leaves the rates of contributions to a special law, which is the law on contributions; that may speak for 18.5%, or čl. 155 may be read as the pension law's own exception to čl. 154. Doubt: čl. 30 st. 1 and 32 st. 2 of the pension law speak of a second contribution paid 'pored doprinosa za staž osiguranja sa efektivnim trajanjem'; if čl. 155 only describes that additional contribution, čl. 22 may be read as setting the ordinary one, and both can be paid. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "found_in": "MH-2349",
+  "found_at": "2026-12-26"
+}

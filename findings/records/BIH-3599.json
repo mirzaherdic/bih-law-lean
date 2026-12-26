@@ -1,0 +1,62 @@
+{
+  "id": "BIH-3599",
+  "title": "Contributions for an unemployed person who receives unemployment benefit: they are an obligor and the Employment Bureau must pay (RS Zakon o doprinosima čl. 4 tač. 2, čl. 19 tač. 9), but no provision gives a base, the general base being only income on which income tax is paid (čl. 10 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuje se sistem obaveznih doprinosa"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 4 tač. 2",
+      "quote": "koje je nezaposleno i ostvaruje novčanu naknadu u skladu sa propisima kojima se uređuje zapošljavanje i prava za vrijeme nezaposlenosti"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o doprinosima",
+      "gazette": "Službeni glasnik Republike Srpske 114/17, 112/19, 49/21, 119/21, 56/22, 132/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
+      "article": "čl. 10 st. 1",
+      "quote": "Osnovica doprinosa je ukupan prihod obveznika doprinosa na koji se plaća porez na dohodak"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "article": "čl. 8 st. 4 tač. 6",
+      "quote": "naknadu za vrijeme nezaposlenosti, u skladu sa propisima kojima se uređuje oblast zapošljavanja i prava tokom nezaposlenosti"
+    }
+  ],
+  "explanation": "Who: the Employment Bureau, which čl. 19 tač. 9 makes the payer. The benefit is free of income tax (income tax law čl. 8 st. 4 tač. 6), so it is not income 'na koji se plaća porez na dohodak' and the general base of čl. 10 st. 1 does not take it in. The special bases of čl. 10a to 16v are given to other obligors without taxed income (pensioners, čl. 16 st. 2; the parent of four children, čl. 16b), but not čl. 4 tač. 2. So the law names an obligor and a payer and leaves the amount without a rule. Doubt: čl. 10 st. 1 with čl. 21 st. 1 may be read as an outcome (a base of nothing, no contribution), but then čl. 4 tač. 2 and čl. 19 tač. 9 would have no effect; or the benefit itself may be meant. The law on employment and unemployment rights, which may set a base, is not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "found_in": "MH-2349",
+  "found_at": "2026-12-26",
+  "defect": {
+    "domain": "the system of compulsory contributions (čl. 1), which includes the obligors the law names and the base of each",
+    "domain_norm": 1,
+    "situation": "an unemployed person who receives unemployment benefit and has no taxed income: the Employment Bureau has to pay pension and health contributions, and no provision says on what base",
+    "searched": [
+      "Zakon o doprinosima čl. 1 to 33, in particular the bases of čl. 10 to 16v and the exemption of čl. 21",
+      "Zakon o porezu na dohodak čl. 8, 9, 51, 52",
+      "Zakon o penzijskom i invalidskom osiguranju čl. 15, 28, 154",
+      "Zakon o obaveznom zdravstvenom osiguranju čl. 15, 103, both of which refer back to the law on contributions",
+      "Zakon o poreskom postupku čl. 2, 3, 26, 27, 49, 50. The law on employment is not in corpus/"
+    ],
+    "not_discretion": "No body is given the choice of the base: čl. 27 lets the minister regulate only the conditions and manner of calculating, reporting and paying. No residual rule covers it, since the general base of čl. 10 st. 1 excludes untaxed income. It is not silence on a foreign matter: the law itself names this person as obligor and the Bureau as payer."
+  }
+}
