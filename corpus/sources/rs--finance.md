@@ -161,6 +161,15 @@ Decrees of the Government of Republika Srpska under the state Zakon o sistemu dr
   Its page also links 54/14 and 105/13 (`…/mf/PPP/Pages/…, СГ 54_14.pdf`, `…, СГ 105_13.pdf`): 404 in the archive on every host name of the Government.
 - The Ministry's folder also has the RS Закон о контроли помоћи привредним субјектима, 106/09 (`…/mf/Documents/`), found on the way and not opened: whether it is in force is not known.
 
+## Law on free zones (MH-2256)
+
+`corpus/rs/zakon-o-slobodnim-zonama-republike-srpske`, 15/21 (23. 2. 2021), built by `scripts/corpus/entity_free_zones.py`. Read on 2026-12-26.
+
+- **Text used**: the gazette pages (Cyrillic, text layer) of the Ministry of Economy and Entrepreneurship, `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpp/pravniokvir/Documents/Zakon o slobodnim zonama Republike Srpske.pdf`, Wayback Machine
+  (the live site times out). Compared word by word with the National Assembly's adopted text (`narodnaskupstinars.net`, filter `combine=slobodnim zonama`, ZIP `Zakon o slobodnim zonama RS_ci.zip`): word forms and order in seven places (`meta.json`).
+- **Amendment check**: The act lists of Službeni glasnik Republike Srpske 1992–2026 on online.slglasnik.org (gazette_toc.py --gazette rs, same titles, 2026-12-26, MH-2256) show no act amending 15/21. Issues whose list was not conclusive, from 2021 on: 2021: 3; 2022: 116; 2024: 74, 104. Later hits: the rulebooks of čl. 32 (54/21, 87/21; in corpus/, MH-2257) and the Government's consents to the zones Trebinje (115/21), Gradiška (90/24) and Brod (111/25). The Assembly's list has no other law with this title.
+- **Not ingested**: the earlier Zakon o slobodnim zonama 65/03 (repealed by čl. 33). The minister's rulebooks 54/21 and 87/21: next section.
+
 ## Rulebooks on free zones (MH-2257)
 
 `corpus/rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-slobodne-zone` (54/21, 15. 6. 2021) and

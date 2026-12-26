@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2256 · FBiH (25/22) and RS (15/21) laws on free zones ingested: 30 and 34 articles, 90 and 96 norms, coverage complete, no lint entry; Brčko has no such law in its register. Leads in the notes; filed MH-2257 (RS rulebooks 54/21, 87/21) and MH-2258 (candidate search).
 - 2026-12-26 · MH-1826 · USK police collective agreement (13/24): BIH-2414 and 2416 proved; BIH-2412, 2413 and 2415 proved on open terms; reading of čl. 97 st. 2 of the USK police law left open (BIH-1759 noted); new candidate BIH-3281 (Kanton Sarajevo, 70% floor vs federal 90% cap)
 - 2026-12-26 · MH-2247 · Norms of the state decision implementing the customs policy law (13/19), čl. 184 to 226, 447 to 468 and 491 to 496: 339 norms, every paragraph and list item; leads for MH-2251 in the notes
 - 2026-12-26 · MH-1828 · BIH-2085, BIH-2086, BIH-2087 cross-checked and certified: building-land fees that three cantons let municipalities spend on environmental protection, against the closed list of the FBiH law on building land (čl. 63 st. 3)

@@ -45,6 +45,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `fine_min_percent`, `fine_max_percent`; an increase or reduction of a fine is `percent`. Limitation is `limitation_years`, working days
   `deadline_working_days`, the longest deferral `period_years_max`, a further period `extension_months`, a small brewery's output `production_hl_below`.
   'Nije nadležna za' is a `definition`. VAT law lists are printed '1.' and have no `tač.` form: norms sit on the paragraph.
+- Entity laws on free zones (MH-2256, FBiH 25/22, RS 15/21) follow the state law (MH-2242): addressees `founder of the free zone (osnivač slobodne zone)`, `user of the free zone (korisnik slobodne zone)`, `free zone (slobodna zona)`. Further ones:
+  `company managing the free zone (privredno društvo za upravljanje slobodnom zonom)`, `government (Vlada …)`, `ministry (Federalno ministarstvo trgovine)`, `ministry (Ministarstvo privrede i preduzetništva Republike Srpske)`. Conditions of the consent and
+  documents are one `obligation` per item; contents of the founding act and of the report one `definition` with a `covered` record. Values: `percent_min` with `period_months`, `deadline_month_day`, `fine_min_km` / `fine_max_km`.
 - Decision implementing the state customs policy law (MH-2246, state 13/19; čl. 23 to 42, 103 to 129, 558 to 566; the other parts follow the same words) uses the addressees of the law. Further ones: `this Decision`, `carrier (prijevoznik)`,
   `economic operator (…)`, `person lodging the entry summary declaration (…)`, `airline or shipping company not established in BiH (…)`, `carrier of the active means of transport or its representative (…)`. A criterion for the AEO status is a
   `definition` of the criterion (the lead-in) and an `obligation` of the `applicant` per item, 'to meet the criterion of st. 1' and 'cumulative with the other items' in its conditions. Goods exempt from the entry summary declaration are a

@@ -181,6 +181,22 @@ Act: `rs/uredba-o-namjeni-kriterijumima-i-uslovima-za-dodjelu-drzavne-pomoci-u-r
   - čl. 89 st. 8 explains negative prices as a production price above the market price;
   - čl. 28, 34, 36, 38 to 41 and 43 to 45 give the State Aid Council, a state body, powers and duties in an entity decree (compare the state law's list of its powers).
 
+## Закон о слободним зонама Републике Српске (MH-2256)
+
+Act: `rs/zakon-o-slobodnim-zonama-republike-srpske` (15/21)
+
+- **Norms**: all 34 articles, every paragraph and list item (96), written by hand in `scripts/corpus/entity_free_zones_norms.txt` (with the FBiH law's); change them there. Conventions: `corpus/conventions/tax.md`.
+- **Structure**: scope, aim, terms čl. 1–8; founding and the Government's consent čl. 9–16; state decisions, rulebook, managing company, start čl. 17–20; business in the zone čl. 21–27; reports and end čl. 28, 29; supervision, fines, final provisions čl. 30–34.
+- **Leads, not searched** (seen at extraction; state law = 99/09, `state/zakon-o-slobodnim-zonama-u-bosni-i-hercegovini`):
+  - the leads on management, contract, rulebook, fines, report and refusal of the FBiH law (`corpus/notes/fbih--trade-and-tourism.md`) arise here too: čl. 9 st. 2, 18 st. 1, 19 st. 1 and 3, 31, 28 st. 2, 16 st. 3;
+  - indirect taxes: čl. 26 (no quantitative limits; VAT, duty on goods released to the market; free trade between users) and čl. 27 st. 3 (VAT reliefs apply to imports and to trade within the zone) next to the state VAT law and customs law 58/15,
+    and to the state's competence for indirect taxation;
+  - places: motorway, main road, river port, airport, main railway line 'and similar places' (čl. 5 st. 1); separate parts only if they form one functional whole (čl. 5 st. 3), which the state law čl. 3 st. 2 does not ask;
+  - activities must not endanger 'безбједност Републике Српске' (čl. 8); state law čl. 4: the security of the country;
+  - users: legal persons and entrepreneurs (čl. 7); state law čl. 2 st. 3: also natural persons;
+  - čl. 16 st. 4 bars an appeal against the 'рјешења' of st. 2, which speaks of a proposal; no provision gives the Government a time limit (FBiH čl. 13 st. 3: 30 days);
+  - čl. 13 st. 4: the ministry checks ex officio the local consent (čl. 12 st. 2 tač. 7) that the founder must attach (čl. 13 st. 3 tač. 7); čl. 32 names the report rulebook otherwise than čl. 28 st. 4.
+
 ## Rulebooks on free zones (MH-2257)
 
 Acts: `rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-slobodne-zone` (54/21),

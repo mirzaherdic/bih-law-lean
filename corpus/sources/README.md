@@ -334,4 +334,5 @@ Every section of the source records in this directory and the files that hold it
 | Kanton 10: Constitution (MH-2241) | `canton-10` |
 | Županija Posavska: Constitution (MH-2241) | `canton-posavski` |
 | Law on free zones (MH-2242) | `state--finance` |
+| Law on free zones (MH-2256) | `fbih--business`, `rs--finance` |
 | Rulebooks on free zones (MH-2257) | `rs--finance` |

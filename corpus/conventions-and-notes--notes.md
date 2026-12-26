@@ -81,7 +81,6 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
-| Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
@@ -181,6 +180,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868) | `notes/fbih--social-protection.md` |
 | FBiH decrees on state aid (MH-2206) | `notes/fbih--state-aid.md` |
 | Decree on the purpose, criteria and conditions of state aid: norms (MH-2252) | `notes/fbih--state-aid.md` |
+| Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih--trade-and-tourism.md` |
+| Zakon o slobodnim zonama u FBiH (MH-2256) | `notes/fbih--trade-and-tourism.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |
@@ -191,6 +192,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
 | Decrees on state aid (MH-2207) | `notes/rs.md` |
 | Decree on the purpose and criteria of state aid: norms (MH-2222) | `notes/rs.md` |
+| Закон о слободним зонама Републике Српске (MH-2256) | `notes/rs.md` |
 | Rulebooks on free zones (MH-2257) | `notes/rs.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |

@@ -225,3 +225,13 @@ Recipe: `scripts/corpus/catering.py`.
 - **Constitutional Court of FBiH**: no judgment on this law in the case lists of MH-1152 and MH-1480. U-34/13 (3. 7. 2014, `fmoit.gov.ba`) concerns the Zakon o turističkim zajednicama 19/96, 28/03 only. Its site did not answer.
 - **Cantonal laws**: Hercegovačko-neretvanski has its own (12/17, ingested; before it 5/00, then 3/11, 1/13, 9/15). Zapadnohercegovački too (12/09, 12/11, 10/17; U-10/26 of 6. 5. 2026 rejected the request to review it), not ingested. Kanton 10: its Ministry
   of Economy (`https://www.vladahbz.com/ministarstvo-gospodarstva/propisi-ministarstva/`) lists only the federal law; its gazette was not searched for the title. The other cantons were not checked.
+
+## Law on free zones (MH-2256)
+
+`corpus/fbih/zakon-o-slobodnim-zonama-u-federaciji-bosne-i-hercegovine`, 25/22 (31. 3. 2022), built by `scripts/corpus/entity_free_zones.py`. Read on 2026-12-26.
+
+- **Text used**: the Government's register for 2022, no. 14, `https://fbihvlada.gov.ba/bs/13-zakon-o-slobodnim-zonama-u-federaciji-bosne-i-hercegovine` (Bosnian). Compared word by word with the text as adopted, `parlamentfbih.gov.ba`,
+  `/v2/userfiles/file/Usvojeni materijali_2022/Zakon-slobodne-zone-bos.pdf`: no difference. The gazette page (subscription) was not read.
+- **Amendment check**: The act lists of Službene novine FBiH 1996–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, free zones and customs zones in the title, 2026-12-26, MH-2256) show no act amending 25/22. Issues whose list was not conclusive: none after 25/22 (before it, in 2022: 4, 5). Later hit: the Government's consent to a smaller zone 'Visoko' (78/23).
+- **Not ingested**: the earlier law 2/95, 37/04, 43/04 (repealed by čl. 29). The Foreign Investment Promotion Agency also has a copy (`fipa.gov.ba/publikacije_materijali/zakoni/Zakon o slobodnim zonama u FBiH BOS.pdf`; its site times out).
+- **Brčko District** has no law on free zones: none of the 199 titles of the Assembly's register (`https://skupstinabd.ba/index.php/ba/zakon.html`) names one (2026-12-26). The act list of its gazette was not searched.
