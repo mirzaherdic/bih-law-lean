@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2206 · Seven bylaws on state aid ingested: state 64/13 and 4/17, FBiH 104/13, 41/15, 27/18 (two) and 22/25; BIH-2027 reread against 104/13, still certified.
 - 2026-12-26 · MH-2225 · Srednjobosanski kanton police allowances decree (13/26), police collective agreement (7/25) and its extension (8/26): 369 norms; 14 candidates (BIH-3238 to 3251) against the police pay and officials laws, the canton's Constitution and the FBiH Zakon o radu; norms can cite `Kriterijumi`; certify batches MH-2238, MH-2239, MH-2240
 - 2026-12-26 · MH-2227 · State Zakon o carinskoj politici (58/15) ingested: 279 articles, compared with the gazette scan; applied from 1. 8. 2022, čl. 207 from 25. 4. 2018; no amending law; lint: no errors. Filed: extraction in three parts (MH-2232 to 2234), exemptions decision 24/18 (MH-2235), excerpt of the implementing decision 13/19 (MH-2236), candidate search (MH-2237)
 - 2026-12-26 · MH-2221 · Norms of four RS decrees on state aid: services of general economic interest (108) and de minimis aid (93) of 111/20, notification 105/13 (30), yearly report 54/14 (70); 301 norms, nothing unread; leads in corpus/notes/rs.md for MH-2224

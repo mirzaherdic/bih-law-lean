@@ -303,3 +303,12 @@ Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20
 - **More leads from the extraction (MH-2205), not searched**: čl. 16 st. 2 gives 30 days for an administrative dispute, the state Zakon o upravnim sporovima čl. 19 st. 2 60, and its second case ('ili ako Odluka nije donesena u skladu s ovim zakonom') has no period;
   čl. 16 st. 2 excludes suspension, that law's čl. 12 and 18 allow it; čl. 10 st. 1 gives the Council the exclusive power to approve aid, čl. 6a st. 1 lets small aid go without it; čl. 15 st. 2 wants notice of all plans, čl. 12 st. 1 excepts aid of čl. 6 st. 1;
   the periods of čl. 12 st. 2 and čl. 23 st. 1 (30 days) have no starting point; čl. 18a st. 3 makes time-barred unlawful aid existing aid; čl. 23 st. 2 makes recovery retroactive.
+
+## State bylaws on state aid (MH-2206)
+
+Acts: `state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj-pomoci-i-pracenje-drzavne-pomoci` (64/13), `state/poslovnik-o-radu-vijeca-za-drzavnu-pomoc-bosne-i-hercegovine` (4/17); no norms yet
+
+- **FBiH decrees**, and the leads that join both: `corpus/notes/fbih--state-aid.md`.
+- **64/13** is older than the amendment 39/20 of the law. The Council asks for corrections within 15 days (čl. 2 st. 5), the grantor corrects within 15 (st. 6). Yearly data by 15 March through the implementing body (čl. 3).
+- **Rules of procedure**: seven members for a session (čl. 11) and seven votes for a decision (čl. 15).
+- **Leads, not searched**: 4/17 čl. 22 puts the rules in force on the day of adoption (8. 11. 2016), before publication (20. 1. 2017) (MH-2220); the 90 days of 64/13 čl. 4 st. 1 run after the recovery decision, those of the law (čl. 18 st. 3) before it.

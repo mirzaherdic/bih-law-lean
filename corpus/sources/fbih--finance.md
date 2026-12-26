@@ -253,3 +253,20 @@ Built by `scripts/corpus/fbih_debt_bylaws.py`; files of the Federal Ministry of 
   'NAPLATE DOPRINOSA'`): the law and exactly the four amending acts (19. 12. 2012, 6. 11. 2015, 20. 4. 2016, 1. 12. 2021); otherwise only the
   rulebook above, appointments of the board supervising the law's implementation, and decisions on the agreement with the Brčko District on
   controlling pension contributions (36/14). Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+
+## FBiH decrees on state aid (MH-2206)
+
+Built by `scripts/corpus/state_aid_bylaws.py`. Read on 2026-12-26. The parent law is the state's: `corpus/sources/state--finance.md`, "Law on the system of state aid (MH-2196)".
+
+| Decree | Text taken | Second text |
+|---|---|---|
+| 104/13 (30. 12. 2013), notification | State Aid Council, `szdp.gov.ba/data/dokumenti/pdf/…` (Wayback Machine), gazette page, text layer | Ministry's scan `Content/Open/100488` (Serbian version) |
+| 41/15 (29. 5. 2015), yearly report | the same | Ministry's `Content/Open/100501`: the same file |
+| 27/18 (11. 4. 2018), purpose and criteria | the same | Croatian and Serbian versions, numbers and list labels compared article by article (`--compare`); Ministry's scan `100489`, not read through |
+| 27/18, services of general economic interest | the same | Croatian version, compared likewise; Ministry's scan `100504`, not read through |
+| 22/25 (26. 3. 2025), de minimis | Federal Ministry of Finance, `https://fmf.gov.ba/Content/Open/102515`, gazette pages, text layer | Croatian version in the same file, compared likewise |
+
+- **Where**: the Ministry lists the decrees and their forms on `https://fmf.gov.ba/Content/Read/drzavna-pomoc`.
+- **Repealed, not ingested**: 48/12 with 24/14 (by 41/15 čl. 12), 99/13 (by 27/18 čl. 139), the de minimis decree 27/18 (by 22/25 čl. 21).
+- **Not ingested**: the forms of 104/13, 41/15 and 22/25, printed as images (`meta.json` says what each is).
+- **Amendment check**: act lists of Službene novine FBiH 2012 to 2026, none for these decrees; 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.

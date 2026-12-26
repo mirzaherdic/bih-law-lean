@@ -180,9 +180,11 @@ class Parser:
         if kind == "pt":
             # a number in quotation marks: "tačkama 1, 6, 7, 8 i “10” ovog zakona" (Brčko ZUP čl. 231)
             # a doubled letter: "tačka nn) ove odluke" (FBiH capital decision čl. 65; MH-377)
+            # "u" before "članu" is the preposition: "navedenim u tačkama u članu 46. stav (1) ove uredbe" (FBiH state aid decree
+            # 27/18 čl. 47, MH-2206)
             # a number in parentheses: "stava 1) tačka (2) ovog člana" (FBiH Zakon o inspekcijama čl. 62, MH-540)
             return re.compile(r"\((\d+)\)\.?|(\d+|(?P<l>[a-zčćžšđ])(?P=l)?)\)\.?|(\d+)(?![\d)])\.?|[“„\"](\d+)[”“\"]"
-                              r"|([a-z])(?![\wčćžšđ])\.?")
+                              r"|(?!u[ \t]+(?:članu|članovima|čl\.|stavu|stavovima|st\.))([a-z])(?![\wčćžšđ])\.?")
         return re.compile(r"(\d+|[a-z])\)|(\d+)(?![\d)])\.?|([a-z])(?![\wčćžšđ])")
 
     @staticmethod

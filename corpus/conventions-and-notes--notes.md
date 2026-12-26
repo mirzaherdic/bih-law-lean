@@ -23,6 +23,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Vijeću ministara BiH and the decision on its Appeals Council (MH-2116) | `notes/state.md` |
 | Norms of the law on the Council of Ministers, its authentic interpretation and the decision on the Appeals Council (MH-2128) | `notes/state.md` |
 | Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state.md` |
+| State bylaws on state aid (MH-2206) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
@@ -174,6 +175,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebooks on foster care: housing conditions 31/18, central register 35/18 (MH-1568) | `notes/fbih--social-protection.md` |
 | Programme of basic and additional training of foster carers for 2026 (MH-1573) | `notes/fbih--social-protection.md` |
 | Rulebooks on documents for the child allowance, 71/24 with 4/25 and 69/22 (MH-1868) | `notes/fbih--social-protection.md` |
+| FBiH decrees on state aid (MH-2206) | `notes/fbih--state-aid.md` |
 | Правилник о условима за избор у научно-наставна … звања (MH-484) | `notes/rs.md` |
 | Zakon o poljoprivrednom zemljištu (MH-483) | `notes/rs.md` |
 | Zakon o uređenju prostora i građenju (MH-502, MH-503) | `notes/rs.md` |

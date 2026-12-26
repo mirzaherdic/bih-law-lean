@@ -672,6 +672,17 @@ class ClosingParagraphLabels(unittest.TestCase):
         self.assertEqual(linter.stats["unresolved"], 0)
 
 
+class PrepositionAfterPoints(unittest.TestCase):
+    """'u' between "tačkama" and "članu" is no point label (FBiH state aid decree 27/18 čl. 47, MH-2206)."""
+
+    def test_preposition(self):
+        arts = {"čl. 1": ["(1) Oblici su:\na) prvi;\nb) drugi."],
+                "čl. 2": ["U oblicima navedenim u tačkama u članu 1. stav (1) ove uredbe.", "Iz tačke c) člana 1. stav (1) ove uredbe."]}
+        hits, _ = lint(arts, title="Uredba o oblicima")
+        self.assertNotIn(("čl. 2", "čl. 1 st. 1 tač. u", {"kind": "letter", "label": "u"}, "certain"), hits)
+        self.assertIn("čl. 1 st. 1 tač. c", [h[1] for h in hits])
+
+
 class DeletedArticles(unittest.TestCase):
     """The forms of a deleted article's text that run.DELETED accepts (MH-79: Brčko Zakon o preduzećima čl. 291)."""
 

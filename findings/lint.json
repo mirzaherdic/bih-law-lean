@@ -4202,6 +4202,25 @@
   "found_in": "MH-2112"
  },
  {
+  "id": "LINT-00312",
+  "category": "broken_internal_ref",
+  "act": "fbih/uredba-o-namjeni-kriterijima-i-uslovima-za-dodjelu-drzavne-pomoci-u-federaciji-bosne-i-hercegovine",
+  "article": "čl. 131",
+  "quote": "člana 130. stav (1) tačka f) ove uredbe",
+  "target": "čl. 130 st. 1 tač. f",
+  "target_act": "fbih/uredba-o-namjeni-kriterijima-i-uslovima-za-dodjelu-drzavne-pomoci-u-federaciji-bosne-i-hercegovine",
+  "target_article": "čl. 130",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "f"
+  },
+  "evidence": "fbih/uredba-o-namjeni-kriterijima-i-uslovima-za-dodjelu-drzavne-pomoci-u-federaciji-bosne-i-hercegovine čl. 130 st. 1 lists 5 lettered points at the top level of a nested list (a, b, c, d, e) and no point f.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihUredbaONamjeniKriterijimaIUslovimaZaDodjeluDrzavnePomoci.lint_00312",
+  "found_in": "MH-2206"
+ },
+ {
   "id": "LINT-00313",
   "category": "broken_internal_ref",
   "act": "canton-srednjobosanski/kolektivni-ugovor-za-policijske-sluzbenike-u-ministarstvu-unutrasnjih-poslova-srednjobosanskog-kantona",

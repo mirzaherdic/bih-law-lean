@@ -170,25 +170,33 @@ laws: next section.
 - **Constitutional Court of BiH**, 72/15 (`eLIIhOOFAE4=`): čl. 7 st. 2, 9 st. 3 and 11 st. 4 are constitutional.
 - **Amendments**: act lists 2011–2026, 39/20 only; issues not conclusive are in `meta.json`.
 
-**Bylaws under the law** (act lists of the three gazettes 2012–2026, `gazette_toc.py --match 'DRZAVN\w* (POMO|POTPOR)'`, for FBiH also 'DE MINIMIS'; appointments and competitions left out). None is ingested; "file" is the Council's copy in the Wayback Machine.
+**Bylaws under the law** (act lists of the three gazettes 2012–2026, `gazette_toc.py --match 'DRZAVN\w* (POMO|POTPOR)'`, for FBiH also 'DE MINIMIS'; appointments and competitions left out). The state's and FBiH's are ingested (MH-2206, below and `fbih--finance.md`); "file" is the Council's copy in the Wayback Machine.
 The act lists show the titles only: which decree replaced which has to be read in the texts.
 
 | Legal order | Bylaw | Gazette | Text |
 |---|---|---|---|
 | state | Odluka o postupcima i obrascima za podnošenje obavijesti o državnoj pomoći i praćenje državne pomoći (Council of Ministers, čl. 24 st. 2) | 64/13 | act page `R0DwXjmmVEE=` |
 | state | Poslovnik o radu Vijeća za državnu pomoć BiH; replaced 26/13, 19/14 | 4/17 | act page `7lvyL98PFNg=` |
-| FBiH | Uredba o načinu vođenja i metodologiji popisa programa državne pomoći | 48/12, 24/14 | not found |
+| FBiH | Uredba o načinu vođenja i metodologiji popisa programa državne pomoći | 48/12, 24/14 | not found; repealed by 41/15 (čl. 12), so not needed |
 | FBiH | Uredba o načinu i procedurama prijavljivanja državne pomoći | 104/13 | file `Uredba o nacinu i procedurama prijavljivanja DP u FBiH - BOS.pdf` |
 | FBiH | Uredba o metodologiji izrade godišnjeg izvještaja o dodijeljenoj državnoj pomoći | 41/15 | file `Uredba o metodologiji izrade godisnjeg izvjestaja …` |
 | FBiH | Uredba o namjeni, kriterijima i uslovima za dodjelu državne pomoći; an earlier one of the same title 99/13 (also in Službeni glasnik BiH 99/13, `6b3EIdAWEl4=`) | 27/18 | file `Uredba o namjeni i kriterijima - bos.pdf` |
 | FBiH | Uredba o uslovima za dodjelu državne pomoći u obliku naknade … usluga od općeg ekonomskog interesa | 27/18 | file `Uredba o uslugama od opceg ekonomskog interesa - bos .pdf` |
-| FBiH | Uredba o uslovima i postupku dodjele pomoći male vrijednosti – de minimis pomoći; an earlier one of nearly the same title 27/18 (file `Uredba o deminimis pomoci - bos.pdf`) | 22/25 | not looked for beyond the Council's site |
+| FBiH | Uredba o uslovima i postupku dodjele pomoći male vrijednosti – de minimis pomoći; an earlier one of nearly the same title 27/18 (file `Uredba o deminimis pomoci - bos.pdf`) | 22/25 | the Federal Ministry of Finance, `https://fmf.gov.ba/Content/Open/102515` |
 | RS | Уредба о начину вођења и методологији пописа програма државне помоћи | 45/12 | not found |
 | RS | Уредба о начину и поступку пријављивања државне помоћи | 105/13 | file `Uredba o nacinu i postupku prijavljivanja u RS - Bos.pdf` (Bosnian) |
 | RS | Уредба о методологији израде Годишњег извјештаја и Пописа додијељене државне помоћи | 54/14 | file `Uredba o metodologiji izrade izvjestaja B.pdf` (Bosnian) |
 | RS | Уредба о намјени, критеријумима и условима за додјелу државне помоћи; an earlier one of the same title 105/13 | 111/20 | file `Uredba o namjeni i kriterijima u RS.pdf`, not opened |
 | RS | Уредба о додјели државне помоћи … јавних услуга од општег економског интереса; Уредба о условима и поступку за додјелу … de minimis | 111/20 | files `Uredba o dodjeli DP.pdf`, `Uredba o de minimis DP.pdf`, not opened |
 | Brčko | not searched | | |
+
+## State bylaws on state aid (MH-2206)
+
+`state/odluka-o-postupcima-i-obrascima-za-podnosenje-obavijesti-o-drzavnoj-pomoci-i-pracenje-drzavne-pomoci` (64/13) and `state/poslovnik-o-radu-vijeca-za-drzavnu-pomoc-bosne-i-hercegovine` (4/17), built by `scripts/corpus/state_aid_bylaws.py`. Read on 2026-12-26.
+
+- **64/13**: act page `R0DwXjmmVEE=` of sluzbenilist.ba. The gazette page was not read. Its two forms are images on the act page; the text is the Council's Word file `doc/BOS_obrasci za podnosenje obavještenja i pracenje …-2.docx` (Wayback Machine), read against the four images: the same words.
+- **4/17**: act page `7lvyL98PFNg=`; every line found in the gazette page the Council posted (`pdf/Poslovnik o radu BOS - izmjene.pdf`). The gazette page gives 20. 1. 2017 as its date, the act list 17. 1. 2017; the page is taken.
+- **Amendments**: act lists of Službeni glasnik BiH 2013 to 2026, none; the same issues are not conclusive as for the law.
 
 ## Customs policy law (MH-2227)
 

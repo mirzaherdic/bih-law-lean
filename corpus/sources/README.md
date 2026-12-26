@@ -323,6 +323,8 @@ Every section of the source records in this directory and the files that hold it
 | Law on the federal ministries (MH-2184) | `fbih--administration` |
 | Law on the system of state aid (MH-2196) | `state--finance` |
 | Customs laws (MH-2203) | `state--finance` |
+| FBiH decrees on state aid (MH-2206) | `fbih--finance` |
+| State bylaws on state aid (MH-2206) | `state--finance` |
 | Decrees on state aid (MH-2207) | `rs--finance`, `brcko` |
 | SBK: police allowances: the Government's decree and the police collective agreement (MH-2217) | `canton-srednjobosanski--government-and-pay` |
 | Customs policy law (MH-2227) | `state--finance` |
