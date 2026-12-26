@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1899 · Cross-check: BIH-2120, BIH-2121, BIH-2122 certified (freedom of information law against the concession register, medical devices and vigilance rulebooks)
 - 2026-12-26 · MH-1898 · FBiH contributions rulebook vs its law: BIH-2559, 2562, 2563 proved once; BIH-2557, 2558 (two last days, the earlier meets both) and BIH-2561 (arrears have their own route) rejected with theorems
 - 2026-12-26 · MH-1896 · Zapadnohercegovački kanton Zakon o radu searched within itself, against the FBiH labour, strike, representativeness and labour disputes laws and the canton's civil service laws: 8 candidates (BIH-3291 to 3298)
 - 2026-12-26 · MH-2298 · Tier 1 only through v1.0: queue.py add needs a machine-checked core reference (scripts/backlog/tier1.json), check/audit/park added, plan_backlog.py only prints; the queue may run empty

@@ -3,7 +3,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-2120: commercial data in the register of concession contracts: to be given unless serious harm can be expected (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b) against the prior consent of the contracting parties (Pravilnik o registru ugovora o koncesijama čl. 8 st. 5)
 
-Formalized in MH-1557.
+Formalized in MH-1557; after the cross-check (MH-1899) `otherGround` also covers the exceptions other laws prescribe (čl. 6 st. 1).
 
 Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine (ZOSPI; Službeni glasnik BiH 61/23).
 * Čl. 22 st. 1 tač. b: 'Institucija BiH obavezna je omogućiti pristup informacijama: … davanjem informacije korisniku koji je podnio zahtjev'.
@@ -36,7 +36,8 @@ open BihLaw
 structure Request where
   /-- a written request with the content of ZOSPI čl. 23 for information the institution holds and owns -/
   properRequest : Bool
-  /-- another ground of ZOSPI on which the information is not given (čl. 2, 19 st. 2, 5, 6, 7, čl. 23 st. 6, čl. 26 st. 2 and 6) -/
+  /-- another ground on which the information is not given: of ZOSPI (čl. 2, 19 st. 2, 5, 6, 7, čl. 23 st. 6, čl. 26 st. 2 and 6), or an
+  exception another law prescribes (čl. 6 st. 1); here a decision of the Commission under čl. 15 st. 5 of the concessions law -/
   otherGround : Bool
   /-- the requester is a legal or natural person, not a public body (čl. 8 st. 4, 5) -/
   privateRequester : Bool
@@ -70,7 +71,7 @@ def give : Norm Request Given :=
     scope := fun r => r.properRequest = true
     exceptions := [
       { source := zospi "čl. 19 st. 4", holds := fun r => seriousHarm.Holds r },
-      { source := zospi "čl. 2, 19, 23, 26", holds := fun r => r.otherGround = true }]
+      { source := zospi "čl. 2, 6, 19, 23, 26", holds := fun r => r.otherGround = true }]
     deontic := .duty fun _ c => c = true }
 
 /-- Rulebook čl. 8 st. 5 (quoted above). Conditions: a legal or natural person asks; other data of the register; confidential commercial interests. The data are given only after written consent. -/

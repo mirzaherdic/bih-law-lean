@@ -3,7 +3,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-2122: information on the vigilance of medical devices: to be given unless an exception of the law applies (state Zakon o slobodi pristupa informacijama čl. 22 st. 1 tač. b) against its confidentiality (Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva čl. 22 st. 3)
 
-Formalized in MH-1557.
+Formalized in MH-1557; after the cross-check (MH-1899) `otherGround` also covers the exceptions other laws prescribe (čl. 6 st. 1).
 
 Zakon o slobodi pristupa informacijama na nivou institucija Bosne i Hercegovine (ZOSPI; Službeni glasnik BiH 61/23).
 * Čl. 22 st. 1 tač. b: 'Institucija BiH obavezna je omogućiti pristup informacijama: … davanjem informacije korisniku koji je podnio zahtjev'.
@@ -38,7 +38,8 @@ open BihLaw
 structure Request where
   /-- a written request with the content of ZOSPI čl. 23 for information the institution holds and owns -/
   properRequest : Bool
-  /-- another ground of ZOSPI on which the information is not given (čl. 2, 19 st. 2, 5, 6, 7, čl. 23 st. 6, čl. 26 st. 2 and 6) -/
+  /-- another ground on which the information is not given: of ZOSPI (čl. 2, 19 st. 2, 5, 6, 7, čl. 23 st. 6, čl. 26 st. 2 and 6), or an
+  exception another law prescribes (čl. 6 st. 1) -/
   otherGround : Bool
   /-- information of the vigilance system for medical devices (čl. 22 st. 3) -/
   vigilanceData : Bool
@@ -72,7 +73,7 @@ def give : Norm Request Given :=
     scope := fun r => r.properRequest = true
     exceptions := [
       { source := zospi "čl. 19 st. 4", holds := fun r => seriousHarm.Holds r },
-      { source := zospi "čl. 2, 19, 23, 26", holds := fun r => r.otherGround = true }]
+      { source := zospi "čl. 2, 6, 19, 23, 26", holds := fun r => r.otherGround = true }]
     deontic := .duty fun _ c => c = true }
 
 /-- Rulebook čl. 22 st. 3 (quoted above). Condition: a request for information of the vigilance system. Exceptions: competent bodies (st. 4), information the Agency spreads itself (st. 1 tač. c, čl. 29 st. 3). -/
