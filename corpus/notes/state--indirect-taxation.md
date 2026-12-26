@@ -111,8 +111,8 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
 
 Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovini` (13/19 with nine amending acts to 28/26), an excerpt
 
-- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), čl. 244–287 (MH-2248), every paragraph and list item, written by hand in `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`;
-  čl. 288–341 are left to MH-2249, 354–446 to MH-2250, which add their files only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
+- **Norms**: čl. 23–42, 103–129 and 558–566 (MH-2246), čl. 184–226, 447–468 and 491–496 (MH-2247), čl. 244–287 (MH-2248), čl. 288–341 (MH-2249), every paragraph and list item, written by hand in
+  `scripts/corpus/state_customs_decision_norms_<from>_<to>.txt`; čl. 354–446 are left to MH-2250, which adds its file only: `scripts/corpus/state_customs_decision_norms.py` reads all of them, adds the condition of čl. 566 st. 2 and keeps `norms_partial`
   until no article is missing. Conventions: `corpus/conventions/tax.md`.
 - **Kept**: authorised economic operator čl. 23–42; goods brought in čl. 103–129; simplified procedures čl. 184–226; external transit čl. 244–341 (with 277a, 288a); procedures with economic effect
   čl. 354–446; export čl. 447–468; exit summary declaration čl. 491–496; final provisions čl. 558–566.
@@ -151,3 +151,13 @@ Act: `state/odluka-o-provodjenju-zakona-o-carinskoj-politici-u-bosni-i-hercegovi
   - čl. 275 st. 1 allows only sealed goods or goods with the alternative measures of čl. 274; čl. 261 st. 1 makes electronic formalities compulsory, čl. 262 st. 1 tač. c lets the authority accept paper without any condition.
 - **Printed so, kept in the norms of MH-2248**: čl. 265 st. 4 'dokumenta iz stava (1) tačka b)', though the documents are in st. 2 tač. b (both in `refs`); čl. 246 st. 2 'člana 7. stav (3)' and čl. 279 st. 2 'člana 10.', articles not kept in
   the excerpt; čl. 284 st. 1 'u roku od šest dana', read as the period after which the office asks, not as a time limit of its own.
+- **Leads of MH-2249, not searched** (seen while extracting):
+  - čl. 289 st. 1 tač. c asks for regular use of the transit procedure or, as an alternative, practical standards of competence or qualifications; čl. 108 st. 3 tač. b of the law gives the comprehensive security only to one who regularly uses it;
+  - čl. 304 st. 2 lets the security be reduced on accounting, organisation and solvency; čl. 108 st. 4 of the law names proper use of the transit procedure and cooperation with the customs authority, which čl. 304 does not;
+  - čl. 293 st. 2 gives three months to decide on the application, čl. 294 refers to the time limit of čl. 9 of the law, which is that of the regulations in force (administrative procedure);
+  - čl. 289 st. 9 bars a new authorisation for one year after any withdrawal, one at the holder's own request (čl. 297 st. 3 tač. b) included, as čl. 40 st. 6 and čl. 187 st. 5;
+  - čl. 300 st. 4 caps the extension of the suspension at 30 days, st. 5 extends the period 'prema potrebi' without a cap and refers to st. 1, 2 and 3 only;
+  - čl. 327 st. 5 takes goods subject to excise duty out of st. 4; čl. 324 st. 4 makes the office of the intermediate station the office of destination without that exception;
+  - čl. 338 waives the security for čl. 335, 336 and 337, not for the paper manifest by air (čl. 331), though it covers the paper manifest by sea.
+- **Printed so, kept in the norms of MH-2249**: the conditions of čl. 289 st. 8 and 331 st. 1 say that st. 3 of čl. 289 has no tač. d; čl. 308 st. 2 and 4 keep 'start of application of this Decision' as printed; čl. 333 st. 2 tač. b cites both marks of
+  čl. 332 st. 1 ('strana roba', 'domaća roba') as identifying a transit declaration.

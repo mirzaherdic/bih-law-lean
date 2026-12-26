@@ -50,12 +50,21 @@ WHO = form.WHO | {
     "IH": "person who intends to be the holder of the transit procedure (lice koje namjerava biti korisnik postupka provoza)",
     "FX": "person operating the fixed transport installation (lice koje upravlja fiksnom prijevoznom instalacijom)",
     "TP": "transit procedure (postupak provoza)", "SEC": "individual security (pojedinačno osiguranje)",
+    "RA": "reference amount (referentni iznos)",
+    "CN": "authorised consignor (ovlašteni pošiljalac)", "CE": "authorised consignee (ovlašteni primalac)",
+    "RW": "authorised railway carrier (ovlašteni željeznički prijevoznik)", "AL": "airline (avio-prijevoznik)", "SH": "shipping company (brodarska kompanija)",
+    "AD": "customs office at the airport of departure (carinski ured na polaznom aerodromu)",
+    "AA": "customs office at the airport of destination (carinski ured na odredišnom aerodromu)",
+    "PD": "customs office in the port of departure (carinski ured u polaznoj luci)", "PA": "customs office in the port of destination (carinski ured u odredišnoj luci)",
+    "CC": "customs authority competent to issue the authorisation (carinski organ nadležan za izdavanje odobrenja)",
+    "CF": "consulted customs office (konsultovani carinski ured)", "CR": "customs authority competent for collection (carinski organ nadležan za naplatu)",
+    "AU": "authorisation for a transit simplification (odobrenje)", "SU": "temporary suspension of the authorisation (privremeno ukidanje odobrenja)",
     "TS": "declaration for temporary storage (deklaracija za privremeni smještaj)",
     "BAG": "controls and customs formalities on baggage (kontrole i carinske formalnosti)",
 }
 PARTS = "MH-2246 (čl. 23 to 42, 103 to 129, 558 to 566), MH-2247 (čl. 184 to 226, 447 to 468, 491 to 496), MH-2248 (čl. 244 to 287), MH-2249 (čl. 288 to 341) and MH-2250 (čl. 354 to 446)"
 own_refs = form.refs_of
-CHAIN = re.compile(rf"(\b(?:čl\.|[čČ]lan\w*) \d+\.) (stav\w* \(\d+\)(?: tačk\w* [a-z]\))?)((?: alineja \d\))? (?:i|ili|odnosno) )(?=stav\w* \(\d+\)(?! ovog))")
+CHAIN = re.compile(rf"(\b(?:čl\.|[čČ]lan\w*) \d+\.) (stav\w* \(\d+\)(?: tačk\w* [a-z]\))?)((?: alineja \d\))? (?:i|ili|odnosno) )(?=stav\w* \(?\d+\)(?! ovog))")
 
 
 def spell_out(text: str) -> str:
@@ -77,7 +86,7 @@ def refs_of(text: str, number: str, st: str | None) -> list[str]:
     for m, is_law in reversed(list(zip(marks, law))):
         if is_law:
             rest = rest[:m.start()] + "#" + rest[m.end():]
-    annexes = [f"Prilog {n}" for n in re.findall(r"\bPrilog\w* (\d+)\.(?! do)", text)]
+    annexes = [f"Prilog {n}" for n in re.findall(r"\bPrilog\w* (\d+)\.(?! do| Dodat)", text)]
     found = dict.fromkeys(own_refs(rest, number, st) + names + annexes)
     return [re.sub(r"čl\. 99(\d{3})\b", r"čl. \1a", r) for r in found]
 
