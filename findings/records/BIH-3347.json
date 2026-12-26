@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3347",
+  "title": "'Javna priredba' in the SBK law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 5 st. 1)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+      "article": "čl. 2 st. 1 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+      "quote": "„javna priredba“ je priredba organizovana u skladu s ovim Zakonom"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+      "quote": "Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivani broj učesnika ili karakter održavanja, zahtijeva preduzimanje dodatnih mjera osiguranja."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+      "article": "čl. 19 st. 1 tač. c",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+      "quote": "ako održi javnu priredbu koja je zabranjena rješenjem policijske stanice"
+    }
+  ],
+  "explanation": "Who: the organiser of a concert for profit held against a ban. By čl. 5 st. 1 the concert is a 'javna priredba'; by čl. 2 st. 1 tač. a it is not, because it was not organised in accordance with the law. The fine of čl. 19 st. 1 tač. c is for a 'javna priredba' held against a ban: under the first definition no such event exists and the fine reaches nobody. Neither definition is limited to an article. Doubt: 'u skladu s ovim zakonom' may only mean 'to which this law applies'; then the first definition says nothing of its own and there is no defect. Found by scripts/corpus/definitions.py (same_scope) and read. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26",
+  "defect": {
+    "term": "avna priredba",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "A concert for profit that needs security measures and is held against a ban is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
+    "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
+  }
+}

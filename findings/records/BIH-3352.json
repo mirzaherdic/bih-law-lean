@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3352",
+  "title": "Participant who carries a weapon at a public event in Kanton 10: fine of 300 to 1.500 KM (Zakon o javnim priredbama čl. 15 st. 1, čl. 20 b) vs 1.000 to 1.500 KM (Zakon o oružju i streljivu čl. 34 st. 6, čl. 75 st. 1 p)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 15 st. 1",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+      "quote": "Sudionicima javne priredbe, kao i osobama koje se kreću prema mjestu održavanja javne priredbe, zabranjeno je nositi oružje"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 20",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+      "quote": "Novčanom kaznom od 300,00 KM do 1.500,00 KM kaznit će se za prekršaj fizička osoba ako:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnim priredbama",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 20 tač. b",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+      "quote": "kao sudionik javne priredbe postupi suprotno odredbama članka 15. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 34 st. 6",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i športskim okupljanjima"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 75 st. 1",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Novčanom kaznom od 1000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 75 st. 1 tač. p",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "nosi oružje na javnim, vjerskim i športskim okupljanjima"
+    }
+  ],
+  "explanation": "Who: the court that fines a participant with a weapon at a public event. A fine of 300 KM is allowed by one law and below the minimum of the other; both allow 1.000 to 1.500 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Events: 5/24; weapons: 7/26. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. (3) the witness has no mitigating circumstances (čl. 19 of the misdemeanour law lets a court go under the minimum). Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26"
+}

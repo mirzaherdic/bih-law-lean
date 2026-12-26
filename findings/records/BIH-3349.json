@@ -1,0 +1,51 @@
+{
+  "id": "BIH-3349",
+  "title": "Spontaneous assembly in the KS law on public gatherings: not a public gathering, which is organised (čl. 2 st. 1), yet a peaceful assembly, which is one (čl. 2 st. 2 a), čl. 8 st. 2)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 2 st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "Javnim okupljanjem građana, u smislu ovog Zakona, smatra se svako organizovano okupljanje građana koje se održava na za to prikladnom prostoru."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 2 st. 2 tač. a",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "Javna okupljanja (u daljnjem tekstu: javni skup), u smislu ovog Zakona, su:\na) mirna okupljanja i javni protesti,"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 8 st. 2",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "Pod mirnim okupljanjem podrazumijeva se i svako neorganizovano, spontano okupljanje građana"
+    }
+  ],
+  "explanation": "Who: people who gather at once, with no organiser, after a sudden event. Čl. 8 st. 2 calls this a peaceful assembly, and čl. 2 st. 2 a) counts peaceful assemblies as public gatherings; čl. 2 st. 1 admits only organised ones. Practical effect: whether the general rules and fines written for a 'public gathering' reach such an assembly. Doubt: čl. 2 st. 2 may only divide the gatherings of st. 1 into kinds, so that a spontaneous assembly is a peaceful assembly but not a public gathering, or čl. 8 st. 2 may be an exception to čl. 2 st. 1 (the text does not refer to it). Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26",
+  "defect": {
+    "term": "Javnim okupljanjem",
+    "definition_norms": [
+      1,
+      2,
+      3
+    ],
+    "failure": "unsatisfiable",
+    "why": "A spontaneous assembly without an organiser is a peaceful assembly (čl. 8 st. 2), so a public gathering by čl. 2 st. 2 a), and is not one by čl. 2 st. 1; no meaning satisfies the three.",
+    "reading": "Čl. 2 st. 2 is read as saying that every peaceful assembly of the law is a public gathering ('Javna okupljanja … su'). On the reading that it only divides the organised gatherings of st. 1, there is no defect."
+  }
+}

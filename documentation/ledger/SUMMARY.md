@@ -12,15 +12,15 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 22 | 32 | 202 | 283 | 0 | 0 | 0 | 385 | 539 |
-| finite_case | 17 | 32 | 248 | 212 | 10 | 89 | 294 | 22 | 509 |
-| threshold_grid | 28 | 32 | 263 | 206 | 42 | 150 | 197 | 6 | 529 |
-| dead_rule | 23 | 32 | 137 | 298 | 0 | 0 | 11 | 423 | 490 |
-| impossible_duty | 23 | 32 | 137 | 307 | 0 | 0 | 12 | 413 | 499 |
-| definition_defect | 19 | 0 | 168 | 75 | 0 | 0 | 124 | 538 | 262 |
-| gap | 23 | 32 | 140 | 385 | 0 | 0 | 12 | 332 | 580 |
-| temporal_scope | 22 | 32 | 135 | 436 | 3 | 0 | 35 | 261 | 625 |
-| joint_compliance | 15 | 32 | 264 | 126 | 0 | 27 | 459 | 1 | 437 |
+| semantic | 22 | 32 | 191 | 294 | 0 | 0 | 0 | 385 | 539 |
+| finite_case | 17 | 32 | 237 | 223 | 10 | 89 | 294 | 22 | 509 |
+| threshold_grid | 28 | 32 | 252 | 217 | 42 | 150 | 197 | 6 | 529 |
+| dead_rule | 23 | 32 | 126 | 298 | 0 | 0 | 11 | 434 | 479 |
+| impossible_duty | 23 | 32 | 126 | 307 | 0 | 0 | 12 | 424 | 488 |
+| definition_defect | 19 | 0 | 157 | 75 | 0 | 0 | 124 | 549 | 251 |
+| gap | 23 | 32 | 129 | 396 | 0 | 0 | 12 | 332 | 580 |
+| temporal_scope | 22 | 32 | 124 | 436 | 3 | 0 | 35 | 272 | 614 |
+| joint_compliance | 15 | 32 | 253 | 126 | 0 | 27 | 470 | 1 | 426 |
 | amendment_regression | 4 | 0 | 320 | 3 | 0 | 124 | 441 | 32 | 327 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 75 | 79 | 0 | 8 | 26 | 40 | 186 |
-| other | 75 | 160 | 1192 | 855 | 17 | 177 | 918 | 1436 | 2282 |
+| other | 75 | 160 | 1093 | 899 | 17 | 177 | 929 | 1480 | 2227 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 105 | 133 | 0 | 20 | 60 | 57 | 253 |
@@ -48,15 +48,15 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 13 | 56 | 211 | 93 | 0 | 11 | 19 | 27 | 373 |
-| canton-10 | 7 | 0 | 44 | 55 | 7 | 14 | 63 | 100 | 106 |
-| canton-bosansko-podrinjski | 3 | 0 | 40 | 53 | 6 | 11 | 49 | 68 | 96 |
-| canton-hercegovacko-neretvanski | 9 | 0 | 29 | 35 | 0 | 18 | 51 | 58 | 73 |
-| canton-posavski | 0 | 0 | 43 | 46 | 3 | 12 | 60 | 126 | 89 |
-| canton-sarajevo | 0 | 32 | 46 | 64 | 2 | 25 | 62 | 89 | 142 |
-| canton-srednjobosanski | 3 | 0 | 47 | 101 | 3 | 15 | 89 | 122 | 151 |
+| canton-10 | 7 | 0 | 26 | 63 | 7 | 14 | 65 | 108 | 96 |
+| canton-bosansko-podrinjski | 3 | 0 | 31 | 57 | 6 | 11 | 50 | 72 | 91 |
+| canton-hercegovacko-neretvanski | 9 | 0 | 20 | 39 | 0 | 18 | 52 | 62 | 68 |
+| canton-posavski | 0 | 0 | 25 | 54 | 3 | 12 | 62 | 134 | 79 |
+| canton-sarajevo | 0 | 32 | 37 | 68 | 2 | 25 | 63 | 93 | 137 |
+| canton-srednjobosanski | 3 | 0 | 29 | 109 | 3 | 15 | 91 | 130 | 141 |
 | canton-tuzlanski | 0 | 0 | 40 | 32 | 10 | 15 | 51 | 122 | 72 |
 | canton-unsko-sanski | 0 | 0 | 30 | 161 | 2 | 14 | 55 | 48 | 191 |
-| canton-zapadnohercegovacki | 19 | 0 | 52 | 91 | 2 | 33 | 104 | 149 | 162 |
+| canton-zapadnohercegovacki | 19 | 0 | 34 | 99 | 2 | 33 | 106 | 157 | 152 |
 | canton-zenicko-dobojski | 3 | 0 | 45 | 41 | 7 | 16 | 42 | 106 | 89 |
 | fbih | 67 | 72 | 507 | 543 | 11 | 86 | 385 | 649 | 1189 |
 | rs | 9 | 40 | 512 | 479 | 0 | 46 | 125 | 139 | 1040 |
@@ -90,9 +90,11 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji` | partial | unsupported | unsupported | stale | stale | not_applicable | stale | stale | not_applicable | pending |
 | `canton-10/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable |
 | `canton-10/zakon-o-izvrsavanju-proracuna-hercegbosanske-zupanije-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-10/zakon-o-javnim-priredbama` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-10/zakon-o-javnom-redu-i-miru` | partial | partial | partial | partial | partial | partial | partial | searched | partial | pending |
 | `canton-10/zakon-o-javnom-redu-i-miru-4-07` | partial | pending | pending | pending | pending | pending | pending | partial | pending | not_applicable |
 | `canton-10/zakon-o-lokalnoj-samoupravi` | searched | limited | not_applicable | searched | searched | not_applicable | partial | partial | not_applicable | pending |
+| `canton-10/zakon-o-mirnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-10/zakon-o-oruzju-i-streljivu` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -119,6 +121,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-izvrsenju-budzeta-bosansko-podrinjskog-kantona-gorazde-za-2026-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-bosansko-podrinjski/zakon-o-javnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-bosansko-podrinjski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
@@ -135,6 +138,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike` | partial | not_applicable | unsupported | partial | partial | not_applicable | partial | partial | unsupported | pending |
 | `canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | unsupported | searched |
 | `canton-hercegovacko-neretvanski/zakon-o-gradnji` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | unsupported | not_applicable |
@@ -160,7 +164,9 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-posavski/ustav-zupanije-posavske` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-posavski/zakljucak-o-visini-osnovice-za-obracun-placa-uposlenika-korisnika-proracuna-zupanije-posavske` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj` | partial | unsupported | limited | searched | searched | not_applicable | partial | partial | not_applicable | pending |
+| `canton-posavski/zakon-o-javnim-priredbama` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-posavski/zakon-o-lokalnoj-samoupravi-zupanije-posavske` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-posavski/zakon-o-mirnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-posavski/zakon-o-obrazovanju-odraslih` | searched | partial | not_applicable | searched | searched | searched | searched | searched | pending | pending |
 | `canton-posavski/zakon-o-oruzju-i-streljivu` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-posavski/zakon-o-osnovnom-skolstvu` | searched | pending | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -182,6 +188,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-sarajevo/ustav-kantona-sarajevo` | searched | not_applicable | not_applicable | searched | searched | not_applicable | partial | partial | partial | pending |
 | `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo` | partial | unsupported | unsupported | searched | searched | not_applicable | partial | partial | not_applicable | pending |
+| `canton-sarajevo/zakon-o-javnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | pending |
 | `canton-sarajevo/zakon-o-lokalnoj-samoupravi` | searched | searched | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `canton-sarajevo/zakon-o-ministarstvima-i-drugim-organima-uprave-kantona-sarajevo` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -218,7 +225,9 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2024-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2025-godinu` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-izvrsavanju-budzeta-srednjobosanskog-kantona-za-2026-godinu` | partial | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-javnim-priredbama` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-komunalnim-djelatnostima` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `canton-srednjobosanski/zakon-o-mirnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-nabavci-drzanju-i-nosenju-oruzja-i-municije` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
@@ -303,10 +312,12 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 | `canton-zapadnohercegovacki/zakon-o-gradjenju` | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke` | searched | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-zapadnohercegovacki/zakon-o-javnim-priredbama` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-javnom-redu-i-miru` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-lokalnoj-samoupravi-zupanije-zapadnohercegovacke` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju` | partial | partial | partial | searched | searched | searched | partial | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | partial | unsupported | unsupported | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | partial | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -1042,6 +1053,7 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 - `documentation/screening/mh-1999.json (MH-1999)`
 - `documentation/screening/mh-200.json (MH-200)`
 - `documentation/screening/mh-203.json (MH-203)`
+- `documentation/screening/mh-2036.json (MH-2036)`
 - `documentation/screening/mh-2040.json (MH-2040)`
 - `documentation/screening/mh-2053.json (MH-2053)`
 - `documentation/screening/mh-2059.json (MH-2059)`
@@ -1180,4 +1192,4 @@ Acts: 924 (892 with extracted norms). Techniques: 10. Pairs: 9240.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 2670.
+Findings named by `searched` entries (new or related): 2690.

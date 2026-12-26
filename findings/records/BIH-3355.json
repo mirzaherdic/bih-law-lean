@@ -1,0 +1,67 @@
+{
+  "id": "BIH-3355",
+  "title": "Participant who carries a firearm at a peaceful assembly in Bosansko-podrinjski kanton: fine of 100 to 300 KM (Zakon o javnom okupljanju čl. 19 st. 1, čl. 33 b) vs 1.000 to 3.000 KM (weapons law čl. 35 st. 1, čl. 74 st. 1 j)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 19 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "Учесницима мирног окупљања, као и лицима која се налазе у непосредној близини мјеста одржавања мирног окупљања, забрањено је носити оружје"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 33",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "Новчаном казном од 100 КМ до 300 КМ ће се казнити за прекршај физичко лице ако:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 33",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "као учесник јавног окупљања као и лице које се налази у непосредној близини одржавања јавног окупљања, носи оружје"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 35 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Забрањено је ношење ватреног, ваздушног и хладног оружја на јавним окупљањима"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "Новчаном казном од 1.000,00 до 3.000,00 КМ казниће се за прекршај:"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 74 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "ко поступи противно одредбама члана 35. овог Закона"
+    }
+  ],
+  "explanation": "Who: the court that fines a participant with a firearm at a peaceful assembly in Goražde. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 11/15; weapons: 10/17, last amended 16/23. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26"
+}

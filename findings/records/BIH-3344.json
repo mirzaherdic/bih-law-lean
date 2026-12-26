@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3344",
+  "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it: the decision must be issued and served at least 12 hours before the assembly (KS Zakon o javnom okupljanju čl. 17 st. 4 with čl. 16 st. 2, čl. 17 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 17 st. 4",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "rješenje po žalbi se mora donijeti i dostaviti podnosiocu žalbe u roku od najmanje 12 sati prije održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 17 st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "može izjaviti žalbu najkasnije u roku od 24 sata po prijemu rješenja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 16 st. 2",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "a ukoliko se radi o slučaju iz člana 10. stav (4) ovog Zakona najkasnije 24 sata prije prijavljenog početka održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+      "article": "čl. 10 st. 4",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+      "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
+    }
+  ],
+  "explanation": "Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. Doubt: the time limit may be read as covering only appeals that arrive earlier; the article makes no such exception. The defect is in the time limit: read as 'as soon as possible, at best 12 hours before' it would not be impossible, but the text says 'mora' and gives the number. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The ban is served 24 hours before the assembly, as čl. 16 st. 2 allows for a late notice, and the organiser appeals in time, 10 hours before the assembly.",
+    "why_impossible": "A decision on the appeal cannot be issued and served before the appeal is filed, and the last moment čl. 17 st. 4 allows, 12 hours before the assembly, has then passed."
+  }
+}

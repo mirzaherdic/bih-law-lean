@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3336",
+  "title": "Court for the administrative dispute over the ban of a peaceful assembly: the municipal court (Kanton 10 Zakon o mirnom okupljanju čl. 16 st. 5) vs the cantonal court (FBiH Zakon o upravnim sporovima čl. 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 16 st. 5",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+      "quote": "Protiv rješenja iz stavka 4. ovog članka može se pokrenuti upravni spor pred nadležnim općinskim sudom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službene novine Federacije BiH 9/05",
+      "article": "čl. 5 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+      "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+    }
+  ],
+  "explanation": "Who: the organiser of a peaceful assembly in Kanton 10 whose appeal against the ban the minister rejects, and the court that receives the claim. Witness: a police administration in Livno bans an assembly, the minister confirms the ban, the organiser sues. The cantonal law sends the claim to the municipal court; the federal law gives every administrative dispute to the cantonal court. One dispute has one court of first instance. Priority: canton against Federation, so neither the later (5/24 after 9/05) nor the special rule settles the pair by itself; the courts and their jurisdiction in administrative disputes are regulated by the federal law. Compared with BIH-1787, 1851 and 1852 (rejected): there both laws were federal and the special one could name another court. Doubts: (1) 'nadležnim' may be read as leaving the choice of court to the law on administrative disputes, but the same words name an 'općinski sud', which that law never makes competent; (2) an error of the drafter is likely: the laws of Posavina and ŽZH on the same matter name their cantonal court, those of SBK, KS and BPK 'nadležnim sudom'. The defect of the text remains. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26"
+}

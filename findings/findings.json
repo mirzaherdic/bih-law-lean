@@ -174267,5 +174267,1110 @@
     "explanation": "Who: the police station deciding on a reported assembly. Witness: 50 people report a protest in a park six days before it, for no special reason; the police have time to prepare, and there is no danger to anyone. The cantonal law orders the ban ('zabranit će se') for the late report alone. The Convention allows a ban only where it is necessary. The law has no rule on proportion, unlike the laws of Unsko-sanski (čl. 6, 17) and Zeničko-dobojski kanton (čl. 5, 15), where a late or incomplete notice is no ground for a ban. Not part of the finding: the fine for a late report (čl. 38 st. 1 tač. k), and the power, not duty, to stop an unreported assembly (čl. 26 tač. d). Open term: 'neophodan u demokratskom društvu' (čl. 11 st. 2) is decided by the police, the courts and in the end the European Court; the collision holds only where they find the restriction not necessary in the case. A certify session must take it as a hypothesis. Priority: the Constitution of BiH gives the Convention priority over all other law; across legal orders that names the norm to apply and leaves a finding. The Convention is read in the unofficial Bosnian translation, whose wording is not to be pressed. The Court's case law was not read for this candidate. Found in MH-1999 (documentation/leads/mh-1999-public-gatherings.md).",
     "found_in": "MH-1999",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3336",
+    "title": "Court for the administrative dispute over the ban of a peaceful assembly: the municipal court (Kanton 10 Zakon o mirnom okupljanju čl. 16 st. 5) vs the cantonal court (FBiH Zakon o upravnim sporovima čl. 5)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 16 st. 5",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+        "quote": "Protiv rješenja iz stavka 4. ovog članka može se pokrenuti upravni spor pred nadležnim općinskim sudom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službene novine Federacije BiH 9/05",
+        "article": "čl. 5 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+        "quote": "Upravne sporove rješava kantonalni sud i to prema sjedištu prvostepenog organa odnosno njegove organizacione jedinice."
+      }
+    ],
+    "explanation": "Who: the organiser of a peaceful assembly in Kanton 10 whose appeal against the ban the minister rejects, and the court that receives the claim. Witness: a police administration in Livno bans an assembly, the minister confirms the ban, the organiser sues. The cantonal law sends the claim to the municipal court; the federal law gives every administrative dispute to the cantonal court. One dispute has one court of first instance. Priority: canton against Federation, so neither the later (5/24 after 9/05) nor the special rule settles the pair by itself; the courts and their jurisdiction in administrative disputes are regulated by the federal law. Compared with BIH-1787, 1851 and 1852 (rejected): there both laws were federal and the special one could name another court. Doubts: (1) 'nadležnim' may be read as leaving the choice of court to the law on administrative disputes, but the same words name an 'općinski sud', which that law never makes competent; (2) an error of the drafter is likely: the laws of Posavina and ŽZH on the same matter name their cantonal court, those of SBK, KS and BPK 'nadležnim sudom'. The defect of the text remains. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3337",
+    "title": "Political gathering organised by a religious community: forbidden and fined 2.000 KM (HNK Zakon o javnom okupljanju čl. 2 st. 2, čl. 17 st. 5) vs the freedom of peaceful assembly of everyone, without discrimination on the ground of religion (Ustav BiH čl. II st. 3 i), st. 4; Evropska konvencija čl. 11, 14)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 2 st. 2",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Vjerske zajednice ne mogu organizovati političke skupove."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 17 st. 5",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Novčanom kaznom od 2000 KM kaznit će se za prekršaj vjerska zajednica ako organizje politički skup a odgovorno lice u istoj novčanom kaznom od 500 KM"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 3 tač. i",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Slobodu mirnog okupljanja i slobodu udruživanja s drugima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 4",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja, jezik, vjera, političko i drugo mišljenje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 11 st. 2",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 14",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest"
+      }
+    ],
+    "explanation": "Who: a religious community in the canton that organises a peaceful public gathering on a political question, for example against a bill. Čl. 2 st. 1 of the same law counts gatherings 'u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana' as public gatherings, open to every other organiser; čl. 2 st. 2 closes them to religious communities, without conditions and whatever the danger, and čl. 17 st. 5 fines the organiser. The Constitution and the Convention, which ranks above all other law (Ustav BiH čl. II st. 2), give the freedom to everyone. The conflict rests on the open term of čl. 11 st. 2: whether a ban with no exception and no look at the single case is 'necessary in a democratic society'; no judgment on this question was read. Doubts: (1) a State may want religious communities kept out of politics, and čl. 11 st. 2 names aims (public order, the rights of others) that such a rule could invoke; (2) the state law on freedom of religion (5/04) is not in corpus/ and was not compared; (3) 'politički skup' is not defined. MH-2085 compares the gathering laws with the Convention and the Covenant and should take up this pair, not record it again. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3338",
+    "title": "Lowest fine for a natural person at a public gathering: 20 KM (HNK Zakon o javnom okupljanju čl. 18 st. 1) vs no fine for a natural person may be prescribed below 30 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 18 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Novčanom kaznom od 20 KM do 100 KM kaznit će se za prekršaj:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 22 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 12 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "article": "čl. 113 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      }
+    ],
+    "explanation": "Who: the court or the police fining a natural person under čl. 18, for example a person who was removed from a gathering and does not leave the place (item 2). Witness: a fine of 20 KM. The cantonal law allows it; under the federal law a fine for a natural person cannot be prescribed below 30 KM, and not even mitigation goes under that (čl. 19). The two laws share the amounts from 30 to 100 KM. Shape of BIH-1776. Priority: canton against Federation; the federal law says itself that it applies where another law in the Federation is contrary to it (čl. 113 st. 2), a rule of priority, which confirms that the texts collide. Doubt: the cantonal law is of 2000, older than the federal one, and may be read as adapted by čl. 113 st. 2; the text was left at 20 KM when it was amended in 13/08. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3339",
+    "title": "Election rally in the open, notified 24 hours before: an approval of the police and a notice 72 hours before are required (HNK Zakon o javnom okupljanju čl. 3 st. 1, čl. 5 st. 1) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 2 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "javna okupljanja organizovana u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 3 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Javno okupljanje mora se prijaviti, a prijava mora stići nadležnoj policijskoj upravi (u daljem tekstu: policijska uprava), najkasnije 72 sata prije početka njegovog održavanja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 5 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Policijska uprava izdaje rješenje o odobrenju održavanja javnog okupljanja, nakon što utvrdi da su ispunjeni uslovi propisani ovim Zakonom."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 17 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Organizator koji organizuje javno okupljanje bez prethodne prijave kada je prijavljivanje javnog okupljanja obavezno (član 3. stav 1)"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Hercegovačko-neretvanski kanton. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice to arrive 72 hours before, and the police to approve the gathering. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the list of čl. 3 st. 2 frees some gatherings from the notice, as usual ones in closed rooms; a rally on a square is not in it; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3340",
+    "title": "Election rally in the open, notified 24 hours before: a notice five days before is required under a fine (Kanton 10 Zakon o mirnom okupljanju čl. 11 st. 2, čl. 29 st. 1 a)) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 11 st. 2",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+        "quote": "Obavijest (Prilog 1 ) se podnosi najkasnije pet dana prije održavanja javnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 29 st. 1 tač. a",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+        "quote": "ne dostavi policiji obavijest o održavanju mirnog okupljanja u skladu s člankom 11. stavkom 1. ovog Zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Kanton 10. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice five days before, and fines the organiser who does not give it in accordance with the article. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the late notice of 48 hours is open only for justified reasons and is still longer than 24 hours, so it does not help; the exemption of meetings of parties covers closed premises only; and a rally must count as a 'mirno okupljanje', the public expression of opinions, which its purpose in the state law ('slobodno iznositi svoje stavove') meets; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. (3) the fine of čl. 29 st. 1 a) cites čl. 11 st. 1, which names the recipient of the notice; the five days stand in st. 2, so the fine may reach only a missing notice, not a late one. The conflict does not need the fine. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3341",
+    "title": "Election rally in the open, notified 24 hours before: a notice five days before is required under a fine (SBK Zakon o mirnom okupljanju čl. 11 st. 1, čl. 29 st. 1 a)) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+        "quote": "obavještenje o održavanju mirnog okupljanja (u daljnjem tekstu: obavještenje) najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+        "article": "čl. 29 st. 1 tač. a",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+        "quote": "ako ne dostavi policijskoj stanici obavještenje o održavanju mirnog okupljanja u skladu sa stavom (1) člana 11. ovog Zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Srednjobosanski kanton. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice five days before, and fines the organiser who does not give it in accordance with the article. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the late notice of 48 hours is open only for justified reasons and is still longer than 24 hours, so it does not help; the exemption of meetings of parties covers closed premises only; and a rally must count as a 'mirno okupljanje', the public expression of opinions, which its purpose in the state law ('slobodno iznositi svoje stavove') meets; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3342",
+    "title": "Election rally in the open, notified 24 hours before: a notice five days before is required under a fine (ŽZH Zakon o mirnom okupljanju čl. 12 st. 1, čl. 30 st. 1 a)) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+        "article": "čl. 12 st. 1",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "quote": "onda Upravi policije najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 17/24",
+        "article": "čl. 30 st. 1 tač. a",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "quote": "ne dostavi policiji obavijest u skladu s člankom 12. stavkom (1) ovog Zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Zapadnohercegovački kanton. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice five days before, and fines the organiser who does not give it in accordance with the article. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the late notice of 48 hours is open only for justified reasons and is still longer than 24 hours, so it does not help; the exemption of meetings of parties covers closed premises only; and a rally must count as a 'mirno okupljanje', the public expression of opinions, which its purpose in the state law ('slobodno iznositi svoje stavove') meets; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3343",
+    "title": "Election rally in the open, notified 24 hours before: a notice five days before is required under a fine (Posavina Zakon o mirnom okupljanju čl. 12 st. 1, čl. 30 st. 1 a)) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Županije Posavske 13/24",
+        "article": "čl. 12 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Županije Posavske 13/24",
+        "article": "čl. 30 st. 1 tač. a",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "ne dostavi Policijskoj stanici obavijest sukladno članku 12. stavku (1) ovog Zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 1 tač. b",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "article": "čl. 7.1b st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+      }
+    ],
+    "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Posavski kanton. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice five days before, and fines the organiser who does not give it in accordance with the article. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the late notice of 48 hours is open only for justified reasons and is still longer than 24 hours, so it does not help; the exemption of meetings of parties covers closed premises only; and a rally must count as a 'mirno okupljanje', the public expression of opinions, which its purpose in the state law ('slobodno iznositi svoje stavove') meets; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3344",
+    "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it: the decision must be issued and served at least 12 hours before the assembly (KS Zakon o javnom okupljanju čl. 17 st. 4 with čl. 16 st. 2, čl. 17 st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 17 st. 4",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "rješenje po žalbi se mora donijeti i dostaviti podnosiocu žalbe u roku od najmanje 12 sati prije održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 17 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "može izjaviti žalbu najkasnije u roku od 24 sata po prijemu rješenja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 16 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "a ukoliko se radi o slučaju iz člana 10. stav (4) ovog Zakona najkasnije 24 sata prije prijavljenog početka održavanja mirnog okupljanja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 10 st. 4",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
+      }
+    ],
+    "explanation": "Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. Doubt: the time limit may be read as covering only appeals that arrive earlier; the article makes no such exception. The defect is in the time limit: read as 'as soon as possible, at best 12 hours before' it would not be impossible, but the text says 'mora' and gives the number. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The ban is served 24 hours before the assembly, as čl. 16 st. 2 allows for a late notice, and the organiser appeals in time, 10 hours before the assembly.",
+      "why_impossible": "A decision on the appeal cannot be issued and served before the appeal is filed, and the last moment čl. 17 st. 4 allows, 12 hours before the assembly, has then passed."
+    }
+  },
+  {
+    "id": "BIH-3345",
+    "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it, the ban having been received late: the decision must be issued at least 12 hours before the assembly (BPK Zakon o javnom okupljanju čl. 17 st. 3 with čl. 16 st. 2, čl. 17 st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 17 st. 3",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "рјешење по жалби се мора донијети у року од најмање 12 сати прије одржавања мирног окупљања."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 17 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "најкасније у року од 24 сата по пријему рјешења."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 16 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "Рјешење из става (1) овог члана мора се донијети најкасније 48 сати прије пријављеног почетка одржавања мирног окупљања."
+      }
+    ],
+    "explanation": "Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. A lead of MH-2000. Weaker than the same defect in Kanton Sarajevo: it needs a delay between the decision and its receipt, which the law neither forbids nor limits; with a ban served at once 48 hours before, the last day for the appeal ends 24 hours before the assembly and the duty can be met. The defect is in the time limit: read as 'as soon as possible, at best 12 hours before' it would not be impossible, but the text says 'mora' and gives the number. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The ban is issued 48 hours before the assembly and received 30 hours before it; the organiser appeals in time, 10 hours before the assembly.",
+      "why_impossible": "A decision on the appeal cannot be issued before the appeal is filed, and the last moment čl. 17 st. 3 allows, 12 hours before the assembly, has then passed."
+    }
+  },
+  {
+    "id": "BIH-3346",
+    "title": "'Javna priredba' in the Kanton 10 law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 4 st. 1)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 2 st. 1 tač. a",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "„javna priredba“ je priredba organizirana u skladu s ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 4 st. 1",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "Javna priredba je okupljanje osoba radi ostvarivanja prihoda u okviru registrirane djelatnosti koje, s obzirom na očekivani broj sudionika ili karakter održavanja, zahtijeva poduzimanje dodatnih mjera osiguranja."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 17 st. 1 tač. a",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "održi javnu priredbu bez prijave suprotno odredbama članka 6. stavka 1. ovog Zakona"
+      }
+    ],
+    "explanation": "Who: the organiser of a concert for profit held without a notice. By čl. 4 st. 1 the concert is a 'javna priredba'; by čl. 2 st. 1 tač. a it is not, because it was not organised in accordance with the law. The fine of čl. 17 st. 1 tač. a is for a 'javna priredba' held without a notice: under the first definition no such event exists and the fine reaches nobody. Neither definition is limited to an article. Doubt: 'u skladu s ovim zakonom' may only mean 'to which this law applies'; then the first definition says nothing of its own and there is no defect. Found by scripts/corpus/definitions.py (same_scope) and read. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "term": "avna priredba",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A concert for profit that needs security measures and is held without a notice is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
+      "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
+    }
+  },
+  {
+    "id": "BIH-3347",
+    "title": "'Javna priredba' in the SBK law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 5 st. 1)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+        "article": "čl. 2 st. 1 tač. a",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+        "quote": "„javna priredba“ je priredba organizovana u skladu s ovim Zakonom"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+        "article": "čl. 5 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+        "quote": "Javna priredba je okupljanje lica radi ostvarivanja prihoda u okviru registrovane djelatnosti koje, s obzirom na očekivani broj učesnika ili karakter održavanja, zahtijeva preduzimanje dodatnih mjera osiguranja."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/24",
+        "article": "čl. 19 st. 1 tač. c",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%2010.pdf",
+        "quote": "ako održi javnu priredbu koja je zabranjena rješenjem policijske stanice"
+      }
+    ],
+    "explanation": "Who: the organiser of a concert for profit held against a ban. By čl. 5 st. 1 the concert is a 'javna priredba'; by čl. 2 st. 1 tač. a it is not, because it was not organised in accordance with the law. The fine of čl. 19 st. 1 tač. c is for a 'javna priredba' held against a ban: under the first definition no such event exists and the fine reaches nobody. Neither definition is limited to an article. Doubt: 'u skladu s ovim zakonom' may only mean 'to which this law applies'; then the first definition says nothing of its own and there is no defect. Found by scripts/corpus/definitions.py (same_scope) and read. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "term": "avna priredba",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A concert for profit that needs security measures and is held against a ban is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
+      "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
+    }
+  },
+  {
+    "id": "BIH-3348",
+    "title": "'Javna priredba' in the Posavina law on public events: an event organised in accordance with the law (čl. 2 st. 1 tač. a) vs a gathering for income that needs security measures (čl. 4 st. 1)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Županije Posavske 13/24",
+        "article": "čl. 2 st. 1 tač. a",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "„javna priredba“ je priredba organizirana sukladno ovom Zakonu"
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Županije Posavske 13/24",
+        "article": "čl. 4 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "Javna priredba podrazumijeva okupljanja organizirana radi ostvarivanja prihoda u okviru registrirane djelatnosti koja, s obzirom na očekivani broj sudionika ili karakter priredbe, zahtijeva poduzimanje mjera osiguranja."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Županije Posavske 13/24",
+        "article": "čl. 18 st. 1 tač. c",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "održi javnu priredbu koja je zabranjena rješenjem Policijske stanice"
+      }
+    ],
+    "explanation": "Who: the organiser of a concert for profit held against a ban. By čl. 4 st. 1 the concert is a 'javna priredba'; by čl. 2 st. 1 tač. a it is not, because it was not organised in accordance with the law. The fine of čl. 18 st. 1 tač. c is for a 'javna priredba' held against a ban: under the first definition no such event exists and the fine reaches nobody. Neither definition is limited to an article. Doubt: 'u skladu s ovim zakonom' may only mean 'to which this law applies'; then the first definition says nothing of its own and there is no defect. Found by scripts/corpus/definitions.py (same_scope) and read. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "term": "avna priredba",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A concert for profit that needs security measures and is held against a ban is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
+      "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
+    }
+  },
+  {
+    "id": "BIH-3349",
+    "title": "Spontaneous assembly in the KS law on public gatherings: not a public gathering, which is organised (čl. 2 st. 1), yet a peaceful assembly, which is one (čl. 2 st. 2 a), čl. 8 st. 2)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 2 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "Javnim okupljanjem građana, u smislu ovog Zakona, smatra se svako organizovano okupljanje građana koje se održava na za to prikladnom prostoru."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 2 st. 2 tač. a",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "Javna okupljanja (u daljnjem tekstu: javni skup), u smislu ovog Zakona, su:\na) mirna okupljanja i javni protesti,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 8 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "Pod mirnim okupljanjem podrazumijeva se i svako neorganizovano, spontano okupljanje građana"
+      }
+    ],
+    "explanation": "Who: people who gather at once, with no organiser, after a sudden event. Čl. 8 st. 2 calls this a peaceful assembly, and čl. 2 st. 2 a) counts peaceful assemblies as public gatherings; čl. 2 st. 1 admits only organised ones. Practical effect: whether the general rules and fines written for a 'public gathering' reach such an assembly. Doubt: čl. 2 st. 2 may only divide the gatherings of st. 1 into kinds, so that a spontaneous assembly is a peaceful assembly but not a public gathering, or čl. 8 st. 2 may be an exception to čl. 2 st. 1 (the text does not refer to it). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "term": "Javnim okupljanjem",
+      "definition_norms": [
+        1,
+        2,
+        3
+      ],
+      "failure": "unsatisfiable",
+      "why": "A spontaneous assembly without an organiser is a peaceful assembly (čl. 8 st. 2), so a public gathering by čl. 2 st. 2 a), and is not one by čl. 2 st. 1; no meaning satisfies the three.",
+      "reading": "Čl. 2 st. 2 is read as saying that every peaceful assembly of the law is a public gathering ('Javna okupljanja … su'). On the reading that it only divides the organised gatherings of st. 1, there is no defect."
+    }
+  },
+  {
+    "id": "BIH-3350",
+    "title": "Spontaneous assembly in the BPK law on public gatherings: not a public gathering, which is organised (čl. 2 st. 1), yet a peaceful assembly, which is one (čl. 2 st. 2 a), čl. 8 st. 2)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "Јавним окупљањем грађана, у смислу овог Закона, сматра се свако организовано окупљање грађана које се одржава на/у за то прикладном отвореном или затвореном простору."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 2 st. 2 tač. a",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "Јавна окупљања, у смислу овог Закона, су:\na) мирна окупљања и јавни протести,"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 8 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "под мирним се окупљањем подразумијева и свако неорганизовано, спонтано окупљање грађана"
+      }
+    ],
+    "explanation": "Who: people who gather at once, with no organiser, after a sudden event. Čl. 8 st. 2 calls this a peaceful assembly, and čl. 2 st. 2 a) counts peaceful assemblies as public gatherings; čl. 2 st. 1 admits only organised ones. Practical effect: whether the general rules and fines written for a 'public gathering' reach such an assembly. Doubt: čl. 2 st. 2 may only divide the gatherings of st. 1 into kinds, so that a spontaneous assembly is a peaceful assembly but not a public gathering, or čl. 8 st. 2 may be an exception to čl. 2 st. 1 (the text does not refer to it). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26",
+    "defect": {
+      "term": "Јавним окупљањем",
+      "definition_norms": [
+        1,
+        2,
+        3
+      ],
+      "failure": "unsatisfiable",
+      "why": "A spontaneous assembly without an organiser is a peaceful assembly (čl. 8 st. 2), so a public gathering by čl. 2 st. 2 a), and is not one by čl. 2 st. 1; no meaning satisfies the three.",
+      "reading": "Čl. 2 st. 2 is read as saying that every peaceful assembly of the law is a public gathering ('Javna okupljanja … su'). On the reading that it only divides the organised gatherings of st. 1, there is no defect."
+    }
+  },
+  {
+    "id": "BIH-3351",
+    "title": "Participant who carries a weapon at a peaceful assembly in Kanton 10: fine of 100 to 300 KM (Zakon o mirnom okupljanju čl. 25, 31) vs 1.000 to 1.500 KM (Zakon o oružju i streljivu čl. 34 st. 6, čl. 75 st. 1 p)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 25",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+        "quote": "Sudionicima mirnog okupljanja, promatračima, predstavnicima medija i osobama koje se kreću prema mjestu održavanja mirnog okupljanja zabranjeno je nošenje oružja"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o mirnom okupljanju",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 31",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+        "quote": "Novčanom kaznom od 100,00 KM do 300,00 KM kaznit će se za prekršaj fizička osoba sudionik mirnog okupljanja ako postupi suprotno članku 21. stavcima 2. i 3. i članku 25. ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 34 st. 6",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i športskim okupljanjima"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 75 st. 1",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "Novčanom kaznom od 1000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 75 st. 1 tač. p",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "nosi oružje na javnim, vjerskim i športskim okupljanjima"
+      }
+    ],
+    "explanation": "Who: the court that fines a participant with a weapon at a peaceful assembly in Livno. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 5/24; weapons: 7/26. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3352",
+    "title": "Participant who carries a weapon at a public event in Kanton 10: fine of 300 to 1.500 KM (Zakon o javnim priredbama čl. 15 st. 1, čl. 20 b) vs 1.000 to 1.500 KM (Zakon o oružju i streljivu čl. 34 st. 6, čl. 75 st. 1 p)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 15 st. 1",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "Sudionicima javne priredbe, kao i osobama koje se kreću prema mjestu održavanja javne priredbe, zabranjeno je nositi oružje"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 20",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "Novčanom kaznom od 300,00 KM do 1.500,00 KM kaznit će se za prekršaj fizička osoba ako:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o javnim priredbama",
+        "gazette": "Narodne novine Hercegbosanske županije 5/24",
+        "article": "čl. 20 tač. b",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133137",
+        "quote": "kao sudionik javne priredbe postupi suprotno odredbama članka 15. ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 34 st. 6",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i športskim okupljanjima"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 75 st. 1",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "Novčanom kaznom od 1000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 7/26",
+        "article": "čl. 75 st. 1 tač. p",
+        "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+        "quote": "nosi oružje na javnim, vjerskim i športskim okupljanjima"
+      }
+    ],
+    "explanation": "Who: the court that fines a participant with a weapon at a public event. A fine of 300 KM is allowed by one law and below the minimum of the other; both allow 1.000 to 1.500 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Events: 5/24; weapons: 7/26. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. (3) the witness has no mitigating circumstances (čl. 19 of the misdemeanour law lets a court go under the minimum). Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3353",
+    "title": "Person who carries a weapon at a public gathering in Hercegovačko-neretvanski kanton: fine of 20 to 100 KM (Zakon o javnom okupljanju čl. 14, 18 item 3) vs 500 to 5.000 KM or prison up to one year (Zakon o oružju i municiji čl. 31 st. 5, čl. 65 st. 1 c)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 14",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Zabranjeno je učesnicima javnih okupljanja i licima koja se kreću prema mjestu održavanja javnog okupljanja, nositi oružje"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 18 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Novčanom kaznom od 20 KM do 100 KM kaznit će se za prekršaj:"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/00, 13/08",
+        "article": "čl. 18 st. 1 tač. 3",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951573341.pdf",
+        "quote": "Ko na javnom okupljanju ili na putu prema mjestu održavanja javnog okupljanja nosi oružje"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+        "article": "čl. 31 st. 5",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+        "quote": "Zabranjeno je nošenje vatrenog, vazdušnog i hladnog oružja na javnim, vjerskim i sportskim okupljanjima"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+        "article": "čl. 65 st. 1",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+        "quote": "Novčanom kaznom u iznosu od 500,00 do 5000,00 KM ili kaznom zatvora do jedne godine, kaznit će se fizička osoba ako:"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 5/17, 5/20",
+        "article": "čl. 65 st. 1 tač. c",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_51-asset-639113322951581065.pdf",
+        "quote": "nosi oružje na javnim, vjerskim i sportskim okupljanjima"
+      }
+    ],
+    "explanation": "Who: the court that punishes a participant with a firearm at a public gathering in Mostar. One law bounds the fine at 100 KM, the other starts at 500 KM and allows prison. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 4/00, 13/08; weapons: 5/17, 5/20. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. (3) čl. 65 st. 3 of the weapons law calls the act a 'krivično djelo': then one law makes it a misdemeanour and the other a crime, and the misdemeanour proceedings give way to the criminal ones (FBiH Zakon o prekršajima čl. 76). Whether a canton may make crimes at all is a separate question, not taken up here. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3354",
+    "title": "Participant who carries a firearm at a peaceful assembly in Kanton Sarajevo: fine of 100 to 300 KM (Zakon o javnom okupljanju čl. 19 st. 8, čl. 38 a) vs 1.000 to 2.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 38 st. 1, čl. 77 st. 1 i)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 19 st. 8",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "Učesnicima mirnog okupljanja, kao i licima koja se kreću prema mjestu održavanja mirnog okupljanja, zabranjeno je nositi oružje"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 38",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "Novčanom kaznom od 100 KM do 300 KM će se kazniti za prekršaj fizičko lice ako:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službene novine Kantona Sarajevo 32/09, 11/11",
+        "article": "čl. 38 tač. a",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/Zakon%2520o%2520javnom%2520okupljanju%2520ks%252032.09.pdf",
+        "quote": "kao učesnik javnog skupa, kao i lice koje se kreće prema mjestu održavanja javnog skupa, nosi oružje"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+        "gazette": "Službene novine Kantona Sarajevo 18/26",
+        "article": "čl. 38 st. 1",
+        "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+        "quote": "Zabranjeno je nošenje vatrenog i vazdušnog oružja na vjerskim, sportskim i drugim javnim okupljanjima"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+        "gazette": "Službene novine Kantona Sarajevo 18/26",
+        "article": "čl. 77 st. 1",
+        "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+        "quote": "Novčanom kaznom od 1.000,00 do 2.000,00 KM kaznit će se za prekršaj fizičko lice koje:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+        "gazette": "Službene novine Kantona Sarajevo 18/26",
+        "article": "čl. 77 st. 1 tač. i",
+        "url": "https://web.archive.org/web/20261028142047id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2026-09/Zakon%20o%20nabavljanju%2C%20dr%C5%BEanju%20i%20no%C5%A1enju%20oru%C5%BEja%20i%20municije.pdf",
+        "quote": "postupi suprotno odredbama člana 38. ovog zakona"
+      }
+    ],
+    "explanation": "Who: the court that fines a participant with a firearm at a peaceful assembly in Sarajevo. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 32/09, 11/11; weapons: 18/26. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Čl. 38 st. 2 of the weapons law gives the same for cold weapons. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3355",
+    "title": "Participant who carries a firearm at a peaceful assembly in Bosansko-podrinjski kanton: fine of 100 to 300 KM (Zakon o javnom okupljanju čl. 19 st. 1, čl. 33 b) vs 1.000 to 3.000 KM (weapons law čl. 35 st. 1, čl. 74 st. 1 j)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 19 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "Учесницима мирног окупљања, као и лицима која се налазе у непосредној близини мјеста одржавања мирног окупљања, забрањено је носити оружје"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 33",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "Новчаном казном од 100 КМ до 300 КМ ће се казнити за прекршај физичко лице ако:"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о јавном окупљању",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+        "article": "čl. 33",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+        "quote": "као учесник јавног окупљања као и лице које се налази у непосредној близини одржавања јавног окупљања, носи оружје"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о набављању, држању и ношењу оружја и муниције",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+        "article": "čl. 35 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+        "quote": "Забрањено је ношење ватреног, ваздушног и хладног оружја на јавним окупљањима"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о набављању, држању и ношењу оружја и муниције",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+        "article": "čl. 74 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+        "quote": "Новчаном казном од 1.000,00 до 3.000,00 КМ казниће се за прекршај:"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Закон о набављању, држању и ношењу оружја и муниције",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+        "article": "čl. 74 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+        "quote": "ко поступи противно одредбама члана 35. овог Закона"
+      }
+    ],
+    "explanation": "Who: the court that fines a participant with a firearm at a peaceful assembly in Goražde. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 11/15; weapons: 10/17, last amended 16/23. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "found_in": "MH-2036",
+    "found_at": "2026-12-26"
   }
 ]

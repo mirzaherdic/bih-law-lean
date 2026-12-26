@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3343",
+  "title": "Election rally in the open, notified 24 hours before: a notice five days before is required under a fine (Posavina Zakon o mirnom okupljanju čl. 12 st. 1, čl. 30 st. 1 a)) vs no approval needed and a notice 24 hours before is enough (Izborni zakon BiH čl. 7.1b st. 1 b), st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Narodne novine Županije Posavske 13/24",
+      "article": "čl. 12 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "obavijest o održavanju mirnog okupljanja (u daljnjem tekstu: obavijest) najkasnije pet dana prije održavanja mirnog okupljanja."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Narodne novine Županije Posavske 13/24",
+      "article": "čl. 30 st. 1 tač. a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "ne dostavi Policijskoj stanici obavijest sukladno članku 12. stavku (1) ovog Zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 7.1b st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "organizirati i održavati javne skupove na kojima mogu slobodno iznositi svoje stavove kako bi stekli podršku birača"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 7.1b st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Za javni skup iz tačke b) prethodnog stava nije potrebno odobrenje nadležnog organa, s tim što je organizator dužan dvadeset i četiri (24) sata prije održavanja takvog skupa o tome obavijestiti organ nadležan za održavanje javnog reda i mira."
+    }
+  ],
+  "explanation": "Who: a political party, coalition, list of independent candidates or independent candidate that holds an election rally on a square in Posavski kanton. Witness: the party tells the police 24 hours before the rally. The state law lets it hold the rally; the cantonal law requires the notice five days before, and fines the organiser who does not give it in accordance with the article. Priority: a cantonal and a state law, so neither the later nor the special rule settles the pair by itself; the state law prevails as the higher one, and elections for all levels follow it. The laws of Kanton Sarajevo (čl. 12 st. 2) and Bosansko-podrinjski kanton (čl. 13 st. 2) send election gatherings to the Izborni zakon; this law has no such clause and does not mention elections. Doubts: (1) the late notice of 48 hours is open only for justified reasons and is still longer than 24 hours, so it does not help; the exemption of meetings of parties covers closed premises only; and a rally must count as a 'mirno okupljanje', the public expression of opinions, which its purpose in the state law ('slobodno iznositi svoje stavove') meets; (2) the 24 hours of the state law may be read as the longest notice the organiser owes to the police only for order, with the cantonal notice beside it; but it is the notice to the same authority about the same gathering, and the state law fixes it. Text of the state law: technical consolidated text of May 2024 (corpus meta.json). Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26"
+}

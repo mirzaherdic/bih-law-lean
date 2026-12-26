@@ -1,0 +1,373 @@
+{
+ "issue": "MH-2036",
+ "kind": "sweep",
+ "title": "Find candidates: laws on public gatherings of the other seven FBiH cantons",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-mirnom-okupljanju",
+   "fingerprint": "071586576e266e29ac867894760cbb6e571f3b23d9d0c3d50b1aad5188513ccc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-javnim-priredbama",
+   "fingerprint": "dccc6f9358a2733bbf19ab99ee6736e827c61b8cdc6dd2fbf74cbcde27d490a0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-javnom-okupljanju",
+   "fingerprint": "ece4f88e3cf973721add52e3b27f8c85d5621768c17915e7a44ed79234eb0dae",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju",
+   "fingerprint": "907782c1fb5d2f687ad1c5fca4364e62ac99896616aee8b4e988f16eb5364e57",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-mirnom-okupljanju",
+   "fingerprint": "da48a738bf3c882ef826bbda15735639d86604f1439b5a1416f6425b4bbb0cac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-javnim-priredbama",
+   "fingerprint": "e99d76b20286804a515e094266e83970d090bebfe4c13e59567938281ce3dd02",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-javnom-okupljanju",
+   "fingerprint": "9091b204d6ca7d34ce0007b7264b738d371f1c3fe0a3349eea86a551fc3190ee",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-mirnom-okupljanju",
+   "fingerprint": "970d9752df37103744e6fc15bcb0e76d8c88ce55251960d87e30cbfe9ad3c4a8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-javnim-priredbama",
+   "fingerprint": "d99c522ddebd79f16c55f10ede6b8eaf5b047adab1b104cc5525a7dd6ab3927b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju",
+   "fingerprint": "d0bc10d91575c6999028c24930a6856117504a07e4fcb9ec7e172efa4bdc3ab0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-javnim-priredbama",
+   "fingerprint": "e2885da1851e045808d7e7696061c41054ceb8e3f4c11aea008b9e60702dec4b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "The 11 acts read whole, each within itself, against the weapons law of the same canton (carrying weapons), the FBiH laws on misdemeanours and administrative disputes, the Izborni zakon (election gatherings), Ustav BiH and Ustav FBiH. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3336",
+     "BIH-3337",
+     "BIH-3338",
+     "BIH-3339",
+     "BIH-3340",
+     "BIH-3341",
+     "BIH-3342",
+     "BIH-3343",
+     "BIH-3351",
+     "BIH-3352",
+     "BIH-3353",
+     "BIH-3354",
+     "BIH-3355"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "The Convention, its protocols and the Covenant were compared only for the ban of HNK čl. 2 st. 2. The comparison of all ten cantonal gathering laws with them is MH-2085.",
+    "issue": "MH-2085"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "Who is fined for which act is finite, but the act and its range stand in different articles or laws, and the pairs turn on facts of the act. No finite type was written; read by hand under semantic. triage.py names one finite lead each in ŽP events and KS: fines by kind of offender, read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "K10 assembly čl. 11, 15, 16, 29–31",
+     "K10 events čl. 6–9, 17–20",
+     "BPK čl. 10, 12, 16, 17, 30–33",
+     "HNK čl. 3, 5, 17, 18",
+     "ŽP assembly čl. 12, 16, 17, 30–33",
+     "ŽP events čl. 6–9, 18–21",
+     "KS čl. 10, 16, 17, 35–38",
+     "SBK assembly čl. 11, 15, 16, 29",
+     "SBK events čl. 7–10, 19",
+     "ŽZH assembly čl. 12, 16, 17, 30",
+     "ŽZH events čl. 6–9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "Ranges of fines bound the sanction itself and their limits stand in another act, where a schedule takes one act. The hours before an assembly are single limits of different steps (notice, ban, appeal), not bands of one quantity. triage.py names no eligible group. Not searched by the tool; read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "Every condition and in-text reference read. Wrong paragraph numbers (ŽP assembly čl. 33, BPK čl. 29, K10 assembly čl. 11, 13, 14 and others in the leads file) are mechanical: the condition is misnamed, not contradictory.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "The duties with time limits: notice, ban, appeal, decision on the appeal, notice to the public. Defects only where the decision on the appeal is due 12 hours before the assembly (KS, BPK).",
+    "findings": [
+     "BIH-3344",
+     "BIH-3345"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "definitions.py: 87 definitions, 8 circles, three terms with two definitions in one scope. The three are 'javna priredba' (K10, SBK, ŽP), filed. Circles: C1 and C7 repeat the defined term in its own explanation, C2, C6 and C8 refer back to the event whose measures they are, C3 to C5 list persons who are fixed by appointment or by the notice; all read, one meaning each. HNK has no term the tool finds; its čl. 1 and 2 were read by hand. 'Javno okupljanje' (KS, BPK) found by reading.",
+    "findings": [
+     "BIH-3346",
+     "BIH-3347",
+     "BIH-3348",
+     "BIH-3349",
+     "BIH-3350"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-mirnom-okupljanju corpus/canton-10/zakon-o-javnim-priredbama corpus/canton-bosansko-podrinjski/zakon-o-javnom-okupljanju corpus/canton-hercegovacko-neretvanski/zakon-o-javnom-okupljanju corpus/canton-posavski/zakon-o-mirnom-okupljanju corpus/canton-posavski/zakon-o-javnim-priredbama corpus/canton-sarajevo/zakon-o-javnom-okupljanju corpus/canton-srednjobosanski/zakon-o-mirnom-okupljanju corpus/canton-srednjobosanski/zakon-o-javnim-priredbama corpus/canton-zapadnohercegovacki/zakon-o-mirnom-okupljanju corpus/canton-zapadnohercegovacki/zakon-o-javnim-priredbama"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "The subjects each law names in čl. 1 read against its articles. What is left out in procedure is supplied by the FBiH laws on administrative procedure and misdemeanours. A missing fine (SBK events čl. 11 st. 2) is silence: no law says that it fines every breach."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "K10 assembly čl. 32–34",
+     "K10 events čl. 21, 22",
+     "BPK čl. 34–36",
+     "HNK čl. 19–21",
+     "ŽP assembly čl. 34–36",
+     "ŽP events čl. 22–24",
+     "KS čl. 39–41",
+     "SBK assembly čl. 32–34",
+     "SBK events čl. 23–25",
+     "ŽZH assembly čl. 33–35",
+     "ŽZH events čl. 20–22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "One version each, with one set of dates. The old laws the clauses for open cases keep in force are not in corpus/ and were not compared. ŽP law 2/16 is ended twice, which is consistent. The order in time against the weapons laws is in the candidates.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "K10 assembly čl. 1–34, Prilog 1 (all)",
+     "K10 events čl. 1–22, Prilog 1 (all)",
+     "BPK čl. 1–36 (all)",
+     "HNK čl. 1–21 (all)",
+     "ŽP assembly čl. 1–36 (all)",
+     "ŽP events čl. 1–24 (all)",
+     "KS čl. 1–41 (all)",
+     "SBK assembly čl. 1–34 (all)",
+     "SBK events čl. 1–25 (all)",
+     "ŽZH assembly čl. 1–35, Prilog (all)",
+     "ŽZH events čl. 1–22, Prilog (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2036-public-gatherings.md"
+    ],
+    "note": "No duties on parts of one whole (quotas, shares, composition)."
+   }
+  ]
+ }
+}

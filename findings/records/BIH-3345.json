@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3345",
+  "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it, the ban having been received late: the decision must be issued at least 12 hours before the assembly (BPK Zakon o javnom okupljanju čl. 17 st. 3 with čl. 16 st. 2, čl. 17 st. 1)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "рјешење по жалби се мора донијети у року од најмање 12 сати прије одржавања мирног окупљања."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "најкасније у року од 24 сата по пријему рјешења."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о јавном окупљању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 11/15",
+      "article": "čl. 16 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/05/novine-11-151.pdf",
+      "quote": "Рјешење из става (1) овог члана мора се донијети најкасније 48 сати прије пријављеног почетка одржавања мирног окупљања."
+    }
+  ],
+  "explanation": "Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. A lead of MH-2000. Weaker than the same defect in Kanton Sarajevo: it needs a delay between the decision and its receipt, which the law neither forbids nor limits; with a ban served at once 48 hours before, the last day for the appeal ends 24 hours before the assembly and the duty can be met. The defect is in the time limit: read as 'as soon as possible, at best 12 hours before' it would not be impossible, but the text says 'mora' and gives the number. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The ban is issued 48 hours before the assembly and received 30 hours before it; the organiser appeals in time, 10 hours before the assembly.",
+    "why_impossible": "A decision on the appeal cannot be issued before the appeal is filed, and the last moment čl. 17 st. 3 allows, 12 hours before the assembly, has then passed."
+  }
+}

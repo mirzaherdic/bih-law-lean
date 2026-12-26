@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2036 · Public gathering and public events laws of seven FBiH cantons searched (11 acts): 20 candidates, BIH-3336 to BIH-3355 (court for a ban, HNK ban on political gatherings of religious communities, HNK fine from 20 KM, election rallies vs Izborni zakon čl. 7.1b, appeals that cannot be decided in time, double definitions, weapons fines); every lead of the issue has a verdict
 - 2026-12-26 · MH-1996 · Certify: the revised European Social Charter čl. 8 st. 2 binds the state only (Dodatak, Dio III), so BIH-2791, 2792 and 2824 are rejected in Lean; rule 'A treaty that binds only the state' in docs/method/conflicts.md
 - 2026-12-26 · MH-1999 · Candidate search of the public gatherings laws of Unsko-sanski, Zeničko-dobojski and Tuzlanski kanton (5 acts): 11 candidates, BIH-3321 to BIH-3331 (election rallies, appeal and court periods, unreported gatherings, weapons, night ban); ZDK public order law čl. 1 is no gap
 - 2026-12-26 · MH-2040 · FBiH law on protection against defamation (19/03, 73/05) searched within itself and against the laws on obligations, civil procedure and courts and the constitutions: no candidate; ZPP čl. 1 and ZK čl. 15 decide the pairs that differ (`documentation/leads/mh-2040-defamation.md`)

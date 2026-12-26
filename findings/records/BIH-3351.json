@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3351",
+  "title": "Participant who carries a weapon at a peaceful assembly in Kanton 10: fine of 100 to 300 KM (Zakon o mirnom okupljanju čl. 25, 31) vs 1.000 to 1.500 KM (Zakon o oružju i streljivu čl. 34 st. 6, čl. 75 st. 1 p)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 25",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+      "quote": "Sudionicima mirnog okupljanja, promatračima, predstavnicima medija i osobama koje se kreću prema mjestu održavanja mirnog okupljanja zabranjeno je nošenje oružja"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o mirnom okupljanju",
+      "gazette": "Narodne novine Hercegbosanske županije 5/24",
+      "article": "čl. 31",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/133139",
+      "quote": "Novčanom kaznom od 100,00 KM do 300,00 KM kaznit će se za prekršaj fizička osoba sudionik mirnog okupljanja ako postupi suprotno članku 21. stavcima 2. i 3. i članku 25. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 34 st. 6",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Zabranjeno je nošenje oružja na javnim, vjerskim i športskim okupljanjima"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 75 st. 1",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "Novčanom kaznom od 1000,00 KM do 1.500,00 KM kaznit će se fizička osoba za prekršaj, ako:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o oružju i streljivu Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 7/26",
+      "article": "čl. 75 st. 1 tač. p",
+      "url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/164066",
+      "quote": "nosi oružje na javnim, vjerskim i športskim okupljanjima"
+    }
+  ],
+  "explanation": "Who: the court that fines a participant with a weapon at a peaceful assembly in Livno. One law bounds the fine at 300 KM, the other starts it at 1.000 KM. Both are laws of one assembly, and FBiH Zakon o prekršajima čl. 24 has nothing to join if it is one misdemeanour, the same ban stated twice. Priority: the two rules of order point in different directions. The law on gatherings names a narrower place, the weapons law the later will of the same assembly. Gatherings: 5/24; weapons: 7/26. Doubts: (1) if the breaches count as two misdemeanours, čl. 24 joins the fines and nothing collides; (2) if the gathering law is special, it applies, and if the later law was meant to regulate weapons whole, it does. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "found_in": "MH-2036",
+  "found_at": "2026-12-26"
+}
