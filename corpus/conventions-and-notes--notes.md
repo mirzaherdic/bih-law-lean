@@ -204,6 +204,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
+| Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
