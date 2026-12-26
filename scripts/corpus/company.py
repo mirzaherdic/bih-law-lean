@@ -15,6 +15,8 @@
                      read with fbih_register.text_lines), whose lists drop every paragraph number and point label; the
                      labels are carried over line by line from the Bosnian copy the FBiH Securities Commission posts
                      (restore_labels, MH-301); 75/21 (the FBiH Parliament's adopted text) applied by amend.py.
+  state-registration Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini 42/04 (MH-304), never amended: the
+                     Bosnian PDF of the courts' register of business entities (bizreg.pravosudje.ba).
   rs-registration    Zakon o registraciji poslovnih subjekata u Republici Srpskoj 67/13, 15/16, 84/19, 1/26 (MH-302), built
                      as the RS education and tax laws are, by rs_education.build: the National Assembly's adopted text
                      of 67/13 (legacy .doc, its Word list numbers lost) is checked word by word against the 67/13 gazette
@@ -58,6 +60,7 @@ BRCKO_ENTERPRISES = "Zakon o preduzec-ima Brc--ko Distrikta BiH"
 BRCKO_REGISTRATION = "Zakon o registraciji poslovnih subjekata"
 
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"
+BIZREG = "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/"
 FBIH_PARLIAMENT = "https://parlamentfbih.gov.ba/v2/userfiles/file/"
 
 BRCKO_CHECKED = ("The Assembly's register (folder '{folder}', checked 2026-12-15) lists no later amending act; the "
@@ -201,6 +204,49 @@ ACTS = {
             "čl. 49 st. 7, čl. 52 st. 1 and čl. 61 st. 5 end without a full stop; a second sentence printed on its "
             "own line inside a paragraph (čl. 2 tač. h, čl. 45 st. 2, čl. 63 st. 2) is kept as a line of it.",
             BRCKO_CHECKED.format(folder=BRCKO_REGISTRATION),
+        ],
+    },
+    "state-registration": {
+        "url": BIZREG + "bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,"
+                        "%20BOS.pdf",
+        "page": "https://bizreg.pravosudje.ba/pls/apex/f?p=186:20",
+        "jurisdiction": "state",
+        "slug": "okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini",
+        "title": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 42/04",
+        "published": {"issue": "42/04", "date": "2004-09-10",
+                      "source": "the issue page of Službeni glasnik BiH 42/04 on sluzbenilist.ba ('Broj 42/04 "
+                                "10.9.2004.'; gazette_toc.py, MH-479)"},
+        "consolidated": False,
+        "start": "I - OPĆE ODREDBE",
+        "end": "PS BiH broj 87 /04",
+        "translate": ("ĉĈĊ", "čČđ"),
+        "layout": {"title_above": True, "numbered_paragraphs": True},
+        "join": ["1. Registar vode sudovi entiteta i Brčko Distrikta"],
+        "replace": [("Supsidijarna društva Član 12.", "Supsidijarna društva\nČlan 12."),
+                    ("Primjena Zakona Član 22.", "Primjena Zakona\nČlan 22.")],
+        "text_replace": [("obliku. [tampana knjiga", "obliku. Štampana knjiga")],
+        "notes": [
+            "Framework law of the Parliamentary Assembly of BiH (House of Representatives 27 July 2004, House of Peoples "
+            "29 July 2004; PS BiH broj 87/04), Službeni glasnik BiH 42/04; in force on the eighth day after publication, and "
+            "to be published in the gazettes of the entities and Brčko District too (čl. 23); applied at the latest 180 "
+            "days after its entry into force (čl. 22 st. 1). The entities and Brčko District regulate registration in "
+            "accordance with it (čl. 13, 14, 17, 22).",
+            "Text: the Bosnian PDF, with a text layer, among the laws posted on the courts' register of business entities "
+            "(bizreg.pravosudje.ba, a judiciary domain), headed 'Službeni glasnik Bosne i Hercegovine br. 42/04'. It is a "
+            "retyped copy, not the gazette page, which was not read: sluzbenilist.ba has no free act text of 2004 and its issue "
+            "PDF needs a login (tried 2026-12-26). The enacting formula above čl. 1 and the signatures after čl. 23 are left "
+            "out.",
+            "Not used: the copy of the Foreign Investment Promotion Agency (FIPA, via the Wayback Machine). It prints 'ć' as "
+            "'d', runs the definitions h) and i) of čl. 3 into one (losing the meaning of both), prints čl. 7 st. 3 twice, so "
+            "that the paragraphs after it are numbered one too high, and drops the paragraph numbers of čl. 8.",
+            "Compared on 2026-12-26 word by word with the FIPA copy (every difference is a slip or an abbreviation of that copy, or "
+            "one of the differences named above) and with the register's Croatian PDF of the same act (the same "
+            "paragraphs and items; it differs in the language edition's words).",
+            "Kept as in the source: čl. 4 st. 1 tač. d 'članu 16.ovog zakona'; čl. 21 st. 3 'zakonima entiteta i Brčko Distrikt'; "
+            "čl. 13 st. 3 'subjekata upisa'.",
+            "Amendments: none in the act lists of Službeni glasnik BiH 2004–2026 (gazette_toc.py, MH-79), nor by title in those "
+            "of 1996–2026 (MH-2299).",
         ],
     },
     "fbih-companies": {
@@ -681,7 +727,15 @@ def build(key: str, offline: bool) -> None:
     lines = fbih_register.text_lines(raw) if act.get("register_html") else lines_of(raw, name, content_type)
     if act.get("start"):
         lines = lines[lines.index(act["start"]):]
+    if act.get("end"):
+        lines = lines[:lines.index(act["end"])]
     lines, notes = prepare(lines, translate=act.get("translate"), replace=act["replace"], join=act["join"])
+    for old, new in act.get("text_replace", []):
+        hits = [i for i, line in enumerate(lines) if old in line]
+        if len(hits) != 1:
+            raise SystemExit(f"{key}: {len(hits)} lines hold {old!r}, expected 1")
+        lines[hits[0]] = lines[hits[0]].replace(old, new)
+        notes.append(f"A letter the PDF's text layer gives wrong corrected: {old!r} to {new!r}.")
     if labels:
         lines, label_notes = restore_labels(lines, lines_of(labelled_raw, labelled_name, labelled_type),
                                             labels["differ"])
@@ -712,6 +766,8 @@ def build(key: str, offline: bool) -> None:
         "articles": count_articles(articles),
         "notes": notes,
     }
+    if act.get("published"):
+        meta["published"] = act["published"]
     if (folder / "meta.json").exists():   # keep what later stages added (MH-63, MH-259)
         old = json.loads((folder / "meta.json").read_text(encoding="utf8"))
         for k in ("norms_partial", "published", "validity"):
