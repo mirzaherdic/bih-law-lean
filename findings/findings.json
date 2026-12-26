@@ -171667,13 +171667,17 @@
         "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
       }
     ],
-    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified). Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. The printed text has 'i odluke općinskih sudova' where the parallel constitutions have 'na odluke'. The finding uses only the decisions of the cantonal court on appeals, which are final in either reading; that the first-instance decisions of municipal courts would be final too is taken for a misprint and not claimed. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified). Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. The printed text has 'i odluke općinskih sudova' where the parallel constitutions have 'na odluke'. The finding uses only the decisions of the cantonal court on appeals, which are final in either reading; that the first-instance decisions of municipal courts would be final too is taken for a misprint and not claimed. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263, for a conviction by altering the judgment (conflict) and after a hearing (conflict_after_hearing), and against čl. IV.C.15 st. 1 of the federal Constitution if that article itself opens the appeal (conflict_constitution). 'Konačne' is read as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies. That the second-instance court is the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 10). The gazette page was looked at on the scan of 3/96: čl. 50 is printed as quoted.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3261",
+      "theorem": "BihLaw.Findings.Bih3261.conflict"
+    }
   },
   {
     "id": "BIH-3262",
-    "title": "Which candidates of a list get its seats in the Assembly of Kanton 10: those at the top of the party (Constitution of the canton čl. 21 st. 4) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
+    "title": "Which candidates of a list get its seats in the Assembly of Kanton 10, also when one falls vacant: those next at the top of the list (Constitution of the canton čl. 21 st. 4) vs first those with at least 20 % of the list's votes, by number of votes (Izborni zakon BiH čl. 13.5 st. 4, 13.6 st. 1)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
@@ -171716,9 +171720,13 @@
         "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
       }
     ],
-    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements follow the same two rules. The printed text has 's vrha te stranke', without the word 'liste' of the parallel constitutions. That it means the list follows from the second sentence ('na vrhu ostatka liste') and from čl. 21 st. 2, by which the voter votes for a party; the certify session should look at the gazette page. Readings of 'prema broju dobijenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness for the seats: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements follow the same two rules. The printed text has 's vrha te stranke', without the word 'liste' of the parallel constitutions. That it means the list follows from the second sentence ('na vrhu ostatka liste') and from čl. 21 st. 2, by which the voter votes for a party. Readings of 'prema broju dobijenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263. The gazette page was looked at on the scan of 3/96: the paragraph is printed as quoted. Because the first sentence is misprinted, the main theorem (conflict) rests on the second alone: a list with one seat and 1,000 votes, whose first candidate (300 votes) had the seat under every rule and leaves; the Constitution calls candidate 2, the next on the list, the election law candidate 3, the only other one over 20 % (250 votes). The seats themselves are a second pair (seats_conflict), on the reading that the top of the party's list is meant. Both pairs also collide if the candidates are ordered by their own votes (conflict_votes_reading, seats_conflict_votes_reading). Čl. 21 st. 1 ('sukladno Ustavu Federacije i zakonu') speaks of the election by the voters and is not read as making st. 4 give way.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3262",
+      "theorem": "BihLaw.Findings.Bih3262.conflict"
+    }
   },
   {
     "id": "BIH-3263",
@@ -172209,9 +172217,13 @@
         "quote": "Kantonalni poslanici bit će birani sa vrha liste te stranke prema broju dobivenih glasova. Zamjene za poslanike vrše se od osoba koje slijede na ostatku liste."
       }
     ],
-    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (st. 4, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Čl. 21 st. 1 ('sukladno Ustavu Federacije i zakonu') speaks of the election by the voters and is not read as making st. 3 give way. 'Iz svake strane' is a misprint for 'stranke'. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1565 and BIH-1826 (both certified) and of BIH-3021; their model of the list and of the election law fits. Addressee: the election authority that allots a list's seats. Witness: a list with 1,000 votes wins two seats; its tenth candidate has 250 votes, no other candidate 200: the canton's Constitution seats candidates 1 and 2, the election law candidates 10 and 1. Replacements (st. 4, čl. 13.6 st. 1) follow the same two rules. Readings of 'prema broju dobivenih glasova': the party's votes or the candidates' own; on the second the texts still differ on the seats left. Čl. 21 st. 1 ('sukladno Ustavu Federacije i zakonu') speaks of the election by the voters and is not read as making st. 3 give way. 'Iz svake strane' is a misprint for 'stranke'. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263: the seats (conflict; conflict_votes_reading for the candidates' own votes) and the replacements (replacement_conflict, replacement_conflict_votes_reading), where the first candidate of a list with one seat leaves and the Constitution calls candidate 2, the election law candidate 3, the only other one over 20 %.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3273",
+      "theorem": "BihLaw.Findings.Bih3273.conflict"
+    }
   },
   {
     "id": "BIH-3274",
@@ -172258,9 +172270,13 @@
         "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
       }
     ],
-    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263, for a conviction by altering the judgment (conflict) and after a hearing (conflict_after_hearing), and against čl. IV.C.15 st. 1 of the federal Constitution if that article itself opens the appeal (conflict_constitution). 'Konačne' is read as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies. That the second-instance court is the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 2).",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3274",
+      "theorem": "BihLaw.Findings.Bih3274.conflict"
+    }
   },
   {
     "id": "BIH-3275",

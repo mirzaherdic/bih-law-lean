@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2263 · BIH-3262, 3273 (seats of a list in the assemblies of Kanton 10 and Posavina) and BIH-3261, 3274 (final decisions of their cantonal courts) proved once; cross-check filed. BIH-3262 restated: its main theorem rests on the sentence on vacant seats, since the one on the seats is misprinted in 3/96
 - 2026-12-26 · MH-2230 · BIH-3237 rejected: ZPIO čl. 109 st. 2 (a fine for each of several misdemeanours) and čl. 103 st. 3 (one misdemeanour under several rules) do not meet; the literal reading proved as a control
 - 2026-12-26 · MH-2237 · Candidate search of the state customs policy law (58/15) within itself and against the customs misdemeanours, procedure and indirect tax laws: 3 candidates (BIH-3420 to 3422)
 - 2026-12-26 · MH-2262 · Kanton 10 Constitution, judges and court presidents: BIH-3256 (selection), BIH-3257 (dismissal), BIH-3258 (presidents), BIH-3259 (pay) proved once on the models of BIH-1814 to 1817; cross-check MH-2408
