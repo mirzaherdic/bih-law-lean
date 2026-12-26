@@ -91,6 +91,15 @@ One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', th
 - **It does not reach** a law that excludes the proof ('ne može se dokazivati suprotno', FBiH Zakon o bankama čl. 210 st. 3), or a 'smatra se' that classes or defines something (night work, a type of contract).
 - In another legal order read that order's own procedure law first.
 
+## General majority rules and tasks given to other rules
+
+Decided in MH-2261 on the Constitution of Kanton 10:
+
+- **A general majority rule** ('Ostale odluke … donosi natpolovičnom većinom') says how many votes a decision needs, not that nothing else can be asked. A higher act that adds a condition for some acts (the
+  clubs' majorities, FBiH čl. V.7b) can be met together with it: reject, and prove the other reading as a control (BIH-3255). Where the lower text lays down the majorities of that same procedure, compare them (BIH-2999).
+- **'Propisima osigurat će se …'** gives a task to whoever writes those rules. It binds nobody who applies the rules in force, so it does not collide with them (BIH-3263). A right the text itself gives
+  ('garantuje se jedno mjesto'), with the rules only for carrying it out, is not covered (BIH-3006).
+
 ## Čl. 113 of the FBiH misdemeanour law
 
 The FBiH Zakon o prekršajima (63/14, 19/25) limits fines and protective measures (čl. 12, 22, 28–34) and says: "U slučaju da su drugi

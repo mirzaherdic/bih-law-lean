@@ -3,7 +3,7 @@
   "title": "An act of the Assembly of Kanton 10 declared a matter of vital national interest: adopted by a majority of the deputies (Constitution of the canton čl. 28) vs only with a majority in every club of the constituent peoples (FBiH Constitution čl. V.7b st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Addressee: the Assembly deciding whether an act is adopted. Witness: two thirds of one people's club declare a vital interest; 15 of the 25 deputies vote for the act, but most of that club against it. Under čl. 28 the act is adopted: only the cases of čl. 27 need another majority. Under čl. V.7b it is not, and the question goes to the Constitutional Court. The canton's Constitution has no club of a people and no protection of vital interests. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) čl. 28 may be read as a general rule beside which the federal one applies directly, as a further condition for a special case; then the defect is only a missing procedure; (2) the rules of procedure of the Assembly, which may apply the federal procedure, are not in the corpus; (3) U-48/17 dealt with čl. 2 and 10 of this Constitution, not with čl. 28. Related: BIH-1820, rejected because that judgment had already set aside the article of another canton. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
   "found_in": "MH-2254",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3255",
+    "theorem": "BihLaw.Findings.Bih3255.not_genuine"
+  },
+  "rejected_reason": "Nothing collides (theorem BihLaw.Findings.Bih3255.not_genuine, MH-2261): čl. 28 leaves room for the federal condition. It fixes how many of all deputies must vote for a decision, and 'ostale' sets it off from the two-thirds matters of čl. 27 only; it does not say that nothing else can be asked of an act. Čl. V.7b does not replace that majority but adds to it: st. 5 falls back on 'prosta većina', which chapter V fixes for no law, so the federal mechanism presupposes a cantonal rule like čl. 28. The Constitution of the Posavina canton has čl. 28 in the same words beside its own čl. 54c, which repeats čl. V.7b, and neither names the other. An act that meets the federal rule always meets čl. 28 too (federal_meets_both). This is an inference from the texts, not a clause. If čl. 28 said that the majority is always enough, the pair would collide (control genuine_if_majority_suffices). What is left is a gap: the canton's Constitution has no clubs and no such procedure, and the federal rules apply without it, as the Constitutional Court of FBiH held for another canton (U-48/17, as recorded in BIH-1820). BIH-2999 is different: there the canton's own text lays down the majorities for the same procedure."
 }

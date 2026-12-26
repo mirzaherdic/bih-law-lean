@@ -3,7 +3,7 @@
   "title": "Seats in the Assembly of Kanton 10: every municipality is to be represented (Constitution of the canton čl. 18 st. 3) vs all seats allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Compare BIH-3006 (Kanton Sarajevo, the seat of the national minorities). Addressee: the authority that allots the 25 seats. Witness: an election in which no candidate living in one of the six municipalities (čl. 6) wins a seat by the quotients and the votes for candidates. The canton's Constitution asks for that municipality to be represented; the state law allots all seats to the lists for the whole canton and knows no seat for a municipality. Doubts: (1) čl. 18 st. 3 speaks to 'izborni propisi', and those are the State's: the guarantee can be read as empty until they provide for it, a defect of another kind; (2) what it takes for a municipality to be represented is not said; (3) both rules are met whenever a deputy comes from each municipality. Priority: different legal orders; the state law regulates the seats of cantonal assemblies in its chapter 13. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
   "found_in": "MH-2254",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3263",
+    "theorem": "BihLaw.Findings.Bih3263.not_genuine"
+  },
+  "rejected_reason": "No situation falls under both norms (theorem BihLaw.Findings.Bih3263.not_genuine, MH-2261). Čl. 18 st. 3 names the means, 'izbornim propisima', and the task, 'osigurat će se': it speaks to whoever writes the election rules, while Izborni zakon čl. 13.1 and 13.5 tell the authority that allots the seats how to do it. Čl. 18 st. 3 gives no municipality a seat and says neither how one is filled nor who represents a municipality; čl. 21 of the same Constitution, which does say how seats are filled, has the whole canton as one constituency and party lists. The guarantee therefore does not bind the allotment before election rules provide for it. This is an inference from the words, not a clause; read as a duty of whoever allots the seats, it would collide where the lists bring nobody in from one municipality (control genuine_if_direct). It is not cured, only no collision: the election rules, now those of the State, do not carry out the task. BIH-3006 (Kanton Sarajevo čl. 17 st. 2) stays: its words 'garantuje se jedno poslaničko mjesto' give a seat that exists, and leave only its filling to the election rules."
 }

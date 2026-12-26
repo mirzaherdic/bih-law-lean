@@ -101,3 +101,6 @@ Most are twins of findings on parallel constitutions; each explanation names its
 
 MH-2260: BIH-3252, 3268, 3269, 3270. MH-2261: BIH-3253, 3254, 3255, 3263. MH-2262: BIH-3256 to 3259. MH-2263: BIH-3261, 3262, 3273, 3274.
 MH-2264: BIH-3264, 3265, 3271, 3275. MH-2265: BIH-3260, 3266, 3267, 3272, 3276, 3277. MH-2266: BIH-3278 to 3280.
+
+MH-2261 decided its batch: BIH-3253 and BIH-3254 proved once; BIH-3255 rejected (čl. 28 leaves room for the condition of FBiH čl. V.7b; what is left is a missing procedure);
+BIH-3263 rejected (čl. 18 st. 3 speaks to whoever writes the election rules, not to whoever allots the seats; BIH-3006, a guaranteed seat, is worded otherwise and stays).
