@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2390 · Cross-check: BIH-3125 and BIH-3127 certified; BIH-3126 stays a candidate (RS citizenship law čl. 29 st. 3 may end the clash)
 - 2026-12-26 · MH-2360 · Public assembly and defamation laws of RS and Brčko and Brčko's law on entity citizenship searched; 15 candidates (BIH-3796 to BIH-3810), none in the defamation laws.
 - 2026-12-26 · MH-2386 · Cross-check: BIH-3112 certified; BIH-3111 and BIH-3144 stay candidates on readings the text leaves open
 - 2026-12-26 · MH-2384 · Cross-check: BIH-3019 (vital interests, SBK) and BIH-3021 (seats of a list, SBK) certified; BIH-3022 (prosecution of a minister, SBK) proved twice but stays a candidate: ZKP čl. 231 st. 3 leaves open a reading on which nothing collides
