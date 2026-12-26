@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1769 · BIH-2342, 2343, 2344, 2345, 2348 proved once (FBiH registers vs the state data protection and personal number laws), BIH-2346 rejected, BIH-2347 waits for the health records law (MH-2168); rules for the 2025 data protection law in docs/method/conflicts.md
 - 2026-12-26 · MH-1763 · Cross-check of BIH-1978, BIH-1979, BIH-1980, BIH-1981 (FBiH rulebook on the registrars' exam): second formalizations made blind, all four proved again and certified; differences in each explanation.
 - 2026-12-26 · MH-2148 · Srednjobosanski kanton: the amending rulebooks 7/16 and 7/20 on the assessment of primary school pupils ingested as acts of their own (2 articles each, 9 norms); both in force on adoption, before publication: candidates BIH-3109 and BIH-3110 against čl. 34 st. 1 of the canton's Constitution; the temporal entry deferred by MH-2144 is closed.
 - 2026-12-26 · MH-1759 · FBiH vs state citizenship law, naturalisation and children: BIH-2330 to BIH-2335 proved (candidates with `lean`); BIH-2331 has a new witness, as the treaty with Sweden gives no ground of acquisition

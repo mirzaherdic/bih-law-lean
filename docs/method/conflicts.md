@@ -173,3 +173,15 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
 - **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
   very persons that law governs it is read like čl. 113 above: the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
+
+## The state data protection law of 2025 against older acts
+
+State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of October 2025. Decided in MH-1769 (BIH-2342 to 2348):
+
+- **Čl. 116 st. 1** (other laws are to be aligned by 8. 3. 2027) is an order to lawmakers: it suspends nothing and names laws, not bylaws. **St. 2** gives controllers that time for
+  processing already begun: write it as an `Exception` and take a witness whose processing began after October 2025.
+- **Čl. 25 st. 1** lets a special law restrict only čl. 7, 14–24 and 36, under conditions that are a judgment. Against a law that excludes more, use a duty outside that list
+  (čl. 32). A bylaw restricts nothing.
+- **Čl. 8 st. 3 and čl. 54 st. 1** say what a law must contain and speak to the lawmaker; they forbid a controller nothing. What binds it is čl. 8 st. 1 with st. 2 (the
+  ground is laid down by a law). For a personal number use čl. 18 st. 1 of the state law on the number (only where a law expressly prescribes it).
+- **Biometric data**: čl. 57a and 57b add conditions and lift no ban of čl. 11, whose exceptions are in its st. 2.

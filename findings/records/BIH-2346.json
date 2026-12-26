@@ -3,7 +3,7 @@
   "title": "Birth report: the doctor enters the mother's telephone number (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 5 st. 2) vs the kinds of data a public body processes for its tasks are set by a law (state Zakon o zaštiti ličnih podataka čl. 8 st. 1, 3)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "The rulebook makes the hospital's doctor write the mother's telephone number in the birth report, which goes to the registrar. No provision of the FBiH law on registers names a telephone number: čl. 12 st. 1 tač. 2 lists the parents' data (names, personal number, date and place of birth, citizenship, residence and address). Without the mother's consent the processing can rest only on a legal obligation or a public task (čl. 8 st. 1 tač. c, e), and for these the state law wants the kinds of data prescribed by a law; the data must also be limited to what is necessary (čl. 7 st. 1 tač. c), and a number that is not entered in any register hardly is. Doubts: (1) the number is written from the mother's own statement, so in many cases she may be taken to consent (then nothing collides); (2) čl. 79 st. 2 and 5 of the law on registers leave the form to the ministers and bind the institutions to use it, which may be seen as a sufficient basis in a law; (3) čl. 8 st. 3 speaks to the legislator, and it is a reading that processing without such a law is unlawful. The state law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned provision already collides before that day is a doubt common to all candidates of this search. Found in MH-1424 (documentation/leads/mh-1424-registers-data-protection.md).",
   "found_in": "MH-1424",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2346",
+    "theorem": "BihLaw.Findings.Bih2346.not_genuine"
+  },
+  "rejected_reason": "Nothing collides (theorem BihLaw.Findings.Bih2346.not_genuine). The number is written 'na osnovu izjave majke djeteta', and no provision obliges her to state one: the doctor can tell her what it is for and ask; if she agrees, her statement is consent (state law čl. 8 st. 1 tač. a, čl. 4 tač. n), if not, there is no statement to write from. Besides, čl. 8 st. 3 says what a law must contain and speaks to the lawmaker; the controller is bound by st. 1, and the ground of tač. c is laid down by a law: FBiH law on registers čl. 15 st. 1 and čl. 79 st. 2, 5 oblige the hospital to report on a form whose content the rulebook sets. That this law does not name the kinds of data is a question about that law, not about the doctor's entry. If the rulebook wanted the number whatever she says and no law gave a ground, the two would collide (control collide_if_always)."
 }
