@@ -18,6 +18,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--courts.md`: the courts, the Constitutional Court's procedure, the Federal Attorney's Office.
 `corpus/notes/fbih--civil-protection.md`: fire protection and firefighting.
 `corpus/notes/fbih--foreign-exchange.md`: implementing acts of the law on foreign exchange (the law itself: finance).
+`corpus/notes/fbih--office-work-and-archives.md`: office work (kancelarijsko poslovanje), archival material, the archivist exam..
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 
@@ -287,19 +288,6 @@ Acts: `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovi
 - **Leads**, searched in MH-1361 (`documentation/leads/mh-1361-principles-of-local-self-government.md`; BIH-2278 to 2283): čl. 15 st. 1 alineje 7 and 8 against 35/05 čl. 49 st. 4,
   50 and 52 st. 1 tač. 3 and 4 is no open pair; the Zakon o budžetima čl. 35 reaches municipalities through its čl. 38 and prevails over čl. 18 where they differ (its čl. 105).
 
-## Pravilnik o kancelarijskom poslovanju (MH-1373)
-
-Acts: `fbih/pravilnik-o-kancelarijskom-poslovanju-u-federaciji-bosne-i-hercegovine`
-
-- 96/19 with 91/23 applied; conventions with the ŽZH rulebook in `corpus/conventions/internal-affairs--civil-service.md` (MH-1373). Provisions 91/23 wrote
-  carry 'as amended / inserted / replaced by 91/23 čl. N (in force 2. 12. 2023)', not where it only renumbered (čl. 11 st. 6, 7; 29 st. 4 to 6; 76 st. 3).
-- **References that miss as printed** (the norms say so): čl. 54 st. 2 sends the recording of the facsimile to čl. 55, but čl. 56 regulates it; čl. 81 st. 3 speaks
-  of the folders 'iz stava (1)', which st. 2 names; čl. 20 st. 4 speaks of a note 'propisan u stavu (1)', which st. 3 describes.
-- **Leads**, searched in MH-1385 (`documentation/leads/mh-1385-office-work-rulebooks.md`; BIH-1910 to 1935): čl. 7 st. 6 ('vode se i u elektronskom obliku', 91/23) against čl. 39 st. 1 ('mogu se voditi elektronski'); čl. 54 st. 2 (the head who uses
-  the facsimile records it at once) against čl. 56 st. 7 (that use is not separately recorded); čl. 9 st. 7 gives '03-1 Državljanstvo' as an example, while
-  čl. 9 st. 3 lists citizenship under 10. The pairs with the ŽZH rulebook are in that canton's notes.
-- **Forms** (MH-1739): `Obrazac broj 1` to `18`, 104 norms; marks against čl. 92: `documentation/leads/mh-1739-forms-of-the-office-work-rulebooks.md`.
-
 ## Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386)
 
 Acts: `fbih/zakon-o-izboru-prestanku-mandata-opozivu-i-zamjeni-nacelnika-opcina-u-federaciji-bosne-i-hercegovine`
@@ -362,16 +350,3 @@ Acts: `fbih/zakon-o-ugostiteljskoj-djelatnosti`
 - **Citing.** No paragraph is numbered: `st. P` is the P-th. Points printed '1.' and dashes have no `tač.` form: their norms are on the paragraph (`#cl-11-1.3` …); `refs` name such a point as `tač. N`. The norms of
   čl. 4 st. 3, 11 st. 1 and 66 st. 1 that MH-2060 wrote keep their ids, so `#cl-11-1` is point 2, `#cl-11-1.2` point 7 and `#cl-66-1` point 4.
 - **Read as printed**: čl. 17 (points 2 to 8 of čl. 16 st. 1, which has 7); čl. 50 st. 1 (holiday houses placed in point 2 of čl. 41 st. 1; they are in point 1). Leads: `documentation/leads/mh-2075-catering.md`.
-
-## Zakon o arhivskoj građi (MH-2105)
-
-Acts: `fbih/zakon-o-arhivskoj-gradji-federacije-bosne-i-hercegovine`
-
-- As published (45/02), no amendment found. Paragraphs are cited by position; items are printed '1.', so each is a further norm on its paragraph.
-- **Addressees**: `creator or holder of registry material (stvaralac i imalac registraturne građe)`, `… of archival material (… arhivske građe)`, `… of registry and archival material (…)`, `private
-  creator or holder of archival material (čl. 26)`, `Archive of the Federation (Arhiv Federacije)`, its `director`, `Government of the Federation (Vlada Federacije)`, `canton (kanton)`. Value key: `period_years_max`.
-- **Reach**: federal bodies, institutions and associations (čl. 2). Material of cantonal, city and municipal bodies is left to a law of the canton (čl. 10 st. 2), which keeps the principles of
-  the articles čl. 10 st. 3 lists; čl. 37 st. 3 and 41 reach cantonal bodies directly. No provision founds a cantonal archive or names its form (`documentation/leads/mh-1715-archive-law.md`, BIH-1889).
-- **Leads**, not searched: the responsible person's fine for the same acts is 800 to 2.000 KM in čl. 43 and 100 to 1.000 KM in čl. 44 st. 2 (whether 'odgovorna osoba stvaraoca i imaoca' and 'odgovorna osoba u pravnoj osobi' are
-  the same person when the creator is a legal person); čl. 37 st. 4 gives federal validity only to examinations before 'komisijama iz stava 2.', while the commission of a canton is named in st. 3; čl. 46 st. 1 sets 30 days for
-  the regulations, čl. 41 none; čl. 19 st. 1 (hand over after 30 years at the latest) and čl. 21 st. 1 (50 years for two ministries).

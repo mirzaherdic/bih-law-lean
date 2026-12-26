@@ -69,12 +69,10 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Uredba sa zakonskom snagom o ustanovama (MH-1185) | `notes/fbih.md` |
 | Zakon o ustanovama: which canton has a law of its own (MH-1190) | `notes/fbih.md` |
 | Zakon o principima lokalne samouprave (MH-1354) | `notes/fbih.md` |
-| Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih.md` |
 | Zakon o izboru, prestanku mandata, opozivu i zamjeni načelnika općina (MH-1386) | `notes/fbih.md` |
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/fbih.md` |
-| Zakon o arhivskoj građi (MH-2105) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
@@ -133,6 +131,9 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti od klevete Federacije BiH (MH-2030) | `notes/fbih--obligations.md` |
 | Zakon o tržištu vrijednosnih papira (MH-1964, MH-2067, MH-2068) | `notes/fbih--obligations.md` |
 | Zakon o mjenici and Zakon o čeku (MH-2066) | `notes/fbih--obligations.md` |
+| Pravilnik o kancelarijskom poslovanju (MH-1373) | `notes/fbih--office-work-and-archives.md` |
+| Zakon o arhivskoj građi (MH-2105) | `notes/fbih--office-work-and-archives.md` |
+| Decrees on archival work and on the archivist exam (MH-2114) | `notes/fbih--office-work-and-archives.md` |
 | Zakon o prostornom planiranju i korištenju zemljišta na nivou FBiH (MH-501) | `notes/fbih--property-and-planning.md` |
 | Zakon o šumama and Uredba o šumama (MH-699) | `notes/fbih--property-and-planning.md` |
 | Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705) | `notes/fbih--property-and-planning.md` |
