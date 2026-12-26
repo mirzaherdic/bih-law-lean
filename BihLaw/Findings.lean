@@ -2793,10 +2793,15 @@ import BihLaw.Findings.Bih2234
 import BihLaw.Findings.Bih2235
 import BihLaw.Findings.Bih2236
 import BihLaw.Findings.Bih2237
+import BihLaw.Findings.Bih2237CrossCheck
 import BihLaw.Findings.Bih2238
+import BihLaw.Findings.Bih2238CrossCheck
 import BihLaw.Findings.Bih2239
+import BihLaw.Findings.Bih2239CrossCheck
 import BihLaw.Findings.Bih2240
+import BihLaw.Findings.Bih2240CrossCheck
 import BihLaw.Findings.Bih2241
+import BihLaw.Findings.Bih2241CrossCheck
 import BihLaw.Findings.Bih2242
 import BihLaw.Findings.Bih2243
 import BihLaw.Findings.Bih2244

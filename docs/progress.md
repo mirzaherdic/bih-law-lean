@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1948 · Cross-check: BIH-2237 to BIH-2241 certified (two penalty bands for one act in the FBiH Krivični zakon); second formalizations in BihLaw/Findings/Bih2237CrossCheck.lean to Bih2241CrossCheck.lean
 - 2026-12-26 · MH-86 · Civil procedure bylaws, Tier 1 dependencies only: nothing ingested. One core provision depends on a bylaw, state Zakon o parničnom postupku čl. 369a: its rulebook was not adopted by October 2024 (state audit office) and is in no act list to 2026, so čl. 20a to 20c and čl. 34 st. 1 tač. 9 are noted as not yet applied. Forms, tariffs and Judicial Commission rulebooks left out; closed
 - 2026-12-26 · MH-1627 · BIH-1324 rejected with the FBiH law on civil procedure (čl. 125 st. 3): the employer may disprove deemed employment under the Kanton 10 law too (Bih1324.not_genuine); rule on 'smatra se' without a proviso added to docs/method/conflicts.md
 - 2026-12-26 · MH-304 · Ingest: state **Okvirni zakon o registraciji poslovnih subjekata u BiH** (42/04, never amended; 23 articles) from the Bosnian PDF on the courts' register of business entities (bizreg.pravosudje.ba, new official source), `scripts/corpus/company.py --only state-registration`; compared word by word with the FIPA copy (faulty, not used) and the register's Croatian edition; registered in the core gap `company`.
