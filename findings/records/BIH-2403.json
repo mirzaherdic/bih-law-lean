@@ -3,7 +3,7 @@
   "title": "Employer that is an institution of BiH: fined 800 to 3.000 KM for a misdemeanour (Zakon o radu u institucijama BiH čl. 102 st. 1) vs Bosnia and Herzegovina cannot be liable for a misdemeanour (state Zakon o prekršajima čl. 15d st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: the court deciding on a misdemeanour of a ministry of BiH as employer. Witness: a ministry concludes an employment contract without the required data (čl. 102 st. 1 tač. c). The labour law says the employer shall be fined, and names the institutions of BiH and its bodies first among employers; čl. 15d says BiH cannot be liable, and st. 3 speaks of the responsible person \"u organima iz st. (1)\", so the exclusion covers the state acting through its bodies. The fine of the responsible person (čl. 102 st. 2) and of employers that are legal persons of their own (public enterprises, agencies with legal personality) is not affected. Priority: čl. 15d was inserted by 36/14 (in force 20. 5. 2014); čl. 102 st. 1 has its amounts from 60/10 (čl. 39; sluzbenilist.ba) and 32/13 only added words to tač. j, 93/17 nothing. Later and general against earlier and special. Doubts: (1) čl. 102 st. 1 begins \"Ako zakonom nije drugačije propisano\": if čl. 15d is such a law, the labour law yields and the pair is settled; the words may also mean only another amount or penalty for the employer; this is the first question for the certify session; (2) čl. 15d names Bosna i Hercegovina, not its institutions, and čl. 15a st. 3 equates subjects without legal capacity that act on their own in legal transactions with legal persons. Text: corpus/state, unofficial consolidated text of the Zakon o prekršajima (Parliamentary Assembly, March 2021). Found in MH-1478 (documentation/leads/mh-1478-state-misdemeanour-law.md).",
   "found_in": "MH-1478",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2403",
+    "theorem": "BihLaw.Findings.Bih2403.not_genuine"
+  },
+  "rejected_reason": "The labour law gives way by its own clause, proved in Lean (MH-1811): BihLaw.Findings.Bih2403.not_genuine. Čl. 102 st. 1 fines the employer \"Ako zakonom nije drugačije propisano\". The words stand before the whole sentence, so they reach whether the employer is fined and not only the amount, and they name any law; a law by which this employer cannot be liable for a misdemeanour provides otherwise. Whether čl. 15d covers a ministry makes no difference: if it does, the labour law yields; if it names only the state as such, the two never meet (no_collision_if_state_only). Čl. 102 st. 1 keeps its use for employers that are legal persons of their own (sentence_not_empty), and the responsible person is still fined (čl. 102 st. 2, čl. 15d st. 3). Without the clause the two would collide (collide_bare), as in BIH-2404, whose law has no such clause."
 }

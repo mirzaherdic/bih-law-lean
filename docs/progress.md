@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1811 · Certify (MH-1478 batch 2): BIH-2401 (VAT rulebook fine for a natural person), 2402 (misdemeanours by rulebook of the Indirect Taxation Authority) and 2404 (ministry fined under the law on administrative disputes) proved; BIH-2403 rejected with a theorem (the labour law yields to čl. 15d of the state Zakon o prekršajima). 100/08 read: VAT law čl. 70 unchanged since 9/05.
 - 2026-12-26 · MH-1812 · Certify batch 3 of MH-1478: BIH-2405 to 2408 proved once (on-the-spot fines of the state veterinary and plant protection products laws, veterinary requests to the court and fines by the Concessions Commission against the misdemeanour order of the state Zakon o prekršajima). Decided: the older wording sets a procedure of its own, a reading of each law's words; the other reading is proved as a control in each module.
 - 2026-12-26 · MH-1814 · Firearms against a fleeing vessel: BIH-3208 (Unsko-sanski) added, and it and BIH-0603 (Posavski) proved once on both readings of the ban (conflict, settled_if_general_limit); both stay candidates (MH-1483), cross-check filed
 - 2026-12-26 · MH-1806 · Cross-check: BIH-2034 (foreign and stateless pupils pay in secondary school vs the Brčko Statute) and BIH-2039 (costs of adult secondary education vs the Statute) certified

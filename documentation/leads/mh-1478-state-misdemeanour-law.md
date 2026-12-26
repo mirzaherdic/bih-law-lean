@@ -29,6 +29,8 @@ limitation period, and proof of (non-)punishment. Each hit was read in its artic
 | BIH-2407 | Veterinary offence for which the lowest fine is enough: the inspector starts the proceedings with the competent court (Zakon o veterinarstvu u BiH čl. 93 st. 4) vs a request to the court is allowed only where a misdemeanour order cannot be issued (state Zakon o prekršajima čl. 26 st. 2) | duty_conflict |
 | BIH-2408 | Concessions Commission fines the concessionaire's responsible persons 1.000 to 10.000 KM itself (Zakon o koncesijama BiH čl. 33 st. 1) vs an authorised body may impose only a fixed, calculated or minimum fine, by misdemeanour order (state Zakon o prekršajima čl. 27 st. 2) | permission_conflict |
 
+BIH-2401 to 2404 were settled in MH-1811: 2401, 2402 and 2404 proved, 2403 rejected (the labour law's own clause). 100/08 is now on uino.gov.ba and leaves čl. 70 of the VAT law alone.
+
 ## Read and dropped: other acts
 
 - **Later and special, settled** (outside the limits, but adopted after the limit): Zakon o strancima 88/15 (legal persons from 100 KM, čl. 133 st. 2; from 300 KM, čl. 135 st. 5);
