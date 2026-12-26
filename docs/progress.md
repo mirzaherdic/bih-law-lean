@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1846 · Cross-check: BIH-2095, BIH-2096 (FBiH Porodični zakon, interim maintenance čl. 249 vs 376) certified
 - 2026-12-26 · MH-2249 · Norms of the state decision implementing the customs policy law (13/19), čl. 288 to 341 (simplified transit procedures): 358 norms, every paragraph and list item; seven leads for MH-2251 in the notes
 - 2026-12-26 · MH-1849 · FBiH rulebook on private practice (104/13, 16/14, 66/15, 1/26) searched within itself and against the health care law, the related rulebooks, the cantonal laws and the procurement rules: 8 candidates (BIH-3282 to BIH-3289); certify MH-2282, law on dentistry to ingest MH-2281
 - 2026-12-26 · MH-1847 · Disciplinary fines and customs-sealed vehicles in the state law on the Indirect Taxation Authority: BIH-2455 and BIH-2456 rejected, each with a Lean proof of no collision (čl. 62 st. 5 limits the start of the execution; the border law čl. 33 st. 4 is silent on who is present)
