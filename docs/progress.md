@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2127 · FBiH law on seals: the Internet Archive's lists of saved pages read, base text 2/94 not in them (corpus/sources/fbih--administration.md); BIH-2292 stays a candidate
 - 2026-12-25 · MH-2091 · Srednjobosanski kanton bylaws of 2/26 on allowances, official travel and the flat payment ingested (285 norms) and compared with the law on pay and fees: 8 candidates (BIH-3088 to BIH-3095)
 - 2026-12-25 · MH-1732 · SBK law on fire protection and firefighting (15/12) searched, within itself and against the FBiH law (64/09, 77/25) and related laws; every lead of MH-1726 has a result; 17 candidates (BIH-3070 to 3086), schedule sbk-zzpv-153; follow-ups MH-2125, MH-2126
 - 2026-12-26 · MH-2111 · Archive laws of the Bosansko-podrinjski (11/03), Unsko-sanski (6/99 with 10/03) and Zeničko-dobojski kanton (4/06) ingested, transcribed by hand; two of them found the archive as a public institution, Goražde's names no form

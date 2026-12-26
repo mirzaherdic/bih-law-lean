@@ -166,9 +166,15 @@ Recipe: `scripts/corpus/fbih_archives.py`.
   st. 3 deleted. Neither says who has a seal.
 - **Places tried for 2/94.** fbihvlada.gov.ba: its registers begin in 1996; `/bosanski/zakoni/1994/`, `/1995/` and the new site's
   `/bs/hronoloski-registar-zakona-…-u-1994-godini`, `-1995-` answer 404. Internet Archive: the same register names for 1994 and 1995 are not
-  there or did not answer; the lists of all saved pages (CDX) under `/bosanski/zakoni/1994` and `/1995` could **not** be read (503, 'Temporarily Offline', at every try), so they stay open (a follow-up issue takes them).
+  there or did not answer; the lists of all saved pages (CDX) could not be read that day in MH-2124 (503); MH-2127 read them, see below.
   parlamentfbih.gov.ba (`/dom_naroda/bos/parlament/propisi/`): `usvojeni2.htm` lists the 2007 law only; `usvojeni.htm` (live and archived) does not name the seal law. fmp.gov.ba, fuzip.gov.ba
   (their WordPress search), fmup.gov.ba (`/v2/propisi.php?idkat=1` to `5`): nothing. ustavnisudfbih.ba did not answer. Web searches found only
   citations, the state law and cantonal laws (Kanton Sarajevo 3/09, Bosansko-podrinjski kanton 7/03), which are other legislators' acts and
   do not show what the federal law says; the Civil Service Agency's training slides of 2024 list the gazettes, not the text.
+- **The Internet Archive's lists of saved pages (MH-2127, 2026-12-25, `web.archive.org/cdx/search/cdx`): 2/94 is not in them.** The Archive answered on
+  and off; only lists that came with status 200 count here. Nothing under `fbihvlada.gov.ba/bosanski/zakoni/1994`, `/1995` or `/hrvatski/zakoni/199`
+  (the saved pages under `/bosanski/zakoni/` go from one of 1992 to 1996). The new site's yearly registers (`/bs/hronoloski-registar-…`) begin with 1996. Addresses with
+  'pecat' (or 'pečat', encoded) on the whole of fbihvlada.gov.ba: of the seal law only the amendment 21/96; on parlamentfbih.gov.ba and fmp.gov.ba (5,752
+  addresses, also read as a list): none. A list shows addresses, not contents: a page with the text under a name that does not say so would not be seen.
+  No place named here need be tried again; what is left is the printed gazette.
 - Related: Uputstvo o radu pečatoreznice … (16/96, Federal Ministry of Justice), title in the act list only.
