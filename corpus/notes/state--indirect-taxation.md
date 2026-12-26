@@ -43,7 +43,8 @@ Act: `state/zakon-o-carinskoj-politici-u-bosni-i-hercegovini` (58/15)
 
 ## Odluka o oslobađanju od plaćanja uvoznih i izvoznih dažbina (MH-2235)
 
-Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina` (24/18, 79/26); norms of čl. 1–48 (MH-2243), čl. 49–104 still to do
+Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-placanja-uvoznih-i-izvoznih-dazbina` (24/18, 79/26); norms of all 104 articles (čl. 1–48 MH-2243; čl. 49–104 MH-2244, written by hand in
+`scripts/corpus/state_customs_exemptions_norms_49_104.txt`)
 
 - **Dates.** In force 25. 4. 2018, the day čl. 207 of the customs policy law began to apply; 79/26 in force 12. 11. 2026 (car for a disabled person: 45.000 KM for 30.000 KM, čl. 60 st. 4).
 - **Structure**: definitions čl. 1–3; one section (odjeljak A to AT) for each of the 41 exemptions of čl. 207 tač. a of the law, in its order, čl. 4–92: as a rule one article on the condition and the ban on disposal, one
@@ -61,6 +62,17 @@ Act: `state/odluka-o-uvjetima-i-postupku-ostvarivanja-prava-na-oslobadjanje-od-p
   - čl. 38 st. 1 opens with the goods of čl. 36 st. 2, 3 and 4 and ends with the office for those of st. 8;
   - čl. 40 st. 1 joins tač. c (breeder's certificate, animals) and tač. d (certificate for substances) with 'i', though a request may concern only one of them;
   - čl. 93 st. 1 makes the request part of the customs declaration; in čl. 23, 31, 33 and 48 it is filed with the office of entry and no declaration is named.
+- **References that do not fit in čl. 49–104**, kept as printed: čl. 56 st. 1 tač. b point 4 asks for a statement 'u skladu sa stavom (2)', whose content is in st. 3.
+- **Leads, not searched** (seen while extracting čl. 49–104, MH-2244):
+  - the ban on disposal of čl. 50 st. 1 and 58 st. 1 and 3 has no period and, like čl. 53 st. 1 (12 months), names only the notice to the customs authority; čl. 3 st. 1 tač. i defines the ban by notice and payment;
+  - conditions and exclusions the law's čl. 207 tač. a does not state: goods for disabled persons must not be produced in BiH (čl. 55 st. 5; point 25), coffee, tea and motor vehicles for humanitarian organisations (čl. 49 st. 3;
+    point 23), material for rebuilding after a disaster (čl. 57 st. 4; point 26);
+  - čl. 85 st. 2 tač. c exempts up to 10 litres of fuel in portable tanks; the law's point 38 and čl. 85 st. 1 name only standard tanks and special containers;
+  - čl. 60 st. 1 tač. a joins 70% bodily impairment and 50% disability of a war invalid with 'kao i', čl. 61 st. 1 tač. a and b treat them as separate cases, and only the second asks for proof that the car is adapted;
+  - čl. 60 st. 7: duty arises when the car is inherited within 36 months; the text names no debtor;
+  - čl. 53 st. 4 lets an institution lend goods to the blind persons it works with without duties, čl. 54 st. 6 makes the blind person ask for a transfer of the exemption in that case too;
+  - čl. 91 st. 1 speaks of an agreement 'koji se primjenjuje u' BiH, the law's point 41 of one 'koji obavezuje' BiH;
+  - čl. 93 st. 1 makes the request part of the customs declaration; čl. 59 st. 2, 63, 65 and 78 name only a list, statement or request to the office of entry.
 
 ## Odluka o provođenju Zakona o carinskoj politici u BiH (MH-2236)
 

@@ -70,3 +70,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   - Other value keys: `consignment_value_km_max`, `traveller_value_km_max`, `gift_value_km_max`; `cigarettes_max`, `cigarillos_max`, `cigars_max`, `smoking_tobacco_grams_max`, `spirits_above_22_litres_max`,
     `drinks_up_to_22_litres_max`, `wine_litres_max`, `beer_litres_max`, `perfume_ml_max`, `toilet_water_ml_max`; `residence_abroad_months_min`, `residence_days_min`, `stay_years_min`, `prior_use_months_min`,
     `no_prior_exemption_years`, `document_age_months_max` (how old a certificate may be), `equipment_age_years_max`, `tariff_heading`.
+  - Čl. 49–104 (MH-2244) follow the same words. Further addressees: `humanitarian organisation (humanitarna organizacija)`, `administrative authority (organ uprave)`, `blind person (slijepo lice)`, `disabled person
+    (hendikepirano lice)`, `institution, organisation or association of blind persons (…)` and `… for disabled persons (…)`, `disabled person importing a passenger car (invalidno lice)`, `war military invalid (…)`. An
+    exemption that stays when goods are lent, hired out or ceded to another entitled person is a `competence` ('continue the exemption when …'). The end of customs supervision is a `definition` on
+    `customs supervision of the use of the goods (carinski nadzor)`. Where the ban on disposal does not name payment of the duties (čl. 50, 53 st. 1, 58), the condition names only the notice. Value keys:
+    `impairment_percent_min`, `disability_percent_min`, `period_until`, `interval_years`, `litres_max`, `persons_above`, `weight_kg_max`, `percent_max` (of advertising).
