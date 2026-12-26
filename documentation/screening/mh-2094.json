@@ -1,0 +1,172 @@
+{
+ "issue": "MH-2094",
+ "kind": "sweep",
+ "title": "FBiH Zakon o obligacionim odnosima, licence to allotment (čl. 686 to 896), within itself and against the general part (čl. 16 to 453)",
+ "date": "2026-12-26",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "fingerprint": "557965ef236e71c52319a327e7ba7ddd06ae3f595af5558fabe90d5d31ee6333",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 686 to 896",
+     "čl. 16 to 453 (only against čl. 686 to 896)",
+     "Zakon o mjenici čl. 39, 45, 54, 80, 111a (only against čl. 747, 748)"
+    ],
+    "note": "Every article of čl. 686 to 896 and 16 to 453 read; each rule compared with its own chapter, the chapter it borrows from and the general rule on the same subject. The leads the issue named and every pair dropped, with the reason, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ],
+    "findings": [
+     "BIH-3386",
+     "BIH-3387",
+     "BIH-3388",
+     "BIH-3389",
+     "BIH-3390"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 706, 710 st. 2",
+     "čl. 877",
+     "čl. 879 st. 4, 5"
+    ],
+    "note": "Three feature schedules, every assignment searched by Lean: one raw collision in the first and third, two in the second; no gap in čl. 877 (the only schedule with a domain). Each hit reread against the articles and added. The hits had been read first; the search confirms them and shows no further one among the rules of the schedules.",
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zoo-706.json",
+     "scripts/discovery/schedules/fbih-zoo-877.json",
+     "scripts/discovery/schedules/fbih-zoo-879.json",
+     "BihLaw/Discovery/FbihZoo706.lean",
+     "BihLaw/Discovery/FbihZoo877.lean",
+     "BihLaw/Discovery/FbihZoo879.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zoo-706 fbih-zoo-877 fbih-zoo-879"
+    ],
+    "findings": [
+     "BIH-3386",
+     "BIH-3387",
+     "BIH-3388",
+     "BIH-3389"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the other provisions of čl. 686 to 896"
+    ],
+    "note": "Most cases turn on the contract, on what a party knew or had to know, or on care and reasonable periods, open terms with several lawful outcomes each; not put into a schedule, read by hand only.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 893 st. 1, 2"
+    ],
+    "note": "Not searched by the tool: the period is the conduct itself (how long before the change the notice is given), not a condition that sorts cases, and st. 2 names it without an endpoint word. BIH-3390 was found by reading.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "the periods of čl. 710, 737, 738, 747, 748, 810, 850, 869, 878; the ten per cent of čl. 876 st. 3"
+    ],
+    "note": "Not searched by the tool: periods counted from different events (computed dates), and a percentage of a price change, no unit of the schedules. triage.py calls no group of these articles eligible. Compared by hand.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 686 to 896"
+    ],
+    "note": "Read: no conditions that exclude each other. Checked closely: čl. 718 st. 2 (double negative, has cases), čl. 748 st. 3 against 747 st. 2 (the month after the protest is longer than the eight days from the due date), čl. 811 st. 2 for contracts of a set duration.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 686 to 896"
+    ],
+    "note": "Read: every duty can be met in its cases. Checked closely: čl. 747 st. 1 (protest in the period of the bills law), čl. 746 st. 3 (registration of the first transfer), čl. 887 st. 2, čl. 767 st. 2 (heirs), čl. 878 st. 2 (five days before the journey).",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 686 to 896"
+    ],
+    "note": "The tool finds 9 definitions in the whole act, none of them in čl. 686 to 896, no term defined twice and no circle. The opening articles of the chapters (686, 712, 730, 749, 771, 790, 813, 827, 847, 859, 880, 885) were read by hand: each contract has one definition; 'nalogodavac' and 'posrednik' name other parties in other chapters.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-obligacionim-odnosima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 686 to 896"
+    ],
+    "note": "Read, and čl. 877 also by the schedule (every withdrawal of the traveller has an outcome). Two cases without a rule of their own have an outcome elsewhere (leads file). The missing articles (čl. 690, 713, 724, 728, 864) are a gap of the sources and were not judged.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 686 to 896",
+     "čl. 16 to 453 (only against čl. 686 to 896)"
+    ],
+    "note": "One act in one version; 29/03 changed čl. 437 only and 42/11 a word of čl. 374 (meta.json), neither in a candidate. The provisions of every candidate govern at the same time. The articles the RBiH acts 2/92 and 13/93 reworded are not in the corpus.",
+    "evidence": [
+     "documentation/leads/mh-2094-obligations-licence-to-allotment.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole: čl. 747 st. 3 sets an order of payment and čl. 825 halves a fee by one rule each, with no floors or quotas."
+   }
+  ]
+ }
+}

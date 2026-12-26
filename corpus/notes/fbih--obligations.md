@@ -37,6 +37,8 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   Read the chapter pointed to before calling a rule missing or two rules contradictory.
 - **Price rules in travel and allotment**: čl. 876 (organiser, more than ten per cent gives the traveller rescission) and čl. 893 (hotel keeper to the agency, notice six months ahead) bind different parties, not a conflict. In čl. 893, st. 1 asks
   six months' notice of a change and st. 2 lets new prices apply a month after their delivery: a lead for the candidate search, since st. 2 may only serve the exchange-rate exception of st. 1.
+- **Candidate search of čl. 686-896** (MH-2094): `documentation/leads/mh-2094-obligations-licence-to-allotment.md` has the five candidates (BIH-3386 to 3390) and the pairs dropped. Čl. 718 st. 2 is not reversed: its double negative lets the depositor
+  ask early where the period was agreed solely in its interest, as čl. 316 does.
 - **Reading čl. 898-1109** (MH-2029): no norm stands for the missing čl. 897 (what the contract of insurance is), 967, 983, 1088, 1099-1105 and 1107: a gap of the sources, not of the law. Kept as printed, to be checked in the gazette before a finding relies on them:
   čl. 948 st. 1 'odgovornog za zastupanje osiguranog slučaja' (st. 2 has 'nastupanje'), čl. 954 st. 4 'radi čijeg je osiguranja data zaloga', čl. 960 st. 1 'njihovi naslednici' (the policyholder's), čl. 991 'založnog potraživanja', čl. 1023 st. 3 'prijaviocu' (the acquirer, 'pribavilac').
   Čl. 1015 joins its three cases with 'i' although it calls them cases ('u sledećim slučajevima'): the text does not say clearly whether one is enough. Čl. 1082 st. 1 speaks of the instructions 'prvog korisnika', st. 2 only of 'izričitih uputstava'.

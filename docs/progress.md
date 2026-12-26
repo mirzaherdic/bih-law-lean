@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2094 · FBiH law on obligations, licence to allotment (čl. 686–896) searched within itself, against the general part and (čl. 747, 748) the bills law; 5 candidates (BIH-3386 to 3390), 3 schedules
 - 2026-12-26 · MH-2163 · BIH-3115 to 3121 proved once (RS law on citizenship 59/14 vs the state citizenship law 22/16: naturalisation, spouses, returned emigrants)
 - 2026-12-26 · MH-2164 · BIH-3122 to 3127 proved once (RS citizenship law vs the state citizenship law, children); wrong treaty example in BIH-3123 corrected; two cross-check issues filed
 - 2026-12-26 · MH-2162 · BIH-3111, 3112 (RS citizenship law within itself), 3142, 3143 (treaty with SR Yugoslavia against the FBiH rulebook 85/16) and 3144 (RS law against the dual citizenship treaties) proved once; BIH-3113 (settled, lex specialis) and 3114 (not a dead rule) rejected

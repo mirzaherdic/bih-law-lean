@@ -1,0 +1,96 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-706",
+ "module": "FbihZoo706",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 706 and 710 st. 2: may the licensor terminate the licence, by sublicence without permission and first year",
+ "situation": {
+  "name": "LicenceNotice",
+  "doc": "A contract of licence of no set duration, with no notice period in it, that the licensor wants to end by notice ('otkaz')."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "sublicence",
+   "kind": "bool",
+   "name": "a sublicence was given without the permission that was needed",
+   "evidence": {
+    "article": "čl. 706",
+    "quote": "Davalac licence može otkazati ugovor o licenci bez otkaznog roka ako je podlicenca data bez njegove dozvole, kad je ova prema zakonu ili prema ugovoru potrebna."
+   }
+  },
+  {
+   "field": "firstYear",
+   "kind": "bool",
+   "name": "the contract is in its first year",
+   "evidence": {
+    "article": "čl. 710 st. 2",
+    "quote": "Ako otkazni rok nije ugovorom određen, iznosi šest meseci, s tim što davalac licence ne može otkazati ugovor tokom prve godine njegovog važenja."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Notice",
+  "doc": "whether the licensor may terminate by notice",
+  "values": [
+   {
+    "ctor": "may",
+    "label": "može otkazati"
+   },
+   {
+    "ctor": "mayNot",
+    "label": "ne može otkazati"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 706",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-706",
+   "given": [
+    [
+     "sublicence",
+     true,
+     "ako je podlicenca data bez njegove dozvole"
+    ]
+   ],
+   "when": [],
+   "out": "may",
+   "evidence": "Davalac licence može otkazati ugovor o licenci bez otkaznog roka ako je podlicenca data bez njegove dozvole, kad je ova prema zakonu ili prema ugovoru potrebna."
+  },
+  {
+   "cite": "čl. 710 st. 2",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-710-2.2",
+   "given": [
+    [
+     "firstYear",
+     true,
+     "tokom prve godine njegovog važenja"
+    ]
+   ],
+   "when": [],
+   "out": "mayNot",
+   "evidence": "Ako otkazni rok nije ugovorom određen, iznosi šest meseci, s tim što davalac licence ne može otkazati ugovor tokom prve godine njegovog važenja."
+  }
+ ],
+ "readings": [
+  "The situation is limited to a contract of no set duration without an agreed notice period, the only one čl. 710 st. 2 deals with; čl. 706 names every contract of licence and so covers it.",
+  "Both provisions use the same word for the act ('otkazati ugovor'). Čl. 706 lifts only the notice period in words ('bez otkaznog roka'), not the ban of the first year."
+ ],
+ "outside": [
+  {
+   "article": "čl. 710 st. 1",
+   "quote": "Ugovor o licenci čije trajanje nije određeno prestaje otkazom koji svaka strana može dati drugoj, poštujući određeni otkazni rok.",
+   "status": "unsupported",
+   "why": "the general right of each party to give notice, limited by st. 2 itself; read by hand"
+  }
+ ],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the schedule asks only whether the permission of čl. 706 and the ban of čl. 710 st. 2 meet; other contracts of licence of no set duration are left to čl. 710 st. 1"
+}

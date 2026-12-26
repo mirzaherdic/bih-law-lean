@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3388",
+  "title": "Traveller leaves after the journey has begun and a replacement is found: the organiser may claim only the costs incurred (FBiH Zakon o obligacionim odnosima čl. 877 st. 4) vs the full price (čl. 877 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 877 st. 5",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ako putnik odustane od ugovora nakon početka putovanja, a razlog za to nisu okolnosti iz prethodnog stava ovog člana, organizator ima pravo na puni iznos ugovorene cene putovanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 877 st. 4",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
+    }
+  ],
+  "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller gives up a journey of several weeks after it has begun, for no reason that could not be avoided, and the organiser finds another person who takes the place. St. 4 limits the organiser to the costs incurred 'also where the traveller provided an appropriate replacement or the organiser itself found one'; st. 5 gives it the full price when the traveller withdraws after the beginning and 'the reason for it is not the circumstances of the previous paragraph'. St. 5 excepts only the reasons of st. 4, and a replacement is no reason for the withdrawal; st. 4 names no time. The conditions cross, so neither paragraph is the special one. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a withdrawal after the beginning because of an unavoidable circumstance (excepted by st. 5 itself), and one with no replacement. Doubts: (1) 'okolnosti iz prethodnog stava' may take in both cases of st. 4, the replacement too; then st. 5 excepts it and nothing collides. (2) A replacement may be thought of only before the journey (čl. 875 has the traveller name another person to use the services), but st. 4 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+  "found_in": "MH-2094",
+  "found_at": "2026-12-26"
+}

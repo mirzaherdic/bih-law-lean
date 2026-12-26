@@ -1,0 +1,89 @@
+{
+ "act_dir": "fbih/zakon-o-obligacionim-odnosima",
+ "act": "Zakon o obligacionim odnosima",
+ "jurisdiction": "fbih",
+ "rank": "law",
+ "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+ "version": "SFRJ text to 57/89 (ekavian edition of a Serbian Government body) with FBiH 29/03 and 42/11; the articles RBiH 2/92 and 13/93 or SRJ 31/93 reworded are left out of the corpus",
+ "id": "fbih-zoo-879",
+ "module": "FbihZoo879",
+ "title": "FBiH Zakon o obligacionim odnosima čl. 879 st. 4 and 5: what the traveller who withdraws after an essential change of the programme gets back",
+ "situation": {
+  "name": "ProgrammeChange",
+  "doc": "A traveller who withdraws because the organiser made essential changes to the travel programme, by the time of the change and whether it had a justified reason."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "unjustified",
+   "kind": "bool",
+   "name": "the change had no justified reason",
+   "evidence": {
+    "article": "čl. 879 st. 4",
+    "quote": "Ako su u programu putovanja izvršene bitne izmene bez opravdanog razloga, organizator putovanja mora u celini vratiti ono što je primio od putnika koji je zbog toga odustao od putovanja."
+   }
+  },
+  {
+   "field": "during",
+   "kind": "bool",
+   "name": "the change was made while the contract was being performed",
+   "evidence": {
+    "article": "čl. 879 st. 5",
+    "quote": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Settlement",
+  "doc": "what the traveller bears",
+  "values": [
+   {
+    "ctor": "refund",
+    "label": "mora u celini vratiti"
+   },
+   {
+    "ctor": "costs",
+    "label": "snosi samo stvarne troškove ostvarenih usluga"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 879 st. 4",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-879-4",
+   "given": [
+    [
+     "unjustified",
+     true,
+     "bez opravdanog razloga"
+    ]
+   ],
+   "when": [],
+   "out": "refund",
+   "evidence": "Ako su u programu putovanja izvršene bitne izmene bez opravdanog razloga, organizator putovanja mora u celini vratiti ono što je primio od putnika koji je zbog toga odustao od putovanja."
+  },
+  {
+   "cite": "čl. 879 st. 5",
+   "norm": "fbih/zakon-o-obligacionim-odnosima#cl-879-5",
+   "given": [
+    [
+     "during",
+     true,
+     "za vreme izvršavanja ugovora"
+    ]
+   ],
+   "when": [],
+   "out": "costs",
+   "evidence": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
+  }
+ ],
+ "readings": [
+  "St. 4 names no time and st. 5 no reason, so each is read as covering both values of what it does not name.",
+  "To get everything back and to bear the costs of the services provided exclude each other whenever some service was provided."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "the article names no case in which the traveller withdraws after a justified change made before the journey; čl. 877 and 878 deal with withdrawals in general, so a gap here would be no gap of the act"
+}

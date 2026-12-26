@@ -137,6 +137,9 @@ import BihLaw.Discovery.FbihZoo574
 import BihLaw.Discovery.FbihZoo618
 import BihLaw.Discovery.FbihZoo625
 import BihLaw.Discovery.FbihZoo677
+import BihLaw.Discovery.FbihZoo706
+import BihLaw.Discovery.FbihZoo877
+import BihLaw.Discovery.FbihZoo879
 import BihLaw.Discovery.FbihZor38
 import BihLaw.Discovery.FbihZpb22
 import BihLaw.Discovery.FbihZpd23

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3386",
+  "title": "Licence of no set duration, sublicence without permission in the first year: the licensor may terminate without a notice period (FBiH Zakon o obligacionim odnosima čl. 706) vs may not terminate during the first year (čl. 710 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 706",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Davalac licence može otkazati ugovor o licenci bez otkaznog roka ako je podlicenca data bez njegove dozvole, kad je ova prema zakonu ili prema ugovoru potrebna."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 710 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ako otkazni rok nije ugovorom određen, iznosi šest meseci, s tim što davalac licence ne može otkazati ugovor tokom prve godine njegovog važenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 710 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ugovor o licenci čije trajanje nije određeno prestaje otkazom koji svaka strana može dati drugoj, poštujući određeni otkazni rok."
+    }
+  ],
+  "explanation": "Who is affected: licensors and licensees. Situation: a contract of licence of no set duration, with no notice period in it, is four months old; the licensee gives a sublicence without the permission the contract requires, and the licensor wants to end the contract. Čl. 706 lets it terminate without a notice period; čl. 710 st. 2 says that the licensor may not terminate during the first year. Both use the same word ('otkazati ugovor'). The conditions cross: čl. 706 also covers later years and contracts of a set duration, čl. 710 st. 2 every reason for the termination, so neither is the special rule. The search over the schedule scripts/discovery/schedules/fbih-zoo-706.json finds the same point. NOT in conflict: contracts of a set duration, contracts with an agreed notice period (as the sentence is built), later years, and the licensee's bankruptcy (čl. 711 st. 3 has 'raskinuti'). Doubts: (1) čl. 706 may be a termination for breach, which the ban on ordinary notice does not reach: čl. 710 speaks of notice with a period, and the ban hangs on the sentence about the length of that period; the act does not say so. (2) A ban on using a power of the same act can be a limit on it (docs/method/conflicts.md): here its second condition is missing, because čl. 710 st. 1 allows notice without any ground, so the ban has a use beside čl. 706. (3) Rescission for non-performance (čl. 124 to 132) may stay open to the licensor, with other conditions. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+  "found_in": "MH-2094",
+  "found_at": "2026-12-26"
+}

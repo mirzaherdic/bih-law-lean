@@ -13467,6 +13467,248 @@
       }
     },
     {
+      "schedule": "fbih-zoo-706",
+      "pair": [
+        "čl. 706",
+        "čl. 710 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "sublicence": true,
+          "firstYear": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo706",
+        "theorem": "BihLaw.Discovery.FbihZoo706.genuine_c706_c710_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3386",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 706 and 710 st. 2: čl. 706 and čl. 710 st. 2 both apply at  (sublicence = true, firstYear = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 706",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Davalac licence može otkazati ugovor o licenci bez otkaznog roka ako je podlicenca data bez njegove dozvole, kad je ova prema zakonu ili prema ugovoru potrebna."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 710 st. 2",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako otkazni rok nije ugovorom određen, iznosi šest meseci, s tim što davalac licence ne može otkazati ugovor tokom prve godine njegovog važenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-706: at  (sublicence = true, firstYear = true) both čl. 706 and čl. 710 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The situation is limited to a contract of no set duration without an agreed notice period, the only one čl. 710 st. 2 deals with; čl. 706 names every contract of licence and so covers it. Both provisions use the same word for the act ('otkazati ugovor'). Čl. 706 lifts only the notice period in words ('bez otkaznog roka'), not the ban of the first year. Not modelled: čl. 710 st. 1 (the general right of each party to give notice, limited by st. 2 itself; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-877",
+      "pair": [
+        "čl. 877 st. 2",
+        "čl. 877 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "moment": "timely",
+          "cause": false,
+          "replaced": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo877",
+        "theorem": "BihLaw.Discovery.FbihZoo877.genuine_c877_2_c877_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3387",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 877: čl. 877 st. 2 and čl. 877 st. 4 both apply at  (moment = timely, cause = false, replaced = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 877 st. 2",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako putnik pre početka putovanja odustane od ugovra u razumnom roku koji se određuje s obzirom na vrstu aranžmana (blagovremeni odustanak), organizator putovanja ima pravo samo na naknadu administrativnih troškova."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 877 st. 4",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-877: at  (moment = timely, cause = false, replaced = true) both čl. 877 st. 2 and čl. 877 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Neblagovremeni odustanak' (st. 3) is read as a withdrawal before the journey begins but too late: its percentage follows the time left until the beginning, and st. 5 has the withdrawal after it. 'Okolnosti iz prethodnog stava' (st. 5) are the circumstances because of which the traveller withdrew, the word st. 4 uses for them. A replacement is no reason for the withdrawal, so st. 5 does not leave it out. The collision of st. 4 and 5 rests on this reading. Administrative costs (st. 2) and costs incurred (st. 4) are read as two different sums, since one article uses two terms. The collision of st. 2 and 4 rests on this reading. Exceptions read: čl. 877 st. 3 unless čl. 877 st. 4 (st. 4 ('samo') lowers what st. 3 allows for a late withdrawal; without this st. 4 would have no effect before the journey begins); čl. 877 st. 3 unless čl. 877 st. 4 (as for the cause: st. 4 is an exception to st. 3). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-877",
+      "pair": [
+        "čl. 877 st. 4",
+        "čl. 877 st. 5"
+      ],
+      "witness": {
+        "assignment": 9,
+        "features": {
+          "moment": "started",
+          "cause": false,
+          "replaced": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo877",
+        "theorem": "BihLaw.Discovery.FbihZoo877.genuine_c877_4_c877_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3388",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 877: čl. 877 st. 4 and čl. 877 st. 5 both apply at  (moment = started, cause = false, replaced = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 877 st. 4",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 877 st. 5",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako putnik odustane od ugovora nakon početka putovanja, a razlog za to nisu okolnosti iz prethodnog stava ovog člana, organizator ima pravo na puni iznos ugovorene cene putovanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-877: at  (moment = started, cause = false, replaced = true) both čl. 877 st. 4 and čl. 877 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Neblagovremeni odustanak' (st. 3) is read as a withdrawal before the journey begins but too late: its percentage follows the time left until the beginning, and st. 5 has the withdrawal after it. 'Okolnosti iz prethodnog stava' (st. 5) are the circumstances because of which the traveller withdrew, the word st. 4 uses for them. A replacement is no reason for the withdrawal, so st. 5 does not leave it out. The collision of st. 4 and 5 rests on this reading. Administrative costs (st. 2) and costs incurred (st. 4) are read as two different sums, since one article uses two terms. The collision of st. 2 and 4 rests on this reading. Exceptions read: čl. 877 st. 3 unless čl. 877 st. 4 (st. 4 ('samo') lowers what st. 3 allows for a late withdrawal; without this st. 4 would have no effect before the journey begins); čl. 877 st. 3 unless čl. 877 st. 4 (as for the cause: st. 4 is an exception to st. 3). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zoo-879",
+      "pair": [
+        "čl. 879 st. 4",
+        "čl. 879 st. 5"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "unjustified": true,
+          "during": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZoo879",
+        "theorem": "BihLaw.Discovery.FbihZoo879.genuine_c879_4_c879_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3389",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obligacionim odnosima čl. 879 st. 4 and 5: čl. 879 st. 4 and čl. 879 st. 5 both apply at  (unjustified = true, during = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 879 st. 4",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako su u programu putovanja izvršene bitne izmene bez opravdanog razloga, organizator putovanja mora u celini vratiti ono što je primio od putnika koji je zbog toga odustao od putovanja."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obligacionim odnosima",
+            "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+            "article": "čl. 879 st. 5",
+            "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+            "quote": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zoo-879: at  (unjustified = true, during = true) both čl. 879 st. 4 and čl. 879 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: St. 4 names no time and st. 5 no reason, so each is read as covering both values of what it does not name. To get everything back and to bear the costs of the services provided exclude each other whenever some service was provided. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zor-38",
       "pair": [
         "čl. 38 st. 3",

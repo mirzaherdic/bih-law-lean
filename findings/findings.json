@@ -177409,5 +177409,169 @@
     "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in Sarajevo who is asked, two days before, to say a few words at an assembly already notified by citizens. A citizen needs nothing to speak, and gives only a notice to organise (čl. 10). The foreigner may do either 'samo nakon' a request, five days before, and an approval; without them the speech is forbidden, whatever it says. For political assemblies only the Covenant is compared, since the Convention's čl. 16 lets states limit the political activity of foreigners; for others, such as one for a playground, the Convention stands too, unless that also counts as political. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) An approval is not a ban: it can be refused only on the grounds of čl. 16 (čl. 18 st. 3). The conflict is clearest for the speaker who learns of the invitation less than five days before, as čl. 18 has no shorter period for special reasons. (3) Citizenship must count as 'nacionalno porijeklo' or another status; a difference with a good reason may be no discrimination. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
     "found_in": "MH-2085",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3386",
+    "title": "Licence of no set duration, sublicence without permission in the first year: the licensor may terminate without a notice period (FBiH Zakon o obligacionim odnosima čl. 706) vs may not terminate during the first year (čl. 710 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 706",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Davalac licence može otkazati ugovor o licenci bez otkaznog roka ako je podlicenca data bez njegove dozvole, kad je ova prema zakonu ili prema ugovoru potrebna."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 710 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ako otkazni rok nije ugovorom određen, iznosi šest meseci, s tim što davalac licence ne može otkazati ugovor tokom prve godine njegovog važenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 710 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ugovor o licenci čije trajanje nije određeno prestaje otkazom koji svaka strana može dati drugoj, poštujući određeni otkazni rok."
+      }
+    ],
+    "explanation": "Who is affected: licensors and licensees. Situation: a contract of licence of no set duration, with no notice period in it, is four months old; the licensee gives a sublicence without the permission the contract requires, and the licensor wants to end the contract. Čl. 706 lets it terminate without a notice period; čl. 710 st. 2 says that the licensor may not terminate during the first year. Both use the same word ('otkazati ugovor'). The conditions cross: čl. 706 also covers later years and contracts of a set duration, čl. 710 st. 2 every reason for the termination, so neither is the special rule. The search over the schedule scripts/discovery/schedules/fbih-zoo-706.json finds the same point. NOT in conflict: contracts of a set duration, contracts with an agreed notice period (as the sentence is built), later years, and the licensee's bankruptcy (čl. 711 st. 3 has 'raskinuti'). Doubts: (1) čl. 706 may be a termination for breach, which the ban on ordinary notice does not reach: čl. 710 speaks of notice with a period, and the ban hangs on the sentence about the length of that period; the act does not say so. (2) A ban on using a power of the same act can be a limit on it (docs/method/conflicts.md): here its second condition is missing, because čl. 710 st. 1 allows notice without any ground, so the ban has a use beside čl. 706. (3) Rescission for non-performance (čl. 124 to 132) may stay open to the licensor, with other conditions. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+    "found_in": "MH-2094",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3387",
+    "title": "Timely withdrawal of the traveller for an unavoidable cause or with a replacement: the organiser may claim only administrative costs (FBiH Zakon o obligacionim odnosima čl. 877 st. 2) vs has a right to the costs incurred (čl. 877 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 877 st. 4",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 877 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ako putnik pre početka putovanja odustane od ugovra u razumnom roku koji se određuje s obzirom na vrstu aranžmana (blagovremeni odustanak), organizator putovanja ima pravo samo na naknadu administrativnih troškova."
+      }
+    ],
+    "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller falls ill and withdraws long before the journey, within the reasonable time of st. 2; the organiser has already paid a fee it cannot get back. St. 2 gives the organiser 'only' administrative costs for a timely withdrawal, st. 4 a right to the costs incurred where the cause could not be avoided or a replacement was found. The conditions cross (st. 2: every cause, only a timely withdrawal; st. 4: every time, only these causes), and st. 4 names no time. Applied by its words, st. 4 leaves the traveller with a good cause worse off than the one with none. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a late withdrawal, where st. 4 is read as an exception to st. 3, and any case in which the only costs are administrative. Doubts: (1) st. 4 is meant to favour the traveller, and its 'samo' may only lower the sums of st. 3 and 5, leaving st. 2 for every timely withdrawal; then nothing collides, but the text does not say so. (2) 'Učinjeni troškovi' may mean the same as 'administrativni troškovi' for a withdrawal so early; two terms in one article speak against it. (3) Both paragraphs say 'samo': if st. 4 is only a ceiling and gives no right of its own, the lower ceiling honours both. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+    "found_in": "MH-2094",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3388",
+    "title": "Traveller leaves after the journey has begun and a replacement is found: the organiser may claim only the costs incurred (FBiH Zakon o obligacionim odnosima čl. 877 st. 4) vs the full price (čl. 877 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 877 st. 5",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ako putnik odustane od ugovora nakon početka putovanja, a razlog za to nisu okolnosti iz prethodnog stava ovog člana, organizator ima pravo na puni iznos ugovorene cene putovanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 877 st. 4",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Organizator putovanja ima pravo samo na naknadu učinjenih troškova ako je putnik odustao od ugovora zbog okolnosti koje nije mogao izbeći ili otkloniti i koje bi, da su postojale u vreme zaključenja ugovora, predstavljale opravdan razlog da ne zaključi ugovor, kao i u slučaju ako je putnik obezbedio odgovarajuću zamenu ili je zamenu našao sam organizator."
+      }
+    ],
+    "explanation": "Who is affected: travellers and travel organisers. Situation: a traveller gives up a journey of several weeks after it has begun, for no reason that could not be avoided, and the organiser finds another person who takes the place. St. 4 limits the organiser to the costs incurred 'also where the traveller provided an appropriate replacement or the organiser itself found one'; st. 5 gives it the full price when the traveller withdraws after the beginning and 'the reason for it is not the circumstances of the previous paragraph'. St. 5 excepts only the reasons of st. 4, and a replacement is no reason for the withdrawal; st. 4 names no time. The conditions cross, so neither paragraph is the special one. The search over scripts/discovery/schedules/fbih-zoo-877.json finds the point. NOT in conflict: a withdrawal after the beginning because of an unavoidable circumstance (excepted by st. 5 itself), and one with no replacement. Doubts: (1) 'okolnosti iz prethodnog stava' may take in both cases of st. 4, the replacement too; then st. 5 excepts it and nothing collides. (2) A replacement may be thought of only before the journey (čl. 875 has the traveller name another person to use the services), but st. 4 does not say so. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+    "found_in": "MH-2094",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3389",
+    "title": "Essential change of the travel programme made during the journey without a justified reason: the organiser returns everything it received (FBiH Zakon o obligacionim odnosima čl. 879 st. 4) vs the traveller who withdraws bears the costs of the services provided (čl. 879 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 879 st. 4",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ako su u programu putovanja izvršene bitne izmene bez opravdanog razloga, organizator putovanja mora u celini vratiti ono što je primio od putnika koji je zbog toga odustao od putovanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 879 st. 5",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ako su bitne izmene u programu učinjene za vreme izvršavanja ugovora, putnik u slučaju odustanka snosi samo stvarne troškove ostvarenih usluga."
+      }
+    ],
+    "explanation": "Who is affected: travellers and travel organisers. Situation: on the fourth day of a journey the organiser drops an essential part of the programme without a justified reason; the traveller withdraws for that reason, having used three days of lodging. St. 4 obliges the organiser to return 'in full' what it received; st. 5 has the traveller bear the real costs of the services provided. The same money cannot be both returned in full and kept in part. The conditions cross: st. 4 asks for a change without a justified reason and names no time, st. 5 asks for a change during performance and names no reason. The search over scripts/discovery/schedules/fbih-zoo-879.json finds the point. NOT in conflict: a change before the journey, a justified change during it, and a journey on which no service was yet provided. Doubts: (1) st. 5 may be the rule for all changes during performance and st. 4 only for those before it ('odustao od putovanja'); its words are not so limited. (2) Or st. 5 ('samo') may concern justified changes alone, as the milder consequence. Each reading removes the collision, but they point opposite ways, and the act picks neither. (3) The organiser might return everything and then claim the costs; that still leaves the traveller without the full return. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+    "found_in": "MH-2094",
+    "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3390",
+    "title": "Allotment: the hotel keeper may not change the agreed prices without six months' notice (FBiH Zakon o obligacionim odnosima čl. 893 st. 1) vs new prices may be applied one month after their delivery to the agency (čl. 893 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 893 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Nove cene mogu se primenjivati po isteku mesec dana od njihove dostave turističkoj agenciji."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 893 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ugostitelj ne može menjati ugovorene cene ako o tome ne obavesti turističku agenciju najmanje šest meseci unapred, osim u slučaju promene u kursu razmena valuta koje utiču na ugovorenu cenu."
+      }
+    ],
+    "explanation": "Who is affected: hotel keepers and travel agencies with a contract of allotment. Situation: the exchange rate has not changed; the hotel keeper delivers new prices to the agency on 1 March, having announced no change before, and charges them from 15 April for guests not yet on a list and not confirmed. St. 1 forbids the change, because the agency was not informed at least six months in advance; st. 2 says without a condition that new prices may be applied after a month from their delivery. NOT in conflict: a change because of the exchange rate (excepted by st. 1), services for which the list of guests was delivered (st. 3), confirmed reservations (st. 4), and new prices applied more than six months after the notice. Doubts, both strong: (1) st. 2 may serve only the exception of st. 1, a change because of the exchange rate, for which no other period is given; but it says 'nove cene' without a limit. (2) The two paragraphs may name two steps that apply together: the announcement of a change six months ahead and, later, the delivery of the new price list a month before it applies. Then a hotel keeper has to meet both and nothing collides; but st. 2 is worded as a permission, not as a further condition. Not searched by a tool: the period is the conduct itself, not a condition that sorts cases. Text: the ekavian edition of a Serbian Government body, not a gazette page (corpus/notes/fbih--obligations.md); compare the gazette before certifying. Both provisions stand in one act and are unchanged since 29/78 as far as the corpus shows, so neither is later.",
+    "found_in": "MH-2094",
+    "found_at": "2026-12-26"
   }
 ]

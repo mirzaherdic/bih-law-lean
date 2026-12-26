@@ -16219,6 +16219,497 @@
       "known": []
     },
     {
+      "id": "fbih-zoo-706",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 706 and 710 st. 2: may the licensor terminate the licence, by sublicence without permission and first year",
+      "module": "BihLaw.Discovery.FbihZoo706",
+      "rules": 2,
+      "features": [
+        {
+          "field": "sublicence",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 706"
+        },
+        {
+          "field": "firstYear",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 710 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 710 st. 1",
+          "status": "unsupported",
+          "why": "the general right of each party to give notice, limited by st. 2 itself; read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 706",
+                "čl. 710 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "sublicence": true,
+                  "firstYear": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "sublicence": true,
+                  "firstYear": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "sublicence": false,
+                  "firstYear": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3386",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-877",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 877: what the travel organiser may claim when the traveller withdraws, by time, cause and replacement",
+      "module": "BihLaw.Discovery.FbihZoo877",
+      "rules": 4,
+      "features": [
+        {
+          "field": "moment",
+          "kind": "enum",
+          "values": [
+            "timely",
+            "late",
+            "started"
+          ],
+          "article": "čl. 877 st. 1"
+        },
+        {
+          "field": "cause",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 877 st. 4"
+        },
+        {
+          "field": "replaced",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 877 st. 4"
+        }
+      ],
+      "assignments": 12,
+      "exceptions": [
+        {
+          "rule": "čl. 877 st. 3",
+          "exception": "čl. 877 st. 4",
+          "when": {
+            "cause": true
+          },
+          "reading": "st. 4 ('samo') lowers what st. 3 allows for a late withdrawal; without this st. 4 would have no effect before the journey begins"
+        },
+        {
+          "rule": "čl. 877 st. 3",
+          "exception": "čl. 877 st. 4",
+          "when": {
+            "replaced": true
+          },
+          "reading": "as for the cause: st. 4 is an exception to st. 3"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 877 st. 2",
+                "čl. 877 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "moment": "late",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3387",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 877 st. 4",
+                "čl. 877 st. 5"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "moment": "started",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "moment": "started",
+                  "cause": false,
+                  "replaced": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3388",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 877 st. 2",
+                "čl. 877 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 5,
+                "features": {
+                  "moment": "late",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3387",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 877 st. 3",
+                "čl. 877 st. 4"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "moment": "late",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "moment": "late",
+                  "cause": false,
+                  "replaced": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 877 st. 4",
+                "čl. 877 st. 5"
+              ],
+              "witness": {
+                "assignment": 9,
+                "features": {
+                  "moment": "started",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "moment": "timely",
+                  "cause": false,
+                  "replaced": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "moment": "started",
+                  "cause": false,
+                  "replaced": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3388",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 877 st. 3",
+            "čl. 877 st. 4"
+          ],
+          "witness": {
+            "assignment": 5,
+            "features": {
+              "moment": "late",
+              "cause": false,
+              "replaced": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "fbih-zoo-879",
+      "title": "FBiH Zakon o obligacionim odnosima čl. 879 st. 4 and 5: what the traveller who withdraws after an essential change of the programme gets back",
+      "module": "BihLaw.Discovery.FbihZoo879",
+      "rules": 2,
+      "features": [
+        {
+          "field": "unjustified",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 879 st. 4"
+        },
+        {
+          "field": "during",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 879 st. 5"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 879 st. 4",
+                "čl. 879 st. 5"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "unjustified": true,
+                  "during": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "unjustified": true,
+                  "during": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "unjustified": false,
+                  "during": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3389",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zor-38",
       "title": "FBiH Zakon o radu čl. 38 st. 3–4: overtime of minors, pregnant workers and parents of young children, by the child's age and the worker's written consent",
       "module": "BihLaw.Discovery.FbihZor38",
