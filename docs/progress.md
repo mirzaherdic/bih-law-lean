@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2205 · Norms of the state Zakon o sistemu državne pomoći u BiH (10/12, 39/20): 161 norms on 27 articles, no unread or ambiguous unit; convention for state aid laws, more leads in the act's note; candidate search filed
 - 2026-12-26 · MH-2207 · Five RS decrees on state aid ingested from gazette pages (111/20 purpose and criteria, services of general economic interest, de minimis; 105/13 notification; 54/14 yearly report, Bosnian edition): 196 articles, 4 forms; lint 0. 45/12 not found (repealed by 54/14). No Brčko act under the state aid law in the Assembly's registers (file names 2006–2026); the Government's site is unreachable. Follow-ups filed: extraction, candidate search, state decision 70/26.
 - 2026-12-26 · MH-1805 · Candidate search of the rules of procedure of the High Judicial and Prosecutorial Council within themselves and against the law on the Council; BIH-3184 to BIH-3193, five schedules
 - 2026-12-26 · MH-1819 · Police pay of the Unsko-sanski, Posavski and Bosansko-podrinjski kanton: BIH-2410 proved; BIH-2409 (own pay and a difference honour both) and BIH-2411 (the decree can leave the values to the special law) rejected with theorems; new BIH-3236 (the BPK decree sets the coefficients itself against čl. 107 st. 1) added and proved

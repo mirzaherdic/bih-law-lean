@@ -237,7 +237,7 @@ Acts: `state/zakon-o-porezu-na-dodatu-vrijednost`, `state/zakon-o-akcizama-u-bos
   - system: čl. 34 st. 4, and the VAT law čl. 2, cite čl. 21 st. 3 (i), now st. 4;
   - procedure: čl. 126 st. 3 cites čl. 105 for security measures (they are in čl. 46 and 95).
 - **Leads, not findings** (read at extraction, not searched):
-  - fines, limitation and the course of misdemeanour procedure: MH-1809 (done: `documentation/leads/mh-1809-indirect-tax-misdemeanours.md`, which also lists what it saw for MH-1813);
+  - fines, limitation and the course of misdemeanour procedure: MH-1809;
   - system law: director's term of five years in čl. 26 st. 2, four in čl. 11;
   - procedure law čl. 46 st. 4 tač. b asks for a justified suspicion that the debtor 'će … ispuniti' the obligation, the reverse of the sense;
   - VAT law čl. 68 has a review by the Authority within 60 days, then an appeal to a 'Osnovni sud za prekršaje' and the 'Vrhovni sud'; the procedure law has its own appeal (čl. 137 and on);
@@ -277,7 +277,7 @@ Acts: `state/zakon-o-vijecu-ministara-bosne-i-hercegovine`, `state/odluka-o-dono
 
 ## Zakon o sistemu državne pomoći u BiH (MH-2196)
 
-Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20); no norms yet
+Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20); norms: MH-2205 (161, every paragraph and item linked)
 
 - **Scope.** Aid given at every level (čl. 3 st. 2: state, entities, Brčko, cantons, cities, municipalities), except agriculture and fishery, defence and some infrastructure (čl. 4 st. 2). It binds the FBiH and RS acts that hand out aid.
 - **Times.** The implementing body passes the application on within 30 days (čl. 12 st. 2), the Council decides within 60 days of a complete one (st. 5). The law says nothing of what follows when the Council is late.
@@ -285,3 +285,6 @@ Acts: `state/zakon-o-sistemu-drzavne-pomoci-u-bosni-i-hercegovini` (10/12, 39/20
 - **Leads, not searched**: čl. 12 st. 5 speaks of the decision 'iz stava (1)', the decisions are in st. 3; čl. 12 st. 1 and 6, 14 st. 2 and 24 st. 1 say 'dozvoljena' for what čl. 6 calls 'odobrena' since 39/20;
   čl. 5 st. 3 calls aid given against čl. 12 unlawful, čl. 12 st. 7 allows approval afterwards; čl. 11 st. 3 and 4 ask for seven of eight members both to sit and to vote for; the Council of Ministers' decision 64/13 gives 90 days after the decision on recovery,
   čl. 18 st. 3 before it; the guarantee rulebook 98/25 čl. 3 st. 1 tač. e takes a 'mišljenje' as enough, the law speaks of a decision of the Council.
+- **More leads from the extraction (MH-2205), not searched**: čl. 16 st. 2 gives 30 days for an administrative dispute, the state Zakon o upravnim sporovima čl. 19 st. 2 60, and its second case ('ili ako Odluka nije donesena u skladu s ovim zakonom') has no period;
+  čl. 16 st. 2 excludes suspension, that law's čl. 12 and 18 allow it; čl. 10 st. 1 gives the Council the exclusive power to approve aid, čl. 6a st. 1 lets small aid go without it; čl. 15 st. 2 wants notice of all plans, čl. 12 st. 1 excepts aid of čl. 6 st. 1;
+  the periods of čl. 12 st. 2 and čl. 23 st. 1 (30 days) have no starting point; čl. 18a st. 3 makes time-barred unlawful aid existing aid; čl. 23 st. 2 makes recovery retroactive.

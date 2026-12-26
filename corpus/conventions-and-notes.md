@@ -215,6 +215,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Budget execution laws (MH-1843, the yearly FBiH Zakon o izvršavanju Budžeta Federacije BiH, 7/25 and 6/26; Bosnian) | `conventions/public-finance.md` |
 | Debt law (MH-1081, the FBiH Zakon o dugu, zaduživanju i garancijama u Federaciji BiH 45/25; Bosnian) | `conventions/public-finance.md` |
 | Yearly laws on the execution of the budget (MH-1836, MH-1842; the Federation and the cantons) | `conventions/public-finance.md` |
+| State aid laws (MH-2205, the state Zakon o sistemu državne pomoći u BiH 10/12, 39/20; Bosnian) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) | `conventions/public-procurement.md` |
 | Social protection laws (MH-1545, the FBiH law on the basics of social protection 36/99) | `conventions/social-protection.md` |
