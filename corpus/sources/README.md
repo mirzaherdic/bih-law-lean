@@ -4,7 +4,7 @@ Every section of the source records in this directory and the files that hold it
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
-| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs`, `brcko`, `several` |
+| Administrative procedure bylaws (MH-58) | `state--courts-and-officials`, `fbih--administration`, `rs--administration`, `brcko`, `several` |
 | Labour bylaws (MH-68, MH-257) | `state`, `fbih--labour-and-civil-service`, `rs`, `brcko`, `several` |
 | Tax laws (MH-73) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
 | Tax bylaws (MH-74) | `state--finance`, `fbih--finance`, `rs--finance`, `brcko`, `several` |
@@ -353,7 +353,9 @@ Every section of the source records in this directory and the files that hold it
 | RS Criminal Code, the whole act (MH-2314) | `rs` |
 | Criminal code and juvenile justice law (MH-2315) | `brcko` |
 | Juvenile justice law (MH-2315) | `rs--criminal-law` |
-| Administrative disputes (MH-2316) | `rs`, `brcko` |
+| Administrative disputes (MH-2316) | `rs--administration`, `brcko` |
 | Court of BiH law and Rules of the Constitutional Court (MH-2317) | `state--courts-and-officials` |
 | Law on contributions (MH-2323) | `rs--finance` |
 | Non-contentious procedure (MH-2324) | `fbih--environment`, `brcko` |
+| Law on free access to information (MH-2331) | `fbih--administration`, `rs--administration`, `brcko` |
+| Law on gender equality (MH-2331) | `state` |

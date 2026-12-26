@@ -231,3 +231,9 @@ Built by `scripts/corpus/brcko_criminal.py` from the Assembly's register (`skups
 
 - The folder holds these two files only. The end of čl. 88–141 is in čl. 279 of the District's inheritance law, a different act of the same gazette 36/17.
 - **Not read**: the gazette pages, so the dates of publication are not known; decisions of the Constitutional Court of BiH on this law.
+## Law on free access to information (MH-2331)
+
+`corpus/brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine` (38/25), built by `scripts/corpus/access_to_information.py --only brcko`. Read on 2026-12-26.
+
+- **Text**: Assembly's register, folder 'Zakon o slobodi pristupa informacijama u Brc--ko distriktu BiH', '01B38-25 …', the only file in the folder; SHA-256 `f13d7bbfe7c08db78609aa9e0aa5e987c8de1ea2f09ac238da111eb8eeaa5b36`.
+- **Not read**: the gazette page, so the day of publication is not known; the register's title in the Tier 1 list ('… Brčko distrikta …') differs from the law's own.

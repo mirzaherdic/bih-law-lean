@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2331 · Ingested the state gender equality law (32/10) and the access to information laws of FBiH (32/01, 48/11), RS (20/01) and Brčko (38/25), with all norms (588); 72/12 in the Tier 1 register was a bylaw, not an amendment
 - 2026-12-26 · MH-2324 · FBiH Zakon o vanparničnom postupku (2/98 with 39/04, 73/05, 11/21; 246 articles, 444 norms) and the Brčko law (5/01 with 36/17; 220 articles, 382 norms) ingested and read whole; the parts on the estate ended with the inheritance laws and have no text. Candidate search: MH-2353
 - 2026-12-26 · MH-2323 · Ingested the RS Zakon o doprinosima (114/17 with eight amending laws to 114/25, 132/22 included, which the register lacked): 38 articles, 128 norms, every paragraph and item read; jbig2.py reads regions of unknown length (the Tax Administration's scans). Candidate search filed.
 - 2026-12-26 · MH-2315 · Brčko criminal code (19/20, 3/24, 14/24; 439 articles, 1,187 norms), Brčko law on children and juveniles in criminal proceedings (44/11; 850 norms) and the RS law (13/10, 61/13, 68/20; 887 norms) ingested and extracted in full; registered under the core gap criminal-procedure; one lint entry (LINT-00336)

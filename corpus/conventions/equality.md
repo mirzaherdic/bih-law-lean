@@ -15,3 +15,6 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - Rulebook on data on discrimination (MH-1791, 51/23): the institutions that keep records are `competent institutions in BiH (nadležne institucije)`, those čl. 4 st. 2 names are `competence` norms. Each numbered
   content of the record (čl. 7) is one `obligation` whose `action` lists every sub-item. Forms are cited `Obrazac 1` (`#obrazac-1`). Value keys: `age_group_3_from`, `age_group_3_to`, `age_group_4_from`,
   `deadline_day` with `deadline_month` (a yearly date), `publications_per_year`.
+- State law on gender equality (MH-2331, 32/10): `competent authorities (nadležni organi vlasti)`, `employer (poslodavac)`, `educational institution (obrazovna institucija)`, `Agency for equality of the sexes (…)`, `Gender Centre of FBiH; Gender Centre of RS`,
+  `any person` for the bans; bodies named together stay one addressee. Forms of discrimination, harassment and violence are `definition`, each forbidden act of the employer (čl. 13) a `prohibition` per item, each task of the Agency (čl. 26) and of the
+  Gender Centres (čl. 27) a `competence` per item. The crime of čl. 29 is a `prohibition` with `prison_min_months` and `prison_max_years`. The 40% rule of čl. 20 has `percent_min`.

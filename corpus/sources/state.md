@@ -240,3 +240,14 @@ the Agency as issuing body (`gazette_toc.py --body 'AGENCIJA ZA ZASTITU'`: 70/25
 - **Findings**: none of the findings that cite 12/25 turns on a bylaw under it; they set another act against the law itself.
 - **Text**: act pages of sluzbenilist.ba, `fetch_act.py`, each line compared with the free PDFs of the issues (`/page/PdfDownload?BrojIzdanja=70&NivoIzdavanja_FK=1&GodinaIzdanja=2025`, `84`, `2026`). The act page of 84/26 mistypes two item labels; the PDF is followed.
 - **azlp.ba** (the Agency's site) did not answer from the runner, so lists it published only there were not seen.
+## Law on gender equality (MH-2331)
+
+`corpus/state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini`, built by `scripts/corpus/access_to_information.py --only state`. Read on 2026-12-26.
+
+| Text | Where | Use |
+|---|---|---|
+| Official consolidated text 32/10 (of 16/03 and 102/09) | `https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=`, free | The text |
+| 72/12, 'Jedinstvena pravila …' of the Ministry for Human Rights and Refugees | act list of 72/12 | A bylaw, not an amendment; not ingested |
+
+- **Amendment check**: act lists of Službeni glasnik BiH 2009–2026 (`gazette_toc.py --match "RAVNOPRAVNOSTI S?POLOVA"`): nothing after 32/10; inconclusive issues in `meta.json`.
+- **Not read**: the PDF of the gazette (subscription); decisions of the Constitutional Court of BiH on this law.

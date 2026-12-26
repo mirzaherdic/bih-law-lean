@@ -194,3 +194,16 @@ Recipe: `scripts/corpus/fbih_archives.py`.
 - **Amendment check**: act lists of Službene novine FBiH 2002–2026 (`gazette_toc.py --match "FEDERALNIM MINISTARSTV" --match "TIJELIMA FEDERALNE UPRAVE"`): these acts only. Issues 2012/072, 2018/090, 2019/059, 061,
   2022/004, 005 not conclusive. '52/09', which a Government bill of 2014 cites among this law's gazettes, has no act on it.
 - **Not read**: the gazette pages; the earlier law 8/95, 2/96, 9/96, 48/99, which čl. 33 repealed.
+## Law on free access to information (MH-2331)
+
+`corpus/fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/access_to_information.py --only fbih` (8 edits). Read on 2026-12-26.
+
+| Gazette | Where | Use |
+|---|---|---|
+| 32/01 (24. 7. 2001) | City of Sarajevo, `https://www.sarajevo.ba/bs/documents/129/download` | The text |
+| the same | Government register, `https://fbihvlada.gov.ba/bosanski/zakoni/2001/zakoni/11%20bos.htm` (no diacritics) | Compared (`--compare`): typing slips and small variants only |
+| 48/11 (1. 8. 2011) | City of Sarajevo, `/documents/130/download`; also mz.ks.gov.ba and, as adopted, parlamentfbih.gov.ba | Applied; the three copies have the same words |
+
+- Copies of 32/01 with the gazette's heading (mrsri.ks.gov.ba, mz.ks.gov.ba) lose the letters č, ć and đ; not used.
+- **Amendment check**: act lists of Službene novine FBiH 2001–2026 (`gazette_toc.py --match "PRISTUPA INFORMACIJAMA"`): 48/11 only; inconclusive issues in `meta.json`. 57/01 is an instruction, not ingested.
+- **Not read**: the gazette pages; decisions of the Constitutional Court of FBiH on this law.

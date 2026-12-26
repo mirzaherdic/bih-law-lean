@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00350",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-slobodi-pristupa-informacijama",
+  "article": "čl. 17",
+  "quote": "члану 13 (3) (б) овог закона",
+  "target": "čl. 13 st. 3",
+  "target_act": "rs/zakon-o-slobodi-pristupa-informacijama",
+  "target_article": "čl. 13",
+  "target_paragraph": 3,
+  "evidence": "rs/zakon-o-slobodi-pristupa-informacijama čl. 13 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama.lint_00350",
+  "found_in": "MH-2331"
+ },
+ {
+  "id": "LINT-00351",
+  "category": "repeated_word",
+  "act": "rs/zakon-o-slobodi-pristupa-informacijama",
+  "article": "čl. 13",
+  "quote": "и и",
+  "target": "'и' twice",
+  "word": "и",
+  "paragraph": 1,
+  "offset": 573,
+  "evidence": "'и и' in čl. 13, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama.lint_00351",
+  "found_in": "MH-2331"
+ }
+]

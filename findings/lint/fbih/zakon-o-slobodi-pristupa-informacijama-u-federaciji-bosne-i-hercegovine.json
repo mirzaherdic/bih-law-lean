@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00349",
+  "category": "repeated_word",
+  "act": "fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine",
+  "article": "čl. 25",
+  "quote": "na na",
+  "target": "'na' twice",
+  "word": "na",
+  "paragraph": 2,
+  "offset": 91,
+  "evidence": "'na na' in čl. 25 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihZakonOSlobodiPristupaInformacijamaUFederacijiBosneIHerce.lint_00349",
+  "found_in": "MH-2331"
+ }
+]

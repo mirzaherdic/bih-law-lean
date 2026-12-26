@@ -344,3 +344,11 @@ Acts: `state/odluka-o-pravilima-dodjele-pomoci-male-vrijednosti-de-minimis-pomoc
     čl. 13 tač. b calls a guarantee smaller than 'iznosa iz tačke b)' while being tač. b itself; čl. 14 st. 2 says 'manje od 10 miliona EUR … ili 40 miliona EUR' without the 100.000 EUR per loan of st. 1;
     čl. 17 st. 2 and 18 st. 2 cite the ceiling of 'člana 6. st. (1) i (2)', though st. 2 sets none (there is one ceiling); the 30 days of čl. 20 have no starting point;
     čl. 3 st. 1 speaks of a 'fiksni iznos' where čl. 6 sets a ceiling; čl. 19 st. 3 counts aid given through an intermediary as granted on the last day of the quarter, čl. 8 on the day the right is acquired.
+## Zakon o ravnopravnosti spolova u BiH (MH-2331)
+
+Acts: `state/zakon-o-ravnopravnosti-spolova-u-bosni-i-hercegovini` (32/10, official consolidated text); 142 norms, every paragraph and list item linked.
+
+- **It has a criminal offence of its own** (čl. 29: violence, harassment or sexual harassment on the ground of sex, prison of 6 months to 5 years) beside the four criminal codes.
+- **Fines** (čl. 30): legal person 1,000 to 30,000 KM, responsible person and sole trader 100 to 1,000 KM, to the budget of the institutions of BiH, by the misdemeanour bodies of the entities and Brčko until a state law on misdemeanours, which now exists.
+- **Protection** (čl. 23) is that of the Zakon o zabrani diskriminacije, cited as 59/09 without 66/16.
+- **Wrong references as printed**: čl. 27 st. 1 tač. e cites čl. 26 'stav (1)'; čl. 24 st. 1 tač. e opens the items f) to h).

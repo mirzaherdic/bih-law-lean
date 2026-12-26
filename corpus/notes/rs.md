@@ -300,3 +300,12 @@ Acts: `rs/zakon-o-doprinosima`
   - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
   - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
   - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
+## Zakon o slobodi pristupa informacijama RS (MH-2331)
+
+Acts: `rs/zakon-o-slobodi-pristupa-informacijama` (20/01, never amended; Cyrillic text and quotes); 90 norms, every paragraph read. Conventions: `corpus/conventions/access-to-information.md`.
+
+- **Twin of the FBiH law 32/01 before its amendment**: the body answers with a letter (dopis), an appeal is open (čl. 14 st. 3), and a request is forwarded within 15 days (čl. 13 st. 1; FBiH: 8 days).
+- **Čl. 17 st. 2 cites 'čl. 13 (3) (б)'**, which does not exist; čl. 14 st. 3 (б) fits. The norms keep čl. 13 in `refs`.
+- Čl. 25 st. 1 and 4 give the law precedence over the laws on administration, administrative procedure and administrative disputes, and over later laws. Čl. 26 (guide and register within three months of entry into force) falls before the day the law
+  is applied (čl. 27: six months after it).
+- Cyrillic list letters have no `tač.` form: norms on items cite the paragraph.

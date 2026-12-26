@@ -39371,7 +39371,7 @@ Found in MH-1896 (documentation/leads/mh-1896-zzh-labour-law.md). Addressee: the
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **165** · reference to a deleted provision: **43** · repeated word: **62**
+Total: broken reference to another act: **3** · broken internal reference: **166** · reference to a deleted provision: **43** · repeated word: **64**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -40113,6 +40113,12 @@ broken internal reference: 1
 
 - LINT-00249 (probable, broken internal reference) čl. 10: “člana 1. stav (2) ovog zakona” → čl. 1 st. 2. fbih/zakon-o-prijevremenom-povoljnijem-penzionisanju-branilaca-odbrambeno-oslobodilackog-rata čl. 1 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOPrijevremenomPovoljnijemPenzionisanjuBranilacaOdbr.lint_00249`
 
+### corpus/fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine
+
+repeated word: 1
+
+- LINT-00349 (probable, repeated word) čl. 25: “na na”. 'na na' in čl. 25 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonOSlobodiPristupaInformacijamaUFederacijiBosneIHerce.lint_00349`
+
 ### corpus/fbih/zakon-o-sumama
 
 repeated word: 1
@@ -40263,6 +40269,13 @@ broken internal reference: 2
 
 - LINT-00040 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 2. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00040`
 - LINT-00041 (probable, broken internal reference) čl. 64: “člana 30. st. 2. i 3. ovog zakona” → čl. 30 st. 3. rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj čl. 30 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj.lint_00041`
+
+### corpus/rs/zakon-o-slobodi-pristupa-informacijama
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00350 (certain, broken internal reference) čl. 17: “члану 13 (3) (б) овог закона” → čl. 13 st. 3. rs/zakon-o-slobodi-pristupa-informacijama čl. 13 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama.lint_00350`
+- LINT-00351 (probable, repeated word) čl. 13: “и и”. 'и и' in čl. 13, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama.lint_00351`
 
 ### corpus/rs/zakon-o-stvarnim-pravima
 
