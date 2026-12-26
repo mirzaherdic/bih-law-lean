@@ -1186,8 +1186,9 @@
    ],
    "topic": "criminal",
    "title": "Zakon o krivičnom postupku Bosne i Hercegovine",
+   "dir": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
    "gap": "criminal-procedure",
-   "gazette": "last amendments found: 65/18, 90/24",
+   "gazette": "3/03 to 65/18; 90/24 is a decision on costs, not an amendment",
    "issues": [
     "MH-92",
     "MH-94",
@@ -1200,8 +1201,9 @@
    ],
    "topic": "criminal",
    "title": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+   "dir": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
    "gap": "criminal-procedure",
-   "gazette": "13/05, 53/07, 97/07, 37/09, 75/09, 12/10, 100/13, 22/16",
+   "gazette": "13/05, 53/07, 97/07, 37/09, 12/10, 100/13, 22/16 (consolidated)",
    "issues": [
     "MH-92",
     "MH-94",
@@ -1323,6 +1325,9 @@
    "gap": "company",
    "gazette": "53/21, 19/25",
    "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ],
    "note": "53/21 replaced 29/03, 32/04, 42/06, 52/18; the 19/25 act is found by its title in the act list and is to be read at ingest.",
    "duplicates": [
     "23/98",
@@ -1337,7 +1342,10 @@
    "title": "Zakon o likvidacionom postupku",
    "gap": "company",
    "gazette": "29/03",
-   "batch": "insolvency-fbih-brcko"
+   "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ]
   },
   {
    "jurisdictions": [
@@ -1355,8 +1363,9 @@
    ],
    "topic": "criminal",
    "title": "Zakon o krivičnom postupku Republike Srpske",
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
    "gap": "criminal-procedure",
-   "gazette": "53/12, 91/17, 66/18, 15/21 and an amending act without a read number",
+   "gazette": "53/12, 91/17, 66/18, 15/21",
    "issues": [
     "MH-92",
     "MH-94",
@@ -1369,8 +1378,9 @@
    ],
    "topic": "criminal",
    "title": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+   "dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
    "gap": "criminal-procedure",
-   "gazette": "63/18 and later amendments",
+   "gazette": "63/18, 55/23, 29/26",
    "issues": [
     "MH-92",
     "MH-94",
@@ -1512,7 +1522,7 @@
    "topic": "courts",
    "title": "Zakon o Ustavnom sudu Republike Srpske",
    "gap": "constitutions",
-   "gazette": "104/11 and what amends it",
+   "gazette": "104/11, 92/12 (correction)",
    "batch": "courts-rs-brcko",
    "duplicates": [
     "54/05 (consolidated earlier law)",
@@ -1625,8 +1635,9 @@
    ],
    "topic": "criminal",
    "title": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
    "gap": "criminal-procedure",
-   "gazette": "34/13 (consolidated), 27/14, 3/19, 16/20",
+   "gazette": "33/13 (consolidated), 27/14, 3/19, 16/20",
    "issues": [
     "MH-92",
     "MH-94",
@@ -1639,6 +1650,7 @@
    ],
    "topic": "criminal",
    "title": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
    "gap": "criminal-procedure",
    "gazette": "31/11",
    "issues": [
@@ -1739,6 +1751,7 @@
    ],
    "topic": "courts",
    "title": "Zakon o sudovima Brčko distrikta Bosne i Hercegovine",
+   "dir": "brcko/zakon-o-sudovima-brcko-distrikta-bih",
    "gap": "courts",
    "gazette": "18/20 (consolidated)",
    "batch": "courts-rs-brcko"
@@ -1748,11 +1761,11 @@
     "brcko"
    ],
    "topic": "courts",
-   "title": "Zakon o postupku ocjene usklađenosti pravnih akata",
+   "title": "Zakon o postupku ocjene usklađenosti pravnih akata Brčko Distrikta BiH",
+   "dir": "brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih",
    "gap": "courts",
    "gazette": "20/10",
-   "batch": "courts-rs-brcko",
-   "note": "Exact title to be read at ingest."
+   "batch": "courts-rs-brcko"
   },
   {
    "jurisdictions": [
@@ -1763,6 +1776,9 @@
    "gap": "company",
    "gazette": "18/25 (consolidated)",
    "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ],
    "duplicates": [
     "16/19, 29/20, 16/22, 13/25: in the consolidated text"
    ]
@@ -1775,7 +1791,10 @@
    "title": "Zakon o likvidacionom postupku",
    "gap": "company",
    "gazette": "16/19",
-   "batch": "insolvency-fbih-brcko"
+   "batch": "insolvency-fbih-brcko",
+   "issues": [
+    "MH-2351"
+   ]
   },
   {
    "jurisdictions": [

@@ -132,6 +132,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Law on dentistry (MH-2281) | `notes/fbih--health.md` |
 | Rulebook on individual report forms in health care (MH-2176) | `notes/fbih--health.md` |
 | Rulebook on the basic medical documentation (MH-2180) | `notes/fbih--health.md` |
+| Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/fbih--insolvency.md` |
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih--labour-and-civil-service.md` |
@@ -213,9 +214,11 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
+| Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/brcko.md` |
 | Krivični zakon and the law on children and juveniles in criminal proceedings (MH-2315) | `notes/brcko.md` |
 | Zakon o upravnim sporovima Brčko Distrikta BiH (MH-2316) | `notes/brcko.md` |
 | Zakon o vanparničnom postupku Brčko distrikta BiH (MH-2324) | `notes/brcko.md` |
+| Courts and review of legal acts (MH-2318) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |
