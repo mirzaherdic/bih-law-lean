@@ -126279,9 +126279,13 @@
         "quote": "ostaje državljanin tog entiteta, osim ako na svoj zahtjev ne promijeni svoje entitetsko državljanstvo."
       }
     ],
-    "explanation": "A man living in Brčko chose the citizenship of the Federation, later changed it to that of Republika Srpska, and now wants the Federation's back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The FBiH law allows it once on the basis of residence in Brčko and so refuses him. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to the Federation and change there under čl. 27. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A man living in Brčko without a declared entity citizenship chose the citizenship of the Federation, later changed it to that of Republika Srpska, and now wants the Federation's back. The state law lets a resident of Brčko change his entity citizenship on his request and sets no number of times. The FBiH law allows it once on the basis of residence in Brčko and so refuses him. Doubts: (1) the state law may be read as naming the possibility and leaving its conditions to the entities, but it names none and leaves no power to set them; (2) he may move to the Federation and change there under čl. 27. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Proved in MH-1760 on the reading that the state law sets no condition but the request; if it leaves the conditions to the entities (doubt 1), nothing collides, which the module also proves. The first change collides with nothing. The RS citizenship law (59/14 čl. 30 st. 4) has the same limit for a change to the citizenship of Republika Srpska; it does not affect this case. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2336",
+      "theorem": "BihLaw.Findings.Bih2336.conflict"
+    }
   },
   {
     "id": "BIH-2337",
@@ -126310,9 +126314,13 @@
         "quote": "Državljanstvo se upisuje u matičnu knjigu rođenih bez posebne odluke kada se utvrdi da to lice ispunjava uslove sticanja prema čl. 6., 7. i 8."
       }
     ],
-    "explanation": "A woman born in Zenica in 2001 to two citizens of the Federation finds that her citizenship was never entered. The registrar establishes that she meets the conditions of descent. The state law has the citizenship entered then, without a separate decision, whenever that is. The FBiH law does the same only as part of the first entry; later the registrar needs a decision that has become final, and is fined for entering without one (čl. 46 st. 1 tač. a). Doubts: (1) the state law itself speaks of decisions under čl. 6 to 8 (čl. 31 st. 2, čl. 32 st. 2), so 'bez posebne odluke' may only say that none is needed, not that none may be asked for; (2) it may have only the first entry in mind, but it does not say so. Persons whose citizenship dates from before 1998 fall under the state instruction 30/16, which asks for a decision. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A woman born in Zenica in 2001 to two citizens of the Federation finds that her citizenship was never entered. The registrar establishes that she meets the conditions of descent. The state law has the citizenship entered then, without a separate decision, whenever that is. The FBiH law does the same only as part of the first entry; later the registrar needs a decision that has become final, and is fined for entering without one (čl. 46 st. 1 tač. a). Doubts: (1) the state law itself speaks of decisions under čl. 6 to 8 (čl. 31 st. 2, čl. 32 st. 2), so 'bez posebne odluke' may only say that none is needed, not that none may be asked for; (2) it may have only the first entry in mind, but it does not say so. Proved in MH-1760 on both readings of doubt (1): as a duty to enter without a decision, and as a mere permission to do so, which the FBiH law then forbids. Nothing collides only if the state law is silent on whether a decision may be asked for. While the first entry is open the two laws agree. Persons whose citizenship dates from before 1998 fall under the state instruction 30/16, which asks for a decision. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2337",
+      "theorem": "BihLaw.Findings.Bih2337.conflict"
+    }
   },
   {
     "id": "BIH-2338",
@@ -126412,9 +126420,13 @@
         "quote": "Uvjerenje o državljanstvu BiH i državljanstvu entiteta izdaje organ koji vodi matičnu knjigu rođenih, odnosno knjigu državljana."
       }
     ],
-    "explanation": "A woman living in Brčko chose the citizenship of the Federation (FBiH citizenship law čl. 28). The Federal Ministry decided and keeps her in its records (čl. 41, 33 tač. b); the entry is in a register in Brčko (rulebook 85/16 čl. 67 st. 2). For her certificate of citizenship of the Federation the registers law names the Federal Ministry, the state law the body that keeps the register, with the entity ministry stepping in only after an unfounded refusal (čl. 39 st. 3). Each can send her to the other. For persons entered in a register of the Federation the later FBiH citizenship law čl. 43 already names the registry (BIH-1954, MH-1406); it does not reach registers outside the Federation. Doubts: (1) the state law speaks of one certificate of both citizenships, the registers law of that of the Federation alone, and two certificates might stand side by side; (2) which register of Brčko holds the entry depends on the law of the Distrikt, which is not in the corpus. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the registers law 37/12 with 80/14. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+    "explanation": "A woman living in Brčko chose the citizenship of the Federation (FBiH citizenship law čl. 28). The Federal Ministry decided and keeps her in its records (čl. 41, 33 tač. b); the entry is in a register in Brčko (rulebook 85/16 čl. 67 st. 2). For her certificate of citizenship of the Federation the registers law names the Federal Ministry, the state law the body that keeps the register, with the entity ministry stepping in only after an unfounded refusal (čl. 39 st. 3). Each can send her to the other. For persons entered in a register of the Federation the later FBiH citizenship law čl. 43 already names the registry (BIH-1954, MH-1406); it does not reach registers outside the Federation. The proof (MH-1760) takes a person entered in a register of births in Brčko. Doubts: (1) the state law might be read as speaking of one certificate of both citizenships and the registers law of that of the Federation alone, so that two certificates stand side by side; but the state law čl. 38 itself has a separate certificate of the entity's citizenship, and čl. 39 st. 1 covers it; (2) if čl. 43 st. 1 of the later FBiH citizenship law reached registers of births in Brčko too, čl. 63 st. 6 would be displaced and nothing would collide, which the module also proves; čl. 40 st. 2 speaks of registers kept in the Federation; a person entered instead in the book of citizens of the Federation kept for residents of Brčko (registers law čl. 22) may fall under čl. 43 st. 1 tač. c; (3) which register of Brčko holds the entry depends on the law of the Distrikt, which is not in the corpus. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the registers law 37/12 with 80/14. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
     "found_in": "MH-1414",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2339",
+      "theorem": "BihLaw.Findings.Bih2339.conflict"
+    }
   },
   {
     "id": "BIH-2340",

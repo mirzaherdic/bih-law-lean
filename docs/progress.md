@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1760 · BIH-2336 (second change of entity citizenship in Brčko), BIH-2337 (later entry of citizenship without or on a decision) and BIH-2339 (who issues the certificate for persons entered in Brčko) proved as genuine conflicts, FBiH laws against the state citizenship law; cross-check issue filed
 - 2026-12-26 · MH-2115 · Norms of the archive laws of Kanton Sarajevo (50/16, 275) and Srednjobosanski kanton (10/01, 132); every paragraph and item linked; leads in documentation/leads/mh-2115-archive-laws-ks-sbk.md
 - 2026-12-26 · MH-1762 · Cross-check of BIH-1547 (KS police collective agreement after its period): both formalizations prove the collision on 31 March 2028 only if KU čl. 74 st. 2 is no prolongation under Zakon o radu čl. 140 st. 4; the text leaves that open, so it stays a candidate
 - 2026-12-26 · MH-1758 · Certify: FBiH citizenship law and rulebook vs the state citizenship law. BIH-2323 to 2327 proved once (2327 if 'vojne obaveze' are found unfulfilled, an open term; 2325 against the rulebook only, the two laws being settled by čl. 33 tač. a); BIH-2328 and 2329 left candidates (at most five per issue) with their own certify issue
