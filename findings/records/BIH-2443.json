@@ -3,7 +3,7 @@
   "title": "Floor of a BPK police officer's basic salary: where base times coefficient gives less, 50% of the average net salary is paid (BPK police collective agreement 2/26 čl. 32 st. 2–3) vs 70%, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 6 st. 3–4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,9 +41,19 @@
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
       "article": "čl. 6 st. 4",
       "quote": "U slučaju da množenjem utvrđene osnovice i pripadajućeg koeficijenta osnovna plaća iznosi manje od 70 % od prosječne plaće, policijskom službeniku će se isplatiti plaća u navedenom postotku."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za uposlenike u Ministarstvu za unutrašnje poslove Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 2/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-2-26-1.pdf",
+      "article": "čl. 3 st. 2",
+      "quote": "Ako je neko pravo iz radnog odnosa različito uređeno drugim propisima i drugim aktima koji regulišu radno-pravne odnose za uposlenike se primjenjuje najpovoljnije pravo."
     }
   ],
   "explanation": "Found in MH-1825. The Government's pay decree 6/22 čl. 7 st. 2–3 has the same text for police officers; the agreement is a second source of the rule, later and concluded with the unions, and covers every worker of the ministry. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its rule, and pays, the basic salary. Witness (figures for illustration): average net salary 1.000 KM in both rules, rank policajac (coefficient 2,70 in both), cantonal base 180 KM, point 1, no years of service: the product is 486 KM, so čl. 32 st. 3 of the agreement orders 500 KM to be paid and the federal rule 700 KM. Where the product lies between 50% and 70%, the agreement makes the product the basic salary (st. 1) and the federal rule again asks for 70%. Unlike BIH-1411 (rejected), the canton is not silent on a floor. Priority: the agreement is younger than the federal law but a lower act of the canton; no clause decides. Doubts: (1) 'kantonalni propis' may not take in a collective agreement. (2) 'usklađen' may ask only for a floor, not for the same percentage. (3) St. 2 alone is a minimum that 70% also meets; the clash rests on st. 3 with st. 1. (4) Whether any rank is below 70% depends on the base and point of the yearly budget law and on the published average, none of them in corpus/. (5) Where the federal salary is itself low, the cap of federal čl. 33 st. 1 stands against the 70% (BIH-1270, BIH-1311). Time and text: the agreement applies from 1. 2. 2026 to 31. 12. 2026 and then at most 90 days (čl. 71, 73). The gazette prints it as page images; corpus/ holds a transcription by eye, and the article cited here was read twice against the image.",
   "found_in": "MH-1825",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "MH-1838: the agreement itself gives way where the federal law gives more. Its čl. 3 st. 2 applies the most favourable right where another regulation on employment regulates a right differently, and the federal rule can only collide where it gives the officer 70% of the average, which is always more than the agreement gives in the same case (50%, or a product below 70%). So the agreement does not order the smaller sum: BihLaw.Findings.Bih2443.not_genuine_floor (čl. 32 st. 3) and not_genuine_product (st. 1). This is the rule of docs/method/conflicts.md, 'A collective agreement against a law': where the law gives more than the agreement, nothing collides. The decree 6/22 has the same floor without such a clause, so BIH-2421 stands and covers it. What the rejection rests on: that the 70% is a right 'uređeno drugim propisima' in the sense of čl. 3 st. 2. If federal čl. 31 st. 1 only tells the canton what to write, the clause may not reach it, but then the officer is owed no 70% and the payment is under one order only. Without the clause the two would collide if 'kantonalni propis' and 'usklađen' were both determined so (collide_without_clause). In 2026 no rank is near either floor: the lowest product is 1.251,45 KM, 70% of the highest average published to October 1.229,90 KM (no_case_2026; the averages are statistics and not in corpus/)."
 }

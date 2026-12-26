@@ -77,3 +77,10 @@ As in Sarajevo, and unlike Unsko-sanski kanton (ZPS čl. 97 st. 2 there). KU bin
 - temporal_scope: applied from 1. 2. 2026, in force 4. 2. 2026; ends 31. 12. 2026, at most 90 days more. **A certify session in 2027 must check for a new agreement first.**
 
 Certify batches: MH-1838 (pay and severance), MH-1839 (the rest).
+
+## Decided in MH-1838 (first formalization; not yet cross-checked)
+
+- Proved: BIH-2441, 2444, 2450; BIH-2442 only on the two open terms of BIH-1542 ('kantonalni propis', 'usklađen').
+- Rejected: BIH-2443. KU čl. 3 st. 2 gives way where the federal law gives more, and the 70% is always more than the 50% or the product. The decree has no such clause, so BIH-2421 stands.
+- 'Radni staž' in ZPS čl. 104 is time in employment: the act counts 12 months as 16 only as 'staž osiguranja' (čl. 115). BIH-2450 rests on this.
+- No successor of KU known on 26. 12. 2026 (gazette read to 15/26; the site then asked for a human verification and was not read; a web search found none).
