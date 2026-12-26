@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1839 · BPK police collective agreement, working conditions: BIH-2445, 2447, 2448, 2451, 2452 proved once; BIH-2446, 2449 left for MH-2275; cross-check MH-2274
 - 2026-12-26 · MH-1835 · Certify, fee for the use of building land before U-64/17: BIH-2433, 2434, 2435 (refund by exemption from the fee vs nobody may be exempted) and BIH-2437 (Government vs council sets the terms of payment) proved once; BIH-2436 rejected with a theorem (Canton and council can both set terms); BIH-2438, 2439 left to a further issue (at most five per issue)
 - 2026-12-26 · MH-1840 · BIH-0389 and BIH-0415 (verification of a hospital, and of any health care institution, after an unfavourable opinion) cross-checked and certified
 - 2026-12-26 · MH-1837 · BIH-2440 (USK police supplement for special conditions, rulebook 30% vs law 35%) proved once in Lean; the reading in which the law of 8/24 ended the rulebook's figure is a control

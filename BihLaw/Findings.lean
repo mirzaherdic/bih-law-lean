@@ -2946,6 +2946,11 @@ import BihLaw.Findings.Bih2435
 import BihLaw.Findings.Bih2436
 import BihLaw.Findings.Bih2437
 import BihLaw.Findings.Bih2440
+import BihLaw.Findings.Bih2445
+import BihLaw.Findings.Bih2447
+import BihLaw.Findings.Bih2448
+import BihLaw.Findings.Bih2451
+import BihLaw.Findings.Bih2452
 import BihLaw.Findings.Bih2981
 import BihLaw.Findings.Bih3016
 import BihLaw.Findings.Bih3017
