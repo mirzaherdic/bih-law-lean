@@ -171410,9 +171410,13 @@
         "quote": "bira suce Županijskog suda"
       }
     ],
-    "explanation": "The twin of BIH-1814 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever fills a vacant post of judge in the canton. Witness: a post at the cantonal court falls vacant: the canton's Constitution has the Assembly elect the judge on the župan's proposal, the federal one has the Council select and appoint; for a municipal court the president of the cantonal court stands on the one side. No provision of this Constitution names the Council. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Which body the 'Vijeće Federacije' is today: see BIH-0029; no reading makes it the Assembly. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1814 (Hercegovačko-neretvanski kanton, certified), whose model fits. Addressee: whoever fills a vacant post of judge in the canton. Witness: a post at the cantonal court falls vacant: the canton's Constitution has the Assembly elect the judge on the župan's proposal, the federal one has the Council select and appoint; for a municipal court the president of the cantonal court stands on the one side. No provision of this Constitution names the Council. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Which body the 'Vijeće Federacije' is today: see BIH-0029; no reading makes it the Assembly. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3256.conflict, for the cantonal court). A municipal post is conflict_municipal. The conditions on how the cantonal bodies choose (the župan's proposal, distinguished lawyers, the national structure, the consultation with the mayor) are left out of the model, as in BIH-1814: they only ask more, so the collision does not depend on them. Presidents' posts are outside čl. 51 and 73 (BIH-3258). An election by the Assembly with a later appointment by the Council would honour neither text, as the federal one gives the Council the selection too ('odabira, imenuje').",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3256",
+      "theorem": "BihLaw.Findings.Bih3256.conflict"
+    }
   },
   {
     "id": "BIH-3257",
@@ -171450,9 +171454,13 @@
         "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
       }
     ],
-    "explanation": "The twin of BIH-1559 and BIH-1815 (both certified). Addressee: whoever is to remove a judge of a court in the canton. Witness: grounds for dismissing a municipal judge are established: one Constitution asks for the consensus of the cantonal court's judges, the other for the Council's decision. As in Hercegovačko-neretvanski kanton, no provision of this Constitution names the Council, so no later rule of the same act can settle the pair. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the canton's words could be read as a condition beside the Council's decision; they name who dismisses, not who is heard. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1559 and BIH-1815 (both certified). Addressee: whoever is to remove a judge of a court in the canton. Witness: grounds for dismissing a municipal judge are established: one Constitution asks for the consensus of the cantonal court's judges, the other for the Council's decision. As in Hercegovačko-neretvanski kanton, no provision of this Constitution names the Council, so no later rule of the same act can settle the pair. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: the canton's words could be read as a condition beside the Council's decision; they name who dismisses, not who is heard. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3257.conflict, for the cantonal court). A municipal judge is conflict_municipal. Conditions of čl. 52 st. 1: a judge of the court named, under 70, who has not resigned; it names no ground, so the ground ('u skladu sa zakonom') is a condition of the federal norms only, and the witness has one. The federal duty is taken from čl. V.11 tač. 2 and VI.7 tač. 3 ('smjenjuje'), which cover reserve judges too. The doubt is settled as in BIH-1559 and BIH-1815: read as consents to one joint decision, the articles do not collide (no_collision_if_joint), but čl. 52 names no other body.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3257",
+      "theorem": "BihLaw.Findings.Bih3257.conflict"
+    }
   },
   {
     "id": "BIH-3258",
@@ -171499,9 +171507,13 @@
         "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
       }
     ],
-    "explanation": "The twin of BIH-1560 and BIH-1816 (both certified), here for the municipal courts too. Addressee: the court and the Council when the office of president falls vacant. Witness: the president's term ends and each text gives the choice to another body. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: both articles say 'sukladno zakonu', and the law may give the choice to the Council (state law on the Council čl. 17 tač. 1, 18; BIH-1816 states what it says); then nothing is left of the election by the court. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1560 and BIH-1816 (both certified), here for the municipal courts too. Addressee: the court and the Council when the office of president falls vacant. Witness: the president's term ends and each text gives the choice to another body. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: both articles say 'sukladno zakonu', and the law may give the choice to the Council (state law on the Council čl. 17 tač. 1, 18; BIH-1816 states what it says); then nothing is left of the election by the court. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3258.conflict, for the cantonal court). The president of a municipal court is conflict_municipal. The doubt is settled as in BIH-1560 and BIH-1816: 'sukladno zakonu' is read as governing how the court elects, not who elects, and is no clause by which čl. 53 or 74 gives way. The state law on the Council gives the courts no vote (čl. 17 tač. 1 'uključujući predsjednike sudova', čl. 18 tač. f, read again in this session); if the words let that law name the Council, nothing is left of 'bira' and the pair does not collide. An election by the court that the Council then confirms would not honour the federal articles, which give the Council the selection too.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3258",
+      "theorem": "BihLaw.Findings.Bih3258.conflict"
+    }
   },
   {
     "id": "BIH-3259",
@@ -171548,9 +171560,13 @@
         "quote": "smanjenje plaće ili naknade za iznos do 50 posto, na period do jedne godine"
       }
     ],
-    "explanation": "The twin of BIH-1561 and BIH-1817 (both certified). Addressee: the body that sets and pays a judge's salary. The canton's Constitution forbids any reduction; the federal one excepts disciplinary proceedings, and the state law on the Council provides the measure. Witness: a judge of the municipal court is found to have committed a disciplinary offence and the measure is a cut in pay. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the federal words only except the case from their own ban, so the permission rests on the law they refer to, which gives it; (2) the canton's ban may be read as aimed at general cuts, not at sanctions. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md.",
+    "explanation": "The twin of BIH-1561 and BIH-1817 (both certified). Addressee: the body that sets and pays a judge's salary. The canton's Constitution forbids any reduction; the federal one excepts disciplinary proceedings, and the state law on the Council provides the measure. Witness: a judge of the municipal court is found to have committed a disciplinary offence and the measure is a cut in pay. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the federal words only except the case from their own ban, so the permission rests on the law they refer to, which gives it; (2) the canton's ban may be read as aimed at general cuts, not at sanctions. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3259.conflict, for the cantonal court). A municipal judge is conflict_municipal. The witness is a cut of 30 percent for six months, within čl. 58 st. 1 tač. c of the state law, which by its čl. 18 tač. f covers cantonal and municipal courts. The doubts are settled as in BIH-1561 and BIH-1817. Doubt (1): if the federal clause only stops its own ban short, the two constitutions do not collide (no_collision_prohibition_only), but the state law allows the cut in words and the canton's ban collides with it (conflict_state_law). Doubt (2): read as aimed at general cuts only, the canton's ban does not reach a sanction (no_collision_if_general_cuts_only); its text has no exception.",
     "found_in": "MH-2254",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3259",
+      "theorem": "BihLaw.Findings.Bih3259.conflict"
+    }
   },
   {
     "id": "BIH-3260",

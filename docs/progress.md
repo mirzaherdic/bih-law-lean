@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2262 · Kanton 10 Constitution, judges and court presidents: BIH-3256 (selection), BIH-3257 (dismissal), BIH-3258 (presidents), BIH-3259 (pay) proved once on the models of BIH-1814 to 1817; cross-check MH-2408
 - 2026-12-26 · MH-2260 · Kanton 10, within its own order: BIH-3252 (mayor, Constitution čl. 62 c vs 67; scope now amendment), 3268 (mayor, local self-government law), 3269 (councillors' term), 3270 (budget law in force before publication) proved once, with BIH-2510 (the same čl. 45 vs the FBiH Constitution)
 - 2026-12-26 · MH-2261 · Certify batch 2 of MH-2254 (Constitution of Kanton 10): BIH-3253 (who forms the Government) and BIH-3254 (president of the Assembly) proved once; BIH-3255 (vital interests) and BIH-3263 (a seat for each municipality) rejected with theorems
 - 2026-12-26 · MH-2215 · BIH-3222 and BIH-3224 proved (each on a stated reading, the other reading as a control); BIH-3214 rejected: a registered taxpayer is outside Zakon o PDV čl. 44 st. 1 by its st. 2
