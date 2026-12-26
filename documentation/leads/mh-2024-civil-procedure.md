@@ -17,6 +17,8 @@
 | BIH-3333 | ZPP čl. 336 st. 3 vs čl. 67 st. 1 tač. 8, čl. 66 | Incomplete claim not sent back: withdrawn vs rejected |
 | BIH-3334 | ZPP čl. 224 st. 2, 217 st. 3, 226, 227 st. 1, 229 | Gap: no outcome when a breach is repeated after one annulment and facts and law are right |
 
+Outcome in MH-2365: BIH-3332 and BIH-3333 proved once, BIH-3334 kept as a candidate (narrowed to čl. 227 st. 1 tač. 3 to 5).
+
 Čl. 43 vs 45 (ships and aircraft) has the shape of BIH-3332 and belongs to it.
 
 ## 3. The leads of the issue
@@ -55,7 +57,7 @@
 
 - **Courts law čl. 27–29, 43 vs ZPP čl. 13, 22:** they agree; its čl. 80 st. 2 has a clause of priority.
 - **Immunity law čl. 5, 7:** special, let in by ZPP čl. 1.
-- **ZIP čl. 50, 53, 136:** they send the case to the ZPP; čl. 50 st. 4 with čl. 136 gives the witness of BIH-3332.
+- **ZIP čl. 50, 53, 136:** they send the case to the ZPP; čl. 151 and 154 with čl. 136 give the witness of BIH-3332 (before MH-2365 čl. 50 st. 4).
 - **Bankruptcy law čl. 16 st. 4, 24:** later and special; so the bankruptcy arm of ZPP čl. 45 is outside BIH-3332.
 - **Family law čl. 268–379:** čl. 268 st. 2 puts its own rules first (no revision, čl. 286; no small claims procedure, čl. 310; appeal periods). Čl. 357 and 379 send measures of security to the ZPP.
 - **Labour law, law on peaceful settlement, liquidation, attorney general:** special periods and revisions, let in by ZPP čl. 1.

@@ -1,0 +1,1 @@
+{"title": "Cross-check: BIH-3332, BIH-3333", "reason": "In Tier 1, but the queue was full (150 open, max_open) on 2026-12-26. File it when there is room, unless an open issue already covers it: scripts/cross_check_issue.py BIH-3332 BIH-3333 > body.md, then scripts/queue.py add.", "acts": ["fbih/zakon-o-parnicnom-postupku"]}
