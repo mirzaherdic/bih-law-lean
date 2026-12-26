@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-25 · MH-1737 · Srednjobosanski kanton, issue 15/12 (7. 12. 2012): the secondary school law now has čl. 64 as replaced by it (458 norms; čl. 1 st. (2) of the amending law, the Ministry's power to regulate assessment, stays outside the act); the law on the ministries (item 473) read from the issue instead of an extract (wording of čl. 8, 9, 14, 16, 25, no rule; `published` set). What MH-855 left out because of čl. 64 was read: no candidate. 13 findings no longer call 15/12 missing. 17/12 still not found.
 - 2026-12-25 · MH-2116 · State law on the Council of Ministers (38/02 to 24/08) and the decision founding its Appeals Council (75/18, 20/19, 24/24) ingested; the decision's čl. 2 leaves appeals a law gives to another body to that body, which supports BIH-1881 and BIH-1898
 - 2026-12-25 · MH-2124 · FBiH law on seals: base text 2/94 not found on a free official page (places tried in corpus/sources/fbih--administration.md); the 2007 amendment is 46/07; amendments 21/96 and 46/07 read, not ingested; BIH-2292 stays a candidate, its doubts restated
 - 2026-12-25 · MH-1738 · Cross-check of BIH-1910 and BIH-1914: both certified; the note on BIH-1914 now points to the printed forms in the corpus

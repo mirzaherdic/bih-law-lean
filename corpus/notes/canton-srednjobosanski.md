@@ -135,10 +135,10 @@ Act: `canton-srednjobosanski/zakon-o-osnovnoj-skoli`
 
 Act: `canton-srednjobosanski/zakon-o-srednjoj-skoli`
 
-- The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04 applied, the Bosnian edition transcribed from the Ministry's scans, all
-  articles) **lacks the amending law 15/12**, found only in MH-1731 (item 469; source record, "the issue 15/12") and not applied yet. It rewrites čl. 64 (assessment) and nothing else
-  (the `meta.json` notes were written before it was found). Čl. 64 stands in its wording of 2001 and its norms carry a condition saying so:
-  no candidate rests on čl. 64, nor on čl. 112 st. 1 item 5 as far as it cites it.
+- The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04 and, since MH-1737, 15/12 applied; the Bosnian edition, 11/01 and 17/04 transcribed from
+  the Ministry's scans) has all its articles. 15/12 (in force 15. 12. 2012) rewrites čl. 64 (assessment of pupils) and nothing else.
+- **15/12 čl. 1 st. (2) is not in čl. 64**: the Ministry adopts the closer rules on the assessment of pupils within 60 days. It stands after the closing quotation mark,
+  as a provision of the amending law; the Ministry cites it as 'stavak 2. članka 64.'. Reasons and words: `meta.json`. Never say that nobody has that power.
 - The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. List items (dashes,
   '1.', 'a.') have no `tač.` form: one norm per item, the item named in `action` ("(item 3) …"), except the contents of the rules (čl. 39),
   the measures (čl. 76) and supervision (čl. 97), one norm and a `covered` record. In čl. 111 the item 17/04 added stands fourth, with
@@ -216,7 +216,7 @@ Acts: `canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika
 
 Act: `canton-srednjobosanski/zakon-o-organizovanju-i-djelokrugu-kantonalnih-ministarstava-i-drugih-tijela-kantonalne-uprave-srednjobosanskog-kantona`
 
-- 15/12 with 11/19 applied; **the correction 17/12 is missing** (`corpus/sources/canton-srednjobosanski.md`): say so in a finding that quotes 15/12.
+- 15/12 of 7. 12. 2012 (the whole issue since MH-1737; `meta.json` lists where the earlier extract differed) with 11/19 applied; **the correction 17/12 is missing** (`corpus/sources/canton-srednjobosanski.md`): say so in a finding that quotes 15/12.
 - **The Police Administration.** The law does not name it. čl. 5 gives the internal affairs, the organisation of the police among them, to the Ministarstvo
   unutrašnjih poslova. The cantonal administrations it founds are the four independent ones of čl. 13 and the forest administration within a ministry (čl. 9 st. (2)).
   So the Uprava policije is no cantonal administration founded by the law that 35/05 čl. 46 asks for; it stays a unit of the Ministry (interior law čl. 3 st. 1), and

@@ -1,9 +1,9 @@
 # Leads for "Srednjobosanski kanton: find candidates in secondary education", noticed in MH-766
 
 Noticed while extracting the norms of the Srednjobosanski kanton Zakon o srednjoj školi (11/01 with 17/04; the amending law
-15/12 is missing and most probably rewrote čl. 64, see `corpus/notes/canton-srednjobosanski.md`). **Not checked as conflicts**: each
-needs the reading of scope, definitions and transitional articles that the candidate stage does (`docs/method.md`). No candidate
-may rest on čl. 64.
+15/12 was missing then; it rewrote čl. 64 only and is applied since MH-1737, see `corpus/notes/canton-srednjobosanski.md`). **Not checked as conflicts**: each
+needs the reading of scope, definitions and transitional articles that the candidate stage does (`docs/method.md`). Čl. 64 was
+read in MH-1737 (`mh-855-sbk-secondary.md`, section 6).
 
 - čl. 55 st. 6 (17/04: education in public institutions is free, with access to free textbooks) vs čl. 120 (funds 'od participacije
   učenika') and čl. 117 item 4 (rules 'o participaciji troškova obrazovanja'), which 17/04 left. Čl. 120 is not limited to private schools.

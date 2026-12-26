@@ -235,14 +235,15 @@ Recipe: `scripts/corpus/sbk_administration.py`; edit list `scripts/corpus/amendm
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (item 473; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, 234 norms (MH-1371) |
+| Zakon o organizovanju i djelokrugu kantonalnih ministarstava i drugih tijela kantonalne uprave (Croatian edition: Zakon o ustrojstvu i djelokrugu …) | 15/12 (7. 12. 2012, item 473, pp. 1430–1439; Broj: 01-02-533/12, 2. 11. 2012), Zakon o izmjeni i dopuni 11/19 (31. 10. 2019, item 695, pp. 2931–2932; Broj: 01-02-779/19) | **Ingested** (Bosnian edition, 11/19 applied): 34 articles, 234 norms (MH-1371) |
 | Correction of the text ('ispravka teksta') | 17/12 | **Not found, not applied**; what it corrects is unknown |
 | Zakon o kantonalnim ministarstvima i drugim tijelima kantonalne uprave | 8/03 (consolidated), 14/03 | Not looked for: repealed by 15/12 čl. 33 |
 | Zakon o kantonalnoj upravi | 5/98, 10/01, 15/01 | **Not ingested, a lead**: 15/12 does not repeal it, and acts of the canton still cite it (road programmes, health rulebooks). No official text online (MH-2058, below) |
 
-- **15/12**: the Government's extract with the Ukaz and the law, a text-layer PDF, in the Wayback Machine (capture 20191015160754 of
+- **15/12**: since MH-1737 the whole issue (MH-1731, below), the Bosnian column. Before that the Government's extract with the Ukaz and the law, a text-layer PDF, in the Wayback Machine (capture 20191015160754 of
   `sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_…_SBK_SN_15_2012.pdf`, SHA-256 `3c130644…8681`; 404 on the
-  site today). MH-854 had seen it. It prints no issue number or date: '15/12' comes from the file name and the later citations.
+  site today). MH-854 had seen it. It prints no issue number or date and
+  differs from the issue in a few words of čl. 8, 9, 14, 16 and 25, in no rule (`meta.json`).
 - **11/19**: the whole issue, `/media/documents/sluzbene/2019/Sluzbene%20novine%20SBK%20br.11.pdf` (`964c9bb3…53cd`), Bosnian text on the first
   two pages; the masthead stands inside čl. 2 and is left out.
 - **17/12**: the Government's gazette list starts in 2013; the archived URLs of its site read for MH-195 and MH-854 name no such file; one web
@@ -293,7 +294,7 @@ Recipe: `scripts/corpus/sbk_fire_protection.py`; norms: `sbk_fire_protection_nor
 
 - **The file is the whole issue 15/12**, not only the law, although its name says so. It also holds the Zakon o izmjeni Zakona o srednjoj školi (items 468
   and 469, pp. 1361–1362, Broj: 01-02-529/12; čl. 1 rewrites čl. 64), which MH-766 and MH-854 looked for, and the Zakon o organizovanju i djelokrugu (item
-  473), ingested in MH-1365 from an extract. Both are left to a follow-up issue.
+  473), ingested in MH-1365 from an extract. Both were read from it in MH-1737 (`scripts/corpus/sbk_issue_15_12.py`).
 - **How it was found**: the archived list of `kucz.sbk-ksb.gov.ba` (CDX, `matchType=domain`) and the page 'Propisi u oblasti zaštite od požara i vatrogastva' link it. The
   live site still answered 503; the Wayback Machine works in spells, so repeat a failed request.
 - **Layout**: Bosnian in the left column, Croatian in the right; first-line indent of 22.7 pt; no word is divided at a line end.

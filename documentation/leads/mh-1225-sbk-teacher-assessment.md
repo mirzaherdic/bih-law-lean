@@ -4,7 +4,7 @@
 
 - **R**: the rulebook 7/21 with 4/22, 6/23, 2/25, all 41 articles; čl. 4, 16, 23, 40 and 41 also in the Croatian edition of 7/21.
 - **PS**: Zakon o osnovnoj školi čl. 1, 21, 22, 56–66, 69–74, 76–85, 87, 88 (čl. 6–12 and 92–99 are missing). **SS**: Zakon o srednjoj školi čl. 1, 81–110,
-  117, 118 (15/12 is missing). **PRE**: Zakon o predškolskom odgoju i obrazovanju čl. 1, 2, 40–50, 56, 58, 74–80. The rest of the three laws: a word
+  117, 118 (15/12, read in MH-1737, changes only čl. 64). **PRE**: Zakon o predškolskom odgoju i obrazovanju čl. 1, 2, 40–50, 56, 58, 74–80. The rest of the three laws: a word
   search in PS only; they were read whole in MH-852, MH-855 and MH-857.
 - FBiH: Zakon o organizaciji organa uprave čl. 1–4, 66–70; Zakon o radu čl. 1, 114, 115; ZUP čl. 1, 2, 221, 222, 227; the Constitution čl. IV.A.20, V.7, VI.5.
 - The repealed rulebook 9/13 in the Ministry's archived Croatian copy (`corpus/sources/canton-srednjobosanski.md`, MH-1222; not in `corpus/`): its
@@ -15,7 +15,7 @@
 | Finding | Pair | Weakest point |
 |---|---|---|
 | BIH-1658 | PS čl. 73 (governing board) vs R čl. 23 (commission, then the minister finally) | two remedies side by side |
-| BIH-1659 | SS čl. 100 (governing board) vs R čl. 23 | the same; 15/12 missing |
+| BIH-1659 | SS čl. 100 (governing board) vs R čl. 23 | the same |
 | BIH-1660 | SS čl. 98 st. 2 (teachers' council gives the grade) vs R čl. 16 st. 2 (director) | SS čl. 103 and 108 fit R |
 | BIH-1661 | PS čl. 64 st. 1, SS čl. 90 st. 1 (once in two years) vs R čl. 4 st. 2 (not assessed) | may be a detail the laws leave to the Ministry |
 | BIH-1662 | PRE čl. 79 st. 2, 48 st. 1 (existing bylaws apply) vs R čl. 40 (9/13 ends; preschool staff not covered) | čl. 79 st. 2 may not bar a later repeal; 9/13 not in corpus |

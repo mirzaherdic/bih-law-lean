@@ -2,7 +2,7 @@
 
 ## 1. Read
 
-- **SS**: Zakon o srednjoj školi (11/01 with 17/04), all 132 articles. The amending law 15/12 is missing: nothing rests on čl. 64, on čl. 112
+- **SS**: Zakon o srednjoj školi (11/01 with 17/04), all 132 articles. The amending law 15/12 was missing then (applied since: section 6): nothing rests on čl. 64, on čl. 112
   st. 1 item 5 as far as it cites it, or on a rule being absent.
 - State framework laws: **OKV** (18/03, čl. 1–60) and **VET** (63/08), whole.
 - FBiH: Zakon o radu čl. 1, 3, 8, 10, 20–24, 36, 38, 47–54, 94–116; ZUP čl. 1, 2, 221, 222, 227; the Uredba on hiring in the public sector čl. 1–16.
@@ -69,9 +69,28 @@ Recognition law čl. 26 st. 2 (continue education on the confirmation) against �
 ## 5. Certification of batch 1 (MH-920)
 
 - BIH-1070, 1072 and 1073 proved once; BIH-1071 rejected (čl. 56 st. 3 puts the conditional enrolment under the recognition law). The amending
-  law 15/12 is still not found (MH-854).
+  law 15/12 was still not found (MH-854; section 6).
 - **Lead, not in `corpus/`, nothing rests on it:** who adopts the rulebook of BIH-1072 in practice. In the text layer of the gazette issues the Government posts,
   7/21 (item 441) has a rulebook on assessing teachers and expert associates in primary and secondary schools, adopted by the Ministry (10 June 2021) on
   primary school law čl. 64 and secondary school law čl. 90, without naming the preschool law. Its čl. 40 repeals the rulebook of 9/13, whose title
   (Croatian edition) is the one preschool law čl. 48 st. 1 prints. Amendments: 4/22, 6/23, 2/25, also the Ministry's. Issue 9/13 is not posted, so who adopted that
   rulebook is unknown. This shows the Ministry using čl. 90 after 2017; that the title matches an existing act also speaks for doubt 1 of BIH-1072.
+
+## 6. Čl. 64 as replaced by 15/12 (MH-1737)
+
+15/12 (in force 15. 12. 2012) rewrites čl. 64 and nothing else, so nothing recorded or dropped above changes. What was left out because of čl. 64, read now; **no candidate**:
+
+| Pair | Reason |
+|---|---|
+| Čl. 64 st. 1 (assessment constant, all year) / VET čl. 11 st. 1 ('kontinuirano'), OKV čl. 34 st. 1 ('redovno') | Same rule |
+| Čl. 64 st. 2 ('Ocjene su brojčane') / čl. 69 st. 2 (conduct graded in words) | Čl. 69 is the special rule for conduct; čl. 64 st. 4 gives the numbers for subjects |
+| Čl. 64 st. 2, 4 / čl. 65, 67 | The general success rests on the numerical grades of the subjects; its names are bands of an average, not grades |
+| Čl. 64 st. 5 (1 is no pass) / čl. 67 st. 1 (average of the passing grades), čl. 68 | They fit: failing grades are outside the average and lead to the make-up examination |
+| Čl. 64 st. 3 (grade told publicly) / čl. 66 st. 4 (three days from being told) | They fit |
+| Čl. 64 / čl. 37 st. 2 (experimental schools) | Čl. 37 is an express exception for the way of assessing |
+| 15/12 čl. 1 st. (2) (the Ministry regulates assessment) / VET čl. 11 st. 3, OKV čl. 47, SS čl. 26 st. 3 | The Ministry is the competent education authority; the Agency sets the standards the Ministry adopts. The 60 days could be met |
+| 15/12 čl. 1 st. (2) / čl. 117 | The list of čl. 117 does not name the assessment of pupils and names no other body |
+| Čl. 112 st. 1 item 5 (fine for assessing contrary to čl. 64 to 69) | The reference still fits: čl. 64 to 69 are on assessment. No range elsewhere for the same act |
+| Čl. 64 / primary school law čl. 43 | Same rules, other schools |
+
+The Ministry's rulebook on the assessment of pupils is not in `corpus/`; it was not compared.

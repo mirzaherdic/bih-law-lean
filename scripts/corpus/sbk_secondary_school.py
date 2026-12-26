@@ -4,15 +4,15 @@
   python3 scripts/corpus/sbk_secondary_school.py [--offline] [--diffs]
 
 Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu), Službene novine Srednjobosanskog kantona 11/01,
-with the Zakon o izmjenama i dopunama 17/04 applied (corpus/sources/canton-srednjobosanski.md, "SBK: secondary school law
-(MH-766)"). The amending law 15/12 was found on no official site and is NOT applied (see the notes). The Ministry of
-Education posts 11/01 and 17/04 as scans of the gazette pages with no text layer, both editions side by side. The
+with the Zakon o izmjenama i dopunama 17/04 and the Zakon o izmjeni 15/12 (MH-1737) applied
+(corpus/sources/canton-srednjobosanski--education.md, "SBK: secondary school law (MH-766)"). 15/12 is read from the whole
+issue (sbk_issue_15_12.py), which has a text layer. The Ministry of Education posts 11/01 and 17/04 as scans of the gazette pages with no text layer, both editions side by side. The
 recipe (the way MH-765 read the primary school law) checks the two files' SHA-256, reads the hand
 transcriptions of the Bosnian columns, compares 17/04 letter by letter with the High Representative's Decision of 7. 7. 2004
 on ohr.int (published in 11/04, which 17/04 confirms), every difference listed in
 scripts/corpus/sbk_readings/zakon-o-srednjoj-skoli-17-04.json, and applies the edit list
 scripts/corpus/amendments/canton-srednjobosanski-zakon-o-srednjoj-skoli.json, each inserted text checked against the 17/04
-transcription.
+transcription or the issue 15/12.
 
 --offline uses the files in the act's raw/ folder; --diffs prints the differences between 17/04 and the Decision.
 Python 3 standard library.
@@ -33,6 +33,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
 import amend  # noqa: E402
+import sbk_issue_15_12 as issue  # noqa: E402
 from fetch_act import USER_AGENT  # noqa: E402
 
 JURISDICTION = "canton-srednjobosanski"
@@ -63,18 +64,17 @@ SECTION = re.compile(r"\d\. (Zajedničke|Posebne) odredbe")
 ITEM = re.compile(r"(- |\d+\. |[a-z]\. )")
 
 NOTES = [
-    "THE 2012 AMENDMENT IS MISSING. The Zakon o izmjeni Zakona o srednjoj školi 15/12 is on no free official site (the "
-    "gazette site posts issues from 2013) and is not applied. What it changes is known only indirectly. (a) The canton's own "
-    "bylaws: the Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi (Ministry's site) is adopted 'Na temelju stavka 2. članka 64. Zakona "
-    "o srednjem školstvu (… 11/01; … 17/04 i 15/12)', but čl. 64 st. 2 of 11/01 only lists the grades and empowers "
-    "nobody. (b) An unofficial consolidation on a law office's site, read as a lead only and not used as text, gives 15/12 two "
-    "articles, the first rewriting čl. 64 (assessment) and the second the entry into force, and shows no other difference from 11/01 "
-    "with 17/04. So čl. 64 stands here in its wording of 2001, which is most probably NOT the law in force since 2012: no "
-    "candidate or finding may rest on čl. 64 (or on čl. 112 st. 1 item 5 as far as it cites čl. 64), and none may say that the "
-    "law lacks a rule 15/12 could hold, until 15/12 is read.",
-    "The number of the 2012 issue: the canton's acts cite '15/12' in most places, '5/12' (4/17, 8/18, 5/26) and '15/02' "
-    "(10/17, 11/17) in a few. '15/12' is taken as right (the Ministry's own rulebooks under čl. 64, 99 and 120 cite it); "
-    "the issue itself was not seen.",
+    "The Zakon o izmjeni Zakona o srednjoj školi 15/12 (7. 12. 2012, item 469, pp. 1361-1362; Assembly, XVIII session, 30. 10. 2012, Broj: "
+    "01-02-529/12 of 2. 11. 2012; Ukaz of the same day, item 468, Broj: 01-02-527/12; in force on the eighth day after publication, its "
+    "čl. 2: 15. 12. 2012) is applied since MH-1737. The issue was found in MH-1731; before that čl. 64 stood here in its wording of 2001. Its čl. 1 "
+    "st. (1) replaces čl. 64 (assessment of pupils) and nothing else. Read in the Bosnian column of the issue, beside the Croatian one: the same content.",
+    "15/12 čl. 1 st. (2) is NOT in čl. 64: 'Bliži propis o napredovanju, vrednovanju i ocjenjivanju učenika donosi Ministarstvo obrazovanja, "
+    "nauke, kulture i sporta najkasnije u roku od 60 dana od dana stupanja na snagu ovoga zakona.' It stands after the closing quotation mark of the new "
+    "čl. 64, in both editions; it carries the number '(2)', which continues the amending law's own '(1)' (čl. 64 numbers no paragraph and has five); "
+    "and its 60 days run from the entry into force of 'ovoga zakona', the amending law (to 13. 2. 2013). So it is read as a provision of 15/12 alone, still in force "
+    "as the Ministry's power. The Ministry reads it otherwise: its Pravilnik o vrednovanju i ocjenjivanju učenika u srednjoj školi is adopted 'Na temelju "
+    "stavka 2. članka 64.' Never say that the canton's law gives nobody the power to regulate the assessment of pupils: name 15/12 čl. 1 st. (2).",
+    "The number of the 2012 issue: a few of the canton's acts cite '5/12' (4/17, 8/18, 5/26) or '15/02' (10/17, 11/17); both are slips for 15/12.",
     "No consolidated text: the base is the law as published in 11/01 (24. 8. 2001, item 150, pp. 483–504; adopted "
     "23. 8. 2001, Broj: 01-38-456/01; promulgated by the Ukaz of 24. 8. 2001, item 149), with the Zakon o izmjenama i "
     "dopunama Zakona o srednjoj školi 17/04 (30. 12. 2004, item 346, pp. 1219–1224; Assembly, XVI session, 9. 9. 2004, Broj: "
@@ -222,7 +222,7 @@ def check_amending(lines: list[str], page: bytes, show: bool) -> int:
     return len(found)
 
 
-def check_inserted(edits: list[dict], lines: list[str]) -> None:
+def check_inserted(edits: list[dict], lines: list[str], name: str) -> None:
     source = {ln.strip('"') for ln in lines}
     for e in edits:
         pieces = [e.get("text")] + list(e.get("paragraphs", [])) + list(e.get("article", {}).get("paragraphs", [])
@@ -230,7 +230,7 @@ def check_inserted(edits: list[dict], lines: list[str]) -> None:
         for piece in pieces:
             for chunk in (piece or "").split("\n"):
                 if chunk and chunk not in source:
-                    raise SystemExit(f"{e['by']}: inserted text not in the 17/04 transcription: {chunk[:80]!r}")
+                    raise SystemExit(f"{e['by']}: inserted text not in {name}: {chunk[:80]!r}")
 
 
 def write(articles: list[dict], log: list[str], compared: int) -> None:
@@ -238,8 +238,8 @@ def write(articles: list[dict], log: list[str], compared: int) -> None:
         "title": "Zakon o srednjoj školi",
         "jurisdiction": JURISDICTION,
         "rank": "law",
-        "gazette": f"{GAZETTE} 11/01, 17/04",
-        "source_urls": [f["url"] for f in FILES.values()],
+        "gazette": f"{GAZETTE} 11/01, 17/04, 15/12",
+        "source_urls": [f["url"] for f in FILES.values()] + [issue.URL, issue.ORIGINAL],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False,
         "articles": len(articles),
@@ -271,7 +271,9 @@ def main() -> int:
     if [a["article"] for a in articles] != [f"čl. {n}" for n in range(1, 128)]:
         raise SystemExit("11/01: the article headings are not čl. 1 to 127")
     edits = json.loads(EDITS.read_text(encoding="utf8"))
-    check_inserted(edits, amending)
+    check_inserted([e for e in edits if e["by"].startswith("17/04 ")], amending, "the 17/04 transcription")
+    second = issue.paragraphs(issue.read(issue.fetch(FOLDER, args.offline))[:2], 1, 2, "O SREDNJOJ ŠKOLI", "Broj: 01-02-529/12")
+    check_inserted([e for e in edits if not e["by"].startswith("17/04 ")], second, "15/12 (item 469)")
     write(articles, amend.apply(articles, edits), compared)
     return 0
 

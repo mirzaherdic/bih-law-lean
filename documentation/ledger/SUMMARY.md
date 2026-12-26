@@ -21,7 +21,7 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 | gap | 19 | 32 | 68 | 375 | 0 | 0 | 11 | 310 | 494 |
 | temporal_scope | 18 | 32 | 64 | 420 | 0 | 0 | 35 | 246 | 534 |
 | joint_compliance | 11 | 32 | 196 | 133 | 0 | 38 | 404 | 1 | 372 |
-| amendment_regression | 3 | 0 | 280 | 2 | 0 | 117 | 381 | 32 | 285 |
+| amendment_regression | 3 | 0 | 279 | 3 | 0 | 117 | 381 | 32 | 285 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,7 +31,7 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 | banking | 0 | 0 | 39 | 129 | 0 | 5 | 22 | 25 | 168 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 10 | 24 | 67 | 38 | 0 | 7 | 21 | 33 | 139 |
-| education | 10 | 0 | 121 | 284 | 19 | 61 | 153 | 382 | 415 |
+| education | 10 | 0 | 120 | 285 | 19 | 61 | 153 | 382 | 415 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 67 | 169 | 4 | 24 | 90 | 171 | 261 |
 | internal-affairs | 14 | 0 | 30 | 214 | 14 | 15 | 103 | 40 | 258 |
@@ -53,7 +53,7 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 | canton-hercegovacko-neretvanski | 9 | 0 | 20 | 35 | 0 | 15 | 53 | 58 | 64 |
 | canton-posavski | 0 | 0 | 34 | 45 | 3 | 8 | 57 | 123 | 79 |
 | canton-sarajevo | 0 | 40 | 29 | 65 | 2 | 20 | 63 | 91 | 134 |
-| canton-srednjobosanski | 3 | 8 | 43 | 58 | 3 | 10 | 61 | 94 | 112 |
+| canton-srednjobosanski | 3 | 8 | 42 | 59 | 3 | 10 | 61 | 94 | 112 |
 | canton-tuzlanski | 0 | 0 | 29 | 32 | 10 | 15 | 47 | 117 | 61 |
 | canton-unsko-sanski | 0 | 0 | 29 | 158 | 1 | 11 | 52 | 39 | 187 |
 | canton-zapadnohercegovacki | 20 | 0 | 48 | 93 | 2 | 28 | 102 | 147 | 161 |
@@ -218,7 +218,7 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 | `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-prostornom-uredjenju` | searched | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
-| `canton-srednjobosanski/zakon-o-srednjoj-skoli` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-srednjobosanski/zakon-o-srednjoj-skoli` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | partial |
 | `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | partial | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/pravilnik-o-nacinu-provjere-rada-naucnoistrazivackih-organizacija` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
@@ -869,7 +869,6 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 - `documentation/screening/mh-1361.json (MH-1361)`
 - `documentation/screening/mh-1367.json (MH-1367)`
 - `documentation/screening/mh-1380.json (MH-1380)`
-- `documentation/screening/mh-1381.json (MH-1381)`
 - `documentation/screening/mh-1384.json (MH-1384)`
 - `documentation/screening/mh-1389.json (MH-1389)`
 - `documentation/screening/mh-1394.json (MH-1394)`
@@ -950,6 +949,7 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 - `documentation/screening/mh-1727.json (MH-1727)`
 - `documentation/screening/mh-173.json (MH-173)`
 - `documentation/screening/mh-1735.json (MH-1735)`
+- `documentation/screening/mh-1737.json (MH-1737)`
 - `documentation/screening/mh-1739.json (MH-1739)`
 - `documentation/screening/mh-176.json (MH-176)`
 - `documentation/screening/mh-1761.json (MH-1761)`
@@ -1073,7 +1073,6 @@ Acts: 815 (783 with extracted norms). Techniques: 10. Pairs: 8150.
 - `documentation/screening/mh-850.json (MH-850)`
 - `documentation/screening/mh-852.json (MH-852)`
 - `documentation/screening/mh-853.json (MH-853)`
-- `documentation/screening/mh-855.json (MH-855)`
 - `documentation/screening/mh-857.json (MH-857)`
 - `documentation/screening/mh-858.json (MH-858)`
 - `documentation/screening/mh-859.json (MH-859)`
