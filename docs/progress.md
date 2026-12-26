@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1945 · Cross-check: BIH-2159 certified (conditionally on an open term, FBiH juvenile law čl. 42 st. 3 vs 169 st. 4); BIH-2161 proved twice but stays a candidate (čl. 156 vs 155: open readings)
 - 2026-12-26 · MH-85 · Ingested five laws on civil procedure and enforcement: state (civil procedure 36/04 to 34/21, enforcement 18/03), FBiH enforcement (32/03 to 19/25), Brčko (civil procedure 28/18 and 6/21, enforcement 29/26); 3 broken references found by the linter. The two RS laws are not ingested and could not be filed (150 issues open): documentation/leads/mh-85-rs-civil-procedure.md.
 - 2026-12-26 · MH-104 · No FBiH, RS or Brčko law on personal data exists in the act lists (FBiH 1996-2026, RS 1992-2026) or the registers of laws; the state law 12/25 was ingested by MH-1424; closed without new acts
 - 2026-12-26 · MH-2299 · Tier 1 inventory: finite register of core acts in 14 legal orders (scripts/backlog/tier1-register.json), coverage.py lists the remainder for MH-239, ten core gaps added, 21 bounded batches approved
