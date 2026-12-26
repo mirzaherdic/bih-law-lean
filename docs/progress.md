@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2155 · Cross-check of five citizenship findings: BIH-2323, 2326 and 2327 certified (2327 on an open term); BIH-2324 and 2325 proved twice but kept candidates, as a clause of the FBiH law may settle each (čl. 2 st. 3; čl. 33 tač. a)
 - 2026-12-26 · MH-2152 · Cross-check: BIH-2317 (guarantee of citizenship for refugees, stateless persons, emigrants) and BIH-2318 (child's right to citizenship, procedure discontinued) certified; BIH-2319 (renunciation on a guarantee alone) stays a candidate, as its twin BIH-1953: whether the guarantee is a special rule is left open by the text
 - 2026-12-26 · MH-2156 · BIH-2328, 2329 (release from citizenship: residence in the Federation, the other parent's entity citizenship) proved once against the state citizenship law; čl. 17 and parents without a declared entity citizenship added to the drafts
 - 2026-12-26 · MH-2153 · Cross-check of the state citizenship law: BIH-2320 (release: day of service vs entry into force) and BIH-2321 (dead condition on expulsion) certified; BIH-2322 (withdrawal for silence vs statelessness) proved twice as a literal collision but kept a candidate, since the text leaves open whether čl. 17 limits čl. 44 st. 3.

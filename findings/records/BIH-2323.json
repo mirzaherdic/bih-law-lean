@@ -3,7 +3,7 @@
   "title": "Decisions on naturalisation and release: in force 60 days after delivery to the Ministry of Civil Affairs (FBiH Zakon o državljanstvu čl. 36 st. 1) vs two months after sending (Zakon o državljanstvu BiH čl. 32 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Odluka kompetentne vlasti entiteta stupa na snagu dva mjeseca nakon slanja Ministarstvu"
     }
   ],
-  "explanation": "The Federal Ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the FBiH law it is in force on 30 August, by the state law on 1 September. In between the Federal Ministry must, under the one, put the clause on its entry into force and serve it (rulebook 85/16 čl. 60 st. 1, 2); under the other the Ministry of Civil Affairs can still find that the conditions are not met. Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms also start from different events, sending and delivery, so where the post takes long the federal term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md).",
+  "explanation": "The Federal Ministry sends a decision on naturalisation to the Ministry of Civil Affairs on 1 July and it arrives the same day. By the FBiH law it is in force on 30 August, by the state law on 1 September. In between the Federal Ministry must, under the one, put the clause on its entry into force and serve it (rulebook 85/16 čl. 60 st. 1, 2); under the other the Ministry of Civil Affairs can still find that the conditions are not met. Doubts: (1) 60 days may be meant as a loose rendering of two months; (2) the two terms also start from different events, sending and delivery, so where the post takes long the federal term ends later. The difference is of days. The state law asks entity laws to agree with it (čl. 1 st. 2): that names the rule to apply and does not settle the clash. Text: the state law is the official consolidated text 22/16, the FBiH law 34/16 (no amending act found for either). Proved in MH-1758 on both differences: with '60 dana' read as two months the start of the term still differs (a decision delivered four days after it was sent); only if delivery is also read as sending does nothing collide. In January of a leap year the two terms can end on one day. Found in MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md). Cross-checked in MH-2155 (BihLaw.Findings.Bih2323CrossCheck), certified. Both modules prove the clash on the same case, a decision sent and delivered on 1 July, with the same exception where the Ministry of Civil Affairs objects. Differences, none of which removes it: the second module lists every ground of čl. 8 to 13, 20 and 21 and leaves out those under international agreements and the transitional rules, where the first names three groups; it applies čl. 36 only to decisions that grant the request; it shows that two days in the post can make the two dates meet, the first shows the same for a leap-year January. The clash is thus there for most dates, not all.",
   "found_in": "MH-1414",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2323",
-    "theorem": "BihLaw.Findings.Bih2323.conflict"
+    "theorem": "BihLaw.Findings.Bih2323.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2323CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2323CrossCheck.conflict",
+      "issue": "MH-2155"
+    }
   }
 }

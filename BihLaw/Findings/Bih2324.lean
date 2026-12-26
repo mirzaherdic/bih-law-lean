@@ -60,11 +60,12 @@ def onHandingOver : Norm Renunciation Nat :=
     scope := fun r => r.livesAbroad = true ∧ r.conditionsMet = true ∧ r.residenceKnown = true
     deontic := .duty fun r day => day = r.handedOver }
 
-/-- State law čl. 19 st. 3 with čl. 27 (quoted above). Conditions encoded: lives abroad; the conditions are met. Compliant: citizenship of BiH, and with it
+/-- State law čl. 19 st. 3 with čl. 27 (quoted above). Conditions encoded: lives abroad; the conditions are met; the residence is known (otherwise čl. 24 st. 2,
+publication; added in the cross-check, MH-2155). Compliant: citizenship of BiH, and with it
 that of the entity, ends on the day of posting or of handing over, whichever comes first. -/
 def onPosting : Norm Renunciation Nat :=
   { source := stateLaw "čl. 19 st. 3, čl. 27"
-    scope := fun r => r.livesAbroad = true ∧ r.conditionsMet = true
+    scope := fun r => r.livesAbroad = true ∧ r.conditionsMet = true ∧ r.residenceKnown = true
     deontic := .duty fun r day => day = (match r.posted with | some p => min p r.handedOver | none => r.handedOver) }
 
 /-- A woman in Vienna. The embassy posts the ruling on 1 March (day 60) and she receives it on 9 March (day 68). -/
@@ -72,7 +73,7 @@ def vienna : Renunciation := ⟨true, true, true, some 60, 68⟩
 
 /-- Witness: `vienna`. By the federal law she was a citizen of the Federation until 9 March, by the state law until 1 March. -/
 theorem conflict : GenuineConflict onHandingOver onPosting := by
-  refine ⟨vienna, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, ?_⟩, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
+  refine ⟨vienna, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, ?_⟩, unsettled_of_order_ne (by decide) (fun h => h) (fun h => h)⟩
   intro day ⟨h₁, h₂⟩
   have h₁' : day = 68 := h₁
   have h₂' : day = 60 := h₂
