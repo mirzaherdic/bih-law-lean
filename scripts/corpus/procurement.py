@@ -552,6 +552,8 @@ def reader(act: dict):
                 line = line.replace(joined, hyphenated)         # word break: "urbanističko-" / "tehničkim" (MH-501)
             return line
         return lambda raw: [fixed(line) for line in read(raw)]
+    if callable(act.get("reader")):   # a recipe's own reader for the act and its amending acts (rs_juveniles.py)
+        return act["reader"]
     if act.get("reader") == "fbih_register":   # the Government of FBiH's old register: windows-1250 HTML
         # an amending act taken from the Parliament's PDF of the law as adopted is read as a PDF (MH-129)
         return lambda raw: labour_bylaws.text_lines(act, raw) if raw[:4] == b"%PDF" else fbih_register.text_lines(raw)
@@ -667,6 +669,8 @@ def build_act(act: dict, offline: bool) -> None:
         for k in ("norms_partial", "published", "validity"):
             if old.get(k):
                 meta[k] = old[k]
+    if act.get("consolidation"):   # what an act not amended here is (corpus/README.md, "consolidation")
+        meta["consolidation"] = act["consolidation"]
     if act.get("published"):
         meta["published"] = act["published"]
     if act.get("excerpt"):   # only some chapters kept (corpus/README.md "Excerpts"), set by the act's "fix" (MH-2236)

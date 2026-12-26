@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2315 · Brčko criminal code (19/20, 3/24, 14/24; 439 articles, 1,187 norms), Brčko law on children and juveniles in criminal proceedings (44/11; 850 norms) and the RS law (13/10, 61/13, 68/20; 887 norms) ingested and extracted in full; registered under the core gap criminal-procedure; one lint entry (LINT-00336)
 - 2026-12-26 · MH-2317 · Law on the Court of BiH (49/09, 74/09, 97/09) and Rules of the Constitutional Court of BiH (94/14, 47/23, 41/24) ingested; 514 norms, every paragraph and item read; candidate search filed as MH-2346
 - 2026-12-26 · MH-2316 · RS Zakon o upravnim sporovima (109/05, 63/11) ingested, 70 articles, 218 norms; Brčko law on administrative disputes (4/00, 1/01): 144 norms; all paragraphs and items linked; LINT-00337; search filed as MH-2344
 - 2026-12-26 · MH-2312 · Constitutions of Zeničko-dobojski kanton (7/96 with Amendments I to LXI; 107 articles, 272 norms) and Bosansko-podrinjski kanton Goražde (8/98 with Amendments XIX to XLVIII; 74 articles, 252 norms) ingested and read whole, `scripts/corpus/zdk_bpk_constitutions.py`; both added to core gap `constitutions`. BPK Amendments XLVI to XLVIII (8/04) read only in English: čl. 53 st. 4 and 56 st. 2, 3, 5 are marks without norms.
