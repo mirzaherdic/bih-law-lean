@@ -43,6 +43,8 @@ structure TwoParents where
   fathersWifeFullTime : Bool
   /-- nothing but sex tells the two apart in what matters for the right -/
   alikeButForSex : Bool
+  /-- a doctor found that the father's child needs more care (čl. 38 st. 3; added in the cross-check, MH-2399) -/
+  increasedCare : Bool
   deriving Repr
 
 /-- Whose request is granted. -/
@@ -67,11 +69,13 @@ def proportionate : OpenTerm TwoParents :=
     decidedBy := "the court deciding the lawsuit", why := "a weighing of means and aim for the measures of the list" }
 
 /-- ZoR čl. 38 st. 1 and 2 (quoted above). Conditions: a child under one year after maternity leave, and the father's wife does not work full time. Allowed: every decision that grants
-the mother's request, whatever it says to the father. Dated by 88/23 (published 29. 12. 2023, in force on the eighth day). -/
+the mother's request, whatever it says to the father. Exception, st. 3: 'Žena s djetetom ili zaposlenik - otac djeteta imaju pravo da rade polovinu punog radnog vremena dok dijete ne navrši
+tri godine ako mu je, prema nalazu ovlaštenog doktora medicine, potrebna pojačana njega'; then the father has the right whatever the mother does. Dated by 88/23 (published 29. 12. 2023, in force on the eighth day). -/
 def halfTime : Norm TwoParents Granted :=
   { source := zorSource
     enacted := 20240106
     scope := fun s => s.childUnderOne = true ∧ s.fathersWifeFullTime = false
+    exceptions := [{ source := { zorSource with article := "čl. 38 st. 3" }, holds := fun s => s.increasedCare = true }]
     deontic := .permission fun _ c => c.mother = true }
 
 /-- ZZD čl. 2 and 6 (quoted above), without the clause of čl. 24 st. 1. Conditions: none, the ban applies to all employers. Exceptions: čl. 5, both parts; for the second it is supposed that the measure
@@ -88,10 +92,12 @@ def equalInLawsuit : Norm TwoParents Granted :=
   { equalOutside with overrides := fun src => src.act ≠ "Zakon o zabrani diskriminacije" }
 
 /-- A mother and a father whose spouses are both unemployed. -/
-def witness : TwoParents := ⟨true, false, true⟩
+def witness : TwoParents := ⟨true, false, true, false⟩
 
 theorem collide (h1 : ¬ justified.Holds witness) (h2 : ¬ proportionate.Holds witness) : Collide halfTime equalInLawsuit witness := by
-  refine ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, ⟨trivial, ?_⟩, ⟨true, false⟩, rfl, fun h => Bool.noConfusion (h rfl)⟩
+  refine ⟨⟨⟨rfl, rfl⟩, fun e he => ?_⟩, ⟨trivial, ?_⟩, ⟨true, false⟩, rfl, fun h => Bool.noConfusion (h rfl)⟩
+  · rw [List.mem_singleton.1 he]
+    exact Bool.noConfusion
   intro e he
   have he' : e ∈ [_, _] := he
   rcases List.mem_cons.1 he' with h | h
@@ -99,7 +105,7 @@ theorem collide (h1 : ¬ justified.Holds witness) (h2 : ¬ proportionate.Holds w
   · rw [List.mem_singleton.1 h]; exact h2
 
 theorem special : PrevailsBy .specialis halfTime equalInLawsuit :=
-  ⟨rfl, rfl, fun _ _ => trivial, ⟨false, false, false⟩, trivial, fun h => Bool.noConfusion h.1⟩
+  ⟨rfl, rfl, fun _ _ => trivial, ⟨false, false, false, false⟩, trivial, fun h => Bool.noConfusion h.1⟩
 
 theorem clause : PrevailsBy .express equalInLawsuit halfTime :=
   Or.inr ⟨(by decide : "Zakon o radu u institucijama Bosne i Hercegovine" ≠ "Zakon o zabrani diskriminacije"), rfl, rfl⟩
@@ -117,7 +123,7 @@ theorem settled_outside_lawsuit : Settled halfTime equalOutside := by
   refine ⟨⟨.specialis, rfl, rfl, rfl, special.2.2⟩, ?_⟩
   intro β h
   cases β with
-  | specialis => exact not_moreSpecific_of (a := equalOutside) (b := halfTime) (t := ⟨false, false, false⟩) trivial (fun h => Bool.noConfusion h.1) h.2.2
+  | specialis => exact not_moreSpecific_of (a := equalOutside) (b := halfTime) (t := ⟨false, false, false, false⟩) trivial (fun h => Bool.noConfusion h.1) h.2.2
   | posterior => exact absurd h.2.2.2.2 (by decide)
   | express => exact h.elim id (fun h => h.1)
   | superior =>
@@ -129,6 +135,10 @@ theorem settled_outside_lawsuit : Settled halfTime equalOutside := by
 /-- If the court finds the difference justified, nothing collides. -/
 theorem no_collision_if_justified (s : TwoParents) (h : justified.Holds s) : ¬ Collide halfTime equalInLawsuit s :=
   not_collide_of_defeated_right ⟨_, List.mem_cons_self _ _, h⟩
+
+/-- Where the child needs more care (čl. 38 st. 3) the father may not be refused, and nothing collides. -/
+theorem no_collision_if_increased_care (s : TwoParents) (h : s.increasedCare = true) : ¬ Collide halfTime equalInLawsuit s :=
+  not_collide_of_defeated_left ⟨_, List.mem_singleton.2 rfl, h⟩
 
 /-- An employer that grants both requests honours both laws. -/
 theorem both_granted (s : TwoParents) : (∃ p, halfTime.deontic = .permission p ∧ p s ⟨true, true⟩) ∧ ∃ f, equalInLawsuit.deontic = .duty f ∧ f s ⟨true, true⟩ :=
