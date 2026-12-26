@@ -1,0 +1,411 @@
+# Norms of the bankruptcy laws of FBiH (53/21, 19/25) and Brčko District (18/25), čl. 1-60, written by hand after reading each article (MH-2321).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes and the marks F, B, *: insolvency_norms.py.
+@ fbih/zakon-o-stecaju brcko/zakon-o-stecaju
+1 | d | LAW | governs the pre-bankruptcy procedure and the bankruptcy procedure, the legal consequences of opening and conducting them, the reorganisation of a bankruptcy debtor unable to pay on the basis of a bankruptcy plan, and international bankruptcy
+2..1 | d | bankruptcy procedure (stečajni postupak) | is a special civil court procedure conducted to establish whether the statutory conditions for opening bankruptcy over certain subjects are met and to collect and realise all assets of the bankruptcy debtor so that all its creditors are satisfied as a group and proportionally
+2..2 | d | pre-bankruptcy procedure (predstečajni postupak) | is the court procedure conducted before a bankruptcy procedure is initiated and conducted, for the financial and operational restructuring of the debtor
+2..3 | d | financial and operational restructuring (finansijsko i operativno restrukturiranje) | is the procedure led by the court to conclude, in the pre-bankruptcy procedure, an agreement between creditors and debtor on how the creditors' claims are satisfied, to improve the debtor's liquidity and solvency
+2..4 | d | CM | is the operative organ in the pre-bankruptcy procedure, appointed by the bankruptcy judge from among bankruptcy trustees
+2..5 | d | P | is the person who submitted the proposal to initiate the pre-bankruptcy or bankruptcy procedure
+2..6 | d | D | is the legal person or individual debtor over which the pre-bankruptcy procedure is conducted and over which the preliminary bankruptcy procedure has been initiated
+2..7 | d | BD | is the legal person or individual debtor over which the bankruptcy procedure is opened and conducted
+2..8 | d | BC | is a personal creditor of the debtor who at the time of opening of the bankruptcy procedure has a property claim against it
+2..9 | d | EC | is a person entitled, on the basis of a right in rem or of an obligation, to ask that a thing or right be separated from the bankruptcy estate because it does not belong to the bankruptcy debtor
+2..10 | d | SC | is a creditor entitled to separate satisfaction of its claims from certain parts of the bankruptcy estate
+2..11 | d | MC | is every person that did business with the bankruptcy debtor and for it during the bankruptcy procedure
+2..12 | d | J | is the judge of the competent court and organ of the bankruptcy procedure who conducts the bankruptcy procedure over the bankruptcy debtor
+2..13 | d | PT | is the organ of the preliminary bankruptcy procedure appointed by the bankruptcy judge to secure the debtor's assets and establish whether there are reasons for opening the bankruptcy procedure
+2..14 | d | T | is the organ of the bankruptcy procedure who, under the supervision of the bankruptcy judge, performs the tasks of the bankruptcy debtor's organs, collects and realises its assets and prepares and carries out the satisfaction of creditors
+2..15 | d | ASM | is the highest organ of the creditors, which decides the most important questions of the bankruptcy procedure
+2..16 | d | COM | is the organ that represents the interests of creditors in the bankruptcy procedure
+2..17 | d | bankruptcy estate (stečajna masa) | is all the property belonging to the bankruptcy debtor at the time of opening of the bankruptcy procedure and the property it acquires during the procedure | unless other regulations provide otherwise
+2..18 | d | table of claims (tabela potraživanja) | is the court's act stating the claims lodged and examined, the kind of claim, the payment rank of bankruptcy creditors and the amount of the claim established or contested
+2..19 | d | distribution list (diobni popis) | is the bankruptcy trustee's act listing the established claims taken into account in the distribution
+2..20 | d | bankruptcy estate as a subject of the procedure (reorganisation) | is a new subject of civil procedural law that takes the place of the bankruptcy debtor and takes over its debts as its procedural successor | after the bankruptcy procedure is discontinued because the bankruptcy debtor was sold as a legal person
+2..21 | d | bankruptcy estate as a subject of the procedure (bankruptcy procedure) | is a new subject of civil procedural law, represented by the bankruptcy trustee, who can continue the court and administrative proceedings conducted by or against the bankruptcy debtor | after the bankruptcy procedure is concluded
+2..22 | d | reorganisation (reorganizacija) | is a special procedure within the bankruptcy procedure to determine the legal position of the bankruptcy debtor and its relation to creditors, and in particular to maintain its activity and preserve jobs
+2..23 | d | bankruptcy plan (stečajni plan) | is the act (agreement) adopted by a qualified majority of bankruptcy creditors, with the consent of the bankruptcy debtor, on how the bankruptcy debtor is reorganised, confirmed by the competent court and having the force of an enforcement title for all non-privileged creditors
+2..24 | d | international bankruptcy (međunarodni stečaj) | is a bankruptcy procedure with a foreign element connected with an element of the procedure such as the estate, the bankruptcy debtor, the creditors and other subjects
+2..25 | d | foreign bankruptcy decision (strana stečajna odluka) | is a foreign bankruptcy court's decision on initiating or concluding a bankruptcy procedure, which must be recognised in a special procedure of recognition and enforcement to be applied on domestic territory
+2..26 | d | FT | is the person appointed to that post in a bankruptcy procedure initiated on the territory of a foreign country
+2..27 | d | exclusive jurisdiction of the domestic court (isključiva nadležnost domaćeg suda) | is the jurisdiction determined for a debtor whose centre of business activity is on domestic territory
+2..28 | d | special jurisdiction (posebna nadležnost) | is the jurisdiction determined for the possibility of initiating bankruptcy over a debtor that has assets or a business unit on the territory of a country
+2..29 | d | main bankruptcy procedure (glavni stečajni postupak) | is the procedure initiated in the state in which the bankruptcy debtor has the centre of its business activity | a secondary or special bankruptcy procedure is conducted against the same debtor
+2..30 | d | secondary bankruptcy procedure (sekundarni stečajni postupak) | is a procedure dependent on the main one, initiated in the country in which the bankruptcy debtor's business unit or assets are
+2..31 | d | reporting hearing (izvještajno ročište) | is the hearing at which the creditors' assembly is held and, on the basis of the bankruptcy trustee's report, the further course of the bankruptcy procedure is decided
+2..32 | d | examination hearing (ispitno ročište) | is the hearing at which the creditors' assembly, made up of the creditors who lodged their claims with the court, examines the claims lodged
+3.1 | d | pre-bankruptcy procedure (predstečajni postupak) | is conducted to settle the debtor's legal position and its relation to creditors, so that it continues its activity
+3.2 | d | bankruptcy procedure (stečajni postupak) | is conducted for the group and proportional satisfaction of the bankruptcy debtor's creditors by realising its assets and distributing the money collected
+3.3 | p | bankruptcy debtor and creditors | carry out a reorganisation of the bankruptcy debtor | during the bankruptcy procedure; under the provisions of this Law; the text names no actor (passive)
+4.1 | d | LAW | the pre-bankruptcy and bankruptcy procedure can be conducted over the assets of a legal person and of an individual debtor
+4.2 | d | individual debtor (dužnik pojedinac) | is a general partner (komplementar) in a limited partnership and a member of a company with unlimited joint and several liability
+F 4.3 | d | LAW | the pre-bankruptcy and bankruptcy procedure can also be opened over a legal person whose majority capital is owned by the Federation, a canton or a local self-government unit | not over the assets of the Federation, cantons, local self-government units, public institutions and public funds financed wholly or partly from the budget
+B 4.3 | d | LAW | the pre-bankruptcy and bankruptcy procedure can also be opened over a legal person whose majority capital is owned by Brčko District | not over the assets of Brčko District, public institutions and public funds financed wholly or partly from the budget
+F 4.4 | o | C | have the prior consent of the Government of the Federation, on the proposal of the federal minister of energy, mining and industry, to open the bankruptcy procedure | the bankruptcy debtor produces weapons and military equipment; the text names no actor
+B 4.4 | o | C | have the prior consent of the Government of Brčko District, on the proposal of the competent department, to open the bankruptcy procedure | the bankruptcy debtor produces weapons and military equipment; the text names no actor
+4.5 | d | LAW | the consent of the Government is taken to be given | the Government does not withhold its consent to opening the bankruptcy procedure within the time limit | deadline_days=30; deadline_from=receipt of the bankruptcy judge's notice that the preliminary procedure was initiated
+F 4.6 | o | Federation of BiH | answer for the bankruptcy debtor's obligations | the Government of the Federation does not give its consent
+B 4.6 | o | Brčko District | answer for the bankruptcy debtor's obligations | the Government of Brčko District does not give its consent
+5.1 | p | C | open the pre-bankruptcy procedure | the court establishes that threatened insolvency (prijeteća platežna nesposobnost) exists
+5.2 | d | threatened insolvency (prijeteća platežna nesposobnost) | exists if, under the plan of maturity of its money obligations, the debtor will not be able to meet the payment obligations it has taken on as they fall due in the next 12 months and is late in meeting them by up to 60 days | in the pre-bankruptcy procedure | period_months=12; delay_days_max=60
+6.1 | p | C | open the bankruptcy procedure | the court establishes that a bankruptcy reason exists
+6.2.a | d | reason for opening bankruptcy (stečajni razlog) | is the insolvency of the bankruptcy debtor
+6.2.b | d | reason for opening bankruptcy (stečajni razlog) | is threatened insolvency
+6.2.c | d | reason for opening bankruptcy (stečajni razlog) | is failure to act under the adopted reorganisation plan
+6.2.d | d | reason for opening bankruptcy (stečajni razlog) | is a reorganisation plan obtained by fraud or unlawfully
+6.3 | d | insolvency (platežna nesposobnost) | exists if the bankruptcy debtor is not able to meet its payment obligations that are due and claimed
+6.4 | d | LAW | that the bankruptcy debtor settled or can settle, wholly or partly, the claims of some creditors does not by itself mean that it is solvent
+6.5.a | d | insolvency (platežna nesposobnost) | exists if the bankruptcy debtor has not settled its due money obligations for 60 days without interruption | | period_days=60
+6.5.b | d | insolvency (platežna nesposobnost) | exists if the bankruptcy debtor's account has been blocked for 60 days without interruption | | period_days=60
+6.6 | p | C | open the bankruptcy procedure also because of threatened insolvency that will occur in the next 12 months | | period_months=12
+6.7 | p | BD | submit the proposal to open the bankruptcy procedure because of threatened insolvency | only the bankruptcy debtor
+6.8 | d | reason for opening bankruptcy (stečajni razlog) | is also failure to act under the adopted reorganisation plan and a reorganisation plan obtained by fraud or unlawfully
+6.9 | d | failure to act under the reorganisation plan (nepostupanje po usvojenom planu reorganizacije) | exists when the bankruptcy debtor does not act under the plan or acts contrary to it in a way that seriously endangers its implementation
+7 | d | LAW | the pre-bankruptcy and bankruptcy procedure is initiated by a proposal of an authorised proposer to the competent court
+8.1 | o | C | establish ex officio all the facts important for the pre-bankruptcy and bankruptcy procedure | | | Sud po službenoj...i stečajni postupak
+8.1 | p | C | take all the evidence needed | | | može izvoditi
+8.2 | p | C | take decisions without an oral hearing
+8.3 | p | C | dispense with hearing the debtor where this Law prescribes it | the persons authorised to represent the debtor or holding a share in it, or the individual debtor, are of unknown residence or abroad; hearing them would delay the procedure | | Sud može odustati...odugovlačenja postupka.
+8.3 | p | C | hear the representative or a relative of the absent individual debtor instead | if that is possible; the text names no actor (passive) | | Umjesto...ako je to moguće.
+8.3 | p | C | appoint a temporary representative for the debtor | to protect the debtor's rights; the court dispensed with hearing the debtor | | Radi zaštite
+8.4 | x | parties (stranke) | make proposals, statements and objections after the time limit for them was missed or the hearing at which they were to be made was not attended | unless this Law provides otherwise
+9 | o | C | ensure to all creditors equal treatment and to creditors of the same payment rank an equal position | in the pre-bankruptcy and bankruptcy procedure; the text names no actor (passive)
+10 | d | LAW | the pre-bankruptcy and bankruptcy procedure makes possible the most favourable satisfaction of creditors, in line with this Law
+11 | d | LAW | bankruptcy makes possible the group and proportional satisfaction of bankruptcy creditors, in line with this Law
+12 | o | C | conduct the pre-bankruptcy and bankruptcy procedure so that the greatest possible value of the debtor's assets and the greatest possible degree of satisfaction of creditors are achieved in the shortest time and at the least cost | the text names no actor (passive)
+13.1 | o | C | conduct the pre-bankruptcy and bankruptcy procedure under the provisions of this Law | the text names no actor (passive)
+13.2 | d | LAW | the time limits prescribed by this Law are preclusive
+14.1 | d | LAW | the pre-bankruptcy and bankruptcy procedure is public
+14.2 | p | participants in the procedure (učesnici) | inspect the data on the conduct of the pre-bankruptcy and bankruptcy procedure | not data that are a business or official secret
+15.1 | d | LAW | the pre-bankruptcy and bankruptcy procedure is urgent
+15.2 | d | LAW | litigation and other court and administrative proceedings connected with the pre-bankruptcy and bankruptcy procedure are urgent and are decided with priority over other proceedings
+15.3 | x | parties (stranke) | ask for restoration to the previous state or propose reopening of the procedure | in the pre-bankruptcy and bankruptcy procedure | | U predstečajnom...ponavljanje postupka
+15.3 | x | C | decide on suspension (mirovanje) of the procedure | in the pre-bankruptcy and bankruptcy procedure | | niti se može
+F 16.1 | c | court with subject-matter and territorial jurisdiction (stvarno i mjesno nadležni sud) | conducts the pre-bankruptcy and bankruptcy procedure | the seat of the legal person or the residence of the individual debtor is in its area
+B 16.1 | c | Basic Court of Brčko District (Osnovni sud Brčko distrikta BiH) | conducts the pre-bankruptcy and bankruptcy procedure | the seat of the legal person or the residence of the individual debtor is in Brčko District
+F 16.2 | o | court without territorial jurisdiction (mjesno nenadležni sud) | adopt without delay a decision declaring that it has no jurisdiction and deliver the proposal to the court with territorial jurisdiction | the proposal was submitted to a court without territorial jurisdiction
+B 16.2 | o | C | adopt without delay a decision declaring that it has no jurisdiction and deliver the proposal to the court with territorial jurisdiction | the court establishes that it has no territorial jurisdiction over the proposal to open the bankruptcy procedure
+16.3 | x | parties (stranke) | appeal (žalba) against the decision of st. 2
+16.4 | c | court of st. 1 | has subject-matter and territorial jurisdiction over all disputes arising from and connected with the bankruptcy and over disputes on contesting the bankruptcy debtor's legal acts
+16.5 | c | J | conducts the pre-bankruptcy and bankruptcy procedure as a single judge
+F 16.6 | c | court in whose area an organisational part of the debtor is | conducts the pre-bankruptcy and bankruptcy procedure over a debtor that has no seat in the Federation of BiH | the conditions prescribed by this Law are met
+B 16.6 | c | C | conducts the pre-bankruptcy and bankruptcy procedure over a debtor that has no seat in Brčko District | an organisational part of the debtor is in Brčko District; the conditions prescribed by this Law are met
+17 | d | Zakon o parničnom postupku | its provisions apply accordingly in the pre-bankruptcy and bankruptcy procedure | this Law does not provide otherwise; they are not contrary to the aims and principles of the pre-bankruptcy and bankruptcy procedure | | | Zakon o parničnom postupku
+18.1 | o | C | end the bankruptcy procedure within one year | not a complex case; the text names no actor (passive) | deadline_years=1; deadline_from=opening of the procedure | Stečajni postupak će...godinu dana
+18.1 | o | C | end the bankruptcy procedure within two years | a complex case; the text names no actor (passive) | deadline_years=2; deadline_from=opening of the procedure | a u složenom
+F 18.2 | p | C | continue the bankruptcy procedure for at most one more year | it is not finished within one or two years from its opening; the text names no actor (passive) | duration_years_max=1 | Ukoliko se...još jednu godinu
+B 18.2 | d | LAW | the bankruptcy procedure continues | it is not finished within one or two years from its opening; the text sets no longest duration | | Ukoliko se...će se nastaviti
+18.2 | o | J | inform the president of the court of the reasons for extending the time limit | the procedure is continued after one or two years | | a o razlozima
+F 18.3 | o | president of the court (predsjednik suda) | keep records of the bankruptcy procedures not ended within the time limit of st. 1 and deliver them to the Federal Ministry of Justice and the High Judicial and Prosecutorial Council of BiH
+19.1 | o | C | finish within a reasonable time all court proceedings connected with the pre-bankruptcy and bankruptcy procedure | they are urgent; so that the bankruptcy procedure ends within the time limits of čl. 18
+19.2 | o | authority | finish administrative proceedings connected with the pre-bankruptcy and bankruptcy procedure within 30 days | not a complex case; they are urgent; the text names no actor | deadline_days=30; deadline_from=initiation of the proceedings
+19.2 | o | authority | finish administrative proceedings connected with the pre-bankruptcy and bankruptcy procedure within 60 days | a complex case; they are urgent; the text names no actor | deadline_days=60; deadline_from=initiation of the proceedings
+19.3 | o | judge or official conducting the proceedings | inform the president of the court, the head of the administrative authority and the bankruptcy judge of the reasons why the proceedings are not finished | the court or administrative proceedings cannot be finished within the time limits of st. 1 and 2
+20.1 | d | LAW | decisions (rješenja) and conclusions (zaključci) are adopted in the pre-bankruptcy and bankruptcy procedure
+20.2 | o | C | decide by a decision (rješenje) in the pre-bankruptcy and bankruptcy procedure | the text names no actor (passive)
+20.3 | p | C | by a conclusion (zaključak), order an official, the organ conducting the procedure or a third person to carry out particular actions, and decide on managing the procedure and on other questions where this Law so provides | the text names no actor (passive)
+20.4 | x | parties (stranke) | bring an appeal (žalba) or an objection (prigovor) against the conclusion of st. 3
+F 20.5 | o | J | correct an obvious technical or clerical error in a conclusion | at the request of the bankruptcy trustee, a creditor or another interested person
+B 20.5 | p | J | correct without delay an obvious technical or clerical error in a conclusion | of its own motion, or at the request of the bankruptcy trustee, a creditor or another interested person
+21.1 | p | J | set a hearing to establish the conditions for opening the pre-bankruptcy and bankruptcy procedure
+21.2 | o | J | hear the bankruptcy or pre-bankruptcy debtor before deciding on opening the procedure | the purpose of the decision is not endangered by it because of the particular circumstances of the case
+21.3 | o | J | give special reasons in the decision for not hearing the bankruptcy debtor beforehand | the prior hearing was omitted; the text names no actor (passive)
+21.4 | o | J | establish ex officio all circumstances important for the pre-bankruptcy and bankruptcy procedure
+21.5 | p | J | hear the bankruptcy debtor, its statutory representatives, the creditor who submitted the proposal, witnesses and expert witnesses, and take other evidence | to examine the circumstances of st. 4
+22.1 | o | BD; statutory representatives (zakonski zastupnici); witness; other persons (druga lica) | give full and true information and hand over business and other documents to the bankruptcy court, the appointed expert witness, the bankruptcy trustee and the temporary bankruptcy trustee | | | Stečajni dužnik, njegovi...dokumentacije.
+22.1 | o | BD; statutory representatives (zakonski zastupnici) | contribute to securing the bankruptcy estate and refrain from harmful acts | | | Stečajni dužnik ili
+22.2 | p | J | order appropriate means of compulsion (sredstva prinude) | of its own assessment or on the proposal of the temporary bankruptcy trustee or the bankruptcy trustee; the bankruptcy debtor or another person bound to give information does not do so, or is reasonably suspected of acting to damage the estate or of not taking actions needed to secure it, or hinders the temporary or the bankruptcy trustee in exercising their powers and duties
+22.3.a | d | means of compulsion (sredstva prinude) | are the forcible bringing of the person before the court to be heard
+22.3.b | d | means of compulsion (sredstva prinude) | are a fine imposed after the hearing or after an unsuccessful bringing before the court | | fine_min_km=1000; fine_max_km=10000 | izricanje novčane kazne...neuspješnog privođenja.
+22.3.b | p | J | threaten a fine in the decision ordering the person to be brought before the court | | | U rješenju
+22.4 | p | parties (stranke) | appeal against the decision determining the means of compulsion | the text names no actor (passive) | | Protiv...izjaviti žalba.
+22.4 | d | LAW | the appeal does not postpone the carrying out of the decision | an appeal against the decision determining the means of compulsion | | Žalba ne odlaže
+F 22.5 | o | J | inform the competent prosecutor's office | the persons of st. 1 and 2 hinder the temporary bankruptcy trustee and the bankruptcy trustee, as official persons, in carrying out their duties under this Law
+B 22.5 | o | J | inform the Prosecutor's Office of Brčko District | the persons of st. 1 and 2 hinder the temporary bankruptcy trustee and the bankruptcy trustee, as official persons, in carrying out their duties under this Law
+23.1 | p | parties (stranke) | appeal against the court's decision (rješenje) | in the cases prescribed by this Law; the text names no actor (passive)
+23.2 | o | parties (stranke) | appeal within eight days | | deadline_days=8; deadline_from=publication of the decision, or its delivery if it was not published
+23.3 | o | parties (stranke) | deliver the reply to the appeal within eight days | | deadline_days=8; deadline_from=delivery of the appeal for reply
+23.4 | p | J | grant the appeal himself or herself | the judge establishes that the appeal is well founded
+F 23.5 | o | J | deliver the appeal to the second-instance court for decision without delay and at the latest within eight days | the judge does not grant the appeal | deadline_days=8; deadline_from=receipt of the reply to the appeal, or expiry of the time limit for it
+B 23.5 | o | J | deliver the appeal to the Appellate Court for decision without delay and at the latest within eight days | the judge does not grant the appeal | deadline_days=8; deadline_from=receipt of the reply to the appeal, or expiry of the time limit for it
+F 23.6 | c | panel of three judges of the second-instance court | decides on the appeal of st. 5
+B 23.6 | c | panel of three judges of the Appellate Court | decides on the appeal of st. 5
+F 23.7 | o | panel of st. 6 (vijeće) | decide on the appeal within 15 days | | deadline_days=15; deadline_from=receipt of the appeal
+B 23.7 | o | panel of st. 6 (vijeće) | decide on the appeal by urgent procedure | the text sets no number of days
+23.8 | d | LAW | an appeal does not postpone the enforcement of the decision | unless this Law provides otherwise
+24.1 | p | parties (stranke) | bring a revision against the decision of the second-instance court reviewing the first-instance court's decision on opening or on concluding the bankruptcy procedure | only against that decision; an appeal was allowed against it; the text names no actor (passive)
+F 24.2 | o | first-instance court (prvostepeni sud) | deliver the revision with the file to the Supreme Court of the Federation without delay and at the latest within three days | | deadline_days=3; deadline_from=receipt of the revision
+B 24.2 | o | C | deliver the revision with the file to the Appellate Court without delay and at the latest within three days | the procedural conditions for deciding on the revision are met | deadline_days=3; deadline_from=receipt of the revision
+F 24.3 | o | Supreme Court of the Federation (Vrhovni sud Federacije) | decide on the revision within 15 days | | deadline_days=15; deadline_from=receipt of the revision
+B 24.3 | c | revision panel of the Appellate Court (revizijsko vijeće Apelacionog suda) | decides on the revision, composed of three judges who did not take part in deciding on the appeal
+B 24.4 | o | revision panel of the Appellate Court (revizijsko vijeće Apelacionog suda) | decide on the revision by urgent procedure | the text sets no number of days
+25.1 | o | C | deliver documents ex officio
+25.2 | o | C | deliver by public announcement on {PUB} | also where this Law provides for special or personal delivery | | Dostava se vrši...dostavu.
+25.2 | d | LAW | delivery is taken to be made on the expiry of the next five working days | announced on {PUB} | period_days=5; period_from=day of the announcement (working days) | Dostava se smatra
+25.3 | d | LAW | delivery is taken to be made on the expiry of five days | the law expressly provides for announcement in {PUB} | period_days=5; period_from=day of the announcement
+25.4 | o | BD | publish on its website all documents delivered to it by post | its website is open
+26 | o | CR | bear its own costs of the procedure | in the pre-bankruptcy and bankruptcy procedure; unless this Law provides otherwise
+27 | d | organs of the pre-bankruptcy procedure (organi predstečajnog postupka) | are the court and the commissioner
+28..a | c | C | decides on opening the pre-bankruptcy procedure
+28..b | c | C | appoints and dismisses the commissioner and supervises the commissioner's work | in the pre-bankruptcy procedure
+F 28..c | c | C | follows the fulfilment of the duties this Law entrusts to the FIA | in the pre-bankruptcy procedure
+F 28..č | c | C | decides on established and contested claims | in the pre-bankruptcy procedure
+F 28..ć | c | C | decides on discontinuing the pre-bankruptcy procedure
+F 28..d | c | C | decides on all other questions of the pre-bankruptcy procedure | no other organ of the pre-bankruptcy procedure decides on them under this Law
+B 28..c | c | C | decides on established and contested claims | in the pre-bankruptcy procedure
+B 28..d | c | C | decides on discontinuing the pre-bankruptcy procedure
+B 28..e | c | C | decides on all other questions of the pre-bankruptcy procedure | no other organ of the pre-bankruptcy procedure decides on them under this Law
+29.1 | d | CM | is appointed under the same conditions as the bankruptcy trustee
+29.2 | d | CM | ceases to perform the duty on the day the decision confirming the pre-bankruptcy agreement is adopted or the day the bankruptcy procedure is opened
+30.1.a | o | CM | examine the state of the debtor's assets and its business
+30.1.b | o | CM | make a list of creditors' claims, enter it in the table of claims lodged and deliver it to the court with the claims received and annexes for publication on {PUB} | | deadline_days=8; deadline_from=expiry of the time limit for lodging claims
+30.1.c | o | CM | make a list of the debtor's workers, calculate their claims in line with regulations and inform them of the amount entered in the table of claims lodged
+30.1.č | o | CM | deliver to the court the documents collected on creditors' claims | | deadline_days=8; deadline_from=expiry of the time limit in which creditors can contest the claims lodged
+30.1.ć | o | CM | publish documents that arrive later on the debtor's notice board and/or website
+30.1.d | o | CM | state whether a claim lodged is considered well founded or is contested, with the reasons for contesting it, and enter the data in the table of claims lodged
+30.1.dž | o | CM | contest claims whose existence is doubtful on the basis of creditors' statements or for another reason
+30.1.đ | o | CM | supervise the debtor's business, especially its financial business, the creation of obligations to third persons, the issuing of payment security and the sale of goods or services, so that its assets are not damaged
+30.1.e | o | CM | assess the degree of satisfaction of creditors if a bankruptcy procedure were conducted over the debtor
+30.1.f | o | CM | give an opinion on whether the conditions for concluding the pre-bankruptcy procedure are met and whether it can be carried out in practice
+30.1.g | p | CM | engage an auditor, expert witness or other expert
+30.1.h | o | CM | report to the court | the debtor acts contrary to this Law
+30.1.i | o | CM | supervise the timely and full settlement of the costs of the pre-bankruptcy procedure
+30.1.j | o | CM | perform other tasks in line with this Law
+30.2 | d | LAW | its provisions on the appointment, supervision, liability, rewards and reimbursement of costs of the bankruptcy trustee also apply to the commissioner
+31.1 | o | C | end the pre-bankruptcy procedure within 150 days | the text names no actor (passive) | deadline_days=150; deadline_from=opening of the pre-bankruptcy procedure
+31.2 | p | C | extend the time limit of st. 1 by at most 90 days | in justified cases | extension_days_max=90
+32.1 | p | D | propose the pre-bankruptcy procedure | | | Predstečajni postupak pokreće...dužnika
+32.1 | p | CR | propose the pre-bankruptcy procedure | the debtor agrees with the proposal | | na prijedlog povjerioca
+32.2 | o | CR | deliver the debtor's consent with the proposal | the creditor submits the proposal to initiate the pre-bankruptcy procedure
+32.3.a | o | P | state in the proposal the debtor's firm or name, seat, registration number and unique identification number, the number of its main account and the bank with which it is open
+32.3.b | o | P | list in the proposal the annexes delivered with it
+32.4 | o | P | deliver the proposal to initiate the pre-bankruptcy procedure on the prescribed form | the text names no actor (passive) | | Prijedlog za pokretanje...na obrascu
+32.4 | c | MR | prescribes the look and content of the form of the proposal | | | čiji izgled
+F 32.5 | o | P | deliver the proposal with the documents of čl. 33 also to the FIA
+33..a | o | P | attach a current extract from the court register not older than 30 days | with the proposal to open the pre-bankruptcy procedure | age_days_max=30
+33..b | o | P | attach the Central Bank of BiH's certificate on the status of transaction accounts, not older than 15 days | with the proposal to open the pre-bankruptcy procedure | age_days_max=15
+33..c | o | P | attach the report on the debtor's financial position and business | with the proposal to open the pre-bankruptcy procedure
+33..č | o | P | attach a description of the negotiations with creditors, with the notices delivered to the creditors taking part | with the proposal to open the pre-bankruptcy procedure; negotiations preceded the proposal
+33..ć | o | P | attach proof of the number of employees on the last day of the month before the day of the proposal | with the proposal to open the pre-bankruptcy procedure
+33..d | o | P | attach the restructuring plan | with the proposal to open the pre-bankruptcy procedure
+34.1 | o | C | decide on the admissibility of the proposal to open the pre-bankruptcy procedure within eight days | | deadline_days=8; deadline_from=submission of the proposal
+34.2 | o | C | call on the proposer to complete the proposal within eight days | the proposal is not complete | deadline_days=8; deadline_from=delivery (of the court's call)
+34.3 | o | C | reject the proposal as inadmissible by a decision | the proposer does not complete it within the time limit of st. 2
+34.4 | p | P | withdraw the proposal to open the pre-bankruptcy procedure | until the decision that an agreement was reached or the decision refusing the proposal is published on the court's notice board
+34.5 | o | P | bear the costs of the pre-bankruptcy procedure | the proposer withdraws the proposal
+34.6 | o | C | return the unused money to the proposer | the costs of the procedure are lower than the advance; once the costs are settled
+34.7 | o | C | publish the proposal to open the pre-bankruptcy procedure with the documents attached on {PUB} | the text names no actor (passive)
+35.1 | o | P | pay the advance of the costs of the pre-bankruptcy procedure in the amount set by the court
+35.2 | o | C | reject the proposal as inadmissible | the proposer does not pay the advance within the time limit | deadline_days=15
+35.3 | o | C | decide on opening the pre-bankruptcy procedure within eight days | | deadline_days=8; deadline_from=establishing that the proposal is admissible and well founded and that the advance is paid
+F 36..a | o | P | deliver to the court, in the report on the financial position and business, financial statements in line with the accounting and auditing regulations in the Federation, not older than 90 days from the submission of the proposal, with comparative data as at the previous year's annual statements, or the records kept under tax regulations if the debtor pays income tax | | age_days_max=90
+F 36..b | o | P | list in the report the workers' gross claims from employment contracts that arose up to the day of the proposal to open the pre-bankruptcy procedure
+F 36..c | o | P | list in the report the obligations to creditors: for each obligation the creditor's name, seat or residence and identification number, the total value of the individual obligations and their share in total obligations, the rights of separate satisfaction with the thing or right, legal basis and proceedings initiated on them, and the things or rights subject to exclusion | | | popis obaveza
+F 36..č | o | P | list in the report the debtor's debtors with the necessary data for each and the total amount of obligations
+F 36..ć | o | P | list in the report all proceedings initiated by the debtor before courts, arbitral tribunals and other competent authorities
+B 36.1.a | o | P | deliver to the court, in the report on the financial position and business, financial statements in line with the accounting and auditing regulations in Brčko District, not older than 90 days from the submission of the proposal, with comparative data as at the previous year's annual statements, or the records kept under tax regulations if the debtor pays income tax | | age_days_max=90
+B 36.1.b | o | P | list in the report the workers' gross claims from employment contracts that arose up to the day of the proposal to open the pre-bankruptcy procedure
+B 36.1.c | o | P | list in the report the obligations to creditors: for each obligation the creditor's name, seat or residence and identification number, the total value of the individual obligations and their share in total obligations, the rights of separate satisfaction with the thing or right, legal basis and proceedings initiated on them, and the things or rights subject to exclusion | | | popis obaveza
+B 36.1.d | o | P | list in the report the debtor's debtors with the necessary data for each and the total amount of obligations
+B 36.1.e | o | P | list in the report all proceedings initiated by the debtor before courts, arbitral tribunals and other competent authorities
+B 36.2 | d | LAW | the claims of workers and other creditors stated in the report of st. 1 are taken to be claims lodged
+37..a | o | P | state in the restructuring plan the facts and circumstances from which threatened insolvency follows
+37..b | o | P | state in the restructuring plan the shortfall of liquid funds on the day of the financial statements attached
+37..c | o | P | state in the restructuring plan the measures of financial restructuring and the calculation of their effects on the shortfall of liquid funds
+37..č | o | P | state in the restructuring plan the measures of operational restructuring and the calculation of their effects on the business
+37..ć | o | P | state in the restructuring plan the business plan to the end of the current and for the next two calendar years, with detailed reasons for each position | | period_years=2
+37..d | o | P | state in the restructuring plan the planned balance sheet on the last day of the period of the business plan
+37..dž | o | P | state in the restructuring plan an analysis of all claims by amount and kind
+37..e | o | P | state in the restructuring plan the offer to creditors, sorted into groups under the rules on sorting participants in the bankruptcy plan, on the way, time limits and conditions of satisfaction of claims
+37..f | o | P | state in the restructuring plan the time limit for voluntary fulfilment
+37..g | o | P | state in the restructuring plan the planned amount of the costs of the pre-bankruptcy procedure
+38..a | o | C | reject the proposal to open the pre-bankruptcy procedure | a pre-bankruptcy procedure is being conducted on an earlier proposal
+38..b | o | C | reject the proposal to open the pre-bankruptcy procedure | two years have not passed since the obligations of an earlier confirmed pre-bankruptcy procedure were fulfilled | period_years=2
+38..c | o | C | reject the proposal to open the pre-bankruptcy procedure | it was not submitted by an authorised proposer
+F 38..č | o | C | reject the proposal to open the pre-bankruptcy procedure | the FBiH Banking Agency does not give prior consent to converting a credit institution's claim into the debtor's share capital; the debtor does not propose a new plan of financial and operational restructuring
+B 38..d | o | C | reject the proposal to open the pre-bankruptcy procedure | the competent Banking Agency does not give prior consent to converting a credit institution's claim into the debtor's share capital; the debtor does not propose a new plan of financial and operational restructuring
+38..ć | o | C | reject the proposal to open the pre-bankruptcy procedure | in other cases prescribed by this Law
+39.1 | o | C | decide to open the pre-bankruptcy procedure and appoint the commissioner within eight days | | deadline_days=8; deadline_from=establishing that the proposal is admissible and well founded and that the advance is paid
+39.2.a | o | C | state in the decision opening the pre-bankruptcy procedure the debtor's firm or name, identification number, seat and business address, or the first name, surname and residence of the individual debtor
+39.2.b | o | C | state in the decision the commissioner's name and address
+39.2.c | o | C | call on creditors in the decision to lodge their claims with the court within 15 days | | deadline_days=15; deadline_from=publication of the decision
+39.2.č | o | C | call on creditors with a right of separate satisfaction to deliver, with the claim lodged, data on their rights, the legal basis and the part of the debtor's assets concerned
+39.2.ć | o | C | call on creditors with a right of exclusion to deliver data on their rights, the legal basis and the part of the debtor's assets concerned
+39.2.d | o | C | call on creditors with rights of separate satisfaction and of exclusion to deliver, with the claim lodged, a written statement on postponing the satisfaction or the separation of the thing for the restructuring plan, with the warning that without it they are taken not to have agreed
+39.2.dž | o | C | call on the debtor to let the creditors and the commissioner inspect the documents from which the claims listed follow
+39.2.e | o | C | call on the debtor's debtors to fulfil their due obligations to the debtor without delay
+39.2.f | o | C | call to the hearing for examining claims
+39.2.g | o | C | order the debtor to notify the creditors recorded in its books of the opening of the pre-bankruptcy procedure within eight days | | deadline_days=8; deadline_from=publication of the decision
+39.3 | o | C | order in the decision that the opening of the pre-bankruptcy procedure be entered in the register in which the debtor is registered and in the public books and registers in which the debtor is entered as holder of a right
+F 39.4 | o | C | deliver the decision opening the pre-bankruptcy procedure to the FIA | | | Rješenje...FIA-i
+F 39.4 | o | FIA | publish the decision on its website | | | koja je obavezna
+F 39.5 | o | C | publish the decision opening the pre-bankruptcy procedure on {PUB}, on the day it is adopted | | deadline_days=0; deadline_from=adoption of the decision | Rješenje...Federacije BiH"
+F 39.5 | o | C | deliver the decision to the bank with which the debtor has its main account | | | te dostavlja
+B 39.4 | o | C | publish the decision opening the pre-bankruptcy procedure on {PUB}, on the notice board and website on the day it is adopted | | deadline_days=0; deadline_from=adoption of the decision | Rješenje...Službenom glasniku BiH“
+B 39.4 | o | C | deliver the decision to the bank with which the debtor has its main account | | | te dostavlja
+40.1.a | o | CR | state in the claim lodged the creditor's business name, seat, registration and identification number, or first name, surname and residence
+40.1.b | o | CR | state in the claim lodged the debtor's business name, seat, registration and identification number
+40.1.c | o | CR | state in the claim lodged the amount of due and not yet due claims, their legal basis and whether an enforcement document exists
+40.1.č | o | CR | attach to the claim lodged proof that the claim exists
+40.2 | p | CR | state its position on the pre-bankruptcy plan by delivering the completed voting form with the claim lodged
+F 40.3 | o | Tax Administration of FBiH (Porezna uprava FBiH) | lodge claims for taxes, assessments and contributions for compulsory insurance and other claims it is authorised to collect under a special regulation, thereby becoming a creditor in the procedure
+B 40.3 | o | Tax Administration of Brčko District (Porezna uprava) | lodge claims for taxes, assessments and contributions for compulsory insurance and other claims it is authorised to collect under a special regulation, thereby becoming a creditor in the procedure
+40.4 | o | C | reject by a decision a claim lodged after the expiry of the time limit
+40.5 | c | MR | prescribes by a rulebook the form for lodging claims
+41 | d | LAW | claims stated in the proposal to open the pre-bankruptcy procedure are taken to be claims lodged | the creditor did not lodge the claim
+42.1.a | o | C | discontinue the pre-bankruptcy procedure | the reason for opening it no longer exists
+42.1.b | o | C | discontinue the pre-bankruptcy procedure | the value of the established claims is more than 20% higher than the value of the obligations the debtor stated in the proposal | percent_over=20
+42.1.c | o | C | discontinue the pre-bankruptcy procedure | the value of the contested claims exceeds 30% of the value of the claims lodged | percent_over=30
+42.1.č | o | C | discontinue the pre-bankruptcy procedure | the debtor acts contrary to čl. 52 during the procedure
+42.1.ć | o | C | discontinue the pre-bankruptcy procedure | during the procedure the debtor is more than 45 days late with the pay due to a worker after the opening, or does not pay the contributions and taxes on pay within that time | delay_days_over=45; period_from=day on which the pay was due
+42.1.d | o | C | discontinue the pre-bankruptcy procedure | the debtor fulfils all obligations to creditors before the voting hearing
+42.1.dž | o | C | discontinue the pre-bankruptcy procedure | the pre-bankruptcy agreement is not confirmed within five months from the opening of the procedure, nor within the time limit extended by a further 90 days on the proposal of the debtor or the commissioner | period_months=5; extension_days=90
+42.1.đ | o | C | discontinue the pre-bankruptcy procedure | in other cases prescribed by this Law
+F 42.2 | o | C | deliver the decision discontinuing the pre-bankruptcy procedure to the proposer and the FIA and publish it on {PUB}
+B 42.2 | o | C | deliver the decision discontinuing the pre-bankruptcy procedure to the proposer and publish it on {PUB}
+F 42.3 | o | FIA | publish the decision discontinuing the procedure on its website
+F 42.4 | o | C | act ex officio under čl. 103 st. 4 | in the cases of st. 1
+B 42.3 | o | C | act ex officio under čl. 103 st. 4 | in the cases of st. 1
+43.1 | o | C | examine the claims lodged at the hearing for examining claims
+43.2 | d | hearing for examining claims (ročište radi ispitivanja potraživanja) | is attended by the commissioner, the debtor and the creditors who lodged claims | in the pre-bankruptcy procedure
+43.3 | o | C | hold the hearing for examining claims also if the creditors who lodged claims are not present | in the pre-bankruptcy procedure; the text names no actor (passive)
+43.4 | o | D; CM | state their position on the claims lodged by the creditors | in the pre-bankruptcy procedure
+43.5 | p | CR | contest a claim lodged by another creditor | in the pre-bankruptcy procedure
+43.6 | d | LAW | its provisions on the claims of creditors with rights of exclusion and of separate satisfaction apply accordingly in the pre-bankruptcy procedure
+44 | d | LAW | claims lodged within the prescribed time limit are taken to be established | neither the debtor, the commissioner nor a creditor contested them; in the pre-bankruptcy procedure
+45.1 | o | C | refer the creditor of the contested claim to litigation against the debtor to establish it | the debtor contested the claim; in the pre-bankruptcy procedure
+45.2 | o | C | refer the creditor of the contested claim to litigation against the debtor to establish it | the commissioner contested a claim the debtor admitted; in the pre-bankruptcy procedure | | Ako je povjerenik...osporenog potraživanja.
+45.2 | d | CM | acts in such proceedings in the name and for the account of the debtor and at its cost | | | Povjerenik u takvom
+45.3 | o | C | refer the person contesting to litigation to establish the contested claim | a creditor contested a claim the debtor and the commissioner admitted; in the pre-bankruptcy procedure | | Ako je povjerilac...osporenog potraživanja.
+45.3 | d | creditor contesting the claim (osporavatelj) | acts in such proceedings in the name and for the account of the debtor | | | Osporavatelj
+45.4 | p | CR | recover the awarded costs of the proceedings from the opposing party and the debtor | the creditor of st. 3 succeeded in the litigation | | Ako je...dužnika
+45.4 | o | CR | reimburse the costs of the opposing party | the creditor of st. 3 did not succeed in the litigation | | a ako ne uspije
+45.5 | d | LAW | the rules on establishing contested claims in the bankruptcy procedure apply accordingly in the pre-bankruptcy procedure
+46.1 | o | C | draw up the table of claims examined at the hearing for examining claims | in the pre-bankruptcy procedure
+46.2 | o | C | enter in the table for each claim the amount lodged, the amount established or contested and the reasons for contesting | in the pre-bankruptcy procedure; the text names no actor (passive)
+47.1 | o | D | deliver the plan of financial and operational restructuring covering all established and contested claims within eight days | they are not covered by the plan delivered earlier | deadline_days=8; deadline_from=establishing the table of claims examined
+47.2 | o | C | publish the restructuring plan of st. 1 on {PUB} within three days | | deadline_days=3; deadline_from=receipt of the plan
+47.3 | o | C | set the hearing to discuss and vote on the plan within three days | | deadline_days=3; deadline_from=delivery of the plan by the debtor
+47.4 | x | CRS | vote on a restructuring plan that does not cover all established and contested claims and is not in line with regulations | the text names no actor (passive)
+47.5 | o | C | discontinue the procedure | the debtor does not deliver the restructuring plan within the time limit of st. 1
+48.1.a | d | rank of creditors in the pre-bankruptcy procedure (red povjerilaca) | is creditors whose established claims are reduced under their statement on reducing the claim
+48.1.b | d | rank of creditors in the pre-bankruptcy procedure (red povjerilaca) | is creditors whose established claims are reduced under the law
+48.1.c | d | rank of creditors in the pre-bankruptcy procedure (red povjerilaca) | is creditors whose claims are contested
+48.1.č | d | rank of creditors in the pre-bankruptcy procedure (red povjerilaca) | is creditors whose claims the pre-bankruptcy procedure does not affect
+48.2 | d | established claims (utvrđena potraživanja) | are reduced under the creditors' statement on reducing the claim | the creditors agree with the proposed restructuring plan
+48.3 | d | statement on reducing the claim (izjava o smanjenju potraživanja) | is part of the voting form
+48.4 | d | established claims (utvrđena potraživanja) | are reduced by up to 10%, a reduction that cannot be less favourable than the satisfaction expected without the pre-bankruptcy settlement | the creditors do not agree with the proposed restructuring plan | percent_max=10
+48.5 | o | D | satisfy the claims of the creditors of st. 4 within two years, spread over time, the first instalment due within three months at the latest | the text names no actor (passive) | deadline_years=2; deadline_from=finality of the decision accepting the plan and confirming the pre-bankruptcy settlement; first_instalment_months_max=3
+48.6 | p | creditors of contested claims (povjerioci spornih potraživanja) | declare that they agree with the proposed plan | they litigate to establish the contested claim; the court allowed them to vote | | Povjerioci spornih...predloženim planom
+48.6 | d | LAW | creditors of contested claims are taken to have voted against | they do not declare their position | | a ako se
+48.7 | o | restructuring plan (plan restrukturiranja) | secure the money for the amount the creditors of contested claims would receive if their claims were not contested, with the reduction rules of st. 1 tač. b and c applied accordingly
+48.8 | d | LAW | its provisions on the rights of contested claims in the bankruptcy procedure apply accordingly to the voting right of the creditors of contested claims
+F 48.9 | c | Federal Attorney's Office (Federalno pravobranilaštvo) | states the position on accepting the restructuring plan for the claims of the Federation, in line with the law
+B 48.9 | c | Attorney's Office of Brčko District (Pravobranilaštvo Brčko distrikta BiH) | states the position on accepting the restructuring plan for the claims of Brčko District, in line with the law
+49.1 | o | C | set the hearing at which the restructuring plan is discussed and voted on
+49.2 | o | C | hold the hearing within 30 days | the text names no actor (passive) | deadline_days=30; deadline_from=day the hearing was set
+49.3 | o | C | publish the call to the discussion, the voting and the restructuring plan on {PUB} | the text names no actor (passive)
+49.4 | o | authorised representative of the debtor (ovlašteni predstavnik dužnika); CM | explain the proposed restructuring plan at the hearing (the representative) and then state a position on it (the commissioner)
+49.5 | p | D; CM; CRS | take part in the discussion
+49.6 | c | CRS | decide on accepting the restructuring plan
+49.7 | o | CRS | vote in writing on the voting form
+49.8 | o | CRS | deliver the voting form, signed and certified by the authorised person, to the court by the start of the voting hearing | the text names no actor (passive) | deadline_from=start of the voting hearing (counted back)
+49.9 | o | CR | attach to the form proof that the authorised person signed it (extract from the court or other register) | the creditor is a legal person; the text names no actor (passive)
+49.10 | d | LAW | creditors are taken to have voted against the restructuring plan | they do not deliver the voting form by the start of the hearing, or it does not show unambiguously how they voted
+49.11 | p | CRS | vote in writing at the hearing | they are present and did not vote before the start of the hearing | | Povjeriocima...na ročištu, a ako
+49.11 | d | LAW | creditors present at the hearing are taken to have voted against the plan | they did not vote before the start of the hearing or at it | | a ako to ne učine
+49.12 | o | C | draw up a list of the creditors present and the voting rights that belong to them
+49.13 | o | C | draw up a special record of the voting, signed by the debtor, the commissioner and the creditors
+49.14 | c | MR | prescribes the form of st. 7 by a rulebook
+50.1 | p | D; CRS | ask the court to postpone the hearing by at most 15 days | the debtor and a majority of the creditors present at the voting hearing | postponement_days_max=15
+50.2 | x | C | postpone the voting hearing more than once | the text names no actor (passive) | count_max=1
+50.3 | p | D | ask the court to postpone the hearing by 15 days to prepare a new restructuring plan | a creditor declares at the voting hearing that it does not agree with the proposed plan | postponement_days=15
+50.4 | o | D | deliver the plan of st. 3 to the court and to the creditors with voting rights within eight days | | deadline_days=8; deadline_from=day of the postponed hearing
+50.5 | o | C | discontinue the procedure by a decision | the debtor does not deliver the new restructuring plan within the time limit of st. 4
+50.6 | o | C | publish the restructuring plan delivered within the time limit of st. 4 on {PUB} within three days | | deadline_days=3; deadline_from=delivery of the plan
+50.7 | o | C | accept the restructuring plan and confirm the pre-bankruptcy settlement by a decision | at least 25% of the creditors voted for the plan; the sum of the claims of the creditors who voted for it is higher than the sum of those who voted against; none of the exceptions of tač. a to c applies | percent_min=25 | Sud rješenjem
+50.7.a | d | exception to accepting the plan (izuzetak) | is that a creditor makes it probable that the plan puts it in a worse position than it would be in without the plan
+50.7.b | d | exception to accepting the plan (izuzetak) | is that the plan shows it is not probable that carrying it out will make the debtor able to pay by the end of the current and the next two years | | period_years=2
+50.7.c | d | exception to accepting the plan (izuzetak) | is that the plan does not provide for satisfying the amount creditors would receive if their claims were not contested
+50.8 | o | C | deny the confirmation of the settlement by a decision and discontinue the pre-bankruptcy procedure | the conditions of st. 7 are not met
+50.9 | o | C | publish on {PUB}, and deliver to the parties, the decision accepting the plan and confirming the settlement or discontinuing the procedure | the text names no actor (passive)
+F 50.10 | o | C | deliver the final decision confirming the settlement to the FIA, the court and the competent authorities for entry in public registers
+B 50.10 | o | C | deliver the final decision confirming the settlement to the competent authorities for entry in public registers
+50.11 | o | C | deliver the decision of st. 10 to the stock exchange trading in the company's shares, in writing or electronically, on the next day at the latest | the debtor is a joint-stock company; the text names no actor (passive) | deadline_days=1; deadline_from=adoption of the decision
+50.12 | d | guarantor (jamac) | answers to the creditor for the whole amount of the obligation: a reduction of the main debtor's obligation in the pre-bankruptcy procedure does not reduce the guarantor's
+50.13 | d | obligations written off (otpisane obaveze) | are other (special) reserves of the company and serve to cover the loss from business | written off for the debtor under a final settlement in the pre-bankruptcy procedure
+50.14 | d | CR | pays no tax on the amount of the claim written off | it wrote off the claim against the debtor in line with a final settlement in the pre-bankruptcy procedure
+51.1 | d | legal consequences of opening the pre-bankruptcy procedure (pravne posljedice) | begin at the moment the decision opening it is published on the court's notice board
+51.2 | d | legal consequences of opening the pre-bankruptcy procedure (pravne posljedice) | apply to all creditors' claims against the debtor that arose up to the moment of opening
+F 51.3 | d | pre-bankruptcy procedure (predstečajni postupak) | affects the rights of separate satisfaction of creditors with rights of exclusion and separate satisfaction and the workers' claims placed in a higher payment rank under čl. 91, 96 and 97
+B 51.3 | d | pre-bankruptcy procedure (predstečajni postupak) | affects the rights of separate satisfaction of creditors with rights of exclusion and separate satisfaction and the workers' claims placed in a higher payment rank under čl. 92, 96 and 97
+51.4 | d | LAW | its provisions on the effects of the confirmed bankruptcy plan and the supervision of its fulfilment (čl. 207 to 259) apply accordingly to the settlement confirmed in the pre-bankruptcy procedure
+52.1 | x | D | make payments other than those necessary for regular business | from the submission of the proposal to open the pre-bankruptcy procedure to the decision confirming the settlement or not accepting the plan
+52.2 | x | D | dispose of or encumber its assets | in the period of st. 1
+F 52.3 | p | W | receive pay not lower than the lowest pay in the Federation set by the collective agreement | for the period of st. 1
+B 52.3 | p | W | receive pay not lower than the lowest pay in Brčko District set by the competent body of the District | for the period of st. 1
+52.4 | o | D | obtain the prior written consent of the commissioner, or of the court if the commissioner was dismissed, for all legal transactions | in the period of st. 1
+52.5 | o | CM; C | give the consent of st. 4 in the shortest time and within three days at the latest | the text names no actor (passive) | deadline_days=3; deadline_from=submission of the request for written consent
+52.6 | d | legal transactions (pravni poslovi) | are void | concluded contrary to st. 4
+52.7 | x | BANK | collect bills of exchange, cheques and other payment orders from the debtor's account | issued before the opening of the pre-bankruptcy procedure; while the procedure lasts; the text names no actor (passive)
+52.8 | p | holder of the bill (imalac mjenice) | present a bill of exchange on which the date of presentation is established and a certificate issued that it was not paid because a pre-bankruptcy procedure was opened over the debtor | the text names no actor
+53.1 | d | LAW | litigation, enforcement and administrative proceedings against the debtor are interrupted on the day the pre-bankruptcy procedure is opened | initiated before the opening
+53.2 | d | LAW | the pre-bankruptcy procedure does not affect provisional security measures adopted in criminal proceedings
+53.3 | x | any person | initiate litigation, enforcement or administrative proceedings | while the pre-bankruptcy procedure lasts; the text names no actor (passive) | | Tokom...upravni postupci
+53.3 | d | LAW | the time limits for bringing a claim or another request do not run | while the pre-bankruptcy procedure lasts | | niti teku
+53.4 | p | parties (stranke) | continue the interrupted litigation on contested claims | after the examination hearing; the text names no actor (passive)
+53.5 | o | plaintiff (tužilac) | propose the continuation of the interrupted litigation within 15 days | | deadline_days=15; deadline_from=the examination hearing at which the claim was examined | Rok za...ispitivano.
+53.5 | d | plaintiff (tužilac) | is taken to have withdrawn the claim | does not propose the continuation within the time limit | | Ukoliko tužilac
+53.6 | d | CR | acts in the name and for the account of the debtor | the creditor contested a claim the debtor admitted
+53.7 | d | LAW | the rules on establishing claims in the bankruptcy procedure apply accordingly to establishing contested claims
+54.1 | x | BANK | carry out the debtor's due obligations | from the day the decision opening the pre-bankruptcy procedure is delivered to the bank with the debtor's main account; also other banks with which the debtor has an account
+54.2 | p | BANK | make payments only in line with čl. 52
+55.1 | d | LAW | the limitation period is interrupted from the day the claim is lodged to the expiry of the time limit for payment set in the pre-bankruptcy settlement | the claim is lodged in the pre-bankruptcy procedure; not for claims the procedure does not affect
+55.2 | d | LAW | the limitation period is interrupted until the day the decision discontinuing the pre-bankruptcy procedure becomes final | the restructuring plan is not accepted and the settlement is not confirmed
+56.1 | d | established claim (utvrđeno potraživanje) | is the principal and the interest due on the day of opening of the pre-bankruptcy procedure, and the whole amount stated in the enforcement document if the claim is contained in one
+56.2 | d | LAW | the percentage paid under the pre-bankruptcy settlement is calculated on the whole amount of the established claim of st. 1 | the settlement provides for payment in a reduced amount
+56.3 | d | LAW | interest does not run from the opening to the end of the pre-bankruptcy procedure | not for claims the procedure does not affect
+56.4 | d | LAW | st. 3 does not apply | the pre-bankruptcy procedure is discontinued; not because the debtor fulfilled all obligations to creditors
+56.5 | p | CRS | keep what they received | they were satisfied; the pre-bankruptcy settlement is not carried out in full
+56.6 | d | LAW | claims of the creditors of st. 3 are taken to be fully satisfied | the amounts set by the pre-bankruptcy settlement are paid
+56.7 | o | CRS | lodge in the bankruptcy procedure the claims reduced by the amount satisfied in the pre-bankruptcy procedure | they were partly satisfied in the pre-bankruptcy procedure
+56.8 | o | CRS | lodge in the bankruptcy procedure the claims in the amount of the settlement concluded in the pre-bankruptcy procedure | they were not even partly satisfied under it
+F 57.1 | o | credit institution (kreditna institucija) | ask the FBiH Banking Agency for prior consent before the voting hearing is set | the plan proposes converting its claim into the debtor's share capital; the institution would exceed the limit of investment in the capital of non-financial institutions
+B 57.1 | o | credit institution (kreditna institucija) | ask the competent Banking Agency for prior consent before the voting hearing is set | the plan proposes converting its claim into the debtor's share capital; the institution would exceed the limit of investment in the capital of non-financial institutions
+57.2 | o | credit institution (kreditna institucija) | attach the restructuring plan to the reasoned request for prior consent
+57.3 | o | banking agency (Agencija za bankarstvo) | decide on the prior consent of st. 1 within ten days | | deadline_days=10; deadline_from=receipt of the request
+57.4 | d | prior consent (prethodna saglasnost) | does not bind the credit institution at the voting hearing
+57.5 | o | D | inform the court without delay | the banking agency refuses to give prior consent | | Ako...obavijesti sud
+57.5 | o | C | act under čl. 38 | the debtor informed it that the banking agency refused to give prior consent | | koji će postupiti
+58.1 | d | bankruptcy procedure (stečajni postupak) | is initiated by a written proposal
+58.2 | p | BD; CR | submit the proposal to open the bankruptcy procedure | a creditor: it has a legal interest in the bankruptcy procedure being conducted
+58.3 | o | CR | make its claim and the debtor's insolvency probable in the proposal, by attaching the documents | | | Povjerilac je dužan...dužnika.
+58.3 | d | CR | is taken to have made the existence of the claim probable | the claim is based on an enforcement document or on a court or administrative decision that is not final | | Smatrat će se
+58.4 | o | BD | deliver its registration data and a report on its financial position and business with the proposal to open the bankruptcy procedure | | | Stečajni dužnik
+58.4.a | o | BD | include in the report financial statements in line with accounting regulations, not older than 90 days from the submission of the proposal, with comparative data from the last annual statement | | age_days_max=90
+58.4.b | o | BD | include the bank's certificate on the status of the debtor's account
+58.4.c | o | BD | include other documents from which it follows that the proposal is admissible, that a bankruptcy reason exists and that the costs of the bankruptcy procedure can be paid from the debtor's assets
+58.5 | o | REP | submit the proposal to open the bankruptcy procedure without delay | the bankruptcy debtor is a legal person; insolvency occurred
+58.6 | o | BD; REP | submit the proposal to open the bankruptcy procedure within 60 days | the text names no actor (passive) | deadline_days=60; deadline_from=day insolvency occurred
+58.7 | o | REP | compensate the debtor legal person and other persons as creditors for the reduction of assets caused by legal acts taken after insolvency occurred | unless it proves that the act was taken with the care of a good businessman
+58.8 | o | C | consider the proposal to open the bankruptcy procedure within eight days | | deadline_days=8; deadline_from=receipt of the proposal
+58.9 | o | C | return an irregular proposal, or one without the necessary documents, to the proposer and order it to put the proposal in order within eight days | | deadline_days=8
+58.10 | o | C | reject the proposal by a decision | the proposer returns the proposal not put in order as the court instructed
+58.11 | d | P | is taken to have withdrawn the proposal | it does not return the corrected proposal within the time limit of st. 9
+58.12 | o | P | bear the costs of the procedure | in the case of st. 11
+58.13 | o | J | decide on the amount of the advance needed to finance the preliminary procedure within eight days | | deadline_days=8; deadline_from=submission of an acceptable proposal
+58.14 | o | C | join all the procedures, conduct a single procedure and adopt a single decision | two or more proposals to open bankruptcy over the same debtor were submitted before the decision initiating the preliminary procedure or directly opening the bankruptcy procedure
+58.15 | x | BD; REP | fail to submit the proposal to open the bankruptcy procedure within 60 days (fined as a misdemeanour) | | deadline_days=60; deadline_from=day insolvency occurred | Ako stečajni...za prekršaj.
+B 58.15 | o | T | submit the report for initiating misdemeanour proceedings to the authorised body | the proposal was not submitted within 60 days from the day insolvency occurred | | Prijavu
+F 58.16 | c | FIA | initiates misdemeanour proceedings for the misdemeanour of st. 15
+F 58.17 | o | FIA | initiate the misdemeanour proceedings by a misdemeanour order or by a request to the competent court
+B 58.16 | c | Finance Directorate of Brčko District (Direkcija za finansije) | initiates misdemeanour proceedings for the misdemeanour of st. 15
+B 58.17 | o | Finance Directorate of Brčko District (Direkcija za finansije) | initiate the misdemeanour proceedings by a misdemeanour order or by a request to the competent court
+59.1 | p | P | withdraw the proposal to initiate the bankruptcy procedure | until the notice of opening of the bankruptcy procedure is published on {PUB}, or before the decision rejecting or refusing the proposal | | Prijedlog...stečajnog postupka, o
+59.1 | o | C | adopt a decision on the withdrawal | | | o čemu
+59.2 | o | P | bear the costs of the procedure | the proposal is withdrawn; not because the debtor later settled the creditor's claim | | U tom slučaju...snosi predlagač
+59.2 | o | D | bear the costs of the procedure | the proposal is withdrawn because the debtor later settled the creditor's claim | | osim ako
+60.1 | o | P | pay the advance set by the court to cover the costs of the preliminary procedure
+60.2 | o | C | reject the proposal by a decision | the proposer does not pay the advance within the time limit | deadline_days=15
+60.3 | d | advance (predujmljeni iznos) | becomes part of the costs of the bankruptcy procedure | the bankruptcy procedure is opened on the creditor's proposal
+60.4 | p | any person | pay the advance of the costs of the preliminary procedure for the proposer

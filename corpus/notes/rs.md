@@ -315,3 +315,19 @@ Acts: `rs/zakon-o-doprinosima`
   - Čl. 5 tač. 5 (renting rooms) and čl. 3 st. 1 tač. 6 with čl. 6 tač. 8 since 110/24: one activity may fall under both. Čl. 18 lets a person under čl. 5 pay personally but names neither čl. 3 st. 1 tač. 6 nor čl. 6 tač. 7, 8.
   - Čl. 13 st. 1 sets a base of 50% for čl. 6 tač. 6, whose payer is the Employment Bureau (čl. 19 tač. 9).
   - Čl. 3 st. 2, 3 cite čl. 14 st. 2, 3 of the income tax law, as 110/24 rewrote it the same day. Compare the rates and persons with the RS laws on pension insurance, health insurance and labour.
+
+## Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318)
+
+Acts: `rs/zakon-o-sudovima-republike-srpske`, `rs/zakon-o-ustavnom-sudu-republike-srpske`
+
+- **Conventions**: addressees and value keys of the FBiH law on courts (`corpus/notes/fbih--courts.md`), with `district court (okružni sud)`, `district commercial court
+  (okružni privredni sud)`, `Constitutional Court (Ustavni sud)` and `Council for the Protection of Vital Interest (Vijeće …)`. A list with a label such as đ, ž or lj has no
+  tač. form: its norms sit on the paragraph and the quote starts with the label. Items 1), 2) under a letter (čl. 30) are further norms on the letter.
+- **Which courts work.** Čl. 26 to 29 name courts that begin work only when the Government finds that the conditions exist (čl. 99); čl. 100 and 100a then change the areas of the others.
+  The norms' conditions say so. Whether any has begun was not read.
+- **Čl. 10, 65, 66 (lay judges)** apply only to proceedings under the earlier procedure laws (čl. 95).
+- **Leads for the candidate search, not searched or decided.** Courts law: čl. 28 tač. b still lists Zvornik and Srebrenica beside tač. e (čl. 100a st. 1 explains it); čl. 29 tač. d
+  prints 'Okružni sud' among the commercial courts; čl. 28 tač. đ puts the Basic Court in Kozarska Dubica under 'uslovi iz
+  člana 99', but čl. 99 st. 1 does not list it (čl. 26 st. 1 tač. u); čl. 100 st. 1, 5 and 8 cite čl. 27 by labels that no longer fit since 100/17 (tač. b, ž, e for a, e, đ; LINT-00338); what the binding view of čl. 54a leaves of
+  čl. 3. Constitutional Court law: the Council's time for admissibility is 'jedna sedmica' in čl. 20 st. 2 and seven days in čl. 61 st. 2 (the same length); čl. 15 st. 3 (70 years) and čl. 5, 68
+  and 69 against the Constitution; čl. 20 st. 5 ('usvojen – biće usvojen').
