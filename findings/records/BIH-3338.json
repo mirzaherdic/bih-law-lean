@@ -52,7 +52,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the court or the police fining a natural person under čl. 18, for example a person who was removed from a gathering and does not leave the place (item 2). Witness: a fine of 20 KM. The cantonal law allows it; under the federal law a fine for a natural person cannot be prescribed below 30 KM, and not even mitigation goes under that (čl. 19). The two laws share the amounts from 30 to 100 KM. Shape of BIH-1776. Priority: canton against Federation; the federal law says itself that it applies where another law in the Federation is contrary to it (čl. 113 st. 2), a rule of priority, which confirms that the texts collide. Doubt: the cantonal law is of 2000, older than the federal one, and may be read as adapted by čl. 113 st. 2; the text was left at 20 KM when it was amended in 13/08. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "explanation": "Who: the court or the police fining a natural person under čl. 18, for example a person who was removed from a gathering and does not leave the place (item 2). Witness: a fine of 20 KM. The cantonal law allows it; under the federal law a fine for a natural person cannot be prescribed below 30 KM, and not even mitigation goes under that (čl. 19). The two laws share the amounts from 30 to 100 KM. Shape of BIH-1776. Priority: canton against Federation; the federal law says itself that it applies where another law in the Federation is contrary to it (čl. 113 st. 2), a rule of priority, which confirms that the texts collide. Doubt: the cantonal law is of 2000, older than the federal one, and may be read as adapted by čl. 113 st. 2; the text was left at 20 KM when it was amended in 13/08. Record: documentation/leads/mh-2036-public-gatherings.md. Formalized and proved in MH-2366 (BihLaw.Findings.Bih3338.conflict). The doubt on čl. 113 st. 2 is decided as in docs/method/conflicts.md: the clause names the rule to apply and leaves the cantonal text as an unlawful lower rule. Čl. 22 st. 4 is worded for whoever prescribes fines; read so alone, čl. 19 still binds the court where it mitigates, and the ranges collide there (conflict_with_mitigation_floor); only if neither bound whoever fines would nothing collide (no_conflict_if_no_floor). From 30 to 100 KM both laws agree (shared_amounts).",
   "found_in": "MH-2036",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3338",
+    "theorem": "BihLaw.Findings.Bih3338.conflict"
+  }
 }
