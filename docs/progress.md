@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2329 · Task-based model selection, built and tested but not active: router for the runner host's wrapper (`scripts/routing/route.py`, Opus only without the switch file), proof guard, regression cases, comparison report. Regression: Haiku 35/36 fields (wrong on venue), Sonnet 36/36, Opus 18/18; fixed proofs by Sonnet (second compilation) and Opus (first). Opus baseline: 81 extraction issues. Deployment to the host and the live comparison are open (`documentation/routing/README.md`).
 - 2026-12-26 · MH-2322 · RS **Zakon o stečaju** (16/16; 296 articles, 1,429 norms) and **Zakon o likvidacionom postupku** (82/19; 62 articles, 232 norms) ingested, checked against their gazette pages, every paragraph and item read; neither amended to issue 124 of 2026. Core acts of the Tier 1 gap 'company'. Candidate search: MH-2354
 - 2026-12-26 · MH-1951 · Certify: BIH-2674, BIH-2676, BIH-2678, BIH-2679, BIH-2682, BIH-2684, BIH-2689 proved (suspension or dismissal of school and preschool staff and heads on an indictment vs ZKP FBiH čl. 19)
 - 2026-12-26 · MH-2332 · Defamation and public assembly laws of RS and Brčko and Brčko's law on choice of entity citizenship ingested with all norms (5 acts, 390 norms); candidate search filed as MH-2360.

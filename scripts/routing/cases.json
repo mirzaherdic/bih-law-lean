@@ -1,0 +1,30 @@
+{
+ "note": "Regression cases of MH-2329 on norms already in the corpus. Expected answers read from articles.jsonl. `reversed` is the answer that turns the venue rule round.",
+ "cases": [
+  {"id": "severance", "act": "corpus/fbih/zakon-o-radu", "article": "čl. 111",
+   "fields": {
+    "min_service_years": ["minimum completed years of continuous work for the right to severance (number)", 2],
+    "min_salary_fraction_per_year": ["least severance per completed year, as a fraction of the average monthly salary (string a/b)", "1/3"],
+    "max_salaries": ["greatest severance, in average monthly salaries (number)", 6],
+    "averaging_months": ["months over which the average salary is taken (number)", 3],
+    "due_if_dismissed_for_breach": ["is severance due when the contract is cancelled for the worker's breach of duty? (true/false)", false],
+    "other_compensation_possible": ["may the parties agree on another form of compensation instead? (true/false)", true]}},
+  {"id": "vat_gifts", "act": "corpus/state/zakon-o-porezu-na-dodatu-vrijednost", "article": "čl. 5",
+   "fields": {
+    "small_gift_limit_km": ["highest individual price of a gift of small value, in KM (number)", 20],
+    "limit_itself_is_small": ["is a gift that costs exactly the limit still of small value? (true/false)", true],
+    "small_gift_same_persons_exempt": ["is a small gift given repeatedly to the same persons outside taxable supply? (true/false)", false],
+    "food_donation_direct_to_recipients_exempt": ["does point 3 cover food given directly to final recipients, without a registered intermediary? (true/false)", false],
+    "private_use_is_supply_if_no_vat_deductible": ["is private use of business goods a supply for consideration when no VAT on them could be deducted? (true/false)", false]}},
+  {"id": "venue", "act": "corpus/state/zakon-o-zabrani-diskriminacije", "article": "čl. 13",
+   "fields": {
+    "residence_of": ["whose permanent or temporary residence gives the added local jurisdiction? (\"plaintiff\" or \"defendant\")", "plaintiff"],
+    "general_court_keeps_jurisdiction": ["does the court of general local jurisdiction stay competent too? (true/false)", true],
+    "place_of_damage_competent": ["is the court of the place of damage or of the act competent? (true/false)", true],
+    "years_from_knowledge": ["years to sue, from knowledge (number)", 3],
+    "years_from_violation": ["years to sue at most, from the violation (number)", 5],
+    "revision_months": ["months to file the revision (number)", 3],
+    "limits_run_in_systemic_cases": ["do the time limits run in cases of systemic discrimination? (true/false)", false]},
+   "reversed": {"residence_of": "defendant"}}
+ ]
+}

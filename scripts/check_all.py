@@ -93,6 +93,7 @@ STEPS = [
     Step("lexifina tests", "fast", tests("lexifina"), "Lexifina comparison (MH-659)"),
     Step("intel tests", "fast", tests("intel"), "competitive-intelligence monitor (MH-661; no network)"),
     Step("queue policy tests", "fast", tests("backlog"), "Tier 1 guard, bounded queue, priorities (MH-2298, MH-727; no network)"),
+    Step("routing tests", "fast", tests("routing"), "model routing, proof guard, regression cases (MH-2329; no network)"),
     Step("discovery", "fast", "python3 scripts/discovery/run.py --check",
          "discovery schedules: evidence valid, generated modules current (MH-355)"),
     Step("findings", "fast", "python3 scripts/check_findings.py",
