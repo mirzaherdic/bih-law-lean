@@ -85,3 +85,7 @@ All are `duty_conflict` of a cantonal with a higher act. MH-1394 (19/08 against 
 
 - **Finite cases.** Schedule `k10-ls-18`: the majority by the subject of the decision, čl. 16, 18, 21 st. 2. The overlaps are čl. 18 st. 1 with st. 2 and with čl. 21 st. 2, settled by lex specialis; no gap.
 - **The rest.** Read over the whole law: `documentation/screening/mh-1690.json`.
+
+## Certification of BIH-2277 (MH-2099)
+
+- BIH-2277 rejected: the secretary the council elects is not one of the 'općinski službenici' of the Constitution čl. VI.6, as in BIH-1975. On the wider reading the conflict stands (`conflict_if_official`).
