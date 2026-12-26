@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2157 · Cross-check of BIH-2330, BIH-2331, BIH-2333 (citizenship of the Federation against the state citizenship law): all three certified; two omitted conditions added to the first module of BIH-2331
 - 2026-12-26 · MH-2158 · Cross-check: BIH-2332, BIH-2334, BIH-2335 (entity citizenship of children, FBiH law vs state law čl. 28) certified
 - 2026-12-26 · MH-2069 · FBiH Zakon o obligacionim odnosima čl. 16–453 searched within itself and against the bills and cheques laws; 3 candidates (BIH-3356 to 3358)
 - 2026-12-26 · MH-2155 · Cross-check of five citizenship findings: BIH-2323, 2326 and 2327 certified (2327 on an open term); BIH-2324 and 2325 proved twice but kept candidates, as a clause of the FBiH law may settle each (čl. 2 st. 3; čl. 33 tač. a)

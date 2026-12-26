@@ -55,6 +55,12 @@ structure Child where
   residesInBiH : Bool
   /-- That residence is in the Federation when the application is filed. -/
   residesInFederation : Bool
+  /-- No ground of SL čl. 9 st. 2 (security, public order, the interests of BiH) on which 'Naturalizacija neće biti odobrena'; CL čl. 8 st. 2 has the
+  same. (Added in the cross-check, MH-2157.) -/
+  noRefusalGround : Bool
+  /-- The application rests on another ground than the parent's citizenship: the child of a stateless person or refugee (SL čl. 12 st. 2, CL čl. 11
+  st. 2), a descendant of an emigrant (SL čl. 13, CL čl. 12), a treaty (CL čl. 15). (Added in the cross-check, MH-2157.) -/
+  otherGround : Bool
   deriving Repr
 
 inductive Outcome where
@@ -62,23 +68,24 @@ inductive Outcome where
   | refused
   deriving DecidableEq, Repr
 
-/-- SL čl. 11 st. 1, with `parentCounts` the reading of 'stekao'. Conditions: under 18; a parent who acquired citizenship of BiH; residence in BiH.
-Allowed, as a right: the citizenship is granted. -/
+/-- SL čl. 11 st. 1, with `parentCounts` the reading of 'stekao'. Conditions: under 18; a parent who acquired citizenship of BiH; residence in BiH;
+no ground of čl. 9 st. 2 against it. Allowed, as a right: the citizenship is granted. -/
 def stateRule (parentCounts : StateGround → Prop) : Norm Child Outcome :=
   { source :=
       { jurisdiction := .state, rank := .law, act := "Zakon o državljanstvu Bosne i Hercegovine",
         gazette := "Službeni glasnik BiH 22/16 (službeni prečišćeni tekst: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05, 43/09, 76/09, 87/13)",
         article := "čl. 11 st. 1" }
-    scope := fun s => s.age < 18 ∧ parentCounts s.parentState ∧ s.residesInBiH = true
+    scope := fun s => s.age < 18 ∧ parentCounts s.parentState ∧ s.residesInBiH = true ∧ s.noRefusalGround = true
     deontic := .permission fun _ c => c = .granted }
 
-/-- CL čl. 10 st. 1, with `parentCounts` the reading of tač. a. Condition: a child under 18. Compliant: granted only if a parent acquired citizenship of the Federation
+/-- CL čl. 10 st. 1, with `parentCounts` the reading of tač. a. Condition: a child under 18 who applies on no other
+ground (čl. 8 is for persons of 18, čl. 9 for spouses). Compliant: granted only if a parent acquired citizenship of the Federation
 by naturalisation and the child resides in BiH and, when applying, in the Federation. -/
 def fbihRule (parentCounts : Child → Prop) : Norm Child Outcome :=
   { source :=
       { jurisdiction := .fbih, rank := .law, act := "Zakon o državljanstvu Federacije Bosne i Hercegovine",
         gazette := "Službene novine Federacije BiH 34/16", article := "čl. 10 st. 1 tač. a" }
-    scope := fun s => s.age < 18
+    scope := fun s => s.age < 18 ∧ s.otherGround = false
     deontic := .duty fun s c => c = .granted → parentCounts s ∧ s.residesInBiH = true ∧ s.residesInFederation = true }
 
 /-- The words as written: every parent who acquired citizenship. SL čl. 5 uses 'stiče se' for all grounds. -/
@@ -88,21 +95,22 @@ def stateNorm : Norm Child Outcome := stateRule fun _ => True
 def fbihNorm : Norm Child Outcome := fbihRule fun s => s.parentEntity = .naturalisation
 
 def witness : Child :=
-  { age := 12, parentState := .naturalisation, parentEntity := .changeOfEntity, residesInBiH := true, residesInFederation := true }
+  { age := 12, parentState := .naturalisation, parentEntity := .changeOfEntity, residesInBiH := true, residesInFederation := true,
+    noRefusalGround := true, otherGround := false }
 
 /-- The witness in words: a mother was naturalised in Republika Srpska, moved to Sarajevo and changed to the citizenship of the Federation. Her
 twelve-year-old son, a foreigner, has temporary residence in Sarajevo. The state law gives him a right to citizenship; the FBiH law refuses it, because
 she did not acquire the citizenship of the Federation by naturalisation. -/
 theorem conflict : GenuineConflict stateNorm fbihNorm :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, trivial, rfl⟩, Norm.applies_of_no_exceptions rfl (show 12 < 18 by decide),
+    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, trivial, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨show 12 < 18 by decide, rfl⟩,
       .granted, rfl, fun h => EntityGround.noConfusion (h rfl).1⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) id id⟩
 
 /-- The conflict stands if 'stekao' in the state law means only parents who were naturalised. -/
 theorem conflict_if_only_naturalised_parents : GenuineConflict (stateRule fun g => g = .naturalisation) fbihNorm :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl (show 12 < 18 by decide),
+    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨show 12 < 18 by decide, rfl⟩,
       .granted, rfl, fun h => EntityGround.noConfusion (h rfl).1⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) id id⟩
 
@@ -111,7 +119,7 @@ a treaty (as čl. 1 st. 2 of the treaty with the SR Yugoslavia, Međunarodni ugo
 away the right of SL čl. 11). -/
 theorem conflict_if_either_entity_counts : GenuineConflict stateNorm (fbihRule fun s => s.parentState = .naturalisation) :=
   ⟨{ witness with parentState := .treaty, parentEntity := .treaty },
-    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, trivial, rfl⟩, Norm.applies_of_no_exceptions rfl (show 12 < 18 by decide),
+    ⟨Norm.applies_of_no_exceptions rfl ⟨by decide, trivial, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl ⟨show 12 < 18 by decide, rfl⟩,
       .granted, rfl, fun h => StateGround.noConfusion (h rfl).1⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) id id⟩
 
@@ -119,6 +127,6 @@ theorem conflict_if_either_entity_counts : GenuineConflict stateNorm (fbihRule f
 laws then agree. -/
 theorem no_collision_if_both (s : Child) (h : s.residesInFederation = true) :
     ¬ Collide (stateRule fun g => g = .naturalisation) (fbihRule fun s => s.parentState = .naturalisation) s :=
-  fun ⟨ha, _, _, _, hn⟩ => hn fun _ => ⟨ha.1.2.1, ha.1.2.2, h⟩
+  fun ⟨ha, _, _, _, hn⟩ => hn fun _ => ⟨ha.1.2.1, ha.1.2.2.1, h⟩
 
 end BihLaw.Findings.Bih2331
