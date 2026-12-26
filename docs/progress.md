@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2183 · Cross-check: BIH-2372 certified; BIH-2369, BIH-2373, BIH-2374 proved twice, kept candidates (open readings: the name of the abolished RS council; whether an investigation is prosecution)
 - 2026-12-26 · MH-2182 · Cross-check: BIH-2366, BIH-2367, BIH-2368 certified (second formalizations written blind; judges' mandate ending by law under Zakon o VSTV čl. 88 against tenure for life in the entity constitutions and the Brčko Statute)
 - 2026-12-26 · MH-2171 · Cross-check of BIH-2353, BIH-2354 and BIH-2355 (state rulebook 67/09 on citizenship for persons of special benefit): all three certified.
 - 2026-12-26 · MH-2167 · Cross-check: BIH-2342, 2344, 2345, 2348 certified; BIH-2343 (fingerprint of a mother without documents) proved twice, stays a candidate: whether the cantonal police laws reach her is open
