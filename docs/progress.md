@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1840 · BIH-0389 and BIH-0415 (verification of a hospital, and of any health care institution, after an unfavourable opinion) cross-checked and certified
 - 2026-12-26 · MH-1837 · BIH-2440 (USK police supplement for special conditions, rulebook 30% vs law 35%) proved once in Lean; the reading in which the law of 8/24 ended the rulebook's figure is a control
 - 2026-12-26 · MH-2248 · Norms of the state decision implementing the customs policy law (13/19), part 3, external transit: 265 norms of čl. 244 to 287 (with 277a), every paragraph and list item; the wording of 28/26 not yet applied is in the conditions of čl. 261, 262, 265 and 276; leads for the candidate search in the notes.
 - 2026-12-26 · MH-1834 · Posavina police pay decree and collective agreement: BIH-2425 to 2428 and 2430 proved once; BIH-2429, 2431 stay candidates; rule on an agreement against a decree (conflicts.md)
