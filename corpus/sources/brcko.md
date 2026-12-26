@@ -174,6 +174,19 @@ The Government of Brčko District is one of the bodies that carry out the state 
 | Government (bdcentral.net), which publishes Službeni glasnik Brčko distrikta | not reachable from the runner | **Not searched**: a decree would be the Government's act, so the gap stays open |
 
 The search went by file names; some name no subject ('Zaključak'). Files are not opened.
+
+## Misdemeanour law (MH-98)
+
+`corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih`, built by `scripts/corpus/brcko_misdemeanours.py`. Read on 2026-12-26.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o prekršajima Brčko distrikta BiH | 24/07 | Assembly register, folder `Zakon o prekrs--ajima Brc--ko Distrikta BiH`, Bosnian PDF |
+| ispravke tehničke greške | 6/12, 11/12 | same folder; Croatian and Serbian editions only, no edit |
+| izmjene i dopune; izmjena | 29/16, 6/22 | same folder |
+
+The folder holds no later act and no consolidated text. The District's gazette has no free act lists to check it against.
+
 ## Civil procedure and enforcement laws (MH-85)
 
 Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-26.

@@ -19,3 +19,12 @@ Acts: `brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine`, `brck
     čl. 7 numbers no paragraph. The exception in čl. 8 st. 3 tač. e ('osim ako … nisu uključene u platu') looks inverted.
   - Income tax: čl. 21 st. 3 taxes a transfer without consideration 'u skladu s' čl. 6 tač. f, which exempts gifts and inheritance; čl. 24 st. 2 bases
     the tax on prizes 'u skladu s' čl. 6 tač. j and čl. 7 tač. j, which st. 1 excludes.
+
+## Zakon o prekršajima Brčko distrikta BiH (MH-98)
+
+Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
+
+- **Limits of fines** (čl. 12): the numbers in force date from 6/22; under 24/07 the highest fine by a law was 1,500 KM for a natural and
+  15,000 KM for a legal person. The place of the paragraphs changed with 29/16 (old st. 3 to 6 are st. 4 to 7).
+- **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
+  speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.

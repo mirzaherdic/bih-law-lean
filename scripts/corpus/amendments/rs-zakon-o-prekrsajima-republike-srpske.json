@@ -1,0 +1,614 @@
+[
+ {
+  "op": "replace",
+  "by": "110/16 čl. 1",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "old": "imovinske koristi,",
+  "new": "imovinske koristi i"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 1",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "old": "naknade štete i\n3) lišenje slobode radi naplate novčane kazne.",
+  "new": "naknade štete."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 4,
+  "old": "od dana porođaja.",
+  "new": "od dana porođaja, niti se novčana kazna može zamijeniti kaznom zatvora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/16 čl. 3",
+  "article": "čl. 99",
+  "paragraph": 2,
+  "expect": "(2) Za poreske",
+  "text": "(2) Za poreske, carinske i finansijske prekršaje Zakonom se mogu odrediti duži rokovi od rokova propisanih u stavu 1. ovog člana, ali ne duži od pet godina od dana kada je počinjen prekršaj."
+ },
+ {
+  "op": "insert_article",
+  "by": "110/16 čl. 4",
+  "article": {
+   "article": "čl. 107a",
+   "heading": "Prihodi budžeta Republike Srpske",
+   "paragraphs": [
+    "Novčane kazne za prekršaje prihodi su budžeta Republike Srpske, odnosno budžeta jedinica lokalne samouprave."
+   ]
+  },
+  "after": "čl. 107"
+ },
+ {
+  "op": "insert_article",
+  "by": "110/16 čl. 4",
+  "article": {
+   "article": "čl. 107b",
+   "heading": "Troškovi prekršajnog postupka na teret ovlašćenog podnosioca zahtjeva",
+   "paragraphs": [
+    "Ukoliko je okrivljeni oslobođen od odgovornosti za prekršaj, troškovi prekršajnog postupka idu na teret budžeta Republike Srpske, ako je ovlašćeni podnosilac zahtjeva ovlašćeni organ ili oštećeni koji se finansira iz budžeta Republike Srpske, a ako je ovlašćeni podnosilac zahtjeva ovlašćeni organ ili oštećeni koji se ne finansira iz budžeta Republike Srpske, troškovi prekršajnog postupka idu na teret ovlašćenog podnosioca zahtjeva."
+   ]
+  },
+  "after": "čl. 107a"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 5",
+  "article": "čl. 126",
+  "paragraph": 1,
+  "old": "advokatski pripravnik sa položenim pravosudnim ispitom",
+  "new": "stručni saradnik"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/16 čl. 5",
+  "article": "čl. 126",
+  "paragraph": 6,
+  "expect": "(6) Branilac ne može biti:",
+  "text": "(6) Branilac ne može biti oštećeni, bračni, odnosno vanbračni supružnik oštećenog ili predstavnika ovlašćenog organa kao podnosioca zahtjeva, niti njihov srodnik po krvi u pravoj liniji do bilo kojeg stepena, a u pobočnoj do četvrtog stepena ili po tazbini do drugog stepena."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 6",
+  "article": "čl. 131",
+  "paragraph": 1,
+  "old": "\n2) okrivljeni i podnosilac",
+  "new": "\n3) okrivljeni i podnosilac",
+  "renumber": "Dosadašnje t. 1) i 2) postaju t. 2) i 3)."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 6",
+  "article": "čl. 131",
+  "paragraph": 1,
+  "old": "\n1) okrivljeni",
+  "new": "\n2) okrivljeni"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 6",
+  "article": "čl. 131",
+  "paragraph": 1,
+  "old": "mogu podnijeti:\n",
+  "new": "mogu podnijeti:\n1) okrivljeni koji je iz opravdanih razloga propustio u propisanom roku da podnese zahtjev za sudsko odlučivanje,\n"
+ },
+ {
+  "op": "insert_article",
+  "by": "110/16 čl. 7",
+  "article": {
+   "article": "čl. 131a",
+   "heading": "Vraćanje u pređašnje stanje zbog propuštanja blagovremenog podnošenja zahtjeva za sudsko odlučivanje",
+   "paragraphs": [
+    "(1) Okrivljeni koji usljed opravdanih razloga nije blagovremeno podnio zahtjev za sudsko odlučivanje može podnijeti prijedlog za vraćanje u pređašnje stanje u roku od osam dana od dana prestanka razloga zbog kojeg je rok propušten, ali ne nakon proteka roka od šest mjeseci od dana konačnosti prekršajnog naloga.",
+    "(2) Sud usvaja prijedlog za vraćanje u pređašnje stanje ako okrivljeni uz prijedlog za vraćanje u pređašnje stanje podnese i zahtjev za sudsko odlučivanje i dokaže:\n1) da je propuštanje blagovremenog podnošenja zahtjeva za sudsko odlučivanje nastalo iz opravdanih razloga ili\n2) da mu nije uredno uručen prekršajni nalog.",
+    "(3) Ukoliko sud usvoji prijedlog za vraćanje u pređašnje stanje, smatra se da je podnesen zahtjev za sudsko odlučivanje u smislu člana 154. ovog zakona.",
+    "(4) Protiv rješenja kojim se dozvoljava vraćanje u pređašnje stanje nije dozvoljena žalba.",
+    "(5) Na rješenje kojim se ne dozvoljava vraćanje u pređašnje stanje dozvoljena je žalba u roku od tri dana od dana prijema rješenja, o kojoj odlučuje neposredno viši sud."
+   ]
+  },
+  "after": "čl. 131"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/16 čl. 8",
+  "article": "čl. 155",
+  "paragraph": 2,
+  "expect": "(2) U slučaju iz stava 1.",
+  "text": "(2) U slučaju iz stava 1. ovog člana, sud rješenjem utvrđuje da je prekršajni nalog konačan i izvršan danom donošenja rješenja."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 9",
+  "article": "čl. 158",
+  "paragraph": 1,
+  "old": "ime oca",
+  "new": "ime jednog od roditelja"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 9",
+  "article": "čl. 158",
+  "paragraph": 2,
+  "old": " niti jedinstveni matični, odnosno identifikacioni broj okrivljenog lica",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 10",
+  "article": "čl. 211",
+  "paragraph": 1,
+  "old": "Presuda",
+  "new": "Rješenje"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 11",
+  "article": "čl. 217",
+  "paragraph": 1,
+  "old": "materijalnih propisa o prekršajima",
+  "new": "pogrešno ili nepotpuno utvrđeno činjenično stanje,"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 11",
+  "article": "čl. 217",
+  "paragraph": 2,
+  "old": "materijalnih propisa i uputiti",
+  "new": "pogrešno ili nepotpuno utvrđenog činjeničnog stanja i uputi"
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 11",
+  "article": "čl. 217",
+  "paragraph": 3,
+  "old": "materijalnog propisa o prekršajima",
+  "new": "pogrešno ili nepotpuno utvrđeno činjenično stanje,"
+ },
+ {
+  "op": "replace_article",
+  "by": "110/16 čl. 12",
+  "article": "čl. 232",
+  "expect": "(1) Kažnjeni koji u roku ne plati u potp",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "110/16 čl. 12",
+  "article": "čl. 233",
+  "expect": "(1) Lice kojem je izrečena mjera – lišen",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "110/16 čl. 12",
+  "article": "čl. 234",
+  "expect": "(1) Lišenje slobode ne može biti određen",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "paragraph": 1,
+  "expect": "(1) Kažnjenom koji dokaže",
+  "text": "(1) Kažnjenom koji ne plati novčanu kaznu u utvrđenom roku, koja nije naplaćena prinudnim putem u smislu člana 231. ovog zakona, ta novčana kazna se bez odgađanja, a po isteku roka od tri godine, računajući od dana kada su prekršajni nalog ili rješenje o prekršaju postali konačni, odnosno pravosnažni, zamjenjuje kaznom zatvora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "paragraph": 2,
+  "expect": "(2) Zamjenu novčane",
+  "text": "(2) Sud koji je rješenjem izrekao novčanu kaznu, po službenoj dužnosti donosi rješenje o zamjeni novčane kazne kaznom zatvora, a za novčane kazne izrečene prekršajnim nalogom zamjenu sud izvršava po pismenom prijedlogu ovlašćenog organa koji je izdao prekršajni nalog, po isteku roka iz stava 1. ovog člana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "after": 5,
+  "expect": "(5) Zamjena",
+  "text": "(6) Ukoliko počinilac koji nema prebivalište ili stalni boravak u Republici Srpskoj, odnosno Bosni i Hercegovini nije uplatio novčanu kaznu neposredno nakon donošenja rješenja, novčana kazna se odmah zamjenjuje kaznom zatvora, po odredbama ovog člana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "after": 6,
+  "text": "(7) Nakon izdržane kazne zatvora kojom je zamijenjena novčana kazna sud koji je u skladu sa Zakonom o izvršenju krivičnih sankcija Republike Srpske nadležan za izvršenje kazne zatvora kažnjenom iz Registra briše zamijenjenu novčanu kaznu koja je unesena kao dug."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "paragraph": 8,
+  "old": "(6) ",
+  "new": "(8) ",
+  "expect": "(6) ",
+  "renumber": "Dosadašnji st. 6. i 7. postaju st. 8. i 9."
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 13",
+  "article": "čl. 235",
+  "paragraph": 9,
+  "old": "(7) ",
+  "new": "(9) ",
+  "expect": "(7) "
+ },
+ {
+  "op": "replace",
+  "by": "110/16 čl. 14",
+  "article": "čl. 236",
+  "paragraph": 1,
+  "old": "(1) Drugostepeni",
+  "new": "Drugostepeni",
+  "expect": "(1) "
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "110/16 čl. 14",
+  "article": "čl. 236",
+  "paragraph": 3,
+  "expect": "(3) Ako odluku"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "110/16 čl. 14",
+  "article": "čl. 236",
+  "paragraph": 2,
+  "expect": "(2) Kada počinilac"
+ },
+ {
+  "op": "set_title",
+  "by": "110/16 čl. 15",
+  "article": "čl. 238",
+  "field": "heading",
+  "text": "Izvršenje kazne zatvora"
+ },
+ {
+  "op": "replace_article",
+  "by": "110/16 čl. 15",
+  "article": "čl. 238",
+  "expect": "Kazna zatvora i lišenje",
+  "paragraphs": [
+   "Kazna zatvora izvršava se u skladu sa Zakonom o izvršenju krivičnih sankcija Republike Srpske."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "old": "novčanih kazni",
+  "new": "novčanih kazni, troškova prinudne naplate"
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "old": "sankcijama, mjerama",
+  "new": "sankcijama, mjerama, troškovima prinudne naplate"
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 3,
+  "old": "Krivičnom zakonu Republike Srpske",
+  "new": "Krivičnom zakoniku Republike Srpske"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "after": 1,
+  "expect": "(1) U rješenju",
+  "text": "(2) Ukoliko okrivljeni protiv kojeg je izdat prekršajni nalog prihvati odgovornost i, najkasnije u roku od osam dana od dana prijema prekršajnog naloga, plati polovinu izrečene novčane kazne, oslobađa se plaćanja druge polovine izrečene novčane kazne."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "old": "(2) ",
+  "new": "(3) ",
+  "expect": "(2) ",
+  "renumber": "Dosadašnji st. 2, 3, 4, 5, 6. i 7. postaju st. 3, 4, 5, 6, 7. i 8."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 4,
+  "old": "(3) ",
+  "new": "(4) ",
+  "expect": "(3) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 5,
+  "old": "(4) ",
+  "new": "(5) ",
+  "expect": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 6,
+  "old": "(5) ",
+  "new": "(6) ",
+  "expect": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 7,
+  "old": "(6) ",
+  "new": "(7) ",
+  "expect": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 8,
+  "old": "(7) ",
+  "new": "(8) ",
+  "expect": "(7) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 6,
+  "old": "iz stava 4.",
+  "new": "iz stava 5."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 8,
+  "old": "iz stava 6.",
+  "new": "iz stava 7."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 3",
+  "article": "čl. 50",
+  "paragraph": 2,
+  "old": "100 KM",
+  "new": "50 KM"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "100/17 čl. 4",
+  "article": "čl. 151",
+  "after": 1,
+  "expect": "(1) Okrivljeni može",
+  "text": "(2) Okrivljeni koji prihvati odgovornost u skladu sa stavom 1. ovog člana ne može kasnije negirati odgovornost, niti se žaliti na visinu kazne ili vrstu bilo koje sankcije ili troškova."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 4",
+  "article": "čl. 151",
+  "paragraph": 3,
+  "old": "(2) ",
+  "new": "(3) ",
+  "expect": "(2) ",
+  "renumber": "Dosadašnji stav 2. postaje stav 3."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "100/17 čl. 5",
+  "article": "čl. 156",
+  "paragraph": 1,
+  "expect": "(1) Sud će odbaciti",
+  "text": "(1) Sud će odbaciti zahtjev za sudsko odlučivanje ako:\n1) zahtjev nije podnesen u roku koji je određen zakonom,\n2) je zahtjev podnesen od neovlašćenog lica,\n3) je okrivljeni prihvatio odgovornost u smislu člana 151. stav 2. ovog zakona."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 6",
+  "article": "čl. 170",
+  "paragraph": 4,
+  "old": "1,00 g/kg",
+  "new": "1,5 g/kg"
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 7",
+  "article": "čl. 218",
+  "paragraph": 2,
+  "old": "vijeće Vrhovnog suda Republike Srpske",
+  "new": "drugo vijeće istog drugostepenog suda"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "100/17 čl. 7",
+  "article": "čl. 218",
+  "paragraph": 3,
+  "expect": "(3) Pred vijećem",
+  "text": "(3) Pred vijećem iz stava 2. ovog člana odluka se donosi bez održavanja pretresa."
+ },
+ {
+  "op": "replace_article",
+  "by": "100/17 čl. 8",
+  "article": "čl. 229",
+  "expect": "(1) Sve novčane kazne",
+  "paragraphs": [
+   "(1) Sve novčane kazne, troškovi prinudne naplate i troškovi postupka koji su izrečeni na osnovu izvršnog prekršajnog naloga ili pravosnažnog rješenja o prekršaju upisuju se u Registar i evidentiraju kao dug.",
+   "(2) Novčane kazne, troškovi prinudne naplate i troškovi postupka evidentiraju se kao dug u Registru, dok kažnjeni ne plati puni iznos novčane kazne, troškova prinudne naplate i troškova postupka.",
+   "(3) Novčane kazne, troškovi prinudne naplate i troškovi postupka brišu se iz Registra po proteku perioda od pet godina od dana kada su prekršajni nalog ili rješenje o prekršaju postali pravosnažni."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 9",
+  "article": "čl. 230",
+  "paragraph": 1,
+  "old": "novčane kazne",
+  "new": "novčane kazne, troškovi prinudne naplate"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "100/17 čl. 10",
+  "article": "čl. 231",
+  "after": 3,
+  "expect": "(3) Ako počinilac",
+  "text": "(4) Troškove prinudne naplate u Registru Poreska uprava evidentira kao dug."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 10",
+  "article": "čl. 231",
+  "paragraph": 5,
+  "old": "(4) ",
+  "new": "(5) ",
+  "expect": "(4) ",
+  "renumber": "Dosadašnji st. 4. i 5. postaju st. 5. i 6."
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 10",
+  "article": "čl. 231",
+  "paragraph": 6,
+  "old": "(5) ",
+  "new": "(6) ",
+  "expect": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 10",
+  "article": "čl. 231",
+  "paragraph": 6,
+  "old": "novčane kazne",
+  "new": "novčane kazne, troškova prinudne naplate"
+ },
+ {
+  "op": "replace",
+  "by": "100/17 čl. 11",
+  "article": "čl. 235",
+  "paragraph": 3,
+  "old": "100 KM",
+  "new": "50 KM"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 1",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": "i to:",
+  "new": "a naročito:"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 1",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": "počinioca i\n",
+  "new": "počinioca,\n"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 1",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "old": "poslije počinjenog prekršaja.",
+  "new": "poslije počinjenog prekršaja,\n7) druge okolnosti koje su od značaja za odmjeravanje kazne."
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 2",
+  "article": "čl. 101",
+  "paragraph": 1,
+  "old": "protekne godinu dana",
+  "new": "proteknu dvije godine"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 3",
+  "article": "čl. 148",
+  "paragraph": 5,
+  "old": "propisanom trajanju",
+  "new": "propisanom trajanju, zabrane prisustvovanja određenim sportskim priredbama u najkraćem propisanom trajanju"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 3",
+  "article": "čl. 148",
+  "paragraph": 6,
+  "old": "propisanom trajanju",
+  "new": "propisanom trajanju i zabranu prisustvovanja određenim sportskim priredbama u najkraćem propisanom trajanju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "90/23 čl. 4",
+  "article": "čl. 153",
+  "after": 3,
+  "expect": "(3) Ukoliko nije",
+  "text": "(4) Okrivljeni koji nema prebivalište, odnosno boravište u Republici Srpskoj, odnosno Bosni i Hercegovini, novčanu kaznu i troškove platnog prometa može platiti i elektronski, uz korišćenje POS terminala (standardno ili beskontaktno plaćanje) na mjestu izvršenja prekršaja kod ovlašćenog službenika, u policijskoj stanici ili kancelariji nadležnog ovlašćenog organa, uz izdavanje dokaza o uplati."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "90/23 čl. 4",
+  "article": "čl. 153",
+  "after": 4,
+  "text": "(5) Plaćanje novčane kazne i troškova platnog prometa na način opisan u stavu 4. ovog člana mogu izvršiti i okrivljeni koji imaju prebivalište, odnosno boravište u Republici Srpskoj, odnosno Bosni i Hercegovini."
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 5",
+  "article": "čl. 170",
+  "paragraph": 4,
+  "old": "opojnih droga i sredstava",
+  "new": "opojnih droga i sredstava ili odbije da se podvrgne testiranju na opojne droge i sredstva"
+ },
+ {
+  "op": "replace",
+  "by": "90/23 čl. 6",
+  "article": "čl. 187",
+  "paragraph": 1,
+  "old": "za pokretanje prekršajnog postupka",
+  "new": "za pokretanje prekršajnog postupka i zahtjeva za sudsko odlučivanje"
+ },
+ {
+  "op": "replace_article",
+  "by": "90/23 čl. 7",
+  "article": "čl. 191",
+  "expect": "(1) Pretres počinje",
+  "paragraphs": [
+   "(1) Pretres počinje objavljivanjem glavne sadržine zahtjeva, a završava se, po mogućnosti, bez prekidanja, na jednom ročištu.",
+   "(2) Sud će tražiti od okrivljenog da se izjasni da li prihvata odgovornost za prekršaj koji mu se stavlja na teret.",
+   "(3) Ako okrivljeni prihvati odgovornost, sud će odlučiti samo o vrsti, visini sankcije i troškovima postupka, a eventualno i o oduzimanju imovinske koristi i naknadi štete oštećenom, izvođenjem dostavljenih i predloženih dokaza neophodnih da se odluči o tim okolnostima.",
+   "(4) U slučaju iz stava 3. ovog člana, odluka ne mora da sadrži obrazloženje, osim u pogledu izrečene sankcije, troškova postupka, oduzimanja imovinske koristi i naknade štete.",
+   "(5) Ako okrivljeni ne prihvati odgovornost, sud će ga pozvati da iznese svoju odbranu, koju nije obavezan iznijeti, niti dati odgovor, kao ni dokaze.",
+   "(6) Ako su okrivljeni pravno lice i odgovorno lice u pravnom licu, prvo se saslušava predstavnik pravnog lica, a poslije njega odgovorno lice.",
+   "(7) Nakon saslušanja okrivljenog prelazi se na izvođenje dokaza saslušanjem svjedoka i vještaka i izvođenje drugih dokaza.",
+   "(8) Red izvođenja dokaza utvrđuje sudija.",
+   "(9) O pretresu se vodi zapisnik u koji se unosi cijeli tok pretresa."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "90/23 čl. 8",
+  "article": "čl. 216",
+  "paragraph": 2,
+  "expect": "(2) Drugostepeni sud može",
+  "text": "(2) Drugostepeni sud će, uvažavajući žalbu, rješenjem preinačiti prvostepeno rješenje ako smatra da su odlučne činjenice u prvostepenom rješenju pravilno utvrđene i da se s obzirom na utvrđeno činjenično stanje, po pravilnoj primjeni zakona, treba donijeti drugačije rješenje."
+ }
+]

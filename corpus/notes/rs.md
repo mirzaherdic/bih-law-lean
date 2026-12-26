@@ -211,6 +211,16 @@ Acts: `rs/pravilnik-o-kriterijumima-za-ocjenu-ekonomske-opravdanosti-osnivanja-s
   - 54/21 čl. 5: items 1) and 2) are joined by a comma only, čl. 4 by 'или'; čl. 7 'најмање 50%', the law čl. 14 st. 1 'прелазити најмање 50%';
   - 87/21 čl. 2 tač. 6 asks for the founder's stamp without exception, the form's footnote not from natural persons; the law čl. 19 st. 5 lets the founder manage the zone itself, 87/21 čl. 3 st. 1 knows only a report through the managing company.
 
+## Zakon o prekršajima Republike Srpske (MH-98)
+
+Acts: `rs/zakon-o-prekrsajima-republike-srpske`
+
+- **Which text applied when.** čl. 232 (deprivation of liberty for an unpaid fine) was held unconstitutional in 2015 (36/15) and deleted by 110/16;
+  čl. 191 st. 5 (appeal only against the sanction) in 2021 (19/21), the article replaced by 90/23.
+- **Leads, not findings.** čl. 156 st. 1 has had a third ground for rejecting a request for a court decision since 100/17, but st. 4 (the order
+  becomes final) still names only t. 1) and 2). čl. 42 st. 4 forbids replacing a fine by prison for a pregnant woman or a mother, čl. 235
+  says nothing of it. čl. 116 st. 1 cites čl. 104 (limitation) for the grounds of exclusion, which stand in čl. 114.
+
 ## Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
 
 Acts: `rs/zakon-o-poreskom-postupku-republike-srpske`, `rs/zakon-o-porezu-na-dobit`, `rs/zakon-o-porezu-na-dohodak`

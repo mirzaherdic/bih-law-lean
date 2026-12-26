@@ -1,0 +1,333 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "29/16 čl. 1",
+  "article": "čl. 12",
+  "after": 2,
+  "expect": "(2) Kada zakon",
+  "text": "(3) Kada sud utvrdi da postoje naročito olakšavajuće okolnosti koje ukazuju da se i ublaženom novčanom kaznom može postići svrha kažnjavanja, sud može učiniocu ublažiti novčanu kaznu do visine propisane stavom 4 ovog člana."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 4,
+  "old": "(3) ",
+  "new": "(4) ",
+  "expect": "(3) ",
+  "renumber": "Dosadašnji stavovi 3, 4, 5 i 6 postaju stavovi 4, 5, 6 i 7."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 5,
+  "old": "(4) ",
+  "new": "(5) ",
+  "expect": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 6,
+  "old": "(5) ",
+  "new": "(6) ",
+  "expect": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 7,
+  "old": "(6) ",
+  "new": "(7) ",
+  "expect": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 2",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "predviđenom trajanju.",
+  "new": "predviđenom trajanju, kao i zaštitnu mjeru oduzimanja predmeta.",
+  "inserts": [
+   "kao i zaštitnu mjeru oduzimanja predmeta."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 3,
+  "old": "rješenje o prekršaju",
+  "new": "rješenje o prekršaju ili ovlašteni organ koji izdaje prekršajni nalog",
+  "inserts": [
+   "ili ovlašteni organ koji izdaje prekršajni nalog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 4",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "old": "u najkraćem trajanju",
+  "new": "u najkraćem trajanju kao i zaštitnu mjeru oduzimanja predmeta",
+  "inserts": [
+   "kao i zaštitnu mjeru oduzimanja predmeta"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "after": 2,
+  "expect": "(2) Ukoliko prekršaj",
+  "text": "(3) Prekršajni nalog sadrži pouku da, ukoliko lice protiv kojeg je izdat prekršajni nalog prihvati odgovornost i u roku od osam dana od dana prijema prekršajnog naloga plati polovinu izrečene novčane kazne, oslobađa se plaćanja druge polovine izrečene novčane kazne."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 4,
+  "old": "(3) ",
+  "new": "(4) ",
+  "expect": "(3) ",
+  "renumber": "Dosadašnji stavovi 3, 4, 5, 6 i 7 postaju stavovi 4, 5, 6, 7 i 8."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 5,
+  "old": "(4) ",
+  "new": "(5) ",
+  "expect": "(4) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 6,
+  "old": "(5) ",
+  "new": "(6) ",
+  "expect": "(5) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 7,
+  "old": "(6) ",
+  "new": "(7) ",
+  "expect": "(6) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 8,
+  "old": "(7) ",
+  "new": "(8) ",
+  "expect": "(7) "
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 5",
+  "article": "čl. 35",
+  "paragraph": 8,
+  "old": "1 - 4 ovog",
+  "new": "1 - 5 ovog",
+  "inserts": [
+   "U novom stavu 8 broj „4“ zamjenjuje se brojem „5“."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 6",
+  "article": "čl. 36",
+  "paragraph": 2,
+  "old": "\nc) ostavljanjem prekršajnog naloga na vidljivom mjestu na motornom vozilu, ako je prekršaj počinjen nepropisnim parkiranjem motornog vozila.",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/16 čl. 6",
+  "article": "čl. 36",
+  "paragraph": 3,
+  "expect": "(3) Kada je",
+  "text": "(3) Kada je prekršajni nalog uručen lično, datumom uručenja smatra se dan kada je okrivljeni primio prekršajni nalog, odnosno dan kada ga je lično primio putem pošte."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/16 čl. 6",
+  "article": "čl. 36",
+  "after": 3,
+  "text": "(4) Ako okrivljeni odbije da primi prekršajni nalog upućen putem pošte, dostavljač će ga ostaviti u poštanskom sandučetu ili u stanu ili prostoriji, pričvrstiti na vratima stana ili prostorije."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/16 čl. 6",
+  "article": "čl. 36",
+  "after": 4,
+  "text": "(5) Kada je dostavljanje izvršeno na način iz stava 4 ovog člana, dostavljač će zabilježiti na dostavnici dan, čas i razlog odbijanja prijema, kao i mjesto gdje je prekršajni nalog ostavio i smatra se da je time dostavljanje izvršeno."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "29/16 čl. 6",
+  "article": "čl. 36",
+  "after": 5,
+  "text": "(6) Ako okrivljeni odbije da primi prekršajni nalog na licu mjesta, ovlašteno službeno lice će na prekršajnom nalogu zabilježiti dan, čas i razlog odbijanja i smatra se da je dostavljanje izvršeno."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/16 čl. 7",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "expect": "(1) Okrivljeni može",
+  "text": "(1) Okrivljeni može prihvatiti odgovornost za prekršaj tako što će u roku određenom u prekršajnom nalogu platiti polovinu izrečene novčane kazne i sve druge obaveze koje su određene prekršajnim nalogom."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "29/16 čl. 8",
+  "article": "čl. 38",
+  "paragraph": 3,
+  "expect": "(3) U slučaju kada"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/16 čl. 9",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "expect": "(2) Podnosilac zahtjeva",
+  "text": "(2) Zahtjev za pokretanje prekršajnog postupka podnosilac zahtjeva dostavlja sudu u dovoljnom broju primjeraka za sud i okrivljenog."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 10",
+  "article": "čl. 45",
+  "paragraph": 3,
+  "old": "stavom 5",
+  "new": "stavom 6"
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 10",
+  "article": "čl. 45",
+  "paragraph": 4,
+  "old": "stavom 5",
+  "new": "stavom 6"
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 11",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "stavom 5",
+  "new": "stavom 6"
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 12",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "old": "stavom 5",
+  "new": "stavom 6"
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 13",
+  "article": "čl. 60",
+  "paragraph": 1,
+  "old": " ili poštom",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "29/16 čl. 13",
+  "article": "čl. 60",
+  "paragraph": 3,
+  "expect": "(3) Kada je rješenje",
+  "text": "(3) Ako se okrivljenom ne može dostaviti rješenje, istaći će se na oglasnu tablu suda.\nPo proteku roka od osam dana od dana isticanja smatra se da je izvršeno punovažno dostavljanje."
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 14",
+  "article": "čl. 87",
+  "paragraph": 1,
+  "old": "\nd) registracija",
+  "new": "\ne) registracija",
+  "renumber": "Dosadašnje tačke c) i d) postaju tačke d) i e).",
+  "inserts": [
+   "Dosadašnje tačke c) i d) postaju tačke d) i e)."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 14",
+  "article": "čl. 87",
+  "paragraph": 1,
+  "old": "\nc) učestvovanje",
+  "new": "\nd) učestvovanje",
+  "inserts": [
+   "Dosadašnje tačke c) i d) postaju tačke d) i e)."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "29/16 čl. 14",
+  "article": "čl. 87",
+  "paragraph": 1,
+  "old": "vozačke dozvole;",
+  "new": "vozačke dozvole;\nc) promjena vlasnika motornog vozila;",
+  "inserts": [
+   "c) promjena vlasnika motornog vozila;"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "29/16 čl. 15",
+  "after": "čl. 95",
+  "article": {
+   "article": "čl. 95a",
+   "heading": "Prijelazne odredbe vezane za sadržaj prekršajnoga naloga",
+   "paragraphs": [
+    "(1) Odredba člana 35 stava 3 ovoga zakona neće se primjenjivati na sadržaj prekršajnog naloga izdatog prije stupanja na snagu ovoga zakona.",
+    "(2) Obrasci prekršajnih naloga na koje je data saglasnost Pravosudne komisije Brčko distrikta Bosne i Hercegovine u skladu s ovim zakonom, koji su štampani i nalaze se u upotrebi kod nadležnih organa do dana početka primjene ovoga zakona, primjenjuju se do isteka zaliha takvih prekršajnih naloga, na način propisan ovim zakonom.",
+    "(3) U slučaju iz stava 2 ovoga člana, ovlašteni organ je obavezan uz izdati prekršajni nalog, pravnom ili fizičkom licu dostaviti i poseban akt s poukom iz odredbe člana 35 stava 3 ovoga zakona."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/22 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 4,
+  "expect": "(4) Novčana kazna",
+  "text": "(4) Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovorno lice u pravnom licu i preduzetnika u iznosu nižem od 50,00 KM, a za pravno lice u iznosu nižem od 500,00 KM."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/22 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 5,
+  "expect": "(5) Za prekršaj",
+  "text": "(5) Za prekršaj propisan zakonom novčana kazna se može propisati, za fizičko lice do 10.000,00 KM, za odgovorno lice u pravnom licu i preduzetnika do 20.000,00 KM, a za pravno lice do 200.000,00 KM."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/22 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 6,
+  "expect": "(6) Za prekršaj",
+  "text": "(6) Za prekršaj propisan drugim propisom Skupštine Brčko distrikta BiH, novčana kazna može se propisati za fizičko lice do 3.000,00 KM, za odgovorno lice u pravnom licu do 5.000,00 KM, za preduzetnika do 6.000,00 KM, a za pravno lice do 10.000,00 KM."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/22 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 7,
+  "expect": "(7) Za prekršaje",
+  "text": "(7) Za prekršaje iz oblasti poreza i carina, novčane kazne mogu se propisati u višestrukom iznosu porezne ili carinske obaveze koja je trebalo da bude plaćena ili kao procent ili višestruki iznos vrijednosti robe koja je predmet prekršaja, ali ne u iznosu većem od 200.000,00 KM."
+ }
+]

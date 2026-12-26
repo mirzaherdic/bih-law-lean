@@ -196,3 +196,20 @@ Notes for later sessions:
   citizenship). A CDX search by a Cyrillic word of the name finds nothing, as the names are percent-encoded: list the prefix `…/Ministarstva/muls` and decode it.
 - **Same folder, not needed so far**: the state guarantee rulebook 7/14 (a scan) and the dual citizenship treaties with Croatia, Sweden and Yugoslavia.
 - **Do not use**: `muls/media/Aktuelnosti/Documents/zakon o drzavljanstvu RS 1.pdf` on vladars.net is the repealed law of 1999 (35/99).
+
+## Misdemeanour law (MH-98)
+
+`corpus/rs/zakon-o-prekrsajima-republike-srpske`, built by `scripts/corpus/rs_misdemeanours.py`. Read on 2026-12-26.
+
+| Act | Gazette | Texts used |
+|---|---|---|
+| Zakon o prekršajima Republike Srpske | 63/14 (18. 7. 2014) | Assembly's adopted text; gazette page, Ministry of Finance (`mf/Documents/Закон о прекршајима СГ 63-13.pdf`, Wayback Machine) |
+| izmjene i dopune | 110/16 (22. 12. 2016), 100/17 (3. 11. 2017) | the same two kinds of source |
+| izmjene i dopune | 90/23 (9. 10. 2023) | adopted text only; no gazette page found |
+
+- **Constitutional Court of RS**: U-14/14 (36/15) and U-12/20 (19/21), `ustavnisud.org/OdlukeTxt.aspx?id=2261` and `3996` (the site needs
+  the session cookie of its home page; one request at a time). Both provisions have since been deleted or replaced.
+- **Amendment check**: act lists 2014–2026 (`gazette_toc.py --match PREKRSAJ`), to 124/26: no other amending law. 90/23 čl. 1 lists the earlier
+  ones; of the later issues only 74/24 and 104/24 were not conclusive.
+- **Bylaws seen in the act lists, not ingested** (MH-99): 72/14 (document on the rights of the accused and detained), 21/19 (misdemeanour
+  records of the Register).
