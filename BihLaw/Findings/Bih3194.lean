@@ -12,8 +12,8 @@ Formalized in MH-2200. This module also holds what BIH-3195 shares: the situatio
   perioda od pet godina od dana kada je počinjen prekršaj.'
 * čl. 104 st. 1: 'Obveznicima indirektnih poreza … izreći će se sankcija za prekršaje po osnovu indirektnih poreza kada su za njih odgovorni.'
   Together: while the liability lasts, the sanction may (and shall) be imposed. The power is thus not inferred from čl. 113 alone.
-* Taken out by other provisions: čl. 104 st. 2 (acts that are not misdemeanours), čl. 104 st. 3 (voluntary correction), čl. 105 st. 2 (a conviction for
-  the same act), čl. 125 st. 2 and 127 st. 2, 4 (three months to start after an assessment, six to finish).
+* Taken out by other provisions: čl. 103 st. 3 (already sanctioned for the same act), čl. 104 st. 2 (acts that are not misdemeanours), čl. 104 st. 3
+  (voluntary correction), čl. 105 st. 1 (the case is with the prosecutor or the criminal court) and st. 2 (a conviction for the same act), čl. 125 st. 2 and 127 st. 2, 4 (three months to start after an assessment, six to finish).
 * čl. 108 st. 1: the misdemeanours of this 'ili bilo kojem drugom zakonu o indirektnim porezima'; st. 3 leaves customs to a separate law.
 
 **The misdemeanour law** ("ZP"): Zakon o prekršajima, Službeni glasnik BiH 41/07 (published 4. 6. 2007), 18/12, 36/14, 81/15, 65/20.
@@ -68,10 +68,16 @@ structure Case where
   /-- Time for which the period was suspended (ZPIO čl. 113 st. 2, 105 st. 4). -/
   suspended : Nat
   offenderAlive : Bool
+  /-- A taxpayer or a subject of ZPIO čl. 18, responsible for the misdemeanour (ZPIO čl. 104 st. 1; added in MH-2400). -/
+  responsible : Bool
   /-- ZPIO čl. 104 st. 2. -/
   notAMisdemeanour : Bool
   /-- ZPIO čl. 104 st. 3. -/
   corrected : Bool
+  /-- ZPIO čl. 105 st. 1: the case is with the prosecutor or the criminal court (added in MH-2400). -/
+  withProsecutor : Bool
+  /-- ZPIO čl. 103 st. 3: already sanctioned for the same act (added in MH-2400). -/
+  alreadySanctioned : Bool
   /-- ZPIO čl. 105 st. 2: convicted of a crime for the same act. -/
   convicted : Bool
   /-- ZPIO čl. 125 st. 2, 127 st. 2 and 4: the proceedings were not started or ended too late. -/
@@ -96,14 +102,17 @@ def zpSource (article : String) : Source :=
 def zpioExceptions : List (Exception Case) :=
   [{ source := zpioSource "čl. 104 st. 2", holds := fun c => c.notAMisdemeanour = true },
    { source := zpioSource "čl. 104 st. 3", holds := fun c => c.corrected = true },
+   { source := zpioSource "čl. 105 st. 1", holds := fun c => c.withProsecutor = true },
+   { source := zpioSource "čl. 103 st. 3", holds := fun c => c.alreadySanctioned = true },
    { source := zpioSource "čl. 105 st. 2", holds := fun c => c.convicted = true },
    { source := zpioSource "čl. 125 st. 2, čl. 127 st. 2 i 4", holds := fun c => c.procedureLate = true }]
 
-/-- A sanction for an indirect tax misdemeanour while `inTime` holds. Conditions: an indirect tax misdemeanour, an offender who is alive (or a legal person). -/
+/-- A sanction for an indirect tax misdemeanour while `inTime` holds. Conditions: an indirect tax misdemeanour, an offender who is
+alive (or a legal person), and who is responsible for it (čl. 104 st. 1). -/
 def zpioPower (article : String) (inTime : Case → Prop) : Norm Case Step :=
   { source := zpioSource article
     enacted := 20051231
-    scope := fun c => c.field = .indirectTax ∧ c.offenderAlive = true
+    scope := fun c => c.field = .indirectTax ∧ c.offenderAlive = true ∧ c.responsible = true
     exceptions := zpioExceptions
     deontic := .permission fun c s => s = .sanction ∧ inTime c }
 
@@ -139,8 +148,8 @@ def barred (p : Case → Nat) : Norm Case Step := zpBar "čl. 22" fun c => c.run
 
 theorem narrower (a b : String) (f g : Case → Prop) : MoreSpecific (zpioPower a f) (zpBar b g) :=
   ⟨fun _ _ => trivial,
-    { field := .other, above3000 := false, elapsed := 0, running := 0, suspended := 0, offenderAlive := true, notAMisdemeanour := false,
-      corrected := false, convicted := false, procedureLate := false },
+    { field := .other, above3000 := false, elapsed := 0, running := 0, suspended := 0, offenderAlive := true, responsible := true,
+      notAMisdemeanour := false, corrected := false, withProsecutor := false, alreadySanctioned := false, convicted := false, procedureLate := false },
     trivial, fun h => Field.noConfusion h.1⟩
 
 theorem later (a b : String) (f g : Case → Prop) : PrevailsBy .posterior (zpBar b g) (zpioPower a f) :=
@@ -165,11 +174,12 @@ theorem genuine_with_clause (a b : String) (f g : Case → Prop) (c : Case) (hap
 
 /-- A false tax return found four years after it was filed; nothing was done in the case before, and the proceedings are started in time after the assessment. -/
 def witness : Case :=
-  { field := .indirectTax, above3000 := true, elapsed := 48, running := 48, suspended := 0, offenderAlive := true, notAMisdemeanour := false,
-    corrected := false, convicted := false, procedureLate := false }
+  { field := .indirectTax, above3000 := true, elapsed := 48, running := 48, suspended := 0, offenderAlive := true, responsible := true,
+    notAMisdemeanour := false,
+    corrected := false, withProsecutor := false, alreadySanctioned := false, convicted := false, procedureLate := false }
 
 theorem witness_applies (a : String) (f : Case → Prop) : (zpioPower a f).applies witness :=
-  ⟨⟨rfl, rfl⟩, by simp [zpioPower, zpioExceptions, witness]⟩
+  ⟨⟨rfl, rfl, rfl⟩, by simp [zpioPower, zpioExceptions, witness]⟩
 
 /-- The conflict for every period of at most three years. -/
 theorem conflict_for_any_period (p : Case → Nat) (hp : ∀ c, p c ≤ 36) : GenuineConflict liability (barred p) :=

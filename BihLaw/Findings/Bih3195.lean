@@ -38,11 +38,12 @@ def outerLimit (p : Case → Nat) : Norm Case Step := zpBar "čl. 25 st. 3" fun 
 
 /-- A year after the act the Authority sends the case to the prosecutor, who returns it six years later for lack of grounds. -/
 def witness : Case :=
-  { field := .indirectTax, above3000 := true, elapsed := 84, running := 72, suspended := 72, offenderAlive := true, notAMisdemeanour := false,
-    corrected := false, convicted := false, procedureLate := false }
+  { field := .indirectTax, above3000 := true, elapsed := 84, running := 72, suspended := 72, offenderAlive := true, responsible := true,
+    notAMisdemeanour := false,
+    corrected := false, withProsecutor := false, alreadySanctioned := false, convicted := false, procedureLate := false }
 
 theorem witness_applies (a : String) (f : Case → Prop) : (zpioPower a f).applies witness :=
-  ⟨⟨rfl, rfl⟩, by simp [zpioPower, zpioExceptions, witness]⟩
+  ⟨⟨rfl, rfl, rfl⟩, by simp [zpioPower, zpioExceptions, witness]⟩
 
 /-- The conflict for every period of at most three years. -/
 theorem conflict_for_any_period (p : Case → Nat) (hp : ∀ c, p c ≤ 36) : GenuineConflict suspension (outerLimit p) :=

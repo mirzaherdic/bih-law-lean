@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2400 · Cross-check: BIH-3194, BIH-3195 (indirect tax misdemeanours: limitation of five years and its suspension against the state misdemeanour law) certified; the first module gained three conditions of the procedure law (responsibility, a pending criminal case, an earlier sanction).
 - 2026-12-26 · MH-2397 · Labour laws of Kanton 10, Zapadnohercegovački kanton and Brčko vs the state discrimination law: BIH-3398, 3399, 3400 (Brčko) proved once; BIH-3394 to 3397 (cantons) rejected with theorems, like BIH-3165 and 3183
 - 2026-12-26 · MH-2392 · Cross-check of BIH-3133 and BIH-3134 (RS citizenship law vs state law): BIH-3133 certified; BIH-3134 kept a candidate, as čl. 2 st. 3 of the RS law can be read to set the same day as the state law
 - 2026-12-26 · MH-2396 · Cross-check: BIH-3149 and BIH-3151 certified; BIH-3150 stays a candidate (the state law excludes the first witness, and the state rulebook asks for the same proof)
