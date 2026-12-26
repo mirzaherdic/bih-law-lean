@@ -68,3 +68,5 @@ MH-2101: BIH-3019 to BIH-3022. MH-2102: BIH-3023 to BIH-3026.
 
 MH-2101: BIH-3019, 3021 and 3022 proved once. BIH-3020 rejected: 'odnosno zamjenici' in čl. 38 st. 2 is read as the deputies' own case, so the two texts open the vote by clubs in the same cases.
 BIH-3019 parts at the Constitutional Court's final decision, not at the vote in the Assembly.
+
+MH-2384 (cross-check): BIH-3019 and BIH-3021 certified. BIH-3022 proved twice, kept a candidate as BIH-2287: ZKP čl. 231 st. 3 leaves open a reading on which nothing collides.
