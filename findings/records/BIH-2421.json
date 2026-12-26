@@ -25,6 +25,15 @@
       "quote": "Osnovna plaća ne može biti manja od 50% prosječne neto plaće isplaćene u Federaciji Bosne i Hercegovine"
     },
     {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Uredba o plaćama, naknadama i platnoj listi policijskih službenika",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 6/22, 16/23",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-06-22.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "utvrđuje se množenjem osnovice za obračun plaće i boda za obračun plaće iz člana 6. ove Uredbe sa vrijednosti koeficijenta platnog razreda u koji je razvrstan čin policijskog službenika."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
@@ -52,7 +61,19 @@
       "quote": "U slučaju da množenjem utvrđene osnovice i pripadajućeg koeficijenta osnovna plaća iznosi manje od 70 % od prosječne plaće, policijskom službeniku će se isplatiti plaća u navedenom postotku."
     }
   ],
-  "explanation": "Found in MH-1816. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its rule, and pays, the basic salary. Federal čl. 31 st. 1 orders the 'kantonalni propis' to be aligned with čl. 6, under which the basic salary is never below 70% of the average net salary in the Federation, and that amount is paid where base times coefficient gives less. The decree repeats the two paragraphs with 50%. Witness (figures for illustration): average net salary 1.000 KM in both rules, rank policajac (coefficient 2,70 in both), cantonal base 180 KM, point 1, no years of service: the product is 486 KM, so čl. 7 st. 3 of the decree orders 500 KM to be paid, the federal rule 700 KM. Where the product lies between 50% and 70% the decree makes the product itself the basic salary (st. 1) and the federal rule again asks for 70%. Unlike BIH-1411 (rejected), the canton is not silent on a floor: st. 3 says what is paid. Unlike a bare minimum, it leaves no room for the higher one in the same case. Priority: the decree (2022) is younger than the federal law (2010) but a lower act of the canton; no clause decides. Doubts: (1) 'usklađen' may ask only for a floor, not for the same percentage (frame of principles). (2) St. 2 alone is a minimum that a payment of 70% also meets; the clash rests on st. 3 with st. 1. (3) The clash is for the cases in which the product is below 70%; whether a rank is there depends on the base and point of the yearly budget law and on the published average, none of them in corpus/. (4) Where the federal salary is itself low, the cap of čl. 33 st. 1 stands against the 70% inside the federal frame (BIH-1270, BIH-1311); with a federal base of 350 KM or more the cap for policajac is above 700 KM and the witness stands. The collective agreement of the ministry's employees (2/26, applied from 1. 2. 2026; in corpus/ since MH-1825) also has a floor of 50% (čl. 32; BIH-2443). Text: the decree has no official consolidation; corpus/ holds 6/22 with 16/23 applied, which touches only čl. 18 st. 2 (meta.json).",
+  "explanation": "Found in MH-1816. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its rule, and pays, the basic salary. Federal čl. 31 st. 1 orders the 'kantonalni propis' to be aligned with čl. 6, under which the basic salary is never below 70% of the average net salary in the Federation, and that amount is paid where base times coefficient gives less. The decree repeats the two paragraphs with 50%. Witness (figures for illustration): average net salary 1.000 KM in both rules, rank policajac (coefficient 2,70 in both), cantonal base 180 KM, point 1, no years of service: the product is 486 KM, so čl. 7 st. 3 of the decree orders 500 KM to be paid, the federal rule 700 KM. Where the product lies between 50% and 70% the decree makes the product itself the basic salary (st. 1) and the federal rule again asks for 70%. Unlike BIH-1411 (rejected), the canton is not silent on a floor: st. 3 says what is paid. Unlike a bare minimum, it leaves no room for the higher one in the same case. Priority: the decree (2022) is younger than the federal law (2010) but a lower act of the canton; no clause decides. Doubts: (1) 'usklađen' may ask only for a floor, not for the same percentage (frame of principles). (2) St. 2 alone is a minimum that a payment of 70% also meets; the clash rests on st. 3 with st. 1. (3) The clash is for the cases in which the product is below 70%; whether a rank is there depends on the base and point of the yearly budget law (in corpus/ for 2024 to 2026 since MH-1853) and on the published average (not in corpus/). (4) Where the federal salary is itself low, the cap of čl. 33 st. 1 stands against the 70% inside the federal frame (BIH-1270, BIH-1311); with a federal base of 350 KM or more the cap for policajac is above 700 KM and the witness stands. The collective agreement of the ministry's employees (2/26, applied from 1. 2. 2026; in corpus/ since MH-1825) also has a floor of 50% (čl. 32; BIH-2443). Text: the decree has no official consolidation; corpus/ holds 6/22 with 16/23 applied, which touches only čl. 18 st. 2 (meta.json). Proved in Lean (MH-1833, BihLaw.Findings.Bih2421.conflict) as a conditional conflict, on the open term of BIH-1310 and BIH-1742: whether 'usklađen' in čl. 31 st. 1 covers the figure of 70% or only the element, a floor tied to the average (compatible_if_elements_only). If it covers the figure, two orders to pay collide whenever the product is below 50% of the average (collide_of_low), and the decree's product collides with the federal 70% whenever it lies between the two floors (collide_between). The second case is a step weaker: there čl. 7 st. 1 makes the product the basic salary, and that nothing more is paid follows from st. 3, which says when something else is. It is the case that occurred: in 2025 (base 400 KM, point 1) a policajac had 1.080 KM, against 70% of the average between 1.067,50 and 1.164,80 KM, below it by eleven of the twelve monthly figures (conflict_2025; documentation/leads/mh-1853-bpk-police-pay-base.md; the averages are statistics and not in corpus/). In 2024 and 2026 the product was above 70%, and in no year from 2024 to 2026 below 50%. BIH-1411 is told apart: that law was only silent on a floor, this decree orders what is paid. St. 2 alone collides with nothing (floors_alone_compatible).",
   "found_in": "MH-1816",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2421",
+    "theorem": "BihLaw.Findings.Bih2421.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona",
+      "article": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine čl. 31 st. 1",
+      "decided_by": "the Constitutional Court of FBiH or the court deciding a dispute on the officer's salary",
+      "why": "the law does not say whether a cantonal rule is aligned only when it keeps the floor of 70 % of the average, or also with the same elements and another floor"
+    }
+  ]
 }

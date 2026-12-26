@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-1833 · Bosansko-podrinjski police pay decree: all seven candidates proved (BIH-2419 to 2424, 2432), 2420 and 2421 only on the open term 'usklađen'; none rejected; cross-checks filed in two issues
 - 2026-12-26 · MH-1830 · Cross-check: BIH-2073, BIH-2074, BIH-2075 certified (building permit on an instalment contract for the development fee in Posavina, Tuzla and Sarajevo cantons vs FBiH building land law čl. 62 st. 4)
 - 2026-12-26 · MH-1831 · Cross-check: BIH-2076 and BIH-2077 certified; BIH-2078 proved a second time but left a candidate: the SBK construction law ties the permit also to the conditions of special regulations (čl. 37 st. 2), which may take in the federal ban
 - 2026-12-26 · MH-1829 · Cross-check of BIH-2079, 2080, 2082, 2083, 2084 (development fee set by a separate cantonal act vs in the federal consent ruling): all five certified; the first modules gained the exception of ZGZ čl. 91 st. 1

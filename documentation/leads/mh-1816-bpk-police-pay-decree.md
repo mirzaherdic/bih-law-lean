@@ -55,3 +55,8 @@ decree's coefficients), 36 (0,6% for each **started** year of 'staž osiguranja'
 against ZPS čl. 98 st. 3 and federal čl. 7 st. 3; čl. 32 against federal čl. 6; čl. 3 and ZPS čl. 108.
 
 Certify batch: MH-1833.
+
+## Proved in MH-1833 (first formalization; not yet cross-checked)
+
+All seven proved; none rejected. BIH-2420 and BIH-2421 only on the open term 'usklađen' (federal čl. 31 st. 1), as their twins. The questions the batch left open: the point is no part of
+the base (the points of 2026 differ by coefficient, the base of the law is one for all: BIH-2423); the decree is not the minister's decision of čl. 99 st. 4 (BIH-2424).
