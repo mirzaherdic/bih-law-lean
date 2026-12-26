@@ -17,7 +17,7 @@ NOTES = [
     "EVIDENCIJ --match 'OBLASTI ZDRAVSTVA'; read 2026-12-26, MH-2168; issues whose page lists no act and whose PDF was not conclusive are not "
     "covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
     "Implementing rulebooks seen in the act lists: on the individual report forms and other auxiliary forms (čl. 55 st. 1; 61/18, 72/"
-    "22), in the corpus since MH-2176; on the form and content of the basic medical documentation (čl. 42 st. 2; 61/18, 72/22), not in the corpus.",
+    "22), in the corpus since MH-2176; on the form and content of the basic medical documentation (čl. 42 st. 2; 61/18, 72/22), in the corpus since MH-2180.",
     "Corrected: the hyphens of 'socijalno-zdravstvene', 'specijalističko-konsultativnu' and 'zdravstveno-inspekcijskog', printed at line ends. "
     "Kept as printed: 'struktuirane' (čl. 2), 'Abgar scor' (čl. 19), 'neinvanzivna, invanzivna' (čl. 26), 'privemene' (čl. 34), 'sabraćaju' "
     "(čl. 54), 'uskladu' (čl. 56), 'odgovorajućih' (čl. 61), 'pakse' (čl. 67), the item h) after d) in čl. 23, the missing 'koja' in čl. 34 "

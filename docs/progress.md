@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2180 · FBiH rulebook on the basic medical documentation (61/18, 72/22) ingested: 10 articles and Prilog 1 (22 documents), 55 norms; gazette p. 48 of 72/22 not found, its three items taken from p. 50 and the Croatian text; candidate search filed
 - 2026-12-26 · MH-1802 · Connecting buildings without a permit to the electricity network, FBiH law against five cantons: BIH-2390 to 2394 proved (cross-check filed); čl. 78 st. 2 of the electricity law proved to prevail over čl. 100 st. 2 of the FBiH planning law, explanations of BIH-0770 and BIH-0946 updated
 - 2026-12-26 · MH-1800 · Candidate search of the High Judicial and Prosecutorial Council's rulebook on reports on property and interests, within itself and against the law on the Council: 7 candidates (BIH-3176 to 3182), certify issue MH-2193
 - 2026-12-26 · MH-1803 · Cross-check of BIH-2030 (Brčko Statute, majority for cancelling a pre-District contract, čl. 77 st. 3 and 33 st. 2 vs čl. 33 st. 3): second formalization proves the conflict; certified

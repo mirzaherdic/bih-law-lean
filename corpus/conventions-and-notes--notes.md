@@ -117,6 +117,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebook on the conditions for private practice (MH-1844) | `notes/fbih--health.md` |
 | Law on records in health care (MH-2168) | `notes/fbih--health.md` |
 | Rulebook on individual report forms in health care (MH-2176) | `notes/fbih--health.md` |
+| Rulebook on the basic medical documentation (MH-2180) | `notes/fbih--health.md` |
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama u organima vlasti (MH-864) | `notes/fbih--labour-and-civil-service.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-896) | `notes/fbih--labour-and-civil-service.md` |

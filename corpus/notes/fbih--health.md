@@ -180,3 +180,20 @@ Act: `fbih/pravilnik-o-obliku-sadrzaju-i-nacinu-vodjenja-individualnih-izvjestaj
 - **Leads, not findings.** Čl. 3 gives the report on incapacity for work the schedule of the statistics Programme, čl. 8 st. 2 the 5th of the month. Čl. 2 st. 2 puts the duty on 'zdravstvene ustanove', čl. 3 also on
   private practice; čl. 8 and 8a name only institutions. The birth report carries the mother's name and identity number to the institute of public health although it serves statistics: to compare with čl. 62 st. 2
   of the law 37/12 and the state law on personal data (12/25).
+
+## Rulebook on the basic medical documentation (MH-2180)
+
+Act: `fbih/pravilnik-o-obliku-i-sadrzaju-osnovne-medicinske-dokumentacije`
+
+- **All 10 articles and Prilog 1 extracted** by `scripts/corpus/fbih_medical_documentation_norms.py` (rerun it after a rebuild). Čl. 4 st. 1 is three norms (`#cl-4-1`, `.2` the items of 72/22, `.3`), with a `covered` record.
+- **Prilog 1** has one paragraph per document, its title first. Norms are cited `Prilog 1` (`#prilog-1`, `.2` …); each quote opens with the document's title. The opening text of the health files, printed five times, is one norm. The
+  forms PAT, PRIM and S/T are images: their lists are entries, the forms are named with their pages in `meta.json`.
+- **Dates.** 72/22 applies from 1. 1. 2023; its norms carry `applies_from`. The rulebook applies from 1. 1. 2019.
+- **Leads, not findings.**
+  - Čl. 5 refers to the data protection law 49/06, 76/11, which ended with the application of 12/25 (its čl. 119); the law 37/12 čl. 63 st. 2 has the same reference, with 'ako ovim zakonom nije drugačije određeno', which čl. 5 leaves out.
+  - Čl. 7 repeats čl. 64 st. 1 of the law word for word, so the two agree. Both count the 10 years of the health file from a discharge from hospital, though the file is opened in primary care and follows the patient for life (čl. 43; Prilog 1):
+    for a patient never in hospital no start is given.
+  - Čl. 8 cites the archive law 45/02, in the corpus (`fbih/zakon-o-arhivskoj-gradji-federacije-bosne-i-hercegovine`); its periods and rules on records of lasting value were not compared with čl. 7.
+  - The file of a user of a mental health centre is a health file (čl. 4 st. 1 a 8), with parts entered by a social worker, a psychologist, a nurse and an occupational therapist; čl. 43 st. 3 of the law lets only the authorised doctor enter data in a health file.
+  - Čl. 4 st. 5 leaves the content of the book on trade in and consumption of narcotic drugs to the pharmacy law 40/10, whose čl. 50 and 51 regulate a 'knjiga evidencije o prijemu i izdavanju opojnih droga' of pharmacies; production is not covered.
+  - Čl. 9 st. 1 sets no time limit for the alignment. The doctor's order for a nurse's intervention (72/22 p. 54) is not named in čl. 4.

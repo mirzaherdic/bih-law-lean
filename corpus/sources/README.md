@@ -319,4 +319,5 @@ Every section of the source records in this directory and the files that hold it
 | Authentic interpretation of the amendments to the law on the Council of Ministers (MH-2128) | `state--courts-and-officials` |
 | FBiH law on records in health care (MH-2168) | `fbih--health-and-pensions` |
 | FBiH rulebook on individual report forms in health care (MH-2176) | `fbih--health-records` |
+| FBiH rulebook on the basic medical documentation (MH-2180) | `fbih--health-records` |
 | Law on the federal ministries (MH-2184) | `fbih--administration` |
