@@ -36,6 +36,16 @@ The HNK ban on political gatherings of religious communities (čl. 2 st. 2) is B
 names the Convention čl. 11 and 14. BIH-3330 and BIH-3331 were found in MH-1999, also meanwhile, against the Convention čl. 11. The Covenant čl. 21
 (with 2 st. 1 for BIH-3337) gives the same right and may be added to all three. No second finding was filed (BIH-3379 and BIH-3384 were withdrawn as duplicates).
 
+## Certified batch 1 (MH-2375)
+
+The first doubt is answered in `docs/method/conflicts.md`, "A fixed ban against a treaty freedom with limits": necessity stays an open term; the proof supposes that it fails for the witness. BIH-3371, 3372 and 3373 are proved once on that footing.
+
+- BIH-3371: the Covenant alone gives way to the later, narrower law; the finding now rests on Ustav BiH čl. II st. 4 with Aneks I.
+- BIH-3372: now a conflict of duties, against Protocol 4; the first witness has a travel sheet (čl. 43 st. 1 tač. c), so the conventions on stateless persons do not matter.
+- BIH-3373: against the Convention; the Court decided the same question against Croatia and Italy.
+- The English texts of Covenant čl. 12, 22, 25, 26, Convention čl. 8, 14, 16 and Protocol 4 čl. 2 agree with the translations in substance.
+- Not used: čl. 9 of the law on foreigners (no discrimination of foreigners) against its own čl. 6, 11 and 50.
+
 ## Certified: associations (MH-2376)
 
 BIH-3374, 3375 and 3376 are proved once. Necessity stays an open term, as in BIH-3337: the proof supposes that it fails for the witness.

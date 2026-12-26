@@ -1,6 +1,6 @@
 {
   "id": "BIH-3371",
-  "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the right of every person to associate with others (Covenant on Civil and Political Rights čl. 22 st. 1, 2)",
+  "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the freedom of association of the Covenant on Civil and Political Rights (čl. 22 st. 1, 2), secured to all persons in BiH without discrimination by the Constitution (Ustav BiH čl. II st. 4, Aneks I tač. 7)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
@@ -32,9 +32,45 @@
       "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
       "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
       "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 4",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "Aneks I",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "7. Međunarodni pakt o građanskim i političkim pravima (1966) i Opcioni protokoli (1966 i 1989)"
     }
   ],
-  "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by peaceful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for one of the listed aims. The Convention pair is not claimed: its čl. 16 lets states limit the political activity of foreigners notwithstanding čl. 10, 11 and 14; the Covenant has no such clause. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The Covenant's čl. 25 gives the conduct of public affairs, voting and election to 'svaki građanin' only; a party serves these ends, so čl. 22 may be read with it. (3) Founding is forbidden, membership is not mentioned; the pair is about founders only. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Found in MH-2085; formalized and proved in MH-2375 (BihLaw.Findings.Bih3371.conflict : GenuineConflict), if the difference between foreigners and citizens is discrimination and the ban is not 'potrebna u demokratskom društvu' in the case (two open terms). Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by lawful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for a listed aim. Priority: against the Covenant alone the ban is settled (covenant_alone_settled), because the law on foreigners is later and narrower and Ustav BiH čl. II st. 2 puts only the European Convention and its protocols above the laws. The finding therefore rests on Ustav BiH čl. II st. 4, which itself secures the rights of the agreements of Aneks I, the Covenant among them, to all persons without discrimination; the Constitution is the higher norm, which does not cure the ban (constitution_superior). The European Convention is not claimed: its čl. 16 lets states limit the political activity of foreigners. Doubts: (1) a fixed ban is presumed neither necessary nor unnecessary (as in BIH-3337); if it is necessary, or the difference has a sufficient reason, nothing collides (no_collision_if_necessary, no_collision_if_no_discrimination); (2) čl. II st. 4 may give foreigners no more than čl. 16 of the Convention leaves them (no_collision_if_convention_measure); (3) čl. 22 may be read with čl. 25 of the Covenant ('Svaki građanin'), so that parties belong to the rights of citizens (no_collision_if_parties_for_citizens); the Human Rights Committee says that aliens benefit from the freedom of association (General Comment 15, para. 7) and that associations concerned with public affairs are an adjunct to čl. 25 (General Comment 25, para. 27), but neither text decides whether foreigners may found a party. Only founding is forbidden; membership is not mentioned. The Covenant is read in an unofficial translation; its čl. 22, 25 and 26 were compared with the English text and agree in substance. No judgment on this question was looked for in BiH. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3371",
+    "theorem": "BihLaw.Findings.Bih3371.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "potrebna u demokratskom društvu",
+      "article": "čl. 22 st. 2",
+      "decided_by": "the court, in the end the Constitutional Court of BiH",
+      "why": "the article lists the aims and leaves the weighing of the ban against them to whoever applies it"
+    },
+    {
+      "term": "bez diskriminacije",
+      "article": "čl. II st. 4",
+      "decided_by": "the court, in the end the Constitutional Court of BiH",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    }
+  ]
 }

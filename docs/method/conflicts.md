@@ -83,6 +83,20 @@ act. Decided in MH-1996 for the revised European Social Charter čl. 8 st. 2 (BI
 - **It does not reach** a treaty that speaks to the person itself (ILO Convention 183 čl. 8 st. 1, 'Protivzakonito je da poslodavac …'), nor one a constitution makes directly
   applicable (European Convention) or annexes to itself (the 1961 Charter in the FBiH Constitution): decide those on their own words.
 
+## A fixed ban against a treaty freedom with limits
+
+A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.
+Decided in MH-2367 (BIH-3337) and MH-2375 (BIH-3371 to 3373); the same answer for the other findings of MH-2085:
+
+- **Necessity stays an `OpenTerm`**, written as an `Exception` of the freedom. That the ban is fixed proves nothing by itself: a legislator may draw a clear line. The theorem takes `¬ necessary.Holds witness` as a hypothesis, and
+  `no_collision_if_necessary` is the control. Choose a witness that touches none of the listed aims, or in whose case the ban does not serve them.
+- **Look for the Court's judgments on that kind of ban**, and cite only those read. They support the hypothesis and do not replace it (automatic exit bans for debts: Riener v. Bulgaria, 46343/99, §§ 127, 128).
+- **'Diskriminacija' is an `OpenTerm` too**: the texts do not say when a difference has a sufficient reason.
+- **Which treaty.** The Convention and its protocols stand above the laws (Ustav BiH čl. II st. 2): `outranks`. The Covenant does so only over the Federation's laws (Ustav FBiH
+  čl. VII.3, BIH-3374 to 3376); a later state law whose ban is narrower is settled against it. Ustav BiH čl. II st. 4 secures the rights
+  of the agreements of Aneks I to all persons without discrimination; a finding on the Covenant against a state law needs that norm and its open term (`BihLaw/Findings/Bih3371.lean`, not to be opened in its cross-check).
+- **A duty of an authority to refuse** is met by the authority's duty under the treaty (Ustav BiH čl. II st. 6): a `duty_conflict`. A ban on the person's own act is a `permission_conflict`.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):

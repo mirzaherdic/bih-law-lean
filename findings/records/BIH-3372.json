@@ -1,7 +1,7 @@
 {
   "id": "BIH-3372",
-  "title": "Foreigner in BiH without a passport who has an unpaid fine or debt for damage: no travel document until it is paid (state Zakon o strancima čl. 44 st. 1 tač. b) vs the freedom of everyone to leave any country (Covenant čl. 12 st. 2, 3; Protocol 4 to the European Convention čl. 2 st. 2, 3)",
-  "kind": "permission_conflict",
+  "title": "Foreigner in BiH without a passport who has an unpaid fine or debt for damage: no travel document until it is paid (state Zakon o strancima čl. 44 st. 1 tač. b) vs the freedom of everyone to leave any country (Protocol 4 to the European Convention čl. 2 st. 2, 3; Covenant čl. 12 st. 2, 3)",
+  "kind": "duty_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
   "severity": "medium",
@@ -68,9 +68,30 @@
       "quote": "3. Nikakva ograničenja ne mogu se postaviti u odnosu na ostvarivanje ovih prava osim onih koja su u skladu sa zakonom i koja su nužna u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, radi očuvanja javnog poretka, za sprječavanje kriminala, za zaštitu morala ili radi zaštite prava i sloboda drugih.",
       "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
       "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
     }
   ],
-  "explanation": "Found in MH-2085. Who: a stateless person residing in BiH, whose only possible travel document is the one of čl. 41 and 42, who owes a small fine or damages and wants to make a short journey abroad, with no danger of flight. Čl. 44 st. 1 says the document 'neće se izdati' until the fine or the damage is paid; an issued one is taken away (st. 2). No size of the debt, means of the debtor or purpose of the journey is weighed. The only exception is the travel sheet for a person being removed by force (st. 4); under tač. a, for pending proceedings, the body may consent (see BIH-1890), under tač. b nobody can. Both treaties let everyone leave and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; securing a debt or a sentence can be such an aim, so the case is one where the ban serves none. For a prison sentence not yet served the ban is much easier to defend; the pair is about fines and damages. (2) Čl. 42 st. 1 issues the documents of stateless persons under the conditions of international conventions, which may displace čl. 44; no such convention was read. (3) A refused paper is no order to stay, but without one the border cannot be crossed. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+  "explanation": "Found in MH-2085; formalized and proved in MH-2375 (BihLaw.Findings.Bih3372.conflict : GenuineConflict), if the refusal is not 'nužna u demokratskom društvu' in the case (open term). It is a conflict of duties: both norms tell the Service for Foreigners' Affairs what to do with the request (kind changed from permission_conflict). Who: a former citizen of BiH without a passport, entitled to a travel sheet for a journey abroad (čl. 43 st. 1 tač. c), who owes a small fine they cannot pay, with no sign of flight. Čl. 44 st. 1 tač. b says the document 'neće se izdati' until it is paid; an issued one is taken away (st. 2). The size of the debt, the means of the debtor and the journey are not weighed. The only exception is the travel sheet of a person being removed by force (st. 4). Čl. 8 st. 6 to 8 of the same law show the milder way: an exit ban only on a justified suspicion of evasion, documents kept for at most 30 days. Protocol 4 lets everyone leave and allows only necessary limits. By Ustav BiH čl. II st. 2 it has priority over the laws, which names the norm to apply and does not cure the ban (protocol_superior). The Covenant čl. 12 gives the same freedom but has no such priority over the later law, so the finding rests on Protocol 4. Doubts: (1) a fixed ban is presumed neither necessary nor unnecessary (as in BIH-3337); if it is necessary, nothing collides (no_collision_if_necessary). Securing a debt is a legitimate aim, but the European Court found automatic bans until payment, without regard to the person's circumstances, contrary to čl. 2 (Riener v. Bulgaria, 46343/99, §§ 119, 122 to 128, 130; Gochev v. Bulgaria, 34383/03, §§ 48 to 50, 53, 57; those bans had lasted years; Stamose v. Bulgaria, 29713/05, §§ 33 to 35, where the length was not decisive); none is about a document for foreigners. For an unserved prison sentence the ban is much easier to defend; the case is about a fine. (2) Čl. 42 st. 1 issues the documents of stateless persons under international conventions, which may displace čl. 44; none is in corpus/. The first witness, a travel sheet, does not depend on it; for stateless persons see conflict_stateless and no_collision_if_conventions_displace. The rulebook on their document (Pravilnik o putnoj ispravi za lice bez državljanstva čl. 7 st. 1 tač. d) repeats the ban. (3) Refusing the only document that lets a person cross the border is read as a restriction of the freedom to leave, as the Court reads the seizure of a passport (Stamose § 30); otherwise nothing collides (no_collision_if_refusal_no_restriction). The date on which Protocol 4 entered into force for BiH is not in corpus/; the theorem holds for every day before the law on foreigners. The treaties are read in unofficial translations; both articles were compared with the English text and agree in substance. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
   "found_in": "MH-2085",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3372",
+    "theorem": "BihLaw.Findings.Bih3372.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "nužna u demokratskom društvu",
+      "article": "čl. 2 st. 3",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+    }
+  ]
 }

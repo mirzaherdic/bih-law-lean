@@ -178006,7 +178006,7 @@
   },
   {
     "id": "BIH-3371",
-    "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the right of every person to associate with others (Covenant on Civil and Political Rights čl. 22 st. 1, 2)",
+    "title": "Foreigner who wants to found a political party in BiH: forbidden without exception (state Zakon o strancima čl. 11 st. 1) vs the freedom of association of the Covenant on Civil and Political Rights (čl. 22 st. 1, 2), secured to all persons in BiH without discrimination by the Constitution (Ustav BiH čl. II st. 4, Aneks I tač. 7)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
     "status": "candidate",
@@ -178038,16 +178038,52 @@
         "quote": "2. Vršenje ovog prava može biti samo predmet ograničenja predviđenih zakonom a koja su potrebna u demokratskom društvu u interesu nacionalne sigurnosti, javne sigurnosti, javnog reda ili radi zaštite javnog zdravlja i morala ili prava i sloboda drugih lica.",
         "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
         "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 4",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Uživanje prava i sloboda, predviđenih u ovom članu ili u međunarodnim sporazumima navedenim u Aneksu I ovog Ustava, osigurano je svim licima u Bosni i Hercegovini bez diskriminacije po bilo kojem osnovu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "Aneks I",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "7. Međunarodni pakt o građanskim i političkim pravima (1966) i Opcioni protokoli (1966 i 1989)"
       }
     ],
-    "explanation": "Found in MH-2085. Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by peaceful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for one of the listed aims. The Convention pair is not claimed: its čl. 16 lets states limit the political activity of foreigners notwithstanding čl. 10, 11 and 14; the Covenant has no such clause. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line. (2) The Covenant's čl. 25 gives the conduct of public affairs, voting and election to 'svaki građanin' only; a party serves these ends, so čl. 22 may be read with it. (3) Founding is forbidden, membership is not mentioned; the pair is about founders only. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Found in MH-2085; formalized and proved in MH-2375 (BihLaw.Findings.Bih3371.conflict : GenuineConflict), if the difference between foreigners and citizens is discrimination and the ban is not 'potrebna u demokratskom društvu' in the case (two open terms). Who: a foreigner with permanent residence in BiH who wants to found, with others, a party that works by lawful means. The law forbids it to every foreigner, whatever the party and however long the residence. The Covenant gives the freedom of association to 'svako lice' and allows only limits needed for a listed aim. Priority: against the Covenant alone the ban is settled (covenant_alone_settled), because the law on foreigners is later and narrower and Ustav BiH čl. II st. 2 puts only the European Convention and its protocols above the laws. The finding therefore rests on Ustav BiH čl. II st. 4, which itself secures the rights of the agreements of Aneks I, the Covenant among them, to all persons without discrimination; the Constitution is the higher norm, which does not cure the ban (constitution_superior). The European Convention is not claimed: its čl. 16 lets states limit the political activity of foreigners. Doubts: (1) a fixed ban is presumed neither necessary nor unnecessary (as in BIH-3337); if it is necessary, or the difference has a sufficient reason, nothing collides (no_collision_if_necessary, no_collision_if_no_discrimination); (2) čl. II st. 4 may give foreigners no more than čl. 16 of the Convention leaves them (no_collision_if_convention_measure); (3) čl. 22 may be read with čl. 25 of the Covenant ('Svaki građanin'), so that parties belong to the rights of citizens (no_collision_if_parties_for_citizens); the Human Rights Committee says that aliens benefit from the freedom of association (General Comment 15, para. 7) and that associations concerned with public affairs are an adjunct to čl. 25 (General Comment 25, para. 27), but neither text decides whether foreigners may found a party. Only founding is forbidden; membership is not mentioned. The Covenant is read in an unofficial translation; its čl. 22, 25 and 26 were compared with the English text and agree in substance. No judgment on this question was looked for in BiH. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3371",
+      "theorem": "BihLaw.Findings.Bih3371.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "potrebna u demokratskom društvu",
+        "article": "čl. 22 st. 2",
+        "decided_by": "the court, in the end the Constitutional Court of BiH",
+        "why": "the article lists the aims and leaves the weighing of the ban against them to whoever applies it"
+      },
+      {
+        "term": "bez diskriminacije",
+        "article": "čl. II st. 4",
+        "decided_by": "the court, in the end the Constitutional Court of BiH",
+        "why": "the text names grounds and does not say when a difference has a sufficient reason"
+      }
+    ]
   },
   {
     "id": "BIH-3372",
-    "title": "Foreigner in BiH without a passport who has an unpaid fine or debt for damage: no travel document until it is paid (state Zakon o strancima čl. 44 st. 1 tač. b) vs the freedom of everyone to leave any country (Covenant čl. 12 st. 2, 3; Protocol 4 to the European Convention čl. 2 st. 2, 3)",
-    "kind": "permission_conflict",
+    "title": "Foreigner in BiH without a passport who has an unpaid fine or debt for damage: no travel document until it is paid (state Zakon o strancima čl. 44 st. 1 tač. b) vs the freedom of everyone to leave any country (Protocol 4 to the European Convention čl. 2 st. 2, 3; Covenant čl. 12 st. 2, 3)",
+    "kind": "duty_conflict",
     "scope": "law_vs_law",
     "status": "candidate",
     "severity": "medium",
@@ -178114,11 +178150,32 @@
         "quote": "3. Nikakva ograničenja ne mogu se postaviti u odnosu na ostvarivanje ovih prava osim onih koja su u skladu sa zakonom i koja su nužna u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, radi očuvanja javnog poretka, za sprječavanje kriminala, za zaštitu morala ili radi zaštite prava i sloboda drugih.",
         "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
         "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Found in MH-2085. Who: a stateless person residing in BiH, whose only possible travel document is the one of čl. 41 and 42, who owes a small fine or damages and wants to make a short journey abroad, with no danger of flight. Čl. 44 st. 1 says the document 'neće se izdati' until the fine or the damage is paid; an issued one is taken away (st. 2). No size of the debt, means of the debtor or purpose of the journey is weighed. The only exception is the travel sheet for a person being removed by force (st. 4); under tač. a, for pending proceedings, the body may consent (see BIH-1890), under tač. b nobody can. Both treaties let everyone leave and allow only limits needed for a listed aim. Doubts to decide before a proof. (1) 'potrebna u demokratskom društvu' and 'neophodan u demokratskom društvu' are open terms: the pair stands only if a fixed rule that leaves no room for the test in the single case is itself no necessary limit in this case; a court may say that a legislator may draw a clear line; securing a debt or a sentence can be such an aim, so the case is one where the ban serves none. For a prison sentence not yet served the ban is much easier to defend; the pair is about fines and damages. (2) Čl. 42 st. 1 issues the documents of stateless persons under the conditions of international conventions, which may displace čl. 44; no such convention was read. (3) A refused paper is no order to stay, but without one the border cannot be crossed. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Found in MH-2085; formalized and proved in MH-2375 (BihLaw.Findings.Bih3372.conflict : GenuineConflict), if the refusal is not 'nužna u demokratskom društvu' in the case (open term). It is a conflict of duties: both norms tell the Service for Foreigners' Affairs what to do with the request (kind changed from permission_conflict). Who: a former citizen of BiH without a passport, entitled to a travel sheet for a journey abroad (čl. 43 st. 1 tač. c), who owes a small fine they cannot pay, with no sign of flight. Čl. 44 st. 1 tač. b says the document 'neće se izdati' until it is paid; an issued one is taken away (st. 2). The size of the debt, the means of the debtor and the journey are not weighed. The only exception is the travel sheet of a person being removed by force (st. 4). Čl. 8 st. 6 to 8 of the same law show the milder way: an exit ban only on a justified suspicion of evasion, documents kept for at most 30 days. Protocol 4 lets everyone leave and allows only necessary limits. By Ustav BiH čl. II st. 2 it has priority over the laws, which names the norm to apply and does not cure the ban (protocol_superior). The Covenant čl. 12 gives the same freedom but has no such priority over the later law, so the finding rests on Protocol 4. Doubts: (1) a fixed ban is presumed neither necessary nor unnecessary (as in BIH-3337); if it is necessary, nothing collides (no_collision_if_necessary). Securing a debt is a legitimate aim, but the European Court found automatic bans until payment, without regard to the person's circumstances, contrary to čl. 2 (Riener v. Bulgaria, 46343/99, §§ 119, 122 to 128, 130; Gochev v. Bulgaria, 34383/03, §§ 48 to 50, 53, 57; those bans had lasted years; Stamose v. Bulgaria, 29713/05, §§ 33 to 35, where the length was not decisive); none is about a document for foreigners. For an unserved prison sentence the ban is much easier to defend; the case is about a fine. (2) Čl. 42 st. 1 issues the documents of stateless persons under international conventions, which may displace čl. 44; none is in corpus/. The first witness, a travel sheet, does not depend on it; for stateless persons see conflict_stateless and no_collision_if_conventions_displace. The rulebook on their document (Pravilnik o putnoj ispravi za lice bez državljanstva čl. 7 st. 1 tač. d) repeats the ban. (3) Refusing the only document that lets a person cross the border is read as a restriction of the freedom to leave, as the Court reads the seizure of a passport (Stamose § 30); otherwise nothing collides (no_collision_if_refusal_no_restriction). The date on which Protocol 4 entered into force for BiH is not in corpus/; the theorem holds for every day before the law on foreigners. The treaties are read in unofficial translations; both articles were compared with the English text and agree in substance. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3372",
+      "theorem": "BihLaw.Findings.Bih3372.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "nužna u demokratskom društvu",
+        "article": "čl. 2 st. 3",
+        "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      }
+    ]
   },
   {
     "id": "BIH-3373",
@@ -178190,11 +178247,41 @@
         "quote": "Sva su lica jednaka pred zakonom i imaju pravo bez ikakve diskriminacije na podjednaku zaštitu zakona. U tom smislu, zakon mora da zabranjuje svaku diskriminaciju i da osigura svim licima podjednaku i uspješnu zaštitu protiv svake diskriminacije, naročito u pogledu rase, boje, spola, jezika, vjere, političkog ili drugog uvjerenja, nacionalnog ili socijalnog porijekla, imovnog stanja, rođenja ili svakog drugog stanja.",
         "gazette": "Službeni list SFRJ – Međunarodni ugovori 7/71 (binds BiH by succession; Ustav BiH, Aneks I tač. 7; issue not read, see notes); text read: UN Mission in Kosovo, Bosnian translation",
         "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o strancima",
+        "article": "čl. 84 st. 1 tač. a",
+        "quote": "a) ne ispunjava opće uslove za odobrenje privremenog boravka iz člana 49. (Opći uslovi za odobrenje boravka) ovog zakona i posebne uslove propisane ovim zakonom za svaki osnov privremenog boravka;",
+        "gazette": "Službeni glasnik BiH 88/15, 34/21, 63/23",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7ba8788c-a9c6-4356-a126-04713c8691c7&langTag=bs"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Found in MH-2085. Who: a foreigner who has lived for five years in a stable union with a BiH citizen of the same sex and meets every other condition of čl. 49 and 50. A partner of the other sex in the same position is a member of the close family and may get residence; this one is not, since both unions are defined as those of 'jednog muškarca i jedne žene', and the Service has to refuse. The treaties promise the enjoyment of family life and the protection of the law without discrimination on any ground, sex and 'drugi status' among them. Doubts to decide before a proof. (1) Neither treaty names sexual orientation; it must be read into 'spol' or 'drugi status'. (2) Neither text prints that a difference with a good reason is no discrimination, but it is generally read so; whether the reason exists is open. (3) No treaty provision gives a foreigner a right to reside; čl. 14 needs the case to fall within family life under čl. 8. (4) The law may leave another ground of residence, such as humanitarian reasons; it would not be the same position. (5) Residence 'može se odobriti': the discretion covers only persons inside the close family, so it does not help here. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; the higher rank does not by itself remove the conflict (docs/method/conflicts.md). Both treaties are read in unofficial translations; the English or French text must be compared. Case law not searched.",
+    "explanation": "Found in MH-2085; formalized and proved in MH-2375 (BihLaw.Findings.Bih3373.conflict : GenuineConflict), if refusing on this ground is discrimination in the case (open term). Who: a foreigner who has lived for five years in a stable union with a BiH citizen of the same sex and meets every other condition of čl. 49 and 50. A partner of the other sex in the same position is of the close family and the request is examined (other_sex_is_close_family); this one is not, since both unions are defined as those of 'jednog muškarca i jedne žene', and the Service has to refuse (čl. 84 st. 1 tač. a). 'Može se odobriti' leaves a choice only inside the close family. The Convention secures family life without discrimination on any ground and by Ustav BiH čl. II st. 2 has priority over the laws, which names the norm to apply and does not cure the law (convention_superior). It gives no right to reside: what it forbids is a refusal because the partners are of one sex (Pajić v. Croatia, 68453/13, §§ 79, 80, 85). The Covenant čl. 26 asks for the same but has no such priority over the later law, so the finding rests on the Convention. Doubts: (1) the text names neither sexual orientation nor the test of a sufficient reason; both come from the European Court's case law. If the difference has a sufficient reason, nothing collides (no_collision_if_justified). The Court has found that shutting same-sex couples out of family residence was discrimination: Pajić, §§ 68, 69, 74, 84 to 86, on a law with the same definition of the extramarital union, in a state that recognised same-sex unions (§ 73); Taddeucci and McCall v. Italy, 51362/09, §§ 89, 93, 98, 99, in a state that did not, where protection of the traditional family was no sufficient reason. No judgment about BiH was read. (2) Another ground of residence, such as humanitarian reasons, or a grant by the Council of Ministers in the interest of BiH (čl. 84 st. 9), is not the same position. (3) The date on which the Convention entered into force for BiH is not in corpus/; the theorem holds for every day before the law on foreigners. Čl. 9 of the law on foreigners itself forbids discrimination of foreigners; it is not used. The treaties are read in unofficial translations; the articles were compared with the English text and agree in substance. Record: documentation/leads/mh-2085-treaties-foreigners-associations-gatherings.md.",
     "found_in": "MH-2085",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3373",
+      "theorem": "BihLaw.Findings.Bih3373.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "bez diskriminacije",
+        "article": "čl. 14",
+        "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the text names grounds and does not say when a difference has a sufficient reason"
+      }
+    ]
   },
   {
     "id": "BIH-3374",
