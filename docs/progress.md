@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2579 · Cross-check certifies BIH-3829, 3832, 3833; BIH-3830 and 3831 proved twice and left candidates (a reading the text leaves open)
 - 2026-12-27 · MH-94 · Norms of the criminal procedure laws of BiH (1,947 norms, 438 articles) and the Brčko District (1,863 norms, 411 articles), every paragraph and item linked (`coverage.py`: nothing unread). Conventions, notes and leads for MH-96 written. The RS law (453 articles) is left whole: MH-2581, which blocks MH-96 and MH-1067.
 - 2026-12-27 · MH-100 · Misdemeanour laws: norms of Brčko (447) and Republika Srpska (986), every paragraph and list item linked; the state, FBiH, customs and cantonal laws had theirs already. Conventions and leads recorded; no findings.
 - 2026-12-27 · MH-2575 · RS Zakon o privrednim društvima, čl. 1 to 178 (general part, partnerships, d.o.o.): 791 norms, every paragraph and list item; čl. 179 on is MH-2576; leads for MH-83 in corpus/notes/rs--finance.md

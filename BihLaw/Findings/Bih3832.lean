@@ -25,14 +25,15 @@ taken as written: it asks for the stay only.
 word suggests and čl. 9 st. 2 a) ("rezident … postane nerezident ili obrnuto") seems to assume (`apart_if_complement`). Nothing collides then. Neither is
 written in čl. 2.
 
-Persons exempt from the tax (čl. 4: diplomats, consuls and others) are outside the situations.
+Persons exempt from the tax (čl. 4: diplomats, consuls and others), and those for whom a treaty against double taxation provides otherwise (čl. 37 st. 6),
+are outside the situations. The two bases differ in amount where some income is left before the personal deduction.
 -/
 
 namespace BihLaw.Findings.Bih3832
 
 open BihLaw
 
-/-- A natural person with taxable income in a tax period, not exempt under čl. 4. -/
+/-- A natural person with taxable income in a tax period, not exempt under čl. 4 and not under a treaty of čl. 37 st. 6. -/
 structure Person where
   /-- "prebivalište na području Distrikta" -/
   domicile : Bool

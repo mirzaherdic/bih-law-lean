@@ -23,7 +23,8 @@ Administration made itself (c) needs no control. A ruling that adjusts a declare
 **The reading not taken** (`Reading.everyAssessment`): čl. 45 st. 1 names every assessment ruling, wherever issued. Čl. 47 is then the narrower rule and
 prevails (`settled_if_every_assessment`). No words of the act choose expressly; the reading taken is an inference from čl. 44 and the chapter.
 
-The situation is an appeal lodged in time by the taxpayer: the only appeal čl. 45 knows (čl. 47 also gives one to others with a legal interest).
+The situation is an appeal lodged in time by the taxpayer: the only appeal čl. 45 knows (čl. 47 also gives one to others with a legal interest). Cases open
+when the law entered into force are left to the old law (čl. 85 st. 1) and are outside it.
 -/
 
 namespace BihLaw.Findings.Bih3829
