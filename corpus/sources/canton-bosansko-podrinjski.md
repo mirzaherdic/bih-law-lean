@@ -336,6 +336,6 @@ diacritics restored: `scripts/corpus/transcribed/canton-bosansko-podrinjski-usta
 the decision proclaiming Amendments XLVI–XLVIII as item 398 and the amendments as item 399, both on p. 663 of the gazette; the volume prints no such page (41 pages: front pages,
 contents and single last pages). Also read: the Archive's lists of the site's folders `media/images/2011/05/` and `dokumenti/` (the constitution's files are only those of 8/98 and
 5/03), the ohr.int files on this canton's constitution (English only), the site search of gorazde.ba, and web searches by the amendments' numbers and presumed words. The Archive's
-list of the whole domain did not answer. What is needed: a copy of p. 663 of 8/04 from the Assembly's service.
+list of the whole domain did not answer. **Unavailable**: a known limit of v1.0 (owner's decision, 2026-12-27; MH-2342 closed). It is not asked for again.
 
 Amendment check (2026-12-26): later acts cite '8/98, 10/00, 5/03 i 8/04'; 9/26 has no amendment. **Not checked:** the registers after 2004.

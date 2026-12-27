@@ -159,8 +159,10 @@ def main() -> int:
                 who += f'; to be filed: "{r["unfiled"]}"'
             print(f"- {r['jurisdictions'][0]}: {r['title']}: {what} [{who}]{'  NO OPEN ISSUE' if r in orphans else ''}")
         limits = [r for r in rows if r["state"] in ("unknown", "unavailable") and r not in left]
-        print(f"\nRecorded limits: {len(limits)}", *(f"- {', '.join(r['jurisdictions'])}: {r['title']}: {r['state']}; {r['evidence']}"
-                                                    for r in limits), sep="\n")
+        gaps = [r for r in rows if r.get("text_limit")]
+        print(f"\nRecorded limits: {len(limits) + len(gaps)}", *(f"- {', '.join(r['jurisdictions'])}: {r['title']}: {r['state']}; {r['evidence']}"
+                                                    for r in limits),
+              *(f"- {r['jurisdictions'][0]}: {r['title']}: text unavailable: {r['text_limit']}" for r in gaps), sep="\n")
     if alive is not None:
         print(f"\n{len(orphans)} without an open issue", file=sys.stderr)
     return int(bool(left if alive is None else orphans))

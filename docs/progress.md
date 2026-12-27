@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2342 · Closed by the owner's decision: the Bosnian text of Amendments XLVI-XLVIII (8/04) is unavailable and recorded as a limit of v1.0 (text_limit in the Tier 1 register); the untracked RS and execution-of-sanctions work filed as MH-2616 to MH-2623
 - 2026-12-27 · MH-2598 · Cross-check: BIH-3876 (proof of misdemeanour penalties asked of citizens by the RS Banking Agency) and BIH-3877 (fine for employing foreigners over the RS misdemeanour law's ceiling) certified; BIH-3868 and BIH-3874 proved twice, stay candidates on readings the text leaves open
 - 2026-12-27 · MH-2592 · Cross-check: BIH-3851, 3852, 3853, 3864, 3865 certified (second formalizations written blind; in 3864 and 3865 'bez odlaganja' added after the comparison)
 - 2026-12-27 · MH-2585 · Cross-check: BIH-3842 certified (impossible duty); BIH-3840 proved twice, stays a candidate because čl. 22 st. 4 may bring in čl. 7

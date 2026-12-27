@@ -83,7 +83,8 @@ A session that ingests a missing act:
 1. adds its folder to the `acts` of the gap in `tier1.json` (above);
 2. gives it the register's title, or puts `"dir": "rs/…"` in its entry when the official title differs; then
    `coverage.py` shows it as partial or covered instead of missing;
-3. removes `text_gap` when it completed the text of an excerpt;
+3. removes `text_gap` when it completed the text of an excerpt; when the missing text cannot be found on any source, renames it to
+   `text_limit`: the act then counts as covered, and the gap is printed under "Recorded limits" for v1.0;
 4. when an act turns out not to exist, to be repealed or to have no readable source, writes `state`, `basis` and `evidence` into its entry.
 
 A batch with `"issue": null` was approved and not filed, because the queue was at its limit. The first Tier 1 session that

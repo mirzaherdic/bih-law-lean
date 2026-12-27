@@ -60,6 +60,12 @@ class StateTest(unittest.TestCase):
         self.c.searched = set()
         self.assertIn("candidate search", entry(self.c, act=self.act)["lacks"])
 
+    def test_a_text_no_source_has_is_a_limit_and_not_work(self):
+        self.c.register["entries"].append({"jurisdictions": ["fbih"], "topic": "employment", "title": "x", "dir": self.act, "text_gap": "čl. 1"})
+        self.assertEqual(entry(self.c, title="x")["state"], "partial")
+        self.c.register["entries"][-1]["text_limit"] = self.c.register["entries"][-1].pop("text_gap")
+        self.assertEqual(entry(self.c, title="x")["state"], "covered")
+
     def test_a_missing_act_is_found_by_its_title_once_ingested(self):
         c = self.c
         c.register["entries"].append({"jurisdictions": ["rs"], "topic": "family", "title": "Zakon o  ŽENIDBI", "issues": ["MH-1"]})
