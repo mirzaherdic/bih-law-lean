@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2440 · BIH-3611 (bar examination passed abroad, judges in RS) and BIH-3612 (juvenile tried with an adult, RS) proved once; BIH-3608 rejected (čl. 68 of the Brčko courts law sends to the state law); BIH-3609, 3610 stay competence records
 - 2026-12-27 · MH-2418 · Customs misdemeanours law, batch 2: BIH-3411 to 3414 (two fine ranges for one act) proved once, BIH-3419 (duty-free shop) rejected as not a dead rule.
 - 2026-12-27 · MH-2438 · Law on the Court of BiH: its provisions dated from 29/00 to 61/04; BIH-3554 proved once; BIH-3555, 3556, 3557, 3558 rejected as settled (lex posterior)
 - 2026-12-27 · MH-2439 · Courts and review of acts in Brčko: BIH-3604, 3606 proved once; BIH-3601, 3603, 3605, 3607 rejected; BIH-3602 stays a candidate (open question named)

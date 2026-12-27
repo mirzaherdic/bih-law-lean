@@ -3,7 +3,7 @@
   "title": "Complaint about the work of a judge in Brčko: the court conducts the disciplinary proceedings (Zakon o sudovima Brčko distrikta čl. 68 st. 1) vs the Office of the Disciplinary Counsel and the Council's commissions (Zakon o VSTV čl. 60 st. 1, čl. 64 st. 2)",
   "kind": "competence",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who acts on a complaint about a judge. The District's law says that the court conducts the proceedings; under the state law the Office of the Disciplinary Counsel assesses complaints and starts proceedings, and two commissions of the Council conduct them, with no part for the judge's court. Doubt, a strong one: the court is to act 'u skladu sa Zakonom o visokom sudskom i tužilačkom vijeću', which can be read as passing the complaint on to that Office; then nothing is left of the collision. Priority: Statut čl. 1 st. 4. Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Recorded as competence: no proof predicate, stays a candidate. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
   "found_in": "MH-2348",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision; decided in MH-2440. Čl. 68 st. 1 gives a complaint about a judge 'karakter disciplinske prijave' and has the court carry out the procedure 'u skladu sa Zakonom o visokom sudskom i tužilačkom vijeću BiH'. It lays down no procedure or disciplinary body of its own: it sends to the state law, and čl. 38 st. 1 of the same District law says that the disciplinary responsibility of judges is regulated by that state law. Under the state law the Council receives complaints (čl. 17 tač. 4), the Office of the Disciplinary Counsel assesses them and starts proceedings (čl. 64 st. 2) and the commissions conduct them (čl. 60); an institution may submit a complaint to that Office (Poslovnik of the Council čl. 81 st. 1). A court that passes the complaint on to the Office therefore honours both. This is an inference from the reference and from čl. 38, not an express clause. Read alone, 'sud će … sprovesti postupak' could mean that the court itself conducts the disciplinary proceedings, which the state law excludes; not taken, because such proceedings could not be 'u skladu' with that law. Rejected in prose: the kind competence has no proof predicate."
 }
