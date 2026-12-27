@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2592 · Cross-check: BIH-3851, 3852, 3853, 3864, 3865 certified (second formalizations written blind; in 3864 and 3865 'bez odlaganja' added after the comparison)
 - 2026-12-27 · MH-2585 · Cross-check: BIH-3842 certified (impossible duty); BIH-3840 proved twice, stays a candidate because čl. 22 st. 4 may bring in čl. 7
 - 2026-12-27 · MH-2612 · Cross-check of BIH-3928, 3929, 3930 (cameras in residential buildings): proved twice, all stay candidates; the property laws' clause for special laws, missed by the first modules, may settle them
 - 2026-12-27 · MH-2610 · Cross-check of BIH-3925 (MH-2609's proof, Brčko company law): **certified**. `BihLaw/Findings/Bih3925CrossCheck.lean` (`ImpossibleDuty`: čl. 353 with čl. 2 item 13 against čl. 67 st. 1 a of the Central Bank law, read whole; every governed situation, `impossible_everywhere`; controls `other_rate_meetable`, `without_ban_meetable`), committed before the first module was opened. Same conditions, readings and witness class; the second adds the exception of čl. 352 st. 3; differences in the `explanation`. No follow-up filed.
