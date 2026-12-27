@@ -269,3 +269,11 @@ Decided in MH-2583:
 
 'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, MH-2591, BIH-3857 to 3860, proved twice): prove as controls that nothing collides if the words only say who pays first, and that
 they prevail if the two articles on costs are one rule for every outcome. No clause decides either: the finding stays a `candidate`.
+
+## Two waiting times, a residual word, and an implied limit
+
+Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **Two bans 'ne može … prije isteka' with different times** are two floors: waiting the longer time keeps both. They collide only with a rule that allows the act earlier ('može se … nakon'), not with one implied from the shorter ban.
+- **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
+- **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.

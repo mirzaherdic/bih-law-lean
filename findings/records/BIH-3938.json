@@ -3,7 +3,7 @@
   "title": "Conditional release refused, sentence of exactly two years: a new request after four months vs after six months (RS law on the execution of sanctions čl. 188 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the prisoner who asks again, and the Commission that must take or reject the request as early. Witness: a prisoner sentenced to exactly two years, refused with final effect on 1 March, asks again on 1 August, five months later. By the first rule the waiting time (four months) is over, by the second (six months) the request is too early. 'Do dvije godine' and 'od dvije godine i više' both name two years. Inference: a time 'before which' no request may be filed implies that it may be filed after it; read as two bare prohibitions, both are kept by waiting six months, and then nothing collides. Priority: one sentence, no clause, neither band contains the other. Found by the schedule rs-zikps-188. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-2634): BihLaw.Findings.Bih3938.not_genuine. Both rules are bans with a shortest waiting time ('ne može se podnijeti prije isteka'), and two such floors never clash: a request filed after six months keeps both, also at exactly two years, where both apply (both_apply). That the request may be filed once four months are over is only an inference; the paragraph gives no such right, and the right to file (čl. 186 st. 1) has no time of its own for čl. 188 st. 2 to confirm. On that inference the conflict would be genuine, proved as a control (conflict_if_right_after_four_months). What remains is a drafting fault: at two years the text does not say which waiting time was meant."
 }

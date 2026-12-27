@@ -1,7 +1,7 @@
 {
   "id": "BIH-3934",
   "title": "Prisoner sentenced to exactly eight years: benefits outside the prison after one half of the sentence vs after one third (state law on the execution of sanctions čl. 174 st. 2)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "low",
@@ -25,7 +25,11 @@
       "quote": "za lica osuđena na kaznu zatvora od pet do osam godina zatvora, pogodnosti koje se koriste van kruga zavoda, mogu se odobriti nakon izdržane jedne trećine kazne zatvora"
     }
   ],
-  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly eight years for robbery, no recidivist, alcoholic or addict, asks for a weekend at home after three years. Under the first rule of the paragraph the benefit can be granted only after four years (a half), under the second after two years and eight months (a third). Both bands name eight years. Inference: 'mogu se odobriti nakon' fixes the earliest time, so before a half the first rule keeps the director from granting what the second allows. Priority: one sentence of one paragraph, no clause, bands that cross. Found by the schedule state-ziks-174 at eight years and nowhere else. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly eight years for robbery, no recidivist, alcoholic or addict, asks for a weekend at home after three years. Under the first rule of the paragraph the benefit can be granted only after four years (a half), under the second after two years and eight months (a third). Both bands name eight years. Inference: 'mogu se odobriti nakon' fixes the earliest time, so before a half the first rule keeps the director from granting what the second allows. Priority: one sentence of one paragraph, no clause, bands that cross. Found by the schedule state-ziks-174 at eight years and nowhere else. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md. Formalized in MH-2634 (GenuineConflict; kind changed to permission_conflict: the second rule allows the grant, the first keeps the director from it). The act writes 'preko' where it means above (čl. 150 st. 3, 174 st. 1 tač. 2), which supports counting eight years into 'do osam'. Proved as controls: the bands share eight years only; nothing collides if 'do osam' stops below eight, or if 'mogu se odobriti nakon' is a bare permission that forbids nothing. Against the last: the article is headed 'Ograničenja' and st. 5 calls its rules 'kriteriji'. St. 1, 5 and 9 are written as exceptions.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3934",
+    "theorem": "BihLaw.Findings.Bih3934.conflict"
+  }
 }

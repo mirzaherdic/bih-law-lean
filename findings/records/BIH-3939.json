@@ -3,7 +3,7 @@
   "title": "Prisoner who returns up to 24 hours late from a benefit outside the prison: escape (RS law on the execution of sanctions čl. 184 st. 3) vs escape only when the delay is over 24 hours (čl. 142 st. 8)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: the prison director and the disciplinary commission. Witness: a prisoner comes back from a weekend three hours late without a good reason. Čl. 184 st. 3 makes any failure to return on time an escape: a wanted notice (st. 6), the time does not count as served (st. 5), a serious offence with the loss of benefits for at least a year after solitary confinement (čl. 157 st. 1 tač. 3, 158 st. 8). Čl. 142 st. 8 makes only an unjustified delay of more than 24 hours an escape; a shorter one is the separate offence of delay (čl. 157 st. 1 tač. 12). Inference, and the main doubt: čl. 142 st. 8 does not say that a shorter delay is no escape; that is read a contrario from the limit of 24 hours, which would otherwise have no effect, and from tač. 12, which would otherwise repeat tač. 3. If čl. 142 st. 8 only gives one case of escape and čl. 184 st. 3 ('i') adds others, nothing collides. A second reading, 'na vrijeme' in čl. 184 as 'within the 24 hours of čl. 142', would also remove it, but the text of čl. 184 does not say so. Priority: one act, no clause; čl. 142 is on benefits, čl. 184 on escape. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "No genuine conflict on either reading of čl. 142 st. 8, proved in Lean (MH-2634). As written it says when a delay is an escape and nothing of a shorter one, and čl. 184 st. 3 ('i') adds cases: BihLaw.Findings.Bih3939.not_genuine_as_written. Read a contrario (an unjustified delay of up to 24 hours is no escape) it does collide (collide), but it is then the narrower rule: čl. 184 st. 3 covers every late return, also longer or excused ones. Lex specialis within the act settles it for čl. 142 st. 8: BihLaw.Findings.Bih3939.settled, not_genuine; also when čl. 142 st. 8 is compared as one rule for all unjustified delays (settled_whole). The conflict would be genuine only if, besides that, 'neopravdano' were read into čl. 184 st. 3, which does not have the word; proved as a control (conflict_if_whole_and_fault_read_in)."
 }

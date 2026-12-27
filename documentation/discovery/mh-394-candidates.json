@@ -27779,7 +27779,7 @@
         {
           "id": "BIH-3936",
           "status": "candidate",
-          "kind": "duty_conflict",
+          "kind": "permission_conflict",
           "scope": "intra_act"
         }
       ],
@@ -27840,7 +27840,7 @@
       "duplicate_of": [
         {
           "id": "BIH-3937",
-          "status": "candidate",
+          "status": "rejected",
           "kind": "duty_conflict",
           "scope": "intra_act"
         }
@@ -27899,7 +27899,7 @@
       "duplicate_of": [
         {
           "id": "BIH-3938",
-          "status": "candidate",
+          "status": "rejected",
           "kind": "duty_conflict",
           "scope": "intra_act"
         }
@@ -30139,7 +30139,7 @@
         {
           "id": "BIH-3934",
           "status": "candidate",
-          "kind": "duty_conflict",
+          "kind": "permission_conflict",
           "scope": "intra_act"
         }
       ],

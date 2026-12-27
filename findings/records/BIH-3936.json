@@ -1,7 +1,7 @@
 {
   "id": "BIH-3936",
   "title": "Prisoner sentenced to exactly ten years: benefits outside the prison after one half of the sentence vs after one third (RS law on the execution of sanctions čl. 142 st. 1 tač. 1 and st. 2)",
-  "kind": "duty_conflict",
+  "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "low",
@@ -34,7 +34,11 @@
       "quote": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
     }
   ],
-  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly ten years for tax evasion, no recidivist, alcoholic or addict, asks for a benefit after four years. St. 1 tač. 1 ('deset i više') allows it only after five years, st. 2 ('od pet do deset') after three years and four months. St. 2 excepts the persons of st. 1 tač. 2 and 3 and leaves out tač. 1, so the text does not take the case out of st. 2. Inference: 'nakon izdržane' fixes the earliest time. Priority: one article, no clause, neither band contains the other. Doubt: the omission of tač. 1 may show that the drafters thought the bands did not meet. Found by the schedule rs-zikps-142. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly ten years for an offence that is not listed, no recidivist, alcoholic or addict, asks for a benefit after four years. St. 1 tač. 1 ('deset i više') allows it only after five years, st. 2 ('od pet do deset') after three years and four months. St. 2 excepts the persons of st. 1 tač. 2 and 3 and leaves out tač. 1, so the text does not take the case out of st. 2. Inference: 'nakon izdržane' fixes the earliest time. Priority: one article, no clause, neither band contains the other. Doubt: the omission of tač. 1 may show that the drafters thought the bands did not meet. Found by the schedule rs-zikps-142. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md. Formalized in MH-2634 (GenuineConflict; kind changed to permission_conflict: st. 2 allows the grant, st. 1 keeps the director from it). On the ends the act points both ways: čl. 83 st. 5 pairs 'do godinu dana' with 'preko godinu dana' (so 'do' includes), but čl. 142 st. 1, 144 st. 2 and 188 st. 2 pair 'do x' with 'x i više', which fits a 'do' that stops short of x. Proved as controls: the bands share ten years only; nothing collides if 'do deset' stops below ten, if st. 2 also excepted st. 1 tač. 1, or if st. 1 is a bare permission. St. 5, st. 10 (amnesty) and the bans of čl. 140 are modelled.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3936",
+    "theorem": "BihLaw.Findings.Bih3936.conflict"
+  }
 }

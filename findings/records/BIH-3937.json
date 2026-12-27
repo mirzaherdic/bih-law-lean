@@ -3,7 +3,7 @@
   "title": "Prisoner sentenced to exactly five years: benefits outside the prison after one third of the sentence vs after one quarter (RS law on the execution of sanctions čl. 142 st. 2 and 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly five years for fraud, no recidivist, alcoholic or addict, asks for a benefit after a year and a half. St. 2 ('od pet do deset') allows it only after a year and eight months (a third), st. 3 ('do pet') after a year and three months (a quarter). Inference: 'nakon izdržane' fixes the earliest time. Priority: one article, no clause, neither band contains the other. Main doubt: st. 3 begins 'Drugim zatvorenicima'; read as 'those not covered by st. 1 and 2', it leaves exactly five years to st. 2 and nothing collides. Against it, st. 3 names its own length and repeats the exceptions, which a residual rule would not need. Found by the schedule rs-zikps-142. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-2634): BihLaw.Findings.Bih3937.not_genuine. St. 3 speaks of 'drugi zatvorenici', prisoners other than those named before; whoever is sentenced to exactly five years is one of the persons of st. 2 ('od pet do deset godina'), so a third applies. This is an inference from one word, not a clause: st. 3 also names its own length and repeats the exceptions, but without this meaning the word would say nothing, and the state law's parallel rule is residual too ('ostalim zatvorenicima', čl. 174 st. 3). The word is written as an exception of st. 3, which keeps every sentence below five years (still_governs). The reading not taken is proved as a control (conflict_if_not_residual)."
 }
