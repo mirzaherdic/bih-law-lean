@@ -3,7 +3,7 @@
   "title": "Single prison sentence for joined offences: heavier than each sentence determined but at most thirty years (RS Krivični zakonik čl. 56 st. 2 tač. 3): impossible where thirty years, the longest sentence, is determined for one of them (čl. 46 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -30,11 +30,16 @@
     "situation": "One person is tried for two offences; the court determines thirty years of prison for the first and five years for the second.",
     "why_impossible": "the single sentence must be more than thirty years to exceed the first and may not be more than thirty years"
   },
-  "explanation": "Who: a court that sentences one person for several offences with prison. The single sentence must be heavier than each sentence determined and may not exceed thirty years. Where thirty years, the longest prison sentence (čl. 46 st. 1), is determined for one offence and any prison sentence for another, nothing is both above thirty and at most thirty. Proved whatever the rule on the form of a sentence (impossible_whatever_form). Tač. 1 (life imprisonment determined for one of them) does not apply, and tač. 2 only lets the court impose life imprisonment where thirty years was determined for two or more offences that carry life (life_route). An earlier sentence not yet served counts as determined (čl. 58 st. 1), so the case also arises for a prisoner serving thirty years who is tried for an older offence. Left out of the duty: a continuing offence (čl. 57) and the cases of čl. 58 st. 2 to 4. It happens only at the maximum: for two shorter sentences in whole months one month more than the longer always complies (below_max_possible), so the second case of the like FBiH pair (BIH-2166) does not exist here. Doubts: (1) a court will impose thirty years, that is, absorb the smaller sentence (absorption_possible), but the text says 'mora biti veća'; (2) the case is rare. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3524.defect).",
+  "explanation": "Who: a court that sentences one person for several offences with prison. The single sentence must be heavier than each sentence determined and may not exceed thirty years. Where thirty years, the longest prison sentence (čl. 46 st. 1), is determined for one offence and any prison sentence for another, nothing is both above thirty and at most thirty. Proved whatever the rule on the form of a sentence (impossible_whatever_form). Tač. 1 (life imprisonment determined for one of them) does not apply, and tač. 2 only lets the court impose life imprisonment where thirty years was determined for two or more offences that carry life (life_route). An earlier sentence not yet served counts as determined (čl. 58 st. 1), so the case also arises for a prisoner serving thirty years who is tried for an older offence. Left out of the duty: a continuing offence (čl. 57) and the cases of čl. 58 st. 2 to 4. It happens only at the maximum: for two shorter sentences in whole months one month more than the longer always complies (below_max_possible), so the second case of the like FBiH pair (BIH-2166) does not exist here. Doubts: (1) a court will impose thirty years, that is, absorb the smaller sentence (absorption_possible), but the text says 'mora biti veća'; (2) the case is rare. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3524.defect). Cross-check (MH-2560, BihLaw.Findings.Bih3524CrossCheck.defect): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same impossible duty on the same witness (thirty years and five years determined). Same conditions: two or more offences tried together, prison within čl. 46 st. 1 determined for each, tač. 2 as an exception. Same compliance condition: prison longer than each sentence, below their sum, at most thirty years; life imprisonment does not comply. The second proves it for every case with thirty years determined for one offence (unmeetable_of_thirty), and that ten and five years leave room. Differences, none of which touches the witness: the first also writes čl. 57 st. 1 and čl. 58 st. 2 to 4 as exceptions and counts an earlier sentence as determined (čl. 58 st. 1), which the second leaves out: the first is fuller and right; the first adds tač. 4 (at most ten years where every offence carries up to three) and the form of a sentence (čl. 46 st. 2, months and days), the second counts whole months only. Tač. 4 only narrows what complies. No error was found in the first module; its doubts stay.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3524",
-    "theorem": "BihLaw.Findings.Bih3524.defect"
+    "theorem": "BihLaw.Findings.Bih3524.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3524CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3524CrossCheck.defect",
+      "issue": "MH-2560"
+    }
   }
 }

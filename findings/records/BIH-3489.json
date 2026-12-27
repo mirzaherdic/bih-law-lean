@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: member of a terrorist group who reveals it before committing any offence and so prevents the planned acts: up to three years (čl. 301 st. 4) vs up to two years (čl. 301 st. 5)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a member who has committed no other offence, reveals the group to the police and so prevents the attack it planned. Both paragraphs name the member; two and a half years is allowed by st. 4 (up to three years) and forbidden by st. 5 (up to two). The conditions cross: st. 4 also covers a member who has already committed offences or prevents the acts in another way, st. 5 also a member whose disclosure prevents nothing. The better result (the attack prevented) brings the higher maximum. Main doubt: both paragraphs soften st. 2, and a court may simply give the milder (no_collision_if_milder_prevails) or read st. 4 as meant only for a member who has already committed an offence (no_collision_if_st4_after_offence); the code states neither, and its rule of the mildest law (čl. 9 st. 2) is about laws that follow one another. If prevention were the special rule nothing would collide either (no_collision_if_prevention_prevails). The court can satisfy both by a sentence of up to two years or a release (both_met), so the practical effect is small. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Mitigation, unlimited here (čl. 53 st. 2, 54 st. 4), lowers only a minimum. One membership is one offence, so čl. 56 st. 1 has nothing to join (no_collision_if_two shows the other case). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3489.conflict).",
+  "explanation": "Who: a member who has committed no other offence, reveals the group to the police and so prevents the attack it planned. Both paragraphs name the member; two and a half years is allowed by st. 4 (up to three years) and forbidden by st. 5 (up to two). The conditions cross: st. 4 also covers a member who has already committed offences or prevents the acts in another way, st. 5 also a member whose disclosure prevents nothing. The better result (the attack prevented) brings the higher maximum. Main doubt: both paragraphs soften st. 2, and a court may simply give the milder (no_collision_if_milder_prevails) or read st. 4 as meant only for a member who has already committed an offence (no_collision_if_st4_after_offence); the code states neither, and its rule of the mildest law (čl. 9 st. 2) is about laws that follow one another. If prevention were the special rule nothing would collide either (no_collision_if_prevention_prevails). The court can satisfy both by a sentence of up to two years or a release (both_met), so the practical effect is small. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Mitigation, unlimited here (čl. 53 st. 2, 54 st. 4), lowers only a minimum. One membership is one offence, so čl. 56 st. 1 has nothing to join (no_collision_if_two shows the other case). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3489.conflict). Cross-check (MH-2560, BihLaw.Findings.Bih3489CrossCheck.conflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same conflict, with the same permission (st. 4, up to three years or a release), the same duty (st. 5, up to two years or a release), the same witness (a member with no other offence whose disclosure prevents the attack) and the same sentence (thirty months). Conditions agree: a member of a group of st. 1; the planned acts prevented, by disclosure or otherwise; the disclosure made before any other offence in the group or for it. Both prove that the conditions cross by the same two cases: disclosure after another offence (st. 4 only) and disclosure that prevents nothing (st. 5 only). Differences, none of which changes the result: the second splits 'prevents' into prevention by the disclosure and in another way, the first has one field; the first has the group of st. 1 as a field, the second in its situation type. Only the first proves that nothing collides if st. 4 is meant for members who have already committed an offence, if the milder paragraph or the prevention prevails, or if there are two offences; the second only names the choice of the milder one in words. No error was found in the first module; its doubts stay.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3489",
-    "theorem": "BihLaw.Findings.Bih3489.conflict"
+    "theorem": "BihLaw.Findings.Bih3489.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3489CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3489CrossCheck.conflict",
+      "issue": "MH-2560"
+    }
   }
 }

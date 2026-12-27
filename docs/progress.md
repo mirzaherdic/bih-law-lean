@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2560 · Cross-check certifies BIH-3500, 3501, 3524, 3533, 3489 (RS criminal code: mentor barred by a rulebook, milder new law, single sentence at thirty years, provoked killing of a pregnant woman, terrorist group disclosure)
 - 2026-12-27 · MH-2557 · Cross-check certifies BIH-3740, 3741 (order of a list's seats: Constitution of the Federation against the election law) and BIH-3742, 3743, 3744 (offices closed to the Others, on the open term 'bez diskriminacije')
 - 2026-12-27 · MH-2551 · Cross-check: BIH-3478, 3536, 3537, 3538, 3539 (RS criminal code: two penalty bands for one act) certified
 - 2026-12-27 · MH-2559 · Cross-check: BIH-3753 certified (administrative disputes decided without the public vs public court proceedings, FBiH), on the open term 'određene izuzetne situacije'
