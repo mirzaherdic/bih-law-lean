@@ -3,7 +3,7 @@
   "title": "Judgment that dissolves a marriage and decides on custody and maintenance of the child: revision not allowed (RS Zakon o parničnom postupku čl. 433m st. 1) vs always allowed in family disputes (st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -28,5 +28,6 @@
   "explanation": "Addressee: the parties, and the court that decides whether a revision is admissible. Witness: one judgment dissolves the marriage of parents of a minor and decides on custody, contact and maintenance, as the Porodični zakon orders (čl. 53 st. 4). A parent files a revision against the part on the child. The judgment is one 'kojom je brak stranaka razveden', so st. 1 bars the revision. The part on the child is a family dispute as the heading of the chapter defines the term (parental care, contact, maintenance of minors), so st. 2 always allows it. Priority: both paragraphs are of 27/24 čl. 17, neither names the other, and the conditions cross (st. 1 by the content of the judgment, st. 2 by the dispute). Doubt, a strong one: st. 1 may cover only the part on the marriage. The heading keeps family and matrimonial disputes apart, Porodični zakon čl. 76 speaks of a revision that leaves the part on the end of the marriage untouched, and its čl. 107 st. 4 always allows a revision in disputes on custody and contact. Čl. 433m st. 1 names the whole judgment and not a part. If that reading is taken, nothing collides. Text: the corpus's consolidation, not an official one. Found in MH-2628 (documentation/leads/mh-2628-rs-civil-procedure.md).",
   "explanation_bs": "Protiv presude kojom je brak razveden revizija nije dozvoljena, a u porodičnim sporovima je uvijek dozvoljena. Ista presuda često odlučuje i o djeci, pa nije jasno da li je za taj dio revizija dozvoljena.",
   "found_in": "MH-2628",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Decided in MH-2640 (BihLaw.Findings.Bih3950.not_genuine : ¬ GenuineConflict). Čl. 433m st. 1 is read as speaking to the decision on the marriage, st. 2 to the decision on the child, so no part of a judgment falls under both. Grounds: the heading of the chapter defines 'porodični sporovi' (parental care, contact, paternity and maternity, maintenance of minors) and keeps 'bračni sporovi' apart, čl. 433z and 433k name both side by side, and čl. 433m has one paragraph for each. The Porodični zakon has every judgment that ends a marriage decide on the children too (čl. 72 st. 1, 53 st. 3 and 4), and its čl. 76 cuts it into parts: on a revision it may not be changed 'u dijelu o prestanku braka', which supposes a revision that reaches the other parts. Its čl. 107 st. 4 and 299a always allow a revision on parental care, contact and maintenance of minors, with no exception for a decision given with the divorce. This is an inference, not a clause: st. 1 says 'presude' and names no part. The reading not taken, st. 1 on the whole judgment, is proved as a control (conflict_if_whole_judgment). If a decision on the child within a matrimonial dispute were no family dispute at all, st. 2 would not reach it and nothing would collide either."
 }

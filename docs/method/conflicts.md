@@ -270,6 +270,14 @@ Decided in MH-2583:
 'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, MH-2591, BIH-3857 to 3860, proved twice): prove as controls that nothing collides if the words only say who pays first, and that
 they prevail if the two articles on costs are one rule for every outcome. No clause decides either: the finding stays a `candidate`.
 
+## Handing in and receipt; one judgment with several parts
+
+Decided in MH-2640 on the RS Zakon o parničnom postupku:
+
+- **'Predaja' is not 'prijem'** (čl. 325 st. 3, 337v st. 2; BIH-3947, rejected): a rule on the day a court receives a document does not decide whether a time limit is kept where the law ties that to the handing in. See first what the law counts from
+  receipt. An inference: prove receipt as handing in as a control.
+- **A bar on a remedy against a judgment 'kojom je brak … razveden'** (čl. 433m; BIH-3950, rejected) reaches the part on the marriage where the family law cuts the judgment into parts. An inference: prove the whole judgment as a control.
+
 ## Two waiting times, a residual word, and an implied limit
 
 Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939, rejected). All are inferences: say so, and prove the other reading as a control.
