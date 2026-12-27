@@ -3995,12 +3995,16 @@ import BihLaw.Findings.Bih3701CrossCheck
 import BihLaw.Findings.Bih3702
 import BihLaw.Findings.Bih3703
 import BihLaw.Findings.Bih3704
+import BihLaw.Findings.Bih3704CrossCheck
 import BihLaw.Findings.Bih3705
+import BihLaw.Findings.Bih3705CrossCheck
 import BihLaw.Findings.Bih3706
+import BihLaw.Findings.Bih3706CrossCheck
 import BihLaw.Findings.Bih3707
 import BihLaw.Findings.Bih3707CrossCheck
 import BihLaw.Findings.Bih3708
 import BihLaw.Findings.Bih3709
+import BihLaw.Findings.Bih3709CrossCheck
 import BihLaw.Findings.Bih3710
 import BihLaw.Findings.Bih3711
 import BihLaw.Findings.Bih3712
