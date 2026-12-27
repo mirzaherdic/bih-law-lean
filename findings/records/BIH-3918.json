@@ -3,7 +3,7 @@
   "title": "RS open joint-stock company that reduces its capital below the minimum and raises it at the same time: the decisions are void unless entered within 120 days (Закон о привредним друштвима čl. 265 st. 3), but two notices 30 days apart and 90 days for creditors must pass first (čl. 259 st. 1, 2, 261 st. 2)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -51,5 +51,10 @@
     "duty_norm": 1,
     "situation": "An open joint-stock company decides in the regular procedure to reduce its share capital below the legal minimum and to raise it at the same time (čl. 265 st. 2); no action against the decisions is pending.",
     "why_impossible": "First notice on day 1 at the earliest, second on day 31, creditors' 90 days until day 121; entry may not precede their satisfaction (čl. 261 st. 2) and must be made by day 120."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3918",
+    "theorem": "BihLaw.Findings.Bih3918.not_impossible"
+  },
+  "rejected_reason": "Proved in Lean (MH-2602): BihLaw.Findings.Bih3918.not_impossible (¬ ImpossibleDuty). Čl. 261 st. 2 bars entry before the creditors' demands are met; it does not say that their 90 days must have run out. Where the law wants the end of the 90 days it says so, in čl. 259 st. 3, and only for payments to shareholders. The registration law asks for proof that the decision and the call to creditors were published (čl. 48 st. 1 a), not that the time has ended. A company that publishes on days 1 and 31 and meets the demands as they come can be entered on any day from 31 to 120 (any_day_from_31). That the 90 days must end first is an inference from their purpose; only on it is the period impossible (impossible_if_time_must_end). The time is short, and creditors who come after the entry no longer hold it up, but that is no impossible duty."
 }

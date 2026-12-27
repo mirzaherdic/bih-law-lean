@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2602 · Certify RS company law (batch 5): BIH-3915 (representation by the other executive directors), BIH-3916 (draft merger contract of limited liability companies) and BIH-3917 (internal auditor without an audit committee) proved once; BIH-3918 rejected with a theorem; BIH-3919 (gap) stays a candidate; cross-check filed
 - 2026-12-27 · MH-2595 · Cross-check: BIH-3867 certified (RS misdemeanour law, čl. 187 st. 1 against čl. 188 st. 1, 2: defendant absent from the hearing on a misdemeanour order)
 - 2026-12-27 · MH-2601 · RS company and registration law, batch 4: BIH-3907, 3908, 3909, 3913, 3914 proved once; BIH-3907 and 3908 turn on what is compared and should stay candidates unless a cross-check finds words that decide
 - 2026-12-27 · MH-2599 · Company batch 2: BIH-3901, 3902, 3903 proved once; BIH-3900 and 3904 rejected (the narrower article of the same act prevails)
