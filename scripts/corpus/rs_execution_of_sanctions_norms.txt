@@ -1,5 +1,5 @@
-# Norms of the RS law on the execution of criminal and misdemeanour sanctions (63/18, 55/23, 29/26), čl. 1-106, written by hand after
-# reading each article (MH-2619). Format and addressee codes: rs_execution_of_sanctions_norms.py.
+# Norms of the RS law on the execution of criminal and misdemeanour sanctions (63/18, 55/23, 29/26), written by hand after
+# reading each article: čl. 1-106 (MH-2619), the rest below (MH-2622). Format and addressee codes: rs_execution_of_sanctions_norms.py.
 1 | d | LAW | governs the founding and organisation of prisons (ustanove za izvršenje krivičnih i prekršajnih sankcija), employment and rights from work, supervision of prisons, the execution of the prison sentence, disciplinary and material liability of prisoners, measures for order and security, conditional release and release, the execution of life imprisonment (doživotni zatvor), of prison imposed in misdemeanour proceedings, of detention (pritvor), of fines, of community work (rad u javnom interesu), of security measures, of house imprisonment (kućni zatvor), and international cooperation
 2 | d | LAW | applies to all persons in the penal-correctional institutions of RS serving prison imposed in criminal or misdemeanour proceedings, life imprisonment, detention, community work, the security measures of compulsory psychiatric treatment and custody in a health institution, compulsory treatment of addiction and compulsory psychosocial treatment, and criminal sanctions imposed by foreign courts | another law does not provide otherwise
 3.1 | d | purpose of executing sanctions (svrha izvršenja sankcija) | is to carry out final and enforceable court decisions, protect society from criminal offences and separate offenders from society in order to re-educate, treat and prepare them for life at liberty, in accordance with law and social norms
@@ -610,3 +610,747 @@
 106.1 | d | work engagement of prisoners (radno angažovanje) | takes place in the economic unit in and outside the prison, on tasks of common interest for the prisoners' life and work and under the treatment programme
 106.2 | p | P | organise plants and work sites for prisoners also outside its seat | with the consent of the Minister of Justice or a person the minister authorises; the conditions of this Law for the execution of the prison sentence are secured
 106.3 | c | D | issue the work permit for the engagement of prisoners outside the prison
+# čl. 107 to the end, written by hand after reading each article (MH-2622).
+107.1 | c | P | set up economic units (privredne jedinice) within the economic and instruction service (the paragraph names no actor) | to achieve the aims of čl. 105 and 106 | | | čl. 105; čl. 106
+107.2 | d | purpose of the economic units (svrha osnivanja privrednih jedinica) | is that prisoners who wish to work gain, keep and increase their working ability, work habits and professional knowledge, for easier inclusion in life and work after release
+107.3 | o | P | carry out the training for work and employment of prisoners within registered activities, in accordance with the general regulations for each activity (the text names no actor)
+107.4 | p | P | use the products and services of the economic unit for its own needs and the needs of other prisons (the text names no actor)
+107.5 | p | ECU | sell products and services on the market
+108.1 | c | P | found and abolish the economic unit | with the prior consent of the Minister of Justice
+108.2 | d | ECU | may be founded only if the funds for its founding and the start of work are secured
+108.3 | c | M | approve the proposed list of activities of the economic unit
+109 | o | P | organise the economic unit so that the economic benefit from the prisoners' work does not harm the purpose of executing the sanction (the text names no actor)
+*110.1 | o | P | state in the founding act of the economic unit: name and seat of the founder (1), business name of the unit (2), its seat (3), its activities (4), the amount of funds for its founding and start of work and how they are secured, or the value and description of non-monetary contributions (5), its powers in legal transactions (6), its liability in legal transactions (7), the limits of the powers of the person representing it (8)
+110.2 | c | P | decide, as founder, on a change of the activity of the economic unit | with the prior consent of the Ministry of Justice; in accordance with general regulations
+111.1 | o | ECU | be entered in the court register
+111.2 | o | ECU | use its business name in its dealings
+111.3 | o | ECU | work within its registered activities, in accordance with the general regulations for each activity
+112.1 | c | ADE | manage the work of the economic unit
+112.2 | c | ADE | organise the work of the economic unit directly and represent it | | | Pomoćnik direktora...zastupa privrednu jedinicu
+112.2 | d | ADE | answers for his or her work to the prison director | | | za svoj rad
+112.3 | o | ECU | carry out its financial dealings through a special-purpose account within the Single Treasury Account of RS
+112.4 | o | ECU | set up a system of accounting and financial reporting in accordance with the regulations on budget users
+113 | p | PR | receive remuneration (naknada) for work in the economic unit | in accordance with the Rulebook on House Rules for serving the prison sentence
+114 | o | ECU | use the funds earned in the economic unit only for the purposes of the items (the text names no actor) | | | Sredstva ostvarena
+114..1 | o | ECU | use the funds earned to secure the means for the work and business of the economic units
+114..2 | o | ECU | use the funds earned to finance part of the cost of the prisoners' sentences
+114..3 | o | ECU | use the funds earned to take part in financing activities needed for the functioning of the prison
+114..4 | o | ECU | use the funds earned to take part in building and equipping buildings for the execution of sanctions and extending and adapting existing ones
+114..5 | o | ECU | use the funds earned for investment in the economic units
+115.1 | p | ECU | use loans and credits of a bank or other financial organisation | for an extension of activity or reconstruction; only if the programme was approved by the founder, with the prior consent of the Ministry of Justice
+115.2 | p | ECU | conclude a credit or loan contract for investment | with the prior consent of the Ministry of Justice and the Ministry of Finance
+116.1 | p | M | allow a prisoner to go on, while serving the sentence, with the work he or she did at a legal person when called to serve it | exceptional cases; the sentence is up to six months; the offence is not connected with that work; the prisoner was not convicted before | prison_max_months=6
+116.2 | c | M | give the approval of st. 1 (or a person the minister authorises) | at the request of the legal person that employed the prisoner; with the prisoner's consent; after the opinion of the prison is obtained
+116.3 | o | P; legal person engaging prisoners | regulate their mutual rights and obligations by contract
+117.1 | x | P | have a prisoner work more than 40 hours a week | outside the exception of st. 2 | hours_per_week_max=40 | | čl. 117 st. 2
+117.2 | c | D | decide that a prisoner's working time last longer than 40 hours a week | exceptionally; with the consent or at the request of the prisoner; only in the cases and under the conditions set by law | hours_per_week_over=40
+117.3 | x | P | have a prisoner who attends general or vocational education work more than 30 hours a week | | hours_per_week_max=30
+117.4 | p | P | employ prisoners outside working time for two hours a day on keeping the rooms clean and other current tasks in the prison | | hours_per_day=2 | Van radnog...u Ustanovi
+117.4 | d | PR | receives no remuneration for that work | | | za taj rad
+117.5 | d | work of prisoners during the prison sentence | does not count as years of service (radni staž)
+117.6 | p | PR | have daily, weekly and annual rest and receive remuneration for work | the prisoner works
+117.7 | p | PR | have the rights under general regulations for inventions, technical improvements and works of intellectual property made during the prison sentence
+117.8 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | regulates the use, length and other matters of rest and how remuneration for work is set
+118.1 | o | P | provide the means for personal hygiene to prisoners who do not work because of incapacity and to socially vulnerable persons
+118.2 | p | PR | receive compensation for the time of incapacity for work under the regulations on health insurance | fell ill at work or in connection with work during the prison sentence; not in the case of self-harm
+119.1 | o | P | set aside 5% of the remuneration for work as compulsory savings and keep it on the prisoner's deposit (the text names no actor) | | share_percent=5
+119.2 | p | PR | dispose of the rest of the remuneration for work | in accordance with the Rulebook on House Rules
+119.3 | p | C | make half of the monthly remuneration for work the object of enforcement | as an exception to st. 1; on the basis of an enforceable decision of the competent court obliging the prisoner to pay maintenance, compensate damage caused by the offence or settle other obligations | share_max=1/2
+119.4 | d | remuneration for the work of prisoners | is free of taxes and contributions
+120.1 | p | PR | be insured against accidents at work and occupational disease under the same conditions as workers employed in other legal persons or organisations
+120.2 | o | P | apply the measures of safety at work of prisoners under the general regulations (the text names no actor)
+121.1 | o | P | provide health care to prisoners during the prison sentence (the text names no actor) | | | Zatvorenicima tokom...zdravstvena zaštita
+121.1 | x | P | treat a prisoner without his or her consent (the text names no actor) | outside the case of čl. 133 st. 1 | | a liječenje zatvorenika | čl. 133 st. 1
+121.2 | o | P | bear the costs of treatment | the damage to health was not caused by self-harm; the means for the prisoner's health care are not already secured by contributions paid to the Health Insurance Fund of RS or from other sources set by special laws, through a status of compulsorily insured person that did not end with the start of the sentence
+121.3 | p | PR | have teeth treated, repaired and extracted
+121.4 | o | PR | bear the cost of dental prosthetics, orthopaedic aids, spectacles, hearing aids and other aids | in accordance with the regulations on health care and health insurance; outside the case of st. 5 | | | čl. 121 st. 5
+121.5 | o | P | bear the cost of buying the aid of st. 4 | the prisoner has no means for it; in the opinion of the prison doctor the purchase cannot be put off without danger to health
+122.1 | o | P | send the prisoner to a suitable health institution (the text names no actor) | treatment or the necessary specialist examination is not possible in the prison
+122.2 | c | DOC | take the final decision on sending the prisoner to a health institution for treatment
+122.3 | o | D | order the actions, measures and procedures for escorting the prisoner safely to the health institution, for security during the examination, treatment and hospitalisation, and for the escort back to the prison | on the proposal of the security service; in the case of st. 1
+122.4 | p | members of the Ministry of the Interior or the Court Police (pripadnici MUP-a ili Sudske policije) | help the members of the security service of the prison | reasons of security require it; at the request of the prison director
+122.5 | c | DOC | decide on the prisoner's placement in the infirmary (stacionar) of the prison
+122.6 | d | time spent in treatment in a health institution | counts towards the prison sentence
+123.1 | p | PR | ask for approval of a specialist examination at his or her own expense | the prison doctor did not order such an examination
+123.2 | c | D | approve the specialist examination of st. 1
+123.3 | o | P | have the approved specialist examination done in the presence of a health worker of the prison (the text names no actor)
+124.1 | o | P | provide women prisoners with professional health care during pregnancy, childbirth and motherhood (the text names no actor)
+124.2 | x | registrar (the text names no actor) | state in the extract from the register of births that the child was born in the prison
+124.3 | p | woman prisoner who is a mother (zatvorenica-majka) | keep the child until it has turned two | | child_age_max=2 | Zatvorenica-majka može...godine života
+124.3 | o | P | hand the child over to the family or to the social protection body competent for the mother's residence or stay (the text names no actor) | the child has turned two; in agreement with the mother | | poslije čega
+124.4 | p | D | allow a mother serving a sentence to stay in the health institution | treatment of the newborn; on the recommendation of the prison doctor
+124.5 | o | P | bear the costs of treatment of a child staying with the mother in the prison until it has turned two | the other parent cannot bear them | child_age_max=2
+125.1 | o | P | place a prisoner who becomes mentally ill or shows severe mental disturbances during the sentence in the Institute for Forensic Psychiatry Sokolac | on the basis of a ruling of the prison director
+125.2 | c | D | issue the ruling on placement in the Institute | on the proposal of the prison doctor or of a specialist in psychiatry engaged by the prison
+125.3 | d | placement in the Institute for Forensic Psychiatry Sokolac | lasts as long as the reasons for it last | | | U Zavodu...ovu ustanovu
+125.3 | o | P | continue executing the prison sentence in the prison (the text names no actor) | the treatment ended before the sentence expired | | a ako je
+125.4 | o | P | bear the costs of the prisoner's treatment in the Institute for Forensic Psychiatry Sokolac
+125.5 | o | P | release the person and hand the release documents and personal belongings, with a record, to the Institute for Forensic Psychiatry Sokolac | the sentence has expired; health reasons for staying in treatment there still exist
+126.1 | p | DOC | order that a prisoner be physically restrained with suitable clothing or belts used for that purpose in health institutions | it is in the interest of the prisoner's health
+126.2 | x | P | use the means of restraint other than as a measure for health reasons, by order and under the control of the prison doctor, to prevent self-harm, an attack on others or destruction of property by the prisoner
+126.3 | x | P | use the means of restraint for more than 12 hours without interruption | | duration_hours_max=12
+126.4 | o | P | draw up a report on every use of the means of restraint, keep it in the prisoner's health record and deliver a copy to the Ministry of Justice (the text names no actor)
+126.5 | x | P | use the means of restraint as a punishment
+127.1 | p | PR | be informed of the findings on his or her health and of the content of the health record
+127.2 | o | P | inform without delay the spouse, another family member or another person the prisoner names | because of a serious threat to health or life the prisoner cannot inform them
+128.1 | o | P | keep the prisoner's health record with all attachments permanently in the archived personal file (the text names no actor) | after release
+128.2 | o | P | return to the prisoner on release the original health findings and opinions he or she brought from health institutions on admission or during the sentence (the text names no actor) | copies are first made and certified for the health record
+128.3 | o | P | deliver a copy of the health documentation to the prisoner (the text names no actor) | the sentence has expired; at the prisoner's request
+128.4 | p | family of the prisoner (porodica zatvorenika) | receive the documentation of st. 2 and 3 | the prisoner has died
+129.1 | o | P | inform without delay the competent prosecutor's office, the spouse or another family member, the court that sent the convicted person to serve the sentence and the registrar competent for the seat of the prison or the place of death | a prisoner has died
+129.2 | o | P | hand the mortal remains over to the family (the text names no actor) | a prisoner has died
+129.3 | o | P | bury the deceased in the local cemetery at the prison's expense | the family members do not wish to receive the mortal remains
+130.1 | o | HS | submit the appropriate reports to the competent bodies and institutions | in accordance with the regulations on health care
+130.2.1 | o | HS | submit to the prison director periodic reports on the health of prisoners, detainees and minors
+130.2.2 | o | HS | submit to the prison director a report that a prisoner's physical or mental state is damaged or endangered by the length or manner of serving the sentence, and recommend how to treat the person
+130.2.3 | o | HS | submit to the prison director findings and recommendations on the quantity and quality of the food of prisoners, detainees and minors
+130.2.4 | o | HS | submit to the prison director findings and recommendations on improving the hygiene of prisoners, detainees and minors, and on the state of sanitary rooms and devices, heating, lighting and ventilation of the rooms where they stay
+130.3 | o | D | take without delay the measures the health service recommends
+131..1 | o | DOC | examine every prisoner, detainee and minor immediately after admission and before release
+131..2 | o | DOC | establish whether the prisoner, detainee or minor is physically or mentally ill and assess his or her ability to work | on admission and when needed
+131..3 | o | DOC | examine immediately prisoners, detainees and minors who complain of illness or show indications of it
+131..4 | o | DOC | examine every day prisoners, detainees and minors who are ill or refuse food or water | | count_per_day_min=1
+131..5 | o | DOC | control accommodation, food, hygiene, and sanitary and other conditions on which the prisoners' health depends
+131..6 | o | DOC | keep a special record of injuries of prisoners, detainees and minors and inform the prison director of any sign or indication that violence was used against them
+131..7 | o | DOC | state in the report on injuries what the prisoner, detainee or minor says about how the injury came about, and his or her own opinion on the connection between those statements and the injuries
+131..8 | o | DOC | supervise the work of the hand pharmacy (medicine store) and of the health workers who record, issue and give prisoners the prescribed therapy
+132.1 | o | P | inform the prison director immediately (the text names no actor) | a prisoner or detainee is on hunger strike | | Ako zatvorenik...direktor Ustanove
+132.1 | o | P | inform the court conducting the proceedings and the Ministry of Justice within 72 hours (the text names no actor) | a prisoner or detainee is on hunger strike | deadline_hours=72 | a u roku
+132.2 | o | P | place a prisoner who refuses food in the infirmary or another special room (the text names no actor)
+132.3 | o | DOC | check the person of st. 2 every day, enter all important changes of health in the health record and report on them regularly to the prison director | | count_per_day_min=1
+133.1 | c | DOC; expert team of doctors (stručni tim doktora medicine) | decide on the necessary medical measures without the consent of the hunger striker | refusing food endangers his or her vital functions; the expert team decides when a special law or other regulation so provides
+133.2 | c | DOC | set up the expert team of st. 1 | in cooperation and consultation with the prison director and the court conducting the criminal proceedings; a law or other regulations do not provide otherwise
+133.3 | o | P | inform the court conducting the proceedings and the Ministry of Justice of the need for the necessary medical measures (the text names no actor)
+133.4 | o | DOC | take into account, besides the regulations on the execution of sanctions, the health regulations of RS, international standards and regulations and the basic principles of ethical treatment of hunger strikers | when treating prisoners on hunger strike
+133.5 | o | DOC | explain to every hunger striker the consequences of starving for his or her health, the state of health and the diseases that can seriously endanger it | respecting the basic ethical principles
+134.1 | p | P | take samples of blood, sputum and urine from the prisoner, to the extent necessary for the examination under the rules of the health profession, or use a suitable test (the text names no actor) | justified suspicion of infectious disease or of use of alcohol or psychoactive substances
+134.2 | p | P | test the prisoner with an alcohol meter (alkometar) (the text names no actor) | justified suspicion of use of alcohol
+134.3 | o | P | carry out placement in a special room or a room of the infirmary because of the suspicions of st. 1, and testing for infectious diseases or psychoactive substances, under the supervision of the prison doctor (the text names no actor)
+135.1 | o | P | organise teaching in accordance with the regulations on primary and secondary education | for minors and younger adults who have the right to primary and secondary education up to the fourth level
+135.2 | p | P | organise the teaching of st. 1 for other prisoners too (the text names no actor) | it is useful and needed for them under the treatment programme
+135.3 | d | regulations of RS on primary and secondary education | apply to the work of schools founded in the prison
+135.4 | p | PR | receive a certificate | completed a school or gained a qualification in the prison | | Zatvorenici koji...dobijaju svjedočanstvo
+135.4 | x | P | let the certificate show that the education was gained in the prison (the text names no actor) | | | iz kojeg se
+136.1 | p | P | organise special forms of vocational training for prisoners too (courses, seminars and the like)
+136.2 | p | PR | study at a faculty | reasons of security allow it; the treatment programme assesses it as useful for the purpose of executing the sentence
+136.3 | o | PR | bear the costs of the study of st. 2
+137.1 | o | P | provide the conditions for the use of free time | to meet the prisoners' cultural, artistic and spiritual needs and needs for sports and other recreation; in accordance with the prison's possibilities
+137.2 | p | P | organise free activities within free time as a supplementary form of general and secondary vocational education (the text names no actor)
+137.3 | o | P | enable prisoners to organise their free time themselves (hobbies) at their own expense (the text names no actor) | within the prison's possibilities; it does not disturb the security and order of the prison or other prisoners
+137.4 | p | P | organise sports, drama, literary, music and other sections and hold shows and competitions (the text names no actor) | to carry out the activities of st. 2
+137.5 | o | P | enable prisoners who stay or work indoors to stay outdoors at least two hours a day (the text names no actor) | | hours_per_day_min=2
+138.1 | d | objects, paintings and other works of art prisoners make in free time at their own expense | are the property of the prisoner
+138.2 | d | objects of st. 1 | may remain the property of the prison with the prisoner's written consent
+138.3 | d | objects prisoners make in free time at the expense of the prison | are the property of the prison
+138.4 | p | P | organise an exhibition and a sales exhibition of objects and works of art prisoners made in free time, in the prison and outside its seat (the text names no actor) | with the consent of the prisoner as author
+138.5 | p | PR | receive the money from the sale of the objects of st. 1 | | | Sredstva prikupljena...pripadaju zatvoreniku
+138.5 | o | P | use the money from the sale of the objects of st. 3, which belongs to the prison, only to buy material and other equipment for the prisoners' free activities | | | a sredstva prikupljena
+139.1 | o | P | have a library available to all prisoners, detainees and minors
+139.2 | o | P | keep the library supplied with a wide range of books for leisure and professional literature (treba da bude), constantly added to within the prison's possibilities
+139.3 | p | PR | use the daily and periodical press, own books and magazines and other mass media
+140.1 | p | D | grant a prisoner privileges (pogodnosti) (the text names no actor here; st. 4 does) | for good conduct, effort at work and active participation in the treatment programme; under the principle of individualised execution | | | čl. 140 st. 4
+140.2 | d | pogodnosti (privileges) | are a set of incentives giving the prisoner trust, to keep and promote relations with the family, encourage personal participation in the treatment programme and strengthen responsibility and self-confidence, for an independent life in accordance with the legal order and social norms
+140.3.1 | d | privileges of st. 1 | may be privileges used within the prison grounds
+140.3.2 | d | privileges of st. 1 | may be privileges used outside the prison
+140.4 | c | D | grant privileges (or a person the director authorises)
+140.5 | x | D | grant privileges used outside the prison | the prisoner serves the sentence under a judgment that is not final; until it becomes final
+140.6 | x | D | grant a privilege used outside the prison grounds | other criminal proceedings are pending against the prisoner; until they end, that is, until a final decision
+140.7 | x | D | grant privileges used outside the prison grounds | the prisoner is a foreign national, a stateless person or a dual national with residence in a foreign state; no agreement on international legal assistance and cooperation in criminal matters on the execution of criminal sanctions is ratified with the state of the prisoner's nationality or dual nationality
+140.8 | x | D | grant privileges outside the prison grounds | the person was deprived of the citizenship of RS or BiH, or has the status of a person dangerous to the security of RS or BiH; while that status, set under a special law or other regulation, lasts
+140.9 | x | D | grant privileges used outside the prison grounds | the prisoner's fine, imposed as the main or an accessory punishment, was replaced by a prison sentence
+140.10 | x | D | grant privileges used outside the prison grounds | the prisoner was sentenced to life imprisonment
+141.1.1 | p | D | grant free leave outside the prison grounds of up to 24 hours after every seven days served, four times a month, as a rule on non-working days, which may be joined into a weekend leave of up to four days (the text names no actor) | during one calendar year | duration_hours_max=24; interval_days=7; count_per_month_max=4; leave_days_max=4
+141.1.2 | p | D | grant free leave to the town where the prison has its seat, of up to five hours once a month (the text names no actor) | during one calendar year | duration_hours_max=5; count_per_month_max=1
+141.1.3 | p | D | grant leave (dopust) of up to six days in a year (the text names no actor) | only as a reward for good conduct and behaviour | leave_days_max=6
+141.1.4 | p | D | grant extraordinary leave (vanredni dopust) of up to seven days in a year of the prison sentence (the text names no actor) | serious illness or death of a family member, natural disaster or a serious social case | leave_days_max=7
+141.1.5 | p | D | grant free leave outside the prison grounds of up to two days in a year of the prison sentence (the text names no actor) | for religious holidays | leave_days_max=2
+141.1.6 | p | D | grant free leave outside the prison grounds of one day in a year of the prison sentence (the text names no actor) | for holidays in RS and in BiH | leave_days_max=1
+141.1.7 | p | D | grant annual rest in the family circle (the text names no actor) | during one calendar year
+141.2 | d | privileges of st. 1 tač. 1, 2, 3, 5, 6 and 7 | are regular privileges | | | Pogodnosti iz...redovnim pogodnostima
+141.2 | d | extraordinary leave of st. 1 tač. 4 | is an extraordinary privilege, granted only in exceptional cases | | | a pogodnost iz
+141.3 | o | D | grant the number and intensity of privileges outside the prison in accordance with the prisoner's classification and incentive group (the text names no actor) | not for the privilege of st. 1 tač. 4
+141.4 | c | M | issue the Rulebook on the classification and reclassification of prisoners
+142.1 | d | period to be served before privileges outside the prison grounds | is one half of the prison sentence finally imposed, for the prisoners of the items | | share_served=1/2 | Nakon izdržane...odobravati zatvorenicima:
+142.1.1 | p | D | grant privileges used outside the prison grounds (the text names no actor) | the prisoner is sentenced to prison of ten or more years, whatever the offence; one half of the sentence finally imposed is served | share_served=1/2; prison_min_years=10
+142.1.2 | p | D | grant privileges used outside the prison grounds (the text names no actor) | the prisoner is sentenced to prison of up to ten years for genocide, a war crime, a crime against humanity or against the civilian population, murder, aggravated murder, robbery, theft in the nature of robbery, trafficking in human beings or children, an offence against sexual integrity, sexual abuse and exploitation of a child, violence in the family or family community, incest, unauthorised production and sale of narcotics or enabling their use, an offence against the constitutional order and security of RS, terrorism or any offence with elements of organised crime; one half of the sentence finally imposed is served | share_served=1/2; prison_max_years=10
+142.1.3 | p | D | grant privileges used outside the prison grounds (the text names no actor) | the prisoner is a recidivist, an alcoholic or a drug addict, whatever the length of the sentence; one half of the sentence finally imposed is served | share_served=1/2
+142.2 | p | D | grant privileges used outside the prison grounds (the text names no actor) | the person is sentenced to prison of five to ten years; not a person of st. 1 tač. 2 or 3; one third of the sentence finally imposed is served | share_served=1/3; prison_min_years=5; prison_max_years=10
+142.3 | p | D | grant a privilege used outside the prison grounds (the text names no actor) | the prisoner is sentenced to prison of up to five years; not a person of st. 1 tač. 2 or 3; one quarter of the sentence finally imposed is served | share_served=1/4; prison_max_years=5
+142.4 | o | P | obtain the opinion of the police administration and the social work centre competent for the residence or stay before privileges outside the prison grounds are granted (the text names no actor) | the prisoner is one of st. 1, or it is assessed that the stay outside the prison could cause negative reactions of the social environment
+142.5 | d | criteria of st. 1, 2, 3 and 4 | do not apply to extraordinary privileges granted in exceptional cases
+142.6 | o | PR | attach to the request for extraordinary leave the original documents on the reason for it, or copies certified by the competent body of the local self-government unit
+142.7 | p | D | grant extraordinary leave under the supervision of authorised officials (the text names no actor) | on the proposal of the treatment and security services
+142.8 | d | escape (bjekstvo) | is every unjustified delay of more than 24 hours in returning from a granted privilege, and every leaving of the prison without permission | | duration_hours_over=24
+142.9 | x | PR | use the privileges outside the prison grounds outside the territory of RS or BiH
+142.10 | d | criteria of st. 1, 2 and 3 on the part of the sentence served | apply to the remaining part of the sentence the prisoner is serving | the sentence finally imposed was reduced by a decision under a law on amnesty
+142.11 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | sets the privileges used within the prison grounds
+143.1 | o | P | assess the risk for every prisoner (the text names no actor) | on admission and when deciding on privileges outside the prison | | Prilikom prijema...vrši se procjena
+143.1.1 | o | P | assess how high the risk for the community is if the prisoner escapes (the text names no actor) | on admission and when deciding on privileges outside the prison
+143.1.2 | o | P | assess how likely the person is to try to escape alone or with outside help (the text names no actor) | on admission and when deciding on privileges outside the prison
+143.2 | o | P | examine the security classification constantly during the whole sentence (treba) and decide on granting or refusing privileges by the assessed degree of risk (the text names no actor)
+*143.3 | o | P | include in the assessment of the risk of escape: the threat to the public if the convicted person escapes (1), earlier conduct, attempted escape and earlier arrest on a wanted notice (2), access to outside help (3), earlier convictions (4), personal and family circumstances (5), earlier stay outside RS or BiH, a tendency to constant travel or frequent changes of residence or stay (6), personal participation in the treatment programme (7), the nature of the offence (8), the manner, motives and consequences of the offence (9), the attitude to the victim (10), the length of the sentence (11), a possible threat to others (12), a possible threat from other prisoners (13), other circumstances relevant to the security risk (14) (the text names no actor)
+144.1 | c | D | decide whether supervision is needed | when granting regular and extraordinary privileges
+144.2.1 | o | D | order supervision (the text names no actor) | a privilege used outside the prison is granted to a person sentenced to prison of ten or more years, whatever the offence | prison_min_years=10
+144.2.2 | o | D | order supervision (the text names no actor) | a privilege used outside the prison is granted to a person sentenced to prison of up to ten years for genocide, a crime against humanity, a war crime, terrorism, unauthorised production and sale of narcotics, robbery, rape, sexual intercourse with a helpless person, sexual violence against a child, trafficking in human beings for prostitution or organised crime | prison_max_years=10
+144.2.3 | o | D | order supervision (the text names no actor) | a privilege used outside the prison is granted to a recidivist, an alcoholic or a drug addict, whatever the length of the sentence
+144.2.4 | o | D | order supervision (the text names no actor) | a privilege used outside the prison is granted to a foreign national or a person with dual nationality
+145.1 | o | D | assess and set the need for measures of supervision on every grant of a privilege outside the prison (the text names no actor) | not for the supervision of čl. 144 st. 2, which is compulsory
+145.2 | o | competent service of the prison (nadležna služba u Ustanovi) | monitor the prisoner's conduct and the treatment programme regularly and in an organised way, with systematic observation and modern penological methods | besides the risk assessment and other circumstances when privileges outside the prison are granted
+145.3 | d | measures of supervision (mjere nadzora) | may last as long as they are needed
+146.1 | o | P | apply supervision | to assess the danger every prisoner may pose and secure the prisoners' safety, prevent escape and protect the public and public order
+146.2 | d | nadzor (supervision) | is insight into the prisoner's activity and conduct, carried out regularly, in an organised and systematic way, by measures of prohibition, notices, taking away forbidden objects, temporarily keeping documents, and following persons, objects or events visually or by technical methods and means
+146.3.1 | p | D | prohibit the prisoner who uses privileges outside the prison from leaving the residence or place of stay (the text names no actor)
+146.3.2 | p | D | prohibit the prisoner who uses privileges outside the prison from travelling (the text names no actor)
+146.4.1 | p | D | prohibit visits to certain places or areas (other measure of prohibition; the text names no actor)
+146.4.2 | p | D | prohibit staying near certain buildings or institutions (other measure of prohibition; the text names no actor)
+146.4.3 | p | D | prohibit meeting certain persons (other measure of prohibition; the text names no actor)
+146.4.4 | p | D | prohibit visits to a certain address or addresses (other measure of prohibition; the text names no actor)
+146.4.5 | p | D | prohibit changing the place where the privilege is used (other measure of prohibition; the text names no actor)
+146.4.6 | p | D | keep temporarily the documents and driving licence that can be used to cross the state border (other measure of prohibition; the text names no actor)
+146.4.7 | p | D | require the prisoner to report from time to time to the police administration or another body (other measure of prohibition; the text names no actor)
+146.4.8 | p | D | require that the period of the privilege outside the prison be subject to close supervision (other measure of prohibition; the text names no actor)
+146.4.9 | p | D | require the prisoner to stay at a certain address (other measure of prohibition; the text names no actor)
+146.4.10 | p | D | require the prisoner to be at a certain address at a certain time (other measure of prohibition; the text names no actor)
+146.4.11 | p | D | limit the distance of movement from the seat of the prison (other measure of prohibition; the text names no actor)
+146.5 | p | D | impose the measures of prohibition and the other measures of prohibition, separately or together | with the use of privileges | | Uz korišćenje...odvojeno ili zajedno
+146.5 | p | D | ask the competent police administration or another body for occasional or constant information or reports on the prisoner's conduct and use of the privilege | with the use of privileges | | tražiti od nadležne...korišćenju pogodnosti
+146.5 | p | D | order that prisoners may visit a town or another place only with the director's prior written approval | the place is more than five kilometres from the seat of the prison | distance_km_over=5 | odrediti prilikom izlaska
+146.6 | c | D | set and lift the measure of prohibition or supervision by a ruling | during the prison sentence
+146.7 | p | PR | file an objection (prigovor) with the Minister of Justice within three days, and a complaint with the Ombudsman | against the ruling of st. 6 | deadline_days=3
+147.1 | o | POL; another designated body | carry out the measures of prohibition and the other measures of prohibition ordered with the approval of the privilege outside the prison
+147.2 | o | D | deliver to the internal affairs bodies of the seat of the prison and of the place where the privilege is used, and to the Border Police of BiH, notices on all prisoners using privileges in their area, all written decisions on measures of prohibition and requirements, and all important information relevant to security and public order
+147.3 | o | D | deliver all written decisions and information of st. 2 to the bodies designated to carry out the measures of prohibition, requirements or supervision
+148.1 | p | PR | ask for a transfer to another prison | one half of the prison sentence imposed is served | share_served=1/2 | Nakon izdržane...drugu Ustanovu
+148.1 | c | M | decide on the transfer by a ruling (or a person the minister authorises) | at the prisoner's request; one half of the prison sentence imposed is served | share_served=1/2 | o čemu rješenjem
+148.2 | x | PR | appeal against the ruling of st. 1
+148.3 | x | PR | file a new request for transfer before six months from the decision on the earlier one | the earlier request was refused; the sentence is over one year | interval_months=6; prison_over_years=1; deadline_from=the decision on the earlier request | Ako je molba...preko godinu dana
+148.3 | x | PR | file a new request for transfer before three months from the decision on the earlier one | the earlier request was refused; the sentence is up to one year | interval_months=3; prison_max_years=1; deadline_from=the decision on the earlier request | odnosno nakon tri mjeseca
+148.4 | p | PR | ask the Minister of Justice for a transfer to another prison that has a department with a special regime | the prisoner serves life imprisonment; at least five years of it are served | served_min_years=5
+148.5 | x | PR | appeal against the ruling on the request of st. 4
+148.6 | x | PR | file a new request of st. 4 before two years from the decision on the earlier one | the earlier request was refused | interval_years=2; deadline_from=the decision on the earlier request
+149.1 | p | D | propose the transfer of a prisoner to another prison | reasons of security or of the organisation of executing the sentence require it | | Kada to...u drugu Ustanovu
+149.1 | c | M | decide on the director's proposal for transfer by a ruling (or a person the minister authorises) | | | o čemu rješenjem
+149.2 | x | PR; D | appeal against the ruling of st. 1
+149.3 | x | D | file a new proposal for transfer before six months from receipt of the ruling | the earlier proposal was refused | interval_months=6; deadline_from=receipt of the ruling
+149.4 | p | D | propose, as director of a semi-open prison, the transfer of a prisoner to a closed prison | the prisoner was sentenced during the sentence by a new final judgment to prison of more than two years | prison_over_years=2
+149.5 | p | M | transfer a prisoner to another prison without a proposal of the prison director (or a person the minister authorises) | for reasons of security
+149.6 | p | D | propose the transfer of a prisoner serving life imprisonment to the department with a special regime of another prison | for reasons of security or of the organisation of executing the sentence | | Direktor Ustanove...ima ovo odjeljenje
+149.6 | c | M | decide on the proposal by a ruling | | | o čemu rješenjem
+149.7 | x | PR; D | appeal against the ruling of st. 6
+149.8 | x | D | file a new proposal of st. 6 before one year from receipt of the ruling | the earlier proposal was refused | interval_years=1; deadline_from=receipt of the ruling
+149.9 | o | P | deliver to the receiving prison the prisoner's personal file, health record, belongings from the deposit, money deposit and other documents | it is the prison from which the prisoner is transferred
+149.10 | o | P | bear the costs of the transfer | it is the prison from which the prisoner is transferred
+149.11 | o | P | enable the prisoner, at the prison's expense, to contact the family or a defence counsel of his or her choice immediately and at the latest within 24 hours | it is the prison to which the prisoner was transferred | deadline_hours=24; deadline_from=the transfer
+150.1 | p | M | transfer a prisoner temporarily to a prison with the conditions for the treatment, as long as the treatment lasts (st. 3 names the minister) | an illness that cannot be treated in the prison or at its seat; on the proposal of the prison director, after the opinion of the prison doctor is obtained | | | čl. 150 st. 3
+150.2 | p | M | transfer a prisoner temporarily to another prison (st. 3 names the minister) | for better conduct of new criminal proceedings, or extraordinary events in the prison; on the proposal of the court, the prosecutor's office and the prison director | | | čl. 150 st. 3
+150.3 | c | M | issue the ruling on the temporary transfer (or a person the minister authorises)
+150.4 | x | PR | appeal against the ruling of st. 3
+150.5 | o | D | propose to the Minister of Justice the transfer back to the prison from which the prisoner was temporarily transferred | the reasons for the temporary transfer have ceased; the director of the prison to which the prisoner was transferred
+150.6 | c | M | decide on the proposal of st. 5 by a ruling | | | O prijedlogu...ministar rješenjem
+150.6 | x | PR; D | appeal against the ruling on the proposal of st. 5 | | | protiv kojeg
+151.1 | p | D | propose to the Minister of Justice the transfer of a prisoner to serve the sentence in the other entity, where he or she has residence or stay | for security or the organisation of executing the sentence; with the prisoner's written consent
+151.2 | o | D | explain and prove clearly the reasons of st. 1 (the text names no actor)
+151.3 | c | M | issue the ruling on the transfer | after the consent of the minister of justice of the entity to which the prisoner is transferred is obtained
+151.4 | x | PR; D | appeal against the ruling of st. 3
+151.5 | x | D | file a new proposal before six months from receipt of the ruling | the earlier proposal was refused | interval_months=6; deadline_from=receipt of the ruling
+151.6 | o | P | bear the costs of the transfer of st. 1 | it is the prison from which the prisoner is transferred
+152.1 | c | M | allow by a ruling the interruption of the prison sentence (or a person the minister authorises) | at the prisoner's request; one of the reasons of the items has arisen | | Na molbu...sljedeći razlozi:
+152.1.1 | p | M | allow the interruption for as long as the illness lasts, the ruling being reviewed every 90 days | the prisoner has a severe acute illness, or a chronic illness became considerably worse; there are no conditions for treatment in the prison | review_interval_days=90
+152.1.2 | p | M | allow the interruption for at most six months | death or severe illness in the family | period_months_max=6
+152.1.3 | p | M | allow the interruption for at most six months | farm or seasonal work or work caused by a natural disaster has to be done; no member of the family is able to work | period_months_max=6
+152.1.4 | p | M | allow the interruption for at most six months | to take an exam the prisoner prepared for, or to complete schooling | period_months_max=6
+152.1.5 | p | M | allow the interruption at most until the child has turned two | the prison has no suitable rooms for women prisoners during pregnancy, childbirth and motherhood or a severe or incurable illness of the newborn | child_age_max=2
+152.2 | o | PR | state the reasons in the request for interruption and attach original documents of the competent body, or copies certified by the competent body of the local self-government unit
+152.3 | o | P | deliver to the Ministry of Justice within three days the request with its documents, a report on conduct with data on the prisoner and the security situation, and an opinion on whether the request is founded and justified | | deadline_days=3; deadline_from=receipt of the request
+152.4 | p | PR | appeal to the Minister of Justice within 15 days | against the ruling refusing the request for interruption | deadline_days=15; deadline_from=receipt of the ruling
+152.5 | d | ruling on the appeal | is final (konačno) | | | Rješenje doneseno...je konačno
+152.5 | x | PR | bring an administrative dispute against the ruling on the appeal | | | protiv njega
+152.6 | d | time spent on interruption of the prison sentence | does not count towards the prison sentence served
+152.7 | o | P | inform the bodies of čl. 187 st. 2 of the prisoner whose interruption was allowed
+152.8 | d | PR | does not have the rights provided by this Law | during the interruption of the prison sentence
+152.9 | p | D | propose the interruption of the prison sentence for as long as the illness lasts, the ruling being reviewed every 90 days | a severe acute illness; on the initiative of the health service; with the prisoner's written consent | review_interval_days=90
+152.10 | d | procedure for the ruling on the interruption of st. 9 | is the same as the procedure at the prisoner's request under st. 2 to 7
+152.11 | x | M | allow the interruption of the prison sentence (the text names no actor) | the prisoner serves life imprisonment
+153.1 | o | M | revoke the ruling allowing the interruption (st. 2 names the minister) | it is established during the interruption that it was allowed on the basis of false documents or other evidence, or is not used for its purpose; on the proposal of the prison director | | Ako se...ovog zakona | čl. 153 st. 2
+153.1 | o | PR | report to continue serving the sentence immediately, and at the latest within three days | the interruption was revoked | deadline_days=3; deadline_from=receipt of the ruling on revocation | a zatvoreniku se nalaže
+153.2 | c | M | issue the ruling revoking the interruption (or a person the minister authorises) | | | Rješenje o opozivu...koje on ovlasti
+153.2 | o | M | deliver the ruling to the prison and to the person on the interruption (the text names no actor) | | | a dostavlja se
+153.3 | o | P | act under čl. 184 (escape) (the text names no actor) | the prisoner does not report to continue serving the sentence, or refuses or avoids receipt of the ruling revoking the interruption
+154.1 | o | C | issue the ruling interrupting the prison sentence | the court ordered detention for another offence
+154.2 | d | interruption of st. 1 | lasts until the detention is lifted
+154.3 | c | M | issue the ruling interrupting the prison sentence while the detention lasts (or a person the minister authorises) | detention for another offence was ordered by a court with its seat outside RS, which issued no ruling on the interruption
+155.1 | o | PR | keep to this Law, the house rules and other regulations on the execution of the prison sentence, and act on the lawful orders of officials
+155.2 | d | disciplinary breach (disciplinski prekršaj) | is conduct contrary to st. 1, for which the prisoner may be punished
+155.3 | d | disciplinary breaches | may be minor (lakši) or grave (teži)
+155.4 | c | M | issue the Rulebook on the disciplinary liability of prisoners
+156..1 | x | PR | give things to another person to use without approval (minor disciplinary breach)
+156..2 | x | PR | hold and take medicines without approval (minor disciplinary breach)
+156..3 | x | PR | take or use another's things without authorisation (minor disciplinary breach)
+156..4 | x | PR | incite another to commit a breach (minor disciplinary breach)
+156..5 | x | PR | dirty the rooms of the prison on purpose (minor disciplinary breach)
+156..6 | x | PR | contact other persons without authorisation (minor disciplinary breach)
+156..7 | x | PR | neglect personal hygiene (minor disciplinary breach)
+156..8 | x | PR | give incorrect data on facts important for exercising rights in the prison (minor disciplinary breach)
+156..9 | x | PR | prepare and keep drinks, meals or food outside the space meant for it (minor disciplinary breach)
+156..10 | x | PR | tattoo or pierce in the prison (minor disciplinary breach)
+156..11 | x | PR | take tools and other material means away from the workplace (minor disciplinary breach)
+156..12 | x | PR | hold things a prisoner may not have (minor disciplinary breach)
+156..13 | x | PR | behave in an undisciplined, indecent and aggressive way that disturbs life and work in the prison (minor disciplinary breach)
+156..14 | x | PR | disturb the peace by shouting, noise, too loud radio or television, banging or throwing things (minor disciplinary breach)
+157.1.1 | x | PR | refuse to carry out a lawful order of an official (grave disciplinary breach)
+157.1.2 | x | PR | incite to mutiny or escape (grave disciplinary breach)
+157.1.3 | x | PR | prepare an escape, attempt it or escape (grave disciplinary breach)
+157.1.4 | x | PR | help other prisoners in preparing an escape or escaping (grave disciplinary breach)
+157.1.5 | x | PR | organise or take part in a mutiny (grave disciplinary breach)
+157.1.6 | x | PR | behave violently towards other prisoners, abuse them physically or psychologically, or treat them improperly in any way (grave disciplinary breach)
+157.1.7 | x | PR | destroy another's property or the property of the prison on purpose (grave disciplinary breach)
+157.1.8 | x | PR | take a payment in money or in kind from other prisoners (grave disciplinary breach)
+157.1.9 | x | PR | leave the prison, its department, hospital treatment in a health institution or the work site without the approval of an official (grave disciplinary breach)
+157.1.10 | x | PR | produce, bring in, hold, resell or use alcohol, narcotics and psychoactive substances in the prison, or outside it during privileges, work engagement or hospital treatment (grave disciplinary breach)
+157.1.11 | x | PR | make, hold or bring into the prison or onto work sites outside it forbidden objects, including money, dangerous things or means of distance communication (grave disciplinary breach)
+157.1.12 | x | PR | be late without justification from a privilege outside the prison grounds, or not respect and carry out the measures of prohibition during a privilege outside the prison (grave disciplinary breach)
+157.1.13 | x | PR | insult, threaten, behave indecently, quarrel or fight (grave disciplinary breach)
+157.1.14 | x | PR | make any objects or do private work for oneself or another without an official's order (grave disciplinary breach)
+157.1.15 | x | PR | obstruct the daily schedule of activities (grave disciplinary breach)
+157.1.16 | x | PR | enter and use official rooms without authorisation or stay in forbidden places (grave disciplinary breach)
+157.1.17 | x | PR | prevent officials and persons authorised to enter the prison from accessing any of its rooms (grave disciplinary breach)
+157.1.18 | x | PR | resell or barter any things with other prisoners (grave disciplinary breach)
+157.1.19 | x | PR | steal, gamble or play forbidden games (grave disciplinary breach)
+157.1.20 | x | PR | resist a medical examination or testing for infectious diseases, alcohol and narcotics (grave disciplinary breach)
+157.1.21 | x | PR | incite other prisoners to conduct that is a criminal offence, a misdemeanour or a grave disciplinary breach (grave disciplinary breach)
+157.1.22 | x | PR | treat officials improperly (grave disciplinary breach)
+157.1.23 | x | PR | resist or physically attack an official (grave disciplinary breach)
+157.1.24 | x | PR | neglect a work duty so that harmful consequences of a larger scale were or could have been caused (grave disciplinary breach)
+157.1.25 | x | PR | give false data from which damage of a larger scale arose or could have arisen (grave disciplinary breach)
+157.1.26 | x | PR | endanger another's health on purpose or by gross negligence (grave disciplinary breach)
+157.1.27 | x | PR | teach other prisoners how to commit a criminal offence from one's own or another's experience (grave disciplinary breach)
+157.1.28 | x | PR | damage one's own health on purpose to become unfit for obligations (grave disciplinary breach)
+157.1.29 | x | PR | behave inappropriately while using a privilege outside the prison (grave disciplinary breach)
+157.2 | x | PR | commit an offence prosecuted ex officio or, during the prison sentence, a misdemeanour, breach the ordered measures of supervision, prohibition or restriction, or behave in any other way that harms the reputation of the prison (grave disciplinary breach)
+158.1 | o | DC | impose disciplinary punishments for the disciplinary breaches committed (the text names no actor)
+158.2.1 | p | DC | impose a warning (opomena) (the text names no actor)
+158.2.2 | p | DC | impose a written reprimand (pismeni ukor) (the text names no actor)
+158.2.3 | p | DC | impose the withdrawal of privileges outside and in the prison (the text names no actor)
+158.2.4 | p | DC | impose solitary confinement (upućivanje u samicu) of up to 20 days (the text names no actor) | | period_days_max=20
+158.3 | o | P | report to the competent body | a prisoner commits a criminal offence during the prison sentence
+158.4 | o | DC | apply the disciplinary punishment also when the prisoner commits a criminal offence during the sentence (the text names no actor)
+158.5 | o | DC | impose the warning and the written reprimand for minor disciplinary breaches (the text names no actor)
+158.6 | x | DC | set the withdrawal of privileges for less than one month or more than six months (the text names no actor) | the length depends on the gravity of the disciplinary breach | period_months_min=1; period_months_max=6
+158.7 | x | DC | impose solitary confinement for anything but a grave disciplinary breach (the text names no actor)
+158.8 | d | PR | loses the possibility of being granted and using privileges outside the prison grounds for a time set by the disciplinary commission, counted from the day the punishment was served or became time-barred | solitary confinement was imposed | | U slučaju...disciplinska komisija
+158.8 | x | DC | set that time at less than three or more than six months | solitary confinement was imposed; the punishment is not for escape or abuse of a privilege | period_months_min=3; period_months_max=6 | a koje ne može...šest mjeseci
+158.8 | x | DC | set that time at less than one year | solitary confinement was imposed for escape or abuse of a privilege | period_years_min=1 | osim u slučajevima...godinu dana
+158.9 | d | period of the withdrawal of privileges imposed as a disciplinary punishment | does not run while the prisoner stays in the department of increased supervision | placement in that department was ordered
+159.1 | o | head of the service in whose field the breach was committed (rukovodilac službe) | submit the proposal to start disciplinary proceedings against the prisoner within 30 days | | deadline_days=30; deadline_from=learning of the breach and of who committed it
+159.2 | c | D | issue the ruling starting disciplinary proceedings
+159.3 | c | DC | conduct the disciplinary proceedings and impose disciplinary punishments | appointed by the prison director
+159.4 | p | PR | appeal to the prison director within three days (the text names no person) | against the ruling of the commission | deadline_days=3; deadline_from=receipt of the ruling
+159.5 | d | appeal against the ruling of the commission | does not postpone its execution
+159.6 | d | ruling of the prison director | is final (konačno) | | | Rješenje direktora...je konačno
+159.6 | x | PR | bring an administrative dispute against the ruling of the prison director | | | protiv njega
+160.1 | o | DC | conduct the disciplinary proceedings urgently, in accordance with this Law, the rulebook on the disciplinary liability of prisoners and the RS Law on Criminal Procedure (the text names no actor)
+160.2 | o | DC | hear the prisoner and the witnesses (the text names no actor) | in the disciplinary proceedings | | U disciplinskom...svjedoci
+160.2 | p | DC | confront persons and obtain the opinion of officials involved in the treatment programme (the text names no actor) | in the disciplinary proceedings | | a može se
+160.3 | o | DC | keep a record during the disciplinary proceedings (the text names no actor)
+161.1 | p | D | decide to separate a prisoner who commits a grave disciplinary breach from the others in a special room without dangerous things, before the disciplinary proceedings start or end | danger of violence against persons and things, of murder and self-harm or to the security of the prison; the danger cannot be removed in another way
+161.2 | x | D | let the separation last longer than the reasons for it, or longer than 72 hours (the text names no actor) | | duration_hours_max=72
+161.3 | d | time spent in the room without dangerous things | counts towards the punishment of solitary confinement
+162.1 | d | solitary confinement (upućivanje u samicu) | is the exclusion of the prisoner from common activities with other prisoners during the whole day and night
+162.2 | o | DOC | examine the prisoner before solitary confinement is executed
+163.1 | p | DC | postpone the execution of a disciplinary punishment for up to six months (the text names no actor) | not a warning or a written reprimand; it can reasonably be expected that the purpose of the punishment will be achieved without its execution | period_months_max=6
+163.2 | o | DC | revoke the conditional disciplinary punishment (the text names no actor) | the prisoner commits a disciplinary breach within the period of the postponement
+163.3 | x | DC | let the total punishment exceed 20 days (the text names no actor) | a conditional punishment of solitary confinement is revoked | period_days_max=20
+164.1 | o | P | provide the prisoner with the necessary hygienic and health conditions and, if possible, books, textbooks and newspapers (the text names no actor) | during solitary confinement
+164.2 | o | P | provide the prisoner with a stay in fresh air outside closed rooms, printed as 'najmanje do dva sata dnevno' (at least up to two hours a day) (the text names no actor) | during solitary confinement | hours_per_day=2
+164.3 | o | health worker (zdravstveni radnik) | visit the prisoner every day | during solitary confinement | count_per_day=1 | Zatvorenika pri...svakog dana
+164.3 | o | educator (vaspitač); DOC | visit the prisoner twice a week | during solitary confinement | count_per_week=2 | vaspitač i doktor...sedmično
+164.3 | o | D | visit the prisoner once in seven days | during solitary confinement | count_per_week=1 | a jednom
+164.4 | x | P | execute several separately imposed punishments of solitary confinement one after another without interruption (the text names no actor)
+165.1 | p | D | stop the execution of solitary confinement before it expires, by a ruling | on the written proposal of the treatment service; the purpose of the punishment is found to be achieved
+165.2 | o | D | stop the execution of solitary confinement by a ruling | in the written opinion of the prison doctor a further stay endangers the prisoner's health
+166.1 | o | PR | compensate the damage he or she caused on purpose or by gross negligence
+166.2 | c | D | decide on compensation of the damage by a ruling
+166.3 | p | PR | file an objection (prigovor) with the Minister of Justice within eight days (the text names no person) | against the ruling on compensation | deadline_days=8; deadline_from=receipt of the ruling
+166.4 | p | P | claim the damage by an action before the competent court | the prisoner refuses to pay
+167.1 | p | P | apply to a prisoner the measures laid down by this Law and regulations under it (the text names no actor) | to keep order and security in the prison; only to the extent necessary
+167.2 | d | measures for keeping order and security | are special measures (posebne mjere) and means of coercion (mjere prinude)
+168.1.1 | p | D | order increased supervision (pojačani nadzor) (the text names no actor) | the prisoner constantly endangers order and security
+168.1.2 | p | D | order that things whose possession is allowed be taken away and kept temporarily (the text names no actor) | the prisoner constantly endangers order and security
+168.1.3 | p | D | order testing for infectious diseases, alcohol and narcotics (the text names no actor) | the prisoner constantly endangers order and security
+168.1.4 | p | D | order separation in a room without dangerous things (the text names no actor) | the prisoner constantly endangers order and security
+168.1.5 | p | D | order placement in a medical room with intensive supervision (the text names no actor) | the prisoner constantly endangers order and security
+168.1.6 | p | D | order placement in the department of increased supervision and intensive treatment programme (the text names no actor) | the prisoner constantly endangers order and security
+168.1.7 | p | D | order isolation (usamljenje) (the text names no actor) | the prisoner constantly endangers order and security
+168.2 | p | P | use several special measures against a prisoner at the same time (the text names no actor)
+168.3 | d | special measures and means of coercion | are not disciplinary punishments
+169.1 | c | D | order the special measures of čl. 168 st. 1 by an order (naredba) | not the measures of tač. 5 and 7; on the proposal of the treatment and security services
+169.2 | c | D | order the special measure of isolation by a ruling (rješenje) | on the proposal of the treatment and security services
+169.3 | c | D | order placement in a medical room with intensive supervision by an order (naredba) | on the proposal of the prison doctor
+169.4 | p | other worker authorised by the prison director (drugi radnik) | order the application of special measures | a case that cannot be put off; not the measures of čl. 168 tač. 5 and 7 | | | čl. 168 st. 1 tač. 5; čl. 168 st. 1 tač. 7
+169.5 | o | other worker authorised by the prison director (drugi radnik) | inform the prison director immediately of the special measure he or she ordered | | | Radnik koji...direktora Ustanove
+169.5 | o | D | confirm or lift the measure immediately | | | koji mjeru
+169.6 | o | D | inform the Ministry of Justice in writing immediately, and at the latest within 24 hours, of the application of the measures of čl. 168 tač. 5, 6 and 7 | | deadline_hours=24 | | čl. 168 st. 1 tač. 5; čl. 168 st. 1 tač. 6; čl. 168 st. 1 tač. 7
+169.7 | x | P | apply special measures longer than the reasons for them exist (the text names no actor) | this Law does not provide otherwise
+170.1 | d | pojačani nadzor (increased supervision) | is frequent observation and control of the prisoner by day and night | | | Pojačani nadzor...danju i noću
+170.1 | o | P | carry it out so that the daily activity of other prisoners is not disturbed (the text names no actor) | | | a izvršava se
+170.2 | d | taking away and temporarily keeping things whose possession is allowed | lasts as long as the reasons for the measure last
+170.3 | p | P | test the prisoner in accordance with čl. 134 (the text names no actor) | suspicion of infectious disease or of use of alcohol and narcotics
+170.4 | x | P | test a prisoner for HIV or hepatitis C without his or her consent (the text names no actor)
+170.5 | o | P | carry out separation in a special room without dangerous things, as a special measure, in the way of čl. 161 (the text names no actor)
+170.6 | o | DOC | examine the prisoner when he or she is separated in a room without dangerous things
+171.1 | o | P | place in a medical room with intensive supervision, for health reasons, a prisoner assessed as going to commit or having committed self-harm or an attack on another prisoner or an official (the text names no actor)
+171.2 | o | P | obtain the opinion of the prison doctor on the health of the prisoner placed there immediately, and at the latest within 24 hours (the text names no actor) | | deadline_hours=24; deadline_from=the placement
+171.3 | c | D | issue the order on placement in the medical room | on the proposal of the prison doctor
+171.4 | d | intensive supervision in the medical room | is organised supervision by the workers of the security and health services and by technical and electronic devices
+171.5 | o | DOC | examine the prisoner and review the decision every six hours, or earlier if needed (the text names no actor) | the prison doctor gave an opinion on the use of means of restraint | interval_hours_max=6
+171.6 | o | DOC | enter every review of the opinion of st. 5 in the health record and draw up a daily report, delivered to the prison director (the text names no actor)
+171.7 | d | placement in the medical room | lasts as long as the reasons for it last
+172.1 | p | D | place a prisoner in the department of increased supervision and intensive treatment programme (st. 3 names the director) | danger of escape, of violence against other prisoners or things, or to discipline and order that cannot be removed in another way, a threat to personal safety, or another justified case | | | čl. 172 st. 3
+172.2 | p | D | place a prisoner in that department after isolation too (st. 3 names the director) | the reasons for the isolation have not ceased | | | čl. 172 st. 3
+172.3 | c | D | issue the order on placement | on the proposal of the security and treatment services
+172.4 | o | P | review whether the stay in the department is justified every three months, or earlier in exceptional cases (the text names no actor) | | interval_months=3
+173.1 | p | D | order isolation (usamljenje) of up to 60 days by a ruling | the prisoner's conduct persistently disturbs order and discipline, endangers the security of the prison and is a serious danger to persons and property; after the opinion of the prison doctor is obtained | period_days_max=60
+173.2 | p | PR | appeal to the Minister of Justice within three days | against the ruling on isolation | deadline_days=3; deadline_from=receipt of the ruling | Protiv rješenja...prijema rješenja
+173.2 | d | appeal against the ruling on isolation | does not postpone its execution | | | s tim da
+173.3 | d | ruling on the appeal | is final (konačno) | | | Rješenje doneseno...je konačno
+173.3 | x | PR | bring an administrative dispute against the ruling on the appeal | | | protiv njega
+174.1 | p | D | extend the isolation (the text names no actor) | special cases; the reasons for it have not ceased | | U posebnim...može biti produžena
+174.1 | x | D | let the isolation last more than 120 days in all without interruption (the text names no actor) | | period_days_max=120 | ukupno vrijeme
+174.2 | o | P | keep the prisoner apart from other prisoners, the common way of executing the sentence and common activities (the text names no actor) | during isolation
+174.3 | p | D | stop the isolation before it expires (st. 4 names the director) | the reasons for it are found to have ceased, or the prison doctor's finding shows that further isolation harms the prisoner's health | | | čl. 174 st. 4
+174.4 | c | D | issue the ruling stopping the isolation
+174.5 | o | health worker (zdravstveni radnik); educator (vaspitač) | visit the prisoner every day | during isolation | count_per_day=1 | Za vrijeme...vaspitač
+174.5 | o | DOC; D | visit the prisoner once a week | during isolation | count_per_week=1 | a doktor medicine
+174.6 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | regulates the execution of isolation and of solitary confinement
+175..1 | d | means of coercion against prisoners (mjere prinude) | include physical force
+175..2 | d | means of coercion against prisoners (mjere prinude) | include tying (vezivanje)
+175..3 | d | means of coercion against prisoners (mjere prinude) | include the rubber truncheon
+175..4 | d | means of coercion against prisoners (mjere prinude) | include service dogs
+175..5 | d | means of coercion against prisoners (mjere prinude) | include water hoses
+175..6 | d | means of coercion against prisoners (mjere prinude) | include chemical agents
+175..7 | d | means of coercion against prisoners (mjere prinude) | include electromagnetic or electronic non-lethal weapons (taser)
+175..8 | d | means of coercion against prisoners (mjere prinude) | include kinetic non-lethal weapons (rubber bullet)
+175..9 | d | means of coercion against prisoners (mjere prinude) | include firearms
+176.1 | p | P | use against a prisoner the means of coercion laid down by law and regulations under it (the text names no actor) | to keep order and security in the prison
+176.2 | o | SO | use the means of coercion that least endangers life and health, overcomes the resistance and is proportionate to the danger (the text names no actor)
+177.1.1 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent an escape
+177.1.2 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent a physical attack on another person
+177.1.3 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent self-harm or attempted suicide of the prisoner
+177.1.4 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent the intentional causing of a fire, flood or material damage
+177.1.5 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent active and passive resistance
+177.1.6 | p | SO | use means of coercion (the text names no actor) | only when necessary to prevent a mutiny
+177.2 | d | aktivan otpor (active resistance) | is any opposition to an official's lawful measures, actions and orders by taking cover, holding on to a person or object, tearing away, presenting an attack as likely, or a similar action
+177.3 | d | pasivan otpor (passive resistance) | is any opposition to an official's lawful measures, actions and orders by ignoring them or taking a kneeling, sitting, lying or similar position
+177.4 | p | SO | use means of coercion also against a person who is not a prisoner (the text names no actor) | the person unlawfully frees a prisoner outside the prison or unlawfully enters its grounds and rooms
+177.5 | o | SO | hold the person of st. 4 until authorised officials of the internal affairs body arrive (the text names no actor)
+178.1 | o | SO | warn the person orally and clearly before means of coercion are used (the text names no actor) | not in the case of a simultaneous or directly imminent unlawful attack
+178.2 | c | D | order the use of service dogs, water hoses, chemical agents and electromagnetic and kinetic non-lethal weapons (only the director)
+178.3 | o | DOC | examine the prisoner after means of coercion were used (the text names no actor)
+178.4 | o | SO | report immediately to the prison director on the use of the means of čl. 175 tač. 3 to 9 and on the medical examination of st. 3 (the text names no actor) | | | O primjeni...direktoru Ustanove
+178.4 | o | D | deliver the report to the Ministry of Justice within 24 hours | | deadline_hours=24 | koji u roku...izvještaj Ministarstvu
+178.4 | c | MIN | issue a ruling on whether the use of means of coercion was justified | | | koje donosi
+178.5 | d | disciplinary liability of a member of the security service | is excluded | the means of coercion and firearms were used within the limits of authority
+178.6 | o | P | provide legal help in the proceedings | criminal proceedings are conducted against a worker of the prison for the use of means of coercion, firearms or other actions in the performance of an official task
+179.1 | o | D | inform the Minister of Justice immediately | a larger disturbance of order is being prepared or carried out in the prison | | U slučaju...obavještava ministra
+179.1 | c | M | decide to engage all or some special units of the prisons | after considering the situation; in accordance with the Rulebook on the organisation and use of the special unit | | koji nakon
+179.2 | p | M | ask for the nearest special unit of the Ministry of the Interior to be engaged | the special unit of the prisons cannot prevent the larger disturbance of order; in accordance with the agreement of čl. 61 st. 4
+180.1 | p | SO; other authorised officials of the prison (druga ovlašćena službena lica) | be armed | when on duty outside the prison grounds
+180.2 | x | SO | carry weapons in the prison grounds | the disturbance of order and discipline is not so intense that firearms are necessary to restore them and protect the lives of prisoners, employees or others in the prison
+180.3 | x | TR | carry weapons in the security service
+181.1.1 | p | SO | use firearms | on official tasks; other measures cannot protect people's lives
+181.1.2 | p | SO | use firearms | on official tasks; other measures cannot repel a direct attack endangering his or her own life or the life of officials
+181.1.3 | p | SO | use firearms | on official tasks; other measures cannot repel an attack on the building he or she guards
+181.1.4 | p | SO | use firearms | on official tasks; other measures cannot prevent the escape of a prisoner from a closed prison
+181.1.5 | p | SO | use firearms | on official tasks; other measures cannot prevent the escape of a prisoner of a closed prison or closed department whom he or she escorts or guards; the escape would directly endanger the life of others; only if the order for the escort or guarding expressly says so
+181.2 | x | SO | use firearms without the order of the superior | on duty in the presence of the superior
+181.3 | x | superior of the security service (nadređeni rukovodilac) | order the use of firearms outside the cases of st. 1
+181.4 | x | SO | use firearms | it would endanger the lives of others
+182.1 | o | SO | apply the powers provided by this Law (has the right and duty) | to carry out the competences laid down by law
+182.2 | p | SO | apply the powers by his or her own decision | in accordance with law and bylaws and on the basis of a lawful order of the superior
+182.3.1 | p | SO | check and establish the identity of persons and objects | to carry out the prescribed duties
+182.3.2 | p | SO | give warnings and orders | to carry out the prescribed duties
+182.3.3 | p | SO | restrict freedom of movement temporarily | to carry out the prescribed duties
+182.3.4 | p | SO | take objects away temporarily | to carry out the prescribed duties
+182.3.5 | p | SO | use another's vehicles and means of communication | to carry out the prescribed duties
+182.3.6 | p | SO | search persons, things, rooms and means of transport | to carry out the prescribed duties
+182.3.7 | p | SO | use means of coercion | to carry out the prescribed duties
+183.1 | o | SO | act without delay to prevent the prisoner's escape
+183.2 | p | SO | enter another's dwelling and other rooms without a court search order and, if needed, search them to the extent needed to find and arrest the escaped prisoner | for the direct capture of the person who escaped
+183.3 | o | SO | draw up a record of the search of the dwelling or rooms (the text names no actor)
+183.4 | p | SO | use the means of transport and communication available to him or her | to capture the person of st. 1, and to transport and help a person injured on that occasion
+183.5 | o | SO | issue to the holder a certificate of the entry into the dwelling or other rooms and of the use of the means of st. 4 | for compensation of costs and other damage
+184.1 | o | P | inform immediately the internal affairs bodies of the seat of the prison and of the prisoner's residence or stay, and the Border Police of BiH, so that they search for, capture and bring in the person | a prisoner has escaped
+184.2 | o | P | inform the service for foreigners' affairs in the Ministry of Security of BiH too (the text names no actor) | a foreign national has escaped
+184.3 | d | escape (bjekstvo) | is also every leaving of the prison or its department without permission, not returning on time from a granted privilege outside the prison or from a granted interruption of the sentence, leaving treatment in a health institution or a work site outside the prison without permission, and not reporting to the prison after the revocation of conditional release or of the interruption
+184.4 | o | D | inform the Minister of Justice immediately | a prisoner has escaped
+184.5 | d | time spent in escape | does not count towards the prison sentence served
+184.6 | o | D | submit to the competent internal affairs body an order for a wanted notice, to find the escaped person and escort him or her to the prison | a prisoner has escaped
+184.7 | o | PR | bear the costs of the escort back from the escape
+185.1 | p | CRC | release a prisoner conditionally (st. 2 names the Commission) | to encourage the prisoner's own efforts for life at liberty; it can reasonably be expected that he or she will commit no more offences and that the sentence has achieved its purpose; in accordance with the Criminal Code and this Law | | | čl. 185 st. 2
+185.2 | c | CRC | decide on the conditional release of prisoners serving a sentence in the prisons of RS | | | O uslovnom...Komisija za uslovni otpust
+185.2 | c | M | appoint the Conditional Release Commission | | | koju imenuje
+185.3 | c | CRC | decide on the conditional release of prisoners serving a sentence in the prisons of the Federation of BiH under final judgments of the courts of RS | until the matter of their conditional release is finally settled
+185.4 | d | CRC | has five members: a representative of the Ministry of Justice, a judge of the Supreme Court of RS and three independent members from the relevant field | | members=5
+185.5 | d | president of the Commission | is one of its members
+185.6 | d | CRC | is appointed for four years | | mandate_years=4
+185.7 | c | CRC | issue its Rules of Procedure
+186.1 | c | CRC | decide on conditional release (the text names no actor) | at the prisoner's request or on the proposal of the prison director
+186.2 | p | DOC | start the initiative for a proposal for conditional release | after considering the prisoner's health; a severe or acute state of health points to it, or the medical assessment shows that recovery is impossible or the prognosis poor
+186.3 | o | P | deliver to the Commission data on the degree of re-education achieved and other data relevant to its decision, and an opinion on whether the request is justified | with the proposal of the prison director or prison doctor or the prisoner's request
+186.4 | d | provisions of this article on conditional release | do not apply to prisoners whose fine was replaced by a prison sentence
+186.5.1 | o | CRC | assess earlier convictions and whether other criminal proceedings are conducted against the prisoner | when deciding on conditional release
+186.5.2 | o | CRC | assess the conduct during the prison sentence | when deciding on conditional release
+186.5.3 | o | CRC | assess the personal participation in the process of re-education | when deciding on conditional release
+186.5.4 | o | CRC | assess the attitude to the offence committed | when deciding on conditional release
+186.5.5 | o | CRC | assess the likelihood of new offences | when deciding on conditional release
+186.5.6 | o | CRC | assess the part of the sentence not yet served | when deciding on conditional release
+186.5.7 | o | CRC | assess the opinion on whether the request or proposal is founded | when deciding on conditional release
+186.5.8 | o | CRC | assess the measures of post-penal protection | when deciding on conditional release
+187.1 | c | CRC | issue the ruling on conditional release
+187.2 | o | CRC | deliver the ruling on conditional release to the prison (the text names no actor) | | | Rješenje o uslovnom...dostavlja se Ustanovi
+187.2 | o | P | hand a copy of the ruling to the prisoner on release, the court that sent the person to serve the sentence, the court that gave the first-instance judgment, the internal affairs body of the residence or stay, the Border Police of BiH and, for a foreign national, the service for foreigners' affairs in the Ministry of Security of BiH | | | koja je obavezna
+187.3 | o | CRC | deliver the ruling to whoever submitted the request or proposal (the text names no actor) | the request or proposal was refused
+188.1 | x | PR; D | appeal against the ruling of the Commission of čl. 187
+188.2 | x | PR; D | file a new request or proposal for conditional release before four months | the earlier one was refused; the sentence is up to two years | interval_months=4; prison_max_years=2; deadline_from=the ruling becoming final (konačnost) | U slučaju...do dvije godine
+188.2 | x | PR; D | file a new request or proposal for conditional release before six months | the earlier one was refused; the sentence is two years or more | interval_months=6; prison_min_years=2; deadline_from=the ruling becoming final (konačnost) | odnosno šest mjeseci
+189.1 | o | PR | report every 15 days to the internal affairs body of the residence or stay | during conditional release | interval_days=15 | Zatvorenik kojem...boravišta zatvorenika
+189.1 | o | POL | inform the prison | the prisoner did not report at the set time | | a koja u slučaju
+189.2 | x | PR | leave the territory of RS or BiH | during conditional release; not a foreign national or stateless person without a permanent place of stay in RS or BiH; outside the approval of st. 5 | | | čl. 189 st. 5
+189.3 | o | P | monitor the course and purpose of the conditional release in cooperation with the body of st. 1 | the prison where the prisoner served the sentence until conditional release
+189.4 | d | PR | does not have the rights of this Law | during conditional release
+189.5 | p | CRC | allow by a ruling the prisoner to leave the territory of RS or BiH | as an exception to st. 2; at the prisoner's request, with a reasoned opinion of the prison and the prison doctor; for treatment of the prisoner, the spouse or non-marital partner, a child, parent, adopted child or adoptive parent that is not possible in the health institutions of RS or BiH
+189.6 | o | PR | send the request to the Commission through the prison and attach a written statement of the competent university clinical centre in RS or BiH and original or certified health documents showing that the treatment is necessary and not possible in RS or BiH
+189.7 | o | CRC | deliver the ruling to the prison in accordance with čl. 187 (the text names no actor) | in the cases of st. 5
+189.8 | p | PR | appeal to the Minister of Justice through the prison within three days | the request of st. 5 was refused | deadline_days=3; deadline_from=receipt of the ruling
+189.9 | o | PR | report to the internal affairs body of the residence and keep to the obligations of st. 1 and 2 | the period approved under st. 5 has expired
+190.1 | o | D | propose immediately the revocation of the ruling on conditional release | the prisoner commits a grave disciplinary breach between the ruling of the Commission and the day of release
+190.2 | o | CRC | issue the ruling revoking the conditional release | it establishes the circumstances of st. 1 when considering the director's proposal
+190.3 | o | CRC | deliver the ruling of st. 2 to the prison (the text names no actor) | | | Rješenje iz...Ustanovi
+190.3 | o | P | hand the ruling to the prisoner | | | koja ga
+190.4 | p | PR | appeal to the Minister of Justice through the prison within three days | against the ruling of st. 2 | deadline_days=3; deadline_from=receipt of the ruling
+190.5 | p | CRC | revoke the ruling on conditional release | on the proposal of the prison director; during conditional release the prisoner does not keep to the obligations of čl. 189, commits a misdemeanour with elements of violence for which prison is provided as the main or an accessory punishment or was imposed, commits an offence for which the indictment was confirmed, disturbs the public or attempts to cross the state border
+190.6 | o | P | hand a copy of the ruling revoking the conditional release to the prisoner, the court that sent the person to serve the sentence, the court that gave the first-instance judgment, the internal affairs and social protection bodies of the stay or residence and the Border Police of BiH
+190.7 | p | PR | appeal to the Minister of Justice within three days | against the ruling revoking the conditional release, printed as that of st. 3 | deadline_days=3; deadline_from=receipt of the ruling
+190.8 | d | appeal against the ruling revoking the conditional release | does not stay its execution
+190.9 | o | PR | report to the prison immediately to serve the rest of the sentence | after receipt of the ruling revoking the conditional release
+190.10 | d | rest of the prison sentence not served | is the time from the day of conditional release to the day the sentence would regularly expire
+190.11 | o | D | issue the order for a wanted notice | the prisoner does not report to the prison
+190.12 | o | P | act under st. 9 | the prisoner refuses or avoids receipt of the ruling revoking the conditional release
+191.1 | p | D | release a prisoner early, at most three months before the sentence expires (st. 2 names the director) | took an active part in re-education, behaved in an exemplary way and made an effort at work; was not punished for grave disciplinary breaches; served at least 4/5 of the sentence; on the joint proposal of the treatment, security and economic and instruction services or at the prisoner's request | share_served=4/5; period_months_max=3 | | čl. 191 st. 2
+191.2 | c | D | decide on early release by a ruling | assessing the elements of čl. 186 st. 5
+191.3 | o | P | deliver the ruling on early release in accordance with čl. 187 st. 2 (the text names no actor)
+191.4 | d | provisions of this article on early release | do not apply to prisoners granted conditional release by the Commission or whose fine was replaced by a prison sentence
+191.5 | o | D | deliver a reasoned ruling to whoever submitted the proposal or request (the text names no actor) | the joint proposal or the prisoner's request was refused
+191.6 | x | PR; services of the prison (službe Ustanove) | file a new proposal or request for early release | the earlier one was refused
+191.7 | x | PR | appeal against the ruling of the prison director on early release
+191.8 | o | D | revoke the ruling on early release | the prisoner commits a grave disciplinary breach between the ruling and the day of release
+192.1.1 | o | P | release the prisoner (the text names no actor) | the day the prison sentence regularly expires
+192.1.2 | o | P | release the prisoner (the text names no actor) | the conditional release starts to run
+192.1.3 | o | P | release the prisoner (the text names no actor) | a ruling of the prison director on early release
+192.1.4 | o | P | release the prisoner (the text names no actor) | a ruling on amnesty
+192.1.5 | o | P | release the prisoner (the text names no actor) | a decision on pardon
+192.1.6 | o | P | release the prisoner (the text names no actor) | the prisoner pays the fine
+192.1.7 | o | P | release the prisoner (the text names no actor) | a court decision stopping the further execution of the prison sentence
+192.2 | o | P | release the prisoner on the last working day before (the text names no actor) | the last day of the sentence falls on a Saturday, Sunday or state holiday; not a prisoner whose fine was replaced by a prison sentence | | | čl. 192 st. 3
+192.3 | d | provision of st. 2 | does not apply to a prisoner whose fine was replaced by a prison sentence
+192.4 | o | P | free the prisoner from work at least three days before release, to prepare for leaving (the text names no actor) | | period_days_min=3
+192.5 | o | DOC | examine the prisoner before release and enter the finding in the health record, signed by the prisoner
+192.6 | p | PR | have the transport to the place of residence or stay paid, or, for a foreigner, to the border crossing | released after serving the sentence; the money on the deposit is not enough; special regulations do not provide otherwise
+192.7 | o | P | place the prisoner in the nearest health institution for treatment | at the time of release he or she is severely ill or unable to travel because of illness
+192.8 | o | P | bear the costs of treatment for the first month | the prisoner has no means to pay them; the illness arose during the prison sentence; the prison from which he or she was released | period_months_max=1 | Ako zatvorenik...zatvorenik otpušten
+192.8 | d | general regulations on health care | apply to the costs of treatment after the first month | | | a nakon toga
+192.9 | o | P | archive the personal file after release and keep it in accordance with the general regulations on archives (the text names no actor)
+193.1 | o | P | issue on release a release sheet with the basic data, the time and ground of release and the obligation to report to the internal affairs body of the residence or stay (the text names no actor) | the prisoner has served the sentence
+193.2 | o | P | issue a release sheet with the basic data, the time and ground of release and the obligations of čl. 189 st. 1 and 2 (the text names no actor) | the prisoner is released conditionally
+193.3 | o | P | inform of the release the court that sent the prisoner to serve the sentence, the court that gave the first-instance judgment and the internal affairs and social protection bodies of the stay or residence
+193.4 | o | P | inform the service for foreigners' affairs in the Ministry of Security of BiH of the date of release within 30 days before the sentence expires | the prisoner is a foreign national; in accordance with the regulation on the movement and stay of foreigners in BiH | deadline_days_before=30; deadline_from=the expiry of the sentence (counted back)
+193.5 | o | P | inform the representative of the international organisation protecting the interests of stateless persons of the date of release within 30 days before the sentence expires | the prisoner is stateless | deadline_days_before=30; deadline_from=the expiry of the sentence (counted back)
+194.1 | o | P | hand over to the prisoner on release all things, objects and money kept in the prison (the text names no actor)
+194.2 | o | P | provide underwear, clothes and footwear free of charge | the prisoner has none and no means to buy them
+195.1 | o | PR | name in a written statement on release the place where he or she will stay during conditional release | released conditionally
+195.2 | o | PR | inform the internal affairs body, the social protection body of the residence or stay and the prison of a change of residence or stay | released conditionally
+195.3 | o | P | release the prisoner at the latest 24 hours after receiving the final ruling on amnesty | released on the basis of the Law on Amnesty; that law does not provide otherwise | deadline_hours=24; deadline_from=receipt of the final ruling on amnesty
+195.4 | o | P | release the prisoner on the day the decision on pardon is received
+195.5 | d | PR | is considered released when he or she leaves the prison premises
+195.6 | o | P | inform the social protection body of the prisoner's residence or stay in good time | the prisoner needs the help of the community after release
+196 | d | provisions of čl. 72 to 196 | apply also to the execution of life imprisonment | this Law or another law does not provide otherwise | | | čl. 72
+197.1 | o | P | execute life imprisonment in the department with a special regime of čl. 14 st. 2 tač. 5 (the text names no actor)
+197.2 | o | P | classify persons serving life imprisonment into special educational groups with up to 20 prisoners to one educator (the text names no actor) | | persons_per_educator_max=20
+198.1 | x | P | engage prisoners serving life imprisonment in work outside the prison grounds (the text names no actor)
+198.2 | p | P | control the letters and telephone conversations of prisoners serving life imprisonment (the text names no actor) | | | Zatvorenicima koji...telefonskih razgovora
+198.2 | o | P | inform the prisoner of the control (the text names no actor) | | | sa čim
+199.1 | d | prison sentence imposed in misdemeanour proceedings | is executed under this Law | a special law does not provide otherwise
+199.2 | o | P | execute the prison sentence of st. 1 in a special department of the prison by the residence or stay of the person (the text names no actor) | as a rule (po pravilu)
+199.3 | o | C | send women sentenced to prison in misdemeanour proceedings to the prison for women (the text names no actor)
+200.1 | c | C | send the person punished in misdemeanour proceedings to serve the prison sentence | the court of the punished person's residence or stay
+200.2 | o | C | deliver the final and enforceable ruling to the court of st. 1 | the court that gave the first-instance ruling; the punished person has no residence or stay in its area
+200.3 | c | C | send the person to serve the prison sentence as the court that gave the first-instance ruling | the person punished in misdemeanour proceedings is a foreign national or has no permanent residence in RS
+201.1 | p | C | postpone the prison sentence imposed in misdemeanour proceedings for the same reasons as one imposed in criminal proceedings (the text names no actor)
+201.2 | o | C | postpone the prison sentence until the child has turned one (the text names no actor) | the punished person is a woman three or more months pregnant, or a mother of a child under one | child_age_max=1; pregnancy_months_min=3
+201.3 | x | C | postpone the prison sentence for more than 60 days (the text names no actor) | other cases than st. 2 | period_days_max=60
+202.1 | p | M | interrupt the prison sentence imposed in misdemeanour proceedings for up to ten days (the text names no actor) | exceptionally; in the way and by the procedure of this Law | period_days_max=10
+202.2 | d | PUN | does not have the rights provided by this Law | during the interruption
+203.1 | o | P | release the prisoner on the last working day before (the text names no actor) | the last day of the sentence falls on a Saturday, Sunday or state holiday; not a prisoner whose fine was replaced by a prison sentence | | | čl. 203 st. 2
+203.2 | d | provisions of st. 1 | do not apply to a prisoner whose fine was replaced by a prison sentence in misdemeanour proceedings
+203.3 | d | provisions on conditional release of čl. 186 | do not apply to a prisoner sentenced to prison in misdemeanour proceedings
+203.4 | d | provisions of this Law on privileges, conditional release and interruption of the prison sentence | do not apply to a prisoner whose fine was replaced by a prison sentence in misdemeanour proceedings
+204.1 | o | P | execute detention under the rulings of the competent courts in a special department of the prison (the Department), under the provisions on the execution of the prison sentence (the text names no actor) | čl. 204 to 217 do not provide otherwise | | | čl. 204; čl. 217
+204.2 | d | detention department (Odjeljenje) | is of the closed type
+205.1 | o | P | apply to detainees the relevant provisions of the RS Law on Criminal Procedure and this Law (the text names no actor)
+205.2 | p | C | order that certain rights of the detainee be restricted | at the prosecutor's request; it is in the interest of justice
+206.1 | p | P | admit a person to the Department (the text names no actor) | the competent court issued a ruling ordering detention
+206.2 | o | C | deliver to the prison, with the ruling ordering detention, a written order to admit the detainee (the text names no actor)
+206.3 | o | P | issue a written certificate of admission with, among other things, the day and hour and the name of the person who brought the detainee
+207.1 | o | DOC | examine the detainee directly after admission and enter the finding and opinion in the health record
+207.2 | o | P | inform the detainee after admission of the Rulebook on House Rules for the execution of detention and of other rights and duties (the text names no actor)
+207.3 | o | P | place detainees who took part together in an offence in separate rooms (the text names no actor)
+208.1 | p | DET | stay in the prison under the same conditions as prisoners as regards accommodation, food, health care, means of coercion, special measures for keeping order and security, and compensation of damage
+208.2 | o | CPOL | guard the detainee during a stay outside the prison on any ground | guarding is needed
+209.1 | x | P | take the detainee temporarily out of the detention unit other than in the cases and the way laid down by law (the text names no actor)
+209.2 | p | C | transfer a detainee from the detention unit of one prison to that of another (st. 3 names the court) | for reasons of security or in the interest of the criminal proceedings | | | čl. 209 st. 3
+209.3 | c | C | issue the ruling on the transfer of a detainee | on the proposal of the prison director; with the consent of the Minister of Justice | | Na prijedlog...uz saglasnost ministra
+209.3 | c | M | propose the detention unit to which the detainee is to be transferred and give consent | | | saglasnost ministra
+209.4 | p | DET | appeal to the president of the competent court within three days | against the ruling of st. 3 | deadline_days=3; deadline_from=receipt of the ruling
+209.5 | d | appeal against the ruling on the transfer | does not postpone its execution
+209.6 | d | ruling on the appeal | is final (konačno) | | | Rješenje po...je konačno
+209.6 | x | DET | bring an administrative dispute against the ruling on the appeal | | | protiv njega
+209.7 | o | CPOL | escort the detainee
+210.1 | p | P | engage a detainee in work in the plants and workshops of the economic unit within the prison grounds (the text names no actor) | the consent of the competent court is obtained
+210.2 | p | DET | receive remuneration and have the other rights from work that prisoners have under this Law | the detainee works
+211 | o | P | inform immediately the competent prosecutor's office, the family members, the competent court, the Ministry of Justice and the registry office, and act further on the instructions of the court | a detainee has died
+212.1 | o | P | inform the competent court conducting the proceedings | the detainee commits a disciplinary or any other breach during detention
+212.2 | o | P | inform the competent court (the text names no actor) | a detainee has escaped
+212.3 | o | C | issue the order for a wanted notice to find and bring in the detainee | a detainee has escaped
+213 | o | P | release the detainee (the text names no actor) | a ruling of the competent court lifting detention, or the expiry of the time for which detention was ordered
+214 | c | PC | supervise the execution of detention | in accordance with the RS Law on Criminal Procedure
+215 | d | DET | is equal in rights and duties to other prisoners | sent to serve the prison sentence before the judgment is final, at his or her own request, under the RS Law on Criminal Procedure
+216.1 | d | Rulebook on House Rules in the detention department (Pravilnik o kućnom redu u Odjeljenju) | regulates in particular the admission and assignment of detainees, health and hygiene measures and food, visits, correspondence, parcels and press, the work and conduct of detainees and order and discipline, the procedure on escape or death, escort and release, and other matters relevant to detention
+216.2 | c | M | issue the Rulebook of st. 1
+216.3 | c | D | set the schedule of the detainees' daily activities | in accordance with the specific features of the prison and the Rulebook of st. 1
+217 | o | C1 | start the procedure of replacing the fine by a prison sentence ex officio | the convicted person does not pay the fine within the time set by the judgment
+218.1 | c | C | conduct the procedure of replacing the fine by a prison sentence | in accordance with the RS Criminal Code and the RS Law on Misdemeanours
+218.2 | o | C | turn the rest of the fine into a prison sentence proportionately (the text names no actor) | the convicted person pays only a part of the fine
+218.3 | o | C | stop the execution of the prison sentence (st. 4 names the court) | the prisoner pays the rest of the fine during the prison sentence | | | čl. 218 st. 4
+218.4 | c | C | issue the ruling stopping the prison sentence of st. 3
+219.1 | d | prisoner whose fine was replaced by a prison sentence | has the same position in rights and duties as other persons serving a prison sentence | this Law does not provide otherwise
+219.2 | d | provisions of this Law on privileges, conditional release and interruption of the sentence | do not apply to a person whose fine, imposed as the main or an accessory punishment, was replaced by a prison sentence
+219.3 | o | P | release the person of st. 2 on the last day of the prison sentence (the text names no actor)
+219.4 | d | fine replaced by a prison sentence | is executed under this Law | a special law does not provide otherwise
+220.1 | c | M | issue the ruling sending the convicted person to work at a legal entity where community work can be done | the competent court delivered the decision replacing the prison sentence by community work (rad u javnom interesu)
+220.2 | o | M | take care that the tasks the convicted person can do at the legal entity are of public interest and can achieve the purpose of the sanction (the text names no actor)
+220.3 | o | institutions, organisations and other legal persons (institucije, organizacije, ustanove i druga pravna lica) | cooperate with the Ministry of Justice in executing community work | at the request of the Ministry
+220.4 | o | M | publish a public call for legal entities to take part in community work | before the legal entity is chosen
+220.5 | o | M | draw up the list of legal entities that meet the conditions for community work | after the applications are received
+220.6 | o | MIN | conclude with the legal entity a contract setting the mutual rights and obligations, place and kind of work, working time and other matters important for the purpose of community work
+220.7 | c | MIN | supervise the execution of community work | in accordance with čl. 65 to 71; in cooperation with the prisons | | | čl. 65; čl. 71
+220.8 | c | M | issue the Rulebook on the conditions for choosing legal entities, the list of interested legal entities and other matters
+221.1 | o | MIN | execute community work in the place of the convicted person's residence or stay (the text names no actor)
+221.2 | o | MIN | assign the convicted person to work by his or her psychophysical abilities, professional qualification and wish to do a certain job (the text names no actor) | depending on the possibilities available
+222.1 | o | FP | execute the security measure of compulsory psychiatric treatment and custody in a health institution imposed with a prison sentence
+222.2 | x | FP | apply to persons under this measure restrictions other than those necessary for their treatment or for keeping order and discipline (the text names no actor)
+223.1 | c | C | send the person to the execution of this security measure | in accordance with čl. 73
+223.2 | o | C | send the convicted person first to the execution of the security measure (the text names no actor) | the measure is imposed with a prison sentence
+223.3 | c | C | decide whether the person is sent to serve the rest of the prison sentence, in accordance with the Rulebook on sending prisoners to serve the sentence, or released conditionally | the treatment has ended; the prison sentence has not expired
+223.4 | d | time spent in the specialised health institution for the security measure | counts as time served of the prison sentence
+223.5 | d | security measure of compulsory psychiatric treatment and custody imposed with a prison sentence | may last longer than the prison sentence imposed
+224.1 | o | FP | inform the prison and the court that imposed the measure of the health of the person under the measure
+224.2 | o | C | decide again every year whether treatment and custody in the health institution are still needed | | interval_years=1
+224.3 | d | security measure of compulsory psychiatric treatment and custody | lasts until the reasons for which it was imposed cease
+224.4 | o | FP | inform the court that imposed the measure and the internal affairs and social care bodies of the person's residence or stay | the treatment has ended
+225 | o | RS | secure the costs of executing the security measure of compulsory psychiatric treatment and custody in its budget
+226.1 | o | FP | execute the security measure of compulsory treatment of addiction imposed with a prison sentence
+226.2 | o | C | send the convicted person first to the execution of this security measure (the text names no actor) | the measure is imposed with a prison sentence
+226.3 | c | C | send the person to the execution of the measure of st. 1 | the court of the convicted person's residence or stay, or, if he or she is in detention, the court of the seat of the prison where the detention is served
+226.4 | d | time spent in the institution for the execution of this measure | counts towards the prison sentence | the measure is imposed with a prison sentence
+226.5 | d | security measure of compulsory treatment of addiction | may last longer than the prison sentence imposed | | | Ova mjera...kazne zatvora
+226.5 | x | C | let the measure last more than three years (the text names no actor) | | duration_years_max=3 | ali ne...tri godine
+226.5 | d | security measure of compulsory treatment of addiction | is executed at liberty after the prison sentence expires | | | i nakon isteka
+227.1 | o | C | send the convicted person to serve the rest of the prison sentence, in accordance with the Rulebook on sending prisoners to serve the sentence | the treatment has ended; the prison sentence has not expired
+227.2 | d | provisions of čl. 226 st. 2 | apply accordingly to the costs of executing the security measure of compulsory treatment of addiction
+227a.1 | o | P | execute the security measure of compulsory psychosocial treatment imposed with a prison sentence, in accordance with the RS Criminal Code (the text names no actor)
+227a.2 | o | team of experts of the admission department (tim stručnjaka prijemnog odjeljenja) | carry out the psychosocial treatment and establish the proposed treatment programme in accordance with čl. 85 st. 1, with the necessary examinations by a specialist in psychiatry engaged by the prison
+227a.3 | d | purpose of psychosocial treatment (svrha psihosocijalnog tretmana) | is to remove and prevent further violent conduct of the prisoner, by encouraging him or her to recognise that conduct, accept responsibility for it and adopt patterns of non-violent conduct
+227a.4 | c | C | set the length of the security measure of st. 1 | | | Sud određuje...iz stava 1. ovog člana
+227a.4 | x | C | set the measure at less than six months or more than two years | | duration_min_months=6; duration_max_years=2; duration_from=the decision becoming final (pravosnažnost) | koje ne može
+227a.5 | o | P | inform by a report the court that imposed the measure and the internal affairs and social care bodies of the prisoner's residence or stay | the measure ended during the prison sentence
+227a.6 | o | CRC | revoke the conditional release (the text names no actor) | after conditional release the prisoner does not continue the measure of st. 1 in another suitable institution set by the court
+228 | c | MIN | supervise the legality of executing the security measures of čl. 222 st. 1, 226 st. 1 and 227a st. 1
+229.1 | d | house imprisonment (kućni zatvor) | is executed in accordance with the RS Criminal Code
+229.2 | p | C | order that a prison sentence of up to one year be served in the rooms where the convicted person lives, in the place of residence or stay | exceptionally; the offender is old or infirm, severely ill, disabled, a pregnant woman or a single parent of minor children | prison_max_years=1
+229.3 | x | CP | leave the rooms where he or she lives | house imprisonment was ordered under st. 2
+230.1 | p | C | order that the rest of the prison sentence be served in a prison | the convicted person breaches the prohibition of leaving the dwelling of čl. 229
+230.2 | d | provisions of čl. 72 to 196 | do not apply to persons whose prison sentence of up to one year is executed as house imprisonment | | prison_max_years=1 | | čl. 72; čl. 196
+230.3 | c | M | issue the Rulebook on the manner of executing house imprisonment
+231.1 | p | citizen of BiH or RS (državljanin BiH, odnosno RS) | serve in BiH or RS a prison sentence imposed by a court of another state | under the conditions of an international treaty and laws, or under reciprocity
+231.2 | o | Bosnia and Herzegovina; RS | enable foreign nationals sentenced to prison to serve the sentence in their own state | under the provisions of international treaties or under reciprocity
+232.1 | o | MIN | carry out the taking over or transfer of the execution of a prison sentence and the transfer of prisoners in accordance with the Law on International Legal Assistance in Criminal Matters (the text names no actor)
+232.2 | o | MIN | cooperate with the Ministry of Justice of BiH, competent for international cooperation on legal assistance, in the taking over or transfer of st. 1 (the text names no actor)
+232.3 | c | M | issue the ruling taking over the execution of a prison sentence and sending the person to a certain prison, and the ruling transferring the execution of a prison sentence
+233..1 | x | CP | fail to report in the set time to the execution of the security measure of compulsory psychiatric treatment and custody in a health institution (misdemeanour) | the measure was imposed | fine_min_km=300; fine_max_km=500
+233..2 | x | CP | fail to report in the set time to the execution of the security measure printed as compulsory psychiatric treatment of addiction (misdemeanour) | the measure was imposed | fine_min_km=300; fine_max_km=500
+233..3 | x | CP | fail to report to the competent bodies in the set time after conditional release (misdemeanour) | | fine_min_km=300; fine_max_km=500
+234..1 | x | responsible person in the health institution (odgovorno lice u zdravstvenoj ustanovi) | fail to deliver the appropriate data to the Ministry of Justice in the set time, deliver incomplete or incorrect data, or not keep the prescribed records up to date and in order (misdemeanour) | | fine_min_km=500; fine_max_km=1000
+234..2 | x | responsible person of the specialised health institution of čl. 224 (odgovorno lice specijalizovane zdravstvene ustanove) | commit the misdemeanour of this item, whose conduct the text does not describe | | fine_min_km=500; fine_max_km=1000
+235 | x | FP | act contrary to čl. 222 (misdemeanour) | | fine_min_km=3000; fine_max_km=5000
+236 | o | M | issue the regulations of the items within twelve months | | deadline_months=12; deadline_from=entry into force of this Law | Ministar će u...sljedeće propise:
+236..1 | o | M | issue the Rulebook on the kinds and keeping of records of prisoners, detainees and minors (čl. 8 st. 2) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..2 | o | M | issue the Rulebook on the functioning of the integral information system (čl. 9 st. 2) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..3 | o | M | issue the Rulebook on House Rules for serving the prison sentence (čl. 17 st. 2) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..4 | o | M | issue the Rulebook on the manner of performing the security service in the prisons of RS (čl. 24 st. 6) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..5 | o | M | issue the Rulebook on the ranks of members of the security service, the conditions for them, the uniform and rank insignia (čl. 24 st. 7) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..6 | o | M | issue the Rulebook on the conditions and manner of the professional exam of workers of the treatment service (čl. 25 st. 7) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..7 | o | M | issue the Rulebook on the conditions and manner of the professional exam of work instructors (čl. 27 st. 7) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..8 | o | M | issue the framework plan and programme of professional training of prison employees (čl. 34 st. 5) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..9 | o | M | issue the Rulebook on the procedure and manner of assessing work (čl. 39 st. 2) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..10 | o | M | issue the Rulebook on the conditions for establishing redundancy, the care for redundant employees and their rights (čl. 45) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..11 | o | M | issue the Rulebook on the disciplinary liability of prison employees (čl. 56) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..12 | o | M | issue the Rulebook on the conditions and manner of the professional exam of workers of the security service (čl. 58 st. 7) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..13 | o | M | issue the Instruction on checking the psychophysical abilities of candidates for the security service (čl. 59 st. 3) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..14 | o | M | issue the agreement on engaging special units of the Ministry of the Interior and of the prisons (čl. 61 st. 4) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..15 | o | M | issue the Rulebook on the organisation and use of the special unit of the security service (čl. 61 st. 5) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..16 | o | M | issue the Rulebook on the keeping of official secrets (čl. 62 st. 4) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..17 | o | M | issue the Rulebook on the inspection supervision of the work of prisons (čl. 66 st. 5) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..18 | o | M | issue the Rulebook on sending convicted and punished persons to serve the prison sentence (čl. 72) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..19 | o | M | issue the Rulebook on handling the complaints and other submissions of prisoners (čl. 100 st. 5) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..20 | o | M | issue the Rulebook on the classification and reclassification of prisoners (čl. 141 st. 4) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..21 | o | M | issue the Rulebook on the disciplinary liability of prisoners (čl. 155 st. 4) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..22 | o | M | issue the Rulebook on House Rules in the departments for the execution of detention (čl. 216) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..23 | o | M | issue the Rulebook on the conditions for choosing legal entities for community work, mutual cooperation and the list of interested legal entities (čl. 220 st. 8) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236..24 | o | M | issue the Rulebook on the manner of executing house imprisonment (čl. 230 st. 3) within twelve months | | deadline_months=12; deadline_from=entry into force of this Law
+236a | o | M | issue the regulations of the items within six months | | deadline_months=6; deadline_from=entry into force of this Law | Ministar će u...sljedeće propise:
+236a..1 | o | M | issue the Rulebook on the public competition in the prisons (čl. 30ž) within six months | | deadline_months=6; deadline_from=entry into force of this Law
+236a..2 | o | M | issue the Rulebook on the official identity card of members of the security service (čl. 57 st. 4) within six months | | deadline_months=6; deadline_from=entry into force of this Law
+237 | d | proceedings on the disciplinary liability of employees started before this Law | are completed under the regulations in force when they were started
+238 | d | professional exam in the execution of criminal sanctions already passed | is equal to the professional exam in the execution of criminal and misdemeanour sanctions of this Law
+239..1 | d | Penal-Correctional Institution in Foča (KPZ Foča) | continues to work as a closed prison
+239..2 | d | Penal-Correctional Institution in Banja Luka (KPZ Banja Luka) | continues to work as a closed prison
+239..3 | d | Penal-Correctional Institution in Bijeljina (KPZ Bijeljina) | continues to work as a closed prison
+239..4 | d | Penal-Correctional Institution in Istočno Sarajevo (KPZ Istočno Sarajevo) | continues to work as a semi-open prison
+239..5 | d | Penal-Correctional Institution in Doboj (KPZ Doboj) | continues to work as a semi-open prison
+239..6 | d | Penal-Correctional Institution in Trebinje (KPZ Trebinje) | continues to work as a semi-open prison
+240.1 | d | prisons in Banja Luka, Istočno Sarajevo, Bijeljina, Doboj and Trebinje | have closed departments for the execution of detention
+240.2 | d | territorial competence of the prisons of st. 1 for detention | matches the territorial competence of the district court in whose area the prison is
+241 | d | special departments of the prisons named in the items | execute the sanctions of the items | until the prisons for juvenile imprisonment of males and of females and for women, and the correctional homes for male and for female minors, are founded and start work | | Do osnivanja...ustanova, i to:
+241..1 | d | Penal-Correctional Institution in Istočno Sarajevo (KPZ Istočno Sarajevo) | executes in a special department juvenile imprisonment of males | until the separate prisons and homes are founded and start work
+241..2 | d | Penal-Correctional Institution in Istočno Sarajevo (KPZ Istočno Sarajevo) | executes in a special department juvenile imprisonment of females | until the separate prisons and homes are founded and start work
+241..3 | d | Penal-Correctional Institution in Istočno Sarajevo (KPZ Istočno Sarajevo) | executes in a special department prison sentences of women | until the separate prisons and homes are founded and start work
+241..4 | d | Penal-Correctional Institution in Istočno Sarajevo (KPZ Istočno Sarajevo) | executes in a special department the educational measure of referral to a correctional home for female minors | until the separate prisons and homes are founded and start work
+241..5 | d | Penal-Correctional Institution in Banja Luka (KPZ Banja Luka) | executes in a special department the educational measure of referral to a correctional home for male minors | until the separate prisons and homes are founded and start work
+242.1.1 | o | C | send to the Institute for Forensic Psychiatry Sokolac persons on whom the security measure of compulsory psychiatric treatment and custody in a health institution was imposed with a prison sentence (the text names no actor)
+242.1.2 | o | C | send to the Institute for Forensic Psychiatry Sokolac persons on whom the security measure of compulsory treatment of addiction was imposed with a prison sentence (the text names no actor)
+242.1.3 | o | C | send to the Institute for Forensic Psychiatry Sokolac persons for whom the court ordered temporary placement in a health institution until the procedure for a security measure ends (the text names no actor)
+242.1.4 | o | C | send to the Institute for Forensic Psychiatry Sokolac persons on whom the security measure of compulsory psychiatric treatment and custody was imposed for an offence committed in a state of considerably diminished accountability, in accordance with čl. 43 of the Law on the Protection of Persons with Mental Disorders (46/04) (the text names no actor) | | | | Zakon o zaštiti lica sa mentalnim poremećajima (46/04)
+242.1.5 | o | P | send to the Institute for Forensic Psychiatry Sokolac prisoners sent for treatment under čl. 125 st. 1 (the text names no actor)
+242.2 | o | MIN; FP | regulate their mutual rights and obligations by a special agreement
+243.1 | p | P | execute prison sentences and detention imposed by the Court of BiH and by the Basic Court and Court of Appeal of the Brčko District (the text names no actor)
+243.2 | o | CBB | ask for the consent of the Minister of Justice, which names the prison, before sending a person to serve a prison sentence | in accordance with the Rulebook on sending convicted and punished persons to serve the prison sentence (77/19)
+243.3 | o | CBB | ask for the consent of the Minister of Justice, which names the detention unit, before the ruling ordering detention or transferring a detainee to the prisons
+243.4 | o | Ministry of Justice of BiH (Ministarstvo pravde BiH); Judicial Commission of the Brčko District (Pravosudna komisija) | issue a ruling on the transfer of a prisoner only with the consent of the Minister of Justice, which names the prison to which the prisoner may be transferred in RS (the text names no actor for obtaining it)
+243.5 | d | Law of BiH on the Execution of Criminal Sanctions, Detention and Other Measures (consolidated text, 22/16) | applies to prison sentences and detention imposed by the Court of BiH
+243.6 | d | Law of the Brčko District on the Execution of Criminal Sanctions, Detention and Other Measures (31/11) | applies to prison sentences and detention imposed by the Basic Court and Court of Appeal of the Brčko District
+243.7 | o | MIN | secure the funds for executing the prison sentences and detention of st. 1 in accordance with an agreement with the Ministry of Justice of BiH and the Judicial Commission of the Brčko District (the text names no actor)
+244 | p | PR | go on using privileges outside the prison | met the formal conditions for them before this Law entered into force; there are no security obstacles or new circumstances that would affect the decision on granting them
+245 | o | D | issue the rulebook of čl. 15 within six months | | deadline_months=6; deadline_from=entry into force of this Law
+246 | d | regulations issued under the earlier Law on the Execution of Criminal Sanctions of RS (12/10, 117/11, 98/13, 44/16) | apply until the bylaws of this Law are issued | they are not contrary to this Law
+247 | d | earlier Law on the Execution of Criminal Sanctions of RS (12/10, 117/11, 98/13, 44/16) | ceases to be in force when this Law enters into force
+248 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Republike Srpske | | in_force_days=8

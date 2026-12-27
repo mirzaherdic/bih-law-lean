@@ -222,7 +222,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti od klevete and Zakon o javnom okupljanju (MH-2332) | `notes/rs.md` |
 | Strike, safety at work and labour disputes (MH-2325) | `notes/rs.md` |
 | Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs.md` |
-| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619) | `notes/rs.md` |
+| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs--administration.md` |
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs--administration.md` |
 | Zakon o slobodi pristupa informacijama RS (MH-2331) | `notes/rs--administration.md` |

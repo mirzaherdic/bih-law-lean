@@ -3,8 +3,8 @@
 
   python3 scripts/corpus/rs_execution_of_sanctions_norms.py
 
-The norms are written by hand, after reading each article, in rs_execution_of_sanctions_norms.txt (čl. 1-106, MH-2619; the rest, MH-2622,
-goes after them), one line per norm: cite | modality | addressee | action | conditions | values | quote | further refs. `cite` is article.paragraph.item
+The norms are written by hand, after reading each article, in rs_execution_of_sanctions_norms.txt (čl. 1-106, MH-2619; the rest, MH-2622),
+one line per norm: cite | modality | addressee | action | conditions | values | quote | further refs. `cite` is article.paragraph.item
 ('21.1.2'; '53..1' in an article of one unnumbered paragraph). A quote left out is the whole provision; 'a...b' runs from the words a to the words b of
 it, 'a' alone to the end of its line. The articles and paragraphs a quote cites become refs. '*' before a cite: the action names every item of the list (a
 `covered` record). It overwrites both files, so run it again after a rebuild of the text.
@@ -21,7 +21,6 @@ from state_police_officers_norms import MODALITY, cut  # noqa: E402
 
 ACT = "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
 FOLDER = HERE.parents[1] / "corpus" / ACT
-ISSUE = "MH-2619"
 WHO = {
     "LAW": "this Law", "C": "court (sud)", "BC": "basic court (osnovni sud)", "C1": "court that gave the first-instance judgment (sud koji je donio prvostepenu presudu)",
     "PC": "president of the court (predsjednik suda)", "PDC": "president of the district court (predsjednik okružnog suda)",
@@ -38,6 +37,11 @@ WHO = {
     "DC": "disciplinary commission (disciplinska komisija)", "DISC": "disciplinary commission (director or deputy); prison director (other employees)",
     "SUSP": "prison director; Minister of Justice for the director and deputy (čl. 55 st. 1)", "CAND": "candidate for employment in a prison (kandidat)",
     "CANDI": "candidate who came to the interview (kandidat)", "APP": "applicant (podnosilac prijave)", "CDD": "candidate for prison director or deputy director",
+    "ECU": "economic unit of the prison (privredna jedinica)", "ADE": "assistant director for the economic and instruction service (pomoćnik direktora za privredno-instruktorsku službu)",
+    "CRC": "Conditional Release Commission (Komisija za uslovni otpust)", "DET": "detainee (pritvorenik)", "PUN": "person punished for a misdemeanour (kažnjeni)",
+    "POL": "internal affairs body (organ unutrašnjih poslova)", "CPOL": "court police (sudska policija)",
+    "FP": "specialised health institution: Institute for Forensic Psychiatry Sokolac (Zavod za forenzičku psihijatriju Sokolac)",
+    "CBB": "Court of BiH (Sud BiH); Basic Court of the Brčko District (Osnovni sud); Court of Appeal of the Brčko District (Apelacioni sud)",
     "COMPL": "whoever examines the prisoner's complaint (the text names no actor)",
 }
 SHORT = {"ATL": ["the convicted person is at liberty",
@@ -51,6 +55,8 @@ OWN = re.compile(rf"\b(?:stav\w*|st\.) (?P<s>{NUMS}) ov(?:og|im|om) član")
 def refs_of(text: str, article: str) -> list[str]:
     out = []
     for m in CITED.finditer(text):
+        if re.match(r"\.? Zakona o ", text[m.end():]):  # an article of another law
+            continue
         name, sts = f"čl. {m['a']}", re.findall(r"\d+", m["s"] or "")
         out += [f"{name} st. {s}" + (f" tač. {m['t']}" if m["t"] else "") for s in sts] or [name]
     for m in OWN.finditer(text):
@@ -90,8 +96,9 @@ def main() -> int:
                       "values": {k.strip(): value(v.strip()) for k, v in (p.split("=", 1) for p in values.split(";") if p.strip())},
                       "refs": refs, "quote": quote})
         if covered:
+            issue = "MH-2619" if int(re.match(r"\d+", n)[0]) <= 106 else "MH-2622"
             records.append({"provision": key, "status": "covered", "norms": [nid],
-                            "note": f"Read in {ISSUE}: the norm's action names every item of the list", "issue": ISSUE})
+                            "note": f"Read in {issue}: the norm's action names every item of the list", "issue": issue})
     for name, rows in (("norms.jsonl", norms), ("coverage.jsonl", records)):
         (FOLDER / name).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf8")
     problems = check_norms.check(FOLDER, FOLDER / "norms.jsonl")
