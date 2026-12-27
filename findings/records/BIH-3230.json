@@ -3,7 +3,7 @@
   "title": "Buyer of a first home who sells it within five years of the VAT refund: keeps the refund under the law (Zakon o PDV čl. 54a st. 1 and 4) vs may not sell and must repay it with interest (Pravilnik o primjeni Zakona o PDV čl. 105a st. 14 and 15)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "obračunati, prijaviti i jednokratno platiti PDV na Jedinstveni račun kojeg vodi UIO i to u iznosu koji je jednak ukupnom iznosu odobrenog povrata PDV-a uvećanom za pripadajući iznos kamate"
     }
   ],
-  "explanation": "Who: people who buy a first home and get the VAT back. Witness: a buyer who truthfully met the law's conditions is served the decision on a refund of 9.000 KM in January 2027 and sells the flat in June 2029 to move for work. The law ties the refund to the purchase and has VAT collected afterwards only for conduct 'contrary to this article' (st. 4), which says nothing on a later sale. The rulebook forbids the sale for five years and orders repayment with interest; it relies on čl. 54a st. 4, which has no such ban. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings, both decisive: (1) that the buyer may keep the refund is inferred from the unconditional right of st. 1 and the single ground of st. 4 (written as an exception); the law does not say in words that the home may be sold. (2) St. 5 has the Governing Board regulate 'bliže … uslovi i način povrata', taken as in the certified BIH-0503 as working out the conditions of st. 1 and 2 and the procedure; if 'uslovi' covered a duty to keep the home, there would be no contradiction. The clash is proved on the repayment of st. 15, not on the ban of st. 14 itself. Controls: no collision where a check finds conduct contrary to čl. 54a, nor for a sale after five years. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+  "explanation": "Who: people who buy a first home and get the VAT back. Witness: a buyer who truthfully met the law's conditions is served the decision on a refund of 9.000 KM in January 2027 and sells the flat in June 2029 to move for work. The law ties the refund to the purchase and has VAT collected afterwards only for conduct 'contrary to this article' (st. 4), which says nothing on a later sale. The rulebook forbids the sale for five years and orders repayment with interest; it relies on čl. 54a st. 4, which has no such ban. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings, both decisive: (1) that the buyer may keep the refund is inferred from the unconditional right of st. 1 and the single ground of st. 4 (written as an exception); the law does not say in words that the home may be sold. (2) St. 5 has the Governing Board regulate 'bliže … uslovi i način povrata', taken as in the certified BIH-0503 as working out the conditions of st. 1 and 2 and the procedure; if 'uslovi' covered a duty to keep the home, there would be no contradiction. The clash is proved on the repayment of st. 15, not on the ban of st. 14 itself. Controls: no collision where a check finds conduct contrary to čl. 54a, nor for a sale after five years. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: an adult BiH citizen resident in BiH, a first, newly built home in BiH intended for living, a refund approved, no conduct contrary to čl. 54a (st. 4, an exception in both), a sale within five years of service of the decision. Both compare only what happens to the refund after the sale (st. 15), because the law does not say in words that the home may be sold, and both read čl. 54a st. 5 ('bliže regulirati') as no leave to add a duty to keep the home. The second states the two other readings as theorems: were a sale itself conduct contrary to čl. 54a, st. 4 would take the refund back and nothing would collide (defeated_if_sale_is_a_breach); were st. 5 such leave, the pair would be settled (settled_if_law_yields). Differences, none of which touches the witnesses: (a) the first measures the five years in dates and counts the last day as within them, which is the right count; the second uses completed months and stops a day earlier; (b) the first's conduct is the amount paid back, the second's keeping the refund or repaying it with interest; (c) the first requires a refund above zero, the second an approved one. Witnesses: sold after some two years and four months (first), after three years (second).",
   "explanation_bs": "Zakon ne zabranjuje prodaju prvog stana, a pravilnik je zabranjuje pet godina i traži povrat novca s kamatom.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3230",
-    "theorem": "BihLaw.Findings.Bih3230.conflict"
+    "theorem": "BihLaw.Findings.Bih3230.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3230CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3230CrossCheck.conflict",
+      "issue": "MH-2410"
+    }
   }
 }

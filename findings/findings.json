@@ -170044,7 +170044,7 @@
     "title": "VAT refund to a visitor who takes home goods worth 200 KM or less: due under the law (Zakon o PDV čl. 54 st. 1) vs refused under the rulebook, which asks for more than 200 KM (Pravilnik o primjeni Zakona o PDV čl. 100 st. 1 tač. c)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -170084,13 +170084,18 @@
         "quote": "plaćeni PDV se vraća ako, u roku od tri mjeseca od dana izdavanja računa, prodavcu od koga je kupljeno dobro dostavi ovjeren original obrasca"
       }
     ],
-    "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys unused shoes for 150 KM, takes them out the same day and shows the goods, the invoice and the signed form. The law gives the right to the refund and excepts only mineral oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission (paying the refund is lawful), rulebook čl. 100 st. 1 with st. 2 and čl. 102 st. 1 a contrario as a duty not to pay where one of tač. a to e fails. The decisive reading: the law leaves the UIO to regulate 'bliže … uslovi i način povrata' (čl. 54 st. 2), taken here as working out the law's conditions and the procedure, as in the certified BIH-0502 and BIH-0503. If 'uslovi' covered a minimum value, there would be no contradiction. Controls: no collision above 200 KM with the other points met, nor for tobacco, alcohol and mineral oils. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+    "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys unused shoes for 150 KM, takes them out the same day and shows the goods, the invoice and the signed form. The law gives the right to the refund and excepts only mineral oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission (paying the refund is lawful), rulebook čl. 100 st. 1 with st. 2 and čl. 102 st. 1 a contrario as a duty not to pay where one of tač. a to e fails. The decisive reading: the law leaves the UIO to regulate 'bliže … uslovi i način povrata' (čl. 54 st. 2), taken here as working out the law's conditions and the procedure, as in the certified BIH-0502 and BIH-0503. If 'uslovi' covered a minimum value, there would be no contradiction. Controls: no collision above 200 KM with the other points met, nor for tobacco, alcohol and mineral oils. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: a natural person without permanent residence in BiH, goods bought there and taken out, not of the excluded kinds, worth at most 200 KM with VAT, every other requirement of the rulebook met. Both read čl. 54 st. 2 ('bliže regulirati') as no leave to take the right away below a value; settled_if_law_yields in the second shows that on the other reading the pair would be settled. Differences, none of which touches the witnesses: (a) the second also encodes the time limit of rulebook čl. 102 st. 1 (the certified form reaches the seller within three months of the invoice). The first left it out, so its control on refusals claimed too much; the condition was added there (returnedInTime, no_collision_if_refundable); (b) the first has the request for the refund as a condition, the second presupposes it; (c) the first puts the rulebook's failed condition in the scope of a duty to refuse, the second makes the refund depend on all conditions: the same meaning; (d) only the second says that VAT was charged on the purchase.",
     "explanation_bs": "Zakon daje pravo na povrat bez najmanjeg iznosa, a pravilnik ga daje samo za kupovinu preko 200 KM.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3215",
-      "theorem": "BihLaw.Findings.Bih3215.conflict"
+      "theorem": "BihLaw.Findings.Bih3215.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3215CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3215CrossCheck.conflict",
+        "issue": "MH-2410"
+      }
     }
   },
   {
@@ -170098,7 +170103,7 @@
     "title": "VAT refund to a foreign business for a year in which it paid less than 100 KM of VAT in BiH: due under the law (Zakon o PDV čl. 53 st. 1 and 2) vs no claim may be made under the rulebook (Pravilnik o primjeni Zakona o PDV čl. 94 st. 5 and 6)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -170129,13 +170134,18 @@
         "quote": "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka"
       }
     ],
-    "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on services bought in Sarajevo in 2026 and nothing else, meets every condition of čl. 53 st. 2 and claims for the whole year. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a year (at least 100 KM) or a shorter period (more than 800 KM). Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission to grant the refund; 'pod uslovima i na način propisan ovim zakonom' points to the law's own conditions, which name no least amount. The decisive reading: the UIO regulates 'bliže … uslovi i način povrata' (čl. 53 st. 4), taken as in BIH-0502 as working out those conditions and the procedure. If 'uslovi' covered a least amount, there would be no contradiction; such amounts are common in refund schemes. Controls: a claim for an admitted amount, exactly 100 KM for a year included, meets no refusal here. Small sums, so low severity. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+    "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on services bought in Sarajevo in 2026 and nothing else, meets every condition of čl. 53 st. 2 and claims for the whole year. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a year (at least 100 KM) or a shorter period (more than 800 KM). Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission to grant the refund; 'pod uslovima i na način propisan ovim zakonom' points to the law's own conditions, which name no least amount. The decisive reading: the UIO regulates 'bliže … uslovi i način povrata' (čl. 53 st. 4), taken as in BIH-0502 as working out those conditions and the procedure. If 'uslovi' covered a least amount, there would be no contradiction; such amounts are common in refund schemes. Controls: a claim for an admitted amount, exactly 100 KM for a year included, meets no refusal here. Small sums, so low severity. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: a taxable person not established in BiH, purchases for a business that would carry a right to deduct in BiH, no other supplies in BiH, a claim, less than 100 KM of input VAT; the amounts of rulebook čl. 94 st. 5 and 6 are encoded alike. Both read 'propisan ovim zakonom' as the law's own conditions and čl. 53 st. 4 ('bliže regulirati') as no leave to add a least amount; settled_if_law_yields in the second shows that on the other reading the pair would be settled. Differences, none of which touches the witnesses (90 KM in the year in both): (a) the situation is one claim in the first, a whole calendar year in the second, whose conduct is the claim filed. The second thus proves that no claim for any period is open to a business with less than 100 KM in the year. The first's collide_below_100 also reaches a small claim for part of a year with more VAT in it, which čl. 94 st. 5 may only postpone to the yearly claim; the finding is about the year; (b) the first has the filing of the claim as a condition, the second as the conduct.",
     "explanation_bs": "Zakon svakom stranom obvezniku daje pravo na povrat, a pravilnik ne dopušta zahtjev za iznose ispod 100 KM godišnje.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3216",
-      "theorem": "BihLaw.Findings.Bih3216.conflict"
+      "theorem": "BihLaw.Findings.Bih3216.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3216CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3216CrossCheck.conflict",
+        "issue": "MH-2410"
+      }
     }
   },
   {
@@ -170831,7 +170841,7 @@
     "title": "Buyer of a first home who sells it within five years of the VAT refund: keeps the refund under the law (Zakon o PDV čl. 54a st. 1 and 4) vs may not sell and must repay it with interest (Pravilnik o primjeni Zakona o PDV čl. 105a st. 14 and 15)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -170871,13 +170881,18 @@
         "quote": "obračunati, prijaviti i jednokratno platiti PDV na Jedinstveni račun kojeg vodi UIO i to u iznosu koji je jednak ukupnom iznosu odobrenog povrata PDV-a uvećanom za pripadajući iznos kamate"
       }
     ],
-    "explanation": "Who: people who buy a first home and get the VAT back. Witness: a buyer who truthfully met the law's conditions is served the decision on a refund of 9.000 KM in January 2027 and sells the flat in June 2029 to move for work. The law ties the refund to the purchase and has VAT collected afterwards only for conduct 'contrary to this article' (st. 4), which says nothing on a later sale. The rulebook forbids the sale for five years and orders repayment with interest; it relies on čl. 54a st. 4, which has no such ban. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings, both decisive: (1) that the buyer may keep the refund is inferred from the unconditional right of st. 1 and the single ground of st. 4 (written as an exception); the law does not say in words that the home may be sold. (2) St. 5 has the Governing Board regulate 'bliže … uslovi i način povrata', taken as in the certified BIH-0503 as working out the conditions of st. 1 and 2 and the procedure; if 'uslovi' covered a duty to keep the home, there would be no contradiction. The clash is proved on the repayment of st. 15, not on the ban of st. 14 itself. Controls: no collision where a check finds conduct contrary to čl. 54a, nor for a sale after five years. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+    "explanation": "Who: people who buy a first home and get the VAT back. Witness: a buyer who truthfully met the law's conditions is served the decision on a refund of 9.000 KM in January 2027 and sells the flat in June 2029 to move for work. The law ties the refund to the purchase and has VAT collected afterwards only for conduct 'contrary to this article' (st. 4), which says nothing on a later sale. The rulebook forbids the sale for five years and orders repayment with interest; it relies on čl. 54a st. 4, which has no such ban. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings, both decisive: (1) that the buyer may keep the refund is inferred from the unconditional right of st. 1 and the single ground of st. 4 (written as an exception); the law does not say in words that the home may be sold. (2) St. 5 has the Governing Board regulate 'bliže … uslovi i način povrata', taken as in the certified BIH-0503 as working out the conditions of st. 1 and 2 and the procedure; if 'uslovi' covered a duty to keep the home, there would be no contradiction. The clash is proved on the repayment of st. 15, not on the ban of st. 14 itself. Controls: no collision where a check finds conduct contrary to čl. 54a, nor for a sale after five years. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: an adult BiH citizen resident in BiH, a first, newly built home in BiH intended for living, a refund approved, no conduct contrary to čl. 54a (st. 4, an exception in both), a sale within five years of service of the decision. Both compare only what happens to the refund after the sale (st. 15), because the law does not say in words that the home may be sold, and both read čl. 54a st. 5 ('bliže regulirati') as no leave to add a duty to keep the home. The second states the two other readings as theorems: were a sale itself conduct contrary to čl. 54a, st. 4 would take the refund back and nothing would collide (defeated_if_sale_is_a_breach); were st. 5 such leave, the pair would be settled (settled_if_law_yields). Differences, none of which touches the witnesses: (a) the first measures the five years in dates and counts the last day as within them, which is the right count; the second uses completed months and stops a day earlier; (b) the first's conduct is the amount paid back, the second's keeping the refund or repaying it with interest; (c) the first requires a refund above zero, the second an approved one. Witnesses: sold after some two years and four months (first), after three years (second).",
     "explanation_bs": "Zakon ne zabranjuje prodaju prvog stana, a pravilnik je zabranjuje pet godina i traži povrat novca s kamatom.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3230",
-      "theorem": "BihLaw.Findings.Bih3230.conflict"
+      "theorem": "BihLaw.Findings.Bih3230.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3230CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3230CrossCheck.conflict",
+        "issue": "MH-2410"
+      }
     }
   },
   {
@@ -170885,7 +170900,7 @@
     "title": "Electricity, gas or water supplied to a user of a free zone: exempt as goods delivered within the zone (Zakon o PDV čl. 30 st. 1 tač. 2 podtač. c) vs taxed under the general rules (Pravilnik o primjeni Zakona o PDV čl. 60 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -170934,13 +170949,18 @@
         "quote": "priznaje se samo pod uslovom da određena dobra nisu puštena u slobodan promet"
       }
     ],
-    "explanation": "Who: suppliers of energy and water and producers in free zones. Witness: a waterworks delivers water by pipe to a plant in a free zone, which puts it into drinks made there for export. Water is goods by the law's definition (čl. 4 st. 2) and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the places of čl. 30 st. 1 tač. 2 podtač. a to d are alternatives; the law is read as a permission not to charge VAT, rulebook čl. 60 st. 3 as a duty to charge it. The exemption holds only while the goods are not released into free circulation (čl. 30 st. 3): whether energy used up at once in the zone counts as released is open, so the witness is water that leaves BiH in the product; if it does count, electricity and heat drop out and the conflict stays for water and gas built into exported goods. The decisive reading: čl. 70 st. 2 lets the UIO set 'kriterije u vezi s oslobađanjima', taken as criteria for applying the exemption, not leave to remove goods the law names; otherwise there would be no contradiction. A user with a full deduction gets the tax back, so for it the effect is on cash flow. Controls: no collision for goods released into free circulation, nor for goods brought in by other means. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+    "explanation": "Who: suppliers of energy and water and producers in free zones. Witness: a waterworks delivers water by pipe to a plant in a free zone, which puts it into drinks made there for export. Water is goods by the law's definition (čl. 4 st. 2) and is delivered within the zone, so the supply is exempt; the rulebook takes supplies through lines and pipes out of the exemption. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the places of čl. 30 st. 1 tač. 2 podtač. a to d are alternatives; the law is read as a permission not to charge VAT, rulebook čl. 60 st. 3 as a duty to charge it. The exemption holds only while the goods are not released into free circulation (čl. 30 st. 3): whether energy used up at once in the zone counts as released is open, so the witness is water that leaves BiH in the product; if it does count, electricity and heat drop out and the conflict stays for water and gas built into exported goods. The decisive reading: čl. 70 st. 2 lets the UIO set 'kriterije u vezi s oslobađanjima', taken as criteria for applying the exemption, not leave to remove goods the law names; otherwise there would be no contradiction. A user with a full deduction gets the tax back, so for it the effect is on cash flow. Controls: no collision for goods released into free circulation, nor for goods brought in by other means. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: a taxable supply of goods (electricity, gas, heat and water included, čl. 4 st. 2) through lines or pipes, delivered within a free zone, both conditions of čl. 30 st. 3 met. Both read the exclusion in the rulebook as more than a criterion or condition for applying the exemption; the second takes this from čl. 31 ('UIO propisuje uslove za primjenu oslobađanja propisanih čl. 24. - 30.'), which the first does not cite, the first from čl. 70 st. 2. Čl. 31 lacks the word 'bliže' and so is the strongest ground for the opposite reading, on which the pair would be settled (settled_if_law_yields). Differences, none of which touches the witnesses: (a) the second puts the rulebook's other requirements (export production and documents, čl. 60 st. 1 and 4) into the law's own conditions, granting the UIO all of čl. 31, and the clash remains; (b) the first leaves out supplies exempt under another article, which the second does not mention; (c) the witness is piped water put into drinks for export in the first, electricity made and used within the zone in the second. The first answers the doubt whether energy used up at once is released into free circulation; the second answers another, whether a supply from the public network outside is delivered 'unutar' the zone or into it, a point rulebook čl. 60 st. 1 tač. b keeps apart. Piped water supplied and used within the zone for exported goods meets both doubts and falls under both modules.",
     "explanation_bs": "Zakon oslobađa dobra isporučena unutar slobodne zone, a struja i plin su dobra. Pravilnik ih izuzima od oslobađanja.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3231",
-      "theorem": "BihLaw.Findings.Bih3231.conflict"
+      "theorem": "BihLaw.Findings.Bih3231.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3231CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3231CrossCheck.conflict",
+        "issue": "MH-2410"
+      }
     }
   },
   {
@@ -171016,7 +171036,7 @@
     "title": "International passenger flight from a BiH airport: the part flown over BiH is taxed (Zakon o PDV čl. 15 st. 2 tač. 2) vs no BiH part is determined for cross-border air, river and sea transport (Pravilnik o primjeni Zakona o PDV čl. 21 st. 4 tač. d)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -171038,13 +171058,18 @@
         "quote": "kod prekograničnog pomorskog, riječnog i vazdušnog prevoza putnika i robe ne utvrđuje se dionica puta u BiH"
       }
     ],
-    "explanation": "Who: airlines and other carriers. Witness: an airline registered for VAT sells a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies only to the part in BiH, so that share of the price is the base. The rulebook has no BiH part determined for cross-border transport by air, river and sea. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: 'ne utvrđuje se dionica puta u BiH' does not say whether nothing is taxed (likelier, from the lead-in of st. 4) or the whole; the norm in the module covers both, and neither equals the BiH part. The law's exemptions that reach transport are those linked to exports and imports of goods (čl. 27 tač. 2, čl. 26 tač. 7), written as an exception; čl. 28 covers supplies to carriers, not tickets. Čl. 16 lets the UIO fix the place of supply only for other services, and čl. 70 st. 2 (criteria for exemptions) is not read as leave to change it. For buses the rulebook splits the route as the law does (čl. 21 st. 4 tač. a). Not checked: treaties on air services, which may exempt tickets on some routes. Controls: no collision for transport linked to export or import, nor by road. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+    "explanation": "Who: airlines and other carriers. Witness: an airline registered for VAT sells a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies only to the part in BiH, so that share of the price is the base. The rulebook has no BiH part determined for cross-border transport by air, river and sea. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: 'ne utvrđuje se dionica puta u BiH' does not say whether nothing is taxed (likelier, from the lead-in of st. 4) or the whole; the norm in the module covers both, and neither equals the BiH part. The law's exemptions that reach transport are those linked to exports and imports of goods (čl. 27 tač. 2, čl. 26 tač. 7), written as an exception; čl. 28 covers supplies to carriers, not tickets. Čl. 16 lets the UIO fix the place of supply only for other services, and čl. 70 st. 2 (criteria for exemptions) is not read as leave to change it. For buses the rulebook splits the route as the law does (čl. 21 st. 4 tač. a). Not checked: treaties on air services, which may exempt tickets on some routes. Controls: no collision for transport linked to export or import, nor by road. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: transport for consideration by a taxable person, partly over BiH and partly abroad, by air, river or sea, not linked to the export or import of goods (an exception in both). Both read law čl. 15 st. 2 tač. 2 as taxing exactly the BiH part and find no clause that lets the UIO change that for transport (čl. 16 covers other services). Differences, none of which touches the witnesses: (a) the rulebook's norm allows none or all of the route to be taxed in the first, only none in the second, which proves the clash with 'all' apart (clash_if_whole_taxed); the text leaves this open, so the first's form is the better one, and the conflict holds on either; (b) the second also excepts small firms (law čl. 44) and the travel agents' scheme (čl. 46), which have their own base; the first does not, and its general theorem should be read without them; (c) the second cites čl. 1 st. 2, by which the territory of BiH includes its air space, so a flight over BiH is carried out in BiH. Treaties on air services remain unchecked: corpus/state holds none.",
     "explanation_bs": "Zakon oporezuje dio međunarodnog prevoza izvršen u BiH, a pravilnik za vazdušni, riječni i pomorski prevoz taj dio ne utvrđuje.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3233",
-      "theorem": "BihLaw.Findings.Bih3233.conflict"
+      "theorem": "BihLaw.Findings.Bih3233.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3233CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3233CrossCheck.conflict",
+        "issue": "MH-2410"
+      }
     }
   },
   {

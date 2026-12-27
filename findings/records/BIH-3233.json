@@ -3,7 +3,7 @@
   "title": "International passenger flight from a BiH airport: the part flown over BiH is taxed (Zakon o PDV čl. 15 st. 2 tač. 2) vs no BiH part is determined for cross-border air, river and sea transport (Pravilnik o primjeni Zakona o PDV čl. 21 st. 4 tač. d)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "kod prekograničnog pomorskog, riječnog i vazdušnog prevoza putnika i robe ne utvrđuje se dionica puta u BiH"
     }
   ],
-  "explanation": "Who: airlines and other carriers. Witness: an airline registered for VAT sells a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies only to the part in BiH, so that share of the price is the base. The rulebook has no BiH part determined for cross-border transport by air, river and sea. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: 'ne utvrđuje se dionica puta u BiH' does not say whether nothing is taxed (likelier, from the lead-in of st. 4) or the whole; the norm in the module covers both, and neither equals the BiH part. The law's exemptions that reach transport are those linked to exports and imports of goods (čl. 27 tač. 2, čl. 26 tač. 7), written as an exception; čl. 28 covers supplies to carriers, not tickets. Čl. 16 lets the UIO fix the place of supply only for other services, and čl. 70 st. 2 (criteria for exemptions) is not read as leave to change it. For buses the rulebook splits the route as the law does (čl. 21 st. 4 tač. a). Not checked: treaties on air services, which may exempt tickets on some routes. Controls: no collision for transport linked to export or import, nor by road. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+  "explanation": "Who: airlines and other carriers. Witness: an airline registered for VAT sells a ticket from Sarajevo to Vienna. By the law transport is supplied where it is carried out, and in international transport the law applies only to the part in BiH, so that share of the price is the base. The rulebook has no BiH part determined for cross-border transport by air, river and sea. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: 'ne utvrđuje se dionica puta u BiH' does not say whether nothing is taxed (likelier, from the lead-in of st. 4) or the whole; the norm in the module covers both, and neither equals the BiH part. The law's exemptions that reach transport are those linked to exports and imports of goods (čl. 27 tač. 2, čl. 26 tač. 7), written as an exception; čl. 28 covers supplies to carriers, not tickets. Čl. 16 lets the UIO fix the place of supply only for other services, and čl. 70 st. 2 (criteria for exemptions) is not read as leave to change it. For buses the rulebook splits the route as the law does (čl. 21 st. 4 tač. a). Not checked: treaties on air services, which may exempt tickets on some routes. Controls: no collision for transport linked to export or import, nor by road. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: transport for consideration by a taxable person, partly over BiH and partly abroad, by air, river or sea, not linked to the export or import of goods (an exception in both). Both read law čl. 15 st. 2 tač. 2 as taxing exactly the BiH part and find no clause that lets the UIO change that for transport (čl. 16 covers other services). Differences, none of which touches the witnesses: (a) the rulebook's norm allows none or all of the route to be taxed in the first, only none in the second, which proves the clash with 'all' apart (clash_if_whole_taxed); the text leaves this open, so the first's form is the better one, and the conflict holds on either; (b) the second also excepts small firms (law čl. 44) and the travel agents' scheme (čl. 46), which have their own base; the first does not, and its general theorem should be read without them; (c) the second cites čl. 1 st. 2, by which the territory of BiH includes its air space, so a flight over BiH is carried out in BiH. Treaties on air services remain unchecked: corpus/state holds none.",
   "explanation_bs": "Zakon oporezuje dio međunarodnog prevoza izvršen u BiH, a pravilnik za vazdušni, riječni i pomorski prevoz taj dio ne utvrđuje.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3233",
-    "theorem": "BihLaw.Findings.Bih3233.conflict"
+    "theorem": "BihLaw.Findings.Bih3233.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3233CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3233CrossCheck.conflict",
+      "issue": "MH-2410"
+    }
   }
 }

@@ -3,7 +3,7 @@
   "title": "VAT refund to a visitor who takes home goods worth 200 KM or less: due under the law (Zakon o PDV čl. 54 st. 1) vs refused under the rulebook, which asks for more than 200 KM (Pravilnik o primjeni Zakona o PDV čl. 100 st. 1 tač. c)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "plaćeni PDV se vraća ako, u roku od tri mjeseca od dana izdavanja računa, prodavcu od koga je kupljeno dobro dostavi ovjeren original obrasca"
     }
   ],
-  "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys unused shoes for 150 KM, takes them out the same day and shows the goods, the invoice and the signed form. The law gives the right to the refund and excepts only mineral oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission (paying the refund is lawful), rulebook čl. 100 st. 1 with st. 2 and čl. 102 st. 1 a contrario as a duty not to pay where one of tač. a to e fails. The decisive reading: the law leaves the UIO to regulate 'bliže … uslovi i način povrata' (čl. 54 st. 2), taken here as working out the law's conditions and the procedure, as in the certified BIH-0502 and BIH-0503. If 'uslovi' covered a minimum value, there would be no contradiction. Controls: no collision above 200 KM with the other points met, nor for tobacco, alcohol and mineral oils. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+  "explanation": "Who: a private person living abroad. Witness: a visitor from Zagreb buys unused shoes for 150 KM, takes them out the same day and shows the goods, the invoice and the signed form. The law gives the right to the refund and excepts only mineral oils, alcohol and tobacco; the rulebook has the form certified, and so the refund paid (čl. 102 st. 1), only above 200 KM. Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission (paying the refund is lawful), rulebook čl. 100 st. 1 with st. 2 and čl. 102 st. 1 a contrario as a duty not to pay where one of tač. a to e fails. The decisive reading: the law leaves the UIO to regulate 'bliže … uslovi i način povrata' (čl. 54 st. 2), taken here as working out the law's conditions and the procedure, as in the certified BIH-0502 and BIH-0503. If 'uslovi' covered a minimum value, there would be no contradiction. Controls: no collision above 200 KM with the other points met, nor for tobacco, alcohol and mineral oils. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: a natural person without permanent residence in BiH, goods bought there and taken out, not of the excluded kinds, worth at most 200 KM with VAT, every other requirement of the rulebook met. Both read čl. 54 st. 2 ('bliže regulirati') as no leave to take the right away below a value; settled_if_law_yields in the second shows that on the other reading the pair would be settled. Differences, none of which touches the witnesses: (a) the second also encodes the time limit of rulebook čl. 102 st. 1 (the certified form reaches the seller within three months of the invoice). The first left it out, so its control on refusals claimed too much; the condition was added there (returnedInTime, no_collision_if_refundable); (b) the first has the request for the refund as a condition, the second presupposes it; (c) the first puts the rulebook's failed condition in the scope of a duty to refuse, the second makes the refund depend on all conditions: the same meaning; (d) only the second says that VAT was charged on the purchase.",
   "explanation_bs": "Zakon daje pravo na povrat bez najmanjeg iznosa, a pravilnik ga daje samo za kupovinu preko 200 KM.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3215",
-    "theorem": "BihLaw.Findings.Bih3215.conflict"
+    "theorem": "BihLaw.Findings.Bih3215.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3215CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3215CrossCheck.conflict",
+      "issue": "MH-2410"
+    }
   }
 }

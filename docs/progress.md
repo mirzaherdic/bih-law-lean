@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2410 · BIH-3215, 3216, 3230, 3231, 3233 certified after a second, blind formalization (VAT law vs its rulebook)
 - 2026-12-26 · MH-2411 · Customs policy law (58/15): BIH-3420, 3421, 3422 rejected, each with a Lean theorem and the reading not taken as a control
 - 2026-12-26 · MH-2409 · Cross-check: BIH-3262, BIH-3273, BIH-3261, BIH-3274 certified (second formalizations; candidates' seats in the assemblies of Kanton 10 and Posavina, finality of the cantonal courts' decisions)
 - 2026-12-26 · MH-2412 · Cross-check of BIH-3278 and BIH-3279 (an institution's name in Cyrillic against čl. 22 st. 1 of the laws on institutions of Kanton 10 and the Posavina canton): both certified

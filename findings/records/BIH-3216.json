@@ -3,7 +3,7 @@
   "title": "VAT refund to a foreign business for a year in which it paid less than 100 KM of VAT in BiH: due under the law (Zakon o PDV čl. 53 st. 1 and 2) vs no claim may be made under the rulebook (Pravilnik o primjeni Zakona o PDV čl. 94 st. 5 and 6)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "ukoliko se zahtjev za povrat PDV podnosi za period od jedne kalendarske godine, iznos PDV-a za koji se traži povrat ne može biti manji od 100 konvertibilnih maraka"
     }
   ],
-  "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on services bought in Sarajevo in 2026 and nothing else, meets every condition of čl. 53 st. 2 and claims for the whole year. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a year (at least 100 KM) or a shorter period (more than 800 KM). Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission to grant the refund; 'pod uslovima i na način propisan ovim zakonom' points to the law's own conditions, which name no least amount. The decisive reading: the UIO regulates 'bliže … uslovi i način povrata' (čl. 53 st. 4), taken as in BIH-0502 as working out those conditions and the procedure. If 'uslovi' covered a least amount, there would be no contradiction; such amounts are common in refund schemes. Controls: a claim for an admitted amount, exactly 100 KM for a year included, meets no refusal here. Small sums, so low severity. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214, not yet cross-checked.",
+  "explanation": "Who: businesses established abroad. Witness: a Slovenian firm pays 90 KM of VAT on services bought in Sarajevo in 2026 and nothing else, meets every condition of čl. 53 st. 2 and claims for the whole year. The law gives the refund to 'every' such business; under the rulebook no claim is possible, for a year (at least 100 KM) or a shorter period (more than 800 KM). Law and rulebook are read as in the module; no priority rule reconciles them (a rulebook against its law, unsettled_of_rank_ne). Readings: the law is read as a permission to grant the refund; 'pod uslovima i na način propisan ovim zakonom' points to the law's own conditions, which name no least amount. The decisive reading: the UIO regulates 'bliže … uslovi i način povrata' (čl. 53 st. 4), taken as in BIH-0502 as working out those conditions and the procedure. If 'uslovi' covered a least amount, there would be no contradiction; such amounts are common in refund schemes. Controls: a claim for an admitted amount, exactly 100 KM for a year included, meets no refusal here. Small sums, so low severity. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved in MH-2214. Cross-checked in MH-2410 (second formalization written without seeing the first; both prove the conflict, on unsettled_of_rank_ne, and each witness falls under both norms of the other module). Same conditions: a taxable person not established in BiH, purchases for a business that would carry a right to deduct in BiH, no other supplies in BiH, a claim, less than 100 KM of input VAT; the amounts of rulebook čl. 94 st. 5 and 6 are encoded alike. Both read 'propisan ovim zakonom' as the law's own conditions and čl. 53 st. 4 ('bliže regulirati') as no leave to add a least amount; settled_if_law_yields in the second shows that on the other reading the pair would be settled. Differences, none of which touches the witnesses (90 KM in the year in both): (a) the situation is one claim in the first, a whole calendar year in the second, whose conduct is the claim filed. The second thus proves that no claim for any period is open to a business with less than 100 KM in the year. The first's collide_below_100 also reaches a small claim for part of a year with more VAT in it, which čl. 94 st. 5 may only postpone to the yearly claim; the finding is about the year; (b) the first has the filing of the claim as a condition, the second as the conduct.",
   "explanation_bs": "Zakon svakom stranom obvezniku daje pravo na povrat, a pravilnik ne dopušta zahtjev za iznose ispod 100 KM godišnje.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3216",
-    "theorem": "BihLaw.Findings.Bih3216.conflict"
+    "theorem": "BihLaw.Findings.Bih3216.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3216CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3216CrossCheck.conflict",
+      "issue": "MH-2410"
+    }
   }
 }
