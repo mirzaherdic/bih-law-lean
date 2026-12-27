@@ -17,8 +17,9 @@ Read:
   ZCP čl. 43 (material provisions 'ovog zakona') and ZPIO čl. 4, 108 st. 3 and 127 st. 5 speak against it. Not settled here; the certify batch decides it first. MH-1813 dropped pairs of ranges in the VAT and excise laws on čl. 103 st. 3,
   without this obstacle: the Authority applies those laws itself.
   MH-2200 (BIH-3206, rejected) has since read čl. 103 st. 3 as meaning just this case, one misdemeanour that several rules describe; its reach to the courts in customs cases is the question left.
-  **Decided in MH-2417**: it does not bind the courts for two ranges within ZCP (`docs/method/conflicts.md`, "Two fine ranges for one act"). For an act that ZPIO itself fines too (BIH-3415 to 3418) the question stays open.
+  **Decided in MH-2417**: it does not bind the courts for two ranges within ZCP (`docs/method/conflicts.md`, "Two fine ranges for one act"). For an act that ZPIO itself fines too, ZPIO gives way to ZCP by its čl. 108 st. 3 before the question arises (MH-2419, BIH-3415 to 3418, rejected).
 - Import and export duties are indirect taxes (Zakon o sistemu indirektnog oporezivanja čl. 1 st. 2).
+  Added in MH-2419: that definition holds for that law. ZPIO čl. 6 has its own, which counts them only where they are named; čl. 117 and 121 do not name them.
 
 ## Candidates added
 
@@ -103,4 +104,4 @@ ZCP with ZPIO:
 
 - čl. 113 st. 1 (five years) with ZCP čl. 39 (three), and čl. 125, 127 (the Authority decides) with ZCP čl. 42 (the courts), for the misdemeanours of ZCP: ZPIO čl. 108 st. 3 gives them to the special law. Settled;
 - čl. 104 st. 3 (no liability after voluntary correction) and čl. 112 (half of the fine): grounds ZCP does not mention and does not exclude;
-- čl. 120 (500 KM; 1.000 KM with damage) with ZCP čl. 10: 500 KM is in both for a natural person; with damage the pair has the shape of the candidate on čl. 119 and stands or falls with it.
+- čl. 120 (500 KM; 1.000 KM with damage) with ZCP čl. 10: 500 KM is in both for a natural person; with damage the pair has the shape of the candidate on čl. 119 and stands or falls with it. It falls: settled for ZCP (MH-2419).

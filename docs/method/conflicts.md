@@ -243,8 +243,11 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - **Two ranges in the state law on customs misdemeanours** (28/22; MH-2417, BIH-3405 to 3410): čl. 103 st. 3 above does not bind the courts there. 'Odgovorna lica' are those who commit what is laid down 'u ovom
   zakonu' (čl. 106 st. 1), čl. 108 st. 3 leaves customs misdemeanours to a special law, and 28/22 čl. 43 has the courts apply the material provisions 'ovog zakona' (so also Zakon o prekršajima čl. 8 st. 1). The 'carinska pitanja'
   of čl. 103 st. 1 are then the customs breaches the procedure law fines itself. An inference: say so and prove the other reading as a control
-  (`BihLaw/Findings/Bih3405.lean`, not to be opened in the cross-checks of BIH-3405 to 3410). **It does not reach** an act that the procedure law fines
-  too (BIH-3415 to 3418): there the offender is an 'odgovorno lice' of that law, and čl. 103 st. 3 has to be decided anew; nor VAT and excise fines, which no special law takes out (above).
+  (`BihLaw/Findings/Bih3405.lean`, not to be opened in the cross-checks of BIH-3405 to 3410). For an act that the procedure law fines
+  too, see the next item; VAT and excise fines, which no special law takes out, are above.
+- **A customs breach that the procedure law fines too** (MH-2419, BIH-3415 to 3418, rejected): čl. 108 st. 3 gives it to 28/22, so čl. 116 to 121 give way where that law fines the act, and čl. 2 st. 2 does not take back what
+  the same law gives away. An inference (čl. 116 and 119 name customs papers): prove the other reading as a control. Čl. 103 st. 3 then has one rule only. Read čl. 6 first: 'indirektni porezi' covers import and export duties
+  only where they are named, so čl. 117 and 121 do not reach them. Not decided: VAT or excise lost through the same customs declaration.
 - **The same rule, in that law**: look at the article of the customs law each point cites. The same article and the same carrying or filing: one misdemeanour. Different articles: a doubt (BIH-3406), stated in `explanation`.
   Where one point is narrower than several others taken together, prove that comparison as a control: the text does not say whether they are one rule (BIH-3406, 3410).
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
