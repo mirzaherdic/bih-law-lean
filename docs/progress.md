@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2539 · Cross-check of BIH-3587 to BIH-3590 (state against entity criminal codes: terrorism, trafficking of foreign victims, money laundering); all four certified
 - 2026-12-27 · MH-2533 · Cross-check: BIH-3559 to 3562 (state criminal code: mitigation limits, single sentence, fine of a legal person) certified
 - 2026-12-27 · MH-2537 · Cross-check: BIH-3576, BIH-3578, BIH-3579, BIH-3581 and BIH-3582 (penalty bands of the state Krivični zakon) certified; controls on the attempt and on čl. 219b st. 6 added to the first modules of BIH-3579 and BIH-3582
 - 2026-12-27 · MH-2534 · Cross-check: BIH-3564, 3565 and 3580 certified (state Krivični zakon, offences against the Armed Forces: two penalty ranges for one offence)

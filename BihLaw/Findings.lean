@@ -3920,9 +3920,13 @@ import BihLaw.Findings.Bih3584
 import BihLaw.Findings.Bih3585
 import BihLaw.Findings.Bih3586
 import BihLaw.Findings.Bih3587
+import BihLaw.Findings.Bih3587CrossCheck
 import BihLaw.Findings.Bih3588
+import BihLaw.Findings.Bih3588CrossCheck
 import BihLaw.Findings.Bih3589
+import BihLaw.Findings.Bih3589CrossCheck
 import BihLaw.Findings.Bih3590
+import BihLaw.Findings.Bih3590CrossCheck
 import BihLaw.Findings.Bih3591
 import BihLaw.Findings.Bih3592
 import BihLaw.Findings.Bih3592CrossCheck
