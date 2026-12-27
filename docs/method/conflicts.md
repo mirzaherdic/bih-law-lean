@@ -286,6 +286,16 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
   meets both readings before resting the finding on one.
 
+## The principles clause of the administrative procedure laws
+
+'Pojedina pitanja postupka … mogu se samo izuzetno, posebnim zakonom, urediti drugačije …, s tim da ne mogu biti suprotna načelima ovog zakona' (čl. 2 of the FBiH and Brčko laws; the state law has 'protivna'). Decided in MH-2431 for Brčko
+(BIH-3523, rejected):
+
+- **It does not bind a later law of the same rank**: it tells whoever makes a special law how to make it. A later special law that excludes the appeal prevails. An inference: say so, and prove the other reading as a control.
+- **An earlier special law**: *specialis* and *posterior* point opposite ways whatever čl. 2 does (BIH-1695, certified).
+- **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
+  Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).

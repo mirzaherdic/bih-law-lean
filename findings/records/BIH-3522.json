@@ -1,6 +1,6 @@
 {
   "id": "BIH-3522",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "found_in": "MH-2344",
   "found_at": "2026-12-26",
@@ -61,7 +61,30 @@
       "article": "čl. 23 st. 1",
       "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
       "quote": "Sud će rješenjem odbaciti tužbu ako utvrdi: … da akt koji se tužbom osporava nije upravni akt;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 7 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Upravni spor može se pokrenuti protiv upravnog akta koji je donesen u drugom stepenu."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima Brčko Distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko Distrikta BiH 4/00, 1/01",
+      "article": "čl. 19 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnim%20sporovima%20Brc--ko%20Distrikta%20BiH/000%2004-00%20Zakon%20o%20upravnim%20sporovma%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Ako u upravnom postupku Apelaciona komisija nije u roku od 30 dana ili u posebnom propisom određenom kraćem roku donijela rješenje po žalbi stranke"
     }
   ],
-  "explanation": "Who: a party about whose right the Mayor rules in the first instance, and the Basic Court. Witness: the Mayor rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 209 st. 3) and opens an administrative dispute at once (st. 1). The disputes law allows a dispute only against an 'upravni akt' (čl. 6 st. 1), an act of a body of čl. 4 (čl. 6 st. 2); čl. 4 names the departments and the persons with public powers of čl. 1 (enterprises, institutions and other legal persons), not the Mayor or the Government, and the court must reject a claim against an act that is no 'upravni akt' (čl. 23 st. 1). Priority: same order and rank; čl. 209 st. 1 is the special rule for rulings without an appeal, and earlier (3/00), čl. 4 and 6 the general and later ones (4/00, applied from 1. 4. 2001). Doubts: (1) the main one: whether čl. 4 is a closed list. The pilot decision on BIH-0010 read it so and called the result a gap in protection; the later decision on the FBiH law (BIH-1854, rejected) read the same kind of list by function. For the open reading here: 'druga lica koja imaju javna ovlaštenja'; čl. 9 st. 1 (third item) excludes only what the Assembly decides directly on statutory powers, which would be needless if only departments counted; čl. 19 has the Appeals Commission as a body whose acts are disputed, though čl. 4 does not name it. Unlike the FBiH čl. 11 st. 2, čl. 9 st. 2 here does not extend to the third item. If čl. 4 is open, nothing collides. (2) The Government stands in čl. 209 st. 3 by a later amendment (marked in the consolidation), so for it the dates are open: a later st. 3 may make the procedure law the later rule and settle the pair. (3) The Assembly is left out: čl. 9 st. 1 of the disputes law is later and narrower for it. Related: BIH-0010, BIH-1854. Record: documentation/leads/mh-2344-administrative-disputes.md."
+  "explanation": "Who: a party about whose right the Mayor rules in the first instance, and the Basic Court. Witness: the Mayor rules on a party's right in an administrative matter. The procedure law excludes an appeal (čl. 209 st. 3) and opens an administrative dispute at once (st. 1). The disputes law allows a dispute only against an 'upravni akt' (čl. 6 st. 1), an act of a body of čl. 4 (čl. 6 st. 2); čl. 4 names the departments and the persons with public powers of čl. 1 (enterprises, institutions and other legal persons), not the Mayor or the Government, and the court must reject a claim against an act that is no 'upravni akt' (čl. 23 st. 1). Priority: same order and rank; čl. 209 st. 1 is the special rule for rulings without an appeal, and earlier (3/00), čl. 4 and 6 the general and later ones (4/00, applied from 1. 4. 2001). Doubts: (1) the main one: whether čl. 4 is a closed list. The pilot decision on BIH-0010 read it so and called the result a gap in protection; the later decision on the FBiH law (BIH-1854, rejected) read the same kind of list by function. For the open reading here: 'druga lica koja imaju javna ovlaštenja'; čl. 9 st. 1 (third item) excludes only what the Assembly decides directly on statutory powers, which would be needless if only departments counted; čl. 19 has the Appeals Commission as a body whose acts are disputed, though čl. 4 does not name it. Unlike the FBiH čl. 11 st. 2, čl. 9 st. 2 here does not extend to the third item. If čl. 4 is open, nothing collides. (2) The Government stands in čl. 209 st. 3 by a later amendment (marked in the consolidation), so for it the dates are open: a later st. 3 may make the procedure law the later rule and settle the pair. (3) The Assembly is left out: čl. 9 st. 1 of the disputes law is later and narrower for it. Related: BIH-0010, BIH-1854. Record: documentation/leads/mh-2344-administrative-disputes.md.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3522",
+    "theorem": "BihLaw.Findings.Bih3522.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-2431 on the reading of čl. 4, as BIH-1854; proved in Lean on that reading: BihLaw.Findings.Bih3522.not_genuine. Čl. 4 is not a closed list. Čl. 7 st. 1 of the same law opens the dispute against an act made in the second instance, and čl. 19 st. 1 names the body that makes it, the Appeals Commission (so also the procedure law čl. 11 st. 1). The Commission is neither a department nor a legal person with public powers. Read as closed, čl. 6 would forbid the ordinary administrative dispute (closed_contradicts_art7). 'Druga lica koja imaju javna ovlaštenja' are therefore read by function: whoever rules in an administrative matter in the exercise of public powers. Čl. 9 st. 1 item 3 agrees: it takes out what the Assembly decides directly on statutory powers, needless under a closed list, and does not name the Mayor or the Government. The dispute that čl. 209 st. 1 of the procedure law opens is then open under the disputes law too. For the Mayor this is an interpretation: whoever adds only the Commission to čl. 4 has a genuine conflict, since the special rule is the earlier one (genuine_if_only_commission; closed list: genuine_if_closed). For that reading: čl. 1 and 4 do not name the Mayor, and čl. 36, 47 and 48 have the court turn to the Mayor to have its judgments carried out by the 'nadležni organ'. For the Government the pair is settled on every reading (government_settled): 19/07 čl. 3 added it to čl. 209 st. 3 (in force 17. 7. 2007), so the special rule is also the later one. No court ruling on the point was read. The pilot decision on BIH-0010 took čl. 4 as closed without weighing čl. 7 and 19; BIH-0010 is therefore a candidate again."
 }

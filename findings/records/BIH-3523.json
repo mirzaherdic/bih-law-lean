@@ -1,6 +1,6 @@
 {
   "id": "BIH-3523",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "found_in": "MH-2344",
   "found_at": "2026-12-26",
@@ -43,7 +43,21 @@
       "article": "čl. 2 st. 1",
       "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim zakonom, urediti drugačije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 208 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "ako ovim ili posebnim zakonom nije propisano da žalba nije dopuštena"
     }
   ],
-  "explanation": "Who: a prisoner whose conditional release the Commission refuses. The sanctions law excludes both the appeal and the administrative dispute (čl. 46 st. 1, 31/11). The procedure law allows an appeal against every first-instance decision where a law excludes the dispute (čl. 209 st. 2), and čl. 11 st. 1, one of its principles, lets a law exclude the appeal only if rights are protected in another way; the sanctions law names none (čl. 46 st. 2 only lets the prisoner ask again after a year). Unlike the FBiH law on which BIH-1859 was rejected (čl. 11 st. 2: no appeal without a second-instance body unless a law provides one), the Brčko law has one general appeal body, the Appeals Commission (čl. 11 st. 1, 210 st. 1). Doubts: (1) the main one: the sanctions law is the special and later law, so it prevails unless čl. 2 (a special law may not be contrary to the principles of this law) protects the principles against later laws of the same rank; if it does not, the pair is settled; (2) whether conditional release is an administrative matter (čl. 1a) and the Commission, appointed by the Mayor (čl. 40), a body whose decisions the Appeals Commission hears (čl. 210 st. 1); (3) 'Komisije iz člana 43' is read as the Commission of čl. 40. Related: BIH-0010, BIH-1859. Record: documentation/leads/mh-2344-administrative-disputes.md."
+  "explanation": "Who: a prisoner whose conditional release the Commission refuses. The sanctions law excludes both the appeal and the administrative dispute (čl. 46 st. 1, 31/11). The procedure law allows an appeal against every first-instance decision where a law excludes the dispute (čl. 209 st. 2), and čl. 11 st. 1, one of its principles, lets a law exclude the appeal only if rights are protected in another way; the sanctions law names none (čl. 46 st. 2 only lets the prisoner ask again after a year). Unlike the FBiH law on which BIH-1859 was rejected (čl. 11 st. 2: no appeal without a second-instance body unless a law provides one), the Brčko law has one general appeal body, the Appeals Commission (čl. 11 st. 1, 210 st. 1). Doubts: (1) the main one: the sanctions law is the special and later law, so it prevails unless čl. 2 (a special law may not be contrary to the principles of this law) protects the principles against later laws of the same rank; if it does not, the pair is settled; (2) whether conditional release is an administrative matter (čl. 1a) and the Commission, appointed by the Mayor (čl. 40), a body whose decisions the Appeals Commission hears (čl. 210 st. 1); (3) 'Komisije iz člana 43' is read as the Commission of čl. 40. Related: BIH-0010, BIH-1859. Record: documentation/leads/mh-2344-administrative-disputes.md.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3523",
+    "theorem": "BihLaw.Findings.Bih3523.not_genuine"
+  },
+  "rejected_reason": "Settled for the sanctions law, proved in Lean (MH-2431): BihLaw.Findings.Bih3523.not_genuine (settled_209, settled_11). Čl. 46 st. 1 is special (rulings on conditional release) and later (adopted 12. 10. 2011); čl. 2, 11 and 209 st. 2 of the procedure law have stood since 3/00 (in force 5. 9. 2000; the original and every amending law were read), and the consolidated text 48/11 enacts nothing. Čl. 2 of the procedure law does not protect its principles against a later law: like the second sentence of čl. 11 st. 1 it tells whoever makes a special law how to make it, it stands in a law of the same rank, and no clause that gives the procedure law a higher one was found in the Statute. The procedure law itself leaves the exclusion to special laws: čl. 208 st. 1, as 21/18 wrote it (in force 2. 6. 2018), gives the appeal only 'ako ovim ili posebnim zakonom nije propisano da žalba nije dopuštena', with no condition on other protection (art208_gives_way). Čl. 209 st. 2 is not among the principles (part I, chapter I), so čl. 2 would not reach it. That čl. 2 does not bind a later law is an inference; on the other reading čl. 11 would hold and the pair would be open (conflict_if_principles_bind). That conditional release is an administrative matter and that the prisoner has no other protection are assumed in the candidate's favour. Whether the protection is enough is a question of the Statute and the Constitution, not of these two laws. Unlike BIH-1859, the reason is not a missing second instance: the Brčko law has the Appeals Commission."
 }

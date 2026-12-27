@@ -5,7 +5,8 @@ import BihLaw.Defeasible
 # BIH-0010: appeal where court review is excluded (čl. 209 st. 2) vs no appeal against the Assembly, Government and Mayor (čl. 209 st. 3)
 
 Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine (Službeni glasnik Brčko distrikta BiH
-3/00, …, 48/11 prečišćeni tekst, 21/18, 23/19). Rejected candidate, proved here (MH-268).
+3/00, …, 48/11 prečišćeni tekst, 21/18, 23/19). Settled on the closed reading of ZUS čl. 4 (MH-268). **BIH-0010 is a candidate again**
+(MH-2431): BIH-3522 reads ZUS čl. 4 by function, and on that reading the cases of st. 2 and st. 3 cross.
 
 St. 2 allows an appeal against every first-instance decision "kada je zakonom isključena mogućnost
 upravnog spora"; st. 3 forbids an appeal against first-instance acts of the Assembly, the Government
@@ -113,7 +114,7 @@ theorem more_specific : MoreSpecific noAppealTopBodies appealWhereNoDispute := b
   cases t.body <;> decide
 
 /-- *Lex specialis* settles the collision for st. 3: same act, rank and legal order, st. 3 strictly
-narrower, and no clause saying otherwise. The rejection of BIH-0010, proved. -/
+narrower, and no clause saying otherwise. The closed reading of ZUS čl. 4 on which BIH-0010 was rejected until MH-2431. -/
 theorem settled : Settled noAppealTopBodies appealWhereNoDispute :=
   settled_specialis_within_act rfl rfl rfl more_specific (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
