@@ -1,6 +1,6 @@
 {
   "id": "BIH-3808",
-  "title": "Child over 14 born abroad and adopted by two adopters with different entity citizenships who agree: acquires the agreed citizenship only with its own consent (Brčko law on choice and change of entity citizenship čl. 6 st. 2) vs as the parents agreed (Zakon o državljanstvu BiH čl. 28 st. 2 tač. b)",
+  "title": "Child over 14 born abroad whose parents (or adopters) have different entity citizenships and agree: acquires the agreed citizenship only with its own consent (Brčko law on choice and change of entity citizenship čl. 6 st. 2) vs as the parents agreed (Zakon o državljanstvu BiH čl. 28 st. 2 tač. b)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "steći državljanstvo entiteta kako je to dogovoreno među roditeljima"
     }
   ],
-  "explanation": "Witness: a couple from Brčko, one a citizen of the Federation and one of Republika Srpska, fully adopts a girl of 15 born abroad (state law čl. 8 allows it up to 18). They agree on the Federation; she refuses. The state law gives her the citizenship the parents agreed on ('dijete će … steći'); under the Brčko law she does not acquire it without her consent. Doubts: (1) the state law asks for the consent of a child over 14 in four other places (čl. 11, 12, 19, 22) and not here, which may be a choice or an omission; it may also be read as leaving the point open, and then the Brčko law only adds to it and nothing collides; (2) the state rule says 'među roditeljima', which must be read to cover adopters, as the opening words of st. 2 do; (3) the case is rare. The condition as such protects the child; the finding is only that the two texts give different answers. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that names the rule to apply and does not settle the clash; the state law is of another legal order. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "explanation": "Witness: a girl of 15 was born in Vienna to a citizen of the Federation and a citizen of Republika Srpska, and her birth was never entered in BiH; the family now lives in Brčko and asks for the entry. The parents agree on the Federation; she refuses. The state law gives her the citizenship the parents agreed on ('dijete će … steći'); under the Brčko law she does not acquire it without her consent. The same holds for a girl of 15 born abroad and fully adopted by such a couple (state law čl. 8: under 18; conflict_adopted), but the family laws allow a full adoption only up to the age of ten (FBiH čl. 101, RS čl. 180, Brčko čl. 86 st. 1), so that is in practice an adoption made abroad. Proved in MH-2481, which added the case of descent. With her consent, or up to 14, nothing collides (no_collision_with_consent). The pair does not depend on whether a person may hold both entity citizenships. The Brčko law must agree with the state law and with the entity laws (its čl. 1 st. 3): that says what the law must be and does not settle the clash; read as a rule that the Brčko law gives way, it would settle the pair for the state law (settled_if_brcko_yields). Doubts: (1) the state law asks for the consent of a child over 14 in four other places (čl. 11, 12, 19, 22) and not here, which may be a choice or an omission; it may also be read as leaving the point open, and then the Brčko law only adds to it and nothing collides (no_collision_if_consent_left_open); (2) the state law sets no time for the parents' agreement; if it had to be made at birth, only the case of adoption would remain, and there 'među roditeljima' must be read to cover adopters, as the opening words of st. 2 do; (3) the case is rare. The condition as such protects the child; the finding is only that the two texts give different answers. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3808",
+    "theorem": "BihLaw.Findings.Bih3808.conflict"
+  }
 }
