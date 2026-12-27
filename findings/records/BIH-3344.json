@@ -3,7 +3,7 @@
   "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it: the decision must be issued and served at least 12 hours before the assembly (KS Zakon o javnom okupljanju čl. 17 st. 4 with čl. 16 st. 2, čl. 17 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,7 @@
       "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
     }
   ],
-  "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3344.defect : ImpossibleDuty). Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). It does not need a late notice: a ban issued 48 hours before and received 30 hours before gives the same (defect_after_ordinary_notice). With a ban received at least 48 hours before the assembly the duty can always be met (met_if_received_48). The minister does not choose when the ban is issued, so cannot avoid the situation, and must decide ('mora'); the rule does not merely limit a power. Doubt: the time limit may be read as meant only for appeals filed while it can still be kept; then nothing is impossible (met_if_only_early_appeals). The article has no such words. Record: documentation/leads/mh-2036-public-gatherings.md.",
+  "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3344.defect : ImpossibleDuty). Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). It does not need a late notice: a ban issued 48 hours before and received 30 hours before gives the same (defect_after_ordinary_notice). With a ban received at least 48 hours before the assembly the duty can always be met (met_if_received_48). The minister does not choose when the ban is issued, so cannot avoid the situation, and must decide ('mora'); the rule does not merely limit a power. Doubt: the time limit may be read as meant only for appeals filed while it can still be kept; then nothing is impossible (met_if_only_early_appeals). The article has no such words. Record: documentation/leads/mh-2036-public-gatherings.md. Cross-check (MH-2483): the second module (BihLaw.Findings.Bih3344CrossCheck) was written, built and committed before the first was opened. It proves the same impossible duty. Same conditions: a ban under čl. 16 and an appeal filed after its receipt and within 24 hours of it. Same compliance condition: the decision is not issued before the appeal is filed, not served before it is issued, and served at least 12 hours before the assembly. Same provisions and same witness: ban issued and received 24 hours before the assembly, appeal 10 hours before it. Differences, none of which removes the defect: (1) the cross-check writes the peaceful assembly, the ban under čl. 16 and the organiser as appellant as conditions; in the first the situation type takes them for granted; (2) the first covers only appeals filed before the assembly begins; the cross-check also those filed later but within the 24 hours, which cannot be decided in time either; (3) the cross-check records that the notice was a late one and proves that the ban of the witness was in time (witness_ban_in_time); in both, whether the reasons were 'naročito opravdani' plays no part. Both prove that an appeal filed 12 hours before the assembly or earlier can be decided in time, and that nothing is impossible if the duty covered only such appeals. No error was found in either module.",
   "found_in": "MH-2036",
   "found_at": "2026-12-26",
   "defect": {
@@ -53,6 +53,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3344",
-    "theorem": "BihLaw.Findings.Bih3344.defect"
+    "theorem": "BihLaw.Findings.Bih3344.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3344CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3344CrossCheck.defect",
+      "issue": "MH-2483"
+    }
   }
 }

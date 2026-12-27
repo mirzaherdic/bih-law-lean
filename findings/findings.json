@@ -176853,7 +176853,7 @@
     "title": "Political gathering organised by a religious community: forbidden and fined 2.000 KM (HNK Zakon o javnom okupljanju čl. 2 st. 2, čl. 17 st. 5) vs the freedom of peaceful assembly of everyone, without discrimination on the ground of religion (Ustav BiH čl. II st. 3 i), st. 4; Evropska konvencija čl. 11, 14)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -176920,12 +176920,17 @@
         "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi, kao što su spol, rasa, boja kože, jezik, vjeroispovijest"
       }
     ],
-    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3337.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term). Who: a religious community in the canton that organises a peaceful public gathering on a political question, for example against a bill. Čl. 2 st. 1 of the same law counts gatherings 'u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana' as public gatherings, open to every other organiser (others_may); čl. 2 st. 2 closes them to religious communities, without conditions and whatever the danger, and čl. 17 st. 5 fines the organiser. Čl. 11 st. 1 of the Convention gives the freedom to everyone, and čl. 14 secures it without discrimination on the ground of religion. The Convention applies directly in BiH and has priority over all other law (Ustav BiH čl. II st. 2); the Constitution lists the freedom itself (čl. II st. 3 i), proved separately: conflict_constitution). The priority names the norm to apply and does not cure the ban (freedom_superior). Doubts: (1) whether the ban is necessary for one of the aims of čl. 11 st. 2 is for the courts; a State may want religious communities kept out of politics, but the ban is general, without exception, and picks its addressees by religion; if it is necessary nothing collides (no_collision_if_necessary), and no judgment on this question was read; (2) 'svako' is read as including a religious community; if only natural persons had the freedom, nothing collides (no_collision_if_only_natural_persons); (3) čl. 16 of the Convention allows limits on the political activity of foreigners, so a foreign community is left out (no_collision_if_foreign); (4) the state law on freedom of religion (5/04) is not in corpus/ and was not compared; (5) 'politički skup' is not defined; the case is one on every reading. The Covenant on Civil and Political Rights čl. 21 gives the same freedom with a like limit (MH-2085). Text of the Convention: the Bosnian translation of the Council of Europe, not the gazette's. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3337.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term). Who: a religious community in the canton that organises a peaceful public gathering on a political question, for example against a bill. Čl. 2 st. 1 of the same law counts gatherings 'u svrhu javnog izražavanja misli ili ostvarivanja političkih interesa građana' as public gatherings, open to every other organiser (others_may); čl. 2 st. 2 closes them to religious communities, without conditions and whatever the danger, and čl. 17 st. 5 fines the organiser. Čl. 11 st. 1 of the Convention gives the freedom to everyone, and čl. 14 secures it without discrimination on the ground of religion. The Convention applies directly in BiH and has priority over all other law (Ustav BiH čl. II st. 2); the Constitution lists the freedom itself (čl. II st. 3 i), proved separately: conflict_constitution). The priority names the norm to apply and does not cure the ban (freedom_superior). Doubts: (1) whether the ban is necessary for one of the aims of čl. 11 st. 2 is for the courts; a State may want religious communities kept out of politics, but the ban is general, without exception, and picks its addressees by religion; if it is necessary nothing collides (no_collision_if_necessary), and no judgment on this question was read; (2) 'svako' is read as including a religious community; if only natural persons had the freedom, nothing collides (no_collision_if_only_natural_persons); (3) čl. 16 of the Convention allows limits on the political activity of foreigners, so a foreign community is left out (no_collision_if_foreign); (4) the state law on freedom of religion (5/04) is not in corpus/ and was not compared; (5) 'politički skup' is not defined; the case is one on every reading. The Covenant on Civil and Political Rights čl. 21 gives the same freedom with a like limit (MH-2085). Text of the Convention: the Bosnian translation of the Council of Europe, not the gazette's. Record: documentation/leads/mh-2036-public-gatherings.md. Cross-check (MH-2483): the second module (BihLaw.Findings.Bih3337CrossCheck) was written, built and committed before the first was opened. It proves the same conflict, against the Constitution (conflict) and against the Convention (conflict_convention). Same conditions: a religious community as organiser, a political gathering, a peaceful one; the freedom gives way where the ban is necessary (čl. 11 st. 2) and for foreigners (čl. 16). Same witness: a domestic religious community's peaceful gathering on a political question; each is a case of the other module. Differences, none of which removes the conflict: (1) the first theorem supposes that the ban is not necessary; the cross-check supposes that it is not necessary or that it discriminates ('bez diskriminacije', čl. 14, a second open term), so it proves the conflict wherever the first does and also where a court finds only discrimination; (2) the cross-check writes the derogation in an emergency (čl. 15) and the abuse of rights (čl. 17) as exceptions too; the first leaves them out, and the witness is neither; (3) the cross-check asks for a public gathering as čl. 2 st. 1 of the cantonal law defines it; the first takes it for granted; (4) the first alone proves which norm is to be applied and what follows if only natural persons had the freedom. No error was found in either module. A control was added to the first: if a clear line drawn by a law were enough by itself, nothing collides (no_collision_if_line_suffices). A short web search found no judgment on a ban of this kind. Certified on the open terms: it is a conflict if the court finds the ban unnecessary, or discriminatory, in such a case.",
     "found_in": "MH-2036",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3337",
-      "theorem": "BihLaw.Findings.Bih3337.conflict"
+      "theorem": "BihLaw.Findings.Bih3337.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3337CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3337CrossCheck.conflict",
+        "issue": "MH-2483"
+      }
     },
     "open_terms": [
       {
@@ -176933,6 +176938,12 @@
         "article": "čl. 11 st. 2",
         "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
         "why": "the article lists the aims and leaves the weighing of the ban against them to the court"
+      },
+      {
+        "term": "bez diskriminacije",
+        "article": "čl. 14",
+        "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the text names grounds, religion among them, and does not say when a difference has a sufficient reason; only the cross-check names it, as an alternative to the first term"
       }
     ]
   },
@@ -177286,7 +177297,7 @@
     "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it: the decision must be issued and served at least 12 hours before the assembly (KS Zakon o javnom okupljanju čl. 17 st. 4 with čl. 16 st. 2, čl. 17 st. 1)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -177326,7 +177337,7 @@
         "quote": "iz naročito opravdanih razloga, prijava se može podnijeti najkasnije 48 sati prije početka održavanja mirnog okupljanja"
       }
     ],
-    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3344.defect : ImpossibleDuty). Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). It does not need a late notice: a ban issued 48 hours before and received 30 hours before gives the same (defect_after_ordinary_notice). With a ban received at least 48 hours before the assembly the duty can always be met (met_if_received_48). The minister does not choose when the ban is issued, so cannot avoid the situation, and must decide ('mora'); the rule does not merely limit a power. Doubt: the time limit may be read as meant only for appeals filed while it can still be kept; then nothing is impossible (met_if_only_early_appeals). The article has no such words. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3344.defect : ImpossibleDuty). Who: the minister who decides the appeal. An assembly is notified 48 hours before for justified reasons (čl. 10 st. 4) and banned 24 hours before (čl. 16 st. 2). The organiser has 24 hours from receipt to appeal (čl. 17 st. 1) and appeals 14 hours after it, 10 hours before the assembly. The appeal is in time; the decision had to be issued and served two hours before the appeal existed. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). It does not need a late notice: a ban issued 48 hours before and received 30 hours before gives the same (defect_after_ordinary_notice). With a ban received at least 48 hours before the assembly the duty can always be met (met_if_received_48). The minister does not choose when the ban is issued, so cannot avoid the situation, and must decide ('mora'); the rule does not merely limit a power. Doubt: the time limit may be read as meant only for appeals filed while it can still be kept; then nothing is impossible (met_if_only_early_appeals). The article has no such words. Record: documentation/leads/mh-2036-public-gatherings.md. Cross-check (MH-2483): the second module (BihLaw.Findings.Bih3344CrossCheck) was written, built and committed before the first was opened. It proves the same impossible duty. Same conditions: a ban under čl. 16 and an appeal filed after its receipt and within 24 hours of it. Same compliance condition: the decision is not issued before the appeal is filed, not served before it is issued, and served at least 12 hours before the assembly. Same provisions and same witness: ban issued and received 24 hours before the assembly, appeal 10 hours before it. Differences, none of which removes the defect: (1) the cross-check writes the peaceful assembly, the ban under čl. 16 and the organiser as appellant as conditions; in the first the situation type takes them for granted; (2) the first covers only appeals filed before the assembly begins; the cross-check also those filed later but within the 24 hours, which cannot be decided in time either; (3) the cross-check records that the notice was a late one and proves that the ban of the witness was in time (witness_ban_in_time); in both, whether the reasons were 'naročito opravdani' plays no part. Both prove that an appeal filed 12 hours before the assembly or earlier can be decided in time, and that nothing is impossible if the duty covered only such appeals. No error was found in either module.",
     "found_in": "MH-2036",
     "found_at": "2026-12-26",
     "defect": {
@@ -177336,7 +177347,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3344",
-      "theorem": "BihLaw.Findings.Bih3344.defect"
+      "theorem": "BihLaw.Findings.Bih3344.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3344CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3344CrossCheck.defect",
+        "issue": "MH-2483"
+      }
     }
   },
   {
@@ -177344,7 +177360,7 @@
     "title": "Appeal against the ban of a peaceful assembly filed less than 12 hours before it, the ban having been received late: the decision must be issued at least 12 hours before the assembly (BPK Zakon o javnom okupljanju čl. 17 st. 3 with čl. 16 st. 2, čl. 17 st. 1)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -177375,7 +177391,7 @@
         "quote": "Рјешење из става (1) овог члана мора се донијети најкасније 48 сати прије пријављеног почетка одржавања мирног окупљања."
       }
     ],
-    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3345.defect : ImpossibleDuty). Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). Weaker than the same defect in Kanton Sarajevo (BIH-3344): it needs a ban received less than 36 hours before the assembly (needs_late_receipt), that is a delay of more than 12 hours between a ban issued in time and its receipt. The law sets no time for the delivery, while the time for the appeal runs from receipt. With a ban received 48 hours before, the last hour for the appeal is 24 hours before the assembly and the duty can always be met (met_if_received_48). Doubt: the time limit may be read as meant only for appeals filed while it can still be kept (met_if_only_early_appeals). The article has no such words. A lead of MH-2000. Record: documentation/leads/mh-2036-public-gatherings.md.",
+    "explanation": "Formalized and proved in MH-2367 (BihLaw.Findings.Bih3345.defect : ImpossibleDuty). Who: the police commissioner who decides the appeal. The ban is issued 48 hours before the assembly, which is all čl. 16 st. 2 asks, and received 30 hours before it. The organiser has 24 hours from receipt (čl. 17 st. 1) and appeals 10 hours before the assembly. The appeal is in time; the decision was due two hours earlier. In general the duty cannot be met exactly when the appeal is filed less than 12 hours before the assembly (impossible_iff). Weaker than the same defect in Kanton Sarajevo (BIH-3344): it needs a ban received less than 36 hours before the assembly (needs_late_receipt), that is a delay of more than 12 hours between a ban issued in time and its receipt. The law sets no time for the delivery, while the time for the appeal runs from receipt. With a ban received 48 hours before, the last hour for the appeal is 24 hours before the assembly and the duty can always be met (met_if_received_48). Doubt: the time limit may be read as meant only for appeals filed while it can still be kept (met_if_only_early_appeals). The article has no such words. A lead of MH-2000. Record: documentation/leads/mh-2036-public-gatherings.md. Cross-check (MH-2483): the second module (BihLaw.Findings.Bih3345CrossCheck) was written, built and committed before the first was opened. It proves the same impossible duty. Same conditions: a ban under čl. 16 and an appeal filed after its receipt and within 24 hours of it. Same compliance condition: the decision is not issued before the appeal is filed and is issued at least 12 hours before the assembly; neither asks for service, of which čl. 17 st. 3 does not speak. Same provisions and same witness: ban issued 48 hours before the assembly, received 30 hours before it, appeal 10 hours before it. Differences, none of which removes the defect: (1) the cross-check writes the peaceful assembly, the ban under čl. 16 and the organiser as appellant as conditions; in the first the situation type takes them for granted; (2) the first covers only appeals filed before the assembly begins; the cross-check also those filed later but within the 24 hours, which cannot be decided in time either; (3) the cross-check proves that the ban of the witness was issued in time (witness_ban_in_time); the first proves how late the ban must be received (needs_late_receipt). Both prove that nothing is impossible if the duty covered only appeals filed 12 hours before the assembly or earlier. No error was found in either module.",
     "found_in": "MH-2036",
     "found_at": "2026-12-26",
     "defect": {
@@ -177385,7 +177401,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3345",
-      "theorem": "BihLaw.Findings.Bih3345.defect"
+      "theorem": "BihLaw.Findings.Bih3345.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3345CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3345CrossCheck.defect",
+        "issue": "MH-2483"
+      }
     }
   },
   {

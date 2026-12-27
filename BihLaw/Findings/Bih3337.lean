@@ -118,6 +118,14 @@ theorem freedom_superior : PrevailsBy .superior freedom ban ∧ PrevailsBy .supe
 theorem no_collision_if_necessary (s : Gathering) (h : necessary.Holds s) : ¬ Collide ban freedom s :=
   not_collide_of_defeated_right ⟨_, List.mem_cons_self _ _, h⟩
 
+/-- The reading not taken: a clear line drawn by a law is enough by itself, whether or not it is necessary in the case (added in the cross-check, MH-2483). -/
+def freedomIfLineSuffices : Norm Gathering Organises :=
+  { freedom with exceptions := [{ source := conventionSource "čl. 11 st. 2", holds := ban.scope }] }
+
+/-- On that reading nothing collides. -/
+theorem no_collision_if_line_suffices (s : Gathering) : ¬ Collide ban freedomIfLineSuffices s :=
+  fun hc => not_collide_of_defeated_right ⟨_, List.mem_cons_self _ _, hc.1.1⟩ hc
+
 /-- Nor does anything collide where the community is foreign (Convention čl. 16). -/
 theorem no_collision_if_foreign (s : Gathering) (h : s.foreign = true) : ¬ Collide ban freedom s :=
   fun hc =>
