@@ -3,7 +3,7 @@
   "title": "Director to harmonise bylaws within 60 days 'od dana stupanja na snagu ovog zakona' (Brčko Zakon o porezu na dobit čl. 43 st. 2, added by 38/22): read in the act, the time ended in February 2011",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "Zakon o porezu na dobit je stupio na snagu 28. decembra 2010. godine, a njegove izmjene i dopune 31. decembra 2011. godine, 23. augusta 2012. godine i 25. augusta 2020 godine."
     }
   ],
-  "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3834.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0514, 0595 and 3833. The Assembly's print of 38/22 was read (skupstinabd.ba, a source of meta.json): čl. 3 inserts the paragraph ('U članu 43 iza stava 1 dodaje se novi stav 2 koji glasi'), adopted on 2 November 2022; čl. 4, its only final article, sets entry into force on the eighth day after publication and application from 1 January 2023, and no period of its own for bylaws. Čl. 43 st. 1 uses the same words for the entry into force of 2010. Complying means harmonising a bylaw that departs from what 38/22 wrote by 26 February 2011 and not before 2 November 2022. The publication day of 38/22 is not on record; the theorem holds for any. Counted from 38/22's entry into force the duty can be met (amendingLaw_meetable). Whether a bylaw did depart is not verified (no bylaw of this act is in corpus/).",
+  "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3834.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0514, 0595 and 3833. The Assembly's print of 38/22 was read (skupstinabd.ba, a source of meta.json): čl. 3 inserts the paragraph ('U članu 43 iza stava 1 dodaje se novi stav 2 koji glasi'), adopted on 2 November 2022; čl. 4, its only final article, sets entry into force on the eighth day after publication and application from 1 January 2023, and no period of its own for bylaws. Čl. 43 st. 1 uses the same words for the entry into force of 2010. Complying means harmonising a bylaw that departs from what 38/22 wrote by 26 February 2011 and not before 2 November 2022. The publication day of 38/22 is not on record; the theorem holds for any. Counted from 38/22's entry into force the duty can be met (amendingLaw_meetable). Whether a bylaw did depart is not verified (no bylaw of this act is in corpus/). Cross-check (MH-2582, BihLaw.Findings.Bih3834CrossCheck.defect, ImpossibleDuty, written without the first module): it proves the defect too, on the same reading ('ovog zakona' is the profit tax act, in force on 28 December 2010 by čl. 45; čl. 43 st. 1 uses the same words for it), with the same end of the period (26 February 2011) and the same witness class (the Director when 38/22 brings the paragraph in, with bylaws still to be aligned); each witness falls under the other's conditions. The compliance conditions agree: bylaws aligned within the 60 days and not before 2 November 2022, the day 38/22 was adopted; nothing is left to do where they already agree with the act. Differences, none of them a condition that removes the defect: (1) the first also requires a day from 38/22's entry into force, the second takes the situation to be the day the paragraph arises; (2) the first speaks of a bylaw that departs from what 38/22 wrote, the second of bylaws not aligned with the act as amended; (3) the second proves the defect for any end of the period before the adoption of 38/22 (impossible_of_periodEnd), so a last day moved to a working day (26 February 2011 was a Saturday) changes nothing. Both prove that the duty can be met if the 60 days run from 38/22 (amendingLaw_meetable; amending_law_reading_meetable). 38/22 čl. 3 and 4 were read again in the Assembly's file. As in BIH-3836, the explanation was seen just before the finished module was committed, which was not changed afterwards. Certified in MH-2582.",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3834",
-    "theorem": "BihLaw.Findings.Bih3834.defect"
+    "theorem": "BihLaw.Findings.Bih3834.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3834CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3834CrossCheck.defect",
+      "issue": "MH-2582"
+    }
   }
 }

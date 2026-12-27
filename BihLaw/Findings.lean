@@ -4231,10 +4231,13 @@ import BihLaw.Findings.Bih3832CrossCheck
 import BihLaw.Findings.Bih3833
 import BihLaw.Findings.Bih3833CrossCheck
 import BihLaw.Findings.Bih3834
+import BihLaw.Findings.Bih3834CrossCheck
 import BihLaw.Findings.Bih3835
 import BihLaw.Findings.Bih3836
+import BihLaw.Findings.Bih3836CrossCheck
 import BihLaw.Findings.Bih3838
 import BihLaw.Findings.Bih3839
+import BihLaw.Findings.Bih3839CrossCheck
 import BihLaw.Findings.Bih3840
 import BihLaw.Findings.Bih3841
 import BihLaw.Findings.Bih3842

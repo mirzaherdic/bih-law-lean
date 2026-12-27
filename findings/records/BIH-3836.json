@@ -3,7 +3,7 @@
   "title": "RS taxpayer to notify the opening or closing of any bank account within five days 'od dana registracije' (Zakon o poreskom postupku čl. 19 t. 7): for an account opened or closed later the time has already passed",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "može otvoriti račun za poreskog obveznika – pravno lice, dio pravnog lica ili za fizičko lice koje obavlja samostalnu djelatnost, samo ako poreski obveznik dostavi dokaz o registraciji u Poreskoj upravi."
     }
   ],
-  "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3836.defect (ImpossibleDuty) with 'registracije' read as the registration of the taxpayer: the title of Chapter V, čl. 19 t. 1, 28, 35 and 40 use the word so, and nowhere for an account. Complying means a notice by the fifth day and not before the account was opened or closed, since the notice is of an opening or closing that has happened (an inference). Every account opened or closed after the fifth day is caught (always_late). On the two other readings the duty can be met: five days from the opening or closing itself (account_meetable), which was probably meant, and only accounts of the first five days (firstDays_meetable), against 'bilo kojeg'.",
+  "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3836.defect (ImpossibleDuty) with 'registracije' read as the registration of the taxpayer: the title of Chapter V, čl. 19 t. 1, 28, 35 and 40 use the word so, and nowhere for an account. Complying means a notice by the fifth day and not before the account was opened or closed, since the notice is of an opening or closing that has happened (an inference). Every account opened or closed after the fifth day is caught (always_late). On the two other readings the duty can be met: five days from the opening or closing itself (account_meetable), which was probably meant, and only accounts of the first five days (firstDays_meetable), against 'bilo kojeg'. Cross-check (MH-2582, BihLaw.Findings.Bih3836CrossCheck.defect, ImpossibleDuty): it proves the defect too, on the same reading ('registracije' is the taxpayer's registration with the Tax Administration, 'bilo kojeg računa' has no limit in time), for the same witness class (a company registered in 2021 that closes an account in 2026), with the same addressees and the same compliance condition: a notice by the fifth day after registration and not before the opening or closing it is about. Each witness falls under the other's conditions. Differences, none of which removes the defect: (1) the second writes 'poreski obveznik' (čl. 2 tač. 5) as a condition, the first keeps it in the description of the situation; (2) the second also proves the case of an account opened later (defect_opening) and of a foreign person with income in the RS (defect_foreign), and the defect for any deadline before the event (impossibleAt_of_deadline), so also if the registration with the court is meant, which comes first (čl. 35 st. 1); (3) the first treats 'registracije' as the opening or closing itself as a reading of its own (account_meetable), the second as a repaired text (repaired_meetable), since the act knows no registration of an account; both show the duty can then be met, and both show it for the reading limited to the first five days (firstDays_meetable; limited_reading_meetable). The finding rests on the text as written. The two texts were written apart, but the second session saw this explanation in the seconds before its finished and built module was committed (a failed git command); the module was not changed after that. Certified in MH-2582.",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3836",
-    "theorem": "BihLaw.Findings.Bih3836.defect"
+    "theorem": "BihLaw.Findings.Bih3836.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3836CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3836CrossCheck.defect",
+      "issue": "MH-2582"
+    }
   }
 }
