@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2604 · Cross-check of BIH-3878 (unpaid state fine before an RS court: prison in its place against state čl. 43) and BIH-3880, BIH-3881, BIH-3882 (hearing day in the misdemeanour order already past at delivery; Brčko, FBiH, state): all four certified
 - 2026-12-27 · MH-2605 · Cross-check of five RS company law findings: BIH-3909 (registering a capital increase) and BIH-3913 (interest in a squeeze-out) certified; BIH-3907, 3908 and 3914 proved twice but left candidates, because the text leaves open which rule is the special one or how far it reaches
 - 2026-12-27 · MH-2606 · Cross-check: BIH-3901 (dead rule), BIH-3902 (on an open term) and BIH-3903 certified
 - 2026-12-27 · MH-84 · Company batch 1 (FBiH Zakon o privrednim društvima): BIH-3895, BIH-3898, BIH-3899 proved once; BIH-3896, BIH-3897 rejected as settled by lex specialis
