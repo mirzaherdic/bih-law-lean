@@ -70,6 +70,9 @@ None of the amendments touched čl. 58 or 59 of the civil service law, or čl. 1
 civil service law only if the times of čl. 19 are what it orders ('nastupaju') and not a condition of its application, otherwise the later ZKP settles the pair (proved as a control);
 the power of čl. 59 st. 2 is read as depending on the proceedings, as its opening words say; BIH-3315 stands or falls with the decree (BIH-1392).
 
+**Cross-check of batch 3 (MH-2420)**: BIH-3313 and 3314 certified. BIH-3312 stays a candidate: if the second sentence of čl. 19 ('Ako se radi o …') is a rule of its own, or its times are conditions, the
+later ZKP settles the pair, and the text does not decide between the readings. BIH-3315 stays a candidate until BIH-1392 (may a decree apply the law?) is answered; both its modules prove the conflict if it may.
+
 ## Dropped
 
 - **Parts of the listed provisions**: KS weapons law čl. 11 st. 4 tač. d for offences punishable by five years or more (the laws meet only at a maximum of exactly
