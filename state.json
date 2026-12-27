@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -509,8 +509,8 @@
    "bosnia-bih-law-lean-herdic": {
     "h": {
      "approach": "738f00c75e9b",
-     "audit": "21f49e33fc33",
-     "corpus": "0d884bac6b5f",
+     "audit": "9fbca4315a9a",
+     "corpus": "7a8b660fc5b6",
      "id": "4cedb90f8bff",
      "jurisdiction": "80be17b540c7",
      "kind": "835df9df5902",
@@ -526,8 +526,8 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "C",
-     "audit.faults_proved": 835,
-     "corpus.size": "10 certified conflicts, 22 candidates, 37 rejected (FINDINGS.md, 14 Dec 2026)",
+     "audit.faults_proved": 1405,
+     "corpus.size": "1,405 certified findings, 1,339 candidates, 811 rejected (FINDINGS.md, 27 Dec 2026)",
      "replication.ci": "green"
     },
     "t": [
@@ -1050,28 +1050,28 @@
    "brazil-tax-reform-kalbornoz": {
     "h": {
      "approach": "30ac12dcf843",
-     "audit": "43be822a4a40",
-     "corpus": "4b2d6edb81ed",
+     "audit": "b8a23e1a8f46",
+     "corpus": "6e043bf617b4",
      "derived_projects": "97d170e1550e",
      "id": "630aa8cc5c2f",
      "jurisdiction": "f37d2e6e4b29",
      "kind": "835df9df5902",
      "legal_domain": "63864e441bef",
      "posts": "97d170e1550e",
-     "replication": "2e4d07f218d6",
+     "replication": "ba9715046c67",
      "repo": "1d9ddbf46e8d",
      "sources": "97d170e1550e",
-     "techniques": "78cf357b9f48",
-     "title": "a7b3da9a3939",
+     "techniques": "ac2b30187def",
+     "title": "a36a6bde9da5",
      "who": "11f6f97ee3bb"
     },
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "B",
-     "audit.faults_read": 101,
-     "audit.units": 13367,
-     "corpus.size": "13,367 nodes; 12 Lean modules (0.3 MB)",
-     "replication.ci": "none"
+     "audit.faults_read": 1,
+     "audit.units": 155582,
+     "corpus.size": "763 federal norms, 155,582 nodes; 315 theorems",
+     "replication.ci": "green"
     },
     "t": [
      "calc-properties",
@@ -1119,7 +1119,7 @@
      "legal_domain": "9112caaf9118",
      "posts": "97d170e1550e",
      "replication": "ba9715046c67",
-     "repo": "584c7aa8c615",
+     "repo": "ed70d466c136",
      "sources": "fe804031319c",
      "techniques": "f94c6e5873a3",
      "title": "1c246e87b4f6",
@@ -1690,7 +1690,7 @@
    "china-lean-cn-law": {
     "h": {
      "approach": "5c12c0c8e98b",
-     "audit": "ad9f9e74a14b",
+     "audit": "4178e93f2f49",
      "corpus": "7cca5b71a632",
      "derived_projects": "97d170e1550e",
      "id": "6b8036e8177f",
@@ -1709,7 +1709,7 @@
      "approach.bommarito_level": "L1 + L3 (boundary rules)",
      "approach.route": "A+B",
      "audit.confirmed": 16,
-     "audit.faults_proved": 545,
+     "audit.faults_proved": 731,
      "audit.units": 23256,
      "corpus.size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
      "replication.ci": "green"
@@ -1848,6 +1848,35 @@
      "calc-properties",
      "conflicts",
      "deontic-types"
+    ]
+   },
+   "china-sizhi-king-ty": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "corpus": "044a1bdaae9b",
+     "derived_projects": "97d170e1550e",
+     "id": "3eb01c09d072",
+     "jurisdiction": "fc0950bf4b6f",
+     "kind": "842ca1212b39",
+     "legal_domain": "89d8927fbc36",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "7126fe9b92c7",
+     "sources": "a0368f6c513a",
+     "techniques": "e6f8a72cfc19",
+     "title": "c7af6b315f2e",
+     "who": "e3af14a0494e"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "corpus.size": "23,984 of 24,503 public models can be run, across 439 laws (v0.3.0, README); 3 Lean files of its own",
+     "replication.ci": "none"
+    },
+    "t": [
+     "conflicts",
+     "source-fidelity",
+     "three-valued"
     ]
    },
    "china-tax": {
@@ -2413,6 +2442,38 @@
      "source-fidelity"
     ]
    },
+   "delaware-dgcl-govlean": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "993d45d49536",
+     "corpus": "e1f00037ae22",
+     "derived_projects": "97d170e1550e",
+     "id": "047adeada536",
+     "jurisdiction": "e290c0fdc529",
+     "kind": "835df9df5902",
+     "legal_domain": "94b6ce5a4be0",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "87bb0afcffed",
+     "sources": "22baabb37d71",
+     "techniques": "39c8de8b13d0",
+     "title": "1939239d6356",
+     "who": "c82c17b1d21f"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.units": 204,
+     "corpus.size": "163 of 204 sections have rules; 1,381 rules, 355 checks; 71 Lean files (2.0 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "differential",
+     "procedure",
+     "source-fidelity",
+     "three-valued"
+    ]
+   },
    "denmark": {
     "h": {
      "approach": "8d2f4e854bf5",
@@ -2651,6 +2712,37 @@
      "differential",
      "open-texture",
      "three-valued"
+    ]
+   },
+   "ecuador-codigo-trabajo-aguiar": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "audit": "6fb679f42a12",
+     "corpus": "dba42e07bcb3",
+     "derived_projects": "97d170e1550e",
+     "id": "0ba7b16c5471",
+     "jurisdiction": "d9728e61b18b",
+     "kind": "835df9df5902",
+     "legal_domain": "95422d106ee2",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "2a01b8a4d5a8",
+     "sources": "381ccab97f75",
+     "techniques": "d81568765bc9",
+     "title": "5c0420783b3e",
+     "who": "70542bca6a55"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "audit.units": 663,
+     "corpus.size": "663 articles, 371 executable rules, 290 theorems and 96 numerical examples (README); 31 .lean files (0.7 MB)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "calc-properties",
+     "conflicts",
+     "in-force"
     ]
    },
    "ecuador-constitution-ec-kaijin7": {
@@ -4048,6 +4140,36 @@
      "source-fidelity"
     ]
    },
+   "ihl-rome-statute-orfali": {
+    "h": {
+     "approach": "64fc938dd252",
+     "audit": "dfdc6268a15f",
+     "corpus": "985c234732a5",
+     "derived_projects": "97d170e1550e",
+     "id": "f8bc13ee217e",
+     "jurisdiction": "4e41ba3c8df2",
+     "kind": "835df9df5902",
+     "legal_domain": "65ec4cb7195b",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "6842dc54e3c6",
+     "sources": "9cf02ede1ac2",
+     "techniques": "16f3e2fd42e7",
+     "title": "42bcc07b0bdf",
+     "who": "0fb4bdf299e6"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B+C",
+     "audit.units": 161,
+     "corpus.size": "161 customary rules, 60 war crimes, 40 treaties and instruments, 196 States; 12 Lean files",
+     "replication.ci": "green"
+    },
+    "t": [
+     "open-texture",
+     "proved-vs-read"
+    ]
+   },
    "india-advocu-constitution": {
     "h": {
      "approach": "05205b332f83",
@@ -4902,8 +5024,8 @@
    "italy-lorenzo": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "e06cebce9f26",
-     "corpus": "e3a978f9ba2b",
+     "audit": "4d9572a828c6",
+     "corpus": "3739e97a957a",
      "derived_projects": "97d170e1550e",
      "id": "495c0be7666a",
      "jurisdiction": "dd4328a7570e",
@@ -4920,9 +5042,9 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.faults_proved": 34198,
-     "audit.refs_checked": 905409,
-     "audit.units": 97951,
+     "audit.faults_proved": 36243,
+     "audit.refs_checked": 902633,
+     "audit.units": 97925,
      "corpus.size": "2,071 Lean files (169.8 MB)",
      "replication.ci": "green"
     },
@@ -5505,7 +5627,7 @@
      "jurisdiction": "b36a45bdc8f1",
      "kind": "835df9df5902",
      "legal_domain": "024928b776d5",
-     "posts": "dbd640817bef",
+     "posts": "b87c69e09174",
      "replication": "2821cf4bc012",
      "repo": "2be88ca4242c",
      "sources": "edc6311062b4",
@@ -8709,7 +8831,7 @@
      "jurisdiction": "451c249c86b1",
      "kind": "835df9df5902",
      "legal_domain": "d4220c8b671a",
-     "posts": "558520df25bf",
+     "posts": "6ecfde5bea2c",
      "replication": "ba9715046c67",
      "repo": "2c34dae0c9c4",
      "sources": "4a700b3198a3",
@@ -8792,7 +8914,7 @@
    "sweden-agency-regulations-sirmacke": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "fe1150e2cab0",
+     "audit": "e4d3b15ef20e",
      "corpus": "3a6959d2a9c7",
      "derived_projects": "97d170e1550e",
      "id": "ca5faae60e17",
@@ -8810,8 +8932,8 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.confirmed": 429,
-     "audit.faults_proved": 429,
+     "audit.confirmed": 414,
+     "audit.faults_proved": 414,
      "audit.refs_checked": 20175,
      "audit.units": 3525,
      "corpus.size": "3,525 regulations in 78 of 91 collections (checked at least in part); 20,175 citations",
@@ -9810,10 +9932,10 @@
      "jurisdiction": "3169cbb4843d",
      "kind": "835df9df5902",
      "legal_domain": "d97b4b48d743",
-     "posts": "97d170e1550e",
+     "posts": "ee08fe91a43c",
      "replication": "ba9715046c67",
      "repo": "e7f851d37951",
-     "sources": "6955ae8223c0",
+     "sources": "8c3f2c662d86",
      "techniques": "577e4f86714c",
      "title": "7ba4c2974e3f",
      "who": "3dd150994142"
@@ -10689,7 +10811,7 @@
    "xunhaoz/taiwan-traffic-law-lean",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -12041,6 +12163,7 @@
   "blagoysimandov/zakonify-calendar": "2026-12-19",
   "blagoysimandov/zakonifyv2": "2026-12-19",
   "bloodamber/generalized-golomb-rulers-counting-and-diameter": "2026-12-19",
+  "bobikenobi12/koigonapisa": "2026-12-27",
   "bochencs/pc6135-planar-mie-and-perturbed-lj-crystallization": "2026-12-25",
   "bokuweb/lawean": "2026-12-19",
   "brenorb/leis-formais": "2026-12-19",
@@ -12073,6 +12196,7 @@
   "dakotatexas/code-du-travail-renvois": "2026-12-19",
   "darthdanamesh/cok2010inlean4": "2026-12-19",
   "darwin/lean-cz-taxes": "2026-12-19",
+  "david44hello/paper_planar-ising-particle-counting-mass-law": "2026-12-27",
   "degrootruben/lean-dutch-law": "2026-12-19",
   "derekblair/canadian-law-lean": "2026-12-19",
   "devitltduk/uk-tax-lean": "2026-12-19",
@@ -13652,6 +13776,7 @@
   "truth-mines/area-law-local-dimension": "2026-12-25",
   "ualnt/lean-danish-law": "2026-12-19",
   "unjuno/japan-tax-law-lean": "2026-12-19",
+  "vaguiarl/ecu_lean-law": "2026-12-27",
   "valentinstrach/eu-law-lean": "2026-12-19",
   "vespertinewater/prclaw": "2026-12-19",
   "victorgschneider/lean-lei-br": "2026-12-19",
