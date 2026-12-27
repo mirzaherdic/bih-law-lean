@@ -36749,6 +36749,99 @@
       "known": []
     },
     {
+      "id": "rs-zip-138",
+      "title": "RS Zakon o izvršnom postupku čl. 138 st. 1, 2: the largest share of a monthly income that enforcement may take",
+      "module": "BihLaw.Discovery.RsZip138",
+      "rules": 2,
+      "features": [
+        {
+          "field": "above",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 138 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 138 st. 1",
+          "exception": "čl. 138 st. 2",
+          "when": {
+            "above": true
+          },
+          "reading": "st. 2 keeps the limit of st. 1 to incomes up to 1.000 KM and sets its own share for the part above"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 138 st. 1",
+                "čl. 138 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "above": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 138 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 138 st. 1",
+            "čl. 138 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "above": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "rs-zjo-30",
       "title": "RS Zakon o javnom okupljanju čl. 9 st. 1 and čl. 30 st. 1, 2: whether an organised gathering is reported",
       "module": "BihLaw.Discovery.RsZjo30",

@@ -210952,5 +210952,325 @@
     "found_in": "MH-2628",
     "found_at": "2026-12-27",
     "rejected_reason": "Decided in MH-2640 (BihLaw.Findings.Bih3950.not_genuine : ¬ GenuineConflict). Čl. 433m st. 1 is read as speaking to the decision on the marriage, st. 2 to the decision on the child, so no part of a judgment falls under both. Grounds: the heading of the chapter defines 'porodični sporovi' (parental care, contact, paternity and maternity, maintenance of minors) and keeps 'bračni sporovi' apart, čl. 433z and 433k name both side by side, and čl. 433m has one paragraph for each. The Porodični zakon has every judgment that ends a marriage decide on the children too (čl. 72 st. 1, 53 st. 3 and 4), and its čl. 76 cuts it into parts: on a revision it may not be changed 'u dijelu o prestanku braka', which supposes a revision that reaches the other parts. Its čl. 107 st. 4 and 299a always allow a revision on parental care, contact and maintenance of minors, with no exception for a decision given with the divorce. This is an inference, not a clause: st. 1 says 'presude' and names no part. The reading not taken, st. 1 on the whole judgment, is proved as a control (conflict_if_whole_judgment). If a decision on the child within a matrimonial dispute were no family dispute at all, st. 2 would not reach it and nothing would collide either."
+  },
+  {
+    "id": "BIH-3951",
+    "title": "Sale of real property in enforcement: a secured creditor gets a right of pre-emption at the price reached at the third hearing (RS Zakon o izvršnom postupku čl. 89 st. 6), and the enforcement ends after the second (čl. 95 st. 1)",
+    "kind": "dead_rule",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 89 st. 6",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Уколико нема носилаца права прече куповине из члана 83. став 1. овог закона, лице које по одредбама члана 98. овог закона има право првенственог намирења из продајне цијене стиче право прече куповине по цијени постигнутој на трећем рочишту."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 95 st. 1",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Суд ће обуставити извршење ако се непокретност није могла продати ни на другом рочишту."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 89 st. 3",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Ако се непокретност не прода на првом, суд ће заказати друго рочиште у року од 30 дана."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 89 st. 4",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "На другом рочишту непокретност не може бити продата за мање од једне трећине вриједности утврђене закључком о продаји."
+      }
+    ],
+    "defect": {
+      "rule_norm": 1,
+      "condition": "по цијени постигнутој на трећем рочишту",
+      "why_unsatisfiable": "A price can be reached at a third hearing only if one is held. The act has a first and a second hearing (čl. 89 st. 2 to 4) and orders the court to discontinue the enforcement when the property could not be sold at the second (čl. 95 st. 1). The paragraph on the third hearing (st. 5) was deleted by 57/12, and 67/13 changed \"trećem\" to \"drugom\" in čl. 95 st. 1."
+    },
+    "explanation": "Who: a creditor with priority under čl. 98 who wants to buy the property where nobody has a registered right of pre-emption. St. 6 gives that right only at the price reached at the third hearing. No third hearing can be held: 57/12 deleted st. 5, which provided for it, and 67/13 has the court discontinue after the second. So the right the law still promises can never arise. Doubts: (1) hearings may be counted in fact: one put off (čl. 87 st. 3, 90 st. 1), or declared failed and held again (čl. 92 st. 3), could make a later one the third in time. The act counts by function, first and second, and sets the lowest price for these two only (an inference). (2) The words may be a slip for \"drugom\": then the rule lives, but the text does not say so. (3) A new enforcement after the discontinuance (čl. 95 st. 3) starts again with a first hearing. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+    "found_in": "MH-2631",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3952",
+    "title": "Worker's salary, enforcement order enforceable but not final: the employer must pay the creditor (RS Zakon o izvršnom postupku čl. 159 st. 1) vs may not withhold from the salary without the worker's consent or a final court decision (Zakon o radu čl. 136 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 159 st. 1",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Рјешењем о извршењу на плати одређује се запљена одређеног дијела плате и налаже се послодавцу који извршенику исплаћује плату да новчани износ за који је одређено извршење исплати, односно исплаћује тражиоцу извршења након извршности рјешења о извршењу, ако овим законом није дугачије одређено."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+        "article": "čl. 136 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+        "quote": "Poslodavac ne može, bez pristanka radnika ili bez pravosnažne odluke nadležnog suda, svoje ili tuđe potraživanje prema radniku naplatiti obustavljanjem od plate ili naknade plate."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 13 st. 2",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Рјешење против кога је приговор одбијен, постаје извршно, а ако против таквог рјешења није допуштена жалба и правоснажно."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 13 st. 3",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Рјешење којим је приговор одбијен, постаје правоснажно ако жалба не буде о року изјављена или ако жалба буде одбијена."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+        "article": "čl. 136 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+        "quote": "Prinudno izvršenje na plati ili naknadi plate radnika sprovodi se u skladu sa odredbama Zakona o izvršnom postupku."
+      }
+    ],
+    "explanation": "Who: an employer served with an order on the salary of a worker. Witness: the title is a notarial deed (čl. 23 st. 1 tač. 3), so no court has decided on the claim; the objection is dismissed and an appeal is pending. The order is then enforceable (čl. 13 st. 2) but not final (st. 3). The enforcement law has the employer pay once it is enforceable; the labour law forbids withholding for anyone's claim without consent or a final court decision. Priority: the labour law is later (1/16; čl. 159 is of 59/03). Doubts: (1) which rule is the narrower turns on the comparison, as in BIH-3891: with orders already final the two cross and the later labour law prevails; for orders not yet final the enforcement rule looks the special one. (2) Čl. 136 st. 2 sends forced enforcement on a salary to the enforcement law; if that takes it out of st. 1, nothing collides, and st. 1 is left for set-off and withholding without an order. MH-2615 read the like Brčko reference as one to the manner of enforcement only. (3) The enforcement law gives way to a special law (čl. 1 st. 1). (4) Where the title is a final judgment, it may itself be the \"pravosnažna odluka\": that case is not claimed. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+    "found_in": "MH-2631",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3953",
+    "title": "Final money judgment against Republika Srpska, a town, a municipality or a public company: no enforcement on money needed for work of general interest, also in cases already begun (RS Zakon o izvršnom postupku čl. 166 st. 7, 8) vs the right to property and to have a judgment carried out (Protokol uz Konvenciju čl. 1; Konvencija čl. 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 166 st. 7",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_izmjenam_i_dopunama_zakona_o_izvrsnom_postupku_2.zip",
+        "quote": "Одредбе овог члана не примјењују се на новчана средства потребна за обављање послова од општег интереса Републике Српске, градова, општина и јавних предузећа која су неопходна за обављање послова од општег интереса, а која се налазе код банака у Републици Српској и на подручју Босне и Херцеговине."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 166 st. 8",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_izmjenam_i_dopunama_zakona_o_izvrsnom_postupku_2.zip",
+        "quote": "Одредба става 7. овог члана примјењује се и на извршне поступке који су започети прије ступања на снагу овог закона, а у којима извршење на новчаним средствима извршеника није у цијелости спроведено. Поступци из овог става завршиће се у складу са ставом 7. овог члана."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda (Protokol broj 1)",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako fizičko ili pravno lice ima pravo na neometano uživanje svoje imovine. Niko ne može biti lišen svoje imovine, osim u javnom interesu i pod uvjetima predviđenim zakonom i općim načelima međunarodnog prava."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Prilikom utvrđivanja građanskih prava i obaveza ili osnovanosti bilo kakve krivične optužbe protiv njega, svako ima pravo na pravično suđenje i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim, zakonom ustanovljenim sudom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 6",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
+      }
+    ],
+    "open_terms": [
+      {
+        "term": "u javnom interesu",
+        "article": "čl. 1",
+        "decided_by": "the court, in the end the Constitutional Courts and the European Court of Human Rights",
+        "why": "the article allows an interference in the public interest and leaves to the court whether this one strikes a fair balance"
+      }
+    ],
+    "explanation": "Who: the court and the bank with an order against a public debtor. Witness: a final judgment for damages against a municipality whose accounts hold only money needed for work of general interest. St. 7 takes that money out of čl. 166, so nothing is paid; st. 8 does the same where the enforcement has begun. The law sets no time, no share and no other way to be paid, and čl. 7 (64/05) also exempts property needed for such work. Protocol 1 čl. 1 protects a claim under a final judgment, and čl. 6 covers its enforcement: the European Court found both breached when RS suspended a whole class of final judgments because of the public debt (Čolić and Others v. BiH, 1218/07, 10. 11. 2009, § 15; read). The RS Constitutional Court struck the limit by budget line of 98/14 because it gave no guarantee of payment in a reasonable time (U-65/15, 28. 12. 2016; read); it quoted the older st. 7 and did not strike it. The Convention has priority (Ustav BiH čl. II st. 2): that names the norm to apply. Doubts: (1) whether the exemption strikes a fair balance is for the courts (open term); if it does, nothing collides. (2) It covers only what is necessary for the work, so a debtor with other money must pay: the witness needs one without it. (3) Čolić is about a suspension of all enforcement for one class of judgments, not an exemption of some funds. (4) St. 8 reaches back; the RS Constitution (čl. 110 st. 2) allows that where the general interest was established when the law was made. The act list of 119/26 names such a decision; its text was not read, so no breach of čl. 110 is claimed. Source: the gazette page of 119/26 was not found; čl. 166 st. 7 and 8 were read only in the text adopted by the National Assembly. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+    "found_in": "MH-2631",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3954",
+    "title": "Final judgment of a BiH court to be enforced both in RS and abroad: the court discontinues the enforcement at home if the foreign state does not recognise it (RS Zakon o izvršnom postupku čl. 23 st. 2) vs the right to property and to have a judgment carried out (Protokol uz Konvenciju čl. 1; Konvencija čl. 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 23 st. 2",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Ако је извршну исправу (правоснажну судску одлуку) домаћих судова потребно истовремено извршити у Републици Српској и некој страној држави, суд ће обуставити извршење такве одлуке уколико страна држава не призна одлуку домаћих судова."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 31 st. 4",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Тражилац извршења из члана 1. овог закона дужан је уз приједлог за дозволу извршења доставити доказ да је одлука домаћих судова призната у страној држави, те да је у цијелости извршио своју обавезу, у супротном, суд ће обуставити извршење."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Protokol uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda (Protokol broj 1)",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Svako fizičko ili pravno lice ima pravo na neometano uživanje svoje imovine. Niko ne može biti lišen svoje imovine, osim u javnom interesu i pod uvjetima predviđenim zakonom i općim načelima međunarodnog prava."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+        "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+        "quote": "Prilikom utvrđivanja građanskih prava i obaveza ili osnovanosti bilo kakve krivične optužbe protiv njega, svako ima pravo na pravično suđenje i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim, zakonom ustanovljenim sudom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 2",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "constitution",
+        "act": "Ustav Bosne i Hercegovine",
+        "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+        "article": "čl. II st. 6",
+        "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+        "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
+      }
+    ],
+    "open_terms": [
+      {
+        "term": "u javnom interesu",
+        "article": "čl. 1",
+        "decided_by": "the court, in the end the Constitutional Courts and the European Court of Human Rights",
+        "why": "the article allows an interference in the public interest and leaves to the court whether this one strikes a fair balance"
+      }
+    ],
+    "explanation": "Who: the enforcement court, and a creditor with a final judgment. Witness: the judgment orders the debtor to hand over things or pay, part of it in RS and part in a foreign state; that state refuses recognition for a reason of its own law. Čl. 23 st. 2 has the RS court discontinue the enforcement of the judgment, also for the part it could carry out itself, and čl. 31 st. 4 asks for proof of the recognition with the proposal. Protocol 1 čl. 1 protects a claim under a final judgment and čl. 6 covers its enforcement (Čolić and Others v. BiH, 1218/07, 10. 11. 2009, § 15, on another ground for not enforcing; read). The Convention has priority (Ustav BiH čl. II st. 2): that names the norm to apply. Doubts: (1) whether the rule serves a public interest and keeps a fair balance is for the courts (open term). It may protect a debtor whose own claim under the same judgment has to be met abroad; the words do not ask for mutual obligations. (2) \"Potrebno istovremeno izvršiti\" may be read narrowly, for duties that make sense only together; then few cases are left. (3) The creditor may propose enforcement again once the judgment is recognised, which is no help if it never is. Both paragraphs are of 118/07. No court decision on them was looked for beyond the sources of the corpus. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+    "found_in": "MH-2631",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3955",
+    "title": "Debtor's proposal to enforce on another object instead of real property is refused: no legal remedy (RS Zakon o izvršnom postupku čl. 71 st. 9) vs the right to an appeal or another legal remedy (Ustav Republike Srpske čl. 16 st. 2, 113)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 71 st. 9",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Против рјешења којим се одбија приједлог извршеника за промјену предмета извршења правни лијек није дозвољен."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 16 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Svakome je zajamčeno pravo na žalbu ili drugo pravno sredstvo protiv odluke kojom se rješava o njegovom pravu ili na zakonom zasnovanom interesu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 113 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Protiv pojedinačnih akata sudova, upravnih i drugih državnih organa, kao i organizacija koje vrše javna ovlašćenja, donesenih u prvom stepenu, može se izjaviti žalba nadležnom organu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 113 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se, izuzetno, može isključiti žalba, ako je na drugi način obezbijeđena zaštita prava i zakonitosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о извршном поступку",
+        "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+        "article": "čl. 71 st. 1",
+        "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+        "quote": "Извршеник може у року од три дана од дана достављања рјешења о извршењу предложити да се извршење одреди на другом предмету извршења."
+      }
+    ],
+    "explanation": "Who: a debtor whose real property is to be sold and who offers another object that would satisfy the creditor (čl. 71 st. 1, 4). The court refuses by a ruling (st. 3, 5). St. 9 allows no legal remedy at all; the Constitution guarantees everyone an appeal or another legal remedy against a decision on their right or interest based on law. Čl. 113 st. 1 allows an appeal against first-instance acts of courts, and st. 2 lets a law exclude it only if protection is ensured in another way. Rank does not settle: the Constitution names the norm to apply. Doubts: (1) the ruling may decide on no right or lawful interest, only on the course of the enforcement; the act itself gives the debtor the proposal and the conditions, and has the court rule on it. (2) The objection to the enforcement order (čl. 46, 47) may be thought the other remedy; its grounds are what prevents enforcement, not a better object, and its eight days may be over (an inference). (3) An action of the debtor's own or an appeal to the Constitutional Court of BiH may count as another remedy; BIH-3942 was rejected because such a way was found, so look for one first. The same question arises for conclusions, against which čl. 12 st. 6 allows no remedy; they mostly steer the proceedings, so they are not claimed. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+    "found_in": "MH-2631",
+    "found_at": "2026-12-27"
   }
 ]

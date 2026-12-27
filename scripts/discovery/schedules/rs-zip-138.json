@@ -1,0 +1,83 @@
+{
+ "act_dir": "rs/zakon-o-izvrsnom-postupku",
+ "act": "Закон о извршном поступку",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+ "version": "59/03 with nine amending laws to 119/26 applied by script (not an official consolidation)",
+ "id": "rs-zip-138",
+ "module": "RsZip138",
+ "title": "RS Zakon o izvršnom postupku čl. 138 st. 1, 2: the largest share of a monthly income that enforcement may take",
+ "situation": {
+  "name": "IncomePart",
+  "doc": "A part of a debtor's monthly income of the kinds čl. 138 st. 1 lists, up to 1.000 KM or above it."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "above",
+   "kind": "bool",
+   "name": "dio primanja preko 1.000 KM mjesečno",
+   "evidence": {
+    "article": "čl. 138 st. 2",
+    "quote": "На дијелу потраживања који прелази 1.000 КМ мјесечно, извршење се може спровести до износа од двије трећине потраживања."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share",
+  "doc": "the largest share enforcement may take of that part",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "једне половине"
+   },
+   {
+    "ctor": "twoThirds",
+    "label": "двије трећине"
+   }
+  ]
+ },
+ "no_domain_why": "the two paragraphs cover every income of st. 1 by their own words; the search is for collisions",
+ "rules": [
+  {
+   "cite": "čl. 138 st. 1",
+   "norm": "rs/zakon-o-izvrsnom-postupku#cl-138-1",
+   "given": [],
+   "when": [],
+   "out": "half",
+   "evidence": "Извршење на плати, накнади умјесто плате, накнади за скраћено радно вријеме и накнади због умањења плате и пензије, примања по основу накнаде због тјелесног оштећења према прописима о инвалидском осигурању, примања по основу социјалне помоћи, примања по основу привремене незапослености, примања по основу додатка на дјецу, примања по основу стипендије и помоћи ученицима и студентима и надокнада за рад осуђеника може се спровести до износа од једне половине.",
+   "unless": [
+    {
+     "field": "above",
+     "is": true,
+     "cite": "čl. 138 st. 2",
+     "words": "извршење се може спровести до износа од двије трећине потраживања",
+     "reading": "st. 2 keeps the limit of st. 1 to incomes up to 1.000 KM and sets its own share for the part above"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 138 st. 2",
+   "norm": "rs/zakon-o-izvrsnom-postupku#cl-138-2.2",
+   "given": [
+    [
+     "above",
+     true,
+     "На дијелу потраживања који прелази 1.000 КМ мјесечно"
+    ]
+   ],
+   "when": [],
+   "out": "twoThirds",
+   "evidence": "На дијелу потраживања који прелази 1.000 КМ мјесечно, извршење се може спровести до износа од двије трећине потраживања."
+  }
+ ],
+ "readings": [
+  "The share is read for each part of the income, because st. 2 treats the first 1.000 KM and the rest differently.",
+  "The RS article has no paragraph on a guaranteed salary or a minimum pension, so the collisions of the state, Brčko and FBiH laws (BIH-3888, 3889, 3894) have no counterpart here."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

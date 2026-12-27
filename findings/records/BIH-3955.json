@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3955",
+  "title": "Debtor's proposal to enforce on another object instead of real property is refused: no legal remedy (RS Zakon o izvršnom postupku čl. 71 st. 9) vs the right to an appeal or another legal remedy (Ustav Republike Srpske čl. 16 st. 2, 113)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 71 st. 9",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Против рјешења којим се одбија приједлог извршеника за промјену предмета извршења правни лијек није дозвољен."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 16 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Svakome je zajamčeno pravo na žalbu ili drugo pravno sredstvo protiv odluke kojom se rješava o njegovom pravu ili na zakonom zasnovanom interesu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 113 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Protiv pojedinačnih akata sudova, upravnih i drugih državnih organa, kao i organizacija koje vrše javna ovlašćenja, donesenih u prvom stepenu, može se izjaviti žalba nadležnom organu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 113 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Zakonom se, izuzetno, može isključiti žalba, ako je na drugi način obezbijeđena zaštita prava i zakonitosti."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 71 st. 1",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Извршеник може у року од три дана од дана достављања рјешења о извршењу предложити да се извршење одреди на другом предмету извршења."
+    }
+  ],
+  "explanation": "Who: a debtor whose real property is to be sold and who offers another object that would satisfy the creditor (čl. 71 st. 1, 4). The court refuses by a ruling (st. 3, 5). St. 9 allows no legal remedy at all; the Constitution guarantees everyone an appeal or another legal remedy against a decision on their right or interest based on law. Čl. 113 st. 1 allows an appeal against first-instance acts of courts, and st. 2 lets a law exclude it only if protection is ensured in another way. Rank does not settle: the Constitution names the norm to apply. Doubts: (1) the ruling may decide on no right or lawful interest, only on the course of the enforcement; the act itself gives the debtor the proposal and the conditions, and has the court rule on it. (2) The objection to the enforcement order (čl. 46, 47) may be thought the other remedy; its grounds are what prevents enforcement, not a better object, and its eight days may be over (an inference). (3) An action of the debtor's own or an appeal to the Constitutional Court of BiH may count as another remedy; BIH-3942 was rejected because such a way was found, so look for one first. The same question arises for conclusions, against which čl. 12 st. 6 allows no remedy; they mostly steer the proceedings, so they are not claimed. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+  "found_in": "MH-2631",
+  "found_at": "2026-12-27"
+}

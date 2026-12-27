@@ -1,0 +1,220 @@
+{
+ "issue": "MH-2631",
+ "kind": "sweep",
+ "title": "RS Zakon o izvršnom postupku within itself and against the constitutions, the European Convention and the RS laws that meet it",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-izvrsnom-postupku",
+   "fingerprint": "32d01ba931e63567dafb0eb30b4164eea98cc70e625e0b58865538e1ad37150a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Read whole within itself (ZIP = RS Zakon o izvršnom postupku), and čl. 23, 31, 71, 159, 166 against the constitutions, the Convention with Protocol 1 and the labour law; pairs dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3952",
+     "BIH-3953",
+     "BIH-3954",
+     "BIH-3955"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP against the provisions of the RS laws on civil, criminal, tax and non-contentious procedure, the family, obligations, real rights, land registers, cadastre, bankruptcy, liquidation, companies, courts, sanctions, social protection and pensions that meet it"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Those provisions were found by search and read; the acts were not read whole."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 138 st. 1, 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zip-138.json",
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Largest share of a monthly income by the part above 1.000 KM: no collision. No gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zip-138"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZIP čl. 1–137, 139–233"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "No further list of cases with one outcome each that needs a grid; the lowest price at each hearing (čl. 89, 131) was read by hand and each hearing has one."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 138 st. 1, 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zip-138.json",
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "The one threshold (1.000 KM) splits the income in two parts; it is entered as a yes/no feature of the part, so the search is the finite one above.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zip-138"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZIP čl. 1–137, 139–233"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "No other amounts compared with each other: fines (čl. 17), the security of čl. 86 and the farmland of čl. 79 stand alone, and so do the time limits."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Every condition read. Wrong references have one evident reading; čl. 229a and 230 look spent, which is no dead rule.",
+    "findings": [
+     "BIH-3951"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Every duty with a time limit or a document read for whether it can be met. Čl. 113 st. 5 and 198 st. 3 count from the making of a ruling, not its service: tight, not impossible.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 2 and the terms given in brackets"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "The circles the tool lists come from words used in their ordinary sense; none leaves a term without a meaning or with two.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-izvrsnom-postupku"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Read for duties to decide without an outcome; the civil procedure law (čl. 21) fills what is left open. The payment-order gap of BIH-3893 does not arise: čl. 50 st. 4.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "Čl. 166 st. 8, 229 to 233 and the dates of the amending laws read. Earlier versions were not searched as laws of their own; the laws that ended the delay of čl. 229a are not in the corpus.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZIP čl. 1–233 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2631-rs-enforcement.md"
+    ],
+    "acts": [
+     "rs/zakon-o-izvrsnom-postupku"
+    ],
+    "note": "No several duties on parts of one whole; the shares of čl. 138 are limits, not floors.",
+    "whole_act": true
+   }
+  ]
+ }
+}

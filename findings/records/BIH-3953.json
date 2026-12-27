@@ -1,0 +1,75 @@
+{
+  "id": "BIH-3953",
+  "title": "Final money judgment against Republika Srpska, a town, a municipality or a public company: no enforcement on money needed for work of general interest, also in cases already begun (RS Zakon o izvršnom postupku čl. 166 st. 7, 8) vs the right to property and to have a judgment carried out (Protokol uz Konvenciju čl. 1; Konvencija čl. 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 166 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_izmjenam_i_dopunama_zakona_o_izvrsnom_postupku_2.zip",
+      "quote": "Одредбе овог члана не примјењују се на новчана средства потребна за обављање послова од општег интереса Републике Српске, градова, општина и јавних предузећа која су неопходна за обављање послова од општег интереса, а која се налазе код банака у Републици Српској и на подручју Босне и Херцеговине."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 166 st. 8",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_izmjenam_i_dopunama_zakona_o_izvrsnom_postupku_2.zip",
+      "quote": "Одредба става 7. овог члана примјењује се и на извршне поступке који су започети прије ступања на снагу овог закона, а у којима извршење на новчаним средствима извршеника није у цијелости спроведено. Поступци из овог става завршиће се у складу са ставом 7. овог члана."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Protokol uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda (Protokol broj 1)",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Svako fizičko ili pravno lice ima pravo na neometano uživanje svoje imovine. Niko ne može biti lišen svoje imovine, osim u javnom interesu i pod uvjetima predviđenim zakonom i općim načelima međunarodnog prava."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Prilikom utvrđivanja građanskih prava i obaveza ili osnovanosti bilo kakve krivične optužbe protiv njega, svako ima pravo na pravično suđenje i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim, zakonom ustanovljenim sudom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 6",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
+    }
+  ],
+  "open_terms": [
+    {
+      "term": "u javnom interesu",
+      "article": "čl. 1",
+      "decided_by": "the court, in the end the Constitutional Courts and the European Court of Human Rights",
+      "why": "the article allows an interference in the public interest and leaves to the court whether this one strikes a fair balance"
+    }
+  ],
+  "explanation": "Who: the court and the bank with an order against a public debtor. Witness: a final judgment for damages against a municipality whose accounts hold only money needed for work of general interest. St. 7 takes that money out of čl. 166, so nothing is paid; st. 8 does the same where the enforcement has begun. The law sets no time, no share and no other way to be paid, and čl. 7 (64/05) also exempts property needed for such work. Protocol 1 čl. 1 protects a claim under a final judgment, and čl. 6 covers its enforcement: the European Court found both breached when RS suspended a whole class of final judgments because of the public debt (Čolić and Others v. BiH, 1218/07, 10. 11. 2009, § 15; read). The RS Constitutional Court struck the limit by budget line of 98/14 because it gave no guarantee of payment in a reasonable time (U-65/15, 28. 12. 2016; read); it quoted the older st. 7 and did not strike it. The Convention has priority (Ustav BiH čl. II st. 2): that names the norm to apply. Doubts: (1) whether the exemption strikes a fair balance is for the courts (open term); if it does, nothing collides. (2) It covers only what is necessary for the work, so a debtor with other money must pay: the witness needs one without it. (3) Čolić is about a suspension of all enforcement for one class of judgments, not an exemption of some funds. (4) St. 8 reaches back; the RS Constitution (čl. 110 st. 2) allows that where the general interest was established when the law was made. The act list of 119/26 names such a decision; its text was not read, so no breach of čl. 110 is claimed. Source: the gazette page of 119/26 was not found; čl. 166 st. 7 and 8 were read only in the text adopted by the National Assembly. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+  "found_in": "MH-2631",
+  "found_at": "2026-12-27"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "BIH-3954",
+  "title": "Final judgment of a BiH court to be enforced both in RS and abroad: the court discontinues the enforcement at home if the foreign state does not recognise it (RS Zakon o izvršnom postupku čl. 23 st. 2) vs the right to property and to have a judgment carried out (Protokol uz Konvenciju čl. 1; Konvencija čl. 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 23 st. 2",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Ако је извршну исправу (правоснажну судску одлуку) домаћих судова потребно истовремено извршити у Републици Српској и некој страној држави, суд ће обуставити извршење такве одлуке уколико страна држава не призна одлуку домаћих судова."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о извршном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 59/03, 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 5/17 (odluka Ustavnog suda), 66/18, 119/26",
+      "article": "čl. 31 st. 4",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/27_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B8%D0%B7%D0%B2%D1%80%D1%88%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Тражилац извршења из члана 1. овог закона дужан је уз приједлог за дозволу извршења доставити доказ да је одлука домаћих судова призната у страној држави, те да је у цијелости извршио своју обавезу, у супротном, суд ће обуставити извршење."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Protokol uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda (Protokol broj 1)",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Svako fizičko ili pravno lice ima pravo na neometano uživanje svoje imovine. Niko ne može biti lišen svoje imovine, osim u javnom interesu i pod uvjetima predviđenim zakonom i općim načelima međunarodnog prava."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Prilikom utvrđivanja građanskih prava i obaveza ili osnovanosti bilo kakve krivične optužbe protiv njega, svako ima pravo na pravično suđenje i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim, zakonom ustanovljenim sudom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 6",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Bosna i Hercegovina, i svi sudovi, ustanove, organi vlasti, te organi kojima posredno rukovode entiteti ili koji djeluju unutar entiteta podvrgnuti su, odnosno primjenjuju ljudska prava i osnovne slobode na koje je ukazano u stavu 2."
+    }
+  ],
+  "open_terms": [
+    {
+      "term": "u javnom interesu",
+      "article": "čl. 1",
+      "decided_by": "the court, in the end the Constitutional Courts and the European Court of Human Rights",
+      "why": "the article allows an interference in the public interest and leaves to the court whether this one strikes a fair balance"
+    }
+  ],
+  "explanation": "Who: the enforcement court, and a creditor with a final judgment. Witness: the judgment orders the debtor to hand over things or pay, part of it in RS and part in a foreign state; that state refuses recognition for a reason of its own law. Čl. 23 st. 2 has the RS court discontinue the enforcement of the judgment, also for the part it could carry out itself, and čl. 31 st. 4 asks for proof of the recognition with the proposal. Protocol 1 čl. 1 protects a claim under a final judgment and čl. 6 covers its enforcement (Čolić and Others v. BiH, 1218/07, 10. 11. 2009, § 15, on another ground for not enforcing; read). The Convention has priority (Ustav BiH čl. II st. 2): that names the norm to apply. Doubts: (1) whether the rule serves a public interest and keeps a fair balance is for the courts (open term). It may protect a debtor whose own claim under the same judgment has to be met abroad; the words do not ask for mutual obligations. (2) \"Potrebno istovremeno izvršiti\" may be read narrowly, for duties that make sense only together; then few cases are left. (3) The creditor may propose enforcement again once the judgment is recognised, which is no help if it never is. Both paragraphs are of 118/07. No court decision on them was looked for beyond the sources of the corpus. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
+  "found_in": "MH-2631",
+  "found_at": "2026-12-27"
+}
