@@ -4050,9 +4050,13 @@ import BihLaw.Findings.Bih3711
 import BihLaw.Findings.Bih3712
 import BihLaw.Findings.Bih3712CrossCheck
 import BihLaw.Findings.Bih3713
+import BihLaw.Findings.Bih3713CrossCheck
 import BihLaw.Findings.Bih3714
+import BihLaw.Findings.Bih3714CrossCheck
 import BihLaw.Findings.Bih3715
+import BihLaw.Findings.Bih3715CrossCheck
 import BihLaw.Findings.Bih3716
+import BihLaw.Findings.Bih3716CrossCheck
 import BihLaw.Findings.Bih3717
 import BihLaw.Findings.Bih3717CrossCheck
 import BihLaw.Findings.Bih3718
