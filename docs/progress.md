@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2574 · Norms of the Brčko Zakon o preduzećima (49/11, 11/20): 1,304 norms on all 437 articles in force, every paragraph and list item linked or reviewed; company-law conventions and leads for MH-83
 - 2026-12-27 · MH-2580 · Certify tax batch 2: BIH-3834, 3836 (impossible duties) and 3839 ('nerezident' defined twice, on every reading) proved once; BIH-3835 (two latest-day limits on one report) and 3838 (special rule on the tax base) rejected with theorems
 - 2026-12-27 · MH-95 · Criminal procedure bylaws, Tier 1 dependencies only: no norms to extract. Two bylaws qualify, neither with a free official text: the FBiH rulebook on the discipline of juveniles 10/15 (BIH-2161) and, new, its RS twin 101/2010 (law čl. 153 st. 1; BIH-3677). The six bylaws that live findings set against a criminal law already have complete norms (corpus/sources/fbih--criminal-law-and-registers.md). Closed
 - 2026-12-27 · MH-2579 · Cross-check certifies BIH-3829, 3832, 3833; BIH-3830 and 3831 proved twice and left candidates (a reading the text leaves open)

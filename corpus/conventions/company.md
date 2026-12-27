@@ -3,6 +3,21 @@
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
 from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
+- Company laws (MH-2574: Brčko Zakon o preduzećima; `scripts/corpus/brcko_company_norms.py` holds the codes and the format of the hand-written lines in `scripts/corpus/company_norms/*.txt`,
+  and reports every sentence no norm quotes) use these addressees: `company (preduzeće, društvo)` for a rule on every form, and for one form `unlimited-liability partnership (… d.n.o.)`,
+  `limited partnership (… k.d.)`, `joint-stock company (… d.d.)`, `limited liability company (… d.o.o.)`; `partner of an unlimited-liability partnership`, `general partner (komplementar)`,
+  `limited partner (komanditor)`, `shareholder (dioničar)`, `member of a limited liability company`; `assembly (skupština)`, `supervisory board (nadzorni odbor)`, `management (uprava)`,
+  `members of the management` where the duty or liability is personal; `liquidator`, `founding act (osnivački akt)`, `statute (statut)`.
+- **Passive wording** ('prijava se podnosi', 'objavljuje se'): the body or company that does the act elsewhere in the law, with the condition `the text names no actor (passive)`.
+- **What the statute may change**: 'ako statutom nije drugačije određeno' is a condition of the rule; 'statutom se može odrediti' is a `competence` of the statute
+  (the RS norms, MH-2575, record it as a `permission`: compare both modalities).
+- **Majorities and shares**: `majority_fraction_min` ("2/3") of the votes or shares represented, `basic_capital_fraction_min` of the whole basic capital: keep them apart, the law uses both.
+  A minority right has `capital_share_percent_min`; a ceiling `basic_capital_percent_max`; a loss `loss_basic_capital_percent_min`. The minimum capital is `capital_min_km` (keys shared with the RS norms, MH-2575).
+- **Time limits**: also `deadline_weeks`, `deadline_working_days`; `deadline_days_before` counted back from an assembly; `wait_months`, `wait_years` for a time before which an act may not be done;
+  `limitation_years` for a limitation period; `term_years_max` and `term_years_min` for a term of office.
+- **Void acts** ('ništav', 'nema pravno dejstvo') are a `definition` of the act's effect, beside the `prohibition` where the text states one.
+- **Fines** of a company: one `prohibition` per item with the fine; the fine of the responsible person for the same misdemeanours is one norm on its paragraph.
+- More English words: `pripajanje` merger, `spajanje` consolidation, `promjena oblika` change of form, `pravo preče kupovine` pre-emptive right, `prinudno poravnanje` compulsory settlement.
 - Laws on the registration of business entities (MH-81: state, FBiH, Brčko, RS; `scripts/corpus/registration_norms.py` holds the codes and the format of the hand-written lines
   in `scripts/corpus/registration_norms/*.txt`) use these addressees: `registration court (registarski sud)`, `competent registration court (nadležni registarski sud)`,
   `applicant (podnosilac prijave)`, `registered entity (subjekt upisa)`, `person with a legal interest (lice koje ima pravni interes)`, `special category of applicants for deletion

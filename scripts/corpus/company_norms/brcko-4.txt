@@ -1,0 +1,278 @@
+# Čl. 247-338 (joint-stock companies: changes of the statute and capital, voidness, end and liquidation), MH-2574; format: brcko_company_norms.py
+247.1 | o | GA | have the approval of all shareholders concerned for a decision amending the statute that imposes on all or some shareholders an additional contribution to the basic capital or other obligations
+247.2 | d | LAW | the previous paragraph applies also to a decision on the company's approval for the transfer of its shares
+248.1 | o | MB | apply for the entry of amendments of the statute in the Register | | | s1
+248.1 | o | MB | attach to the application the final text of the statute, with its statement that the amendments accord with the decision on them | | | s2
+248.1 | o | MB | attach the approval of the competent authority | the approval is necessary for the amendment | | s3
+248.2 | d | application for the entry of an amendment | may refer to documents already deposited in the Register | the amendment does not change any of the data of čl. 157 | | s1
+248.2 | o | MB | publish also the content of the amendments | they concern provisions of the statute that must be published under čl. 149; the text names no actor (passive) | | s2
+248.3 | d | amendments of the statute | enter into force on the day after publication | | in_force_days=1; deadline_from=publication
+249.1 | o | GA | adopt the decision to increase the basic capital by contributions by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s1
+249.1 | c | STA | may set a larger majority in relation to the share in the basic capital, and other conditions | for issuing non-voting preference shares | | s2
+249.2 | d | basic capital (osnovni kapital) | can be increased only by issuing new shares
+249.3 | o | GA | have the approval of the owners of all classes of shares for its decision | there are several classes of shares | | s1
+249.3 | o | shareholders of each class | adopt their decision by a two-thirds majority of the represented shares | | majority_fraction_min=2/3 | s2
+249.4 | o | decision to increase the basic capital | set the lowest part of the price of the share to be paid at once | the value of the newly issued shares is above their nominal value
+249.5 | x | JSC | increase the basic capital until earlier due contributions are fully paid | except where the unpaid part is one twentieth | unpaid_percent_max=5
+250.1 | o | decision to increase the basic capital | set the object of the contribution, the person from whom the company will obtain it and the nominal value of the shares guaranteeing the contribution | the increase is by contributions in things and rights
+250.2 | d | increase of the basic capital by non-monetary contributions | is subject to control by one or more auditors and the corresponding application of čl. 153, 154 and 155 | | | | čl. 153; čl. 154; čl. 155
+250.3 | p | CT | refuse the entry of the increase of the basic capital in the Register | the value of the contributions in things and rights is considerably below the nominal value of the shares to be issued for them
+251.1 | o | MB; president of the supervisory board | apply for the entry in the Register of the decision to increase the basic capital | | | s1
+251.1 | o | application for the entry of the decision | contain the auditor's report on the control of the contributions in things and rights | | | s2
+251.2 | o | application for the entry of the decision | contain the data on contributions to the basic capital that are not paid and the reasons for non-payment
+252.1 | o | subscriber of new shares | subscribe with a written statement (subscription certificate) containing the contribution stated by number, the nominal value and, if several classes are issued, the class of the share | | | s1
+252.1 | o | subscription certificate (potvrda o upisu) | be issued in two copies | | copies=2 | s2
+*252.1 | o | subscription certificate (potvrda o upisu) | contain the date of the decision to increase the basic capital; the value of the newly issued shares, the amount of payments and additional obligations; the data of čl. 250 st. 1 and, if several classes are issued, the total nominal value of each class; and the time at which the subscription ceases to bind if the increase has not been entered in the Register by then | | | s3
+252.2 | d | certificates without the complete data of the previous paragraph | have no legal effect
+252.3 | d | limitation not set in the subscription certificate | has no legal effect towards the company
+253.1 | p | existing shareholders | subscribe new shares by pre-emption in proportion to their shares in the basic capital | only if the contributions for the new shares are paid in money | deadline_days=15; deadline_from=notice of the right | s1-2
+253.2 | o | MB | publish a notice of the value of the newly issued shares and the time limit for exercising the pre-emptive right in at least two daily newspapers available in Brčko District | | deadline_days_before=30; deadline_from=end of the time limit for using the right; newspapers_min=2
+253.3 | p | GA | deny the pre-emptive right in part or in whole in the decision to increase the basic capital | | | s1
+253.3 | o | GA | adopt the denial of the pre-emptive right by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s2
+253.3 | c | STA | may set another majority and other conditions | | | s3
+253.4 | d | decision to deny the pre-emptive right in whole or in part | may be adopted only if the notice of the session of the assembly was given in accordance with čl. 227 st. 1 | | | s1
+253.4 | o | MB | submit to the assembly a written report on the reasons for the denial, explaining the proposed value of the newly issued shares | | | s2
+253.5 | d | pre-emptive right (pravo preče kupovine) | is not taken as denied | after the decision the company issued the shares to a financial organisation or another person obliged to offer them to the shareholders | | s1
+253.5 | o | MB | publish in the company's publications the offer of the financial organisation, with instructions for paying for the shares and the time limit for accepting it | | | s2
+254.1 | o | MB; president of the supervisory board | apply for the entry in the Register of the decision to increase the basic capital
+254.2 | d | application for entry in the Register | is subject to čl. 157 st. 1
+*254.3 | o | MB; president of the supervisory board | attach to the application two copies of the subscription certificate and a list of subscribers signed by the management, showing each subscriber's shares and payments; the contracts on which the data of čl. 250 are based or concluded for their performance, if the increase is by contributions in things and rights; an account of the company's costs of issuing the new shares; and the permission of the competent authority for the increase, if law or another regulation so provides | the text names no actor (passive) | copies=2
+254.4 | o | CT | deposit in the Register the originals or certified copies of the documents submitted | the text names no actor (passive)
+255 | d | increase of the basic capital | becomes valid on the day of entry in the Register
+256 | o | JSC | publish the notice of the registration of the increase, containing beside the data on the registration the value of the newly issued shares, the data on contributions in things and rights and the auditor's report on their value | the text names no actor (passive) | | s1
+256 | d | publication of these data | may refer to documents already deposited in the Register | | | s2
+257 | x | JSC | transfer rights to new shares or issue new shares before the entry of the increase of the basic capital in the Register | | | s1
+257 | d | shares issued before the entry | are null and void | | | s2
+257 | o | issuers of the shares | be jointly and severally liable to the shareholders for the damage from the premature issue | | | s3
+*258.1 | p | GA | decide on a conditional increase of the basic capital in order to secure the rights of bond owners to exchange them for shares or of priority in buying new shares, to prepare a merger or consolidation of companies, or to enable employees to exercise their right to new shares in exchange for earnings from the share in profit guaranteed by the company
+258.2 | d | nominal value of the conditional increase | may not exceed half of the basic capital at the time of the decision | | basic_capital_percent_max=50
+258.3 | d | decision of the assembly contrary to the previous paragraph | is null and void
+258.4 | d | LAW | the provisions on pre-emption in buying new shares apply accordingly to the issue of new convertible bonds
+259.1 | o | GA | adopt the decision on a conditional increase of the basic capital by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s1
+259.1 | c | STA | may set a larger majority, other conditions and the approval under čl. 249 st. 3 | | | s2
+*259.2 | o | decision on a conditional increase of the basic capital | state the purpose of the increase, the authorised proposers, and the value of the newly issued shares or the criteria for calculating it
+260.1 | o | decision on a conditional increase of the basic capital | set the contribution, the person from whom the company is to obtain it and the nominal value of the shares to be issued for it | contributions in things and rights | | s1
+260.1 | d | decision on a conditional increase by contributions in things and rights | is adopted only if obtaining them was announced in accordance with čl. 227 st. 1 | | | s2
+260.2 | d | employees' monetary claims from the share in profit, and convertible bonds given in exchange for shares | are not taken as contributions in things and rights
+260.3 | d | increase of the basic capital by contributions in things and rights | is subject to control by one or more auditors and the corresponding application of čl. 153, 154 and 155 | | | | čl. 153; čl. 154; čl. 155
+260.4 | o | CT | refuse the entry in the Register | the value of the contributions in things and rights is considerably below the nominal value of the shares to be issued for them
+261.1 | o | MB | apply for the entry in the Register of the decision on a conditional increase of the basic capital
+*261.2 | o | MB | attach to the application the contracts on obtaining the contributions and, if the increase is by contributions in things and rights, the report on their control; an account of the company's costs of issuing the shares; and the permission of the competent authority for the increase, if prescribed | the text names no actor (passive)
+261.3 | o | CT | deposit in the Register the originals or certified copies of the documents | the text names no actor (passive)
+262 | o | application for the entry of the conditional increase | contain the data of čl. 259 st. 2 and, if the increase is by contributions in things and rights, the data required under čl. 260 and on the control of those contributions | | | s1
+262 | d | application for the entry of the conditional increase | may refer to documents already deposited in the Register for the data under čl. 260 | | | s2
+263 | x | JSC; SH | issue shares, or exercise the right of pre-emption of new shares, before the entry of the decision on the conditional increase in the Register | | | s1
+263 | d | shares issued before the registration | are null and void | | | s2
+263 | o | issuers of the shares | be jointly and severally liable to the shareholders for the damage from the issue | | | s3
+264.1 | o | SH | exercise the right of pre-emption by a written statement issued in two copies | | copies=2 | s1
+264.1 | o | statement on exercising the right of pre-emption | contain the contribution stated by number, the nominal value and, if several classes are issued, the class of shares; the data of čl. 259 st. 2 for a contribution in things and rights; and the date of the decision on the conditional increase | | | s2
+264.2 | d | statement of the previous paragraph | has the same force as the subscription statement | | | s1
+264.2 | d | statements whose content does not comply with the previous paragraph or that contain limitations of the shareholders' obligations | are null and void | | | s2
+264.3 | d | limitation not stated in the statement | has no legal effect towards the company
+265.1 | p | MB | issue shares | only for the purpose set in the decision to increase the basic capital; after the shares are fully paid
+265.2 | p | MB | issue shares in exchange for convertible bonds | only if the difference between the value of the bonds issued and the higher nominal value of the shares can be covered from funds usable for that purpose or by an additional payment of the bond owners
+266 | d | conditional increase of the basic capital | is taken as concluded by the issue of the shares
+267.1 | o | MB | apply for the entry in the Register of the total amount of the conditionally increased capital | | deadline_days=30; deadline_from=issue of the shares
+267.2 | o | MB | attach to the application a copy of the subscription certificate and a list of the persons who used the right of prior subscription or of exchanging bonds, showing each shareholder's shares and the amounts paid to them | the text names no actor (passive)
+267.3 | o | MB | state in the application that the shares were issued only for the purpose set by the decision on the conditional increase and not before the total amount for them was paid
+267.4 | o | CT | deposit in the Register the original and certified copies of the documentation attached | the text names no actor (passive)
+268.1 | p | MB | increase the basic capital up to a certain nominal amount (authorised capital) by issuing new shares | authorised in accordance with the statute | deadline_years=5; deadline_from=entry of the company in the Register
+268.2 | o | GA | adopt the decision on the increase with the approval of a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s1
+268.2 | c | STA | may prescribe a qualified majority, other conditions and the approval of čl. 249 st. 3 | | | s2
+268.3 | d | amount of the authorised capital | may not exceed one half of the capital at the moment of giving the authorisation | | capital_percent_max=50 | s1
+268.3 | c | SB | approves the issue of the new shares | | | s2
+268.4 | c | STA | may provide that new shares be issued also to the company's employees
+269.1 | d | LAW | čl. 252 to 257 apply to the issue of new shares | unless this Law provides otherwise | | s1 | čl. 252; čl. 257
+269.1 | p | MB | issue new shares on the basis of the authorisation, without a special decision of the assembly | | | s2
+269.2 | p | authorisation (ovlaštenje) | contain the management's right to exclude the pre-emptive right to new shares | | | s1
+269.2 | d | LAW | čl. 253 st. 4 applies accordingly to authorisations based on amendments of the statute | | | s2
+269.3 | x | JSC | issue new shares until the due obligations for the previously issued basic capital are fully paid | | | s1
+269.3 | o | notice on the conclusion of the increase of the basic capital | state the unpaid obligations for the previously issued basic capital and the reasons for non-payment | | | s2
+269.4 | d | LAW | the previous paragraph does not apply when the shares are issued to the company's employees
+270.1 | c | MB | sets the purpose and conditions of issuing new shares, with the approval of the supervisory board | | | s1
+270.1 | o | MB | have the approval of the supervisory board also for the decision of čl. 269 st. 2 to exclude the pre-emptive right to new shares | | | s2
+270.2 | d | preference shares with priority over, or of equal rank with, existing non-voting preference shares in the distribution of profit or property | may be issued only if the authorisation so provides | non-voting preference shares exist
+271.1 | c | SB | gives the authorisation and approval for issuing shares for contributions in things and rights
+271.2 | o | MB | set the amount of shares issued for the contribution in things and rights and state it in the application for entry | the assembly has not appointed an auditor; the matter is not defined in the authorisation
+271.3 | c | AUD | one or more auditors control the issue of shares for contributions in things and rights, in accordance with čl. 153, 154 and 155 | | | | čl. 153; čl. 154; čl. 155
+271.4 | o | CT | refuse the entry in the Register | the value of the contributions in things and rights is considerably below the nominal amount of the shares secured for them
+272 | o | STA | contain provisions on acquiring the contributions | contracts concluded before the company's entry in the Register provide that the contributions for the authorised capital will be in things and rights
+273.1 | p | GA | decide to increase the basic capital by converting reserves and undistributed profit into basic capital
+273.2 | d | LAW | čl. 249 st. 1 and čl. 251 st. 1 apply accordingly to this decision
+273.3 | d | decision to increase the capital | may be made only after the annual report for the previous financial year is adopted
+274.1 | o | JSC | show in the last annual final account the reserves and undistributed profit to be converted into basic capital | the text names no actor (passive) | | s1
+274.1 | p | JSC | convert reserves into basic capital | they amount to more than one tenth of the existing basic capital or a larger part set by the statute; the text names no actor (passive) | reserves_basic_capital_percent_above=10 | s2
+274.2 | x | JSC | convert reserves and undistributed profit into basic capital | the annual final account on which they are based shows a loss, including debts carried forward
+275.1 | o | GA | base the decision of čl. 273 on the last annual final account, which must be examined by an auditor
+275.2 | o | person chosen by the assembly to audit the last annual final accounts; CT | carry out the audit, or, in the case of the Court, appoint the auditor | the assembly has not appointed another auditor
+276.1 | o | application for the entry of the decision | contain the balance sheet on which the increase is based, the authorised auditor's report and opinion and the last annual final account | if not submitted earlier | | s1
+276.1 | o | applicants (podnosioci prijave) | submit to the Court a statement that from the day of the annual final account to the day of the application there was no reduction of property contrary to the increase of the basic capital, had it to be decided on the day of the application | | | s2
+276.2 | o | CT | enter the decision in the Register | the periodic account on which the increase is based was examined by an auditor at the latest eight months before the application ('najkasnije osam (8) mjeseci prije podnošenja prijave', as printed); the statement of the previous paragraph is delivered to the Court | audit_months_before=8
+276.3 | o | CT | note with the entry of the decision in the Register that the increase was made from the company's own funds | the text names no actor (passive)
+277.1 | d | basic capital (osnovni kapital) | is taken as increased by the entry of the decision on the increase in the Register
+277.2 | d | new shares | are taken as fully paid by the entry of the decision of the previous paragraph in the Register
+278 | p | SH | receive new shares in proportion to their shares in the existing capital | from the day the increase takes effect | | s1
+278 | d | different decision of the assembly | has no legal effect | | | s2
+279.1 | p | SH | transfer and leave by inheritance a partial right independently | the shareholder's existing share in the basic capital makes up only a part of a new share
+279.2 | p | SH | use the rights concerning new shares, including the right to delivery of the share | partial rights that together make up a whole right are in the hands of one shareholder, or several shareholders join their partial rights to make up one share
+280.1 | o | MB | notify the shareholders to take over the new shares | at once after the entry in the Register of the decision to increase the basic capital | | s1
+*280.1 | o | notice to the shareholders | be published and contain the amount by which the basic capital is increased and the ratio between new and old shares | | | s2
+280.2 | o | notice to the shareholders | contain a note that the company keeps the right to sell in the shareholder's name the shares the shareholder does not take over within one year after publication of the notice and after three warnings | | takeover_years=1; warnings=3
+280.3 | o | JSC | publicly announce that it intends to sell the shares not taken over | one year has passed since publication of the notice | wait_years=1 | s1
+280.3 | o | JSC | publish the warning in the Official Gazette three times, at intervals of at least one month, the last before the end of eighteen months from publication of the notice | the text names no actor (passive) | warnings=3; interval_months_min=1; deadline_months=18; deadline_from=publication of the notice | s2-3
+280.4 | o | JSC | sell the shares not taken over, for the shareholders' account, at the official stock exchange price through a broker, or at a public auction if there is no stock exchange price | one year has passed since publication of the notice | wait_years=1 | s1
+280.4 | d | LAW | čl. 291 st. 4 applies accordingly to these acts | | | s2 | čl. 291 st. 4
+280.5 | d | LAW | the previous paragraph applies accordingly to companies that had not issued shares until then
+281.1 | d | shares owned by the company | take part in the increase of the basic capital
+281.2 | d | increase of the basic capital with partly paid shares | is effected by an increase of the nominal amount of the shares | partly paid shares | | s1
+281.2 | d | increase of the basic capital with fully paid shares | is effected by an increase of the nominal amount or the issue of new shares | there are both partly and fully paid shares | | s2
+281.2 | o | decision to increase the basic capital | state the way of the increase | | | s3
+281.2 | d | amounts that cannot be covered by an increase of the nominal amount | have no effect on the shares | the basic capital was increased by increasing the nominal amount of the shares | | s4
+282.1 | d | relation between the rights carried by the shares | is not changed by the increase of the basic capital
+282.2 | p | owners of partly paid shares | enjoy the individual rights in proportion to the level of the paid contribution, increased by the percentage of the increase of the basic capital, until they pay the outstanding contributions | the individual rights of partly paid shares are determined by the participation per paid share | | s1
+282.2 | d | later payments | increase these rights proportionally | | | s2
+283.1 | d | new shares | take part in the profit of the business year in which the decision to increase the basic capital was adopted | unless prescribed otherwise
+283.2 | c | decision to increase the capital | may provide that the new shares take part in the profit of the business year before the decision | | | s1
+283.2 | o | GA | make the decision to increase the basic capital before the decision to distribute the profit of the last business year | in this case | | s2
+283.2 | d | decision to distribute the profit | takes effect only after the basic capital is increased | | | s3
+283.3 | d | decision to increase the basic capital from the company's funds and decision to distribute the profit | are null and void | the decision on the increase was not entered in the Register in time | deadline_months=3; deadline_from=adoption of the decision to increase the basic capital | s1
+283.3 | d | time limit for the entry | does not run during proceedings on the nullity of the decision or for the approval of the competent authority, if needed for the increase | | | s2
+284 | d | conditional capital (uslovni kapital) | increases in proportion to the increase of the basic capital | | | s1
+284 | o | JSC | set up a special fund to cover the difference between the issue value of the bonds and the higher total nominal value of the shares they secure | the decision on conditional capital was made to secure the rights of owners of convertible bonds; unless it is agreed that the bond owners cover the difference before the exchange; the text names no actor (passive) | | s2
+285 | x | JSC | issue new and transitional shares | the decision to increase the basic capital is not entered in the Register
+286.1 | d | convertible bonds, bonds with priority in buying shares, and bonds giving a right to a dividend | may be issued only on the basis of a decision of the assembly | | | s1
+286.1 | o | GA | adopt the decision by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s2
+286.1 | c | STA | may provide for another majority, other conditions and the approval of čl. 249 st. 3 | | | s3
+286.2 | d | authorisation of the management to issue convertible bonds or bonds giving a right to a dividend | may be given for at most five years | | validity_years_max=5 | s1
+286.2 | o | MB | apply for the entry in the Register of the decision to issue such bonds | | | s2
+286.2 | o | JSC | publish the notice of the decision and the statement | the text names no actor (passive) | | s3
+286.3 | p | SH | buy convertible bonds and bonds giving a right to a dividend by pre-emption, in accordance with čl. 253
+287.1 | o | GA | adopt the decision to reduce the basic capital by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s1
+287.1 | c | STA | may set a different majority and other conditions | | | s2
+287.2 | d | decision to reduce the basic capital | is valid if confirmed by the owners of all classes of shares | there are several classes of shares | | s1
+287.2 | o | shareholders of each class | adopt their decision by a two-thirds majority of the represented shares | | majority_fraction_min=2/3 | s2
+287.3 | o | decision to reduce the basic capital | state the reasons for the reduction
+*287.4 | d | basic capital (osnovni kapital) | may be reduced by reducing the nominal amount of the shares, or by joining shares if the lowest nominal amount can no longer be reduced
+287.5 | o | decision to reduce the basic capital | state the way of reducing the capital
+288 | o | MB | apply for the entry in the Register of the decision to reduce the basic capital
+289 | d | decision to reduce the capital | takes effect on entry in the Register
+290.1 | p | CRED | be secured | the claims arose before the publication of the entry of the decision to reduce the basic capital; they report the claims in time; the claims cannot be settled | deadline_months=6; deadline_from=publication of the entry | s1
+290.1 | d | creditors | are taken as notified of this right by the publication of the entry of the decision in the Register | | | s2
+290.2 | o | JSC | make payments to shareholders on the basis of the reduced basic capital only after six months from the publication of the entry and after the creditors who reported claims by then are paid or secured | the text names no actor (passive) | wait_months=6; deadline_from=publication of the entry of the decision in the Register
+290.3 | p | CRED | demand security also where the shareholders were not fully paid for the reduction of the basic capital
+292.1 | o | MB | apply for the entry in the Register of the reduction of the basic capital
+292.2 | p | MB | combine the application and entry of the basic capital with those of the decision to reduce it | the text names no actor (passive)
+293 | p | JSC | reduce the basic capital below the minimum nominal amount of čl. 136 | that amount is reached again by an increase of the capital; the text names no actor (passive) | | s1
+293 | o | GA | make the decision to increase the basic capital at the same time as the decision to reduce it | the text names no actor (passive) | | s2
+293 | x | JSC | increase the basic capital by contributions in things and rights | in this case | | s3
+294.1 | p | JSC | reduce the basic capital in a simplified procedure | to compensate a reduced value of the company's property, to cover a loss or to transfer funds to reserves; the text names no actor (passive) | | s1
+294.1 | o | decision to reduce the basic capital | state the purpose of the reduction | | | s2
+294.2 | d | simplified procedure for reducing the basic capital | is allowed only if the part of the reserves above one fifth of the capital needed after the reduction was released before it and there is no available profit | | reserves_capital_percent_above=20
+294.3 | d | LAW | čl. 287 to 289 and 291 to 293 apply accordingly to the reduction under the previous paragraph | | | | čl. 287; čl. 289; čl. 291; čl. 293
+295 | x | JSC | pay profit to the shareholders | the reserve fund does not amount to one tenth of the basic capital | reserve_basic_capital_percent_min=10
+296.1 | p | JSC | withdraw shares by compulsion or by acquiring them | | | s1
+296.1 | d | compulsory withdrawal of shares | is admissible if the statute, adopted before the withdrawal, allows it | | | s2
+296.2 | d | LAW | the provisions on the regular reduction of the basic capital apply to compulsory withdrawal | | | s1
+296.2 | c | STA; GA | set the conditions of the compulsory withdrawal and the details of carrying it out | | | s2
+296.2 | d | LAW | čl. 290 st. 2 applies accordingly to paying the compensation due to shareholders on compulsory withdrawal or acquisition of shares | | | s3
+296.3 | d | LAW | the provisions on the regular reduction of the basic capital do not apply | the nominal or higher amount was fully paid for the shares at issue; they were given to the company free of charge or withdrawn against profit
+296.4 | c | GA | decides on the reduction of the basic capital by withdrawing the shares of the previous paragraph | | | s1
+296.4 | d | decision on the reduction | is adopted by a simple majority | | | s2
+296.4 | c | STA | may prescribe a larger majority and other conditions | | | s3
+296.4 | o | MB | apply for the entry in the Register of the reduction of the basic capital | | | s4
+296.5 | d | amount equal to the total nominal amount of the withdrawn shares | may be required to be paid into the reserves | in the cases of paragraph 3
+297 | d | decision to reduce the capital | takes effect on entry in the Register
+298 | d | LAW | čl. 287 to 289 and 291 to 293 apply accordingly to issuing the notice of the reduction of the basic capital | | | | čl. 287; čl. 289; čl. 291; čl. 293
+*299.1 | d | decision of the assembly | may be annulled if in a conditional increase the new shares were not divided in proportion to the shares in the basic capital; if it was made contrary to čl. 283 st. 2 and čl. 293; if it was made at a session not convened under čl. 224 to 228 and the statute, unless all shareholders were present; if it was not entered in the minutes or is not in certified form where law or the statute requires it; or if it is contrary to law, another regulation or public morals | | | | čl. 224; čl. 228; čl. 283 st. 2; čl. 293
+299.2 | x | CT | annul decisions of the assembly already entered in the Register | unless a law expressly provides for it; the text names no actor (passive)
+*300 | d | decision of the assembly | may be annulled if the composition of the supervisory board elected is contrary to law or the statute, if the assembly elects a person whose candidacy does not comply with this Law or the statute, or if more members are elected to the supervisory board than the statute provides | beside the cases of čl. 299
+301.1 | p | persons of paragraph 2 | bring an action to annul a decision of the assembly | | deadline_months=3; deadline_from=adoption of the decision, or its publication if it was published
+301.2 | p | MB; members of the supervisory board; SH | bring the action for annulment | shareholders of any class of shares
+302.1 | d | procedure for annulling a decision of the assembly | begins with the start of court proceedings
+302.2 | d | procedure for annulling a decision of the assembly | is urgent
+303 | d | decision declared null and void | has no legal effect | | | s1
+303 | o | persons who received something on the basis of the annulled decision | return it to the company and compensate the related costs | | | s2
+304.1 | p | SH | sue in the Court to have a decision of the assembly set aside and declared without effect | the decision breached the basic aims of the company or good business practice and harms the shareholder or endangers the company's interests
+304.2 | p | SH | sue in the Court to have a decision of the assembly set aside | by it a shareholder, using their voting right, gained a benefit for themselves or a third person to the detriment of the company or the other shareholders
+*305 | p | SH | start the procedure of čl. 304 | | deadline_days=30; deadline_from=closing of the session if the plaintiff took part, or the day the plaintiff learned or should have learned of the decision if they did not, or the day the company published the decision
+306.1 | p | shareholder present at the session | sue to have the decision set aside | only if they notified the assembly at the session of the intention to sue and the intention was entered in the minutes | | s1
+306.1 | p | shareholder not present at the session | demand in court proceedings that the decision be set aside | only if they were unlawfully prevented from attending, were not properly invited, or the assembly debated a matter not on the agenda | | s2
+306.2 | o | MB | publish the start of the procedure for setting aside a decision in the same way as it published the decision
+307 | d | court decision annulling or setting aside a decision of the assembly | binds all shareholders, the management and the supervisory board | made under čl. 299, 300 or 304 | | s1 | čl. 299; čl. 300; čl. 304
+307 | o | CT | enter the court decision in the Register ex officio | the decision of the assembly is one entered in the Register; the text names no actor (passive) | | s2
+307 | o | MB | publish the court decision | | | s3
+308.1 | d | decision of the assembly on the distribution of profit | may be set aside in court proceedings | it is contrary to law or the statute, or the assembly decides not to distribute the profit though in reasonable business judgment this is not necessary given the company's business
+308.2 | p | SH; SB | start the procedure for setting aside the decision on the distribution of profit | | deadline_months=3; deadline_from=adoption of the decision
+309 | d | decision of the assembly to increase the basic capital | may be set aside in court proceedings in accordance with čl. 304
+*310.1 | d | decision adopting the annual final account | may be set aside in court proceedings if the content of the account is contrary to provisions protecting creditors' interests or to the public interest; if the account was not prepared in accordance with law; if in the assessment procedure it was prepared by an unauthorised person; or if the management or the supervisory board does not adopt it in accordance with the statute
+310.2 | d | decision adopting the annual final account | may be set aside in accordance with čl. 304
+*311.1 | d | JSC | ends by the expiry of the period for which it was founded; by a decision of the assembly adopted in the way of čl. 246 st. 2; if the management does not perform its functions for more than twelve months; by a decision of the Court; by bankruptcy; by merger, consolidation or division; or if the basic capital falls below the minimum of čl. 136, except in the case of čl. 293 | | management_inactive_months_above=12
+311.2 | c | STA | may set other reasons for the end of the company
+312.1 | c | GA | makes the decision on the end of the company and the start of liquidation | in the cases of čl. 311 st. 1 points 1 and 2
+312.2 | o | GA | adopt the decision to start liquidation | in the case of čl. 311 st. 1 point 1 | deadline_days=30; deadline_from=expiry of the period set by the statute
+312.3 | c | CT | makes the decision to start liquidation | in the cases of čl. 311 st. 1 points 3 and 4
+313.1 | c | JSC | starts the liquidation in accordance with the decision on the end of the company | in the cases of čl. 311 st. 1 points 1 and 2
+313.2 | c | CT | starts the liquidation on the proposal of an interested person | in the cases of čl. 311 st. 1 point 4
+313.3 | p | CRED; shareholders owning at least one tenth of the basic capital | propose to the Court the start of the liquidation | in the case of čl. 311 st. 1 point 3 | capital_share_percent_min=10
+313.4 | o | CT | start the liquidation ex officio | in the case of čl. 311 st. 1 point 7 | | s1
+313.4 | o | JSC; MB; members of the supervisory board | bear the costs of the liquidation: from the company's funds, and if these are insufficient by the management and the members of the supervisory board in office when the event that caused the liquidation occurred | | | s2
+*314.1 | o | decision on liquidation (odluka o likvidaciji) | contain the name and seat of the company; the body that adopted the decision; the reason for the liquidation; the time limit for claims of creditors and holders of registered shares; and the name and address of the liquidator | | deadline_days_min=30; deadline_from=making of the decision
+314.2 | p | decision on liquidation (odluka o likvidaciji) | contain other data on the end and liquidation of the company
+314.3 | o | body that adopted the decision on liquidation | deliver the decision to the Court for the entry of the start of the liquidation in the Register
+315.1 | d | liquidation (postupak likvidacije) | begins after the proposal to start it is submitted to the Court
+315.2 | d | LAW | the provisions that applied to the company before the decision on liquidation apply to it until the end of the liquidation | unless this section provides otherwise
+316 | o | JSC | have the words 'u likvidaciji' added to its name | after the start of the liquidation is entered in the Register; the text names no actor (passive)
+317.1 | c | LIQ | one or more liquidators carry out the liquidation
+317.2 | d | liquidators | are appointed from among the company's management | unless the statute or the decision on liquidation provides otherwise
+317.3 | o | CT | appoint the liquidator | there are justified reasons; at the request of the supervisory board or of a shareholder holding one twentieth of the basic capital | capital_share_percent_min=5
+317.4 | d | LAW | the provisions of this Law and the statute on the management's conduct of business apply to the liquidators' | unless the decision on liquidation provides otherwise
+318 | p | legal or natural person | be the liquidator
+319 | o | LIQ | perform their duties in the liquidation conscientiously and diligently | by signing a written statement
+320 | p | body that appointed the liquidator | dismiss the liquidator at any time, with or without a reason
+*321.1 | o | LIQ | represent the company; prepare the initial liquidation account; complete the business begun; pay the creditors; call on the creditors to report their claims within a set time limit; collect the company's claims; use the company's property during liquidation to the extent needed to pay the creditors; prepare a draft report on the liquidation and the distribution of property; propose the deletion of the company from the Register; and perform other duties in the liquidation set by law, the statute or the decision on the end of the company | | deadline_days_min=30; deadline_from=call to the creditors
+322 | p | LIQ | continue the company's activities by concluding new contracts | with the approval of the body that made the decision on liquidation
+323 | o | LIQ | stop the liquidation at once and propose the opening of bankruptcy proceedings | they find that the company's property is not enough to satisfy the creditors' claims in full
+324 | o | LIQ | prepare a report on the procedure and a proposal for distributing the company's property | after the company's debts are settled; unless the decision on liquidation provides otherwise
+325.1 | c | body that made the decision on liquidation | adopts the report on the liquidation and the proposal for distributing the property | unless the decision provides otherwise
+325.2 | d | liquidator's proposal | is taken as adopted by the assembly | the adoption is within the assembly's competence; the assembly does not adopt it although convened twice, or for lack of a quorum
+326.1 | o | LIQ | distribute the remaining property of the company in accordance with the decision on distribution | | deadline_days=30
+326.2 | d | time limit of the previous paragraph | begins on the day the decision became final | the decision was made by the Court
+327.1 | o | LIQ | distribute the remaining property to the shareholders in proportion to their shares | after the company's debts are settled; the text names no actor (passive) | | s1
+327.1 | o | SH | pay the unpaid shares before the distribution, in accordance with the statute | | | s2
+327.2 | o | LIQ | deliver to the Court the liquidation report adopted by the assembly and its decision on distributing the remaining property, confirm that the property was distributed accordingly and propose the deletion of the company from the Register | after the distribution
+328.1 | d | liquidator's activities | cannot be contested, but proceedings for damages may be started against the liquidator | after the company is deleted from the Register
+328.2 | o | LIQ | be liable for damage caused to creditors during the liquidation, up to the total amount of all claims and up to five times the payment received for their services | | liability_fee_multiple_max=5 | s1
+328.2 | o | SH | be jointly and severally liable for the damage up to the property distributed to them in the liquidation | the liquidator's amount is not enough to compensate it | | s2
+328.2 | d | creditor's claim not satisfied because it was not reported in time | is not taken as damage | the liquidator did not know and could not know of it | | s3
+328.3 | d | LAW | the previous paragraph does not apply to damage the liquidator caused to shareholders, which is governed by the general rules on liability for damage
+328.4 | d | claims for damages against the liquidator | become time-barred | | limitation_years=1; deadline_from=deletion of the company from the Register
+328.5 | o | LIQ | several liquidators are jointly and severally liable
+329 | p | SH | notify the liquidator of their claims from legal transactions with the company | during the liquidation | | s1
+329 | p | SH | start court proceedings to collect their claims | the claims are not satisfied; before the final distribution of the company's property | | s2
+330.1 | x | LIQ | distribute the company's property among the shareholders before six months from the notice of čl. 314 st. 1 point 4 | the text names no actor (passive) | wait_months=6; deadline_from=notice of čl. 314 st. 1 point 4
+330.2 | o | LIQ | set an adequate way of paying claims that are not due, or are known but not reported by the creditors
+331.1 | p | GA | decide that the company resume its work | the decision on liquidation was adopted for the reasons of čl. 311 st. 1 points 1 and 2; before the distribution of the remaining property begins; with the approval of shareholders owning at least two thirds of the basic capital | basic_capital_fraction_min=2/3
+331.2 | o | LIQ | request the Register to delete the entry of the start of the liquidation and deliver to it the assembly's decision | in this case
+332.1 | p | LIQ | receive compensation of justified costs and a fee for services from the company's property | | | s1
+332.1 | c | GA; CT | sets the amount of the fee | | | s2
+332.2 | d | compensation of costs and fee of the liquidator | are paid after the creditors' claims are satisfied but before the remaining property is distributed among the shareholders
+333.1 | o | LIQ | have the business books, accounting documentation and documentation of the liquidation deposited with a shareholder set by the liquidator or an organisation set by law | the text names no actor (passive)
+333.2 | p | CRED; SH | inspect the documents of the previous paragraph for three years after the end of the liquidation | | duration_years=3; deadline_from=end of the liquidation
+333.3 | o | CT | enter in the Register the name, address and similar data of the person with whom the documents are deposited | the text names no actor (passive)
+334.1 | p | SH | have the company ended in a shortened procedure without liquidation | all shareholders propose it to the Court | | s1
+334.1 | o | SH | attach to the proposal the decision on the end in a shortened procedure and a certified statement of all shareholders that they undertake to pay all the company's outstanding obligations, if any | the text names no actor (passive) | | s2
+334.2 | p | CRED | start proceedings against the shareholders who gave the statement, to collect their claims against the company | | deadline_years=1; deadline_from=publication of the deletion of the company from the Register
+334.3 | o | SH | be jointly and severally liable with all their property for the obligations of the previous paragraph
+334.4 | p | CT | require the shareholders to give evidence supporting the statement of paragraph 1 | | | s1
+334.4 | p | CT | require other forms of security for the company's debts the shareholders undertook to settle | | | s2
+335 | o | decision on the end of the company in a shortened procedure | contain the name and seat of the company, the body that made it, a statement that the procedure is shortened, the number of shareholders with their names and addresses, and a proposal for distributing the property
+336.1 | o | CT | publish the decision on the end of the company with the names and addresses of the shareholders who undertook to settle the remaining obligations to creditors, if any
+336.2 | o | decision on the end of the company in a shortened procedure | instruct that objections may be filed within fifteen days of publication and that the Court will otherwise decide to delete the company from the Register | | deadline_days=15; deadline_from=publication of the decision
+337.1 | p | SH; CRED | object to the decision on the end of the company in a shortened procedure | | deadline_days=15; deadline_from=publication of the decision
+337.2 | c | CT | decides on the objection | | | s1
+337.2 | o | CT | annul the decision and notify the company's bodies to continue liquidation under this Law | it finds the objection well-founded and that creditors or shareholders would be harmed by the shortened procedure | | s2
+337.2 | o | CT | make the decision on the end of the company in a shortened procedure | it finds the objection unfounded | | s3
+337.3 | d | shareholders' statements undertaking responsibility for the company's debts | have no legal effect | after the decision on the end in a shortened procedure is set aside
+337.4 | o | CT | notify the public of the annulment of the decision in the same way as of the decision
+338.1 | o | CT | decide to delete the company from the Register | after the decision on the end in a shortened procedure becomes final
+338.2 | o | record of the deletion of the company from the Register | contain the names and addresses of the shareholders who undertook to be personally liable for the obligations of the deleted company

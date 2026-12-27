@@ -33,6 +33,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Communications laws (MH-1659, the state Zakon o komunikacijama 31/03 to 98/12) | `conventions/communications.md` |
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |
+| Company laws (MH-2574 …) | `conventions/company.md` |
+| What the statute may change: 'ako statutom nije drugačije određeno' is a condition of the rule; 'statutom se može odrediti' is a competence of the statute (the RS norms, MH-2575 …) | `conventions/company.md` |
 | Laws on the registration of business entities (MH-81 …) | `conventions/company.md` |
 | RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576 the rest; codes in WHO and SAID of scripts/corpus/rs_companies_norms.py) | `conventions/company.md` |
 | Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) | `conventions/contracts.md` |

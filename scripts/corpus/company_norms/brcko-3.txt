@@ -1,0 +1,316 @@
+# Čl. 143-246 (joint-stock companies: shares, founding, relations with shareholders, bodies, assembly), MH-2574; format: brcko_company_norms.py
+143.1 | d | SHARE | is dematerialised, indivisible, in the holder's name and kept as an electronic record in the Central Register of Securities (Centralni registar vrijednosnih papira)
+143.2 | d | SHARE | is transferable without limit | except in cases set by the statute in accordance with law
+144.1 | o | JSC | conclude a contract with the Central Register and deliver the data on the shares and shareholders | in accordance with a special law and the regulations of the Securities Commission of Brčko District | deadline_days=30; deadline_from=entry in the Register of Issuers
+144.2 | o | Central Register (Centralni registar) | set up the list of shareholders and register changes of ownership of the shares of the joint-stock company
+145.1 | p | SH | be issued a certificate stating the number of shares named in it
+145.2 | x | SH | use the certificate of the previous paragraph for another purpose than as proof of the right to take part and vote at the session of the assembly of shareholders
+145.3 | c | GA | makes the decision to issue shares | | | s1
+*145.3 | o | decision to issue shares (odluka o emitovanju dionica) | contain: the name of the issuing company; the total value of the issue; whether the share is ordinary or preference; the way or form of issue; the nominal value; the way of paying the dividend; the time for subscription; the way of subscription (where and by when the shares are to be subscribed and paid); the time within which payments are returned if the shares are not issued; the class of shares; the order of priority if preference shares are issued in several series; the percentage of shares without a vote; the way of publishing the issue; the procedure for distributing and delivering the shares; the way of paying for the shares; the conditions of paying the cumulative dividend; the conditions of paying a dividend to owners of participating preference shares; the way of disposing of the shares and the possibility of conversion; the rights of owners of preference shares; the shareholders' pre-emptive rights to subscribe a new issue; and other matters concerning the issue | | | s2
+146 | p | SHARE | be issued in non-material form | to the limit and under the conditions prescribed by law
+147.1 | d | JSC | is taken as founded when all founders adopt and sign the statute and all its shares are acquired
+147.2 | o | STA | contain the provisions of čl. 5 and other provisions significant for founding the joint-stock company
+*148.4 | o | STA | be certified and contain the founders' name and address or name and seat; the company's name and seat; its activity; the amount of the basic capital, the nominal value of the shares, the number of shares for each nominal value, the class of shares and the number of the single classes if several are issued; the number of members of the management and of the supervisory board, if appointed, or the act that will set it; the way and form of publishing data significant for the company or the shareholders; the period for which the company is founded; and the way the company ends
+148.5 | o | STA | set the type and content of the property, its value and the names of the shareholders who contribute it | shares may be issued in exchange for things and rights
+148.6 | p | STA | contain other provisions | this Law does not expressly prohibit them
+148.7 | p | other acts of the company | govern other matters significant for the company that the statute does not contain | in accordance with this Law
+149 | o | MB | publish information and reports it considers important for the shareholders in the way set by this Law and the statute | the text names no actor of the publication (passive)
+150.1 | c | STA | alone may govern special privileges for owners of certain classes of shares or for third persons, naming their beneficiaries
+150.2 | c | STA | alone may set the amount to be paid or compensated to shareholders or other persons for the costs of founding the company
+150.3 | d | agreements and legal acts securing such privileges or setting the payment of such costs | have no legal effect | the privileges or costs are not set in the statute
+151.1 | x | JSC | sell issued shares below their nominal value | in the first sale
+151.2 | p | SHARE | be paid for with money and with things and rights whose monetary value can be determined | | | s1
+151.2 | x | SHARE | be paid for with future services | | | s2
+151.2 | d | payment in money | means a payment made and deposited in a bank to the account of the company being founded | | | s3
+151.3 | o | F | make the contributions in things and rights and the payments in money, and make them available to the company, before its entry in the Register
+151.4 | o | buyer of the shares | pay the whole surplus before the company's entry in the Register | the shares are sold above their nominal value; the text names no actor (passive)
+152.1 | o | F | appoint the company's first supervisory board and the founding auditor, from the list of authorised economic experts kept by the Court | | | s1
+152.1 | d | founding auditor (revizor osnivanja) | is appointed until the end of the first full fiscal year | | | s2
+152.2 | d | members of the first supervisory board | are appointed for the period until the first session of the assembly | | | Članovi nadzornog odbora imenuju se za period do prve sjednice skupštine
+152.2 | o | JSC | hold the first session of the assembly | | deadline_months=3; deadline_from=entry of the company in the Register | koja se mora održati...u Registar.
+152.2 | c | SB | appoints the members of the company's first management | | | s2
+153 | o | F | draw up and publish a written report on the founding of the company | | | s1
+*153 | o | report on the founding (izvještaj o osnivanju) | contain the amount of money and value of things and rights each shareholder contributes; where the company acquired another company in exchange for shares, that company's periodic account, profit and loss for the previous two years and costs of business in that period; whether and how many shares were acquired by or for each member of the supervisory board or management; whether, how and to what extent such a member acquired a special privilege, in particular on payment or compensation of founding costs; a list of all shareholders and the number of shares of each class they hold; and other significant data on the founding | | | s2
+154.1 | o | members of the supervisory board and of the management | supervise and control the founding of the company
+154.2 | p | founding auditor (revizor osnivanja) | inspect and copy all documents on the founding and obtain other information and explanations from the founders, the supervisory board and the management | | | s1
+154.2 | p | founding auditor (revizor osnivanja) | apply to the Court to obtain documents, information and explanations | they cannot obtain all those they need for the audit | | s2
+*154.3 | o | founding auditor (revizor osnivanja) | establish whether during the founding a member of the supervisory board or management obtained founding shares for themselves or to their benefit; establish whether such a member acquired a special privilege, in particular on the payment or compensation of founding costs; and determine whether and to what extent the issued shares correspond to the value of the contributions in things and rights and whether that value was reasonably set
+155 | p | founding auditor (revizor osnivanja) | receive payment or compensation of all costs reasonably incurred in the audit, and a fee for their services under the tariff or the Court's decision | | | s1
+155 | o | JSC | bear the costs and fee of the founding auditor | | | s2
+156 | o | MB | submit the application for the entry of the company in the Register
+*157.1 | o | application for entry in the Register (prijava za upis) | contain, beside the data and documents of čl. 18 st. 3: the number of shares issued and the nature and value of the contributions received for them; evidence from the company's bank of the amount of the monetary contribution paid and that the management may freely use and dispose of the money; the extent of the authority of the management representing the company; the statute; the documents accompanying the issue of shares to the founders; a report on the founding costs paid by the company, with the payments in chronological order showing amounts and payers; documents verifying the appointment of the members of the supervisory board and management; the report on the founding and the founding auditor's report with accompanying documents; and other data and documents provided by law or another regulation
+157.2 | o | members of the management (članovi uprave) | deposit their signatures in the Register
+157.3 | o | applicant (podnosilac prijave) | submit all documents to the Court in the original or a certified copy | the text names no actor (passive)
+158 | c | law (zakon) | may prescribe that certain activities of a joint-stock company need the approval of the competent authority before entry in the Register
+159.1 | o | F | be jointly and severally liable to the company for damage caused by giving wrong data on its founding
+159.2 | o | F | be jointly and severally liable to the company for the damage | acting contrary to the standards of čl. 53, they cause damage by approving the issue of shares for an inadequate counter-value of contributions in things and rights, or an inadequate payment or compensation of founding costs
+160 | o | persons who knowingly received an inadequate payment or compensation of founding costs | be jointly and severally liable to the company for damage | beside the founders and the persons for whose account the founders obtained shares contrary to this Law
+161.1 | d | obligation created by the company before its entry in the Register | has legal effect for the creditor and the company | the company accepts the obligation and notifies the creditor in writing | deadline_months=3; deadline_from=entry in the Register | s1
+161.1 | d | person liable to the creditor before the acceptance | is not released from the obligation by the acceptance | except if the creditor agrees in writing | | s2
+161.2 | x | JSC; F | issue the company's shares or transfer the rights to founding contributions | before the entry of the company in the Register | | s1
+161.2 | d | shares issued before the entry in the Register | are null and void | | | s2
+161.2 | d | transaction transferring rights to a founding contribution before the entry in the Register | is null and void | | | s3
+161.2 | o | persons who issued shares or transferred rights to founding contributions before the entry in the Register | be jointly and severally liable to the shareholders for the resulting damage | | | s4
+162 | o | members of the supervisory board and of the management | act in good faith and in the best interest of the company and its shareholders as a whole, and in accordance with the standards of čl. 53 | | | s1
+162 | o | members of the supervisory board and of the management | treat all shareholders equally in the same circumstances | | | s2
+163 | o | SH | be personally liable to the company for paying the value of the shares, in the way and at the time set by this Law and the statute
+164 | o | SH | pay the company interest at the rate of the statute, which may not exceed the rate allowed by law | they do not pay the value of the shares when due | | s1
+164 | d | interest rate set by this Law | applies | the statute sets no rate | | s2 | čl. 2 tač. 13
+165.1 | p | JSC | give a shareholder in delay an additional time for payment, with a warning that they must return the shares received without a right to the return of earlier payments if they do not pay in it | the shareholder is in delay with paying the value of the shares; the text names no actor (passive) | | s1
+165.1 | o | JSC | notify the shareholder by registered mail of the additional time and the consequences of non-payment | | | s2
+165.2 | o | SH | hand over to the company the shares for which they do not pay after they fall due, or by the end of the additional time | | | s1
+165.2 | p | JSC | sell the shares in any way in accordance with law or the statute | after they are handed over | | s2
+166 | x | JSC | release any shareholder from the obligation to pay the value of the shares in the amounts and times set by the statute | except in the case of a reduction of the basic capital
+167 | x | JSC | return a shareholder's contribution for their shares or pay them interest on it
+168.1 | c | STA | may set an obligation of shareholders to provide additional services to the company with or without compensation, and the company's approval for the transfer of shares | | | s1
+168.1 | o | JSC | state the extent and conditions of these obligations on the shares | the text names no actor (passive) | | s2
+168.2 | c | STA | may set penalty payments for non-performance or improper performance of the obligations of additional services
+169.1 | x | JSC | subscribe its own shares
+169.2 | x | controlled company (kontrolisano društvo) | acquire directly or indirectly, by founding, increase of the basic capital or another purchase, shares that make up the majority voting interest in the controlling company | | | s1
+169.2 | d | acquisition of the majority voting interest in the controlling company | is null and void | | | s2
+169.3 | o | members of the supervisory board and of the management | be jointly and severally liable for the damage to the company in the amount of the whole payment made | they made the decision on a subscription or purchase of shares contrary to paragraphs 1 and 2
+170.1 | x | MB | set aside more than half of the profit as a reserve | in drawing up the annual report | reserve_profit_percent_max=50
+170.2 | p | GA | decide that the profit remain undistributed
+170.3 | p | SH | receive a share in the profit | unless the profit is excluded from distribution by a decision of the assembly made in accordance with this Law and the statute
+170.4 | d | shareholder's profit | is determined in proportion to the nominal amount of the shares they hold
+170.5 | p | SH | receive profit in proportion to the payments they made | the contribution to the share capital is not fully paid or is not paid equally for all shares | | s1
+170.5 | d | payments made during the year | are counted in accordance with the time passed since they were made | | | s2
+170.6 | p | STA | set another way of distributing the profit
+171.1 | p | MB | decide to pay an interim dividend | in accordance with the statute and the estimated profit for the current business year
+*171.2 | x | JSC | pay a total interim dividend above half of the estimated profit remaining after the necessary reserves are set aside, or half of the previous year's profit | | profit_percent_max=50
+171.3 | c | SB | approves the payment of the interim dividend
+172.1 | o | SH | return all payments received from the company contrary to this Law | | | s1
+172.1 | o | SH | return payments received as dividends contrary to this Law | only if they knew or had to know that the payments were made contrary to law | | s2
+172.2 | p | CRED | pursue the claims against the shareholders of the previous paragraph | the company is unable to pursue them | | Ukoliko društvo nije...povjerioci društva
+172.2 | c | bankruptcy administrator (stečajni upravnik) | pursues those claims | bankruptcy proceedings are opened over the company | | a ukoliko se nad društvom...stečajni upravnik.
+172.3 | d | claims under this article | become time-barred | | limitation_years=5; deadline_from=receipt of the payments of paragraph 1 by the shareholders
+173 | p | SH | receive payment for additional services performed as an obligation set by the statute, and for other expected and necessary services given at the company's request, whether or not the company made a profit | the statute provides for payment; the services were performed in good faith; the payment does not exceed the value of the services
+175 | d | SHARE | is transferable without limit | except in cases set by a special law and/or the statute in accordance with law
+176.1 | o | shareholders who own a share jointly | exercise the rights arising from the share through a common proxy, whose name and address are delivered to the company
+176.2 | o | shareholders who own a share jointly | be jointly and severally liable for the obligations arising from the share
+176.3 | p | JSC | send a notice to only one of the joint shareholders | they have not appointed a common representative
+177 | d | duration of the ownership of a share | is counted from the receipt of the shareholder's application to the company for the issue or transfer of the share | the exercise of rights from the share depends on a certain duration of ownership | | s1
+177 | d | duration of the legal predecessor's ownership | is counted in the shareholder's | the shareholder acquired the share without payment or by division of joint property | | s2
+178.1 | p | JSC | annul shares and replace lost or destroyed shares | | | s1
+178.1 | o | SH | bear the cost of the annulment and replacement | they are made at the shareholder's request | | s2
+178.2 | p | JSC | annul shares not presented to it despite a call to return them for correction, replacement or annulment | the rights from the share are time-barred or ended otherwise as a result of status changes, liquidation or another change in legal relations | | s1
+178.2 | d | annulment of shares because of a change in their nominal value | is made only if the nominal value was reduced in order to reduce the share in the capital | the rights ended because of a change in the nominal value | | s2
+178.2 | x | JSC | annul registered shares because the shareholder's name or address changed | | | s3
+178.3 | o | JSC | send the call to return the share for annulment and replacement to the shareholder by registered mail and publish it in the Official Gazette | the text names no actor (passive) | | s1
+178.3 | o | call to return the shares (poziv) | describe the annulled shares in enough detail for the public to learn sufficiently of the annulment | | | s2
+178.4 | o | JSC | replace the annulled shares with new ones, hand them to the shareholders or deposit them for keeping, and notify the Register | the text names no actor (passive)
+*181.1 | x | JSC | acquire its own shares | except if the acquisition is necessary to prevent future serious damage, if the shares are to be offered for sale to employees of the company or an affiliated company, if the acquisition is necessary to compensate shareholders under this Law, if the acquisition is free of charge, or if it is based on a decision of the assembly to withdraw shares under the provisions on reducing the basic capital
+181.2 | x | JSC | hold own shares acquired for the purposes of paragraph 1 points 1, 2 and 3 whose total nominal amount, together with own shares already held, exceeds one tenth of the basic capital | | basic_capital_percent_max=10 | s1 | čl. 181 st. 1
+181.2 | p | JSC | acquire such own shares | only if it does so by creating a fund for its own shares without reducing the basic capital, that is a fund that under law and the statute may not be used for payments to shareholders | | s2
+181.2 | p | JSC | acquire own shares in the cases of paragraph 1 points 1, 2 and 5 | only if the total nominal amount or a nominal amount higher than that issued was paid for the shares | | s3
+181.3 | o | MB | announce at the first next session of the assembly the reasons and purpose of the acquisition, the number and nominal amount of the shares and their value | in the case of paragraph 1 point 1 | | s1
+181.3 | o | JSC | offer the shares to the employees for sale | in the case of paragraph 1 point 2; the text names no actor (passive) | deadline_years=1 | s2
+182.1 | d | legal transaction by which the company obtains an advance or loan for the acquisition of shares | is null and void | | | s1
+182.1 | d | previous rule on nullity | does not apply to transactions of financial organisations in the regular course of their activity or to transactions by which employees of the company or an affiliated company acquire shares | | | s2
+182.1 | d | excepted transactions | are null and void | the company is unable to set up a fund for its shares without reducing the basic capital, or a fund that under law or the statute may not be used for payments to shareholders | | s3
+182.2 | d | legal transaction giving another person the right to acquire shares for the account of the company or of a company in which it holds the majority of shares | is null and void | the company would thereby indirectly acquire shares contrary to čl. 181
+183 | d | own shares (vlastite dionice) | give the company no rights
+184 | o | JSC | dispose of own shares acquired contrary to čl. 181, and otherwise withdraw them | except in the cases of the next article | deadline_years=1; deadline_from=acquisition of the shares | | čl. 181; čl. 185
+185 | p | person acting in their own name but for the company's account | acquire or hold the company's shares | only if čl. 181 allows it | | s1
+185 | d | previous provision | applies also when the shares are acquired by a company in which the company holds the majority of shares, or acquired or held by a third person acting in their own name for the account of such a company | | | s2
+185 | d | those shares | are taken as shares of the company in calculating the total nominal amount under čl. 181 st. 2 | | | s3
+185 | o | third person or company holding those shares | sell them to the company | at the company's request | | s4
+186.1 | d | shares taken by the company in pledge under čl. 181 and 185 | are taken as shares of the company | | | s1
+186.1 | p | financial organisation (finansijska organizacija) | take its own shares in pledge up to the total nominal amount of čl. 181 st. 2 | in the regular course of its activity | | s2
+186.2 | d | acquisition of own shares in pledge contrary to the previous paragraph | is null and void | the nominal or higher issued amount of the shares is not fully paid | | s1
+186.2 | d | main transaction from which the pledge arose | is also null and void | the shares were acquired contrary to the previous paragraph | | s2
+187.1 | c | MB | organises the work, directs the business, represents the joint-stock company and is responsible for the legality of its business
+187.2 | d | MB | has one member (director) or more
+187.3 | c | STA | sets the composition and number of members of the management | | | s1
+187.3 | o | JSC | have one of the members appointed as president of the management | the management has several members; the text names no actor (passive) | | s2
+187.4 | p | natural person with legal capacity | be a member of the management | except the persons listed in the same paragraph | | svako poslovno sposobno fizičko lice
+187.4#1 | x | person convicted in the last five years of a criminal offence concerning the economy, employment, social protection or the management of natural resources or of public or private property, or who in the last two years served a prison sentence for such an offence | be a member of the management | | conviction_years=5; prison_served_years=2
+187.4#2 | x | person banned from practising their occupation or deprived of that right | be a member of the management | while the ban or suspension lasts
+188.1 | o | MB | adopt its decisions by a majority of votes | it has several members
+188.2 | c | STA | may set another way of deciding
+188.3 | p | member of the management (član uprave) | cast one vote each | | votes=1
+188.4 | x | STA | provide that in a difference of opinion the vote of one certain member or the votes of certain members of the management prevail over the majority | | | s1
+188.4 | d | vote of the president of the management | is decisive | in a tie; unless the statute provides otherwise | | s2
+189.1 | c | MB | represents the company
+189.2 | c | members of the management (članovi uprave) | represent the company jointly | the management has several members; unless the statute provides otherwise | | s1
+189.2 | d | declaration of will of a third person | made to any member of the management, is valid | in that case | | s2
+189.3 | c | STA; SB | may provide that only certain members of the management, or certain members together with a procurator, are authorised to represent the company | the supervisory board: if the statute so provides
+*190 | o | MB | in relation to the assembly: prepare, at its request, measures within the assembly's competence; prepare contracts and acts that need its approval; submit proposals to it; and carry out the decisions it adopted
+191.1 | c | SB | appoints the members and president of the management, with unlimited reappointment | | term_years_max=5 | s1
+191.1 | x | SB | reappoint earlier than one year before the end of the term | | years_before_term_end_max=1 | s2
+*191.2 | p | SB | dismiss single members or the president of the management | any of: they breached the standards of čl. 53, they lack the ability to manage the company's business, the assembly voted no confidence in them
+191.3 | p | dismissed member or president of the management | receive compensation in the amount of their last monthly salary for not longer than six months or until the end of their term | the dismissal is for the reason of paragraph 2 point 3 | compensation_months_max=6
+192 | o | CT | appoint members of the management by an urgent procedure | for any reason one or more members are not appointed; at the request of interested parties | | s1
+192 | d | term of the member appointed by the Court | ends when a new member is appointed in their place under the statute | | | s2
+192 | p | member of the management appointed by the Court | receive a fee for their services and all justified costs of performing the duty | | | s3
+193.1 | c | STA | may provide that the members of the management are entitled to a share in the company's profit
+193.2 | d | amount of the share in the profit | is set as a percentage of the company's annual profit
+194.1 | o | SB | ensure that the total compensation and privileges of single members of the management (salary, share in profit, costs, insurance premiums, commissions and other privileges) match their tasks and the company's financial position
+194.2 | p | SB | reduce the compensation and privileges | after they are set, the company suffers losses that threaten its existence and economic position; in accordance with the conditions of the statute
+194.3 | p | member of the management (član uprave) | terminate the contract at the end of the next quarter | with notice to the company at least two months earlier | notice_months_min=2
+195.1 | x | member of the management (član uprave) | engage directly or indirectly in profitable activities within the company's field of activity
+195.2 | p | member of the management (član uprave) | engage in profitable activities outside the company's field of activity | with the approval of the supervisory board; with the duty to act conscientiously
+196 | x | JSC | give loans to members of the management and to procurators
+*197.1 | o | MB | report to the supervisory board on business plans and questions of business policy and strategy; the profitability of the company's business and in particular of its share capital; the business and in particular the turnover and financial position; and transactions that could considerably affect the company's profitability and solvency
+197.2 | p | SB | request reports also on other matters important for the company's business
+197.3 | o | MB | submit the draft annual report to the supervisory board before the discussion in the assembly, within the time set by the statute | | | s1
+197.3 | o | SB | give an opinion on the draft annual report and submit it to the assembly | | | s2
+197.4 | p | SB | request from the management at any time a report on matters that affect or may affect the company's business or financial position
+197.5 | o | reports to the supervisory board | comply with the principles of accuracy and credibility
+198.1 | o | MB | convene the assembly and inform it of the loss | the preparation of the annual or interim account shows a loss of at least half of the basic capital | deadline_working_days=5; deadline_from=establishment of the loss; loss_basic_capital_percent_min=50
+198.2 | o | MB | start compulsory settlement or bankruptcy proceedings, without delay | circumstances arise that law provides as a reason for opening bankruptcy proceedings | deadline_weeks=3; deadline_from=the circumstances arose
+198.3 | o | MB | stop all payments | insolvency or over-indebtedness of the company; except payments allowed by law that do not privilege or harm certain creditors
+199.1 | o | members of the management (članovi uprave) | manage the company's business in accordance with the standards of čl. 53 and protect its business secrets
+199.2 | o | members of the management (članovi uprave) | be jointly and severally liable for the damage the company suffers from conduct contrary to the previous paragraph
+*199.3 | o | members of the management (članovi uprave) | be jointly and severally liable for damage to the company, even when the supervisory board approved the act | contrary to this Law: contributions were returned to shareholders, shareholders were paid interest on their contributions, own or other shares of the company were subscribed, acquired, taken in pledge or withdrawn, shares were issued before the total nominal or higher issued amount was paid, the company's property was distributed, payments were made after insolvency or over-indebtedness arose, or in a conditional increase of capital shares were issued contrary to their purpose or before their value was fully paid
+199.4 | p | JSC | waive the claim for damages against members of the management | the assembly agrees; shareholders holding at least one tenth of the shares do not file a written objection | objection_shares_percent_min=10
+199.5 | p | CRED | realise the company's claim for damages against members of the management | they suffered damage; the company did not or could not do so
+200 | p | contract between a member of the management and the company | set other rights and obligations of the member beside those prescribed by this Law
+201 | d | LAW | the provisions on members of the management apply also to their deputies
+202.1 | c | STA | may provide that the company has a supervisory board
+*202.2 | o | JSC | have a supervisory board | any of: basic capital above KM 1,000,000, average annual number of employees above 250, shares registered on a stock exchange, more than 100 registered shareholders | basic_capital_km_above=1000000; employees_above=250; shareholders_above=100
+202.3 | c | GA | exercises the competences and duties of the supervisory board | the company has no supervisory board; unless this Law and the statute provide otherwise
+203.1 | d | SB | has at least three members | | members_min=3
+203.2 | c | STA | sets the number of members of the supervisory board, in accordance with this Law
+204.1 | p | natural person with legal capacity | be a member of the supervisory board
+*204.2 | x | member of the management; person who is a member of the supervisory boards of five companies; member of the management of a branch of the company; member of the management of another company in whose supervisory board a member of this company's management takes part; person who under this Law may not be a member of the management | be a member of the supervisory board | | supervisory_boards_max=5
+205.1 | d | election of the president and members of the supervisory board | is by voting in which each voting share has as many votes as there are members to be elected, including the president
+205.2 | d | total number of votes on a ballot paper | is distributed equally among all candidates whose names are circled on it
+205.3 | o | GA | declare the candidate with the most votes president, and the candidates with the next highest numbers of votes members of the supervisory board
+206 | d | term of the members of the supervisory board | is not longer than four years, with possible re-election | | term_years_max=4
+207 | p | GA | dismiss members of the supervisory board before the end of their term | in accordance with the statute | | s1
+207 | o | GA | adopt the decision on dismissal by a two-thirds majority of the represented voting shares | unless the statute provides a larger majority | majority_fraction_min=2/3 | s2
+208.1 | o | CT | fill the vacancies in the supervisory board by appointment | the board has no quorum because of vacancies and cannot fill them; the assembly cannot form a quorum to fill them; on the proposal of the management, the remaining members or shareholders holding at least one fifth of the basic capital | capital_share_percent_min=20
+208.2 | o | CT | dismiss a member of the supervisory board | there are justified reasons; at the request of the supervisory board or of shareholders holding shares of at least one fifth of the basic capital | capital_share_percent_min=20
+209.1 | x | deputy of a member of the management; PRO; representative of the company | be a member of the supervisory board | | | | čl. 204
+209.2 | p | SB | appoint from among its members a deputy for each member of the management who is missing or temporarily absent | | duration_years_max=1 | s1
+209.2 | p | SB | reappoint the deputy | only if the total term is not longer than one year | duration_years_max=1 | s2
+209.2 | x | members of the supervisory board acting as deputies of members of the management | perform the tasks of members of the supervisory board at the same time | | | s3
+210 | o | JSC | publish changes of members of the supervisory board in the Official Gazette and report them to the Register | the text names no actor (passive)
+211.1 | o | SB | elect a president and at least one deputy president from among its members
+211.2 | o | SB | keep minutes of its sessions, signed by the president
+211.3 | p | SB | appoint from among its members one or more commissions to prepare proposals of decisions and carry them out | | | s1
+211.3 | x | commission of the supervisory board (komisija) | decide on matters within the supervisory board's competence | | | s2
+212.1 | d | quorum of the supervisory board | exists if at least one half of its members attend the session | unless the statute provides otherwise | quorum_percent_min=50
+212.2 | p | SB | adopt decisions by telephone, telegraph, e-mail or similar technical means | no member objects
+212.3 | d | decisions of the supervisory board | are valid if approved by a majority of votes
+212.4 | x | member of the supervisory board (član nadzornog odbora) | vote on matters in which they have a personal or financial interest
+213 | x | persons who are not members of the supervisory board | attend its sessions | unless the supervisory board expressly invites them
+214.1 | p | member of the supervisory board; member of the management | request the president of the supervisory board to convene a session | immediately after stating the reasons for holding it | | s1
+214.1 | o | SB | hold the session | on such a request; the text names no actor (passive) | deadline_weeks=2; deadline_from=submission of the request | s2
+214.2 | p | two or more members of the supervisory board | convene the supervisory board themselves and propose the agenda | their request was not granted | count_min=2
+214.3 | o | person convening the session | notify all members of the supervisory board in writing of each session
+214.4 | p | SB | meet when and if necessary for conducting its business | | | Nadzorni odbor se može sastati...svog posla
+214.4 | o | SB | meet at least once every six months | | interval_months_max=6 | a mora se sastati...mjeseci.
+215.1 | c | SB | supervises the company's business
+215.2 | p | SB | inspect and control the company's books and archives, treasury, deposited securities, deliveries of goods and other things
+215.3 | p | SB | convene the assembly
+215.4 | x | JSC | transfer the management of business to the supervisory board | | | s1
+215.4 | c | STA | may provide that a certain type of the company's business may be done only with the approval of the supervisory board | | | s2
+215.4 | p | MB | request that the assembly decide on the matter | the supervisory board refuses to approve business proposed by the management | | s3
+215.4 | o | GA | adopt the decision on approval by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s4
+216 | c | president of the supervisory board (predsjednik nadzornog odbora) | represents the company in relations with the management
+217 | p | members of the supervisory board | receive a fee for their services, including a share in the company's profit, and certain privileges | the statute or a decision of the assembly so provides | | s1
+217 | o | JSC | keep the total fees paid to the members in accordance with their tasks and the company's financial position | the text names no actor (passive) | | s2
+218 | o | JSC; member of the supervisory board | have the supervisory board's approval for a contract between them | | | s1
+218 | o | member of the supervisory board (član nadzornog odbora) | return everything received under the contract | the contract is not approved | | s2
+219 | x | JSC | give loans to members of the supervisory board
+220 | d | LAW | the corresponding provisions of čl. 53 apply to the work of members of the supervisory board
+221.1 | o | majority shareholder or their representative | compensate the company and the other shareholders for the damage | by their influence they knowingly induce members of the management or supervisory board, a procurator or a person with authority in the company's business to breach the standards of čl. 53
+221.2 | o | members of the management and of the supervisory board | be liable to the company and the shareholders for every breach of the standards of čl. 53 | beside the persons of the previous paragraph
+221.3 | o | any other person who knowingly took part in the harmful conduct and gained from it | be liable to the company and to the shareholders who did not take part, up to the amount of the gain
+221.4 | p | CRED | realise the damages of this article | the company is unable to realise its rights itself
+222 | o | SH | exercise their rights connected with the company's work in the assembly | unless this Law provides otherwise | | s1
+222 | p | members of the management and of the supervisory board | attend the assembly, also when they are not shareholders | | | s2
+*223.1 | c | GA | decides on the distribution of profit and on the annual report, each on the management's proposal and the supervisory board's opinion; the appointment and dismissal of members of the supervisory board; amendments of the statute; measures to increase and reduce the capital; the end of the company and status changes (merger, consolidation and division); and other matters set by the statute and law
+*223.2 | x | GA | make decisions on the management of business | except where the management so requests or the matters are those of čl. 215 st. 4
+223.3 | p | GA | appoint a person to supervise the management's work between sessions of the assembly as set in čl. 215 st. 1 and 2, in activities performed by an auditor | the company has no supervisory board | | s1
+223.3 | o | person supervising the management | submit a report at the first next session of the assembly | the text names no actor (passive) | | s2
+224.1 | o | GA | be convened in the cases set by this Law or the statute, or when holding it is useful for the company
+224.2 | c | MB | makes the decision to convene the assembly | | | s1
+224.2 | o | notice convening the assembly (obavijest) | contain the name and seat of the company, the date, time and place of the session, a full description of all points of the agenda, the conditions for taking part and the procedure for exercising the voting rights | | | s2
+224.2 | o | MB | publish the notice in at least two daily newspapers available in Brčko District | the text names no actor (passive) | deadline_days_before=30; deadline_from=date set for the session of the assembly; newspapers_min=2 | s3
+224.3 | d | sessions of the assembly | are held at the company's seat | unless the statute provides otherwise
+225.1 | p | shareholders whose shares make up one fifth or more of the basic capital | have the assembly convened by a written request to the management stating the purpose and reasons | | capital_share_percent_min=20 | s1-2
+225.1 | c | STA | may set other ways of exercising the right to have the assembly convened | | | s3
+225.1 | o | MB | convene the assembly in the way of čl. 224 | on receipt of such a request | | s4
+225.2 | p | shareholders who submitted the request | convene the assembly themselves | the management does not convene it in time | deadline_days=30; deadline_from=receipt of the request by the management
+226.1 | o | MB | send the notice of čl. 224 to each shareholder by registered letter, fax or e-mail to the address in the list of shareholders | the assembly is to be held outside the place of the company's seat; the text names no actor (passive)
+226.2 | o | JSC | ensure additional publication in the cases, under the conditions and in the way set by the Commission's regulations | the company has a large number of shareholders
+227.1 | o | MB | communicate and publish the agenda in the notice of the session | the text names no actor (passive)
+227.2 | o | MB | deliver the text of the proposed amendment to the shareholders together with the notice of the session | the assembly decides on an amendment of the statute; the text names no actor (passive)
+227.3 | o | MB; SB | propose, in announcing the agenda, the adoption of a separate decision for each point of the agenda | the election of members of the supervisory board and of auditors is on the agenda; the management and the supervisory board, or the supervisory board alone
+228.1 | o | MB | notify the financial organisations and shareholders' associations that used their voting rights at the last session, or that request the report, of the convening, the agenda and the shareholders' proposals, with the proposers' names and the management's opinion | | deadline_days=8; deadline_from=announcement of the session of the assembly
+*228.2 | o | MB | send the notice of the previous paragraph to shareholders who sent such a request before the announcement of the session, or who are registered in the shareholders' book but whose voting rights no financial organisation used at the last session
+228.3 | p | members of the supervisory board | request the management to send them the reports of paragraph 1
+228.4 | p | registered shareholders; members of the supervisory board | request the management to notify them in writing of the decisions adopted at the assembly
+229.1 | p | SH | have proposals added to the agenda of the assembly and delivered to the shareholders | in accordance with this article
+229.2 | p | one or more registered shareholders | have their proposal considered | submitted to the management with an explanation and a statement that they will present the proposal at the assembly | deadline_days=10; deadline_from=publication of the notice convening the assembly | s1
+*229.2 | d | MB | is not obliged to deliver the proposal or its explanation to the shareholders | any of: by publishing it the management would commit a criminal offence, the proposal if adopted would result in a decision breaching law or the statute, the explanation is in its essential parts based on undisputedly inaccurate information or can be abused, an identical proposal was already reported for the same session, an identical proposal with the same explanation was considered at at least two sessions in the last five years without the support of one fifth of the basic capital represented, the shareholder announces that they will neither attend nor be represented, or in the last two years the shareholder already had the same proposal delivered but did not present it or allow it to be presented | support_percent_min=20; earlier_sessions=2; earlier_sessions_years=5; not_presented_years=2 | s2
+229.3 | d | MB | is not obliged to send the explanation of the proposal | it contains more than 100 words | words_max=100
+229.4 | p | MB | present several shareholders' proposals on the same matter in shortened form
+230 | d | LAW | the previous article applies accordingly to a shareholder's proposal on the election of members of the management or of auditors | | | | čl. 229
+231.1 | o | financial organisation keeping shares as a custodian, or a similar organisation keeping records for the owners of shares | send the owners of the shares the report of čl. 228 st. 1 without delay
+231.2 | o | financial organisation (finansijska organizacija) | inform the owners of the shares of its proposals for using the voting right on the single points of the agenda | it intends to use the voting right of the shares in the assembly | | s1
+231.2 | o | financial organisation (finansijska organizacija) | request from each owner instructions for using the voting right, warning that without other timely instructions it will vote according to its own proposals | | | s2
+231.3 | d | LAW | paragraphs 1 and 2 apply also to the obligations of shareholders' associations
+232.1 | o | GA | draw up a list of the shareholders present or represented at the session | | | s1
+232.1 | o | list of participants (spisak učesnika) | contain the shareholder's name and residence or seat, the number of shares and their class | | | s2
+232.1 | o | GA | draw up the list on the basis of the shareholders registered in the Central Register 30 days before the assembly | the text names no actor (passive) | record_date_days_before=30 | s3
+232.2 | o | list of participants (spisak učesnika) | state the number and class of the shares for which they are authorised | a financial organisation or shareholders' association votes under the shareholder's authorisation and in their name
+232.3 | o | list of participants (spisak učesnika) | state the number and class of those shares | a person uses a shareholder's voting right in their own name under the shareholder's authorisation
+232.4 | o | chair of the assembly (predsjedavajući) | sign the list and have it given to the participants for inspection before the voting
+233.1 | o | person appointed by the assembly | enter in the minutes all proposals made at the session and the decisions of the assembly
+233.2 | o | minutes of the assembly (zapisnik) | contain the place and date of the session, the name of the person keeping them, the result of the voting and the chair's statement on the decisions adopted
+233.3 | o | minutes of the assembly (zapisnik) | have attached the list of participants and the confirmation that the assembly was convened | the confirmation: unless the convening is entered in the minutes
+233.4 | o | MB | deliver to the Register a copy of the minutes signed by the chair and two shareholders present, with the attachments | | deadline_working_days=3; deadline_from=closing of the assembly
+234.1 | o | MB | give the shareholders data on the company's business | the data are necessary for considering the matters on the agenda
+*234.2 | p | MB | withhold information | only if giving the data would, in its reasonable business judgment, seriously harm the company, or if publishing them would be a criminal offence or misdemeanour or breach good business practice
+234.3 | o | MB | give the data also to other shareholders at their request, even if not necessary for considering the matters on the agenda | the data were given to a shareholder outside the session of the assembly
+234.4 | p | shareholder who was refused data | request that their question and the reasons for the refusal be entered in the minutes
+235 | p | SH | request the Court to decide on the matter | they disagree with the management's decision to withhold certain information | deadline_months=3; deadline_from=receipt of the decision
+236.1 | d | decisions of the assembly | are valid if adopted in the presence of voting shareholders whose shares make up at least one fifth of the basic capital | unless this Law provides otherwise | quorum_basic_capital_percent_min=20
+236.2 | o | chair of the assembly (predsjedavajući) | set the time of the next session | no quorum was reached at the first session | | s1
+236.2 | o | MB | send the invitations and publish the notice of the repeated convening in the way of čl. 224 | | deadline_days_before=7; deadline_from=session of the assembly | s2
+236.2 | d | decisions adopted at the next session | are valid whatever the amount of voting shares represented | | | s3
+237 | o | GA | adopt its decisions by a majority of the shareholders' votes (simple majority) | unless law or the statute sets a larger majority or other conditions
+238.1 | d | shareholders' voting rights | are exercised according to the nominal amount of the shares | | | s1
+238.1 | c | STA | may provide that shares belonging to another shareholder count among a shareholder's voting shares, and, where the shareholder is a company, that shares of a controlled company or of a third person for its account do | | | s2-3
+238.1 | x | STA | set restrictions for individual shareholders | | | s4
+238.2 | d | right to vote | is acquired after the subscribed value of the share is fully paid | | | s1
+238.2 | c | STA | may provide that the right to vote is acquired after the legal minimum or a higher amount of the contribution is paid | | | s2
+238.2 | d | votes for partly paid shares | the payment of the minimum contribution gives one vote; for higher payments the ratio of votes follows the amounts paid; parts of a vote count only if they can form one vote | in this case | | s3-5
+238.3 | x | STA | provide that paragraph 2 applies to certain categories of shareholders or certain classes of shares
+238.4 | p | shareholder who pledged their share | exercise the right to vote from the share | | | s1
+238.4 | o | pledge creditor (povjerilac kome je dionica založena) | issue the shareholder a proxy at their request | the creditor is registered as the person keeping the record of the share | | s2
+238.5 | p | SH | exercise the voting right through a proxy | | | s1
+238.5 | o | proxy document (punomoć) | be given in writing and deposited with the company | | | s2
+238.6 | p | STA | set the way of exercising the voting right
+239.1 | p | financial organisation (finansijska organizacija) | exercise, or transfer the exercise of, the voting right on registered shares | only on the basis of a written authorisation given for that purpose
+239.2 | d | authorisation of the financial organisation | may be given for at most fifteen months and may be revoked at any time | | validity_months_max=15
+239.3 | p | financial organisation (finansijska organizacija) | authorise persons who are not its employees to use the shareholder's authorisation | only if the authorisation expressly allows it
+239.4 | o | financial organisation (finansijska organizacija) | deposit the authorisation document with the company | it exercises the voting right in the shareholder's name and with their authorisation
+239.5 | o | financial organisation (finansijska organizacija) | use the voting right in accordance with its proposals previously notified to the shareholder | the shareholder gave no instructions; except when it may reasonably assume that the shareholder would approve its decision had they known the true state of affairs
+239.6 | x | financial organisation (finansijska organizacija) | use the voting right contrary to the shareholder's instructions, or contrary to its own proposals where the shareholder gave none
+239.7 | d | LAW | this article applies accordingly to other persons who exercise the voting right in the shareholder's name and with their authorisation
+239.8 | x | financial organisation; others voting in the shareholder's name | exclude or limit their obligations | they use the voting right in the shareholder's name and with their authorisation
+240.1 | x | SH | use the voting right | the assembly's decision concerns their release from an obligation | | s1
+240.1 | x | ANY | use the voting right in cases in which the shareholder has no right to use it | | | s2
+240.2 | d | agreement by which a shareholder undertakes to vote on the instructions of the company, the supervisory board or a branch of the company, or always to vote for the proposals of the management or supervisory board | is null and void
+241 | o | GA | discuss and decide on a shareholder's formal proposal for the election of members of the supervisory board before the supervisory board's proposal | shareholders whose shares make up at least one tenth of the represented basic capital so request | represented_capital_percent_min=10
+242.1 | o | GA | consider special decisions of shareholders set by this Law and the statute, and vote on them separately, at a general or separate session | | | s1
+242.1 | d | LAW | the provisions on the assembly apply correspondingly to convening a separate session, taking part in it and the right to information, and those on the assembly's decisions to special decisions | | | s2
+242.2 | o | GA | consider the special decision at a separate session or after a special publication of the matter | shareholders with at least one tenth of all voting rights so request | votes_percent_min=10
+243 | d | preference shares (privilegovane dionice) | give the shareholder all the rights carried by shares | | | s1
+243 | c | STA | may provide that preference shares carry no right to vote | except in the cases of čl. 244 and 245 | | s2 | čl. 244; čl. 245
+244 | p | owners of preference shares | vote until the outstanding obligations are settled | the amount of obligations on the preference share was not paid within one year, or was paid only in part in one year and the rest not in the next | arrears_years=1 | s1
+244 | d | preference shares (privilegovane dionice) | are counted in calculating the basic capital as this Law or the statute prescribes | in this case | | s2
+245.1 | d | limitation or abolition of the priority rights set by the statute for preference shares | is valid only if the owners of preference shares agree to it
+245.2 | o | GA | have the approval of the owners of preference shares for a decision to issue preference shares that have priority over, or are equal to, the existing non-voting preference shares in the distribution of profit or liquidation of property | unless the statute provides otherwise
+245.3 | o | owners of preference shares | decide on each matter of paragraphs 1 and 2 by a separate vote and a two-thirds majority of the represented preference shares | | majority_fraction_min=2/3
+245.4 | d | preference shares whose priority is limited or abolished | carry the right to vote
+246.1 | c | GA | alone, by its decision, amends the statute
+246.2 | o | GA | adopt the decision amending the statute by a two-thirds majority of the represented voting shares | | majority_fraction_min=2/3 | s1
+246.2 | c | STA | may set another proportion, which must be a majority of the represented voting shares, and other conditions | | | s2-3
+246.3 | d | decision on an amendment that changes the relation between several classes of shares to the detriment of one class | is valid only with the approval of the shareholders affected | | | s1
+246.3 | o | shareholders affected by the change | adopt a special decision on the approval by a two-thirds majority of the represented shares | | majority_fraction_min=2/3 | s2

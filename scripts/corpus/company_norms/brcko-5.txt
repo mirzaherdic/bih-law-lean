@@ -1,0 +1,364 @@
+# Čl. 339-444 (limited liability companies, status changes, changes of form, fines, transitional provisions), MH-2574; format: brcko_company_norms.py
+339.1 | d | LLC | is a company whose basic capital consists of the members' basic contributions, whose value may differ
+339.2 | d | member's share in the company (udio u društvu) | is determined by the contribution made in relation to the basic capital | | | s1
+339.2 | x | MEM | make more than one contribution or have more than one share in the company | at the founding of the company | count_max=1 | s2
+339.3 | x | LLC | issue securities for a share in the company
+340 | d | MEM | is not liable for the company's obligations | except in the cases of čl. 7 | | | čl. 7
+341.1 | p | one or more natural or legal persons | found the company, and by founding it become its members
+341.2 | d | LLC | may have at most fifty members | | members_max=50
+341.3 | p | LLC | have more than fifty members | the Government approves it | members_above=50
+342.1 | d | LLC | is taken as founded when the founding act is adopted, which must be certified and signed by all members
+342.2 | o | proxy concluding the founding act in a member's name | attach a certified copy of the power of attorney to the founding act | unless the person has a statutory right to conclude the founding act in the member's name | | s1-2
+*342.3 | o | FA | contain the name and address or name and seat of each member; the name, seat and activity of the company; the amount of the basic capital and each member's basic contribution; the period, if the company is founded for a definite time, or otherwise a statement that it is founded permanently; and possible obligations of the members to the company above the basic contribution and of the company to the members
+342.4 | o | FA | state separately each contribution in things and rights and the amount of the share for which it is made | a contribution in things and rights is made to a part of the basic capital
+342.5 | p | FA | contain other elements beside those of this article
+343.1 | o | LLC | have a basic capital of at least KM 1 with a single founder and at least KM 1,000 with several founders | unless another law prescribes otherwise | capital_min_km_single_founder=1; capital_min_km_several_founders=1000
+343.2 | d | basic capital (osnovni kapital) | may consist of money and contributions in things and rights | | | s1
+343.2 | d | LAW | čl. 153 applies accordingly to contributions in things and rights | | | s2 | čl. 153
+343.3 | d | contributions in things and rights | are movables and immovables, rights, companies or parts of companies
+343.4 | o | MEM | hand over contributions in things and rights to the company in full before the application for entry in the Register | the text names no actor (passive) | | s1
+343.4 | o | MEM | pay the difference in money | the value of the contribution in things and rights does not reach the value of the basic contribution taken on | | s2
+343.5 | o | MEM | hand over the basic contributions in a way that lets the management use them freely | the text names no actor (passive)
+343.6 | o | MEM | pay monetary contributions to the company's account at a bank | the text names no actor (passive)
+344.1 | o | MEM | draw up and sign a report on the contributions in things and rights before the application for entry in the Register | the contributions for founding the company include contributions in things and rights
+344.2 | o | report on the contributions in things and rights | state the type of the contribution, the facts proving that its value is not below the basic contribution taken on, and any encumbrance on the property
+344.3 | o | MEM | attach to the report a periodic account and a report on the business of the previous two years | a company is contributed; the text names no actor (passive) | business_years=2
+344.4 | o | members contributing things and rights | have them appraised at their own cost by an authorised auditor, whose report is a part of the report | the total value of the share contributed in things and rights is above KM 100,000 | amount_km_above=100000
+345.1 | o | MEM | provide the funds for founding the company in proportion to their basic contribution
+345.2 | p | MEM | agree that the founding costs be compensated to those who paid them, and that one or more members receive a fee for services connected with the founding
+345.3 | d | compensation of the previous paragraph | may be paid only from the company's profit | | | s1
+345.3 | p | MEM | agree that such payments have priority over other claims to the division of profit among the members | | | s2
+346.1 | o | MB | submit the application for the entry of the company in the Register | | | s1
+*346.1 | o | application for entry in the Register (prijava za upis) | contain the founding act; a list of the members and the amount of their contributions; the report on the contributions in things and rights; a bank certificate of the deposit of the monetary contributions; and the authorised auditor's report on the value of the contributions in things and rights under čl. 344 | | | s2
+346.2 | o | MB | notify the Court of any changes in the data of the report or attachments of the previous paragraph | | deadline_days=8
+346.3 | x | CT | make the entry | the auditor finds the report of čl. 342 inaccurate, incomplete or contrary to law, or the auditor states or the Court considers that the value of the contributions in things and rights is considerably below the founding contribution for which they are made
+347.1 | o | MEM; MB | be jointly and severally liable to the company for any damage from not meeting the standards of čl. 53 as to not delivering or improperly delivering contributions in things and rights, from an excessive appraisal of them, or from any other act in the founding harmful to the company
+347.2 | x | LLC | exclude or reduce the liability of the previous paragraph | full compensation is needed because of liability to third persons
+347.3 | p | LLC | sue for damages for the acts of paragraph 1 | the text names no actor (passive) | deadline_years=3; deadline_from=entry of the company in the Register
+347.4 | d | liability of paragraph 1 | applies also to persons in whose name the members and the management acted
+348.1 | p | one or more persons | hold a share in the company | | | s1
+348.1 | o | several holders of a share | exercise the rights jointly and be liable for the company's obligations up to the amount of their share | | | s2
+348.2 | p | members holding one share | agree to have equal or different parts of the share
+348.3 | d | legal acts of the company against holders of parts of the same share, concerning that share | have legal effect on all its holders, also where only one holder was sued
+348.4 | p | holders of parts of the same share | exercise their rights and obligations through a common proxy
+348.5 | p | LLC | issue a member a certificate of the share, stating its amount | | | s1
+348.5 | d | certificate of the share (potvrda o udjelu) | is not a security | | | s2
+349.1 | p | MEM | transfer shares in the company and leave them by inheritance
+349.2 | d | shares acquired by a member beside their own | keep their independence
+349.3 | o | parties to the transfer of a share | make the transfer by a contract in certified form
+349.4 | p | MEM | buy shares in the company by pre-emption over other persons | unless the founding act provides otherwise
+349.5 | o | member intending to sell their share | first offer it in writing to the other members, stating the conditions of sale, and leave them time to respond in writing | | deadline_days=15; deadline_from=receipt of the notice by the members | s1
+349.5 | c | FA | may provide that the offering member must first obtain a binding offer to buy from a potential buyer | | | s2
+349.6 | p | member intending to sell their share | sell the share to third persons | no member accepts the offer in writing through the management, or a member expresses interest but the deal is not concluded within the time; on conditions not more favourable than the offer of the previous paragraph | deadline_days=15
+349.7 | d | several members who accept the offer to buy a share | become joint holders of it
+349.8 | c | FA | may make the transfer of a share to non-members conditional on the approval of a majority or of all members, and set the procedure and conditions of the approval | does not apply to transfer by gift or inheritance
+349.9 | p | member who wants to sell their share | withdraw from the company | no member is willing to buy the share; the members do not consent to its sale to a non-member
+350.1 | o | owner of the share (vlasnik udjela) | notify the management that the share was transferred and deliver evidence of it
+350.2 | d | owner of the share (vlasnik udjela) | acquires all the rights and obligations the transferor had in relation to the company | | | s1
+350.2 | o | transferor of the share (prenosilac) | remain jointly and severally liable with the owner to the company for obligations from the ownership of the share that fell due before the notice of the transfer | unless the founding act provides otherwise | | s2
+351.1 | p | MEM | transfer a part of their share by a legal transaction, so that it becomes a new and independent share
+351.2 | d | value of the remaining part and of the new share | may not be below the value set in čl. 343
+351.3 | d | LAW | čl. 349 applies correspondingly to the transfer of a part of a share | | | | čl. 349
+351.4 | x | MEM | divide a share | except in a transfer by a legal transaction or inheritance; the founding act may prohibit the division altogether
+352.1 | c | FA | sets the way of paying the basic contributions | | | s1
+352.1 | o | MEM | pay the corresponding parts of the basic contribution in accordance with čl. 343 | unless set otherwise | | s2
+352.2 | x | LLC; MEM | release a member from paying the basic contribution, or reduce the payment by the amount of the member's claim against the company
+352.3 | p | LLC | release members from paying their part of the basic contribution up to the corresponding reduction of the basic capital | the basic capital is reduced; the text names no actor (passive)
+353 | o | MEM | pay interest on the amount in delay | they do not pay the required amount of the basic contribution, or not in the time set by the founding act
+354.1 | o | LLC | send the member a written notice to meet the obligation within a set time, or else be excluded from the company | the member is in delay with paying the basic contribution or a part of it; the text names no actor (passive) | deadline_days_min=30
+354.2 | d | whole share and earlier partial payments of the member | pass into the company's ownership, of which the member is notified | the member does not meet the obligation in that time
+354.3 | d | previous provisions and later payments of the amount in delay | do not exclude the company's right to claim from the member damages for the late payment of the founding contribution
+355.1 | o | predecessors of the excluded member who had an interest in their share | be jointly and severally liable to the company for the unpaid basic contribution in the way of the following paragraphs
+355.2 | o | LLC | demand the payment first from the member's first predecessor, and then in the same way from the predecessor before, in reverse order of their ownership | the next predecessor: the one before does not pay in time | deadline_days=30; deadline_from=demand for payment
+355.3 | p | predecessor who pays the amount in delay | acquire the excluded member's share and claim damages from the excluded member and any predecessor between them who did not pay the amount owed
+356 | p | LLC | sell the excluded member's share at a public auction | the amount in delay cannot be collected from the member's predecessors | | s1
+356 | o | LLC | have the excluded member's approval for any other way of sale | | | s2
+357 | o | other members (ostali članovi) | pay the contribution in proportion to their share | those obliged do not pay the founding contribution, or it is not obtained by the sale of the excluded member's share | | s1
+357 | d | obligations of the remaining members | increase proportionally | collection from some members is not possible | | s2
+358 | x | LLC | release a member from the obligations of čl. 354 to 357 by the founding act or any decision or other act | | | | čl. 354; čl. 357
+359.1 | c | FA | may oblige the members to pay the company additional amounts of money beside the basic contribution after its founding, and may set or limit the amount or provide that amounts and conditions are set by a unanimous agreement of the members | | | s1-2
+359.1 | o | MEM | make the additional payments in proportion to the existing amounts of their shares | | | s3
+359.2 | c | FA | may provide that additional payments be made also before the full payment of the founding contribution
+359.3 | d | additional payments (naknadne uplate) | do not increase the basic capital, the basic contribution or the share in the company
+360 | d | LAW | the corresponding provisions of čl. 353 to 357 apply to a failure to make additional payments | unless the founding act provides otherwise | | | čl. 353; čl. 357
+361.1 | c | FA | may oblige the company to do, allow or release something for the benefit of one or more members
+361.2 | d | obligations of the company under the previous paragraph | may not be contrary to čl. 354 to 357 and čl. 363 | | | | čl. 354; čl. 357; čl. 363
+362.1 | p | MEM | share the profit shown in the annual final account | unless the founding act provides otherwise
+362.2 | d | profit | is divided in proportion to the amount of the share in the company | unless the founding act provides otherwise
+363.1 | x | LLC | pay out to the members the assets needed to preserve the basic capital
+363.2 | p | LLC | return to the members additional payments that do not serve to cover the basic capital in case of losses | the text names no actor (passive) | | s1
+363.2 | x | LLC | return such payments before three months from the publication of the decision on the return in the prescribed way | the text names no actor (passive) | wait_months=3; deadline_from=publication of the decision on the return | s2
+363.2 | d | return of additional payments before the full payment of the basic contribution | is null and void | | | s3
+364.1 | o | MEM | return to the company payments made contrary to čl. 363 st. 1 | the text names no actor (passive)
+364.2 | p | LLC | demand the return | the member received the payment in good faith; only when needed to settle obligations to the company's creditors; the text names no actor (passive)
+364.3 | o | other members (ostali članovi) | be jointly and severally liable for the amount to be returned, in proportion to their share, to settle the company's obligations to creditors; amounts that cannot be recovered from a single member are divided among the others in proportion to their share | the return cannot be secured from the member | | s1-2
+364.3 | o | members of the management (članovi uprave) | be jointly and severally liable for the return as if they were the members with the largest shares | they made the payment contrary to the standards of čl. 53 | | s3
+365 | d | MEM | is not obliged to return an amount received in good faith as a part of the profit | except in the case of čl. 364 st. 1
+366.1 | d | member who gave the company a loan when the members, as good businessmen, should have made an additional payment of capital instead | has no right to the return of the loan in bankruptcy or compulsory settlement proceedings; the loan is taken as part of the company's capital
+366.2 | p | third person who gave such a loan guaranteed in whole or in part by a member | demand payment only of the surplus, if any, above the amount the member guaranteed | bankruptcy or compulsory settlement
+366.3 | d | LAW | this article applies also to other credits given by a member or a third person that have the economic force of a loan
+367.1 | o | member who gave or guaranteed the loan | compensate the company for the amount returned, up to the amount they gave or guaranteed | in the cases of čl. 366, the company returned the loan in the twelve months before the start of the bankruptcy proceedings | lookback_months=12; deadline_from=start of the bankruptcy proceedings
+367.2 | d | LAW | the previous paragraph applies also to all credits that have the economic effect of a loan
+368.1 | x | LLC | acquire or take in pledge its own shares that are not fully paid
+368.2 | p | LLC | acquire paid shares | only where the acquisition is paid from funds above the amount of the basic capital | | s1
+*368.2 | p | LLC | take such shares in pledge | only if the value of its property above the basic capital exceeds both the amount of the claim secured by the pledge and the total amount of the shares taken in pledge | | s2
+368.3 | x | LLC | acquire the whole share in the company
+369.1 | c | FA | may provide that a member may withdraw or be excluded from the company, and set the conditions, procedures and consequences
+369.2 | p | MEM | withdraw from the company by an application to the Court | there are justified reasons, in particular the other members or the management unlawfully cause them damage, prevent them from using their rights under this Law or the founding act, or the assembly or the management improperly imposes inappropriate obligations and responsibilities on them
+369.3 | p | MEM | sue for the exclusion of another member from the company | there are justified reasons, in particular that member unlawfully causes damage to the company or other members, acts contrary to the assembly's decisions, does not cooperate in the business and so hinders the company's normal work or the other members' rights, or considerably or repeatedly breaches material provisions of the founding act
+369.4 | x | MEM | renounce the rights of paragraphs 2 and 3 in advance
+370.1 | d | member's share and all rights and obligations from it | end by their withdrawal or exclusion
+370.2 | o | remaining members (preostali članovi) | decide to reduce the basic capital or proportionally increase their own shares, so that the basic capital is brought to the level before the withdrawal or exclusion | | deadline_months=3; deadline_from=withdrawal or exclusion of the member | s1
+370.2 | d | remaining members (preostali članovi) | are taken as agreeing to a reduction of the basic capital, and the management must take the measures of čl. 387 | they take neither measure in time | | s2
+370.3 | p | member withdrawing from the company | receive the market value of their share at the moment of withdrawal | | | s1
+370.3 | o | LLC | pay the withdrawing member that amount | | deadline_years=1; deadline_from=withdrawal | s2
+370.3 | p | withdrawing member who made a contribution in things and rights | receive that property back as part of their share | not before three months from the withdrawal | wait_months=3; deadline_from=withdrawal | s3
+370.4 | p | member excluded from the company | receive the market value of their share at the moment of exclusion | | | s1
+370.4 | o | LLC | pay the excluded member that amount | | deadline_years=6; deadline_from=exclusion | s2
+370.4 | p | LLC | postpone the return of the value of the excluded member's share until a final decision of the Court or an agreement with the excluded member | the company or the members claim damages from the excluded member | | s3
+371.1 | c | FA | sets the members' management rights and the way of exercising them | unless a law provides otherwise
+371.2 | d | LAW | čl. 372 to 382 apply | the founding act contains no provision on management or does not mention certain matters | | | čl. 372; čl. 382
+*372 | c | MEM | adopt the initial balance sheet of the basic contributions; return additional payments; divide and conclude shares; appoint and dismiss the management; assess, check and control its work; appoint procurators and representatives of the company; pursue the company's claims against the management or members for damage in its founding or business; represent the company in court proceedings against the management; and perform other tasks provided by this Law or the founding act
+373.1 | d | members' right to vote | is proportional to their shares in the total paid basic capital at the time of exercising it | unless the founding act provides otherwise
+373.2 | p | MEM | exercise the right to vote through an authorised proxy
+373.3 | x | MEM | vote, use another person's voting right or take part in the debate at the assembly, or represent the company, in matters in which they or a member of their family have an interest, such as a decision on their liability or on the company's business in which they or a family member are a party
+373.4 | x | LLC | use the rights arising from its own share
+374.1 | c | MEM | make decisions at the assembly
+374.2 | p | MEM | decide, in a written statement adopted by all members, not to attend the assembly in person | | | s1
+374.2 | o | MEM | send their votes to the management by telephone, telegram or a similar technical device | in that case | | s2
+*375 | o | MB | convene the assembly | any of: the members decide on matters of čl. 372, the company's interests need it, the annual or periodic account shows a loss of at least half of the basic capital, or in other cases provided by law or the founding act | loss_basic_capital_percent_min=50
+376.1 | o | MB | convene the assembly by notifying the members by registered mail with the agenda | the text names no actor (passive) | deadline_days_before=7; deadline_from=session of the assembly
+376.2 | d | decisions of an assembly not convened in the prescribed way | are valid only if all members adopt them
+377.1 | d | quorum of the assembly | exists if members with a majority of the votes of čl. 373 are present | | quorum_votes_percent_above=50
+377.2 | d | decisions of the assembly | are taken as made by a majority of votes | unless law or the founding act provides otherwise
+377.3 | p | notice convening the assembly | provide that, if there is no quorum, the assembly be convened again on the day it names, and that the decisions made there are valid whatever the number of members present | | | s1
+377.3 | x | MB | convene the next session earlier than the first working day after the first session | the text names no actor (passive) | wait_working_days=1; deadline_from=first session | s2
+378.1 | p | members with a share of at least one tenth of the basic capital | demand that the assembly be convened | | capital_share_percent_min=10 | s1
+378.1 | o | members demanding the assembly | state in the demand the matter on which the assembly is to decide and the reasons for convening it | | | s2
+378.2 | p | members meeting the condition of the previous paragraph | request that a matter be included in the agenda of a scheduled session
+378.3 | p | members of paragraph 1 | convene the session or put the matter on the agenda themselves | the demand of the previous paragraphs was not accepted, or the persons to whom it should be sent are absent
+378.4 | d | LAW | the general provisions of this section apply to an assembly convened under this article | | | s1
+378.4 | c | GA | such an assembly decides whether the company or the members who demanded it bear the costs of convening it or extending the agenda | | | s2
+379.1 | o | MB | inform the member of the company's business at once on request and let them or their proxy inspect and copy the company's books and documentation in working hours at their own cost
+379.2 | p | MB | refuse the request for information or inspection | it reasonably believes that the member would use it for a purpose contrary to the company's interests and so cause it considerable damage | | s1
+379.2 | p | MEM | appeal to the members against the management's decision | their request was refused | | s2
+380 | p | MEM | request the Court to decide that they may obtain information and inspect the books and documentation | they were refused by the management; also after an objection to the members | | s1
+380 | o | CT | refuse the member's request | it finds the management's decision well-founded | | s2
+381 | d | LAW | the corresponding provisions on the supervisory board of a joint-stock company apply to the supervisory board of a limited liability company | the founding act provides for one; unless the founding act provides otherwise
+382.1 | c | MB | one member (director) or more conduct the company's business and represent it
+382.2 | c | FA | may provide that the management is appointed for a definite time of at least two years | | term_years_min=2 | s1
+382.2 | p | same person | be appointed to the management again | | | s2
+382.3 | p | GA | revoke the management at any time, whatever the time for which it was appointed | | | s1
+382.3 | p | MB | receive compensation for termination of at least the last monthly salary for at most six months or for the rest of the term | the assembly revokes it without a justified reason | compensation_months_max=6 | s2
+382.4 | c | SB | appoints and dismisses the management | the company has a supervisory board
+382.5 | p | MB | have more than one director | | | s1
+382.5 | c | FA | sets whether they work together or independently | | | s2
+382.6 | p | natural person meeting the conditions for the management of a joint-stock company under čl. 187 st. 4 | be a director
+383.1 | o | GA | decide on amendments of the founding act by a two-thirds majority of the votes of all members | | majority_fraction_min=2/3 | s1
+383.1 | c | FA | may set other conditions for making decisions | | | s2
+383.2 | o | LLC | have the decision amending the founding act certified | the text names no actor (passive)
+383.3 | o | MEM | all agree to the decision | the amendment of the founding act extends the members' obligations to the company; except for an increase of the basic capital
+383.4 | o | MB | apply for the entry of amendments of the founding act in the Register
+384.1 | p | GA | decide to increase the basic capital
+384.2 | d | increase of the basic capital | is made by contributing money or things and rights (real increase) or by reclassifying the company's reserves or profit (nominal increase)
+384.3 | p | existing members; other persons | acquire new shares | | | s1
+384.3 | c | FA | may provide that only existing members may acquire new shares, or that they have priority | | | s2
+384.3 | d | new shares acquired by existing members | are acquired in proportion to the shares they already have | the basic capital was increased nominally | | s3
+384.4 | d | members acquiring new shares | acquire new and independent shares in the company
+384.5 | d | increase of the basic capital | is subject to čl. 343
+385 | d | LAW | the corresponding provisions on contributions in things and rights at the founding of the company apply to an increase of the basic capital by such contributions
+386 | p | existing or new members | buy the shares of the increased basic capital issued for monetary contributions, separately or all together | | | s1
+386 | o | person acquiring the share | acquire it in the form of a certified confirmation | | | s2
+387.1 | p | GA | decide to reduce the company's basic capital
+*387.2 | d | reduction of the basic capital | is valid only if the management notifies all shareholders and creditors by registered mail of the decision, the notice to creditors stating that they may object in writing within fifteen days of receiving it, and the company satisfies or secures the claims of creditors who do not agree to the reduction | | deadline_days=15; deadline_from=receipt of the notice by the creditor
+387.3 | x | MB | apply for the entry of the reduction in the Register before one year from the notice of paragraph 2 point 1 and before submitting evidence that the company satisfied or secured all the claims of creditors of paragraph 2 point 2 | | wait_years=1; deadline_from=notice of paragraph 2 point 1
+387.4 | d | reduction of the basic capital | may not be contrary to čl. 343
+*388.1 | o | LLC | be liquidated | any of: the period for which it was founded has expired, at least two thirds of the votes of all members so decide unless the founding act provides a larger majority, the Court finds the registration null and void, bankruptcy, merger into another company, consolidation or division, the basic capital falls below the level prescribed by law; the text names no actor (passive) | majority_fraction_min=2/3
+388.2 | p | member with a share of at least one tenth of the basic capital | take legal measures to end the company | they consider that the company's aims cannot be achieved in the intended way, or there is another valid reason for its end | capital_share_percent_min=10
+389 | d | LAW | the provisions on joint-stock companies on liquidation, the end in a shortened procedure and the annulment and contesting of the assembly's decisions apply accordingly to limited liability companies
+390 | p | LLC | have only one member and founder | | | s1
+390 | o | single founder (osnivač) | adopt the founding decision in certified form | | | s2
+391 | c | founder or member of a single-member company | decides alone on all matters of čl. 372 | | | s1
+391 | o | single-member company (jednočlano društvo) | enter all decisions in the main book, which is certified | the text names no actor (passive) | | s2
+391 | d | decisions not entered in the main book | have no legal effect | | | s3
+392 | p | GOV | found a joint-stock or limited liability company as a public enterprise (javno preduzeće) for activities of public interest
+393 | o | UP; LLC; JSC; LPS | operate as an enterprise for persons with disabilities (invalidsko preduzeće), with the prior approval of the Government | throughout the business year at least forty percent of all employees are persons with reduced working ability | reduced_ability_employees_percent_min=40
+394 | p | CO | merge into another company, consolidate with another company, divide into two or more companies and change its form | | | s1
+394 | p | companies with a seat in the District | take part in a merger or consolidation with companies with a seat in the District, in the Entities of Bosnia and Herzegovina or in a foreign country | | | s2
+*395 | p | JSC | merge by transferring its property and obligations to another joint-stock company (successor), which issues its shares in exchange for those of the merged company; consolidate with another joint-stock company by transferring property and obligations to a new joint-stock company (successor), which issues its shares in exchange for those of the consolidated companies; or divide into two or more new joint-stock companies (successors), which issue their shares in exchange for those of the existing company (predecessor)
+*396 | o | merger contract (ugovor o pripajanju) | contain the name and address of the merging companies; the contract on transferring the merged company's property to the successor for shares issued by it; the exchange ratio of the shares and, if needed, the amount of payments in money; the data on the transfer of the successor's shares; all rights in the shares or in the share in the successor, with the start of their use; when the successor starts doing business in place of the merged companies; the rights the successor gives the shareholders and holders of other securities of the merged company; and details of all privileges, contracts and agreements concerning members of the management and supervisory board and their other special interests in the merger
+397.1 | o | management of each company taking part in the merger | draw up a written report explaining economically and legally the merger agreement, in particular the exchange ratio of the shares
+397.2 | o | report on the merger (izvještaj o pripajanju) | contain also the criteria for appraising the property on which the exchange ratio is based
+398.1 | o | merger auditors (revizori pripajanja) | audit the merger contract for each company
+398.2 | o | management of each company taking part in the merger | appoint an auditor for its own company | | | s1
+398.2 | d | audit of all companies by one or more auditors | is accepted if the Court appoints the auditors on the joint proposal of the managements of all companies | | | s2
+398.3 | o | merger auditors (revizori pripajanja) | submit a written report on the results of the audit | | | s1
+398.3 | p | merger auditors (revizori pripajanja) | issue a joint report | | | s2
+*398.3 | o | report of the merger auditors | explain and justify the proposed exchange ratio of the shares, including the methods used to set it, the justification of those methods, the ratios other methods would give, and the weight given to each method used to establish the value, had different methods been used at the same time | | | s3
+398.4 | d | LAW | the provisions on auditing apply also to the appointment, authority and liability of the merger auditors
+399.1 | d | merger contract (ugovor o pripajanju) | takes effect when approved by the assemblies of the merging companies
+399.2 | o | GA | approve the merger by a two-thirds majority of the company's basic capital | | basic_capital_fraction_min=2/3 | s1
+399.2 | p | STA | provide for a larger majority and other requirements | | | s2
+399.3 | o | GA | have the decisions of the owners of all classes of shares, made by a two-thirds majority of the represented shares of the class | there are several classes of shares; unless the statute provides a larger majority or another condition | majority_fraction_min=2/3
+*400.1 | p | SH | inspect all documents on which the merger is based, in particular the merger contract, the annual accounts and financial reports of the merging companies for the last three years, the reports of the managements of the companies taking part and the auditors' reports | | accounts_years=3
+400.2 | o | companies taking part in the merger | let the shareholders inspect at once and free of charge all documents of the previous paragraph and obtain all important information on the merger | the text names no actor (passive)
+401 | o | companies taking part in the merger | conclude the merger agreement in writing, certified by both companies
+*402 | d | LAW | its provisions on the prohibition to increase the basic capital until the nominal shares are paid, the need to state unpaid shares in the application for entering the decision, the conditions for subscribing new shares and the elements of the subscription certificate, the shareholders' priority in buying new shares, and the condition of an audit when the increase is by contributions in things and rights and in other circumstances, do not apply to the increase | the successor increases its basic capital to carry out the takeover
+403.1 | o | managements of the companies | apply for the entry of the merger in the Register by their seat and publish a notice of it | | | s1
+403.1 | o | management of the successor company | apply for the entry of the merger in the Register of the merged company | | | s2
+*403.2 | o | managements of the companies | attach to the application the management's statement that no court proceedings were started against the merger decision or that the Court refused the claim to annul it; the merger contract; the minutes of the merger decisions; the approval of the competent authority, if needed; and the last final accounts of the merging companies | the text names no actor (passive)
+404.1 | o | CT | enter the merger in the Register of the successor's seat only after its entry in the Register of the merged company's seat | the text names no actor (passive)
+404.2 | o | each merged company | appoint its proxy for acquiring the shares and carrying out the monetary and other transactions for it | | | s1
+404.2 | o | CT | enter the acquisition of the shares in the Register only after the proxy notifies it that they received the shares and the sums of money | the text names no actor (passive) | | s2
+404.3 | d | property of the merged company | passes to the successor with the entry of the merger in the Register of the successor's seat
+404.4 | d | merged companies | cease to exist with the entry of the merger in the Register of the successor's seat | | | s1
+404.4 | d | shareholders of the merged companies | become shareholders of the successor with the registration of the merger | | | s2
+404.5 | d | LAW | the provisions on exchanging and joining shares apply accordingly to exchanging the merged companies' shares and integrating shares
+405.1 | p | creditors of the merging companies | be offered security for their claims | they request it in time | deadline_months=6; deadline_from=publication of the entry of the merger in the Register of the seat of the company whose creditors they are
+405.2 | d | creditors already secured and creditors with priority of payment in bankruptcy proceedings | have no right to security for their claims
+406 | o | successor company (društvo sljednik) | give the owners of convertible bonds, bonds carrying a dividend and certificates of special rights connected with dividends issued by the merged companies the same rights the merged company gave them
+407 | o | successor company (društvo sljednik) | enter the value of the items of the merged company's final account in its annual account as costs of purchase, in accordance with accounting regulations | the text names no actor (passive)
+408 | o | management and members of the supervisory board of the merged company | be jointly and severally liable for damage to the merged company, its shareholders and creditors caused by breaching the standards of čl. 53
+409 | p | claimant (podnosilac zahtjeva) | file against the successor a claim to annul the merged company's decisions on the merger | only after the merger is entered in the Register; the text names no actor (passive)
+410.1 | d | approval of the merger by the successor's assembly | is not needed | the successor owns at least nine tenths of the merged company's basic capital; except when shareholders of the successor whose shares make up one twentieth of the basic capital demand that the assembly be convened to decide on the merger | merged_capital_percent_min=90; capital_share_percent_min=5 | s1
+410.1 | d | successor's shares owned by or held for the merged company, or a company controlled by the successor or the merged company | are not counted when the assembly votes on the merger | | | s2
+410.2 | d | information on the exchange of shares and audit of the merger | are not needed | the successor owns all shares of the merged company
+411.1 | d | consolidation of joint-stock companies into a new joint-stock company (spajanje) | is carried out accordingly under the provisions on merger, the new company being taken as the successor
+411.2 | c | assemblies of the consolidating companies | approve the statute of the new company and the appointment of its supervisory board
+411.3 | d | LAW | the corresponding provisions on founding a joint-stock company apply to founding the new company
+411.4 | o | managements of the consolidating companies | apply for the entry of the new company in the Register | | | s1
+411.4 | d | property of the consolidating companies | passes to the new company with its registration | | | s2
+411.5 | o | consolidating companies | define separately their mutual rights and obligations under the agreements between them | the text names no actor (passive)
+411.6 | d | consolidated companies | cease to exist with the entry of the new company in the Register | | | s1
+411.6 | d | shareholders of the consolidated companies | become shareholders of the new company with the entry, but the new company does not thereby become the owner of its own shares | | | s2
+411.7 | o | management of the new company | apply for the entry of all the consolidating companies in the Register | | | s1
+411.7 | o | CT | enter the consolidation in the Register only after the entry of the new company | the text names no actor (passive) | | s2
+412.1 | p | JSC | divide into two or more new joint-stock companies by a decision of the assembly, the existing company ending
+412.2 | d | LAW | the provisions on the protection of shareholders and on consolidation apply accordingly to the division of a joint-stock company
+412.3 | o | joint-stock companies created by the division | be jointly and severally liable for the obligations of the divided company
+412.4 | o | CT | delete the divided company from the Register and enter the companies created by the division after the assets, rights and obligations are delimited (division balance sheet) | the text names no actor (passive)
+413.1 | p | LPS; LLC | merge and consolidate with other limited partnerships or limited liability companies, with each other, and with joint-stock companies | | | s1-2
+413.1 | d | merger or consolidation | does not release a general partner from liability for the limited partnership's obligations that arose before it became final | | | s3
+413.2 | d | LAW | the corresponding provisions on the merger and consolidation of joint-stock companies apply accordingly to other forms of company
+414.1 | p | JSC; LPS; LLC | transfer all its property to the District or to a company wholly owned by the District | with the Government's approval; in accordance with an agreement approved and signed by both parties
+414.2 | d | LAW | the corresponding provisions on a merged company apply to the company that transfers its property | | | s1
+414.2 | d | company transferring its property | ceases to exist with the entry of the transfer in the Register, and its property then passes to the successor | | | s2
+414.2 | d | compensation for the property transferred | is distributed in proportion to the share or the percentage of the contribution | | | s3
+415.1 | d | agreement by which the company undertakes to transfer its property under the previous article | is valid only if the company's assembly approves it | | | s1
+415.1 | o | GA | make the decision by a two-thirds majority of the company's basic capital | | basic_capital_fraction_min=2/3 | s2
+415.1 | p | STA; FA | provide for a larger majority | | | s3
+415.2 | d | LAW | the corresponding provisions on the merger and consolidation of joint-stock companies apply to notifying the shareholders, limited partners or members, holding the assembly and their rights
+416.1 | p | LPS | change its form into a joint-stock company | by a decision of the assembly adopted by all general partners
+416.2 | o | decision on the change of form | set the company's name, the composition of the management and other changes necessary or advisable for the change of form
+416.3 | o | LPS | deliver the last final account to the assembly deciding on the change of form | the text names no actor (passive)
+417 | o | LPS | publish the decision on the change of form | the text names no actor (passive) | | s1
+417 | o | LPS | report for entry in the Register, with the decision, the names, addresses and identification numbers of the members of the management and supervisory board, attaching the documents confirming their appointment | the text names no actor (passive) | | s2-3
+418 | d | JSC | comes into being on the day the change of form is entered in the Register | change from a limited partnership | | s1
+418 | o | GP | be liable for the company's obligations that arose before the change of form | | | s2
+419.1 | p | JSC | change its form into a limited liability company | it has fewer than fifty shareholders; after a decision of the assembly; all conditions for founding a limited liability company are met | shareholders_below=50
+419.2 | d | decision on the change of form | is valid if accepted by the owners of at least two thirds of the basic capital | | basic_capital_fraction_min=2/3 | s1
+419.2 | p | STA | prescribe a larger majority and other conditions | | | s2
+419.2 | d | shareholder neither present nor represented | is taken to have consented | they do not object in writing to the change of form in time | deadline_months=3; deadline_from=session of the assembly | s3
+419.3 | d | publication of the change of form as a point of the agenda | is taken as valid only if it contains a statement by which the company offers to buy, for a fair amount, the shares created by the change from the shareholders who oppose it | the change of form is made by a majority decision
+419.4 | o | decision on the change of form | set the company's name and other changes necessary for the change of form
+419.5 | d | nominal amount of the shares in the limited liability company | may be set differently from the nominal amount of the joint-stock company's shares | | | s1
+419.5 | o | shareholders who because of the total nominal amount of their shares cannot take part in the voting | all approve the decision, the approval being certified in the Court | the nominal amount of the share is set in a way different from that of the shares | | s2-3
+420 | o | JSC | publish the decision on the change of form | the text names no actor (passive) | | s1
+420 | o | JSC | report for entry in the Register, with the decision, the names, addresses and identification numbers of the members of the management of the limited liability company | the text names no actor (passive) | | s2
+420 | o | applicant (podnosilac prijave) | attach a signed list of the members with their names, occupation, addresses and founding contribution | | | s3
+421 | d | LLC | is founded on the day of entry in the Register | change from a joint-stock company | | s1
+421 | d | shares of the joint-stock company | become shares in the limited liability company, and the rights of third persons in them are exercised as rights in those shares | | | s2-3
+422 | p | SH | demand that the company buy their shares | their objection to the change of form is recorded in the minutes | deadline_months=2; deadline_from=decision of the assembly | s1
+422 | d | objection to the change of form | does not affect the validity of the decision | | | s2
+423.1 | d | LAW | the provisions on amending the founding act of a limited liability company apply to its change of form into a joint-stock company | | | s1
+423.1 | d | validity of the decision on the change of form | depends on the consent of the members concerned | the transfer of shares is conditional on the approval of single members, or members have other obligations to the company beside the founding contribution | | s2-3
+423.2 | o | decision on the change of form | set the company's name and other changes of the founding act needed for the change of form | | | s1
+423.2 | o | person keeping the minutes | state in the minutes the names of the members who voted for the change of form | the text names no actor (passive) | | s2
+424.1 | d | LAW | the corresponding provisions on the founding audit of a joint-stock company apply to the change of form, and the members who voted for it are taken as founders
+424.2 | o | report (izvještaj) | describe the process of the change of form and the financial position of the limited liability company
+425 | o | LLC | publish the decision on the change of form | the text names no actor (passive) | | s1
+425 | o | LLC | report for entry in the Register, with the decision, the names, addresses and identification numbers of the members of the management and supervisory board, with the originals or certified copies of the documents on their appointment | the text names no actor (passive) | | s2-3
+425 | o | LLC | attach to the application the audit reports of the management and supervisory board and the auditor's report | the text names no actor (passive) | | s4
+426 | d | JSC | is taken as founded by the entry of the change of form in the Register | change from a limited liability company | | s1
+426 | d | shares in the limited liability company | become shares of the joint-stock company, and the rights of third persons in them are exercised as rights in those shares | | | s2-3
+427.1 | p | members who objected to the change of form and whose statements are in the minutes | put their shares at the company's disposal | | | s1
+427.1 | o | MB | set the time within which the members must do so | | deadline_months_min=3; deadline_from=entry of the change of form in the Register | s2
+427.1 | o | MB | notify the registered members of their rights and the time limit for using them | | | s3
+427.2 | o | JSC | sell the offered shares at once for the members' account at stock exchange prices, or by public auction if they are not listed
+428.1 | p | LPS | change its form into a limited liability company | it has fewer than fifty members; by a decision of the assembly with the approval of all members | members_below=50
+428.2 | o | LPS | submit the final account to the session of the assembly deciding on the change of form | the text names no actor (passive) | | s1
+428.2 | o | LPS | submit to the assembly a balance sheet not older than one day before the decision | the settlement with the general partner requires it; the text names no actor (passive) | balance_age_days_max=1 | s2
+428.2 | o | GA | decide on the basis of a final account for the six months before the decision, made under the principles of settlement with the general partner | otherwise | account_period_months=6 | s3
+428.3 | d | LAW | the corresponding provisions of čl. 415 apply to the notice and validity of the change of form
+429.1 | o | LLC | have a decision of the assembly of members and the joining of at least one general partner, certified, for a change of form into a limited partnership | | general_partners_min=1
+429.2 | o | LLC | deliver to the assembly deciding on the change of form an extract from the account in which the company's property and obligations are valued on the day of the account | the text names no actor (passive) | | s1
+429.2 | o | extract from the account (izvod iz obračuna) | be drawn up as of the date from which the general partners share the company's profit and loss | | | s2
+429.2 | o | LLC | draw up the account for a period of at most six months before the session | that date precedes the decision on the change of form; the text names no actor (passive) | account_period_months_max=6 | s3
+429.2 | o | LLC | attach the account to the minutes | the text names no actor (passive) | | s4
+430 | o | LLC | publish the decision on the change of form and report for entry in the Register, with the decision, the names, addresses and identification numbers of the general partners | the text names no actor (passive) | | s1
+430 | o | LLC | attach the originals or certified copies of the documents on the general partners' joining | the text names no actor (passive) | | s2
+431 | d | LPS | is founded on the day the change of form is entered in the Register | change from a limited liability company | | s1
+431 | d | shares in the limited liability company | become contributions, and the rights of third persons in them are carried out as rights in the contributions | | | s2-3
+431 | o | GP | be personally liable to creditors for obligations that arose before they joined the company | | | s4
+432.1#@ | x | CO | $ | | fine_min_km=3000; fine_max_km=30000
+- 1 carry out an activity before entry in the Register
+- 2 fail to keep business books or draw up final accounts in accordance with law and accounting standards
+- 3 fail to distribute the net profit within five years of the approval of the accounting statement for the year, or in another time provided by the company's act | | deadline_years=5
+- 4 fail to cover losses in accordance with čl. 49 st. 2
+- 5 issue shares of the same nominal value with a different number of voting rights
+- 6 sell shares below their nominal value when issuing them
+- 7 release owners of shares from paying the obligations of čl. 151 and 166
+- 8 return the contribution to owners of shares or pay interest on it
+- 9 annul shares contrary to čl. 178
+- 10 increase the basic capital contrary to čl. 249 and 250
+- 11 issue shares and transitional shares contrary to čl. 257
+- 12 influence a conditional increase of the basic capital contrary to čl. 258
+- 13 issue shares or transitional shares before the entry in the Register of the decision on a conditional increase of the basic capital
+- 14 reduce the basic capital contrary to čl. 287 st. 4
+- 15 annul shares contrary to čl. 291
+- 16 let the nominal value of the basic capital fall below the limit set by law, contrary to čl. 293
+- 17 pay members funds necessary to preserve the basic capital
+432.2 | x | responsible person in the company (odgovorno lice u preduzeću) | commit a misdemeanour of paragraph 1 | | fine_min_km=500; fine_max_km=5000
+433.1#@ | x | CO | $ | | fine_min_km=1000; fine_max_km=10000
+- 1 fail to deliver to the Register the annual account examined by an auditor in the time of čl. 51 st. 3
+- 2 have non-voting shares make up more than half of the basic capital
+- 3 fail to take away unpaid shares, after the second notice, from the owner who is in delay with paying for them
+- 4 subscribe its own shares
+- 5 obtain shares contrary to čl. 169 st. 2
+- 6 pay an interim dividend contrary to čl. 171 st. 2
+- 7 form the management contrary to čl. 187 st. 4
+- 8 set the compensation and salaries of members of the management contrary to čl. 194
+- 9 approve a loan contrary to čl. 196
+- 10 fail to establish a supervisory board when the law requires one
+- 11 have a composition of the management or supervisory board contrary to čl. 195 and 204
+- 12 increase the basic capital contrary to čl. 273
+433.2 | x | responsible person in the company (odgovorno lice u preduzeću) | commit a misdemeanour of paragraph 1 | | fine_min_km=200; fine_max_km=2000
+434.1#@ | x | CO | $ | | fine_min_km=500; fine_max_km=5000
+- 1 fail to use in its business the name entered in the Register
+- 2 fail to deliver the annual account or other data to the Court in the set time
+- 3 fail to enter registered shares in the shareholders' book
+- 4 fail to deliver the data for entry in the Register required by this Law
+- 5 fail to deliver to the Register the data of čl. 210
+- 6 fail to deliver a certified copy of the minutes and the attachments in time | | deadline_days=3; deadline_from=session of the assembly
+- 7 fail to deliver to the Court the report on the conditionally increased capital in time, in accordance with čl. 267 | | deadline_days=30; deadline_from=issue of the shares
+434.2 | x | responsible person in the company (odgovorno lice u preduzeću) | commit a misdemeanour of paragraph 1 | | fine_min_km=200; fine_max_km=2000
+435#@ | x | GP | $ | | fine_min_km=200; fine_max_km=2000
+- 1 fail to apply for the entry in the Register of the refounding or end of the company
+- 2 submit an application for entry in the Register that does not contain the data of čl. 157
+436#@ | x | LIQ | $ | | fine_min_km=300; fine_max_km=3000
+- 1 sign documents contrary to čl. 110
+- 2 fail to prepare the initial and final liquidation accounts
+- 3 fail to distribute the remaining assets among the members in accordance with čl. 112
+- 4 fail to apply, after the liquidation, for the deletion of the company from the Register
+437 | x | person authorised to deliver a notice for entry in the Register | fail to deliver the notice in the set time | | fine_min_km=200; fine_max_km=2000 | | čl. 18; čl. 19
+438 | x | ENT | fail to notify creditors, in the time of čl. 58 st. 3, of the intention to end the business activity | | fine_min_km=500; fine_max_km=5000
+439.1 | o | companies with a seat in the District | align their form, name, basic capital, founding act or statute with this Law and apply for entry in the Register | except companies being privatised | deadline_date=2002-12-31
+439.2 | d | companies being privatised | are not obliged to align their form, name, basic capital, founding act or statute with this Law until the privatisation contract is concluded
+439.3 | o | Privatisation Office of Brčko District (Kancelarija za privatizaciju) | deliver to the Court a list of the companies being privatised | | deadline_date=2002-12-31
+440.1 | o | existing companies that do not act in accordance with čl. 439 | go through liquidation and be deleted from the Register | the text names no actor (passive) | | s1
+440.1 | o | CT | carry out the liquidation ex officio, at the cost of the company or its members | | | s2
+440.2 | o | CT | discontinue liquidation proceedings started under paragraph 1 against companies being privatised | the text names no actor (passive)
+441 | o | owners of privately owned companies that do not act in accordance with čl. 439 | be liable to creditors for the obligations as partners of an unlimited-liability partnership
+442 | o | representative offices of foreign companies (predstavništva stranih preduzeća) | align their organisation with this Law | | deadline_date=2002-12-31
+443 | d | LAW | its provisions on shares apply accordingly to shares in non-material form until a special law is passed
+444 | d | Zakon o preduzećima (Republika Srpska 24/98); Zakon o privrednim društvima (Federation 23/99) | cease to apply in the territory of the District on the day this Law enters into force

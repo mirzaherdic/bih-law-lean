@@ -202,3 +202,28 @@ Act: `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-h
   - čl. 84 st. 1 gives two working days for the decision; čl. 77 st. 6 waits up to 15 days for the tax number.
   - čl. 75 st. 2 and 5: the hearing within eight days, 'and at the latest' 15 days after the request (FBiH: 30).
   - čl. 77 st. 7: no registration for two years because of a tax debt 'in another entity that was deleted'; the text says 'such an entity', so whom the ban meets is unclear.
+
+## Zakon o preduzećima Brčko distrikta BiH: norms (MH-2574)
+
+Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidated text 49/11 with 11/20 applied)
+
+- Conventions: `corpus/conventions/company.md`. 1,304 norms on all 437 articles with text; čl. 10, 11, 12, 174, 179, 180 and 291 are deleted. Lines: `scripts/corpus/company_norms/brcko-1.txt` to `-5.txt`.
+- Items are printed '1.', which has no `tač.` form: the norm stands on the paragraph. A list of contents or alternative conditions is one norm that names every item, with a `covered` record; definitions, the
+  parts of a name and fined acts have one norm per item.
+- References that do not fit, as printed: čl. 67 st. 1 takes the claim for damages from čl. 29, but it is in čl. 30; čl. 346 st. 3 calls the report of čl. 344 that 'iz člana 342'; čl. 280 st. 4, 294 st. 3,
+  298 and 432 st. 1 item 15 cite čl. 291, and 434 st. 1 item 3 cites čl. 174 st. 1, both deleted by 34/07; čl. 433 st. 1 item 11 fines a composition of the management contrary to čl. 195, which bans competition;
+  čl. 434 st. 1 item 6 cites čl. 233 st. 3 for the time limit of st. 4; čl. 248 st. 2 cites čl. 149 for provisions of the statute to be published.
+- Read as printed: čl. 276 st. 2, an account audited 'najkasnije osam (8) mjeseci prije podnošenja prijave' (at the latest eight months before; perhaps not older than eight months is meant).
+- Leads for the candidate search (MH-83), read in the text but not searched or decided:
+  - **Within the act, time limits:** the minutes go to the Register in three working days (čl. 233 st. 4), but the fine is for three days from the session (čl. 434 st. 1 item 6). The audit is due six months after the
+    business year (čl. 35), the audited account at the Register at the latest eight (čl. 51 st. 3). The remaining property is distributed in 30 days (čl. 326), not before six months from the notice (čl. 330 st. 1).
+    Shares not taken over are sold after one year (čl. 280 st. 4), but the last warning may come up to 18 months (st. 3). An excluded member is paid in six years, a withdrawing one in one (čl. 370 st. 3, 4).
+    A decision not to distribute profit is contested in three months (čl. 308 st. 2), other decisions of čl. 304 in 30 days (čl. 305).
+  - **Within the act, substance:** shares are only dematerialised (čl. 143 st. 1), while čl. 138, 139, 168 and 178 write data on them, replace lost ones and hand them over, and čl. 146 and 443 make the non-material
+    form an option. Čl. 364 st. 3 makes the other members liable 'solidarno … srazmjerno svom udjelu'. A part of a share may not be below 'the value set in čl. 343' (čl. 351 st. 2), which since 11/20 sets KM 1 or 1,000
+    for the whole capital. A general partner is fined where the application lacks the data of čl. 157, which governs joint-stock companies (čl. 435 item 2). Čl. 342 st. 1 founds the company by the act; čl. 4 st. 1
+    gives legal personality by entry.
+  - **With other Brčko laws:** the three weeks to propose bankruptcy (čl. 87 st. 1, 198 st. 2) and the loans of čl. 366 and 367 with the Zakon o stečaju; the liquidation of čl. 311 to 338 and 388 with the Zakon o
+    likvidacionom postupku; the eight days to report a change (čl. 19), the data and documents of čl. 157 and 346, and the liquidation entries with the law on registration; the fines of čl. 432 to 438 with the
+    limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
+  - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.

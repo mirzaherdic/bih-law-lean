@@ -1,0 +1,232 @@
+# Čl. 40-142 (accounts, conduct of responsible persons, entrepreneurs, partnerships, joint-stock companies: general part), MH-2574; format: brcko_company_norms.py
+*40 | o | CO | provide in the balance sheet at least, for assets: 1) fixed assets (intangible long-term claims, tangible fixed assets, long-term investments), 2) current assets, long-term and short-term claims from business activity, short-term investments, cash and prepaid costs; and for obligations by source of funds: 1) capital (basic capital, revaluation reserves, other reserves, undistributed profit and loss), 2) long-term provisions against risks and costs, 3) long-term obligations, 4) short-term obligations, 5) deferred income and credits
+*41 | o | CO | state in the profit and loss statement at least, for revenue: 1) from business, 2) from investments and interest due, 3) extraordinary; for expenditure: 1) costs in creating stocks, 2) in final stocks, 3) of material, 4) of services, 5) depreciation, 6) salaries, 7) purchase value of goods and material sold, 8) taxes and contributions not depending on results, 9) financing costs, 10) extraordinary costs, 11) covering of earlier losses; for results: 1) profit before tax, 2) loss before tax, 3) taxes and contributions depending on results, 4) net profit, 5) loss after tax | for the companies of čl. 35 the accounting standards in force determine the data
+42.1 | o | affiliated companies (povezana preduzeća) | also draw up consolidated reports consisting of consolidated balance sheets and a consolidated profit and loss account with the necessary explanations | under the conditions and in the way of the accounting standards in force
+42.2 | o | company merged into or consolidated with another | prepare its accounting reports as of the day of entry of the merger or consolidation in the Register | | deadline_months=2; deadline_from=entry of the merger or consolidation in the Register
+43 | o | CO | prepare its accounting reports as of the day before the opening of the proceedings | it is in liquidation or bankruptcy proceedings
+44 | o | CO | value the items of its accounting statement in accordance with law, accounting standards, the general requirements for accounting reports and the general principles of valuation
+45.1 | o | CO | reconcile the balance of assets and liabilities in its business books with the actual state established by an inventory made at least once a year | unless a law provides another interval for a certain type of property | interval_years_max=1
+45.2 | o | CO | carry out the physical inventory in the way prescribed by law, another regulation and the company's act
+46 | o | CO | set the annual depreciation rate in accordance with law, another regulation, the founding act or the statute
+47.1 | o | CO | value foreign exchange at the middle rate of the Central Bank of Bosnia and Herzegovina on the day the balance sheet is drawn up
+47.2 | o | CO | value precious metals and things made of them at least at the reference value of precious metals on the international market
+48.1 | o | CO | show non-monetary property, claims, obligations and capital at their real value at the end of the business year
+48.2 | d | revaluation of the items of the previous paragraph | is determined by the appropriate accounting standards
+49.1 | o | CO | distribute the net profit of the business year | except in cases set by this Law, the founding act or the statute | deadline_years=5; deadline_from=approval of the accounting statement for that year
+49.2 | o | CO | show a loss as an adjustment of the value of capital and cover it from revenue in this period and afterwards by writing off components of the company's capital | | deadline_years=5
+50.1 | o | CO | also prepare an annual final account | it is obliged under čl. 38 to prepare an accounting report for the business year
+*50.2 | o | annual final account (godišnji završni račun) | consist of the annual accounting reports with explanations and data and explanations on significant business events and results of transactions; reasonably foreseeable future business events and their likely effect on the company's business and financial position; and data on the issue and purchase of own shares or other ownership investments
+50.3 | p | small companies (mala preduzeća) | have annual final accounts consisting only of their accounting reports with explanations, without the additional information
+51.1 | o | CO | submit its annual final account for recording in the Register | it is obliged to prepare an annual final account under čl. 50; unless the following paragraphs provide otherwise | deadline_months=2; deadline_from=end of the business year
+51.2 | o | affiliated companies (povezana preduzeća) | submit consolidated reports to the Register | the text names no actor (passive) | deadline_months=3; deadline_from=end of the business year
+51.3 | o | CO | submit the annual final account to the Register | it is obliged to have it audited under čl. 35 | deadline_days=30; deadline_from=receipt of the notice of the audit; deadline_months_objective=8; deadline_objective_from=end of the business year
+51.4 | o | report entered in the Register | contain the certified decision of the body or person authorised to approve it under čl. 33, with a certificate signed by the financial or another appropriate director that the data are accurate and complete and the report was prepared in accordance with the regulations in force
+52 | d | data of the final account deposited in the Register | are public and open to inspection
+53.1 | o | responsible person (odgovorno lice) | perform their duties with the care of a good businessman and in a way they reasonably believe to be in the best interest of the company | | | | čl. 2 tač. 8
+*53.2 | p | responsible person (odgovorno lice) | rely on information, reports and statements, including accounting reports and other financial data, prepared or presented by other responsible persons or employees they reasonably believe conscientious and competent in those matters; and on data from legal advisers, auditors or other persons in matters they believe within those persons' professional competence | in the performance of their duties
+53.3 | d | responsible person (odgovorno lice) | does not act with the care of a good businessman | they rely on data they know or should know to be inaccurate
+*53.4 | d | responsible person (odgovorno lice) | is not liable for what they do or fail to do in their capacity | except if they breach or do not perform their duties under this article and the breach or non-performance was intentional or grossly negligent
+53.5 | x | responsible person (odgovorno lice) | conclude a legal transaction in the name and for the account of the company | by its performance they or another person would gain a benefit contrary to law, good business practice or the founding act, statute or another act on employees' earnings (direct interest)
+53.6 | o | responsible person (odgovorno lice) | have the approval of the supervisory board for the company's legal transactions in which they have an indirect interest; if no supervisory board has been formed, of the assembly or another body of the owners of capital
+53.7 | d | responsible person (odgovorno lice) | has an indirect interest in the company's transaction | the party to it is a member of their family, or another legal person in which a family member has a material or financial interest or is a responsible person
+53.8 | x | persons with a direct or indirect interest | take part in making the decision of paragraph 6
+53.9 | x | CO | lend money to a responsible person or give guarantees for their obligations
+53.10 | o | responsible person (odgovorno lice) | be personally liable to the company with all their property for the amount of dividends or other payments above that allowed by law or the company's act | they voted for or agreed to a dividend or other distribution contrary to law or the company's acts; except where there is a justified reason to rely on the information of paragraph 2 | | s1
+53.10 | p | person liable for the unlawful dividend or distribution | claim proportionate compensation from every other person who voted for or agreed to the distribution, and from every owner of the company's capital for the amount that person accepted | | | s2
+*54.1 | p | CO | compensate a responsible person who is a party to proceedings because of their function for the costs suffered in the proceedings | their conduct complied with the standards of čl. 53; they reasonably believed that their conduct was in the best interest of the company, or that it was not contrary to law and the company's interests
+54.2 | o | CO | compensate a responsible person for all justified costs of the proceedings | they took part in the proceedings because of their function and ended them successfully
+54.3 | p | responsible person (odgovorno lice) | file with the Court a claim against the company for the costs of paragraph 2
+55 | p | CO | conclude a contract insuring its responsible persons against liability for damage they cause to third persons in performing their functions
+56.1 | p | CO | claim from a responsible person damages for a breach of the standards of conduct of čl. 53
+56.2 | p | any owner of the company's capital | start proceedings for damages in the name of the company
+57.1 | d | LAW | the provisions on the founding act (čl. 5), seat (čl. 8), activity (čl. 6), name (čl. 13 to 17), procuration (čl. 21 to 26), business secret (čl. 27 and 28) and the Register (čl. 18 and 19) apply accordingly to entrepreneurs | | | | čl. 5; čl. 6; čl. 8; čl. 13; čl. 17; čl. 21; čl. 26; čl. 27; čl. 28; čl. 18; čl. 19
+57.2 | d | LAW | the provisions on business books (čl. 36 to 52) apply accordingly to entrepreneurs who meet the conditions for medium and large companies (čl. 32) | | | | čl. 32; čl. 36; čl. 52
+58.1 | o | name of the entrepreneur's business | contain, beside the indication of activity, the seat and possible additions (čl. 13), the entrepreneur's name and surname with the mark 's.p.' | | | | čl. 13
+*58.2 | d | entrepreneur's activity (djelatnost preduzetnika) | ends by written deregistration; when the natural and other conditions for the activity cease; by the expiry of the time for which it was registered; by loss of legal capacity; by death; by a ban on the activity; by annulment of the decision on entry in the Register; and in other cases prescribed by law
+58.3 | o | ENT | notify their creditors, by registered mail and a notice on the business premises, of the intention to end the activity and the date of the end | | deadline_months_before=3; deadline_from=application of the end of activity to the Register
+59.1 | d | UP | is a company of two or more persons who are liable for its obligations with all their property | | members_min=2
+59.2 | d | UP | is founded by a contract between its partners
+60 | d | founding contract of an unlimited-liability partnership | is governed by the Law on Obligations or another regulation on contracts | unless this Law provides otherwise | | | Zakon o obligacionim odnosima
+61.1 | o | application for entry in the Register (prijava za upis) | contain, beside the data of čl. 18 st. 3, the name and residence or name and seat of the partners and their rights and obligations
+61.2 | o | PA | all partners sign the application for the entry of the founding in the Register
+62 | d | legal relations between the partners | are governed by the founding contract
+63.1 | o | PA | take part with equal contributions | unless provided otherwise
+63.2 | p | PA | contribute money, things, rights or services | | | s1
+63.2 | o | PA | assess by agreement the value of contributions in things and rights and express it in money | | | s2
+63.3 | d | PA | is not obliged to increase the contribution above the agreed amount, or to supplement it if it diminishes without their fault
+64.1 | o | PA | perform their duties and obligations with the same diligence and care they show in their private affairs
+64.2 | o | PA | be liable to the partnership and the partners for damage caused to the partnership | it results from conduct contrary to the standards of čl. 53
+65.1 | p | PA | claim from the partnership justified costs incurred in its business and the costs in the cases of čl. 54, with interest from the day the costs arose
+65.2 | p | PA | claim from the partnership payment in advance of the costs needed for managing its business
+65.3 | o | PA | pay the partnership without delay any profit belonging to it that was collected for its account from third persons
+66 | o | PA | pay the partnership interest on the sums | they do not pay their monetary contribution, do not pay in time money received for the partnership's account, use the partnership's money without authorisation for their own needs or do not honour other monetary obligations
+67.1 | c | remaining partners (preostali članovi) | decide on the claim for damages under čl. 29 | a partner does not observe the ban on competition of čl. 29
+67.2 | d | application of čl. 29 | does not exclude the partners' right to demand the end of the partnership and the fulfilment of other claims under this Law or the founding contract
+68.1 | c | PA | all partners have the right and duty to manage the partnership's business | unless the founding contract provides otherwise
+68.2 | x | other partners | manage the partnership's business | the founding contract transfers the management to one or more partners
+69.1 | x | PA | transfer the right to manage the partnership's business to third persons | unless the founding contract allows it or all other partners accept it
+69.2 | o | partner who made the transfer | be liable only for negligence or abuse in choosing the person to whom the right is transferred | the right was transferred in accordance with the previous paragraph
+70.1 | c | partners authorised to manage | each of them may conduct business alone | all or only some partners are authorised to manage | | s1
+70.1 | x | partners authorised to manage | carry out a certain transaction of the partnership | one of the partners authorised to manage opposes it | | s2
+70.2 | o | partners authorised to manage | have the approval of all partners for each single transaction | the founding contract provides that they may manage only jointly; except where delay could cause a loss or damage to the partnership
+71.1 | c | founding contract (ugovor o osnivanju) | may provide that the managing partners must take into account the instructions of the other partners | | | s1
+71.1 | o | PA | inform the other partners, for a decision, that they consider the instructions inexpedient in certain circumstances | except where delay could cause a loss or damage to the partnership | | s2
+71.2 | o | managing partner | report to the other partners on the partnership's business and submit an account at their request
+72.1 | c | managing partner | the authority to manage includes all the usual business of the partnership
+72.2 | c | PA | all partners approve business outside the partnership's usual business
+72.3 | o | managing partner | have the approval of all partners authorised to manage for appointing a procurator | except where waiting for the approval could cause a loss or damage to the partnership | | s1
+72.3 | p | partner authorised to appoint a procurator or to take part in the appointment | revoke the procurator | | | s2
+73 | p | CT | deprive a partner of the right to manage the business | at the request of all other partners; in an urgent procedure; there are justified reasons, in particular the partner acts contrary to the standards of čl. 53 or proves incapable of proper management | | s1
+73 | d | procedure for depriving a partner of management | does not limit or suspend any other right | | | s2
+74 | p | PA | renounce the right to take part in managing the business | it does not endanger the partnership's business and there are justified reasons, or the founding contract allows it | | s1
+74 | o | PA | compensate the partnership for the damage caused by the renunciation | in every other case | | s2
+75 | p | PA | be informed of the partnership's business and inspect and copy its books and minutes at their own cost | including partners not authorised to manage; even if the founding contract excludes or limits the right
+76 | o | partners authorised to manage | adopt decisions by consensus | unless the founding contract provides that decisions are made by a majority of votes | | s1
+76 | d | majority (većina) | is determined by the number of authorised partners, whether or not they are present and take part | in case of doubt | | s2
+77.1 | o | PA | determine the partnership's profit or loss for the year and calculate each partner's share in it, on the basis of the annual final account | at the end of each business year
+77.2 | d | share of profit and loss | a partner's share of the profit is added to their capital share; their share of the loss and every sum of money they withdrew in the business year are deducted from it
+78.1 | p | PA | take part in the distribution of the profit for the business year up to one twentieth of their capital share at the end of that year | | profit_share_percent=5 | s1
+78.1 | d | distribution of profit | is reduced appropriately and proportionally | the profit is insufficient for such an amount | | s2
+78.2 | o | PA | take into account, in calculating a partner's share in the profit, the partner's payments of contributions to capital in the business year and withdrawals from the capital share, each in proportion to the time that has passed since
+78.3 | d | profit above the share calculated under paragraphs 1 and 2 | is distributed among the partners in proportion to their ownership shares | | | s1
+78.3 | d | loss in the business year | is divided among the partners in proportion to their ownership shares | | | s2
+79.1 | p | PA | withdraw money from the partnership's treasury as payment of their share in the profit of the previous business year, up to one twentieth of their capital share at the end of that year | | capital_share_percent_max=5 | s1
+79.1 | p | PA | demand payment of the share in the profit of the previous business year above that amount | except when the managing partners reasonably find that the distribution would be obviously inconsistent with the partnership's justified needs | | s2
+79.2 | x | PA | otherwise reduce their capital share | without the approval of all other partners
+80 | x | PA | dispose of their capital share | without the approval of all other partners
+81.1 | c | PA | each partner is authorised to represent the partnership and so create its obligations towards third persons | unless the founding contract provides otherwise
+81.2 | c | founding contract (ugovor o osnivanju) | may provide that all or some partners represent the partnership only jointly | | | s1
+81.2 | p | partners authorised to represent jointly | choose among themselves a person whom they authorise in writing to perform certain transactions or types of transactions | | | s2
+81.2 | d | declaration of will of a third person | made to one of the partners authorised to represent jointly, is taken as made to the partnership | | | s3
+81.3 | c | founding contract (ugovor o osnivanju) | may provide that the partners may represent the partnership only together with procurators; the previous paragraph applies accordingly
+81.4 | o | UP | have entered in the Register the deprivation of a partner's right to represent, the decision on joint representation, the authority of the procurators and any change in a partner's authority to represent
+82 | p | CT | revoke a partner's authority to represent | at the request of the other partners; there are justified reasons, in particular the partner seriously breaches their obligations or proves incapable of representing
+83.1 | o | PA | be personally liable for the partnership's obligations with all their property | | | s1
+83.1 | o | PA | be jointly and severally liable for the partnership's obligations | the partnership does not meet the obligations after the creditor's written demand | | s2
+83.2 | d | agreement between the partners on their liability to third persons | has no legal effect | it is contrary to the previous paragraph
+83.3 | o | partner whose membership has ended | be liable for the partnership's obligations that arose until the entry of the end of membership in the Register
+84 | p | PA | raise against creditors all the objections the partnership may raise | the partner is sued for the partnership's obligations
+85 | d | LAW | čl. 366 and 367 apply to a partnership in which no partner is a natural person | except where the partners are an unlimited-liability partnership or a limited partnership in which at least one personally liable partner is a natural person | | | čl. 366; čl. 367
+86.1 | o | partner who joins an existing partnership | be liable like all other partners for the partnership's obligations that arose before they joined | whether or not the name of the partnership changed or the joining was entered in the Register
+86.2 | d | agreement between the partners on the liability of a new partner | has no legal effect | it is contrary to the previous paragraph
+87.1 | o | UP | propose the opening of bankruptcy proceedings or of a compulsory settlement | no partner is a natural person; the partnership becomes insolvent or over-indebted under the conditions set by law | deadline_weeks=3; deadline_from=the insolvency or over-indebtedness arose
+87.2 | d | LAW | the previous paragraph does not apply to partnerships whose partners are an unlimited-liability partnership or a limited partnership in which at least one personally liable partner is a natural person
+87.3 | x | UP | make payments | the insolvency or over-indebtedness has been established; except payments in good faith to third persons without favouring them over other creditors
+87.4 | o | PA | be jointly and severally liable for conduct contrary to the previous paragraph
+87.5 | x | PA | limit or exclude the liability of the previous paragraph by an agreement between them
+87.6 | o | PA | be liable for the obligations of paragraph 4 also after the end of the partnership
+*88 | d | UP | ends by the expiry of the period for which it was founded; by a unanimous decision of the partners or another majority decision if the founding contract so provides; by its bankruptcy; by death, bankruptcy or end of membership, unless the founding contract provides otherwise; by termination of the founding contract; by a court decision; if the number of partners falls below two, except in the cases of čl. 98; and in other cases provided by law
+89.1 | p | PA | terminate the founding contract at the end of the business year | the partnership was founded for an indefinite period; with prior notice to all other partners | notice_months_min=6
+89.2 | d | provision of a contract between the partners that prevents, limits or otherwise hinders a partner's right to terminate | is null and void | except a longer notice period
+*90.1 | p | PA | start proceedings to end the partnership before the expiry of the period for which it was founded, or, where it was founded for an indefinite period, without the notice period of čl. 89 | there are justified reasons
+90.2 | d | justified reason (opravdan razlog) | exists in particular if a partner is in a hopeless material situation, if another partner intentionally fails to perform a significant obligation from the founding contract or shows gross negligence in it, or if the performance of such an obligation has become impossible
+90.3 | p | PA | start proceedings to exclude the partner who acts as described in the previous paragraph, instead of ending the partnership
+90.4 | d | agreements between the partners that exclude or limit a partner's right to demand the end of the partnership or the exclusion of a partner | are null and void
+91 | d | partnership founded until the end of a partner's life | is taken, for čl. 89 and 90, as founded for an indefinite period | | | | čl. 89; čl. 90
+92 | d | acts of a partner who does not and could not know of the end of the partnership | have legal effect on the other partners until that partner learns or should have learned of the end | the partnership ends in another way than by termination
+93 | o | heir or other legal successor of the partner | notify the other partners at once and, if necessary to avoid a considerable loss or damage to the partnership, continue the predecessor's business until the remaining partners take over the management | the partnership ends by the death, bankruptcy or end of a partner
+94 | d | capacity of the partner | ends at the moment at which the partnership would have ended had the contract not provided for its continuation | the founding contract provides that the partnership continues with the remaining partners; a partner terminates the founding contract, dies or ceases to exist
+95.1 | d | share of a partner who ceases to be a partner | belongs to the partnership's property
+95.2 | o | UP | return to the leaving partner all personal property they gave the partnership for use | | | s1
+95.2 | x | leaving partner (član koji napušta društvo) | claim compensation for unintentional damage to those things or a decrease in their value | | | s2
+95.3 | p | leaving partner (član koji napušta društvo) | receive a payment in the amount they would have received under the account had the partnership ended at the moment of leaving | | | s1
+95.3 | o | UP | determine the value of the partnership's property by an appraisal | if necessary; the text names no actor (passive) | | s2
+95.4 | o | leaving partner (član koji napušta društvo) | be liable, in proportion to their share in bearing losses, only for the partnership's obligations that arose until the entry of their withdrawal in the Register
+95.5 | d | this article | applies on the basis of an account of the property remaining after the partner leaves, the decisive factor being the state of the property at the moment at which the partnership would have ended by the leaving
+96.1 | o | leaving partner (član koji napušta društvo) | take part in the profit and loss from business not completed at the moment of leaving | | | s1
+96.1 | p | UP | complete that business in the way it considers appropriate | | | s2
+96.2 | p | leaving partner (član koji napušta društvo) | demand at the end of each business year an account of the business done in the period, payment of the amount due and data on the state of the uncompleted business
+97 | c | founding contract (ugovor o osnivanju) | may provide that after a partner's death some or all of their heirs may inherit their status and become partners
+98.1 | p | only remaining partner | decide to end the partnership, reorganise it with one or more partners or decide to change its form | for any reason only one partner remains | deadline_years=1
+98.2 | d | UP | ends | the partner does not act as provided in the previous paragraph and does not apply for the entry of the change in the Register within its time limit
+99.1 | p | CT | decide that the other partner takes over the partnership with all its property and obligations, without liquidation proceedings | at the request of the other partner; there are only two partners; one of them shows gross negligence or intentionally does not perform their duties, which would justify their exclusion if there were more partners
+99.2 | d | LAW | the provisions on the leaving of a partner apply accordingly to the distribution of the partnership's property
+100 | o | UP | have the end of the partnership and of membership in it entered in the Register | the text names no actor (passive)
+101.1 | o | UP | go through liquidation proceedings | the conditions for the end of the partnership arise; except for status changes and bankruptcy; the text names no actor (passive)
+101.2 | d | LAW | the provisions on the liquidation of a joint-stock company apply accordingly to the liquidation of an unlimited-liability partnership
+102.1 | c | PA | all partners carry out the liquidation as liquidators | unless a decision of the partners or the founding contract entrusts it to certain partners or third persons | | s1
+102.1 | o | heirs of a deceased partner | appoint a common representative | the deceased partner has several heirs | | s2
+102.2 | p | CT | appoint as liquidators persons who are not partners | on the request of a person with a legal interest; it finds justified reasons
+103.1 | p | persons of čl. 102 st. 1 | revoke a liquidator by a unanimous decision | | | | čl. 102 st. 1
+103.2 | p | CT | revoke a liquidator | there are justified reasons; at the request of a person with a legal interest
+104.1 | o | UP | have the name, address and personal number of the liquidator and any change of these data entered in the Register | the text names no actor (passive)
+104.2 | o | LIQ | deposit their signature in the Register
+105.1 | o | LIQ | complete the partnership's current business, collect its claims, turn its other property into money and settle its obligations | | | s1
+105.1 | p | LIQ | conclude new transactions to complete the current business | | | s2
+105.2 | c | LIQ | represents the partnership
+106 | o | UP | return to the partners the things of their personal property they gave the partnership for use | the text names no actor (passive) | | s1
+106 | x | PA | claim damages for unintentional damage to those things or a decrease in their value | | | s2
+107.1 | o | LIQ | represent the partnership and manage its business jointly | there are several liquidators; unless the partners or the Court provide that they may act individually, which is entered in the Register
+107.2 | p | LIQ | authorise one among themselves to perform certain transactions or types of transactions | | | s1
+107.2 | d | declaration of will of a third person | made to one of the liquidators authorised to represent jointly, is taken as made to the partnership | | | s2
+108 | d | limitations of the liquidator's authority | have no legal effect on third persons
+109 | o | LIQ | respect the unanimously adopted decisions of the partners on the conduct of business | in relation to the partners; including liquidators appointed by the Court
+110 | o | name of a partnership in liquidation | contain the mark 'u likvidaciji' | | | s1
+110 | o | LIQ | put the mark 'u likvidaciji' on all the partnership's documents when representing it | | | s2
+111 | o | LIQ | draw up an account at the beginning and at the end of the liquidation proceedings
+112.1 | o | LIQ | distribute the remaining assets to the partners in proportion to their capital shares, on the basis of the final liquidation account | after the partnership's obligations are settled
+112.2 | o | LIQ | distribute money not needed in the liquidation only after reserving the assets necessary for settling obligations or disputed claims and those intended for the partners in the final distribution | | | s1
+112.2 | d | LAW | čl. 79 st. 1 does not apply during liquidation proceedings | | | s2
+112.3 | o | LIQ | postpone the distribution until the dispute is finally resolved | a dispute arises between the partners on the distribution of the partnership's assets
+113 | o | PA | provide the necessary funds in the proportion in which they are obliged to cover the loss | the partnership's assets are not enough to meet its obligations and pay the partners their shares | | s1
+113 | o | remaining partners (preostali članovi) | pay, in proportion to their capital shares, the amount a partner owes, with the right to compensation from that partner | the partner is unable to provide the amount, or for other reasons does not | | s2
+114 | d | LAW | čl. 59 to 99 apply to the mutual rights and obligations of the partners, and of the partnership and third persons, during liquidation | unless they are contrary to the provisions on the liquidation of an unlimited-liability partnership | | | čl. 59; čl. 99
+115.1 | o | LIQ | apply for the entry of the partnership's deletion in the Register | the liquidation proceedings are completed
+115.2 | o | LIQ | give the business books and documentation of the liquidated partnership for keeping to a partner or a third person and report that person's name to the Register | the text names no actor (passive) | | s1
+115.2 | o | CT | appoint a partner or a third person for that purpose | the partners do not reach an agreement | | s2
+115.3 | p | PA; heirs of the partners | inspect the business books and documentation of the liquidated partnership held by the person of the previous paragraph
+116.1 | d | claims against a partner for the partnership's obligations | become time-barred | unless a law provides a shorter period for a certain claim | limitation_years=5; deadline_from=entry in the Register of the end of the partnership or of membership
+116.2 | d | limitation period (rok za zastarjelost) | begins to run on the day the claim falls due | the claim for a creditor's loan to the partnership was not due before the entry of the end of the partnership in the Register
+117.1 | d | LPS | is a company in which one or more members are liable for its obligations with all their property (general partner) and one or more only up to the amount of their contributions entered in the Register (limited partner) | except in the cases of čl. 7
+117.2 | d | LAW | the provisions on unlimited-liability partnerships apply also to limited partnerships | unless this Law prescribes otherwise
+118 | o | application for entry in the Register (prijava za upis) | contain also data on the limited partners and their capital shares | beside the data of čl. 18 st. 3 and those needed for an unlimited-liability partnership
+119 | d | rights and obligations of the partners in their mutual relations | are set by the founding contract | unless this Law expressly provides otherwise
+120.1 | x | LP | take part in managing the partnership
+120.2 | x | LP | oppose the general partner's conduct of business | within the partnership's regular activities
+120.3 | o | LP | be liable to the partnership's creditors as if they were a general partner | they take part in the management or hinder the general partners in breach of this article | | | čl. 117
+121 | d | LAW | čl. 67 (breach of the ban on competition) does not apply to limited partners | unless the founding contract provides otherwise
+122 | p | LP | receive a copy of the annual final account and inspect the partnership's business books and documentation, like a general partner
+123.1 | d | LP | čl. 78 applies also to the limited partner, whose profit increases their capital share only up to the amount of the agreed contribution | the limit: unless the founding contract provides otherwise
+123.2 | o | LP | be liable for a loss only up to the amount of their capital share and of their agreed but unpaid capital share
+124.1 | d | shares of the partners in the profit | are determined under čl. 78 st. 1 and 2 | the profit does not exceed one twentieth of the basic capital | profit_percent_max=5 | | čl. 78 st. 1; čl. 78 st. 2
+124.2 | d | profit above that of the previous paragraph, or the loss | is distributed or charged in proportion to the partners' capital shares | unless the founding contract provides otherwise
+125.1 | d | LAW | čl. 79 st. 1 does not apply to the limited partner
+125.2 | x | LP | demand payment of the profit | as long as, because of a loss, their capital share does not reach the amount of the contribution, or would be reduced by the payment
+126 | x | LP | represent the partnership | unless the partnership approves the representation or gives a special authorisation
+127 | o | LP | be liable to the partnership's creditors for its obligations up to the amount of their agreed contribution to its capital
+128.1 | d | liability of the limited partner to creditors | is determined by the capital share entered in the Register | after the partnership is entered in the Register
+128.2 | x | CRED | demand an increase of the limited partner's capital share that is not entered in the Register | unless the partnership notified them of the increase in another way
+128.3 | d | contract between the partners releasing the limited partner from paying their capital share or allowing a deferral | has no legal effect towards creditors
+128.4 | d | capital share returned to the limited partner in whole or in part | is taken, towards creditors, as an unpaid capital share | | | s1
+128.4 | d | additional profit paid to the limited partner | is also taken as an unpaid capital share | the limited partner takes their share of the profit while their capital share is below the amount paid for the contribution, or falls below it by the taking | | s2
+128.5 | d | LP | is in no case obliged to return what they received in good faith as profit on the basis of the final account under this section
+128.6 | d | contributed share of a legal person that is a general partner | is taken as an unpaid capital share | the general partners are only legal persons; the limited partner's contribution consists in whole or in part of a share of such a legal person; except where the legal person is an unlimited-liability or limited partnership whose partners are natural persons
+129 | d | reduction of the limited partner's capital share | has no legal effect towards creditors until it is entered in the Register
+130 | o | limited partner who joins an existing partnership | be liable for the partnership's obligations that arose before they joined, to the extent of čl. 127 and 128 | | | | čl. 127; čl. 128
+131 | o | LP | be liable for obligations that arose before the entry in the Register like a general partner | the partnership begins to work before the entry; the limited partner agreed to it; except when the creditor knew that they took part as a limited partner
+132 | d | LPS | does not end by the death or end of a limited partner
+133.1 | d | JSC | is a company whose basic capital is divided into shares
+133.2 | o | JSC | be liable for its obligations to creditors with all its property | | | s1
+133.2 | d | SH | is not liable to creditors for the company's obligations | except in the cases of čl. 7 | | s2
+134 | p | one or more natural or legal persons | found a joint-stock company
+135.1 | o | JSC | express the amount of the basic capital and of the shares in convertible marks (KM)
+135.2 | d | basic capital (osnovni kapital) | may consist of money and contributions in things and rights
+135.3 | d | contributions in things and rights | are movables and immovables, rights, companies or parts of companies
+136 | d | minimum nominal amount of the basic capital | is KM 15,000 | joint-stock company | capital_min_km=15000 | s1
+136 | x | JSC | be entered in the Register | the amount of KM 15,000 is not paid as the founding contribution | capital_min_km=15000 | s2
+137 | d | minimum nominal value of a share | is KM 1.00 | | amount_km_min=1
+138 | d | SHARE | is a security | | | s1
+138 | p | JSC | issue a certificate of the holding of shares for each share or for several shares of the same class | the text names no actor (passive) | | s2
+139 | o | SHARE | be in the name of the shareholder and in registered form only | | | s1
+139 | o | SHARE | state the number, schedule and amounts of the instalments | the shares are issued before full payment of the nominal value | | s2
+139 | x | JSC | issue bearer shares | | | s3
+140.1 | d | SHARE | is ordinary or preference, by the rights it carries
+*140.2 | d | ordinary shares (obične dionice) | give their owners the right to take part in managing the company, the right to a part of the profit (dividend), and the right to a corresponding part of the property after the liquidation or bankruptcy of the company
+140.3 | d | preference shares (privilegovane dionice) | give their owners, beside the rights of the previous paragraph, certain advantages such as priority in the payment of set amounts or percentages of the nominal value or profit, priority in payment when liquidation is started, and other rights set by the statute
+140.4 | d | cumulative preference shares (kumulativne privilegovane dionice) | give their owners the right to payment of all unpaid dividends before any dividend is paid to the owners of ordinary shares | under the conditions of their issue; in accordance with the decision on the distribution of profit
+140.5 | d | participating preference shares (participativne privilegovane dionice) | give their owners, with the priority dividend, the right to the dividend to which the owners of ordinary shares are entitled | in accordance with the decision on the distribution of profit
+141 | d | class of shares (klasa dionica) | is made up of shares with equal rights
+142.1 | d | ordinary share (obična dionica) | each gives a right to vote | | | s1
+142.1 | p | preference shares (privilegovane dionice) | be with or without the right to vote | the statute so provides | | s2
+142.1 | x | preference shares (privilegovane dionice) | make up more than half of the basic capital | | basic_capital_percent_max=50 | s3
+142.2 | x | JSC | issue shares that give a different number of votes for the same nominal amount
