@@ -1,0 +1,23 @@
+# Method: what counts as a conflict: the state data protection law of 2025 against older acts, and against the property laws
+
+Part of `docs/method/conflicts.md`, which names the other parts; moved here word for word.
+
+## The state data protection law of 2025 against older acts
+
+State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of October 2025. Decided in MH-1769 (BIH-2342 to 2348):
+
+- **Čl. 116 st. 1** (other laws are to be aligned by 8. 3. 2027) is an order to lawmakers: it suspends nothing and names laws, not bylaws. **St. 2** gives controllers that time for
+  processing already begun: write it as an `Exception` and take a witness whose processing began after October 2025.
+- **Čl. 25 st. 1** lets a special law restrict only čl. 7, 14–24 and 36, under conditions that are a judgment. Against a law that excludes more, use a duty outside that list
+  (čl. 32). A bylaw restricts nothing.
+- **Čl. 8 st. 3 and čl. 54 st. 1** say what a law must contain and speak to the lawmaker; they forbid a controller nothing. What binds it is čl. 8 st. 1 with st. 2 (the
+  ground is laid down by a law). For a personal number use čl. 18 st. 1 of the state law on the number (only where a law expressly prescribes it).
+- **Biometric data**: čl. 57a and 57b add conditions and lift no ban of čl. 11, whose exceptions are in its st. 2.
+- **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, MH-2569, BIH-3822, 3823, certified): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
+  reading as a control. The first copy is of the data, not of the paper: count the pages the data take. Whether a charge is a restriction čl. 25 st. 1 admits is an `OpenTerm`.
+- **An association as representative (čl. 111) against the closed lists of the civil procedure laws** (MH-109, BIH-3931, 3932, rejected): those laws apply 'ako posebnim zakonom nije drugačije' provided (FBiH and Brčko čl. 1), so their list
+  gives way (`yields`). That čl. 1 takes in a special state law is an inference: prove the conflict without the clause as a control. Read čl. 1 before filing another special rule against a procedure law.
+- **A clause of the other law that it is applied 'shodno propisima o zaštiti ličnih podataka'** (Brčko access law čl. 6 st. 4) makes a mere power of that law give way (`yields`; BIH-3824, rejected), with the reading without it as a control.
+- **The property laws on cameras in a residential building** (čl. 57 st. 7, 2/3 of the shares, against a majority that pays; MH-109, MH-2612, BIH-3928 to 3930, proved twice, left candidates): each property law applies to the 'sticanje, promjenu, pravne
+  učinke i prestanak stvarnih prava' only 'ako posebnim zakonom nije drukčije određeno' (FBiH čl. 359 st. 1, RS čl. 344 st. 1, Brčko čl. 207 st. 1). Whether that reaches the way co-owners decide, and a state law, is open: prove both. FBiH čl. 371 st. 3 points
+  the other way. Read these closing articles before writing that no clause orders a pair with a property law.

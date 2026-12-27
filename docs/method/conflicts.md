@@ -5,6 +5,7 @@ Part of the method (`docs/method.md`). Read for every issue that searches, certi
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law, two fine ranges or two penalty bands for one act.
 `docs/method/conflicts--companies-and-registration.md`: company laws and the registration of businesses.
+`docs/method/conflicts--data-protection.md`: the state data protection law of 2025 against older acts, and against the property laws.
 
 ## What counts as a conflict
 
@@ -327,23 +328,6 @@ Decided in MH-1834 on the Županija Posavska police agreement, signed by the Gov
   Say so in `explanation` and prove the other reading (both equal, the agreement prevails) as a control; `BihLaw/Findings/Bih2426.lean` has both lemmas (not to be opened in the cross-check of BIH-2425 to 2428).
 - **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
 - **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.
-
-## The state data protection law of 2025 against older acts
-
-State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of October 2025. Decided in MH-1769 (BIH-2342 to 2348):
-
-- **Čl. 116 st. 1** (other laws are to be aligned by 8. 3. 2027) is an order to lawmakers: it suspends nothing and names laws, not bylaws. **St. 2** gives controllers that time for
-  processing already begun: write it as an `Exception` and take a witness whose processing began after October 2025.
-- **Čl. 25 st. 1** lets a special law restrict only čl. 7, 14–24 and 36, under conditions that are a judgment. Against a law that excludes more, use a duty outside that list
-  (čl. 32). A bylaw restricts nothing.
-- **Čl. 8 st. 3 and čl. 54 st. 1** say what a law must contain and speak to the lawmaker; they forbid a controller nothing. What binds it is čl. 8 st. 1 with st. 2 (the
-  ground is laid down by a law). For a personal number use čl. 18 st. 1 of the state law on the number (only where a law expressly prescribes it).
-- **Biometric data**: čl. 57a and 57b add conditions and lift no ban of čl. 11, whose exceptions are in its st. 2.
-- **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, MH-2569, BIH-3822, 3823, certified): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
-  reading as a control. The first copy is of the data, not of the paper: count the pages the data take. Whether a charge is a restriction čl. 25 st. 1 admits is an `OpenTerm`.
-- **An association as representative (čl. 111) against the closed lists of the civil procedure laws** (MH-109, BIH-3931, 3932, rejected): those laws apply 'ako posebnim zakonom nije drugačije' provided (FBiH and Brčko čl. 1), so their list
-  gives way (`yields`). That čl. 1 takes in a special state law is an inference: prove the conflict without the clause as a control. Read čl. 1 before filing another special rule against a procedure law.
-- **A clause of the other law that it is applied 'shodno propisima o zaštiti ličnih podataka'** (Brčko access law čl. 6 st. 4) makes a mere power of that law give way (`yields`; BIH-3824, rejected), with the reading without it as a control.
 
 ## Profit tax: income with its own treatment, and two statuses of one company
 

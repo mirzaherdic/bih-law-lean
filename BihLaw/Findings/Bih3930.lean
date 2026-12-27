@@ -3,7 +3,7 @@ import BihLaw.Defeasible
 /-!
 # BIH-3930: cameras in the common parts of a residential building: a majority that bears the cost may decide (Brčko Zakon o vlasništvu i drugim stvarnim pravima čl. 107 st. 2) vs owners of at least 2/3 of the shares must agree (state Zakon o zaštiti ličnih podataka čl. 57 st. 7)
 
-Formalized in MH-109.
+Formalized in MH-109; corrected in the cross-check MH-2612 (reading 5 and the open term 'improvement').
 
 **The property law.**
 * Čl. 107 st. 1: 'Za donošenje odluke o preduzimanju poboljšanja zajedničkih dijelova i uređaja nekretnine potreban je pristanak svih suvlasnika nekretnine, osim za one poslove koji se smatraju vanrednim poslovima.'
@@ -36,9 +36,12 @@ Formalized in MH-109.
 * Čl. 100 st. 1: 'Popravke na dijelovima zgrade koji služe zgradi kao cjelini, kao i prepravke na zgradi, mogu se vršiti samo na osnovu sporazuma svih etažnih vlasnika.' A camera fixed on a wall repairs and alters nothing; an installation that does alter the building
   is an exception here (`alteration`).
 
-**Open term.** Whether the improvement harms the outvoted is for the court; the theorem supposes that it does not.
+**Open terms.** Whether cameras are an improvement, and whether it harms the outvoted, is for the court; the theorem supposes that they are and that it does not.
 
-**Priority.** An entity or District law against a state law: *specialis* and *posterior* do not reach across legal orders, and no clause orders the two.
+**Priority.** An entity or District law against a state law: *specialis* and *posterior* do not reach across legal orders, and on the reading of `conflict` no clause orders the two (the other reading: 5).
+
+5. *The clause for special laws* (added in MH-2612). čl. 207 st. 1: 'Sticanje, promjena, pravni efekti i prestanak stvarnih prava od stupanja na snagu ovog zakona prosuđuju se prema njegovim odredbama, ako ovim ili posebnim zakonom nije drugačije određeno.' If the share by which co-owners decide
+   is a legal effect of ownership, the state law is the special law and prevails: `settled_if_special_law_clause`. The clause names acquisition, change, legal effects and end of real rights, not management. The text leaves it open.
 -/
 
 namespace BihLaw.Findings.Bih3930
@@ -53,8 +56,6 @@ structure Plan where
   total : Nat
   /-- the shares of the co-owners who agree -/
   consent : Nat
-  /-- the work is an improvement of the common parts or devices, not regular management -/
-  improvement : Bool
   /-- those who agree bear the cost themselves -/
   ownCost : Bool
   /-- the reserve covers the cost and still meets the needs of regular maintenance -/
@@ -83,6 +84,12 @@ def propertyLaw (article : String) : Source :=
 def dataLaw (article : String) : Source :=
   { jurisdiction := .state, rank := .law, act := "Zakon o zaštiti ličnih podataka", gazette := "Službeni glasnik BiH 12/25", article }
 
+/-- `Holds`: the work is an improvement of the common parts or devices, not regular management. -/
+def isImprovement : OpenTerm Plan :=
+  { term := "poboljšanja zajedničkih dijelova i uređaja nekretnine", source := propertyLaw "čl. 107 st. 1"
+    decidedBy := "the court, in a dispute between the co-owners"
+    why := "the law does not define an improvement and does not name cameras; in doubt a task goes beyond regular management (čl. 60 st. 2)" }
+
 /-- `Holds`: the improvement will not be to the detriment of the outvoted co-owners too much. -/
 def noHarm : OpenTerm Plan :=
   { term := "neće ići suviše na štetu nadglasanih suvlasnika", source := propertyLaw "čl. 107 st. 2"
@@ -91,7 +98,7 @@ def noHarm : OpenTerm Plan :=
 
 /-- Conditions of čl. 107 st. 2 (quoted above): an improvement; more than half of the shares; the majority pays, or the reserve can; no detriment to the outvoted. -/
 def majorityCase (p : Plan) : Prop :=
-  p.improvement = true ∧ p.total < 2 * p.consent ∧ (p.ownCost = true ∨ p.reserveCovers = true) ∧ noHarm.Holds p
+  isImprovement.Holds p ∧ p.total < 2 * p.consent ∧ (p.ownCost = true ∨ p.reserveCovers = true) ∧ noHarm.Holds p
 
 /-- Property law čl. 100 st. 1: repairs of the parts that serve the whole building and alterations of the building only by agreement of all unit owners. -/
 def alteration : Exception Plan :=
@@ -107,7 +114,7 @@ def majorityMay : Norm Plan SetUp :=
 /-- Property law čl. 107 st. 1: otherwise an improvement needs the consent of all. -/
 def allMust : Norm Plan SetUp :=
   { source := propertyLaw "čl. 107 st. 1"
-    scope := fun p => p.improvement = true
+    scope := fun p => isImprovement.Holds p
     exceptions := [{ source := propertyLaw "čl. 107 st. 2", holds := majorityCase }]
     deontic := .duty fun p c => c = true → p.consent = p.total }
 
@@ -127,7 +134,7 @@ def twoThirds : Norm Plan SetUp :=
 
 /-- June 2026: owners of 55 of 100 shares want cameras at the entrance and pay for them. -/
 def witness : Plan :=
-  { day := 20260601, total := 100, consent := 55, improvement := true, ownCost := true, reserveCovers := false, records := true, household := false
+  { day := 20260601, total := 100, consent := 55, ownCost := true, reserveCovers := false, records := true, household := false
     crimePurpose := false, begunBefore := false, altersBuilding := false, extraordinary := true }
 
 theorem twoThirds_applies {p : Plan} (h : dataScope p) (hb : p.begunBefore = false) : twoThirds.applies p := by
@@ -147,8 +154,8 @@ theorem not_altering {p : Plan} (h : p.altersBuilding = false) : ∀ e ∈ major
 
 /-- The witness in words: in June 2026 owners of 55 of the 100 shares of a residential building decide to put recording cameras at the entrance and to pay for them alone; the others are against, and are not harmed. It is an improvement of the common parts decided
 by a majority at its own cost, so the property law lets it go ahead. It is video surveillance in a residential building, so the state law forbids it until owners of two thirds of the shares agree. -/
-theorem conflict (h : Determined [noHarm] witness) : GenuineConflict majorityMay twoThirds :=
-  ⟨witness, ⟨⟨⟨rfl, by decide, Or.inl rfl, h _ (List.mem_cons_self _ _)⟩, not_altering rfl⟩,
+theorem conflict (h : Determined [isImprovement, noHarm] witness) : GenuineConflict majorityMay twoThirds :=
+  ⟨witness, ⟨⟨⟨h _ (by simp), by decide, Or.inl rfl, h _ (by simp)⟩, not_altering rfl⟩,
     twoThirds_applies ⟨by decide, rfl, rfl, rfl⟩ rfl, true, rfl, fun hd => absurd (hd rfl) (by decide)⟩, unsettled⟩
 
 /-! ## Controls -/
@@ -182,14 +189,26 @@ theorem settled_if_ownership_limits_yield : Settled twoThirds { majorityMay with
     | inl h => exact h
     | inr h => exact h.1
 
+/-- Reading 5, left open: the clause for special laws gives way to the state law, which then prevails. -/
+theorem settled_if_special_law_clause : Settled twoThirds { majorityMay with yields := fun src => src.act = "Zakon o zaštiti ličnih podataka" } := by
+  refine ⟨⟨.express, rfl, Or.inl rfl⟩, fun β hp => ?_⟩
+  cases β with
+  | specialis => exact Jurisdiction.noConfusion hp.1
+  | posterior => exact Jurisdiction.noConfusion hp.1
+  | superior => exact hp.2 rfl
+  | express =>
+    cases hp with
+    | inl h => exact h
+    | inr h => exact h.1
+
 /-- Reading 3: as a task of regular management the cameras need more than half of the shares. -/
 def regularMay : Norm Plan SetUp :=
   { source := propertyLaw "čl. 58 st. 1"
-    scope := fun p => p.improvement = false ∧ p.total < 2 * p.consent
+    scope := fun p => ¬ isImprovement.Holds p ∧ p.total < 2 * p.consent
     deontic := .permission fun _ c => c = true }
 
-theorem conflict_if_regular_management : GenuineConflict regularMay twoThirds :=
-  ⟨{ witness with improvement := false }, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, by decide⟩, twoThirds_applies ⟨by decide, rfl, rfl, rfl⟩ rfl,
+theorem conflict_if_regular_management (h : ¬ isImprovement.Holds witness) : GenuineConflict regularMay twoThirds :=
+  ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨h, by decide⟩, twoThirds_applies ⟨by decide, rfl, rfl, rfl⟩ rfl,
     true, rfl, fun hd => absurd (hd rfl) (by decide)⟩, unsettled_of_order_ne (fun hj => Jurisdiction.noConfusion hj) (fun hy => hy) (fun hy => hy)⟩
 
 /-- Reading 4: the two duties can always be met together, by not setting up the cameras or, with the consent of all, by setting them up. -/
@@ -207,8 +226,8 @@ def twoThirdsSuffice : Norm Plan SetUp :=
 /-- Owners of 70 of 100 shares agree and want everyone to pay. -/
 def sharedCost : Plan := { witness with consent := 70, ownCost := false }
 
-theorem conflict_if_two_thirds_suffice : GenuineConflict twoThirdsSuffice allMust := by
-  refine ⟨sharedCost, ⟨Norm.applies_of_no_exceptions rfl ⟨⟨by decide, rfl, rfl, rfl⟩, by decide⟩, ⟨rfl, fun e he => ?_⟩, true, rfl,
+theorem conflict_if_two_thirds_suffice (h : isImprovement.Holds sharedCost) : GenuineConflict twoThirdsSuffice allMust := by
+  refine ⟨sharedCost, ⟨Norm.applies_of_no_exceptions rfl ⟨⟨by decide, rfl, rfl, rfl⟩, by decide⟩, ⟨h, fun e he => ?_⟩, true, rfl,
     fun hd => absurd (hd rfl) (by decide)⟩, unsettled_of_order_ne (fun hj => Jurisdiction.noConfusion hj) (fun hy => hy) (fun hy => hy)⟩
   simp only [allMust, List.mem_cons, List.not_mem_nil, or_false] at he
   subst he
