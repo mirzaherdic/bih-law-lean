@@ -30,7 +30,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Ustav Bosne i Hercegovine (MH-2327) | `notes/state--constitution.md` |
 | Krivični zakon Bosne i Hercegovine (MH-2313) | `notes/state--criminal-law.md` |
 | Zakon o krivičnom postupku Bosne i Hercegovine (MH-94) | `notes/state--criminal-law.md` |
-| Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618) | `notes/state--criminal-law.md` |
+| Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618, MH-2621) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
 | Zakon o slobodnim zonama u BiH (MH-2242) | `notes/state--indirect-taxation.md` |

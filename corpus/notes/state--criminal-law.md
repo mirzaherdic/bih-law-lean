@@ -29,14 +29,16 @@ Acts: `state/zakon-o-krivicnom-postupku-bosne-i-hercegovine`
   - čl. 216 st. 1 orders an investigation on 'osnovi sumnje' (compare the entity laws and the grounds for detention, čl. 132: 'osnovana sumnja').
   - čl. 226 st. 3: an investigation counts as discontinued when no indictment follows the chief prosecutor's binding instruction; the Brčko law's parallel (čl. 226 st. 3) says the prosecutor desisted from prosecution.
 
-## Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618)
+## Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618, MH-2621)
 
 Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera`
 
-- **Text.** The official consolidated text of 22/16. Norms: čl. 1–129 (`norms_partial`; čl. 130–260 are part 2). Conventions: `conventions/criminal-law.md`. Written in `scripts/corpus/state_criminal_sanctions_norms_1_129.txt`; part 2 adds a file
-  `state_criminal_sanctions_norms_130_260.txt` beside it, which the same script reads.
+- **Text.** The official consolidated text of 22/16. Norms: the whole act. Conventions: `conventions/criminal-law.md`. Written in `scripts/corpus/state_criminal_sanctions_norms_1_129.txt` and
+  `state_criminal_sanctions_norms_130_260.txt`, which `state_criminal_sanctions_norms.py` reads.
 - **Kept as printed.** čl. 87 has two sentences on proposing "sredstva" to the Ministry after the one on disability insurance; they seem to belong to the means of restraint of čl. 88 st. 1. čl. 115 st. 4 cites the punishments of 'stav (2) člana 114', which are in st. 1.
   čl. 119 st. 3 cites 'članu 88. (3)'; the doctor's order ending a placement in a separate room is in čl. 89 st. 3. čl. 90 st. 2 gives detainees 'pisma i koverte'. čl. 74 st. 2 has 12.500 and 14.500 'džula', as the FBiH law. čl. 79 st. 3 ends without a full stop.
+  čl. 161 derogates from čl. 106, which says nothing of enforcement; the free use of the payment is in čl. 109. čl. 171 st. 2 cites čl. 18 (the managing officials). čl. 212 lists čl. 213 to 219 as the special rules, not čl. 220. čl. 222 says 'za vrijeme uslovnog
+  otpusta' in the part on the suspended sentence. čl. 179 st. 4 and 189 st. 6 call the decision on the appeal the 'rješenje iz stava' that provides the appeal. čl. 260 leaves out 12/10, the earlier consolidated text, which `meta.json` names.
 - **Differs from the FBiH law** (state / FBiH article; read both before drawing anything from it): cell of at least 7 m² for one person (čl. 71 st. 2 / 40 st. 1: 4 m²); bathing once a day (čl. 71 st. 6 / 40 st. 5: once a week); solitary confinement up to 10 days (čl. 114 st. 1 / 96 st. 2: 20);
   isolation up to 30 days, extended by the Minister (čl. 119 st. 1 / 99 st. 1: a sixth of the sentence, at most three months); appeal against isolation in three days (čl. 119 st. 7 / 99 st. 7: 15).
 - **Leads, not judged** (for the candidate search):
@@ -49,3 +51,25 @@ Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i
   - čl. 126 st. 2 and čl. 156 st. 2: the Court decides on placing a detainee in a health institution, the Minister on placing a prisoner. Compare the laws on persons with mental disorders and the European Convention čl. 5.
   - čl. 96 st. 1 and 2: two hours in the open air for all, three for those who work and stay indoors; čl. 116 st. 1 has two in solitary confinement.
   - čl. 112 st. 3 item 15 covers attempts at items 1 to 11, item 16 help with items 1 to 12: item 12 to 14 breaches are left out in part. čl. 116 st. 3 and čl. 119 st. 9 both have the Minister issue the rulebook on solitary confinement.
+  - Conditional release against the Krivični zakon BiH čl. 44: st. 5 there bars it for terrorism and the offences of GLAVA XVI, while čl. 169 st. 2 tač. a) with čl. 196 st. 8 orders measures for persons released after terrorism, and čl. 195 st. 1, 201 st. 1 and
+    204 st. 1 name no such exception (čl. 195 and 201 do ask for the statutory conditions; čl. 204 does not).
+  - Long-term imprisonment: conditional release after three fifths (Krivični zakon čl. 44 st. 4), but no privileges outside the prison before two thirds (čl. 190) and no work outside before they begin (čl. 191).
+  - Replacing a prison sentence of up to one year by a fine: 'može se' in čl. 141 st. 1, 'će se' in the Krivični zakon čl. 42a st. 1.
+  - čl. 135 speaks of a release of prisoners who can be expected to behave well, čl. 194 st. 5 limits the Commission to six criteria; the Krivični zakon čl. 44 st. 2 and 3 has others (behaviour, the purpose of punishment, special circumstances of the person).
+  - Privileges: the release of čl. 201 st. 1 after two thirds, the two bands of čl. 174 st. 2 meet at eight years (one half or one third). Alcoholics and drug addicts wait for three fifths of the sentence (čl. 174 st. 1 item 3): compare the law on the prohibition of
+    discrimination. čl. 176 bars privileges by a status, without the exception for a death in the family that čl. 174 st. 5 makes.
+  - Telephone: contact 'putem pisama i telefona bez ograničenja' (čl. 165 st. 1); čl. 93 bans mobile telephones and any device for sending messages. čl. 165 st. 2 allows control for 'razlozi' it does not name, čl. 192 orders it for all serving long-term
+    imprisonment: compare the European Convention čl. 8 and the letters to bodies and the ombudsman in čl. 90.
+  - Appeal to the body that decided: the Minister decides (čl. 179 st. 2, 184 st. 2), the appeal goes to the Ministry of Justice (čl. 179 st. 3, 184 st. 6). čl. 189 st. 5 has the same appeal; there the director decides with the Minister's approval.
+  - No administrative dispute: čl. 147 st. 4, 179 st. 4, 182 st. 2, 186 st. 2, 189 st. 6, 196 st. 7, 200 st. 1. čl. 200 st. 1 excludes the appeal only against decisions of čl. 199 (setting release aside); no article says whether a refusal (čl. 198) can be challenged.
+  - Postponement: for as long as the illness lasts (čl. 145 st. 2), but at most 12 months in total except for pregnancy and nursing (čl. 146 st. 9). A request for pardon is a ground without a period (item 9), and čl. 146 st. 4 names nobody who issues its evidence.
+    A death in the family after the three days of čl. 146 st. 1 comes too late: st. 2 excepts only illness.
+  - Interruption: the request goes to the Court 'u roku od tri dana' with no starting day (čl. 181); čl. 180 st. 5 has a panel of three, whose decision the president of the Court reviews alone (čl. 182 st. 1).
+  - Security measures: executed in the prison (čl. 232 st. 1, 233 st. 1), or in the Zavod za forenzičku psihijatriju and in the prison only when that is impossible (čl. 234 st. 2). čl. 240 st. 4 lets 'drugi poseban propis' below a law restrict rights.
+  - The rulebook on psychiatric treatment is the Ministry's (čl. 232 st. 1), the one on addiction the Minister's (čl. 233 st. 1). Two articles set the travel costs of a released foreigner (čl. 206 st. 1, 207 st. 3).
+  - čl. 214 (the Minister of Justice of BiH places minors sentenced by entity courts) and čl. 258 (the entities and the District align their laws within 90 days): competence of the state against the entities' laws. čl. 202 leaves the conditional release of such
+    persons to the entity body.
+  - čl. 174 st. 7: a delay of more than 24 hours is an escape; čl. 112 st. 3 item 3 makes any failure to return in time a breach.
+- **Differs from the FBiH law, part 2** (state / FBiH article): privileges after three fifths (čl. 174 st. 1 / 90 st. 1: half) and, for eight to ten years, half (čl. 174 st. 2 / 90 st. 2: a third); rest after 11 months of work (čl. 162 st. 1 / 79 st. 1: six); own job
+  kept with up to three months to serve (čl. 159 st. 1 / 64 st. 1: six); illness postpones without a period of its own (čl. 145 st. 2 / 27 st. 2: one year); transfer after half (čl. 184 st. 1 / 61: a third); a new request for release after a year (čl. 200 st. 2 /
+  115 st. 2: three months); information on the beginning of the sentence the same day (čl. 139 st. 7 / 24 st. 6: 24 hours).

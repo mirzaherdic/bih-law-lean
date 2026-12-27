@@ -1,0 +1,461 @@
+# Norms of the state law on the execution of criminal sanctions, detention and other measures (22/16), čl. 130-260, written by hand after reading each article (MH-2621).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes and quotes: state_criminal_sanctions_norms.py.
+130 | d | LAW | the purpose of executing a prison sentence is to punish perpetrators as the Court decided, and to enable prisoners, through a system of modern educational measures, to adopt socially acceptable values so that they fit more easily into life at liberty, behave in accordance with the law and fulfil the duties of citizens
+131.1 | o | Z | treat prisoners in the way that best meets their personal needs and is adapted to the success achieved in the treatment (treba)
+131.2 | o | Z | assess and classify prisoners | to achieve a successful treatment
+132.1 | o | Z | develop in prisoners a sense of personal responsibility for their own acts and encourage them to take part in their own treatment (treba)
+132.2 | o | P | take part in educational, cultural, sports and other activities | during the execution of the prison sentence
+132.3 | p | P | found bodies of self-government (samoupravna tijela) | to encourage participation in the treatment and a sense of personal responsibility
+133.1 | o | Z | enable prisoners to work | in line with their psychophysical abilities, their qualification and the possibilities of the prison
+133.2 | o | Z | have the work of prisoners be useful and match as far as possible the modern way of doing work of the same kind at liberty (treba)
+133.3 | d | LAW | the purpose of the work is that prisoners gain, or keep and increase, their working ability, working habits and professional knowledge, to fit more easily into a useful life at liberty
+133.4 | d | LAW | the money prisoners earn by their work in the prison is used for their personal needs during the stay in the prison, for paying statutory maintenance and for their other obligations | in accordance with the law and decisions of courts and other competent bodies based on law
+133.5 | x | Z | let the achievement of economic benefit from the work of prisoners harm the purpose of that work
+134.1 | o | Z | organise teaching for general and vocational education and training | for prisoners who need it
+134.2 | o | Z | organise various forms of schooling, courses, free activities, cultural and educational work and physical culture | for the general education and treatment of prisoners during the prison sentence | | S ciljem...tjelesne kulture
+134.2 | o | Z | enable the reading of books and the daily press, watching television, visits to cultural and sports events and the use of other means of information | visits to events (as the sentence is built): when security reasons allow | | i omogućuje
+135 | p | KOM | release a prisoner on conditional release (uslovni otpust) (the article names no body; čl. 193 st. 2 names the Commission) | it can reasonably be expected that the prisoner will behave well at liberty and not commit offences; in accordance with the Criminal Code or this Law | | Radi podsticanja...ovim zakonom | čl. 193 st. 2
+135 | p | KOM | attach to conditional release measures of supervision, a ban or restriction, and reporting to the competent social protection body or another legal person or organisation that helps released persons, and other actions; the release may also be mandatory (obavezni uslovni otpust) | in accordance with the regulations in force | | uz mogućnost
+136.1 | o | competent bodies, institutions and other legal persons | give released prisoners the help needed to fit more easily and quickly into life at liberty | after release from the prison sentence
+136.2 | d | LAW | the help of st. 1 includes, but is not limited to, finding temporary accommodation and food, necessary medical treatment, finding a new environment to live in, help in settling family circumstances, in finding a job and in finishing vocational training begun, and money for the most necessary needs
+137.1 | o | P | serve the sentence in the Institution for the Execution of Criminal Sanctions of BiH or in other institutions established as the most suitable for the purposes of the prison sentence
+137.2 | d | LAW | the other institutions of st. 1 are those of čl. 257 (entity prisons) and those the Ministry of Justice of BiH determines
+138.1 | c | PKC | sends the convicted person to serve the prison sentence | | | S ciljem...osuđenog lica
+138.1 | o | PKC | request the competent body to take from the convicted person the documents that can be used to cross the state border, until the sentence is executed | the president of the Criminal Division assesses that the person could frustrate the execution of the sentence by going abroad | | a ukoliko
+138.2 | o | authority taking the travel documents | issue a certificate of the taking and keeping of the documents | documents that can be used to cross the state border are taken
+139.1 | o | KC | summon the convicted person and tell him or her the day to report to serve the prison sentence | the convicted person is at liberty
+139.2 | o | KC | fix the day of reporting to the prison so that the convicted person has at least eight and at most 15 days left until then | | deadline_days_min=8; deadline_days_max=15
+139.3 | o | KC | hand the convicted person the referral act (uputni akt) and a travel ticket | the ticket: if public transport has to be used
+139.4 | o | KC | inform the prison, at the same time or at the latest within three days, that the convicted person is sent to serve the prison sentence | | deadline_days=3; deadline_from=sending of the convicted person
+139.5 | o | KC | deliver a copy of the judgment and an extract from the criminal record with the referral act
+139.6 | o | KC | deliver to the prison a copy of the judgment that is not final, with the decision sending the person to serve the sentence | the person is sent to serve the sentence before the judgment is final
+139.7 | o | Z | inform the Criminal Division of the Court as soon as possible, at the latest during the same day, that the convicted person has begun to serve the prison sentence | | deadline_days=0; deadline_from=the beginning of the sentence
+139.8 | o | Z | inform the Criminal Division of the Court as soon as possible, at the latest during the same day, that the convicted person has not reported | the convicted person, being at liberty, does not report on the day fixed | deadline_days=0; deadline_from=the day fixed for reporting
+139.9 | o | C | order the court police to bring the convicted person in by force | the convicted person was duly sent and does not report to the prison within the time fixed
+139.10 | o | KC | order a wanted notice (potjernica) and deliver the order to the competent internal affairs body | the convicted person is hiding or on the run
+139.11 | o | IA | take the convicted person to the prison (the paragraph is in the passive and names no body) | the convicted person is caught
+139.12 | o | OS | bear the costs of being brought in | the cases of st. 9 and 10 | | | čl. 139 st. 9; čl. 139 st. 10
+140.1 | o | authority sending a foreign prisoner to a prison | try to place a prisoner who is a foreign national in line with his or her specific needs and, if feasible, with the possibility of communicating with other foreign prisoners of the same nationality, language, religion or culture (treba nastojati) | besides the general criteria of the law and other regulations; not contrary to reasons of security, a more effective treatment or other justified reasons in accordance with law
+140.2 | o | Z | enable foreign nationals to have the effective assistance of an interpreter | when needed to take part in proceedings that concern them: disciplinary proceedings, requests for conditional release, pardon or transfer to serve the sentence in the country of origin, and other proceedings deciding on their rights, requests, appeals and submissions | | Zavodska uprava...njihovih prava
+140.2 | p | Z | turn to the consular representative of the prisoner's state, or to the representative of the state protecting its interests, for translation or interpreting services | the prisoner is a foreign national | | s tim da se
+140.3 | o | Z | assess individually the risk of escape of a foreign prisoner | in deciding on leave outside the prison grounds | | U slučaju...pojedinačno
+140.3 | o | Z | order measures of mandatory supervision with every leave outside the prison grounds granted to a foreign prisoner | the leave is approved | | u slučaju odobravanja, traženi
+140.4 | o | medical services of the prison (zavodske medicinske službe) | secure that information on communicable diseases, in particular hepatitis, HIV, AIDS and TB, is regularly delivered to foreign prisoners in various languages | | | Zavodske...stranim zatvorenicima
+140.4 | p | foreign prisoner (zatvorenik strani državljanin) | receive the same health protection, medical care, counselling and information as other prisoners | the prisoner suffers from one of these diseases | | a ako boluju
+141.1 | p | C | replace a prison sentence of up to one year by a fine paid in one amount within 30 days | at the request of the convicted person; under the conditions of the Criminal Code | prison_max_years=1; deadline_days=30 | | Krivični zakon Bosne i Hercegovine
+141.2 | o | C | issue a certificate that the sentence is executed and inform the internal affairs body competent for keeping the criminal record | the prison sentence of up to one year was replaced by a fine; the fine was paid in one amount within 30 days of the court decision becoming final | prison_max_years=1; deadline_days=30; deadline_from=finality of the court decision
+141.3 | o | C | decide that the prison sentence is executed | the fine is not paid within the time of st. 1 | | Ako se novčana kazna ne plati...zatvora. | čl. 141 st. 1
+141.3 | o | C | have the prison sentence executed in proportion to the amount not paid (the sentence is in the passive) | the fine is paid only in part | | Ako se novčana kazna plati samo
+142.1 | d | LAW | the prison sentence is counted from the day the convicted person reports to serve it, or is brought to the prison
+142.2 | d | LAW | time spent unlawfully at liberty is not counted as serving the sentence
+143 | c | M | issues the rulebook on the criteria for sending convicted persons to serve a prison sentence
+144 | c | MP | supervises by inspection the work of the court administration (Sudska uprava) in sending convicted persons to serve a prison sentence
+145.1 | p | KC | postpone the execution of a prison sentence for as long as the illness lasts (st. 2) | the convicted person is at liberty; at his or her request or with his or her consent, at the request of close family members or on the proposal of the municipal social protection body; the convicted person has fallen ill with a severe acute illness | | 1. je oboljelo | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most three months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; a death or a severe illness in the convicted person's close family | period_months_max=3 | 2. se desio | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most three months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; needed for field or seasonal work that cannot be put off, or work caused by a natural disaster or other accident; the family has no other member able to work; no other person can be engaged, for lack of means or other justified reasons | period_months_max=3 | 3. je odgađanje | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most three months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; the convicted person must finish work already begun; not doing it would cause irreparable or considerable damage to the person, the close family or the person or organisation to which the obligation is owed | period_months_max=3 | 4. je osuđeno | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most six months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; needed to finish schooling or take an exam prepared for | period_months_max=6 | 5. je odgađanje | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most six months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; the spouse or other members of the common household were convicted together with the person or are already serving a prison sentence; serving at the same time would endanger the support of minor, ill or old members of the household | period_months_max=6 | 6. je zajedno | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence until the child turns one (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; the convicted person is a woman who is pregnant or nurses a child under one year | child_age_max=1 | 7. je osuđeno | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence for at most six months (st. 2) | the convicted person is at liberty; request, consent or proposal as in item 1; the convicted person is the only provider of the family; beginning the sentence would endanger the support of the household | period_months_max=6 | 8. je osuđeno | čl. 145 st. 2
+145.1 | p | KC | postpone the execution of a prison sentence (st. 2 names no longest period for this ground) | the convicted person is at liberty; request, consent or proposal as in item 1; a request for pardon (molba za pomilovanje) has been filed | | 9. je podnesena
+145.2 | d | KC | the postponement may last as long as the illness lasts | the ground of st. 1 item 1 (severe acute illness) | | Izvršenje kazne...bolest traje | čl. 145 st. 1
+145.2 | x | KC | postpone the execution for more than three months | the grounds of st. 1 items 2, 3 and 4 | period_months_max=3 | u slučajevima iz tač. 2., 3....tri mjeseca | čl. 145 st. 1
+145.2 | x | KC | postpone the execution for more than six months | the grounds of st. 1 items 5, 6 and 8 | period_months_max=6 | u slučajevima iz tač. 5....šest mjeseci | čl. 145 st. 1
+145.2 | x | KC | postpone the execution beyond the day the child turns one | the ground of st. 1 item 7 | child_age_max=1 | a u slučajevima iz tačke 7. | čl. 145 st. 1
+145.3 | o | OS | submit evidence of the state of health to the Criminal Division of the Court every three months | the execution is postponed for severe acute illness (st. 1 item 1) | interval_months=3 | | čl. 145 st. 1
+146.1 | o | AP | file the request for postponement within three days of being handed the referral act | | deadline_days=3; deadline_from=handing over of the referral act | | čl. 139 st. 3
+146.2 | p | AP | file the request until the day the convicted person is to report for serving the sentence | the ground is severe acute illness (čl. 145 st. 1 item 1); it arose after the time limit of st. 1 | | | čl. 145 st. 1
+146.3 | o | AP | state in the request the reasons and the evidence of the facts that justify postponement
+146.4 | c | competent body (nadležni organ) | issues the evidence of the facts | the grounds of čl. 145 st. 1 items 1, 2, 5, 6 and 7 | | Dokaze...nadležni organ | čl. 145 st. 1
+146.4 | c | local community (mjesna zajednica) of the convicted person's permanent residence | issues the evidence of the facts | the grounds of čl. 145 st. 1 items 3, 4 and 8 | | a iz tač. | čl. 145 st. 1
+146.5 | c | KC | decides on the request for postponement | | | O molbi...Krivično odjeljenje Suda
+146.5 | o | KC | give the decision within five days of receiving the request for postponement | | deadline_days=5; deadline_from=receipt of the request | koje je dužno
+146.6 | p | KC | make the checks needed to establish the facts stated in the request | before giving the decision
+146.7 | o | KC | reject (odbaciti) the request by a decision | the request was not filed in time, or does not state reasons, evidence and facts
+146.8 | x | KC | postpone the execution of the sentence | the postponement would make the execution of the sentence time-barred
+146.9 | x | KC | postpone the execution for more than 12 months in total, on all grounds | except for the ground of čl. 145 st. 1 item 7 (pregnancy, nursing a child) | period_months_max=12 | | čl. 145 st. 1
+146.10 | d | LAW | the beginning of the prison sentence is postponed until the decision on the request is given
+147.1 | p | OS | appeal to the president of the Court within three days of receiving the decision | the decision refuses or rejects the request for postponement | deadline_days=3; deadline_from=receipt of the decision
+147.2 | d | LAW | the appeal suspends the execution of the sentence
+147.3 | o | PC | decide on the appeal within three days of receiving it | | deadline_days=3; deadline_from=receipt of the appeal | Predsjednik Suda...prijema žalbe | čl. 147 st. 1
+147.3 | o | PC | deliver the decision on the appeal to the Criminal Division of the Court within five days of giving it | | deadline_days=5; deadline_from=the decision on the appeal | a u roku od pet
+147.4 | x | OS | bring an administrative dispute against the decision of the president of the Court
+147.5 | o | C | inform the prison of the postponement of the execution of the prison sentence
+148.1 | o | KC | send the convicted person to serve the prison sentence before military service | the person was called up for military service and is sentenced to prison
+148.2 | o | KC | postpone the execution of the prison sentence until the end of the military service | the person is summoned to serve the sentence during military service; the execution of the sentence would not become time-barred in that time
+149.1 | x | KC | summon the convicted person for the execution of the sentence | the prosecutor, on a statutory authority, asks for the execution of the prison sentence to be postponed | | Kad tužilac...izvršenja kazne,
+149.1 | o | KC | give a decision postponing the execution of the prison sentence | the prosecutor asks for it as above; the convicted person was already summoned but the time for reporting to the prison has not expired | | a ako ga je
+149.2 | d | LAW | the postponement lasts until the prosecutor informs the Court that execution may begin, or until the prosecutor's legal remedy is decided | the case of st. 1
+150.1 | o | Z | admit the convicted person on the basis of the referral act of the Court
+150.2 | o | Z | establish the identity of the convicted person and place him or her in the admission department (prijemno odjeljenje) | on admission to the prison
+150.3 | x | Z | keep the person in the admission department for more than 15 days | the person is sentenced to prison of up to one year | period_days_max=15; prison_max_years=1 | Lice osuđeno...do 15 dana
+150.3 | x | Z | keep the person in the admission department for more than 30 days | the person is sentenced to more than one year of prison | period_days_max=30; prison_over_years=1 | a lica osuđena
+151.1 | o | Z | enter the convicted person in the register (matična knjiga), open a personal file and establish the state of health | in the admission department
+151.2 | o | Z | photograph the convicted person | the person is sentenced to more than six months of prison | prison_over_months=6
+151.3 | o | Z | establish the proposal for the prisoner's treatment | during the stay in the admission department
+151.4 | c | M | issues the instruction on the registers, the personal file and the way of determining the treatment of prisoners
+152 | o | Z | reclassify prisoners during the execution of the prison sentence | depending on the success achieved in the treatment | | U toku...tretmanu.
+152 | o | Z | review the prisoner's progress at least once a year | | count_per_year_min=1 | Najmanje
+153 | o | Z | inform immediately the internal affairs body in whose area the prisoner is registered as resident, and the body that keeps the person's military record, of the day the prison sentence begins and the day of release
+154.1 | o | Z | inform the Service for Foreigners' Affairs of the Ministry of Security immediately of the beginning of the prison sentence, and of an escape or disappearance, approved leave outside the prison grounds, an offence committed or disciplinary sanctions imposed, a transfer to another prison or a health institution, and the grant of conditional release or a pardon | the prisoner is a foreign national or a stateless person
+154.2 | o | Z | inform the competent service of the day of release 30 days before the prison sentence expires ("u roku od 30 dana prije isteka") | the prisoner is a foreign national or a stateless person | deadline_days_before=30 | | čl. 154 st. 1
+154.3 | o | Z | deliver the information of st. 1 also when detention is ordered or ended | the person is a foreign national or a stateless person | | | čl. 154 st. 1
+154.4 | p | Z | give the Service for Foreigners' Affairs other data or information relevant to its work | at the request of the Service; in accordance with law or another special regulation
+155.1 | o | Ministry of Security (Ministarstvo sigurnosti BiH); security agencies or services at state level; police services of the entities and of the Brčko District | inform the prisons in BiH, immediately after learning of it, of a person serving a prison sentence or another measure who was deprived of the citizenship of BiH or declared a danger to national security
+155.2 | o | Ministry of Security (Ministarstvo sigurnosti BiH); security agencies or services at state level; police services of the entities and of the Brčko District | inform also the court of the person of st. 1 (the paragraph is in the passive) | the person is in detention, or is convicted by a final decision and at liberty during the procedure of being sent to serve the sentence under čl. 139
+156.1 | o | Z | place the prisoner in a health institution | the prisoner falls mentally ill or shows severe mental disturbances during the prison sentence | | | čl. 156 st. 2
+156.2 | c | M | decides on the placement of st. 1 | on the proposal of the prison director; on the basis of a reasoned opinion of an expert team of doctors
+156.2 | c | M | appoints the expert team of doctors | | | stručnog tima
+156.3 | d | P | stays in the health institution until the reasons for the placement cease, at the longest until the prison sentence expires | unless another decision was made in accordance with the provisions of the applicable law
+157 | d | LAW | the time the convicted person spends in a health institution outside the prison is counted as execution of the prison sentence | as provided in čl. 81 st. 3 and čl. 156 st. 1 | | | čl. 81 st. 3; čl. 156 st. 1
+158.1 | o | Z | assign prisoners a kind of work in line with the needs of their treatment, their psychophysical abilities, inclinations, personal traits and acquired professional abilities | according to the possibilities in the prison and the needs of keeping discipline
+158.2 | o | Z | take the prisoner's wish to do a certain job into account when assigning work
+159.1 | p | P | continue working in the enterprise where he or she worked until then, while serving the prison sentence | the prisoner is to spend up to three months serving the sentence; is in an employment relationship; the prisoner and the enterprise agree; it is feasible given the distance of the enterprise | prison_max_months=3
+159.2 | o | M; authorised person of the enterprise | regulate the mutual rights and obligations by a contract | the prisoner continues working in the enterprise under st. 1
+159.3 | d | LAW | enterprise (preduzeće), in this article: every legal person (enterprise, institution, shop and the like) with which the convicted person has an employment relationship
+160 | p | P | have daily rest, at least one day of rest a week, and enough time for education and other activities in line with the treatment programme | | rest_days_per_week_min=1
+161 | d | LAW | half of the payment for work may be subject to enforcement | exceptionally, by way of derogation from čl. 106 (as printed); on the basis of an enforceable decision of the competent court; the prisoner is obliged to maintain children, a spouse or parents, to compensate damage caused by the offence, or to settle other obligations | share_max=1/2
+162.1 | p | P | have an uninterrupted rest of at least 18 and at most 30 working days a year | the prisoner has worked for 11 months without interruption, including treatment for an injury at work or an occupational disease caused by work in the prison | leave_days_min=18; leave_days_max=30; work_months_min=11
+162.2 | p | P | have a rest of one day for every completed month of work | the prisoner is sentenced to up to one year of prison; has worked for six months without interruption | prison_max_years=1; work_months_min=6; leave_days_per_month=1
+162.3 | d | LAW | the payment for the rest is set under the labour regulations
+162.4 | d | LAW | the length and manner of using the rest is laid down by the rulebook on the house rules | the rest of st. 1 and 2
+163.1 | o | Z | organise teaching for basic education and for vocational education and training under the regulations on primary and secondary education | for minor prisoners and younger adults who have not finished primary school
+163.2 | o | Z | organise the teaching of st. 1 also for other prisoners for whom it is useful and needed
+163.3 | p | Z | organise the teaching of st. 1 in cooperation with local schools, under a separate contract | it proves more suitable
+163.4 | p | P | be a correspondence or external pupil or student of schools and courses outside the prison | the reasons allow it (as printed); the treatment programme finds it needed and useful for the purpose of the sentence
+163.5 | p | P | receive a certificate (svjedodžba) | the prisoner finishes a school or gains a qualification in the prison | | Zatvorenici koji...svjedodžbu.
+163.5 | x | school or prison issuing the certificate | let the certificate show that the education was acquired in the prison | | | Iz svjedodžbe
+164 | d | LAW | the regulations on primary and secondary education of the entity, or of the canton, in whose area the prison lies apply to schools set up in the prison
+165.1 | p | P | keep contact by letters and telephone, without restriction, with family members and with persons or representatives of organisations who can help in the treatment
+165.2 | p | Z | control letters and telephone calls | exceptionally, when reasons require it (as printed: the reasons are not named) | | Izuzetno...telefonskih razgovora
+165.2 | o | Z | inform the prisoner of the control of letters and telephone calls | | | o čemu
+166.1 | p | P | receive visits from close family members | in accordance with the rulebook on the house rules | | Zatvorenici imaju...uže porodice
+166.1 | p | U | approve visits by other persons | in accordance with the rulebook on the house rules | | a po odobrenju
+166.2 | p | foreign prisoner (zatvorenik strani državljanin) | be visited by the diplomatic and consular representative of his or her state, or of the state protecting its interests | in accordance with international law and within the house rules
+166.3 | p | Z | deny the visits of st. 2 (the paragraph names no body) | only if the same right is denied to the diplomatic or consular representatives of BiH in the state whose national the prisoner is; unless a special law provides otherwise | | | čl. 166 st. 2
+166.4 | p | representative of an international organisation protecting the interests of stateless persons or refugees | visit the prisoner | the prisoner is a stateless person or a refugee; within the house rules
+167 | p | P | receive from close family members parcels with underwear, articles for personal use, press and books, and money to spend | in accordance with the house rules
+168.1 | p | U | grant prisoners privileges (pogodnosti) | for good behaviour and effort at work | | | čl. 168 st. 3
+168.2 | d | LAW | privileges (pogodnosti): a set of incentives to show trust in the prisoner, ease the effects of deprivation, encourage participation in the treatment programme and strengthen responsibility and self-confidence, to prepare the prisoner for an independent life in line with the legal order and the norms of civil society
+168.3 | c | U; person authorised by the prison director | grants privileges
+168.4 | d | LAW | privileges can be used inside and outside the prison grounds
+169.1 | p | U | grant free movement outside the prison grounds of up to 24 hours after every seven days served (four times a month, in principle on a non-working day) | | duration_hours_max=24; interval_days=7; count_per_month_max=4 | 1. slobodno | čl. 168 st. 3
+169.1 | p | U | grant free leave to town of up to five hours once a month | | duration_hours_max=5; count_per_month_max=1 | 2. slobodan | čl. 168 st. 3
+169.1 | p | U | grant leave (dopust) of up to six days in a year of the prison sentence, up to one day after every two months served | | leave_days_max=6; leave_days_per_interval_max=1; interval_months=2 | 3. dopust | čl. 168 st. 3
+169.1 | p | U | grant leave (dopust) of up to seven days in a year of the prison sentence | severe illness or death of a family member, a natural disaster or a severe social case | leave_days_max=7 | 4. dopust | čl. 168 st. 3
+169.1 | p | U | grant free movement outside the prison grounds of up to two days a year | for religious holidays | leave_days_max=2 | 5. slobodno | čl. 168 st. 3
+169.1 | p | U | grant free movement outside the prison grounds of up to one day a year for every state holiday | | leave_days_max=1 | 6. za svaki | čl. 168 st. 3
+169.1 | p | U | grant annual rest with the family | | | 7. godišnji | čl. 168 st. 3
+169.2 | p | U | grant a privilege with or without supervision | except where supervision is mandatory (tač. a to c) | | Moguće je...bez nadzora. | čl. 168 st. 3
+169.2.a | o | U | order supervision with a privilege used outside the prison | the person is sentenced to up to ten years of prison for genocide, offences against humanity, war crimes, terrorism, unauthorised production of and trade in drugs or preventing the return of refugees and displaced persons | prison_max_years=10
+169.2.b | o | U | order supervision with a privilege used outside the prison | the person is sentenced to more than ten years of prison, whatever the offence | prison_over_years=10
+169.2.c | o | U | order supervision with a privilege used outside the prison | the person is an alcoholic, a drug addict or a multiple repeat offender
+170.1.a | o | Z | assess every prisoner to establish how great the risk to the community would be if the prisoner escaped (treba) | on first admission and in deciding on privileges outside the prison
+170.1.b | o | Z | assess every prisoner to establish how likely it is that the person will try to escape, alone or with help from outside (treba) | on first admission and in deciding on privileges outside the prison
+170.2 | o | Z | examine the security classification continuously during the whole prison sentence (treba) | | | Klasifikacija...kazne zatvora
+170.2 | o | U | decide to grant or not to grant privileges in line with the risk assessed | | | i shodno | čl. 168 st. 3
+*170.3 | o | Z | include in the assessment of the risk of escape at least: the threat to the public if the prisoner escapes; earlier behaviour, attempted escape and arrest on a wanted notice; access to help from outside; earlier convictions; personal and family circumstances; earlier stays outside BiH and a tendency to travel or change residence; participation in the treatment programme; the nature of the offence; the manner, motives and consequences of the offence; the attitude to the victim; the length of the sentence; a possible threat to other prisoners; and other relevant circumstances
+171.1 | o | Z | assess and determine the need for measures of supervision whenever a privilege is granted | besides the mandatory supervision
+171.2 | o | competent service of the prison (nadležna služba zavoda) | monitor the behaviour and treatment of the convicted person regularly and systematically by modern penological methods, besides assessing the risk under čl. 170 | in granting privileges; in accordance with čl. 18 | | | čl. 18
+171.3 | x | U | keep measures of supervision in force longer than needed, or beyond 15 days before the sentence expires ("najduže 15 dana do isteka kazne") | | deadline_days_before=15
+172.1 | o | Z | use supervision to assess the danger from each prisoner and to subject each prisoner to conditions of security, so that the process leads to the safe release of the prisoner into the community during the sentence and keeps the balance between security and social reintegration | to prevent escapes and protect the public and public order
+172.2 | d | LAW | supervision (nadzor): regular, organised and systematic insight into the activity and behaviour of the prisoner, by measures of ban, notification, taking of prohibited objects, temporary keeping of documents and the monitoring of persons, things or events, visually or by technical methods and means
+172.3.a | p | U | ban the prisoner from leaving the place of residence (zabrana napuštanja boravišta ili prebivališta) | the prisoner uses privileges outside the prison grounds | | | čl. 172 st. 5
+172.3.b | p | U | ban the prisoner from travelling (zabrana putovanja) | the prisoner uses privileges outside the prison grounds | | | čl. 172 st. 5
+172.4.a | p | U | ban the prisoner from visiting certain places or areas | with a privilege | | | čl. 172 st. 5
+172.4.b | p | U | ban the prisoner from staying near certain buildings or institutions | with a privilege | | | čl. 172 st. 5
+172.4.c | p | U | ban the prisoner from meeting certain persons | with a privilege | | | čl. 172 st. 5
+172.4.d | p | U | ban the prisoner from visiting a certain address or addresses | with a privilege | | | čl. 172 st. 5
+172.4.e | p | U | ban the prisoner from changing the place where the privilege is used | with a privilege | | | čl. 172 st. 5
+172.4.f | p | U | keep temporarily the documents that can be used to cross the state border and the driving licence | with a privilege | | | čl. 172 st. 5
+172.4.g | p | U | require the prisoner to report from time to time to the police administration or another state body determined | with a privilege | | | čl. 172 st. 5
+172.4.h | p | U | require that the prisoner be closely supervised during the privilege outside the prison | with a privilege | | | čl. 172 st. 5
+172.4.i | p | U | require the prisoner to live at a certain address | with a privilege | | | čl. 172 st. 5
+172.4.j | p | U | require the prisoner to be at a certain address at a certain time | with a privilege | | | čl. 172 st. 5
+172.4.k | p | U | limit the distance of movement outside the seat of the prison | with a privilege | | | čl. 172 st. 5
+172.5 | p | U | impose the bans and other measures of st. 3 and 4, separately or together, and ask the competent police administration or another body to report, from time to time or constantly, on how the prisoner behaves and uses the privilege | with the use of a privilege | | Upravnik zavoda uz...od strane zatvorenika | čl. 172 st. 3; čl. 172 st. 4
+172.5 | p | U | order that prisoners may visit the town or place only with the director's prior written approval naming it | leave to a town or other place more than 5 km from the seat of the prison | distance_over_km=5 | ili odrediti
+172.6 | c | U | orders and ends a measure of ban or supervision during the prison sentence | | | U toku...upravnik zavoda | čl. 172 st. 3; čl. 172 st. 4
+172.6 | p | U | include other measures besides those of st. 3 and 4 | in accordance with the rulebook | | koji može | čl. 172 st. 3; čl. 172 st. 4
+172.7 | p | P | send a petition or other submission against the director's decision to the Ministry of Justice or the inspector supervising the prison, or a complaint to the state ombudsman, separately or together, in any order and without restriction | against the decision of st. 5 | | | čl. 172 st. 5
+173.1 | c | PB; other state body determined (drugi određeni državni organ) | carries out the bans and other measures ordered with the grant of a privilege
+173.2 | o | U | inform the police bodies at the seat of the prison and where the privilege is used of all prisoners using privileges in their area, and deliver to them all written decisions on bans and requirements and all information important for security and public order
+173.3 | o | U | deliver all written decisions and information of st. 2 also to the other state body determined to carry out the ban, requirement or supervision | | | | čl. 173 st. 2
+174.1 | x | U | grant the convicted person privileges outside the prison before three fifths of the prison sentence are served | the person is sentenced to up to ten years of prison for genocide, crimes against humanity, a war crime, terrorism, unauthorised production of and trade in narcotic drugs or preventing the return of refugees and displaced persons; except the leave of čl. 169 item 4 (st. 5) | prison_max_years=10; share_min=3/5 | 1. Licima | čl. 174 st. 5
+174.1 | x | U | grant the convicted person privileges outside the prison before three fifths of the prison sentence are served | the person is sentenced to more than ten years of prison, whatever the offence; except the leave of čl. 169 item 4 (st. 5) | prison_over_years=10; share_min=3/5 | 2. Svim | čl. 174 st. 5
+174.1 | x | U | grant the convicted person privileges outside the prison before three fifths of the prison sentence are served | the person is an alcoholic, a drug addict or a multiple repeat offender; except the leave of čl. 169 item 4 (st. 5) | share_min=3/5 | 3. Alkoholičarima | čl. 174 st. 5
+174.2 | p | U | grant privileges used outside the prison grounds after one half of the prison sentence has been served | the person is sentenced to eight to ten years of prison; did not commit the offences of st. 1 items 1 and 2; is not a multiple repeat offender, an alcoholic or a drug addict | prison_min_years=8; prison_max_years=10; share_min=1/2 | Licima...jedne polovine izrečene kazne zatvora | čl. 174 st. 1
+174.2 | p | U | grant privileges used outside the prison grounds after one third of the prison sentence has been served | the person is sentenced to five to eight years of prison | prison_min_years=5; prison_max_years=8; share_min=1/3 | a za lica
+174.3 | p | U | grant privileges used outside the prison grounds after one quarter of the prison sentence has been served | the other prisoners (not those of st. 1 and 2) | share_min=1/4
+174.4 | o | U | obtain the opinion of the competent police administration and the competent municipal social protection body when granting privileges of čl. 169 | the prisoner committed the offences of st. 1 items 1 and 2, or it is assessed that the prisoner's stay at liberty could provoke negative reactions of the social environment | | | čl. 174 st. 1
+174.5 | d | LAW | the criteria of st. 1 to 4 do not apply to the leave of čl. 169 item 4, which is used in extraordinary circumstances | | | | čl. 174 st. 2; čl. 174 st. 3; čl. 169 st. 1
+174.6 | o | P | attach to the request documents on the reason for seeking leave | the request is for the leave of čl. 169 item 4 | | | čl. 169 st. 1
+174.7 | d | LAW | every unjustified delay of more than 24 hours in returning from a privilege is considered an escape | | duration_hours_over=24
+174.8 | x | P | use the privileges of čl. 169 outside the territory of Bosnia and Herzegovina
+174.9 | x | U | grant the prisoner privileges outside the prison | during treatment in a health institution outside the prison
+175.1 | p | U | deny the use of privileges for a certain period | exceptional circumstances: in particular an epidemic, a natural disaster, interests of security or other justified reasons in accordance with law and other regulations | | | čl. 175 st. 2
+175.2 | x | U | deny privileges for more than one month | | period_months_max=1 | Uskraćivanje...mjesec dana
+175.2 | p | U | extend the denial of privileges by another 30 days | special circumstances; with the approval of the Minister of Justice of BiH | period_days_max=30 | s tim da
+176 | x | U | grant privileges outside the prison grounds | the person was deprived of the citizenship of BiH or declared a danger to the national security of BiH while serving a prison sentence or another measure; for as long as that status or a similar one under a special law or regulation lasts
+177.1 | d | LAW | the rulebook on the house rules lays down the conditions and manner of using the privileges of čl. 169, including the rules on supervision during their use, and of the privileges used inside the prison
+177.2 | p | P | complain to the Ombudsman of BiH about decisions on the use of privileges
+178.1 | p | U | transfer the prisoner to the special department with increased supervision (posebno odjeljenje s pojačanim nadzorom) of a closed prison | after the measure of isolation was executed, the reasons for which it was ordered have not ceased | | | čl. 188; čl. 119 st. 6
+178.2 | d | P | stays in the special department until the reasons for being placed there cease
+178.3 | d | LAW | čl. 119 st. 6, 7 and 8 (who decides, the appeal to the Minister within three days, no administrative dispute) apply accordingly | the transfer of st. 1 | | | čl. 119 st. 6; čl. 119 st. 7; čl. 119 st. 8
+179.1 | p | M | transfer the prisoner to the special department with increased supervision of a closed prison | after the measure of isolation was executed, the reasons for which it was ordered have not ceased; the prisoner is in a semi-open prison, or in a closed prison without such a department | | | čl. 188; čl. 179 st. 2
+179.2 | c | M | makes the decision on the transfer of st. 1
+179.3 | p | P | appeal to the Ministry of Justice of BiH within three days of receiving the decision of the Minister of Justice of BiH | | deadline_days=3; deadline_from=receipt of the decision | Protiv...prijema rješenja | čl. 179 st. 2
+179.3 | d | LAW | the appeal does not suspend the execution of the decision | | | s tim da
+179.4 | d | LAW | the decision on the appeal is final (konačno) | | | Rješenje...konačno
+179.4 | x | P | bring an administrative dispute against the decision on the appeal | | | i protiv njega
+180.1 | p | KC | allow the prisoner to interrupt the prison sentence (prekid izdržavanja kazne) | | | | čl. 180 st. 4
+180.2 | d | LAW | čl. 145, 146, 147 and 148 (grounds, periods, request, appeal and military service) apply accordingly to the interruption of the prison sentence | | | | čl. 145; čl. 146; čl. 147; čl. 148
+180.3 | o | KC | interrupt the prison sentence | the Criminal Division of the Court orders detention for another offence
+180.4 | c | KC | decides by a decision (rješenje) on the interruption of the prison sentence
+180.5 | o | KC | decide on the interruption in a panel of three judges | | count_judges=3 | | čl. 180 st. 4
+181 | o | Z | deliver the prisoner's request for interruption and the opinion of the prison to the Criminal Division of the Court within three days (the article is in the passive and names no starting day) | | deadline_days=3
+182.1 | p | P | appeal to the president of the Court within three days of receiving the decision on the interruption | | deadline_days=3; deadline_from=receipt of the decision | | čl. 180 st. 4
+182.2 | d | LAW | the decision on the appeal is final (konačno) | | | Rješenje...konačno
+182.2 | x | P | bring an administrative dispute against the decision on the appeal | | | i protiv njega
+182.3 | d | LAW | time spent on an interruption approved by the Court is not counted as serving the prison sentence
+183.1 | o | KC | cancel the decision allowing the interruption (the paragraph names no body) | the circumstances for which it was allowed have ceased; or it was allowed on the basis of false documents or other evidence; or it is not used for the purpose for which it was allowed | | Ako se...van snage | čl. 180; čl. 182
+183.1 | o | P | report to continue serving the prison sentence immediately, at the latest within three days of receiving the decision | the decision on the interruption is cancelled | deadline_days=3; deadline_from=receipt of the decision | a zatvoreniku
+183.2 | o | KC | deliver the decision to the prison and the prisoner (the paragraph is in the passive) | | | | čl. 183 st. 1
+183.3 | p | P | appeal within three days against the decision cancelling the interruption (the paragraph names no body) | | deadline_days=3 | Na rješenje...tri dana. | čl. 183 st. 2
+183.3 | d | LAW | the appeal does not suspend the execution | | | Žalba ne
+183.4 | o | Z | act under čl. 139 st. 8 to 11 (inform the Court, bringing in by force, wanted notice) | the prisoner does not report to continue serving the sentence within the time fixed | | | čl. 139 st. 8; čl. 139 st. 9; čl. 139 st. 10; čl. 139 st. 11
+184.1 | p | P | file a request for transfer to another prison in the entity where the prisoner has permanent or temporary residence | the prisoner has served one half of the prison sentence and uses privileges outside the prison | share_min=1/2
+184.2 | c | M | decides on the transfer of a prisoner | having obtained the opinion of the prison
+184.3 | o | M | refuse (odbiti) the request for transfer | the prisoner could not fit into the treatment in the other prison, given the categories of prisons and the internal classification of prisoners
+184.4 | o | M | reject (odbaciti) the request for transfer as premature | the request was filed before the time of st. 1 | | | čl. 184 st. 1
+184.5 | p | P | file a new request for transfer after six months from the day the decision became final | the request was refused | deadline_months=6; deadline_from=finality of the decision
+184.6 | p | P | appeal to the Ministry of Justice of BiH against the decision of st. 2 within three days | | deadline_days=3 | | čl. 184 st. 2
+185.1 | p | U | propose the transfer of a prisoner to another prison in the entity where the prisoner has permanent or temporary residence | for a more effective treatment, or when it is necessary for security reasons
+185.2 | p | M | decide on the transfer also without a proposal of the prison director
+185.3 | o | Z | bear the costs of the transfer
+186.1 | d | LAW | the appeal against a decision allowing the transfer does not suspend the execution of the decision
+186.2 | d | LAW | the decision on the appeals of čl. 184 st. 6 is final (konačno) | | | Rješenje...konačno | čl. 184 st. 6
+186.2 | x | P | bring an administrative dispute against the decision on the appeal | | | i protiv njega
+187 | d | LAW | the provisions of this Law on the execution of prison sentences apply also to long-term imprisonment (kazna dugotrajnog zatvora) | unless čl. 188 to 192 provide otherwise | | | čl. 188; čl. 189; čl. 190; čl. 191; čl. 192
+188.1 | p | Z | execute long-term imprisonment in a special department of a closed prison, in living rooms separate from those of other prisoners and with measures of increased supervision
+188.2 | d | LAW | increased supervision (pojačani nadzor): observation and more frequent checks of the prisoner by night and day | | | Pod pojačanim...i danju
+188.2 | o | Z | carry out increased supervision so that it does not disturb everyday activities | | | a izvršava se
+188.3 | o | Z | place persons serving long-term imprisonment in special educational groups of up to 25 prisoners per educator | | persons_per_educator_max=25
+189.1 | o | Z | create an interest in humane treatment of prisoners under increased security, encourage them to lower the risk they are assessed to pose, and build a good internal atmosphere by positive relations between prisoners and staff (treba) | for as long as they pose a risk
+189.2 | o | Z | give prisoners who are a risk to security and public order an appropriate treatment in such premises, as compensation for the strict regime, encourage them to work on removing the reasons for the measure through company with other prisoners of the department and a wider choice of activities, pay special attention to health problems and try to counter the negative effects of increased security (treba) | measures such as isolation, placement in a special department and increased supervision; under the programme of activities adopted by the prison administration
+189.3 | x | Z | subject prisoners to additional security measures longer than necessary (ne bi smjeli) | | | Zatvorenici ne bi...neophodno
+189.3 | o | U | review every six months whether placement in the high-risk department or the department of increased security is still necessary | six months from the decision of the prison director; except for prisoners sentenced to long-term imprisonment | interval_months=6 | a što će se...strane upravnika
+189.3 | p | U | extend the measure | only with the written approval of the Minister of Justice of BiH; the exception as printed: except towards a prisoner sentenced to long-term imprisonment | | koja mjera...ministra pravde
+189.3 | o | Z | review the measure at least once a year through the review of the prisoner's progress in the reclassification procedure | the prisoner is sentenced to long-term imprisonment | count_per_year_min=1 | osim prema...reklasifikacije zatvorenika.
+189.3 | o | Z | end the measure as soon as the reasons for it cease | | | Mjera se mora
+189.4 | d | LAW | a risk group, as to threats and possible violence by other prisoners, are the prisoners of čl. 169 st. 2, those convicted by a final judgment of other offences against humanity and values protected by international law or of organised crime (Criminal Code čl. 250 st. 2 and 3), and those under isolation, transferred to the special department with increased supervision after it, or under increased supervision in long-term imprisonment | | | Osim zatvorenika...drugih zatvorenika | čl. 169 st. 2; Krivični zakon Bosne i Hercegovine
+189.4 | o | state (Bosna i Hercegovina) | protect these prisoners from threats of violence or other dangerous and serious disturbance of the system of execution, by separating them from other prisoners or seeking a transfer to another prison | the choice depends on the assessment of each single case | | i obaveza je
+189.5 | p | P | appeal to the Ministry of Justice of BiH against the decision of st. 3 within three days of receiving it | | deadline_days=3; deadline_from=receipt of the decision | Protiv...prijema rješenja | čl. 189 st. 3
+189.5 | d | LAW | the appeal does not suspend the execution of the decision | | | s tim da
+189.6 | d | LAW | the decision on the appeal is final (konačno) | | | Rješenje...konačno
+189.6 | x | P | bring an administrative dispute against the decision on the appeal | | | i protiv njega
+189.7 | c | M | issues the rules on the conditions, manner and treatment of prisoners serving the sentence in the special department under increased supervision or security
+190 | x | U | grant privileges used outside the prison grounds before two thirds of the sentence are served | the person serves long-term imprisonment | share_min=2/3
+191 | x | Z | engage the prisoner in work outside the prison grounds before the prisoner begins to use privileges outside the prison grounds | the prisoner serves long-term imprisonment
+192 | o | Z | control letters and telephone calls | the prisoner serves long-term imprisonment
+193.1 | d | LAW | a system of conditional release is set up to encourage prisoners to resolve the problems and situations that led to the offence | | | Kako bi se...uslovnog otpusta
+193.1 | p | KOM | release a prisoner conditionally | it is assessed that the prisoner is no longer an unacceptable risk to the community | | na osnovu kojeg | čl. 193 st. 2
+193.2 | c | KOM | decides on the conditional release of prisoners whose prison sentence was imposed by the Court | | | O uslovnom...uslovni otpust.
+193.2 | c | M | appoints the Conditional Release Commission | | | Komisiju imenuje
+193.3 | d | KOM | has five members, one of them the president | | count_members=5 | Komisija ima...predsjednik.
+193.3 | d | KOM | three members are the quorum for a decision | | count_min=3 | Kvorum
+193.4 | d | KOM | consists of one representative of the Court, one of the Ministry of Justice of BiH and three independent members from the relevant professional field | | count_independent=3 | Komisija se sastoji...oblasti.
+193.4 | d | KOM | its members are appointed for five years and may be chosen again for one more term | | mandate_years=5; terms_max=2 | Članovi...još jedan mandat.
+193.4 | d | KOM | the term of the replacement of a member whose term ended lasts until the end of the current term of the Commission | | | U slučaju...tekućeg mandata Komisije.
+193.4 | d | KOM | this appointment is not counted against the number of terms on a new appointment | the rest of the Commission's term was shorter than two years | remaining_term_under_years=2 | Ovo imenovanje
+193.5 | d | KOM | is independent in its work | | | Komisija je u...nezavisna.
+193.5 | p | member of the Conditional Release Commission | resign at any time | | | Članovi mogu...momentu
+193.5 | x | M | dismiss a member for any reason other than an established breach of duty, an offence committed or other serious reasons | the reasons are established in a procedure | | a mogu biti...u postupku.
+193.5 | c | M | makes the decision dismissing the president or a member of the Commission | it is proved that there is a ground for dismissal | | Rješenje o
+193.6 | c | KOM | adopts rules of procedure (Poslovnik o radu)
+194.1 | d | KOM | decides on conditional release on the request or with the consent of the prisoner, on the request of a close family member, or on the proposal of the prison director
+194.2 | o | Z | deliver the requests and proposals for conditional release to the Commission (they are delivered through the prison)
+194.3 | o | Z | deliver to the Commission, with the request, data on the success in the treatment programme, possible earlier convictions, a description of the offence, data on behaviour, the reports of other experts working with the prisoner and other data relevant to the decision | | | Zavod uz molbu...za odluku.
+194.3 | o | Z | attach its opinion on whether the request or proposal is well founded | | | Uz molbu zatvorenika
+194.4 | p | L | give the prison director an initiative to assess whether a proposal for conditional release is justified, with the opinion of an expert team of doctors of the appropriate medical field | a severe or acute state of health points to it, or the medical assessment points to an incurable or progressive condition with danger to the prisoner's life
+194.5 | o | KOM | consider earlier convictions, one of the only six criteria the decision may rest on | in deciding on conditional release | | 1. ranija
+194.5 | o | KOM | consider behaviour in the prison, one of the only six criteria the decision may rest on | in deciding on conditional release | | 2. ponašanje
+194.5 | o | KOM | consider participation in the treatment programme, one of the only six criteria the decision may rest on | in deciding on conditional release | | 3. učešće
+194.5 | o | KOM | consider the attitude to the victim, one of the only six criteria the decision may rest on | in deciding on conditional release | | 4. stav
+194.5 | o | KOM | consider the risk of new offences, one of the only six criteria the decision may rest on | in deciding on conditional release | | 5. rizik
+194.5 | o | KOM | consider the adequacy of the proposal for release ("adekvatnost prijedloga za izmještanje"), one of the only six criteria the decision may rest on | in deciding on conditional release | | 6. adekvatnost
+194.5 | x | KOM | rest the decision on conditional release on criteria other than the six listed | | | Pri donošenju
+194.6 | o | Z | deliver to the prisoner all reports it prepares for the Commission | | | Svi izvještaji...samom zatvoreniku
+194.6 | p | P | make written submissions to the Commission on the content of the reports | | | kojem se
+195.1 | o | U | send the Commission, of office, a proposal for conditional release for every prisoner who can be considered, within 30 days before two thirds of the sentence expire, including negative reports and opinions in which release is not proposed | the prisoner meets the statutory conditions for conditional release | deadline_days_before=30; share_served=2/3
+195.2 | o | U | deliver the proposals and the negative reports and opinions to the Commission with the content and scope and by the procedure of čl. 194 | | | | čl. 194; čl. 195 st. 1
+196.1 | p | KOM | impose on the released person, in the decision, the measures of čl. 172 st. 3 and st. 4 tač. a, b, c, d, f, g, h and i, and oblige the person to report to the competent social protection body or another legal person or organisation that helps released persons | in granting conditional release; mandatory in the cases of st. 8 | | | čl. 172 st. 3; čl. 172 st. 4; čl. 196 st. 8
+196.2 | o | Z | deliver the decision also to the competent police body, the social protection body or another legal person giving other help, by the residence of the conditionally released person | measures or obligations of st. 1 were imposed; besides the persons and bodies of čl. 198 st. 2 | | | čl. 198 st. 2
+196.3 | c | PB; other state body determined (drugi određeni državni organ) | carries out the measures of supervision, bans or restrictions | | | Mjere nadzora...državni organ
+196.3 | c | SW; other legal person giving help or care to released persons | carries out the measures of social protection or other help | | | a mjere socijalne
+196.4 | o | PB; SW; other bodies and legal persons of st. 3 | inform immediately the Court, or another court in BiH to which the Court transferred the proceedings or another body, and the Commission | the released person breaches or does not keep to the bans or the obligations of social protection or other help | | | čl. 196 st. 3
+196.5 | p | C | warn the released person by a decision, or set a new time for carrying out the measures or obligations | after receiving the information of st. 4 | | Po dobivanju...obaveza | čl. 196 st. 4
+196.5 | p | C | cancel the decision on conditional release and deliver it to the police for execution and return to the prison from which the person was released | after receiving the information of st. 4 | | ili rješenje | čl. 196 st. 4
+196.6 | p | CR | appeal to the president of the Court against the decision of st. 5 within three days of receiving it | | deadline_days=3; deadline_from=receipt of the decision | Protiv...prijema rješenja | čl. 196 st. 5
+196.6 | d | LAW | the appeal does not suspend the execution of the decision | | | s tim da
+196.7 | c | PC | decides on the appeal | | | O žalbi...predsjednik Suda
+196.7 | d | LAW | the decision on the appeal is final (konačno) | | | doneseno...konačno
+196.7 | x | CR | bring an administrative dispute against the decision on the appeal | | | i protiv njega
+196.8 | o | KOM | impose measures of supervision, bans or restrictions and reporting to the competent body for help | the persons and offences of čl. 169 st. 2 in connection with čl. 174 st. 1 | | | čl. 169 st. 2; čl. 174 st. 1
+196.9 | x | CR | leave the territory of Bosnia and Herzegovina | during conditional release; unless a treaty, agreement or another special regulation provides otherwise
+197.1 | o | SW; PB; other state body determined; legal person giving help | give the Court (or another court in BiH to which the Court transferred the proceedings, or another body) and the Commission information on the results achieved in the execution of conditional release at least once every six months, and more often at their request | | interval_months=6
+197.2 | o | PB | deliver the information of st. 1 to the court and the Commission | a measure of supervision, ban or restriction was imposed with conditional release | | | čl. 197 st. 1
+197.3 | o | SW; other body determined | acquaint the conditionally released person with the help the person can use, and instruct the person on his or her obligations during conditional release, within 15 days of receiving the Commission's decision and the documents and data from the prison | an obligation or another form of care was ordered for the person | deadline_days=15; deadline_from=receipt of the decision and documents
+198.1 | o | KOM | grant or refuse conditional release by a decision (rješenje) with reasons
+198.2 | o | KOM | deliver the decision on conditional release to the prison (the paragraph is in the passive) | | | Rješenje...zavodu
+198.2 | o | Z | deliver a copy of the decision to the prisoner and to the Court | | | koji je dužan
+198.3 | o | MP | inform the applicant of the outcome | the applicant is a family member
+199 | p | KOM | set aside the decision on conditional release | the prisoner commits a disciplinary breach after the decision and before the day of release
+200.1 | x | P | appeal or bring an administrative dispute against the decision of the Commission of čl. 199 | | | | čl. 199
+200.2 | p | P | file a new request for conditional release after one year from the Commission's last decision, or earlier if the Commission so decides | | deadline_years=1; deadline_from=the Commission's last decision | Zatvorenik...odluči Komisija
+200.2 | o | KOM | decide at the same time on the request to file early and on the conditional release itself | a request for early approval to file is made | | u kojem slučaju
+201.1 | p | P | receive mandatory conditional release (obavezni uslovni otpust) after serving two thirds of the sentence | the sentence is prison of up to two years; the conditions of čl. 44 of the Criminal Code or the criteria of čl. 194 are met; except the prisoners of st. 3 | prison_max_years=2; share_min=2/3 | | čl. 194; Krivični zakon Bosne i Hercegovine
+201.2 | c | U | makes the decision on the mandatory conditional release of st. 1, and decides in it on measures of supervision | the measures are recommended by the treatment service
+201.3 | c | KOM | decides on conditional release and possible measures of supervision under the regulations in force; the release is not automatic | the sentence is prison of up to two years; the prisoner did not use privileges outside the prison, was punished in discipline, broke the house rules, did not follow the treatment programme or acted contrary to the orders of prison officials
+201.4 | o | U | deliver to the Commission the documents needed on the facts of st. 3 | under the provisions on the director's proposal for conditional release | | | čl. 201 st. 3
+202 | c | body of the entity or the Brčko District in whose area the court of first instance that sentenced the prisoner has its seat | decides on a request or proposal for conditional release | the prisoner was sentenced by an entity court or the court of the Brčko District under their laws and serves the sentence in, or was transferred to, a prison of the other entity, of the Brčko District or of BiH; unless a special law provides otherwise
+203 | o | KOM | deliver a yearly report on its work to the Minister of Justice of BiH | | reports_per_year=1
+204.1 | p | U | release a prisoner conditionally up to three months before the sentence expires | the prisoner behaves properly, makes an effort at work and takes an active part in the re-education process; has served at least four fifths of the prison sentence | share_min=4/5; period_months_max=3
+204.2 | x | U | grant the conditional release of st. 1 to persons whose fine was replaced by a prison sentence
+205.1 | o | Z | release the prisoner on the day the sentence expires or on the day conditional release begins
+205.2 | o | Z | release the prisoner on the last working day before | the last day of the prison sentence falls on a holiday or another day on which the prison does not work
+205.3 | o | Z | release the prisoner also on non-working days | exceptionally from st. 2: the fine was replaced by a prison sentence | | | čl. 205 st. 2
+205.4 | o | Z | inform the Criminal Division of the Court of the release of every prisoner within eight days | | deadline_days=8
+206.1 | p | person being released from prison | have the travel costs paid to the earlier permanent residence, to the residence of the close family or, a foreigner, to the border crossing | | | Lice koje...graničnog prijelaza.
+206.1 | o | Z | approve the travel costs to another place of the person's choice on the territory of BiH (the sentence names no body) | exceptionally, at the reasoned request of the person being released | | Izuzetno
+206.2 | o | Z | bear the travel costs
+206.3 | o | Z | provide suitable clothes and footwear | the prisoner being released has no clothes or footwear and no means to get them
+206.4 | o | Z | place the prisoner in the nearest health institution for treatment | the prisoner is severely ill at the time of release and therefore unable to travel | | Ako je u vrijeme...radi liječenja.
+206.4 | o | MP | bear the costs of treatment for the first month | the prisoner has no means to pay; the illness arose during the prison sentence | period_months_max=1 | Ako zatvorenik nema...Ministarstvo pravde
+206.4 | o | municipality (općina) where the prisoner had residence when sent to serve the sentence | bear the costs of treatment after the first month | the prisoner has no means to pay; the illness arose during the prison sentence | | a nakon toga
+207.1 | o | Z | establish, before release, whether and what help the prisoner needs after release | besides the help of čl. 206 | | | čl. 206
+207.2 | o | Z | inform the social protection body of the released person's residence, and another institution, legal person, organisation or association that helps released persons, of the need for help and its kind | | | | čl. 207 st. 1
+207.3 | o | Z | pay a released foreigner the travel costs to the border crossing (the paragraph names no body; čl. 206 st. 2) | unless a special regulation provides otherwise | | | čl. 206 st. 2
+208.1 | o | CR | name, on release, the place where he or she will stay during conditional release | | | Prilikom...uslovnog otpusta.
+208.1 | o | CR | report to the bodies of čl. 153 after arriving in that place (no time limit is named) | | | Po dolasku | čl. 153
+208.2 | o | CR | inform the bodies of st. 1 of a change of the place of stay | | | | čl. 208 st. 1; čl. 153
+209 | o | Z | establish whether and what help the conditionally released person needs, and inform the social protection body of the person's temporary residence, and another institution, legal person, organisation or association that helps released persons, within three days of the day conditional release begins | besides informing the bodies of čl. 153 | deadline_days=3; deadline_from=the day conditional release begins | | čl. 153; čl. 208
+210.1 | o | Z | release the prisoner at the latest 24 hours after receiving the decision on amnesty | the prisoner is released under an amnesty law; unless that law provides otherwise | deadline_hours=24; deadline_from=receipt of the decision on amnesty
+210.2 | o | Z | release the prisoner on the day the decision on the pardon is received, at the latest within 24 hours | the prisoner is released on the basis of a pardon | deadline_hours=24; deadline_from=receipt of the decision on the pardon
+211.1 | o | U | issue a certificate of the sentence served (potvrda o izdržanoj kazni) to every conditionally released person | | | | čl. 211 st. 2
+211.2 | c | U | issues the certificate of st. 1
+211.3 | c | M | lays down the form and content of the certificate of st. 1
+212 | d | LAW | the provisions of this Law apply also to the execution of juvenile imprisonment (kazna maloljetničkog zatvora) | unless čl. 213 to 219 provide otherwise (as printed: čl. 220 is not named) | | | čl. 213; čl. 214; čl. 215; čl. 216; čl. 217; čl. 218; čl. 219
+213.1 | o | Z | execute juvenile imprisonment in a special department for minors in the prison, or in a special prison in the entity where the person has residence | | | Kazna...boravište
+213.1 | p | MZ | stay in the prison or department for minors until turning 23 | | age_years_max=23 | u kome maloljetna...godine života
+213.1 | o | Z | send the person to a prison where adults serve | the person turns 23 without having served the sentence | age_years_max=23 | a ako do tada
+213.2 | p | MZ | stay in the prison or department for minors after turning 23, at the longest until turning 25 | exceptionally; it is needed to finish schooling or vocational training | age_years_max=25
+213.3 | o | Z | provide persons serving juvenile imprisonment with living rooms separate from those of other prisoners | they are in a special department
+214.1 | p | M | decide that a minor sentenced by a court of an entity or of the Brčko District serve the sentence in a suitable prison in the other entity | accommodation, modern educational measures and treatment, or serving juvenile imprisonment, are not possible in the special department or prison in the entity of the minor's residence
+214.2 | p | court of the minor's residence competent for sending the person to serve the sentence | file the request for the reasons of st. 1 through the entity ministry of justice or the Judicial Commission of the Brčko District | | | Molbu...Brčko Distrikta BiH
+214.2 | o | entity ministry of justice (ministarstvo pravde); Judicial Commission of the Brčko District (Pravosudna komisija) | give prior written consent to the placement of the minor in a prison or special department of the other entity | | | koje mora
+214.3 | o | court of the minor's residence competent for sending the person to serve the sentence | send the person to the suitable prison or special department for minors of the other entity | on the basis of the decision of the Minister of Justice of BiH; with the prior consent of the ministry of justice of that entity
+214.4 | o | entity ministry of justice (ministarstvo pravde); Judicial Commission of the Brčko District (Pravosudna komisija) | bear the costs of the placement | it gave the written consent to the placement
+215.1 | o | Z | have a primary and a secondary school under the school regulations, or set up classes of them in cooperation with the appropriate schools, for persons serving juvenile imprisonment | in the special department or prison of čl. 213
+215.2 | p | MZ | attend a school outside the prison, under the supervision of an educator | exceptionally; to finish schooling already begun; the security situation and the treatment programme allow it
+216.1 | o | Z | ensure that persons serving juvenile imprisonment can practise sport
+216.2 | c | M | issues the rulebook on physical culture for minors
+217.1 | x | Z | restrict the correspondence of persons serving juvenile imprisonment with parents and other close relatives
+217.2 | d | LAW | close relative (bliski srodnik), in this article: besides parents, brothers and sisters, half-brothers and half-sisters, and grandparents if they were especially close to the minor, on which the opinion of the social work institution of the minor's municipality is obtained, "and the like"
+218.1 | p | U | grant leave (dopust) to visit parents and other close relatives | the person serving juvenile imprisonment behaves well and makes an effort in learning and work; has not turned 23 (st. 3) | age_years_max=23 | | čl. 218 st. 3
+218.2 | x | U | grant the leave more than twice a year or for more than 20 days each time | | count_per_year_max=2; leave_days_max=20
+218.3 | d | LAW | the privileges of st. 1 and 2 can be granted to persons who have not turned 23 | | age_years_max=23 | | čl. 218 st. 1; čl. 218 st. 2
+219.1 | p | DC | impose on the person solitary confinement (upućivanje u samicu) of at most five days | exceptionally; the person serves juvenile imprisonment and has not turned 23 | period_days_max=5; age_years_max=23
+219.2 | o | Z | enable the person to attend classes regularly, read professional literature and do school work during solitary confinement | the person serves juvenile imprisonment and attends school
+220 | x | U | apply isolation (mjera usamljenja) | the person serves juvenile imprisonment and has not turned 23 | age_years_max=23
+221 | d | LAW | a fine is executed in accordance with the relevant provisions of the Criminal Code | the fine was imposed in criminal proceedings | | | Krivični zakon Bosne i Hercegovine
+222 | d | LAW | the purpose of executing the measures of protective supervision (zaštitni nadzor) of čl. 66 of the Criminal Code is to help the social adjustment of the perpetrator by help, care, supervision and protection during conditional release (as printed; the part concerns the suspended sentence) | | | | Krivični zakon Bosne i Hercegovine
+223 | c | SW | carries out the measure of protective supervision, by the residence of the perpetrator
+224.1 | o | municipality (općina) where the perpetrator had residence when the measures were ordered | bear the costs of executing the measures of protective supervision | unless a law provides otherwise
+224.2 | o | state (Bosna i Hercegovina) | secure the municipality adequate financial and other means for executing the measures of st. 1 (the paragraph is in the passive and names no body) | | | | čl. 224 st. 1
+225 | o | KC | deliver to the municipal social protection body, with the enforceable judgment, all the more important data on the personality of the perpetrator gathered in the proceedings, in particular medical documents and the findings and opinions of court experts
+226.1 | o | SW | take the actions needed to cooperate with the appropriate health institution, psychological counselling service or employment institute and, where needed, other institutions and organisations | after receiving the judgment, data and documents of čl. 225; depending on the kind of measure
+226.2 | o | SW | acquaint the perpetrator with the actions taken and instruct him or her on the obligations during the measure, within 15 days of receiving the enforceable judgment, data and documents | a measure of protective supervision was ordered | deadline_days=15; deadline_from=receipt of the enforceable judgment, data and documents
+227 | o | SW | send the perpetrator to the appropriate health institution, psychological counselling service or other institution or organisation, and tell the perpetrator of the duty to follow the advice and instructions received and to visit the social protection body as it instructs | depending on the kind of measure
+228 | o | SW | cooperate with the family of the perpetrator | during the measures of protective supervision; to settle the family circumstances
+229.1 | o | SW | inform of the result of the measure of protective supervision at least once every six months, and whenever the Criminal Division of the Court asks | | interval_months=6
+229.2 | o | SW | inform the Criminal Division of the Court | the perpetrator does not accept, or refuses, the measure of protective supervision
+229.3 | o | SW | inform the Criminal Division of the Court | the body assesses during the measure that its purpose is fulfilled
+230.1 | o | state bodies, organisations, institutions and other legal persons; natural persons | cooperate with the Ministry of Justice of BiH in the execution of community work at liberty (rad za opće dobro na slobodi) | at the request of the Ministry
+230.2 | c | MP | concludes contracts for the execution of community work with the persons of st. 1, laying down the mutual rights and obligations | | | | čl. 230 st. 1
+230.3 | d | LAW | the general regulations apply to questions of labour law such as working time, daily and weekly rest and the use of protective equipment | during community work
+230.4 | d | LAW | community work is free of charge and does not serve to make a profit | | | Rad za...dobiti.
+230.4 | d | OS | does not bear the costs of executing community work | | | Osuđeno lice
+230.5 | o | MP | have community work carried out, as a rule, in the place of residence of the convicted person
+231.1 | o | MP | give the decision on the place of work of the convicted person within eight days of receiving the final and enforceable judgment | | deadline_days=8; deadline_from=receipt of the final and enforceable judgment
+231.2 | o | MP | assign the convicted person to work in line with health, professional training and knowledge | depending on the possibilities available
+231.3 | o | MP | assign the convicted person to an available place in accordance with the rulebook on the kind and conditions of community work | | | Osuđeno lice...opće dobro
+231.3 | c | M | issues the rulebook on the kind and conditions of community work | | | Pravilnikom
+231.4 | c | MP | sets the beginning and schedule of community work by a separate decision
+232.1 | o | Z | carry out the security measure of mandatory psychiatric treatment (obavezno psihijatrijsko liječenje) in the prison | the measure was imposed with a prison sentence; in accordance with the rulebook | | Mjera...u zavodu
+232.1 | c | MP | issues the rulebook on carrying out the measure | | | u skladu
+232.2 | o | health institution (zdravstvena ustanova) | carry out the security measure of mandatory psychiatric treatment in the psychiatric department of a general health institution, in accordance with the law on the execution of criminal sanctions of the entity where the institution lies | the measure was imposed with community work
+232.3 | o | MP | bear the costs of the security measure of mandatory psychiatric treatment
+233.1 | o | Z | carry out the security measure of mandatory treatment of addiction (obavezno liječenje od ovisnosti) in the prison | the measure was imposed with an unconditional prison sentence; in accordance with the rulebook | | Mjera...u zavodu
+233.1 | c | M | issues the rulebook on carrying out the measure | | | u skladu
+233.2 | d | LAW | the security measure of mandatory treatment of addiction is carried out in accordance with the law on the execution of criminal sanctions of the entity where the health institution lies | the measure was imposed with a suspended sentence or with community work
+233.3 | o | Z | carry out the security measure of mandatory treatment of addiction under st. 1 | the suspended sentence is revoked
+234.1 | d | LAW | the security measures of čl. 232 and 233 are carried out before the prison sentence is served | | | | čl. 232; čl. 233
+234.2 | o | FP | carry out the measure of st. 1 | | | Mjera...psihijatriju | čl. 234 st. 1
+234.2 | p | health institution (zdravstvena ustanova) | carry out the measure of st. 1 | exceptionally | | a izuzetno u drugoj zdravstvenoj ustanovi | čl. 234 st. 1
+234.2 | p | Z | receive the person temporarily in the special forensic department of the prison where the sentence is served | only where it is impossible to send the person to the institutions above | | i samo
+234.3 | d | LAW | the time spent in treatment institutions in connection with security measures is counted in the prison sentence imposed
+234.4 | p | SM | have the same conditions of treatment as persons placed in other health institutions
+235.1 | o | FP | inform the competent social protection body of the released person's residence of the need for and kind of social help and care, immediately, at the latest within 24 hours of release | a person under mandatory psychiatric treatment or treatment of addiction is released from the medical institution; the measure lasted at the longest until the prison sentence expired, or the court granted conditional release | deadline_hours=24; deadline_from=release
+235.2 | o | FP | deliver the information of st. 1 to the social protection body before the release | it is established that the person, because of living conditions outside the institution or material, housing, family, employment or other circumstances, is not able to care for himself or herself and his or her psychophysical state | | | čl. 235 st. 1
+236.1 | o | health service of the prison (zdravstvena služba u zavodu) | secure psychiatric treatment to all prisoners who need it | the person has minor mental disorders and does not fall under čl. 234 st. 1 and 2 | | Za lica...potreban | čl. 234 st. 1; čl. 234 st. 2
+236.1 | o | health service of the prison (zdravstvena služba u zavodu) | pay special attention to preventing self-injury or suicide and attempts at it | | | i posebnu
+236.2 | o | Z | have available for the persons of st. 1 an outpatient clinic or infirmary in the prison, a health institution outside it or special departments under medical supervision, and other suitable forms of health protection | in accordance with the law | | | čl. 236 st. 1
+237.1 | o | FP; prison department of court psychiatry (odjel sudske psihijatrije pri zavodu) | apply suitable psychotherapy, pharmacotherapy, sociotherapy and, where possible, work therapy | during the security measure; in accordance with the medical finding of the competent specialist or an expert psychiatric team; depending on the mental and physical health of the person
+237.2 | o | any authority or institution carrying out a security measure | treat persons under a security measure humanely, with respect for their human dignity and in accordance with the principles of medical ethics
+238 | o | any authority or institution carrying out a security measure | apply modern methods of treating addiction to alcohol, drugs or other forms of toxicomania that cover the biological, psychological and social dimension of the personality, by several therapeutic procedures, treating not only the basic illness but also the relations of the patient and his or her surroundings
+*239 | d | LAW | the health of persons under a security measure is protected and improved by: suitable diagnostics, psychiatric treatment and treatment of addiction; scientific research on the protection of their health, and their protection from medical and scientific research without their consent or that of their representatives, or contrary to law, other regulations or treaties; their inclusion in educational programmes; recovery and inclusion in the family, working and social environment; adequately trained staff; encouraging them to associate for their rights, self-help and help; and other forms under a special law or other regulations
+240.1 | o | any authority or institution carrying out a security measure | protect and respect the dignity of the person under a security measure in all circumstances
+240.2 | p | SM | be protected from any form of ill-treatment and degrading treatment
+240.3 | x | any authority or institution carrying out a security measure | put the person in an unequal position because of the mental disturbance | | | Lica sa...duševne smetnje.
+240.3 | d | LAW | special measures taken to protect the rights or improve the health of persons with mental disturbances are not a form of unequal treatment | | | Posebne mjere
+240.4 | x | any authority or institution carrying out a security measure | restrict the freedoms and rights of the person under a security measure other than by law or another special regulation, where necessary to protect the health or security of that person or others
+241.1 | p | SM | send and receive, without limit, letters and written submissions from family members, persons who can help in the treatment, the legal representative or proxy, and bodies and organisations | to protect the person's legal rights
+241.2 | p | SM | file complaints about a violation of rights or other irregularities | | | Lica...nepravilnosti
+241.2 | o | authority receiving the complaint | settle the complaints without delay | | | i one se
+241.3 | p | SM | send requests and complaints to the state ombudsman, the inspector supervising the prison, the Independent Commission of čl. 52, the Council of Ministers' commission monitoring prisons, police stations and psychiatric institutions, the Ministry of Human Rights and Refugees of BiH, other institutions competent for human rights or the protection of persons with mental disturbances, and the National Preventive Mechanism against torture | | | | čl. 52
+242.1 | c | IA; administrative body competent for issuing the licence or approval for the profession, activity or duty | carries out the security measure of the ban on practising a profession, activity or duty (zabrana vršenja poziva, djelatnosti ili dužnosti)
+242.2 | o | KC | inform the internal affairs body of the municipality where the person has residence that the measure was imposed
+242.3 | o | IA | enter the decision on the measure of st. 1 in the criminal record (the paragraph is in the passive and names no body) | | | | čl. 242 st. 1
+242.4 | o | IA | inform the internal affairs body of the other municipality, so that it enters the decision in the criminal record (the paragraph names no body) | the person under the measure of st. 1 moves to the area of another municipality | | | čl. 242 st. 1
+242.5 | o | C | deliver the decision on the measure also to the body that issues the licence | practising the profession, activity or duty depends on a licence of the competent body
+242.6 | o | C | deliver the decision on the measure to the enterprise, institution or state body where the person is employed | the measure concerns a profession, activity or duty the convicted person practises there
+243.1 | o | IA | carry out the ban by the actions needed to prevent the person from practising the banned profession, activity or other occupation | practising it does not depend on a special licence or approval of the competent body
+243.2 | o | administrative body competent for issuing the licence or approval for the profession, activity or duty | carry out the measure by taking away the licence or approval and refusing to issue it while the measure is in force, and enter the measure in its records at the same time | practising the profession, activity or duty depends on a licence or approval of the competent body
+244.1 | c | KC; body that made the decision to apply the measure | carries out the security measure of confiscation of objects (oduzimanje predmeta)
+244.2 | o | KC; body that made the decision to apply the measure | determine, by the nature of the confiscated objects, whether they are sold under the regulations on enforcement procedure, destroyed or given to a certain state body or organisation (the paragraph is in the passive)
+245 | d | LAW | the money from the sale of confiscated objects is revenue of the Budget of BiH
+246.1 | d | LAW | the Law on Enforcement Procedure of BiH governs the competence and procedure for confiscating proceeds of crime (imovinska korist) | unless this Law provides otherwise | | | Zakon o izvršnom postupku Bosne i Hercegovine
+246.2 | o | KC | start of office the procedure to enforce the decision confiscating the proceeds
+247 | d | LAW | the confiscation of proceeds from enterprises or other legal persons is carried out under the regulations on the execution of the protective measure of confiscation of proceeds | the measure was imposed in criminal proceedings
+248 | o | KC | carry out the confiscation against the legal person that took over the property, up to the value of the property taken over (the article is in the passive) | after the decision confiscating the proceeds became final, the enterprise or other legal person ceased to operate or lost legal personality
+249.1 | d | LAW | confiscated proceeds in money, securities and the like enter the Budget of the institutions of BiH and are used in accordance with the law on the execution of the Budget | | | Oduzeta...Budžeta,
+249.1 | o | KC | have confiscated movable or immovable property sold under the regulations in force and the money entered in the Budget, or give the property for use to organisations in the field of social policy or education, state bodies and the like (the sentence names no body) | | | a pokretna...državnim organima i sl. | čl. 246 st. 2
+249.1 | o | C | consult as needed and name in the operative part of the decision the institution to which the property is given for use | movable or immovable property; if possible also before the decision on confiscation is given | | Sud će
+249.2 | o | Ministry of Finance and Treasury of BiH (Ministarstvo za trezor i finansije) | pay the injured party the amount established | a claim of the injured party to be satisfied from the confiscated value is recognised later
+250 | d | LAW | the purpose of executing educational measures (odgojne mjere) is to secure as far as possible the upbringing, correction and proper development of minor perpetrators by protection, help and supervision and, where needed, to prevent them from committing offences
+251.1 | o | IEM | treat minors in a way that suits their age and personal traits, keeping to pedagogical, andragogical and psychological principles (treba) | in executing educational measures
+251.2 | o | IEM | encourage minors to take an active part in their own upbringing, in changing their attitudes and bad habits and in developing a sense of responsibility (treba)
+251.3 | o | IEM | secure minors primary and secondary education and training for work | during educational measures; in line with their age, abilities and inclinations
+252 | p | KC | order that the execution of certain educational measures begin before the court decision is final | criminal proceedings against a minor; it is considered useful for the upbringing of the minor; it is also needed to separate the minor from the surroundings he or she lived in, to give help, protection or accommodation that cannot be secured otherwise, or to prevent offences or asocial behaviour
+253 | c | MP | supervises the execution of educational measures
+254 | d | LAW | the provisions of this Law on minors apply also to persons who came of age during educational measures, and to younger adults on whom the Court imposed an educational measure
+255 | d | LAW | the fine and the penalty of confiscation of property for legal persons are executed as the Law on Enforcement Procedure of BiH lays down | | | | Zakon o izvršnom postupku Bosne i Hercegovine
+256 | d | LAW | the rules on liquidation and bankruptcy apply to the execution of the measure of the dissolution of a legal person (prestanak postojanja pravnog lica)
+257 | p | C | hold individuals in the detention units of the prisons of either entity | until BiH has the prisons laid down by this Law | | Sve dok...od entiteta
+257 | p | P | serve the prison sentence in entity prisons | the person is sentenced to prison by the Court; until BiH has the prisons laid down by this Law | | a lica koja
+258 | o | competent bodies of the Federation of BiH, Republika Srpska and the Brčko District | bring their laws in this field into line with this Law within 90 days (no starting day is named) | | deadline_days=90
+259.1 | o | M; other bodies this Law empowers to issue bylaws | issue the rulebooks and other bylaws laid down by this Law within 60 days of its entry into force | | deadline_days=60; deadline_from=entry into force of this Law
+259.2 | o | M | publish the rulebooks of this Law in Službeni glasnik BiH after they are issued
+260 | d | LAW | the official consolidated text covers the Law published in Službeni glasnik BiH 13/05, 53/07, 97/07, 37/09 and 100/13; those laws state the day they enter into force

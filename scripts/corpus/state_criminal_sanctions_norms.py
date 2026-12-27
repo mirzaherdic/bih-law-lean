@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes norms.jsonl and coverage.jsonl of the state law on the execution of criminal sanctions, 22/16 (MH-2618).
+"""Writes norms.jsonl and coverage.jsonl of the state law on the execution of criminal sanctions, 22/16 (MH-2618, MH-2621).
 
   python3 scripts/corpus/state_criminal_sanctions_norms.py
 
@@ -33,6 +33,12 @@ WHO = {
     "C": "court (Sud BiH)", "KC": "court (Krivično odjeljenje Suda BiH)", "CC": "court conducting the criminal proceedings (sud koji vodi krivični postupak)",
     "DC": "disciplinary commission (Komisija koju imenuje upravnik zavoda)", "I": "prison inspector (inspektor)",
     "NK": "Independent Commission (Nezavisna komisija)", "PS": "Parliamentary Assembly of BiH (Parlamentarna skupština BiH)",
+    "PC": "president of the Court (predsjednik Suda BiH)", "PKC": "president of the Criminal Division of the Court (predsjednik Krivičnog odjeljenja Suda BiH)",
+    "OS": "convicted person (osuđeni)", "MZ": "convicted minor (osuđeni maloljetnik)", "AP": "applicant for postponement (podnosilac molbe za odgađanje)",
+    "KOM": "Conditional Release Commission (Komisija za uslovni otpust)", "CR": "conditionally released person (uslovno otpušteno lice)",
+    "SW": "social protection body (organ socijalne zaštite)", "IA": "internal affairs body (organ unutrašnjih poslova)", "PB": "police body (policijski organ)",
+    "FP": "Institute for Forensic Psychiatry (Zavod za forenzičku psihijatriju) or other specialised institution",
+    "SM": "person under a security measure (lice sa izrečenom mjerom sigurnosti)", "IEM": "institution carrying out the educational measure",
     "OMB": "Ombudsman of BiH (ombudsmen BiH)", "ANY": "any person",
 }
 
@@ -69,7 +75,7 @@ def build() -> None:
                       "refs": list(dict.fromkeys(refs)), "quote": quote})
         if covered:
             records.append({"provision": article, "status": "covered", "norms": [nid],
-                            "note": "Read: the norm's action or conditions list every item.", "issue": "MH-2618"})
+                            "note": "Read: the norm's action or conditions list every item.", "issue": "MH-2618" if int(n) < 130 else "MH-2621"})
     for name, rows in (("norms", norms), ("coverage", records)):
         (FOLDER / f"{name}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf8")
     print(f"{NAME}: {len(norms)} norms, {len(records)} records")
