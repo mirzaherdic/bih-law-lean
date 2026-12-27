@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: light bodily injury of one's own child: a fine or up to one year (čl. 131 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "A mother hits her child of ten and cuts its lip. Čl. 131 st. 1 (light injury) sets a fine or up to one year, čl. 190 st. 3 (domestic violence against a child) at least two years; no sentence meets both (conflict, no_common_sentence). Proved in MH-2463. The conditions cross: čl. 131 covers any victim, čl. 190 st. 3 also threats without an injury. Doubts: (1) čl. 190 may be the special offence for the family. It is not strictly narrower, since it asks for no injury; if it did, it would prevail (settled_if_injury_required). (2) One offence or two (čl. 56): taken as one, since čl. 190 st. 1 names the bodily integrity that čl. 131 protects. For two: čl. 190 also protects the peace of the family. This doubt is stronger than for a grievous injury (BIH-3528), which čl. 190 st. 3 names itself; the code does not say when one act is several offences. If a court saw two, each range would bound its own sentence (čl. 56 st. 1) and nothing would collide (no_collision_if_two). (3) With especially mitigating circumstances the two years can go down to one (čl. 53 st. 3, čl. 54 st. 1 tač. 5), and exactly one year then meets both (one_year_shared_if_mitigated); the witness has none. Prosecution under čl. 131 st. 1 needs a motion (st. 3), which does not change the range. The like pair of the FBiH code is certified (BIH-2225). A range is read as a duty of the court to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "A mother hits her child of ten and cuts its lip. Čl. 131 st. 1 (light injury) sets a fine or up to one year, čl. 190 st. 3 (domestic violence against a child) at least two years; no sentence meets both (conflict, no_common_sentence). Proved in MH-2463. The conditions cross: čl. 131 covers any victim, čl. 190 st. 3 also threats without an injury. Doubts: (1) čl. 190 may be the special offence for the family. It is not strictly narrower, since it asks for no injury; if it did, it would prevail (settled_if_injury_required). (2) One offence or two (čl. 56): taken as one, since čl. 190 st. 1 names the bodily integrity that čl. 131 protects. For two: čl. 190 also protects the peace of the family. The code does not say when one act is several offences. If a court saw two, each range would bound its own sentence (čl. 56 st. 1) and nothing would collide (no_collision_if_two). (3) With especially mitigating circumstances the two years can go down to one (čl. 53 st. 3, čl. 54 st. 1 tač. 5), and exactly one year then meets both (one_year_shared_if_mitigated); the witness has none. Prosecution under čl. 131 st. 1 needs a motion (st. 3), which does not change the range. The like pair of the FBiH code is certified (BIH-2225). A range is read as a duty of the court to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Cross-check (MH-2549, BihLaw.Findings.Bih3529CrossCheck.conflict, GenuineConflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same conflict: a parent beats their child of ten and injures it lightly; a fine or at most one year against at least two. Same conditions: an intended injury that is not grievous, without a weapon (čl. 131 st. 2), against violence that endangers a family member who is a child. Differences, none of which changes the result: (1) the first writes a ground of mitigation as an exception of čl. 190 st. 3, the second as a lower minimum of one year; both show that exactly one year then meets both; (2) the second keeps the grievous injury, death (čl. 190 st. 4) and čl. 34 in the model, the first leaves these cases out of the situation. On doubt (2): čl. 34, for which the pair on the grievous injury was rejected (BIH-3528), has no part here. Čl. 190 names no light injury as a graver consequence, and the harm to the body is the 'tjelesni integritet' that čl. 190 st. 1 names, so čl. 131 takes in no harm of another kind. That the act is one offence remains an inference and the main objection. No error was found in the first module.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3529",
-    "theorem": "BihLaw.Findings.Bih3529.conflict"
+    "theorem": "BihLaw.Findings.Bih3529.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3529CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3529CrossCheck.conflict",
+      "issue": "MH-2549"
+    }
   }
 }

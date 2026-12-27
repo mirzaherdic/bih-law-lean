@@ -1,9 +1,10 @@
 import BihLaw.Findings.Bih3545
 
 /-!
-# BIH-3528: grievous bodily injury of one's own child: one to five years (RS Krivični zakonik čl. 132 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3)
+# BIH-3528: grievous bodily injury of one's own child: one to five years (RS Krivični zakonik čl. 132 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3): two offences, no conflict
 
-Krivični zakonik Republike Srpske (64/17 with the amending acts to 78/26 applied in corpus/). Formalized in MH-2463; ranges, mitigation and concurrence as in
+Krivični zakonik Republike Srpske (64/17 with the amending acts to 78/26 applied in corpus/). Formalized in MH-2463, corrected in the
+cross-check MH-2549 (čl. 34); ranges, mitigation and concurrence as in
 `BihLaw.Findings.Bih3545`.
 
 The law: 'Ko drugog teško tjelesno povrijedi ili mu zdravlje teško naruši, kazniće se kaznom zatvora od jedne do pet godina.' (čl. 132 st. 1). 'Ko primjenom nasilja, prijetnjom da će
@@ -12,11 +13,13 @@ st. 1). 'Ako je usljed djela iz st. 1. i 2. ovog člana nastupila teška tjelesn
 učinilac će se kazniti kaznom zatvora od dvije do deset godina.' (st. 3).
 
 Modelling choices.
-* **The witness is a child** of the offender (čl. 190 st. 6: 'njihova djeca'), so čl. 190 st. 3 applies because of the victim. It does not matter whether 'usljed djela … nastupila teška
-  tjelesna povreda' also means an injury the offender intended; the code leaves that open.
+* **Čl. 34** (left out in MH-2463): the graver sentence for a graver consequence may be imposed 'ako je u odnosu na tu posljedicu učinilac postupao nehatno, a izuzetno i
+  umišljajno ako time nisu ostvarena obilježja nekog drugog krivičnog djela'. An intended grievous injury has the features of čl. 132, so the ground 'nastupila teška tjelesna
+  povreda' of čl. 190 st. 3 does not reach it (`not_genuine_injury`). What is left is the ground of the child victim (čl. 190 st. 6: 'njihova djeca').
 * Čl. 132 st. 1 is the intended injury; negligence has its own paragraph (st. 4).
-* **One offence or two.** Taken here: one. Čl. 190 st. 3 names the grievous injury and the harm to the body, so čl. 132 takes in no harm it leaves out. Against it: čl. 190 stands among
-  the offences against marriage and the family and also protects 'spokojstvo'. `no_collision_if_two` proves that reading.
+* **One offence or two.** Two, as in BIH-3534 (the same injury in a provoked rage). The ground of the child does not take in the intended grievous injury, which čl. 34 leaves to čl. 132, and
+  čl. 132 does not take in the family tie, the child or the peace of the family. Each has a harm the other leaves out, so čl. 56 st. 1 has a sentence fixed for each within its own range
+  (`not_genuine_child`). This is an inference: čl. 34 speaks of the graver consequence, not of joinder. `conflict` is the reading not taken, one offence and one sentence.
 * **Specialty.** The conditions cross, also with the child alternative alone (`conflict_child_alternative`). If čl. 190 st. 3 is cut to its alternative of a grievous injury and that has to be
   intended, it is the narrower and prevails (`settled_if_intended_injury_alone`): the usual reading of a special offence, but not what st. 3 says.
 -/
@@ -53,11 +56,11 @@ def injury : Penalty Case :=
     exceptions := [⟨kzrs "čl. 132 st. 2", fun s => s.graverForm⟩, ⟨kzrs "čl. 132 st. 3", fun s => s.death⟩, ⟨kzrs "čl. 132 st. 5", fun s => s.provoked⟩]
     min := 12, max := 60 }
 
-/-- Čl. 190 st. 3 (quoted above). Conditions: the act of st. 1 against a family member, and a grievous injury, a child victim or a child present. Exception: death (st. 4).
+/-- Čl. 190 st. 3 (quoted above). Conditions: the act of st. 1 against a family member, and a grievous injury that was not intended (čl. 34), a child victim or a child present. Exception: death (st. 4).
 Range: two to ten years. -/
 def domestic : Penalty Case :=
   { article := "čl. 190 st. 3"
-    scope := fun s => s.endangers ∧ s.family ∧ (s.grievousInjury ∨ s.child ∨ s.childPresent)
+    scope := fun s => s.endangers ∧ s.family ∧ ((s.grievousInjury ∧ ¬ s.intended) ∨ s.child ∨ s.childPresent)
     exceptions := [⟨kzrs "čl. 190 st. 4", fun s => s.death⟩]
     min := 24, max := 120 }
 
@@ -70,7 +73,7 @@ def threatened : Case := { family := true, child := true, endangers := true }
 /-- A stranger's arm is broken: čl. 132 st. 1 only. -/
 def stranger : Case := { grievousInjury := true, intended := true }
 
-/-- A father breaks the arm of his son of ten in a beating. It is violence against a child of the family, so čl. 190 st. 3 allows seven years. It is an intended grievous injury, so čl. 132
+/-- The reading not taken, one offence with one sentence. A father breaks the arm of his son of ten in a beating. It is violence against a child of the family, so čl. 190 st. 3 allows seven years. It is an intended grievous injury, so čl. 132
 st. 1 forbids more than five. Neither is the special one: the first covers threats without an injury, the second any victim. -/
 theorem conflict : GenuineConflict domestic.allows injury.binds :=
   ⟨son, Penalty.genuineAt (t := threatened) (u := stranger) (.prison 84)
@@ -95,7 +98,25 @@ theorem conflict_child_alternative : GenuineConflict domesticChild.allows injury
     (by simp [Penalty.Within, domesticChild, domestic]) (by simp [Penalty.Within, injury])
     (by simp [domesticChild, injury, threatened]) (by simp [domesticChild, injury, stranger])⟩
 
-/-! ## Controls: the readings not taken -/
+/-! ## Two offences: no conflict -/
+
+/-- Čl. 190 st. 3 on the ground of a grievous injury, with čl. 34 as its exception: an intended one is the offence of čl. 132. -/
+def domesticByInjury : Penalty Case :=
+  { domestic with
+    scope := fun s => s.endangers ∧ s.family ∧ s.grievousInjury
+    exceptions := ⟨kzrs "čl. 34", fun s => s.grievousInjury ∧ s.intended⟩ :: domestic.exceptions }
+
+/-- On the ground of the injury the two paragraphs never meet, even with one sentence for the whole act. -/
+theorem not_genuine_injury : ¬ GenuineConflict domesticByInjury.allows injury.binds := by
+  intro ⟨_, ⟨hd, hi, _⟩, _⟩
+  exact hd.2 _ (List.Mem.head _) hi.1
+
+/-- On the ground of the child victim the violence against the child and the intended injury are two offences. A sentence is fixed for each (čl. 56 st. 1), and each range bounds
+its own. -/
+theorem not_genuine_child : ¬ GenuineConflict domesticChild.allowsIfTwo injury.bindsIfTwo :=
+  fun ⟨s, h, _⟩ => Penalty.not_collide_if_two (by decide) s h
+
+/-! ## Controls -/
 
 theorem no_collision_if_two (s : Case) : ¬ Collide domestic.allowsIfTwo injury.bindsIfTwo s :=
   Penalty.not_collide_if_two (by decide) s

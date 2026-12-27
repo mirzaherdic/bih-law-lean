@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2549 · Cross-check of RS Krivični zakonik pairs: BIH-3545, 3546, 3527, 3529 certified; BIH-3528 rejected (čl. 34: an intended grievous injury is an offence of its own)
 - 2026-12-27 · MH-2547 · Cross-check: BIH-3487, 3535, 3543 (RS criminal code, two penalty bands) certified; BIH-3476 (proof of truth, čl. 208b st. 4 vs 208g) proved again but stays a candidate: which rule is special is open
 - 2026-12-27 · MH-2546 · Cross-check: BIH-3492, 3530, 3531 and 3828 (RS criminal code: child's photograph, ill-treatment, forced begging, child prostitution) proved a second time and certified; nothing left to file
 - 2026-12-27 · MH-2536 · Cross-check of two pairs of the state criminal code: BIH-3568 (killing a wounded enemy, čl. 177 / 174) certified; BIH-3570 (protected cultural objects, čl. 183 / 173) proved twice, stays a candidate because the result depends on what 'napad' means.

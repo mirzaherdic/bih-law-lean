@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: forcing another sexual act on a child over fifteen in the perpetrator's care: up to three years (čl. 171) vs six months to five years (čl. 173 st. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "A teacher by force touches a pupil of 16 in their charge sexually. The act is done under the conditions of čl. 165 (force), so čl. 171 sets up to three years, and under those of čl. 173 st. 1 (an entrusted child of 15 or more), so čl. 173 st. 4 sets six months to five. Four years is allowed by the second and forbidden by the first (conflict); four months, without a ground of mitigation, the reverse (conflict_below_floor). Proved in MH-2463. The conditions cross: čl. 171 also covers adults, čl. 173 st. 4 a pupil who is not forced; also when only force and only the entrusted child are compared (conflict_alternatives). Doubts: (1) chapter XV may alone govern sexual acts with children, so that čl. 171 gives way (not_genuine_if_chapter_governs). For it: the forced act would otherwise carry the lower maximum. Against it: čl. 171 takes over the conditions of čl. 165, whose st. 2 names the child older than 15, and no clause says it. (2) Čl. 173 st. 4 may be meant only for acts outside čl. 171 (not_genuine_if_only_without_force); the text does not say that either. (3) One offence or two (čl. 56): taken as one, since both paragraphs punish the same act on the same child; the code does not say when one act is several offences. If a court saw two, each range would bound its own sentence (čl. 56 st. 1) and nothing would collide (no_collision_if_two). The like pair of the FBiH code is certified (BIH-2222) on other conditions (there consent). A range is read as a permission to choose within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "A teacher by force touches a pupil of 16 in their charge sexually. The act is done under the conditions of čl. 165 (force), so čl. 171 sets up to three years, and under those of čl. 173 st. 1 (an entrusted child of 15 or more), so čl. 173 st. 4 sets six months to five. Four years is allowed by the second and forbidden by the first (conflict); four months, without a ground of mitigation, the reverse (conflict_below_floor). Proved in MH-2463. The conditions cross: čl. 171 also covers adults, čl. 173 st. 4 a pupil who is not forced; also when only force and only the entrusted child are compared (conflict_alternatives). Doubts: (1) chapter XV may alone govern sexual acts with children, so that čl. 171 gives way (not_genuine_if_chapter_governs). For it: the forced act would otherwise carry the lower maximum. Against it: čl. 171 takes over the conditions of čl. 165, whose st. 2 names the child older than 15, and no clause says it. (2) Čl. 173 st. 4 may be meant only for acts outside čl. 171 (not_genuine_if_only_without_force); the text does not say that either. (3) One offence or two (čl. 56): taken as one, since both paragraphs punish the same act on the same child; the code does not say when one act is several offences. If a court saw two, each range would bound its own sentence (čl. 56 st. 1) and nothing would collide (no_collision_if_two). The like pair of the FBiH code is certified (BIH-2222) on other conditions (there consent). A range is read as a permission to choose within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Cross-check (MH-2549, BihLaw.Findings.Bih3546CrossCheck.conflict, GenuineConflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same conflict on the same case (a child of 16, forced, in the perpetrator's care) with the same sentence of four years. Same conditions: another sexual act under the conditions of čl. 165, 166, 167 or 168, against such an act with a child of 15 or more under those of čl. 173 st. 1 or 2; both read the articles referred to as alternatives and find that čl. 173 st. 3 adds no case to st. 4. Differences, none of which changes the result: (1) for čl. 173 st. 2 the first asks for a child older than 15, the second counts from the 15th birthday; the finding rests on st. 1; (2) only the first proves the reverse pair (four months), the comparison by alternatives and the control that chapter XV alone governs; (3) the second proves the control on forced acts for the witness only. Both note that leaving the forced act to čl. 171 would lower the carer's ceiling from five years to three, which speaks against that reading. No error was found in the first module.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3546",
-    "theorem": "BihLaw.Findings.Bih3546.conflict"
+    "theorem": "BihLaw.Findings.Bih3546.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3546CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3546CrossCheck.conflict",
+      "issue": "MH-2549"
+    }
   }
 }

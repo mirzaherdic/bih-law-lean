@@ -16,8 +16,8 @@ Modelling choices.
 * The blow is violence that endangers the child's bodily integrity: it has injured it. No article asks for repetition ('trajni glagol': once is enough, čl. 123 st. 1 tač. 22).
 * The injury is not so slight that čl. 25 (negligible danger, for offences of up to three years) takes it out of čl. 131. Čl. 131 st. 1 is prosecuted on a motion (st. 3); that is a matter
   of procedure and does not change the range.
-* **One offence or two.** Taken here: one, since čl. 190 st. 1 names the 'tjelesni integritet' that čl. 131 protects, so čl. 131 takes in no harm čl. 190 leaves out. Weaker than for a
-  grievous injury (BIH-3528), which čl. 190 st. 3 names itself. `no_collision_if_two` proves the other reading.
+* **One offence or two.** Taken here: one, since čl. 190 st. 1 names the 'tjelesni integritet' that čl. 131 protects, so čl. 131 takes in no harm čl. 190 leaves out. An intended
+  grievous injury is different: čl. 34 leaves it to čl. 132 (BIH-3528, rejected). `no_collision_if_two` proves the other reading.
 * **Is čl. 190 the special offence for the family?** It asks for no injury, so its conditions cross those of čl. 131. If it did, it would be the narrower and prevail
   (`settled_if_injury_required`).
 -/
