@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2596 · Cross-check of BIH-3848, BIH-3849, BIH-3850 (duty to give the code of a searched device against the suspect's right not to answer; state, RS, Brčko): all three certified
 - 2026-12-27 · MH-103 · Certify misdemeanour batch 1: BIH-3867 proved (RS čl. 187 vs 188, awaits its cross-check); BIH-3869 to 3872 rejected with theorems; rule on protective measures in a conditional sentence added to the method
 - 2026-12-27 · MH-2591 · Cross-check of BIH-3857 to 3860 (costs of an expert the defence engaged, on acquittal): the second, blind formalizations prove all four conflicts too; none certified, all four stay candidates, because the text leaves open whether the engager only pays first and whether that rule is the special one
 - 2026-12-27 · MH-2584 · FBiH, state and Brčko enforcement procedure laws read whole and against the laws that meet them: 12 candidates (BIH-3883 to 3894), certify batch MH-2590; three discovery schedules on enforcement against a salary or pension
