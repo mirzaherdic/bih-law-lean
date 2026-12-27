@@ -16,7 +16,7 @@ Decided in MH-2590 on the laws of the FBiH, the state and Brčko (BIH-3883, 3884
 - **A special next step against 'the auction is deemed to have failed'**: the rule that needs another bidder in line is narrower and prevails; the general one keeps the last bidder.
 - **A rule on satisfaction pending an appeal against a ban before finality** (Brčko čl. 15 st. 5, 50 st. 3): whether the first is compared with or without orders already final decides *specialis*. Prove both; without words that decide, the finding stays a `candidate`.
 
-Decided in MH-2615 (BIH-3886 to 3889, proved once; BIH-3892, rejected), by the same rule: prove every order the comparison can give, and leave the finding a `candidate` where no words decide.
+Decided in MH-2615 and MH-2633 (BIH-3886 to 3889, proved twice, stay candidates; BIH-3892, rejected), by the same rule: prove every order the comparison can give, and leave the finding a `candidate` where no words decide.
 
 - **An exempt income against 'može se provesti samo radi naplate … do jedne polovine'** (compensation for bodily impairment): the named claims can be a condition of the second rule or part of what it allows, and *specialis* then points opposite ways. 'Naknada za tjelesno oštećenje' is the insurance right's own name in other laws, so do not
   assume that the second rule means other laws only.
