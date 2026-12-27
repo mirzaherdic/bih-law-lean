@@ -352,5 +352,5 @@ Decided in MH-2583:
 
 ## Expert costs in the criminal procedure laws
 
-'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, BIH-3857 to 3860, proved once): prove as controls that nothing collides if the words only say who pays first, and that
-they prevail if the two articles on costs are one rule for every outcome. No clause decides either.
+'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, MH-2591, BIH-3857 to 3860, proved twice): prove as controls that nothing collides if the words only say who pays first, and that
+they prevail if the two articles on costs are one rule for every outcome. No clause decides either: the finding stays a `candidate`.

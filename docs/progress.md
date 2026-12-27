@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2591 · Cross-check of BIH-3857 to 3860 (costs of an expert the defence engaged, on acquittal): the second, blind formalizations prove all four conflicts too; none certified, all four stay candidates, because the text leaves open whether the engager only pays first and whether that rule is the special one
 - 2026-12-27 · MH-2584 · FBiH, state and Brčko enforcement procedure laws read whole and against the laws that meet them: 12 candidates (BIH-3883 to 3894), certify batch MH-2590; three discovery schedules on enforcement against a salary or pension
 - 2026-12-27 · MH-83 · Searched the company and registration laws of the state, FBiH, RS and Brčko and the FBiH decree on state capital: 31 candidates BIH-3895 to BIH-3925 (FBiH 12, RS 13, Brčko 6); leads in documentation/leads/mh-83-company*.md
 - 2026-12-27 · MH-2587 · Criminal procedure, batch 2: BIH-3851, 3852, 3853 (no compensation after own improper conduct / Convention čl. 5 st. 5) and BIH-3864, 3865 (release after 24 hours without a judge / FBiH ZKP čl. 153) proved once; the state Covenant pair is settled for the later law and was dropped from BIH-3851
