@@ -250,7 +250,8 @@ Službeni glasnik RS 2013 to 2026, titles only. FBiH issues 2012/072, 2018/090, 
 | Brčko Zakon o registraciji čl. 8 st. 10, 49 st. 4, 52 st. 2, 65 st. 6 | rulebooks of the Judicial Commission | Not needed: register keeping, forms, electronic procedure. Whether they were adopted was not checked (the gazette's act lists are not free) |
 | Brčko Zakon o preduzećima | none delegated | The doubts of BIH-2040 and BIH-2041 concern a law on public enterprises, not a bylaw |
 
-Not checked, as the laws are not in the corpus yet: the RS Zakon o privrednim društvima (MH-303) and the state Okvirni zakon (42/04, MH-304); no bylaw naming the registration of business entities is in the act lists of Službeni glasnik BiH 2004–2026.
+The RS Zakon o privrednim društvima (MH-303) and the state Okvirni zakon (42/04, MH-304) were ingested after this check. MH-82 searched their texts for delegations (words for rulebook, decree, bylaw and regulation): none to a bylaw;
+the state law čl. 22 st. 2 leaves registration to the regulations of the entities and Brčko, the RS law čl. 421 st. 5 refers to the securities rules. Also no bylaw naming the registration of business entities is in the act lists of Službeni glasnik BiH 2004–2026.
 
 The decree (`corpus/fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine`, recipe `scripts/corpus/fbih_state_capital.py`):
 

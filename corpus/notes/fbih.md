@@ -23,7 +23,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--office-work-and-archives.md`: office work (kancelarijsko poslovanje), archival material, the archivist exam..
 `corpus/notes/fbih--trade-and-tourism.md`: catering, free zones.
 `corpus/notes/fbih--insolvency.md`: bankruptcy and liquidation.
-`corpus/notes/fbih--companies.md`: companies and their registration.
+`corpus/notes/fbih--companies.md`: companies and their registration, the decree on companies with state capital.
 
 ## Zakon o organizaciji organa uprave u FBiH (MH-513)
 

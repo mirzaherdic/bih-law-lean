@@ -91,6 +91,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o slobodi pristupa informacijama u FBiH (MH-2331) | `notes/fbih.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o registraciji poslovnih subjekata u FBiH: norms (MH-81) | `notes/fbih--companies.md` |
+| Decree on the powers in companies with state capital (MH-82) | `notes/fbih--companies.md` |
 | Ustav Federacije BiH and the High Representative's decisions on it (MH-2327) | `notes/fbih--constitution.md` |
 | Zakon o sudovima u Federaciji BiH (MH-1368) | `notes/fbih--courts.md` |
 | Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066) | `notes/fbih--courts.md` |
