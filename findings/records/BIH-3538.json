@@ -43,7 +43,25 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a director personally answerable for the company's taxes who, to keep the company trading, pays suppliers with the money for the tax, so that the tax cannot be paid in time. A fine alone is allowed by čl. 267 and forbidden by čl. 248 st. 1; four years the other way round. The conditions cross: čl. 267 needs no aim of gain, čl. 248 no inability to pay and no personal answerability. Doubt: whether paying suppliers is done for an unlawful gain of the company; keeping what is owed to the budget is read as one. The like pair of the FBiH code is certified (BIH-2241). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a director personally answerable for the company's taxes who, to keep the company trading, pays suppliers with the money for the tax, so that the tax cannot be paid in time. Four years with a fine are allowed by čl. 248 st. 1 and above the maximum of čl. 267; a fine alone, without mitigating circumstances, is allowed by čl. 267 and forbidden by čl. 248 (conflict_fine). If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, which allows four years too, so the result does not rest on those open terms. The conditions cross: čl. 267 needs no aim of gain, čl. 248 no inability to pay and no personal answerability. Who answers personally: Zakon o poreskom postupku Republike Srpske (78/20, 37/22) čl. 44 st. 2, among others whoever against the regulations puts another creditor before the tax duties (tač. 9). Doubts: (1) whether paying suppliers is done for an unlawful gain of the company; using what is owed to the budget is read as one. (2) 'Uskrati sredstva' is read as keeping them from the budget, whatever the means; if only one who can pay on the due day could withhold, nothing would collide (no_collision_if_able_when_due). Čl. 265 (tax by deduction and other charges not paid in) needs the aim of avoiding the payment, which this director has not. The like pair of the FBiH code is certified (BIH-2241). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3538.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "znatna imovinska korist",
+      "article": "čl. 248 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code gives no amount. The result is the same whichever way the court decides it."
+    },
+    {
+      "term": "znatna šteta",
+      "article": "čl. 248 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code gives no amount. The result is the same whichever way the court decides it."
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3538",
+    "theorem": "BihLaw.Findings.Bih3538.conflict"
+  }
 }

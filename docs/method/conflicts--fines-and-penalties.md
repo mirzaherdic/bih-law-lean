@@ -121,6 +121,9 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   from the lighter one: write it as an exception, or leave those cases out of the situation.
 - **A graver and a milder paragraph of one article** (MH-1613): read the reference. Where the KZ gives the small case its own paragraph, 'krivično djelo iz stava 1' does not mean that case
   (čl. 287 st. 1 and 3, čl. 290 st. 6), so a graver paragraph written for 'stav 1' leaves it to the milder one: reject (BIH-2249).
+- **A graver paragraph for 'znatna šteta' or 'velika imovinska korist'** (RS Krivični zakonik čl. 248, 254, 272a; MH-2468): the code gives no amounts, so whether the graver range applies is an `OpenTerm`. Look for a sentence that lies in
+  both ranges, or one for each answer: then the conflict holds whatever the court decides, and the theorem needs no hypothesis (write both ranges in one norm). Where the basic form already asks for the same harm ('znatno ošteti',
+  čl. 254 st. 1 and 3), the two paragraphs meet in every case (BIH-3478).
 - **A special offence and the graver paragraphs of the general article** (MH-1612, MH-1621, MH-1623): where every case of the special offence is a case of st. 1 of the general article, and the graver
   paragraph grades 'krivično djelo iz stava 1', the special offence displaces the whole article: reject with `Settled` (BIH-2244, 2256, 2261), and prove the graver paragraph alone as the reading not
   taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.

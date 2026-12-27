@@ -34,7 +34,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a director who, knowing that the company cannot pay, pays one creditor in full and so harms another considerably. Considerable harm ('znatno ošteti') is an element of the basic offence in st. 1; st. 3 makes the same harm ('znatna šteta') the ground for two to ten years. So every completed offence of st. 1 meets st. 3 as well. A sentence of one year is allowed by st. 1 and forbidden by st. 3; five years the other way round. Doubts: (1) one may read a greater harm into st. 3, but the words have one stem and the article gives no amounts; (2) if st. 3, as the graver form, always takes the case, st. 1 is left without any case. Compare BIH-2251, the same defect in the FBiH code. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a director who, knowing that the company cannot pay, pays one creditor in full and so harms another considerably. Considerable harm ('znatno ošteti') is an element of the basic offence in st. 1; st. 3 makes the same harm ('znatna šteta') the ground for two to ten years. So every completed offence of st. 1 meets st. 3 as well. Five years are allowed by st. 3 and above the maximum of st. 1; one year, without mitigation, is allowed by st. 1 and below the minimum of st. 3. It holds if the court finds the harm considerable. Doubts, each proved as a control: (1) one may read a greater harm into st. 3, which would make it the special paragraph (settled_if_greater_harm); but the words have one stem, the article gives no amounts, and the code writes 'velika' where it means another word (čl. 272a st. 2). (2) One may read st. 3 to grade st. 1 only by the opening of proceedings and to leave the harm to st. 2, whose basic form asks for any harm; every word would then have a use and nothing would collide without proceedings (no_collision_if_harm_grades_only_second), but the text says 'djelom iz st. 1. i 2.' for both results. (3) If st. 3, as the graver form, always takes the case, st. 1 is left without any case (first_paragraph_idle_if_graver_takes). (4) Compared as whole paragraphs st. 1 is the narrower one and would always prevail (settled_whole_paragraphs); the two results are different facts and are compared one by one, as in BIH-2251, the same defect in the FBiH code. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3478.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "znatno ošteti",
+      "article": "čl. 254 st. 1",
+      "decided_by": "the criminal court",
+      "why": "the code gives no amount for considerable harm, in st. 1 or for the 'znatna šteta' of st. 3"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3478",
+    "theorem": "BihLaw.Findings.Bih3478.conflict"
+  }
 }
