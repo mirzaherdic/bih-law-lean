@@ -331,6 +331,6 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **Čl. 8 st. 3 and čl. 54 st. 1** say what a law must contain and speak to the lawmaker; they forbid a controller nothing. What binds it is čl. 8 st. 1 with st. 2 (the
   ground is laid down by a law). For a personal number use čl. 18 st. 1 of the state law on the number (only where a law expressly prescribes it).
 - **Biometric data**: čl. 57a and 57b add conditions and lift no ban of čl. 11, whose exceptions are in its st. 2.
-- **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, BIH-3822, 3823, proved once): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
+- **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, MH-2569, BIH-3822, 3823, certified): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
   reading as a control. The first copy is of the data, not of the paper: count the pages the data take. Whether a charge is a restriction čl. 25 st. 1 admits is an `OpenTerm`.
 - **A clause of the other law that it is applied 'shodno propisima o zaštiti ličnih podataka'** (Brčko access law čl. 6 st. 4) makes a mere power of that law give way (`yields`; BIH-3824, rejected), with the reading without it as a control.

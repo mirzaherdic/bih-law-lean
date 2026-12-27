@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2569 · Cross-check certifies BIH-3822, BIH-3823 (first copy of one's own file: paid under the FBiH and RS access laws, free under the state data protection law); 'očito neosnovani ili pretjerani' added as an open term
 - 2026-12-27 · MH-2566 · Cross-check of BIH-3805 to 3809 (Brčko law on entity citizenship against the state citizenship law): BIH-3806, 3807, 3808 certified; BIH-3805 and 3809 stay candidates on the open reading of state čl. 30 st. 1, as BIH-3138
 - 2026-12-27 · MH-2565 · Cross-check certifies BIH-3768, 3769, 3770: terms of the President and the National Assembly of Republika Srpska (Constitution of RS) against the state election law
 - 2026-12-27 · MH-2562 · Cross-check certifies BIH-3756, 3757, 3758, 3759 (RS criminal procedure against the RS Constitution: post seized by the prosecutor, search without witnesses, entry to fetch a witness, 96 hours for terrorism suspects); open terms recorded for 3756 and 3759
