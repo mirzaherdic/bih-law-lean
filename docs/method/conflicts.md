@@ -139,6 +139,13 @@ Decided in MH-2475:
 - **A duty with no time and a duty with a date, on different bodies**: write the whole course of events with the times other laws set, and look for one that meets all of them, also if the first duty is due at once (BIH-3751, rejected).
 - **A limit that follows a figure outside the law** (the cost of living): put the figure into the situation and prove for which values the norms collide. A witness may use an official figure that was read; name it, its source, and that it is not in `corpus/` (BIH-3752).
 
+## The quorum of the Constitutional Court of BiH
+
+Decided in MH-2528 on čl. VI st. 2 tač. a of the Constitution ('Većina svih članova suda sačinjava kvorum'):
+
+- **It binds a chamber** that meets in a session of the Court and decides in its name (BIH-3548, certified): the sentence has no limit to the full Court. An inference: prove the other reading as a control.
+- **Whether it binds an act made because no session can be held** (the president's interim measure, BIH-3549) is left open: a quorum can be read as a condition of meeting only. The finding stays a candidate.
+
 ## Cantonal constitutions against the election law
 
 Decided in MH-2426 and MH-2504 (BIH-3507, 3470, 3471) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, 3472, 3473), each proved once:
