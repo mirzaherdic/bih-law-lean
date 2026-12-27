@@ -4178,7 +4178,9 @@ import BihLaw.Findings.Bih3816
 import BihLaw.Findings.Bih3817
 import BihLaw.Findings.Bih3818
 import BihLaw.Findings.Bih3819
+import BihLaw.Findings.Bih3819CrossCheck
 import BihLaw.Findings.Bih3820
+import BihLaw.Findings.Bih3820CrossCheck
 import BihLaw.Findings.Bih3821
 import BihLaw.Findings.Bih3822
 import BihLaw.Findings.Bih3823
