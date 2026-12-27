@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2443 · RS pledge of movables, law on obligations against law on real rights: BIH-3619 (expert's price) and BIH-3620 (sub-pledge without leave) rejected with Lean proofs; rule on čl. 344 st. 1 added to docs/method/conflicts.md
 - 2026-12-27 · MH-2449 · State Krivični zakon, mitigation, joinder and fines of legal persons: BIH-3559 to 3562 proved once
 - 2026-12-27 · MH-2455 · State against entity criminal codes: BIH-3587 to 3590 (terrorism, trafficking of foreign citizens, laundering after an offence in both entities) proved once; rule for one act under both codes in docs/method/formalizing.md
 - 2026-12-27 · MH-2452 · BIH-3571, 3573, 3574, 3577 proved once (state Krivični zakon: foreign minors and prostitution, smuggling in a group, organisers, drugs and weapons past customs); BIH-3572 rejected (čl. 186 st. 2 is the special rule for handing over a foreign minor)

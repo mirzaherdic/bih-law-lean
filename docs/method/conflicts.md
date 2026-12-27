@@ -2,6 +2,9 @@
 
 Part of the method (`docs/method.md`). Read for every issue that searches, certifies or cross-checks findings.
 
+Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law, two fine ranges or two penalty bands for one act.
+
 ## What counts as a conflict
 
 A conflict needs **one situation governed by both norms** in which **no conduct honours both**
@@ -95,6 +98,14 @@ FBiH Zakon o stečaju (53/21) against the older law on obligations. Decided in M
   words as a limit on the effect as a control.
 - **'Trajni obligacioni odnos'** (čl. 64) is not defined. Look first whether the result depends on it.
 
+## The RS law on real rights against the older law on obligations
+
+RS Zakon o stvarnim pravima (124/08) against čl. 966 to 996 of the Zakon o obligacionim odnosima (1978) on pledges. Decided in MH-2443 (BIH-3619, 3620, rejected):
+
+- **Čl. 344 st. 1 ('ako posebnim zakonom nije drukčije određeno')**: an older rule that is strictly narrower is the special law it makes room for; one that is not gives way to the later law. So a pair does not become
+  genuine through *specialis* against *posterior*. An inference: write the clause as an `Exception` and prove the reading without it as a control.
+- **Compare all the older rule covers**: čl. 996 extends the rules on pledged things to claims and other rights; čl. 153 st. 1 also covers a pledge given by law.
+
 ## A fixed ban against a treaty freedom with limits
 
 A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.
@@ -142,22 +153,6 @@ Decided in MH-2261 on the Constitution of Kanton 10:
 - **Two paragraphs that name the same persons, one in the plural ('tvrde'), one in the singular ('tvrdi')**, and take over a model that divides 'više od jednog' from 'samo jedan': read them as that division, and prove the literal
   'ili' as a control (MH-2426, BIH-3504, rejected; with other words BIH-3020).
 
-## Čl. 113 of the FBiH misdemeanour law
-
-The FBiH Zakon o prekršajima (63/14, 19/25) limits fines and protective measures (čl. 12, 22, 28–34) and says: "U slučaju da su drugi
-zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon" (čl. 113 st. 2). Decided in MH-988:
-
-- **A cantonal law outside the limits**: a candidate (`cross_jurisdiction`). The clause names the norm to apply, but across legal orders
-  that is a finding of subordinate illegality, not a settled pair. St. 4 (six months to align the fines, long over) does not cure it.
-- **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
-- **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
-- **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
-- **A federal law earlier than 63/14 whose fine a later amendment set** (MH-1894): date the fine by the amendment that replaced the amount, so it counts as later (BIH-2545, 2546). An amendment that
-  left the amount alone does not count. Prove the result of the other date as a control.
-- **A federal law with a priority clause of its own** (MH-1711): the next section. An earlier one, as the law on courts (38/05 čl. 80 st. 2), gives way to 63/14 (BIH-2284).
-- **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
-  applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
-
 ## Two laws that each claim priority
 
 Two laws of one legal order and rank, each with a clause that it applies where other laws are contrary to it. Decided in MH-1711 (BIH-2284):
@@ -172,35 +167,11 @@ Two laws of one legal order and rank, each with a clause that it applies where o
   without one stays a finding (BIH-1600).
 - Applied in MH-1770 to the budget law (102/13 čl. 105) against the courts law (38/05): BIH-1987 settled for the budget law, BIH-1988 certified (the courts law's norm is the narrower).
 
-## The limits of the state misdemeanour law
-
-The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (čl. 19), protective measures (čl. 20) and limitation (čl. 22), but has no clause like čl. 113 st. 2 above. Used in MH-1478:
-
-- **A state law earlier than the limit**: a candidate (`law_vs_law`): later general law against earlier special law. **A later one**: settled, special and later.
-- **Date each limit**: the lowest fines of čl. 19 st. 2 (500 KM for a legal person, before 200) and čl. 15d are from 36/14 (20. 5. 2014); čl. 19 st. 3 to 6, 20 and 22 from 41/07.
-- **A bylaw outside the limits**: a candidate (`law_vs_bylaw`).
-- **The state as offender (čl. 15d, MH-1811)**: a law that fines 'ako zakonom nije drugačije propisano' gives way to čl. 15d, whether or not that article covers ministries: write the clause as an exception (BIH-2403, rejected).
-- **Čl. 19 is worded for whoever lays a fine down ('može se propisati') but reaches the power to fine under an older law** (MH-1810, BIH-2396 to 2400): čl. 1 speaks to those who decide on misdemeanours;
-  čl. 8 st. 2 treats Poglavlje II, where čl. 19 stands, as the court's general substantive law; and since no law binds later laws, st. 3 would otherwise limit no law. This is an inference, weaker than
-  for the FBiH law: say so in `explanation` and prove the other reading as a control (`no_conflict_if_legislator_only`; the limits of čl. 19 are in `BihLaw/Findings/Bih2396.lean`, not to be opened in the cross-check of BIH-2396 to 2400).
-- **Tax and customs fines** (MH-1809): čl. 19 st. 6 is special. It allows a multiple of the tax or a percentage or multiple of the value of the goods for every kind of offender, names no lowest amount and stops at 200.000 KM. A percentage of turnover is
-  neither, so st. 3 and 5 apply (BIH-3196, 3197).
-- **The gravest rule for one act** (MH-2201): čl. 103 st. 3 of the indirect tax procedure law (89/05) applies only the rule with the greatest sanction where one act falls under several, for the misdemeanours of every
-  indirect tax law (čl. 108 st. 1). Write it as an `Exception` of the lighter VAT fine (čl. 67, text of 9/05) and look for that law's own fine for the same act before formalizing. Against the excise law (49/09, later and special) the texts
-  do not decide (MH-2402): prove both readings and leave the finding a `candidate`, also after a cross-check (BIH-3200).
-- **The indirect tax procedure law** (89/05) has a clause on contrary laws (čl. 2 st. 2) but is earlier than this law, which has none: a candidate, as under "Two laws that each claim priority" (BIH-3194 to 3198).
-- **The Authority's own procedure for indirect tax fines has ended** (MH-2202, BIH-3202 to 3205, rejected): čl. 68 of the law on the Authority (89/05) kept it only until the entity misdemeanour laws were aligned, and this law applies
-  only since those laws do (čl. 49). Write čl. 68 as an exception of the special norm. It reaches how a fine is imposed and contested (procedure law čl. 123–128, VAT law čl. 68 as to fines), not amounts, limitation or concurrence.
-  An inference: say so, and prove the other reading as a control. A special law without such an end stays a finding (BIH-2408, 2813).
-- **Limitation** (MH-2200, BIH-3194, 3195): čl. 22 st. 1 speaks to whoever prosecutes, and st. 2 is its only exception, so an older law's period over three years collides; prove it for every period of at most three years. An inference: prove the
-  reading that leaves older periods standing as a control.
-- **Deletion from the register of fines after five years** (čl. 40 st. 2) is no limitation of the debt: čl. 43 st. 6 says 'brisat će se … i neće biti naplaćena' where both are meant. A longer time to collect is no conflict (BIH-3207, rejected).
-
 ## The priority clause of the indirect tax procedure law
 
 State Zakon o postupku indirektnog oporezivanja (89/05, 100/13) čl. 2 st. 2: 'U slučaju da su odredbe drugih zakona u suprotnosti s odredbama ovog zakona, primjenjuju se odredbe ovog zakona.' Decided in MH-2216 (BIH-0501, rejected):
 
-- **An earlier state law gives way, also one special for its tax** (the VAT law's text of 9/05), as an earlier law does to čl. 113 above. That is an inference: say so and prove the other reading as a control. Date the
+- **An earlier state law gives way, also one special for its tax** (the VAT law's text of 9/05), as an earlier law does to čl. 113 (`conflicts--fines-and-penalties.md`). That is an inference: say so and prove the other reading as a control. Date the
   tax law's provision: one that a law after 89/05 wrote is the later one, a candidate as in BIH-1600.
 - **First read what the procedure law leaves to the tax laws**: čl. 14 st. 1 and 2 leave them the refund and its time limit, not the interest of st. 3 and 4; čl. 136 the appeal.
 - **A rulebook against a tax law so displaced**: write the clause as an `Exception` of the tax law's norm. If the rulebook says what the procedure law says, nothing collides. Always read this law before certifying a rulebook on refunds, interest or control against a tax law.
@@ -214,57 +185,6 @@ State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju n
 - **Dates**: čl. 19 to 23 and 24 st. 1 to 3 are from 59/09 (in force 5. 8. 2009). An older state law whose conditions cross with it gives way by *posterior* alone (BIH-3166, 3171, rejected).
 - **A later state law** in such proceedings: the clause and the later date point opposite ways, as in BIH-1600.
 
-## The milder later law and misdemeanours
-
-A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):
-
-- **The rules**: Covenant on Civil and Political Rights čl. 15 st. 1, third sentence (printed); European Convention čl. 7 st. 1 (the Court's reading: Scoppola v. Italy (No. 2), §§ 103–109). The FBiH and state misdemeanour laws have none,
-  and FBiH čl. 18 does not take over KZ čl. 5.
-- **They reach misdemeanours** on the Court's case law: what is 'criminal' follows the nature of the offence, not its name (Muslija v. BiH, §§ 25–31). For the Covenant that is open.
-- **Witness**: an offence whose old and new ranges do not meet, by one person under both laws, without mitigating circumstances, not yet barred by limitation (FBiH čl. 50, 52 st. 3).
-- Silence of the new law is no conflict: only an express rule that keeps the old fines is.
-
-## Two fine ranges for one act
-
-FBiH Zakon o prekršajima čl. 24: where one act is several misdemeanours ("više prekršaja"), a fine is fixed for each and a single one imposed
-from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the breach of a regulation). Decided in MH-831 and MH-1161:
-
-- **Laws of two bodies (canton and Federation)**: two. Each body may fine only breaches of its own regulations (čl. 12 st. 3), also where its
-  own duty is worded by reference to the other's law. Each range bounds its own fine: no collision, reject with `not_genuine` (BIH-0887, BIH-0709).
-- **Two points of one act that punish the breach of the same rule by the same act of the same offender**: one misdemeanour, described twice.
-  Čl. 24 has nothing to join and both ranges bound the one fine: a finding if specialis does not order them (BIH-0096, BIH-0274). Add the
-  control that nothing collides if they are two (`no_collision_if_two`).
-- **One prohibition stated in two articles** (MH-1247): where both forbid the same act of the same person on the same thing, it is one rule stated twice.
-  An article that only classes conduct (traffic law čl. 42a, 'smatra se') is no rule of its own; the rule is the one breached.
-- **Which conditions to compare for specialis** (MH-1247): alternatives that are different facts (alcohol 'ili' drugs) are compared one by one, on both
-  sides (BIH-1679 settled); a list that names one thing with its parts, or a class, is compared whole. Prove what the other division gives.
-- **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
-- **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
-- **A weapon at a gathering, gathering law and later weapons law of one canton** (MH-2368): one rule stated twice. Compare the rules that fine (who is fined), not the bans they refer to. 'Oružje' is a class, compared whole:
-  where the weapons law bans only some kinds at gatherings ('vatrenog, vazdušnog i hladnog'), a gas pistol falls under the gathering law alone, the conditions cross and the later weapons law prevails (BIH-3353 to 3355, rejected).
-  Where it bans every weapon, the gathering law is strictly narrower and earlier, and the finding stays (BIH-3351). Prove the other division as a control. An earlier law's 'samo ovim zakonom mogu se propisati …' speaks to
-  lawmakers and is no clause of priority: an inference, so prove the other reading too.
-- Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
-- **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
-  entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of
-  one body'. The law has no rule on mitigation: čl. 8 st. 2 leaves that to the entity or Brčko law of the court, so choose the witness as under čl. 19 above.
-- **The indirect tax procedure law** (89/05; MH-2200, MH-2230): čl. 109 st. 2 has a fine imposed for each of several misdemeanours, also by one act; čl. 103 st. 3 (the gravest rule only) is read as the case of one misdemeanour
-  that several rules describe. An inference: only so do both keep a use. No conflict between them, nor of čl. 103 st. 3 with čl. 21 of the state law (BIH-3237, 3206, rejected).
-- **Two ranges in the state law on customs misdemeanours** (28/22; MH-2417, BIH-3405 to 3410): čl. 103 st. 3 above does not bind the courts there. 'Odgovorna lica' are those who commit what is laid down 'u ovom
-  zakonu' (čl. 106 st. 1), čl. 108 st. 3 leaves customs misdemeanours to a special law, and 28/22 čl. 43 has the courts apply the material provisions 'ovog zakona' (so also Zakon o prekršajima čl. 8 st. 1). The 'carinska pitanja'
-  of čl. 103 st. 1 are then the customs breaches the procedure law fines itself. An inference: say so and prove the other reading as a control
-  (`BihLaw/Findings/Bih3405.lean`, not to be opened in the cross-checks of BIH-3405 to 3410). For an act that the procedure law fines
-  too, see the next item; VAT and excise fines, which no special law takes out, are above.
-- **A customs breach that the procedure law fines too** (MH-2419, BIH-3415 to 3418, rejected): čl. 108 st. 3 gives it to 28/22, so čl. 116 to 121 give way where that law fines the act, and čl. 2 st. 2 does not take back what
-  the same law gives away. An inference (čl. 116 and 119 name customs papers): prove the other reading as a control. Čl. 103 st. 3 then has one rule only. Read čl. 6 first: 'indirektni porezi' covers import and export duties
-  only where they are named, so čl. 117 and 121 do not reach them. Not decided: VAT or excise lost through the same customs declaration.
-- **The same rule, in that law**: look at the article of the customs law each point cites. The same article and the same carrying or filing: one misdemeanour. Different articles: a doubt (BIH-3406), stated in `explanation`.
-  Where one point is narrower than several others taken together, prove that comparison as a control: the text does not say whether they are one rule (BIH-3406, 3410).
-  Applied in MH-2418: the same article for a warehouse keeper's removal of goods (BIH-3411); different ones, so a doubt that keeps the finding a `candidate` also after a cross-check, in BIH-3412 to 3414.
-  'Ne ispunjava obaveze' is a class, compared whole; prove the duties one by one as a control.
-- The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
-  read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
-
 ## Special bases, floors and exemptions in the RS law on contributions
 
 RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). All are inferences from the act's structure: say so, and prove the other reading as a control.
@@ -273,39 +193,6 @@ RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). A
 - **'Ne plaćaju se' under a heading on exemption** (čl. 21) is an exception of every duty to pay, not a permission beside it, above all where the general rule already leaves the exempt case out.
 - **One item names a class, a later item of the same list groups inside it** (čl. 11 tač. 1 and 3): the later item is the special rule for all its groups.
 - **'Uvećava se' without a figure** (pension law čl. 155) adds to the rate another law sets; see whether the act speaks of a second payment 'pored' the first.
-
-## Two penalty bands for one act
-
-FBiH Krivični zakon (KZ) čl. 54 st. 1: where one act is several offences ('više krivičnih djela'), a sentence is determined for each, within its own
-band, and nothing collides. The KZ does not say when one act is several, so ask that first. Decided in MH-1611 for the pairs of MH-1312:
-
-- **One offence described twice**: the same person, the same act on the same object (thing, loan, tax debt) and the same harm, and the two descriptions
-  differ only in what else each reaches (other persons, objects, ways of acting), or only one of them adds something (an aim, a duty). Čl. 54 has nothing
-  to join and both bands bound the one sentence: a finding if specialis does not order them (BIH-2237 to 2241).
-- **Several offences**: each description takes in a harm present in the act that the other leaves out (another victim, another protected interest).
-  Each band bounds its own sentence: reject with `not_genuine`. So a protected database of personal data (the persons in it; the holder whose
-  protection is broken: BIH-2262) and ethnic hate speech in a medium (the peaceful relations of the peoples; public order endangered: BIH-2265).
-- **A graver paragraph against another article's offence** (MH-1621, MH-1622): where that offence is narrower than the basic form and the graver paragraph grades 'krivično
-  djelo iz stava 1', the special offence displaces the whole article: reject (BIH-2253, BIH-2255, BIH-2261). Where the paragraph names the fact instead, the reading is weaker: prove both.
-- **The chapter** of an offence hints at the protected interest and decides nothing alone: money laundering and concealment, or abuse of powers and tax evasion, stand in
-  two chapters and can be one harm.
-- **An express clause** ('a time nije učinjeno drugo krivično djelo za koje je propisana teža kazna', čl. 216 st. 2, 227, 270, 315) settles its own article only. Its absence
-  elsewhere proves neither one offence nor two; the doubt stays in `explanation`, with the control `no_collision_if_two`.
-- **Then specialis**, as under "Two fine ranges": a class ('novac ili drugu imovinu') is compared whole. Within one article the paragraph for the graver form takes the case
-  from the lighter one: write it as an exception, or leave those cases out of the situation.
-- **A graver and a milder paragraph of one article** (MH-1613): read the reference. Where the KZ gives the small case its own paragraph, 'krivično djelo iz stava 1' does not mean that case
-  (čl. 287 st. 1 and 3, čl. 290 st. 6), so a graver paragraph written for 'stav 1' leaves it to the milder one: reject (BIH-2249).
-- **A special offence and the graver paragraphs of the general article** (MH-1612, MH-1621, MH-1623): where every case of the special offence is a case of st. 1 of the general article, and the graver
-  paragraph grades 'krivično djelo iz stava 1', the special offence displaces the whole article: reject with `Settled` (BIH-2244, 2256, 2261), and prove the graver paragraph alone as the reading not
-  taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.
-  The same where the graver paragraph grades that offence by a kind of object it names ('mjenice, čeka', čl. 373 st. 2 against čl. 256; MH-1997, BIH-2250).
-- **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
-  minimum. Otherwise say that the witness has no mitigating circumstances.
-- **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,
-  176 st. 2, 337 st. 2) and adds 's umišljajem' for an intended one (čl. 288, 289 st. 2). Whether it also covers the intended injury is open. A pair with čl. 172 st. 1, 2 or 4 that rests on it alone
-  stays a `candidate` (BIH-2227); look for another ground of the paragraph, as a child victim in čl. 222 st. 3 (BIH-2224).
-- **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
-  meets both readings before resting the finding on one.
 
 ## The principles clause of the administrative procedure laws
 
@@ -325,7 +212,7 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
 - **Its own clause for the most favourable right** does not settle a clash with a law: the clause stands in the lower act. Čl. 19 of the Zakon o radu
   lets an agreement give more than **that** law only; another law needs its own clause (as the USK police law has, BIH-0392).
 - **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
-  very persons that law governs it is read like čl. 113 above: the lower rule stays a finding. Prove the other reading (an exception) as a control.
+  very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
 
 ### A collective agreement against a decree

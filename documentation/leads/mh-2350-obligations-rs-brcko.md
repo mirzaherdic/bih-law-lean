@@ -20,6 +20,8 @@ A missing article is a gap of the sources, never counted as a defect. ZOO is the
 | BIH-3619 (RS) | Clause to keep or sell the pledge at an appraised price: void (973) / valid (real rights 147 st. 4) | 'osim ako' need not validate |
 | BIH-3620 (RS) | Sub-pledge without leave: no right (976 st. 1) / allowed (real rights 153 st. 1, 4) | nearly equal scope |
 
+BIH-3619 and BIH-3620 were decided in MH-2443: both rejected (`docs/method/conflicts.md`, "The RS law on real rights against the older law on obligations").
+
 Brčko has no pledge pair: čl. 126 of its ownership law leaves pledges on movables and rights to a special law.
 
 **Answered in MH-2442**: BIH-3613 to 3618 are rejected. The licensor's and the insurer's rights to rescind do not collide with the trustee's choice (two permissions); the silence of the trustee and the end of the mandate cross with the older rule, and the later

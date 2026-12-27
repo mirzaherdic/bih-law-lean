@@ -11,7 +11,7 @@ Each section kept its heading (or bold lead) in its module, unchanged:
 
 | Section | Module |
 |---|---|
-| What counts as a conflict | `conflicts.md` |
+| What counts as a conflict | `conflicts.md`; fines and penalties: `conflicts--fines-and-penalties.md` |
 | Applicable analysis (in every candidate search); The coverage ledger; Bulk runs; Retrospective sweep | `candidates.md` |
 | Formalizing a candidate; Exceptions, priority rules and open terms (Exceptions, Priority data, Open terms) | `formalizing.md` |
 | Finite-case search; Joint compliance; Threshold-grid search | `search-tools.md` |

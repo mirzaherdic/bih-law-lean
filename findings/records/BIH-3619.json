@@ -3,7 +3,7 @@
   "title": "RS: clause of a pledge contract that lets the creditor sell or keep the pledged movable at a price fixed in advance by an expert's appraisal: void (Zakon o obligacionim odnosima čl. 973 st. 1, 2) vs valid (Zakon o stvarnim pravima čl. 147 st. 4)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the creditor and the pledgor of a movable, and the court that decides whether the clause is void. Witness: a loan is secured by handing over a painting; the contract says that on default the creditor may keep it at the price an expert set at the conclusion. The painting has no prescribed price. Under the Zakon o obligacionim odnosima čl. 973 st. 1 the clause is void (a price fixed in advance), and the only exception of st. 2, a prescribed price, does not apply. Under the Zakon o stvarnim pravima čl. 147 st. 4 the same clause is outside the nullity, because the price was determined by an expert's appraisal. It cannot be void and valid. Priority: both laws regulate the contract of pledge. Čl. 973 is earlier and narrower (the contract on a pledged movable, čl. 966); čl. 147 is later (2008) and general (movables, immovables and rights). The law on real rights lists the laws that end (čl. 355) and the law on obligations is not among them; čl. 344 st. 1 applies the new law 'ако посебним законом није друкчије одређено', which can be read to keep čl. 973. Doubts: (1) a court may hold that čl. 147 regulates the pledge contract anew and replaces čl. 973 (lex posterior); (2) 'осим ако' in čl. 147 st. 4 only takes the clause out of that nullity and need not validate it against another law, a reading that lets both stand and applies čl. 973; the exception would then have no use for a pledged movable, only for a mortgage or a right. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
   "found_in": "MH-2350",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3619",
+    "theorem": "BihLaw.Findings.Bih3619.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2443): BihLaw.Findings.Bih3619.not_genuine. The two rules collide on a pledged movable whose price an expert set in advance (collide), but their conditions cross (conditions_cross): čl. 973 of the law on obligations voids every price fixed in advance, for a movable and, through čl. 996, for a pledged right; čl. 147 st. 4 of the law on real rights lets the clause stand only for a prescribed price or an expert's appraisal, for every pledge, a mortgage as well. So lex specialis does not order them, and the law on real rights (in force 4. 1. 2009) prevails over the law on obligations (1. 10. 1978): the clause is valid. The result is the same if the rules are compared for the pledges čl. 973 knows, since the scopes are then equal (settled_for_handed_over_pledges; čl. 147 st. 1 regulates the contract of čl. 966 itself). Two other readings leave no collision: 'осим ако' as a mere exemption that permits nothing (no_collision_if_only_exempt), and čl. 344 st. 1 ('ако посебним законом није друкчије одређено') read to keep čl. 973 (no_collision_if_reserved). The reading not taken, proved as a control: čl. 147 st. 4 as one rule for every pledge, the appraisal not a condition, and no effect of čl. 344 st. 1; then čl. 973 is special and earlier and the conflict is genuine (genuine_if_one_rule_for_all_pledges). The appraisal is written as a condition ('осим ако … ако је одређена на основу процјене вјештака'), so it is compared as one."
 }
