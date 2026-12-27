@@ -13,6 +13,22 @@ Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17
   - squeeze-out: default interest runs from the delivery of the court's decision to the company (čl. 438a st. 3) or from the entry in the register (čl. 438v st. 7);
   - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
   - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
+- **Norms (MH-2575)**: čl. 1 to 178, 791 norms, every paragraph and list item; čl. 179 on is MH-2576 (`norms_partial`, also in the recipe in `company.py`). Written by hand in `scripts/corpus/rs_companies_norms/`; change them there and run
+  `rs_companies_norms.py`, never in `norms.jsonl`. Conventions: `corpus/conventions/company.md`. The lists of čl. 11 st. 2, 34 st. 1 and 78 st. 2 join their items by 'и'; each item has its own norm with a condition that says so.
+- **More leads from the extraction (MH-2575), for MH-83, not searched**:
+  - amending the members' agreement: two thirds of the votes (čl. 141 st. 2) or only unanimously (čl. 168 st. 3);
+  - deciding on a member's request to leave: two months from delivery (čl. 174 st. 3) or 60 days from receipt (čl. 175a st. 1, after which the member may sue);
+  - repeated assembly convened by the minority within seven days (čl. 134 st. 7) next to an invitation at least seven days before the session (čl. 135 st. 2) and a repeated assembly at the earliest after ten days (čl. 139 st. 2);
+  - the assembly (čl. 132 items в, е) and the director or management board (čl. 152 st. 1 items е, ж) are both competent for the day of acquiring the right to a part of the profit and of its payment, and for giving the procuration; both only if the founding act does not say otherwise;
+  - session without convening: all members attend (čl. 135 st. 5), or those present agree and the absent do not oppose in writing (čl. 137);
+  - no public offer of shares in a limited liability company (čl. 112 st. 2) next to trading them on a stock exchange (čl. 114 st. 9); shares in the Central Registry are freely transferable (čl. 110 st. 6) next to the duty to offer them first to the company (čl. 121 st. 1);
+  - transfer of a share effective from the entry in the Central Registry (čl. 110 st. 8) or towards the company from receipt of the notice (čl. 123 st. 2);
+  - limitation of the company's claims against partners: six months and ten years (čl. 47 st. 3) or three years from registration of the transfer (čl. 74 st. 2 and 3; perhaps the narrower rule);
+  - time for the action on exclusion: exclusion by the assembly three months (čl. 175v st. 10), by the court six months (čl. 175d st. 2); perhaps only two different cases;
+  - gap: čl. 99 st. 5 says what happens above 50 and up to 100 members, not above 100, nor before the year has passed;
+  - čl. 11 st. 5: once the registration is null and void 'чланови и акционари' are liable jointly and severally, partners are not named;
+  - čl. 441 st. 1 а) punishes not registering a business unit and cites čl. 3; the duty is now in čl. 3a st. 3;
+  - outside the act: the notarial forms of čl. 7 st. 3 to 5 and čl. 123 st. 1 next to the RS law on notaries and the registration law; the inspection within 45 days of čl. 6 st. 2.
 
 ## Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322)
 

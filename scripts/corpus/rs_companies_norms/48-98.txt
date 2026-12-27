@@ -1,0 +1,153 @@
+# RS law on companies, čl. 48 to 98: general partnership and limited partnership (MH-2575). Format and codes: rs_companies_norms.py.
+48.1 | d | GP | is a company founded by two or more natural and/or legal persons as partners to carry on a set activity under a common business name | | founders_min=2
+48.2 | o | GP | is liable for its obligations with all its assets
+48.3 | o | P | are jointly and severally liable for all obligations of the partnership with all their property | nothing else was agreed with the creditor
+48.4 | d | provision of the partnership agreement contrary to st. 3 | has no legal effect against third parties
+49 | p | P | regulate freely their mutual relations and their relations with the partnership | the law does not provide otherwise
+50.1.@ | o | founding act of a general partnership | contain $
+- a the full name and residence of every natural person partner and the business name and seat of every legal person partner
+- b the business name and seat of the partnership
+- v the activity
+- g the kind and value of the partners' contributions
+50.2 | p | founding act of a general partnership | contain other elements of importance for the partnership and the partners
+50.3 | o | P | amend the founding act only with the consent of all partners | ~f; ~n
+51.1 | p | GP | have, besides the founding act, a partnership agreement setting in particular its operations and management
+51.2 | d | PA | is not attached to the application for registration
+51.3 | o | P | draw up the partnership agreement in writing and sign it, each of them
+51.4 | d | PA; amendments of the partnership agreement | have legal effect among the partners from the day all partners sign them | the partnership agreement does not provide otherwise
+52 | d | FA | applies where it and the partnership agreement of a general partnership are not aligned
+53 | d | legal relations among partners and between partners and a general partnership | are regulated by the founding act and by the partnership agreement if there is one
+54.1 | d | contribution of a partner (ulog ortaka) | may be in money, things and rights, and in work or services performed or to be performed | ~fp67
+54.2 | o | P | make contributions of equal value | ~fp67
+55.1 | o | P | pay the partnership the agreed interest from the day the contribution, money or other property was due or was taken | they do not make their contribution in accordance with the founding act, do not hand over in time money or other property received for the partnership, or take its money or property for themselves without authorisation; ~fp67
+55.2 | p | GP | claim compensation for other damage besides the interest of st. 1 | ~fp67
+56.1 | d | P | is not obliged to increase the contribution above the amount set by the founding act, nor to increase it to cover the losses of the partnership | ~fp67
+56.2 | x | P | reduce their contribution without the consent of all other partners | ~fp67
+57 | p | P | transfer a share freely to another partner | ~fp67
+58.1 | o | P | decide on questions of the regular activity of the partnership by a majority of the total number of the partners' votes | ~fp67; ~n | | s1
+58.1 | o | P | have the consent of all partners for decisions on questions outside the regular activity and on the admission of a new partner | ~fp67; ~n | | s2
+58.2 | x | P | vote on a decision | they have a conflict of interest in relation to it within the meaning of čl. 34 and 35; ~fp67
+58.3 | o | P | adopt decisions at a session, also those authorised to manage the affairs | ~fp67
+59.1 | p | P | manage the affairs of the partnership (vođenje poslova) | ~fp67
+59.1 | o | P | manage the affairs of the partnership (vođenje poslova) | ~fp67
+59.2 | d | other partners | have no right to manage the affairs | the founding act or the partnership agreement transferred the management of the affairs to one or more partners
+60.1 | p | P | act alone in managing the affairs | two or more partners have the right to manage; no other partner opposes that right; ~fp67
+60.2 | o | P | have for each transaction the consent of all partners authorised to manage the affairs | the founding act or the partnership agreement provides that they may act only together; postponing the decision would not cause damage to the partnership
+60.3 | o | P | inform the other partners authorised to manage the affairs, for a joint decision on the act or transaction | the founding act or the partnership agreement obliges each managing partner to follow the instructions of the others
+60.4 | o | P | inform the other partners, for a joint decision, that they consider the instructions of st. 3 inappropriate | the partner is authorised to manage the affairs; postponing the decision would not cause damage to the partnership; ~fp67 | | Ако ортак овлашћен...заједничког одлучивања
+60.4 | p | P | act alone | postponing the decision would cause damage to the partnership; ~fp67 | | осим ако би...поступати самостално
+60.4 | o | P | inform the other partners without delay that they acted alone | postponing the decision would have caused damage to the partnership; ~fp67 | | о чему је дужан
+61.1 | d | management of the affairs (vođenje poslova) | comprises the power to conclude transactions and perform other acts regularly done in carrying on the activity of the partnership | ~fp67
+61.2 | o | P | have the consent of all partners for transactions and acts not covered by the power of st. 1 | ~fp67; ~n
+62.1 | p | P | transfer the right to manage the affairs to a third party | the partner is authorised to manage the affairs; all partners agree; ~fp67
+62.2 | o | P | is liable for the choice of the person and for that person's acts in performing the affairs | they transferred the right to manage the affairs to a third party who is not a partner; ~fp67
+63.1 | p | P | give up the management of the affairs within the notice period set by the founding act or the partnership agreement | there is a justified reason, which the other partners assess; ~fp67
+63.2 | d | provision of the founding act or the partnership agreement by which a partner waives in advance the right to manage the affairs | is null and void | ~fp67
+63.3 | p | P | give up the management of the affairs within a notice period shorter than that of st. 1 | there is a justified reason for urgently giving it up; ~fp67
+63.4 | o | P | inform all other partners in writing and in good time of the intention to give up the management of the affairs, so that unfinished affairs can continue | the partner is authorised to manage the affairs; ~fp67
+63.5 | o | P | compensate the partnership for the damage caused | they gave up the power to manage the affairs contrary to st. 1 and 3; ~fp67
+64 | c | C | withdraws by a decision the power to manage the affairs, on an action of the partnership or the remaining partners | the partner is found incapable of managing the affairs or in serious breach of the duty to manage them; ~fp67
+65.1 | p | P | have all costs of managing the affairs of the partnership compensated | the costs were necessary in the circumstances; ~fp67
+65.2 | o | GP | bear the costs of st. 1 | ~fp67
+66.1 | o | P | adopt at the end of the business year the financial report establishing the profit and loss of the partnership and each partner's part in them | ~fp67
+66.2 | o | GP | distribute its profit to the partners in equal parts | ~fp67; ~n
+66.3 | o | GP | distribute its loss to the partners in equal parts | ~fp67; ~n
+66.4 | o | GP | pay the partner their part of the profit | ~fp67; ~n | deadline_months=3; deadline_from=adoption of the financial report
+66.5 | d | provision of the founding act setting only the share in the profit or only the share in the loss | is deemed to relate to both the profit and the loss | ~fp67
+67 | d | provisions of čl. 54 to 66 | apply if the founding act or the partnership agreement of the general partnership does not provide otherwise | | | | čl. 54; čl. 66
+68.1 | p | P | represent the general partnership, every partner | ~f
+68.2 | p | P | act alone in representing the partnership | two or more partners are authorised to represent it; ~f
+68.3 | p | FA | provide that the partners may represent the partnership only together
+68.4 | p | P | authorise one or more of the jointly authorised partners to undertake set transactions or kinds of transactions | the founding act authorises them for joint representation | | Ако су ортаци...одређене врсте послова
+68.4 | d | declaration of a third party made to one of the partners authorised to represent the partnership jointly | is deemed made to the partnership | the founding act authorises the partners for joint representation | | а изјава воље
+68.5 | p | FA | provide that the partners may represent the partnership only together with a procurator, st. 4 then applying
+68.6 | o | GP | have the data on the partners who represent it, on changes of the authorised persons, on new representing partners and on changes in the scope of their powers registered | ~n | | | ~reg
+69.1 | p | P | give up the power of representation within the notice period set by the founding act or the partnership agreement | there is a justified reason, which the other partners assess
+69.2 | d | provision of the founding act or the partnership agreement by which a partner waives in advance the power of representation | is null and void
+69.3 | p | P | give up representation within a notice period shorter than that of st. 1 | there is a justified reason for urgently giving it up
+69.4 | o | P | inform all other partners in writing and in good time of the intention to give up representation, so that unfinished affairs can continue | the partner is authorised to represent
+69.5 | o | P | compensate the partnership for the damage caused | they gave up the power of representation contrary to st. 1 and 3
+70 | c | C | withdraws by a decision the power of representation, on an action of the partnership or the remaining partners | the partner is found incapable of representing the partnership or in serious breach of the duty of representation; ~f
+71.1 | p | P | raise against third parties personal objections and the objections that the partnership can raise against them
+71.2 | x | T | set off their claims against a partner with the partner's claims against the partnership | ~n
+72.1 | o | person who becomes a partner after the founding | is liable for the obligations of the partnership like the existing partners, also for obligations that arose before they joined
+72.2 | d | provisions of the partnership agreement not in accordance with st. 1 | have no legal effect against third parties | the third party did not agree to them
+73.1 | p | P | transfer their share to a third party only with the consent of the other partners | the founding act or the partnership agreement does not provide otherwise (st. 6)
+73.2 | p | P | acquire the share with priority (pre-emption, pravo prečeg sticanja) | another partner transfers a share to a third party; the founding act or the partnership agreement does not provide otherwise (st. 6)
+73.3 | p | P | transfer their share to a third party without the consent of the other partners | the partners do not consent and do not use the right of pre-emption; the founding act or the partnership agreement does not provide otherwise (st. 6)
+73.4 | d | pledge of a partner's share | is deemed a transfer of the share within the meaning of st. 1 to 3
+73.5 | d | transfer of a share to heirs and legal successors | is not deemed a transfer to a third party within the meaning of st. 1 to 3
+73.6 | p | FA; PA | regulate the transfer of shares to third parties otherwise
+74.1 | o | transferor and acquirer of a partner's share | are jointly and severally liable to the partnership for all the transferor's obligations to it at the moment of transfer | the partners do not agree otherwise
+74.2 | d | claims of the general partnership, or in its name, under st. 1 | become time-barred | | limitation_years=3; limitation_from=registration of the transfer of the share
+74.3 | d | other claims of the general partnership, or in its name, against a person who has ceased to be a partner | become time-barred under st. 2
+75.1.@ | d | GP | ends $
+- a by expiry of the time for which it was founded or fulfilment of the aim of the founding
+- b by a decision of the partners on its end
+- v by not carrying on business without interruption for two years | | period_years=2
+- g by a court decision on its end
+- d by any other event set by the founding act or the partnership agreement that results in its end
+75.2.@ | d | capacity of partner of a general partnership (svojstvo ortaka) | ends on $ | ~fp
+- a the death of the partner
+- b the opening of bankruptcy over a partner
+- v the notice of a partner
+- g a decision of the partners in accordance with the founding act, the partnership agreement and this Law
+- d other cases set by the founding act or the partnership agreement
+76 | d | GP | is deemed to have obtained tacitly the consent of all partners that it is founded for an indefinite time | it was founded for a set time or to fulfil a set aim; it continues to operate after that time or after the aim was fulfilled
+77.1 | p | P | withdraw voluntarily from the partnership by submitting a written notice
+77.2 | o | P | submit the written notice at least six months before the end of the business year | ~f; ~n | deadline_months_before=6; deadline_before=end of the business year
+77.3 | x | founding act, partnership agreement or decision | limit or exclude the right of st. 1 | ~n
+78.1 | c | C | decides, on an action of a partner, that the general partnership ends | there is a justified reason
+78.2.@ | d | justified reason for the end of a general partnership (opravdan razlog) | exists if the court finds that $ | the text joins the items of the list by 'i' (and)
+- a a partner intentionally or by gross negligence breached a duty of influence on the operations of the partnership | the duty is one under this Law, the founding act or the partnership agreement
+- b the performance of such a duty is actually impossible
+- v the partnership cannot otherwise continue to operate in accordance with this Law, the founding act or the partnership agreement
+78.3 | d | agreement excluding or limiting the right of a partner to bring the action of st. 1 | is null and void
+78.4 | o | P | bring the action of st. 1 before the competent court against the partnership and all other partners | ~n
+78.5 | p | C | exclude a partner in accordance with čl. 79 instead of deciding on the end of the partnership | the claim was altered to that effect
+79.1 | d | provisions of this Law on the exclusion of a member of a limited liability company | apply to the exclusion of a partner of a general partnership | | | | čl. 175v; čl. 175g; čl. 175d
+79.2 | c | remaining partners (preostali ortaci) | adopt the decision on the exclusion of a partner in accordance with čl. 58
+80.1 | o | GP | distribute the share of a partner who leaves to the other partners in equal parts | ~fp; ~n
+80.2 | o | partners who remain in the partnership | pay in money to the partner who leaves what they would receive on a settlement made as if the partnership ended at the time of leaving, without regard to current unfinished affairs | ~fp
+80.3 | o | partner who leaves the partnership | pay the partnership a part of the uncovered amount in proportion to their part in its loss | the value of the partnership's assets is not sufficient to cover its obligations; ~fp
+80.4 | d | provisions of st. 1 to 3 | apply if the founding act or the partnership agreement does not provide otherwise
+81 | d | partner who leaves the partnership | takes part in the profit and loss from affairs not finished at the time of leaving, as they stand on the day of leaving | ~fp
+82.1 | o | P | take all necessary measures to align the operations of the partnership with the conditions of this Law, or continue as an entrepreneur | they are the only partner left, for any reason | deadline_days=90; deadline_from=the day they became the only partner
+82.2 | d | GP | ends by liquidation | the only partner does not align their position with this Law within the time of st. 1
+83.1 | d | GP | continues to operate with the heirs of a deceased partner | the founding act provides so; the heirs consent
+83.2 | p | heirs of a deceased partner | exercise their rights under st. 1 from the day they learn of the inheritance or from the appointment of a representative of an heir without business capacity | depending on the circumstances of the case
+84.1 | o | remaining partners authorised to represent the partnership | report the end of the partnership and the leaving of a partner for registration and publication
+84.2 | o | C | report the end of the general partnership to the register ex officio | the partnership ends by a court decision
+85.1 | d | LP | is a company founded by two or more natural and/or legal persons as partners to carry on a set activity under a common business name, of whom at least one is liable without limit for its obligations (general partner) and at least one bears the risk up to the amount of the agreed contribution (limited partner) | | founders_min=2; general_partners_min=1; limited_partners_min=1
+85.2 | o | LP | is liable for its obligations with all its assets
+86.1 | d | provisions of this Law on the general partnership | apply to the limited partnership | ~law
+86.2 | d | GEN | has the status of a partner of a general partnership | ~law
+87.1.@ | o | founding act of a limited partnership | contain in particular $
+- a the full name and residence of every natural person and the business name and seat of every legal person who is a general or limited partner, with the capacity of each partner
+- b the business name and seat of the partnership
+- v the kind and value of each founder's contribution
+- g the activity
+87.2 | p | founding act of a limited partnership | contain other elements of importance for the partnership and the general partners
+88.1 | o | GEN; LIM | amend the founding act only with the consent of all general and limited partners | ~f; ~n
+88.2 | o | GEN; LIM | have the consent of the partners concerned for amendments of the founding act that increase their obligations or set new ones | ~n
+89.1 | p | LP | have, besides the founding act, a partnership agreement setting its operations and management
+89.2 | d | partnership agreement of a limited partnership | is not attached to the application for registration
+89.3 | o | GEN; LIM | draw up the partnership agreement in writing and sign it, all of them
+89.4 | d | partnership agreement of a limited partnership; its amendments | have legal effect among the partners from the day all partners sign them | the partnership agreement does not provide otherwise
+90 | d | FA | applies where it and the partnership agreement of a limited partnership are not aligned
+91.1 | d | contribution of a limited partner (ulog komanditora) | may be in cash or not in cash, including work and services performed in the partnership | ~fp94
+91.2 | o | LIM | make the whole agreed contribution before acquiring the capacity of limited partner | ~fp94
+92.1 | x | GEN | transfer the whole or a part of their share without the consent of all limited and general partners | ~fp94
+92.2 | p | LIM | transfer the whole or a part of their share by sale, gift, inheritance or otherwise | ~fp94
+93 | d | GEN; LIM | take part in the distribution of the profit and bear the loss in proportion to the percentage of their share in the partnership | ~fp94
+94 | d | provisions of čl. 91 to 93 | apply if the founding act or the partnership agreement does not provide otherwise
+95.1 | c | GEN | manage the affairs of the limited partnership, one or more of them
+95.2 | x | LIM | manage the affairs of the limited partnership
+96 | x | LIM | represent the limited partnership against third parties
+97.1 | o | LIM | is liable to third parties like a general partner | their name was entered in the business name of the partnership with their consent
+97.2 | o | LIM | is liable like a general partner | they act contrary to the prohibition of čl. 95 st. 2
+98.1 | d | LP | does not end by the death of a limited partner or the termination of a limited partner who is not a natural person
+98.2 | p | LIM | adopt unanimously a decision to change the legal form into a limited liability company or a joint-stock company | all general partners left; no new general partners were admitted within 90 days of the leaving of the last one; in accordance with this Law | deadline_days=90; deadline_from=expiry of the 90 days for admitting new general partners; admission_days=90
+98.3 | d | LP | ends by liquidation in accordance with this Law | the limited partners do not act in the way and within the time of st. 2
+98.4 | p | LP | continue to operate as a general partnership or as an entrepreneur | all limited partners left; in accordance with st. 2
+98.5 | o | LP | have the changes of st. 1 to 4 registered and published | ~n | | | ~reg

@@ -1,0 +1,302 @@
+# RS law on companies, čl. 131 to 178: limited liability company, bodies, documents, end of membership and of the company (MH-2575). Format and codes: rs_companies_norms.py.
+131.1 | d | A | is made up of the members of the company
+131.2 | c | the only member or an authorised person | exercises the powers of the assembly of members | the company has one member
+131.3 | o | the only member | enter the decisions within the competence of the assembly in the book of decisions after adopting them | the company has one member
+131.4 | o | the only member; D | have agreements between them in writing or entered in the book of decisions | they are not current transactions concluded under usual conditions
+131.5 | p | FA | designate the body of the legal person that performs the function of the assembly | the only member is a legal person | | У случају из...функцију скупштине друштва
+131.5 | d | registered representative of the legal person that is the only member | is deemed to perform the function of the assembly | the founding act does not designate the body | | а у одсуству
+132.@ | c | A | decides on $ | this Law, the founding act or the members' agreement does not provide otherwise
+- a approving transactions concluded in connection with the founding of the company before registration
+- b the election and dismissal of the director or the members of the management board and their compensation or salary
+- v approving the financial reports, the distribution of profit and the way of covering losses, including setting the day of acquiring the right to a part of the profit and the day of its payment
+- g the appointment of the internal or independent auditor, confirming their findings and opinions, and their compensation or other terms of contract
+- d the appointment of the liquidation trustee and confirming the liquidation balance sheet
+- đ the increase and reduction of the basic capital, the acquisition of own shares, the withdrawal and cancellation of shares, and the issue of securities
+- e giving the procuration and the business authorisation for all business units
+- ž additional contributions of the members
+- z the exclusion of a member, the admission of a new member and the transfer of shares to third parties | the transfer: the company's approval is required
+- i status changes, the change of legal form and the end of the company
+- j approving transactions of members, the director and other persons in accordance with čl. 35
+- k the acquisition, sale, lease, pledge or other disposal of large property | in accordance with this Law
+- l amending the founding act or the members' agreement
+- lj forming a business unit
+- m the work of the director or management board and adopting their reports
+- n initiating proceedings and authorising representation in a dispute with a procurator, the director, the president of the management board or a member
+- nj a member's request to leave the company
+- o adopting its rules of procedure
+- p other questions within its competence set by the founding act or the members' agreement
+133.1 | o | MB | convene the assembly of members as needed, and always in the cases prescribed by this Law, the founding act or the members' agreement | ~n
+133.2 | c | MB | convenes the sessions of the assembly of members | ~fm | | s1
+133.2 | d | place of the assembly | is the seat of the company | the invitation, for a more economical organisation, the founding act, the members' agreement or a decision of the assembly does not provide otherwise | | s2
+134.1 | o | D | hold the annual session of the assembly to adopt the financial reports and decide on the distribution of profit | ~n | deadline_months=6; deadline_from=end of the business year
+134.2 | d | sessions of the assembly held between the annual ones | are extraordinary
+134.3 | p | M | submit to the director or management board, at any time, a request to convene the assembly, any member
+134.4 | o | MB | convene an extraordinary session of the assembly | members who have or represent 10% of the votes request it in writing; the founding act or the members' agreement does not give the right to members with a lower percentage | votes_percent_min=10
+134.5 | o | members requesting an extraordinary session | address the request of st. 4 to the director or management board | ~n
+134.6 | p | members requesting an extraordinary session | convene the assembly themselves, stating the agenda | the director or management board does not accept the request of st. 4 and does not convene the session in time | deadline_days=15; deadline_from=receipt of the request | Ако директор...сами сазвати скупштину
+134.6 | c | A | decides who bears the costs of the assembly so convened | the members convened it themselves | | при чему скупштина
+134.7 | p | minority members of st. 4 | convene a repeated assembly | the extraordinary session convened by them did not meet or has no quorum | deadline_days=7 | Ако се ванредна...од седам дана
+134.7 | p | minority members of st. 4 | ask the court, in a non-contentious procedure, to designate a person who as temporary representative convenes the assembly and sets its agenda | the repeated assembly did not meet or has no quorum either | | а ако се скупштина
+134.8 | o | C | adopt the decision on the request of the minority members | the request of st. 7 | deadline_hours=48; deadline_from=receipt of the request
+135.1 | o | MB | convene the assembly by a written invitation sent to every member at the address in the book of members, or electronically with the member's written consent | ~n
+135.2 | o | MB | deliver the invitation to every member at the latest seven and at the earliest 15 days before the session | ~n | deadline_days_before_min=7; deadline_days_before_max=15
+135.3 | o | invitation to the assembly (poziv za sjednicu) | contain the business name and seat of the company, the time and place, the proposed agenda and other data set by the founding act or the members' agreement | | | s1
+135.3 | o | MB | attach the text of the proposed act to the invitation | an amendment of the founding act or the members' agreement is proposed; ~n | | s2
+135.3 | o | MB | deliver with the invitation the proposed decisions, the proposals or descriptions of contracts that the assembly approves and, where needed, the financial reports and the reports of the director or management board and of the independent auditor | ~n | | s3
+135.4 | c | A | decides on the questions of the agenda and on those proposed by any member who informed the other members | the member informed them in time before the session | deadline_days_before=3 | s1
+135.4 | p | A | add to the agenda questions not stated in the invitation or of which the other members were not informed | no member opposes their discussion and vote; ~n | | s2
+135.4 | d | decisions on questions added later | are valid | no absent member expresses disagreement, in accordance with the founding act or the members' agreement | | s3
+135.5 | p | A | hold a session without convening within the times of st. 2 | all members attend; ~f
+136 | x | M | object to irregularities in the convening of the assembly | they attend the session in person or by proxy; they did not give a reasoned written objection during the session
+137 | p | A | hold a session without convening under čl. 135 | all members present agree and the absent members do not oppose it in writing; ~fm
+138.1 | p | M | appoint any other person by a written authorisation to vote for them at the assembly | ~fm
+138.2 | x | M | be represented by a proxy who has only a part of their votes, or authorise several persons
+138.3 | p | statutory representatives of natural persons; representatives of legal persons | represent the member without the authorisation of st. 1
+138.4 | d | authorisation to vote (punomoć) | is given as a rule for one session of the assembly, including the repeated one
+138.5 | x | DM | be proxies of members employed in the company or of persons connected with them
+139.1 | o | A | have a quorum of a majority of the total number of the members' votes | the founding act or the members' agreement does not set a higher number | quorum=more than 1/2
+139.2 | o | MB | convene the assembly again with the same proposed agenda (repeated assembly), in the way of čl. 135 | it could not be held or decide for lack of the quorum of st. 1; ~n | deadline_days_min=10; deadline_days_max=30; deadline_from=the first convening
+139.3 | o | repeated assembly (ponovljena skupština) | have a quorum of 1/3 of the total number of the members' votes | the founding act or the members' agreement does not set a higher number | quorum=1/3
+140.1 | o | A | adopt rules of procedure regulating its work and decision-making in more detail, in accordance with this Law, the founding act and the members' agreement
+140.2 | p | CH | chair the session of the assembly, being elected at the start of every session | the founding act, the members' agreement or the rules of procedure do not provide otherwise
+140.3 | p | founding act, members' agreement or rules of procedure | lay down the powers, duties and responsibilities of the chair of the assembly
+140.4 | c | CH | appoints the minute-taker, two members who certify the minutes and the members of the voting commission | the founding act, the members' agreement or the rules of procedure do not provide otherwise
+140.5 | o | DM | attend, as a rule, the session of the assembly of members
+141.1 | o | A | decide by a simple majority of the votes of čl. 139 st. 1 and 3 | the founding act or the members' agreement does not require a majority of the votes of all members | majority=simple
+141.2 | o | A | decide by a two-thirds majority of the members' votes on amendments of the founding act and the members' agreement; the increase and reduction of the basic capital except additional contributions; status changes; the change of legal form and the end of the company; the distribution of profit; the acquisition of own shares; the disposal of large property | exception from st. 1; the founding act or the members' agreement does not provide for a majority, not lower than a majority of the total number of votes | majority=2/3
+141.3 | o | A | have the consent of the member or members concerned for decisions that reduce their rights in relation to the rights of another member | exception from st. 1 and 2; ~law; ~n
+142.1 | p | A | hold its sessions by conference call or other audio and visual equipment, so that all participants can hear and talk to each other | the company has no more than ten members | members_max=10 | s1
+142.1 | d | persons taking part in the session by such equipment | are deemed present in person | | | s2
+142.2 | p | M | vote in writing or by another way of delivering documents | ~fm | | s1
+142.2 | p | FA; MA | contain detailed rules for such voting, including the questions on which one can vote in this way | | | s2
+142.3 | p | A | adopt any decision outside a session | all members with a voting right on the question sign it; the founding act or the members' agreement does not require decisions at a session
+143.1 | o | A | decide by public vote, by raising hands
+143.2 | p | members present | demand a secret vote by ballot on any question | they have or represent at least 10% of the total number of votes on the question | votes_percent_min=10
+144.1.@ | x | M | vote at the assembly when it decides on $
+- a releasing them from obligations to the company or reducing those obligations
+- b initiating or abandoning a dispute against them
+- v approving transactions between them and the company in accordance with čl. 35
+144.2 | d | provision of st. 1 | applies also to persons connected with the member
+144.3 | d | exclusion of the voting right of st. 1 | does not apply when the assembly decides on the election or dismissal of the member or of a person connected with them as director, member of the management board or liquidation trustee
+144.4 | d | votes of a member whose voting right is excluded | are not counted in the quorum for deciding on the question concerned
+145.1 | o | A | have its decisions entered in the minutes | ~n
+145.2 | o | MIN | contain in particular data on the chair and any person who certifies the minutes or counts votes, the questions voted on, the number of votes for, against and abstaining, objections of members to the conduct of the session or separate opinions, and objections of the director or members of the management board to the decisions
+145.3 | o | A | have the list of participants and the evidence of the convening attached to the minutes | ~n
+145.4 | o | CH; minute-taker (zapisničar) | sign the minutes
+145.5 | d | failure of the chair to sign the minutes | does not affect the validity of the decisions of the assembly | a notary drew up the minutes
+146.1 | o | A | have the decisions adopted at the session entered without delay in a special book of decisions | ~n
+146.2 | d | decisions of the assembly | are valid from the day they are adopted | ~fm
+147 | d | provisions of this Law on the nullity and contesting of decisions of the assembly of shareholders | apply to the nullity and contesting of decisions of the assembly of members: general and special grounds, exceptions and procedure
+148.1 | p | D | have a director or a management board
+148.2 | o | FA | set whether the company has a director or a management board
+148.3 | p | M; person who is not a member | be the director of the company
+148.4 | p | M; other persons | be members of the management board, its members may be all members of the company | the company has a management board
+149.1 | c | MS | elect the director or the members of the management board at a session of the assembly | except the first director or first members of the management board, who may be designated by the founding act | | Чланови друштва са...одређени оснивачким актом
+149.1 | d | every later change of the director or a member of the management board | does not imply an amendment of the founding act | | | с тим да
+149.2 | p | FA; MA | provide that the members of the management board are elected by cumulative voting | in accordance with this Law
+150.1 | o | FA; MA | set the number of members of the management board
+150.2 | p | remaining members of the management board | fill the board up to the required number by co-optation | the number of members fell below the number set; the founding act or the members' agreement provides for it
+150.3 | o | remaining members of the management board | convene without delay the assembly to elect members up to the full number | the co-optation of st. 2 was not carried out; ~fm | | Ако се не изврши...до пуног броја
+150.3 | x | remaining members of the management board | perform affairs other than urgent ones until that election | the co-optation of st. 2 was not carried out; ~fm | | а до тог избора
+151.1 | o | B | have a president, elected by its members by a majority of the total number | the founding act does not set another majority
+151.2 | c | PR | represents the company
+151.3 | c | PR | convenes and chairs the sessions of the management board and is responsible for keeping the minutes
+151.4 | p | FA; MA | provide that the president of the management board also chairs the assembly of members and is responsible for its minutes
+152.1.@ | c | MB | is competent for $ | ~f
+- a representing the company and managing its affairs | in accordance with the law, the founding act and the members' agreement
+- b setting the proposal of the business plan
+- v convening the assembly of members and setting the proposal of its agenda
+- g carrying out the decisions of the assembly
+- d setting the day on which the list of members with the right to be informed is established, the day of establishing the dividend and the day of its payment, voting and other questions
+- đ concluding credit contracts
+- e setting the day of acquiring the right to a part of the profit and the day of its payment, and the day of acquiring voting and other rights of members
+- ž giving and revoking the procuration
+- z other questions set by the founding act or the members' agreement
+152.2.@ | c | MB | is competent also for $ | the founding act provides for it
+- a carrying out the decision on the acquisition of own shares and on the withdrawal and cancellation of shares
+- b setting the amount of the part in the profit
+- v issuing bonds or other securities
+152.3 | p | DM | transfer to other persons the affairs concerning the questions of st. 1 and 2 | ~f
+153 | o | MB | is responsible for the orderly keeping of the business books and the internal supervision of operations, in accordance with the law
+154.1 | p | BM | act alone in representing the company or managing its affairs | the management board represents the company or manages its affairs; ~f
+154.2 | o | BM | have the approval of all the persons of st. 1 for every act or transaction | the founding act provides that they may act only together; it would not require a delay harmful to the interests of the company; ~n
+154.3 | o | BM | inform the other persons, for a joint decision, that they consider their instructions inappropriate | the founding act or the members' agreement obliges them to observe the instructions of the others; it would not require a delay harmful to the interests of the company | | Ако оснивачки акт...одлучивања о послу
+154.3 | p | BM | act alone, informing the other members without delay | a joint decision would require a delay harmful to the interests of the company | | осим кад би
+154.4 | o | MB | convene an extraordinary session of the assembly in accordance with this Law | the persons of st. 3 disagree; ~n
+155.1 | o | B | hold at least four regular sessions a year, one of them immediately before the annual assembly of members | ~fm7 | sessions_per_year_min=4
+155.2 | c | PR | convenes extraordinary sessions of the management board on their own initiative or at the request of a member of the board | ~fm7 | | s1
+155.2 | p | BM | convene the session of the management board | the president does not convene it at that member's written request; ~fm7 | | s2
+155.3 | o | PR | convene the extraordinary session by a written invitation delivered to all members of the board, stating the reasons, time and place | ~fm7; ~n
+155.4 | p | B | hold its sessions by telephone conference or other audio and visual equipment, so that all participants can hear and talk to each other | ~fm7 | | s1
+155.4 | d | persons taking part in the session in that way | are deemed present | ~fm7 | | s2
+155.5 | p | B | hold sessions without the procedure of st. 2 to 4 | all members attend and none objects to the way of convening and holding, or an absent member states in writing that they do not object; in accordance with the founding act and the members' agreement; ~fm7
+155.6 | p | B | adopt rules of procedure regulating its work in more detail | in accordance with the founding act and the members' agreement; ~fm7
+155.7 | d | provisions of st. 1 to 6 | apply if the founding act or the members' agreement does not provide otherwise
+156 | p | B | decide without a session | all members of the board with a voting right on the question gave written consent to the decision; the founding act and the members' agreement do not provide otherwise
+157.1 | o | B | have a quorum of a majority of the total number of its members | ~fm5 | quorum=more than 1/2
+157.2 | o | B | adopt decisions by a majority of the votes of the total number of its members | ~fm5 | majority=more than 1/2
+157.3 | d | decisions of the management board | are valid from the day they are adopted | ~fm5 | | s1
+157.3 | o | B | have its decisions entered in the book of decisions | ~fm5; ~n | | s2
+157.4 | d | vote of the president of the management board | is decisive, the president voting last | the votes of the members are equally divided; ~fm5
+157.5 | d | provisions of st. 1 to 4 | apply if the founding act or the members' agreement does not provide otherwise
+158 | d | provisions of this Law on the exclusion of a member's voting right at the assembly | apply to the exclusion of the voting right of a member of the management board | | | | čl. 144
+159.1 | p | B | form one or more commissions of its members or other persons
+159.2 | c | B | sets by a decision the conditions and way of work of the commissions, in accordance with the founding act or the members' agreement
+159.3 | o | commission of the management board | have the consent of the board for its decisions | ~fm
+160.1 | o | B; commission of the management board | keep minutes of its sessions and submit them for acceptance at the next session | ~n | | s1
+160.1 | o | chair of the session; person keeping the minutes | sign the minutes | | | s2
+160.2 | o | B; commission of the management board | draw up the minutes of the session | ~n | deadline_days=10; deadline_from=the session
+160.3 | o | minutes of the management board and its commissions | contain in particular the place and day of the session, those present, the agenda, a summary of the discussion, the questions voted on and the result of every vote, stating for each person whether they voted for or against or abstained
+160.4 | d | failure to act in accordance with st. 1 to 3 | does not affect the validity of the decisions and other acts of the management board and its commissions
+161 | d | provisions of this Law on the resignation of the director or members of the management board of a joint-stock company | apply to the resignation of the director or a member of the management board of a limited liability company
+162.1 | p | A | dismiss the director or the members of the management board with or without stating reasons
+162.2 | d | dismissal of the director or members of the management board | does not affect their rights after dismissal under a special contract with the company | the contract cannot exclude the company's right of st. 1
+163.1 | p | D | have an internal audit | the founding act or the members' agreement provides for it | | s1
+163.1 | p | D | have an audit committee besides the internal audit | | | s2
+163.2 | o | IA | be employed in the company and meet the conditions prescribed by an act of the company
+164.1 | c | A | elects the members of the audit committee from independent persons who are not connected with the company, in accordance with the conditions prescribed by the acts of the company | | | s1
+164.1 | o | F | designate the first members of the audit committee by the founding act or a special act | ~n | | s2
+164.2 | p | A | dismiss the members of the audit committee with or without stating reasons
+164.3 | d | dismissal of the members of the audit committee | does not affect their rights after dismissal under a special contract with the company | the contract cannot exclude the company's right of st. 2
+165.1.@ | o | AU | $
+- a adopt the plan of work of the internal audit
+- b consider the reports of the internal audit and give recommendations on the audit reports
+- v report to the director or management board on the realisation of the recommendations on the audit reports
+- g report to the assembly of members on the accounting, reports and financial operations of the company and its connected companies
+- d give its opinion on the proposed decision on the distribution of profit
+- đ report on the compliance of the company's operations with statutory and other regulatory requirements
+- e propose to the assembly the choice of the independent auditor | the company is obliged to have its financial reports audited
+165.2.@ | o | IA | $
+- a check, and report to the audit committee on, the credibility and completeness of the company's financial reports
+- b check, and report to the audit committee on, the credibility and completeness of the informing of members on financial and other information
+- v check the compliance of the company's operations with the provisions of this Law on financial questions and on transactions with a conflict of interest
+- d check the procedure of deciding on objections of members, members of the company's bodies or other persons in connection with items a) to v)
+165.3 | o | IA; AU | submit a report to the members at every annual assembly, and at an extraordinary one when they consider it suitable and necessary or the management board asks for it
+165.4 | p | IA | inspect all documents of the company, check their credibility and data, demand reports and explanations from the director or management board and employees, and inspect the state of the company's property
+165.5 | o | IA; AU | deliver to the assembly a special report on the contracts concluded between the company and its director or members of its management board and with connected persons
+165.6 | p | IA; AU | engage other persons expert in the field and set them a reasonable compensation
+165.7 | o | IA; AU | perform the tasks of st. 1 to 6 and other tasks in accordance with the law, the founding act and the members' agreement
+165.8 | c | IA | performs the tasks of st. 1 | the company has an internal audit and no audit committee
+165.9 | o | IA | deliver the reports of st. 2 to the assembly of members | the company has an internal audit and no audit committee
+166.1 | p | D | have an independent auditor
+166.2 | o | D | inform the independent auditor of the annual assembly at the same time as the members, so that they take part in its work in accordance with the law | ~n
+167 | d | provisions of this Law on the appointment, powers and report of the expert commissioner (stručni povjerenik) of a joint-stock company | apply accordingly to a limited liability company | ~fm
+168.1 | o | MS | amend the founding act by a two-thirds majority of the members' votes | ~f; ~n | majority=2/3
+168.2 | p | FA | provide that it is amended by fewer than two thirds of the votes | not lower than a simple majority of the votes of all members
+168.3 | o | MS | amend the members' agreement only by a unanimous decision of all members | the members' agreement does not provide otherwise; ~n | majority=unanimous
+168.4 | p | MA | provide that it may be amended by a majority of votes | not lower than a simple majority of all votes of the members
+168.5 | o | MS | have the member's consent for amendments of the founding act and the members' agreement that change that member's rights | exception from st. 1 to 4; ~n
+169.1.@ | o | D | keep $
+- a the official copy of the notarially processed founding act with all its amendments
+- b the members' agreement with all its amendments | the company has one
+- v the decision on registration
+- g the internal documents approved by the assembly of members and the management board
+- d the book of decisions
+- đ the act forming every business unit and representative office of the company
+- e the documents proving ownership and all other rights of the company in property
+- ž the minutes and decisions of the assembly of members and the management board
+- z the minutes of the audit committee and its other written orders and conclusions
+- i the financial reports, the reports on operations and the report of the independent auditor
+- j the bookkeeping documentation and invoices
+- k the documents on financial reports and reports on operations submitted to the competent authorities
+- l the list of connected companies with data on shares or other rights in them
+- lj the book of shares
+- m the list of full names and addresses of all members of the management board, all persons authorised to represent the company and the independent auditor, stating whether those persons represent it jointly or individually
+- n the full name and address of the internal auditor and the members of the audit committee
+- nj the list of all transfers of shares, including pledge and any other transfer to a person who does not thereby become a member
+- o the list of all contracts concluded with the company by the director, the members of the management board and persons connected with them
+169.2 | o | D | keep the acts and documents of st. 1 at its seat or at other places known and accessible to all members
+169.3 | o | D | keep the official copy of the founding act and the members' agreement permanently | | retention=permanent | Друштво са...чланова друштва трајно
+169.3 | o | D | keep the other documents of st. 1 for at least five years, and after that in accordance with the regulations on archival material | | retention_years_min=5 | а остала документа | regulations on archival material
+170 | d | provisions of this Law on access to the acts and documents of a joint-stock company, also by a court decision | apply to access to the acts and documents of a limited liability company
+171.@ | d | capacity of member of the company (svojstvo člana društva) | ends by $
+- a death
+- b the termination of the legal person
+- v leaving (withdrawal) in accordance with the founding act or the members' agreement
+- g leaving (withdrawal) in breach of the founding act or the members' agreement
+- d leaving (withdrawal) in accordance with a court decision
+- đ exclusion in accordance with a court decision
+- e exclusion in accordance with the founding act or the members' agreement
+- ž transfer of the share to another person
+- z other events set by the founding act or the members' agreement that lead to the end of membership
+172.1 | p | M | leave the company at any time by a statement delivered to it, without stating reasons | they have no unsettled obligations to the company for a contribution not paid or not made; they do not claim compensation for the share
+172.2 | d | share of the member who left | becomes an own share of the company without a decision on its acquisition
+172.3 | d | obligations of the member who left | which they had to the company until leaving do not end by leaving
+172.4 | o | D | have the leaving of the member registered | ~n | | | ~reg
+173.1 | p | M | leave the company for justified reasons
+173.2.@ | d | justified reason for a member to leave (opravdani razlog za istupanje) | exists if $
+- a one or more other members or the company by their acts or omissions cause the member damage, or it is obvious that such damage will occur in the regular course of things
+- b the member is to a considerable extent prevented from exercising their rights in the company
+- v the company imposes disproportionate obligations on the member
+173.3 | p | FA | provide for other justified reasons for leaving, and prescribe the procedure of leaving and the way of setting the compensation
+173.4 | x | FA | exclude in advance the member's right to demand to leave for a justified reason | | | Оснивачким актом не...из оправданог разлога
+173.4 | x | M | waive in advance the right to demand to leave for a justified reason | | | нити се члан
+174.1 | o | M | deliver to the company a written request to leave | they want to leave in accordance with čl. 173 | | Члан друштва који...захтјев друштву
+174.1 | c | A | decides on the request to leave | the request was delivered in accordance with st. 1 | | а о којем одлучује
+174.2.@ | o | request to leave the company (zahtjev za istupanje) | contain $
+- a the reasons for leaving
+- b the amount claimed from the company as compensation for the share
+- v the time within which payment of the compensation is claimed | the founding act does not set that time
+174.3 | o | A | adopt the decision on the request to leave, and the member is informed of it within the same time | | deadline_months=2; deadline_from=delivery of the request
+174.4 | o | A | adopt or refuse the request only as a whole
+174.5 | o | A | adopt the decision of st. 3 by a simple majority of the votes of čl. 139 st. 1 and 3 | the founding act does not set a higher number of votes | majority=simple
+174.6 | d | share of the member who left | becomes an own share of the company without a decision on its acquisition, in proportion to the contribution paid or made | | | Удио члана...унесеном улогу
+174.6 | o | D | reduce the basic capital by the amount of the contribution not paid or not made | the member left the company; ~n | | док се за износ
+174.7 | o | D | have the leaving of the member registered | ~n | | | ~reg
+175.1 | p | M | ask in the request to leave for a justified reason that the company secure the payment of the compensation by a pledge on the own share it will acquire | in accordance with the law on pledge on movables, or with the regulations on the securities market if the share is registered in the Central Registry | | | law on pledge on movables; ~sec
+175.2 | o | M | deliver to the company with the request the draft of the pledge contract they propose | the case of st. 1
+175.3 | p | A | accept the request to leave only if it at the same time approves the proposed pledge contract or, with the leaving member's consent, gives other suitable security | the case of st. 1
+175a.1 | p | M | claim by an action against the company the end of their membership for a justified reason and payment of the compensation for the share | the assembly refuses the request to leave of čl. 174 or fails to decide on it in time | deadline_days=60; deadline_from=receipt of the request
+175a.2.@ | o | C | set in the judgment ordering the end of membership $
+- a that the share of the leaving member becomes an own share of the company
+- b the amount of the compensation the company must pay to the leaving member
+- v the time for payment of the compensation of item b)
+- g a pledge for the leaving member on the own share of item a) | the claimant asked for it; the court finds it necessary and justified to secure the payment of the compensation
+175a.3 | o | C | set the compensation at the market value of the share on the day the request of čl. 174 was submitted, but not less than the proportional part of the net capital of the company on that day | the founding act does not provide for another way
+175a.4 | o | C | set the time for payment taking into account the financial situation of the company and its expected income | the founding act does not provide for a longer time, which may not exceed five years | deadline_years_max=2; deadline_from=finality of the judgment; deadline_years_max_by_founding_act=5
+175a.5 | o | C | deliver the final judgment on leaving the company to the register of business entities for registration of the end of membership | | | | ~reg
+175a.6 | d | M | ceases to be a member on the day the end of membership is registered in accordance with st. 5
+175a.7 | p | M | bring the action of st. 1 | | deadline_months=6; deadline_from=learning of the reason for leaving; deadline_years_objective=3; deadline_years_objective_from=the reason for leaving arose
+175b.1 | x | D | distribute profit to its members until the compensation for the share is paid in full to the member who left | the member left on the basis of a decision of the assembly or of the court
+175b.2 | p | member who left for justified reasons | claim, by an action in a separate lawsuit, compensation for damage suffered by an act or omission of the company
+175v.1 | c | A | adopts the decision on the exclusion of a member who does not perform the obligation to pay cash contributions or make non-cash ones
+175v.2 | o | A | adopt the decision of st. 1 by a two-thirds majority of the votes of the remaining members | the founding act does not set another majority | majority=2/3
+175v.3 | d | decision on the exclusion of a member | is the ground for deleting the excluded member from the register of business entities
+175v.4 | d | share of the excluded member | becomes an own share of the company
+175v.5 | o | excluded member | pay or make the contribution they were obliged to | it is necessary to satisfy the company's creditors
+175v.6 | p | D | claim damages from the excluded member by an action before the competent court
+175v.7 | p | A | decide that the excluded member has a right to compensation for the partly paid or made share, and set its amount | the excluded member requests it in time | deadline_months=3; deadline_from=the decision on exclusion
+175v.8 | o | A | adopt the decision on the request of st. 7 and have it delivered to the applicant within the same time | | deadline_months=2; deadline_from=delivery of the request
+175v.9 | p | excluded member | bring before the competent court an action for compensation of the value of the paid or made share | the assembly does not decide on the request within the time of st. 8, or refuses to establish the right to compensation, or the excluded member does not agree with the amount
+175v.10.@ | p | excluded member | bring the action of st. 9 within three months of $ | | deadline_months=3
+- a the expiry of the time for the assembly to decide on the request for compensation | | deadline_from=expiry of the time for the assembly's decision
+- b the adoption of the decision refusing to establish the right to compensation | | deadline_from=the refusing decision
+- v the adoption of the decision setting a compensation with whose amount the excluded member does not agree | | deadline_from=the decision setting the compensation
+175g.1 | p | D | claim by an action before the competent court the exclusion of a member | reasons set by the founding act or other justified reasons | | Друштво може тужбом...оправданих разлога
+175g.1.@ | o | D | claim by an action before the competent court the exclusion of a member who $
+- a causes damage to the company intentionally or by gross negligence
+- b does not perform the duties to the company prescribed by this Law or the founding act
+- v by acts or omissions contrary to the founding act, the law or good business customs prevents or considerably hampers the operations of the company
+175g.2 | c | A | decides, by a simple majority of the votes of čl. 139 st. 1 and 3, on bringing the action of st. 1 | the founding act does not set a higher number of votes | majority=simple
+175g.3 | p | member who requested the action | bring the action in their own name and for the account of the company | they hold a share of at least 5% of the basic capital; the assembly does not decide on the request within two months of it, or refuses it, or the action is not brought within 30 days of the decision to bring it | capital_share_percent_min=5; assembly_deadline_months=2; company_action_deadline_days=30; deadline_days=30
+175g.4 | p | C | order an interim measure suspending the voting right and other rights of the member whose exclusion is sought, or introducing compulsory administration in the company | the company requests it; the court finds it necessary and justified to prevent damage to the company
+175g.5 | x | FA | exclude in advance the company's right to bring an action for the exclusion of a member, or the excluded member's right to compensation of the value of the share
+175g.6 | p | D | bring the action for the exclusion of a member | ~n | deadline_months=6; deadline_from=learning of the reason for exclusion; deadline_years_objective=5; deadline_years_objective_from=the reason for exclusion arose
+175g.7 | d | share of the excluded member | becomes an own share of the company
+175d.1 | p | excluded member | claim compensation of the value of their share by an action against the company before the competent court
+175d.2 | p | excluded member | bring the action of st. 1 | ~n | deadline_months=6; deadline_from=finality of the judgment on exclusion
+175d.3 | o | C | set the compensation at the value of the part of the liquidation remainder that would belong to the excluded member in proportion to their share in the basic capital, on the day the judgment on exclusion became final | ~f
+175d.4 | o | C | set the time for payment of the compensation taking into account the financial situation of the company and its expected income | the founding act does not set a longer time, not longer than five years | deadline_years_max=2; deadline_from=finality of the judgment; deadline_years_max_by_founding_act=5
+175d.5.@ | o | D | pay the compensation set by the judgment of st. 3 only from $
+- a the reserves of the company
+- b the proceeds of the sale of the own share acquired by the exclusion of that member | alternative to item a)
+175d.6 | p | excluded member | seek enforcement only by the sale of the own share that the company acquired from them | the company does not pay the awarded compensation within the time set by the judgment
+175d.7 | d | remaining part of the excluded member's claim to the awarded compensation | is extinguished | the proceeds of the sale of the own share in the enforcement procedure do not suffice to satisfy it
+176.@ | d | D | ends $
+- a by expiry of the time set in the founding act
+- b by a decision of the assembly of members
+- v by status changes that result in the end of the company
+- g by a final court decision establishing that the registration of the company was null and void and ordering its deletion from the register of business entities
+- d by an event set by the founding act or the members' agreement
+177 | d | single-member limited liability company (jednočlano društvo sa ograničenom odgovornošću) | ends | bankruptcy or liquidation over the only member who has no legal successor, or the death of a member who has no heir of the share
+178 | d | provisions of this Law on the end of a joint-stock company and other legal remedies at the request of minority shareholders | apply to the limited liability company

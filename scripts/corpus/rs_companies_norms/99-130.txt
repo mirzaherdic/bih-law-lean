@@ -1,0 +1,150 @@
+# RS law on companies, čl. 99 to 130: limited liability company, founding, capital, shares, payments (MH-2575). Format and codes: rs_companies_norms.py.
+99.1 | d | D | is a company founded by one or more legal and/or natural persons as members to carry on a set activity under a common business name | | founders_min=1
+99.2 | o | D | is liable for its obligations with all its assets
+99.3 | d | M | is not liable for the obligations of the company, except up to the amount of a contribution not made to its assets
+99.4 | x | D | have more than 50 members | | members_max=50
+99.5 | o | D | change its legal form into that of a closed joint-stock company | the number of members rises above 50 but not above 100; that number holds for longer than one year | members_max=100; period_years_min=1
+100 | p | MS | regulate freely their mutual relations in the company and their relations with the company | ~law
+101.1.@ | o | founding act of a limited liability company | contain $
+- a the full name and residence of every natural person and the business name and seat of every legal person who is a member
+- b the business name and seat of the company
+- v the activity
+- g the amount of the basic capital, the amount, kind and value of each founder's contribution, and a description of the kind and the value of a non-cash contribution
+- d the way and time of making non-cash contributions and the time of paying cash contributions
+- đ the total amount of the founding costs, or the estimated amount of all costs paid by or charged to the company in connection with the founding, and as needed the costs before it was established that the company meets the conditions for starting operations
+- e the special benefits approved to any person who took part in the founding or in transactions before the founding or before it was established that the conditions for starting operations are met
+101.2 | p | founding act of a limited liability company | contain other provisions, including those the members' agreement may contain
+102.1 | p | D | have, besides the founding act, a members' agreement regulating in particular its operations and management | | | s1
+102.1 | o | MA | be drawn up in writing | | | Уговор чланова друштва сачињава се у писаној форми
+102.1.@ | o | MA | contain provisions on $
+- a the members' obligations to make additional contributions besides the basic ones, and the special compensation and consequences if they are not performed
+- b special conditions and the way of transfer of shares that differ from those of this Law
+- v the way of exercising the members' voting rights or right to a dividend (equal right, right according to the share in the basic capital, or a right set in another way)
+- g the decision-making procedure, including the procedure when decision-making among the members is blocked
+102.2 | d | MA | is not submitted with the application for registration
+102.3 | d | MA; amendments of the members' agreement | have legal effect from the day all members sign them | the members' agreement does not provide otherwise
+103 | d | FA | applies where it and the members' agreement of a limited liability company are not aligned
+104.1 | p | FA | provide that the founding costs are borne by the company or by the founders
+104.2 | o | F | bear the founding costs of the company | ~f
+104.3 | o | D | compensate the founders for the founding costs up to the amount stated in the founding act | the founding act provides that the company bears them; ~n
+105.1 | d | contribution to a limited liability company (ulog) | may be in cash or not in cash, including work performed and services rendered to the company
+105.2 | d | contributions of members of a limited liability company | need not be of equal value
+105.3 | o | M | make the contributions, in cash or not, in accordance with the founding act | ~n
+106.1 | p | MS | adopt a decision on making additional contributions | the founding act or the members' agreement provides for it
+106.2 | d | additional contributions (dodatni ulozi) | are proportional to the shares | ~fm
+106.3 | o | other members of the company | pay the additional contribution in proportion to their shares | a member does not make it in accordance with st. 2; ~fm
+106.4 | p | FA | provide that a member who does not perform the obligations of st. 1 and 2 is liable to the other members and the company for the damage caused
+107.1 | o | D | have a cash part of the basic capital of at least 1 KM | | capital_min_km=1 | Новчани дио...најмање 1 КМ
+107.1 | o | F | pay the cash part of the basic capital into a temporary account before the registration of the company | ~n | | и уплаћује се
+107.2 | o | F | pay at least a half of the cash part of the basic capital into a temporary account before the registration of the company | the cash part is 5.000 KM or more; ~n | capital_threshold_km=5000; paid_percent_min=50 | У случају да...до регистрације друштва
+107.2 | o | F | pay the rest of the cash part according to the payment times set in the founding act | the cash part is 5.000 KM or more; ~n | deadline_years=2; deadline_from=registration; capital_threshold_km=5000 | а остатак се
+107.3 | o | F | have a minimum cash part of at least 1 KM each | several persons found the company | amount_km_min=1
+107.4 | p | special law (poseban zakon) | set a higher minimum basic capital for financial and insurance organisations and companies carrying on activities set by law, founded as limited liability companies
+108.1 | c | A | increases the basic capital by a decision, by new contributions of members in cash or not, or by converting reserves available for the purpose
+108.2 | p | D | increase the basic capital by converting claims into a share | ~n
+108.3 | x | D | increase the basic capital on the basis of st. 2 in one year by more than a half of the basic capital existing when the assembly adopts the decision | ~n | increase_percent_max=50
+108.4 | c | A | reduces the basic capital by a decision | not below the minimum basic capital prescribed by law
+108.5 | p | D | reduce the basic capital on one basis at the same time as increasing it on another | in accordance with this Law; ~n
+108.6 | o | D | have the increase from the company's own funds and the reduction of the basic capital registered once a year | ~n | deadline_days=30; deadline_from=the annual assembly of members | | ~reg
+109 | d | provisions of this Law on the open joint-stock company | apply accordingly to limited liability companies as to the maintenance, increase and reduction of the basic capital, reserves, distribution of profit, covering of losses, disposal of large property and the assembly in case of a loss
+110.1 | d | M | acquires a share in the basic capital in proportion to the value of the contribution
+110.2 | d | M | may have one share in the company | | shares_max=1
+110.3 | d | shares acquired by a member | are joined with the existing share and make one share together | the member acquires one or more shares
+110.4 | p | S | be registered in the Central Registry | ~n
+110.5 | p | S | be denominated in an amount not divisible by a whole number, then in a decimal amount
+110.6 | d | shares registered in the Central Registry | are deemed securities and are freely transferable | registered in accordance with this Law
+110.7 | d | regulations on the securities market | apply accordingly to the keeping of the register of shares at the Central Registry and to the issue of reports | | | | ~sec
+110.8 | d | rights and obligations from shares registered in the Central Registry | are acquired from the day of entry in the Central Registry (constitutive entry) | the case of st. 4; regardless of the day of entry in the register of business entities
+111.1 | d | voting and property rights of members, including the part in the profit and in the liquidation surplus | are proportional to the members' shares in the total paid basic capital at the time the rights are exercised | ~f
+111.2 | d | rights to take part and vote at the assembly | are exercised on the basis of the report of the Central Registry | the Central Registry keeps the book of shares
+112.1 | d | shares not registered in the Central Registry | are not securities
+112.2 | x | ANY | acquire or dispose of shares of a limited liability company by a public offer | ~n
+112.3 | o | D | issue every member a certificate as evidence of membership and of the share | ~fm
+112.4 | o | CEN | issue a report (extract, certificate or other document) on the owners of shares from the book of shares | the case of čl. 110 st. 4
+113.1 | p | S | belong to one person or to several persons (co-owners of a share, suvlasnici udjela) | | | s1
+113.1 | d | CO-O | are deemed one member in relation to the company | | | s2
+113.2 | o | CO-O | exercise their voting and other rights through one common proxy | ~fm
+113.3 | o | CO-O | inform the company or the Central Registry in writing so that the common proxy is entered in the book of shares | the case of st. 2
+113.4 | d | notice of the company to the common proxy | is deemed given to all co-owners of the share | | | s1
+113.4 | d | notice of the company to any co-owner | is deemed given to all co-owners | the co-owners failed to identify a common proxy | | s2
+113.5 | o | CO-O | are jointly and severally liable to the company for all obligations to it concerning their share
+113.6 | d | legal acts of the company towards one co-owner of a share | have effect towards all co-owners of that share
+114.1 | o | D | keep a book of shares (knjiga udjela) at its seat
+114.2 | o | D | enter in the book of shares the name and residence, or business name, seat and unique identification number, of every member and of the common proxy of co-owners, the amount of the agreed and paid contribution, any secondary performances and additional contributions, encumbrances of shares, the number or percentage of votes of each share, all transfers with their time and the names of transferor and acquirer, and all changes of these data | ~n
+114.3 | p | D | transfer the obligation to keep the book of shares to the Central Registry
+114.4 | o | D | file with the register an application and documents for every change of the data in the book of shares, for registration and publication | | | | ~reg
+114.5 | o | CEN | deliver ex officio the data from the book of shares to the company on every change entered | the case of st. 3
+114.6 | p | M | inspect the book of shares and have copies
+114.7 | o | DM | is liable to the company for the accuracy of the data in the book of shares, in accordance with this Law
+114.8 | o | CEN | enter pledges on the shares of limited liability companies registered with it
+114.9 | p | shares for which the Central Registry keeps the book of shares | be traded on a stock exchange or another regulated public market | in accordance with the rules of the exchange or market
+115.1 | d | member of the company (član društva) | is, in relation to the company, the person entered as such in the book of shares, and in relation to third parties the person registered as such
+115.2 | d | M | is deemed entered in the book of shares on the day the application for entry in the register is filed | the application contains all data entered in the book of shares; regardless of when the entry was made
+115.3 | d | M | is entered in the book of shares at the moment of recording in the Central Registry | exception from st. 2; the Central Registry keeps the book of shares
+116.1 | d | OS | is a share that the company acquires from its members
+116.2 | x | D | subscribe its own shares, directly or indirectly through a third party acquiring them for its account
+116.3 | p | D | acquire from its members own shares, whether paid in full or not
+116.4 | p | D | acquire the shares of st. 3 by purchase from members because of the compulsory end of membership or on another basis | ~n
+116.5 | x | D | acquire own shares contrary to the provisions of this Law on limits of payments
+116.6 | d | OS | give the company no voting right, are not counted in the quorum and give no right to a dividend
+116.7 | o | D | cancel own shares or parts of them | they were not disposed of within one year; ~n | deadline_years=1; deadline_from=acquisition
+117.1 | p | D | take shares in pledge | the total amount of the claims secured by the pledge is lower than the value of the share, or of the paid share
+117.2 | d | provisions of this Law on the acquisition of own shares | apply when the company, or a person acting in their own name for its account, takes a member's share in pledge | | | | čl. 116
+118.1 | x | D | give, directly or indirectly, financial support of any kind for the purchase of its shares
+118.2 | d | prohibition of st. 1 | does not cover current transactions of financial organisations, nor an advance, credit or security given by the company for the acquisition of its shares by employees of the company or of connected companies
+118.3 | o | D | make the dispositions of st. 2 only within the limits of payments prescribed by this Law | ~n | | | čl. 128
+119.1 | p | D | withdraw and cancel shares | the cases set by the founding act or the members' agreement
+119.2 | c | A | adopts the decision on the withdrawal and cancellation of shares | ~fm
+119.3 | o | decision of the assembly on the withdrawal and cancellation of shares | contain the ground, the amount paid to the member whose share is withdrawn and cancelled, and the effect of the cancellation on the basic capital
+119.4 | o | D | enter the decision of st. 2 in the book of decisions | ~n
+119.5 | d | member whose share was withdrawn and cancelled | loses the rights and obligations they had on the basis of that share
+120.@ | p | M | transfer the share freely $ | this Law, the founding act or the members' agreement does not provide otherwise
+- a to another member or to the company
+- b to the transferor's spouse, brother, sister, ancestor, descendant or the descendant's spouse
+- v to the statutory representative or heir of the member | after the member's death
+- g by a status change in accordance with this Law
+121.1 | o | M | offer the share or a part of it first to the company | before offering it to a third party who is not a person of čl. 120
+121.2 | c | A | decides on the use of the company's right of pre-emption | within the time set by the founding act or the members' agreement | | Ако друштво не искористи...скупштина чланова друштва
+121.2 | o | M | deliver the offer to the other members in accordance with the founding act or the members' agreement | the company did not use the right of pre-emption in the time set by the founding act or the members' agreement; ~n | | Ако друштво не искористи
+121.3 | d | offer of a share (ponuda) | is deemed refused | the company or the members do not inform the selling member of the decision within the time set by the founding act or the members' agreement
+121.4 | p | D; other members of the company | make a counter-offer to the member offering the share for sale | | | Друштво са ограниченом...нуди продају удјела
+121.4 | o | member offering the share for sale | give written notice of the acceptance of the counter-offer; without an answer in that time it is deemed refused | | deadline_days=10; deadline_from=receipt of the counter-offer | а члан мора
+121.5 | p | D | distribute the whole or a part of the acquired share to one or more members | it accepted the offer; all members who voted for the acquisition approve the distribution | | s1
+121.5 | o | members who voted for the purchase of the share | buy the share in proportion to their share in the basic capital | the company cannot acquire it because of the limits of payments of this Law | | s2 | čl. 128
+121.6 | p | M | transfer the share or the offered part to a third party at the price and on the other conditions of the offer to the company and members, or at a higher price | the offer to the company and the members was refused | deadline_days=60; deadline_from=the notice of refusal or the expiry of the time for informing of the decision
+122 | p | D; MS | buy the share with priority in accordance with čl. 121 and the law on enforcement procedure | the share is transferred in court enforcement proceedings | | | law on enforcement procedure
+123.1 | o | transferor and acquirer of a share | transfer the share by a written contract with notarially certified signatures of both | ~n | | s1
+123.1 | d | transfer of a share (prenos udjela) | does not require an amendment of the founding act | ~f | | s2
+123.2 | o | transferor and acquirer of a share | report to the company without delay the transfer, the change of member and the time of the change, for entry in the book of shares | | | s1
+123.2 | d | transfer of a share (prenos udjela) | has legal effect towards the company from the day it receives the notice of the transfer | | | s2
+123.3 | d | acquirer of a share (sticalac udjela) | becomes a member of the company | they agree in writing to become a member and state that the founding act and the members' agreement bind them; they are entered in the book of shares in accordance with the law
+123.4 | d | transfer of a share to heirs | has legal effect in accordance with the act on inheritance
+124.1 | p | M | divide the share | inheritance, legal succession of the member or transfer to two or more persons; ~n
+124.2 | p | FA; MA | exclude the division of a share or allow it only in set cases, such as a transfer to two or more persons
+124.3 | d | provisions of this Law on the transfer of a share | apply to the transfer of a share in whole or in part
+125.1 | p | M | pledge the share to secure a credit or another obligation of theirs | ~fm
+125.2 | o | M | have the pledge of the share entered in the register of pledges and in the book of shares | ~n
+125.3 | d | pledgee (zalogoprimac) | has no voting right or right of management in the company until they become a member | ~fm
+125.4 | d | consent given to the pledge of a share | does not mean consent to the transfer of the share to a third party | the founding act or the members' agreement requires consent to the pledge; the given consent does not provide otherwise
+126.1 | o | MB | submit to the annual assembly of members the financial reports and the reports on operations, and as needed the report of the independent auditor, for adoption
+126.2 | d | adoption of the financial or other reports by the assembly | does not affect the rights of members in good faith | the reports later prove incorrect or wrong
+127.1 | p | D | make payments to the members at any time | ~fm; the payment is not contrary to the provisions of this Law on limits of payments
+127.2 | o | D | make every payment to the members in money and in proportion to the share in the basic capital when the decision on the payment is adopted | ~fm; ~n
+127.3 | p | MA | contain other provisions on payments to members, in particular on their time and amount, the majority of members of the assembly that decides, the amount or the power of the director or management board to declare or make the payment, the day on which the members entitled to a part of the profit are determined, and additional limits of payments
+127.4 | d | M | becomes a creditor of the company in relation to a payment | they acquired the right to that payment
+128.1.@ | x | D | make payments to its members if after the payment $
+- a its net assets would be lower than its basic capital increased by the amount put into the statutory reserves and the amount it must put into reserves for the year of the payments
+- b it would be unable to pay its debts expected to fall due in the regular course of business
+128.2 | p | D | make payments to its members | exception from st. 1; the financial reports prepared in accordance with the law on accounting and auditing show that the payment is reasonable in the circumstances | | | law on accounting and auditing
+129.1 | o | M | return to the company the amounts received | the company made payments to them contrary to čl. 128; they knew, or in the circumstances must have known at the time, that the payments were not allowed
+129.2 | o | M; DM | are liable to the company for the prohibited payments | they are responsible for them; they knew, or in the circumstances must have known at the time, that the payments were prohibited
+129.3 | o | persons of st. 1 and 2 | are jointly and severally liable | more than one of them is liable in connection with the prohibited payments
+129.4 | p | MA | provide that the members must make good the reduction of the basic capital | the members of the company's bodies of st. 2 cannot compensate the company for the prohibited payments
+130.1 | p | M | claim the return of a loan in bankruptcy only as a bankruptcy creditor with an unsecured claim | they gave the company a loan at a time of business crisis instead of increasing the equity as a good businessperson | | | ~st
+130.2 | p | T | claim in the bankruptcy against the company the return of the loan, for the amount not recovered from the security, as a bankruptcy creditor with an unsecured claim | they gave the company a loan in the case of st. 1; a member gave security for the loan; the lender did not recover the loan from the security
+130.3 | d | provisions of st. 1 and 2 | apply also to other transactions of members and third parties that correspond to giving the loan of st. 1 and 2
+130.4 | d | provisions of st. 1 to 3 | do not apply to a member whose share does not exceed 1/10 of the basic capital and who is not a director or a member of the management board | | capital_share_max=1/10
+130.5 | o | member who gave security for the return of the loan | return to the company the amount of the loan paid | the company returned the loan in the cases of st. 1 to 3 in the last year before the proposal to open bankruptcy or after it was filed | period_years=1
+130.6 | d | obligation of st. 5 | exists up to the amount of the security given by the member for the return of the loan at the time it was returned
+130.7 | d | M | is released from the obligation of st. 5 | they put the object of the security given to the creditor at the company's disposal
+130.8 | d | provisions of st. 1 to 7 | apply also to other transactions of giving a loan within the meaning of the law of obligations | | | | ~oo

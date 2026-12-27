@@ -1,0 +1,225 @@
+# RS law on companies, čl. 1 to 47: general provisions (MH-2575). Format and codes: rs_companies_norms.py.
+1 | d | LAW | governs the founding of companies, their management, the rights and obligations of founders, partners, members and shareholders, the connecting and reorganisation of companies (status changes and changes of legal form) and their liquidation
+2.1 | d | CO | is a legal person founded by legal and/or natural persons to carry on an activity with the aim of making a profit
+2.2 | d | legal forms of companies (pravne forme privrednih društava) | are the general partnership, the limited partnership, the limited liability company and the joint-stock company (open and closed)
+2.3 | p | special law (poseban zakon) | set other legal forms of companies besides those of st. 2
+3.1 | d | BU | is a separate organisational part of a company through which the company carries on its activity in accordance with the law
+3.2 | d | BU | has no legal personality and acts in legal transactions in the name and for the account of the company
+3.3 | o | CO | is liable without limit for obligations to third parties arising in the operations of its business unit
+3a.1 | c | assembly of the company; partners; general partners | adopts the decision founding a business unit | the founding act or the statute does not provide otherwise
+3a.2.@ | o | decision founding a business unit (odluka o osnivanju poslovne jedinice) | contain $
+- a the business name of the company and the name and address of the business unit
+- b the activities of the business unit
+- v the personal name of the representative of the business unit and the scope of their powers | the representative of the business unit differs from the representative of the company
+3a.3 | o | CO | register the business unit in accordance with the law on the registration of business entities | the business unit is outside the seat of the company; no special regulation provides otherwise; ~n | | | ~reg
+3b.1.@ | o | BU | act in legal transactions under the business name of the company, stating $
+- a that it is a business unit
+- b the name and address of the business unit | the address differs from the address of the company's seat
+3b.2 | d | provisions on the use of the business name and other data in the documents of a company | apply accordingly to the documents of the business unit | | | | čl. 22
+3v.1 | d | business unit of a foreign company (poslovna jedinica stranog privrednog društva) | is a separate organisational part of the foreign company through which it carries on its activity in Republika Srpska in accordance with the law
+3v.2.@ | o | decision founding a business unit of a foreign company (odluka o osnivanju poslovne jedinice) | contain $
+- a the name and address of the business unit
+- b the activities of the business unit
+- v the personal name of the representative of the business unit and the scope of their powers
+- g the name, legal form and seat of the founder of the business unit
+- d the name and seat of the register in which the founder is registered
+- đ the personal name of the representative of the founder
+- e the registered capital of the founder | that figure is registered under the law of the state in which the founder is registered
+3v.3 | o | business unit of a foreign company (poslovna jedinica stranog privrednog društva) | have the data of st. 2, and changes of those data, registered | on registration of the business unit; ~n | | | ~reg
+4 | d | CO | is founded for an indefinite time | the founding act does not provide that it lasts until a set time, a set event or the reaching of a set aim
+5.1 | p | CO | carry on all activities allowed by law
+5.2 | o | CO | obtain the consent, permit or other act of the competent authority before carrying on an activity | a law prescribes that the activity may be carried on only on the basis of such an act; ~n
+5.3 | x | CO | carry on in another legal form an activity reserved for a set legal form of company | a special law prescribes the legal form for the activity; ~n
+6.1 | p | CO | carry on its activity in premises that meet the conditions of technical equipment, safety at work, protection and improvement of the environment, and other prescribed conditions
+6.2 | o | competent inspection authority (nadležni inspekcijski organ) | check that the conditions of st. 1 are met | | deadline_days=45; deadline_from=delivery of the decision on the registration of the company
+6.3 | p | CO | begin an activity that comprises production, trade, distribution, processing or storage of substances dangerous and harmful to human health and the environment | the competent authority has established by a decision that the conditions of st. 1 are met
+7.1 | o | CO | be founded by a founding act, which is a founding contract where there are several founders and a founding decision where there is one founder | ~n
+7.2 | d | F | is a person who founds a company within the meaning of this Law | | | s1
+7.2 | o | F | sign the founding act, all founders of the company | | | s2
+7.3 | o | F | have the founding act processed by a notary (notarska obrada) | the company is not a single-member limited liability company paying the prescribed minimum cash part of the basic capital; ~n | | Оснивачки акт привредног друштва нотарски се обрађује, осим код једночланог друштва са ограниченом одговорношћу
+7.3 | o | F | have the signature on the founding act certified by a notary (notarska ovjera potpisa) | the company is a single-member limited liability company paying the prescribed minimum cash part of the basic capital; ~n | | код једночланог друштва...потписа оснивача
+7.3 | o | FA | have the content laid down by this Law for the legal form of the company | | | има садржину
+7.4 | o | GP; LP | have amendments of the founding act processed by a notary (notarska obrada) | no special law provides otherwise; ~n | | Измјене и допуне...нотарски се обрађују
+7.4 | o | D; JSC | have amendments of the founding act confirmed by a notary (notarska potvrda) | the company is not a single-member limited liability company of st. 3; no special law provides otherwise; ~n | | друштва са ограниченом одговорношћу и акционарског...из става 3. овог члана
+7.4 | o | D | have the signature of the founder or authorised person on amendments of the founding act certified by a notary | the company is a single-member limited liability company of st. 3; no special law provides otherwise; ~n | | код једночланог друштва
+7.5 | d | single-member limited liability company (jednočlano društvo sa ograničenom odgovornošću) | authentication and electronic signing replace the notarial certification of the signature | electronic registration of the founding or of changes of the founding act; the company pays the prescribed minimum cash part of the basic capital; exception from st. 3 and 4 | | | law on electronic signature; law on electronic document
+7.6 | p | GP; LP | have a partnership agreement besides the founding act | | | Поред оснивачког акта...ортака друштва
+7.6 | p | D | have a members' agreement or a statute besides the founding act | | | друштво са ограниченом одговорношћу може...статут друштва
+7.6 | p | JSC | have a statute besides the founding act | | | а акционарско друштво и статут
+7.7 | d | founders and persons who join a company after its founding | are partners in a general partnership, partners (general or limited) in a limited partnership, members in a limited liability company and shareholders in a joint-stock company
+8 | d | CO | acquires legal personality at the moment of entry in the register of business entities | | | | ~reg
+9 | o | CO | have data on the company registered, and the registration published, in accordance with the law on the registration of business entities | ~n | | | ~reg
+10.1 | d | T | is deemed to know the registered data on a company | after the data, or an extract of the data or of the documents on which the registration is based with a reference to them, were published
+10.2 | d | T | is deemed to know, or to have been able to know from the circumstances, the data and documents of st. 1 before their publication | after they were deposited in the register; the company proves it
+10.3 | x | CO | invoke against third parties the published data | the published data differ from the registered ones; the third parties relied on the data in the register
+11.1 | d | registration of the founding of a company (registracija osnivanja) | is null and void in the cases prescribed by this Law and by the law on the registration of business entities | | | | ~reg
+11.2.@ | d | registration of the founding and of other data of a company | is null and void if $ | the text joins the items of the list by 'i' (and)
+- a the number of founders is lower than the number laid down by this Law
+- b not all founders have legal and business capacity
+- v the founding act is not drawn up in the prescribed form
+- g the founding act does not contain the business name, the value and kind of each founder's contribution or the amount of the basic capital prescribed by this Law, or the activity of the company
+- d the minimum amount of the contributions was not paid in accordance with this Law
+- đ the activity of the company is unlawful or contrary to the public interest
+11.3 | o | C | set a time limit for remedying the defects and stay the procedure for that time | the ground of nullity of the registration can be removed; after the procedure for establishing nullity was initiated | deadline_days_max=90
+11.4 | d | nullity of the registration (ništavost registracije) | has no effect on the company's transactions with third parties in good faith
+11.5 | o | members and shareholders | are jointly and severally liable for the claims of the company's creditors | the nullity of the registration of the company was established
+12.1 | o | F; other persons | are jointly and severally liable with all their property for obligations assumed in connection with the founding of the company | no contract with the third parties who have the claims provides otherwise
+12.2 | o | CO | is liable jointly and severally with the founders or other persons for the obligations of st. 1 | the company assumes those obligations after registration in accordance with this Law
+13.1 | o | PM | contribute their agreed contributions to the company's assets, in accordance with this Law, the founding act, the agreement or another act of the company
+13.2 | d | contributions (ulozi) | give partners and members a share in the company, and shareholders its shares (akcije)
+13.3 | o | PM | are liable to the company for the damage caused | they do not perform their obligations in connection with the founding or give incorrect data on the contribution
+13.4 | d | LAW; law on obligations | apply to the performance of obligations to the company concerning a contribution to its assets | | | | ~oo
+13.5 | p | PM | contribute in cash an amount equal to the value of an agreed non-cash contribution that was not made | they did not make the agreed non-cash contribution; the company gave prior consent
+13.6 | d | contributed assets | are the property of the company | the contribution is a right of ownership | | сви унесени улози...својина су друштва
+13.6 | x | PM | use the contributed assets as their personal property | the contribution is a right of ownership | | сви унесени улози
+13.7 | x | CO | release partners, members or shareholders from liability or reduce their obligations arising from liability
+13.8 | x | PM | have a contribution returned or receive interest on it | | | s1
+13.8 | d | payments for the withdrawal and cancellation of shares or the acquisition of own shares, and other payments under this Law | are not deemed to be a return of contributions or payment of interest on them | they are made in accordance with this Law | | s2
+13.9 | o | transferor and acquirer of a share | are jointly and severally liable for the transferor's obligations concerning the contribution that arose before the transfer | ~law
+13.10 | p | CO; PM | enforce the company's rights arising from the liability under st. 1 to 9 | a partner, member or shareholder: has or represents at least 5% of the basic capital | capital_share_percent_min=5
+13.11 | d | assets of the company (imovina društva) | are the right of ownership and other property rights that the company has on the contributions or acquired by its operations
+13.12 | d | CAP | is the total value of the shares (udjeli or akcije) in the company
+13.13 | d | net capital (neto kapital) | is the difference between the total value of the assets and the total obligations of the company
+13a | p | CO | increase its basic capital in the way laid down by this Law, and by converting creditors' claims into shares without a limit as to the amount of the basic capital | the conversion: in accordance with the law on restructuring and on reorganisation of the debtor in bankruptcy | | | ~st
+14.1 | d | non-cash contributions (nenovčani ulozi) | are contributions in things and rights, in shares of other companies, and in work and services
+14.2 | c | partners, members or shareholders | establish by agreement the value of non-cash contributions, in accordance with the founding act | general partnership, limited partnership, limited liability company or closed joint-stock company
+14.3 | p | partners, members or shareholders | entrust the valuation of a non-cash contribution to an authorised appraiser or ask the court to set it in a non-contentious procedure | the value was not established in the way of st. 2
+14.4 | c | authorised appraiser chosen by the founders from the list of authorised appraisers; C | values the non-cash contributions of an open joint-stock company | the court: in a non-contentious procedure at the founder's request
+15.1 | d | LIM; M; SHR | may be personally liable to third parties for the company's obligations | they misuse the company for unlawful or fraudulent aims, or dispose of its assets as their own as if the company did not exist as a legal person
+15.2 | o | LIM; M; SHR | are jointly and severally liable for the company's obligations | the cases of st. 1
+15.3 | c | C | establishes the liability of st. 1 and 2, taking into account all circumstances of the misuse, in particular that the general principle of limited liability does not apply to the cases of st. 1
+16.1 | d | seat of the company (sjedište) | is the place from which the company's affairs are managed
+16.2 | o | CO | set its seat by the founding act and have it registered in accordance with the law on the registration of business entities | ~n | | | ~reg
+17.1 | d | NAME | is the name under which the company operates
+17.2 | x | NAME | be interchangeable with the business name of another company or cause confusion about the company or its activity
+18.1 | o | business name of a general partnership | contain the designation "ortačko društvo" or the abbreviation "o. d." or "od"
+18.2 | o | business name of a limited partnership | contain the designation "komanditno društvo" or the abbreviation "k. d." or "kd"
+18.3 | o | business name of a limited liability company | contain the designation "društvo s ograničenom odgovornošću" or the abbreviation "d. o. o." or "doo"
+18.4 | o | business name of a joint-stock company | contain the designation "akcionarsko društvo" or the abbreviation "a. d." or "ad"
+18.5 | o | business name of a company in liquidation or in bankruptcy | contain also the designation "u likvidaciji" in liquidation and "u stečaju" in bankruptcy
+19 | p | CO | use one or more modified or shortened business names besides its business name | those names are stated in the founding act; under the same conditions and in the same way as the business name
+20.1 | p | NAME | contain the name of Republika Srpska or of a unit of local self-government, their insignia or marks imitating them | the competent authority gave prior consent
+20.2 | p | NAME | contain the name or symbols of a foreign state or an international organisation | in accordance with the regulations of that state or organisation
+20.3 | x | NAME | contain or imitate official marks for the control and guarantee of quality
+21.1 | p | NAME | contain the name or part of the name of a natural person | that person consents; if the person has died, all heirs of the first order of succession consent
+21.2 | p | person whose name is in the business name; heirs of that person | demand the deletion of the person's name from the business name | the company by its operations or otherwise harms the honour and reputation of the person; the heirs: the person has died
+22.1 | o | CO | state in business letters and other documents sent to third parties, also in electronic form: its business name and legal form, seat, the register in which it is registered and its registration number, the business name and seat of the bank with its account, the account number and the tax identification number
+22.2 | o | D; JSC | state in business letters and other documents, besides the data of st. 1, the basic capital and how much of it is paid and contributed and how much subscribed
+22.3 | o | single-member limited liability company; single-member joint-stock company | state in business letters and other documents that it is a single-member company
+23.1 | o | NAME | be in one of the languages and scripts in official use in Republika Srpska
+23.2 | p | NAME | be in a foreign language or contain single foreign words | the words are the name or business name of a partner, member or shareholder or their trade or service mark, or are usual in the language in official use, or are words of a dead language
+24.1 | p | CO | transfer its business name to another person | only together with its assets or with at least 30% of the book value of the assets in the last annual balance sheet (large property, imovina velike vrijednosti) | assets_share_percent_min=30
+24.2 | o | CO | obtain the consent of the person whose personal name is in the business name for its transfer; of the heirs if the person has died | the business name contains a personal name; ~n
+24.3 | o | CO | adopt the decision on a change of the business name in the way set by the founding act | ~n
+25.1 | o | REP | observe towards the company all limits of the power of representation set by the founding act, the partnership or members' agreement, the statute or a decision of the competent body
+25.2 | o | REP | is liable for the damage caused to the company or to the third party with which the transaction was concluded | they exceed the limits of st. 1
+25.3 | x | CO | invoke against third parties the limits of the representative's powers, published or not | | | s1
+25.3 | p | CO | invoke against third parties a limit under which two or more persons represent it jointly | in accordance with čl. 10 | | s2
+25.4 | d | transactions of the representative outside the company's activity stated in the founding act | bind the company | the company does not prove that the third party knew, or could have known from the circumstances, that they are outside that activity; publication alone is not sufficient proof
+25.5 | d | published data on persons authorised to represent the company | bind the company even when their election was irregular | the company does not prove that the third parties knew or could have known of the irregularities
+26.1 | d | PROC | is a statutory form of authorisation by which a company authorises one or more persons to conclude transactions and perform acts connected with its activity
+26.2 | d | PROC | is deemed to be given for the whole company | it does not expressly state that it is given for a business unit
+26.3 | d | PROC | does not contain a power to conclude transactions for the disposal and encumbrance of immovables | | | s1
+26.3 | x | CO | limit the powers of the procuration, give it for a set time or tie it to set conditions | ~n | | s2
+26.4 | d | limits of the procurator's powers | have no effect against third parties
+27.1 | p | CO | give the procuration to one person or to several, as an individual or a joint one
+27.2 | p | PRO | exercise alone all powers of representation arising from the procuration | the procuration was given to several persons as an individual one
+27.3 | d | transactions and acts of joint procurators | are valid only with the consent of all of them | the procuration was given to several persons as a joint one | | правни послови које...свих тих лица
+27.3 | d | declarations and acts of third parties made to one procurator | are deemed made to all procurators | the procuration was given to several persons as a joint one | | изјаве воље
+27.4 | o | CO | give the procuration in writing | ~n
+27.5 | x | CO | give the procuration to anyone other than a natural person | ~n
+27.6 | x | PRO | transfer the procuration to another person
+28 | o | PRO | sign for the company with their full name and a clear statement of their capacity, with the mark "pp"
+29.1 | p | CO | revoke the procuration at any time
+29.2 | x | CO | waive the right to revoke the procuration
+29.3 | p | PRO | exercise against the company the rights arising from the contract on which the procuration is based | the procuration was revoked
+29.4 | d | PROC | does not end by the death or the termination of the only member or shareholder of the company that gave it
+30.1 | o | statutory representative of the company (zakonski zastupnik) | file with the register of business entities the application for entry of the giving and the revocation of the procuration | | | | ~reg
+30.2 | o | PRO | deposit their signature, with the mark of their capacity | at registration
+30.3 | d | PROC | has no legal effect | it is not entered in the register of business entities
+31.1.@ | d | persons with duties to the company (dužnosti prema privrednom društvu) | are $ | in accordance with this Law
+- a the partners of a general partnership and the general partners of a limited partnership
+- b the persons deemed controlling members of a limited liability company or controlling shareholders of a joint-stock company
+- v the representatives of the company
+- g the members of the management board, executive board and audit committee and the internal auditor of a limited liability company and a joint-stock company
+- d the persons with contractual powers to manage the company's affairs
+- đ the liquidation trustee of the company
+31.2 | o | DUT | act in the interest of the company
+32.1 | o | DUT | perform their tasks in that capacity conscientiously, with the care of a good businessperson, in the reasonable belief that they act in the best interest of the company
+32.2 | o | DUT | base their judgment on information and opinions of persons expert in the field whom they believe to be conscientious and competent in it
+32.3 | d | DUT | is not liable for damage to the company arising from the judgment | they act in accordance with st. 1 and 2
+33.1 | o | DUT | act conscientiously and loyally towards the company
+33.2 | x | DUT | use the company's assets in their personal interest, use privileged information for personal enrichment, misuse positions in the company for personal enrichment, use the company's business opportunities for personal needs, and the like (duty of loyalty) | they have a personal interest
+34.1.@ | d | personal interest (lični interes) | exists if the person with duties to the company or a member of their family is $ | the text joins the items of the list by 'i' (and)
+- a a contracting party in a transaction with the company
+- b in a financial relation with a person from the transaction or act who concludes a contract with the company or has financial interests in it | the relation may reasonably be expected to influence their conduct against the interest of the company
+- v under the controlling influence of a party to the transaction or act or of a person with a financial interest in it | the influence may reasonably be expected to affect their conduct against the interest of the company
+34.2.@ | d | family members of a person with duties to the company (članovi porodice) | are $
+- a the spouse, and the parents, brother or sister of the spouse
+- b the child, parents, brother, sister, grandchild or the spouse of any of them
+- v blood relatives in the direct line and in the collateral line to the second degree, the adopter and adoptee, and relatives by marriage up to and including the first degree | | collateral_degree_max=2; affinity_degree_max=1
+- g other persons living with them in a common household
+34.3 | d | connected persons (povezana lica) | are the persons of st. 1 items b) and v) and of st. 2 | | | | čl. 34 st. 1
+35.1.@ | d | person concluding a transaction with the company | does not breach the conflict-of-interest rule of čl. 34 and is not liable for damages if the transaction was approved in good faith by $
+- a all other partners (general partnership) or all general partners (limited partnership) without a personal interest | the founding act does not provide that a majority of them decides
+- b a majority of the votes of the assembly of members without a personal interest | limited liability company
+- v a majority of the votes of the members of the management board without an interest in the transaction, and where there is no such majority a majority of the votes of the shareholders without a personal interest | joint-stock company
+35.2 | d | approval of a transaction (odobrenje pravnog posla) | is valid | all material facts connected with the personal interest were disclosed or otherwise known to the partners, members, board members or shareholders deciding on it
+35.3 | o | B | inform the assembly of shareholders at its first following session of the approval and of the transaction | the management board, in which there is a conflict of interest, approved a transaction with a joint-stock company; ~n
+35.4 | d | person concluding a transaction with the company | does not breach the conflict-of-interest rule of čl. 34 and is not liable for damages | they prove that the transaction was in the interest of the company when concluded or when performed
+35.5 | d | transaction with a conflict of interest | is null and void | it was not approved in accordance with st. 1 and 2, or the proof of st. 4 was not given
+35.6 | p | persons of čl. 13 st. 10 | exercise the rights laid down by this Law | the company does not approve a transaction with a conflict of interest
+36.1 | x | DUT | be engaged, directly or indirectly (through connected persons), in another company with a competing activity | they did not obtain approval in accordance with čl. 35
+36.2.@ | d | prohibition of competition (zabrana konkurencije) | includes in particular $
+- a employment
+- b the capacity of entrepreneur
+- v the capacity of partner or general partner
+- g the capacity of controlling member or shareholder
+- d the capacity of member of a company body of čl. 31 st. 1 item g)
+- đ representatives of the company
+- e the liquidation trustee of the company
+- ž persons with contractual powers to manage the company's affairs
+36.3 | p | FA | provide that the prohibition of st. 1 and 2 also holds after those capacities end | not longer than two years | period_years_max=2
+37.1.@ | p | CO | have, besides damages, $ | a breach of the conflict-of-interest rule and of the prohibition of competition
+- a the transactions the person made for their own account recognised as made for the account of the company
+- b every sum earned from the transactions made for that person's account handed over to it
+- v all claims arising from the transaction made for that person's account assigned to it
+37.2 | p | CO; PM | exercise the company's right arising from the breach | a partner, member or shareholder: has or represents at least 5% of the basic capital | deadline_months=6; deadline_from=learning of the breach; deadline_years_objective=10; deadline_years_objective_from=the breach; capital_share_percent_min=5
+38.1 | d | business secret (poslovna tajna) | is information on the operations designated by the founding act, the partnership or members' agreement, or the founding act or statute of a joint-stock company | it is obvious that it would cause the company considerable damage if it came into the possession of a third person
+38.2 | d | information whose publication is mandatory by law, or connected with a breach of law, good business practice or business morals, including a founded suspicion of corruption | is not a business secret and its publication is lawful | the publication aims to protect the public interest
+38.3 | o | DUT | is liable for the damage caused to the company | they did not act in accordance with laws and other regulations in keeping or communicating a business secret
+38.4 | o | CO | give full protection to a person who, acting conscientiously and in good faith, points out corruption to the competent authorities
+39.1 | p | GP; LP; D; closed joint-stock company | set other duties to the company besides those of čl. 32, 34, 36 and 38
+39.2 | p | CO; open joint-stock company | set, by the founding act, the partnership or members' agreement or the statute, the transactions, the kind, manner and place of work that are not prohibited competition with the company
+40.1 | p | PM | bring an individual action in their own name for damage caused to them | against a person with duties to the company of čl. 31 st. 1; the damage was caused by a breach of the duties laid down in accordance with this Law
+40.2 | d | duties to a general partnership | are at the same time duties to its partners | ~fp
+40.3 | p | one person | bring the action of st. 1 in their own name or, for several persons acting together, in their name
+41.1 | p | LIM; M; SHR | bring in their own name and for the account of the company an action for damage caused to the company (derivative action, derivativna tužba) | against a person with duties to the company of čl. 31 st. 1; the damage was caused by a breach of their duties to the company
+41.2.@ | p | LIM; M; SHR | bring the derivative action only if they $ | all items of the list are met together
+- a have the capacity of limited partner, member or shareholder when the action is brought, or acquire it by obtaining shares from a person who had it at that time
+- b hold shares representing at least 5% of the basic capital, their shares being counted together | | capital_share_percent_min=5
+- v asked the company in writing, before the action, to bring it | the request was refused or not acted on in time | deadline_days=30; deadline_from=filing of the request
+41.3 | o | LIM; M; SHR | address the request of st. 2 item v) to all general partners in a limited partnership, and in a limited liability company and a joint-stock company to the director, the members of the management board or other persons authorised to bring the action | ~n
+41.4 | o | LIM; M; SHR | attach to the derivative action evidence that they took beforehand the steps of st. 2 item v)
+41.5 | x | parties to the derivative action | end the procedure on the derivative action out of court | ~n
+41.6 | d | damages obtained by the derivative action | belong to the company | | | Остварена накнада...припада привредном друштву
+41.6 | p | person who brought the derivative action | have their costs compensated | | | лице које је поднијело
+41.7 | d | GP | st. 1 to 6 do not apply to it | ~fp
+42 | p | person bringing the actions | conduct both court procedures at the same time | the individual and the derivative action were brought at the same time | | У случају истовременог...оба судска поступка
+42 | d | individual action (individualna tužba) | is not subject to the limits of čl. 41 | the individual and the derivative action were brought at the same time | | у том случају
+43.1 | o | CO | inform its partners, members or shareholders of its operations and financial position and make available to them the information and documents that must be made available under this Law, the founding act or the statute
+43.2 | o | competent body or authorised person of the company | is liable for the damage caused to the partners, members or shareholders | they do not act as st. 1 requires
+43.3 | p | partners, members and shareholders | file a written request that the court order, in a non-contentious procedure, compliance with st. 1 | the competent body fails to perform the duty of st. 1
+44.1 | o | CO | publish the information contained in the documents set by the law on the securities market | it issues securities by public offer | | | ~sec
+44.2 | o | CO | publish the information of st. 1 in accordance with the law on the securities market and the regulations of the Securities Commission | it issues securities by public offer | | | ~sec
+45.1 | x | persons convicted of set criminal offences in the field of the economy and official duty; persons who breached the provisions of this Law on limits of payments | be a representative, member of the management board, procurator or liquidation trustee | while the legal consequences of the conviction last; the conviction: in accordance with a special law, in connection with their duties in the company
+45.2 | x | members of company bodies exercising supervision and persons connected with them | be members of the bodies that manage and represent the company | they supervise in that company and in companies connected with it
+46.1 | c | court of the company's seat (sud sjedišta privrednog društva) | decides disputes arising from this Law | ~law
+46.2 | c | C | decides in a non-contentious procedure | the cases laid down by this Law or arising from it
+46.3 | o | first-instance court (sud prvog stepena) | adopt the decision, the procedure being urgent | the cases of st. 2; ~law | deadline_days=60; deadline_from=receipt of the request
+46.4 | p | parties to the non-contentious procedure | appeal against the court's decision, the appeal not staying enforcement | the matters of st. 2; ~n | deadline_days=8; deadline_from=receipt of the decision
+46.5 | o | second-instance court (sud drugog stepena) | decide on the appeal | | deadline_days=30; deadline_from=receipt of the appeal
+47.1 | d | claims of partners, members and shareholders against the company | become time-barred | they arose from that capacity; no law regulates a particular claim otherwise | limitation_months=6; limitation_from=learning of the reason for bringing the action; limitation_years_objective=10; limitation_years_objective_from=the due date
+47.2 | d | claims of the company's creditors against partners, members and shareholders | become time-barred | no law sets another limitation period for a particular claim | limitation_months=6; limitation_from=learning of the reason for bringing the action; limitation_years_objective=10; limitation_years_objective_from=the end of the company or of the capacity of partner, member or shareholder
+47.3 | d | claims of the company against partners, members, shareholders, members of its bodies, the representative and the liquidation trustee | become time-barred under st. 1 and 2 | they arose from that capacity
+47.4 | d | claims of shareholders of open joint-stock companies to a dividend | become time-barred | exception from st. 1 | limitation_years=10; limitation_from=the decision of the assembly of shareholders on the payment of the dividend

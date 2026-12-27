@@ -19,3 +19,17 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   when counted back from an assembly, `ownership_share_percent` and `minority_share_percent_min` for shares in a company.
 - More English words: `firma` firm, `poslovno ime` business name, `podružnica` branch, `spajanje` consolidation, `pripajanje` merger, `podjela` division, `osnovni kapital` basic capital,
   `prokura` procuration, `zaključak` conclusion (procedural order), `rješenje` decision, `izvod` extract.
+- RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576 the rest; codes in `WHO` and `SAID` of `scripts/corpus/rs_companies_norms.py`) uses these addressees: `company (privredno društvo)` in the general part,
+  then the legal form (`general partnership (ortačko društvo)`, `limited partnership (komanditno društvo)`, `limited liability company (…)`, `joint-stock company (akcionarsko društvo)`); `partner of a general partnership (ortak)`,
+  `general partner (komplementar)`, `limited partner (komanditor)`, `member of a limited liability company (član društva)`, `shareholder (akcionar)`, together `partner, member or shareholder (…)`; `assembly of members (skupština članova)`,
+  `director or management board (direktor ili upravni odbor)`, `audit committee (odbor za reviziju)`, `internal auditor (interni revizor)`; `person with duties to the company (lice iz čl. 31 st. 1)`; `Central Registry (Centralni registar)`.
+  - **Optional rules**: 'ако оснивачким актом … није другачије одређено' is always a condition ("the founding act or the members' agreement does not provide otherwise"), also where a separate article or paragraph says it for a whole
+    group (čl. 67, 94, 155 st. 7, 157 st. 5: named in brackets). A norm without that condition binds whatever the acts of the company say, so compare the conditions before two norms.
+  - **What an act of the company may provide** is a `permission` of that act (`founding act`, `partnership agreement`, `members' agreement`); what it must contain an `obligation` of it, one per item.
+  - **Liability** ('одговара', 'одговоран је') is an `obligation` of who is liable; 'не одговара' a `definition`. Competence of a body ('одлучује о', 'надлежан је за') is a `competence`, one per item; how it must decide (majority, quorum, time)
+    an `obligation` with `majority` or `quorum`.
+  - **Convening** and other acts of the company in the passive: the body that does them elsewhere in the law, else the company, with the condition `the text names no actor (passive)`.
+  - **Lists in Cyrillic letters** have no `tač.` form: one norm per item on the paragraph, its quote the item alone; `refs` also take what the words above the list cite.
+  - Value keys: `capital_share_percent_min` (a share in the basic capital), `votes_percent_min`, `members_max`, `founders_min`, `capital_min_km`; `limitation_months` / `limitation_years_objective` for claims that become time-barred, `deadline_months` /
+    `deadline_years_objective` for the time to bring an action, each with its `…_from`; `deadline_years_max_by_founding_act`; `deadline_days_before_min` / `…_max` for an invitation.
+  - English words: `udio` share, `ulog` contribution, `sopstveni udio` own share, `istupanje` leaving, `isključenje` exclusion, `pravo prečeg sticanja` pre-emption, `imovina velike vrijednosti` large property, `prokura` procuration.

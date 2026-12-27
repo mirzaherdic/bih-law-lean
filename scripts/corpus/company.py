@@ -883,6 +883,8 @@ RS_ACTS["rs-companies"] = {
     "published": {"issue": "127/08", "date": "2008-12-31",
                   "source": "the masthead of Službeni glasnik Republike Srpske 127/08 on its gazette page ('Сриједа, 31. "
                             "децембар 2008. године')"},
+    "norms_partial": "MH-2575: čl. 1 to 178 "
+                     "(general provisions, partnerships, limited liability company) have a norm on every paragraph and list item. Čl. 179 to 446 are not extracted yet (MH-2576).",
     "base": {"act": "127/08", "url": RS_ASSEMBLY + "Zakon_o_privrednim_drustvima_0.zip",
              "file": "Zakon_o_privrednim_drustvima_0.zip"},
     "outline": companies_outline,
