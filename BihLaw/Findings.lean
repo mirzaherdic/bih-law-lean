@@ -4274,6 +4274,10 @@ import BihLaw.Findings.Bih3869
 import BihLaw.Findings.Bih3870
 import BihLaw.Findings.Bih3871
 import BihLaw.Findings.Bih3872
+import BihLaw.Findings.Bih3878
+import BihLaw.Findings.Bih3880
+import BihLaw.Findings.Bih3881
+import BihLaw.Findings.Bih3882
 
 /-!
 # BihLaw.Findings

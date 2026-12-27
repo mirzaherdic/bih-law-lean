@@ -50,9 +50,31 @@
       "article": "čl. 43 st. 3",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
       "quote": "Lišavanje slobode po odredbama ovog člana ne može biti određeno kažnjenom koji može dokazati da nije u mogućnosti platiti novčanu kaznu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 18 st. 2 tač. d",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "lišavanje slobode radi naplate novčane kazne"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Na sva opća materijalnopravna pitanja prekršajnog zakonodavstva, koja nisu propisana Poglavljem II ovog Zakona, primjenjuje se zakon o prekršajima koji je u primjeni"
     }
   ],
-  "explanation": "Who: a court in Republika Srpska and a person fined under a law of BiH (road traffic, residence, border control). Witness: a fine of 3.000 KM, unpaid after three years because the person has no means. The RS law, which applies itself to misdemeanours under laws of BiH (čl. 7 st. 1, čl. 109), orders the court to replace it with 60 days of prison, and the debt is then struck off (čl. 235 st. 7). Under the state law, whose chapter VII governs the enforcement of fines, deprivation of liberty is a means of pressure of at most 15 days, leaves the debt standing and is excluded for a person who cannot pay. Up to 15 days for one able to pay, the two still differ on the debt. Priority: the state law is the higher act for state misdemeanours. Doubt (main): state čl. 8 st. 1 has the courts apply the entity misdemeanour law when they deal with state misdemeanours; if that reaches enforcement, čl. 43 yields to čl. 235, but then the state chapter VII would have no effect. The RS law had such detention too (čl. 232) until the RS Constitutional Court struck it down (corpus/notes/rs.md). In MH-1478 the state law's own rules were read as special to that reference. The FBiH and Brčko laws keep detention of up to 15 days, as the state law does (Brčko čl. 90). Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "explanation": "Who: a court in Republika Srpska and a person fined under a law of BiH (road traffic, residence, border control). Witness: a fine of 3.000 KM imposed by the court, unpaid three years after it became final because the person has no means and can prove it. The RS law, which applies itself to misdemeanours under laws of BiH (čl. 7 st. 1, čl. 109), orders the court to replace the fine with 60 days of prison, and the debt is then struck off (čl. 235 st. 7). Under the state law liberty may be taken for an unpaid fine only as pressure to pay, for at most 15 days, and never from a person who proves that they cannot pay. A person able to pay is caught too where the fine is over 750 KM (conflict_able_to_pay); one who cannot pay, whatever the amount (collide_cannot_pay). RS čl. 42 st. 4 (pregnancy, young child) is an exception. Main objection: state čl. 8 st. 1 has the courts apply the entity misdemeanour law. It is read as not reaching this matter: st. 2 leaves to that law only the general substantive questions Chapter II does not lay down, and čl. 18, in Chapter II, does lay down the sanctions (no prison) and names deprivation of liberty to collect a fine as a measure; čl. 43 st. 1 itself names the RS tax administration, so chapter VII speaks to the courts there. This is an inference; on the other reading čl. 43 gives way and nothing collides (no_conflict_if_referred). Second objection: čl. 43 st. 3 speaks of deprivation of liberty 'po odredbama ovog člana'. Read alone it could leave prison under another law untouched (no_conflict_if_own_measure_only); read with čl. 18 it cannot. An inference too. Priority: two legal orders, so specialis and posterior do not decide, and neither law has a clause on the other but čl. 8. The RS law had such detention too (čl. 232) until the RS Constitutional Court struck it down (corpus/notes/rs.md). The FBiH and Brčko laws keep detention of up to 15 days, as the state law does. Text: RS law consolidated by hand in corpus/ from the Assembly's texts, state law in the Parliamentary Assembly's unofficial consolidated text. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md), proved in MH-2597.",
   "found_in": "MH-102",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3878",
+    "theorem": "BihLaw.Findings.Bih3878.conflict"
+  }
 }

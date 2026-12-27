@@ -49,6 +49,9 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
 - **Limitation** (MH-2200, BIH-3194, 3195): čl. 22 st. 1 speaks to whoever prosecutes, and st. 2 is its only exception, so an older law's period over three years collides; prove it for every period of at most three years. An inference: prove the
   reading that leaves older periods standing as a control.
 - **Deletion from the register of fines after five years** (čl. 40 st. 2) is no limitation of the debt: čl. 43 st. 6 says 'brisat će se … i neće biti naplaćena' where both are meant. A longer time to collect is no conflict (BIH-3207, rejected).
+- **What follows from not paying, before an entity court** (MH-2597, BIH-3878, proved once): čl. 8 st. 1 has the courts apply the entity law, but st. 2 leaves to it only what Chapter II does not lay down, and čl. 18 there lists the sanctions (no prison) and
+  'lišavanje slobode radi naplate novčane kazne'. So another sanction or measure of an entity law for a state misdemeanour is read as outside the reference. An inference: prove as controls the reference reaching it, and čl. 43 limiting only its own detention.
+- **A hearing day named in a misdemeanour order** (MH-2597, BIH-3880 to 3882, proved once): counted from issue, it may be past at delivery. The impossible duty rests on 'ako datum nije naveden' as written; prove the reading where a past day counts as none as a control.
 
 ## A protective measure in a conditional sentence
 
