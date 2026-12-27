@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2601 · RS company and registration law, batch 4: BIH-3907, 3908, 3909, 3913, 3914 proved once; BIH-3907 and 3908 turn on what is compared and should stay candidates unless a cross-check finds words that decide
 - 2026-12-27 · MH-2599 · Company batch 2: BIH-3901, 3902, 3903 proved once; BIH-3900 and 3904 rejected (the narrower article of the same act prevails)
 - 2026-12-27 · MH-108 · Data protection law (12/25) searched within itself, with its two decisions and with the core acts: 7 candidates (BIH-3926 to 3932)
 - 2026-12-27 · MH-2594 · Certify misdemeanour batch 2: BIH-3868, 3874, 3876 (narrowed to čl. 17 of the Banking Agency's decision) and 3877 proved once; BIH-3875 rejected (čl. 112 st. 1 gives the case to the panel)
