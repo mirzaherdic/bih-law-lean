@@ -4,6 +4,11 @@ Part of `docs/method/conflicts.md`. Read when a norm of an enforcement procedure
 
 ## Enforcement procedure laws
 
+Decided in MH-2632 (BIH-3894, rejected), an inference too, with the other readings as controls:
+
+- **A paragraph that lifts the limit 'iz stava (1)' against a lower limit written 'Izuzetno od stava (1)'** (FBiH čl. 138 st. 2, 4, minimum pensions): the lower limit is not the one lifted, above all where another paragraph of the article names both ('iz st. (1) i (2)'). It is an exception of the lifting paragraph and nothing collides.
+  Look for both signs, and read when each paragraph was written; without them this does not decide.
+
 Decided in MH-2590 on the laws of the FBiH, the state and Brčko (BIH-3883, 3884, 3890, rejected; BIH-3885, certified, and BIH-3891, a candidate proved twice, in MH-2614). All are inferences: say so, and prove the other reading as a control.
 
 - **A rule for a right 'neither notified nor proved' against a presumption of that right** (the partner's half of things in a couple's home): the civil procedure law applies in enforcement (FBiH čl. 21, Brčko čl. 23), and what a law presumes needs no

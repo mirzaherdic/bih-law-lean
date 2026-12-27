@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2632 · Certify enforcement procedure, batch 3: BIH-3894 rejected with a theorem (FBiH čl. 138 st. 4 lifts only the limit of st. 1, not that of st. 2)
 - 2026-12-27 · MH-2622 · Norms of the RS law on the execution of criminal and misdemeanour sanctions, čl. 107 to the end (743; 1353 in all): every paragraph and list item read, `norms_partial` removed; leads for the candidate search (MH-2623) in `corpus/notes/rs.md`
 - 2026-12-27 · MH-2625 · RS Zakon o parničnom postupku, čl. 130 to 267: 448 norms, every paragraph and list item covered (evidence, judgments, appeal, revision, reopening); differences from the FBiH law and leads in corpus/notes/rs--civil-procedure.md
 - 2026-12-27 · MH-2621 · State law on the execution of criminal sanctions (22/16): norms of čl. 130–260 (459 norms; the act now has 937), `norms_partial` removed; conventions, notes and leads for the candidate search (MH-2623)

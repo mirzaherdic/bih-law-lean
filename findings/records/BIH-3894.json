@@ -3,7 +3,7 @@
   "title": "Minimum or guaranteed pension above 1.000 KM a month: enforcement up to two thirds of the part above 1.000 KM (FBiH Zakon o izvršnom postupku čl. 138 st. 4) vs at most one third of the pension (čl. 138 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,13 @@
       "quote": "Izuzetno od stava (1) ovog člana, izvršenje na minimalnoj i zagarantiranoj penziji može se provesti do iznosa od jedne trećine."
     }
   ],
-  "explanation": "Who: the court enforcing on a minimum or guaranteed pension of more than 1.000 KM a month. Of the part above 1.000 KM st. 4 lets enforcement take two thirds, st. 2 one third. The conditions cross: st. 4 covers every income of st. 1 above 1.000 KM, pensions included, st. 2 every such pension, small or large. St. 2 says 'izuzetno' of st. 1 only and does not name st. 4. The discovery schedule fbih-zip-138 finds this collision and no other in st. 1, 2 and 4. Doubts: (1) as the exception to st. 1, st. 2 may take these pensions out of the whole scheme, st. 4 included, which speaks of the limits 'iz stava (1)'. (2) The case needs a minimum or guaranteed pension above 1.000 KM; whether there is one was not checked, so severity is low. (3) St. 3 tells the court to weigh the debtor's means, which lets it stay at one third but does not order it. The same shape as BIH-3888 and BIH-3889. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "explanation": "Who: the court enforcing on a minimum or guaranteed pension of more than 1.000 KM a month. Of the part above 1.000 KM st. 4 lets enforcement take two thirds, st. 2 one third. The conditions cross: st. 4 covers every income of st. 1 above 1.000 KM, pensions included, st. 2 every such pension, small or large. St. 2 says 'izuzetno' of st. 1 only and does not name st. 4. The discovery schedule fbih-zip-138 finds this collision and no other in st. 1, 2 and 4. Doubts: (1) as the exception to st. 1, st. 2 may take these pensions out of the whole scheme, st. 4 included, which speaks of the limits 'iz stava (1)'. (2) The case needs a minimum or guaranteed pension above 1.000 KM; whether there is one was not checked, so severity is low. (3) St. 3 tells the court to weigh the debtor's means, which lets it stay at one third but does not order it. The same shape as BIH-3888 and BIH-3889. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md). REJECTED in MH-2632 on doubt (1): see rejected_reason. On doubt (2), Zakon o penzijskom i invalidskom osiguranju čl. 81 ties the lowest and the guaranteed pension to the average pension and names no amount; the rejection does not depend on it.",
   "found_in": "MH-2584",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3894",
+    "theorem": "BihLaw.Findings.Bih3894.not_genuine"
+  },
+  "explanation_bs": "Stav 2. je izuzetak od stava 1., a stav 4. zamjenjuje samo ograničenje iz stava 1.; za minimalnu i zagarantiranu penziju zato i iznad 1.000 KM ostaje najviše jedna trećina.",
+  "rejected_reason": "No collision, proved in Lean (MH-2632): BihLaw.Findings.Bih3894.not_genuine, with čl. 138 st. 2 as an exception of st. 4. St. 4 replaces the limit 'iz stava (1)' only. St. 2 takes minimum and guaranteed pensions out of st. 1 ('Izuzetno od stava (1)') and gives them a limit of their own, and where the article means both limits it names both ('iz st. (1) i (2)', st. 3). So such a pension keeps the limit of one third at any amount. An inference, not a clause. Against it: 'iz stava (1)' can belong to 'potraživanjima', which include these pensions; and st. 4 repeats the st. 2 of 32/03, written before there was another limit, although 19/25 čl. 16 wrote the whole article anew. If st. 4 did reach these pensions, the conflict would be genuine as the paragraphs are written (conflict_if_st4_reaches_st2: of 1.200 KM, 466,66 KM against 400 KM); with st. 1 and 4 taken as one rule st. 2 would prevail (settled_if_one_scheme), with st. 4 taken for these pensions only st. 4 would (settled_if_only_minimum). As two ceilings they would not collide (no_collision_if_two_ceilings)."
 }
