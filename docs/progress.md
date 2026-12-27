@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2467 · RS Krivični zakonik, computers, safety at work and building: BIH-3475, 3477, 3542, 3544 proved once; BIH-3491 rejected (čl. 295 is special to čl. 333)
 - 2026-12-27 · MH-2465 · RS Krivični zakonik, batch 3 of MH-2341: BIH-3476, 3487, 3535, 3543 proved once; BIH-3486 rejected (čl. 329 is special to čl. 149 st. 3)
 - 2026-12-27 · MH-2468 · RS Krivični zakonik, batch 6: BIH-3478, 3536, 3537, 3538, 3539 proved once (fraud on creditors, loans and taxes)
 - 2026-12-27 · MH-2472 · BIH-3495 to 3499 proved once (RS Krivični zakonik against bars after a conviction in the laws on the Banking Agency, concessions, banks and labour disputes, and in the secondary-school admission rulebook)

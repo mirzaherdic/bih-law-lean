@@ -128,6 +128,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   paragraph grades 'krivično djelo iz stava 1', the special offence displaces the whole article: reject with `Settled` (BIH-2244, 2256, 2261), and prove the graver paragraph alone as the reading not
   taken. Where that paragraph names the fact and not the offence of st. 1 ('protupravno lišenje slobode', BIH-2236), compare it on its own.
   The same where the graver paragraph grades that offence by a kind of object it names ('mjenice, čeka', čl. 373 st. 2 against čl. 256; MH-1997, BIH-2250).
+  A graver paragraph that names the act only by a word whose content st. 1 gives ('Ko pruži pomoć …', RS čl. 333 st. 3) is read with st. 1 where the special offence has the same heading narrowed and lists the
+  very offence the paragraph would take (RS čl. 295, 281; MH-2467, BIH-3491, rejected). An inference: prove the paragraph alone as a control.
 - **A graver form against living from the offence ('ko se bavi vršenjem djela') in one article of the RS code** (MH-2466): two grounds that cross, treated as in BIH-2232. A reference to 'djela iz ovog člana' puts the graver case under both
   paragraphs and is no clause of priority: an inference, so prove both orders as controls. One act is enough and several are one offence (čl. 123 st. 1 tač. 22); acts joined into a continuing offence are judged by the gravest form (čl. 57 st. 3), an exception.
 - **'U vršenju službe' and 'zloupotrebom službenog položaja ili ovlaštenja' in the RS code** (MH-2465): two conditions, used apart (čl. 149 st. 3, 155 st. 3; čl. 139 st. 3, 140 st. 2, 143 st. 2) and together only in
