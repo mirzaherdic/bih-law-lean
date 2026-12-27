@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2502 · Cross-check certifies BIH-3398, BIH-3399 and BIH-3400 (Brčko labour law on night work, leave for a newborn and the end of employment at pension vs the state discrimination law), each if a court finds no justification under čl. 5
 - 2026-12-27 · MH-2508 · Cross-check of three pairs of fines in the state law on customs misdemeanours (28/22): BIH-3405, BIH-3407, BIH-3408 certified
 - 2026-12-27 · MH-2507 · Cross-check: BIH-3502, 3503 and 3507 (constitution of Zeničko-dobojski kanton) certified; second formalizations written blind
 - 2026-12-27 · MH-2504 · Constitutions of Unsko-sanski and Tuzlanski kanton, batch 3: BIH-3470 to 3473 proved once (bar on indicted candidates; terms extended in war). BIH-3470 got a new witness and title: čl. 1.7b of the Izborni zakon already bars convicted persons.
