@@ -3,7 +3,7 @@
   "title": "Brčko liquidation: the liquidator's costs and fee are paid after the creditors (Zakon o preduzećima čl. 332 st. 2) vs the costs of the procedure are paid first from the estate (Zakon o likvidacionom postupku čl. 43 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the liquidator and the creditors of a joint-stock company in Brčko, and through čl. 389 of the company law also of a limited liability company. Witness: the first property is sold for 30,000 KM; the liquidator is owed 5,000 KM in costs and fee, the creditors 28,000 KM. The company law has the creditors paid first and leaves 2,000 KM for the liquidator; the liquidation law has the costs settled first, and these include the trustee's fee and expenses (Zakon o stečaju čl. 100 st. 1 b, applied through čl. 4 st. 1). The order cannot be both. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later and governs liquidation of legal persons before the court; it repealed only the law 1/02 (čl. 60) and says nothing of the company law, so the conflict is unsettled. Doubts: (1) the liquidation law may be held to have replaced the company law's liquidation chapter; (2) čl. 5 tač. d keeps \"likvidacioni postupci utvrđeni drugim zakonima\" as a kind, and the liquidation by the company's own liquidator may be one with its own rules; (3) the liquidation law's \"likvidacioni upravnik\" is not the company law's \"likvidator\" by name; (4) liquidation presupposes that all creditors are paid in full, so the order matters for time and in a shortfall before the turn to bankruptcy. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
   "found_in": "MH-2351",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2448): BihLaw.Findings.Bih3697.settled. The two rules do collide for the fee of an outside liquidator of a company (collide), but their conditions cross (conditions_cross), so lex specialis does not order them and the later liquidation law (in force 29 June 2019) prevails: the company law pays every liquidator, also one from the management, the usual case (čl. 317 st. 2), to whom the liquidation law gives nothing (čl. 16 st. 1); the liquidation law pays every cost of the procedure first, for every legal person. The liquidation law governs a company's liquidation too: it covers every liquidation of a legal person before the Basic Court (čl. 1), carries out a voluntary one 'koji je propisan ovim zakonom' (čl. 7 st. 2) and names the company law (čl. 8); čl. 5 tač. d lists procedures laid down by other laws, but čl. 9 leaves those laws only the persons who propose them. This is an inference; were čl. 5 tač. d read as keeping a company's liquidation apart, nothing would collide either (no_collision_if_apart). If only the costs and fee of an outside liquidator are compared, the company law is narrower and earlier and the conflict genuine (genuine_if_only_outside_fee); not taken, because each article is one rule on its whole class."
 }

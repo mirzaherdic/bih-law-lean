@@ -3,7 +3,7 @@
   "title": "Brčko: a member's loan given in place of capital is not repaid in bankruptcy (Zakon o preduzećima čl. 366 st. 1) vs the claim for its repayment is a lower-ranked claim, paid pro rata once the others are satisfied (Zakon o stečaju čl. 93 st. 1 tač. e, st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: a member of a limited liability company who lent it money when a prudent owner would have paid in capital, and the other lower-ranked creditors. Witness: the member lent 50,000 KM; in bankruptcy all higher claims are paid and 80,000 KM is left. Under the company law the member has no right to repayment and the loan counts as capital; under the bankruptcy law the claim ranks among those of čl. 93 and is paid pro rata from the 80,000 KM. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the bankruptcy law (16/19) is later and general in persons but special in subject, and has no clause that keeps or repeals čl. 366, so the later general law against the earlier special one is unsettled. Doubts: (1) čl. 93 st. 1 e takes these claims \"u smislu zakona kojim se uređuju privredna društva\", and a court may read this as sending the whole question to the company law; read so, tač. e would have no claim left to rank for a member's loan; (2) the later law may be held to have replaced the older bar; (3) when nothing is left for lower ranks the two rules give one result. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
   "found_in": "MH-2351",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2448): BihLaw.Findings.Bih3696.settled. The two rules do collide (collide), but the later bankruptcy law (in force 29 June 2019) takes up the very claim that čl. 366 bars: repayment of a loan in place of a member's capital, 'u smislu zakona kojim se uređuju privredna društva'. The company law knows such loans only in čl. 366 and 367, for the limited liability company, so the conditions are the same, neither rule is special, and the later one prevails: the member's claim is a lower-ranked one, paid once the higher ranks are paid in full. That the reference to the company law reaches the whole item, and not only its last limb, is an inference. If tač. e is read by čl. 143 st. 1 of the bankruptcy law for a member of any company, čl. 366 is narrower and earlier and the conflict genuine (genuine_if_every_company). The reference does not hand the question back to čl. 366, or the item would rank a member's claim that does not exist."
 }

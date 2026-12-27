@@ -3,7 +3,7 @@
   "title": "Brčko liquidation: a claim for damages against the liquidator is barred one year after the company is deleted (Zakon o preduzećima čl. 328 st. 4) vs it is barred in the periods of the Zakon o obligacionim odnosima (Zakon o likvidacionom postupku čl. 19 st. 5)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: a creditor harmed by the liquidator of a joint-stock or (čl. 389) limited liability company in Brčko, and the court. Witness: the company is deleted on 1 March 2024; the creditor learns of the damage and of the liquidator's act on 1 May 2024 and sues on 1 June 2025, when the liquidator pleads limitation. Under the company law the claim is barred since 1 March 2025. The liquidation law refers to the general periods; for damages these run from knowledge and are longer than one year (Zakon o obligacionim odnosima of Brčko čl. 376 st. 1, 2: three years from knowledge, five from the damage). The court must both dismiss and hear the claim. Priority: the company law (first of 2001, consolidated 49/11) is earlier and special for the company form; the liquidation law (16/19) is later, treats the same liability in the same words (čl. 19 st. 1 to 4 against čl. 328 st. 1 and 2) and does not repeal it expressly. Doubts: (1) the later law regulates the same matter anew and may be held to have replaced čl. 328; (2) čl. 5 tač. d and the different name of the liquidator, as in the finding on čl. 332. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
   "found_in": "MH-2351",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2448): BihLaw.Findings.Bih3698.settled. The two rules do collide for a creditor's claim (collide), but their conditions cross (conditions_cross), so lex specialis does not order them and the later liquidation law (in force 29 June 2019) prevails: čl. 328 st. 4 bars every claim for damages against a company's liquidator, whoever was harmed; čl. 19 st. 5 speaks of creditors only, of every legal person. With čl. 18 (members) counted in, the result is the same (settled_with_members). The later law also takes over čl. 328 st. 1 and 2 almost word for word and changes the period. The liquidation law governs a company's liquidation too: it covers every liquidation of a legal person before the Basic Court (čl. 1), carries out a voluntary one 'koji je propisan ovim zakonom' (čl. 7 st. 2) and names the company law (čl. 8); čl. 5 tač. d lists procedures laid down by other laws, but čl. 9 leaves those laws only the persons who propose them. This is an inference; were čl. 5 tač. d read as keeping a company's liquidation apart, nothing would collide either (no_collision_if_apart). If only the claims of creditors are compared, the company law is narrower and earlier and the conflict genuine (genuine_if_only_creditors); not taken, because čl. 328 st. 4 is one rule on its whole class."
 }
