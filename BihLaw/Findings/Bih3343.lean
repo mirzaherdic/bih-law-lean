@@ -75,7 +75,7 @@ theorem applies_outdoors (ordinary : Nat) (g : Gathering) (h : isGathering g) (h
 
 /-- For every way of counting the days that asks for more than 24 hours. -/
 theorem conflict_any_count (ordinary : Nat) (h : 24 < ordinary) : GenuineConflict stateRally (noticeOf ordinary) :=
-  genuine_of_canton rfl "Posavski" rfl (rallyOnSquare "Posavski") (rallyOnSquare_isRally _)
+  genuine_of_canton rfl "Posavski" rfl (rallyOnSquare "Posavski") (rallyOnSquare_isRally _) rfl
     (applies_outdoors _ _ ⟨rfl, rfl, rfl⟩ rfl rfl) h
 
 /-- The witness in words: a party tells the police 24 hours before that it will hold a rally on the square before the town hall, planned some days ahead and
@@ -84,7 +84,7 @@ theorem conflict : GenuineConflict stateRally notice := conflict_any_count 120 (
 
 /-- The same rally where the organiser could not foresee the reasons for the delay: 48 hours are still asked for. -/
 theorem conflict_unforeseen : GenuineConflictAt stateRally notice { rallyOnSquare "Posavski" with unforeseenReasons := true } :=
-  ⟨⟨Norm.applies_of_no_exceptions rfl (rallyOnSquare_isRally "Posavski"), applies_outdoors _ _ ⟨rfl, rfl, rfl⟩ rfl rfl,
+  ⟨⟨stateRally_applies (rallyOnSquare_isRally "Posavski") rfl, applies_outdoors _ _ ⟨rfl, rfl, rfl⟩ rfl rfl,
       dayBefore, ⟨rfl, Nat.le_refl _⟩, fun h => absurd (h rfl) (by decide)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 

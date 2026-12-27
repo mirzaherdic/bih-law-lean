@@ -65,7 +65,7 @@ def thirtyHours : Conduct := { held := true, noticeHours := 30, approved := fals
 /-- For every way of counting the days that asks for more than 30 hours. -/
 theorem conflict_any_count (ordinary : Nat) (h : 30 < ordinary) : GenuineConflict stateRally (noticeOf ordinary) :=
   ⟨rallyOnSquare "Republika Srpska",
-    ⟨Norm.applies_of_no_exceptions rfl (rallyOnSquare_isRally _), applies_outdoors _ _ ⟨rfl, rfl⟩ rfl, thirtyHours, ⟨rfl, by decide⟩,
+    ⟨stateRally_applies (rallyOnSquare_isRally _) rfl, applies_outdoors _ _ ⟨rfl, rfl⟩ rfl, thirtyHours, ⟨rfl, by decide⟩,
       fun hh => absurd (hh rfl) (Nat.not_le.mpr h)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
@@ -75,7 +75,7 @@ theorem conflict : GenuineConflict stateRally notice := conflict_any_count 120 (
 
 /-- The same rally with particularly justified reasons for the delay: 48 hours are still asked for. -/
 theorem conflict_special_reasons : GenuineConflictAt stateRally notice { rallyOnSquare "Republika Srpska" with unforeseenReasons := true } :=
-  ⟨⟨Norm.applies_of_no_exceptions rfl (rallyOnSquare_isRally "Republika Srpska"), applies_outdoors _ _ ⟨rfl, rfl⟩ rfl, thirtyHours, ⟨rfl, by decide⟩,
+  ⟨⟨stateRally_applies (rallyOnSquare_isRally "Republika Srpska") rfl, applies_outdoors _ _ ⟨rfl, rfl⟩ rfl, thirtyHours, ⟨rfl, by decide⟩,
       fun h => absurd (h rfl) (by decide)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 

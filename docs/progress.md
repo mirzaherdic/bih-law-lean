@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2494 · Cross-check of BIH-3339 to BIH-3343 (election rallies: five cantonal gathering laws against Izborni zakon BiH čl. 7.1b): all five certified; čl. 7.1b st. 3 added as an exception to the shared state norm
 - 2026-12-27 · MH-2495 · Cross-check of BIH-3336 (court for the dispute over a banned assembly, Kanton 10) and BIH-3338 (20 KM fine, HNK): both certified
 - 2026-12-27 · MH-2492 · Cross-check of BIH-3370: rejected. Both formalizations prove it only on the literal reading of čl. 410 st. 3 of the FBiH criminal procedure law; the Supreme Court of the Federation (21 May 2021) asks for the conditions of compulsory placement at judgment too (not_genuine)
 - 2026-12-27 · MH-2491 · Cross-check: BIH-3357 (limitation between legal persons, three years or one) certified; BIH-3356 (set-off of recognised claims for injury) stays a candidate: the ban of čl. 341 may limit the power of čl. 204 st. 2

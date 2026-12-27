@@ -78,6 +78,8 @@ structure Gathering where
   spontaneous : Bool
   /-- The organiser could not give the notice in the ordinary time for reasons not foreseeable when organising. -/
   unforeseenReasons : Bool
+  /-- Another organiser was the first to notify the police in writing of a gathering at the same place and time. -/
+  rivalFirst : Bool := false
   deriving Repr
 
 /-- What the organiser does. -/
@@ -99,12 +101,25 @@ def stateSource : Source :=
 def IsRally (g : Gathering) : Prop :=
   g.organiser ≠ .other ∧ g.openToAll = true ∧ g.publicViews = true ∧ g.toWinVoters = true
 
-/-- IZ čl. 7.1b st. 1 tač. b with st. 2 (quoted above). Allowed: holding the rally with a notice at least 24 hours before, approved or not. `enacted` is left
+/-- IZ čl. 7.1b st. 3: 'Ako su dva ili više organizatora najavili nadležnom organu održavanje javnog skupa na istom mjestu i u isto vrijeme, pravo na
+održavanje javnog skupa na tom mjestu i u zatraženo vrijeme imat će organizator koji je prvi pismeno obavijestio nadležni organ'. An organiser who came second
+has no right to that place and time. Added in the cross-check (MH-2494). -/
+def rivalNotifiedFirst : Exception Gathering :=
+  { source := { stateSource with article := "čl. 7.1b st. 3" }, holds := fun g => g.rivalFirst = true }
+
+/-- IZ čl. 7.1b st. 1 tač. b with st. 2 (quoted above), except where st. 3 gives the place to another. Allowed: holding the rally with a notice at least 24 hours before, approved or not. `enacted` is left
 out: it decides nothing between two legal orders. -/
 def stateRally : Norm Gathering Conduct :=
   { source := stateSource
     scope := IsRally
+    exceptions := [rivalNotifiedFirst]
     deontic := .permission fun _ c => c.held = true ∧ 24 ≤ c.noticeHours }
+
+theorem stateRally_applies {g : Gathering} (hr : IsRally g) (hf : g.rivalFirst = false) : stateRally.applies g := by
+  refine ⟨hr, fun e he => ?_⟩
+  cases he with
+  | head => exact fun hh => Bool.false_ne_true (hf.symm.trans hh)
+  | tail _ h => cases h
 
 /-- The other reading of the 24 hours: only a minimum the organiser owes, beside whatever local law asks. -/
 def stateMinimum : Norm Gathering Conduct :=
@@ -128,10 +143,10 @@ def dayBefore : Conduct := { held := true, noticeHours := 24, approved := false 
 /-- Where a rally falls under the cantonal duty and that duty asks for more than 24 hours, the two are in genuine conflict. -/
 theorem genuine_of_canton {n : Norm Gathering Conduct} {src : Source} {d : Nat} {sc : Gathering → Prop} {es : List (Exception Gathering)}
     {need : Gathering → Nat} (hn : n = notify src d sc es need) (canton : String) (hj : src.jurisdiction = .canton canton)
-    (g : Gathering) (hr : IsRally g) (ha : n.applies g) (hlong : 24 < need g) :
+    (g : Gathering) (hr : IsRally g) (hf : g.rivalFirst = false) (ha : n.applies g) (hlong : 24 < need g) :
     GenuineConflict stateRally n := by
   subst hn
-  refine ⟨g, ⟨Norm.applies_of_no_exceptions rfl hr, ha, dayBefore, ⟨rfl, Nat.le_refl _⟩, fun h => ?_⟩,
+  refine ⟨g, ⟨stateRally_applies hr hf, ha, dayBefore, ⟨rfl, Nat.le_refl _⟩, fun h => ?_⟩,
     unsettled_of_order_ne ?_ (fun h => h) (fun h => h)⟩
   · exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le hlong (h rfl))
   · show Jurisdiction.state ≠ src.jurisdiction
@@ -200,13 +215,13 @@ theorem hnk_applies (g : Gathering) (h : hnkGathering g) (ho : g.closedSpace = f
 /-- The witness in words: a party tells the police of Mostar 24 hours before that it will hold a rally on the square before the town hall, and holds it. IZ
 čl. 7.1b allows that; under HNK čl. 3 st. 1 the notice had to arrive 72 hours before. -/
 theorem conflict : GenuineConflict stateRally hnkNotice :=
-  genuine_of_canton rfl "Hercegovačko-neretvanski" rfl (rallyOnSquare "Hercegovačko-neretvanski") (rallyOnSquare_isRally _)
+  genuine_of_canton rfl "Hercegovačko-neretvanski" rfl (rallyOnSquare "Hercegovačko-neretvanski") (rallyOnSquare_isRally _) rfl
     (hnk_applies _ ⟨rfl, rfl⟩ rfl) (by decide)
 
 /-- The approval alone: even a rally notified 80 hours before may be held without one under IZ čl. 7.1b st. 2, and not under HNK čl. 5 st. 1. -/
 theorem conflict_approval : GenuineConflict stateRally hnkApproval :=
   ⟨rallyOnSquare "Hercegovačko-neretvanski",
-    ⟨Norm.applies_of_no_exceptions rfl (rallyOnSquare_isRally _), hnk_applies _ ⟨rfl, rfl⟩ rfl,
+    ⟨stateRally_applies (rallyOnSquare_isRally _) rfl, hnk_applies _ ⟨rfl, rfl⟩ rfl,
       { held := true, noticeHours := 80, approved := false }, ⟨rfl, by decide⟩, fun h => Bool.false_ne_true (h rfl)⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 

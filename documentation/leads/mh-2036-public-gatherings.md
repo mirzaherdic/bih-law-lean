@@ -86,3 +86,5 @@ The Convention, its protocols and the Covenant against these laws beyond the row
 BIH-3336 and BIH-3338 to 3343 are proved once and wait for their cross-check. A rally of Izborni zakon čl. 7.1b is a gathering under all five definitions; in SBK and ŽP only where the place is within sight and hearing of its target
 ('javno mjesto', čl. 2). The state's 24 hours are read as the whole condition; as a mere minimum they would collide with nothing. The shared state norm is in `BihLaw/Findings/Bih3339.lean` (not to be opened in a cross-check of these
 findings); BIH-3321, 3322 and 3791 have the same shape.
+
+Cross-checked in MH-2494: BIH-3339 to 3343 certified. The exception of Izborni zakon čl. 7.1b st. 3 (a rival who notified first) was added to the shared state norm.
