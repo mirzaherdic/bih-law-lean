@@ -277,3 +277,22 @@ Acts: `rs/zakon-o-strajku`, `rs/zakon-o-zastiti-na-radu`, `rs/zakon-o-mirnom-rje
   (čl. 62 st. 2): compare the law on inspections, not in the corpus. Čl. 45 and 47 rest on the Zakon o savjetu radnika 26/01.
 - **Leads, disputes law**: the report is due within 30 days of taking over the case (čl. 12 st. 3), beside the steps of čl. 16, 18, 22, 24; refusal ends
   the procedure on a dispute of interests (čl. 28), beside the duty of čl. 32; the general administrative procedure applies to what is not regulated (čl. 13).
+
+## Zakon o krivičnom postupku Republike Srpske (MH-2581)
+
+Acts: `rs/zakon-o-krivicnom-postupku-republike-srpske`
+
+- **Norms**: 2,044, every paragraph of the 448 articles with text (čl. 377 to 381 are repealed). The wording started from the parallel FBiH, state and Brčko laws; every provision was read against the RS text and its
+  numbers, bodies and references taken from it. Conventions: `corpus/conventions/criminal-procedure.md`, "RS law (MH-2581)".
+- **Only in this law, or different from the parallel laws**: the rights and complaint of the injured party and the injured party as prosecutor (čl. 46a to 46k), the request for the protection of legality (čl. 350 to 357), the third instance (čl. 333), compulsory psychiatric treatment (čl. 383 to 383ž).
+- **Leads for MH-96, read but not searched or decided**:
+  - čl. 46b st. 1 (8 days to inform the injured party that no investigation is conducted) beside čl. 224 st. 5 (3 days);
+  - čl. 25 st. 2 (the court that first confirmed the indictment) beside čl. 30 st. 1 and 3 (the court that first began the proceedings);
+  - čl. 120 st. 2 and st. 3 regulate the record of an oral request for a search warrant twice; only st. 3 has the 24 hours run from the issue of the warrant;
+  - čl. 203 st. 3 (detention until the judgment is final) beside st. 6 (after it is final, until the penalty begins);
+  - čl. 204 st. 1 (24 hours) and čl. 15 st. 4 of the RS Constitution (three days);
+  - čl. 408 st. 1 b) excludes compensation where the prosecutor did *not* prosecute before the competent court (the FBiH, state and Brčko laws: where the prosecutor did), and čl. 409 st. 3 decides the claim in that case only if the prosecutor did not;
+  - čl. 413 st. 5 gives six months "iz člana 409. stav 1", which sets three years.
+- **References that seem wrong, as printed**: čl. 119 st. 1 b) cites čl. 114 st. 1 for persons and traces named in čl. 115; čl. 232 st. 1 b) cites čl. 214 (offences abroad), while insanity stands in čl. 216; čl. 249a cites
+  čl. 46b st. 1 for the injured party's time limit, which is in st. 2.
+- **Slips in the text, as printed**: čl. 191 st. 2 'donošenje' (for 'dovođenje'), čl. 88 st. 2 'opozivanju', čl. 388 'službenoj ocjeni' (the parallel laws: 'slobodnoj ocjeni').
