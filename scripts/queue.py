@@ -35,6 +35,8 @@ from queue_policy import FOLLOW_UP_DEFAULT, priority  # noqa: E402
 CONTRACT = json.loads((Path(__file__).resolve().parent.parent / ".agent/runner.json").read_text(encoding="utf8"))
 TEAM = CONTRACT["linear"]["teamKey"]
 LABEL = CONTRACT["linear"]["queueLabel"]
+# Team MH, BiH Law tier / Tier 1. Use the stable UUID, not the ambiguous leaf name.
+TIER1_LABEL_ID = "02493dd9-057f-4c89-96bb-c487200eca5f"
 READY = CONTRACT["linear"]["readyState"]
 RUNNING = CONTRACT["linear"]["runningState"]
 PROJECT = "BiH law contradictions (Lean)"
@@ -153,7 +155,7 @@ def add_issue(args) -> int:
         blocker = gql("query($id: String!) { issue(id: $id) { id } }", {"id": args.blocked_by})["issue"]["id"]
     i = ids()
     # The queue policy (MH-727): breadth work at P2, other follow-ups (the next certify batch, a cross-check) at P3.
-    payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"]], "title": title,
+    payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"], TIER1_LABEL_ID], "title": title,
                "description": body.rstrip() + tier1.block(ref), "priority": priority(title, FOLLOW_UP_DEFAULT)}
     if i["project"]:
         payload["projectId"] = i["project"]
@@ -168,6 +170,8 @@ def add_issue(args) -> int:
 
 def admission(issue: dict, guard: tier1.Guard, others_open: int) -> list[str]:
     """Why an existing issue may not run; empty when it may."""
+    if TIER1_LABEL_ID not in {label["id"] for label in issue.get("labels", {}).get("nodes", [])}:
+        return ["missing the BiH Law tier / Tier 1 label"]
     number = int(issue["identifier"].split("-")[1])
     if number == guard.registry["final_audit"]:
         return [f"the final audit waits for the queue to drain ({others_open} other open issues)"] if others_open else []
@@ -178,7 +182,7 @@ def admission(issue: dict, guard: tier1.Guard, others_open: int) -> list[str]:
 
 
 def check_issue(identifier: str) -> int:
-    issue = gql("query($id: String!) { issue(id: $id) { identifier title description state { name } } }",
+    issue = gql("query($id: String!) { issue(id: $id) { identifier title description state { name } labels { nodes { id } } } }",
                 {"id": identifier})["issue"]
     others = [i for i in unfinished() if is_open(i) and i["identifier"] != issue["identifier"]]
     problems = admission(issue, tier1.Guard(), len(others))
@@ -191,7 +195,7 @@ def check_issue(identifier: str) -> int:
 
 def audit() -> int:
     guard = tier1.Guard()
-    current = issues({"state": {"name": {"in": [READY, RUNNING]}}}, "description")
+    current = issues({"state": {"name": {"in": [READY, RUNNING]}}}, "description labels { nodes { id } }")
     bad = 0
     for issue in current:
         if problems := admission(issue, guard, len(current) - 1):
