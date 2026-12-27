@@ -200134,9 +200134,13 @@
         "quote": "Sloboda i tajnost dopisivanja i drugih oblika opštenja su nepovredivi."
       }
     ],
-    "explanation": "Addressee: the prosecutor. Witness: a letter to a suspect lies at the post office and delay is dangerous; the prosecutor orders its seizure and no judge has decided yet. The code allows it, with confirmation by a judge within 48 hours; the Constitution lets a law permit departures only on the basis of a court decision and makes no exception for urgency. The Constitution does make such an exception elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3), so its absence here looks deliberate. Doubts: (1) seizure without opening may be thought to touch only the freedom of correspondence, not its secrecy: st. 1 protects both; čl. 131 st. 9 has the prosecutor open the items and does not say that confirmation must come first; (2) the later confirmation may be thought to be the 'decision of a court' on which the measure rests, though it comes after it. Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3756.conflict : GenuineConflict). Who: the prosecutor. Witness: a letter to a suspect lies at the post office and will be handed over within the hour; no judge has decided; the prosecutor orders its seizure. The code allows it, with confirmation by a judge within 48 hours; the Constitution allows a departure from the freedom and secrecy of letters only on the basis of a court decision and makes no exception for urgency, though it does so elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3). Doubts and how they were decided. (1) A seizure without opening may be thought not to touch secrecy: čl. 22 protects the freedom of correspondence too, and čl. 131 st. 9 has the prosecutor open the items without saying that confirmation must come first. (2) The later confirmation may be thought to be the 'decision of a court': then a confirmed seizure collides with nothing (no_collision_if_confirmed), but one the judge refuses to confirm still does (conflict_if_refused). (3) Čl. 22 st. 2 speaks of what a law may lay down; st. 1 with čl. 48 st. 1 and 49 st. 1 binds everyone directly. (4) Čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 of the European Convention, which asks for no court; if that replaced the court decision nothing would collide (no_collision_if_convention_standard). Not taken: the Convention does not limit wider rights (its čl. 53), and čl. 49 st. 3 prefers the rule more favourable to the individual. Items exchanged with counsel are excepted (čl. 131 st. 6). Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3756",
+      "theorem": "BihLaw.Findings.Bih3756.conflict"
+    }
   },
   {
     "id": "BIH-3757",
@@ -200174,9 +200178,13 @@
         "quote": "ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine"
       }
     ],
-    "explanation": "Addressee: the police officer. Witness: an offender caught in the act runs into a flat; the officer enters, searches it and calls no witnesses although two neighbours are at hand. The code allows it. The Constitution requires two witnesses at a search (st. 2, second sentence); st. 3 then releases the officer from the court's decision only ('i bez odluke suda'), not from the witnesses. Doubts: (1) the sentence on witnesses stands in the paragraph on searches under a warrant and may be read as belonging to it alone; then st. 3 is silent and nothing collides; (2) in a true emergency witnesses cannot be found; the code does not limit the permission to that case, hence the witness chosen here. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3757.conflict : GenuineConflict). Who: the police officer. Witness: a burglar caught in the act runs into a flat; the officer follows, searches it and calls nobody, although two neighbours are at hand. The code allows the search 'без налога и без свједока'. The Constitution has a search made in the presence of two witnesses (čl. 24 st. 2, second sentence), and st. 3 lifts one requirement by name, the court's decision ('i bez odluke suda'). Doubts and how they were decided. (1) The main one: the sentence on witnesses stands in the paragraph on searches under a warrant and may belong to it alone; then st. 3 is silent, leaves the matter to the law, and nothing collides (no_collision_if_under_warrant). Not taken, because the sentence has no limit, but the text does not exclude it. (2) In a true emergency witnesses cannot be found; the code does not limit the permission to that case, hence the witness chosen. (3) A search the occupant wishes is not against the holder's will and is left out (no_collision_if_occupant_wishes). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3757",
+      "theorem": "BihLaw.Findings.Bih3757.conflict"
+    }
   },
   {
     "id": "BIH-3758",
@@ -200232,9 +200240,13 @@
         "quote": "Уколико се свједок не одазове позиву, нити свој изостанак оправда, суд може изрећи новчану казну до 5.000 КМ или наредити принудно довођење."
       }
     ],
-    "explanation": "Addressee: the police officer. Witness: a court orders that a witness who ignored a summons be brought by force; the witness is in the flat of a friend, who refuses entry. The code lets the officer enter without a warrant and, as needed, search. The Constitution makes the home inviolable and names two ways in against the holder's will: a court's warrant (st. 2) and, without a court decision, catching an offender or saving people and property (st. 3). A witness is no offender. Doubts: (1) the order to bring the witness is itself a court's order and may be thought to be the 'nalog suda' of st. 2; but it names a person, not a home, and here the home is a third person's; (2) st. 3 may be read as listing grounds for a search, not for mere entry; the code allows both. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3758.conflict : GenuineConflict). Who: the judicial police. Witness: a court orders that a person who ignored a summons as a witness be brought by force (čl. 146 st. 5); the person is in a friend's flat and the friend refuses entry. The code lets the police go in without a warrant and, as needed, search. The Constitution makes the home inviolable and names two ways in against the holder's will: a court's warrant (čl. 24 st. 2) and, without a court decision, catching an offender or saving people and property (st. 3). A witness is no offender. Doubts and how they were decided. (1) The main one: the court's order to bring the person may be thought to be the 'nalog suda' of st. 2, with čl. 128 as the law that attaches the entry to it; then nothing collides (no_collision_if_any_order). Not taken, because that order names a person and no home, here a third person's, and the code itself calls the entry one 'без налога'; but the Constitution does not say what the order must name. (2) St. 3 may be read as listing grounds for a search only: then a mere entry is free, but the search the code also allows still collides (conflict_if_list_for_search). An order of the prosecutor (čl. 146 st. 6) is no order of a court and is left out. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3758",
+      "theorem": "BihLaw.Findings.Bih3758.conflict"
+    }
   },
   {
     "id": "BIH-3759",
@@ -200281,9 +200293,13 @@
         "quote": "Судија за претходни поступак ће одмах, а најкасније у року од 24 часа донијети одлуку о приједлогу за одређивање притвора."
       }
     ],
-    "explanation": "Addressee: the police and the prosecutor. Witness: a person suspected of terrorism is brought to the prosecutor in the 72nd hour and is still held in the 90th, when the prosecutor asks for detention; the judge may take another 24 hours (st. 6), so that up to five days pass without a court decision. The code allows each step; the Constitution allows a body other than a court to detain for at most three days. For offences punishable by life imprisonment the same sum is 48 + 24 = 72 hours before the judge's own day, for others 24 + 24. Doubts: (1) the code calls this 'lišenje slobode i zadržavanje' and keeps 'pritvor' for the court's measure; if the Constitution's 'pritvor' means only that, čl. 15 st. 4 would say nothing about the police, although it speaks precisely of a decision of another body; (2) the days before the judge may be counted from the bringing to the prosecutor; the text says only 'three days'. On the same reading čl. 15 st. 5 (a written reasoned decision handed over at the time of detention) is not met either, as čl. 204 st. 3 asks only that the person be instructed under čl. 5. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3759.conflict : GenuineConflict). Who: the police and the prosecutor. Witness: a person suspected of terrorism is arrested on Monday at 10, brought to the prosecutor on Thursday at 10 (the 72nd hour) and still held on Friday at 4 (the 90th), when the prosecutor asks a judge for detention. The code allows each step, up to 96 hours, and gives the judge another 24 (st. 6); the Constitution lets a body other than a court detain for at most three days. Doubts and how they were decided. (1) The main one: the code calls this 'лишење слободе и задржавање' and keeps 'притвор' for the court's measure; if the Constitution's 'pritvor' meant only that, nothing would collide (no_collision_if_court_measure). Not taken: čl. 15 st. 4 speaks precisely of detention by a body that is no court, and the code gives such a body no 'притвор', so the words would have no object. (2) Counting: the case passes the limit in hours and also when the day of the arrest is not counted (conflict_calendar_days). If the days ran from the bringing to the prosecutor nothing would collide (no_collision_if_from_prosecutor); the text names no such start. For other offences, also those with life imprisonment (48 + 24 hours), the periods stay within three days (others_within_limit). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3759",
+      "theorem": "BihLaw.Findings.Bih3759.conflict"
+    }
   },
   {
     "id": "BIH-3760",
@@ -200321,9 +200337,13 @@
         "quote": "Суд ће новчаном казном до 5.000 КМ казнити тужиоца, браниоца, пуномоћника, законског заступника и оштећеног који у поднеску или усмено вријеђа суд."
       }
     ],
-    "explanation": "Addressee: the court. Witness: counsel files one motion after another in the defence of the accused, and the court finds that they are plainly meant to delay the case. The code lets the court fine counsel up to 5.000 KM, and for an insult in a submission orders it (čl. 61). The Constitution says without exception that counsel cannot be called to account for acts taken in the defence. A motion is such an act. Doubts: (1) an insult, or abuse of procedure, may be thought to fall outside 'acts taken in the defence'; this is weaker for motions, which are defence acts by their nature; (2) 'odgovornost' may be thought to mean only criminal or civil liability; the text has no such limit, while čl. 126 st. 1 on judges names 'krivičnom ili građanskom postupku'. The fines for disorder in the courtroom (čl. 257 st. 3 and 4) are left out: disturbing order is not an act of defence. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3760.conflict : GenuineConflict). Who: the court. Witness: counsel files one more motion to hear witnesses for the accused; the court finds it plainly meant to delay the case and fines counsel 1.000 KM. The code allows a fine of up to 5.000 KM, and orders one for an insult in a submission (čl. 61; conflict_insult). The Constitution says without exception that counsel cannot be called to account for acts taken in the defence. Doubts and how they were decided. (1) The main one: an insult, or abuse of procedure, may be thought to fall outside 'acts taken in the defence'; then nothing collides (no_collision_if_abuse_excluded). Not taken for motions, which are acts of defence by their nature; for insults the objection is stronger. (2) 'Odgovornost' may be thought to mean only criminal or civil liability; then nothing collides (no_collision_if_criminal_or_civil). Not taken: the text has no such limit, while čl. 126 st. 1 on judges names 'krivičnom ili građanskom postupku'. The fines for disorder in the courtroom (čl. 257 st. 3 and 4) are left out: disturbing order is not an act of defence. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3760",
+      "theorem": "BihLaw.Findings.Bih3760.conflict"
+    }
   },
   {
     "id": "BIH-3761",
@@ -200370,9 +200390,21 @@
         "quote": "Ако суд на основу изведених доказа утврди да је оптужени учинио одређено противправно дјело"
       }
     ],
-    "explanation": "Addressee: the court. Witness: the accused lies in a psychiatric ward of the town and cannot attend; the court does not call them, holds the main hearing, finds that they committed the act and orders placement in an institution. The code provides for this (added by 91/17; its general ban in čl. 262 gives way to the later, special rule). The Constitution forbids trying an accused in their absence and allows an exception by law only for one 'who is not available to the court'. Doubts: (1) a person too ill to attend may be called not available to the court; but the words fit one whom the court cannot reach, and here the court knows where the person is; (2) these proceedings end in a measure and not in a conviction, so they may be thought not to be a 'trial'; the code speaks of the accused and of a main hearing and has the court find that they did the act; (3) counsel is mandatory (čl. 383 st. 4), which softens the breach but does not make the accused present. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3761.conflict : GenuineConflict). Who: the court. Witness: a person accused of a violent act lies in a psychiatric ward in the town of the court, too ill to attend; the court does not call them, holds the main hearing, finds that they did the act and orders placement in an institution. The code provides for this (čl. 383a st. 2, added by 91/17). The Constitution forbids trying an accused in their absence and lets a law allow it only for one 'koji nije dostupan sudu' (čl. 18 st. 4). The conflict exists if a person whose whereabouts the court knows but who is too ill to come is not 'nije dostupan sudu': the texts do not say, so it is an open term and a hypothesis of the theorem. If they are, čl. 18 st. 4 covers the code and nothing collides (no_collision_if_unavailable). A further doubt: these proceedings end in a measure and not in a conviction, so they may be thought not to be a trial (no_collision_if_guilt_only). Not taken: the code calls the person the accused by definition (čl. 20 tač. b), holds a main hearing, has the court find that they did the act, and lets it end in a judgment of acquittal (čl. 383b st. 4). Counsel is mandatory (čl. 383 st. 4), which softens the breach but does not make the accused present. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3761",
+      "theorem": "BihLaw.Findings.Bih3761.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "nije dostupan sudu",
+        "article": "čl. 18 st. 4",
+        "decided_by": "the court holding the main hearing, and the Constitutional Court of Republika Srpska",
+        "why": "neither the Constitution nor the code says whether a person whose whereabouts are known but who is too ill to attend is available to the court"
+      }
+    ]
   },
   {
     "id": "BIH-3762",
@@ -200410,9 +200442,13 @@
         "quote": "је усљед грешке или незаконитог рада органа неосновано лишено слободе"
       }
     ],
-    "explanation": "Of the kind of BIH-3368 (Federation, against the Convention). Addressee: the Ministry of Justice and the court that decide on the claim. Witness: a person pressed a witness and was then detained without the reasonable suspicion or procedure that the law requires. The code names such a person among those entitled (čl. 412 st. 1 tač. v) and then refuses compensation because their conduct caused the detention; the Constitution gives everyone unlawfully and groundlessly deprived of liberty a right to it, with no exception for conduct. The words 'zakonom utvrđena' govern the other rights, not compensation, and čl. 49 st. 2 lets a law lay down only the manner of using a right. The European Convention čl. 5 st. 5 says the same. Doubts: (1) causation: if the error of the authority caused the detention, the conduct did not, and st. 3 never meets tač. v; (2) st. 3 may be read as meant for lawful but unfounded detention only (tač. a), which its second sentence names and its first does not. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3762.conflict : GenuineConflict). Of the kind of BIH-3368 (Federation, against the Convention). Who: the Ministry of Justice and the court that decide on the claim. Witness: a person pressed a witness and was then detained without a well-founded suspicion of an offence, so unlawfully and without grounds; they suffered damage and claim in time. The code names such a person among those entitled (čl. 412 st. 1 tač. v) and then refuses compensation because their conduct led to the detention; the Constitution gives everyone unlawfully and groundlessly deprived of liberty a right to it, with no exception for conduct. The words 'zakonom utvrđena' govern the other rights, not compensation, and čl. 49 st. 2 lets a law lay down only the manner of using a right. Doubts and how they were decided. (1) The main one, causation: if the error of the authority, not the conduct, caused an unlawful detention, st. 3 never meets tač. v and nothing collides (no_collision_if_lawful_only). Not taken: the text does not say so, and both can be causes. (2) Which detentions st. 3 means: its second sentence names st. 1 tač. a and its first has no limit. Where the detention was lawful čl. 17 st. 2 gives nothing and st. 3 is free to refuse (no_collision_if_lawful). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3762",
+      "theorem": "BihLaw.Findings.Bih3762.conflict"
+    }
   },
   {
     "id": "BIH-3763",
@@ -200441,9 +200477,13 @@
         "quote": "Lice koje je neopravdano osuđeno ili nezakonito i bez osnova lišeno slobode, ima pravo na rehabilitaciju, naknadu štete, javno izvinjenje i druga zakonom utvrđena prava."
       }
     ],
-    "explanation": "Addressee: the Ministry of Justice and the court that decide on the claim. Witness: a parent confesses to the offence of their child, is convicted and served the sentence; the case is reopened and they are acquitted. The code refuses compensation; the Constitution gives the person convicted without justification a right to it without a condition. Doubts: (1) a conviction the person brought about on purpose may be said to be 'justified' as far as the state is concerned, so that 'neopravdano' does not cover it; (2) the exclusion follows a general principle, and Protocol 7 to the European Convention, čl. 3, has a like one for a person responsible for the undisclosed fact; it is a minimum standard and does not limit a wider right in the entity's Constitution. Hence low. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which names the norm to apply and does not settle the pair. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3763.conflict : GenuineConflict). Who: the Ministry of Justice and the court that decide on the claim. Witness: a parent, pressed by nobody, confesses to the offence of their child, is convicted and serves the sentence; the case is reopened and they are finally acquitted. The code refuses compensation; the Constitution gives the person convicted without justification a right to it without a condition. Doubts and how they were decided. (1) The main one: a conviction the person brought about on purpose may be said not to be 'neopravdana' as far as the state is concerned; then nothing collides (no_collision_if_self_inflicted_excluded). Not taken: the code itself defines 'неоправдана осуда' without a look at the person's conduct (čl. 408 st. 1), and st. 2 takes the right away from someone who would otherwise have it. (2) The exclusion follows a general principle, and Protocol 7 to the European Convention, čl. 3, has a like one for a person responsible for the undisclosed fact; it is a minimum standard and does not limit a wider right in the entity's Constitution. Hence low. A coerced confession keeps the right in the code too (no_collision_if_coerced). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3763",
+      "theorem": "BihLaw.Findings.Bih3763.conflict"
+    }
   },
   {
     "id": "BIH-3764",
@@ -201004,7 +201044,7 @@
     "title": "Strikers who want to gather in a public square in Republika Srpska: the place of gathering may not be outside the workplace (Zakon o štrajku čl. 5 st. 2) vs assembly may be limited only to protect the safety of people and property (Ustav Republike Srpske čl. 30)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -201033,11 +201073,30 @@
         "article": "čl. 30 st. 2",
         "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
         "quote": "Sloboda okupljanja može se zakonom ograničiti samo radi zaštite bezbjednosti ljudi i imovine."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 42",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zaposleni imaju pravo na štrajk, pod uslovima utvrđenim zakonom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o javnom okupljanju",
+        "gazette": "Službeni glasnik Republike Srpske 118/08",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+        "quote": "Mirno okupljanje i javni protest je svako organizovano okupljanje građana koje se održava radi javnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa."
       }
     ],
     "explanation": "Addressee: the workers on strike. Witness: the strikers want to carry on their strike by a peaceful, notified gathering in the town square; nobody's safety is at risk. The law on strikes forbids any place of gathering outside the employer's working environment, for no stated reason; the Constitution gives the right to peaceful assembly and public protest and lets a law limit it only to protect the safety of people and property. Doubts: (1) čl. 42 of the Constitution leaves the conditions of a strike to the law, so the rule may be read as defining what counts as a strike: the workers may gather in the square as citizens under the law on public assembly, only not as part of the strike; on that reading nothing collides; (2) the law on public assembly (`rs/zakon-o-javnom-okupljanju`) was not searched here. Čl. 11 of the European Convention points the same way. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which does not settle the pair. Lead: documentation/leads/mh-2358-rs-constitution.md.",
     "found_in": "MH-2358",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Decided in MH-2479 after reading the law on public assembly, which the search had not (BihLaw.Findings.Bih3777.not_genuine : ¬ GenuineConflict). Čl. 5 st. 2 of the strike law says which strike is one under that law; it does not forbid workers to gather. It stands in the article on the strike decision, speaks of the strike ('ako se štrajk ispoljava'), is one of the conditions that čl. 42 of the Constitution leaves to the law, and carries no fine (čl. 23, 24): its only consequence is the loss of the strike's protection (čl. 16 st. 6), which čl. 30 does not promise. Workers may gather in the square under čl. 30 and the law on public assembly, which covers every organised gathering for social interests (čl. 8 st. 1), names unions among those it covers (čl. 11) and has no rule against strikers. This is an inference from the acts' structure, no clause. Even read as a ban on gathering, čl. 5 st. 2 would give way in the case of the claim: the assembly law is later (in force on 24 December 2008, the strike law on 6 December 2008) and their conditions cross (assembly_law_prevails : Settled). Only the ban reading together with a gathering outside the assembly law, as on private land, would collide with čl. 30 (conflict_if_ban, the control); that reading was not taken."
   },
   {
     "id": "BIH-3778",

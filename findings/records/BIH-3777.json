@@ -3,7 +3,7 @@
   "title": "Strikers who want to gather in a public square in Republika Srpska: the place of gathering may not be outside the workplace (Zakon o štrajku čl. 5 st. 2) vs assembly may be limited only to protect the safety of people and property (Ustav Republike Srpske čl. 30)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,28 @@
       "article": "čl. 30 st. 2",
       "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
       "quote": "Sloboda okupljanja može se zakonom ograničiti samo radi zaštite bezbjednosti ljudi i imovine."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 42",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Zaposleni imaju pravo na štrajk, pod uslovima utvrđenim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o javnom okupljanju",
+      "gazette": "Službeni glasnik Republike Srpske 118/08",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_javnom_okupljanju_0.zip",
+      "quote": "Mirno okupljanje i javni protest je svako organizovano okupljanje građana koje se održava radi javnog izražavanja političkih, socijalnih i drugih uvjerenja i interesa."
     }
   ],
   "explanation": "Addressee: the workers on strike. Witness: the strikers want to carry on their strike by a peaceful, notified gathering in the town square; nobody's safety is at risk. The law on strikes forbids any place of gathering outside the employer's working environment, for no stated reason; the Constitution gives the right to peaceful assembly and public protest and lets a law limit it only to protect the safety of people and property. Doubts: (1) čl. 42 of the Constitution leaves the conditions of a strike to the law, so the rule may be read as defining what counts as a strike: the workers may gather in the square as citizens under the law on public assembly, only not as part of the strike; on that reading nothing collides; (2) the law on public assembly (`rs/zakon-o-javnom-okupljanju`) was not searched here. Čl. 11 of the European Convention points the same way. Priority: one legal order, the Constitution stands above the law (čl. 108 st. 1), which does not settle the pair. Lead: documentation/leads/mh-2358-rs-constitution.md.",
   "found_in": "MH-2358",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Decided in MH-2479 after reading the law on public assembly, which the search had not (BihLaw.Findings.Bih3777.not_genuine : ¬ GenuineConflict). Čl. 5 st. 2 of the strike law says which strike is one under that law; it does not forbid workers to gather. It stands in the article on the strike decision, speaks of the strike ('ako se štrajk ispoljava'), is one of the conditions that čl. 42 of the Constitution leaves to the law, and carries no fine (čl. 23, 24): its only consequence is the loss of the strike's protection (čl. 16 st. 6), which čl. 30 does not promise. Workers may gather in the square under čl. 30 and the law on public assembly, which covers every organised gathering for social interests (čl. 8 st. 1), names unions among those it covers (čl. 11) and has no rule against strikers. This is an inference from the acts' structure, no clause. Even read as a ban on gathering, čl. 5 st. 2 would give way in the case of the claim: the assembly law is later (in force on 24 December 2008, the strike law on 6 December 2008) and their conditions cross (assembly_law_prevails : Settled). Only the ban reading together with a gathering outside the assembly law, as on private land, would collide with čl. 30 (conflict_if_ban, the control); that reading was not taken."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2479 · RS criminal procedure against the RS Constitution: BIH-3756 to 3763 proved once; BIH-3777 (strikers' gathering) rejected after reading the assembly law
 - 2026-12-27 · MH-2497 · Cross-check of BIH-3381, 3382, 3383 (assemblies in nature parks, KS, TK, BPK) and BIH-3385 (foreigners' approval, KS): all four certified, on open terms
 - 2026-12-27 · MH-2494 · Cross-check of BIH-3339 to BIH-3343 (election rallies: five cantonal gathering laws against Izborni zakon BiH čl. 7.1b): all five certified; čl. 7.1b st. 3 added as an exception to the shared state norm
 - 2026-12-27 · MH-2495 · Cross-check of BIH-3336 (court for the dispute over a banned assembly, Kanton 10) and BIH-3338 (20 KM fine, HNK): both certified

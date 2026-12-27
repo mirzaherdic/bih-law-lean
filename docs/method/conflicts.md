@@ -239,6 +239,15 @@ RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). A
 - **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
   Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
 
+## The Constitution of Republika Srpska against a law of the entity
+
+Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3763, proved once; BIH-3777, rejected):
+
+- **Rank does not settle** (čl. 108 st. 1), so the pair turns on what the Constitution's words cover. An exception for urgency it writes in one article (čl. 15 st. 4, 24 st. 3) is not read into another (čl. 22).
+- **Čl. 49 st. 5 and 6** (one sentence in the source) has čl. 13, 22 to 26, 28 and 30 exercised in line with čl. 8 to 11 of the Convention. It does not take away what the Constitution gives beyond them (Convention čl. 53; čl. 49 st. 3). An inference: say so and prove the other reading as a control.
+- **A right 'pod uslovima utvrđenim zakonom'** (strike, čl. 42): a rule on how it is used, whose breach costs only the protection of that right, is such a condition and no limit on another freedom (assembly, čl. 30). An inference too. Look first for a fine: a rule with a fine forbids the act itself.
+- **Before testing a law against čl. 30**, read the law on public assembly (118/08): it is later than the strike law, and covers every organised gathering in a suitable place.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
