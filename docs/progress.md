@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2557 · Cross-check certifies BIH-3740, 3741 (order of a list's seats: Constitution of the Federation against the election law) and BIH-3742, 3743, 3744 (offices closed to the Others, on the open term 'bez diskriminacije')
 - 2026-12-27 · MH-2551 · Cross-check: BIH-3478, 3536, 3537, 3538, 3539 (RS criminal code: two penalty bands for one act) certified
 - 2026-12-27 · MH-2559 · Cross-check: BIH-3753 certified (administrative disputes decided without the public vs public court proceedings, FBiH), on the open term 'određene izuzetne situacije'
 - 2026-12-27 · MH-2556 · Cross-check: BIH-3729, 3730, 3733, 3737 certified; BIH-3728 (RS strike law, fine for not going to conciliation) proved twice but stays a candidate: its fine depends on a time limit the law no longer sets

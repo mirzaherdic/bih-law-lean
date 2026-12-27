@@ -4105,10 +4105,15 @@ import BihLaw.Findings.Bih3737
 import BihLaw.Findings.Bih3737CrossCheck
 import BihLaw.Findings.Bih3738
 import BihLaw.Findings.Bih3740
+import BihLaw.Findings.Bih3740CrossCheck
 import BihLaw.Findings.Bih3741
+import BihLaw.Findings.Bih3741CrossCheck
 import BihLaw.Findings.Bih3742
+import BihLaw.Findings.Bih3742CrossCheck
 import BihLaw.Findings.Bih3743
+import BihLaw.Findings.Bih3743CrossCheck
 import BihLaw.Findings.Bih3744
+import BihLaw.Findings.Bih3744CrossCheck
 import BihLaw.Findings.Bih3745
 import BihLaw.Findings.Bih3746
 import BihLaw.Findings.Bih3747

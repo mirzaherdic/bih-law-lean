@@ -161,13 +161,14 @@ Decided in MH-2426 and MH-2504 (BIH-3507, 3470, 3471) and, for the terms, in MH-
 
 ## Seats and offices kept for the constituent peoples
 
-A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 (BIH-3742 to 3744, each proved once; the RS twin is BIH-3771):
+A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified; the RS twin is BIH-3771):
 
 - **Against Protocol 12 čl. 1**, not only against čl. II st. 4 of the same Constitution: the Protocol is another act of another rank and applies directly (Ustav BiH čl. II st. 2), so the question whether the seat rule is the special rule of its act does not
   reach it. Prove the pair within the Constitution on both readings.
 - **Which prevails is disputed** (čl. II st. 2 against the Constitutional Court's U 5/04, reported in U 14/12 § 47). It names the norm to apply and settles nothing: set no `outranks` over the Constitution of BiH.
 - **'Diskriminacija' is an `OpenTerm`** that courts have decided: Presidency and House of Peoples of BiH, Sejdić and Finci (27996/06), Zornić (3681/06), Pilav (41939/07, a people in the other entity, Presidency only); presidents and vice-presidents of both
   entities, Constitutional Court U 14/12 (26. 3. 2015; ustavnisud.ba, `uploads/odluke/_bs/U-14-12-734865.pdf`). Read them for the office at hand, and keep the hypothesis.
+- **'Pravo utvrđeno zakonom'** is not only the right as the election law bounds it: the right to be elected (Izborni zakon čl. 1.4) is one although the same law keeps the person out (Sejdić and Finci, § 54). Prove the other reading as a control.
 
 ## A law that refers a matter to another law
 
