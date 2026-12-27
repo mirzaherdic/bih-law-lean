@@ -2989,6 +2989,29 @@
       "known": []
     },
     {
+      "id": "bih-zzlp-10",
+      "title": "State data protection law čl. 10 st. 1: whose consent makes the processing of a child's data by an online service lawful, by age",
+      "module": "BihLaw.Discovery.BihZzlp10",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-kup-22",
       "title": "BPK police collective agreement 2/26 čl. 22 st. 1 tač. e–l: the increase of a police officer's annual leave by years of service",
       "module": "BihLaw.Discovery.BpkKup22",

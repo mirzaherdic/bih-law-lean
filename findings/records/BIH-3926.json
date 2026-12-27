@@ -1,0 +1,48 @@
+{
+  "id": "BIH-3926",
+  "status": "candidate",
+  "found_in": "MH-108",
+  "found_at": "2026-12-27",
+  "title": "Processor of a police, prosecution or prison authority after the service ends: deletes the data and copies unless NO law requires them to be kept (state Zakon o zaštiti ličnih podataka čl. 78 st. 2 tač. d); one negation too many, against the purpose of čl. 2",
+  "kind": "inverted_rule",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 78 st. 2 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "prema izboru nadležnog organa, briše ili vraća nadležnom organu sve lične podatke nakon završetka pružanja usluge obrade podataka te briše postojeće kopije, osim ako prema nekoj zakonskoj odredbi ne postoji obaveza čuvanja ličnih podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Ovim zakonom štite se osnovna prava i slobode fizičkih lica u Bosni i Hercegovini bez obzira na njihovo državljanstvo i prebivalište, a posebno njihovo pravo na zaštitu ličnih podataka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 30 st. 4 tač. g",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "osim u slučaju da je posebnim zakonom propisana obaveza čuvanja ličnih podataka"
+    }
+  ],
+  "explanation": "Who is affected: persons whose data a processor holds for an authority competent for crime, criminal sanctions or public security, and that processor. When the service ends, the contract must have the processor delete or return the data and delete the copies, 'unless under some provision of law there is no duty to keep' them. Read as written, the exception covers the ordinary case (no law asks for the data to be kept), so the processor need not delete, and leaves the duty to delete for the case in which a law orders keeping. The same clause for all other controllers (čl. 30 st. 4 tač. g) is worded the right way round. The purpose is the protection of persons' data (čl. 2); storage no longer than needed is a principle of the same Part (čl. 60 st. 1 tač. e). Doubts: (1) 'osim ako … ne' is sometimes used with an expletive negation, and an authority will read the meant sense; the finding is about the text as written. (2) Čl. 60 st. 1 tač. e still binds the authority, so the data are not left without any limit. The words were compared with the gazette's PDF by MH-1424. The kind has no proof predicate, so this stays a candidate. Found in MH-108 (documentation/leads/mh-108-data-protection.md).",
+  "explanation_bs": "Obrađivač briše kopije 'osim ako … ne postoji obaveza čuvanja'. Doslovno: ne mora brisati baš kad nijedan zakon ne traži čuvanje. Član 30. stav 4. tačka g) istu klauzulu piše ispravno.",
+  "defect": {
+    "purpose_norm": 2,
+    "purpose": "a posebno njihovo pravo na zaštitu ličnih podataka",
+    "rule_norm": 1,
+    "situation": "A private firm has stored recordings for a police authority. The service ends, and no law requires the recordings to be kept.",
+    "why_inverted": "the exception of čl. 78 st. 2 tač. d is met exactly when no law requires keeping, so the duty to delete falls away where deletion protects the person and remains only where a law orders the data to be kept"
+  }
+}

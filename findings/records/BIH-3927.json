@@ -1,0 +1,71 @@
+{
+  "id": "BIH-3927",
+  "status": "candidate",
+  "found_in": "MH-108",
+  "found_at": "2026-12-27",
+  "title": "Legal basis for processing by bodies of the Brčko District under a legal duty or public task: laid down by the laws of the institutions of BiH, the entities and the cantons; the District's laws are not named (state Zakon o zaštiti ličnih podataka čl. 8 st. 2, 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 1 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "ako je obrada neophodna za izvršenje zadatka koji se obavlja u javnom interesu ili u okviru izvršavanja službenih ovlaštenja kontrolora podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Pravni osnov za obradu ličnog podatka iz stava (1) tač. c) i e) ovog člana utvrđuje se zakonima institucija BiH, entiteta i kantona u skladu s nadležnostima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Posebnim zakonom, za obradu podatka iz stava (1) tač. c) i e) ovog člana institucija BiH, entiteta i kantona u skladu s nadležnostima propisuje se svrha obrade"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 4 tač. i",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "\"javni organ\" je svaki zakonodavni, izvršni i sudski organ na svim nivoima vlasti u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 8 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Javni i nadležni organi entiteta i Brčko Distrikta BiH dužni su, uz poštivanje odredbi ovog zakona, ustupiti lične podatke iz svojih evidencija ovlaštenom kontroloru podataka"
+    }
+  ],
+  "explanation": "Who is affected: bodies of the Brčko District and the persons in their records. The law binds public bodies at every level (čl. 4 tač. i). A body that processes data under a legal duty or a public task needs a basis in a law, and čl. 8 st. 2 and 3 list whose laws may give it: the institutions of BiH, the entities and the cantons. The District, which has its own Assembly and laws, is missing, although st. 5 of the same article names its bodies. For a District body whose task rests only on a District law, the text names no law that can be the basis; legitimate interest is closed to public bodies (čl. 8 st. 1 tač. f). Doubts: (1) the list may be read as an example, or the District's laws as covered by analogy; that is the likely practice. (2) St. 1 tač. c and e make processing lawful by themselves, and st. 2 may be read only as a task for lawmakers. The kind has no proof predicate, so this stays a candidate. Found in MH-108 (documentation/leads/mh-108-data-protection.md).",
+  "explanation_bs": "Pravni osnov za obradu u javnom interesu utvrđuje se zakonima institucija BiH, entiteta i kantona. Zakoni Brčko distrikta nisu navedeni, iako zakon obavezuje i njegove organe.",
+  "defect": {
+    "domain": "processing by any public body in BiH that is necessary for a legal duty or a public task (čl. 8 st. 1 tač. c and e with čl. 4 tač. i)",
+    "domain_norm": 1,
+    "situation": "A department of the Government of the Brčko District keeps a register of residents' data that only a law of the District requires.",
+    "searched": [
+      "the whole law, čl. 1 to 122, for 'Distrikt': čl. 8 st. 5, 99 st. 3 tač. b and 114 name it, none as a source of the basis",
+      "čl. 8 st. 1 tač. f: legitimate interest does not apply to public bodies",
+      "čl. 53 to 59 (special cases): 'posebni zakon' without saying whose",
+      "čl. 116 and 117: transitional rules, nothing on the District"
+    ],
+    "not_discretion": "Čl. 8 st. 2 says 'utvrđuje se zakonima' and lists the levels without 'između ostalog' for them; it leaves no choice to the body that processes the data."
+  }
+}

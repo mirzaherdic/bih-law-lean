@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3931",
+  "status": "candidate",
+  "found_in": "MH-108",
+  "found_at": "2026-12-27",
+  "title": "Association that brings the court claim of a person whose data were misused, in their name: allowed (state Zakon o zaštiti ličnih podataka čl. 111 with 110) vs not among those who may be a party's representative (FBiH Zakon o parničnom postupku čl. 301 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku",
+      "gazette": "Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15",
+      "article": "čl. 301 st. 1",
+      "url": "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf",
+      "quote": "Punomoćnik može biti advokat, advokatsko društvo ili uposlenik službe za besplatnu pravnu pomoć, kao i za pravna lica uposlenik tog pravnog lica, a za fizička lica bračni, odnosno vanbračni drug stranke ili srodnik stranke po krvi po pravoj liniji do bilo kojeg stepena"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 111",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Nosilac podataka ima pravo dati ovlaštenje neprofitnom organu, organizaciji ili udruženju osnovanom u skladu sa zakonom, čija je svrha osnivanja ostvarivanje ciljeva od javnog interesa i koje je aktivno u oblasti zaštite prava i sloboda nosioca podataka u vezi sa zaštitom ličnih podataka, da u njegovo ime ostvaruju prava iz čl. 108, 109. i 110. ovog zakona, kao i da u njegovo ime i za njegov račun ostvaruju pravo na naknadu štete."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 110 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Postupak sudske zaštite iz stava (1) ovog člana vodi se u skladu sa zakonima kojima se uređuje parnični postupak."
+    }
+  ],
+  "explanation": "Who is affected: a natural person who sues a controller, the association they authorised, and the court. The state law gives the person the right to authorise a non-profit body or association to exercise the right to judicial protection against a controller and to claim damages in their name. The procedural law lists who may represent a natural person: an attorney, a law firm, legal aid staff, a spouse or partner, relatives. An association is not on the list, so the court refuses it. The laws belong to different legal orders, so the later and special state rule does not displace the other. Doubts: (1) čl. 110 st. 2 has the case run under the civil procedure laws, which may be read as taking over their rule on representatives; the association could then act only through an attorney it engages, and nothing collides. (2) 'Punomoćnik može biti' is read as a closed list. The provisions on collective actions concern claims an association brings in its own name, another matter. Not compared: the RS civil procedure law, which is not in the corpus; the state law on procedure before the Court of BiH (čl. 241) belongs to the same legal order, where the later special rule settles the pair. Found in MH-108 (documentation/leads/mh-108-data-protection.md)."
+}

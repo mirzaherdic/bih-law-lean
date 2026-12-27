@@ -226,7 +226,7 @@ Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
 - **Parts.** Part Two (čl. 7–59) binds every controller, public bodies included; Part Three (čl. 60–95) only a 'nadležni organ' (čl. 4 tač. j: crime, criminal sanctions, public security), to
   whom Part Two does not apply for those purposes (čl. 5 st. 3). In čl. 8 st. 2, 3, 11 st. 2 tač. g and 57a the basis must be a 'zakon', not a bylaw.
 - **Fines (čl. 113).** Public bodies and competent authorities are never fined, only their responsible person and employee (st. 8, 10). Čl. 12, 26 and 42 stand in no list of fined articles.
-- **Leads for MH-108** from the extraction, not searched: čl. 107 st. 6 allows an appeal to the director against the decision of a regular inspection, čl. 103 st. 4 excludes any appeal against a decision of the
+- **Leads** from the extraction, weighed in MH-108 (`documentation/leads/mh-108-data-protection.md`; BIH-3926 to 3932): čl. 107 st. 6 allows an appeal to the director against the decision of a regular inspection, čl. 103 st. 4 excludes any appeal against a decision of the
   Agency; čl. 113 st. 5 tač. e and st. 6 fine the same failure twice over; čl. 102 st. 3 and 4 repeat each other for officers of Part Three. Wrong or doubtful references: čl. 19 st. 3 tač. c ('ovog člana' for čl. 11),
   čl. 30 st. 7 (clauses 'iz st. (8) i (9)', st. 9 is on written form), čl. 73 st. 2 (čl. 72 st. 1 tač. d, the notice before a restriction is lifted; the refusal is tač. e), čl. 86 st. 7 (documentation 'iz stava (4)', it is in st. 6).
   Part Three has shorter times for the same prior consultation (42 + 30 days, čl. 84; 56 + 42 in čl. 38).
@@ -242,7 +242,7 @@ Acts: `state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-l
 - **70/25 completes čl. 37 st. 1 and 4**: the assessment is compulsory in eleven cases besides the three of čl. 37 st. 3. One `obligation` of the controller per point, two for points 5 and 8, which
   name two kinds of processing. The lead-in's exception (čl. 37 st. 9) is a condition of each. Points 10 and 11 need 'one more criterion' of the Guidelines WP 248 rev. 01, not in the corpus: an open term.
   Its entries are points I to III, ids `#cl-I-t1`, `#cl-II.2`; the three unnumbered paragraphs of II are cited `čl. II`.
-- **Leads for MH-108**, not searched: čl. 48 st. 1 of the law sends to 'the list of čl. 47 st. 8' for states whose protection was not found adequate, but that list names states found *not* adequate, while
+- **Leads**, weighed in MH-108 (same leads file; no finding): čl. 48 st. 1 of the law sends to 'the list of čl. 47 st. 8' for states whose protection was not found adequate, but that list names states found *not* adequate, while
   84/26 is the decision of st. 3; whether 84/26 also serves čl. 92 st. 3 (its preamble cites only čl. 47 st. 3, čl. 1 st. 2 the Directive for competent authorities); 84/26 in force on 28. 10. 2026,
   published on 20. 11. 2026.
 

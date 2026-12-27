@@ -1,0 +1,237 @@
+{
+ "issue": "MH-108",
+ "kind": "sweep",
+ "title": "Find candidates: state data protection law (12/25) within itself, with its two decisions (84/26, 70/25) and with the core acts of the state, FBiH, RS, Brčko and the cantons",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "state/zakon-o-zastiti-licnih-podataka",
+   "fingerprint": "f0ab127a565d32a1f9e9e13631c89597a96b896a6c13969c703e7f7ba49d84ba",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-licnih-podataka",
+   "fingerprint": "2b1576f960331d3bf70ff535de418dbeaecb73347f1eded1145139161d8bcbea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/odluka-o-spisku-obrada-za-koje-je-potrebna-procjena-uticaja-na-zastitu-licnih-podataka",
+   "fingerprint": "4a12a792e6c8865482d80394bbaeb1e097151bd11a87a47f78de3071531206de",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "All three acts read in full, against each other and against the provisions on personal data found by word search in the 168 core acts (those acts were not read whole). Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3926",
+     "BIH-3928",
+     "BIH-3929",
+     "BIH-3930",
+     "BIH-3931",
+     "BIH-3932"
+    ],
+    "related": [
+     "BIH-2348",
+     "BIH-3822"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1424"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "No list of cases with one fixed outcome each beyond the age rule of čl. 10, taken by the grid below. The grounds of čl. 8, 11, 51 rest on open terms ('neophodna', 'značajan javni interes') and were read by hand.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DP law čl. 10 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zzlp-10.json"
+    ],
+    "note": "Age of the child whose own consent suffices: 16 and over, under 16 the parent; no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zzlp-10"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-licnih-podataka"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "DP law čl. 32 st. 5",
+     "DP law čl. 113 st. 4–8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "Fines are ranges with a share of worldwide turnover as an alternative ceiling, 'the higher of the two'; the 250 employees of čl. 32 st. 5 stand beside open exceptions. Read by hand, no collision seen; not searched by a tool.",
+    "acts": [
+     "state/zakon-o-zastiti-licnih-podataka"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "The two decisions hold no amounts or periods that sort cases.",
+    "acts": [
+     "state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-licnih-podataka",
+     "state/odluka-o-spisku-obrada-za-koje-je-potrebna-procjena-uticaja-na-zastitu-licnih-podataka"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "Read whether a rule is left without any case: čl. 57 st. 8 beside čl. 5 st. 3, čl. 48 st. 1 beside čl. 47 st. 8, čl. 107 st. 6 beside čl. 103 st. 4; each keeps cases.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1424"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "Duties read against bans and times on the same person: answers in 30 days, notices, consultation, deletion and keeping; each can be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-1424"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "27 definitions, all in the law; no term defined twice in one legal order. One circle (kontrolor podataka, nadležni organ) is harmless: the tasks fix who is a competent authority.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-zastiti-licnih-podataka corpus/state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-licnih-podataka corpus/state/odluka-o-spisku-obrada-za-koje-je-potrebna-procjena-uticaja-na-zastitu-licnih-podataka"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "The laws of the Brčko District are not named where the law says whose laws give the basis of processing. No fine for čl. 12, 26 and 42 is silence, not a gap.",
+    "findings": [
+     "BIH-3927"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-1424"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "DP law čl. 116–120",
+     "84/26 čl. 3",
+     "70/25 point III"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "Čl. 116 to 120 read with every pair: applied since October 2025, processing already begun until 8. 3. 2027. One version of each act. 84/26 is in force before its publication; no state rule in the corpus forbids it.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "DP law čl. 1–122 (all)",
+     "84/26 čl. 1–3 (all)",
+     "70/25 points I–III (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-108-data-protection.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

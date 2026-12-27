@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3929",
+  "status": "candidate",
+  "found_in": "MH-108",
+  "found_at": "2026-12-27",
+  "title": "Cameras in the common parts of a residential building: owners of at least 2/3 of the shares must agree (state Zakon o zaštiti ličnih podataka čl. 57 st. 7) vs consent of all co-owners, or a bare majority that bears the cost (RS Zakon o stvarnim pravima čl. 99 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 99 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "За доношење одлуке о предузимању побољшања заједничких дијелова и уређаја зграде потребан је пристанак свих сувласника непокретности, осим за оне послове који се сматрају пословима редовног управљања."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 99 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "пристанак свих сувласника није потребан ако сувласници који заједно имају већину сувласничких дијелова одлуче да се изврши побољшање и да ће они сами сносити трошкове или се ти трошкови могу покрити из резерве"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 57 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Za uspostavljanje videonadzora u stambenim, odnosno poslovno-stambenim zgradama potrebna je saglasnost suvlasnika koji čine najmanje 2/3 suvlasničkih dijelova."
+    }
+  ],
+  "explanation": "Who is affected: the owners of flats and the manager of a building who want cameras at the entrance. The property law asks for the consent of all co-owners to an improvement of the common parts, or for a plain majority if the majority bears the cost or the reserve covers it and the outvoted are not harmed. The state law asks for owners of at least two thirds of the shares. (a) Owners of 55% decide to install cameras at their own cost, without harm to the others: the property law lets them, the state law does not. (b) Owners of 70% agree and want the cost shared by all: the threshold of the state law is met, the property law still asks for everyone. The laws belong to different legal orders, so neither the later date nor the special subject settles the pair. Doubts: (1) čl. 57 st. 7 may set only a necessary condition, to which the property law adds its own; then case (b) is no conflict and in case (a) the state law only adds a condition to a permission that does not mention cameras. (2) Whether cameras are an improvement of common parts, and not regular management (the property law's list of regular tasks does not name them, and says 'naročito' or 'podrazumijeva') is a reading. (3) A court may replace the missing consent (the rule on extraordinary management). (4) For cameras already running in October 2025, čl. 116 st. 2 gives time until 8. 3. 2027; the case meant is a system set up later. Found in MH-108 (documentation/leads/mh-108-data-protection.md)."
+}

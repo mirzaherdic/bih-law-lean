@@ -12,15 +12,15 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 12 | 124 | 324 | 0 | 0 | 0 | 448 | 481 |
-| finite_case | 14 | 12 | 173 | 242 | 12 | 119 | 318 | 39 | 441 |
-| threshold_grid | 27 | 12 | 188 | 252 | 45 | 173 | 217 | 15 | 479 |
-| dead_rule | 19 | 12 | 61 | 311 | 0 | 0 | 10 | 516 | 403 |
-| impossible_duty | 20 | 12 | 61 | 322 | 0 | 0 | 11 | 503 | 415 |
-| definition_defect | 18 | 0 | 75 | 94 | 0 | 0 | 120 | 622 | 187 |
-| gap | 20 | 12 | 64 | 418 | 0 | 0 | 17 | 398 | 514 |
-| temporal_scope | 21 | 12 | 59 | 473 | 3 | 0 | 34 | 327 | 565 |
-| joint_compliance | 12 | 12 | 184 | 128 | 0 | 40 | 552 | 1 | 336 |
+| semantic | 20 | 12 | 122 | 324 | 0 | 0 | 0 | 451 | 478 |
+| finite_case | 13 | 12 | 171 | 242 | 12 | 119 | 321 | 39 | 438 |
+| threshold_grid | 27 | 12 | 186 | 252 | 45 | 173 | 219 | 15 | 477 |
+| dead_rule | 18 | 12 | 59 | 311 | 0 | 0 | 10 | 519 | 400 |
+| impossible_duty | 19 | 12 | 59 | 322 | 0 | 0 | 11 | 506 | 412 |
+| definition_defect | 17 | 0 | 73 | 94 | 0 | 0 | 120 | 625 | 184 |
+| gap | 19 | 12 | 62 | 418 | 0 | 0 | 17 | 401 | 511 |
+| temporal_scope | 20 | 12 | 57 | 473 | 3 | 0 | 34 | 330 | 562 |
+| joint_compliance | 11 | 12 | 182 | 128 | 0 | 40 | 555 | 1 | 333 |
 | amendment_regression | 4 | 0 | 323 | 3 | 0 | 124 | 443 | 32 | 330 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
-| other | 85 | 64 | 727 | 1064 | 19 | 208 | 1003 | 1710 | 1940 |
+| other | 77 | 64 | 709 | 1064 | 19 | 208 | 1011 | 1728 | 1914 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 87 | 137 | 0 | 23 | 56 | 72 | 239 |
@@ -60,7 +60,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 40 | 374 | 609 | 13 | 109 | 404 | 720 | 1084 |
 | rs | 5 | 8 | 359 | 525 | 0 | 57 | 165 | 251 | 897 |
-| state | 53 | 8 | 270 | 566 | 2 | 94 | 447 | 700 | 897 |
+| state | 45 | 8 | 252 | 566 | 2 | 94 | 455 | 718 | 871 |
 
 ## Acts with recorded analysis
 
@@ -742,6 +742,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `state/odluka-o-kriterijima-za-akreditaciju-studijskih-programa-prvog-i-drugog-ciklusa-studija-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-akreditaciju-visokoskolskih-ustanova-u-bosni-i-hercegovini` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-kriterijima-za-utvrdjivanje-novcane-naknade-za-rad-u-upravnim-odborima-nadzornim-i-drugim-odborima-i-drugim-radnim-tijelima-iz-nadleznosti-institucija-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | unsupported |
+| `state/odluka-o-listi-drzava-u-kojima-je-osiguran-adekvatan-nivo-zastite-licnih-podataka` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-drzavnih-sluzbenika-za-obavljanje-poslova-drugog-radnog-mjesta-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-smrti-zaposlenog-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-u-slucaju-teske-povrede-na-radu-zaposlenog-teske-bolesti-i-invalidnosti-zaposlenog-ili-clana-njegove-uze-porodice-i-smrti-clana-uze-porodice-zaposlenog` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
@@ -762,6 +763,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `state/odluka-o-obliku-izjave-o-ispunjenju-uslova-iz-clana-51-stav-1-zakona-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-obliku-izjave-o-ispunjenosti-uslova-iz-clana-50-stav-1-zakona-o-javnim-nabavkama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/odluka-o-okvirnim-kriterijima-za-dodjelu-novcane-nagrade-zaposlenim-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | partial | searched | partial | not_applicable | pending |
+| `state/odluka-o-spisku-obrada-za-koje-je-potrebna-procjena-uticaja-na-zastitu-licnih-podataka` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/odluka-o-stavljanju-van-snage-odluke-o-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-vrijeme-produzenog-radnopravnog-statusa-izabranih-lica-i-imenovanih-zvanicnika-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/odluka-o-visini-dnevnica-za-sluzbena-putovanja-zaposlenim-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | pending |
 | `state/odluka-o-visini-nacinu-i-postupku-ostvarivanja-prava-na-naknadu-za-prijevoz-na-posao-i-prijevoz-s-posla-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
@@ -925,7 +927,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-zabrani-diskriminacije` | searched | not_applicable | not_applicable | searched | searched | partial | searched | partial | not_applicable | pending |
 | `state/zakon-o-zastiti-i-dobrobiti-zivotinja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `state/zakon-o-zastiti-licnih-podataka` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
+| `state/zakon-o-zastiti-licnih-podataka` | searched | not_applicable | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-zastiti-zdravlja-bilja` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 
@@ -960,6 +962,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 - `documentation/screening/mh-1072.json (MH-1072)`
 - `documentation/screening/mh-1073.json (MH-1073)`
 - `documentation/screening/mh-1075.json (MH-1075)`
+- `documentation/screening/mh-108.json (MH-108)`
 - `documentation/screening/mh-1080.json (MH-1080)`
 - `documentation/screening/mh-1082.json (MH-1082)`
 - `documentation/screening/mh-1085.json (MH-1085)`
@@ -1325,4 +1328,4 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3253.
+Findings named by `searched` entries (new or related): 3260.

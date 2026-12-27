@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-108 · Data protection law (12/25) searched within itself, with its two decisions and with the core acts: 7 candidates (BIH-3926 to 3932)
 - 2026-12-27 · MH-2594 · Certify misdemeanour batch 2: BIH-3868, 3874, 3876 (narrowed to čl. 17 of the Banking Agency's decision) and 3877 proved once; BIH-3875 rejected (čl. 112 st. 1 gives the case to the panel)
 - 2026-12-27 · MH-2588 · Criminal procedure, batch 3: BIH-3854, 3855, 3856 (holding people at the scene for six hours against the Convention čl. 5) proved once; BIH-3863 (review of psychiatric confinement) rejected, a review every nine months meets all three laws; BIH-3866 (independent social work while proceedings run) proved once on the literal reading; cross-check filed
 - 2026-12-27 · MH-2597 · Misdemeanour batch 3: BIH-3878 (unpaid state fine: RS prison in place of the fine vs state čl. 43) and BIH-3880 to 3882 (hearing day in the order past at delivery, impossible duty) proved once; cross-check filed

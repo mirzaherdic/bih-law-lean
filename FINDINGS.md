@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1515** (cross-checked: **1515**) · Candidates: **1313** · Rejected: **824**
+Certified: **1515** (cross-checked: **1515**) · Candidates: **1320** · Rejected: **824**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -39744,6 +39744,71 @@ a. davati nikakav kredit pod bilo kakvim okolnostima;
 - **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 66 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
   > dužan je da plati društvu kamatu na takve sume.
 
+### BIH-3928 · Cameras in the common parts of a residential building: owners of at least 2/3 of the shares must agree (state Zakon o zaštiti ličnih podataka čl. 57 st. 7) vs consent of all co-owners, or a bare majority that bears the cost (FBiH Zakon o stvarnim pravima čl. 99 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who is affected: the owners of flats and the manager of a building who want cameras at the entrance. The property law asks for the consent of all co-owners to an improvement of the common parts, or for a plain majority if the majority bears the cost or the reserve covers it and the outvoted are not harmed. The state law asks for owners of at least two thirds of the shares. (a) Owners of 55% decide to install cameras at their own cost, without harm to the others: the property law lets them, the state law does not. (b) Owners of 70% agree and want the cost shared by all: the threshold of the state law is met, the property law still asks for everyone. The laws belong to different legal orders, so neither the later date nor the special subject settles the pair. Doubts: (1) čl. 57 st. 7 may set only a necessary condition, to which the property law adds its own; then case (b) is no conflict and in case (a) the state law only adds a condition to a permission that does not mention cameras. (2) Whether cameras are an improvement of common parts, and not regular management (the property law's list of regular tasks does not name them, and says 'naročito' or 'podrazumijeva') is a reading. (3) A court may replace the missing consent (the rule on extraordinary management). (4) For cameras already running in October 2025, čl. 116 st. 2 gives time until 8. 3. 2027; the case meant is a system set up later. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- **Federation of BiH**, Zakon o stvarnim pravima, čl. 99 st. 1 (Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html)
+  > Za donošenje odluke o preduzimanju poboljšanja zajedničkih dijelova i uređaja zgrade potreban je pristanak svih suvlasnika nekretnine, osim za one poslove koji se smatraju poslovima redovnog upravljanja.
+- **Federation of BiH**, Zakon o stvarnim pravima, čl. 99 st. 2 (Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html)
+  > pristanak svih suvlasnika nije potreban ako suvlasnici koji zajedno imaju većinu suvlasničkih dijelova odluče da se izvrši poboljšanje, i da će oni sami snositi troškove ili se ti troškovi mogu pokriti iz rezerve
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 57 st. 7 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Za uspostavljanje videonadzora u stambenim, odnosno poslovno-stambenim zgradama potrebna je saglasnost suvlasnika koji čine najmanje 2/3 suvlasničkih dijelova.
+
+### BIH-3929 · Cameras in the common parts of a residential building: owners of at least 2/3 of the shares must agree (state Zakon o zaštiti ličnih podataka čl. 57 st. 7) vs consent of all co-owners, or a bare majority that bears the cost (RS Zakon o stvarnim pravima čl. 99 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who is affected: the owners of flats and the manager of a building who want cameras at the entrance. The property law asks for the consent of all co-owners to an improvement of the common parts, or for a plain majority if the majority bears the cost or the reserve covers it and the outvoted are not harmed. The state law asks for owners of at least two thirds of the shares. (a) Owners of 55% decide to install cameras at their own cost, without harm to the others: the property law lets them, the state law does not. (b) Owners of 70% agree and want the cost shared by all: the threshold of the state law is met, the property law still asks for everyone. The laws belong to different legal orders, so neither the later date nor the special subject settles the pair. Doubts: (1) čl. 57 st. 7 may set only a necessary condition, to which the property law adds its own; then case (b) is no conflict and in case (a) the state law only adds a condition to a permission that does not mention cameras. (2) Whether cameras are an improvement of common parts, and not regular management (the property law's list of regular tasks does not name them, and says 'naročito' or 'podrazumijeva') is a reading. (3) A court may replace the missing consent (the rule on extraordinary management). (4) For cameras already running in October 2025, čl. 116 st. 2 gives time until 8. 3. 2027; the case meant is a system set up later. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- **Republika Srpska**, Закон о стварним правима, čl. 99 st. 1 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip)
+  > За доношење одлуке о предузимању побољшања заједничких дијелова и уређаја зграде потребан је пристанак свих сувласника непокретности, осим за оне послове који се сматрају пословима редовног управљања.
+- **Republika Srpska**, Закон о стварним правима, čl. 99 st. 2 (Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip)
+  > пристанак свих сувласника није потребан ако сувласници који заједно имају већину сувласничких дијелова одлуче да се изврши побољшање и да ће они сами сносити трошкове или се ти трошкови могу покрити из резерве
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 57 st. 7 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Za uspostavljanje videonadzora u stambenim, odnosno poslovno-stambenim zgradama potrebna je saglasnost suvlasnika koji čine najmanje 2/3 suvlasničkih dijelova.
+
+### BIH-3930 · Cameras in the common parts of a residential building: owners of at least 2/3 of the shares must agree (state Zakon o zaštiti ličnih podataka čl. 57 st. 7) vs consent of all co-owners, or a bare majority that bears the cost (Brčko Zakon o vlasništvu i drugim stvarnim pravima čl. 107 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who is affected: the owners of flats and the manager of a building who want cameras at the entrance. The property law asks for the consent of all co-owners to an improvement of the common parts, or for a plain majority if the majority bears the cost or the reserve covers it and the outvoted are not harmed. The state law asks for owners of at least two thirds of the shares. (a) Owners of 55% decide to install cameras at their own cost, without harm to the others: the property law lets them, the state law does not. (b) Owners of 70% agree and want the cost shared by all: the threshold of the state law is met, the property law still asks for everyone. The laws belong to different legal orders, so neither the later date nor the special subject settles the pair. Brčko: čl. 107 st. 1 excepts 'extraordinary' tasks where the FBiH and RS laws except regular ones, probably a slip; for extraordinary tasks čl. 60 st. 1 asks for everyone as well. Čl. 100 st. 1 also has alterations of the building made only by agreement of all unit owners. Doubts: (1) čl. 57 st. 7 may set only a necessary condition, to which the property law adds its own; then case (b) is no conflict and in case (a) the state law only adds a condition to a permission that does not mention cameras. (2) Whether cameras are an improvement of common parts, and not regular management (the property law's list of regular tasks does not name them, and says 'naročito' or 'podrazumijeva') is a reading. (3) A court may replace the missing consent (the rule on extraordinary management). (4) For cameras already running in October 2025, čl. 116 st. 2 gives time until 8. 3. 2027; the case meant is a system set up later. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 107 st. 1 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > Za donošenje odluke o preduzimanju poboljšanja zajedničkih dijelova i uređaja nekretnine potreban je pristanak svih suvlasnika nekretnine, osim za one poslove koji se smatraju vanrednim poslovima.
+- **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 107 st. 2 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
+  > ako suvlasnici koji zajedno imaju većinu suvlasničkih dijelova odluče da se izvrši poboljšanje, i da će oni sami snositi troškove ili se ti troškovi mogu pokriti iz rezerve
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 57 st. 7 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Za uspostavljanje videonadzora u stambenim, odnosno poslovno-stambenim zgradama potrebna je saglasnost suvlasnika koji čine najmanje 2/3 suvlasničkih dijelova.
+
+### BIH-3931 · Association that brings the court claim of a person whose data were misused, in their name: allowed (state Zakon o zaštiti ličnih podataka čl. 111 with 110) vs not among those who may be a party's representative (FBiH Zakon o parničnom postupku čl. 301 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who is affected: a natural person who sues a controller, the association they authorised, and the court. The state law gives the person the right to authorise a non-profit body or association to exercise the right to judicial protection against a controller and to claim damages in their name. The procedural law lists who may represent a natural person: an attorney, a law firm, legal aid staff, a spouse or partner, relatives. An association is not on the list, so the court refuses it. The laws belong to different legal orders, so the later and special state rule does not displace the other. Doubts: (1) čl. 110 st. 2 has the case run under the civil procedure laws, which may be read as taking over their rule on representatives; the association could then act only through an attorney it engages, and nothing collides. (2) 'Punomoćnik može biti' is read as a closed list. The provisions on collective actions concern claims an association brings in its own name, another matter. Not compared: the RS civil procedure law, which is not in the corpus; the state law on procedure before the Court of BiH (čl. 241) belongs to the same legal order, where the later special rule settles the pair. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- **Federation of BiH**, Zakon o parničnom postupku, čl. 301 st. 1 (Službene novine Federacije BiH 53/03, 73/05, 19/06, 98/15) [source](https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-parnicnom-postupku-53-03.pdf)
+  > Punomoćnik može biti advokat, advokatsko društvo ili uposlenik službe za besplatnu pravnu pomoć, kao i za pravna lica uposlenik tog pravnog lica, a za fizička lica bračni, odnosno vanbračni drug stranke ili srodnik stranke po krvi po pravoj liniji do bilo kojeg stepena
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 111 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Nosilac podataka ima pravo dati ovlaštenje neprofitnom organu, organizaciji ili udruženju osnovanom u skladu sa zakonom, čija je svrha osnivanja ostvarivanje ciljeva od javnog interesa i koje je aktivno u oblasti zaštite prava i sloboda nosioca podataka u vezi sa zaštitom ličnih podataka, da u njegovo ime ostvaruju prava iz čl. 108, 109. i 110. ovog zakona, kao i da u njegovo ime i za njegov račun ostvaruju pravo na naknadu štete.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 110 st. 2 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Postupak sudske zaštite iz stava (1) ovog člana vodi se u skladu sa zakonima kojima se uređuje parnični postupak.
+
+### BIH-3932 · Association that brings the court claim of a person whose data were misused, in their name: allowed (state Zakon o zaštiti ličnih podataka čl. 111 with 110) vs not among those who may be a party's representative (Brčko Zakon o parničnom postupku čl. 50 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who is affected: a natural person who sues a controller, the association they authorised, and the court. The state law gives the person the right to authorise a non-profit body or association to exercise the right to judicial protection against a controller and to claim damages in their name. The procedural law lists who may represent a natural person: an attorney, a law firm, legal aid staff, a spouse or partner, relatives. An association is not on the list, so the court refuses it. The laws belong to different legal orders, so the later and special state rule does not displace the other. Doubts: (1) čl. 110 st. 2 has the case run under the civil procedure laws, which may be read as taking over their rule on representatives; the association could then act only through an attorney it engages, and nothing collides. (2) 'Punomoćnik može biti' is read as a closed list. The provisions on collective actions concern claims an association brings in its own name, another matter. Not compared: the RS civil procedure law, which is not in the corpus; the state law on procedure before the Court of BiH (čl. 241) belongs to the same legal order, where the later special rule settles the pair. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- **Brčko District**, Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine, čl. 50 st. 1 (Službeni glasnik Brčko distrikta BiH 28/18, 6/21) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf)
+  > Punomoćnik može biti advokat, advokatsko društvo, ili advokat Kancelarije za pravnu pomoć kao i, za pravno lice zaposleni kod tog pravnog lica, a za fizičko lice bračni, odnosno vanbračni partner stranke ili srodnik stranke po krvi po pravoj liniji do bilo kojeg stepena
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 111 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Nosilac podataka ima pravo dati ovlaštenje neprofitnom organu, organizaciji ili udruženju osnovanom u skladu sa zakonom, čija je svrha osnivanja ostvarivanje ciljeva od javnog interesa i koje je aktivno u oblasti zaštite prava i sloboda nosioca podataka u vezi sa zaštitom ličnih podataka, da u njegovo ime ostvaruju prava iz čl. 108, 109. i 110. ovog zakona, kao i da u njegovo ime i za njegov račun ostvaruju pravo na naknadu štete.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 110 st. 2 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Postupak sudske zaštite iz stava (1) ovog člana vodi se u skladu sa zakonima kojima se uređuje parnični postupak.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -46025,6 +46090,48 @@ Addressee: the registration court. Witness: the founding act filed with an appli
   > Ukoliko nadležni registarski sud utvrdi da nisu ispunjeni svi formalni i materijalni uslovi za upis u sudski registar, pozvat će predlagača da u roku od 15 dana, otkloni uočene nedostatke, a ukoliko predlagač ne postupi u navedenom roku donijet će rješenje o odbacivanju prijave.
 - **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 61 st. 5 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
   > Rješenje kojim se odbija zahtjev ili odbacuje prijava podnosioca prijave
+
+### BIH-3926 · Processor of a police, prosecution or prison authority after the service ends: deletes the data and copies unless NO law requires them to be kept (state Zakon o zaštiti ličnih podataka čl. 78 st. 2 tač. d); one negation too many, against the purpose of čl. 2
+
+Severity: low · Kind: inverted rule · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who is affected: persons whose data a processor holds for an authority competent for crime, criminal sanctions or public security, and that processor. When the service ends, the contract must have the processor delete or return the data and delete the copies, 'unless under some provision of law there is no duty to keep' them. Read as written, the exception covers the ordinary case (no law asks for the data to be kept), so the processor need not delete, and leaves the duty to delete for the case in which a law orders keeping. The same clause for all other controllers (čl. 30 st. 4 tač. g) is worded the right way round. The purpose is the protection of persons' data (čl. 2); storage no longer than needed is a principle of the same Part (čl. 60 st. 1 tač. e). Doubts: (1) 'osim ako … ne' is sometimes used with an expletive negation, and an authority will read the meant sense; the finding is about the text as written. (2) Čl. 60 st. 1 tač. e still binds the authority, so the data are not left without any limit. The words were compared with the gazette's PDF by MH-1424. The kind has no proof predicate, so this stays a candidate. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- Stated purpose: a posebno njihovo pravo na zaštitu ličnih podataka
+- in: Zakon o zaštiti ličnih podataka, čl. 2
+- Rule: Zakon o zaštiti ličnih podataka, čl. 78 st. 2 tač. d
+- Situation: A private firm has stored recordings for a police authority. The service ends, and no law requires the recordings to be kept.
+- Why it works against the purpose: the exception of čl. 78 st. 2 tač. d is met exactly when no law requires keeping, so the duty to delete falls away where deletion protects the person and remains only where a law orders the data to be kept
+
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 78 st. 2 tač. d (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > prema izboru nadležnog organa, briše ili vraća nadležnom organu sve lične podatke nakon završetka pružanja usluge obrade podataka te briše postojeće kopije, osim ako prema nekoj zakonskoj odredbi ne postoji obaveza čuvanja ličnih podataka
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 2 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Ovim zakonom štite se osnovna prava i slobode fizičkih lica u Bosni i Hercegovini bez obzira na njihovo državljanstvo i prebivalište, a posebno njihovo pravo na zaštitu ličnih podataka.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 30 st. 4 tač. g (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > osim u slučaju da je posebnim zakonom propisana obaveza čuvanja ličnih podataka
+
+### BIH-3927 · Legal basis for processing by bodies of the Brčko District under a legal duty or public task: laid down by the laws of the institutions of BiH, the entities and the cantons; the District's laws are not named (state Zakon o zaštiti ličnih podataka čl. 8 st. 2, 3)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who is affected: bodies of the Brčko District and the persons in their records. The law binds public bodies at every level (čl. 4 tač. i). A body that processes data under a legal duty or a public task needs a basis in a law, and čl. 8 st. 2 and 3 list whose laws may give it: the institutions of BiH, the entities and the cantons. The District, which has its own Assembly and laws, is missing, although st. 5 of the same article names its bodies. For a District body whose task rests only on a District law, the text names no law that can be the basis; legitimate interest is closed to public bodies (čl. 8 st. 1 tač. f). Doubts: (1) the list may be read as an example, or the District's laws as covered by analogy; that is the likely practice. (2) St. 1 tač. c and e make processing lawful by themselves, and st. 2 may be read only as a task for lawmakers. The kind has no proof predicate, so this stays a candidate. Found in MH-108 (documentation/leads/mh-108-data-protection.md).
+
+- Intended domain: processing by any public body in BiH that is necessary for a legal duty or a public task (čl. 8 st. 1 tač. c and e with čl. 4 tač. i)
+- declared in: Zakon o zaštiti ličnih podataka, čl. 8 st. 1 tač. e
+- Situation with no applicable outcome: A department of the Government of the Brčko District keeps a register of residents' data that only a law of the District requires.
+- Provisions read: the whole law, čl. 1 to 122, for 'Distrikt': čl. 8 st. 5, 99 st. 3 tač. b and 114 name it, none as a source of the basis; čl. 8 st. 1 tač. f: legitimate interest does not apply to public bodies; čl. 53 to 59 (special cases): 'posebni zakon' without saying whose; čl. 116 and 117: transitional rules, nothing on the District
+- Why not silence or a discretion: Čl. 8 st. 2 says 'utvrđuje se zakonima' and lists the levels without 'između ostalog' for them; it leaves no choice to the body that processes the data.
+
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 1 tač. e (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > ako je obrada neophodna za izvršenje zadatka koji se obavlja u javnom interesu ili u okviru izvršavanja službenih ovlaštenja kontrolora podataka
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 2 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Pravni osnov za obradu ličnog podatka iz stava (1) tač. c) i e) ovog člana utvrđuje se zakonima institucija BiH, entiteta i kantona u skladu s nadležnostima
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 3 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Posebnim zakonom, za obradu podatka iz stava (1) tač. c) i e) ovog člana institucija BiH, entiteta i kantona u skladu s nadležnostima propisuje se svrha obrade
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 4 tač. i (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > "javni organ" je svaki zakonodavni, izvršni i sudski organ na svim nivoima vlasti u Bosni i Hercegovini.
+- **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 5 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
+  > Javni i nadležni organi entiteta i Brčko Distrikta BiH dužni su, uz poštivanje odredbi ovog zakona, ustupiti lične podatke iz svojih evidencija ovlaštenom kontroloru podataka
 
 ## Rejected candidates
 

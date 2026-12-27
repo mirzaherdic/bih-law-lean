@@ -28,6 +28,7 @@ import BihLaw.Discovery.BihZssi35
 import BihLaw.Discovery.BihZtp38
 import BihLaw.Discovery.BihZuio62
 import BihLaw.Discovery.BihZus19
+import BihLaw.Discovery.BihZzlp10
 import BihLaw.Discovery.BpkKup22
 import BihLaw.Discovery.BpkKup52
 import BihLaw.Discovery.BpkUpns28
