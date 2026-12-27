@@ -1,0 +1,358 @@
+{
+ "issue": "MH-77",
+ "kind": "sweep",
+ "title": "Brčko, RS and FBiH tax laws not yet searched: tax administration and tax procedure, profit tax, income tax",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "6d000a3321cfa5b3614b897d8295c26e0f247e452fbb895f9e46179aed5ef413",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-porezu-na-dobit",
+   "fingerprint": "540c1f99ccbab8af02e37caf89cc702935168115ae17b97e1102c6059bbb21a2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-porezu-na-dohodak",
+   "fingerprint": "3030dfe6bda25292fb3882658440f678e310ff2908708f1c1b9de0ef021c41fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-poreskom-postupku-republike-srpske",
+   "fingerprint": "790d32a4fc08278ec3a8bd8fdf101b3c970d9b367dcfeaff04be462ba661abff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-porezu-na-dobit",
+   "fingerprint": "73f49661a47cd16c6c431d4d5175e3e716add401a9f24c933a4b84df32188c78",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-porezu-na-dohodak",
+   "fingerprint": "bc90898ccc5b4e23eda1d51cd242aa28f9ed387d9411840e7f763f2b4ae5fbfa",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-porezu-na-dobit",
+   "fingerprint": "1c0e911d00c1fa28e0390df9977bd373460f95ae7e0a1b1e61e72dfd47726cd3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "The seven laws read whole, each within itself, across its amendments, and where the tax laws of the same order meet. Bylaws against the laws: MH-541. Dropped pairs, with what settles them, are in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "findings": [
+     "BIH-3829",
+     "BIH-3830",
+     "BIH-3831",
+     "BIH-3832",
+     "BIH-3835",
+     "BIH-3838",
+     "BIH-3840",
+     "BIH-3841",
+     "BIH-3843"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZPD čl. 2 st. 4, 8, 52",
+     "RS ZPP čl. 48–50",
+     "Brčko ZPU čl. 22"
+    ],
+    "note": "Only where another law of the same order was found to meet the tax laws: enforcement of sanctions, sport, bankruptcy, registration. All settled by the later special law; reasons in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "rs/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Brčko ZPD čl. 2, 3, 8",
+     "RS ZPDobit čl. 2–3a, 40–47",
+     "FBiH ZPDobit čl. 3, 5, 6, 38"
+    ],
+    "note": "Taxpayers sorted by seat, management and stay, with the outcome in other articles than the category; a schedule needs the outcome in the quote of its rule, so none was written and no search was run. Compared by reading (semantic).",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-porezu-na-dobit",
+     "fbih/zakon-o-porezu-na-dobit"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZPD čl. 44"
+    ],
+    "note": "Schedule rs-zpd-44: no overlap; a gap from 30.000.001 KM.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md",
+     "scripts/discovery/schedules/rs-zpd-44.json",
+     "BihLaw/Discovery/RsZpd44.lean"
+    ],
+    "acts": [
+     "rs/zakon-o-porezu-na-dohodak"
+    ],
+    "findings": [
+     "BIH-3837"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZPD čl. 27b"
+    ],
+    "note": "Schedule rs-zpd-27b: no overlap and no gap on income up to 50.000 KM.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md",
+     "scripts/discovery/schedules/rs-zpd-27b.json",
+     "BihLaw/Discovery/RsZpd27b.lean"
+    ],
+    "acts": [
+     "rs/zakon-o-porezu-na-dohodak"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS ZPD čl. 8, 10, 17, 23, 23a",
+     "Brčko ZPDobit čl. 2, 8, 10",
+     "Brčko ZPD čl. 7, 16, 24, 25",
+     "RS ZPDobit čl. 21",
+     "RS ZPP čl. 31, 121",
+     "FBiH ZPDobit čl. 13",
+     "Brčko ZPU čl. 63"
+    ],
+    "note": "Groups scripts/bulk/triage.py calls eligible, but they are separate caps for different items or shares of computed amounts, not one scale; no schedule, no tool search. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "Every condition read. RS ZPP čl. 48 st. 6 takes over the case of st. 2 but by an express exception; wrong references are listed in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "Every duty with a time limit read with the event that starts it.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "findings": [
+     "BIH-3833",
+     "BIH-3834",
+     "BIH-3836",
+     "BIH-3842"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "The tool lists harmless circles and terms to interpret; the pair on the non-resident came from reading čl. 2 with čl. 3a. 'Pravno lice' in the RS profit tax law is in the explanation of BIH-3839.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "findings": [
+     "BIH-3839"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-porezu-na-dobit",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-porezu-na-dohodak",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-poreskom-postupku-republike-srpske",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-porezu-na-dobit",
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-porezu-na-dohodak",
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-porezu-na-dobit"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "Read for a case the act's own words cover and no norm decides. The one found, RS ZPD čl. 44, is BIH-3837, recorded under threshold_grid, where the tool found it.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "One text for each law with its amendments; the transitional articles read first. The norms of every candidate govern at the same time. Brčko ZPU čl. 86, 87 are spent. The stale time limits are under impossible_duty.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "all articles of the seven laws"
+    ],
+    "note": "No shares of one whole, quotas or composition rules that must hold together: the rates and caps apply to separate bases and items.",
+    "evidence": [
+     "documentation/leads/mh-77-tax.md"
+    ],
+    "acts": [
+     "brcko/zakon-o-poreznoj-upravi-brcko-distrikta-bosne-i-hercegovine",
+     "brcko/zakon-o-porezu-na-dobit",
+     "brcko/zakon-o-porezu-na-dohodak",
+     "rs/zakon-o-poreskom-postupku-republike-srpske",
+     "rs/zakon-o-porezu-na-dobit",
+     "rs/zakon-o-porezu-na-dohodak",
+     "fbih/zakon-o-porezu-na-dobit"
+    ]
+   }
+  ]
+ }
+}

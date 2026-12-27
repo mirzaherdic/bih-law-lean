@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3839",
+  "title": "RS profit tax act: 'nerezident' is a legal person with its seat abroad (Zakon o porezu na dobit čl. 2 t. 2) and one whose seat, 'odnosno' place of effective management, is outside BiH (čl. 3a st. 2): for a company registered in the RS and managed from abroad the two disagree, and it is also a resident",
+  "kind": "definition_defect",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 2 tač. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "nerezident je pravno lice koje ima sjedište u inostranstvu"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 3a st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Nerezident je lice čije se sjedište, odnosno mjesto stvarne uprave i nadzora poslovanja nalazi izvan teritorije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 3a st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Rezident Republike Srpske, u skladu sa odredbama ovog zakona, jeste pravno lice koje ispunjava jedan od sljedećih uslova:\n1) sjedište pravnog lica je upisano u registar poslovnih subjekata u Republici Srpskoj ili\n2) mjesto stvarne uprave i nadzor poslovanja pravnog lica nalazi se na teritoriji Republike Srpske."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "1) pravno lice, rezident Republike Srpske za dobit koju ostvari iz bilo kog izvora u Republici Srpskoj, Federaciji BiH, Brčko Distriktu BiH ili u inostranstvu, … 5) nerezident za prihod, odnosno dobit ostvarenu iz izvora u Republici Srpskoj."
+    }
+  ],
+  "explanation": "1/17 čl. 2 inserted čl. 3a and left čl. 2 t. 2 as it was. A company registered in Banja Luka and managed from Vienna is a resident (čl. 3a st. 1 t. 1: one condition is enough), not a non-resident by čl. 2 t. 2 (seat in the RS), and a non-resident by čl. 3a st. 2. The other way round, a Vienna company managed from Banja Luka is a resident under t. 2 and a non-resident under čl. 2 t. 2. On it depend taxation of world profit or of RS income only (čl. 3 st. 1 t. 1 and 5) and withholding tax on what it is paid (čl. 44, 47). Doubts: (1) 'odnosno' may mean 'and', so that a non-resident has both abroad; then čl. 3a is consistent in itself, but the Vienna company managed from the RS is still a non-resident under čl. 2 t. 2. (2) Čl. 3a may be the later rule that replaces čl. 2 t. 2; that settles the clash of the two definitions, not the overlap within čl. 3a. (3) A tax treaty may break the tie where there is one. Read to the letter, t. 1 (a legal person is one registered under RS laws) leaves no non-resident at all; the act plainly uses 'pravno lice' in the ordinary sense, and nothing rests on it. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27",
+  "defect": {
+    "term": "nerezident",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "For a company with its seat in the RS and its effective management abroad čl. 2 t. 2 says it is not a non-resident and čl. 3a st. 2 says it is; no meaning of the term satisfies both definitions.",
+    "reading": "'odnosno' in čl. 3a st. 2 read as 'or', and both definitions read as complete ('jeste', 'je')"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3838",
+  "title": "RS net gain on investment property of a self-employed taxpayer: added to the business base, taxed at 10% (Zakon o porezu na dohodak čl. 40 st. 3, čl. 4 st. 2), and a capital gain taxed at 13% (čl. 4 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 40 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "Kapitalni dobici ili gubici iz prometa ili drugog oblika transfera investicione imovine poreskog obveznika, nastali u toku poreske godine, mogu se prebijati, a neto dobitak dodaje se na poresku osnovicu iz poslovne djelatnosti poreskog obveznika ukoliko nisu uključeni u prihode."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "Porez na prihod od samostalne djelatnosti plaća se po stopi od 10%."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 4 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "Porez na dohotke iz člana 3. stav 1. t. 3), 4), 5) i 7) ovog zakona plaća se po stopi od 13%."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "5) kapitalnih dobitaka,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 36 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "4) investicione imovine izuzev obveznica emitovanih za izmirenje ratne štete prilikom prvog prometa."
+    }
+  ],
+  "explanation": "Situation: an entrepreneur sells shares held as an investment with a gain of 20.000 KM. Čl. 40 st. 3 adds the gain to the base of the business, taxed at 10% (2.000 KM); čl. 4 st. 3 taxes capital gains (čl. 3 st. 1 t. 5, čl. 36 st. 1 t. 4) at 13% (2.600 KM). Until 119/21 čl. 1 rewrote čl. 4 the rate was one, 10%, and the base did not matter. Doubts: (1) čl. 40 st. 3 is the narrower rule on the base and čl. 4 the later rule on rates; read together, the gain could be added to the business base and still be taxed at 13%, but čl. 4 st. 2 has one rate for the income of the business; (2) čl. 40 st. 3 says nothing of a rate, so the collision rests on reading 'dodaje se na poresku osnovicu iz poslovne djelatnosti' as leading to the rate of that base. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}

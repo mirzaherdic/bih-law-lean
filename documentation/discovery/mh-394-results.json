@@ -35760,6 +35760,60 @@
       "known": []
     },
     {
+      "id": "rs-zpd-27b",
+      "title": "RS Zakon o porezu na dohodak čl. 27b st. 2: the yearly income tax of a small farmer, by the income of the previous year",
+      "module": "BihLaw.Discovery.RsZpd27b",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zpd-44",
+      "title": "RS Zakon o porezu na dohodak čl. 44: the yearly tax on income from foreign sources, by the declared yearly income",
+      "module": "BihLaw.Discovery.RsZpd44",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                30000001
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zpio-85",
       "title": "RS Zakon o penzijskom i invalidskom osiguranju čl. 85 st. 3: the floor of the lowest old-age and invalidity pension by the length of pension service",
       "module": "BihLaw.Discovery.RsZpio85",

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3840",
+  "title": "RS bank that collects a written-off receivable whose write-off was not recognised as a tax expense: the sum enters taxable income (Zakon o porezu na dobit čl. 22 st. 4), and is not included in the base (čl. 7 st. 1 t. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 22 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Sva otpisana, ispravljena i druga potraživanja za koja je izvršeno rezervisanje, a koja se kasnije naplate, u momentu naplate ulaze u prihode koji se oporezuju u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Sljedeći prihodi se ne uključuju u obračun poreske osnovice: … 6) prihodi od naplaćenih otpisanih potraživanja, koji su u prethodnim poreskim periodima bili uključeni u poresku osnovicu, a nisu bili priznati kao rashod u poreskom bilansu i"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Finansijskim institucijama, osim osiguravajućim društvima, priznaju se rashodi po osnovu indirektnog otpisa plasmana koji su u skladu sa internim aktima finansijske institucije iskazani u bilansu uspjeha u poreskom periodu, a najviše do iznosa koje propisuje Agencija za bankarstvo Republike Srpske"
+    }
+  ],
+  "explanation": "Situation: a bank writes a loan off in full; čl. 22 st. 1 recognises only the part up to the Agency's amount. Later the debtor pays all of it. Čl. 22 st. 4 brings 'sva' collected written-off receivables into taxed income; čl. 7 st. 1 t. 6 leaves out the part that was not recognised as an expense, so that it is not taxed twice. Same act and date. Doubts: (1) 'u skladu sa ovim zakonom' at the end of čl. 22 st. 4 may bring in čl. 7, and then nothing collides; it may also refer only to how the income is taxed. (2) The conditions cross (čl. 7: every taxpayer, only unrecognised write-offs; čl. 22: receivables of financial institutions, every write-off), so neither is plainly the special rule. (3) Čl. 7 t. 6 asks that the income was already in the base; interest accrued and later written off is the clearest case. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}

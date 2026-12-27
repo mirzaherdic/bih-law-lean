@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3843",
+  "title": "Company registered in FBiH and managed from abroad: as a resident it is taxed on profit from every market (Zakon o porezu na dobit čl. 3 st. 1, čl. 5 st. 1), as a non-resident only on income from residents of the Federation (čl. 3 st. 4, čl. 5 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 5 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Rezident Federacije, u svrhu ovog zakona, jeste pravno lice koje ispunjava jedan od sljedećih uvjeta:\n1. sjedište pravnog lica je upisano u sudski registar poslovnih subjekata u Federaciji,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 5 st. 2",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Nerezidentom se smatra pravno lice čije je sjedište van granica Bosne i Hercegovine i/ili čije se mjesto stvarne uprave i nadzora poslovanja nalazi van granica Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 3 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Obveznik poreza na dobit je privredno društvo i drugo pravno lice rezident Federacije koji privrednu djelatnost obavlja samostalno i trajno prodajom proizvoda i/ili pružanjem usluga na tržištu u Federaciji, Republici Srpskoj, Brčko Distriktu Bosne i Hercegovine (u daljnjem tekstu: Brčko Distrikt) ili na inozemnom tržištu radi ostvarivanja dobiti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 3 st. 4",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Obveznik je i nerezident na osnovu ostvarenog prihoda od rezidenta Federacije."
+    }
+  ],
+  "explanation": "Situation: a company entered in the court register in Sarajevo is managed from Vienna and earns profit in Germany. Čl. 5 st. 1 t. 1: resident, taxed also on the German profit. Čl. 5 st. 2 ('i/ili'): the place of effective management alone makes it a non-resident, liable only for income from residents of the Federation, so it may leave the German profit out. The same company would also have withholding tax taken from what residents pay it (čl. 38). Same article and date. Doubts: (1) čl. 3 st. 4 adds a liability ('i') and may not limit that of čl. 3 st. 1; a company that is both would then owe both; (2) st. 1 may be meant to prevail because one condition is enough; the act does not say so, and st. 2 expressly says 'i/ili'; (3) a tax treaty may break the tie. The RS counterpart is recorded separately as a defect of definition because its act defines the non-resident twice. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}

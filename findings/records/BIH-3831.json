@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3831",
+  "title": "Exchange rate when the Brčko Tax Administration seizes money on a foreign-currency account: the rate list of the Central Bank (Zakon o Poreznoj upravi čl. 56 st. 1), and the rate set by the 'nadležna banka' (čl. 56 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/20",
+      "article": "čl. 56 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf",
+      "quote": "Pljenidbom novčanih sredstava se vrši i s bilo kojih deviznih računa poreznog obveznika u iznosu jednakom iznosu u konvertibilnim markama koji se plaća po kursnoj listi utvrđenoj od Centralne banke za odgovarajuću stranu valutu."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/20",
+      "article": "čl. 56 st. 5",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf",
+      "quote": "Prenos sredstava s deviznog računa poreznog obveznika vrši se u protuvrijednosti u konvertibilnim markama, po kursu utvrđenom od strane nadležne banke za odgovarajuću stranu valutu."
+    }
+  ],
+  "explanation": "Situation: a tax debt of 10.000 KM is collected from a US-dollar account, and the bank's buying rate that day differs from the Central Bank's list. St. 1 fixes the amount seized by the Central Bank's list; st. 5 converts the transfer at the rate of the competent bank, so the two give different dollar amounts for the same 10.000 KM. Same article and date. Doubts: (1) 'nadležna banka' may mean the Central Bank, and then there is no conflict; the act does not define it, and st. 2 to 6 call the bank that keeps the account 'banka'. (2) st. 1 may fix how much is seized and st. 5 how it is transferred, but both state the equivalent of the same sum. For the euro the rates coincide by the currency board. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}

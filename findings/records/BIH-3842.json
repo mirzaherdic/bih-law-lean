@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3842",
+  "title": "RS minister to adopt the rulebook on tax depreciation under čl. 12a within 90 days 'od dana stupanja na snagu ovog zakona' (Zakon o porezu na dobit čl. 61 t. 2, rewritten by 1/17): the time ended in March 2016, before čl. 12a existed",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 61",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Ministar će u roku od 90 dana od dana stupanja na snagu ovog zakona donijeti: … 2) Pravilnik o amortizaciji stalnih sredstava u poreske svrhe (član 12a. stav 8),"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 64",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "stupa na snagu 1. januara 2016. godine."
+    }
+  ],
+  "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The Minister of Finance on 1 January 2017, when 1/17 enters into force, with no rulebook yet adopted under the new čl. 12a.",
+    "why_impossible": "90 days from 1 January 2016 (čl. 64) ended on 31 March 2016; čl. 12a and the reference to it exist only from 1 January 2017, so no rulebook under it could be adopted in time."
+  }
+}

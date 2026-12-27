@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1495** (cross-checked: **1495**) · Candidates: **1248** · Rejected: **812**
+Certified: **1495** (cross-checked: **1495**) · Candidates: **1263** · Rejected: **812**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26341,6 +26341,25 @@ Addressee: the Central Election Commission, which declares who is elected. Witne
 - **BiH (state)**, Ustav Bosne i Hercegovine, čl. II st. 2 (Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09) [source](https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf)
   > Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima.
 
+### BIH-3829 · Appeal against a Brčko tax assessment ruling issued after a control of the return: it does not suspend enforcement (Zakon o Poreznoj upravi čl. 45 st. 3), and it does (čl. 47 st. 3)
+
+Severity: high · Kind: duty conflict · Scope: intra act
+
+Situation: the Tax Administration controls the return of a Brčko company, the record finds 40.000 KM of unreported tax, and a ruling sets the additional liability; the company appeals on the fifth day. Čl. 45 st. 3: the ruling is enforced despite the appeal. Čl. 47 st. 3: enforcement waits for the Appellate Commission. Same act, rank and date. Doubts: (1) the two articles may divide the field: čl. 45 closes the chapter on control (rulings under čl. 44, after a record), čl. 47 the chapter on assessment (rulings under čl. 46 st. 4). But čl. 46 st. 3 b) expressly covers an adjustment 'na osnovu rezultata kontrole porezne prijave', so a ruling after a control of the return falls under both. (2) Neither article is plainly the special one: čl. 45 st. 1 names all assessment rulings, but by its place covers controls of every kind; čl. 47 covers additional liability also where there was no control (st. 3 c). If čl. 45 is read as the general rule for every assessment ruling, čl. 47 is narrower and prevails for additional liability, and čl. 45 st. 3 is left with controls that end in no additional liability. The certifying issue must decide this first. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 45 st. 1 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Na rješenja o utvrđivanju poreznih obaveza porezni obveznik ima pravo žalbe u roku od osam dana od dana dostavljanja rješenja.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 45 st. 3 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Žalba ne odlaže izvršenje rješenja.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 46 st. 3 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Utvrđivanje porezne obaveze Porezna uprava vrši: … b) po usklađivanju iznosa porezne obaveze prijavljene u poreznoj prijavi na osnovu rezultata kontrole porezne prijave i svih informacija kojima raspolaže Porezna uprava;
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 46 st. 4 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > U slučaju iz stava 3 tački b) i c) ovog člana Porezna uprava donosi rješenje o utvrđivanju dodatne porezne obaveze.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 47 st. 1 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Protiv rješenja iz člana 46 stava 4 ovog zakona, žalbu može uložiti porezni obveznik, kao i drugo lice koje ima pravni interes.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 47 st. 3 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Žalba odlaže izvršenje rješenja.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -38638,6 +38657,125 @@ Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). Who: a healt
 - **Federation of BiH**, Zakon o zaštiti osoba sa duševnim smetnjama, čl. 44 st. 3 (Službene novine Federacije BiH 37/01, 40/02, 52/11, 14/13) [source](https://fmoh.gov.ba/uploads/files/Izmjene_zastita_osoba_sa_dusevnim_smetnjama_52_11.pdf)
   > Na prisilni smještaj osobe iz stava 1. ovog člana primjenjuju se odredbe čl. od 22. do čl. 37. Zakona.
 
+### BIH-3830 · Second amended return for a period, asked for by the Brčko Tax Administration: it may be filed only once and only until the end of the year (Zakon o Poreznoj upravi čl. 26 st. 4), and must be filed on the Administration's notice (čl. 26 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Situation: a taxpayer corrected its 2024 return itself in May 2025; in February 2026 the Tax Administration notifies it of another error in that return. St. 5: it must file an amended return. St. 4: a second one is not allowed, and the time (31 December 2025) has passed. Same article and date. Doubts: (1) st. 5 may be read as an exception for returns the Administration asks for; unlike other articles of the act it does not say 'izuzetno', and st. 4 speaks of the amended return without distinction. (2) The conditions cross: st. 4 also covers returns filed on the taxpayer's own motion, st. 5 also a first amended return within the year. The duty of st. 1 to correct an error found after the year end meets the same limit. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 26 st. 4 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Izmijenjena porezna prijava može se podnijeti samo jednom za obračunski period na koji se prijava odnosi, a najkasnije do kraja godine u kojoj je rok za podnošenje porezne prijave.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 26 st. 5 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Ukoliko porezni obveznik primi obavještenje od Porezne uprave o napravljenoj greški ili propustu u ranije podnesenoj poreznoj prijavi, dužan je izmijenjenu poreznu prijavu podnijeti u skladu s obavještenjem.
+
+### BIH-3832 · Person domiciled in Brčko who stays there less than 183 days and works there: income tax base with the personal deduction as a resident (Zakon o porezu na dohodak čl. 2 e, čl. 8 st. 1), and without it as a non-resident (čl. 2 f, čl. 8 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Situation: a person with prebivalište in Brčko works there for four months and spends the rest of the year abroad. By čl. 2 e) 1) they are a resident: their base is reduced by the personal deduction (čl. 8 st. 1) and their foreign income is taxed too (čl. 3 st. 1 a). By čl. 2 f) they stay less than 183 days and are a non-resident: no personal deduction (čl. 8 st. 2) and only income from the District. Same article and date; the definition of the non-resident has no 'a nije rezident' clause. Doubts: (1) the three points of e) may be read as cumulative, since no 'ili' joins them; then point 3 would repeat point 1, and a resident would have to be paid from the District's budget for work outside it, which leaves almost nobody. (2) The definition of the non-resident may be read as covering only persons who are not residents; the text does not say so. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Brčko District**, Zakon o porezu na dohodak, čl. 2 tač. e (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > “rezident Distrikta”, u skladu sa ovim zakonom, je fizičko lice koje:
+1) ima prebivalište na području Distrikta,
+- **Brčko District**, Zakon o porezu na dohodak, čl. 2 tač. f (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > “nerezident”, u skladu sa ovim zakonom, je fizičko lice koje na području Distrikta boravi manje od 183 dana;
+- **Brčko District**, Zakon o porezu na dohodak, čl. 3 st. 1 (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > c) nerezident koji obavlja nesamostalnu djelatnost na području Distrikta;
+- **Brčko District**, Zakon o porezu na dohodak, čl. 8 st. 1 (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > Osnovica poreza na dohodak rezidenta je razlika između ukupnih oporezivih prihoda stečenih u jednom poreznom periodu i ukupnih odbitaka koji se mogu priznati u vezi sa sticanjem tog prihoda kao što su preneseni gubitak, rashodi nužni za sticanje tog prihoda i lični odbitak.
+- **Brčko District**, Zakon o porezu na dohodak, čl. 8 st. 2 (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > Osnovica poreza na dohodak nerezidenta iz člana 3 stava 1 tački b), c) i d) ovog zakona je razlika između ukupnih oporezivih prihoda stečenih u jednom poreznom periodu i ukupnih odbitaka koji se mogu priznati u vezi sa sticanjem tog prihoda kao što su preneseni gubitak i rashodi nužni za sticanje tog prihoda.
+
+### BIH-3837 · RS tax on foreign income of a qualified investor: no amount is set for declared income over 30.000.000 KM up to 40.000.000 KM (Zakon o porezu na dohodak čl. 44)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a qualified investor (čl. 43) who declares foreign income of 35.000.000 KM. T. 4 ends at 30.000.000, t. 5 begins over 40.000.000; every other step begins where the last ends. The discovery schedule rs-zpd-44 finds the hole from 30.000.001 KM and no overlap. Doubts: probably a misprint for 'preko 30.000.000 KM' in t. 5, so a tax office may charge 700.000 KM; but a tax is due only by law, and the text sets none. The text used is the one in corpus/; a later correction in the gazette was not found. A gap has no proof predicate and stays a candidate. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Intended domain: annual tax in an absolute amount on every declared foreign income of a qualified investor (čl. 44: 'plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu')
+- declared in: Zakon o porezu na dohodak, čl. 44
+- Situation with no applicable outcome: A qualified investor declares foreign income of 35.000.000 KM for the year.
+- Provisions read: Zakon o porezu na dohodak, read whole: čl. 4 st. 4 sends foreign income to the special provisions; čl. 43 to 45 are the only ones on the qualified investor and set no other amount; discovery schedule rs-zpd-44: gap from 30.000.001 KM, no overlap
+- Why not silence or a discretion: The amounts are absolute and fixed by law; čl. 44 leaves no office a choice of the amount.
+
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 44 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > Porez na dohodak iz stranih izvora plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu: … 4) preko 20.000.000 KM do 30.000.000 KM godišnji porez iznosi 600.000 KM,
+5) preko 40.000.000 KM do 50.000.000 KM godišnji porez iznosi 700.000 KM i
+6) preko 50.000.000 KM godišnji porez iznosi 800.000 KM.
+
+### BIH-3838 · RS net gain on investment property of a self-employed taxpayer: added to the business base, taxed at 10% (Zakon o porezu na dohodak čl. 40 st. 3, čl. 4 st. 2), and a capital gain taxed at 13% (čl. 4 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Situation: an entrepreneur sells shares held as an investment with a gain of 20.000 KM. Čl. 40 st. 3 adds the gain to the base of the business, taxed at 10% (2.000 KM); čl. 4 st. 3 taxes capital gains (čl. 3 st. 1 t. 5, čl. 36 st. 1 t. 4) at 13% (2.600 KM). Until 119/21 čl. 1 rewrote čl. 4 the rate was one, 10%, and the base did not matter. Doubts: (1) čl. 40 st. 3 is the narrower rule on the base and čl. 4 the later rule on rates; read together, the gain could be added to the business base and still be taxed at 13%, but čl. 4 st. 2 has one rate for the income of the business; (2) čl. 40 st. 3 says nothing of a rate, so the collision rests on reading 'dodaje se na poresku osnovicu iz poslovne djelatnosti' as leading to the rate of that base. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 40 st. 3 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > Kapitalni dobici ili gubici iz prometa ili drugog oblika transfera investicione imovine poreskog obveznika, nastali u toku poreske godine, mogu se prebijati, a neto dobitak dodaje se na poresku osnovicu iz poslovne djelatnosti poreskog obveznika ukoliko nisu uključeni u prihode.
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 4 st. 2 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > Porez na prihod od samostalne djelatnosti plaća se po stopi od 10%.
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 4 st. 3 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > Porez na dohotke iz člana 3. stav 1. t. 3), 4), 5) i 7) ovog zakona plaća se po stopi od 13%.
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 3 st. 1 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > 5) kapitalnih dobitaka,
+- **Republika Srpska**, Zakon o porezu na dohodak, čl. 36 st. 1 (Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip)
+  > 4) investicione imovine izuzev obveznica emitovanih za izmirenje ratne štete prilikom prvog prometa.
+
+### BIH-3839 · RS profit tax act: 'nerezident' is a legal person with its seat abroad (Zakon o porezu na dobit čl. 2 t. 2) and one whose seat, 'odnosno' place of effective management, is outside BiH (čl. 3a st. 2): for a company registered in the RS and managed from abroad the two disagree, and it is also a resident
+
+Severity: medium · Kind: definition defect · Scope: amendment
+
+1/17 čl. 2 inserted čl. 3a and left čl. 2 t. 2 as it was. A company registered in Banja Luka and managed from Vienna is a resident (čl. 3a st. 1 t. 1: one condition is enough), not a non-resident by čl. 2 t. 2 (seat in the RS), and a non-resident by čl. 3a st. 2. The other way round, a Vienna company managed from Banja Luka is a resident under t. 2 and a non-resident under čl. 2 t. 2. On it depend taxation of world profit or of RS income only (čl. 3 st. 1 t. 1 and 5) and withholding tax on what it is paid (čl. 44, 47). Doubts: (1) 'odnosno' may mean 'and', so that a non-resident has both abroad; then čl. 3a is consistent in itself, but the Vienna company managed from the RS is still a non-resident under čl. 2 t. 2. (2) Čl. 3a may be the later rule that replaces čl. 2 t. 2; that settles the clash of the two definitions, not the overlap within čl. 3a. (3) A tax treaty may break the tie where there is one. Read to the letter, t. 1 (a legal person is one registered under RS laws) leaves no non-resident at all; the act plainly uses 'pravno lice' in the ordinary sense, and nothing rests on it. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Term: nerezident
+- defined in: Zakon o porezu na dobit, čl. 2 tač. 2; Zakon o porezu na dobit, čl. 3a st. 2
+- Failure: unsatisfiable
+- Why: For a company with its seat in the RS and its effective management abroad čl. 2 t. 2 says it is not a non-resident and čl. 3a st. 2 says it is; no meaning of the term satisfies both definitions.
+- Reading it rests on: 'odnosno' in čl. 3a st. 2 read as 'or', and both definitions read as complete ('jeste', 'je')
+
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 2 tač. 2 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > nerezident je pravno lice koje ima sjedište u inostranstvu
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 3a st. 2 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Nerezident je lice čije se sjedište, odnosno mjesto stvarne uprave i nadzora poslovanja nalazi izvan teritorije Bosne i Hercegovine.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 3a st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Rezident Republike Srpske, u skladu sa odredbama ovog zakona, jeste pravno lice koje ispunjava jedan od sljedećih uslova:
+1) sjedište pravnog lica je upisano u registar poslovnih subjekata u Republici Srpskoj ili
+2) mjesto stvarne uprave i nadzor poslovanja pravnog lica nalazi se na teritoriji Republike Srpske.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 3 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > 1) pravno lice, rezident Republike Srpske za dobit koju ostvari iz bilo kog izvora u Republici Srpskoj, Federaciji BiH, Brčko Distriktu BiH ili u inostranstvu, … 5) nerezident za prihod, odnosno dobit ostvarenu iz izvora u Republici Srpskoj.
+
+### BIH-3841 · Consulting fee paid to a non-resident that works through its permanent establishment in the RS: withholding tax of 10% of the fee is final (Zakon o porezu na dobit čl. 47 st. 2), and the fee enters the profit tax base of the establishment (čl. 40 st. 1 and 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Situation: a Vienna consulting firm has an office in Banja Luka that is a permanent establishment; an RS company pays it 100.000 KM for advice given by that office. Čl. 45 and 47: the payer withholds 10.000 KM and that is the final tax on the income. Čl. 40: the same income goes into the establishment's base and is taxed again. No provision of the act excludes the establishment's income from čl. 45, as the FBiH act does in čl. 38 st. 1; the FBiH text is named only for comparison. Doubts: (1) the rulebook on withholding tax čl. 9 st. 2 leaves out technical services covered by an establishment, which shows how the ministry reads the law, but a bylaw cannot repeal čl. 47 and covers only that service; (2) čl. 3 st. 1 t. 4 and 5 may be read as two separate kinds of non-resident, so that t. 5 and withholding concern only those without an establishment; čl. 45 does not say so; (3) a tax treaty usually gives the profit to the establishment, so the case is that of a state without one, or of a payer who applies the act alone. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 45 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Porez po odbitku plaća se na sljedeće isplate prihoda nerezidentu: … 5) za stručne, naučne, tehničke i obrazovne usluge
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 47 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > dužan je da odbije porez od iznosa prihoda nerezidenta i da odbijeni porez uplati na račun javnih prihoda Republike Srpske.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 47 st. 2 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Plaćeni porez po odbitku u skladu s ovim članom je konačan porez u vezi sa tim prihodom nerezidenta.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 40 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Nerezident koje obavlja poslovnu djelatnost preko stalnog mjesta poslovanja u Republici Srpskoj plaća porez na dobit na poresku osnovicu koja se odnosi na to stalno mjesto poslovanja.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 40 st. 2 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > 1) samo prihodi koji se odnose na stalno mjesto poslovanja uključuju u utvrđivanje poreske osnovice i
+
+### BIH-3843 · Company registered in FBiH and managed from abroad: as a resident it is taxed on profit from every market (Zakon o porezu na dobit čl. 3 st. 1, čl. 5 st. 1), as a non-resident only on income from residents of the Federation (čl. 3 st. 4, čl. 5 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Situation: a company entered in the court register in Sarajevo is managed from Vienna and earns profit in Germany. Čl. 5 st. 1 t. 1: resident, taxed also on the German profit. Čl. 5 st. 2 ('i/ili'): the place of effective management alone makes it a non-resident, liable only for income from residents of the Federation, so it may leave the German profit out. The same company would also have withholding tax taken from what residents pay it (čl. 38). Same article and date. Doubts: (1) čl. 3 st. 4 adds a liability ('i') and may not limit that of čl. 3 st. 1; a company that is both would then owe both; (2) st. 1 may be meant to prevail because one condition is enough; the act does not say so, and st. 2 expressly says 'i/ili'; (3) a tax treaty may break the tie. The RS counterpart is recorded separately as a defect of definition because its act defines the non-resident twice. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Federation of BiH**, Zakon o porezu na dobit, čl. 5 st. 1 (Službene novine Federacije BiH 15/16, 15/20) [source](https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf)
+  > Rezident Federacije, u svrhu ovog zakona, jeste pravno lice koje ispunjava jedan od sljedećih uvjeta:
+1. sjedište pravnog lica je upisano u sudski registar poslovnih subjekata u Federaciji,
+- **Federation of BiH**, Zakon o porezu na dobit, čl. 5 st. 2 (Službene novine Federacije BiH 15/16, 15/20) [source](https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf)
+  > Nerezidentom se smatra pravno lice čije je sjedište van granica Bosne i Hercegovine i/ili čije se mjesto stvarne uprave i nadzora poslovanja nalazi van granica Bosne i Hercegovine.
+- **Federation of BiH**, Zakon o porezu na dobit, čl. 3 st. 1 (Službene novine Federacije BiH 15/16, 15/20) [source](https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf)
+  > Obveznik poreza na dobit je privredno društvo i drugo pravno lice rezident Federacije koji privrednu djelatnost obavlja samostalno i trajno prodajom proizvoda i/ili pružanjem usluga na tržištu u Federaciji, Republici Srpskoj, Brčko Distriktu Bosne i Hercegovine (u daljnjem tekstu: Brčko Distrikt) ili na inozemnom tržištu radi ostvarivanja dobiti.
+- **Federation of BiH**, Zakon o porezu na dobit, čl. 3 st. 4 (Službene novine Federacije BiH 15/16, 15/20) [source](https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf)
+  > Obveznik je i nerezident na osnovu ostvarenog prihoda od rezidenta Federacije.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -44735,6 +44873,103 @@ Found in MH-2456 (documentation/leads/mh-2456-mental-disorders.md). The special 
   > Ako zdravstvena ustanova utvrdi da prisilno smješteno lice treba ostati smješteno i nakon isteka trajanja prisilnog smještaja određenog u rješenju suda, dužna je da 7 dana prije isteka toga vremena predloži sudu donošenje rješenja o produženju prisilnog smještaja koji ne može biti duži od šest mjeseci.
 - **Brčko District**, Zakon o zaštiti lica s mentalnim poremećajima, čl. 24 st. 1 (Službeni glasnik Brčko distrikta BiH 12/06) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem/000%2012-06%20Zakon%20o%20zas--titi%20lica%20s%20mentalnim%20poremec-ajem.pdf)
   > Ako sud odluči da se zadržano lice smjesti u zdravstvenu ustanovu odredit će i vrijeme trajanja prisilnog smještaja koje ne može biti duže od šest mjeseci.
+
+### BIH-3831 · Exchange rate when the Brčko Tax Administration seizes money on a foreign-currency account: the rate list of the Central Bank (Zakon o Poreznoj upravi čl. 56 st. 1), and the rate set by the 'nadležna banka' (čl. 56 st. 5)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Situation: a tax debt of 10.000 KM is collected from a US-dollar account, and the bank's buying rate that day differs from the Central Bank's list. St. 1 fixes the amount seized by the Central Bank's list; st. 5 converts the transfer at the rate of the competent bank, so the two give different dollar amounts for the same 10.000 KM. Same article and date. Doubts: (1) 'nadležna banka' may mean the Central Bank, and then there is no conflict; the act does not define it, and st. 2 to 6 call the bank that keeps the account 'banka'. (2) st. 1 may fix how much is seized and st. 5 how it is transferred, but both state the equivalent of the same sum. For the euro the rates coincide by the currency board. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 56 st. 1 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Pljenidbom novčanih sredstava se vrši i s bilo kojih deviznih računa poreznog obveznika u iznosu jednakom iznosu u konvertibilnim markama koji se plaća po kursnoj listi utvrđenoj od Centralne banke za odgovarajuću stranu valutu.
+- **Brčko District**, Zakon o Poreznoj upravi Brčko distrikta Bosne i Hercegovine, čl. 56 st. 5 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20Poreznoj%20upravi%20Brc--ko%20Distrikta%20BiH/011B11-20%20Zakon%20%20o%20poreznoj%20upravi%20Brcko%20distrikta%20BiH.pdf)
+  > Prenos sredstava s deviznog računa poreznog obveznika vrši se u protuvrijednosti u konvertibilnim markama, po kursu utvrđenom od strane nadležne banke za odgovarajuću stranu valutu.
+
+### BIH-3833 · Brčko Tax Directorate to harmonise bylaws within 60 days 'od dana stupanja na snagu ovog zakona' (Zakon o porezu na dohodak čl. 45 st. 2, added by 21/22): read in the act, the time ended in February 2011
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+21/22 čl. 3 put the paragraph into čl. 45. Severity low: a slip of drafting (model BIH-0595). Doubts: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; the paragraph, however, stands in the act, whose own entry into force čl. 50 dates 28 December 2010. St. 3 (rulebook under čl. 38a, also 60 days 'od dana stupanja na snagu ovoga zakona') has the same fault, since čl. 38a too was added later; it is not a separate finding. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Duty: Zakon o porezu na dohodak, čl. 45 st. 2
+- Situation in its scope: The Tax Directorate on the day 21/22 enters into force, with bylaws not yet harmonised with the amended law.
+- Why it cannot be met: The act entered into force on 28 December 2010 (čl. 50), so 60 days ended on 26 February 2011, eleven years before the paragraph existed; no conduct after the duty arose meets the time.
+
+- **Brčko District**, Zakon o porezu na dohodak, čl. 45 st. 2 (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > Direkcija je dužna u roku od 60 dana od dana stupanja na snagu ovog zakona izvršiti usklađivanje podzakonskih akata s odredbama ovog zakona.
+- **Brčko District**, Zakon o porezu na dohodak, čl. 50 (Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf)
+  > Ovaj zakon stupio je na snagu 28. decembra 2010. godine, njegove dopune 02.maja 2017. godine i izmjene i dopune 04.jula 2020. godine.
+
+### BIH-3834 · Director to harmonise bylaws within 60 days 'od dana stupanja na snagu ovog zakona' (Brčko Zakon o porezu na dobit čl. 43 st. 2, added by 38/22): read in the act, the time ended in February 2011
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Duty: Zakon o porezu na dobit, čl. 43 st. 2
+- Situation in its scope: The director on the day 38/22 enters into force, with bylaws not yet harmonised with the amended law.
+- Why it cannot be met: 60 days from 28 December 2010 (čl. 45) ended on 26 February 2011, more than eleven years before 38/22 wrote the duty; no conduct after the duty arose meets the time.
+
+- **Brčko District**, Zakon o porezu na dobit, čl. 43 st. 2 (Službeni glasnik Brčko distrikta BiH 17/22 (prečišćeni tekst: 60/10, 57/11, 33/12, 30/20), 38/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dobit/05B17-22%20Zakon%20o%20porezu%20na%20dobit%20-%20prec--is--eni%20tekst.pdf)
+  > Direktor je dužan u roku od 60 dana od dana stupanja na snagu ovog zakona izvršiti usklađivanje podzakonskih akata s odredbama ovog zakona.
+- **Brčko District**, Zakon o porezu na dobit, čl. 45 (Službeni glasnik Brčko distrikta BiH 17/22 (prečišćeni tekst: 60/10, 57/11, 33/12, 30/20), 38/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dobit/05B17-22%20Zakon%20o%20porezu%20na%20dobit%20-%20prec--is--eni%20tekst.pdf)
+  > Zakon o porezu na dobit je stupio na snagu 28. decembra 2010. godine, a njegove izmjene i dopune 31. decembra 2011. godine, 23. augusta 2012. godine i 25. augusta 2020 godine.
+
+### BIH-3835 · Change of the main place of business: the RS taxpayer may report it until the end of the year (Zakon o poreskom postupku čl. 34 st. 5), and must report it within eight days (čl. 35 st. 3 and 4)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Situation: a trader with two registered shops moves the main place of business from one to the other on 1 March and reports it on 1 June. Čl. 34 st. 5: in time. Čl. 35 st. 3: late by almost three months. The conflict is one of permission against duty: reporting within eight days satisfies both. Same act and date. Doubts: (1) 'najkasnije do kraja godine' may be read as an outer limit only, not as leave to wait; (2) the taxpayers of čl. 34 st. 3 and 4 who choose their main place are a narrower group than 'obveznik iz člana 34', so čl. 34 st. 5 may be the special rule for them; on that reading čl. 35 does not reach the case; (3) čl. 34 st. 7 makes čl. 34 yield to 'posebni propisi', which would hardly mean čl. 35 of the same act. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Republika Srpska**, Zakon o poreskom postupku Republike Srpske, čl. 34 st. 5 (Službeni glasnik Republike Srpske 78/20, 37/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip)
+  > Poreski obveznik iz st. 3. i 4. ovog člana dužan je da prijavi promjenu glavnog mjesta poslovanja najkasnije do kraja godine u kojoj je izvršio promjenu.
+- **Republika Srpska**, Zakon o poreskom postupku Republike Srpske, čl. 35 st. 3 (Službeni glasnik Republike Srpske 78/20, 37/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip)
+  > Ako obveznik iz člana 34. ovog zakona promijeni svoje glavno mjesto poslovanja, vlasničku strukturu, izvrši statusnu promjenu ili promjenu pravne forme, obavezan je da u roku od osam dana od dana nastale promjene o tome pismeno obavijesti Poresku upravu.
+- **Republika Srpska**, Zakon o poreskom postupku Republike Srpske, čl. 35 st. 4 (Službeni glasnik Republike Srpske 78/20, 37/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip)
+  > Ako obveznik iz člana 34. ovog zakona promijeni svoje glavno mjesto poslovanja, a novo glavno mjesto poslovanja je u nadležnosti druge organizacione jedinice Poreske uprave, dužan je da u roku od osam dana od dana nastale promjene o tome obavijesti Poresku upravu
+
+### BIH-3836 · RS taxpayer to notify the opening or closing of any bank account within five days 'od dana registracije' (Zakon o poreskom postupku čl. 19 t. 7): for an account opened or closed later the time has already passed
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Duty: Zakon o poreskom postupku Republike Srpske, čl. 19 tač. 7
+- Situation in its scope: A company registered with the Tax Administration in 2021 closes one of its bank accounts in 2026.
+- Why it cannot be met: The five days ran from the registration in 2021 and ended that year; the closing to be notified happened five years later, so no notice of it can be given in time.
+
+- **Republika Srpska**, Zakon o poreskom postupku Republike Srpske, čl. 19 tač. 7 (Službeni glasnik Republike Srpske 78/20, 37/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip)
+  > kao pravno lice ili organizacija sa sjedištem u Republici, odnosno kao strano pravno lice ili organizacija koji ostvaruju prihode u Republici, u roku od pet dana od dana registracije, obavijesti Poresku upravu o otvaranju ili zatvaranju bilo kojeg računa u banci u zemlji ili inostranstvu,
+- **Republika Srpska**, Zakon o poreskom postupku Republike Srpske, čl. 40 (Službeni glasnik Republike Srpske 78/20, 37/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zak%20o%20poreskom%20posupku%20RS%20-%20lat_la.zip)
+  > može otvoriti račun za poreskog obveznika – pravno lice, dio pravnog lica ili za fizičko lice koje obavlja samostalnu djelatnost, samo ako poreski obveznik dostavi dokaz o registraciji u Poreskoj upravi.
+
+### BIH-3840 · RS bank that collects a written-off receivable whose write-off was not recognised as a tax expense: the sum enters taxable income (Zakon o porezu na dobit čl. 22 st. 4), and is not included in the base (čl. 7 st. 1 t. 6)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Situation: a bank writes a loan off in full; čl. 22 st. 1 recognises only the part up to the Agency's amount. Later the debtor pays all of it. Čl. 22 st. 4 brings 'sva' collected written-off receivables into taxed income; čl. 7 st. 1 t. 6 leaves out the part that was not recognised as an expense, so that it is not taxed twice. Same act and date. Doubts: (1) 'u skladu sa ovim zakonom' at the end of čl. 22 st. 4 may bring in čl. 7, and then nothing collides; it may also refer only to how the income is taxed. (2) The conditions cross (čl. 7: every taxpayer, only unrecognised write-offs; čl. 22: receivables of financial institutions, every write-off), so neither is plainly the special rule. (3) Čl. 7 t. 6 asks that the income was already in the base; interest accrued and later written off is the clearest case. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 22 st. 4 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Sva otpisana, ispravljena i druga potraživanja za koja je izvršeno rezervisanje, a koja se kasnije naplate, u momentu naplate ulaze u prihode koji se oporezuju u skladu sa ovim zakonom.
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 7 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Sljedeći prihodi se ne uključuju u obračun poreske osnovice: … 6) prihodi od naplaćenih otpisanih potraživanja, koji su u prethodnim poreskim periodima bili uključeni u poresku osnovicu, a nisu bili priznati kao rashod u poreskom bilansu i
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 22 st. 1 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Finansijskim institucijama, osim osiguravajućim društvima, priznaju se rashodi po osnovu indirektnog otpisa plasmana koji su u skladu sa internim aktima finansijske institucije iskazani u bilansu uspjeha u poreskom periodu, a najviše do iznosa koje propisuje Agencija za bankarstvo Republike Srpske
+
+### BIH-3842 · RS minister to adopt the rulebook on tax depreciation under čl. 12a within 90 days 'od dana stupanja na snagu ovog zakona' (Zakon o porezu na dobit čl. 61 t. 2, rewritten by 1/17): the time ended in March 2016, before čl. 12a existed
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md).
+
+- Duty: Zakon o porezu na dobit, čl. 61
+- Situation in its scope: The Minister of Finance on 1 January 2017, when 1/17 enters into force, with no rulebook yet adopted under the new čl. 12a.
+- Why it cannot be met: 90 days from 1 January 2016 (čl. 64) ended on 31 March 2016; čl. 12a and the reference to it exist only from 1 January 2017, so no rulebook under it could be adopted in time.
+
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 61 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > Ministar će u roku od 90 dana od dana stupanja na snagu ovog zakona donijeti: … 2) Pravilnik o amortizaciji stalnih sredstava u poreske svrhe (član 12a. stav 8),
+- **Republika Srpska**, Zakon o porezu na dobit, čl. 64 (Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip)
+  > stupa na snagu 1. januara 2016. godine.
 
 ## Rejected candidates
 

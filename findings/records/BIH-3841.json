@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3841",
+  "title": "Consulting fee paid to a non-resident that works through its permanent establishment in the RS: withholding tax of 10% of the fee is final (Zakon o porezu na dobit čl. 47 st. 2), and the fee enters the profit tax base of the establishment (čl. 40 st. 1 and 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Porez po odbitku plaća se na sljedeće isplate prihoda nerezidentu: … 5) za stručne, naučne, tehničke i obrazovne usluge"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 47 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "dužan je da odbije porez od iznosa prihoda nerezidenta i da odbijeni porez uplati na račun javnih prihoda Republike Srpske."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 47 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Plaćeni porez po odbitku u skladu s ovim članom je konačan porez u vezi sa tim prihodom nerezidenta."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 40 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Nerezident koje obavlja poslovnu djelatnost preko stalnog mjesta poslovanja u Republici Srpskoj plaća porez na dobit na poresku osnovicu koja se odnosi na to stalno mjesto poslovanja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "1) samo prihodi koji se odnose na stalno mjesto poslovanja uključuju u utvrđivanje poreske osnovice i"
+    }
+  ],
+  "explanation": "Situation: a Vienna consulting firm has an office in Banja Luka that is a permanent establishment; an RS company pays it 100.000 KM for advice given by that office. Čl. 45 and 47: the payer withholds 10.000 KM and that is the final tax on the income. Čl. 40: the same income goes into the establishment's base and is taxed again. No provision of the act excludes the establishment's income from čl. 45, as the FBiH act does in čl. 38 st. 1; the FBiH text is named only for comparison. Doubts: (1) the rulebook on withholding tax čl. 9 st. 2 leaves out technical services covered by an establishment, which shows how the ministry reads the law, but a bylaw cannot repeal čl. 47 and covers only that service; (2) čl. 3 st. 1 t. 4 and 5 may be read as two separate kinds of non-resident, so that t. 5 and withholding concern only those without an establishment; čl. 45 does not say so; (3) a tax treaty usually gives the profit to the establishment, so the case is that of a state without one, or of a payer who applies the act alone. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}

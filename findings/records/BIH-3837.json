@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3837",
+  "title": "RS tax on foreign income of a qualified investor: no amount is set for declared income over 30.000.000 KM up to 40.000.000 KM (Zakon o porezu na dohodak čl. 44)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 44",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "Porez na dohodak iz stranih izvora plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu: … 4) preko 20.000.000 KM do 30.000.000 KM godišnji porez iznosi 600.000 KM,\n5) preko 40.000.000 KM do 50.000.000 KM godišnji porez iznosi 700.000 KM i\n6) preko 50.000.000 KM godišnji porez iznosi 800.000 KM."
+    }
+  ],
+  "explanation": "Who: a qualified investor (čl. 43) who declares foreign income of 35.000.000 KM. T. 4 ends at 30.000.000, t. 5 begins over 40.000.000; every other step begins where the last ends. The discovery schedule rs-zpd-44 finds the hole from 30.000.001 KM and no overlap. Doubts: probably a misprint for 'preko 30.000.000 KM' in t. 5, so a tax office may charge 700.000 KM; but a tax is due only by law, and the text sets none. The text used is the one in corpus/; a later correction in the gazette was not found. A gap has no proof predicate and stays a candidate. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27",
+  "defect": {
+    "domain": "annual tax in an absolute amount on every declared foreign income of a qualified investor (čl. 44: 'plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu')",
+    "domain_norm": 1,
+    "situation": "A qualified investor declares foreign income of 35.000.000 KM for the year.",
+    "searched": [
+      "Zakon o porezu na dohodak, read whole: čl. 4 st. 4 sends foreign income to the special provisions; čl. 43 to 45 are the only ones on the qualified investor and set no other amount",
+      "discovery schedule rs-zpd-44: gap from 30.000.001 KM, no overlap"
+    ],
+    "not_discretion": "The amounts are absolute and fixed by law; čl. 44 leaves no office a choice of the amount."
+  }
+}

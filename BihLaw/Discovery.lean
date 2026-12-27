@@ -257,6 +257,8 @@ import BihLaw.Discovery.RsZlp51
 import BihLaw.Discovery.RsZor192
 import BihLaw.Discovery.RsZor61
 import BihLaw.Discovery.RsZozo73
+import BihLaw.Discovery.RsZpd27b
+import BihLaw.Discovery.RsZpd44
 import BihLaw.Discovery.RsZpio85
 import BihLaw.Discovery.RsZus15
 import BihLaw.Discovery.SbkKup26

@@ -1,0 +1,117 @@
+{
+ "act_dir": "rs/zakon-o-porezu-na-dohodak",
+ "act": "Zakon o porezu na dohodak",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+ "version": "the corpus text (60/15 with its correction and nine amending laws applied, MH-292; no official consolidated text)",
+ "id": "rs-zpd-27b",
+ "module": "RsZpd27b",
+ "title": "RS Zakon o porezu na dohodak čl. 27b st. 2: the yearly income tax of a small farmer, by the income of the previous year",
+ "situation": {
+  "name": "Farmer",
+  "doc": "A small farmer (čl. 27a) taxed as such, by the income of the previous year from farming in KM."
+ },
+ "measures": [
+  {
+   "field": "income",
+   "name": "godišnji prihod",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 27b st. 2 tač. 2",
+    "quote": "lica koja su ostvarila godišnji prihod preko 12.000 KM, a najviše do 25.000 KM, plaćaju porez na dohodak u godišnjem iznosu od 200 KM"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Tax",
+  "doc": "the yearly tax the point fixes",
+  "values": [
+   {
+    "ctor": "k0",
+    "label": "ne plaćaju porez na dohodak"
+   },
+   {
+    "ctor": "k200",
+    "label": "200 KM"
+   },
+   {
+    "ctor": "k400",
+    "label": "400 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [
+   [
+    "le",
+    "income",
+    50000
+   ]
+  ],
+  "doc": "every yearly income of a small farmer: čl. 27a st. 1 tač. 2 limits it to 50.000 KM",
+  "evidence": {
+   "article": "čl. 27a st. 1 tač. 2",
+   "quote": "da ukupan godišnji prihod malog poljoprivrednika po osnovu obavljanja te djelatnosti ne prelazi iznos od 50.000 KM"
+  }
+ },
+ "readings": [
+  "Measure: the yearly income in whole KM.",
+  "'do X' and 'a najviše do X' include X; 'preko X' is strictly above X.",
+  "A farmer above 50.000 KM is no small farmer (čl. 27a st. 1 tač. 2) and is taxed under the general rules, so the domain stops there."
+ ],
+ "rules": [
+  {
+   "cite": "čl. 27b st. 2 tač. 1",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-27b-2-t1",
+   "when": [
+    [
+     "le",
+     "income",
+     12000
+    ]
+   ],
+   "out": "k0",
+   "evidence": "lica koja su ostvarila godišnji prihod do 12.000 KM ne plaćaju porez na dohodak"
+  },
+  {
+   "cite": "čl. 27b st. 2 tač. 2",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-27b-2-t2",
+   "when": [
+    [
+     "gt",
+     "income",
+     12000
+    ],
+    [
+     "le",
+     "income",
+     25000
+    ]
+   ],
+   "out": "k200",
+   "evidence": "lica koja su ostvarila godišnji prihod preko 12.000 KM, a najviše do 25.000 KM, plaćaju porez na dohodak u godišnjem iznosu od 200 KM"
+  },
+  {
+   "cite": "čl. 27b st. 2 tač. 3",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-27b-2-t3",
+   "when": [
+    [
+     "gt",
+     "income",
+     25000
+    ],
+    [
+     "le",
+     "income",
+     50000
+    ]
+   ],
+   "out": "k400",
+   "evidence": "lica koja su ostvarila godišnji prihod preko 25.000 KM, a najviše do 50.000 KM, plaćaju porez na dohodak u godišnjem iznosu od 400 KM"
+  }
+ ],
+ "outside": [],
+ "known": []
+}

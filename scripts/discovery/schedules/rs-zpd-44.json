@@ -1,0 +1,172 @@
+{
+ "act_dir": "rs/zakon-o-porezu-na-dohodak",
+ "act": "Zakon o porezu na dohodak",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+ "version": "the corpus text (60/15 with its correction and nine amending laws applied, MH-292; no official consolidated text)",
+ "id": "rs-zpd-44",
+ "module": "RsZpd44",
+ "title": "RS Zakon o porezu na dohodak čl. 44: the yearly tax on income from foreign sources, by the declared yearly income",
+ "situation": {
+  "name": "ForeignIncome",
+  "doc": "A qualified investor (čl. 42, 43) who declares income from foreign sources for a year, by the declared yearly income in KM."
+ },
+ "measures": [
+  {
+   "field": "income",
+   "name": "prijavljeni godišnji dohodak",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 44 tač. 2",
+    "quote": "preko 2.000.000 KM do 10.000.000 KM godišnji porez iznosi 250.000 KM"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Tax",
+  "doc": "the yearly tax the point fixes",
+  "values": [
+   {
+    "ctor": "k150_000",
+    "label": "150.000 KM"
+   },
+   {
+    "ctor": "k250_000",
+    "label": "250.000 KM"
+   },
+   {
+    "ctor": "k500_000",
+    "label": "500.000 KM"
+   },
+   {
+    "ctor": "k600_000",
+    "label": "600.000 KM"
+   },
+   {
+    "ctor": "k700_000",
+    "label": "700.000 KM"
+   },
+   {
+    "ctor": "k800_000",
+    "label": "800.000 KM"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every declared yearly income from foreign sources: the tax is paid yearly in an absolute amount",
+  "evidence": {
+   "article": "čl. 44",
+   "quote": "Porez na dohodak iz stranih izvora plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu:"
+  }
+ },
+ "readings": [
+  "Measure: the declared yearly income in whole KM; an income with fening lies between two whole amounts and falls in the band or the hole around it.",
+  "'do X' and 'preko X do Y' include the upper end, 'preko X' is strictly above X, so neighbouring bands do not overlap.",
+  "The article gives no rule for an amount outside its bands; that the first band has no lower end is read from 'do 2.000.000 KM'."
+ ],
+ "rules": [
+  {
+   "cite": "čl. 44 tač. 1",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t1",
+   "when": [
+    [
+     "le",
+     "income",
+     2000000
+    ]
+   ],
+   "out": "k150_000",
+   "evidence": "do 2.000.000 KM godišnji porez iznosi 150.000 KM"
+  },
+  {
+   "cite": "čl. 44 tač. 2",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t2",
+   "when": [
+    [
+     "gt",
+     "income",
+     2000000
+    ],
+    [
+     "le",
+     "income",
+     10000000
+    ]
+   ],
+   "out": "k250_000",
+   "evidence": "preko 2.000.000 KM do 10.000.000 KM godišnji porez iznosi 250.000 KM"
+  },
+  {
+   "cite": "čl. 44 tač. 3",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t3",
+   "when": [
+    [
+     "gt",
+     "income",
+     10000000
+    ],
+    [
+     "le",
+     "income",
+     20000000
+    ]
+   ],
+   "out": "k500_000",
+   "evidence": "preko 10.000.000 KM do 20.000.000 KM godišnji porez iznosi 500.000 KM"
+  },
+  {
+   "cite": "čl. 44 tač. 4",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t4",
+   "when": [
+    [
+     "gt",
+     "income",
+     20000000
+    ],
+    [
+     "le",
+     "income",
+     30000000
+    ]
+   ],
+   "out": "k600_000",
+   "evidence": "preko 20.000.000 KM do 30.000.000 KM godišnji porez iznosi 600.000 KM"
+  },
+  {
+   "cite": "čl. 44 tač. 5",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t5",
+   "when": [
+    [
+     "gt",
+     "income",
+     40000000
+    ],
+    [
+     "le",
+     "income",
+     50000000
+    ]
+   ],
+   "out": "k700_000",
+   "evidence": "preko 40.000.000 KM do 50.000.000 KM godišnji porez iznosi 700.000 KM"
+  },
+  {
+   "cite": "čl. 44 tač. 6",
+   "norm": "rs/zakon-o-porezu-na-dohodak#cl-44-t6",
+   "when": [
+    [
+     "gt",
+     "income",
+     50000000
+    ]
+   ],
+   "out": "k800_000",
+   "evidence": "preko 50.000.000 KM godišnji porez iznosi 800.000 KM"
+  }
+ ],
+ "outside": [],
+ "known": []
+}

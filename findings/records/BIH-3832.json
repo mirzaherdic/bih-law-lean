@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3832",
+  "title": "Person domiciled in Brčko who stays there less than 183 days and works there: income tax base with the personal deduction as a resident (Zakon o porezu na dohodak čl. 2 e, čl. 8 st. 1), and without it as a non-resident (čl. 2 f, čl. 8 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "article": "čl. 2 tač. e",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "quote": "“rezident Distrikta”, u skladu sa ovim zakonom, je fizičko lice koje:\n1) ima prebivalište na području Distrikta,"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "article": "čl. 2 tač. f",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "quote": "“nerezident”, u skladu sa ovim zakonom, je fizičko lice koje na području Distrikta boravi manje od 183 dana;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "article": "čl. 3 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "quote": "c) nerezident koji obavlja nesamostalnu djelatnost na području Distrikta;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "article": "čl. 8 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "quote": "Osnovica poreza na dohodak rezidenta je razlika između ukupnih oporezivih prihoda stečenih u jednom poreznom periodu i ukupnih odbitaka koji se mogu priznati u vezi sa sticanjem tog prihoda kao što su preneseni gubitak, rashodi nužni za sticanje tog prihoda i lični odbitak."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 60/10, 14/17, 24/20, 21/22, 45/22, 5/25",
+      "article": "čl. 8 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20porezu%20na%20dohodak/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20porezu%20na%20dohodak%20B.pdf",
+      "quote": "Osnovica poreza na dohodak nerezidenta iz člana 3 stava 1 tački b), c) i d) ovog zakona je razlika između ukupnih oporezivih prihoda stečenih u jednom poreznom periodu i ukupnih odbitaka koji se mogu priznati u vezi sa sticanjem tog prihoda kao što su preneseni gubitak i rashodi nužni za sticanje tog prihoda."
+    }
+  ],
+  "explanation": "Situation: a person with prebivalište in Brčko works there for four months and spends the rest of the year abroad. By čl. 2 e) 1) they are a resident: their base is reduced by the personal deduction (čl. 8 st. 1) and their foreign income is taxed too (čl. 3 st. 1 a). By čl. 2 f) they stay less than 183 days and are a non-resident: no personal deduction (čl. 8 st. 2) and only income from the District. Same article and date; the definition of the non-resident has no 'a nije rezident' clause. Doubts: (1) the three points of e) may be read as cumulative, since no 'ili' joins them; then point 3 would repeat point 1, and a resident would have to be paid from the District's budget for work outside it, which leaves almost nobody. (2) The definition of the non-resident may be read as covering only persons who are not residents; the text does not say so. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "found_in": "MH-77",
+  "found_at": "2026-12-27"
+}
