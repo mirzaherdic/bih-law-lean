@@ -3,7 +3,7 @@
   "title": "FBiH international bankruptcy: jurisdiction over a debtor with an organisational part in the Federation where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "rule_norm": 1,
     "condition": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona",
     "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in the Federation; by čl. 260 st. 2 its business activity is then in the Federation, so the court is competent under čl. 260 st. 1"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3690",
+    "theorem": "BihLaw.Findings.Bih3690.live"
+  },
+  "rejected_reason": "Proved in Lean (MH-2447): BihLaw.Findings.Bih3690.live (¬ DeadRule): the rule has cases. The law's own definitions say what the two jurisdictions are: the exclusive one is for a debtor whose centre of business ('središte poslovnog djelovanja') is here (čl. 2 tač. 27), the special one for a debtor that has property or a business unit here (tač. 28). Čl. 260 st. 2 puts the business activity in one place ('u mjestu'), so a company with its registered centre in Zagreb and a registered branch in Sarajevo is outside čl. 260 st. 1 and inside čl. 261 st. 1. Čl. 261 st. 6 assumes this debtor: proceedings opened in the state where it has an organisational part, and domestic ones under st. 1, that is for a part here. The claim takes every registered part to draw the whole business activity to the Federation; on that reading a debtor whose parts are all registered never meets the conditions (dead_if_any_registered_part), but a part that is not registered still does (live_if_unregistered), and čl. 261 st. 1 does not ask for registration. What remains is poor drafting: 'organizacioni dio' stands in čl. 260 for the centre and in čl. 261 st. 1 for a unit."
 }

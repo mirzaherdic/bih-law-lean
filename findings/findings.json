@@ -195869,13 +195869,17 @@
         "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nekretnine, stečajni upravnik i druga strana mogu da odustanu od ugovora."
       }
     ],
-    "explanation": "Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee, a bankruptcy or a right. Neither side can comply, and by the same sentence each has lost the right st. 3 gives it. The period can be kept only when bankruptcy opens within 15 days of the signing. What is meant is probably 15 days from the opening. Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "explanation": "Formalized and proved in MH-2447 (BihLaw.Findings.Bih3689.defect : ImpossibleDuty). Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee (appointed by the decision that opens bankruptcy, čl. 73 st. 1), a bankruptcy or a right. In general the duty cannot be met exactly when bankruptcy opens more than 15 days after the signing (impossible_iff); with an earlier opening it can (met_if_opened_within_15). Nothing reopens the period: the law's time limits are preclusive (čl. 13 st. 2) and restitution is excluded (čl. 15 st. 3). What is meant is probably 15 days from the opening; then the duty can always be met (repaired). Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same (right_lost_before_it_arises); (3) that the landlord too can declare only from the opening is an inference from st. 3; if an earlier notice for the case of bankruptcy counted, the landlord could comply (landlord_meets_if_early_notice_counts), the trustee still not (trustee_defect_on_either_reading). The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding (BIH-3693), decided alike; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
     "found_in": "MH-2351",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "the lease was concluded on 1 February, bankruptcy over the tenant is opened on 1 March, and the tenant had not taken possession",
       "why_impossible": "the statement is owed within 15 days of the conclusion of the lease, that is by 16 February, while the right to withdraw and the trustee who is to declare on it exist only from the opening of bankruptcy on 1 March"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3689",
+      "theorem": "BihLaw.Findings.Bih3689.defect"
     }
   },
   {
@@ -195883,7 +195887,7 @@
     "title": "FBiH international bankruptcy: jurisdiction over a debtor with an organisational part in the Federation where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -195921,7 +195925,12 @@
       "rule_norm": 1,
       "condition": "Ako sud u Federaciji nije nadležan prema odredbi člana 260. stav (1) ovog zakona",
       "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in the Federation; by čl. 260 st. 2 its business activity is then in the Federation, so the court is competent under čl. 260 st. 1"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3690",
+      "theorem": "BihLaw.Findings.Bih3690.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-2447): BihLaw.Findings.Bih3690.live (¬ DeadRule): the rule has cases. The law's own definitions say what the two jurisdictions are: the exclusive one is for a debtor whose centre of business ('središte poslovnog djelovanja') is here (čl. 2 tač. 27), the special one for a debtor that has property or a business unit here (tač. 28). Čl. 260 st. 2 puts the business activity in one place ('u mjestu'), so a company with its registered centre in Zagreb and a registered branch in Sarajevo is outside čl. 260 st. 1 and inside čl. 261 st. 1. Čl. 261 st. 6 assumes this debtor: proceedings opened in the state where it has an organisational part, and domestic ones under st. 1, that is for a part here. The claim takes every registered part to draw the whole business activity to the Federation; on that reading a debtor whose parts are all registered never meets the conditions (dead_if_any_registered_part), but a part that is not registered still does (live_if_unregistered), and čl. 261 st. 1 does not ask for registration. What remains is poor drafting: 'organizacioni dio' stands in čl. 260 for the centre and in čl. 261 st. 1 for a unit."
   },
   {
     "id": "BIH-3691",
@@ -196039,13 +196048,17 @@
         "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora."
       }
     ],
-    "explanation": "Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee, a bankruptcy or a right. Neither side can comply, and by the same sentence each has lost the right st. 3 gives it. The period can be kept only when bankruptcy opens within 15 days of the signing. What is meant is probably 15 days from the opening. Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "explanation": "Formalized and proved in MH-2447 (BihLaw.Findings.Bih3693.defect : ImpossibleDuty). Who: the bankruptcy trustee of a tenant and the landlord. Čl. 131 st. 3 gives both the right to withdraw if at the opening of bankruptcy the tenant had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and takes the right away otherwise. Situation: the lease was signed on 1 February for premises to be handed over on 1 May; bankruptcy is opened on 1 March. The 15 days ended on 16 February, before there was a trustee (appointed by the decision that opens bankruptcy, čl. 73 st. 1), a bankruptcy or a right. In general the duty cannot be met exactly when bankruptcy opens more than 15 days after the signing (impossible_iff); with an earlier opening it can (met_if_opened_within_15). Nothing reopens the period: the law's time limits are preclusive (čl. 13 st. 2) and restitution is excluded (čl. 15 st. 3). What is meant is probably 15 days from the opening; then the duty can always be met (repaired). Doubts: (1) a court may correct the starting day by purpose; (2) st. 5 may be read as a mere condition of the right (a burden) and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same (right_lost_before_it_arises); (3) that the landlord too can declare only from the opening is an inference from st. 3; if an earlier notice for the case of bankruptcy counted, the landlord could comply (landlord_meets_if_early_notice_counts), the trustee still not (trustee_defect_on_either_reading). The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding (BIH-3689), decided alike; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
     "found_in": "MH-2351",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "the lease was concluded on 1 February, bankruptcy over the tenant is opened on 1 March, and the tenant had not taken possession",
       "why_impossible": "the statement is owed within 15 days of the conclusion of the lease, that is by 16 February, while the right to withdraw and the trustee who is to declare on it exist only from the opening of bankruptcy on 1 March"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3693",
+      "theorem": "BihLaw.Findings.Bih3693.defect"
     }
   },
   {
@@ -196053,7 +196066,7 @@
     "title": "Brčko international bankruptcy: jurisdiction over a debtor with an organisational part in Brčko where the court is not already competent under čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), though a debtor with a registered organisational part there always falls under čl. 260 st. 1, 2",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -196091,7 +196104,12 @@
       "rule_norm": 1,
       "condition": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona",
       "why_unsatisfiable": "the rule also asks that the debtor have an organisational part in Brčko; by čl. 260 st. 2 its business activity is then in Brčko, so the court is competent under čl. 260 st. 1"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3694",
+      "theorem": "BihLaw.Findings.Bih3694.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-2447): BihLaw.Findings.Bih3694.live (¬ DeadRule): the rule has cases. The law's own definitions say what the two jurisdictions are: the exclusive one is for a debtor whose centre of business ('središte poslovnog djelovanja') is here (čl. 2 tač. 27), the special one for a debtor that has property or a business unit here (tač. 28). Čl. 260 st. 2 puts the business activity in one place ('u mjestu'), so a company with its registered centre in Zagreb and a registered branch in Brčko is outside čl. 260 st. 1 and inside čl. 261 st. 1. Čl. 261 st. 6 assumes this debtor: proceedings opened in the state where it has an organisational part, and domestic ones under st. 1, that is for a part here. The claim takes every registered part to draw the whole business activity to Brčko; on that reading a debtor whose parts are all registered never meets the conditions (dead_if_any_registered_part), but a part that is not registered still does (live_if_unregistered), and čl. 261 st. 1 does not ask for registration. What remains is poor drafting: 'organizacioni dio' stands in čl. 260 for the centre and in čl. 261 st. 1 for a unit."
   },
   {
     "id": "BIH-3695",
@@ -196285,7 +196303,7 @@
     "title": "Brčko liquidation: the trustee must give the court certificates that taxes and indirect taxes have been settled within 30 days of appointment (Zakon o likvidacionom postupku čl. 14 st. 1 tač. d, e), also where the legal person still owes tax and the estate has yet to be sold to pay it (čl. 43 st. 6)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -196341,7 +196359,12 @@
       "duty_norm": 1,
       "situation": "the legal person owes tax at the start of liquidation and has only property that must first be sold, so the tax is not paid within 30 days of the trustee's appointment",
       "why_impossible": "a certificate that the tax obligations are settled cannot be issued while they are not, and they are to be paid from the sale of the estate, which comes later"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3699",
+      "theorem": "BihLaw.Findings.Bih3699.not_impossible"
+    },
+    "rejected_reason": "Proved in Lean (MH-2447): BihLaw.Findings.Bih3699.not_impossible (¬ ImpossibleDuty). The certificates can be issued while tax is owed. Brčko's law on the Tax Administration has one tax certificate, issued on request within five days from the data of the single record (čl. 14 st. 1 and 3), with no condition that nothing is owed; st. 6 reckons with one that shows unpaid tax. For the Indirect Taxation Authority the state law on administrative procedure orders the same (čl. 162 st. 1, 3 and 5). So the trustee can file both within 30 days, and they show what is owed. This is an inference: 'o izmirenim poreznim obavezama' alone can mean that all is settled, and the shortened procedure uses the words where all debts are paid (čl. 49 st. 2 e); but there a separate declaration says so (st. 2 b), and the strict reading would bar every debtor that owes tax from a procedure that exists to pay creditors by selling its property (čl. 2 st. 1, 43 st. 6). On the strict reading the duty fails only where the estate has no cash and nobody else pays (impossible_if_only_when_settled); a member or third person may pay (Zakon o obligacionim odnosima čl. 296 st. 1), and then it can be met (strict_met_if_third_person_pays). The practice of the two authorities was not checked."
   },
   {
     "id": "BIH-3700",

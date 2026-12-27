@@ -56,3 +56,6 @@ Acts: `fbih/zakon-o-stecaju`, `fbih/zakon-o-likvidacionom-postupku`
     debts and one stating that none are left; čl. 5 tač. d keeps procedures of other laws.
   - The labour laws have no contrary rule on dismissal in bankruptcy (čl. 133); the registration laws agree on deletion once the decision is final.
 - A schedule for čl. 58 and 295 was tried and refused: `run.py` reads no endpoint from a deadline ('u roku od … dana'). Deadlines were compared by hand.
+- **Decided in MH-2447**: čl. 131 st. 5 (BIH-3689, 3693) proved once. Čl. 261 st. 1 (BIH-3690, 3694) rejected: čl. 2 tač. 27 and 28 make čl. 260 the
+  jurisdiction of the centre of business and čl. 261 that of a unit. Brčko liquidation law čl. 14 (BIH-3699) rejected: the tax certificate is issued from the record, also when tax is owed (Brčko law on the
+  Tax Administration čl. 14, state law on administrative procedure čl. 162).
