@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: responsible person who spends a subsidy for another purpose for the company's gain: up to three years (čl. 274 st. 2) vs six months to five years (čl. 248 st. 1 tač. 5)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -52,7 +52,7 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: the director of a company that received a subsidy for machines and who spends 5,000 KM of it on the company's old debts, for its unlawful gain. Witness: four years of prison, allowed by čl. 248 st. 1 and above the maximum of čl. 274 st. 2, three years. 'Znatna imovinska korist' and 'znatna šteta' (čl. 248 st. 2) have no amount in the code. If one is met, st. 2 applies with one to ten years and eight years are above the same maximum: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that neither is met. The conditions cross: čl. 274 reaches anyone and asks no aim of gain, čl. 248 tač. 5 only a responsible person with that aim, but all money with a set purpose, also the company's own. Main doubt: čl. 248 adds the person and the aim and may be read as the special offence. It would be if tač. 5 covered only granted money (settled_if_only_granted_money); not taken, because 'namjenska sredstva' is the wider word. The graver bands of čl. 274 st. 3 are for st. 1 only. Read as one offence described twice: the person, the use of the money and the harm, money lost for its purpose, are the same. Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3490.conflict).",
+  "explanation": "Who: the director of a company that received a subsidy for machines and who spends 5,000 KM of it on the company's old debts, for its unlawful gain. Witness: four years of prison, allowed by čl. 248 st. 1 and above the maximum of čl. 274 st. 2, three years. 'Znatna imovinska korist' and 'znatna šteta' (čl. 248 st. 2) have no amount in the code. If one is met, st. 2 applies with one to ten years and eight years are above the same maximum: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that neither is met. The conditions cross: čl. 274 reaches anyone and asks no aim of gain, čl. 248 tač. 5 only a responsible person with that aim, but all money with a set purpose, also the company's own. Main doubt: čl. 248 adds the person and the aim and may be read as the special offence. It would be if tač. 5 covered only granted money (settled_if_only_granted_money); not taken, because 'namjenska sredstva' is the wider word. The graver bands of čl. 274 st. 3 are for st. 1 only. Read as one offence described twice: the person, the use of the money and the harm, money lost for its purpose, are the same. Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3490.conflict). Cross-check (MH-2552, Bih3490CrossCheck, built and committed before the first module was opened): the same conflict is proved. Same conditions of both articles, same bands, same sentence of four years; each witness falls under the other module. Differences, none of which removes the conflict: (a) the second puts both bands of čl. 248 into one norm, chosen by 'znatna', and four years with a fine lie in both, so its theorem needs no hypothesis on the open terms; (b) the second writes the fine both articles ask for, the first leaves it out; (c) the second also asks to whom the benefit was approved. Čl. 274 st. 2 says 'od one koja mu je odobrena', and the subsidy of the witness is approved to the company, not to the director. Both modules read čl. 274 st. 2 as reaching whoever spends it for the company; the first takes this for granted. If only the recipient could commit the offence, nothing would collide (Bih3490CrossCheck.no_collision_if_recipient_only). Not taken: st. 1 speaks of a benefit 'za sebe ili drugog', and on that reading nobody would answer under čl. 274 st. 2 for the loans and subsidies of companies. An inference, and a further doubt. The question whether čl. 248 is the special offence is answered alike: 'namjenska sredstva' also covers money nobody granted.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "open_terms": [
@@ -71,6 +71,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih3490",
-    "theorem": "BihLaw.Findings.Bih3490.conflict"
+    "theorem": "BihLaw.Findings.Bih3490.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3490CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3490CrossCheck.conflict",
+      "issue": "MH-2552"
+    }
   }
 }

@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: representative who, for another's gain, concludes a contract they know to be harmful to the company, with a loss of 20,000 KM: up to three years and a fine (čl. 255 st. 1) vs one to five years (čl. 234 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,7 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a company's representative who, to favour a friend's firm, sells it goods 20,000 KM below their price. Witness: four years of prison, allowed by čl. 234 st. 2 and above the maximum of čl. 255 st. 1, three years. 'Velika šteta' (čl. 255 st. 2) has no amount in the code. If 20,000 KM is one, st. 2 applies with one to ten years, and eight years are above the maximum of čl. 234 st. 2, five years: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that it is not. The conditions cross, also between the basic offences (basic_cross): čl. 255 needs a contract but no aim, čl. 234 an aim of gain or harm but no contract, and covers any person represented. Main doubt: čl. 255 may be the special offence for contracts in business. It would be if its first form were compared alone and knowing of the harm were already the aim to harm (settled_if_knowledge_is_aim); not taken, because the code writes 'zna' in one article and 'u namjeri' in the other. Read as one offence described twice: the person, the contract and the harm, the company's loss, are the same. The like pair of the FBiH code is certified (BIH-2247). Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3540.conflict).",
+  "explanation": "Who: a company's representative who, to favour a friend's firm, sells it goods 20,000 KM below their price. Witness: four years of prison, allowed by čl. 234 st. 2 and above the maximum of čl. 255 st. 1, three years. 'Velika šteta' (čl. 255 st. 2) has no amount in the code. If 20,000 KM is one, st. 2 applies with one to ten years, and eight years are above the maximum of čl. 234 st. 2, five years: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that it is not. The conditions cross, also between the basic offences (basic_cross): čl. 255 needs a contract but no aim, čl. 234 an aim of gain or harm but no contract, and covers any person represented. Main doubt: čl. 255 may be the special offence for contracts in business. It would be if its first form were compared alone and knowing of the harm were already the aim to harm (settled_if_knowledge_is_aim); not taken, because the code writes 'zna' in one article and 'u namjeri' in the other. Read as one offence described twice: the person, the contract and the harm, the company's loss, are the same. The like pair of the FBiH code is certified (BIH-2247). Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3540.conflict). Cross-check (MH-2552, Bih3540CrossCheck, built and committed before the first module was opened): the same conflict is proved. Same conditions of both articles, same first band of čl. 234 st. 2, same witness case (a contract to a friend's gain, a loss of 20,000 KM); each witness falls under the other module. Differences, none of which removes the conflict: (a) the second puts both bands of čl. 255 into one norm, chosen by 'velika šteta', and uses four years without a fine: above the three years of st. 1, and short of the fine st. 2 asks for beside prison ('i novčanom kaznom'). So its theorem needs no hypothesis on the open term. Where the damage is great, the first uses eight years instead, above the maximum of čl. 234 st. 2; the second proves that too (ceilings_differ_if_great); (b) the second asks for a damage in both forms of čl. 255 st. 1, the first only for a contract against the powers given; the text allows both, and the witness has a damage; (c) the first models that čl. 234 st. 3 takes a guardian or an attorney only over 20,000 KM, the second takes every such case out; the witness is neither; the first is the closer reading for st. 2. The main doubt is seen by both: the second proves that the conditions cross also where only the contract known to be harmful is compared (unsettled_knowing_only), because knowing of the harm is no aim.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "open_terms": [
@@ -56,6 +56,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih3540",
-    "theorem": "BihLaw.Findings.Bih3540.conflict"
+    "theorem": "BihLaw.Findings.Bih3540.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3540CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3540CrossCheck.conflict",
+      "issue": "MH-2552"
+    }
   }
 }

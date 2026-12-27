@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2552 · Blind cross-check of five pairs of penalty bands in the RS Krivični zakonik: BIH-3488, 3490, 3494, 3540, 3541 certified
 - 2026-12-27 · MH-2548 · Cross-check of BIH-3525, 3526, 3483, 3484, 3485 (RS Krivični zakonik: money laundering and concealment; occupation against the graver form of games of chance, extortion and usury): second formalizations agree, all five certified.
 - 2026-12-27 · MH-2550 · Cross-check of BIH-3475, 3542, 3477, 3544 (RS Krivični zakonik, penalty ranges); all four certified. Čl. 34 (intended graver consequence) added to the first module of BIH-3542
 - 2026-12-27 · MH-2549 · Cross-check of RS Krivični zakonik pairs: BIH-3545, 3546, 3527, 3529 certified; BIH-3528 rejected (čl. 34: an intended grievous injury is an offence of its own)
