@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2642 · RS enforcement procedure: BIH-3951, 3953, 3954, 3955 proved once; BIH-3952 rejected (the labour law sends enforcement on a salary to the enforcement law)
 - 2026-12-27 · MH-2641 · Cross-check of BIH-3946 and BIH-3948 (RS Zakon o parničnom postupku): both proved a second time and certified
 - 2026-12-27 · MH-2631 · Find candidates: RS Zakon o izvršnom postupku: 5 candidates (BIH-3951 to 3955), schedule rs-zip-138 without a collision, record mh-2631.json
 - 2026-12-27 · MH-2640 · Certify: RS Zakon o parničnom postupku: BIH-3946 (claim by e-mail) and BIH-3948 (incomplete claim not sent back) proved once; BIH-3947 (handing in is not receipt) and BIH-3950 (divorce judgment: the part on the child) rejected with theorems; cross-check MH-2641

@@ -3,7 +3,7 @@
   "title": "Worker's salary, enforcement order enforceable but not final: the employer must pay the creditor (RS Zakon o izvršnom postupku čl. 159 st. 1) vs may not withhold from the salary without the worker's consent or a final court decision (Zakon o radu čl. 136 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: an employer served with an order on the salary of a worker. Witness: the title is a notarial deed (čl. 23 st. 1 tač. 3), so no court has decided on the claim; the objection is dismissed and an appeal is pending. The order is then enforceable (čl. 13 st. 2) but not final (st. 3). The enforcement law has the employer pay once it is enforceable; the labour law forbids withholding for anyone's claim without consent or a final court decision. Priority: the labour law is later (1/16; čl. 159 is of 59/03). Doubts: (1) which rule is the narrower turns on the comparison, as in BIH-3891: with orders already final the two cross and the later labour law prevails; for orders not yet final the enforcement rule looks the special one. (2) Čl. 136 st. 2 sends forced enforcement on a salary to the enforcement law; if that takes it out of st. 1, nothing collides, and st. 1 is left for set-off and withholding without an order. MH-2615 read the like Brčko reference as one to the manner of enforcement only. (3) The enforcement law gives way to a special law (čl. 1 st. 1). (4) Where the title is a final judgment, it may itself be the \"pravosnažna odluka\": that case is not claimed. Found in MH-2631 (documentation/leads/mh-2631-rs-enforcement.md).",
   "found_in": "MH-2631",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Decided in MH-2642 (BihLaw.Findings.Bih3952.not_genuine : ¬ GenuineConflict). Čl. 136 st. 2 of the labour law follows the ban of st. 1 and names this very case: forced enforcement on a salary 'sprovodi se u skladu sa odredbama Zakona o izvršnom postupku'. That law says in the same words when it is carried out: 'Извршење се спроводи и прије правоснажности рјешења о извршењу' (čl. 41 st. 1), and čl. 159 st. 1 has the employer pay once the order is enforceable. So st. 2 is read as an exception of st. 1, which keeps its own field, withholding without an enforcement order (ban_keeps_field). An inference: st. 2 has no words 'osim ako'. It differs from the Brčko law (BIH-3892), where a limit on the share comes after the reference and concerns a matter the reference does not name. The readings not taken, as controls: if st. 2 concerned only the manner of enforcement, the later labour law would prevail with every enforceable order compared (settled_if_compared_as_written), and the conflict would be genuine with only orders not yet final compared (conflict_if_only_before_finality)."
 }

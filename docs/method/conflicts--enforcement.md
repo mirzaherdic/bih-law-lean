@@ -22,3 +22,11 @@ Decided in MH-2615 and MH-2633 (BIH-3886 to 3889, proved twice, stay candidates;
   assume that the second rule means other laws only.
 - **'Bez ograničenja' above 1.000 KM against a lower limit for a guaranteed salary or pension**: whether the first lifts only the limit 'iz stava 1' decides whether anything collides. Leave out workers whose later labour law sets its own limit (institutions of BiH čl. 52, Brčko čl. 97 st. 3; the laws of the FBiH čl. 83 and RS čl. 136 set none).
 - **The Brčko labour law's limit on withholding from a salary** (čl. 97 st. 3, 2020) prevails over the enforcement law (čl. 157, unchanged since 39/13). A reference to the enforcement rules in the paragraph before (st. 2) is about how enforcement is carried out and does not take the limit away. An inference.
+
+Decided in MH-2642 on the RS law (BIH-3951, 3953 to 3955, proved once; BIH-3952, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **A ban on withholding from a salary 'bez pravosnažne odluke' followed by 'prinudno izvršenje … sprovodi se u skladu sa' the enforcement law** (RS Zakon o radu čl. 136 st. 1, 2): the reference takes enforcement out of the ban where the law it names answers the same question in the same words (RS čl. 41 st. 1: enforcement 'се спроводи и прије
+  правоснажности') and the ban keeps withholding without an order. It does not take away a limit the reference does not name (Brčko čl. 97 st. 3, above).
+- **'Third hearing' after the third was abolished**: a hearing goes by its place in the act, not by a count of dates. One put off is not held. Look for a rule under which the first is held again.
+- **'Pravni lijek nije dozvoljen' against a constitution's right to an appeal**: go through the remedies one by one: the appeal against a later ruling (the civil procedure law opens it only where a *separate* appeal is excluded), the objection to the enforcement order, irregularities, the appeal to the Constitutional Court of BiH. The last protects
+  constitutional rights only, while RS Constitution čl. 113 st. 2 asks for protection of rights 'i zakonitosti'. This differs from BIH-3942, where the complaint left open covered every right and interest.
