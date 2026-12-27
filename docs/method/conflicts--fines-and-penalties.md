@@ -18,6 +18,13 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **The limits of čl. 22 st. 4 and 5 are worded for the legislator** ('ne može se propisati') but meet the power to fine (MH-1285): st. 2 here tells whoever
   applies the laws to apply this one, and čl. 19 keeps even a mitigated fine at the least statutory amount. Prove the other reading as a control (BIH-1776).
 
+## An attempt named in a misdemeanour item
+
+Decided in MH-2460 on the labour laws of two cantons:
+
+- **'Onemogući ili pokuša onemogućiti' names two acts** (BIH-3723, 3724, rejected): trying is the misdemeanour itself, complete when done, so FBiH Zakon o prekršajima čl. 2 st. 7
+  ('Pokušaj … nije kažnjiv') does not meet it. The Krivični zakon words such offences the same way (čl. 360 st. 1). A rule that punishes the attempt *of* another misdemeanour is not covered. Prove the other reading as a control.
+
 ## The limits of the state misdemeanour law
 
 The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (čl. 19), protective measures (čl. 20) and limitation (čl. 22), but has no clause like čl. 113 st. 2 above. Used in MH-1478:

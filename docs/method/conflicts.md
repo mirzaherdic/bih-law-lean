@@ -131,6 +131,13 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
   inference: say so and prove the conflict without the reference as a control.
 - **Not where the reference would empty the rule**: then the law says two things, and the conflict stays, with the other reading as a control.
 
+## Cantonal laws beside a federal law
+
+Decided in MH-2460 on the labour laws of two cantons:
+
+- **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
+- **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):

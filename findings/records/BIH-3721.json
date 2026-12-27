@@ -3,7 +3,7 @@
   "title": "Composition and powers of the economic and social council of Kanton Sarajevo: laid down by the agreement that founds it (KS Zakon o radu čl. 13 st. 2) vs by a special law (FBiH Zakon o radu čl. 158 st. 4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Addressees: the cantonal Government, unions and employers who found the council. Witness: they conclude the founding agreement. The cantonal law has that agreement settle the council's composition and powers; the federal law keeps the agreement for the founding only and gives composition and powers of the councils of st. 2, the cantonal ones included, to a special law. Doubts: (1) the federal sentence speaks first to the lawmaker; read only so, it tells the parties nothing and no one is under both rules; (2) the cantonal law could itself be taken for the 'poseban zakon', which passes the matter on to the agreement; it is a general labour law, not one on the council; (3) no special law on the council of this canton is in the corpus, and whether one exists was not established: if it does, it would be the later and special cantonal rule. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
   "found_in": "MH-2355",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No situation falls under both norms (BihLaw.Findings.Bih3721.not_genuine, MH-2460). Both laws have the council founded by an agreement. The rest of federal čl. 158 st. 4 names a means only a lawmaker has ('posebnim zakonom uređuje se') and gives the lawmaker a task, while the cantonal article tells the founders what their agreement is to contain (docs/method/conflicts.md, 'Propisima osigurat će se'; BIH-3263). This is an inference from the words, not a clause: if the federal sentence told the founders to leave the matter to a law, the two would collide (control conflict_if_founders_bound). It is not cured, only no collision: as long as no special law for the canton exists, the federal task is not carried out; whether one exists was not established. Whether the cantonal law of 2000 still governs is open and changes nothing here.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3721",
+    "theorem": "BihLaw.Findings.Bih3721.not_genuine"
+  }
 }

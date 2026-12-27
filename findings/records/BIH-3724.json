@@ -3,7 +3,7 @@
   "title": "Employer in Kanton Sarajevo who tries, without success, to keep the labour inspector from an inspection: fined (Zakon o radu u Kantonu Sarajevo čl. 15 tač. 5) vs an attempted misdemeanour is not punishable (FBiH Zakon o prekršajima čl. 2 st. 7)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Addressees: the inspector who issues a misdemeanour order and the court. Witness: a company tries to turn the cantonal labour inspector away at the gate; the inspector gets in and completes the inspection. The cantonal law fines an employer that 'pokuša onemogućiti' the supervision; the federal misdemeanour law says that an attempt to commit a misdemeanour is not punishable, without an exception for other laws. Main doubt: the cantonal law may be read as making the attempt a complete misdemeanour of its own; then nothing is merely attempted and nothing collides. For the clash: the item names the completed obstruction first and its attempt second, so what it punishes in the second limb is the attempt of the first, and if a law could avoid čl. 2 st. 7 by naming the attempt, that paragraph would bind no one. Priority: čl. 113 st. 2 names the federal law as the one to apply, but across legal orders that is a finding of subordinate illegality, not a settled pair (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
   "found_in": "MH-2355",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision, proved in Lean (MH-2460): BihLaw.Findings.Bih3724.not_genuine. The cantonal item names two acts, to prevent the inspection and to try to, so trying is itself the act laid down as a misdemeanour (FBiH Zakon o prekršajima čl. 2 st. 2) and is complete when it is done; čl. 2 st. 7 speaks of an act so described that was begun and not finished. The FBiH Krivični zakon words offences complete with the attempt in the same way (čl. 360 st. 1 'spriječi ili pokuša spriječiti službenu osobu'; čl. 196, 272) and says 'pokušaj će se kazniti' where it punishes the attempt of an offence (čl. 291 st. 2). Čl. 12 st. 2 limits the penalties a canton may choose, not the acts. Čl. 2 st. 7 keeps its use for every item that does not name the attempt. This is an inference, not a clause: if the attempt were only that of the first limb, fine and ban would collide and čl. 113 st. 2 would not settle them across legal orders (control conflict_if_mere_attempt). Decided together with BIH-3723. Whether the cantonal law of 2000 still governs is open and changes nothing here.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3724",
+    "theorem": "BihLaw.Findings.Bih3724.not_genuine"
+  }
 }

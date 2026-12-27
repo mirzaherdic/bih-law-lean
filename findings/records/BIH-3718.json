@@ -43,7 +43,19 @@
       "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
     }
   ],
-  "explanation": "Addressee: the employer. Witness: an employer in Sarajevo and a trainee with a secondary school diploma agree on a six-month trainee contract for work of low complexity. The cantonal law lays down three months for that case and fines a longer one; the federal law allows any fixed term up to one year. Doubts: (1) both laws yield to another law: 'ako zakonom nije drugačije određeno' (federal) and 'ako Zakonom nije drugačije određeno' (cantonal, by the capital letter perhaps the federal law). If the federal clause takes in a cantonal law, the three months stand and nothing collides; čl. 33 of the same law names 'propis kantona' beside 'zakon', which speaks against it. If the cantonal clause takes in the federal maximum, the canton yields. (2) čl. 2 may bind only the choice between simple and complex work, which the employer assesses. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
+  "explanation": "Addressee: the employer. Witness: an employer in Sarajevo and a person with a secondary school diploma, in the first job in the occupation, agree on a six-month trainee contract for work of low complexity. The cantonal law lays down three months for that case and fines a longer one; the federal law allows any fixed term up to one year. Proved (MH-2460, `conflict`; also if the three months are only a ceiling, `conflict_if_ceiling`). It rests on an open term: whether the work is of low complexity is for the employer to assess. Doubts: (1) 'ako zakonom nije drugačije određeno' in the federal article: if it takes in a cantonal law, the three months prevail and the pair is settled (`settled_if_clause_reaches_canton`). Not taken, since the same law writes 'propis kantona' where a canton may provide otherwise (čl. 33, 40, 53 st. 6, 63, 81); an inference, as a cantonal law is a law too; (2) 'ako Zakonom nije drugačije određeno' in the cantonal article: if the federal ceiling is enough, the canton gives way (`settled_if_canton_yields`). Not taken, since the federal article lays down no term for this case and three months lie under its ceiling. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides (`no_conflict_if_ended`). Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Federal text: the corpus's consolidation, not an official one. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
   "found_in": "MH-2355",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "manje složenim poslovima za koje se praktična znanja mogu steći u kraćem roku",
+      "article": "čl. 2 st. 1",
+      "decided_by": "the employer, under control of the labour inspector and the court",
+      "why": "the law gives no measure of complexity and leaves the assessment to the employer in each case"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3718",
+    "theorem": "BihLaw.Findings.Bih3718.conflict"
+  }
 }

@@ -3,7 +3,7 @@
   "title": "Third member of the conciliation council for a collective labour dispute in Kanton Sarajevo: chosen from the list of the cantonal minister (KS Zakon o radu čl. 11 st. 1) vs from the list of the federal minister (FBiH Zakon o mirnom rješavanju radnih sporova čl. 9 st. 1, 33)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Addressees: the parties to a collective dispute and the ministries. Witness: a dispute over a branch collective agreement for Kanton Sarajevo, after the federal law of 2021 took effect; the person the parties consider is on one list only. The cantonal law takes the third member from the cantonal minister's list, for a council formed for two years, with the cantonal ministry doing its administration and bearing that member's costs (čl. 11 st. 3, 4). The federal law leaves the cantonal council to a cantonal regulation (čl. 10) but applies its own rules until one is adopted (čl. 33): the federal minister's list and a council formed for the dispute (čl. 9 st. 2). A person on both lists would meet both rules on the list, not both on the term. Main doubt: if the law of 2000 counts as the regulation of čl. 10, čl. 33 has no use and the cantonal rule applies alone. 'Do donošenja propisa iz člana 10. … ovog zakona' speaks of a regulation still to be adopted under that law, which the cantonal law, 21 years older, is not; but it could be read as any regulation in force. Čl. 9 is worded for the council of the Federation and reaches the canton only through čl. 33. Whether the cantonal law still governs is open: it carries out the federal law 43/99, which 26/16 čl. 183 ended; 26/16 čl. 181 ordered the cantons to adopt or align their regulations within three months and does not end those left as they were; no act list read shows a repeal (some issues were not checked), and the canton's labour ministry lists the law. If it ended with 43/99, nothing collides. Cantonal text: the ministry's retyped copy of 19/00, not the gazette page. Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Found in MH-2355 (documentation/leads/mh-2355-zdk-ks-labour-laws.md).",
   "found_in": "MH-2355",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision, proved in Lean (MH-2460): BihLaw.Findings.Bih3720.not_genuine. The federal law leaves the council of a canton to a cantonal regulation (49/21 čl. 10) and applies its own rules, the federal minister's list among them, only until one is adopted (čl. 33). The cantonal law of 2000 regulates just that, the forming and composition of the council, and čl. 10 repeats the clause of 26/16 čl. 152 under which such regulations already stood. So wherever the cantonal article governs, the gap čl. 33 fills does not exist; if the cantonal law no longer governs, the federal rule applies alone. This is an inference: 'Do donošenja propisa iz člana 10. … ovog zakona' can also mean only a regulation adopted after 49/21, and then the lists collide where nobody is on both (control conflict_if_only_later_regulation).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3720",
+    "theorem": "BihLaw.Findings.Bih3720.not_genuine"
+  }
 }
