@@ -20,14 +20,14 @@ the state's rule on several offences (FBiH čl. 54 st. 1). Provisions of one act
 | BIH-3565 | čl. 246d st. 5 / 6: negligent breach of guard duty with a grave result | |
 | BIH-3566 | čl. 163 st. 1 / 164 st. 4: an authorised official and a foreign state | |
 | BIH-3567 | čl. 170 / 161 st. 2, 162 st. 3, 162a st. 4, 163 st. 5: procuring means, after 8/10 raised čl. 170 only | |
-| BIH-3568 | čl. 177 st. 1 / 174, 175: killing a wounded or captured enemy | |
-| BIH-3569 | čl. 183 st. 1 / 179: destroying institutions and monuments in war | |
-| BIH-3570 | čl. 183 st. 2 / 173 st. 2: specially protected cultural objects | |
+| BIH-3568 | čl. 177 st. 1 / 174: killing a wounded enemy (proved once, MH-2451; čl. 175, prisoners of war, left out as the special rule) | |
+| BIH-3569 | čl. 183 st. 1 / 179: destroying institutions and monuments in war (rejected, MH-2451: čl. 183 is special) | |
+| BIH-3570 | čl. 183 st. 2 / 173 st. 2: specially protected cultural objects (proved once, MH-2451; depends on what 'napad' means) | |
 | BIH-3571 | čl. 187 st. 1 / 186 st. 2: a foreign minor induced to prostitution for gain | BIH-2228 |
 | BIH-3572 | čl. 185 st. 2 / 186 st. 2: a foreign minor handed over for exploitation | |
 | BIH-3573 | čl. 189 st. 3 / 189a st. 3, 250 st. 2: smuggling by a member of an organised crime group | |
 | BIH-3574 | čl. 195 st. 2, 215 st. 1 / 250 st. 3: the organiser | |
-| BIH-3575 | čl. 193a st. 2 / 4: chemical weapons used in war | |
+| BIH-3575 | čl. 193a st. 2 / 4: chemical weapons used in war (rejected, MH-2451: st. 4 is special) | |
 | BIH-3576 | čl. 210 / 216: import taxes evaded with a forged document (schedule `state-kz-216`) | |
 | BIH-3577 | čl. 214 st. 3 / 195 st. 1, 193 st. 1: drugs or weapons past customs | |
 | BIH-3578 | čl. 236 st. 1 / 241 st. 1: a witness led to a false statement | |

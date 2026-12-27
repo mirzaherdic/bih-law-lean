@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2451 · State Krivični zakon, war crimes (batch 3): BIH-3568 (killing a wounded enemy; prisoners of war dropped) and BIH-3570 (protected heritage destroyed in an attack) proved once; BIH-3569 (čl. 183 special to čl. 179) and BIH-3575 (čl. 193a st. 4 special to st. 2) rejected with Settled theorems
 - 2026-12-27 · MH-2450 · State Krivični zakon, batch 2: BIH-3564, 3565, 3580 proved once; BIH-3566 (čl. 163 / 164) and BIH-3567 (čl. 170) rejected, lex specialis
 - 2026-12-27 · MH-2445 · Brčko Krivični zakon, offences against children and forced marriage: BIH-3635, 3636, 3637, 3638, 3640 proved once
 - 2026-12-27 · MH-2447 · Bankruptcy and liquidation laws of FBiH and Brčko: BIH-3689, 3693 proved once (15 days to withdraw from a lease run from its conclusion); BIH-3690, 3694, 3699 rejected with theorems

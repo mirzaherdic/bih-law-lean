@@ -190178,7 +190178,7 @@
   },
   {
     "id": "BIH-3568",
-    "title": "State Krivični zakon: killing a wounded or captured enemy who laid down arms: one to ten years (čl. 177 st. 1) vs at least ten years or long-term imprisonment as a war crime (čl. 174 tač. a, čl. 175 tač. a)",
+    "title": "State Krivični zakon: killing a wounded enemy who laid down arms: one to ten years (čl. 177 st. 1) vs at least ten years or long-term imprisonment as a war crime against the wounded (čl. 174 tač. a)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -190207,30 +190207,25 @@
         "rank": "law",
         "act": "Krivični zakon Bosne i Hercegovine",
         "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
-        "article": "čl. 175",
-        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
-        "quote": "Ko kršeći pravila međunarodnog prava, prema ratnim zarobljenicima naredi ili učini koje od ovih djela: … lišenja drugih osoba života (ubistva) … kaznit će se kaznom zatvora najmanje deset godina ili kaznom dugotrajnog zatvora"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "law",
-        "act": "Krivični zakon Bosne i Hercegovine",
-        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
         "article": "čl. 48 st. 1",
         "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: someone who in an armed conflict kills an enemy soldier who lies wounded and has laid down his arms. Čl. 177 st. 1 gives one to ten years; čl. 174 tač. a), for killing the wounded, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other. The conditions cross: čl. 177 also covers an unwounded enemy who laid down arms, čl. 174 also the wounded who still hold theirs, the sick, the shipwrecked and medical staff. The same with čl. 175 for one who surrendered and is held as a prisoner of war. The graver form, čl. 177 st. 2 (cruel or insidious killing, base motives, several victims), reaches the band of čl. 174, so the clash is in the plain case. Doubts: (1) čl. 177 may be meant for the moment of combat, before the enemy is protected as wounded or a prisoner; the text does not say so; (2) a wounded man 'nema sredstava za odbranu' in most cases, which would make čl. 174 nearly the narrower rule for him. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: someone who in an armed conflict kills an enemy soldier who lies wounded and has laid down his arms. Čl. 177 st. 1 gives one to ten years; čl. 174 tač. a), for killing the wounded, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other (conflict); long-term imprisonment is allowed by čl. 174 and not laid down in čl. 177 st. 1, whatever the mitigating circumstances (conflict_ceiling). Only ten years exactly fit both. The conditions cross: čl. 177 also covers an unhurt enemy who laid down arms, čl. 174 also a wounded person who is no enemy. The result is the same with the wounded alone or with the whole list of čl. 174 (conflict_whole_list). The graver form, čl. 177 st. 2 (cruel or insidious killing, base motives, several victims), has the band of čl. 174, so the clash is in the plain case; st. 2 is an exception of st. 1 in the module. Doubts: (1) čl. 174 says 'ranjenicima' and names no enemy and no laying down of arms. If only enemies out of the fight were meant, čl. 174 would be the narrower rule and prevail (settled_if_only_disarmed_enemies). (2) Čl. 177 may be meant for the moment of combat, before the enemy is protected as wounded; if it left the wounded to čl. 174, nothing would collide (no_collision_if_unwounded_only). The text says neither. (3) Concurrence: where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides (no_collision_if_two). The conflict rests on reading the act as one offence described twice: the same person, act, victim and harm (docs/method/conflicts.md, 'Two penalty bands for one act'). Prisoners of war (čl. 175), named in the first version of this candidate, are left out: in war a prisoner is always an enemy out of the fight, so for a killing čl. 175 is the special rule and prevails (prisoner_settled). It reaches further only for prisoners still held after the war, since it names no time; that is too thin a ground for a finding. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Formalized in MH-2451. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
     "found_in": "MH-2345",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3568",
+      "theorem": "BihLaw.Findings.Bih3568.conflict"
+    }
   },
   {
     "id": "BIH-3569",
     "title": "State Krivični zakon: destroying a religious, educational or scientific institution or a historical monument in war: one to ten years (čl. 183 st. 1) vs at least ten years or long-term imprisonment (čl. 179 st. 1 with st. 2 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -190270,9 +190265,14 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a soldier who in an armed conflict blows up a mosque or a church without military need. Čl. 183 st. 1 gives one to ten years, čl. 179 st. 1 with st. 2 tač. d), which names the destruction of institutions for religious purposes, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other. Compared by the act both name, neither is narrower: čl. 179 adds seizure, damage and works of science and art, čl. 183 cultural monuments and humanitarian institutions. Doubts: (1) čl. 179 st. 1 as a whole covers every breach of the laws of war, so čl. 183 compared with the whole article is the special and milder rule; then tač. d) would have hardly a case of destruction left, although st. 2 names it; (2) čl. 183 st. 2 raises the minimum to five years only for objects under special protection. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: a soldier who in an armed conflict blows up a mosque or a church without military need. Čl. 183 st. 1 gives one to ten years, čl. 179 st. 1 with st. 2 tač. d), which names the destruction of institutions for religious purposes, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other. Rejected in MH-2451: čl. 183 is special to čl. 179 as a whole (rejected_reason). Compared by the act both name, neither is narrower: čl. 179 adds seizure, damage and works of science and art, čl. 183 cultural monuments and humanitarian institutions; but tač. d) is an example of the offence of st. 1, not an offence of its own. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
     "found_in": "MH-2345",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3569",
+      "theorem": "BihLaw.Findings.Bih3569.no_conflict"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2451): BihLaw.Findings.Bih3569.settled, settled_ceiling, no_conflict. The bands collide for a soldier who blows up a mosque (collide), but čl. 179 lays down one offence, any breach of the laws or customs of war (st. 1); st. 2 has no penalty of its own and only gives examples ('uključuju'). Whoever destroys a monument or an institution in war 'kršeći pravila međunarodnog prava' breaches those laws, so every case of čl. 183 is a case of čl. 179 (narrower), and čl. 183 displaces it with its milder band, as BIH-2250 and BIH-2261 in the FBiH code. Tač. d) keeps a use: seizure, damage, and works of science and art. This is an inference from the wording, not a clause: the two articles use different words for the rules broken. If tač. d) were compared alone, apart from the offence it illustrates, the conditions would cross and the conflict would be genuine (conflict_if_item_alone); that reading is not taken. If the act were two offences (čl. 53 st. 1), nothing would collide either (no_collision_if_two). That the destruction of a mosque then has a lower band than its damage is a matter for the legislator."
   },
   {
     "id": "BIH-3570",
@@ -190319,9 +190319,13 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a commander who has a clearly marked old bridge or shrine under special international protection shelled until it is destroyed. Čl. 183 st. 2 starts at five years and has no long-term imprisonment; čl. 173 st. 2 tač. a) (attack on objects specially protected by international law) starts at ten and allows it. Seven years are allowed by the one and forbidden by the other. The conditions cross: čl. 183 needs destruction, by any act, also without an attack; čl. 173 needs an attack, whatever the result, on any specially protected object. Doubt: čl. 183 st. 2 may be the special rule for cultural heritage. The FBiH code has no such offences (they are for the state). Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: a gunner who in an armed conflict shells a clearly marked old shrine under special international protection until it is destroyed. Čl. 183 st. 2 starts at five years and has no long-term imprisonment; čl. 173 st. 2 tač. a) (attack on objects specially protected by international law) starts at ten and allows it. Seven years are allowed by the one and forbidden by the other (conflict); long-term imprisonment the other way round, whatever the mitigating circumstances (conflict_ceiling). The conditions cross: čl. 183 needs destruction, by any act, also without an attack; čl. 173 needs an attack, whatever the result, on any specially protected object. Main doubt, on which the result depends: what is a 'napad'? Čl. 173 does not define it. It is read here as less than every destruction, because čl. 173 itself names 'uništavanje' of property (st. 1 tač. f) beside 'napad' (st. 1 tač. a and b, st. 2), and čl. 183 says 'uništava'. An object torn down by those who hold the place then falls under čl. 183 only. If every violent destruction of an object were an attack on it, čl. 183 st. 2 would be strictly narrower, the special rule for heritage, and prevail with its milder band (settled_if_every_destruction_is_attack). The text does not exclude that reading. Second doubt, concurrence: where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides (no_collision_if_two). The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'): the same person, act, object and protected interest; čl. 173 stands under the heading of war crimes against civilians, which hints at another interest and decides nothing alone. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Formalized in MH-2451. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
     "found_in": "MH-2345",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3570",
+      "theorem": "BihLaw.Findings.Bih3570.conflict"
+    }
   },
   {
     "id": "BIH-3571",
@@ -190515,7 +190519,7 @@
     "title": "State Krivični zakon čl. 193a: using chemical or biological weapons in war: five years or long-term imprisonment (st. 2, added by 55/06) vs at least three years (st. 4)",
     "kind": "permission_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -190546,9 +190550,14 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a soldier who in an armed conflict uses poison gas without a grave result. St. 4 (61/04) gives at least three years; st. 2, inserted before it by 55/06, covers use 'na bilo koji način' and gives five years or long-term imprisonment. Four years are allowed by st. 4 and forbidden by st. 2; long-term imprisonment the other way round. So use in war is punished more mildly than use in peace. Doubts: (1) for one's own use st. 4 is the narrower rule (in war) and lex specialis would let it prevail, with that odd result; 55/06 renumbered st. 4 and left its band, so the later act may have overlooked it or kept it; (2) compared whole neither is narrower, since st. 4 also covers ordering and forbidden ways of fighting; (3) st. 2 says 'od pet godina', not 'najmanje pet godina': on the words it fixes one length, which makes the clash with every other sentence of st. 4 wider, and is probably a slip for a minimum. A grave result falls under st. 5. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: a soldier who in an armed conflict uses poison gas without a grave result. St. 4 (st. 2 of 61/04) gives at least three years; st. 2, inserted before it by 55/06, covers use 'na bilo koji način' and gives five years or long-term imprisonment. Four years are allowed by st. 4 and forbidden by st. 2; long-term imprisonment the other way round. Rejected in MH-2451: for one's own use st. 4 is the special rule (rejected_reason). St. 2 says 'od pet godina', not 'najmanje pet godina': on the words it fixes one length, probably a slip for a minimum; both are proved. A grave result (st. 5) is left out. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
     "found_in": "MH-2345",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3575",
+      "theorem": "BihLaw.Findings.Bih3575.no_conflict"
+    },
+    "rejected_reason": "Settled by lex specialis within the article, proved in Lean (MH-2451): BihLaw.Findings.Bih3575.settled, settled_ceiling, no_conflict. The bands collide for a soldier who uses poison gas (collide), but for one's own use of a forbidden weapon or means st. 4 asks for all that st. 2 asks and for war or an armed conflict besides (narrower), so st. 4 prevails: at least three years. The other facts of st. 4, ordering the use and a forbidden way of fighting, are not in st. 2, and nothing collides there (no_collision_order, no_collision_method). They are different facts and are compared one by one (docs/method/conflicts.md, 'Two fine ranges for one act'). Compared whole, neither paragraph would be narrower and the conflict would be genuine (conflict_if_compared_whole); that reading is not taken. Against the result: 55/06 inserted st. 2 with 'na bilo koji način', and st. 5 (a death or another grave result) and st. 6 (military preparation) refer to the use of st. 2 and not to st. 4. But they said 'stava (2)' before 55/06 too, when that was the wartime use, and 55/06 renumbered the paragraphs without moving them to st. 4 (in st. 5 it only added the new st. 3): read here as a slip of numbering, which does not show that st. 2 was to replace st. 4, whose band the same act left standing. That use in war is punished more mildly than use in peace is a matter for the legislator. The result is the same whether 'od pet godina' in st. 2 fixes five years or means a minimum."
   },
   {
     "id": "BIH-3576",

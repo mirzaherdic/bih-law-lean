@@ -3,7 +3,7 @@
   "title": "State Krivični zakon: destroying a religious, educational or scientific institution or a historical monument in war: one to ten years (čl. 183 st. 1) vs at least ten years or long-term imprisonment (čl. 179 st. 1 with st. 2 tač. d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a soldier who in an armed conflict blows up a mosque or a church without military need. Čl. 183 st. 1 gives one to ten years, čl. 179 st. 1 with st. 2 tač. d), which names the destruction of institutions for religious purposes, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other. Compared by the act both name, neither is narrower: čl. 179 adds seizure, damage and works of science and art, čl. 183 cultural monuments and humanitarian institutions. Doubts: (1) čl. 179 st. 1 as a whole covers every breach of the laws of war, so čl. 183 compared with the whole article is the special and milder rule; then tač. d) would have hardly a case of destruction left, although st. 2 names it; (2) čl. 183 st. 2 raises the minimum to five years only for objects under special protection. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a soldier who in an armed conflict blows up a mosque or a church without military need. Čl. 183 st. 1 gives one to ten years, čl. 179 st. 1 with st. 2 tač. d), which names the destruction of institutions for religious purposes, at least ten years or long-term imprisonment. Five years are allowed by the one and forbidden by the other. Rejected in MH-2451: čl. 183 is special to čl. 179 as a whole (rejected_reason). Compared by the act both name, neither is narrower: čl. 179 adds seizure, damage and works of science and art, čl. 183 cultural monuments and humanitarian institutions; but tač. d) is an example of the offence of st. 1, not an offence of its own. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3569",
+    "theorem": "BihLaw.Findings.Bih3569.no_conflict"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2451): BihLaw.Findings.Bih3569.settled, settled_ceiling, no_conflict. The bands collide for a soldier who blows up a mosque (collide), but čl. 179 lays down one offence, any breach of the laws or customs of war (st. 1); st. 2 has no penalty of its own and only gives examples ('uključuju'). Whoever destroys a monument or an institution in war 'kršeći pravila međunarodnog prava' breaches those laws, so every case of čl. 183 is a case of čl. 179 (narrower), and čl. 183 displaces it with its milder band, as BIH-2250 and BIH-2261 in the FBiH code. Tač. d) keeps a use: seizure, damage, and works of science and art. This is an inference from the wording, not a clause: the two articles use different words for the rules broken. If tač. d) were compared alone, apart from the offence it illustrates, the conditions would cross and the conflict would be genuine (conflict_if_item_alone); that reading is not taken. If the act were two offences (čl. 53 st. 1), nothing would collide either (no_collision_if_two). That the destruction of a mosque then has a lower band than its damage is a matter for the legislator."
 }

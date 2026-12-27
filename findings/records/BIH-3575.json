@@ -3,7 +3,7 @@
   "title": "State Krivični zakon čl. 193a: using chemical or biological weapons in war: five years or long-term imprisonment (st. 2, added by 55/06) vs at least three years (st. 4)",
   "kind": "permission_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a soldier who in an armed conflict uses poison gas without a grave result. St. 4 (61/04) gives at least three years; st. 2, inserted before it by 55/06, covers use 'na bilo koji način' and gives five years or long-term imprisonment. Four years are allowed by st. 4 and forbidden by st. 2; long-term imprisonment the other way round. So use in war is punished more mildly than use in peace. Doubts: (1) for one's own use st. 4 is the narrower rule (in war) and lex specialis would let it prevail, with that odd result; 55/06 renumbered st. 4 and left its band, so the later act may have overlooked it or kept it; (2) compared whole neither is narrower, since st. 4 also covers ordering and forbidden ways of fighting; (3) st. 2 says 'od pet godina', not 'najmanje pet godina': on the words it fixes one length, which makes the clash with every other sentence of st. 4 wider, and is probably a slip for a minimum. A grave result falls under st. 5. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a soldier who in an armed conflict uses poison gas without a grave result. St. 4 (st. 2 of 61/04) gives at least three years; st. 2, inserted before it by 55/06, covers use 'na bilo koji način' and gives five years or long-term imprisonment. Four years are allowed by st. 4 and forbidden by st. 2; long-term imprisonment the other way round. Rejected in MH-2451: for one's own use st. 4 is the special rule (rejected_reason). St. 2 says 'od pet godina', not 'najmanje pet godina': on the words it fixes one length, probably a slip for a minimum; both are proved. A grave result (st. 5) is left out. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 48 st. 1). Both provisions stand in one act, so lex posterior is not used. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3575",
+    "theorem": "BihLaw.Findings.Bih3575.no_conflict"
+  },
+  "rejected_reason": "Settled by lex specialis within the article, proved in Lean (MH-2451): BihLaw.Findings.Bih3575.settled, settled_ceiling, no_conflict. The bands collide for a soldier who uses poison gas (collide), but for one's own use of a forbidden weapon or means st. 4 asks for all that st. 2 asks and for war or an armed conflict besides (narrower), so st. 4 prevails: at least three years. The other facts of st. 4, ordering the use and a forbidden way of fighting, are not in st. 2, and nothing collides there (no_collision_order, no_collision_method). They are different facts and are compared one by one (docs/method/conflicts.md, 'Two fine ranges for one act'). Compared whole, neither paragraph would be narrower and the conflict would be genuine (conflict_if_compared_whole); that reading is not taken. Against the result: 55/06 inserted st. 2 with 'na bilo koji način', and st. 5 (a death or another grave result) and st. 6 (military preparation) refer to the use of st. 2 and not to st. 4. But they said 'stava (2)' before 55/06 too, when that was the wartime use, and 55/06 renumbered the paragraphs without moving them to st. 4 (in st. 5 it only added the new st. 3): read here as a slip of numbering, which does not show that st. 2 was to replace st. 4, whose band the same act left standing. That use in war is punished more mildly than use in peace is a matter for the legislator. The result is the same whether 'od pet godina' in st. 2 fixes five years or means a minimum."
 }
