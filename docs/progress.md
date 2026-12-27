@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2512 · Cross-check of BIH-3506, 3510, 3511, 3512: BIH-3506 and 3510 (founding of courts in Zeničko-dobojski and Bosansko-podrinjski kanton) certified; BIH-3511 and 3512 proved twice, stay candidates on readings the text leaves open.
 - 2026-12-27 · MH-2510 · Cross-check of BIH-3462, 3463, 3464, 3467: BIH-3463 and 3464 certified; BIH-3462 and 3467 proved twice and left candidates on readings the text leaves open, like their twins
 - 2026-12-27 · MH-2509 · Cross-check of BIH-3406, 3409, 3410 (state law on customs misdemeanours, two fine ranges): BIH-3409 and BIH-3410 certified; BIH-3406 proved twice, stays a candidate (two readings open)
 - 2026-12-27 · MH-2506 · Cross-check of BIH-3423 (branch agreement for municipal budget-funded institutions, FBiH Zakon o radu čl. 138 st. 3 vs čl. 138a st. 2): certified; a blind second formalization proves the same conflict
