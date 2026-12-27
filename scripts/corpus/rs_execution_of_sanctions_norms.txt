@@ -1,0 +1,612 @@
+# Norms of the RS law on the execution of criminal and misdemeanour sanctions (63/18, 55/23, 29/26), čl. 1-106, written by hand after
+# reading each article (MH-2619). Format and addressee codes: rs_execution_of_sanctions_norms.py.
+1 | d | LAW | governs the founding and organisation of prisons (ustanove za izvršenje krivičnih i prekršajnih sankcija), employment and rights from work, supervision of prisons, the execution of the prison sentence, disciplinary and material liability of prisoners, measures for order and security, conditional release and release, the execution of life imprisonment (doživotni zatvor), of prison imposed in misdemeanour proceedings, of detention (pritvor), of fines, of community work (rad u javnom interesu), of security measures, of house imprisonment (kućni zatvor), and international cooperation
+2 | d | LAW | applies to all persons in the penal-correctional institutions of RS serving prison imposed in criminal or misdemeanour proceedings, life imprisonment, detention, community work, the security measures of compulsory psychiatric treatment and custody in a health institution, compulsory treatment of addiction and compulsory psychosocial treatment, and criminal sanctions imposed by foreign courts | another law does not provide otherwise
+3.1 | d | purpose of executing sanctions (svrha izvršenja sankcija) | is to carry out final and enforceable court decisions, protect society from criminal offences and separate offenders from society in order to re-educate, treat and prepare them for life at liberty, in accordance with law and social norms
+3.2 | p | SP | keep all rights not taken away by the final judgment or by the ruling imposing the prison sentence | | | Lica prema...kazna zatvora
+3.2 | x | AUTH | deprive the person of rights or restrict them beyond the measure that matches the nature and content of the sanction, or in a way that does not secure respect for the person's personality and human dignity | in accordance with law and international treaties | | a lišavaju se ili ograničavaju...međunarodnim ugovorima
+3.3 | x | AUTH | impose a restriction that the law does not provide | | | Licima iz stava 2...predviđeno zakonom
+3.3 | o | AUTH | keep the restrictions imposed to the minimum necessary and proportionate to the justified aim | | | a ona ograničenja...izriču.
+3.4 | x | AUTH | subject persons under sanctions to any form of torture or other cruel, inhuman or degrading treatment or to experiments (such acts are prohibited and punishable)
+3.5 | x | AUTH | put a person under a sanction in an unequal position because of race, skin colour, sex, language, religion, political or other beliefs, national or social origin, property, education, social position or another personal characteristic
+3.6 | o | AUTH | treat persons under sanctions humanely, with respect for their dignity, and protect their bodily and spiritual integrity (treba) | | | Sa licima...duhovni integritet
+3.6 | o | AUTH | secure access to and confidential communication with domestic and international organisations and other institutions competent to monitor human rights | in accordance with law and international documents | | uz osiguranje pristupa
+4.1 | d | execution of a sanction (izvršenje sankcije) | begins when the decision imposing it is final and there is no legal obstacle to execution
+4.2 | p | C | begin executing a sanction before the decision imposing it is final (the text names no actor) | only when a law specifically provides for it
+5.1 | o | C | take the actions needed to carry out the execution without delay | the conditions for execution are met
+5.2 | d | execution of a sanction (izvršenje sankcije) | may be postponed or interrupted in the cases and under the conditions set by this Law
+6.1 | d | SP | does not pay the costs of executing the sanction | a law does not provide otherwise
+6.2 | d | LAW | no fee (taksa) is paid for submissions, official actions, rulings and other acts connected with the execution of sanctions
+6.3 | x | SP | bring an administrative dispute against individual acts deciding on the person's rights and obligations under this Law
+7.1 | p | M | set up an expert council of representatives of scientific institutions, courts, administrative bodies, professional associations, other institutions and individuals dealing with education and criminality | to monitor, study and improve the system of executing sanctions
+7.2 | o | bodies and other legal persons applying social, health, educational and other measures relevant to sanctions | cooperate with the Ministry of Justice and the prisons
+7.3 | d | tasks of executing sanctions under this Law | are of special interest to Republika Srpska
+7.4 | o | P | ensure that prisoners too take part in their own re-education, in keeping order and discipline, and in educational, cultural, sports, entertainment and other activities (the text names no actor) | during the prison sentence
+8.1 | o | P; other bodies executing sanctions | keep the prescribed records of persons under sanctions, detention and other measures | | | S ciljem...druge mjere
+8.1 | o | P; other bodies executing sanctions | deliver monthly, periodic and annual reports to the Ministry of Justice | | | i Ministarstvu dostavljaju
+8.2 | c | M | issue the rulebook on the kinds and keeping of records of prisoners, detainees and minors
+9.1 | p | MIN | introduce an integral information system with a single database (the paragraph names no body) | to improve communication, data exchange and the keeping of statistical data in the system of executing sanctions
+9.2 | c | M | issue the rulebook on the functioning of the integral information system
+10.1 | d | PR | serve the prison sentence in groups | as a rule (po pravilu)
+10.2 | p | P | order that a prisoner serve the sentence separately from other prisoners (the text names no actor) | reasons of security, the state of health or personal characteristics of the prisoner require it, or a law provides for it
+10.3 | o | P | have men and women serve the prison sentence separately
+11.1.1 | d | osuđeni (convicted person) | is a person found by a final court decision to be criminally liable for a criminal offence
+11.1.2 | d | kažnjeni (punished person) | is a person found liable for a misdemeanour by a final (konačan) misdemeanour order or a final (pravosnažno) misdemeanour ruling
+11.1.3 | d | zatvorenik (prisoner) | is a person serving a prison sentence in a penal-correctional institution under a final court decision in criminal or misdemeanour proceedings
+11.1.4 | d | pritvorenik (detainee) | is a person not found criminally liable by a final court decision who is in the detention department of a prison under this Law
+11.1.5 | d | povratnik (recidivist) | is a convicted or punished person who has been finally sentenced to prison two or more times in criminal or misdemeanour proceedings | | count_min=2
+11.1.6 | d | ustanove za izvršenje krivičnih i prekršajnih sankcija (prisons) | are the penal-correctional institutions (kazneno-popravni zavodi) and the correctional homes (vaspitno-popravni domovi)
+11.1.7 | d | nadležni sud (competent court) | is the court that imposed the prison sentence, sent the person to serve it or ordered detention
+11.1.8 | d | ovlašćeno službeno lice (authorised official) | is a person employed in the Ministry of Justice or a penal-correctional institution who is authorised to perform tasks and powers under this Law, such as supervision of prisons, the use of means of coercion and the search of premises, and who also performs other tasks under this Law and bylaws
+11.1.9 | d | pripadnik službe obezbjeđenja - policajac (member of the security service, prison police officer) | is a person employed in a penal-correctional institution on security tasks who wears a uniform and is armed
+11.1.10 | d | radni instruktor (work instructor) | is a person in the economic and instruction service of a penal-correctional institution who trains prisoners for occupations such as locksmith, turner, tinsmith, baker
+11.1.11 | d | tretman (treatment) | is the process of planned, systematic and organised activities with prisoners aimed at enabling them to respect social norms and rules so that they no longer come into conflict with the law
+11.2 | d | LAW | terms used in the masculine or feminine gender cover both sexes
+12.1 | d | P | is a special institution within, and under the direct supervision of, the Ministry of Justice
+12.2 | c | GOV | found prisons, set their territorial competence and abolish them | on the proposal of the Minister of Justice
+12.3 | d | P | has the status of a legal person | | | Ustanove imaju svojstvo pravnog lica
+12.3 | o | GOV | set the kind, type and seat of the prison in the founding act | | | aktom o osnivanju
+12.4 | o | RS | provide the funds for the work of prisons in its budget
+13.1 | d | P | may be of the semi-open (poluotvoreni) or closed (zatvoreni) type | by the degree of security, the degree of restriction of the prisoners' freedom of movement and the treatment measures applied
+13.2 | d | semi-open prison (ustanova poluotvorenog tipa) | has material and technical security, while the security service keeps order and controls the movement of prisoners
+13.3 | d | closed prison (ustanova zatvorenog tipa) | has, besides the security service, material and technical security, perimeter walls and other physical barriers and technical means that prevent escape
+14.1 | d | P | is organised as a penal-correctional institution (kazneno-popravni zavod) or a correctional home (vaspitno-popravni dom)
+14.2.1 | d | P | may have a special department, at or outside its seat, for prison sentences of men or women
+14.2.2 | d | P | may have a special department, at or outside its seat, for juvenile imprisonment (maloljetnički zatvor) of males or females
+14.2.3 | d | P | may have a special department, at or outside its seat, for the educational measure of referral to a correctional home, for male or female minors
+14.2.4 | d | P | may have a special department, at or outside its seat, for detention (pritvor)
+14.2.5 | d | P | may have a department with a special regime of serving the prison sentence, at or outside its seat
+14.2.6 | d | P | may have a department of increased supervision and intensive treatment programme, at or outside its seat
+14.2.7 | d | P | may have a department of farm economy, farms, restaurants, motels, production plants and work sites, at or outside its seat
+14.3 | d | departments of st. 2 | may be of the semi-open or closed type
+14.4 | p | MIN | set up a special department for training prison staff, at or outside the seat of a prison
+14.5 | c | M | set up and abolish the departments of st. 2 and 4
+15.1 | c | D | issue the rulebook on internal organisation and job classification, which regulates the organisational units, posts, number of staff, and the general and special conditions for posts not laid down by this Law | with the consent of the Minister of Justice
+15.2 | o | P | publish the rulebook of st. 1 in Službeni glasnik Republike Srpske (the text names no actor)
+16.1 | d | P | executes prison sentences of men, whatever the length of the sentence
+16.2 | d | department of čl. 14 st. 2 tač. 1 | executes prison sentences of women, whatever the length of the sentence
+16.3 | d | department of čl. 14 st. 2 tač. 2 | executes juvenile imprisonment of males
+16.4 | d | department of čl. 14 st. 2 tač. 2 | executes juvenile imprisonment of females
+16.5 | d | correctional home for male minors, or the department of čl. 14 st. 2 tač. 3 | executes the educational measure of referral to a correctional home for male minors
+16.6 | d | correctional home for female minors, or the department of čl. 14 st. 2 tač. 3 | executes the educational measure of referral to a correctional home for female minors
+16.7 | d | department with a special regime (odjeljenje sa posebnim režimom) | executes the prison sentence of prisoners found on personality assessment to be a serious danger to the security of other prisoners and property, who seriously disturb order and discipline while serving, for whom earlier treatment measures have failed, or who are sentenced to life imprisonment
+16.8 | d | department of increased supervision and intensive treatment programme (odjeljenje pojačanog nadzora) | executes the prison sentence of prisoners who present a danger of escape, of violence against other prisoners or things, or a danger to discipline and order that cannot be removed in another way, whose personal safety is endangered, and in other justified cases
+16.9 | d | department of čl. 14 st. 2 tač. 7 | takes the prisoners who are engaged in work at posts outside the prison grounds
+17.1 | c | D | set the prisoners' way of life and organisation of work by a schedule of daily activities | in accordance with the Rulebook on House Rules for serving the prison sentence
+17.2 | c | M | issue the Rulebook on House Rules for serving the prison sentence (Pravilnik o kućnom redu)
+18.1 | c | D | manage the prison | | | Ustanovom rukovodi direktor Ustanove
+18.1 | d | D | answers for his or her work to the Minister of Justice | | | direktor Ustanove i za svoj rad
+18.2 | c | D | organise the work, supervise its correctness and legality, represent the prison, decide on the rights and obligations of its employees and perform other tasks given by this Law and other regulations
+18.3 | o | D | submit to the Minister of Justice an annual report on the work of the prison
+18.4 | d | closed prison (ustanova zatvorenog tipa) | may have a deputy director
+18.5 | o | DD | stand in for the director during absence or incapacity, help the director in his or her tasks and perform other tasks the director sets
+18.6 | c | assistant director for the security service (pomoćnik direktora iz službe obezbjeđenja) | stand in for the director of a semi-open prison | the director is absent
+19.1 | c | M | appoint the prison director and deputy director for five years, with the possibility of reappointment | on the basis of a public competition | term_years=5
+19.2.1 | o | CDD | have a university degree (visoka stručna sprema) of the field laid down in the rulebook of čl. 15
+19.2.2 | o | CDD | have at least three years of work experience in managerial posts, in that degree of education, in the execution of sanctions, the judiciary, administration or other managerial work, after a four-year first cycle of studies with at least 240 ECTS points or an equivalent | | experience_years_min=3; ects_min=240
+19.2.3 | o | CDD | have passed the professional exam in the execution of criminal and misdemeanour sanctions or in the judiciary, or the professional exam for work in administrative bodies
+20.1 | c | AD | manage a service in the prison | | | Službom u Ustanovi rukovodi pomoćnik direktora Ustanove
+20.1 | d | AD | answers for his or her work to the prison director | | | koji za svoj rad
+20.2 | c | D | appoint and dismiss the assistant director for five years, with the possibility of reappointment | appointment on the basis of a public competition; with the consent of the Minister of Justice | term_years=5
+21.1.1 | o | candidate for assistant director in the security service | have a university degree of the field laid down in the rulebook of čl. 15
+21.1.2 | o | candidate for assistant director in the security service | have at least three years of work experience in the required degree of education in the execution of criminal sanctions, after the first cycle of studies with at least 240 ECTS points or an equivalent | | experience_years_min=3; ects_min=240
+21.1.3 | o | candidate for assistant director in the security service | have passed the professional exam in the execution of criminal and misdemeanour sanctions and hold the rank of chief of police (načelnik policije)
+21.2.1 | o | candidate for assistant director in the treatment service | have a university degree of the field laid down in the rulebook of čl. 15
+21.2.2 | o | candidate for assistant director in the treatment service | have at least three years of work experience in the required degree of education in the execution of criminal sanctions, after the first cycle of studies with at least 240 ECTS points or an equivalent | | experience_years_min=3; ects_min=240
+21.2.3 | o | candidate for assistant director in the treatment service | have passed the professional exam in the execution of criminal and misdemeanour sanctions
+21.3.1 | o | candidate for assistant director in the health service | have completed the medical faculty, with the title doctor of medicine
+21.3.2 | o | candidate for assistant director in the health service | have at least one year of work experience in the required degree of education after integrated studies with at least 360 ECTS points or an equivalent | | experience_years_min=1; ects_min=360
+21.3.3 | o | candidate for assistant director in the health service | have passed the professional exam in health care and hold a licence to practise
+21.4.1 | o | candidate for assistant director in the service for legal, financial and general affairs | have a university degree of the field laid down in the rulebook of čl. 15
+21.4.2 | o | candidate for assistant director in the service for legal, financial and general affairs | have at least three years of work experience in the required degree of education after the first cycle of studies with at least 240 ECTS points | | experience_years_min=3; ects_min=240
+21.4.3 | o | candidate for assistant director in the service for legal, financial and general affairs | have passed the professional exam in the execution of criminal and misdemeanour sanctions or in the judiciary, or the professional exam for work in administrative bodies
+21.5.1 | o | candidate for assistant director in the economic and instruction service | have a university degree of the field laid down in the rulebook of čl. 15
+21.5.2 | o | candidate for assistant director in the economic and instruction service | have at least three years of work experience in the required degree of education after the first cycle of studies with at least 240 ECTS points or an equivalent | | experience_years_min=3; ects_min=240
+21.5.3 | o | candidate for assistant director in the economic and instruction service | have passed the professional exam in the execution of criminal and misdemeanour sanctions or in the judiciary, or the professional exam for work in administrative bodies
+22.1 | c | HD | manage a department of the prison | | | Odjeljenjem u Ustanovi rukovodi rukovodilac odjeljenja
+22.1 | d | HD | answers for his or her work to the prison director and the assistant director | | | koji za svoj rad
+22.2.1 | o | HD | have a university degree of the field laid down in the rulebook of čl. 15
+22.2.2 | o | HD | have at least two years of work experience in the execution of criminal sanctions after obtaining the university degree | | experience_years_min=2
+22.2.3 | o | HD | have passed the relevant professional exam in the execution of criminal and misdemeanour sanctions
+22.3 | c | D | make the ruling assigning a person to the post of head of department | with the consent of the Minister of Justice
+23..1 | o | P | have a security service (služba obezbjeđenja)
+23..2 | o | P | have a treatment service (služba tretmana)
+23..3 | o | P | have a health service (zdravstvena služba)
+23..4 | o | P | have an economic and instruction service (privredno-instruktorska služba)
+23..5 | o | P | have a service for legal, financial and general affairs
+24.1 | o | SEC | look after the security of the prison, work sites and premises where prisoners stay and work and the internal order and discipline | | | Služba obezbjeđenja brine se...discipline u Ustanovama
+24.1 | o | SEC | escort prisoners and detainees | another law does not provide otherwise | | vrši sprovođenja...drugačije propisano
+24.1 | o | SEC | perform other tasks set by this Law and regulations based on law | | | obavlja i druge poslove
+24.2 | c | SO | perform the tasks of the security service, as the police of the penal-correctional institutions
+24.3 | o | SO | perform the tasks of internal security, being of the same sex as the prisoners | as a rule (po pravilu) as to the sex
+24.4 | o | P | specially mark and equip the vehicles used by the security service (the text names no actor)
+24.5 | d | SEC | is armed and wears a uniform
+24.6 | c | M | issue the rulebook on the manner of performing the security service in prisons
+24.7 | c | M | issue the rulebook on the ranks of members of the security service, the conditions for obtaining them, the uniform and the insignia
+25.1 | o | TS | plan, programme, organise and carry out the re-education of prisoners and coordinate the other participants in that process
+25.2 | o | TS | programme and coordinate educational work, assess the prisoner's personality, draw up a treatment programme for every prisoner, assess the need for vocational education, follow the prisoner's work and conduct, collect the data and observations of educators and others working with prisoners, analyse the results and effect of the educational measures, take the needed measures and improve educational work with modern methods | during the prison sentence or the educational measure
+25.3 | o | P | employ enough educators (vaspitači) that one educator has up to 40 prisoners | | persons_per_educator_max=40 | Na poslovima tretmana...do 40 zatvorenika
+25.3 | o | P | employ enough educators (vaspitači) that one educator has up to 20 prisoners | the group contains minors, young adults and prisoners assigned to the department with a special regime | persons_per_educator_max=20 | do 20 zatvorenika
+25.4 | o | TS | form in the admission and release department a team of experts to assess personality and set the treatment programme (special or social pedagogue, pedagogue, psychologist, social worker, criminologist, lawyer)
+25.5 | o | professional staff of the treatment service | pass the professional exam before a commission appointed by the Minister of Justice | | | Sva stručna lica...imenuje ministar
+25.5 | p | members of the examination commission | may be entitled to a fee for their work | | | članovi komisije
+25.6 | c | M | set the amount of the fee by a ruling
+25.7 | c | M | issue the rulebook on the conditions and manner of taking the professional exam of treatment service staff
+26.1 | o | HS | provide health care of prisoners, detainees and minors, control hygiene measures and the quality and quantity of food | | | Zdravstvena služba obavlja...kvantiteta ishrane
+26.1 | o | HS | organise psychiatric, dental and laboratory services | where possible (po mogućnosti) | | po mogućnosti organizuje...laboratorijskih usluga
+26.1 | o | HS | perform other tasks set by law and regulations based on law | | | vrši i druge poslove
+26.2 | o | P | have in the health service at least one doctor of medicine and at least two medical technicians | | doctors_min=1; medical_technicians_min=2
+26.3 | o | P | have a room intended for the stay of a mother with her child | in prisons, or the special department, where women serve the prison sentence
+26.4 | o | P | have a special room (stacionar) for isolating and treating the sick
+26.5 | o | P | guarantee and secure full professional independence to the health worker who examines and treats prisoners, detainees and minors (the text names no actor) | in accordance with law and the code of ethics
+26.6 | p | P | engage health workers from other health institutions | for fuller health care
+26.7 | p | DOC | work full time in the health service of the prison until the age of 68 | | age_max=68
+27.1 | o | ES | organise the work and carry out the vocational training of prisoners, and perform other tasks set by law and regulations based on law
+27.2 | o | P | provide work for prisoners that is useful by its nature
+27.3 | d | work of prisoners (rad zatvorenika) | is voluntary | | | Rad zatvorenika u Ustanovama je dobrovoljan
+27.3 | p | P | organise the work of prisoners inside and outside the prison | | | može se organizovati
+27.4 | o | P | provide the needed number of work instructors | for the vocational training of prisoners | | Radi stručnog...radnih instruktora
+27.4 | o | WI | organise work and vocational training and perform other tasks set by law and the general acts of the prison | | | koji organizuju
+27.5 | o | WI | pass the professional exam before a commission appointed by the Minister of Justice | the instructor works with prisoners | | Radni instruktori...imenuje ministar
+27.5 | p | members of the examination commission | may be entitled to a fee for their work | | | članovi komisija
+27.6 | c | M | set the amount of the fee by a ruling
+27.7 | c | M | issue the rulebook on the conditions and manner of taking the professional exam of work instructors
+28 | o | service for legal, financial and general affairs (služba za pravne, finansijske i opšte poslove) | perform legal, administrative, accounting and financial tasks, supply and deposit tasks and common tasks for the prison, keep the prescribed records, and organise legal and other help to prisoners, detainees and minors
+29.1 | o | P | employ staff for an indefinite period through a public competition or by an agreement taking over an employee of another prison | with the consent of the Minister of Justice
+29.2 | p | P | employ a person for a fixed period without a public competition to replace an absent worker until the return | exceptionally; with the consent of the Minister of Justice | | Izuzetno...do njegovog povratka
+29.2 | p | P | employ a person for a fixed period without a public competition because of a temporary increase in work, for at most 24 months with or without breaks | exceptionally; with the consent of the Minister of Justice | duration_months_max=24 | privremeno povećanog
+29.3 | c | MIN | decide whether a prison needs to take on workers
+29.4 | o | P | take account of the proportional representation of the constituent peoples and Others | when employing; the candidates for the post meet the same legal conditions
+30.1.1 | o | CAND | be a citizen of Republika Srpska or of BiH | general condition | | 1. da je državljanin
+30.1.1 | o | CAND | be over 18 years of age | general condition | age_over=18 | 2. da je stariji
+30.1.1 | o | CAND | have general health fitness | general condition | | 3. da ima
+30.1.1 | o | CAND | not have been convicted of a criminal offence to an unconditional prison sentence of at least six months, or of an offence that makes the person unfit for work in the prison | general condition | prison_min_months=6 | 4. da nije osuđivan
+30.1.1 | o | CAND | not have been dismissed from an administrative body at any level of authority in BiH by a disciplinary measure in the three years before the public competition was published | general condition | lookback_years=3 | 5. da nije otpušten
+30.1.1 | o | CAND | not be a person to whom Article IX paragraph 1 of the Constitution of BiH applies | general condition | | 6. da se na njega | Ustav BiH čl. IX st. 1
+30.1.1 | o | CAND | meet other conditions set by law or other regulations | general condition | | 7. da ispunjava
+30.1.2 | o | CAND | have the required degree, work experience in the required degree of education, the relevant professional exam and the other conditions of the rulebook of čl. 15 | special condition | | 1. odgovarajuću
+30.1.2 | d | persons employed for a fixed period because of increased work | need not meet the conditions on the relevant professional exam | exception to tač. 2 podt. 1 | | 2. izuzetno
+30.2 | o | candidates for the tasks of čl. 24 st. 2, 25 st. 3 and 27 st. 4 (security officers, educators, work instructors) | also have the health and psychophysical fitness needed for those tasks (treba)
+30.3 | c | health institution authorised to issue medical certificates for work under special conditions | assess the health fitness of the candidates of st. 2 | | | Zdravstvene sposobnosti...uslovima rada
+30.3 | c | special commission appointed by the prison director | assess the psychophysical fitness of candidates for the security service of čl. 24 st. 2 | | | a psihofizičke sposobnosti
+30.4 | o | EMP | set a good example to prisoners and detainees by conduct and appearance on every occasion
+30a.1 | c | MIN | publish and carry out the public competition by which the prison director and deputy director are chosen
+30a.2 | c | P | publish and carry out the public competition by which the assistant director and the other employees are chosen
+30a.3 | o | MIN; P | state in the competition the general and special conditions for the post, the list of required documents proving them, the manner and time limit for applications and other data needed for the competition
+30a.4 | o | MIN | publish the competition of st. 1 in at least one daily newspaper, in Službeni glasnik Republike Srpske and on the website of the Ministry or the prison | | newspapers_min=1 | Konkurs iz stava 1...odnosno Ustanove
+30a.4 | o | P | publish the competition of st. 2 in at least one daily newspaper and on the website of the Ministry or the prison | | newspapers_min=1 | a konkurs iz stava 2.
+30a.5 | d | public competition (javni konkurs) | stays open for 15 days from the day of the last publication of st. 4 | | deadline_days=15; deadline_from=the last publication of the competition
+30b.1 | o | M | appoint by a ruling a selection commission of three members who are civil servants of the Ministry | to choose the prison director and deputy director | members=3
+30b.2 | o | D | appoint by a ruling a selection commission of three members employed in prisons | to choose the assistant director and the other employees | members=3
+30b.3 | o | COM | choose a chairperson from among its members and adopt rules of procedure by a majority of votes
+30v.1 | x | member of a selection commission (član komisije za izbor) | take part in the work of the commission | a conflict of interest is established (blood relative in the direct line or to the fourth degree in the collateral line, spouse or non-marital partner, relative by marriage to the second degree even after the marriage has ended, bias on any ground) that may put the objectivity and impartiality of the work in question
+30v.2 | o | member of a selection commission (član komisije za izbor); candidate (kandidat) | submit to the Minister of Justice or the prison director a reasoned request to establish the conflict of interest | the member learns of circumstances that put him or her in a conflict of interest, or the candidate considers that a member has one
+30v.3 | c | M | decide by a ruling on the conflict of interest of members of the commission of čl. 30b st. 1 | | | O postojanju...odlučuje ministar rješenjem
+30v.3 | d | LAW | no appeal is allowed against the minister's ruling on a conflict of interest, but an administrative dispute may be started before the competent court | | | protiv kojeg nije
+30v.4 | c | D | decide by a ruling on the conflict of interest of members of the commission of čl. 30b st. 2 | | | O postojanju...rješenjem
+30v.4 | p | party to the ruling on a conflict of interest (the text names no one) | file an objection (prigovor) with the Minister of Justice against the director's ruling | | deadline_days=8 | protiv kojeg se može
+30v.5 | o | M; D | replace the member by the same procedure by which the member is appointed (the text names no actor) | a conflict of interest of st. 1 is established
+30v.6 | o | MIN; P | publish on the website the composition of the commissions and the list of applicants, at the latest three days before the scheduled interview | | deadline_days=3; deadline_from=before the scheduled interview
+30g.1 | o | APP | submit with the application the evidence of meeting the conditions of čl. 30, except that of čl. 30 st. 1 tač. 1 podt. 3 and 4 (health fitness, no conviction)
+30g.2 | o | proposed candidate (predloženi kandidat) | submit the evidence of general health fitness (čl. 30 st. 1 tač. 1 podt. 3), only this candidate | | | Dokaz iz člana...predloženi kandidat
+30g.2 | o | MIN; P | obtain ex officio the evidence of not having been convicted (čl. 30 st. 1 tač. 1 podt. 4) | | | a dokaz iz člana
+30g.3 | o | COM | review the applications and check and establish whether the conditions of the competition are met
+30g.4 | o | M | reject (odbaciti) by a conclusion late, unintelligible and incomplete applications and those of candidates who do not meet the conditions of the competition | on the proposal of the commission of čl. 30b st. 1 | | Neblagovremene...zaključkom
+30g.4 | p | APP | file a separate appeal against the minister's conclusion | | | protiv koga
+30g.5 | p | APP | file the appeal of st. 4 with the Minister of Justice within three days of receiving the conclusion | | deadline_days=3; deadline_from=receipt of the conclusion | Žalba iz...prijema zaključka
+30g.5 | d | appeal of st. 4 (žalba) | stays the execution of the conclusion | | | ona odgađa
+30g.6 | o | D | reject (odbaciti) by a conclusion late, unintelligible and incomplete applications and those of candidates who do not meet the conditions of the competition | on the proposal of the commission of čl. 30b st. 2 | | Neblagovremene...zaključkom
+30g.6 | p | APP | file a separate appeal against the director's conclusion | | | protiv koga
+30g.7 | p | APP | file the appeal of st. 6 with the prison director within three days of receiving the conclusion | | deadline_days=3; deadline_from=receipt of the conclusion | Žalba iz...prijema zaključka
+30g.7 | d | appeal of st. 6 (žalba) | stays the execution of the conclusion | | | ona odgađa
+30d.1 | o | COM | hold an entrance interview with all candidates who meet the conditions
+30d.2.1 | o | COM | score the candidate, each member individually, by the kind of work the candidate has done | at the entrance interview; not where the employment is that of a trainee
+30d.2.2 | o | COM | score the candidate, each member individually, by the ability and commitment to do the work applied for | at the entrance interview
+30d.2.3 | o | COM | score the candidate, each member individually, by the knowledge of the rules on the procedure of executing criminal and misdemeanour sanctions | at the entrance interview
+30d.3 | o | COM | draw up the list of successful candidates, deliver it with the complete documents to the Minister of Justice and propose the most successful candidate for director or deputy director (the commission of čl. 30b st. 1) | after the scoring
+30d.4 | o | COM | draw up the list of successful candidates, deliver it with the complete documents to the prison director and propose the most successful candidate for assistant director and the other posts (the commission of čl. 30b st. 2) | after the scoring
+30đ.1 | c | M | make the ruling appointing the prison director and deputy director | on the proposal of the commission of čl. 30b st. 1
+30đ.2 | o | M | deliver a notice with the ruling of st. 1 to all candidates who came to the entrance interview (the text names no actor)
+30đ.3 | p | CANDI | appeal to the Minister of Justice against the ruling on appointment of st. 1 | | deadline_days=15; deadline_from=receipt of the ruling
+30đ.4 | d | minister's ruling on the appeal of st. 3 | is final (konačno), and an administrative dispute may be started against it
+30đ.5 | c | D | make the ruling appointing the assistant director | on the proposal of the commission of čl. 30b st. 2; with the consent of the Minister of Justice
+30đ.6 | c | D | make the ruling on employment for the other posts in the prison | on the proposal of the commission of čl. 30b st. 2
+30đ.7 | o | D | deliver a notice with the ruling of st. 5 and 6 to all candidates who came to the entrance interview (the text names no actor)
+30đ.8 | p | CANDI | appeal to the Minister of Justice against the rulings of st. 5 and 6 | | deadline_days=15; deadline_from=receipt of the ruling
+30đ.9 | d | minister's ruling on the appeal of st. 8 | is final (konačno), and an administrative dispute may be started against it
+30e.1 | o | P | check the psychophysical fitness of applicants for security service posts, as čl. 59 st. 3 lays down, before the entrance interview (the text names no actor) | the applicants meet the conditions of the competition; not for the post of assistant director in the security service
+30e.2 | d | check of psychophysical fitness (provjera psihofizičkih sposobnosti) | is eliminatory: only candidates with a satisfactory result come to the entrance interview
+30e.3 | o | COM | add the points won in the check of psychophysical fitness to those of the entrance interview | candidates for security service posts; exception to čl. 30d st. 2
+30e.4 | o | COM | draw up the list of successful candidates by the total points of st. 3, deliver it with the complete documents to the prison director and propose the most successful candidate for employment (the commission of čl. 30b st. 2) | after the entrance interview
+30ž | c | M | issue the rulebook regulating in more detail the public competition for the prison director, deputy and assistant director and other employees, the submission of applications, the conflict of interest of commission members, the work of the selection commission, the scoring and the proposing of candidates
+31.1 | d | posts of authorised officials of the Ministry and the prisons with direct influence on prisoners and detainees | are posts on which the insurance period is counted with an increase, at most 16 months for 12 months of actual service | because of the special working conditions and the nature of the work | insurance_months_max=16; reference_months=12
+31.2 | o | MIN | issue to the persons of st. 1 certificates of the time spent in those tasks
+31.3 | d | increased insurance period (staž osiguranja u uvećanom trajanju) | does not belong to the worker during the traineeship
+31.4 | c | M | set by a ruling the posts on which the insurance period is counted with an increase and the degree of the increase
+32.1 | o | EMP | work longer than full working time | when needed (po potrebi) | | Zaposleno lice...radnog vremena
+32.1 | p | D | interrupt or postpone the employee's annual leave | in the interest of the service | | može mu se prekinuti
+32.2 | c | D | make the ruling on longer working hours and on the postponement or interruption of annual leave
+33.1 | o | P | insure the lives of its employees and conclude the contract with an authorised insurance company
+33.2 | o | P | bear the costs of the funeral equipment | an employee lost his or her life in or in connection with performing an official task
+33.3 | d | LAW | the special collective agreement for employees in the judiciary of RS applies to the rights of the family on the death of an employee
+34.1 | o | EMP | undergo continuous professional training in accordance with the framework plan and programme | the employee works on the execution of sanctions
+34.2 | p | MIN | organise professional training for the employees of st. 1 through seminars, consultations and other forms, on its own or through projects of international organisations and professional associations dealing with the human rights of prisoners, detainees and minors
+34.3 | o | MIN | secure the application of the programme frameworks drawn up with international organisations in projects in which it is a partner | in accordance with the framework plan and programme of st. 1; to improve domestic practice and align it with international standards
+34.4 | d | programme framework of st. 3 (programski okvir) | rests on international standards, conventions, norms and other acts of this field and on the subjects covered in written materials of projects of the international community (handbooks, guidelines, collections of papers)
+34.5 | c | M | issue the framework plan and programme of professional training of prison employees
+34.6 | o | D | issue the annual plan and programme of professional training of the employees of the prison | on the basis of the framework plan and programme of st. 5
+35.1 | o | P | have the health and psychophysical fitness of security employees checked once in two years (the text names no actor) | | interval_years=2 | Provjera...dvije godine
+35.1 | c | D | decide to send security employees for the check at shorter intervals | when the need appears | | a po ukazanoj
+35.2 | o | P | have the health fitness of employees on other tasks with an increased insurance period checked once in three years (the text names no actor) | | interval_years=3 | Provjera...tri godine
+35.2 | c | D | decide to send those employees for the check at shorter intervals | when needed | | a po potrebi
+35.3 | c | health institution authorised to issue medical certificates for work under special conditions | check the health fitness of the employees of st. 1 and 2
+35.4 | o | P | send the employee to the body competent for assessing work capacity under the law on pension and disability insurance (the text names no actor) | mental changes or changes in general health make the employee of st. 1 or 2 unable to do those tasks
+35.5 | o | P | assign the employee to other tasks, as far as the prison's possibilities allow, or make retraining possible | the competent body finds a remaining work capacity
+35.6 | d | employment of the employee of st. 5 | ends | there is no possibility of assignment to other tasks
+35.7 | c | D | make the ruling on the end of employment
+36 | p | EMP | receive severance pay on retirement under the special collective agreement for employees in the judicial institutions of RS | the employment ends because of retirement
+37.1 | p | M | send an authorised official of čl. 31 st. 1 temporarily to another prison without his or her consent, for at most six months in a year | work needs or an increased volume of work | duration_months_max=6 | Ovlašćeno...jedne godine
+37.1 | p | M | send an authorised official of čl. 31 st. 1 temporarily to another prison with his or her consent, for at most 12 months | work needs or an increased volume of work | duration_months_max=12 | uz njegovu saglasnost
+37.2 | c | M | make the ruling on the temporary assignment
+37.3 | p | AO | file an objection (prigovor) against the ruling of st. 2 (the paragraph names no body) | | deadline_days=8; deadline_from=receipt of the ruling
+37a.1 | p | P | send an employee temporarily to the Ministry of Justice, to a post matching his or her degree (the text names no actor) | with the employee's consent; work needs or an increased volume of work; the heads of the bodies agree on it
+37a.2 | x | P | send the employee of st. 1 to the Ministry for longer than the reasons last, and at most one year | | duration_years_max=1
+37a.3 | d | EMP | has the rights, obligations and responsibilities from employment in the prison from which he or she was sent | the employee of st. 1
+38.1 | p | D | assign an employee within the prison to other tasks for which he or she meets the conditions of the rulebook of čl. 15 | a new organisation, rationalisation or the needs of work require it; not the employees of čl. 18 (director and deputy)
+38.2 | c | D | make the ruling on the assignment of st. 1
+38.3 | p | EMP | file an objection (prigovor) with the Minister of Justice against the ruling of st. 2 | | deadline_days=8; deadline_from=receipt of the ruling
+39.1 | o | P | have employees assessed once a year, to assess work efficiently, encourage employees, notice shortcomings, recognise outstanding work and set new goals (the assessor is in čl. 40) | | count_per_year=1
+39.2 | c | M | issue the rulebook on the procedure and manner of assessing work
+*40.1 | d | assessment of a prison employee (ocjena) | is one of five: does not satisfy (ne zadovoljava), satisfies (zadovoljava), good (dobar), very good (vrlodobar), excellent (odličan) | | grades=5 | Zaposleni u Ustanovi ocjenjuju...5) odličan.
+40.2 | c | M | assess the prison director and deputy director (or a person the minister authorises) | | | Direktora Ustanove...koje on ovlasti
+40.2 | c | D | assess the assistant directors and the heads of special departments | | | a pomoćnike
+40.3 | c | AD | assess the other employees of the prison
+41.1 | p | D; DD; AD | file an objection (prigovor) with the Minister of Justice against the assessment | | deadline_days=8; deadline_from=receipt of the ruling on the assessment
+41.2 | p | EMP | file an objection (prigovor) with the prison director against the assessment | other employees than those of st. 1 | deadline_days=8; deadline_from=receipt of the ruling on the assessment
+42.1.1 | c | M | dismiss the prison director or deputy director by a ruling | the term for which he or she was appointed has ended
+42.1.2 | c | M | dismiss the prison director or deputy director by a ruling | he or she resigns
+42.1.3 | c | M | dismiss the prison director or deputy director by a ruling | the annual report on work is assessed negatively, and under other conditions of this Law
+42.1.4 | c | M | dismiss the prison director or deputy director by a ruling | failures in the performance of tasks substantially contribute to the negative work and functioning of the prison
+42.1.5 | c | M | dismiss the prison director or deputy director by a ruling | death
+42.2 | o | P | assign the dismissed director or deputy director in the prison to tasks matching his or her degree (the text names no actor) | after dismissal
+42.3 | d | LAW | no appeal is allowed against the ruling of st. 1, but a dispute may be started before the competent court
+43.1.1 | c | D | dismiss the assistant director | the time for which he or she was appointed has ended
+43.1.2 | c | D | dismiss the assistant director | he or she resigns
+43.1.3 | c | D | dismiss the assistant director | the director finds that failures in the performance of tasks substantially contribute to the negative work and functioning of the service or the prison
+43.1.4 | c | D | dismiss the assistant director | death
+43.2 | o | P | assign the dismissed assistant director to tasks for which he or she meets the conditions of the rulebook of čl. 15 (the text names no actor) | after dismissal
+43.3 | p | AD | appeal to the Minister of Justice against the ruling of st. 1 | | deadline_days=15; deadline_from=receipt of the ruling
+43a.1 | c | M | appoint an acting director or acting deputy director by a ruling, without a public competition | the director or deputy director is dismissed under čl. 42 st. 1
+43a.2 | c | D | appoint an acting assistant director by a ruling, without a public competition | the assistant director is dismissed under čl. 43 st. 1; with the consent of the Minister of Justice
+43a.3 | x | M; D | let the term of the acting office-holder of st. 1 and 2 last more than six months | | duration_months_max=6 | Mandat...šest mjeseci
+43a.3 | p | M; D | extend that term by a further six months (the text names no actor) | in justified cases | extension_months_max=6 | u opravdanim slučajevima
+43a.4 | c | M | appoint an acting assistant director until the public competition for the assistant director has ended | exceptionally; no acting office-holder of st. 2 has been appointed; to keep continuity of management
+43a.5 | o | acting office-holder (vršilac dužnosti) | meet the conditions of the post laid down by the Law
+44.1.1 | d | employment of a prison employee | ends | death
+44.1.2 | d | employment of a prison employee | ends | the time has run out, where the employment is for a fixed period
+44.1.3 | d | employment of a prison employee | ends | termination by agreement
+44.1.4 | d | employment of a prison employee | ends | the employee meets the conditions for an old-age pension under the pension and disability insurance regulations | | kada ispuni uslove...invalidskog osiguranja
+44.1.4 | d | employment of a member of the security service | ends when he or she reaches 40 years of pension service, whatever the age | | pension_service_years=40 | a pripadnici službe
+44.1.5 | d | employment of a prison employee | ends | the prison is abolished or reorganised or the post is abolished; the employee is not assigned to another post within three months of the reorganisation or abolition | deadline_months=3; deadline_from=the reorganisation or abolition
+44.1.6 | d | employment of a prison employee | ends | the employee is sentenced by a final judgment to an unconditional prison sentence of at least six months; not for offences against the safety of public traffic | prison_min_months=6
+44.1.7 | d | employment of a prison employee | ends | the employee refuses an assignment or, for unjustified reasons, does not take up the post assigned
+44.1.8 | d | employment of a prison employee | ends | the employee concealed or gave false data that mattered for the employment when it was concluded
+44.1.9 | d | employment of a prison employee | ends | there is no possibility of assigning the employee, within three months of dismissal, to tasks matching his or her degree | deadline_months=3; deadline_from=dismissal
+44.1.10 | d | employment of a prison employee | ends | the employee is assessed as 'does not satisfy' twice in a row | count=2
+44.2 | c | D | make the ruling on the end of employment
+44.3 | p | EMP | appeal to the Minister of Justice against the ruling of st. 2 | | deadline_days=15; deadline_from=receipt of the ruling
+44a | d | personal coefficient for the pension of a member of the security service (lični koeficijent) | is set on the basis of the five annual salaries most favourable to him or her | | reference_years=5
+45 | c | M | set by a special rulebook the conditions for establishing redundancy, the way of providing for redundant employees and the extent of their rights | the prison is reorganised or abolished
+46 | d | LAW | rights from employment not laid down by this Law follow the Labour Law, the law on salaries of employees in the judicial institutions of RS, the General Collective Agreement and the special collective agreement for employees in those institutions | | | | Zakon o radu; Zakon o platama zaposlenih u institucijama pravosuđa Republike Srpske
+47 | d | EMP | answers for breaches of work obligations and duties, which may be minor (lakše) or grave (teže)
+48.1 | x | EMP | act contrary to the rules on work and on the manner of doing the work in the prison, with harmful consequences of minor importance caused or possible (minor breach) | | | Lakšom povredom...manjeg značaja
+48.1.1 | x | EMP | be frequently late, be absent without justification during working time or leave work before it ends (minor breach)
+48.1.2 | x | EMP | do the work late, carelessly or irresponsibly (minor breach) | no harmful consequences occurred
+48.2 | p | DISC | impose for a minor breach a reprimand (ukor) | the breaches of st. 1 | | Za povrede...ukor
+48.2 | p | DISC | impose for a minor breach a fine of up to 20% of the employee's monthly salary earned in the month of the breach, for at most three months | the breaches of st. 1 | share_percent_max=20; duration_months_max=3 | novčana kazna
+49.1 | x | EMP | act contrary to the rules on work and on the manner of doing the work in the prison, with harmful consequences of major importance caused or possible (grave breach) | | | Težom povredom...većeg značaja
+49.1.1 | x | EMP | not do the work, or do it carelessly or late (grave breach)
+49.1.2 | x | EMP | receive gifts from prisoners, detainees and members of their families (grave breach)
+49.1.3 | x | EMP | trade and exchange goods with prisoners and detainees (grave breach)
+49.1.4 | x | EMP | bring forbidden things into or out of the prison for prisoners or detainees, help or enable it, or lend, borrow or give for use things owned or held by prisoners, detainees or the employee (grave breach)
+49.1.5 | x | EMP | make any arrangement with prisoners and detainees that hinders an investigation or helps an escape (grave breach)
+49.1.6 | x | EMP | not report a conspiracy of prisoners and detainees on a riot, an escape or other forms of disturbing the house rules (grave breach)
+49.1.7 | x | EMP | disclose an official or other secret set by law or a general act (grave breach)
+49.1.8 | x | EMP | refuse to do the tasks to which he or she is assigned, or refuse an order of the immediate superior (grave breach)
+49.1.9 | x | EMP | be absent from work without justification for five working days in six months, or for three days in a row (grave breach) | | absence_days=5; reference_months=6; absence_days_consecutive=3
+49.1.10 | x | EMP | come to work under the influence of alcohol or other intoxicants, or consume them during working time (grave breach)
+49.1.11 | x | EMP | steal, intentionally destroy, damage or unlawfully dispose of the prison's means, damage property entrusted to him or her, or cause damage to third persons that the prison must compensate (grave breach)
+49.1.12 | x | EMP | engage in work incompatible with the official activity (grave breach)
+49.1.13 | x | EMP | issue or carry out orders that obviously endanger the safety of prisoners and detainees or property (grave breach)
+49.1.14 | x | EMP | exceed the powers in the use of means of coercion (grave breach)
+49.1.15 | x | EMP | issue orders whose execution would be a criminal offence (grave breach)
+49.1.16 | x | EMP | avoid the obligations of professional training (grave breach)
+49.1.17 | x | EMP | avoid medical examinations to establish fitness for work (grave breach)
+49.1.18 | x | EMP | behave inside or outside the prison in a way that damages its reputation (grave breach)
+49.1.19 | x | EMP | act late in work obligations and duties, or carry out actions contrary to law and regulations based on law (grave breach)
+49.1.20 | x | EMP | breach the regulations on safety and on the danger of fire, explosion or other disasters (grave breach) | intentionally or by gross negligence
+49.1.21 | x | EMP | lend or use without authorisation the equipment and means entrusted for an official task (grave breach)
+49.1.22 | x | EMP | keep official files or data carelessly, or use or take them out without authorisation (grave breach)
+49.1.23 | x | EMP | behave violently, improperly or insultingly towards other employees and clients (grave breach)
+49.1.24 | x | EMP | physically attack another worker or take part in a brawl (grave breach)
+49.2 | p | DISC | impose for a grave breach a fine of 20% to 30% of the employee's monthly salary earned in the month in which the measure is imposed, for one to six months | | share_percent_min=20; share_percent_max=30; duration_months_min=1; duration_months_max=6 | Za teže povrede...šest mjeseci
+49.2 | p | DISC | impose for a grave breach the measure of ending the employment | | | mjera prestanka
+50.1 | c | M | start disciplinary proceedings against the prison director or deputy director by a request (or a person the minister authorises)
+50.2 | c | D | start disciplinary proceedings against a prison employee by a request
+50.3 | o | M; D | deliver the request to the employee concerned, the disciplinary commission and the competent trade union | | | Zahtjev za pokretanje...nadležnom sindikatu
+50.3 | d | LAW | no appeal is allowed against the request to start disciplinary proceedings | | | a protiv zahtjeva
+51.1 | c | DC | conduct the disciplinary proceedings against the prison director or deputy director (a commission appointed by the Minister of Justice)
+51.2 | c | DC | conduct the disciplinary proceedings against prison employees (a commission appointed by the prison director)
+51.3 | d | DC | consists of a chairperson and two members, who may have deputies | | members=3
+52.1 | c | DC | impose by a ruling the disciplinary measures on the prison director and deputy director
+52.2 | c | D | impose by a ruling the disciplinary measures on prison employees | on the proposal of the disciplinary commission
+52.3 | p | EMP | file an objection (prigovor) with the Minister of Justice against the rulings of st. 1 and 2 | | deadline_days=8; deadline_from=receipt of the ruling
+53..1 | o | SUSP | suspend the employee from the prison (udaljiti) | the employee is serving a prison sentence for a criminal offence, is sentenced to prison served in the place where the convicted person lives (kućni zatvor), or is in detention
+53..2 | o | SUSP | suspend the employee from the prison (udaljiti) | an indictment is confirmed for a criminal offence committed in performing his or her tasks
+54..1 | p | SUSP | suspend the employee from the prison (udaljiti) | an indictment is confirmed for a criminal offence punishable by prison of at least three years | offence_prison_from_years=3
+54..2 | p | SUSP | suspend the employee from the prison (udaljiti) until the end of the disciplinary proceedings | disciplinary proceedings are started for a grave breach of duty; the employee's presence at work would harm the interests of the prison or hinder the proceedings
+55.1 | c | D | make the ruling suspending a prison employee | | | Rješenje o udaljenju...direktor Ustanove
+55.1 | c | M | make the ruling suspending the prison director or deputy director | | | ministar za direktora
+55.2 | p | EMP | receive salary at 50% while the suspension lasts | the employee is suspended | share_percent=50
+55.3 | p | EMP | file an objection (prigovor) with the Minister of Justice against the director's ruling on suspension | | deadline_days=8; deadline_from=receipt of the ruling
+55.4 | d | objection (prigovor) | does not stay the execution of the ruling
+55.5 | d | LAW | no appeal is allowed against the minister's ruling on suspension, but a dispute may be started before the competent court
+56 | c | M | issue the rulebook on the disciplinary liability of prison employees, which sets the rules on starting, conducting and the limitation of disciplinary proceedings
+57.1 | o | SO | perform the tasks also when performing them is dangerous to their lives
+57.2 | o | P | issue to members of the security service an official identity card, which proves the official function and the right to carry weapons and a uniform (the text names no actor)
+57.3 | p | D; DD; IN | hold an official identity card, besides the members of the security service of st. 2
+57.4 | c | M | issue the rulebook on the official identity card of members of the security service of st. 2
+58.1 | o | P | take a person entering the security service for the first time as a trainee (pripravnik), on the basis of a public competition
+58.2 | o | TR | train for independent work during the traineeship of six months | | duration_months=6
+58.3 | o | P | carry out the training of st. 2 in the prison or at a course for trainees, by a programme issued by the Ministry of Justice
+58.4 | o | TR | take the professional exam before a commission appointed by the Minister of Justice | after the traineeship | | Nakon završenog...imenuje ministar
+58.4 | p | members of the examination commission | may be entitled to a fee for their work | | | članovi komisije
+58.5 | c | M | set the amount of the fee by a ruling
+58.6 | d | employment of a trainee in the security service | ends | the trainee does not finish the training successfully, does not pass the professional exam, or breaks off the traineeship on his or her own accord
+58.7 | c | M | issue the rulebook on the conditions and manner of taking the professional exam of security service workers
+59.1 | o | candidate for trainee in the security service | meet the legal conditions for employment in an administrative body, besides those of the items | | | Za pripravnika...sljedeće uslove
+59.1.1 | o | candidate for trainee in the security service | not be older than 27 | | age_max=27
+59.1.2 | o | candidate for trainee in the security service | have a four-year secondary education
+59.1.3 | o | candidate for trainee in the security service | meet the health and psychophysical conditions
+59.2 | p | P | take as a trainee in the security service a person over 27 and under 30 | for posts that require a college or university degree | age_over=27; age_under=30
+59.3 | o | P | check the psychophysical fitness of candidates before employment in the security service, by the instruction on the manner of checking (the text names no actor) | | | Prije prijema...sposobnosti kandidata,
+59.3 | c | M | issue the instruction on the manner of checking the psychophysical fitness of candidates for the security service | | | Uputstvom
+60.1 | p | P | take into the security service, without the status of a trainee, a person who has worked as a member of the security service in other prisons, in the police, court police or army | exception to čl. 58 st. 1 | | Izuzetno od...ili vojsci
+60.1 | o | worker taken into the security service without traineeship | pass the professional exam within six months of starting work | under the rulebook of čl. 58 st. 7 | deadline_months=6; deadline_from=starting work | uz obavezu
+60.2 | d | employment of a worker who does not pass the exam in the time of st. 1 | ends
+61.1 | o | P | set up from the security service a specially trained and equipped unit to keep order and security
+61.2 | c | D | order the use of the prison's special unit | with the consent of the Minister of Justice
+61.3 | p | M | order the engagement of one or more special units of prisons | order and security in a prison are disturbed to a greater extent
+61.4 | p | M | ask the minister of internal affairs to engage the nearest special unit of the Ministry of Internal Affairs | order and security in a prison are disturbed to a greater extent; the urgent need to react leaves no conditions for engaging special units of other prisons; in accordance with the agreement of the two ministries
+61.5 | c | M | issue the rulebook on the organisation and use of the special unit of the security service
+62.1 | o | EMP | keep official secrets
+62.2 | o | EMP | keep official secrets also after the employment in the prison ends
+62.3.1 | d | službena tajna (official secret) | is data and documents the employee obtained in or in connection with work that a law, a regulation based on law or a general act sets as an official secret
+62.3.2 | d | službena tajna (official secret) | is data, documents, measures and actions the employee learned in or in connection with work whose disclosure to an unauthorised person could frustrate or hinder the work of the prison or harm the interests of the prison or another legal person
+62.4 | c | M | issue the rulebook on the manner of keeping official secrets
+63.1 | p | M | give information and statements to the media on matters of the execution of sanctions (or a person the minister authorises) | it is in the public interest
+63.2 | p | M | withhold statements and information (the text names no actor) | they disclose an official secret, seriously endanger the security of the prison, and endanger the human rights of prisoners and employees
+64.1 | c | M | approve individual and group visits to prisons
+64.2 | o | P | allow visits by representatives of domestic and foreign institutions and associations dealing with the protection of human rights (the text names no actor)
+64.3 | d | LAW | the approval of st. 1 is not needed by members of competent bodies performing official actions of their competence in the prison
+64.4 | o | body taking the prisoner out on the order of a court or prosecutor's office (the text names no actor) | inform the prison in advance | a prisoner is taken out of the prison for an official action
+64.5 | p | M | refuse a visit (the text names no actor) | exceptionally; reasons of security in the prison require it | | Izuzetno...u Ustanovi
+64.5 | o | M | deliver a reasoned answer to the institution or association of st. 2 (the text names no actor) | the visit is refused | | a obrazloženi odgovor
+64.6 | o | M | take care that visits are made possible to representatives of the media, scientists studying criminality and the execution of sanctions, and students of relevant higher education institutions (the text names no actor) | to inform the public of the work of prisons
+64.7 | p | M | allow visitors of the prison to talk with prisoners or a certain prisoner, with or without a prison employee present (or a person the minister authorises)
+65.1 | c | MIN | supervise the work of prisons
+65.2 | c | IN | carry out the supervision in the execution of sanctions, for the supervision department (Odjeljenje za nadzor) | | | Nadzor iz stava 1...inspektora
+65.2 | c | head of the supervision department (načelnik Odjeljenja za nadzor) | carry out that supervision | in exceptional cases; with a special authorisation of the Minister of Justice | | u izuzetnim slučajevima
+65.3 | c | bodies authorised by special regulations | supervise prisons as to financial operations, employment, safety at work, health and sanitary protection of prisoners and detainees, and the conditions and manner of preparing food
+65.4 | c | employees of the department for the execution of criminal and misdemeanour sanctions of the Ministry (Resor) | supervise employment in prisons, besides the authorised bodies | with a special authorisation of the Minister of Justice
+65.5 | o | employees of the department for the execution of criminal and misdemeanour sanctions of the Ministry (Resor) | order measures to remove the shortcomings (the text names no actor) | irregularities or shortcomings are found in the supervision of st. 4 | | Ukoliko se...utvrđenih nedostataka
+65.5 | o | M | issue an act repealing or annulling the act of the prison that is contrary to a law or another act | the prison director does not carry out the measures ordered | | a ukoliko
+65a | o | IN | meet the general conditions for employment as a civil servant in a republic administrative body | | | Poslove inspektora...državnog službenika
+65a | o | IN | have a first cycle of studies with at least 240 ECTS points or an equivalent, of the field laid down in the job classification rulebook of the Ministry | | ects_min=240 | završen prvi ciklus...radnih mjesta Ministarstva
+65a | o | IN | have at least two years of work experience after that study in the execution of criminal and misdemeanour sanctions, the judiciary or administration | | experience_years_min=2 | najmanje dvije godine...ili uprave
+65a | o | IN | have passed the professional exam for work in the republic administrative bodies | | | položen stručni ispit
+66.1 | c | MIN | supervise the application of regulations and the professional work of prisons, to secure a single system of executing sanctions, pass on experience, analyse and follow the work of the services and give professional help
+*66.2 | d | supervision of st. 1 over the prison sentence and the educational measure | covers the control of: 1) work plans and programmes of the prison and its units, 2) plans of professional training, 3) the security and treatment services, 4) the records and the admission and release department, 5) setting and carrying out treatment programmes, 6) security, 7) disciplinary measures against prisoners, 8) health and hygiene measures, 9) lawful and correct treatment of prisoners and of those with the security measures of compulsory psychiatric treatment and custody or treatment of addiction, 10) conditional release, 11) the application of this Law and other regulations on the execution of sanctions, 12) the organisation of prisoners' work, 13) the protection of prisoners' rights, 14) the criteria for granting privileges, 15) buildings, accommodation, heating, food, clothing and footwear and other matters | | | Nadzor iz stava 1...i drugo.
+66.3 | c | MIN | supervise the execution of community work (rad u javnom interesu) | in cooperation with the prisons
+66.4 | d | IN | is independent in the work of inspection and acts on the basis of this Law and other regulations
+66.5 | c | M | issue the rulebook on the manner of inspection of prisons
+67.1 | o | D; EMP | cooperate with inspectors, put all requested documents and data at their disposal and let them work undisturbed | during supervision
+67.2 | p | IN | talk with prisoners without prison employees present, and with employees without their immediate superiors or the prison director present | during supervision
+67.3 | p | IN | take statements from the persons of st. 2, which are entered in the record | the inspector considers it needed
+68.1 | o | IN | draw up a record of the supervision and deliver it to the Minister of Justice and the prison director
+68.2 | o | IN | make a ruling ordering measures and time limits for removing the irregularities and shortcomings found | on the authorisation of the Minister of Justice | | Za otklanjanje...njihovo otklanjanje
+68.2 | o | IN | give proposals or recommendations for improving the work | | | a za unapređenje
+68.3 | o | IN | deliver the ruling on the measures ordered to the prison director (the text names no actor)
+68.4 | p | IN | attach a copy of the documents supervised to the record (the text names no actor)
+68.5 | o | D | act on the measures ordered in the time limits given and inform the Ministry of Justice in writing
+68.6 | o | IN | submit a report to the Minister of Justice and the competent prosecutor's office | there are grounds to suspect that an offence of the RS Criminal Code was committed | | | Krivični zakonik Republike Srpske
+69.1 | p | D | file an objection (prigovor) with the Minister of Justice against the measures and time limits in the ruling of čl. 68 st. 3 | | deadline_days=8; deadline_from=receipt of the ruling
+69.2 | d | objection of the prison director (prigovor) | stays the execution of the measures ordered | except where the report assessed that the measure removes a direct danger to the life and health of prisoners, detainees and minors or to property, and it is in the interest of the prison's security
+69.3 | c | M | decide on the objection by a ruling, which is final (konačno)
+69.4 | o | IN | start an initiative to establish the liability of the prison director (the inspector who ordered the measures) | after the minister's final ruling the measures are not carried out in the time set
+70.1 | o | M | make a ruling on the temporary interruption of the work of the prison and move the prisoners, detainees and minors to another prison | supervision finds that the prison does not meet the health and hygiene conditions or that security is seriously endangered
+70.2 | p | M | relieve the prison director of duty and temporarily name another person to perform the director's tasks | security in the prison is disturbed
+71.1 | p | NA | appoint an Independent Commission (Nezavisna komisija) | to supervise the protection and state of human rights and the conditions in which sanctions are executed
+71.2 | c | IC | supervise the protection and state of human rights and the conditions in which sanctions are executed in prisons, alone or in cooperation with the competent inspectors or international and other institutions monitoring human rights
+71.3 | d | IC | is independent in its work | | | Nezavisna komisija je nezavisna u svom radu
+71.3 | o | competent bodies and institutions | deliver to the Independent Commission the data relevant to its work | | | nadležni organi
+71.4 | d | IC | has five members, experts in law or a related field who know the problems of executing sanctions | | members=5 | Nezavisna komisija se...izvršenja sankcija
+71.4 | x | member of the Independent Commission | be employed in institutions where sanctions are executed or in the Ministry of Justice | | | a nisu zaposleni
+71.5 | d | IC | is appointed for five years, with the possibility of one more election for five years | | term_years=5; reelections_max=1
+71.6 | c | IC | adopt rules of procedure on its work
+71.7 | o | IC | submit an annual report on its work to the National Assembly of RS and the Ministry of Justice
+71.8 | o | IC | keep official secrets under the rules that bind employees | in its work it learns of or comes into possession of the data and documents of čl. 62
+72 | o | C | send the convicted person to serve the prison sentence in a prison in accordance with the Rulebook on sending convicted and punished persons to serve prison (the text names no actor) | | | Osuđeni se upućuje...kazne zatvora
+72 | c | M | issue the Rulebook on sending convicted and punished persons to serve prison | | | Pravilnikom o upućivanju
+73.1 | c | BC | send the convicted person to serve the prison sentence: the basic court of the area where the person had permanent or temporary residence when the decision imposing the sentence became final
+73.2 | d | court of st. 1 | keeps its competence even if the residence of the convicted person changes later
+73.3 | c | BC | send a convicted person who is in detention to serve the prison sentence: the basic court at the seat of the prison where the detainee is | in accordance with the rulebook of čl. 72
+73.4 | c | BC | send a prisoner who is already serving to serve a further sentence: the basic court at the seat of the prison where the prisoner is | the prisoner is sentenced by a final judgment to prison for another offence, or a single prison sentence is imposed by a final judgment under the Law on Criminal Procedure | | | Zakon o krivičnom postupku Republike Srpske
+73.5 | c | BC | send the convicted person: the basic court that gave the first-instance judgment | the residence of the convicted person is unknown or abroad | | Ako je...prvostepenu presudu
+73.5 | c | BC | send the convicted person: the basic court at the seat of the district court that gave the first-instance judgment | the residence of the convicted person is unknown or abroad; the first-instance judgment was given by a district court | | a ako je
+73.6 | d | LAW | st. 5 applies | the residence of the convicted person is in the other entity; the court of that entity declares itself not competent for the execution and the sending
+73.7 | c | M | make the ruling on taking over a prisoner already serving the prison sentence abroad, which is at the same time the referral act | the judgment is of a foreign court and recognised by a judgment of the competent court of RS
+73.8 | c | M | make the ruling on taking over the execution of the prison sentence of a convicted person who is not serving it abroad | | | Rješenje o preuzimanju...donosi ministar
+73.8 | o | BC | send that convicted person to prison in RS in accordance with st. 1 | on the basis of the minister's ruling | | a upućivanje tog
+73.9 | o | C | serve the referral act through the prison, without summoning the prisoner (the text names no actor) | the prisoner is already serving another prison sentence
+74.1 | o | C1 | deliver to the court competent for execution, with the judgment, all data on the convicted person's personality obtained in the proceedings that may matter for the execution (earlier offences, expert findings, social history, extract from the criminal record and others) | the data are not in the judgment; the competent court asks for them
+74.2 | o | C1 | act under st. 1 | it is not competent to send the convicted person to prison
+74.3 | p | president of the court sending the convicted person (predsjednik suda) | ask the competent body to take away the person's travel document until the start of the prison sentence | the president considers that the person could frustrate the execution by going abroad
+74.4 | o | competent body taking the travel document | issue a certificate that the travel document was taken (the text names no actor)
+75.1 | o | C | summon the convicted person and tell him or her the day to report to a certain prison | the convicted person is at liberty
+75.2 | o | C | set the day of reporting so that the convicted person has at least eight and at most 15 days until then (the text names no actor) | | period_days_min=8; period_days_max=15
+75.3 | o | C | give the convicted person the referral act | with the communication | | Pri saopštenju...uputni akt
+75.3 | o | C | give the convicted person a travel ticket | public transport is needed to go there | | kao i voznu kartu
+75.4 | o | C | inform the prison of the date when the convicted person is to report, at the same time as sending the person and at the latest within three days | | deadline_days=3
+75.5 | o | C | deliver with the referral act, which must state the personal identification number, a copy of the judgment and an extract from the criminal record not older than six months | | document_age_months_max=6
+75.6 | o | C | deliver with the ruling on sending a copy of the judgment that is not final | the person is sent to serve the prison sentence before the judgment is final
+75.7 | o | C | bear the costs of st. 3
+76.1 | o | P | inform the court at once | the duly summoned convicted person does not report to the prison on the day set | | Ako se...obavještava sud
+76.1 | o | C | issue an order to the court police to bring the person to the prison by force | the duly summoned convicted person does not report to the prison on the day set | | koji izdaje
+76.2 | o | C | issue an order for a wanted notice (potjernica) and deliver it to the competent body of internal affairs | the convicted person has frustrated the prison sentence by escape
+76.3 | o | competent body of internal affairs (nadležni organ unutrašnjih poslova) | bring the convicted person to the prison (the text names no actor) | the person is deprived of liberty
+77.1 | d | start of the prison sentence (početak izdržavanja kazne) | is counted from the day the convicted person reports to the prison or is brought there
+77.2 | o | P | inform at once the court that sent the convicted person and the body of internal affairs of the person's residence of the date of starting the sentence | | | O datumu...boravišta osuđenog
+77.2 | o | P | inform those bodies on the first following working day | the person was admitted on a non-working day | | a u slučaju
+77.3 | o | C | inform the competent social protection body | the convicted person being sent has minor children or other persons in his or her care
+77.4 | o | P | inform at once the service for foreigners in the Ministry of Security of BiH of the date of starting the sentence | the person is a foreign national; in accordance with the regulation on the movement and stay of foreigners
+77.5 | o | P | inform at once a representative of the international organisation protecting the interests of stateless persons of the date of starting the sentence | the person is stateless
+78.1.1 | p | PC | postpone the prison sentence for as long as the illness lasts | ATL; the person has a serious acute or other serious illness; a check finds that the penal-correctional institution has no conditions for treatment
+78.1.2 | p | PC | postpone the prison sentence for at most three months | ATL; death or serious illness of the spouse, non-marital partner, child, adopted child, parent or adoptive parent | period_months_max=3
+78.1.3 | p | PC | postpone the prison sentence for at most three months | ATL; it is needed to do or finish urgent field or seasonal work caused by a natural or other disaster; the family has no other members able to work and cannot engage another person because of poor means and other justified reasons | period_months_max=3
+78.1.4 | p | PC | postpone the prison sentence for at most three months from the day of postponement | ATL; the person is bound to do a certain job already begun and not doing it would cause considerable damage | period_months_max=3
+78.1.5 | p | PC | postpone the prison sentence for at most six months | ATL; it is needed to finish schooling | period_months_max=6
+78.1.6 | p | PC | postpone the prison sentence for two months | ATL; it is needed to take an exam already registered | period_months=2
+78.1.7 | p | PC | postpone the prison sentence for at most six months | ATL; the spouse or other members of the common household are summoned to serve prison together with the person, or one of them is already serving; serving at the same time would endanger the support of minor, sick or old family members | period_months_max=6
+78.1.8 | p | PC | postpone the prison sentence at most until the child's first birthday | ATL; the convicted woman is past six months of pregnancy or has a child under one year | pregnancy_months_over=6; child_age_max=1
+78.1.9 | p | PC | postpone the prison sentence for at most six months | ATL; the wife of the convicted person is three months before childbirth or not more than six months have passed since it; there are no other household members who can help her | period_months_max=6; months_before_birth=3; months_after_birth_max=6
+78.1.10 | p | PC | postpone the prison sentence for at most six months | ATL; the person is the only breadwinner of the family and starting the sentence would endanger the support of the household | period_months_max=6
+78.2 | o | CP | submit a report of the health institution treating him or her on the state of health every three months, or more often at the court's request | the sentence is postponed because of a serious acute or other serious illness | interval_months=3
+79.1 | o | CP | file the request for postponement with the competent court within three days of receiving the referral act | | deadline_days=3; deadline_from=receipt of the referral act
+79.2 | p | CP | file the request up to the day of reporting to prison | the person's serious acute illness, or the death or serious illness of the spouse, child, adopted child, parent or adoptive parent, came after the three days had passed
+79.3 | o | CP | state in the request the reasons for postponement and the time for which it is sought, and attach the evidence confirming the reasons
+79.4 | o | competent body (nadležni organ) | issue the evidence of the reasons for which the postponement is sought
+80.1 | o | PC | decide on the request for postponement by a ruling within three days of receiving it | | deadline_days=3; deadline_from=receipt of the request
+80.2 | p | PC | make the checks needed to establish the facts stated in the request | before the ruling
+80.3 | o | PC | reject (odbaciti) the request by a ruling | it was not filed in time or was filed by an unauthorised person | | Predsjednik suda...neovlašćeno lice
+80.3 | o | PC | dismiss (odbiti) the request by a ruling | it does not state the reasons or the evidence for postponement is not attached | | molbu odbija
+80.4 | d | start of the prison sentence | is postponed until the ruling on the request is made
+80.5 | x | PC | postpone the prison sentence | the limitation period would expire because of the postponement
+80.6 | x | PR | file a request to postpone the next prison sentence imposed | the prisoner is serving a prison sentence
+81.1 | p | CP | appeal to the president of the competent district court against the ruling dismissing the request for postponement | | deadline_days=3; deadline_from=receipt of the first-instance ruling
+81.2 | d | appeal (žalba) | stays the execution of the ruling
+81.3 | o | PDC | decide on the appeal of st. 1 by a ruling | | deadline_days=3; deadline_from=receipt of the file | Predsjednik okružnog...prijema spisa
+81.3 | o | PDC | deliver the file to the court competent for execution at once after the ruling | | | a odmah nakon
+81.4 | d | ruling of the president of the district court on the appeal | is final (konačno), and no administrative dispute may be started against it
+81.5 | o | C | inform the prison to which the convicted person is being sent of the postponement
+81.6 | o | PC | revoke the postponement | it is found later that the reasons for which it was granted did not exist or have ceased, or the convicted person used it contrary to the purpose approved
+82.1 | o | P | admit convicted persons on the basis of the referral act of the competent court, or of the minister's ruling where a prisoner is transferred from another state to BiH
+82.2 | o | P | establish the convicted person's identity, carry out a complete search of the person and things, enter the person in the admission book and take away objects and things that may not be held | when the person starts the prison sentence
+82.3 | p | PR | keep orthopaedic and other necessary medical aids | on admission | | Prilikom prijema...medicinska pomagala
+82.3 | p | PR | keep necessary medicines | on admission; the prison doctor approves | | a neophodne lijekove
+82.4 | o | P | take from the prisoner things suspected of being connected with a criminal offence and hand them to the competent body with a record
+82.5 | o | P | take away, destroy or hand to the competent body things suspected of being meant for escape or for endangering order and discipline, or of being harmful to health, draw up a record and give the prisoner a copy
+82.6 | o | AO | hold the person who reported to serve the sentence and inform at once the competent body of internal affairs at the seat of the prison | the person's identity is in doubt | | Ako se pojavi...u sjedištu Ustanove
+82.6 | o | competent body of internal affairs (nadležni organ unutrašnjih poslova) | take measures to establish the identity | the person's identity is in doubt | | koji će preduzeti
+82.7 | o | P | establish the prisoner's state of health at once and at the latest within 24 hours, and enter it in the health file | on admission | deadline_hours=24; deadline_from=admission | Prilikom prijema...zdravstveni karton
+82.7 | o | P | examine the prisoner on the first following working day | an examination within 24 hours is objectively impossible | | a u slučajevima
+82.8 | p | P | carry out an X-ray of the lungs, basic laboratory tests and tests for HCV, HIV, the HBS antigen and other infectious diseases | while the prisoner is in the admission department; on the assessment of the prison doctor; with the prisoner's consent
+83.1 | o | P | send the prisoner after admission to the admission department, where the personality is studied from the psychological, pedagogical, social and security aspects and the treatment programme is set
+83.2 | o | P | enter the prisoner in the register (matična knjiga) and open a personal file (lični list), in the admission department
+83.3 | o | P | enable the prisoner to contact the family or a person he or she names | after admission
+83.4 | p | P | photograph the prisoner without consent, whatever the length of the sentence
+83.5 | x | P | keep the prisoner in the admission department for more than 15 days | the prisoner serves a sentence of up to one year | period_days_max=15; prison_max_years=1 | Zatvorenik koji...najduže 15 dana
+83.5 | x | P | keep the prisoner in the admission department for more than 30 days | the prisoner serves a sentence of over one year | period_days_max=30; prison_over_years=1 | a zatvorenici
+84.1 | o | staff of the admission department (radnici prijemnog odjeljenja) | acquaint the prisoner in a clear and understandable way with this Law and the bylaws on the execution of sanctions, especially with the prisoner's rights, duties and obligations | during the stay in the admission department
+84.2 | o | P | tell the prisoner at once of the right to contact the diplomatic or consular representative of his or her state or of the state protecting his or her interests (the text names no actor) | the prisoner is a foreign national; on condition of reciprocity
+84.3 | o | P | keep this Law, the Rulebook on House Rules and other regulations on the prisoners' rights and duties available to prisoners (treba) | during the prison sentence
+85.1 | o | team of experts of the admission department (tim stručnjaka) | assess the prisoner's risk and set the proposal of the treatment programme | on the basis of the study of the prisoner's personality | | Na osnovu...programa postupanja
+85.1 | c | D | approve the proposed treatment programme at the official assignment meeting (zvanični raspored) | | | koji odobrava
+85.2 | o | D; assistant directors, expert team of the admission department, educators and the officer for prisoners' employment | attend the official assignment meeting
+85.3 | o | P | tell the prisoner at the official assignment meeting the educational group, the post, the intensity of educational work, the date of meeting the formal conditions for deciding on privileges and other information important for joining the prisoners' group
+85.4 | c | D | approve changes in the prisoner's treatment programme | on the proposal of the treatment service
+86.1 | o | P | accommodate the prisoner in common bedrooms | except in the cases of čl. 10 st. 2
+86.2 | p | P | provide the common stay of prisoners at the workplace, in education, at meals, in free activities in the day room and the grounds, in religious practice and similar occasions | taking care that the reasons for which the convicted person serves separately from others are not derogated from
+86.3 | o | P | provide the prisoner with a separate bed, bedding, access to drinking water and the sanitary conditions needed for personal and collective hygiene
+86.4 | o | P | provide accommodation that meets the hygiene requirements of this Law and the local climate, so that suitable rooms and devices can be used for regular personal hygiene, shaving, haircuts and bathing (treba) | | | Smještaj zatvorenika...normalno održavanje lične higijene
+86.4 | o | P | provide a prisoner with a disability with accommodation suited to the kind and degree of the disability | | | a zatvoreniku sa invaliditetom
+86.5 | o | P | provide health and hygiene conditions, enough fresh air, heating and ventilation in the rooms where prisoners stay
+86.6 | o | P | provide each prisoner with at least 4 m² and not less than 10 m³ of space (potrebno je) | in rooms for collective serving of the sentence | area_m2_min=4; volume_m3_min=10 | U prostorijama za kolektivno...prostora
+86.6 | o | P | provide each prisoner with 6 m² of personal space (potrebno je) | in rooms with single accommodation | area_m2_min=6 | a u prostorijama
+86.7 | o | P | light the prisoners' rooms with enough natural and artificial light to read and work without harm to the eyesight, the artificial light meeting the standards in force
+87.1 | o | P | accommodate women who have given birth and mothers nursing children separately from other women prisoners | during the prison sentence
+87.2 | o | P | provide prisoners with special needs with accommodation suited to the kind and degree of those needs
+88.1 | o | P | keep the prison in hygienically sound condition
+88.2 | o | P | provide general equipment and cleaning materials so that prisoners can properly maintain and regularly clean the rooms where they stay and work
+88.3 | o | P | organise and lay down the schedule of maintaining all parts of the prison in the daily schedule of prisoners' activities
+89 | o | P | pay special attention to the physical, professional, social and psychological needs of women prisoners in decisions on any aspect of their stay in the prison (the text names no actor)
+90.1 | o | P | assign prisoners to common rooms and dormitories after a careful assessment of all circumstances, especially age, personal traits and inclinations and other characteristics on which a positive mutual influence and the absence of mutual physical and psychological danger depend
+90.2 | o | P | accommodate all prisoners in accordance with the risk assessment
+90.3 | o | P | provide technical surveillance of prisoners, detainees and minors in the common rooms, respecting their right to privacy | in accordance with the type and character of the prison
+90.4 | p | AO | search the prisoner and his or her things | any suspicion that the prisoner hides forbidden objects or substances on himself or herself or in the room where he or she stays
+91 | p | D | allow the wearing of a beard for as long as the health reasons require, with regular and tidy care | for health reasons; on the proposal of the prison doctor
+92.1 | o | P | provide prisoners, detainees and minors with food at regular intervals, in meals that meet the nutritional and hygiene standards in quantity and quality and suit age, health and religious and cultural requirements
+92.2 | o | P | distribute food in three meals of at least 12.500 joules (džula) a day | for prisoners | meals_per_day=3; energy_dzula_per_day_min=12500 | Hrana se...12.500 džula dnevno
+92.2 | o | P | distribute food in three meals of 14.500 joules (džula) a day | for minors | meals_per_day=3; energy_dzula_per_day_min=14500 | a za maloljetnike
+92.3 | o | P | provide increased food | for prisoners doing harder work | | Zatvorenicima koji...pojačana ishrana
+92.3 | o | P | provide food of the kind and quantity set by the prison doctor or another professional | for the sick, pregnant women and women who have given birth | | a bolesnima
+92.4 | o | health worker or other professional (zdravstveni radnik ili drugo stručno lice) | check the quality and quantity of the food every day and enter the observations in the control book
+92.5 | o | P | regularly control the food, water and personal hygiene of prisoners and the hygiene of accommodation, clothing, bedding, the grounds, workshops and other rooms where prisoners stay and work
+93.1 | p | P | provide prisoners with free underwear, clothing and footwear suited to the local climate and season
+93.2 | o | P | provide special underwear, clothing and footwear, taking account of the conditions of st. 1 | the prisoner serves in a department with a special regime
+93.3 | p | PR | receive special work clothes and other suitable protective equipment | the work he or she does requires it
+93.4 | o | PR | wear own clothes | while using privileges outside the prison
+93.5 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | contains the provisions on food, clothing, footwear and underwear
+94.1 | p | P | organise a shop (kantina) in which prisoners, detainees and minors may buy food and other articles for personal use
+94.2 | o | D | provide the supply of those articles in another suitable way | the prison has no shop
+95.1 | p | PR | have contact with family members and other persons who can have a positive effect on the course of the sentence | on the proposal of the treatment service and with the approval of the prison director; in the interest of undisturbed treatment
+95.2 | d | contacts of st. 1 | take place through visits, letters and telephone, in accordance with the Rulebook on House Rules | | | Kontakti iz...kazne zatvora
+95.2 | c | M | issue the Rulebook on House Rules for serving the prison sentence | | | koji donosi ministar
+96.1 | p | PR | correspond with members of his or her family without limit
+96.2 | p | D | decide that letters and telephone conversations are to be controlled | in closed prisons and closed departments; reasons of security require it | | U Ustanovama...razgovori kontrolišu
+96.2 | o | D | inform the prisoner of the decision on control | | | o čemu
+96.3 | o | P | keep a special record of the director's decisions of st. 2 (the text names no actor)
+96.4 | p | D | deny visits, correspondence and telephone conversations with the persons of st. 1 | for reasons of security; while all the reasons last | | Licima iz...traju
+96.4 | o | D | inform the prisoner of the denial | | | o čemu
+96.5 | p | PR | be visited by the attorney representing him or her in exercising his or her rights
+97.1 | p | PR | receive a visit of close family members twice a month | | count_per_month=2 | Zatvorenici imaju...toku mjeseca
+97.1 | p | PR | receive a visit of other persons who can have a positive effect on the course of the sentence | exceptionally; on the proposal of the treatment service and with the approval of the prison director | | a na prijedlog
+97.2 | p | PR | be visited by a diplomatic or consular representative of his or her state or of the state protecting his or her interests | the prisoner is a foreign national or stateless; in accordance with international regulations
+97.3 | p | AO | search the visitor | at a visit; reasons of security require it
+97.4 | p | P | limit the number of visitors to the number that secures the safety and order of the prison and the safety of the visitors (the text names no actor)
+97.5 | o | visitor (posjetilac) | prove his or her identity at every visit
+97.6 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | sets the time, manner and length of visits to prisoners
+98.1 | p | D | allow a prisoner, once a month and for up to five hours, to stay in a special room for intimate visits with the spouse or non-marital partner, or with family members in rooms equipped for visits of minor children | on the proposal of the treatment service; depending on the prisoner's classification and incentive group (klasifikaciono-stimulativna grupa) | count_per_month_max=1; duration_hours_max=5
+98.2 | x | PR | stay with the spouse or non-marital partner in the special room for intimate visits | while serving the disciplinary measure of solitary confinement (samica) or the measure of isolation (usamljenje)
+98.3 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | regulates the approval, use and appearance of the special rooms for intimate visits and for stays with close family
+98.4 | p | D | allow the visit of st. 1 to a prisoner serving life imprisonment at most twice in a classification period, for up to two hours (the text names no actor) | on the joint proposal of the treatment and security services; the prisoner was before classified in the best classification and incentive group at least twice in a row | count_per_classification_period_max=2; duration_hours_max=2; best_group_count_min=2
+99.1 | p | PR | receive parcels | in accordance with the Rulebook on House Rules | | Zatvorenik ima...paketnih pošiljki
+99.1 | o | P | inspect the parcel before handing it over, in the prisoner's compulsory presence | | | koje se uz
+99.2 | o | P | take away and deposit the objects in the parcel that may not be held, and give the prisoner a certificate
+100.1 | p | PR | submit complaints and other submissions to the prison director on the exercise of his or her rights and legally protected interests in the execution of the prison sentence, without fear of harmful consequences
+100.2 | p | PR | submit a written complaint to the Ministry of Justice or the Ombudsman (Institucija ombudsmana za ljudska prava), through the prison or an attorney of his or her choice | the prisoner received no answer to the complaint or request, or is not satisfied with the decision
+100.3 | p | PR | talk with the inspectors of the Ministry carrying out supervision, the Ombudsman and defence counsel of his or her choice without prison officials present
+100.4 | o | P | keep a record of the submissions of st. 1 and 2 (the text names no actor)
+100.5 | c | M | issue the Rulebook on handling the complaints and other submissions of prisoners
+101 | o | COMPL | establish all circumstances relevant to a correct assessment of the prisoner's complaint or submission, in particular those of the items | | | Pri ispitivanju...naročito
+101..1 | o | COMPL | establish whether employees of the prison breached rights laid down by the RS Constitution, a law or another regulation on prisoners' rights and obligations | when examining a complaint
+101..2 | o | COMPL | establish whether the UN Standard Minimum Rules for the Treatment of Prisoners, the CPT standards, the recommendations of the Committee of Ministers on prison rules and the recommendations of the European Committee for the Prevention of Torture were applied to the complainant | when examining a complaint
+101..3 | o | COMPL | establish whether human rights were respected and treatment was humane, with bodily and mental health preserved | when examining a complaint
+101..4 | o | COMPL | establish whether equal treatment and equal conditions of stay and work were applied | when examining a complaint
+101..5 | o | COMPL | establish whether the rules on house rules, privileges, annual rest and all other matters of work, teaching, sport, culture, information and the like are correctly applied | when examining a complaint
+101..6 | o | COMPL | establish whether all other rights arising from laws, bylaws or binding international documents signed by BiH are correctly applied | when examining a complaint
+102 | o | P | provide a professional to give prisoners legal help for the protection of their rights and legally protected interests in serving the prison sentence
+103.1 | o | D | ensure that prisoners exercise their right to vote at elections for all levels of authority | as far as the election law in force does not limit the right | | | Izborni zakon BiH
+103.2 | o | D | contact the competent election commission on the manner, time and other actions needed for voting inside the prison (or a person the director authorises)
+104.1 | p | PR | satisfy religious needs, attend religious services or gatherings organised in the prison, pray by the rules of the religious communities and use religious literature
+104.2 | o | P | provide suitable conditions for religious services | in agreement with the representative of the religious community, registered in RS or BiH
+104.3 | d | Rulebook on House Rules (Pravilnik o kućnom redu) | regulates the time, length, manner and other matters of exercising the rights of this article
+105.1 | o | ES | enable and organise work engagement and vocational training in workshops and plants of the prison, on farms and at work sites inside and outside the prison grounds | for prisoners able to work who have agreed to it; in accordance with their health and work abilities, knowledge and the prison's possibilities
+105.2 | o | P | keep the work of prisoners useful and treat it as a positive element of treatment that encourages professional knowledge, work experience and training and meets physical and mental needs | | | Rad zatvorenika...mora biti koristan
+105.2 | x | P | use the work of prisoners as a punishment | | | neće se koristiti kao kazna
+105.3 | o | P | assign a prisoner who has agreed to work to a post on the basis of the prison doctor's opinion and the individual treatment programme | | | Na osnovu...na radno mjesto
+105.3 | o | P | organise the post and the manner of work as similar as possible to those at liberty (treba) | | | čija organizacija
+105.4 | c | D | issue the act on the classification of prisoners' posts, which sets the category of all tasks for each post | with the consent of the Minister of Justice
+106.1 | d | work engagement of prisoners (radno angažovanje) | takes place in the economic unit in and outside the prison, on tasks of common interest for the prisoners' life and work and under the treatment programme
+106.2 | p | P | organise plants and work sites for prisoners also outside its seat | with the consent of the Minister of Justice or a person the minister authorises; the conditions of this Law for the execution of the prison sentence are secured
+106.3 | c | D | issue the work permit for the engagement of prisoners outside the prison

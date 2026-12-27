@@ -296,3 +296,24 @@ Acts: `rs/zakon-o-krivicnom-postupku-republike-srpske`
 - **References that seem wrong, as printed**: čl. 119 st. 1 b) cites čl. 114 st. 1 for persons and traces named in čl. 115; čl. 232 st. 1 b) cites čl. 214 (offences abroad), while insanity stands in čl. 216; čl. 249a cites
   čl. 46b st. 1 for the injured party's time limit, which is in st. 2.
 - **Slips in the text, as printed**: čl. 191 st. 2 'donošenje' (for 'dovođenje'), čl. 88 st. 2 'opozivanju', čl. 388 'službenoj ocjeni' (the parallel laws: 'slobodnoj ocjeni').
+
+## Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619)
+
+Acts: `rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske`
+
+- **Norms**: 610 for čl. 1 to 106, every paragraph and list item read; čl. 107 to the end are MH-2622 (`norms_partial` in `meta.json`). Written by hand in `scripts/corpus/rs_execution_of_sanctions_norms.txt`; change them there
+  and run `rs_execution_of_sanctions_norms.py`. Conventions: `corpus/conventions/criminal-law.md`, "The RS law (MH-2619)".
+- **Reading**: 'Ustanova' is the prison, 'ministar' the minister of justice (čl. 7, 12). 'Osuđeni' is convicted of an offence, 'kažnjeni' punished for a misdemeanour, 'zatvorenik' anyone serving prison, for a misdemeanour too (čl. 11).
+  čl. 42 st. 3 and 55 st. 5 allow 'spor pred nadležnim sudom' without saying an administrative dispute; čl. 30v st. 3 and 30đ st. 4 and 9 say so.
+- **Leads for the candidate search (MH-2623), read but not searched or decided**:
+  - čl. 96 st. 2 and 4: the director may have letters and calls controlled, or deny them, for reasons of security, without a court decision; čl. 22 of the RS Constitution lets a law depart from the secrecy of letters only on a court decision;
+  - čl. 6 st. 3 and 81 st. 4 exclude an administrative dispute over the prisoner's rights: compare čl. 16 of the RS Constitution (equal protection, right to a remedy) and the law on administrative disputes;
+  - čl. 95 st. 1 makes contact with the family depend on the proposal of the treatment service and the director's approval; čl. 96 st. 1 gives letters 'bez ograničenja' and čl. 97 st. 1 two visits a month, approval being named only for other persons;
+  - čl. 81 st. 1 gives an appeal against the ruling that dismisses ('odbija') a request for postponement; for one that rejects it ('odbacuje', čl. 80 st. 3) no appeal is named;
+  - čl. 30g st. 5 and 7 and čl. 30đ st. 3: the appeal goes to the body that made the decision (minister or director), while čl. 30đ st. 8 sends the appeal against the director's rulings to the minister;
+  - čl. 37 st. 3: an objection against the minister's ruling, no body named;
+  - čl. 26 st. 7 (added by 29/26): prison doctors may work until 68; čl. 44 st. 1 tač. 4 ends employment when the conditions for an old-age pension are met, with no exception;
+  - čl. 29 st. 2 (fixed-term work up to 24 months), čl. 48 and 49 (fines of up to 20 and 30% of the salary) and čl. 55 st. 2 (half salary while suspended): compare the Zakon o radu, which applies only to what this law leaves open (čl. 46);
+  - čl. 74 st. 3: the president of the court may ask for the travel document to be taken away: compare the state law on travel documents;
+  - postponement of the sentence (čl. 78 to 81): for illness as long as it lasts, for an exam two months; the FBiH law sets at most one year for illness (its čl. 27 st. 2).
+- **As printed**: čl. 3 st. 2 'obez6jeđuje' (a digit for 'b'; not compared again with the Assembly's file); čl. 73 st. 4 cites the Law on Criminal Procedure as '53/12 i 91/17', though it was amended later; čl. 92 st. 2 gives food in 'džula' (12.500 and 14.500), as the FBiH law does.
