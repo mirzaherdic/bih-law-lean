@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2610 · Cross-check of BIH-3925 (MH-2609's proof, Brčko company law): **certified**. `BihLaw/Findings/Bih3925CrossCheck.lean` (`ImpossibleDuty`: čl. 353 with čl. 2 item 13 against čl. 67 st. 1 a of the Central Bank law, read whole; every governed situation, `impossible_everywhere`; controls `other_rate_meetable`, `without_ban_meetable`), committed before the first module was opened. Same conditions, readings and witness class; the second adds the exception of čl. 352 st. 3; differences in the `explanation`. No follow-up filed.
 - 2026-12-27 · MH-2611 · Cross-check of BIH-3895, BIH-3898 and BIH-3899: a second formalization proves each conflict; all three stay candidates, because each rests on a reading the FBiH company law leaves open
 - 2026-12-27 · MH-2613 · Cross-check of company batch 6 (Brčko): BIH-3920, 3921, 3923 certified; BIH-3922 proved twice, stays a candidate (the result turns on how čl. 53 st. 4 is read)
 - 2026-12-27 · MH-109 · BIH-3928, 3929, 3930 (cameras in residential buildings: majority under the property laws of FBiH, RS, Brčko vs 2/3 of the shares under the state data protection law) proved once on one open term; BIH-3931, 3932 (association as court representative) rejected: the procedure laws give way to a special law. BIH-3926, 3927 have no proof predicate and stay candidates
