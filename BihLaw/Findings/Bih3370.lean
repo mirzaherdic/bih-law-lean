@@ -3,7 +3,8 @@ import BihLaw.Defeasible
 /-!
 # BIH-3370: an accused who acted while insane but is well at judgment is placed in a health institution for six months (FBiH Zakon o krivičnom postupku čl. 410 st. 3) vs detention only of persons who are mentally ill (European Convention čl. 5 st. 1 tač. e)
 
-Formalized in MH-2371. The result rests on one reading of čl. 410 st. 3 (`Reading`).
+Formalized in MH-2371; rejected in the cross-check (MH-2492, `not_genuine`). The result rests on the reading of čl. 410 st. 3 (`Reading`), and the Supreme
+Court of the Federation reads it so that nothing collides.
 
 **The criminal procedure law** ("ZKP"), čl. 410 (as replaced by 9/09):
 * st. 1: 'Ako je osumnjičeni počinio protivpravno djelo u stanju neuračunljivosti i postoje zakonom određeni uvjeti za određivanje prisilnog smještaja osobe sa težim duševnim smetnjama u zdravstvenu ustanovu, tužitelj će u optužnici postaviti
@@ -14,9 +15,11 @@ Formalized in MH-2371. The result rests on one reading of čl. 410 st. 3 (`Readi
 Insanity may be passing: FBiH Krivični zakon čl. 36 st. 1 names 'privremene duševne bolesti, privremene duševne poremećenosti'.
 
 **Are the conditions for compulsory placement looked at again at judgment?** (`Reading`)
-* *No* (`.literal`), the reading of the theorem: st. 3 names one condition, the state of mind at the time of the act, and says 'će mu se … odrediti'; the conditions of st. 1 bind the prosecutor when the indictment is written.
+* *No* (`.literal`), the reading of `conflict`, kept as a control: st. 3 names one condition, the state of mind at the time of the act, and says 'će mu se … odrediti'; the conditions of st. 1 bind the prosecutor when the indictment is written.
 * *Yes* (`.conditionsAtJudgment`): st. 3 decides on the proposal of st. 1, and a court asked for a compulsory placement orders it only while its statutory conditions exist. Then nothing collides (`no_collision_if_conditions_at_judgment`).
-  Those conditions are in the law on persons with mental disorders, which is not in `corpus/` (MH-2456 brings it in). It has to be read before the finding can be certified.
+  This is the reading of the Supreme Court of the Federation, ruling 09 0 K 034448 20 Kž of 21 May 2021: st. 3 'mora se tumačiti i primjenjivati u vezi sa odredbom stava 1.', and the court orders the placement 'ako utvrdi da su
+  ispunjeni uvjeti za određivanje prisilnog smještaja osoba sa težim duševnim smetnjama' (excerpt published on advokat-prnjavorac.com, read in MH-2492, not in `corpus/`). The conditions are in the Zakon o zaštiti osoba sa duševnim smetnjama:
+  čl. 22 st. 1 a person 'sa težim duševnim smetnjama' who is a serious and direct danger because of them; čl. 3 tač. 12 defines 'prisilni smještaj' as the placement of such a person.
 
 **The Convention** (Bosnian translation of the Council of Europe), čl. 5 st. 1: 'Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima', among them e: 'pritvaranja mentalno oboljelih osoba'. The illness must exist on the day the measure is
 ordered (the Court's Guide on Article 5, § 126); a finding of insanity is no conviction in the sense of point a (§ 66).
@@ -113,6 +116,10 @@ theorem no_collision_if_conditions_at_judgment (s : Accused) : ¬ Collide (place
   intro h
   obtain ⟨hi, _⟩ := h.1.1.2.2 rfl
   exact h.2.1.2 _ (List.mem_cons.2 (Or.inl rfl)) hi
+
+/-- **BIH-3370, rejected.** On the Supreme Court's reading of st. 3 there is no conflict: whoever is placed is mentally ill on the day of the judgment, which is the case of čl. 5 st. 1 tač. e. -/
+theorem not_genuine : ¬ GenuineConflict (placement .conditionsAtJudgment) liberty :=
+  fun ⟨s, hc, _⟩ => no_collision_if_conditions_at_judgment s hc
 
 /-- Where the illness lasts, both norms can be honoured. -/
 theorem no_collision_if_ill (r : Reading) (s : Accused) (h : s.illAtJudgment = true) : ¬ Collide (placement r) liberty s :=
