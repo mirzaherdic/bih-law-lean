@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2417 · BIH-3405 to 3410 (two fine ranges for one act in the state law on customs misdemeanours) proved once; ZPIO čl. 103 st. 3 read as not binding the courts there; BIH-3406 stays a candidate on two open readings
 - 2026-12-27 · MH-2413 · Cross-check: BIH-3267, BIH-3272 and BIH-3277 certified (courts founded by a law of the canton or by the federal courts law, Kanton 10 and Posavina; the list of vital national interests, Posavina)
 - 2026-12-27 · MH-2415 · Cross-check certified BIH-3253 (who forms the Government of Kanton 10) and BIH-3254 (president of its Assembly), Constitution of the canton against the FBiH Constitution
 - 2026-12-26 · MH-2408 · Cross-check of BIH-3256 to BIH-3259 (Constitution of Kanton 10 on the selection, dismissal, court presidents and pay of judges, against the FBiH Constitution): all four certified

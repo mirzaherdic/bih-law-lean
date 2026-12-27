@@ -17,6 +17,7 @@ Read:
   ZCP čl. 43 (material provisions 'ovog zakona') and ZPIO čl. 4, 108 st. 3 and 127 st. 5 speak against it. Not settled here; the certify batch decides it first. MH-1813 dropped pairs of ranges in the VAT and excise laws on čl. 103 st. 3,
   without this obstacle: the Authority applies those laws itself.
   MH-2200 (BIH-3206, rejected) has since read čl. 103 st. 3 as meaning just this case, one misdemeanour that several rules describe; its reach to the courts in customs cases is the question left.
+  **Decided in MH-2417**: it does not bind the courts for two ranges within ZCP (`docs/method/conflicts.md`, "Two fine ranges for one act"). For an act that ZPIO itself fines too (BIH-3415 to 3418) the question stays open.
 - Import and export duties are indirect taxes (Zakon o sistemu indirektnog oporezivanja čl. 1 st. 2).
 
 ## Candidates added

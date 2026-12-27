@@ -236,6 +236,13 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   one body'. The law has no rule on mitigation: čl. 8 st. 2 leaves that to the entity or Brčko law of the court, so choose the witness as under čl. 19 above.
 - **The indirect tax procedure law** (89/05; MH-2200, MH-2230): čl. 109 st. 2 has a fine imposed for each of several misdemeanours, also by one act; čl. 103 st. 3 (the gravest rule only) is read as the case of one misdemeanour
   that several rules describe. An inference: only so do both keep a use. No conflict between them, nor of čl. 103 st. 3 with čl. 21 of the state law (BIH-3237, 3206, rejected).
+- **Two ranges in the state law on customs misdemeanours** (28/22; MH-2417, BIH-3405 to 3410): čl. 103 st. 3 above does not bind the courts there. 'Odgovorna lica' are those who commit what is laid down 'u ovom
+  zakonu' (čl. 106 st. 1), čl. 108 st. 3 leaves customs misdemeanours to a special law, and 28/22 čl. 43 has the courts apply the material provisions 'ovog zakona' (so also Zakon o prekršajima čl. 8 st. 1). The 'carinska pitanja'
+  of čl. 103 st. 1 are then the customs breaches the procedure law fines itself. An inference: say so and prove the other reading as a control
+  (`BihLaw/Findings/Bih3405.lean`, not to be opened in the cross-checks of BIH-3405 to 3410). **It does not reach** an act that the procedure law fines
+  too (BIH-3415 to 3418): there the offender is an 'odgovorno lice' of that law, and čl. 103 st. 3 has to be decided anew; nor VAT and excise fines, which no special law takes out (above).
+- **The same rule, in that law**: look at the article of the customs law each point cites. The same article and the same carrying or filing: one misdemeanour. Different articles: a doubt (BIH-3406), stated in `explanation`.
+  Where one point is narrower than several others taken together, prove that comparison as a control: the text does not say whether they are one rule (BIH-3406, 3410).
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 
