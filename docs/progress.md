@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2598 · Cross-check: BIH-3876 (proof of misdemeanour penalties asked of citizens by the RS Banking Agency) and BIH-3877 (fine for employing foreigners over the RS misdemeanour law's ceiling) certified; BIH-3868 and BIH-3874 proved twice, stay candidates on readings the text leaves open
 - 2026-12-27 · MH-2592 · Cross-check: BIH-3851, 3852, 3853, 3864, 3865 certified (second formalizations written blind; in 3864 and 3865 'bez odlaganja' added after the comparison)
 - 2026-12-27 · MH-2585 · Cross-check: BIH-3842 certified (impossible duty); BIH-3840 proved twice, stays a candidate because čl. 22 st. 4 may bring in čl. 7
 - 2026-12-27 · MH-2612 · Cross-check of BIH-3928, 3929, 3930 (cameras in residential buildings): proved twice, all stay candidates; the property laws' clause for special laws, missed by the first modules, may settle them
