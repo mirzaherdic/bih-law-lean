@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2487 · State gender equality law čl. 29 against the FBiH, RS and Brčko criminal codes: BIH-3814 to 3820 proved once (one offence described twice); BIH-3814 corrected to čl. 203a st. 3 (hatred includes sex).
 - 2026-12-27 · MH-2489 · Cross-check of BIH-3367, 3368, 3369: all three certified; first module of 3367 corrected (čl. 67 st. 2, 3), point b of 3369 now an open term
 - 2026-12-27 · MH-2482 · BIH-3811, BIH-3812 and BIH-3821 rejected with Lean theorems: the 40 % of the state gender equality law means the less represented sex, election commissions of three have their own one-third rule, and the fines of 2003 give way to the discrimination law
 - 2026-12-27 · MH-2488 · BIH-3822, 3823 (copy of one's own file charged under the FBiH and RS access laws) proved once on one open term; BIH-3824 (Brčko) rejected: its law gives way to the data protection rules

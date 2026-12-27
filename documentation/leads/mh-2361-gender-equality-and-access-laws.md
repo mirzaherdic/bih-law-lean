@@ -13,7 +13,7 @@ The four labour laws were searched by keyword for rules that name a sex.
 | BIH-3811 | ZRS čl. 20 st. 3: unequal representation never occurs if 'one of the sexes' needs 40 % (st. 2) |
 | BIH-3812 | ZRS čl. 20 st. 1: 40 % of each sex in an election commission of three |
 | BIH-3813 | ZRS čl. 23 st. 3: no recipient for decisions of the courts of Brčko |
-| BIH-3814, 3815, 3816 | Sexual harassment: ZRS čl. 29 (6 months to 5 years) vs FBiH čl. 203a, RS čl. 170, Brčko čl. 200a (up to 1 year) |
+| BIH-3814, 3815, 3816 | Sexual harassment: ZRS čl. 29 (6 months to 5 years) vs FBiH čl. 203a, RS čl. 170, Brčko čl. 200a (up to 1 year; FBiH up to 3 where done out of hatred, which includes the ground of sex: čl. 2 st. 11, 203a st. 3, MH-2487) |
 | BIH-3817, 3818, 3819 | Domestic violence: ZRS čl. 29 vs FBiH čl. 222, RS čl. 190, Brčko čl. 218 (up to 3 years) |
 | BIH-3820 | Harassment at work: ZRS čl. 29 vs RS čl. 210 (up to 2 years) |
 | BIH-3821 | Humiliating public presentation because of sex: ZRS čl. 30 st. 1 f (1.000 to 30.000 KM) vs ZZD čl. 19 st. 1 (1.500 to 5.000 KM) |
