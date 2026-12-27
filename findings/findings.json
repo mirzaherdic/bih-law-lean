@@ -205106,16 +205106,20 @@
         "quote": "Finansijskim institucijama, osim osiguravajućim društvima, priznaju se rashodi po osnovu indirektnog otpisa plasmana koji su u skladu sa internim aktima finansijske institucije iskazani u bilansu uspjeha u poreskom periodu, a najviše do iznosa koje propisuje Agencija za bankarstvo Republike Srpske"
       }
     ],
-    "explanation": "Situation: a bank writes a loan off in full; čl. 22 st. 1 recognises only the part up to the Agency's amount. Later the debtor pays all of it. Čl. 22 st. 4 brings 'sva' collected written-off receivables into taxed income; čl. 7 st. 1 t. 6 leaves out the part that was not recognised as an expense, so that it is not taxed twice. Same act and date. Doubts: (1) 'u skladu sa ovim zakonom' at the end of čl. 22 st. 4 may bring in čl. 7, and then nothing collides; it may also refer only to how the income is taxed. (2) The conditions cross (čl. 7: every taxpayer, only unrecognised write-offs; čl. 22: receivables of financial institutions, every write-off), so neither is plainly the special rule. (3) Čl. 7 t. 6 asks that the income was already in the base; interest accrued and later written off is the clearest case. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+    "explanation": "Situation: a bank writes a loan off in full; čl. 22 st. 1 recognises only the part up to the Agency's amount. Later the debtor pays all of it. Čl. 22 st. 4 brings 'sva' collected written-off receivables into taxed income; čl. 7 st. 1 t. 6 leaves out the part that was not recognised as an expense, so that it is not taxed twice. Same act and date. Doubts: (1) 'u skladu sa ovim zakonom' at the end of čl. 22 st. 4 may bring in čl. 7, and then nothing collides; it may also refer only to how the income is taxed. (2) The conditions cross (čl. 7: every taxpayer, only unrecognised write-offs; čl. 22: receivables of financial institutions, every write-off), so neither is plainly the special rule. (3) Čl. 7 t. 6 asks that the income was already in the base; interest accrued and later written off is the clearest case. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2583): proved as BihLaw.Findings.Bih3840.conflict (GenuineConflict), whichever receivables 'za koja je izvršeno rezervisanje' qualifies. Neither article is the special rule as written: čl. 7 t. 6 is for every taxpayer but only unrecognised write-offs, čl. 22 st. 4 for financial institutions but 'sva' write-offs, while the parallel čl. 21 st. 4 for other taxpayers names only those 'priznata kao rashod'. Čl. 6 leaves out revenue that has 'drugačiji tretman' under the act, which makes room for both articles and does not choose. The witness is accrued interest, since loan principal was never income in the base. The result rests on reading the last words of čl. 22 st. 4 as naming taxed revenue, not as bringing in čl. 7; the text leaves this open. Nothing collides if they bring in čl. 7 (apart_if_subject) or if 'sva' means only recognised write-offs (apart_if_recognised); compared for banks alone, čl. 7 t. 6 is narrower and prevails (settled_if_banks_alone).",
     "found_in": "MH-77",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3840",
+      "theorem": "BihLaw.Findings.Bih3840.conflict"
+    }
   },
   {
     "id": "BIH-3841",
     "title": "Consulting fee paid to a non-resident that works through its permanent establishment in the RS: withholding tax of 10% of the fee is final (Zakon o porezu na dobit čl. 47 st. 2), and the fee enters the profit tax base of the establishment (čl. 40 st. 1 and 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -205166,7 +205170,12 @@
     ],
     "explanation": "Situation: a Vienna consulting firm has an office in Banja Luka that is a permanent establishment; an RS company pays it 100.000 KM for advice given by that office. Čl. 45 and 47: the payer withholds 10.000 KM and that is the final tax on the income. Čl. 40: the same income goes into the establishment's base and is taxed again. No provision of the act excludes the establishment's income from čl. 45, as the FBiH act does in čl. 38 st. 1; the FBiH text is named only for comparison. Doubts: (1) the rulebook on withholding tax čl. 9 st. 2 leaves out technical services covered by an establishment, which shows how the ministry reads the law, but a bylaw cannot repeal čl. 47 and covers only that service; (2) čl. 3 st. 1 t. 4 and 5 may be read as two separate kinds of non-resident, so that t. 5 and withholding concern only those without an establishment; čl. 45 does not say so; (3) a tax treaty usually gives the profit to the establishment, so the case is that of a state without one, or of a payer who applies the act alone. Found in MH-77 (documentation/leads/mh-77-tax.md).",
     "found_in": "MH-77",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3841",
+      "theorem": "BihLaw.Findings.Bih3841.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-2583): BihLaw.Findings.Bih3841.not_genuine. Čl. 40 st. 2 has the base of the establishment determined by chapter III and only adds a limit ('samo prihodi koji se odnose na stalno mjesto poslovanja'). In chapter III čl. 6 includes all revenue 'osim prihoda koji u skladu sa ovim zakonom imaju drugačiji tretman', so a different treatment anywhere in the act. Income on which čl. 47 st. 2 calls the withheld tax final has one, and stays out of the base: the payer withholds 10 %, the establishment leaves the fee out, and all the articles are honoured. Čl. 40 keeps the establishment's other income (keeps_other_income). That 'drugačiji tretman' covers the final tax of chapter VI is an inference from the words; čl. 6 does not name čl. 47. The readings not taken: if the words meant only the rules of chapter III, the conditions cross and the conflict is genuine (conflict_without_clause), and the finding should be reopened; if čl. 45 did not reach income earned through an establishment, nothing collides either (apart_if_not_reached), but the act does not say so, and the rulebook on withholding tax (115/17) čl. 9 st. 2 says it for technical services only."
   },
   {
     "id": "BIH-3842",
@@ -205195,13 +205204,17 @@
         "quote": "stupa na snagu 1. januara 2016. godine."
       }
     ],
-    "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+    "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2583): proved as BihLaw.Findings.Bih3842.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0595 and 3833. The Assembly's adopted text of 1/17 was read (narodnaskupstinars.net, a source of meta.json): čl. 6 inserts čl. 12a, čl. 20 rewrites t. 2 and 5 and leaves the opening words of čl. 61, čl. 22, the final article, sets entry into force on 1 January 2017 and no period of its own for bylaws; adopted on 28 December 2016. Complying means adopting the rulebook by 31 March 2016 and not before 28 December 2016. Counted from 1/17's entry into force the duty can be met, until 1 April 2017 (amendingLaw_meetable). The rulebook in corpus/ (96/17) was adopted on the basis of čl. 12a st. 8. The paragraph is st. 9 since 58/19; the reference in t. 2 was not changed.",
     "found_in": "MH-77",
     "found_at": "2026-12-27",
     "defect": {
       "duty_norm": 1,
       "situation": "The Minister of Finance on 1 January 2017, when 1/17 enters into force, with no rulebook yet adopted under the new čl. 12a.",
       "why_impossible": "90 days from 1 January 2016 (čl. 64) ended on 31 March 2016; čl. 12a and the reference to it exist only from 1 January 2017, so no rulebook under it could be adopted in time."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3842",
+      "theorem": "BihLaw.Findings.Bih3842.defect"
     }
   },
   {
@@ -205209,7 +205222,7 @@
     "title": "Company registered in FBiH and managed from abroad: as a resident it is taxed on profit from every market (Zakon o porezu na dobit čl. 3 st. 1, čl. 5 st. 1), as a non-resident only on income from residents of the Federation (čl. 3 st. 4, čl. 5 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -205251,7 +205264,12 @@
     ],
     "explanation": "Situation: a company entered in the court register in Sarajevo is managed from Vienna and earns profit in Germany. Čl. 5 st. 1 t. 1: resident, taxed also on the German profit. Čl. 5 st. 2 ('i/ili'): the place of effective management alone makes it a non-resident, liable only for income from residents of the Federation, so it may leave the German profit out. The same company would also have withholding tax taken from what residents pay it (čl. 38). Same article and date. Doubts: (1) čl. 3 st. 4 adds a liability ('i') and may not limit that of čl. 3 st. 1; a company that is both would then owe both; (2) st. 1 may be meant to prevail because one condition is enough; the act does not say so, and st. 2 expressly says 'i/ili'; (3) a tax treaty may break the tie. The RS counterpart is recorded separately as a defect of definition because its act defines the non-resident twice. Found in MH-77 (documentation/leads/mh-77-tax.md).",
     "found_in": "MH-77",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3843",
+      "theorem": "BihLaw.Findings.Bih3843.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2583): BihLaw.Findings.Bih3843.not_genuine. By the words of čl. 5 the company is a resident and a non-resident at once (both_at_once), but the act does not define a non-resident as whoever is not a resident: a company of Banja Luka is neither (neither). What follows from each status is a liability, and the two can be honoured together: čl. 3 st. 1 taxes the profit from every market, čl. 3 st. 4 makes 'i nerezident' (a non-resident too) liable for income from residents of the Federation. St. 4 adds taxpayers; it has no 'samo' and does not say that a non-resident may leave other profit out when another paragraph makes it liable for that. A company taxed on everything honours both. What remains is a possible double burden (withholding tax of čl. 38 beside the profit tax), which the act does not forbid; a tax treaty has priority (čl. 35 st. 1). The readings not taken: if čl. 3 st. 4 were a limit on what a non-resident owes, the conflict is genuine (conflict_if_limit), and the finding should be reopened; if 'i/ili' meant only 'and', nobody is both (apart_if_and). BIH-3839 (RS) differs: that act defines the non-resident twice, with different conditions."
   },
   {
     "id": "BIH-3844",

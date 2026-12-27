@@ -341,3 +341,11 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, MH-2569, BIH-3822, 3823, certified): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
   reading as a control. The first copy is of the data, not of the paper: count the pages the data take. Whether a charge is a restriction čl. 25 st. 1 admits is an `OpenTerm`.
 - **A clause of the other law that it is applied 'shodno propisima o zaštiti ličnih podataka'** (Brčko access law čl. 6 st. 4) makes a mere power of that law give way (`yields`; BIH-3824, rejected), with the reading without it as a control.
+
+## Profit tax: income with its own treatment, and two statuses of one company
+
+Decided in MH-2583:
+
+- **A base that takes all revenue 'osim prihoda koji u skladu sa ovim zakonom imaju drugačiji tretman'** (RS Zakon o porezu na dobit čl. 6) leaves out income another article taxes finally (čl. 47 st. 2): write it as an `Exception` of the duty to
+  include (BIH-3841, rejected). An inference: prove the conflict without it as a control.
+- **'Obveznik je i …'** adds a liability; it is no permission to leave out what another paragraph taxes. A company that is resident and non-resident by the act's words can honour both (BIH-3843, rejected). Prove the reading as a limit as a control.

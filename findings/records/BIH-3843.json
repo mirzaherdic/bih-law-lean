@@ -3,7 +3,7 @@
   "title": "Company registered in FBiH and managed from abroad: as a resident it is taxed on profit from every market (Zakon o porezu na dobit čl. 3 st. 1, čl. 5 st. 1), as a non-resident only on income from residents of the Federation (čl. 3 st. 4, čl. 5 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Situation: a company entered in the court register in Sarajevo is managed from Vienna and earns profit in Germany. Čl. 5 st. 1 t. 1: resident, taxed also on the German profit. Čl. 5 st. 2 ('i/ili'): the place of effective management alone makes it a non-resident, liable only for income from residents of the Federation, so it may leave the German profit out. The same company would also have withholding tax taken from what residents pay it (čl. 38). Same article and date. Doubts: (1) čl. 3 st. 4 adds a liability ('i') and may not limit that of čl. 3 st. 1; a company that is both would then owe both; (2) st. 1 may be meant to prevail because one condition is enough; the act does not say so, and st. 2 expressly says 'i/ili'; (3) a tax treaty may break the tie. The RS counterpart is recorded separately as a defect of definition because its act defines the non-resident twice. Found in MH-77 (documentation/leads/mh-77-tax.md).",
   "found_in": "MH-77",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3843",
+    "theorem": "BihLaw.Findings.Bih3843.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2583): BihLaw.Findings.Bih3843.not_genuine. By the words of čl. 5 the company is a resident and a non-resident at once (both_at_once), but the act does not define a non-resident as whoever is not a resident: a company of Banja Luka is neither (neither). What follows from each status is a liability, and the two can be honoured together: čl. 3 st. 1 taxes the profit from every market, čl. 3 st. 4 makes 'i nerezident' (a non-resident too) liable for income from residents of the Federation. St. 4 adds taxpayers; it has no 'samo' and does not say that a non-resident may leave other profit out when another paragraph makes it liable for that. A company taxed on everything honours both. What remains is a possible double burden (withholding tax of čl. 38 beside the profit tax), which the act does not forbid; a tax treaty has priority (čl. 35 st. 1). The readings not taken: if čl. 3 st. 4 were a limit on what a non-resident owes, the conflict is genuine (conflict_if_limit), and the finding should be reopened; if 'i/ili' meant only 'and', nobody is both (apart_if_and). BIH-3839 (RS) differs: that act defines the non-resident twice, with different conditions."
 }

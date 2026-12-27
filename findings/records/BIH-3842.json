@@ -25,12 +25,16 @@
       "quote": "stupa na snagu 1. januara 2016. godine."
     }
   ],
-  "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2583): proved as BihLaw.Findings.Bih3842.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0595 and 3833. The Assembly's adopted text of 1/17 was read (narodnaskupstinars.net, a source of meta.json): čl. 6 inserts čl. 12a, čl. 20 rewrites t. 2 and 5 and leaves the opening words of čl. 61, čl. 22, the final article, sets entry into force on 1 January 2017 and no period of its own for bylaws; adopted on 28 December 2016. Complying means adopting the rulebook by 31 March 2016 and not before 28 December 2016. Counted from 1/17's entry into force the duty can be met, until 1 April 2017 (amendingLaw_meetable). The rulebook in corpus/ (96/17) was adopted on the basis of čl. 12a st. 8. The paragraph is st. 9 since 58/19; the reference in t. 2 was not changed.",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
     "duty_norm": 1,
     "situation": "The Minister of Finance on 1 January 2017, when 1/17 enters into force, with no rulebook yet adopted under the new čl. 12a.",
     "why_impossible": "90 days from 1 January 2016 (čl. 64) ended on 31 March 2016; čl. 12a and the reference to it exist only from 1 January 2017, so no rulebook under it could be adopted in time."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3842",
+    "theorem": "BihLaw.Findings.Bih3842.defect"
   }
 }
