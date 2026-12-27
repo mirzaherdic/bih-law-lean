@@ -206492,9 +206492,13 @@
         "quote": "U slučaju iz stava 1. ovog člana sud će rješenjem utvrditi da je prekršajni nalog konačan i izvršan danom donošenja rješenja, zbog propuštanja pojavljivanja okrivljenog."
       }
     ],
-    "explanation": "Who: the first-instance court and the defendant. Witness: a defendant asks in time for a court decision on an order, is duly summoned and stays away without a reason. Čl. 187 has the court weigh the evidence and decide (it may acquit, or impose another penalty); čl. 188 has it declare the order final without looking at the evidence. One hearing cannot end both ways. Until 90/23 (čl. 6) čl. 187 spoke only of a hearing on a request to open proceedings and the two articles divided the cases; 90/23 added 'i zahtjeva za sudsko odlučivanje' and left čl. 188, and čl. 134 st. 1, which names both outcomes, as they were. Priority: one act; the conditions cross (čl. 187 needs a due summons and no excuse and covers requests to open proceedings too; čl. 188 needs neither and covers only requests for a court decision). Doubts: (1) the later wording of čl. 187 may be taken to prevail; (2) čl. 187 could be left with the defendant who accepted responsibility in writing. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+    "explanation": "Who: the first-instance court and the defendant. Witness: a defendant asks in time for a court decision on an order, is duly summoned and stays away without giving a reason; the issuer's representative is there. Čl. 187 has the court weigh the evidence and decide (it may acquit, or impose another penalty); čl. 188 has it declare the order final without looking at the evidence. One hearing cannot end both ways. Until 90/23 (čl. 6) čl. 187 spoke only of a hearing on a request to open proceedings and the two articles divided the cases (no_conflict_before_2023); 90/23 added 'i zahtjeva za sudsko odlučivanje' and left čl. 188, and čl. 134 st. 1, which names both outcomes, as they were. Priority: one act, no clause; as written the conditions cross (čl. 187 needs a due summons and no excuse, or an acceptance in writing, and covers requests to open proceedings too; čl. 188 names neither and covers only requests for a court decision). Doubts, each proved as a control: (1) if čl. 187 is compared by kind of hearing, it is the narrower rule for a hearing on an order and prevails (settled_if_split), but čl. 188 then keeps only the defendants least at fault; (2) if čl. 188 presupposes a due summons and no excuse, as čl. 190 st. 2 says for the case that both sides are absent, it is the narrower rule and prevails (settled_if_summons_implied), but the words 90/23 added then keep only the defendant who accepted responsibility in writing. The two readings give opposite results and no words of the act choose between them. Where the issuer's representative is absent too, čl. 189 and 190 apply and nothing collides. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md), proved in MH-103.",
     "found_in": "MH-102",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3867",
+      "theorem": "BihLaw.Findings.Bih3867.conflict"
+    }
   },
   {
     "id": "BIH-3868",
@@ -206532,7 +206536,7 @@
     "title": "Juvenile who committed a misdemeanour together with adults: his proceedings are separated (RS Zakon o prekršajima čl. 82 st. 1) vs they may be conducted together with the adults' (čl. 82 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -206556,14 +206560,19 @@
     ],
     "explanation": "Who: the judge of the case. Witness: a juvenile and an adult break a window together. St. 1 orders separation without a condition; st. 2 allows joint proceedings and gives no condition either, such as the reasons that usually justify joinder. Both cover the same case. Doubt: st. 2 may be meant as an exception to st. 1 (st. 3 speaks of a decision on joinder or separation), but its words do not say when it applies. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
     "found_in": "MH-102",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3869",
+      "theorem": "BihLaw.Findings.Bih3869.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3869.not_genuine. Čl. 82 st. 1 (separation) is the rule and st. 2 with st. 3 its exception: st. 3 has the judge of the case rule on joinder 'odnosno' separation, and if separation were due in every case, st. 2 would never apply and there would be no joinder to rule on. An inference from the article as a whole; st. 2 has no word such as 'izuzetno'. If st. 2 is read as wider than st. 1 (adults tried for another, connected misdemeanour), st. 1 is the narrower rule and prevails (settled_if_wider). Only the two paragraphs set side by side for the same cases, without st. 3, collide (conflict_if_side_by_side)."
   },
   {
     "id": "BIH-3870",
     "title": "Protective measure in a conditional sentence: not carried out during the probation period (RS Zakon o prekršajima čl. 55 st. 1) vs carried out (čl. 55 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -206587,14 +206596,19 @@
     ],
     "explanation": "Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Čl. 57 st. 3 treats the measure of a revoked sentence as only 'utvrđena', čl. 60 st. 2 has measures imposed 'uz' a conditional sentence. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
     "found_in": "MH-102",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3870",
+      "theorem": "BihLaw.Findings.Bih3870.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3870.not_genuine. Čl. 55 st. 1 is about a measure the court only determines ('utvrđuje') and suspends; čl. 57 st. 3 takes such a measure after a revocation as 'već utvrđenu' and only then has it imposed. St. 3 is about a measure imposed ('izrečene') beside the conditional sentence, under čl. 60 st. 2. The first is not carried out while the condition is kept, the second is, and every provision keeps a use. An inference from the verbs: the act does not say when the court is to take which way. The verbs are not kept apart everywhere: čl. 57 st. 6 speaks of carrying out the 'izrečene kazne' of a revoked sentence. The readings not taken: if every measure in a conditional sentence is 'izrečena uz' it, the conflict is genuine (conflict_if_same_measure) and the finding should be reopened; if st. 3 is an exception of st. 1 as a whole, it prevails (settled_if_exception), but the words of st. 1 on measures would have no use."
   },
   {
     "id": "BIH-3871",
     "title": "Protective measure in a conditional sentence: not carried out during the probation period (Brčko Zakon o prekršajima čl. 15 st. 1) vs carried out (čl. 15 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -206618,14 +206632,19 @@
     ],
     "explanation": "Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
     "found_in": "MH-102",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3871",
+      "theorem": "BihLaw.Findings.Bih3871.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3871.not_genuine. Čl. 15 st. 1 is about a measure the court only determines ('utvrđuje') and suspends; čl. 16 st. 2 takes such a measure after a revocation as 'već utvrđenu' and only then has it imposed. St. 3 is about a measure imposed ('izrečene') beside the conditional sentence, under čl. 19 st. 1. The first is not carried out while the condition is kept, the second is, and every provision keeps a use. An inference from the verbs: the act does not say when the court is to take which way. The readings not taken: if every measure in a conditional sentence is 'izrečena uz' it, the conflict is genuine (conflict_if_same_measure) and the finding should be reopened; if st. 3 is an exception of st. 1 as a whole, it prevails (settled_if_exception), but the words of st. 1 on measures would have no use."
   },
   {
     "id": "BIH-3872",
     "title": "Protective measure in a conditional sentence: not carried out during the probation period (FBiH Zakon o prekršajima čl. 25 st. 1) vs carried out (čl. 25 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -206649,7 +206668,12 @@
     ],
     "explanation": "Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Text: the Government's register, 19/25 applied in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
     "found_in": "MH-102",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3872",
+      "theorem": "BihLaw.Findings.Bih3872.not_genuine"
+    },
+    "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3872.not_genuine. Čl. 25 st. 1 is about a measure the court only determines ('utvrđuje') and suspends; čl. 26 st. 2 takes such a measure after a revocation as 'već utvrđenu' and only then has it imposed. St. 3 is about a measure imposed ('izrečene') beside the conditional sentence, under čl. 29 st. 1. The first is not carried out while the condition is kept, the second is, and every provision keeps a use. An inference from the verbs: the act does not say when the court is to take which way. The readings not taken: if every measure in a conditional sentence is 'izrečena uz' it, the conflict is genuine (conflict_if_same_measure) and the finding should be reopened; if st. 3 is an exception of st. 1 as a whole, it prevails (settled_if_exception), but the words of st. 1 on measures would have no use."
   },
   {
     "id": "BIH-3873",

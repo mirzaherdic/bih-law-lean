@@ -3,7 +3,7 @@
   "title": "Protective measure in a conditional sentence: not carried out during the probation period (FBiH Zakon o prekršajima čl. 25 st. 1) vs carried out (čl. 25 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Text: the Government's register, 19/25 applied in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
   "found_in": "MH-102",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3872",
+    "theorem": "BihLaw.Findings.Bih3872.not_genuine"
+  },
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3872.not_genuine. Čl. 25 st. 1 is about a measure the court only determines ('utvrđuje') and suspends; čl. 26 st. 2 takes such a measure after a revocation as 'već utvrđenu' and only then has it imposed. St. 3 is about a measure imposed ('izrečene') beside the conditional sentence, under čl. 29 st. 1. The first is not carried out while the condition is kept, the second is, and every provision keeps a use. An inference from the verbs: the act does not say when the court is to take which way. The readings not taken: if every measure in a conditional sentence is 'izrečena uz' it, the conflict is genuine (conflict_if_same_measure) and the finding should be reopened; if st. 3 is an exception of st. 1 as a whole, it prevails (settled_if_exception), but the words of st. 1 on measures would have no use."
 }

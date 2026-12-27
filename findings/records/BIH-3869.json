@@ -3,7 +3,7 @@
   "title": "Juvenile who committed a misdemeanour together with adults: his proceedings are separated (RS Zakon o prekršajima čl. 82 st. 1) vs they may be conducted together with the adults' (čl. 82 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the judge of the case. Witness: a juvenile and an adult break a window together. St. 1 orders separation without a condition; st. 2 allows joint proceedings and gives no condition either, such as the reasons that usually justify joinder. Both cover the same case. Doubt: st. 2 may be meant as an exception to st. 1 (st. 3 speaks of a decision on joinder or separation), but its words do not say when it applies. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
   "found_in": "MH-102",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3869",
+    "theorem": "BihLaw.Findings.Bih3869.not_genuine"
+  },
+  "rejected_reason": "No collision on the reading adopted, proved in Lean (MH-103): BihLaw.Findings.Bih3869.not_genuine. Čl. 82 st. 1 (separation) is the rule and st. 2 with st. 3 its exception: st. 3 has the judge of the case rule on joinder 'odnosno' separation, and if separation were due in every case, st. 2 would never apply and there would be no joinder to rule on. An inference from the article as a whole; st. 2 has no word such as 'izuzetno'. If st. 2 is read as wider than st. 1 (adults tried for another, connected misdemeanour), st. 1 is the narrower rule and prevails (settled_if_wider). Only the two paragraphs set side by side for the same cases, without st. 3, collide (conflict_if_side_by_side)."
 }

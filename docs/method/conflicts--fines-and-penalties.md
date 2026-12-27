@@ -50,6 +50,12 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
   reading that leaves older periods standing as a control.
 - **Deletion from the register of fines after five years** (čl. 40 st. 2) is no limitation of the debt: čl. 43 st. 6 says 'brisat će se … i neće biti naplaćena' where both are meant. A longer time to collect is no conflict (BIH-3207, rejected).
 
+## A protective measure in a conditional sentence
+
+The misdemeanour laws of RS (čl. 55), Brčko (čl. 15) and the FBiH (čl. 25) let a conditional sentence suspend a protective measure (st. 1), and say that measures 'izrečene uz' it are carried out (st. 3). Decided in MH-103 (BIH-3870 to
+3872, rejected): a measure only determined ('utvrđuje', after a revocation 'već utvrđena') is suspended, one imposed ('izrečena') beside the sentence is carried out, so no measure is under both. An inference from the verbs: say so, and prove as
+controls the conflict if every measure is under both, and the settled pair if st. 3 is an exception of st. 1 as a whole.
+
 ## The milder later law and misdemeanours
 
 A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):
