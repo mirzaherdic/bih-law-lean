@@ -80,6 +80,9 @@ question decides BIH-3447, 3449, 3455 and 3459.
 - **Only Posavina (BIH-3440) names a stage** (the confirmed indictment). The others say 'ne vodi' or 'nije pokrenut' and no day, so the reading that čl. 19 gives the day
   (MH-2421, in `mh-1947-bars-on-indictment.md`) is open for them; it is proved as a control.
 
+**Cross-check of batch 4 (MH-2518)**: BIH-3428, 3431, 3433, 3434 and 3436 are proved twice on the literal reading and stay candidates: 'ne vodi' names no day, so čl. 19 can be read as giving it (as BIH-3306).
+The dismissal of a member only refers back to that condition and is open in the same way. BIH-3444 and 3454 have the same question.
+
 Readings the certifying session has to take, said in each finding:
 
 - **'Ili' between two conditions.** Weapons laws of USK, K10, HNK, TK ('nije osuđivan … ili da se … ne vodi'): both are asked for, because the next article of each law
