@@ -34,7 +34,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a party who seriously threatens to beat the judge, so that the hearing has to be broken off. St. 1 punishes the threat of attack, st. 2 the hindering by a threat of force. Seven years is allowed by st. 1 and forbidden by st. 2. The conditions cross: st. 1 needs no hindering, st. 2 also covers hindering without force. The further result, a hindered court, brings the lower maximum. Doubt: st. 1 can be read as protecting the person of the judge and st. 2 the work of the court, which would be two offences. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a party who seriously threatens to beat the judge, so that the hearing has to be broken off. St. 1 punishes the threat of attack, st. 2 the hindering by a threat of force. Seven years is allowed by st. 1 and forbidden by st. 2. The conditions cross: st. 1 needs no hindering, st. 2 also covers hindering without force. The further result, a hindered court, brings the lower maximum. Doubt: st. 1 can be read as protecting the person of the judge and st. 2 the work of the court, which would be two offences. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Proved (MH-2470, BihLaw.Findings.Bih3493.conflict): seven years for a party who seriously threatens to beat the judge so that the hearing is broken off, allowed by st. 1 and above the ceiling of st. 2; for an actual attack the same without an open term (conflict_attack). On the doubt: two offences would need each paragraph to take in a harm the other leaves out; st. 2 adds the hindered duty but itself names the force and the threat of force, both paragraphs tie the act to the judge's duty, and st. 3 and 4 grade the acts of st. 1 and 2 together. It stays the main objection (no_collision_if_two). If only attacks and threats against the judge were compared, st. 2 would be the narrower and prevail with the lower maximum (settled_if_only_attack_or_threat); it also covers force against others and hindering 'na drugi način', so compared whole the conditions cross. If the graver paragraph took the case nothing would collide (no_collision_if_graver_takes). The graver forms of st. 3 and 4 are left out.",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3493",
+    "theorem": "BihLaw.Findings.Bih3493.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ozbiljno prijeti",
+      "article": "čl. 339 st. 1",
+      "decided_by": "the court trying the case",
+      "why": "the code does not say when a threat is serious"
+    }
+  ]
 }

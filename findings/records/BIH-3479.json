@@ -43,7 +43,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a person who destroys an old manuscript of special historical significance, without great damage in money. St. 2 makes the special significance the element of the basic offence for objects other than monuments; st. 4 makes the same significance the ground for the graver penalty. Eight months is allowed by st. 2 and forbidden by st. 4; seven years the other way round. For monuments the paragraphs are graded (a monument, a monument of special significance); for other objects nothing tells them apart. Doubts: (1) a still higher significance may be read into st. 4, but both say 'poseban'; (2) if st. 4 always takes the case, the words 'drugi predmet koji je od posebnog … značaja' in st. 2 have no use. Compare BIH-2251. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a person who destroys an old manuscript of special historical significance, without great damage in money. St. 2 makes the special significance the element of the basic offence for objects other than monuments; st. 4 makes the same significance the ground for the graver penalty. Eight months is allowed by st. 2 and forbidden by st. 4; seven years the other way round. For monuments the paragraphs are graded (a monument, a monument of special significance); for other objects nothing tells them apart. Doubts: (1) a still higher significance may be read into st. 4, but both say 'poseban'; (2) if st. 4 always takes the case, the words 'drugi predmet koji je od posebnog … značaja' in st. 2 have no use. Compare BIH-2251. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Proved (MH-2470, BihLaw.Findings.Bih3479.conflict): seven years for burning an old manuscript that is no declared monument, allowed by st. 4 and above the ceiling of st. 2, if the court finds its significance special. The things of st. 2 are different facts and are compared one by one, as the results in BIH-2251 (certified). For monuments and great damage st. 4 is the special rule (settled_monument, settled_damage). On doubt (1): with a higher grade in st. 4 an object below it would fall under st. 2 alone (no_collision_if_higher_grade), but the code names no second grade. On doubt (2): object_words_idle_if_graver_takes. Compared as whole paragraphs st. 4 is narrower and would prevail (settled_whole_paragraphs); that reading is not taken and is the main objection.",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3479",
+    "theorem": "BihLaw.Findings.Bih3479.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "posebnog kulturnog ili istorijskog značaja",
+      "article": "čl. 244 st. 2",
+      "decided_by": "the court trying the case",
+      "why": "the code does not say when the significance is special, nor that st. 4 means more by it than st. 2"
+    }
+  ]
 }

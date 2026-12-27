@@ -3673,12 +3673,17 @@ import BihLaw.Findings.Bih3462
 import BihLaw.Findings.Bih3463
 import BihLaw.Findings.Bih3464
 import BihLaw.Findings.Bih3467
+import BihLaw.Findings.Bih3479
+import BihLaw.Findings.Bih3480
+import BihLaw.Findings.Bih3481
+import BihLaw.Findings.Bih3482
 import BihLaw.Findings.Bih3483
 import BihLaw.Findings.Bih3484
 import BihLaw.Findings.Bih3485
 import BihLaw.Findings.Bih3488
 import BihLaw.Findings.Bih3490
 import BihLaw.Findings.Bih3492
+import BihLaw.Findings.Bih3493
 import BihLaw.Findings.Bih3494
 import BihLaw.Findings.Bih3502
 import BihLaw.Findings.Bih3503
