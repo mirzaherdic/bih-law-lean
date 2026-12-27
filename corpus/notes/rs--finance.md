@@ -25,6 +25,9 @@ Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
   The quote and `refs` keep the printed number.
 - **čl. 99 st. 2 tač. 4** has 30 days where čl. 53 st. 6, 56, 58, 102 and 290 have 60, and ends with words of a penal provision. Read in MH-2354 as a drafting slip: it says what the ruling contains, and nobody has to act within 30 days.
 - **Company law čl. 338–355** (127/08, never amended) still regulates voluntary liquidation of companies beside the later and wider liquidation law; the four differences are BIH-3713 to 3716, the rest is in `documentation/leads/mh-2354-insolvency.md`.
+  Decided in MH-2462 for all four: the liquidation law did not replace those articles, so the earlier special law and the later general one leave the pairs open. Grounds: čl. 61 repeals only 64/02; čl. 338 stands,
+  untouched by the amendments of 82/19, 17/23 and 45/25; the banks law čl. 264 st. 1 applies both laws side by side. An inference: prove as controls that nothing collides if the liquidation law replaced them, or if its
+  čl. 6 tač. 4 and 10 (liquidations laid down by other laws) covered them.
 
 ## Decrees on state aid (MH-2207)
 

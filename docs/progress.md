@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2462 · RS company law čl. 338–355 against the liquidation law 82/19: BIH-3713 to 3716 proved once; the later general law did not replace the earlier special one, so the pairs stay open
 - 2026-12-27 · MH-2458 · Family codes of RS and Brčko: BIH-3700, 3701, 3707 proved once; BIH-3702, 3703 rejected (čl. 94 st. 2 fixes the age; čl. 127 st. 4 and 5 divide the births)
 - 2026-12-27 · MH-2526 · RS law on social protection ingested (165 articles, norms partial); BIH-3597 rejected: the Republic gives its half to the municipality, which pays the whole contribution
 - 2026-12-27 · MH-2453 · State Krivični zakon, batch 5: BIH-3576, 3578, 3579, 3581, 3582 proved once (penalty bands for import taxes, false statements, force against justice officials, go-betweens, bought breach of duty); the readings that would settle them, also by the punishable attempt (čl. 26), proved as controls; cross-check filed

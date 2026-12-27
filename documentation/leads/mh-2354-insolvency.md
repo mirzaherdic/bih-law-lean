@@ -25,7 +25,7 @@
 | BIH-3795 | ZS čl. 256 st. 1 vs 255 st. 1, 2 | Second international jurisdiction that never applies (as BIH-3690, 3694) |
 
 **One question under BIH-3713 to 3716:** ZPD čl. 338–355 (127/08, not amended) governs only companies and only voluntary liquidation; ZLP (82/19) governs every business entity and every kind, and repeals only the
-liquidation law 64/02 (čl. 61). Later general law against earlier special law, so the pairs stay open. If ZLP is read as the whole new regulation of liquidation, all four are settled for it. The certify session decides this once for the four.
+liquidation law 64/02 (čl. 61). Later general law against earlier special law, so the pairs stay open. If ZLP is read as the whole new regulation of liquidation, all four are settled for it. The certify session decides this once for the four. Decided in MH-2462: not replaced, all four proved once (`corpus/notes/rs--finance.md`).
 
 ## 3. The leads named in the issue
 
