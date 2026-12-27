@@ -76,3 +76,8 @@ Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certifie
 - **Čl. 49 st. 5 and 6** (one sentence in the source) has čl. 13, 22 to 26, 28 and 30 exercised in line with čl. 8 to 11 of the Convention. It does not take away what the Constitution gives beyond them (Convention čl. 53; čl. 49 st. 3). An inference: say so and prove the other reading as a control.
 - **A right 'pod uslovima utvrđenim zakonom'** (strike, čl. 42): a rule on how it is used, whose breach costs only the protection of that right, is such a condition and no limit on another freedom (assembly, čl. 30). An inference too. Look first for a fine: a rule with a fine forbids the act itself.
 - **Before testing a law against čl. 30**, read the law on public assembly (118/08): it is later than the strike law, and covers every organised gathering in a suitable place.
+
+Decided in MH-2635 on the transfer of prisoners (BIH-3942, rejected):
+
+- **'Nije dozvoljena žalba' with no administrative dispute, against čl. 16 st. 2 and 113 st. 2**: look for the remedies left before claiming there is none. Zakon o upravnim sporovima (109/05) čl. 53 and 54 give a request to the district court against a
+  final act that breaches a right of the Constitution, 'ako nije osigurana druga pravna zaštita'; a complaint the special law gives counts as 'drugo pravno sredstvo'. The second is an inference: prove the reading without it as a control.

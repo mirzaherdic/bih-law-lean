@@ -3,7 +3,7 @@
   "title": "Prisoner transferred to another prison against their will: no appeal and no administrative dispute (RS law on the execution of sanctions čl. 149 st. 2, 6 st. 3) vs the right to an appeal or another legal remedy (Ustav Republike Srpske čl. 16 st. 2, 113)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -59,9 +59,28 @@
       "article": "čl. 113 st. 4",
       "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
       "quote": "Samo zakonom se može, izuzetno, u određenim vrstama upravnih stvari, isključiti upravni spor."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 100 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Ukoliko zatvorenik nije dobio odgovor na upućenu pritužbu ili molbu ili nije zadovoljan odlukom, može podnijeti pismenu pritužbu Ministarstvu ili Instituciji ombudsmana za ljudska prava"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o upravnim sporovima",
+      "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+      "article": "čl. 53",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+      "quote": "Fizičko lice čija su prava ili osnovne slobode zajemčene Ustavom Republike Srpske povrijeđena konačnim pojedinačinim aktom organa, ima pravo da zahtijeva zaštitu tih prava i sloboda kod suda, u skladu sa ovim zakonom, ako nije osigurana druga pravna zaštita."
     }
   ],
   "explanation": "Who: the authority that receives the remedy, and the prisoner. Witness: on the director's proposal the minister transfers a prisoner to a prison far from the family; the prisoner appeals and then sues. The law has both rejected: no appeal (čl. 149 st. 2), no administrative dispute against any individual act under it (čl. 6 st. 3). The Constitution guarantees everyone an appeal or another remedy against a decision on a right or a lawful interest, and lets a law exclude the appeal only if protection is ensured in another way. Excluding both leaves none. The same holds for čl. 148 st. 2 and 5, 149 st. 7, 150 st. 4 and 6, 188 st. 1 (conditional release) and 191 st. 7. Doubts: (1) a transfer may be thought to decide on no right or lawful interest of the prisoner; čl. 6 st. 3 itself speaks of acts on 'pravima i obavezama', and čl. 148 gives the prisoner a request of their own; (2) the main one: the law gives every prisoner a complaint to the director, and then to the Ministry or the ombudsman (čl. 100 st. 1, 2); if that is 'drugo pravno sredstvo', nothing collides. Against it: the Ministry is the author of the ruling on the transfer, the law sets no time and no power to set the ruling aside, and an ombudsman only recommends (an inference, their law was not read for this); (3) čl. 113 st. 4 allows a law to exclude the dispute by exception 'u određenim vrstama upravnih stvari'; this law excludes it for all its acts, but that alone is not the claim. BIH-1859 and 3523 are about the same silence in the FBiH and Brčko laws and were measured against the laws on procedure, not a constitution. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Decided in MH-2635 (BihLaw.Findings.Bih3942.not_genuine : ¬ GenuineConflict). The claim was that excluding the appeal and the administrative dispute leaves no remedy. Čl. 149 st. 2 and čl. 6 st. 3 exclude these two by name and no other, and two remain. (1) The request to a court of the RS law on administrative disputes, čl. 53 and 54, which the search had not weighed: a natural person whose rights under the Constitution are breached by a final individual act may ask the district court for protection where no other is secured. It is a procedure of its own, made for that case. For a transfer that affects such a right, as family life (Constitution čl. 13), it is enough alone (no_collision_by_court_request). (2) The complaint of čl. 100, about 'svojih prava i zakonom zaštićenih interesa', to the director and then, by one not satisfied with the decision, to the Ministry or the ombudsman; čl. 101 has it examined for breaches of the Constitution and the laws. Constitution čl. 16 st. 2 guarantees 'žalbu ili drugo pravno sredstvo' and sets no condition on the body, its independence or its powers, so the complaint is read as such a remedy, and as protection 'na drugi način' (čl. 113 st. 2). This is an inference from the words, not a clause. The reading not taken: if the complaint does not count, because the Ministry made the ruling and the law gives no time limit and no express power to set it aside, a transfer that touches only an interest under the law, and no constitutional right, would collide (conflict_if_complaint_does_not_count, a control). Whether the remedies are effective in practice, and čl. 13 of the European Convention, are not decided here. The same holds for the other rulings without appeal named in the explanation (čl. 148, 149 st. 7, 150, 188 st. 1, 191 st. 7)."
 }

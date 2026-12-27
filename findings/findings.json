@@ -210297,9 +210297,21 @@
         "quote": "Zakonom se može propisati da se samo na osnovu odluke suda može odstupiti od načela nepovredivosti slobode i tajnosti dopisivanja i drugih oblika opštenja, ako je to neophodno radi provođenja krivičnog postupka ili radi bezbjednosti Republike."
       }
     ],
-    "explanation": "Who: the director of a closed prison. Witness: for reasons of order in the prison the director decides that all letters of a convicted prisoner to a friend are read; no court has decided anything. The law allows it; the Constitution lets a law depart from the secrecy of letters and other communication only on the basis of a court decision, and only for criminal proceedings or the security of the Republic. Čl. 198 st. 2 allows the same for prisoners serving life, without any reason. Čl. 96 st. 4 (denying letters and calls) touches the freedom of correspondence in the same way. The Constitution makes no exception for prisoners. Same constitutional rule as in the certified BIH-3756 (seizure of letters by the prosecutor). Doubts: (1) the judgment that imposed the prison sentence may be thought to be the court decision; it decides on liberty and says nothing on letters; (2) Constitution čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 to 11 of the European Convention, which asks for no court; not taken in BIH-3756, since the Convention does not limit wider rights; (3) 'kontrolišu' may mean a check for forbidden objects without reading; for telephone calls that reading is not possible. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "explanation": "Formalized and proved in MH-2635 (BihLaw.Findings.Bih3940.conflict : GenuineConflict, if the director finds that reasons of security require the control). Who: the director of a closed prison. Witness: the director decides that a prisoner's letters are read and tells the prisoner; a letter to a friend is read; no court has decided on the prisoner's letters. Čl. 96 st. 2 allows it; the Constitution lets a law depart from the secrecy of letters and other communication only on the basis of a court decision, and only where necessary for criminal proceedings or the security of the Republic. The witness supposes the control necessary, which favours the law: the missing court decision is enough. Čl. 198 st. 2 allows the same for prisoners serving life without asking for a reason, so there the conflict rests on no open term (conflict_life). The Constitution makes no exception for prisoners. Same constitutional rule as in the certified BIH-3756. Doubts and how they were decided. (1) The judgment that imposed the sentence may be thought to be the court decision; then a necessary control collides with nothing (no_collision_if_sentence_is_enough). Not taken: it decides on liberty and says nothing on letters, and čl. 3 st. 2 of the law leaves prisoners the rights the judgment did not take; but the Constitution does not say what the decision must name. (2) Constitution čl. 49 st. 5 has čl. 22 exercised in line with the European Convention, which asks for no court; if that replaced the court decision, nothing would collide (no_collision_if_convention_standard). Not taken, as in BIH-3756: the Convention does not limit wider rights. (3) 'Kontrolišu' may mean a check for forbidden objects without reading; then letters collide with nothing (no_collision_for_letters_if_objects), but listening to calls still does (conflict_for_calls). Čl. 96 st. 4 (denying letters and calls) is not part of the proof. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
     "found_in": "MH-2623",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3940",
+      "theorem": "BihLaw.Findings.Bih3940.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako to nalažu razlozi bezbjednosti",
+        "article": "čl. 96 st. 2",
+        "decided_by": "the prison director",
+        "why": "the law does not say what reasons of security are or when they require the control"
+      }
+    ]
   },
   {
     "id": "BIH-3941",
@@ -210317,6 +210329,15 @@
         "article": "čl. 183 st. 2",
         "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
         "quote": "U cilju neposrednog hvatanja odbjeglog lica, pripadnik službe obezbjeđenja i bez naredbe nadležnog suda o pretresanju, može ući u tuđi stan i ostale prostorije i po potrebi izvršiti pretres"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 11 st. 1 tač. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "zatvorenik je lice koje u kazneno-popravnoj ustanovi izdržava kaznu zatvora po pravosnažnoj sudskoj odluci izrečenoj u krivičnom ili prekršajnom postupku"
       },
       {
         "jurisdiction": "rs",
@@ -210346,16 +210367,20 @@
         "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
       }
     ],
-    "explanation": "Who: the prison guard. Witness: a person serving a prison sentence imposed in misdemeanour proceedings walks away from a work site and hides in a friend's flat; the friend refuses entry; nobody is in danger; the guard enters and searches without a court order. Čl. 183 st. 2 allows it for every escaped prisoner, and čl. 199 st. 1 applies the law to misdemeanour sentences. The Constitution allows a search without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. Escape is an offence only with force or a threat (RS Krivični zakonik čl. 344). Inference: 'zatvorenik' in čl. 183 is read to include persons serving misdemeanour sentences through čl. 199. For a prisoner convicted of a crime 'učinilac krivičnog djela' fits and nothing collides. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed here. Doubt: Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention); not taken in BIH-3757 and 3758. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "explanation": "Formalized and proved in MH-2635 (BihLaw.Findings.Bih3941.conflict : GenuineConflict). Who: the prison guard. Witness: a person serving a prison sentence for a misdemeanour walks away from a work site outside the prison, without force, and goes into the flat of an acquaintance who knows nothing of the escape; the guard follows at once; the acquaintance refuses entry; nobody is in danger; no court has been asked. Čl. 183 st. 2 lets the guard enter and, where needed, search. The Constitution allows that without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. That čl. 183 covers misdemeanour prisoners is no inference: čl. 11 st. 1 tač. 3 defines 'zatvorenik' as a person serving a sentence imposed in criminal or misdemeanour proceedings. The misdemeanour law (čl. 238) refers to this law and has no rule of its own on escape. Leaving a work site is an escape (čl. 184 st. 3) but a criminal offence only with force or a threat (RS Krivični zakonik čl. 344). For a prisoner convicted of a crime, or one who escaped by force, nothing collides (no_collision_if_criminal_sentence, no_collision_if_other_offence). Doubts and how they were decided. (1) The main one: 'učinilac krivičnog djela' may be read to cover everyone who flees a sentence; then nothing collides (no_collision_if_any_fugitive). Not taken: the law itself keeps criminal offences and misdemeanours apart (čl. 11 st. 1 tač. 1, 2). (2) Čl. 24 st. 3 may limit searches only and leave a mere entry to the law; the search still collides (conflict_if_list_for_search). (3) Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention) takes nothing away, as in BIH-3756. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
     "found_in": "MH-2623",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3941",
+      "theorem": "BihLaw.Findings.Bih3941.conflict"
+    }
   },
   {
     "id": "BIH-3942",
     "title": "Prisoner transferred to another prison against their will: no appeal and no administrative dispute (RS law on the execution of sanctions čl. 149 st. 2, 6 st. 3) vs the right to an appeal or another legal remedy (Ustav Republike Srpske čl. 16 st. 2, 113)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -210411,11 +210436,30 @@
         "article": "čl. 113 st. 4",
         "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
         "quote": "Samo zakonom se može, izuzetno, u određenim vrstama upravnih stvari, isključiti upravni spor."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 100 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Ukoliko zatvorenik nije dobio odgovor na upućenu pritužbu ili molbu ili nije zadovoljan odlukom, može podnijeti pismenu pritužbu Ministarstvu ili Instituciji ombudsmana za ljudska prava"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o upravnim sporovima",
+        "gazette": "Službeni glasnik Republike Srpske 109/05, 63/11",
+        "article": "čl. 53",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_upravnim_sporovima_0.zip",
+        "quote": "Fizičko lice čija su prava ili osnovne slobode zajemčene Ustavom Republike Srpske povrijeđena konačnim pojedinačinim aktom organa, ima pravo da zahtijeva zaštitu tih prava i sloboda kod suda, u skladu sa ovim zakonom, ako nije osigurana druga pravna zaštita."
       }
     ],
     "explanation": "Who: the authority that receives the remedy, and the prisoner. Witness: on the director's proposal the minister transfers a prisoner to a prison far from the family; the prisoner appeals and then sues. The law has both rejected: no appeal (čl. 149 st. 2), no administrative dispute against any individual act under it (čl. 6 st. 3). The Constitution guarantees everyone an appeal or another remedy against a decision on a right or a lawful interest, and lets a law exclude the appeal only if protection is ensured in another way. Excluding both leaves none. The same holds for čl. 148 st. 2 and 5, 149 st. 7, 150 st. 4 and 6, 188 st. 1 (conditional release) and 191 st. 7. Doubts: (1) a transfer may be thought to decide on no right or lawful interest of the prisoner; čl. 6 st. 3 itself speaks of acts on 'pravima i obavezama', and čl. 148 gives the prisoner a request of their own; (2) the main one: the law gives every prisoner a complaint to the director, and then to the Ministry or the ombudsman (čl. 100 st. 1, 2); if that is 'drugo pravno sredstvo', nothing collides. Against it: the Ministry is the author of the ruling on the transfer, the law sets no time and no power to set the ruling aside, and an ombudsman only recommends (an inference, their law was not read for this); (3) čl. 113 st. 4 allows a law to exclude the dispute by exception 'u određenim vrstama upravnih stvari'; this law excludes it for all its acts, but that alone is not the claim. BIH-1859 and 3523 are about the same silence in the FBiH and Brčko laws and were measured against the laws on procedure, not a constitution. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
     "found_in": "MH-2623",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "rejected_reason": "Decided in MH-2635 (BihLaw.Findings.Bih3942.not_genuine : ¬ GenuineConflict). The claim was that excluding the appeal and the administrative dispute leaves no remedy. Čl. 149 st. 2 and čl. 6 st. 3 exclude these two by name and no other, and two remain. (1) The request to a court of the RS law on administrative disputes, čl. 53 and 54, which the search had not weighed: a natural person whose rights under the Constitution are breached by a final individual act may ask the district court for protection where no other is secured. It is a procedure of its own, made for that case. For a transfer that affects such a right, as family life (Constitution čl. 13), it is enough alone (no_collision_by_court_request). (2) The complaint of čl. 100, about 'svojih prava i zakonom zaštićenih interesa', to the director and then, by one not satisfied with the decision, to the Ministry or the ombudsman; čl. 101 has it examined for breaches of the Constitution and the laws. Constitution čl. 16 st. 2 guarantees 'žalbu ili drugo pravno sredstvo' and sets no condition on the body, its independence or its powers, so the complaint is read as such a remedy, and as protection 'na drugi način' (čl. 113 st. 2). This is an inference from the words, not a clause. The reading not taken: if the complaint does not count, because the Ministry made the ruling and the law gives no time limit and no express power to set it aside, a transfer that touches only an interest under the law, and no constitutional right, would collide (conflict_if_complaint_does_not_count, a control). Whether the remedies are effective in practice, and čl. 13 of the European Convention, are not decided here. The same holds for the other rulings without appeal named in the explanation (čl. 148, 149 st. 7, 150, 188 st. 1, 191 st. 7)."
   },
   {
     "id": "BIH-3943",

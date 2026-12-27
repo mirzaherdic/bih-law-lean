@@ -88,3 +88,8 @@ Record: `documentation/screening/mh-2623.json`. Detention was compared in MH-96 
   number the tool reads; by hand: 'do' and 'preko' a year meet without overlap or gap.
 - Fractions of a sentence as computed values and shares of pay (S čl. 106; R čl. 119) are not supported by the tool.
 - Wrong references are mechanical and not recorded as defects.
+
+## Outcome of batch 2 (MH-2635)
+
+BIH-3940 and 3941 proved once (`BihLaw/Findings/Bih3940.lean`, `Bih3941.lean`). BIH-3942 rejected: the RS law on administrative disputes čl. 53 and 54 (a request to the district court, not read in MH-2623) and the complaint of
+R čl. 100 are remedies left beside the excluded appeal and dispute.

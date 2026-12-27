@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2635 · Execution of sanctions, batch 2: BIH-3940 (director's control of letters and calls) and BIH-3941 (home search for an escaped misdemeanour prisoner) proved once against the RS Constitution; BIH-3942 (transfer without appeal) rejected, two remedies remain
 - 2026-12-27 · MH-2628 · Candidate search of the RS Zakon o parničnom postupku: 5 candidates, BIH-3946 to BIH-3950 (service and filing by e-mail, incomplete claim, repeated breach on appeal, revision against a divorce judgment)
 - 2026-12-27 · MH-2623 · State, RS and Brčko laws on the execution of criminal sanctions searched; 13 candidates (BIH-3933 to 3945), three certify issues filed
 - 2026-12-27 · MH-2629 · Norms of the RS Zakon o izvršnom postupku, čl. 1 to 115 (607), every paragraph and list item linked; čl. 116 to 233 are MH-2630

@@ -20,6 +20,15 @@
       "rank": "law",
       "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
       "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 11 st. 1 tač. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "zatvorenik je lice koje u kazneno-popravnoj ustanovi izdržava kaznu zatvora po pravosnažnoj sudskoj odluci izrečenoj u krivičnom ili prekršajnom postupku"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
       "article": "čl. 199 st. 1",
       "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
       "quote": "Kazna zatvora izrečena u prekršajnom postupku izvršava se prema odredbama ovog zakona, ako posebnim zakonom nije drugačije određeno."
@@ -43,7 +52,11 @@
       "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
     }
   ],
-  "explanation": "Who: the prison guard. Witness: a person serving a prison sentence imposed in misdemeanour proceedings walks away from a work site and hides in a friend's flat; the friend refuses entry; nobody is in danger; the guard enters and searches without a court order. Čl. 183 st. 2 allows it for every escaped prisoner, and čl. 199 st. 1 applies the law to misdemeanour sentences. The Constitution allows a search without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. Escape is an offence only with force or a threat (RS Krivični zakonik čl. 344). Inference: 'zatvorenik' in čl. 183 is read to include persons serving misdemeanour sentences through čl. 199. For a prisoner convicted of a crime 'učinilac krivičnog djela' fits and nothing collides. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed here. Doubt: Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention); not taken in BIH-3757 and 3758. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "explanation": "Formalized and proved in MH-2635 (BihLaw.Findings.Bih3941.conflict : GenuineConflict). Who: the prison guard. Witness: a person serving a prison sentence for a misdemeanour walks away from a work site outside the prison, without force, and goes into the flat of an acquaintance who knows nothing of the escape; the guard follows at once; the acquaintance refuses entry; nobody is in danger; no court has been asked. Čl. 183 st. 2 lets the guard enter and, where needed, search. The Constitution allows that without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. That čl. 183 covers misdemeanour prisoners is no inference: čl. 11 st. 1 tač. 3 defines 'zatvorenik' as a person serving a sentence imposed in criminal or misdemeanour proceedings. The misdemeanour law (čl. 238) refers to this law and has no rule of its own on escape. Leaving a work site is an escape (čl. 184 st. 3) but a criminal offence only with force or a threat (RS Krivični zakonik čl. 344). For a prisoner convicted of a crime, or one who escaped by force, nothing collides (no_collision_if_criminal_sentence, no_collision_if_other_offence). Doubts and how they were decided. (1) The main one: 'učinilac krivičnog djela' may be read to cover everyone who flees a sentence; then nothing collides (no_collision_if_any_fugitive). Not taken: the law itself keeps criminal offences and misdemeanours apart (čl. 11 st. 1 tač. 1, 2). (2) Čl. 24 st. 3 may limit searches only and leave a mere entry to the law; the search still collides (conflict_if_list_for_search). (3) Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention) takes nothing away, as in BIH-3756. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3941",
+    "theorem": "BihLaw.Findings.Bih3941.conflict"
+  }
 }
