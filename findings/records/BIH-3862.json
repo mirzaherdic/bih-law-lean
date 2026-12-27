@@ -3,7 +3,7 @@
   "title": "Telling the injured party that no investigation will be conducted: within eight days (RS Zakon o krivičnom postupku čl. 46b st. 1) vs within three days (čl. 224 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "О неспровођењу истраге, као и о разлозима за то, тужилац ће обавијестити оштећеног и подносиоца пријаве у року од три дана."
     }
   ],
-  "explanation": "Who: the prosecutor. Witness: an order that no investigation will be conducted is made and the injured party is told on the sixth day: in time under čl. 46b st. 1, late under čl. 224 st. 5. Both provisions concern the same order, the same addressee and the same notice, and both owe their present wording to the law 15/21 (čl. 9 and 26), so neither is later. Doubts: (1) a prosecutor who acts within three days honours both, so the duties can be met together and only the length of the time limit is stated twice; (2) čl. 224 st. 5 may be the special rule for the order not to investigate, while čl. 46b also covers a stopped investigation and the abandonment of prosecution; (3) čl. 224 st. 5 may count its three days from another moment, since it names none. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
+  "explanation": "Who: the prosecutor. Witness: an order that no investigation will be conducted is made and the injured party is told on the sixth day: in time under čl. 46b st. 1, late under čl. 224 st. 5. Both provisions concern the same order, the same addressee and the same notice, and both stand in one act, so neither is later (čl. 46b was added by 15/21; the three days of čl. 224 st. 5 are of 53/12, where it was st. 4, and 15/21 only renumbered it and changed to whom the complaint goes). Doubts: (1) a prosecutor who acts within three days honours both, so the duties can be met together and only the length of the time limit is stated twice; (2) čl. 224 st. 5 may be the special rule for the order not to investigate, while čl. 46b also covers a stopped investigation and the abandonment of prosecution; (3) čl. 224 st. 5 may count its three days from another moment, since it names none. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
   "found_in": "MH-96",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3862",
+    "theorem": "BihLaw.Findings.Bih3862.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-97): BihLaw.Findings.Bih3862.not_genuine. Both provisions order the prosecutor to act within a maximum time, and the shorter time meets both: a notice within three days of the order, with the reasons (čl. 224 st. 5) and the instruction on the complaint (čl. 46b st. 1), honours both in every situation, also if the three days run from a later moment, which čl. 224 does not name (met_together). Only if čl. 46b gave the prosecutor a right to use all eight days would the pair collide, and then genuinely (conflict_if_window_is_a_right); its words 'дужан је' order and grant nothing. What remains is a drafting slip: two time limits for one notice."
 }

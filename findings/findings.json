@@ -205553,9 +205553,13 @@
         "quote": "Osumnjičeni, odnosno optuženi nije dužan iznijeti svoju odbranu niti odgovarati na postavljena pitanja."
       }
     ],
-    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 51 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 65 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 51 st. 2 to other users; (2) čl. 51 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the state law is read in the unofficial consolidated text to 65/18. Found in MH-96 (documentation/screening/mh-96.json).",
+    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 51 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 65 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 51 st. 2 to other users; (2) čl. 51 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the state law is read in the unofficial consolidated text to 65/18. Found in MH-96 (documentation/screening/mh-96.json). Proved in MH-97 (BihLaw.Findings.Bih3848.conflict): the conditions cross, since čl. 51 st. 2 binds every user of a searched device and čl. 6 st. 3 covers every question put to a suspect, so neither is the special rule, and no clause orders them. The finding is to be read for a suspect who has not waived the right not to answer (čl. 78 st. 3). Of the three duties of čl. 51 st. 2 (access, medium, information) only the last collides (no_collision_without_that_question); its penalty reaches only a refusal to hand the thing over. The doubts in Lean: (1) if čl. 6, as a basic principle, were an unwritten exception, nothing would collide (no_collision_if_principle_limits); (2) if the part of čl. 51 st. 2 on suspects were compared alone, it would be special and settle the pair (settled_if_divided), but the article names one class, the persons who use the devices; (3) if čl. 6 concerned examinations only, the conflict would remain for a question put in one, as in the witness (conflict_if_examination_only); (4) if čl. 65 st. 9 lifted the duty and not only the measures, no conflict would be left (no_conflict_if_st9_lifts_duty).",
     "found_in": "MH-96",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3848",
+      "theorem": "BihLaw.Findings.Bih3848.conflict"
+    }
   },
   {
     "id": "BIH-3849",
@@ -205584,9 +205588,13 @@
         "quote": "Осумњичени, односно оптужени није дужан да изнесе своју одбрану нити одговарати на постављена питања."
       }
     ],
-    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 115 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 129 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 115 st. 2 to other users; (2) čl. 115 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
+    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 115 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 129 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 115 st. 2 to other users; (2) čl. 115 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json). Proved in MH-97 (BihLaw.Findings.Bih3849.conflict): the conditions cross, since čl. 115 st. 2 binds every user of a searched device and čl. 6 st. 3 covers every question put to a suspect, so neither is the special rule, and no clause orders them. The finding is to be read for a suspect who has not waived the right not to answer (čl. 143 st. 3). Of the three duties of čl. 115 st. 2 (access, medium, information) only the last collides (no_collision_without_that_question); its penalty reaches only a refusal to hand the thing over. The doubts in Lean: (1) if čl. 6, as a basic principle, were an unwritten exception, nothing would collide (no_collision_if_principle_limits); (2) if the part of čl. 115 st. 2 on suspects were compared alone, it would be special and settle the pair (settled_if_divided), but the article names one class, the persons who use the devices; (3) if čl. 6 concerned examinations only, the conflict would remain for a question put in one, as in the witness (conflict_if_examination_only); (4) if čl. 129 st. 9 lifted the duty and not only the measures, no conflict would be left (no_conflict_if_st9_lifts_duty).",
     "found_in": "MH-96",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3849",
+      "theorem": "BihLaw.Findings.Bih3849.conflict"
+    }
   },
   {
     "id": "BIH-3850",
@@ -205615,9 +205623,13 @@
         "quote": "Osumnjičeni, odnosno optuženi nije dužan iznijeti svoju odbranu niti odgovarati na postavljena pitanja."
       }
     ],
-    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 51 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 65 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 51 st. 2 to other users; (2) čl. 51 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the consolidated text 33/13 with the amendments to 16/20 applied in this project. Found in MH-96 (documentation/screening/mh-96.json).",
+    "explanation": "Who: the suspect or accused whose own device is searched. Witness: during the search of a telephone the officer asks the suspect for its code. čl. 51 st. 2 binds everyone who uses the device to give the information needed for its use, with no exception for the suspect; čl. 6 st. 3 frees the suspect from answering any question. The same pair of the FBiH law is BIH-2143 (certified), with the same wording; this is a separate law. čl. 65 st. 9 limits the measures against a suspect who refuses to hand things over, not the duty to inform. Doubts: (1) čl. 6 is a basic principle and may be read as limiting čl. 51 st. 2 to other users; (2) čl. 51 st. 2 may be read as the narrower rule; (3) čl. 6 may concern examinations only. Text: the consolidated text 33/13 with the amendments to 16/20 applied in this project. Found in MH-96 (documentation/screening/mh-96.json). Proved in MH-97 (BihLaw.Findings.Bih3850.conflict): the conditions cross, since čl. 51 st. 2 binds every user of a searched device and čl. 6 st. 3 covers every question put to a suspect, so neither is the special rule, and no clause orders them. The finding is to be read for a suspect who has not waived the right not to answer (čl. 78 st. 3). Of the three duties of čl. 51 st. 2 (access, medium, information) only the last collides (no_collision_without_that_question); its penalty reaches only a refusal to hand the thing over. The doubts in Lean: (1) if čl. 6, as a basic principle, were an unwritten exception, nothing would collide (no_collision_if_principle_limits); (2) if the part of čl. 51 st. 2 on suspects were compared alone, it would be special and settle the pair (settled_if_divided), but the article names one class, the persons who use the devices; (3) if čl. 6 concerned examinations only, the conflict would remain for a question put in one, as in the witness (conflict_if_examination_only); (4) if čl. 65 st. 9 lifted the duty and not only the measures, no conflict would be left (no_conflict_if_st9_lifts_duty).",
     "found_in": "MH-96",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3850",
+      "theorem": "BihLaw.Findings.Bih3850.conflict"
+    }
   },
   {
     "id": "BIH-3851",
@@ -206145,7 +206157,7 @@
     "title": "Compensation for an unjustified conviction, charge rejected for lack of jurisdiction and no prosecution before the competent court: no right to it (RS Zakon o krivičnom postupku čl. 408 st. 1 tač. b) vs the claim may be decided exactly in that case (čl. 409 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -206178,14 +206190,19 @@
     ],
     "explanation": "Who: the Ministry of Justice and the court that decide on the claim. Witness: a final conviction is set aside on an extraordinary remedy, the charge is then rejected because the court has no jurisdiction, and four months later the prosecutor has still not prosecuted before the competent court. Čl. 408 st. 1 tač. b excludes the right exactly because the prosecutor did not prosecute; čl. 409 st. 3 lets the claim be decided exactly because the prosecutor did not. If the prosecutor did prosecute, tač. b does not exclude the right, but čl. 409 st. 3 speaks only of the case of tač. b. The parallel laws of the state and Brčko exclude the right where the prosecutor did prosecute (\"je preduzeo\", state čl. 432 st. 1 b, Brčko čl. 414 st. 1 b), so the word \"није\" looks like a drafting error; the RS text says it. Doubts: (1) a court may correct the error by reading čl. 408 with čl. 409 st. 3; (2) \"може се рјешавати\" may mean that the claim may be decided, and refused; (3) the negation should be compared with the gazette page of 53/12 before the finding is certified. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
     "found_in": "MH-96",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3861",
+      "theorem": "BihLaw.Findings.Bih3861.not_genuine"
+    },
+    "rejected_reason": "Settled within the act, proved in Lean (MH-97): BihLaw.Findings.Bih3861.not_genuine (settled). Čl. 409 st. 3 names its case by čl. 408 st. 1 tač. b, so every case of it is a case of the exclusion, narrowed to claims decided when three months have passed without a prosecution. It is the narrower rule and prevails. If the exclusion held there too, no claim that st. 3 lets be decided could succeed (always_collides_otherwise); read as the special rule, both keep a use, since the right stays excluded while the three months run (exclusion_keeps_a_use). That st. 3 is an exception is an inference, not a clause (the rule of docs/method/conflicts.md, 'A ban and a permission for one of its cases'). Readings not taken: if 'о захтјеву се може рјешавати' only lets the claim be decided, it is refused and nothing collides (no_collision_if_decide_only); if 'случај из тачке б)' meant only the rejection for lack of jurisdiction, without the second half of the item, the conditions would cross and the conflict would be genuine (conflict_if_only_rejection_meant), but the words refer to the whole item. The word 'није' in tač. b was compared with the text of 53/12 published by the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, Zakon_o_krivicnom_postupku_RS_53_12.pdf, a text copy, not a scan of the gazette page) and stands there too; the FBiH, state and Brčko laws say 'je preduzeo', so it may be an error of the legislator."
   },
   {
     "id": "BIH-3862",
     "title": "Telling the injured party that no investigation will be conducted: within eight days (RS Zakon o krivičnom postupku čl. 46b st. 1) vs within three days (čl. 224 st. 5)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -206207,9 +206224,14 @@
         "quote": "О неспровођењу истраге, као и о разлозима за то, тужилац ће обавијестити оштећеног и подносиоца пријаве у року од три дана."
       }
     ],
-    "explanation": "Who: the prosecutor. Witness: an order that no investigation will be conducted is made and the injured party is told on the sixth day: in time under čl. 46b st. 1, late under čl. 224 st. 5. Both provisions concern the same order, the same addressee and the same notice, and both owe their present wording to the law 15/21 (čl. 9 and 26), so neither is later. Doubts: (1) a prosecutor who acts within three days honours both, so the duties can be met together and only the length of the time limit is stated twice; (2) čl. 224 st. 5 may be the special rule for the order not to investigate, while čl. 46b also covers a stopped investigation and the abandonment of prosecution; (3) čl. 224 st. 5 may count its three days from another moment, since it names none. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
+    "explanation": "Who: the prosecutor. Witness: an order that no investigation will be conducted is made and the injured party is told on the sixth day: in time under čl. 46b st. 1, late under čl. 224 st. 5. Both provisions concern the same order, the same addressee and the same notice, and both stand in one act, so neither is later (čl. 46b was added by 15/21; the three days of čl. 224 st. 5 are of 53/12, where it was st. 4, and 15/21 only renumbered it and changed to whom the complaint goes). Doubts: (1) a prosecutor who acts within three days honours both, so the duties can be met together and only the length of the time limit is stated twice; (2) čl. 224 st. 5 may be the special rule for the order not to investigate, while čl. 46b also covers a stopped investigation and the abandonment of prosecution; (3) čl. 224 st. 5 may count its three days from another moment, since it names none. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
     "found_in": "MH-96",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3862",
+      "theorem": "BihLaw.Findings.Bih3862.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-97): BihLaw.Findings.Bih3862.not_genuine. Both provisions order the prosecutor to act within a maximum time, and the shorter time meets both: a notice within three days of the order, with the reasons (čl. 224 st. 5) and the instruction on the complaint (čl. 46b st. 1), honours both in every situation, also if the three days run from a later moment, which čl. 224 does not name (met_together). Only if čl. 46b gave the prosecutor a right to use all eight days would the pair collide, and then genuinely (conflict_if_window_is_a_right); its words 'дужан је' order and grant nothing. What remains is a drafting slip: two time limits for one notice."
   },
   {
     "id": "BIH-3863",

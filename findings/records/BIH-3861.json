@@ -3,7 +3,7 @@
   "title": "Compensation for an unjustified conviction, charge rejected for lack of jurisdiction and no prosecution before the competent court: no right to it (RS Zakon o krivičnom postupku čl. 408 st. 1 tač. b) vs the claim may be decided exactly in that case (čl. 409 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the Ministry of Justice and the court that decide on the claim. Witness: a final conviction is set aside on an extraordinary remedy, the charge is then rejected because the court has no jurisdiction, and four months later the prosecutor has still not prosecuted before the competent court. Čl. 408 st. 1 tač. b excludes the right exactly because the prosecutor did not prosecute; čl. 409 st. 3 lets the claim be decided exactly because the prosecutor did not. If the prosecutor did prosecute, tač. b does not exclude the right, but čl. 409 st. 3 speaks only of the case of tač. b. The parallel laws of the state and Brčko exclude the right where the prosecutor did prosecute (\"je preduzeo\", state čl. 432 st. 1 b, Brčko čl. 414 st. 1 b), so the word \"није\" looks like a drafting error; the RS text says it. Doubts: (1) a court may correct the error by reading čl. 408 with čl. 409 st. 3; (2) \"може се рјешавати\" may mean that the claim may be decided, and refused; (3) the negation should be compared with the gazette page of 53/12 before the finding is certified. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
   "found_in": "MH-96",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3861",
+    "theorem": "BihLaw.Findings.Bih3861.not_genuine"
+  },
+  "rejected_reason": "Settled within the act, proved in Lean (MH-97): BihLaw.Findings.Bih3861.not_genuine (settled). Čl. 409 st. 3 names its case by čl. 408 st. 1 tač. b, so every case of it is a case of the exclusion, narrowed to claims decided when three months have passed without a prosecution. It is the narrower rule and prevails. If the exclusion held there too, no claim that st. 3 lets be decided could succeed (always_collides_otherwise); read as the special rule, both keep a use, since the right stays excluded while the three months run (exclusion_keeps_a_use). That st. 3 is an exception is an inference, not a clause (the rule of docs/method/conflicts.md, 'A ban and a permission for one of its cases'). Readings not taken: if 'о захтјеву се може рјешавати' only lets the claim be decided, it is refused and nothing collides (no_collision_if_decide_only); if 'случај из тачке б)' meant only the rejection for lack of jurisdiction, without the second half of the item, the conditions would cross and the conflict would be genuine (conflict_if_only_rejection_meant), but the words refer to the whole item. The word 'није' in tač. b was compared with the text of 53/12 published by the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, Zakon_o_krivicnom_postupku_RS_53_12.pdf, a text copy, not a scan of the gazette page) and stands there too; the FBiH, state and Brčko laws say 'je preduzeo', so it may be an error of the legislator."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-97 · Criminal procedure, certify batch 1: BIH-3848, 3849, 3850 (suspect asked for the code of a searched device; state, RS, Brčko) proved once; BIH-3861 rejected (čl. 409 st. 3 is the narrower rule, 'није' confirmed in the second copy of 53/12), BIH-3862 rejected (two maximum times, the shorter meets both)
 - 2026-12-27 · MH-2589 · Criminal procedure batch 4: BIH-3857 to 3860 (expert costs on acquittal, state, RS, Brčko, FBiH) proved once; cross-check filed
 - 2026-12-27 · MH-102 · RS and Brčko misdemeanour laws searched within themselves, against other laws and the state law: 16 candidates (BIH-3867 to 3882), two from the threshold search
 - 2026-12-27 · MH-2586 · Cross-check of the civil procedure findings: BIH-3844, 3845, 3846 certified (second formalizations written blind; differences in their explanations).
