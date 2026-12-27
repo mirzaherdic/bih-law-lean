@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2505 · Certify batch 2 of the constitutions of Unsko-sanski and Tuzlanski kanton: BIH-3465, 3466, 3468, 3469, 3474 proved once (3474 restated from competence to duty_conflict)
 - 2026-12-27 · MH-2513 · Cross-check of BIH-3425, 3426, 3443, 3453 and 3458 (pending criminal proceedings as a bar to school and preschool posts, against ZKP FBiH čl. 19): BIH-3458 certified; the other four proved twice but stay candidates, because their provisions name no stage and čl. 19 may supply the first day
 - 2026-12-27 · MH-2512 · Cross-check of BIH-3506, 3510, 3511, 3512: BIH-3506 and 3510 (founding of courts in Zeničko-dobojski and Bosansko-podrinjski kanton) certified; BIH-3511 and 3512 proved twice, stay candidates on readings the text leaves open.
 - 2026-12-27 · MH-2510 · Cross-check of BIH-3462, 3463, 3464, 3467: BIH-3463 and 3464 certified; BIH-3462 and 3467 proved twice and left candidates on readings the text leaves open, like their twins

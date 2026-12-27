@@ -52,7 +52,25 @@
       "quote": "Odredbe ovog Zakona primjenjuju se i na državne službenike, i namještenike u gradskim i općinskim organima uprave i upravnim organizacijama"
     }
   ],
-  "explanation": "The pair of BIH-1421 (certified against the federal Constitution; BIH-1389 is the pair with the federal law on employees) inside the canton's own legal order. Addressee: the Government of the canton and the heads of the bodies, who watch the composition. Witness: a cantonal ministry, or a municipal body (čl. 93 of the law), employs while Annex 7 is not fully implemented, and one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates. Priority: the Constitution is of higher rank in the same legal order; that names the norm to apply and does not settle the pair. Open terms as in BIH-1421: the full implementation of Annex 7 and the margin of 'okvirno'. Doubt: with a wide enough margin a composition can meet both. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "explanation": "The pair of BIH-1421 (certified against the federal Constitution; BIH-1389 is the pair with the federal law on employees) inside the canton's own legal order. Addressee: the Government of the canton and the other bodies that supervise the composition (čl. 4 st. 2), and the heads of the bodies, fined for a staffing policy against čl. 4 (čl. 94 tač. a). Witness: a cantonal ministry employs while Annex 7 is not fully implemented, and one people's share in 1991 and in the last census differs by more than 'okvirno' tolerates (conflict); the same in a municipal body, under čl. 93 of the law and čl. VI.3 of the Constitution (conflict_municipal). Priority: constitution against law of one legal order; the higher rank names the norm to apply (constitution_prevails; čl. IX.2) and does not settle the pair, whatever the dates of the texts (conflict_any_dates). Čl. 93 gives way to a 'poseban zakon', which the Constitution is not. 'Okvirno' is a margin around the last census and no leave to take another census as the base, as decided for BIH-1421; where the 1991 share falls inside it nothing collides (no_collision_if_broadly). The Constitution's 'proporcionalno' may have a margin of its own: conflict_with_margin. Čl. X.11 of the canton's Constitution too has the 1991 results used in calculations. Doubts: (1) čl. 4 st. 1 is read body by body, as the fine of the head supposes; (2) for a municipal body both norms are read as measuring the same population, which čl. 4 does not name; (3) other bodies than ministries and municipal ones are left out. The census figures are not in corpus/: the witness uses illustrative shares (300 and 50 per mille). Proved once in MH-2505 (BihLaw.Findings.Bih3469.conflict). Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "okvirno odražava",
+      "article": "USK Zakon o državnoj službi čl. 4 st. 1",
+      "decided_by": "the Government of the canton and the other competent bodies that supervise the composition (čl. 4 st. 2)",
+      "why": "the law does not say how far the composition may depart from the census; the theorem assumes that the 1991 share lies outside the margin"
+    },
+    {
+      "term": "do potpune provedbe Aneksa 7.",
+      "decided_by": "not named by the Constitution of the canton; in a dispute, the Constitutional Court of the Federation",
+      "why": "the Constitution gives no criterion or body for when Annex 7 is fully implemented; the theorem assumes that it is not yet",
+      "article": "Ustav Unsko-sanskog kantona čl. IV.5 st. 2, VI.3 st. 2"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3469",
+    "theorem": "BihLaw.Findings.Bih3469.conflict"
+  }
 }

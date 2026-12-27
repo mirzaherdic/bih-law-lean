@@ -37,6 +37,8 @@ Compared within themselves and with:
 
 Each explanation names its twin on a parallel constitution, where there is one.
 
+MH-2505: BIH-3465, 3466, 3468, 3469 and 3474 proved once, 3474 restated as `duty_conflict`. BIH-3465 rests on reading the canton's own 'identična je listi … i definisana je na sljedeći način' as a list of its own words; its module proves the other reading as a control.
+
 ## The leads of the issue and of the corpus notes
 
 | Lead | Disposition | Reason |

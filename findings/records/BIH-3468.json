@@ -43,7 +43,19 @@
       "quote": "Uprava policije je kantonalna uprava u sastavu Ministarstva, čija se nadležnost, organizacija, rukovođenje i način rada i druga pitanja koja su od značaja za rad i funkcioniranje Uprave policije u okviru Ministarstva uređuje ovim zakonom."
     }
   ],
-  "explanation": "The pair of BIH-0390 (certified against the federal Constitution) inside the canton's own legal order, as BIH-3268 stands beside BIH-2272. Addressee: the Ministry of Internal Affairs and its Police Administration when they employ, and the Government of the canton. Witness: posts are filled while Annex 7 is not fully implemented, and one people's share of the canton's population differs between the census of 1991 and the last one; a composition that reflects one census does not reflect the other. The Ministry is one of the 'ministarstva kantona', and the Police Administration is part of it (law čl. 3 st. 1). Priority: the Constitution is of higher rank in the same legal order; that names the norm to apply and does not settle the pair. The canton's law on police officials uses the census of 1991. Open term, as in BIH-0390: 'do potpune provedbe Aneksa 7.' Doubt: whether 'u skladu je sa popisom' asks for a composition by the shares of 1991 or states how the proportion is measured; BIH-0390 decided the federal twin of the sentence (čl. V.1 tač. c) as the former. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "explanation": "The pair of BIH-0390 (certified against the federal Constitution) inside the canton's own legal order, as BIH-3268 stands beside BIH-2272. Addressee: the Ministry of Internal Affairs and its Police Administration when they employ, and the Government of the canton. Witness: the Ministry fills posts while Annex 7 is not fully implemented, and one people's share of the canton's population differs between the census of 1991 and the last one; a composition that matches one census does not match the other. The Ministry is one of the 'ministarstva kantona'; the Police Administration is part of it (law čl. 3 st. 1), and the witness does not depend on that. Priority: constitution against law of one legal order; the higher rank names the norm to apply (constitution_prevails; čl. IX.2) and does not settle the pair, whatever the dates of the texts (conflict_any_dates). Readings: 'u skladu je sa popisom' is the measure of the representation st. 1 orders, as BIH-0390 decided for the same sentence of the federal Constitution (čl. V.1 tač. c); čl. X.11 of the canton's Constitution too has the 1991 results used in calculations its constitution and laws require. Exact shares are not needed: with a margin on each side the norms collide where the two censuses lie further apart than both margins together (conflict_with_margins). Where a people's share is the same in both censuses nothing collides (no_collision_equal_shares). The census figures are not in corpus/: the witness uses illustrative shares (300 and 50 per mille). The canton's law on police officials uses the census of 1991. Proved once in MH-2505 (BihLaw.Findings.Bih3468.conflict). Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "do potpune provedbe Aneksa 7.",
+      "decided_by": "not named by the Constitution of the canton; in a dispute, the Constitutional Court of the Federation",
+      "why": "the Constitution gives no criterion or body for when Annex 7 is fully implemented; the theorem assumes that it is not yet",
+      "article": "Ustav Unsko-sanskog kantona čl. IV.5 st. 2"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3468",
+    "theorem": "BihLaw.Findings.Bih3468.conflict"
+  }
 }

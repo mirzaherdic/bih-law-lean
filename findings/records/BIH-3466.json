@@ -34,7 +34,19 @@
       "quote": "U članu IV.A.17a tekst iza riječi: “sistem javnog informisanja”, a koji glasi: “i druga pitanja koja bi se tretirala kao pitanja od vitalnog nacionalnog interesa, ukoliko tako smatra 2/3 jednog od klubova delegata konstitutivnih naroda u Domu naroda”, briše se."
     }
   ],
-  "explanation": "The twin of BIH-3019 and BIH-3272. Addressee: the Assembly deciding with which majority a proposal passes. Witness: a law of the canton on communal services that touches none of the named interests; two thirds of one people's club consider it a vital interest. Under čl. 26a the question is thereby on the list; under the federal list as it reads since 79/22 it cannot be. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubts: (1) the reference 'član IV.5.17.a' is read as one to čl. IV.A.17a as it stands today; (2) čl. V.7a tač. 4 and V.7b let a club declare that a question is one of the list, which presupposes the list; (3) stricter protection could be seen as an addition, but čl. V.7a tač. 1 says 'identična'. Text: the canton's Constitution of 7/97 with its 82 amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "explanation": "The twin of BIH-3019 and BIH-3272, both certified. Addressee: the Constitutional Court of the Federation, which decides finally whether an act of the Assembly concerns a vital interest, and the Assembly, which must then treat the act as adopted or not. Witness: a cantonal law on communal services has the majority of all deputies; two thirds of one people's club declare it a vital interest and the club votes against; the Court finds that it touches none of the eight interests the federal list names. Under čl. 26a the club's view itself puts the question on the list, so the law fails (čl. 26c st. 3); under the federal list as it reads since 79/22 it is not on it, and the law is adopted (čl. V.7b st. 5). NOT AT THE VOTE, where the candidate placed the clash: there both texts ask a majority in every club once two thirds of a club 'odluči' that an act concerns a vital interest (čl. 26c st. 1, čl. V.7b st. 1; theorem same_vote). THE FEDERAL REFERENCE: 'identična je listi sadržanoj u članu IV.5.17.a. ovog ustava' is read as following čl. IV.A.17a as amended, as decided for the twins: it names an article of the same Constitution in the present tense, and Amendments CXXVI and CXVIII send the cantonal procedure to a čl. IV.A.18 that speaks of the interest 'definiran članom IV.A.17a ovog Ustava'. This is an inference; with the list fixed at its old text nothing collides (no_conflict_if_fixed). Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply (federal_prevails) but does not remove the collision. Unlike the Constitution of Unsko-sanski kanton (BIH-3465), čl. 26a does not mention the federal list, so its last item can only be read as the canton's own. Other doubts: (1) the Court may in practice weigh the interest for itself, but 'ukoliko tako smatra' leaves it nothing to weigh; (2) stricter protection in the canton is no permitted addition, as čl. V.7a tač. 1 says 'identična'. Proved once in MH-2505 (BihLaw.Findings.Bih3466.conflict). Text: the canton's Constitution of 7/97 with its 82 amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "da li se dati zakon, propis ili akt odnosi na vitalni interes konstitutivnog naroda",
+      "article": "čl. 26c st. 2",
+      "decided_by": "the Constitutional Court of the Federation of BiH",
+      "why": "whether an act touches an interest as wide as 'identitet jednog konstitutivnog naroda' is weighed in each case; the theorem assumes that it touches none of the eight the federal list names"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3466",
+    "theorem": "BihLaw.Findings.Bih3466.conflict"
+  }
 }
