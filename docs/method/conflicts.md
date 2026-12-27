@@ -5,6 +5,7 @@ Part of the method (`docs/method.md`). Read for every issue that searches, certi
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law, two fine ranges or two penalty bands for one act.
 `docs/method/conflicts--companies-and-registration.md`: company laws and the registration of businesses.
+`docs/method/conflicts--constitutions-and-elections.md`: constitutions (state, entity, cantonal) and the election law: duties and limits they set, the quorum of the Constitutional Court, seats kept for the constituent peoples, vital national interests.
 `docs/method/conflicts--data-protection.md`: the state data protection law of 2025 against older acts, and against the property laws.
 
 ## What counts as a conflict
@@ -138,52 +139,6 @@ Decided in MH-2367 (BIH-3337), MH-2375 (BIH-3371 to 3373) and MH-2377 (BIH-3331,
   of the agreements of Aneks I to all persons without discrimination; a finding on the Covenant against a state law needs that norm and its open term (`BihLaw/Findings/Bih3371.lean`, not to be opened in its cross-check).
 - **A duty of an authority to refuse** is met by the authority's duty under the treaty (Ustav BiH čl. II st. 6): a `duty_conflict`. A ban on the person's own act is a `permission_conflict`.
 
-## Constitutions against the laws that carry them out
-
-Decided in MH-2475:
-
-- **Look for the constitutional court's reading of the very clause first.** 'Mogu imati … pod uslovom da' (Constitution of BiH čl. I st. 7 tač. d, dual citizenship under a treaty) reads like a ban without the condition; the Court held in U 9/11,
-  §§ 35 and 37, that it orders nobody to give up the other citizenship (BIH-3745, rejected). Where the judgment decided another case, say so, and prove the literal reading as a control.
-- **A duty with no time and a duty with a date, on different bodies**: write the whole course of events with the times other laws set, and look for one that meets all of them, also if the first duty is due at once (BIH-3751, rejected).
-- **A limit that follows a figure outside the law** (the cost of living): put the figure into the situation and prove for which values the norms collide. A witness may use an official figure that was read; name it, its source, and that it is not in `corpus/` (BIH-3752).
-- **'Može obavljati najviše jednu …'** (election law čl. 1.8 st. 4, offices held together; MH-2558, BIH-3747, proved twice): a permission or only a limit. Čl. 1.10 st. 1 tač. 8 of that law ends a mandate for offices incompatible
-  'kao što je predviđeno zakonom', not 'ovim zakonom', which speaks for a limit. The text leaves it open: the finding stays a `candidate`. Prove both readings.
-
-## The Constitution of Republika Srpska against the election law
-
-Decided in MH-2480 and MH-2564 (BIH-3764, 3766, 3767, certified):
-
-- **The Constitutional Court applies the state law** (U-29/25 §§ 64 to 68, end of the President's mandate; U-12/24 §§ 40 to 45, conduct of elections): that names the norm to apply and settles nothing. Neither decision discusses čl. 70, 72 or 87.
-- **Čl. 87 as a closed list, 'raspisuje' as the act of one body, the four years of čl. 72 as those of the deputies elected** are inferences: say so, and prove the other reading as a control.
-
-## The quorum of the Constitutional Court of BiH
-
-Decided in MH-2528 on čl. VI st. 2 tač. a of the Constitution ('Većina svih članova suda sačinjava kvorum'):
-
-- **It binds a chamber** that meets in a session of the Court and decides in its name (BIH-3548, certified): the sentence has no limit to the full Court. An inference: prove the other reading as a control.
-- **Whether it binds an act made because no session can be held** (the president's interim measure, BIH-3549) is left open: a quorum can be read as a condition of meeting only. The finding stays a candidate.
-
-## Cantonal constitutions against the election law
-
-Decided in MH-2426 and MH-2504 (BIH-3507, proved once; 3470, 3471, certified in MH-2570) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, certified in MH-2565; 3472, 3473, certified in MH-2570):
-
-- **A bar on candidates that the election law does not have**: čl. 1.4 st. 1 gives the right to be elected 'u skladu s odredbama ovog zakona', so with that law's own limits only. An inference: prove as a control that nothing collides if cantons
-  might add bars. For appointed offices it grants nothing.
-- **Read čl. 1.6 to 1.7b together**: čl. 1.7b bars for ever whoever was convicted of war crimes, so only a person indicted who obeys the court, or convicted of something else, is a witness.
-- **A term extended in war or an emergency**: the four-year rules of the federal Constitution (čl. V.5 st. 2, VI.3 st. 2) and of the election law have no such exception, and čl. 14.2 has its own answer for an election that cannot be held. An
-  inference: prove as a control that nothing collides if those rules only secure the seat for four years. A paragraph beside the extension with the same four years is the rule it excepts, no conflict.
-
-## Seats and offices kept for the constituent peoples
-
-A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified; the RS twin is BIH-3771):
-
-- **Against Protocol 12 čl. 1**, not only against čl. II st. 4 of the same Constitution: the Protocol is another act of another rank and applies directly (Ustav BiH čl. II st. 2), so the question whether the seat rule is the special rule of its act does not
-  reach it. Prove the pair within the Constitution on both readings.
-- **Which prevails is disputed** (čl. II st. 2 against the Constitutional Court's U 5/04, reported in U 14/12 § 47). It names the norm to apply and settles nothing: set no `outranks` over the Constitution of BiH.
-- **'Diskriminacija' is an `OpenTerm`** that courts have decided: Presidency and House of Peoples of BiH, Sejdić and Finci (27996/06), Zornić (3681/06), Pilav (41939/07, a people in the other entity, Presidency only); presidents and vice-presidents of both
-  entities, Constitutional Court U 14/12 (26. 3. 2015; ustavnisud.ba, `uploads/odluke/_bs/U-14-12-734865.pdf`). Read them for the office at hand, and keep the hypothesis.
-- **'Pravo utvrđeno zakonom'** is not only the right as the election law bounds it: the right to be elected (Izborni zakon čl. 1.4) is one although the same law keeps the person out (Sejdić and Finci, § 54). Prove the other reading as a control.
-
 ## A law that refers a matter to another law
 
 One article of a law says that a matter is laid down by another law ('Odredbama Zakona o … propisani su …'), and another of its articles has a rule that meets that law. Decided in MH-2439 on the law on courts of Brčko, čl. 38 st. 1 (BIH-3605, 3607, rejected; BIH-3606, certified):
@@ -199,13 +154,6 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
 - **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
 
-## A canton's list that calls itself identical to a federal one
-
-Decided in MH-2571 on the vital national interests (BIH-3465, proved twice, left a candidate; BIH-3466, certified):
-
-- **'Identična je listi sadržanoj u … Ustava Federacije i definisana je na sljedeći način'**: after the federal list was amended, the words can mean the federal list of today or the list written out. The text does not decide, and the conflict rests on it:
-  prove both, and leave the finding a `candidate`. A canton's list that names no other list is its own, and the pair can be certified.
-
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):
@@ -214,19 +162,6 @@ One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', th
   čl. 158 st. 3): write that rule as an `Exception` of the norm without the proviso. This is an inference: say so, and keep the fixed consequence as the reading not taken.
 - **It does not reach** a law that excludes the proof ('ne može se dokazivati suprotno', FBiH Zakon o bankama čl. 210 st. 3), or a 'smatra se' that classes or defines something (night work, a type of contract).
 - In another legal order read that order's own procedure law first.
-
-## General majority rules and tasks given to other rules
-
-Decided in MH-2261 on the Constitution of Kanton 10:
-
-- **A general majority rule** ('Ostale odluke … donosi natpolovičnom većinom') says how many votes a decision needs, not that nothing else can be asked. A higher act that adds a condition for some acts (the
-  clubs' majorities, FBiH čl. V.7b) can be met together with it: reject, and prove the other reading as a control (BIH-3255). Where the lower text lays down the majorities of that same procedure, compare them (BIH-2999).
-- **'Propisima osigurat će se …'** gives a task to whoever writes those rules. It binds nobody who applies the rules in force, so it does not collide with them (BIH-3263). A right the text itself gives
-  ('garantuje se jedno mjesto'), with the rules only for carrying it out, is not covered (BIH-3006).
-- **A sentence that only describes a body** ('Nacionalna struktura poslanika u Skupštini odražava …'), with no authority, means or measure, is such a task too, where the same text's election rules know only votes and lists
-  (MH-2426, BIH-3508, rejected). 'Mora odražavati' or a task given to a named body is not covered.
-- **Two paragraphs that name the same persons, one in the plural ('tvrde'), one in the singular ('tvrdi')**, and take over a model that divides 'više od jednog' from 'samo jedan': read them as that division, and prove the literal
-  'ili' as a control (MH-2426, BIH-3504, rejected; with other words BIH-3020).
 
 ## Two laws that each claim priority
 
@@ -299,15 +234,6 @@ RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code
 - **A bylaw with such a bar** collides (BIH-3499, certified), unless a law lays the same bar down. Read that law's list with its earlier text: in the school law čl. 102 st. 4 'za krivična djela …' belongs to the convictions too (41/18, before 55/23).
 - **The witness**: čl. 9 st. 4 applies the law in force at the time of the offence to its consequences too, so take an offence after 18 July 2017 and a sentence that can have been served since.
 
-## The Constitution of Republika Srpska against a law of the entity
-
-Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certified in MH-2562; BIH-3760 to 3763, certified in MH-2563; BIH-3777, rejected):
-
-- **Rank does not settle** (čl. 108 st. 1), so the pair turns on what the Constitution's words cover. An exception for urgency it writes in one article (čl. 15 st. 4, 24 st. 3) is not read into another (čl. 22).
-- **Čl. 49 st. 5 and 6** (one sentence in the source) has čl. 13, 22 to 26, 28 and 30 exercised in line with čl. 8 to 11 of the Convention. It does not take away what the Constitution gives beyond them (Convention čl. 53; čl. 49 st. 3). An inference: say so and prove the other reading as a control.
-- **A right 'pod uslovima utvrđenim zakonom'** (strike, čl. 42): a rule on how it is used, whose breach costs only the protection of that right, is such a condition and no limit on another freedom (assembly, čl. 30). An inference too. Look first for a fine: a rule with a fine forbids the act itself.
-- **Before testing a law against čl. 30**, read the law on public assembly (118/08): it is later than the strike law, and covers every organised gathering in a suitable place.
-
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
@@ -336,6 +262,7 @@ Decided in MH-2583:
 - **A base that takes all revenue 'osim prihoda koji u skladu sa ovim zakonom imaju drugačiji tretman'** (RS Zakon o porezu na dobit čl. 6) leaves out income another article taxes finally (čl. 47 st. 2): write it as an `Exception` of the duty to
   include (BIH-3841, rejected). An inference: prove the conflict without it as a control.
 - **'Obveznik je i …'** adds a liability; it is no permission to leave out what another paragraph taxes. A company that is resident and non-resident by the act's words can honour both (BIH-3843, rejected). Prove the reading as a limit as a control.
+- **'Ulaze u prihode koji se oporezuju u skladu sa ovim zakonom'** (čl. 22 st. 4) against income čl. 7 leaves out (MH-2585, BIH-3840, proved twice): the last words may bring in čl. 7, and no clause decides. Prove both; the finding stays a `candidate`.
 
 ## Expert costs in the criminal procedure laws
 

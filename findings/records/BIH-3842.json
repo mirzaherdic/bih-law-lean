@@ -3,7 +3,7 @@
   "title": "RS minister to adopt the rulebook on tax depreciation under čl. 12a within 90 days 'od dana stupanja na snagu ovog zakona' (Zakon o porezu na dobit čl. 61 t. 2, rewritten by 1/17): the time ended in March 2016, before čl. 12a existed",
   "kind": "impossible_duty",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "stupa na snagu 1. januara 2016. godine."
     }
   ],
-  "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2583): proved as BihLaw.Findings.Bih3842.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0595 and 3833. The Assembly's adopted text of 1/17 was read (narodnaskupstinars.net, a source of meta.json): čl. 6 inserts čl. 12a, čl. 20 rewrites t. 2 and 5 and leaves the opening words of čl. 61, čl. 22, the final article, sets entry into force on 1 January 2017 and no period of its own for bylaws; adopted on 28 December 2016. Complying means adopting the rulebook by 31 March 2016 and not before 28 December 2016. Counted from 1/17's entry into force the duty can be met, until 1 April 2017 (amendingLaw_meetable). The rulebook in corpus/ (96/17) was adopted on the basis of čl. 12a st. 8. The paragraph is st. 9 since 58/19; the reference in t. 2 was not changed.",
+  "explanation": "1/17 added čl. 12a, and its čl. 20 rewrote t. 2 (until then 'Pravilnik o primjeni godišnjih amortizacionih stopa (član 12. stav 12)') and t. 5 of čl. 61, leaving the opening words; t. 5 has the same fault. Severity low: a slip of drafting (model BIH-0595), and a rulebook exists. Doubts: (1) the opening words, read with the amending law, may count from 1 January 2017, and then the duty could be met; (2) a rulebook on depreciation was already due under the text of 2015, so only the new legal basis is new. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2583): proved as BihLaw.Findings.Bih3842.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0595 and 3833. The Assembly's adopted text of 1/17 was read (narodnaskupstinars.net, a source of meta.json): čl. 6 inserts čl. 12a, čl. 20 rewrites t. 2 and 5 and leaves the opening words of čl. 61, čl. 22, the final article, sets entry into force on 1 January 2017 and no period of its own for bylaws; adopted on 28 December 2016. Complying means adopting the rulebook by 31 March 2016 and not before 28 December 2016. Counted from 1/17's entry into force the duty can be met, until 1 April 2017 (amendingLaw_meetable). The rulebook in corpus/ (96/17) was adopted on the basis of čl. 12a st. 8. The paragraph is st. 9 since 58/19; the reference in t. 2 was not changed. Cross-check (MH-2585, BihLaw.Findings.Bih3842CrossCheck.defect : ImpossibleDuty, built and committed before the first module and this explanation were opened): certified on the same reading, that 'ovog zakona' in čl. 61 is the law whose entry into force čl. 64 dates. Same duty, same addressee, same end of the time (31 March 2016), same witness (the Minister on 1 January 2017 with no rulebook under čl. 12a), and the same control: counted from 1/17 the duty can be met (counted_from_amendment_meetable). Differences, none of which changes the result: (1) the day before which nobody can comply is the adoption of 1/17 (28 December 2016) in the first, its entry into force (1 January 2017) in the second, which rests it on the Constitution of Republika Srpska čl. 108 st. 2 and 110 st. 1; the first's earlier bound asks less and both lie after 31 March 2016; (2) a rulebook already adopted counts as compliance in the first and takes the situation out of the scope in the second; (3) the second makes the basis in čl. 12a part of the conduct, the first builds it into the earliest day; (4) the second proves the duty impossible in every situation it governs (impossible_everywhere). The second session read čl. 20 to 22 of 1/17 again, in the gazette page and in the Assembly's text: no period of its own for bylaws. The rulebook of 2015's text (47/16) was replaced by the one under čl. 12a (96/17 čl. 10), which fits the reading that t. 2 asks for another rulebook since 1/17. No error was found in the first module.",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3842",
-    "theorem": "BihLaw.Findings.Bih3842.defect"
+    "theorem": "BihLaw.Findings.Bih3842.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3842CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3842CrossCheck.defect",
+      "issue": "MH-2585"
+    }
   }
 }
