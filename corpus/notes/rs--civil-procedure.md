@@ -26,6 +26,30 @@ Act: `rs/zakon-o-parnicnom-postupku`
   - čl. 254 st. 3 ('увијек') beside st. 2 (the value of čl. 237);
   - čl. 247 st. 4, 5 after U-101/20: how far a rejection of the revision must be explained now rests on čl. 200 st. 1.
 
+## Zakon o parničnom postupku: norms of čl. 268 to 382b (MH-2626)
+
+Act: `rs/zakon-o-parnicnom-postupku`
+
+- **Norms**: 549, every paragraph and list item of security measures, parties, representatives and proxies, language, value of the dispute, time limits, hearings, restoration, submissions, delivery, exclusion and recusal,
+  joinder, intervention, records, interruption, stay and discontinuance. Written as in MH-2625, beside the FBiH norms of MH-2022 and MH-2023, with the RS words `proposer / opponent of the security measure (predlagač / protivnik obezbjeđenja)`,
+  `submitter (podnosilac)`, `restoration to the previous state (povraćaj u pređašnje stanje)`. Čl. 344 is deleted and has no norm. Value keys of čl. 337v: `time_of_day_max`, `time_of_day_over`.
+- **Differs from the Federation**:
+  - čl. 278a (27/24): temporary measures under a special law, reply within three days; čl. 337 st. 1, 337v, 351 st. 8 (27/24): delivery by e-mail, not for the documents of čl. 347;
+  - čl. 298: the notice on a temporary representative goes only to the RS gazette and the notice board; čl. 301 st. 2: the court informs only the bar association;
+  - čl. 301b st. 1: an advocate represents the party in revision proceedings unless the party is one; there the revision is brought through an advocate;
+  - čl. 337 st. 3: without data on identity the server does not deliver, and there is no paragraph on the court police; čl. 337b st. 3 is the appeal of the advocate, so later paragraphs have other numbers;
+  - čl. 345 has no written notice after delivery to another person; čl. 349 st. 2 speaks of a legal person that is **not** entered in a register, there of one that is;
+  - čl. 375a st. 2: the court enables audio recording of the main trial when a party asks; čl. 375v is the FBiH čl. 375c, with 15 days (there 8) to ask for a transcript;
+  - čl. 378 tač. 2 (only if the party has no proxy) and tač. 4 (also liquidation).
+- **Leads, read but not searched or decided** (for MH-2628):
+  - čl. 337b st. 6 collects documents 'на начин одређен у ст. 3. и 4.', but st. 3 is the advocate's appeal: the way is in st. 4 and 5;
+  - čl. 349 st. 2 (not registered) beside st. 3 (the seat 'уписаног у регистру') and st. 4 (the registered seat of the legal person of st. 1);
+  - čl. 337v st. 4 ('увијек' by e-mail to authorities, companies, advocates) beside st. 1 (at request and with approval) and čl. 337b st. 2 (advocates through the boxes); st. 5 gives a decision on a request that st. 4 does not clearly require;
+  - čl. 337v st. 2 ties the day of receipt to 14:00, čl. 325 st. 3 to the time on the verification of the signature; čl. 334 st. 1 takes an e-mail as signed once it names the sender, st. 4 demands a qualified signature;
+  - čl. 278a st. 3 applies čl. 282 to temporary measures, whose st. 1 allows an appeal and st. 6 excludes one against a 'привремена мјера обезбјеђења';
+  - čl. 375a st. 2 (the court 'ће омогућити' recording) beside st. 1 (can be recorded) and st. 3 (the court decides); čl. 375v st. 1 (eight days to transcribe) and st. 4 (15 days to ask, from the making of the recording);
+  - čl. 371a st. 3 joins its three conditions with 'и', though each reads like a ground of its own; čl. 282 st. 2 delivers the appeal to the opponent also where the opponent is the appellant.
+
 ## Zakon o parničnom postupku: norms of čl. 383 to 461 (MH-2627)
 
 Act: `rs/zakon-o-parnicnom-postupku`

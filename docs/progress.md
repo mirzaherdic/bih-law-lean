@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2626 · Norms of the RS Zakon o parničnom postupku, part 3 (čl. 268 to 382b): 549 norms, every paragraph and list item linked; differences from the FBiH law and leads for MH-2628 in corpus/notes/rs--civil-procedure.md
 - 2026-12-27 · MH-2633 · Cross-check: BIH-3886 to 3889 (state and Brčko enforcement laws: compensation for bodily impairment, guaranteed salary above 1.000 KM) proved twice; none certified, all four stay candidates on readings the text leaves open
 - 2026-12-27 · MH-2617 · RS Zakon o izvršnom postupku ingested (59/03 to 119/26): 241 articles, 77 edits from nine amending laws; two misprinted references (LINT-00354, 00355); extraction in two parts and a candidate search filed
 - 2026-12-27 · MH-2632 · Certify enforcement procedure, batch 3: BIH-3894 rejected with a theorem (FBiH čl. 138 st. 4 lifts only the limit of st. 1, not that of st. 2)
