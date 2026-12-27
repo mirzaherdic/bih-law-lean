@@ -3,7 +3,7 @@
   "title": "Brčko worker's salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (Zakon o izvršnom postupku čl. 157 st. 2) vs at most one half or one third of the salary (Zakon o radu čl. 97 st. 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -37,5 +37,10 @@
   "explanation": "Who: the court and the employer enforcing an ordinary claim on a worker's salary. Example: 2.000 KM. By the enforcement law a third of the first 1.000 KM and the whole of the rest can be taken, 1.333 KM; by the labour law at most a third of the salary, 666 KM. Priority: the enforcement law is of 2013 (39/13), the labour law of 2019 (34/19). The enforcement rule covers also pensions and other income, the labour rule also salaries up to 1.000 KM. Doubts: (1) čl. 97 st. 2 sends forced enforcement on a salary to the rules on enforcement, so st. 3 may be a summary that gives way. (2) In the other direction čl. 1 st. 1 of the enforcement law gives way where a special law says otherwise, and the labour law is the later one, so the pair may be settled for čl. 97 st. 3. The two references point at each other, which is why it is kept. (3) Which amendment wrote čl. 157 st. 2 as it stands (47/17, 2/21 or 19/26) was not read; a date after 2019 would turn the order of time. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
   "found_in": "MH-2584",
   "found_at": "2026-12-27",
-  "explanation_bs": "Od plate od 2.000 KM po Zakonu o izvršnom postupku može se uzeti trećina prvih 1.000 KM i cijeli ostatak, a po Zakonu o radu najviše trećina plate."
+  "explanation_bs": "Od plate od 2.000 KM po Zakonu o izvršnom postupku može se uzeti trećina prvih 1.000 KM i cijeli ostatak, a po Zakonu o radu najviše trećina plate.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3892",
+    "theorem": "BihLaw.Findings.Bih3892.not_genuine"
+  },
+  "rejected_reason": "Settled for the labour law, proved in Lean (MH-2615): BihLaw.Findings.Bih3892.not_genuine (settled). The words do collide (collision: 1.333 KM against 666 KM of a salary of 2.000 KM). Čl. 157 st. 2 is word for word that of the enforcement law as adopted (39/13, in force 5. 12. 2013; 47/17 and 2/21 do not touch it), čl. 97 that of the labour law as adopted (34/19, in force 1. 1. 2020), so the labour law is later. The conditions cross (pensions; salaries up to 1.000 KM), so lex specialis orders nothing and the later law prevails: at most a half or a third of a worker's salary. Čl. 1 st. 1 of the enforcement law, which gives way to a special law, points the same way (settled_with_clause). An inference, not a clause: čl. 97 st. 2 sends to the enforcement rules for how enforcement is carried out, not for its limit, which st. 3 of the same article sets; and the enforcement law, one rule for all income, is not the special law on salaries that čl. 1 of the labour law gives way to. If either were a clause by which čl. 97 st. 3 gives way, the conflict would be genuine (conflict_if_st2_gives_way, conflict_if_each_gives_way)."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2615 · Certify enforcement procedure, batch 2: BIH-3886 to 3889 proved once; BIH-3892 rejected with a theorem (the later labour law prevails); BIH-3894 left for batch 3
 - 2026-12-27 · MH-2614 · Cross-check of two enforcement findings: BIH-3885 certified (late appeal before the Court of BiH: panel or single judge); BIH-3891 (Brčko, satisfaction before finality) proved twice, stays a candidate because čl. 15 st. 5 can be read as the narrower rule
 - 2026-12-27 · MH-2619 · RS law on the execution of criminal and misdemeanour sanctions: 610 norms of čl. 1–106, every paragraph and list item read; čl. 107 to the end remain (MH-2622)
 - 2026-12-27 · MH-2616 · RS Zakon o parničnom postupku ingested (58/03 with seven amending laws to 29/26; 514 articles). Čl. 247 st. 6 struck by U-101/20; Constitutional Court decisions in 105/08 and 45/09 not found

@@ -229,6 +229,7 @@ Built by `scripts/corpus/civil_procedure.py` from the Assembly's register (`skup
 
 - **Also in the register**: the enforcement law as adopted (39/13) with 47/17, 2/21 and 19/26, and the earlier civil procedure law (8/09, 52/10, 27/14), which still governs cases begun
   before 28/18 (its čl. 458, 462). Not ingested.
+- **Čl. 155 and 157 of the enforcement law** read word for word as in 39/13; 47/17 and 2/21 do not touch them (read for BIH-3892, MH-2615, 27. 12. 2026). The register's page then listed no file for 19/26, so that act was not read.
 - **Not read**: the gazette pages, so the dates of publication of 28/18 and 6/21 are not known.
 
 ## Bankruptcy and liquidation laws (MH-2321)
