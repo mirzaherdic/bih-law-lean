@@ -279,6 +279,21 @@ Acts: `rs/zakon-o-strajku`, `rs/zakon-o-zastiti-na-radu`, `rs/zakon-o-mirnom-rje
 - **Leads, disputes law**: the report is due within 30 days of taking over the case (čl. 12 st. 3), beside the steps of čl. 16, 18, 22, 24; refusal ends
   the procedure on a dispute of interests (čl. 28), beside the duty of čl. 32; the general administrative procedure applies to what is not regulated (čl. 13).
 
+## Zakon o izvršnom postupku (MH-2617)
+
+Acts: `rs/zakon-o-izvrsnom-postupku`
+
+The text is 59/03 with nine amending laws applied by hand; sources: `corpus/sources/rs.md`. It is the RS twin of `fbih/zakon-o-izvrsnom-postupku`, mostly with the same article numbers.
+
+- **čl. 166 st. 7 and 8** (119/26, December 2026) take money needed for work of general interest out of enforcement, also in cases already begun. The limits by budget line that 98/14 had put in st. 8 and 9 were struck down in 2016 (U-65/15).
+- **čl. 50** prints two paragraphs "(6)": the first is from 67/13, the second from 59/03.
+- **'Ovog zakona' in inserted text** can mean the amending law (čl. 31 st. 4, 166 st. 8, 203 st. 4, 229a st. 1); `meta.json` lists the cases.
+- **Leads, read but not searched or decided**:
+  - čl. 89 st. 6 gives a right of pre-emption at the price reached at the *third* hearing. 57/12 deleted the third hearing (st. 5), and 67/13 has the court discontinue after the second (čl. 95 st. 1);
+  - čl. 90 st. 3 sends to the conditions of čl. 69 st. 4, rewritten by 57/12;
+  - čl. 43 st. 6 cites 'st. 32. do 54. ovog člana' in an article of six paragraphs (LINT-00354, LINT-00355; the FBiH law has 3 to 5);
+  - čl. 231a postpones the application of čl. 231 until special laws are passed, čl. 229a the enforcement of claims on budgets from 1992 to 1996.
+
 ## Zakon o krivičnom postupku Republike Srpske (MH-2581)
 
 Acts: `rs/zakon-o-krivicnom-postupku-republike-srpske`

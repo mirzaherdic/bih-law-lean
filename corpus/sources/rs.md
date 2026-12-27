@@ -249,3 +249,19 @@ Built by `scripts/corpus/courts_rs_brcko.py`. Read on 2026-12-26.
 - **Amendment check**: act lists 2011–2026 (`gazette_toc.py`), to 124/26: no other amending act. The lists of 14 issues could not be read (50, 80, 108/12; 39, 105/14; 75, 99/16;
   55, 110/18; 113/20; 3/21; 116/22; 74, 104/24).
 - **Constitutional Court of RS**: U-6/13 (14/14) and U-101/14 (39/16), `ustavnisud.org/database/pdf/U-6_13.pdf`, `U-101_14.pdf`; 44/15 and 100/17 have since replaced or deleted what they struck.
+
+## Enforcement procedure law (MH-2617)
+
+`corpus/rs/zakon-o-izvrsnom-postupku`, built by `scripts/corpus/rs_enforcement.py` (notes `rs_enforcement_notes.py`). Read on 2026-12-27. Full addresses in the act's `meta.json`.
+
+| Gazette | Text used | SHA-256 |
+|---|---|---|
+| 59/03 (18. 7. 2003), 85/03, 64/05, 118/07, 29/10, 57/12, 67/13, 98/14, 66/18 | gazette pages in one PDF of the Republic Administration for Geodetic and Property Affairs (`rgurs.org/uploads/laws/27_1. …pdf`, Internet Archive, 14. 3. 2023) | `3cff3c2aeb35239d853005d61b1446ba23cdab1cc20d9bbeb0c5e83a2c8de90b` |
+| 57/12, 67/13, 66/18 | the National Assembly's adopted texts (`narodnaskupstinars.net`, ZIP), compared with the pages letter by letter | `bd93fa315bf2a586d406014d6746efe6e87505217f36fec2013b424f21a15e93`, `e5d36d72adf9a2116c7de4e709669971e37b39995c01fdc22fa95eeffb4dcc2a`, `bb6b4105e7127f0a35739ff0841a019c71b12fe08be7296c58d2f0476576439c` |
+| 119/26 (11. 12. 2026) | the National Assembly's adopted text only | `510086a4f9651f2de380dce22a9b92d8e3ee09f318c414e9eddea1af5b554426` |
+| 5/17 | Constitutional Court of RS, U-65/15: `ustavnisud.org/database/pdf/U-65_15.pdf` | |
+| Službeni glasnik BiH 43/17, 47/18, 90/17 | Constitutional Court of BiH, U-2/17 and U-7/17: the decision U-2/17 in English, the Court's bulletin for 2017 and its overview of the enforcement of decisions (`ustavnisud.ba`) | |
+
+- **Not found**: the gazette page of 119/26; the two decisions of the Assembly in 119/26 on the early entry into force and on the retroactive effect of that law; the RS gazette's own print of the court decisions (5/17, and 58/18, which
+  may reprint the ruling of 47/18). They change no word of the text.
+- **Amendment check**: act lists 2003 to 124/26 (`gazette_toc.py --match IZVRSNOM`): the law and its nine amending laws. The lists not conclusive are in `meta.json`.

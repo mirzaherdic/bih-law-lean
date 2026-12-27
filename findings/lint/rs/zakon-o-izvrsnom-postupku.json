@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00354",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-izvrsnom-postupku",
+  "article": "čl. 43",
+  "quote": "ст. 32. до 54. овог члана",
+  "target": "čl. 43 st. 32",
+  "target_act": "rs/zakon-o-izvrsnom-postupku",
+  "target_article": "čl. 43",
+  "target_paragraph": 32,
+  "evidence": "rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00354",
+  "found_in": "MH-2617"
+ },
+ {
+  "id": "LINT-00355",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-izvrsnom-postupku",
+  "article": "čl. 43",
+  "quote": "ст. 32. до 54. овог члана",
+  "target": "čl. 43 st. 54",
+  "target_act": "rs/zakon-o-izvrsnom-postupku",
+  "target_article": "čl. 43",
+  "target_paragraph": 54,
+  "evidence": "rs/zakon-o-izvrsnom-postupku čl. 43 has 6 paragraph(s) (numbered 1 to 6).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00355",
+  "found_in": "MH-2617"
+ }
+]
