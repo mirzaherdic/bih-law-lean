@@ -85,8 +85,8 @@ The amending acts of the law on courts of Brčko were read in the Assembly's reg
 | BIH-3601 | rejected, settled | the item of čl. 21 is of 19/07, shortened by 39/09; 31/11 changed only čl. 38 st. 1 and čl. 42; the review law (20/10) is later |
 | BIH-3602 | candidate | open: whether čl. 25 of the law on administrative procedure is narrower than the review law or crosses with it |
 | BIH-3603 | rejected, no collision | civil procedure čl. 1 gives way to a special law |
-| BIH-3604 | proved once | witness is no decision, so čl. 38 st. 1 does not reach it |
+| BIH-3604 | certified (MH-2522) | witness is no decision, so čl. 38 st. 1 does not reach it |
 | BIH-3605, 3607 | rejected, no collision | courts law čl. 38 st. 1 refers judges' immunity and discipline to the state law; not considered in the search |
-| BIH-3606 | proved once | the same reference would empty čl. 41 st. 3; if the Council holds the work compatible |
+| BIH-3606 | certified (MH-2522) | the same reference would empty čl. 41 st. 3; if the Council holds the work compatible |
 
 For BIH-3608 and 3610 (competence): čl. 38 st. 1 also names discipline and the criteria for evaluating judges, and čl. 42 is of 31/11.
