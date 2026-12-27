@@ -197300,13 +197300,17 @@
         "quote": "Ako stečajni dužnik u vrijeme otvaranja stečajnog postupka nije stupio u posjed nepokretnosti, stečajni upravnik i druga strana mogu da odustanu od ugovora."
       }
     ],
-    "explanation": "Who: the bankruptcy trustee and the lessor. Witness: a lease of business premises is concluded on 1 March, possession is due on 1 June; bankruptcy opens over the lessee on 2 May, before it moves in. From 2 May st. 3 lets both sides withdraw. St. 5 obliges each side to say within 15 days of the conclusion of the lease, so by 16 March, whether it intends to withdraw, or it loses the right. On 16 March there was no bankruptcy, no trustee and no right to withdraw; when the right arises its time has already run out. St. 3 then has effect only for leases concluded in the 15 days before the opening. Doubts: (1) 'zaključivanja ugovora' may be a slip for the other side's request or for the opening of the proceedings; the text names neither, and čl. 119 st. 2 shows that the law counts from the opening where it means that; (2) one can read st. 5 as speaking only of leases for which the 15 days are still running at the opening; then nothing is impossible, and older leases simply cannot be withdrawn from. The words 'svaka strana dužna je' make no such limit. Record: documentation/leads/mh-2354-insolvency.md.",
+    "explanation": "Formalized and proved in MH-2461 (BihLaw.Findings.Bih3710.defect : ImpossibleDuty). Who: the bankruptcy trustee of a lessee and the lessor. Čl. 126 st. 3 lets both withdraw if at the opening of bankruptcy the lessee had not taken possession. St. 5 obliges each to tell the other within 15 days \"od dana zaključivanja ugovora\" and otherwise takes the right away. Situation: a lease of business premises is concluded on 1 March, bankruptcy over the lessee opens on 2 May, before it moves in. The 15 days ended on 16 March, when there was no bankruptcy, no trustee (appointed by the ruling that opens bankruptcy, čl. 68 st. 1) and no right. In general the duty cannot be met exactly when bankruptcy opens more than 15 days after the conclusion (impossible_iff). Restitution is excluded (čl. 14 st. 3). What is meant is probably 15 days from the opening, as čl. 119 st. 2 counts; then the duty can always be met (repaired). Decided: st. 5 is not read as covering only leases whose 15 days still run at the opening. It says \"svaka strana dužna je\" and names no such group, and on that reading (met_if_limited_to_running_periods) st. 5 would leave the older leases, which st. 3 covers in the same words, without any period (older_leases_left_without_a_period). Doubts: (1) a court may correct the starting day by purpose, or take that limited reading; (2) st. 5 may be a mere condition of the right and not a duty, though it says \"dužna je\"; the effect, a right lost before it arises, is the same (right_lost_before_it_arises); (3) that the lessor too can give notice only from the opening is an inference from st. 3; if an earlier notice for the case of bankruptcy counted, the lessor could comply (lessor_meets_if_early_notice_counts), the trustee still not (trustee_defect_on_either_reading). The laws of the FBiH and Brčko have the same text and their own findings (BIH-3689, BIH-3693), decided alike; they are not compared with each other. Record: documentation/leads/mh-2354-insolvency.md.",
     "found_in": "MH-2354",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "The lease was concluded more than 15 days before bankruptcy opened over the lessee, who had not taken possession.",
       "why_impossible": "The notice is due within 15 days of the conclusion of the lease; in that time there is no bankruptcy, no trustee and no right to withdraw that the notice could be about."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3710",
+      "theorem": "BihLaw.Findings.Bih3710.defect"
     }
   },
   {
@@ -197314,7 +197318,7 @@
     "title": "RS: compulsory liquidation of a business entity that owes tax: the proposal must carry certificates of settled tax and local dues (Zakon o likvidacionom postupku čl. 24 st. 2 tač. 2–4), which cannot exist, though a court must file the proposal (čl. 8 st. 4)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -197352,7 +197356,12 @@
       "duty_norm": 1,
       "situation": "A court that permanently banned an entity from its activity proposes compulsory liquidation, and the entity has unpaid direct tax.",
       "why_impossible": "A certificate that the taxes are settled cannot be issued while they are not, and the proposer has no means to settle them; without it the proposal must be rejected."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3711",
+      "theorem": "BihLaw.Findings.Bih3711.not_impossible"
+    },
+    "rejected_reason": "Proved in Lean (MH-2461): BihLaw.Findings.Bih3711.not_impossible (¬ ImpossibleDuty). The certificate can be issued while tax is owed. The RS tax procedure law has the Tax Administration issue certificates on the facts of its official record, from the taxpayer's card, within eight days (čl. 17 st. 1, 2), with no condition that nothing is owed, and obliges it to give a competent court the data (čl. 4 st. 3 tač. 2). So the court can file a certificate that shows the debt. The certificates of the Indirect Taxation Authority (state law on administrative procedure čl. 162 st. 1, 3, 5) and the local authority (RS law on general administrative procedure čl. 159) follow the record too, so the debt makes none of the three impossible (none_impossible_by_debt). This is an inference: 'o izmirenim direktnim poreskim obavezama' alone can mean that all is settled, and the shortened procedure uses the words where all debts are paid (čl. 51 st. 2 tač. 4); but there a separate declaration says so (tač. 2), and the strict reading would bar every entity that owes tax from a procedure that exists to pay all creditors (čl. 2 st. 1). On the strict reading the duty fails only where nobody pays beforehand (impossible_if_only_when_settled); the entity or a third person may pay (law on obligations čl. 296 st. 1), and then it can be met (strict_met_if_paid). Decided as BIH-3699 for Brčko. Not decided: the laws speak of the party's own request, and for the certificates of tač. 3 and 4 no provision read says expressly that the authority must issue them to a court when the entity refuses to ask (undecided_if_debtor_refuses); that does not depend on the debt. That the court gets the data of čl. 4 st. 3 in the form of a certificate is an inference too. The practice of the authorities was not checked."
   },
   {
     "id": "BIH-3712",
@@ -197390,13 +197399,17 @@
         "quote": "Nakon izmirenja troškova likvidacionog postupka, likvidacioni upravnik izmiruje potraživanja povjerilaca."
       }
     ],
-    "explanation": "Who: the court that advanced the costs. Witness: compulsory liquidation after a permanent ban, costs advanced from the court's funds (čl. 26 st. 4), one creditor who is paid. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the property has been fully distributed (čl. 48 st. 1), and creditors are paid in that distribution (čl. 43–45). No moment is both. Doubt: 'okončanja' may loosely mean the end of realisation, or the refund may simply be one of the costs that čl. 43 has paid first; then the duty can be met before the distribution. The words 'nakon okončanja … postupaka' do not say so. Record: documentation/leads/mh-2354-insolvency.md.",
+    "explanation": "Formalized and proved in MH-2461 (BihLaw.Findings.Bih3712.defect : ImpossibleDuty). Who: the court that advanced the costs of a liquidation (čl. 26 st. 4). Situation: compulsory liquidation after a permanent ban, 3,000 KM advanced from the court's funds, one creditor who is paid in the distribution. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the full distribution (čl. 48 st. 1), with proof that the creditors have been paid (čl. 47). No moment is both. In general the duty cannot be met exactly when the liquidation ends by distribution and there is a creditor to pay in it (impossible_iff). Decided: 'okončanje' is the end of the whole procedure. The law names a part when it means one ('po okončanom postupku diobe', čl. 47), uses the word for the final end of lawsuits (čl. 44 st. 4) and of old liquidations (čl. 60), and the bankruptcy law, which applies in addition (čl. 4), uses 'okončanje stečajnog postupka' for the end entered in the register (čl. 103 tač. 3) and preceded by the audit (čl. 151 st. 5). Where the duty can be met: a liquidation stopped because bankruptcy is opened (čl. 42) ends with the creditors unpaid (met_if_turned_into_bankruptcy). Doubts: (1) 'okončanje' may loosely mean the end of the sale of the property; then the refund fits between the sale and the payment (met_if_end_of_sale); (2) 'prije namirenja povjerilaca' may be an order of rank, not of time: the refund is a cost, which čl. 43 has paid first, and the money could be set aside and refunded after the end (met_if_rank_only). Each of the two gives one of the paragraph's words of time another meaning. A disputed claim for which money is only set aside (čl. 44 st. 3) is not counted among the claims paid in the distribution. In practice the refund as a cost under čl. 43 solves the case, hence the low severity. Record: documentation/leads/mh-2354-insolvency.md.",
     "found_in": "MH-2354",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "A compulsory liquidation under čl. 8 with costs advanced by the court and at least one creditor to be paid.",
       "why_impossible": "The procedure ends only after the full distribution, in which the creditors are paid; no moment is after its end and before that payment."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3712",
+      "theorem": "BihLaw.Findings.Bih3712.defect"
     }
   },
   {

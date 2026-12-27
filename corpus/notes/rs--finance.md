@@ -28,6 +28,8 @@ Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
   Decided in MH-2462 for all four: the liquidation law did not replace those articles, so the earlier special law and the later general one leave the pairs open. Grounds: čl. 61 repeals only 64/02; čl. 338 stands,
   untouched by the amendments of 82/19, 17/23 and 45/25; the banks law čl. 264 st. 1 applies both laws side by side. An inference: prove as controls that nothing collides if the liquidation law replaced them, or if its
   čl. 6 tač. 4 and 10 (liquidations laid down by other laws) covered them.
+- **Decided in MH-2461**: bankruptcy law čl. 126 st. 5 (BIH-3710) and liquidation law čl. 26 st. 5 (BIH-3712) proved once; 'okončanje' of a procedure is its end by the ruling of čl. 48, not the end of the sale. Liquidation law čl. 24 st. 2 tač. 2 to 4
+  (BIH-3711) rejected: the certificates follow the official record, also when tax is owed (tax procedure law čl. 17), and the Tax Administration must give a court the data (čl. 4 st. 3 tač. 2).
 
 ## Decrees on state aid (MH-2207)
 

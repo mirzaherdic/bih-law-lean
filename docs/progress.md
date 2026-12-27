@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2461 · RS bankruptcy and liquidation laws: BIH-3710 (lease withdrawal period) and BIH-3712 (refund of the court's advance) proved once as impossible duties; BIH-3711 (tax certificates) rejected with a theorem
 - 2026-12-27 · MH-2446 · Bankruptcy laws of FBiH and Brčko, batch 1: BIH-3687, 3691 rejected (settled); BIH-3688, 3692, 3695 proved once, cross-check filed
 - 2026-12-27 · MH-2460 · Labour laws of Zeničko-dobojski kanton and Kanton Sarajevo: BIH-3717, 3718, 3719 proved once; BIH-3720, 3721, 3723 to 3726 rejected with theorems
 - 2026-12-27 · MH-2466 · RS Krivični zakonik, batch 4: BIH-3525, 3526 (laundering vs concealment), 3484 (extortion), 3485 (usury), 3483 (games of chance) proved once

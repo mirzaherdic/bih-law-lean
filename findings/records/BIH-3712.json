@@ -34,12 +34,16 @@
       "quote": "Nakon izmirenja troškova likvidacionog postupka, likvidacioni upravnik izmiruje potraživanja povjerilaca."
     }
   ],
-  "explanation": "Who: the court that advanced the costs. Witness: compulsory liquidation after a permanent ban, costs advanced from the court's funds (čl. 26 st. 4), one creditor who is paid. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the property has been fully distributed (čl. 48 st. 1), and creditors are paid in that distribution (čl. 43–45). No moment is both. Doubt: 'okončanja' may loosely mean the end of realisation, or the refund may simply be one of the costs that čl. 43 has paid first; then the duty can be met before the distribution. The words 'nakon okončanja … postupaka' do not say so. Record: documentation/leads/mh-2354-insolvency.md.",
+  "explanation": "Formalized and proved in MH-2461 (BihLaw.Findings.Bih3712.defect : ImpossibleDuty). Who: the court that advanced the costs of a liquidation (čl. 26 st. 4). Situation: compulsory liquidation after a permanent ban, 3,000 KM advanced from the court's funds, one creditor who is paid in the distribution. Čl. 26 st. 5 fixes the refund after the end of the procedure and before the creditors are paid. The procedure is concluded only after the full distribution (čl. 48 st. 1), with proof that the creditors have been paid (čl. 47). No moment is both. In general the duty cannot be met exactly when the liquidation ends by distribution and there is a creditor to pay in it (impossible_iff). Decided: 'okončanje' is the end of the whole procedure. The law names a part when it means one ('po okončanom postupku diobe', čl. 47), uses the word for the final end of lawsuits (čl. 44 st. 4) and of old liquidations (čl. 60), and the bankruptcy law, which applies in addition (čl. 4), uses 'okončanje stečajnog postupka' for the end entered in the register (čl. 103 tač. 3) and preceded by the audit (čl. 151 st. 5). Where the duty can be met: a liquidation stopped because bankruptcy is opened (čl. 42) ends with the creditors unpaid (met_if_turned_into_bankruptcy). Doubts: (1) 'okončanje' may loosely mean the end of the sale of the property; then the refund fits between the sale and the payment (met_if_end_of_sale); (2) 'prije namirenja povjerilaca' may be an order of rank, not of time: the refund is a cost, which čl. 43 has paid first, and the money could be set aside and refunded after the end (met_if_rank_only). Each of the two gives one of the paragraph's words of time another meaning. A disputed claim for which money is only set aside (čl. 44 st. 3) is not counted among the claims paid in the distribution. In practice the refund as a cost under čl. 43 solves the case, hence the low severity. Record: documentation/leads/mh-2354-insolvency.md.",
   "found_in": "MH-2354",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "A compulsory liquidation under čl. 8 with costs advanced by the court and at least one creditor to be paid.",
     "why_impossible": "The procedure ends only after the full distribution, in which the creditors are paid; no moment is after its end and before that payment."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3712",
+    "theorem": "BihLaw.Findings.Bih3712.defect"
   }
 }

@@ -3,7 +3,7 @@
   "title": "RS: compulsory liquidation of a business entity that owes tax: the proposal must carry certificates of settled tax and local dues (Zakon o likvidacionom postupku čl. 24 st. 2 tač. 2–4), which cannot exist, though a court must file the proposal (čl. 8 st. 4)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "duty_norm": 1,
     "situation": "A court that permanently banned an entity from its activity proposes compulsory liquidation, and the entity has unpaid direct tax.",
     "why_impossible": "A certificate that the taxes are settled cannot be issued while they are not, and the proposer has no means to settle them; without it the proposal must be rejected."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3711",
+    "theorem": "BihLaw.Findings.Bih3711.not_impossible"
+  },
+  "rejected_reason": "Proved in Lean (MH-2461): BihLaw.Findings.Bih3711.not_impossible (¬ ImpossibleDuty). The certificate can be issued while tax is owed. The RS tax procedure law has the Tax Administration issue certificates on the facts of its official record, from the taxpayer's card, within eight days (čl. 17 st. 1, 2), with no condition that nothing is owed, and obliges it to give a competent court the data (čl. 4 st. 3 tač. 2). So the court can file a certificate that shows the debt. The certificates of the Indirect Taxation Authority (state law on administrative procedure čl. 162 st. 1, 3, 5) and the local authority (RS law on general administrative procedure čl. 159) follow the record too, so the debt makes none of the three impossible (none_impossible_by_debt). This is an inference: 'o izmirenim direktnim poreskim obavezama' alone can mean that all is settled, and the shortened procedure uses the words where all debts are paid (čl. 51 st. 2 tač. 4); but there a separate declaration says so (tač. 2), and the strict reading would bar every entity that owes tax from a procedure that exists to pay all creditors (čl. 2 st. 1). On the strict reading the duty fails only where nobody pays beforehand (impossible_if_only_when_settled); the entity or a third person may pay (law on obligations čl. 296 st. 1), and then it can be met (strict_met_if_paid). Decided as BIH-3699 for Brčko. Not decided: the laws speak of the party's own request, and for the certificates of tač. 3 and 4 no provision read says expressly that the authority must issue them to a court when the entity refuses to ask (undecided_if_debtor_refuses); that does not depend on the debt. That the court gets the data of čl. 4 st. 3 in the form of a certificate is an inference too. The practice of the authorities was not checked."
 }
