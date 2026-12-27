@@ -3,7 +3,7 @@
   "title": "State Krivični zakon: handing over a foreign minor for exploitation of labour or removal of organs: at least five years as slavery (čl. 185 st. 2) vs at least ten years as international trafficking (čl. 186 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a person who in BiH hands a 15-year-old foreign citizen over to another for forced labour. Čl. 185 st. 2 ('preda drugome … radi … iskorištavanja radom') starts at five years, čl. 186 st. 2 ('preda … u svrhu iskorištavanja … prisilnim radom') at ten. Seven years are allowed by the one and forbidden by the other. The conditions cross: čl. 185 st. 2 also covers a minor in their own state and handing over for adoption; čl. 186 st. 2 needs a foreign minor and also covers recruiting, transporting, hiding and receiving. Čl. 185 st. 2 is from 8/10, čl. 186 from 40/15. Doubt: 'u državi u kojoj to lice nema prebivalište' may be read as the special element that makes čl. 186 the narrower rule for the act both name; it then prevails. Main objection: concurrence. Where one act is several offences, čl. 53 st. 1 has a sentence determined for each within its own band, and nothing collides. The conflict rests on reading the act as one offence described twice (docs/method/conflicts.md, 'Two penalty bands for one act'). Both provisions stand in one act, so lex posterior is not used; mitigation (čl. 49, 50) lowers only a minimum. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3572",
+    "theorem": "BihLaw.Findings.Bih3572.no_conflict"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2452): BihLaw.Findings.Bih3572.settled, no_conflict. The ranges collide for someone who hands a 15-year-old foreign citizen over for forced labour (collide), but the only act both paragraphs name is handing over ('preda'), and buying, selling, recruiting, transporting or hiding are different facts, compared one by one (docs/method/conflicts.md, 'Two fine ranges for one act'). For handing over, every case of čl. 186 st. 2 is a case of čl. 185 st. 2: a person under 18, exploitation (labour, organs or 'druge protivpravne svrhe'), in breach of international law. Čl. 186 adds that the minor is in a state where they have no residence or citizenship, and leaves out other purposes such as adoption. So it is strictly narrower and prevails: at least ten years for the foreign minor handed over for exploitation, at least five for the other cases of čl. 185 st. 2. That such a handing over always breaks international law is an inference, not a clause (European Convention čl. 4 forbids slavery, servitude and forced labour; the treaties on trafficking are not in corpus/). If the breach were a condition of its own, the conditions would cross and the conflict would be genuine (conflict_if_breach_separate); so too if all acts of both lists were compared at once (conflict_if_compared_whole). Neither reading is taken. If the two were separate offences (čl. 53 st. 1), nothing would collide either (no_collision_if_two)."
 }
