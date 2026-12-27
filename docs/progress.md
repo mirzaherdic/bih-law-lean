@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2501 · Cross-check of BIH-3391 (savings book to bearer against the state law on money laundering): certified, with the open term whether such a book hides a client the bank has identified
 - 2026-12-27 · MH-2490 · Cross-check of BIH-3366 (FBiH ZOO čl. 677 st. 3 / 678): proved independently a second time, but not certified; stays a candidate because čl. 678 may mean only carriers with separate contracts
 - 2026-12-27 · MH-2499 · Cross-check: BIH-3389 (čl. 879 st. 4/5) certified; BIH-3388 (čl. 877 st. 4/5) proved twice, stays a candidate until the gazette text of 'okolnosti' is read
 - 2026-12-27 · MH-2479 · RS criminal procedure against the RS Constitution: BIH-3756 to 3763 proved once; BIH-3777 (strikers' gathering) rejected after reading the assembly law

@@ -114,4 +114,12 @@ def noUnknownDepositor : Norm Case Issue :=
 theorem no_collision_if_depositor_known (s : Case) (h : s.depositorIdentified = true) : ¬ Collide bookForms noUnknownDepositor s :=
   fun ⟨_, _, _, _, hn⟩ => hn fun _ => h
 
+/-- Added in the comparison (MH-2501): on that reading too the two laws collide, for a depositor the bank has not identified. Čl. 1043 st. 2 does not make
+the book to bearer depend on identification. -/
+theorem conflict_unknown_depositor : GenuineConflict bookForms noUnknownDepositor :=
+  ⟨{ witness with depositorIdentified := false },
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, Or.inl rfl⟩, Norm.applies_of_no_exceptions rfl (fun h => Institution.noConfusion h),
+      .bearer, Or.inr rfl, fun h => Bool.noConfusion (h rfl)⟩,
+    unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+
 end BihLaw.Findings.Bih3391
