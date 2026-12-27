@@ -186277,11 +186277,24 @@
         "article": "čl. 52 st. 1",
         "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o porezu na dobit",
+        "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+        "article": "čl. 56 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+        "quote": "Poreski obveznici radi utvrđivanja poreske osnovice dužni su da obezbijede prikupljanje i sačinjavanje knjigovodstvenih isprava, vođenje poslovnih knjiga"
       }
     ],
-    "explanation": "Who: the director of a small company who keeps its books and enters invented sales, without mitigating circumstances. Four months is allowed by čl. 349 st. 1 (from the general minimum of three months, čl. 46 st. 1) and forbidden by čl. 262 st. 2. The conditions cross: čl. 262 st. 2 reaches anyone bound to keep the books, čl. 349 st. 1 only officials and responsible persons, but also documents nobody is bound to keep. The like pair of the FBiH code is certified (BIH-2263). Doubt: only the minimum differs, so a court can avoid the clash by a sentence of six months or more. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: the director of a small company who keeps its books and enters invented sales, without mitigating circumstances. Witness: four months of prison, allowed by čl. 349 st. 1 (from the general minimum of three months, čl. 46 st. 1) and below the minimum of čl. 262 st. 2, six months. The conditions cross, also where only entries in business papers are compared (conflict_entry): čl. 262 st. 2 reaches anyone bound to keep the books, čl. 349 st. 1 only officials and responsible persons, but also papers nobody is bound to keep. Doubts: (1) only the minimum differs, so a court can avoid the clash by a sentence of six months or more, and nothing is claimed where the sentence may be mitigated; (2) the RS law on accounting is not in corpus/. The tax law binds the company to keep books (Zakon o porezu na dobit čl. 56 st. 1); that the person in the company who keeps them is bound too is an inference. If only the company were bound, an entry by its director would fall under čl. 349 alone (no_collision_if_only_company_bound). Other divisions would settle the pair and are proved as readings not taken: signatures compared apart (settled_signature_if_divided), every keeper of books a responsible person (settled_entry_if_keeper_responsible; čl. 123 st. 1 tač. 6 speaks of tasks in a legal person). Read as one offence described twice: the person, the entry and the harm are the same. The like pair of the FBiH code is certified (BIH-2263). The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3488.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3488",
+      "theorem": "BihLaw.Findings.Bih3488.conflict"
+    }
   },
   {
     "id": "BIH-3489",
@@ -186377,9 +186390,27 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: the director of a company that received a subsidy for machines and who spends it on the company's other debts, for its unlawful gain. Four years is allowed by čl. 248 st. 1 and forbidden by čl. 274 st. 2; four months, without mitigating circumstances, the other way round. The conditions cross: čl. 274 reaches anyone and asks no aim of gain, čl. 248 tač. 5 only a responsible person with that aim, but every fund with a set purpose, also the company's own. Doubt: for subsidies alone čl. 248 adds the person and the aim and may be read as the special offence. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: the director of a company that received a subsidy for machines and who spends 5,000 KM of it on the company's old debts, for its unlawful gain. Witness: four years of prison, allowed by čl. 248 st. 1 and above the maximum of čl. 274 st. 2, three years. 'Znatna imovinska korist' and 'znatna šteta' (čl. 248 st. 2) have no amount in the code. If one is met, st. 2 applies with one to ten years and eight years are above the same maximum: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that neither is met. The conditions cross: čl. 274 reaches anyone and asks no aim of gain, čl. 248 tač. 5 only a responsible person with that aim, but all money with a set purpose, also the company's own. Main doubt: čl. 248 adds the person and the aim and may be read as the special offence. It would be if tač. 5 covered only granted money (settled_if_only_granted_money); not taken, because 'namjenska sredstva' is the wider word. The graver bands of čl. 274 st. 3 are for st. 1 only. Read as one offence described twice: the person, the use of the money and the harm, money lost for its purpose, are the same. Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3490.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "znatna imovinska korist",
+        "article": "čl. 248 st. 2",
+        "decided_by": "the court trying the case",
+        "why": "the code names no amount for this term, unlike čl. 249 st. 2 and 274 st. 3"
+      },
+      {
+        "term": "znatna šteta",
+        "article": "čl. 248 st. 2",
+        "decided_by": "the court trying the case",
+        "why": "the code names no amount for this term, unlike čl. 249 st. 2 and 274 st. 3"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3490",
+      "theorem": "BihLaw.Findings.Bih3490.conflict"
+    }
   },
   {
     "id": "BIH-3491",
@@ -186562,11 +186593,24 @@
         "article": "čl. 52 st. 1",
         "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о пољопривредном земљишту",
+        "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_poljoprivrednom_zemljistu_2.zip",
+        "quote": "Пољопривредно земљиште као природно богатство и добро од општег интереса користи се за пољопривредну производњу"
       }
     ],
-    "explanation": "Who: a person who fences off a piece of land in a national park, proclaimed a good of general significance, to keep and use it, without mitigating circumstances. Eight months is allowed by čl. 391 st. 1 and forbidden by čl. 238 st. 3; čl. 391 also orders a fine beside the prison, for which čl. 238 st. 3 has no basis. The conditions cross: čl. 238 st. 3 also covers protective forests and land with another special purpose that are not proclaimed, čl. 391 also buildings, monuments and natural rarities. Doubts: the RS laws on national parks and nature protection are not in corpus/, so that such land is 'proglašena kao dobro od opšteg značaja' is assumed, not read; čl. 238 stands among the offences against property. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a person who fences off a public meadow in a national park to keep and use it, without mitigating circumstances. Witness: eight months of prison, allowed by čl. 391 st. 1 and below the minimum of čl. 238 st. 3, one year. The conditions cross: čl. 238 st. 3 also covers land with a special purpose that is not proclaimed and asks no aim, čl. 391 also buildings and monuments and does not ask that the property be another's. Doubts: (1) one act may be two offences, čl. 238 protecting the owner and čl. 391 nature (the main doubt); read as one, because the special value of the land is in both and only čl. 238 adds the owner. (2) The RS laws on national parks and nature protection are not in corpus/. That such land is 'proglašena' rests on the law on agricultural land, which names that land a natural wealth and a good of general interest (čl. 1 st. 2); that this is a proclamation in the sense of čl. 391, and 'opšti interes' its 'opšti značaj', is an inference. (3) Only the minimum differs: a court can avoid the clash by a year or more, and with mitigation nothing collides (no_collision_if_mitigated). If only another's land were compared and all proclaimed land had a special purpose, čl. 391 would be the special offence (settled_if_land_compared_apart); not taken, 'nekretnina' is a class compared whole. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3494.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3494",
+      "theorem": "BihLaw.Findings.Bih3494.conflict"
+    }
   },
   {
     "id": "BIH-3495",
@@ -188922,13 +188966,25 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a company's representative who, to favour a friend's firm, sells it goods 20,000 KM below their price. Four years is allowed by čl. 234 st. 2 and forbidden by čl. 255 st. 1; six months, without mitigating circumstances, the other way round, and čl. 255 orders a fine for which čl. 234 st. 2 has no basis. The conditions cross: čl. 255 needs a contract but no aim of gain or harm, čl. 234 the aim but no contract, and covers any person represented. Doubts: (1) if 20,000 KM is 'velika šteta', čl. 255 st. 2 gives one to ten years; the code sets no amount, and below 10,000 KM a like clash remains (čl. 234 st. 1 a fine alone, čl. 255 prison and a fine); (2) čl. 255 may be the special offence for contracts in business. The like pair of the FBiH code is certified (BIH-2247). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a company's representative who, to favour a friend's firm, sells it goods 20,000 KM below their price. Witness: four years of prison, allowed by čl. 234 st. 2 and above the maximum of čl. 255 st. 1, three years. 'Velika šteta' (čl. 255 st. 2) has no amount in the code. If 20,000 KM is one, st. 2 applies with one to ten years, and eight years are above the maximum of čl. 234 st. 2, five years: a conflict remains either way (conflict_either_way). The theorem named here takes as a hypothesis that it is not. The conditions cross, also between the basic offences (basic_cross): čl. 255 needs a contract but no aim, čl. 234 an aim of gain or harm but no contract, and covers any person represented. Main doubt: čl. 255 may be the special offence for contracts in business. It would be if its first form were compared alone and knowing of the harm were already the aim to harm (settled_if_knowledge_is_aim); not taken, because the code writes 'zna' in one article and 'u namjeri' in the other. Read as one offence described twice: the person, the contract and the harm, the company's loss, are the same. The like pair of the FBiH code is certified (BIH-2247). Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3540.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "open_terms": [
+      {
+        "term": "velika šteta",
+        "article": "čl. 255 st. 2",
+        "decided_by": "the court trying the case",
+        "why": "the code names no amount for this term, unlike čl. 234 st. 2 and 249 st. 2"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3540",
+      "theorem": "BihLaw.Findings.Bih3540.conflict"
+    }
   },
   {
     "id": "BIH-3541",
-    "title": "RS Krivični zakonik: selling goods in quantity with a label that names another firm as their maker, to deceive buyers: six months to three years (čl. 260 st. 1) vs up to three years and a fine (čl. 272 st. 1)",
+    "title": "RS Krivični zakonik: selling goods in quantity with a label that names another firm as their maker, to deceive consumers: one to five years (čl. 260 st. 2) vs up to three years and a fine (čl. 272 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -188939,9 +188995,9 @@
         "rank": "law",
         "act": "Krivični zakonik Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
-        "article": "čl. 260 st. 1",
+        "article": "čl. 260 st. 2",
         "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
-        "quote": "Ko se u namjeri da obmane kupce ili korisnike usluga posluži tuđim poslovnim imenom, tuđom geografskom oznakom porijekla, tuđim žigom ili tuđom drugom posebnom oznakom robe ili usluga … kazniće se kaznom zatvora od šest mjeseci do tri godine."
+        "quote": "Ko u svrhu prodaje u većoj količini ili vrijednosti nabavlja, proizvodi, prerađuje, stavlja u promet, daje u zakup ili skladišti robu iz stava 1. ovog člana ili se bavi pružanjem usluga neovlašteno koristeći tuđe oznake, kazniće se kaznom zatvora od jedne do pet godina."
       },
       {
         "jurisdiction": "rs",
@@ -188957,14 +189013,27 @@
         "rank": "law",
         "act": "Krivični zakonik Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 260 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Ko se u namjeri da obmane kupce ili korisnike usluga posluži tuđim poslovnim imenom, tuđom geografskom oznakom porijekla, tuđim žigom ili tuđom drugom posebnom oznakom robe ili usluga"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
         "article": "čl. 52 st. 1",
         "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a trader who sells a large lot of jam under the name of a well-known maker, so that buyers think it comes from there, without mitigating circumstances. Four months is allowed by čl. 272 st. 1 and forbidden by čl. 260 st. 1; čl. 272 orders a fine beside the prison, for which čl. 260 st. 1 has no basis. The conditions cross: čl. 260 needs another's mark, čl. 272 a larger extent and any untrue label. Doubt: čl. 260 also protects the owner of the name, which may make two offences; and for a large quantity čl. 260 st. 2 gives one to five years, which is still further from čl. 272. The like pair of the FBiH code is certified (BIH-2248). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a trader who sells a large lot of jam with a label that names a known firm and its seat as the maker, so that consumers think it comes from there. Witness: four years of prison, allowed by čl. 260 st. 2 and above the maximum of čl. 272 st. 1, three years. Corrected in MH-2469: the candidate named čl. 260 st. 1 (six months to three years), but čl. 272 asks for a sale 'u većem obimu', and čl. 260 st. 2 takes the sale 'u većoj količini ili vrijednosti' out of st. 1 (st1_gives_way). The conditions cross: čl. 260 st. 2 also covers services, production, storage and buyers who are not consumers, čl. 272 any untrue label, also under one's own brand. St. 2 does not repeat the aim to deceive; the conflict is the same with and without it (conflict_without_aim). 'Porijeklo' may mean the place only or also the maker; the witness meets both (conflict_if_maker_is_origin). If only the sale were compared, 'porijeklo' covered the maker and every buyer were a consumer, čl. 260 st. 2 would be the special rule (settled_if_buyers_are_consumers); not taken, since čl. 260 says 'kupce' and čl. 272 st. 1 'potrošača'. Main doubt: čl. 260 also protects the owner of the name, which may make two offences; read as one, because both articles name the deceived buyers and čl. 272 adds no harm of its own. The like pair of the FBiH code is certified (BIH-2248). Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3541.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3541",
+      "theorem": "BihLaw.Findings.Bih3541.conflict"
+    }
   },
   {
     "id": "BIH-3542",

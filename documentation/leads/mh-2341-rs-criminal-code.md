@@ -51,7 +51,7 @@ form and joinder (čl. 56) were asked first; a remaining doubt is written in the
 | BIH-3538 | medium | responsible person who spends the company's money so that its tax cannot be paid: a fine or up to three years (čl. 267) vs six months to five years and a fine (čl. 248 st. 1 tač. 4) |
 | BIH-3539 | medium | insolvent sole trader who by a false contract moves property away and harms a creditor: one to five years (čl. 254 st. 2) vs a fine or up to one year (čl. 242 st. 2) |
 | BIH-3540 | medium | representative who, for another's gain, concludes a contract they know to be harmful to the company, with a loss of 20,000 KM: up to three years and a fine (čl. 255 st. 1) vs one to five years (čl. 234 st. 2) |
-| BIH-3541 | medium | selling goods in quantity with a label that names another firm as their maker, to deceive buyers: six months to three years (čl. 260 st. 1) vs up to three years and a fine (čl. 272 st. 1) |
+| BIH-3541 | medium | selling goods in quantity with a label that names another firm as their maker, to deceive consumers: one to five years (čl. 260 st. 2; st. 1 until MH-2469) vs up to three years and a fine (čl. 272 st. 1) |
 | BIH-3542 | medium | putting a virus into another's computer that destroys data worth 20,000 KM: a fine or up to two years (čl. 409 st. 2) vs six months to three years (čl. 407 st. 2) |
 | BIH-3543 | medium | doctor or veterinarian in public service who issues a false certificate: a fine or up to one year (čl. 352 st. 1) vs up to five years as falsifying an official document (čl. 349 st. 1) |
 | BIH-3544 | low | person responsible for a building site who breaks safety rules and endangers lives: six months to five years (čl. 395 st. 1) vs one to five years (čl. 396 st. 2) |

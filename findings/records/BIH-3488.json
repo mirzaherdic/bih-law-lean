@@ -50,9 +50,22 @@
       "article": "čl. 52 st. 1",
       "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 56 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Poreski obveznici radi utvrđivanja poreske osnovice dužni su da obezbijede prikupljanje i sačinjavanje knjigovodstvenih isprava, vođenje poslovnih knjiga"
     }
   ],
-  "explanation": "Who: the director of a small company who keeps its books and enters invented sales, without mitigating circumstances. Four months is allowed by čl. 349 st. 1 (from the general minimum of three months, čl. 46 st. 1) and forbidden by čl. 262 st. 2. The conditions cross: čl. 262 st. 2 reaches anyone bound to keep the books, čl. 349 st. 1 only officials and responsible persons, but also documents nobody is bound to keep. The like pair of the FBiH code is certified (BIH-2263). Doubt: only the minimum differs, so a court can avoid the clash by a sentence of six months or more. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: the director of a small company who keeps its books and enters invented sales, without mitigating circumstances. Witness: four months of prison, allowed by čl. 349 st. 1 (from the general minimum of three months, čl. 46 st. 1) and below the minimum of čl. 262 st. 2, six months. The conditions cross, also where only entries in business papers are compared (conflict_entry): čl. 262 st. 2 reaches anyone bound to keep the books, čl. 349 st. 1 only officials and responsible persons, but also papers nobody is bound to keep. Doubts: (1) only the minimum differs, so a court can avoid the clash by a sentence of six months or more, and nothing is claimed where the sentence may be mitigated; (2) the RS law on accounting is not in corpus/. The tax law binds the company to keep books (Zakon o porezu na dobit čl. 56 st. 1); that the person in the company who keeps them is bound too is an inference. If only the company were bound, an entry by its director would fall under čl. 349 alone (no_collision_if_only_company_bound). Other divisions would settle the pair and are proved as readings not taken: signatures compared apart (settled_signature_if_divided), every keeper of books a responsible person (settled_entry_if_keeper_responsible; čl. 123 st. 1 tač. 6 speaks of tasks in a legal person). Read as one offence described twice: the person, the entry and the harm are the same. The like pair of the FBiH code is certified (BIH-2263). The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Were the act two offences, čl. 56 st. 1 would have a sentence determined for each and nothing would collide (no_collision_if_two). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2469 (BihLaw.Findings.Bih3488.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3488",
+    "theorem": "BihLaw.Findings.Bih3488.conflict"
+  }
 }
