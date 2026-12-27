@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-87 · Norms of the state law on civil procedure before the Court of BiH (1,251, 398 articles) and the Brčko law on civil procedure (1,403, 471 articles), every paragraph and list item linked; leads for MH-89 in documentation/leads/mh-87-civil-procedure.md; the three enforcement laws filed as MH-2577 and MH-2578
 - 2026-12-27 · MH-81 · Extract norms: company laws: the four registration laws have norms (state 116, FBiH 423, Brčko 426, RS 593), every paragraph and item linked; conventions/company.md; the three company laws follow in MH-2573 (FBiH), MH-2574 (Brčko), MH-2575 and MH-2576 (RS), which block MH-83
 - 2026-12-27 · MH-2570 · Cross-check certifies BIH-3470 to 3473 (constitutions of Unsko-sanski and Tuzlanski kanton against the election law and the federal Constitution: bars on indicted candidates, terms extended in war)
 - 2026-12-27 · MH-77 · Tax sweep, stage 3: seven Brčko, RS and FBiH tax laws read whole; 15 candidates (BIH-3829 to 3843: 9 conflicts, 4 impossible duties, a definition defect, a gap); discovery schedules rs-zpd-44 and rs-zpd-27b; next MH-78.

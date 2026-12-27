@@ -120,6 +120,8 @@ Conventions: `corpus/conventions/civil-procedure.md`. Sources: `corpus/sources/s
 - **References that lead nowhere** (as printed): state civil procedure čl. 169 st. 2 (čl. 198 st. 2) and čl. 362 st. 3 (čl. 262 st. 2), LINT-00323 and LINT-00324; čl. 366c (čl. 20 st. 5);
   Brčko enforcement law čl. 268 st. 3 (tač. 4 of st. 1), LINT-00322: item 3 joins two grounds that seem to have been items 3 and 4.
 - **Brčko, old cases**: a case begun before 28/18 goes on under the law of 8/09 (čl. 458), unless its first-instance decision is set aside later (čl. 459).
+- **Norms** (MH-87): both laws on civil procedure whole, every paragraph and list item linked (state 1,251, Brčko 1,403). The enforcement laws have none yet (MH-2577, MH-2578). The Brčko law follows the FBiH law (`fbih/zakon-o-parnicnom-postupku`) with
+  its own numbers and its own chapters on family (čl. 391–410) and commercial disputes (čl. 447–449); what differs, and what reads wrongly as printed: `documentation/leads/mh-87-civil-procedure.md`.
 - **Brčko enforcement čl. 75** has no text: ended by the Constitutional Court of BiH (U-24/25) on 6. 6. 2026. Do not cite it as in force.
 
 ## Zakon o Sudu BiH (MH-2317)
