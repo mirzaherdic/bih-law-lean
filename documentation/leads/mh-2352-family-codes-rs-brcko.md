@@ -29,6 +29,11 @@ Decided in MH-2458:
 - BIH-3702: rejected. Čl. 94 st. 2 fixes the age (15) for čl. 334 st. 2; without it that age would decide no case.
 - BIH-3703: rejected. Čl. 127 st. 4 a contrario and st. 5 give a birth in the new marriage after the 270 days to the present husband.
 
+Decided in MH-2459:
+
+- BIH-3704, 3705, 3706, 3709: proved once. BIH-3708: rejected; čl. 124 st. 3 is narrower than čl. 249 st. 2, and čl. 275 st. 1 is about residence, not the exercise of care.
+- Čl. 249 st. 2 gives jurisdiction, as čl. 248 st. 2, 256 st. 1 and 278 show; it is no mere list. The reasons and the readings not taken are in each finding's record.
+
 ## Leads of the ingest (MH-2319)
 
 | Lead | Outcome |

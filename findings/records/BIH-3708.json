@@ -3,7 +3,7 @@
   "title": "Dispute between parents on the exercise of parental care: decided by the guardianship authority (Brčko Porodični zakon čl. 124 st. 3) vs by the court (čl. 249 st. 2, 275 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Two parents live apart and cannot agree with whom their daughter is to live and who decides on her schooling. Čl. 124 st. 3 says that in a dispute between parents on the exercise of parental care the guardianship authority of the child's residence decides. Čl. 249 st. 2 lists disputes on with which parent the child lives and on parental care among the disputes the court decides under this law, whether alone or with a marital dispute, and čl. 275 st. 1 has the court decide where the child lives also in other cases of separate life of the parents. No provision divides the matter or makes one decision preliminary to the other, so the parents can receive two decisions. Neither rule contains the other: čl. 124 st. 3 also covers parents who live together, čl. 275 st. 1 also cases without a dispute. Doubts: (1) čl. 124 st. 3 may be meant only for single questions between parents who exercise care together, but its words are 'spora … o ostvarivanju roditeljskog staranja'; (2) čl. 126 (the court makes a new decision when circumstances change) speaks for the court. The FBiH code gives the same dispute to the court (čl. 141 st. 3), so BIH-2099, rejected there, does not decide this one. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
   "found_in": "MH-2352",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3708",
+    "theorem": "BihLaw.Findings.Bih3708.not_genuine"
+  },
+  "rejected_reason": "No genuine conflict, proved in Lean (MH-2459): BihLaw.Findings.Bih3708.not_genuine. Against čl. 249 st. 2 it is settled by lex specialis within the act (settled): every dispute between parents on exercising the care is a dispute on parental care, and čl. 249 st. 2 also covers disputes with a third person who keeps the child (čl. 127 st. 2) and other matters; so the guardianship authority decides, as BIH-2099 in the FBiH code has the special rule prevail, and čl. 125 st. 2 agrees. Čl. 275 st. 1 and 126 have other subjects: with which parent the child lives, and a new decision when circumstances change (no_collision_275, no_collision_126). Čl. 249 st. 2 and 278 name residence, contacts and parental care side by side, and by čl. 125 st. 1 the exercise of care follows from residence. This is an inference, not a clause: čl. 256 st. 1 ('drugim sadržajima roditeljskog staranja') counts residence among the contents of the care. If a dispute on residence were also one on exercising the care, čl. 124 st. 3 and 275 st. 1 would genuinely conflict (conflict_if_residence_is_exercise); that reading is not taken, because it would leave čl. 275 to 277 without the disputes they are written for."
 }

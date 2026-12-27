@@ -43,7 +43,19 @@
       "quote": "Sud u vanparničnom postupku može odlučiti da roditelj ostvaruje roditeljsko staranje i nakon punoljetstva djeteta kojem je oduzeta ili ograničena poslovna sposobnost, a ukoliko su roditelji sposobni i pristanu na to."
     }
   ],
-  "explanation": "The Brčko counterpart of BIH-2096 and the mirror case of the finding on čl. 226 st. 2 and čl. 284 st. 1. An adult student whose legal capacity is limited and over whom a parent still exercises parental care is supported because of regular schooling (čl. 195 st. 1), not because of inability to work (st. 2). In the maintenance proceeding čl. 226 st. 1 allows an interim measure ex officio; čl. 284 allows that only for minors and the adult child of čl. 195 st. 2, and in all other cases only on the creditor's proposal. Found also by the schedule brcko-pz-226. Doubts: (1) whether the two articles are on the same measure (čl. 282 st. 1 and 2 suggest so); (2) the case is rare: a person under continued parental care is mostly also unable to work; (3) 'može odrediti samo na prijedlog' is read as a prohibition to act without one. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "The Brčko counterpart of BIH-2096 and the mirror case of the finding on čl. 226 st. 2 and čl. 284 st. 1. An adult student whose legal capacity is limited and over whom a parent still exercises parental care is supported because of regular schooling (čl. 195 st. 1), not because of inability to work (st. 2). In the maintenance proceeding čl. 226 st. 1 allows an interim measure ex officio; čl. 284 allows that only for minors and the adult child of čl. 195 st. 2, and in all other cases only on the creditor's proposal. Found also by the schedule brcko-pz-226. Doubts: (1) whether the two articles are on the same measure (čl. 282 st. 1 and 2 suggest so); (2) the case is rare: a person under continued parental care is mostly also unable to work; (3) 'može odrediti samo na prijedlog' is read as a prohibition to act without one. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md). Proved in MH-2459 (BihLaw.Findings.Bih3705.conflict : GenuineConflict), if the court finds the claim probable (open_terms). Doubt (1): one measure, for the reasons in BIH-3704; the finding rests on it. Doubt (2): the case is rare but possible: capacity is limited for excessive use of alcohol or drugs that endangers a person's interests (čl. 173 st. 1 and 2), which is not inability to work, and čl. 195 st. 1 gives maintenance during schooling. Doubt (3): 'samo' makes čl. 284 st. 2 a ban on acting without a proposal; čl. 226 st. 1 permits exactly that. The conditions cross, also when čl. 226 st. 1 is taken for the adult child alone (unsettled_adult_only). Controls: nothing collides for the adult child of čl. 195 st. 2, or on a proposal.",
   "found_in": "MH-2352",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3705",
+    "theorem": "BihLaw.Findings.Bih3705.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako se učini vjerovatnim postojanje činjenica od kojih zavisi pravo na izdržavanje",
+      "article": "Porodični zakon Brčko distrikta Bosne i Hercegovine čl. 226 st. 3",
+      "decided_by": "the court deciding on the measure",
+      "why": "whether the facts are made probable is a judgment on the evidence of the case; čl. 283 st. 1 sets the same test"
+    }
+  ]
 }

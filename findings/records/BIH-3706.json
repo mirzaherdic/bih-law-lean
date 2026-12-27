@@ -34,7 +34,19 @@
       "quote": "Ako je dijete maloljetno ili poslovno nesposobno tužbu u njegovo ime podnosi majka odnosno otac, ako vrše roditeljsko pravo, odnosno staratelj uz saglasnost Organa starateljstva."
     }
   ],
-  "explanation": "The Brčko counterpart of BIH-2100. A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 248 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts alone as a party, and filing the action is the first of them. Čl. 60 st. 2 gives the action of a minor to the parent or guardian, and st. 3 lets the minor file it only with legal capacity acquired early, which he has not. Neither rule contains the other: čl. 248 covers all proceedings but only children of 14 and more, čl. 60 only these actions but minors of any age. Doubts: (1) 'može … ako' in čl. 60 st. 3 is read as barring the minors who do not meet the condition; after st. 2 it would otherwise say nothing; (2) čl. 248 st. 3 (the representative acts until the child takes over the case) suggests that čl. 248 may be meant only for cases already begun; then nothing collides; (3) čl. 60 may be held special by its subject. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "The Brčko counterpart of BIH-2100. A boy of 16 wants the court to establish who his father is; his mother does not want to sue. Čl. 248 st. 1 lets a child of 14 whom the court finds able to understand take procedural acts alone as a party, and filing the action is the first of them. Čl. 60 st. 2 gives the action of a minor to the parent or guardian, and st. 3 lets the minor file it only with legal capacity acquired early, which he has not. Neither rule contains the other: čl. 248 covers all proceedings but only children of 14 and more, čl. 60 only these actions but minors of any age. Doubts: (1) 'može … ako' in čl. 60 st. 3 is read as barring the minors who do not meet the condition; after st. 2 it would otherwise say nothing; (2) čl. 248 st. 3 (the representative acts until the child takes over the case) suggests that čl. 248 may be meant only for cases already begun; then nothing collides; (3) čl. 60 may be held special by its subject. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md). Proved in MH-2459 (BihLaw.Findings.Bih3706.conflict : GenuineConflict), if the court finds the boy able to understand (open_terms). It rests on two readings. (1) Čl. 60 st. 3 bars the minors without early capacity. (2) Filing is one of the 'parnične radnje' of čl. 248 st. 1, which excepts no act; the law on civil procedure (28/18), which čl. 245 st. 2 applies, names 'podnošenje ili povlačenje tužbe' among the 'radnje u postupku' (čl. 43 st. 1). If čl. 248 is only for cases already begun, the two never collide (no_collision_samoUToku). Čl. 60 is not the special rule: it covers minors under 14, whom čl. 248 does not. The law on civil procedure čl. 41 st. 3 (a minor may sue within the limits of legal capacity) gives way to the family code and settles nothing.",
   "found_in": "MH-2352",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3706",
+    "theorem": "BihLaw.Findings.Bih3706.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "za koje sud utvrdi da su sposobni shvatiti značenje i pravne posljedice svojih radnji",
+      "article": "Porodični zakon Brčko distrikta Bosne i Hercegovine čl. 248 st. 1",
+      "decided_by": "the court conducting the proceedings",
+      "why": "the law gives no criteria for the person's understanding; the court determines it for each person"
+    }
+  ]
 }

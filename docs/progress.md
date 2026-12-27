@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2459 · Brčko family code, batch 2: BIH-3704, 3705, 3706, 3709 proved once; BIH-3708 rejected (settled by lex specialis; residence is another subject)
 - 2026-12-27 · MH-2464 · RS Krivični zakonik, batch 2: BIH-3492, 3530, 3531 proved once; BIH-3532 rejected (čl. 180 governs the child) and replaced by BIH-3828, proved once; BIH-3534 rejected (two offences, čl. 34)
 - 2026-12-27 · MH-2469 · RS Krivični zakonik, company contracts, books, labels, subsidies, land: BIH-3540, 3541, 3488, 3490, 3494 proved once; BIH-3541 corrected to čl. 260 st. 2
 - 2026-12-27 · MH-2461 · RS bankruptcy and liquidation laws: BIH-3710 (lease withdrawal period) and BIH-3712 (refund of the court's advance) proved once as impossible duties; BIH-3711 (tax certificates) rejected with a theorem
