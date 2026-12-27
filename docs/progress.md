@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2412 · Cross-check of BIH-3278 and BIH-3279 (an institution's name in Cyrillic against čl. 22 st. 1 of the laws on institutions of Kanton 10 and the Posavina canton): both certified
 - 2026-12-26 · MH-2406 · Cross-check: BIH-3225, 3229, 3232 and 3235 certified (VAT law against its Pravilnik); the auction rule of čl. 51 st. 9 added to the first module of BIH-3235
 - 2026-12-26 · MH-2407 · Cross-check: BIH-3224 certified (third party's claim to seized property: the rulebook's last day against the law's right without a time limit)
 - 2026-12-26 · MH-2405 · Cross-check of the VAT findings: BIH-3213, BIH-3226, BIH-3227 and BIH-3228 certified; BIH-3212 stays a candidate (whether čl. 9 is the special rule for private use is open), its first module corrected.
