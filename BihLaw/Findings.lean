@@ -4015,8 +4015,11 @@ import BihLaw.Findings.Bih3714
 import BihLaw.Findings.Bih3715
 import BihLaw.Findings.Bih3716
 import BihLaw.Findings.Bih3717
+import BihLaw.Findings.Bih3717CrossCheck
 import BihLaw.Findings.Bih3718
+import BihLaw.Findings.Bih3718CrossCheck
 import BihLaw.Findings.Bih3719
+import BihLaw.Findings.Bih3719CrossCheck
 import BihLaw.Findings.Bih3720
 import BihLaw.Findings.Bih3721
 import BihLaw.Findings.Bih3723
