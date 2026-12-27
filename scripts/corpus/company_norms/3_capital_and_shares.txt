@@ -1,0 +1,291 @@
+# Dio četvrti, poglavlja III-IV: osnovni kapital, dionice i dioničari (čl. 125-224)
+125.1 | o | JSC | has basic capital of at least 50,000 KM | | amount_min_km=50000
+125.2 | x | JSC | set the nominal value of a share below 1 KM | | amount_min_km=1
+126 | x | founders of a joint-stock company | give total contributions in money below the amount of čl. 125 st. 1 | at the founding the basic capital is secured, besides money, also by things and rights | amount_min_km=50000
+127.1 | o | founders of a joint-stock company | refuse further subscription of shares | in a successive founding; shares were subscribed up to the amount of basic capital in the public call; this is set by the founding contract
+127.2 | o | founders of a joint-stock company | are liable without limit, jointly and severally, for the return of money paid above the amount of the basic capital, with interest at the rate on sight deposits of the bank where the shares were paid | from the day of the decision of čl. 127 st. 1
+128.1 | x | JSC | set the price of a share at issue below its nominal value
+128.2 | d | share premium (dionička premija) | is the difference of the price of the share at issue above its nominal value
+129.1 | c | general meeting of a joint-stock company | decides on the increase of the basic capital | on the proposal of the supervisory board; by a two-thirds majority of the represented shares with voting rights in each class of shares | majority=2/3 of the represented voting shares, per class
+129.2 | p | JSC | may increase the basic capital by the amount of the investments under the sale contract in the privatisation procedure | exception from čl. 129 st. 1; after the buyer performs all obligations taken on by the contract; in accordance with this Law and the law on the securities market | | | Zakon o tržištu vrijednosnih papira
+130.1.@ | p | SB | may be authorised, by the statute or a decision of the general meeting, to decide on the increase of the basic capital $
+- a by issuing new shares
+- b from the reserve fund above the amount of čl. 180 st. 3
+- c by issuing shares for employees from the profit
+- d by converting creditors' claims into basic capital of the debtor | in accordance with the law on the financial consolidation of companies
+130.2 | x | SB | increase the basic capital by more than one third of its amount on the day of the decision | in the cases of čl. 130 st. 1 items a) and b) | increase_max=1/3 of the basic capital |  | čl. 130 st. 1
+130.3 | d | authority of the supervisory board of čl. 130 st. 1 | is valid for at most five years | | duration_years_max=5 | Ovlaštenje iz...pet godina
+130.3 | o | authority of the supervisory board of čl. 130 st. 1 | contains the way of appraising the things and rights with which new shares are paid | | | i obavezno sadrži
+131.@ | o | proposal of the decision of čl. 129 and decision of čl. 130 on the increase of the basic capital | contains $ | | | | čl. 129; čl. 130
+- a the reasons, extent and way of the increase
+- b the new nominal value of the shares after the increase
+- c the class, number and nominal value of the shares of the new issue
+- d the time of subscription and the price of the shares at issue or the way of determining it
+- e a description of the rights contained in the shares of the new issue and the consequences for the rights in the shares of earlier issues
+- f the limitation or exclusion of the pre-emptive right to shares of the new issue
+- g the possibility of paying shares of the new issue with things and rights and the way of appraising them
+132.1 | o | SEC | enters the increase and reduction of the basic capital in the Register of issuers | the text names no actor (passive)
+132.2 | o | SEC | issues the decision on entry in the Register of issuers within 30 days from the filing of a proper request | the text names no actor (passive) | deadline_days=30; deadline_from=filing of a proper request
+132.3 | d | increase and reduction of the basic capital | become legally valid by the entry of the change in the Register of issuers
+133.1 | p | subscriber of shares (upisnik dionica) | may pay shares of a new issue in money in instalments within at most six months from the Commission's decision on the successful issue | | deadline_months_max=6; deadline_from=decision on the successful issue
+133.2 | o | JSC | uses the instalments first for the share premium of all subscribed shares and then for the nominal value of the single shares | the text names no actor (passive)
+133.3 | x | subscriber of shares (upisnik dionica) | pay shares by setting off claims against the company
+133.4 | x | JSC | give loans, credits or security for acquiring its shares
+133.5 | p | subscriber of shares (upisnik dionica) | may pay shares of a new issue also in another way | in the restructuring or financial consolidation of the company; a special law prescribes it
+134 | p | subscriber of shares (upisnik dionica) | may be released from the obligation to pay subscribed shares, in proportion to the reduction | only if the basic capital is reduced before the time for paying the shares in instalments expires
+135 | o | JSC | issues a written temporary certificate (privremenica), valid until the full price of the share is paid, for payments of the nominal value and the share premium | | | Za uplate...obavezno sadrži
+135.@ | o | temporary certificate (privremenica) | contains $
+- a the mark 'privremenica'
+- b the firm and the address of the seat of the company
+- c the amount of the basic capital
+- d the name and surname or firm of its owner
+- e the class and number of the shares for which it is issued
+- f the number and nominal amount of the subscribed shares not fully paid
+- g the amount paid of the price of the share at issue
+- h the time for paying the total amount of the subscribed shares
+- i the date of issue with the signature of the authorised person
+136 | o | owner of a temporary certificate (vlasnik privremenice) | transfers the certificate by endorsement
+137.1 | o | SB | excludes from the company, by a decision, a subscriber who does not pay the full price of the shares at issue | not paid in the time set by the decision on the issue | | Upisnika dionica...isključit će iz dioničkog društva odlukom
+137.1 | o | JSC | enters the decision on exclusion in the book of shareholders at once, publishes it and delivers it to the subscriber by registered mail | | | koju je društvo dužno
+137.2 | o | excluded subscriber of shares | returns the temporary certificate within 30 days from the decision on exclusion | | deadline_days=30; deadline_from=decision on exclusion | Upisnik dionica...iz dioničkog društva
+137.2 | o | SB | declares and publishes the temporary certificate invalid in the way set for convening the general meeting by this Law and the statute | the excluded subscriber does not return it in time | | a u protivnom
+138.1 | o | SB | issues a new temporary certificate, or issues shares, to another person instead of the certificate declared invalid | in accordance with a decision of the general meeting
+138.2 | o | JSC | settles from the income of the new certificates and shares the share premium, interest on late payments and the costs of publishing the decision and informing the excluded shareholder | the text names no actor (passive) | | Iz prihoda...isključenog dioničara
+138.2 | o | JSC | pays the rest to the excluded shareholder up to the amount of the payments made for the nominal value of the shares | the text names no actor (passive) | | a ostatak se
+139.1 | p | JSC | may increase the basic capital by issuing new shares | only if the shares of earlier issues are fully paid; exception: čl. 139 st. 2 | | | čl. 139 st. 2
+139.2 | d | čl. 139 st. 1 | does not apply | the shares of the new issue are paid only by bringing things and rights into the company
+140.@ | o | decision on the increase of the basic capital by issuing new shares | contains $
+- a the amount of the increase
+- b the possibility of subscribing shares and the way of determining the amount subscribed above the increase set by the decision
+- c the class, number and nominal value of the shares
+- d the rights contained in a share of a new class | shares of a new class are issued
+- e the place and time of subscription
+- f the pre-emptive right and the way, place and time of subscribing shares on that basis
+- g the price of the share at issue or the way of determining it, the same for all subscribers
+- h the name of the depositary bank at which the subscriber pays the shares
+- i the description, way of appraisal and appraised value of the things or rights with which the shares are paid, the ratio of their exchange for shares and the place, way and time of handing them over | issue by a closed sale in which payment by things or rights is provided for
+141.1 | o | JSC | increases the basic capital by issuing new shares through a public offer | unless the decision expressly provides otherwise
+141.2 | o | JSC | files with the Commission a request for approval of the public offer of shares | in accordance with the law that regulates the securities market
+141.3 | o | subscriber of shares (upisnik dionica) | subscribes shares of a new issue on the basis of the Commission's decision approving the public offer and the published public call, or of the report of a closed sale | in accordance with this Law and the law on the issue of and trade in securities; the text names no actor (passive)
+142 | o | subscriber of shares (upisnik dionica) | pays the shares of the new issue in the times set by the decision | the text names no actor (passive) | | Uplata dionica...utvrđenim odlukom
+142 | o | subscriber of shares (upisnik dionica) | pays the whole share premium and at least 30% of the nominal value of the shares, and brings the things and rights fully into the company | before the increase of the basic capital is entered in the Register of issuers | paid_percent_min=30 | s tim da prije
+143 | p | SH | has the right to a dividend on new shares for the year in which the basic capital was increased | unless the statute provides otherwise or the date of paying the dividend is set in advance
+144.1 | p | JSC | may increase the basic capital by raising the nominal value of issued shares | only at the expense of the reserve fund, for the amount above its obligatory level under this Law
+144.2 | o | SH | bear the costs of raising the nominal value of the shares
+145.1 | p | JSC | may issue free new shares instead of raising the nominal value of existing shares
+145.2 | d | free shares (besplatne dionice) | contain the rights of ordinary shares
+146 | o | JSC | reports to the Securities Registry the raising of the nominal value of the shares or the issue of free shares at once, and at the latest within three days from receiving the Commission's decision | | deadline_days=3; deadline_from=receipt of the decision of the Commission
+147.1.@ | c | general meeting of a joint-stock company | decides on a conditional increase of the basic capital in the case of $
+- a the issue of convertible bonds and bonds with a pre-emptive right, to the extent of the rights from these bonds
+- b the consolidation and merger of several joint-stock companies
+- c the subscription of new shares by employees in accordance with the plan of distribution of profit
+147.2 | p | general meeting of a joint-stock company | may set the conditional increase above 50% of the basic capital entered in the Register of issuers on the day of the decision | only if the decision is taken by a two-thirds majority of the total number of represented shares with voting rights in each class of shares | increase_percent_more_than=50; majority=2/3 of the represented voting shares, per class
+148.1.@ | o | decision on the conditional increase of the basic capital (čl. 147 st. 1) | contains $ | | | | čl. 147 st. 1
+- a the amount of and reasons for the conditional increase
+- b the note that it is a conditional increase on the basis of the right of exchange or the pre-emptive right, or of the subscription of shares by employees
+- c the class, number and nominal value of the shares that can be issued on the basis of the conditional increase
+148.2 | o | decision on the conditional increase of the basic capital | sets the time for issuing new shares on that basis, at most five years from the decision | | deadline_years_max=5; deadline_from=decision on the conditional increase
+149.1 | o | JSC | files with the Commission a request for approval of the conditional increase of the basic capital within 30 days from the decision of čl. 147 st. 1 | | deadline_days=30; deadline_from=decision of čl. 147 st. 1
+149.2 | p | subscriber of bonds | may subscribe convertible bonds and bonds with a pre-emptive right | after the Commission's decision is received and the public call for subscription and payment is published
+150.1 | o | owner of convertible bonds | exercises the right of exchange by a written request to the company to exchange the bonds for shares
+150.2 | o | holder of a pre-emptive right to shares | exercises the right by subscribing shares
+150.3 | o | holder of a pre-emptive right to shares | subscribes shares on the basis of that right in accordance with čl. 139 to 142
+151 | o | SB | files a request for entry of the achieved increase of the basic capital in the Register of issuers | after the time of čl. 148 st. 2 expired
+152 | p | general meeting of a joint-stock company | may decide to use a part of the profit to increase the basic capital | after the annual financial report confirmed by an audit report is adopted and the obligatory allocation to the reserve fund is made
+153 | o | decision of čl. 152 | contains the amount of the increase and whether it is made by raising the nominal value of the shares or by issuing new shares
+154.1 | p | JSC | may increase the basic capital from its own means | only from the reserve fund, for the amount above its obligatory level under this Law
+154.2 | x | JSC | use the part of the reserve fund meant for covering the loss to increase the basic capital from its own means
+155 | o | JSC | distributes the increase of the basic capital from its own means over all shares in proportion to their nominal value | the text names no actor (passive)
+156 | o | RVP | enters a change of the nominal value of the shares | on the basis of the company's report and an extract from the Register of issuers; the text names no actor (passive)
+157.1 | o | JSC | pays a part of the price of the shares after issue when increasing the basic capital from its own sources | the shares have, on the exchange or another regulated public market on the day of the decision, a price below the nominal value, or the increase is made by employees subscribing shares
+157.2 | o | subscriber of shares (upisnik dionica) | pays the shares only in money | in the case of čl. 157 st. 1; the text names no actor (passive)
+158.@ | o | decision on the increase of the basic capital under čl. 157 | contains $ | | | | čl. 157
+- a the amount of the increase
+- b the class, number and nominal value of the shares
+- c the data of čl. 140
+- d the way of selling shares not subscribed on the basis of the pre-emptive right
+- e the place and time of subscription for shareholders without a pre-emptive right and the price of the shares at issue or the way of determining it
+- f the name of the bank at which the subscriber pays the shares after issue
+- g a description of the rights contained in shares of a new class
+- h the possibility of subscribing shares above the amount set by the decision on the integrated increase
+- i the part of the price of the share at issue that the company pays and the source of the money
+159 | o | subscriber of shares issued by an integrated increase | pays at least 50% of the price of the share before the increase of the basic capital is entered in the Register of issuers | | paid_percent_min=50
+160 | o | JSC | applies čl. 139 st. 1, čl. 140, čl. 152 and čl. 154 st. 2 to an integrated increase of the basic capital
+161.1 | c | general meeting of a joint-stock company | decides on the reduction of the basic capital by a two-thirds majority of the represented shares with voting rights | | majority=2/3 of the represented voting shares
+161.2 | o | general meeting of a joint-stock company | takes the decision on the reduction of the basic capital by a separate vote for each class of shares | | | Odluka o smanjenju...klasu dionica
+161.2 | o | JSC | publishes the decision on the reduction in at least one domestic daily newspaper twice within 30 days from the decision | the text names no actor (passive) | deadline_days=30; deadline_from=decision on the reduction; count=2; newspapers_min=1 | i objavljuje se
+161.3 | x | JSC | reduce the basic capital below the amount of čl. 125 st. 1 | | amount_min_km=50000
+161.4 | x | JSC | let the reduction of the basic capital affect the performance of obligations to creditors
+162.1.@ | o | decision on the reduction of the basic capital (čl. 161) | contains $ | | | | čl. 161
+- a the amount of and reason for the reduction
+- b the way of the reduction
+- c the way of withdrawing shares and the price of a withdrawn share or the way of determining it
+162.2 | p | JSC | may reduce the basic capital by withdrawing shares | only if withdrawal is provided for by the statute or the decision on the issue of the shares
+162.3 | o | JSC | withdraws shares by buying them on the exchange and other regulated public markets or by an offer to the shareholders | in accordance with the statute and the decision of the general meeting on the reduction
+163.1 | o | JSC | files with the Commission a request for approval of the reduction of the basic capital within 30 days from the decision of čl. 161 st. 1 | | deadline_days=30; deadline_from=decision of čl. 161 st. 1
+163.2 | o | SEC | decides on the request and enters the reduction of the basic capital in the Register of issuers within 30 days from the filing of the request | except in the case of čl. 170 | deadline_days=30; deadline_from=filing of the request
+163.3 | x | JSC | make payments on the basis of the reduction of the basic capital or give up the issue of shares whose nominal value is not fully paid | before the reduction is entered in the Register of issuers
+164.1 | o | JSC | informs the creditors of the reduction of the basic capital, in person or through the media, within 30 days from the entry of the decision in the Register of issuers | exceptions: čl. 165 st. 1 | deadline_days=30; deadline_from=entry of the decision in the Register of issuers | | čl. 165 st. 1
+164.2 | p | CR | may demand security for their claims | within 90 days from receipt of the notice of čl. 164 st. 1 or from the second publication of the decision of čl. 161 st. 1; exceptions: čl. 165 st. 1 | deadline_days=90; deadline_from=receipt of the notice or second publication of the decision | | čl. 165 st. 1
+164.3 | p | CR | may start proceedings before a court | the creditors and the company do not agree on the security for claims; exceptions: čl. 165 st. 1 | | | čl. 165 st. 1
+165.1.@ | d | čl. 164 | does not apply if $ | | | | čl. 164
+- a the company files with the Commission an auditor's report with evidence that establishes that it has no creditors
+- b the reduction of the basic capital is made to cover a loss
+- c at most 10% of the basic capital is transferred to the reserve fund to cover future losses | | capital_percent_max=10
+165.2 | o | AUD | is liable to the creditors for the obligations of the company as they stand on the day the report is filed, up to the amount of the reduction set by the general meeting | gave incomplete and inaccurate data in the report of čl. 165 st. 1
+165.3 | x | JSC | buy back shares | the basic capital is reduced in accordance with čl. 165 st. 1 items b) and c) |  |  | čl. 165 st. 1
+166.1 | o | JSC | files with the Commission a request for entry in the Register of issuers | after the time of čl. 164 st. 2 expired
+166.2 | o | SEC | enters the reduction of the basic capital in the Register of issuers | only if the decision of the general meeting was published in accordance with čl. 161 st. 2; the company files the auditor's report of čl. 165 or proof of an agreement with the creditors on the security of their claims
+167.1 | o | JSC | reduces the basic capital first by withdrawing its own shares held on the day of the decision and then by giving up the issue of shares not fully paid by that day | the text names no actor (passive)
+167.2 | o | JSC | reduces the basic capital up to the total amount set by the decision by lowering the nominal value of the shareholders' shares to the lowest amount of čl. 125 st. 2, or by buying back and withdrawing shareholders' shares | the ways of čl. 167 st. 1 do not exist or do not reach the amount of the reduction; the text names no actor (passive)
+168 | o | JSC | applies the reduction by lowering the nominal value to all shares | the text names no actor (passive)
+169 | o | JSC | reports to the Securities Registry, for entry, the suspension of trade in the shares to be withdrawn at once after the decision and at the latest within three days | | deadline_days=3; deadline_from=decision
+170.1 | o | JSC | completes the withdrawal of shares within ten days from the report of čl. 169 | the text names no actor (passive) | deadline_days=10; deadline_from=report of čl. 169
+170.2 | o | JSC | pays the withdrawn shares within 90 days from the entry of the reduction of the basic capital in the Register of issuers | | deadline_days=90; deadline_from=entry of the reduction in the Register of issuers
+171 | o | JSC | informs the Commission in writing of the results of the withdrawal of shares within eight days from its completion | | deadline_days=8; deadline_from=completion of the withdrawal
+172.1 | o | JSC | files a report with the Securities Registry for the recall of the withdrawn shares and the recall of the suspension of trade in shares not bought back | at once after the entry of the reduction of the basic capital in the Register of issuers
+172.2 | o | JSC | attaches to the report an extract from the Register of issuers on the entry of the reduction | the text names no actor (passive)
+173 | p | JSC | may reduce the basic capital by withdrawing shares on the basis of a public offer to the shareholders to buy back shares | in accordance with the law on the issue of and trade in securities and the statute
+174 | o | public offer of čl. 173 | states whether all offered shares or shares up to a certain amount are bought back and whether the shareholders bear the costs of withdrawal
+175 | o | general meeting of a joint-stock company | takes a decision setting the reduction of the basic capital at the amount of the shares bought back | the sum of the nominal value of the shares of čl. 174 does not reach the reduction set by its decision
+176.1 | o | JSC | informs the Commission in writing of the results of the withdrawal of shares by a public offer within eight days from its completion | | deadline_days=8; deadline_from=completion of the withdrawal
+176.2 | o | JSC | files a report with the Securities Registry for the recall of the withdrawn shares | at once after the entry of the reduction of the basic capital in the Register of issuers
+177 | p | JSC | may reduce the basic capital by giving up the issue of shares up to the amount of their nominal value that is not paid
+178 | p | general meeting of a joint-stock company | may decide on an increase at the same time as on a reduction of the basic capital | the basic capital is reduced by giving up the issue of unpaid shares and to cover a loss or to transfer basic capital to the reserve fund for covering future losses
+179 | p | JSC | may increase the basic capital on the basis of the decision of čl. 178 | only after the reduction is entered in the Register of issuers
+180.1 | o | JSC | has a reserve fund (fond rezervi)
+180.2 | o | JSC | forms the reserve fund from the profit and other sources | in accordance with this Law and other regulations; the text names no actor (passive)
+180.3 | o | JSC | has a reserve fund of at least 25% of the basic capital | | reserve_percent_min=25
+180.4 | o | JSC | allocates to the reserve fund the payments from the exchange of ordinary for preference shares (čl. 190 st. 2) and from the difference between the nominal value and the price of shares (čl. 192 and 193) | whatever the level of the fund; the text names no actor (passive)
+181.1 | o | JSC | allocates to the reserve fund at least 10% of the annual net profit | until the fund reaches the amount of čl. 180 st. 3; the text names no actor (passive) | profit_percent_min=10
+181.2 | o | JSC | raises the allocation to 20% of the annual net profit by the annual account for the fifth and following business years | the reserve fund does not reach the level of čl. 180 st. 3 by the end of the fifth business year; until it reaches that amount | profit_percent=20; period_years=5
+182.1 | o | JSC | uses the reserve fund to cover the loss and other unforeseen costs in its business | the text names no actor (passive)
+182.2 | o | JSC | makes allocations in accordance with čl. 181 st. 2 | the value of the reserve fund falls below 25% of the basic capital | reserve_percent_less_than=25
+182.3.@ | p | JSC | may use the reserve fund above the amount of čl. 180 st. 3 also for $ | | | | čl. 180 st. 3
+- a a supplement to dividends of at most 5% of the basic capital | | capital_percent_max=5
+- b raising the nominal value of shares in accordance with čl. 144
+- c issuing free shares in the case of čl. 145
+183 | o | JSC | shows the difference as a special reserve for covering future differences in the price of securities | showed securities in its property in the half-yearly or annual account at a value higher than in the previous account
+184.1 | p | JSC | may allocate also special reserves for the needs of employees, kept on a separate account
+184.2 | o | statute of a joint-stock company | sets the way of allocating and using the reserves of čl. 184 st. 1
+184.3 | p | employees of a joint-stock company | may take part in managing these reserves | in the way and under the conditions set by the statute or a decision of the general meeting
+185.1 | o | SB | convenes the general meeting | the half-yearly or annual account shows a loss greater than the sum of one third of the basic capital and the reserve fund of čl. 180, or circumstances show that the value of the company's property is or could by the end of the year be smaller than its obligations | loss_more_than=1/3 of the basic capital plus the reserve fund
+185.2 | c | general meeting of a joint-stock company | decides on continuing the work, on the ending or on the winding up of the company | on the basis of a report of the supervisory board that includes the balance sheet and the income statement with an audit report
+186.1 | d | shares of a joint-stock company | are dematerialised, indivisible and registered in a name
+186.2 | d | shares of a joint-stock company | are transferable without limit | except in the cases set by the statute in accordance with the law
+186.3.@ | d | share (dionica) | contains the right to take part in $
+- a the management of the company
+- b the distribution of the profit
+- c the division of the property left after bankruptcy or winding up
+187.1 | p | JSC | may issue shares of different classes
+187.2 | d | shares of the same class | have the same nominal value and contain the same rights
+187.3 | o | shares other than ordinary shares | bear the mark of the class
+188.1 | o | JSC | concludes a contract with the Securities Registry and delivers to it data on shares and shareholders within 30 days from the entry in the Register of issuers | in accordance with a special law and a regulation of the Commission | deadline_days=30; deadline_from=entry in the Register of issuers
+188.2 | o | RVP | sets up the list of shareholders (Lista dioničara) and registers changes of ownership of the shares
+189.1 | p | SH | has the right to take part in the work and decisions of the general meeting
+189.2 | p | SH | has the right to one vote for each ordinary share | | votes_per_share=1
+189.3 | x | JSC | issue shares that give the right to more than one vote per share | | votes_per_share_max=1
+189.4 | x | SH | vote on decisions about their own acts, liability and the claims of the company against them
+190.1 | o | SH | pays the price of the share at issue in the amount, way and time set by the decision on the issue
+190.2 | p | JSC | may ask the shareholder for an additional payment for an ordinary share converted into a preference share | in accordance with the decision on the conversion
+191.1 | o | management of a joint-stock company | calls on shareholders who do not pay the price of the share at issue to return the temporary certificates without the right to exchange them for shares | in the way and time set by the decision of the general meeting on giving up the issue of shares
+191.2 | o | JSC | returns to the owners of temporary certificates the part of the price paid, reduced by the claims of the company, within eight days from the entry of the reduction of the basic capital in the Register of issuers | | deadline_days=8; deadline_from=entry of the reduction in the Register of issuers
+191.3 | o | call of čl. 191 st. 1 | contains a warning that the shares and temporary certificates will be publicly declared void if the shareholders and owners do not perform their obligation
+191.4 | o | JSC | publicly declares the shares and temporary certificates void within 15 days from the expiry of the time published under čl. 191 st. 1 and informs the shareholders and owners | in the way and time set by the decision of the general meeting | deadline_days=15; deadline_from=expiry of the published time
+192.1 | c | professional securities intermediary authorised by the supervisory board | sells the shares and temporary certificates issued instead of those annulled
+192.2 | o | JSC | publishes the place and way of sale at least 14 days before the day of sale and informs in writing the shareholders and owners of čl. 191 | | deadline_days_before=14
+192.3 | o | shareholders and owners whose shares and temporary certificates the supervisory board declared void | bear the costs of the sale
+193 | o | JSC | pays from the income of the sale of the shares and certificates issued instead of those annulled the obligations to the shareholders and owners of čl. 191, reduced by the claims of the company | the text names no actor (passive)
+194 | p | shareholders and owners of temporary certificates of čl. 191 | have the right to demand from the company the amounts paid for shares and the obligations from the certificates | also when the company does not issue new shares and certificates
+195.1 | p | SH | has the right to share in the profit by collecting a dividend or acquiring new shares | in accordance with the law and the statute
+195.2 | o | JSC | pays the dividend in proportion to the nominal value of the shares | the text names no actor (passive) | | Dividenda se...vrijednosti dionica
+195.2 | o | JSC | pays the dividend in proportion to the payments made and the time from the payment to the end of the business year for which it is paid | the shares are not fully paid; the text names no actor (passive) | | a za dionice koje
+195.3 | o | JSC | pays the dividend to the shareholder who was on the list of shareholders on the day of the decision on the dividend | the text names no actor (passive)
+195.4 | o | decision on the payment of the dividend | sets the amount of profit for the dividend, the amount per share and the time of payment, which is the same for all shareholders
+195.5 | p | JSC | may calculate and pay the dividend also through the Securities Registry | the text names no actor (passive)
+196.1 | p | general meeting of a joint-stock company | may decide on the payment of a dividend | the company is able to perform its business obligations; the market value of the property is at least equal to its total annual obligations
+196.2 | o | JSC | pays the dividend on preference shares | also when the profit and the part of the reserve fund above the obligatory amount of čl. 180 st. 3 are enough only for that dividend
+196.3 | p | general meeting of a joint-stock company | may decide that no dividend is paid, setting at the same time the purpose for which the profit of the shareholders is used
+197.1 | o | decision on the issue of shares | sets the rights of the shareholders from shares of a new class | in accordance with the law
+197.2 | p | person entered in the list of shareholders at the Securities Registry or a person authorised by them | exercises the rights contained in the share
+198 | d | shareholder who inherited the shares | takes over the rights of the predecessor without interruption
+199.1 | p | SH | has the right to sell their shares or transfer them to another person on another basis
+199.2 | p | decision on the issue of shares by a closed sale; contract among shareholders | may exclude the sale or other transfer of shares for a certain period or limit it in another way, the decision with effect towards all buyers of the shares and the contract binding only its signatories | not for inheritance
+200 | d | purchase of shares of a new issue by the president or a member of the supervisory board, the director or another member of the management | is deemed a transaction inside the company | more than 5% of the total number of shares with voting rights | shares_percent_more_than=5 | Kada je predsjednik...unutar dioničkog društva
+200 | o | JSC | publishes the transaction inside the company | in accordance with the regulations of the Commission; the text names no actor (passive) | | koja mora biti objavljena
+201.1 | p | existing shareholders | have the right to buy new shares to the extent that keeps the share in the basic capital they had before the new issue | in a new issue of shares; within 30 days after the time for subscribing new shares expired | deadline_days=30; deadline_from=expiry of the time for subscribing new shares
+201.2 | o | decision on the issue; public call for the subscription of new shares; offer to buy shares in a closed sale | state whether the right of existing shareholders to buy new shares in accordance with čl. 201 st. 1 is kept, limited or excluded
+202.1 | o | JSC | determines the number of new shares whose purchase keeps the existing shareholders' share in the basic capital, at the same time for all shareholders who use the right, within 15 days after the time for subscribing new shares expired | the text names no actor (passive) | deadline_days=15; deadline_from=expiry of the time for subscribing new shares
+202.2 | x | SH | transfer the pre-emptive right to shares
+202.3 | p | SH | may conclude a written contract on buying shares of the new issue that states the number of shares subscribed by each signatory and replaces the single statements of subscription and the list of subscribers | in exercising the right of čl. 201
+203 | p | general meeting of a joint-stock company | may exclude or limit the pre-emptive right to shares of a single issue by a decision | by a majority of more than half of the votes of the total number of shares with voting rights | majority=more than 1/2 of all voting shares
+204.1.@ | p | shareholders and their proxies | have the right to see $
+- a the founding contract and the statute with all amendments
+- b balance sheets, income statements and other documents that the company must deliver to the general meeting or to institutions outside the company
+- c the minutes of the general meeting and of the audit committee
+- d the list of persons authorised to represent the company
+- e the list of members of the supervisory board and the management with data on their address, date and period of election or appointment and functions in other legal persons
+204.2 | o | JSC | meets the shareholder's request to see the documents of čl. 204 st. 1 without delay, during working hours on its premises | the text names no actor (passive)
+204.3 | o | SH | keeps as a business secret the business data and documents marked as confidential
+205.1 | p | statute of a joint-stock company | may provide for the issue of a special class of shares for employees by a decision of the general meeting (čl. 129) or of the supervisory board (čl. 130)
+205.2 | x | JSC | let the sum of the nominal values of all shares for employees exceed 5% of the basic capital | | capital_percent_max=5
+205.3 | d | shares for employees | contain the same rights as ordinary shares | except in the cases set by this Law
+206.1 | p | owner of shares for employees | may transfer them | only to other employees of the company
+206.2 | d | rights contained in shares for employees | end on the day of death or by the end of employment with the issuer
+206.3 | o | CO | buys back the shares for employees by paying their fair market value on the day the capacity of employee ends
+206.4 | o | decision on the issue of shares for employees | regulates more closely the conditions and way of acquiring, transferring and buying back the shares | in accordance with the statute
+207.1 | p | JSC | may issue preference shares (prioritetne dionice), which contain the right to priority payment of the dividend and of a proportional part of the property left after winding up, with limited voting rights
+207.2 | x | JSC | limit the voting right from preference shares | each class of shares votes separately
+207.3 | x | JSC | issue preference shares with a nominal value above 50% of the basic capital | | capital_percent_max=50
+208.@ | d | preference shares (prioritetne dionice) | contain the right $
+- a to collect the dividend for the last five years before the dividend on ordinary shares is paid | | period_years=5
+- b to take part in the distribution of the property left after winding up before ordinary shares
+- c that belongs to shareholders with 10% of the shares with voting rights, also for preference shares that make up 5% of all shares with voting rights | | shares_percent=5; shares_percent_ordinary=10
+- d to be converted into ordinary shares until the overdue dividend is paid | the dividend on preference shares was not paid for two years in a row | period_years=2
+209.@ | x | JSC | exclude the voting right from preference shares when deciding on $
+- a the reduction of the basic capital
+- b the consolidation, merger, division, change of form and ending of the company
+- c the purchase, sale, exchange, lease, giving or taking of credit and other transactions with property, directly or through subsidiaries, in a business year | more than 33% of the book value of the whole property by the balance sheet at the end of the previous year | property_percent_more_than=33
+- d the amendment of the statute
+210.1 | d | preference shares (prioritetne dionice) | acquire the voting right of ordinary shares on the day after the decision that no dividend will be paid, or after the time for paying the dividend expired for the second business year in a row without dividend | | period_years=2
+210.2 | d | voting rights of čl. 210 st. 1 | last until the dividend on preference shares is paid
+211.1 | p | JSC | may issue bonds with the right of exchange for its shares (convertible bonds) or bonds with a pre-emptive right to shares | on the basis of a decision of the general meeting
+211.2 | p | SH | have a pre-emptive right to convertible bonds and bonds with a pre-emptive right to shares | in accordance with čl. 201 to 203
+212.1 | o | general meeting of a joint-stock company | takes the decision of čl. 211 by a two-thirds majority of the represented shares with voting rights | | majority=2/3 of the represented voting shares | Odluka skupštine...obavezno sadrži
+212.1.@ | o | decision of the general meeting of čl. 211 | contains $ | | | | čl. 211
+- a the nominal value and rate of return of the bonds
+- b the number of bonds
+- c the way of exercising the rights from convertible bonds and bonds with a pre-emptive right to shares
+- d the class, nominal value and number of the shares for which the bonds can be exchanged, the nominal value of the shares not exceeding the sum of the price of the bonds after issue
+- e the price after issue, or the way of determining it, of the shares subscribed by exercising the pre-emptive right
+212.2 | p | person entered in the Securities Registry on the day on which the rights can be exercised | has the right to exchange bonds for shares and the pre-emptive right to shares
+213.1 | x | JSC | subscribe its own shares directly or indirectly
+213.2 | p | JSC | may acquire its own shares | on the basis of a decision of the general meeting; their nominal value, with the shares acquired by a person it controls directly or indirectly and by another person in their own name for its account, is not above 10% of the basic capital | capital_percent_max=10
+213.3 | x | JSC | reduce the reserve fund of čl. 180 st. 3 by acquiring its own shares
+214.@ | o | decision of čl. 213 on acquiring own shares | contains $ | | | | čl. 213
+- a the number of own shares the company may acquire and the way of acquiring them
+- b the time in which the company may acquire its own shares, at most 12 months from the decision | | deadline_months_max=12; deadline_from=decision on acquiring own shares
+- c the price or the way of determining the price at which the company may acquire the shares | the acquisition involves payment
+215.1 | p | JSC | may acquire its own shares on the basis of a decision of the supervisory board | only when it is necessary to prevent serious damage directly threatening the company
+215.2 | o | SB | informs the shareholders at the first next general meeting of the reason for the acquisition, the number and nominal value of the shares acquired, their share in the basic capital and their price | in the case of čl. 215 st. 1
+216.1 | p | JSC | may acquire its own shares for employees without a prior decision of the general meeting | only on the death of the owner of the shares and on the end of the capacity of employee, retirement excluded
+216.2 | o | CO | distributes the acquired shares of former employees to the other employees within 12 months from the acquisition | | deadline_months=12; deadline_from=acquisition of the shares
+217.1 | o | JSC | informs the Commission in writing of each acquisition of its own shares within eight days from the acquisition | | deadline_days=8; deadline_from=acquisition of own shares
+217.2 | o | JSC | files a report with the Securities Registry for the recall of the acquired own shares | at once after the entry of the acquisition in the Register of issuers
+218.@ | o | JSC | acts in accordance with čl. 217 also when it acquired its own shares $ | | | | čl. 217
+- a as a legal successor | did not sell them within 12 months from the acquisition | period_months=12
+- b by performing an obligation set by law and by a court order to protect minority shareholders, especially in a consolidation, merger or division, when a limited transfer of shares is introduced and when shares are recalled from trade on the exchange and other regulated public markets
+- c by forced execution of its claims on the basis of a court order
+- d from a subscriber who does not perform the obligation of payment | did not sell them within 12 months from the acquisition | period_months=12
+219 | o | JSC | reduces the basic capital and the reserve fund, but not below the level of čl. 180 st. 3, by the nominal value of the acquired own shares within 12 months, or decides within the same time to sell them | | deadline_months=12
+220 | x | JSC | exercise the rights contained in its own shares | acquired them through another person who acts in their own name for the account of the company
+221.1 | o | SB | informs the first next general meeting in writing of the acquisition of own shares
+221.2.@ | o | notice of čl. 221 st. 1 | contains $
+- a the reasons for acquiring the shares
+- b the number, nominal value and share in the basic capital of own shares acquired and sold
+- c the prices of the shares bought and sold, with the lowest and highest price
+- d the number and nominal value of own shares and their share in the basic capital at the start and the end of the reporting period
+222.1 | o | subsidiary (supsidijarno društvo); legal person it controls directly or indirectly | is subject to čl. 213 to 215 when subscribing, acquiring and pledging shares of the joint-stock company
+222.2 | d | limit of čl. 213 | covers all own shares in the property of the joint-stock company and its subsidiaries
+223 | x | JSC | increase the basic capital on the basis of acquiring its own shares from the persons of čl. 222
+224 | o | JSC | increases the reserve fund by the total nominal value of its own shares | enters its own shares in the business books as property

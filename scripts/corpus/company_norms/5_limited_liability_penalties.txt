@@ -1,0 +1,270 @@
+# Dio peti, šesti i sedmi (čl. 302-374)
+302.1 | d | LLC | is a company founded by one or more legal or natural persons to carry on a certain activity under a common firm by bringing shares into a basic capital agreed in advance | | count_min=1
+302.2 | o | member of a limited liability company | is liable for the obligations of the company with their share
+302.3 | p | founders of a limited liability company | may have different shares, each founder acquiring only one share | | shares_per_member_max=1
+303.1 | d | provisions of this Law on joint-stock companies | apply to a limited liability company | unless special provisions of this Law provide otherwise
+303.2 | c | members of a limited liability company | exercise the powers of the supervisory board | the company has no supervisory board
+304.1 | o | founders of a limited liability company | found the company by a contract in writing, their signatures being certified in accordance with the law
+304.2 | d | decision on founding a limited liability company | is the founding act | only one founder founds the company | count=1
+304.3 | o | founding act of a limited liability company in the form of an electronic document | contains the signatures of the founders in accordance with the regulations on the electronic signature and electronic document in the Federation
+305.1 | p | proxy of a founder of a limited liability company | may sign the contract of čl. 304 st. 1 | on the basis of a power of attorney attached to the contract that expressly authorises them for it; the founder's signature on it is certified in accordance with the law
+305.2 | o | power of attorney of čl. 305 st. 1 in the form of an electronic document | contains the signatures of the founders in accordance with the regulations on the electronic signature and electronic document in the Federation
+306.@ | o | founding act of a limited liability company | contains $
+- a the name, surname and address of residence or the firm and seat of the founders
+- b the firm, seat and activity of the company
+- c the amount of the basic capital, the amount of contributions in money, the description and value of contributions in things and rights and the number and size of the members' shares
+- d the rights and obligations of the members
+- e the procedure when a founder does not pay their contribution in the agreed time or does not perform another obligation
+- f the amount of the costs of founding or the estimated amount of all costs paid by the company
+- g the way of settling the costs of founding
+- h the appointment of the persons authorised to run the business, represent the company and apply for entry of the founding in the register of companies
+- i the consequences of a failed founding
+- j a special provision | the company is founded for a certain time
+307.1 | o | LLC | has basic capital of at least 1,000 KM | with one or more founders; unless another law provides otherwise | amount_min_km=1000
+307.2 | x | member of a limited liability company | give a single contribution worth less than 100 KM | | amount_min_km=100
+307.3 | x | members of a limited liability company | give contributions in money that together are below the amount of čl. 307 st. 1 | | amount_min_km=1000
+307.4 | o | members of a limited liability company | bring contributions in things and rights fully into the company, so that it can dispose of them permanently and freely | by the day of filing the application for entry of the founding in the register of companies; the text names no actor (passive)
+307.5 | o | members of a limited liability company | pay at least half of the contributions in money, but not less than the amount of čl. 307 st. 1 | by the day of filing the application for entry of the founding in the register of companies; the text names no actor (passive) | paid_percent_min=50; amount_min_km=1000
+308.1 | p | founding act of a limited liability company | may set also the obligation of a member to do for the company a certain performance whose value can be expressed in money
+308.2 | o | founding act of a limited liability company | sets the kind, content and time of the performance, the criteria for determining its value and a contractual penalty up to its value for non-performance or improper performance | in the case of čl. 308 st. 1
+309.1 | o | founders of a limited liability company | bear the costs of founding in proportion to their shares | unless the contract provides otherwise
+309.2 | x | founders of a limited liability company | pay the costs of founding from the basic capital or add them to the basic capital as a contribution | the text names no actor (passive)
+310.1 | o | LLC | has a statute
+310.2 | o | members of a limited liability company | adopt the statute in the time set by the founding act, at most 60 days from the entry of the founding in the register of companies | | deadline_days_max=60; deadline_from=entry of the founding in the register of companies
+310.3.@ | o | statute of a limited liability company | regulates $
+- a the firm and seat
+- b the activity
+- c the amount of the basic capital and the size of each member's share
+- d the conduct of business and representation of the company
+- e the way of establishing and distributing the profit and covering the loss
+- f the rights and obligations of the members
+- g the organisation of the company
+- h the management and way of deciding, and the composition, way of appointment and dismissal, powers and responsibilities of the bodies | if bodies are formed
+- i the way of informing the members of the business and of keeping the book of shares
+- j the way of changing the amount of the basic capital
+- k the way of joining the company and the end of membership
+- l the ending of the company
+- m the procedure for amending the statute
+- n other elements prescribed by this Law
+311.1 | o | member of a limited liability company | pays the contribution in the time and way set by the founding act, the statute and the decisions of the general meeting
+311.2 | x | member of a limited liability company | set off the obligation of čl. 311 st. 1 against any claim against the company or other members, or withdraw the contribution arbitrarily
+311.3 | x | member of a limited liability company | keep any right over the things or rights brought in as a contribution or impose limits on the company
+311.4 | x | LLC | defer the payment of the contribution, release a member from paying it or accept something other than what was agreed
+312.1 | o | member of a limited liability company | pays the default interest set by the contract and compensates the company and the other members for the damage from the delay | did not pay the contribution in the agreed time
+312.2 | o | management of a limited liability company | informs the member in writing that they are excluded from the company | the member did not pay the contribution 60 days after the agreed time expired | delay_days=60
+312.3 | d | excluded member of a limited liability company | loses all rights from the share and what was given as a contribution | | | Isključeni član...na ime uloga
+312.3 | o | excluded member of a limited liability company | pays the contribution in full, default interest and damages for the late payment | | | ali ostaje obavezan
+312.4 | p | LLC | may claim performance of the member's obligation before a court
+313.1 | p | management of a limited liability company | may put the share of the excluded member up for sale | one or more members do not buy it with the consent of the excluded member
+313.2 | o | LLC | pays the excluded member from the income of the sale up to the amount of the payments made | the income is reduced by the costs of sale, default interest, damages for the delay and overdue payments of the contribution
+314.1 | o | predecessors of the excluded member | are liable to the company for the amount of the contribution the excluded member did not pay, with default interest | were entered in the book of shares as members during the last three years before the call for payment was sent to the excluded member | period_years=3
+314.2 | o | LLC | sends by registered mail to the immediate predecessor of the excluded member a call to pay within at most 30 days, and at the same time informs in the same way the earlier predecessors, who are liable if their successors do not pay | | deadline_days_max=30
+314.3 | p | predecessor of the excluded member who pays the overdue amount | acquires the share of the excluded member | the share was not sold or turned into money in accordance with čl. 313
+315.1 | p | management of a limited liability company | may, at its choice, carry out first the procedure of čl. 313, whether or not the excluded member was sued, the liability of the predecessors being reduced by the amount gained by the sale or the action against the excluded member
+315.2 | o | other members of a limited liability company | pay the difference up to the full value of the excluded member's share in proportion to their shares | the share was not fully collected by the procedure of čl. 315 st. 1, or none of the procedures was started within six months from the exclusion; not a member who acquired the share in accordance with čl. 312 | period_months=6
+315.3 | o | other members of a limited liability company | pay, in proportion to their shares, the amount that cannot be collected from single members | in the case of čl. 315 st. 2; the text names no actor (passive)
+315.4 | p | members of a limited liability company | acquire the right to the part of the profit and of the property left after winding up that belongs to the covered share, in proportion to their part in covering it | in the case of čl. 315 st. 2; the share was not sold before
+316.1 | o | members of a limited liability company in bankruptcy; predecessors whose successors were properly reported for entry in the book of shares during the last two years before the opening of and during the bankruptcy | are liable jointly and severally for the unpaid part of the contribution needed to satisfy the bankruptcy creditors, with a right of recourse among themselves for the part paid above their proportional obligation | also without the prior procedures of čl. 312 and 313 | period_years=2
+316.2 | d | predecessors who voted against the increase of the basic capital or were not members when it was decided | are not liable | the procedure of čl. 311 to 314 is carried out to settle a late payment of the increase of the basic capital
+317.1 | d | share of a member of a limited liability company | is proportional to the part of their contribution in the basic capital
+317.2 | d | each member of a limited liability company | has one share | | shares_per_member_max=1
+317.3 | d | share of a member of a limited liability company | increases when the member pays a new contribution or acquires the share of another member
+317.4 | d | rights of third parties and special rights or obligations tied to the earlier or later acquired share | do not cover the rest of the share | a member acquires the share of another member
+318.1 | o | management of a limited liability company | keeps the book of shares in a way that ensures accurate and complete records of the members and their shares
+318.2 | o | management of a limited liability company | sets up the book of shares at the latest eight days from the entry of the founding in the register of companies | | deadline_days=8; deadline_from=entry of the founding in the register of companies | Uprava društva...obavezno unosi
+318.2.@ | o | management of a limited liability company | enters in the book of shares $
+- a the name and surname or firm and the address of residence or seat of the members
+- b the kind and amount of the agreed contribution and the amount paid
+- c the special rights and obligations tied to the share
+318.3 | d | every act of a third party in good faith based on trust in the accuracy of an entry in the book of shares | is valid
+319.1 | o | management of a limited liability company | enters at once every change of the data entered in the book of shares
+319.2 | o | management of a limited liability company | reports the changes in the book of shares for entry in the register of companies
+320.1 | d | shares in a limited liability company | are transferable
+320.2 | d | shares in a limited liability company | are transferred by a written contract and by inheritance
+320.3 | x | member of a limited liability company | transfer a share tied to an agreed obligation of an additional performance | without the express written consent of the company
+321.1 | p | members of a limited liability company | have a pre-emptive right to buy shares
+321.2 | o | member of a limited liability company who sells a share | informs the other members in writing, through the management, of the price and other terms of the sale
+321.3 | p | member of a limited liability company who sells a share | may sell the share to third parties on terms not more favourable than the offer of čl. 321 st. 2 | no member accepts the offer in writing through the management, or a member declares interest but the transaction is not concluded within 30 days | deadline_days=30
+321.4 | o | members of a limited liability company interested in buying the share | buy the share by dividing it in proportion to their paid contributions | several members declare interest; they do not agree who takes the share or in what ratio, or declare by agreement that they do not wish to compete on the price
+321.5 | p | members of a limited liability company | have the pre-emptive right also when the share is sold in enforcement
+322.1 | p | member of a limited liability company; LLC | may claim by an action in court permission to transfer a share | the company refuses consent to a member who paid the contribution in full, or the member who offered the share for sale refuses without a justified reason to transfer it to the person the company names
+322.2 | p | LLC | has the right to inform the member, within 30 days from delivery of the decision, that it allows the sale on the same terms to another person who accepted them | the court decided to allow the sale of the share | deadline_days=30; deadline_from=delivery of the court decision
+323.1 | o | CT | appraises the share and informs the company, the creditors who obtained permission of forced execution and the persons who by the book of shares have a real right on the share | a share whose transfer needs the consent of the company is sold in enforcement or bankruptcy
+323.2 | o | CT | sells the share under the law on enforcement or the law on bankruptcy without the consent of the company | another member or a third party the company accepts does not take over the share, 15 days after the company was informed, at the price that reaches the court's appraisal or a higher takeover price; the text names no actor (passive) | deadline_days=15; deadline_from=informing the company | | Zakon o izvršenju; Zakon o stečaju
+324.1 | o | co-owners of one share | exercise the rights together and are liable jointly and severally for the obligations of the share
+324.2 | d | legal actions of the company towards one of the co-owners of a share | have effect towards all | the co-owners do not name a common representative
+325 | x | LLC | limit the inheritance of shares | the text names no actor (passive)
+326 | p | member of a limited liability company | may divide the share into ideal parts and so transfer it | on inheritance, on transfer to other members and in other cases expressly set by the contract or statute; with the written consent of the company; not before one year from the entry of the founding in the register of companies | wait_years=1; wait_from=entry of the founding in the register of companies
+327.1 | d | transfer and passing of a share | have legal effect towards the company and third parties from the entry in the book of shares
+327.2 | d | transfer and passing of a share | have legal effect towards the company from the day the transaction was concluded or the decision on inheritance became final | not entered in the book of shares
+328.1 | p | LLC | may acquire its own share | the share is fully paid
+328.2 | x | LLC | acquire its own shares at the expense of the basic capital
+329 | p | LLC | may take its own share in pledge | the share is fully paid; the claim of the company is fully secured by the pledge; the total value of own shares taken in pledge is not above half of the basic capital | capital_percent_max=50
+330 | o | LLC | distributes the profit among the members in proportion to the size of their shares | unless agreed otherwise; the text names no actor (passive)
+331.1 | p | LLC | may demand the return of an amount paid to a member as profit, up to the amount needed to satisfy the creditors | only when the company cannot perform its obligations to third parties because of the payment of the profit; the text names no actor (passive)
+331.2 | d | claim for the return of paid profit | becomes time-barred three years from the payment | | limitation_years=3; limitation_from=day of the payment
+332.1 | o | contract or statute of a limited liability company | sets the conditions, procedure and consequences of leaving the company
+332.2 | p | member of a limited liability company | has the right to claim leaving the company by an action in court | the other members or the bodies of the company caused them damage, they are prevented from performing their obligations, or the company imposes disproportionate obligations on them
+333.1 | p | LLC | may exclude a member from the company | for reasons and in a procedure set in advance by the contract or statute; the text names no actor (passive)
+333.2 | o | LLC | delivers the decision on exclusion to the member in writing with the reasons | the text names no actor (passive)
+333.3 | p | excluded member of a limited liability company | may contest the decision on exclusion by an action in court within 30 days from its delivery | | deadline_days=30; deadline_from=delivery of the decision on exclusion
+334.1 | d | rights from membership in a limited liability company | end by leaving and by exclusion
+334.2 | p | member who left or was excluded | has the right to compensation of the market value of the share on the day the membership ended
+334.3 | o | LLC | returns the thing to the member after the time set by the contract or statute, at most three months | the contribution was the right to use a certain thing | deadline_months_max=3
+334.4 | p | LLC | has the right to use the thing until the former member performs their obligations to the company | after the time of čl. 334 st. 3 expired
+335.1 | o | LLC | has a general meeting that consists of all members
+335.2 | d | basic capital of a limited liability company | is represented in the general meeting by 100 votes, each member having votes proportional to their share in it | | votes_total=100
+335.3 | p | contract or statute of a limited liability company | may provide that all or certain questions are decided by a written vote without convening the general meeting
+335.4 | o | LLC | delivers to the members written proposals with reasons and leaves at least 15 days for the answer | in the case of čl. 335 st. 3; the text names no actor (passive) | deadline_days_min=15 | U slučaju...15 dana
+335.4 | d | member who does not declare in writing | is deemed to have voted against the proposal | in the case of čl. 335 st. 3 | | a za člana koji
+335.5 | c | general meeting of a limited liability company | decides on the annual account, the distribution of the profit and the covering of the loss
+335.6 | c | the only member of a limited liability company | exercises the powers of the general meeting | the company has one member
+336.1.@ | c | $ | convenes the general meeting of a limited liability company
+- a management, a member of the management, the supervisory board or a member of the supervisory board
+- b member or members whose shares make up at least one tenth of the basic capital | | ownership_share_percent_min=10
+336.2 | o | management, a member of the management, the supervisory board or a member of the supervisory board | convene the general meeting at least once a year, and in the year in which the company has a loss greater than one fifth of the basic capital by the last annual account | | meetings_per_year_min=1; loss_more_than=1/5 of the basic capital
+336.3 | o | person who convenes the general meeting | delivers the invitation by registered mail, fax or e-mail at least 15 days before the date of the meeting | unless the contract or statute provides otherwise; the text names no actor (passive) | deadline_days_before=15
+336.4 | o | person who convenes the general meeting | sets the agenda in the invitation and delivers the materials for each item | the text names no actor (passive)
+336.5 | p | member or members whose shares make up at least one tenth of the basic capital | have the right to supplement the agenda within eight days from receipt of the invitation | | ownership_share_percent_min=10; deadline_days=8; deadline_from=receipt of the invitation
+337.1 | p | general meeting of a limited liability company | may decide | members whose shares make up half of the basic capital are represented in person or by proxy | quorum_percent_min=50
+337.2 | o | person who convenes the general meeting | postpones the general meeting and convenes it with the same agenda at the latest 15 days from the day first scheduled | the quorum of čl. 337 st. 1 is not reached; the text names no actor (passive) | deadline_days=15; deadline_from=day first scheduled
+337.3 | p | general meeting of a limited liability company | may decide | in the case of čl. 337 st. 2; shares that make up one fifth of the basic capital are represented | quorum_percent_min=20
+338 | p | member of a limited liability company | has the right to contest a decision of the general meeting by an action before the competent court within 30 days from the decision | voted against it | deadline_days=30; deadline_from=decision of the general meeting
+339.1 | c | management of a limited liability company | runs the business of and represents the company
+339.2 | d | management of a limited liability company | consists of one or more persons, who need not be members, appointed in the way and for the period set by the founding act or the statute
+339.3 | o | founding act or statute of a limited liability company | regulates the powers and responsibilities of the members of the management | the management has several members
+340.1 | p | contract or statute of a limited liability company | may provide that the company has a supervisory board
+340.2 | o | LLC | has a supervisory board | the company has more than ten members | members_more_than=10 | Nadzorni odbor obavezno...deset članova
+340.2 | o | LLC | has a supervisory board | the company has basic capital above 1,000,000 KM and at least two members | amount_km_more_than=1000000; members_min=2 | i društvo koje ima osnovni
+341 | p | member of a limited liability company without a supervisory board | has the right to supervise directly the business, the business books and files, stocks and cash operations and to draw up a balance sheet for their own needs
+342.1 | p | member or group of members whose shares make up one tenth of the basic capital | may ask the court to appoint an external auditor | | ownership_share_percent_min=10
+342.2 | o | CT | appoints the auditor | the proposers make it probable that a serious breach of the law, contract or statute was committed
+342.3 | o | proposers of the audit | advance the costs of the audit | unless the court orders the company to pay the advance
+343 | x | member of a limited liability company who asked for the audit | transfer their share during the audit | without the consent of the company
+344.1 | o | AUD | delivers the report to the court
+344.2 | c | CT | sets the amount of the auditor's fee | unless the parties agree otherwise
+345 | p | CT | may order the company to hold, within a certain time, a general meeting to consider the auditor's report | on the basis of the findings of the audit
+346.1 | p | member of a limited liability company | has the right to ask that the company claim damages from members of the management and the supervisory board | the damage was caused by a breach of the law, contract or statute
+346.2 | p | member of a limited liability company | has the right to claim by an action in court damages for the company within 90 days from the day the proposal was refused or the decision omitted | the proposal to claim damages from members of the management and supervisory board was refused or not decided in time | deadline_days=90; deadline_from=refusal of the proposal or omission of the decision
+346.3 | x | plaintiffs in the dispute of čl. 346 st. 1 | dispose of their shares during the dispute | without the consent of the company
+347.1 | c | general meeting of a limited liability company | decides on the increase of the basic capital, by paying or bringing in new contributions
+347.2 | p | members of a limited liability company | have priority in paying new contributions in proportion to their shares in the basic capital within 30 days from the decision on the increase | unless the founding act or statute provides otherwise | deadline_days=30; deadline_from=decision on the increase of the basic capital
+347.3 | o | person who joins a limited liability company | signs a statement accepting all obligations and rights set by the contract and the statute
+347.4 | x | LLC | give loans, credits or security for acquiring its shares
+347.5 | p | person who acquires new shares of a limited liability company | may acquire them also in another way | in the restructuring or financial consolidation of the company; a special law prescribes it; the text names no actor (passive)
+348.1 | p | LLC | may increase the basic capital from the reserves | the financial report and the auditor's report for the last business year establish that there is no uncovered loss
+348.2 | o | LLC | increases the basic capital from the reserves by raising the nominal amounts of the shares | the text names no actor (passive)
+349 | p | general meeting of a limited liability company | may decide to reduce the basic capital, but not below the amount of čl. 307 | in accordance with this Law, the founding act and the statute | amount_min_km=1000
+350.1 | o | LLC | delivers the decision on the reduction of the basic capital to the registration court and publishes it in the Official Gazette of the Federation
+350.2 | o | LLC | informs the creditors by the notice that it is ready to settle its obligations or give security for them
+351 | o | LLC | files the application for entry of the reduction of the basic capital in the register of companies | after the published time for creditors to report expired; the text names no actor (passive)
+352.1 | p | LLC | may pay the members the difference in the value of the shares from the reduction of the basic capital | after the reduction is entered in the register of companies; the text names no actor (passive)
+352.2 | d | obligations to pay the remaining unpaid contributions | end from the day the reduction of the basic capital is entered in the register of companies
+353.1 | p | LLC | may change its form into a joint-stock company | on the basis of a decision of the general meeting taken by a two-thirds majority of the votes of all members | majority=2/3 of the votes of all members
+353.2 | d | members of a limited liability company | acquire shares of the joint-stock company in proportion to their part in the basic capital | on the basis of the decision of čl. 353 st. 1
+353.3 | o | joint-stock company formed by the change of form of a limited liability company | has basic capital of at least the amount set by this Law | | | | čl. 125 st. 1
+354.1 | o | management of a limited liability company | files with the Commission a request for approval of the change of form into a joint-stock company, attaching the decision of the general meeting on it and the contract with the Securities Registry
+354.2 | o | SEC | decides at the latest within 60 days from receipt of the request | | deadline_days=60; deadline_from=receipt of the request
+354.3 | o | RC | enters the change of form in the register of companies | on the basis of the Commission's decision approving it; the text names no actor (passive)
+355 | p | LLC | may consolidate with another limited liability company or a joint-stock company or merge into one of them | not before two years from the entry of the company in the register of companies | wait_years=2; wait_from=entry of the company in the register of companies
+356.1 | o | successor company | manages the property of the consolidated companies separately, so that the property of each is shown separately in their relation to each other and to the creditors | the text names no actor (passive)
+356.2 | o | successor company | publishes three times, at intervals of 15 to 30 days, that it gives up the separate management and calls on the creditors to report the claims that arose before the entry of the consolidation within six months from the third publication | by its own assessment | count=3; interval_days_min=15; interval_days_max=30; deadline_months=6; deadline_from=third publication
+356.3 | x | successor company | give up the separate management of the property of the consolidated companies | before the time of čl. 356 st. 2 expires and the obligations to creditors who demanded payment or security are performed
+357.1.@ | d | LLC | ends $ | in accordance with the law and the statute
+- a by consolidation, merger and division
+- b by a decision of the general meeting
+- c by a decision of a court
+- d by bankruptcy
+357.2 | c | the only member of a limited liability company | decides on the ending of the company | the company has one member
+358 | o | LLC | delivers the decision on the ending of the company to the registration court at the latest eight days from the decision | the text names no actor (passive) | deadline_days=8; deadline_from=decision on the ending
+359.1.@ | d | LLC | ends by a decision of a court $
+- a on an action of one or more creditors whose due and unpaid claims exceed half of its basic capital | | claims_more_than=1/2 of the basic capital
+- b if the general meeting is not held within eight months from the end of the time for drawing up the annual account | | period_months=8
+- c when breaches of the law and other regulations that endanger the interests of creditors continue also after penalties were imposed
+- d when the bankruptcy ends by the division of the bankruptcy estate
+- e if bankruptcy is not opened because the property is not enough to cover its costs, or is suspended for insufficient property
+359.2 | o | RC | enters the court decision of its own motion in the register of companies | the text names no actor (passive)
+360.1 | o | LLC | is wound up | ended on the basis of a decision of the general meeting or of a court; the text names no actor (passive)
+360.2 | c | management of a limited liability company | winds up the company | ended on the basis of a decision of the general meeting | | U slučaju prestanka...uprava društva
+360.2 | c | CT | appoints the liquidator | ended on the basis of a decision of a court | | a u slučaju prestanka
+360.3 | c | CT | appoints the liquidator of a limited liability company with one member
+361.1 | o | bodies of a limited liability company | work in accordance with the provisions of the law on the winding-up procedure | from the day of the decision on the ending
+361.2 | p | CT | may appoint a custodian of the company (skrbnik) who does the work of the winding up | | | Sud može...uz likvidaciju
+361.2 | o | bodies of a limited liability company | act only on the order and with the consent of the custodian | the court appointed a custodian | | a organi društva
+362.1 | o | management or liquidator of a limited liability company | publishes in at least one domestic daily newspaper that the winding up is started, three times from the day of the decision of čl. 360, at intervals of 15 to 30 days | | count=3; interval_days_min=15; interval_days_max=30; newspapers_min=1
+362.2 | o | management or liquidator of a limited liability company | calls on the creditors by the notice to report their claims at the latest six months from the last publication | | deadline_months=6; deadline_from=last publication
+362.3 | o | management or liquidator of a limited liability company | sends the notice to each known creditor
+363.1 | o | LIQ | draws up the opening winding-up balance sheet and submits it to the general meeting for approval by the end of the business year in which the winding up was started | | deadline_until=end of the business year in which the winding up was started
+363.2 | o | general meeting of a limited liability company | dismisses the supervisory board and the management | at the same time as approving the opening winding-up balance sheet
+363.3 | o | LIQ | submits to the general meeting the balance sheet, the income statement and a report on the course of the winding up | at the end of every business year
+364.1 | o | LIQ | completes the current business of the company, collects claims, turns other property into money and settles its obligations
+364.2 | o | LIQ | collects from the members who did not pay their shares in full a part proportional to the obligations of the company
+365.1.@ | o | LIQ | deposits on a separate account the money needed to settle $
+- a known obligations for which the creditors did not come forward
+- b obligations not yet due
+- c disputed obligations
+365.2 | o | LIQ | pays the members, in accordance with the founding act and the statute, from the property left after the allocation of čl. 365 st. 1 | one year after the third publication of the notice of čl. 362 st. 1; the text names no actor (passive) | wait_years=1; wait_from=third publication of the notice
+365.3 | o | LIQ | divides the property among the members in proportion to their shares | the property is not enough to pay the full amount of the paid contributions; the text names no actor (passive)
+365.4 | o | LIQ | deposits on a separate account the amounts of čl. 365 st. 2 and 3 not paid to the members
+366.1 | o | LIQ | convenes the general meeting and submits the final account | after the actions of čl. 364 and 365
+366.2 | o | LIQ | files the application for entry of the ending of the company in the register of companies | after the final account is drawn up
+367.@ | x | CO | $ | misdemeanour | fine_min_km=500; fine_max_km=200000
+- a carry on an activity contrary to this Law
+- b have no real seat according to the seat entered in the register of companies, or fail to report a change of seat for entry
+- c have or use a firm contrary to this Law, or fail to state all data on business letters and orders in accordance with this Law
+- d increase the basic capital contrary to čl. 130
+- e approve or receive payments of shares in instalments contrary to čl. 133, or release a subscriber from paying subscribed shares contrary to čl. 134
+- f increase the basic capital by issuing new shares contrary to čl. 139
+- g raise the nominal value of shares, issue free shares or fail to report the raising of the nominal value contrary to čl. 144, 145 and 146
+- h increase the basic capital from its own means contrary to čl. 152 to 156
+- i fail to pay from its own means the difference between the price and the nominal value of shares in accordance with čl. 157
+- j endanger the performance of obligations to creditors by reducing the basic capital contrary to čl. 161
+- k make payments on the basis of the reduction of the basic capital, or give up the issue of shares not fully paid, before the reduction is entered in the Register of issuers, contrary to čl. 163
+- l fail to inform the creditors of the reduction of the basic capital in accordance with čl. 164 and 165
+- m buy back shares contrary to čl. 165 st. 3
+- n reduce the basic capital contrary to čl. 167
+- o fail to pay the withdrawn shares in time or to inform the Commission of the results of the withdrawal in accordance with čl. 170 and 171
+- p fail to buy back the shares offered in accordance with čl. 173 and 174
+- r increase the basic capital before its reduction is entered, contrary to čl. 179
+- s fail to allocate to the reserve fund in accordance with čl. 180 and 181
+- t use the reserve fund contrary to čl. 182
+- u sell shares and temporary certificates issued instead of those annulled contrary to čl. 192
+- v take a decision on payment contrary to čl. 196 st. 1
+- z exclude or limit the pre-emptive right to shares contrary to čl. 203
+- aa fail to let a shareholder or proxy see documents in accordance with čl. 204 and 235
+- bb subscribe its own shares directly or indirectly, acquire its own shares, or fail to inform the Commission of the acquisition in time, contrary to čl. 213 to 217
+- cc fail to reduce the basic capital or to decide on the sale of own shares contrary to čl. 219
+- dd give or guarantee advances, loans and credits contrary to čl. 225
+- ee fail to convene the general meeting in time contrary to čl. 230 to 233
+- ff fail to keep documents in accordance with čl. 242 st. 1
+- gg have a supervisory board composed contrary to čl. 248
+- hh fail to keep the book of shares in accordance with čl. 318 and 319
+- ii have no supervisory board in the cases of čl. 340 st. 2
+- jj fail to hold the general meeting ordered by the court in the case of čl. 345
+- kk increase the basic capital contrary to čl. 348
+- ll fail to deliver the decision on the reduction of the basic capital to the register of companies or to publish it in accordance with čl. 350
+- mm fail to ensure the separate management of the property of a consolidated or merged company in accordance with čl. 356
+368 | x | responsible person in the company (odgovorno lice) | commit a misdemeanour of čl. 367 | misdemeanour | fine_min_km=50; fine_max_km=20000
+369.1.@ | x | president and members of the supervisory board | $ | misdemeanour | fine_min_km=50; fine_max_km=20000
+- a fail to convene the general meeting in the case of čl. 185 st. 1
+- b fail to report to the supervisory board the purchase of shares of a new issue in the case of čl. 202
+- c fail to inform the shareholders of the acquisition of own shares in accordance with čl. 215 and 221
+- d fail to publish the notice of the shareholders' proposals in accordance with čl. 231
+- e fail to publish the notice that the general meeting is convened again in accordance with čl. 233
+- f fail to convene the general meeting to consider the annual financial report in the time of čl. 236 st. 2
+- g fail to convene the general meeting to decide again in accordance with čl. 240
+- h act contrary to čl. 252 and 258
+369.2.@ | x | SEK | $ | misdemeanour | fine_min_km=50; fine_max_km=20000
+- a fail to act on the charge of čl. 232 st. 5
+- b fail to convene the constituting session of the supervisory board in accordance with čl. 250 st. 4
+370.@ | x | director and member of the management of the company | $ | misdemeanour | fine_min_km=50; fine_max_km=20000
+- a fail to report to the supervisory board the purchase of shares of a new issue in the case of čl. 202
+- b fail to report to the supervisory board a financial interest, or take part in a business relation contrary to čl. 267
+- c fail to act in time in accordance with čl. 372
+371.@ | x | person | $ | misdemeanour | fine_min_km=50; fine_max_km=20000
+- a found or organise the founding of organisations in the company, or carry on activities, contrary to čl. 43
+- b fail to give reasons for not signing the minutes, or refuse to sign them without grounds, contrary to čl. 241
+372 | o | all companies, also those with a share of state capital | bring their form, firm, basic capital and statute in line with this Law
+372a | o | RC | completes applications filed before this Law entered into force under the regulations in force when they were filed | they concern the founding or changes of founders, shareholders and members of the company, the exclusion of a member, the procedure of electing bodies and the adoption of general acts of companies and other forms of organisation for economic activity; the text names no actor (passive)
+373 | d | Zakon o privrednim društvima (23/99, 45/00, 2/02, 6/02, 29/03, 68/05, 91/07, 84/08, 88/08, 7/09, 63/10, 75/13) | ceases to be in force on the day this Law starts to apply
+374 | d | LAW | enters into force on the day after its publication in the Official Gazette of the Federation and starts to apply 60 days after it entered into force | | applies_after_days=60; applies_from=entry into force

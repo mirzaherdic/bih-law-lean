@@ -3,6 +3,19 @@
 Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
 from acts of this kind; notes on single acts are in `corpus/notes/` (index: `corpus/conventions-and-notes.md`).
 
+- Company laws (MH-2573: FBiH Zakon o privrednim društvima; `scripts/corpus/company_norms.py` holds the codes and the format of the hand-written lines in `scripts/corpus/company_norms/[0-9]_*.txt`) add these addressees:
+  the company itself by its form (`company (društvo)` where the text means every form, `general partnership`, `limited partnership`, `joint-stock company`, `open` / `closed joint-stock company`, `limited liability company`, each with
+  the Bosnian term), its bodies (`general meeting`, `supervisory board`, `management`, `director`, `audit committee`, `secretary of the company`), `shareholder`, `member of a …`, `founders of a …`, `successor company`, `liquidator`,
+  `Securities Commission` and `Securities Registry`. `skupština` is general meeting, `odbor za reviziju` audit committee, `udio` and `dionica` both share: the addressee names the form of company.
+- **What a document contains** (statute, founding act, decision, reorganisation plan) is an `obligation` of that document, one per item. **Powers of a body** ('odlučuje o', 'nadležan je da') are a `competence`, one per item.
+- **Grounds on which a company ends or a decision is void** are a `definition`, one per item.
+- **Passive sentences on a company's own acts** ('dividenda se isplaćuje'): the company is the addressee, with the condition `the text names no actor (passive)`.
+- **Majorities and quorums**: `majority` is a string that names the base ('2/3 of the represented voting shares', 'per class', '2/3 of the votes of all members'): two majorities compare only on the same base. `quorum_percent_more_than` for 'više od',
+  `quorum_percent_min` for a share that is enough; `quorum` (a string) for thirds. Shares held: `shares_percent_min` / `_more_than` (voting shares), `ownership_share_percent_min` (basic capital), `capital_percent_max`.
+- Other value keys: `amount_min_km` (a minimum capital or contribution), `deadline_days_before` (counted back from a meeting or sale), `wait_minutes` (before a meeting without a quorum is postponed), `wait_years` (not before), `term_years`, `interval_days_min` / `_max` with `count` (repeated publication),
+  `period_months` / `period_years` (a time in a condition).
+- **Fines**: one `prohibition` per item of the penal article, with `fine_min_km` and `fine_max_km`; the breached article is in `refs`. The duty's own norm carries no fine.
+- **Items 'aa)' to 'mm)'** have no `tač.` form: the norm stands on the article, one per item, the quote being the item.
 - Company laws (MH-2574: Brčko Zakon o preduzećima; `scripts/corpus/brcko_company_norms.py` holds the codes and the format of the hand-written lines in `scripts/corpus/company_norms/*.txt`,
   and reports every sentence no norm quotes) use these addressees: `company (preduzeće, društvo)` for a rule on every form, and for one form `unlimited-liability partnership (… d.n.o.)`,
   `limited partnership (… k.d.)`, `joint-stock company (… d.d.)`, `limited liability company (… d.o.o.)`; `partner of an unlimited-liability partnership`, `general partner (komplementar)`,
