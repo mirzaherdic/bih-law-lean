@@ -256,6 +256,15 @@ RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). A
 - **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
   Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
 
+## The state criminal code's limits on what follows from a conviction
+
+State Krivični zakon (in force 1 March 2003) čl. 113 to 117: consequences only by law, none after a fine or a suspended sentence, a ban on acquiring rights for ten years at most. Decided in MH-2538:
+
+- **A bylaw with such a bar** collides, whatever its date (BIH-3586, certified). A bar written as a condition of the right is still one where the text calls it a right: an inference, so prove the other reading as a control.
+- **An older state law with such a bar** (BIH-3584, 3585, candidates): the result turns on what is compared. The bar is narrower only if convictions under the laws of BiH alone are taken; as written it also covers the entity codes, which čl. 13 st. 1 leaves
+  out, and the conditions cross, so the later code prevails. Čl. 113 st. 2 has the kind of sentence as a condition: keep it in `scope`. Prove both, and leave the finding a `candidate`, also after a cross-check.
+- **The person's record**: a conviction may be erased before the ten years end (čl. 121). Take one that is not: over five years of prison is erased after fifteen.
+
 ## The Constitution of Republika Srpska against a law of the entity
 
 Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3763, proved once; BIH-3777, rejected):
