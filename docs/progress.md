@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2430 · Cross-check: BIH-3306 to 3309 stay candidates (both modules prove the literal conflict, but 'pokrenut' names no day, so ZKP čl. 19 may set it, as in BIH-3311)
 - 2026-12-27 · MH-2437 · Rules of the Constitutional Court of BiH: BIH-3547, 3548, 3549, 3550 proved once; BIH-3551, 3552, 3553 rejected with theorems
 - 2026-12-27 · MH-2427 · Courts and judges in the constitutions of ZDK and BPK: BIH-3506, 3510, 3511, 3512 proved once; BIH-3505, 3509 reviewed and kept as competence
 - 2026-12-27 · MH-2435 · BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444, 3454 proved once (police boards, commissioners and directors barred while criminal proceedings run vs FBiH ZKP čl. 19); dismissal of members in office added to seven of them
