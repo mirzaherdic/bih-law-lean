@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2509 · Cross-check of BIH-3406, 3409, 3410 (state law on customs misdemeanours, two fine ranges): BIH-3409 and BIH-3410 certified; BIH-3406 proved twice, stays a candidate (two readings open)
 - 2026-12-27 · MH-2506 · Cross-check of BIH-3423 (branch agreement for municipal budget-funded institutions, FBiH Zakon o radu čl. 138 st. 3 vs čl. 138a st. 2): certified; a blind second formalization proves the same conflict
 - 2026-12-27 · MH-2503 · Cross-check of BIH-3200 (excise return not filed: 300 KM against the floor of 500 KM for a legal person): the blind module proves the conflict too (`BihLaw/Findings/Bih3200CrossCheck.lean`), but only on the reading that the excise law's own fine displaces čl. 120 of the indirect tax procedure law; čl. 103 st. 3 of that law leaves it open, so the finding **stays a candidate**, differences in its `explanation`. No follow-up filed.
 - 2026-12-27 · MH-2502 · Cross-check certifies BIH-3398, BIH-3399 and BIH-3400 (Brčko labour law on night work, leave for a newborn and the end of employment at pension vs the state discrimination law), each if a court finds no justification under čl. 5
