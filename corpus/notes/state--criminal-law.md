@@ -28,3 +28,24 @@ Acts: `state/zakon-o-krivicnom-postupku-bosne-i-hercegovine`
   - čl. 174 st. 3 excepts 'postupak predviđen u čl. 408. i 409.', which 93/09 deleted.
   - čl. 216 st. 1 orders an investigation on 'osnovi sumnje' (compare the entity laws and the grounds for detention, čl. 132: 'osnovana sumnja').
   - čl. 226 st. 3: an investigation counts as discontinued when no indictment follows the chief prosecutor's binding instruction; the Brčko law's parallel (čl. 226 st. 3) says the prosecutor desisted from prosecution.
+
+## Zakon BiH o izvršenju krivičnih sankcija, pritvora i drugih mjera (MH-2618)
+
+Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera`
+
+- **Text.** The official consolidated text of 22/16. Norms: čl. 1–129 (`norms_partial`; čl. 130–260 are part 2). Conventions: `conventions/criminal-law.md`. Written in `scripts/corpus/state_criminal_sanctions_norms_1_129.txt`; part 2 adds a file
+  `state_criminal_sanctions_norms_130_260.txt` beside it, which the same script reads.
+- **Kept as printed.** čl. 87 has two sentences on proposing "sredstva" to the Ministry after the one on disability insurance; they seem to belong to the means of restraint of čl. 88 st. 1. čl. 115 st. 4 cites the punishments of 'stav (2) člana 114', which are in st. 1.
+  čl. 119 st. 3 cites 'članu 88. (3)'; the doctor's order ending a placement in a separate room is in čl. 89 st. 3. čl. 90 st. 2 gives detainees 'pisma i koverte'. čl. 74 st. 2 has 12.500 and 14.500 'džula', as the FBiH law. čl. 79 st. 3 ends without a full stop.
+- **Differs from the FBiH law** (state / FBiH article; read both before drawing anything from it): cell of at least 7 m² for one person (čl. 71 st. 2 / 40 st. 1: 4 m²); bathing once a day (čl. 71 st. 6 / 40 st. 5: once a week); solitary confinement up to 10 days (čl. 114 st. 1 / 96 st. 2: 20);
+  isolation up to 30 days, extended by the Minister (čl. 119 st. 1 / 99 st. 1: a sixth of the sentence, at most three months); appeal against isolation in three days (čl. 119 st. 7 / 99 st. 7: 15).
+- **Leads, not judged** (for the candidate search):
+  - čl. 90 st. 3 lets a prison officer open a letter on suspicion; for detainees the Zakon o krivičnom postupku BiH čl. 144 st. 3 leaves the control or ban of confidential correspondence to a decision of the Court. čl. 122 st. 1 applies both laws.
+  - čl. 122 st. 2 lets the Court restrict 'certain rights' in the interest of justice; čl. 141 st. 2 of the same code allows restrictions only as far as four named purposes need. čl. 93 bans telephones for messages; čl. 144 st. 4 there has a right to supervised calls.
+  - čl. 115 st. 6 and čl. 119 st. 8 exclude the administrative dispute against solitary confinement and isolation: compare the right to a court and to an effective remedy (European Convention čl. 6 and 13). čl. 117 st. 3 allows it for damage.
+  - čl. 41 st. 1 bans arms inside the prison under all conditions; čl. 42 st. 1 allows a firearm to prevent an escape from a closed prison or to repel an attack on the building.
+  - čl. 75 st. 3, 76 st. 1 and 2, 77 st. 1 tač. c) and g) and čl. 84: forced feeding without consent against the respect of the patient's autonomy; who decides (the doctor, or a team only where a special law says so) differs between čl. 75 and 76. čl. 76 st. 2 'ili i ranije ako … ne ukazuje drugačije' is unclear.
+  - čl. 24 st. 2 tač. a) sets an age limit of 27 for trainees: compare the law on the prohibition of discrimination. čl. 24 st. 2 tač. c) repeats čl. 23 st. 1.
+  - čl. 126 st. 2 and čl. 156 st. 2: the Court decides on placing a detainee in a health institution, the Minister on placing a prisoner. Compare the laws on persons with mental disorders and the European Convention čl. 5.
+  - čl. 96 st. 1 and 2: two hours in the open air for all, three for those who work and stay indoors; čl. 116 st. 1 has two in solitary confinement.
+  - čl. 112 st. 3 item 15 covers attempts at items 1 to 11, item 16 help with items 1 to 12: item 12 to 14 breaches are left out in part. čl. 116 st. 3 and čl. 119 st. 9 both have the Minister issue the rulebook on solitary confinement.

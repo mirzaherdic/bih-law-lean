@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2618 · State law on the execution of criminal sanctions (22/16): norms of čl. 1–129 (478 norms), `norms_partial` for čl. 130–260 (MH-2621); conventions, notes and leads for the candidate search (MH-2623)
 - 2026-12-27 · MH-2590 · Certify enforcement procedure, batch 1: BIH-3885 and 3891 proved once; BIH-3883, 3884 and 3890 rejected with theorems; six findings left for batch 2
 - 2026-12-27 · MH-2620 · Brčko law on the execution of criminal sanctions (31/11): 247 norms on all 80 articles, every paragraph and list item read; leads for MH-2623 in `corpus/notes/brcko.md`
 - 2026-12-27 · MH-2342 · Closed by the owner's decision: the Bosnian text of Amendments XLVI-XLVIII (8/04) is unavailable and recorded as a limit of v1.0 (text_limit in the Tier 1 register); the untracked RS and execution-of-sanctions work filed as MH-2616 to MH-2623
