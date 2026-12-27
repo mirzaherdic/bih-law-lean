@@ -308,8 +308,10 @@ that bylaw was not found to exist. The delegations were found by word search ove
 | RS Zakon o vanparničnom postupku čl. 207 st. 3 | Pravilnik o vođenju Upisnika … testamentima | Already in the corpus |
 | State Zakon o izvršnom postupku | none delegated | |
 
-No live finding rests on a bylaw of this domain. **Not checked**: the RS laws on civil procedure and enforcement, which are not in the corpus yet (`documentation/leads/mh-85-rs-civil-procedure.md`), and the FBiH and Brčko laws on
-non-contentious procedure (MH-2324): their sessions look at their own delegations by the same test.
+No live finding rests on a bylaw of this domain. **Not checked**: the RS laws on civil procedure and enforcement, which are not in the corpus yet (`documentation/leads/mh-85-rs-civil-procedure.md`): their sessions look at their own delegations by the same test.
+
+**Norm extraction (MH-88, 2026-12-27)**: no bylaw to extract from. The word search was repeated over the civil procedure and enforcement laws with the same result, and made over the FBiH and Brčko laws on non-contentious procedure (MH-2324), which
+leave nothing to a bylaw. The one bylaw of the table that is in the corpus, the RS rulebook on the register of wills, has its norms (MH-138: 55, every paragraph and item linked).
 
 The rulebook of čl. 369a:
 

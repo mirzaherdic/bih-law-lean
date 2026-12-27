@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-88 · Civil procedure bylaws, Tier 1 dependencies only: no norms to extract. MH-86 found no bylaw that qualifies; the FBiH and Brčko laws on non-contentious procedure, checked now, leave nothing to a bylaw; the RS register of wills rulebook already has its 55 norms. Closed
 - 2026-12-27 · MH-2571 · Cross-check: BIH-3466, 3468, 3469, 3474 certified; BIH-3465 proved twice but left a candidate (whether the canton's list follows the federal list of today is open)
 - 2026-12-27 · MH-2572 · Cross-check certifies BIH-0010 (Brčko procedure law čl. 209 st. 2 against st. 3); first module completed with čl. 9 st. 2 of the disputes law
 - 2026-12-27 · MH-2569 · Cross-check certifies BIH-3822, BIH-3823 (first copy of one's own file: paid under the FBiH and RS access laws, free under the state data protection law); 'očito neosnovani ili pretjerani' added as an open term
