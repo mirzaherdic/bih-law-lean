@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2496 · Cross-check: BIH-3331, 3377, 3378, 3380 certified, each if stopping the assembly is not necessary in a democratic society in the case (open term)
 - 2026-12-27 · MH-2500 · Cross-check: BIH-3371, 3372, 3373 certified (second blind formalizations; each rests on its open terms)
 - 2026-12-27 · MH-2498 · Cross-check of BIH-3321, 3322, 3324 and 3325: all four certified (election rally notice in USK and ZDK, weapon fine at an assembly in TK, time to sue against a ban in USK); exception of čl. 4 st. 3 added to Bih3324
 - 2026-12-27 · MH-2501 · Cross-check of BIH-3391 (savings book to bearer against the state law on money laundering): certified, with the open term whether such a book hides a client the bank has identified

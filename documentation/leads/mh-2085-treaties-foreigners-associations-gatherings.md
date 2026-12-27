@@ -40,6 +40,7 @@ names the Convention čl. 11 and 14. BIH-3330 and BIH-3331 were found in MH-1999
 
 BIH-3377, 3378, 3380 and BIH-3331 proved once, each if stopping the assembly is not necessary in the case (open term). The rule for all batches is in `docs/method/conflicts.md`, "A fixed ban against a treaty freedom with limits".
 The English texts of the Convention čl. 11 and the Covenant čl. 21 were compared: no difference.
+All four certified by the cross-check in MH-2496, on that open term.
 
 ## Certified batch 1 (MH-2375)
 
