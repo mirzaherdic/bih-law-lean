@@ -47,6 +47,8 @@ In MH-2201, BIH-3199 was moved to ZPDV 훾l. 67 st. 1 ta훾. 1 and BIH-3201 to ta�
 Outcome of MH-2402: BIH-3200 proved once on the reading that the later, special excise law displaces ZPIO 훾l. 120; on the reading that ZPIO 훾l. 103 st. 3 reaches it, nothing collides (also proved). The texts do not decide,
 so it stays a candidate.
 
+Cross-check of BIH-3200 (MH-2503): the second module proves the conflict too, on reading 1; the choice between the readings stays open, so it stays a candidate.
+
 Certify batches: MH-2200 (3194, 3195, 3206, 3207), MH-2201 (3196 to 3201), MH-2202 (3202 to 3205).
 
 Outcome of MH-2200: BIH-3194 and 3195 proved once. BIH-3206 rejected (ZPIO 훾l. 109 st. 2 takes several misdemeanours by one act out of 훾l. 103 st. 3; read literally, the later ZP prevails). BIH-3207 rejected (the register entry is deleted,

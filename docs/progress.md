@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2503 · Cross-check of BIH-3200 (excise return not filed: 300 KM against the floor of 500 KM for a legal person): the blind module proves the conflict too (`BihLaw/Findings/Bih3200CrossCheck.lean`), but only on the reading that the excise law's own fine displaces čl. 120 of the indirect tax procedure law; čl. 103 st. 3 of that law leaves it open, so the finding **stays a candidate**, differences in its `explanation`. No follow-up filed.
 - 2026-12-27 · MH-2502 · Cross-check certifies BIH-3398, BIH-3399 and BIH-3400 (Brčko labour law on night work, leave for a newborn and the end of employment at pension vs the state discrimination law), each if a court finds no justification under čl. 5
 - 2026-12-27 · MH-2508 · Cross-check of three pairs of fines in the state law on customs misdemeanours (28/22): BIH-3405, BIH-3407, BIH-3408 certified
 - 2026-12-27 · MH-2507 · Cross-check: BIH-3502, 3503 and 3507 (constitution of Zeničko-dobojski kanton) certified; second formalizations written blind
