@@ -1,0 +1,248 @@
+{
+ "issue": "MH-102",
+ "kind": "sweep",
+ "title": "Find candidates: misdemeanour (RS and Brčko misdemeanour laws within themselves, against other laws of the order and against the state law)",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-prekrsajima-republike-srpske",
+   "fingerprint": "b3ac629f70613d954d927c54d3da677cf3ccffc6ed9a95af1c7f59f73c57a34f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+   "fingerprint": "6c987642a7ce09c98d4cef8963fd91ae48e189c6f7612741df1a356609f7edf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 1–245 (all)",
+     "Brčko ZP čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "Every article of both acts read and compared within the act and with the state law. Other RS and Brčko acts: fines by query, limitation, protective measures, prison and proof of punishment by text search, each hit read in its article; those acts not read whole. Dropped pairs in the leads file.",
+    "findings": [
+     "BIH-3867",
+     "BIH-3868",
+     "BIH-3869",
+     "BIH-3870",
+     "BIH-3871",
+     "BIH-3872",
+     "BIH-3876",
+     "BIH-3877",
+     "BIH-3878"
+    ],
+    "related": [
+     "BIH-3737",
+     "BIH-3738",
+     "BIH-3804"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 99 st. 1",
+     "RS ZP čl. 213 st. 2, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md",
+     "scripts/discovery/schedules/rs-prekrsaji-99.json",
+     "scripts/discovery/schedules/rs-prekrsaji-213.json"
+    ],
+    "note": "Fine and prison as yes/no features: both rules hold where both penalties are prescribed or imposed.",
+    "findings": [
+     "BIH-3874",
+     "BIH-3875"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-prekrsaji-99 rs-prekrsaji-213 brcko-prekrsaji-30 brcko-prekrsaji-72"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS ZP and Brčko ZP, the other articles"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "The other categories (kind of offender, order or request) each have one rule or a named special one."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Brčko ZP čl. 30 st. 1",
+     "Brčko ZP čl. 72 st. 2, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md",
+     "scripts/discovery/schedules/brcko-prekrsaji-30.json",
+     "scripts/discovery/schedules/brcko-prekrsaji-72.json"
+    ],
+    "note": "At 3.000 KM: every amount has one limitation period and one bench.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-prekrsaji-99 rs-prekrsaji-213 brcko-prekrsaji-30 brcko-prekrsaji-72"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 99 st. 1",
+     "RS ZP čl. 213 st. 2, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md",
+     "scripts/discovery/schedules/rs-prekrsaji-99.json",
+     "scripts/discovery/schedules/rs-prekrsaji-213.json"
+    ],
+    "note": "At 3.000 KM and 15 days: overlaps only where both penalties meet (see finite_case).",
+    "findings": [
+     "BIH-3874",
+     "BIH-3875"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-prekrsaji-99 rs-prekrsaji-213 brcko-prekrsaji-30 brcko-prekrsaji-72"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS ZP čl. 43",
+     "Brčko ZP čl. 12"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "The limits bind the amounts other acts prescribe; a schedule takes the provisions of one act. Compared by query and read (BIH-3877)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZP čl. 1–245 (all)",
+     "Brčko ZP čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "Every condition and in-text reference read; the wrong references are mechanical (leads file). RS čl. 50 st. 2 is not dead: detention under čl. 170 st. 3 and 4 can pass 12 hours.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 1–245 (all)",
+     "Brčko ZP čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "Every duty with a time limit or prescribed content read. The hearing named in the order is the one case; the same text stands in the FBiH and the state law.",
+    "findings": [
+     "BIH-3880",
+     "BIH-3881",
+     "BIH-3882"
+    ],
+    "related": [
+     "BIH-1781"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "RS ZP čl. 11, 34",
+     "Brčko ZP čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "17 definitions, no pair of one term in one order; the one circle ('Sud je Osnovni sud') is a name.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-prekrsajima-republike-srpske corpus/brcko/zakon-o-prekrsajima-brcko-distrikta-bih"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 1–245 (all)",
+     "Brčko ZP čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "Read against the subject of each act (RS čl. 1; Brčko čl. 1): limitation, competence, counting of detention, effects of absence.",
+    "findings": [
+     "BIH-3873",
+     "BIH-3879"
+    ],
+    "related": [
+     "BIH-1782"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS ZP čl. 60, 148, 187, 188 with 90/23 čl. 3, 6",
+     "RS ZP čl. 43 against older laws",
+     "RS ZP čl. 241–245",
+     "Brčko ZP čl. 92–97, 95a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "Transitional provisions and every amendment read edit by edit; dates of the limits read against each other act.",
+    "findings": [
+     "BIH-3867",
+     "BIH-3868",
+     "BIH-3877"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "RS ZP čl. 1–245 (all)",
+     "Brčko ZP čl. 1–97 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md"
+    ],
+    "note": "No quotas, shares or composition rules that parts of one whole must meet together."
+   }
+  ]
+ }
+}

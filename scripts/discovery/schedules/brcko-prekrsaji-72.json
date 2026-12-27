@@ -1,0 +1,90 @@
+{
+  "act_dir": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+  "act": "Zakon o prekršajima Brčko distrikta BiH",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+  "version": "24/07; čl. 72 never amended; not an official consolidated text",
+  "id": "brcko-prekrsaji-72",
+  "module": "BrckoPrekrsaji72",
+  "title": "Brčko Zakon o prekršajima čl. 72 st. 2 and 3: single judge or panel on appeal, by the fine imposed",
+  "situation": {
+    "name": "Appeal",
+    "doc": "An appeal against a decision that imposed a fine, by its amount."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "izrečena novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 72 st. 2",
+        "quote": "izrečena novčana kazna do tri hiljade konvertibilnih maraka (3.000,00 KM)"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Bench",
+    "doc": "who decides the appeal in the second-instance court",
+    "values": [
+      {
+        "ctor": "sudija",
+        "label": "sudija pojedinac"
+      },
+      {
+        "ctor": "vijece",
+        "label": "vijeću"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every appeal against a decision that imposed a fine",
+    "evidence": {
+      "article": "čl. 72 st. 2",
+      "quote": "Po žalbi na rješenje prvostepenog suda kojim je izrečena novčana kazna"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 72 st. 2",
+      "norm": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih#cl-72-2",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000,
+          {
+            "shared": "novčana kazna do"
+          }
+        ]
+      ],
+      "out": "sudija",
+      "evidence": "Po žalbi na rješenje prvostepenog suda kojim je izrečena novčana kazna do tri hiljade konvertibilnih maraka (3.000,00 KM) odlučuje sudija pojedinac drugostepenog suda"
+    },
+    {
+      "cite": "čl. 72 st. 3",
+      "norm": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih#cl-72-3",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000,
+          {
+            "shared": "novčana kazna veća od"
+          }
+        ]
+      ],
+      "out": "vijece",
+      "evidence": "kojim je izrečena novčana kazna veća od tri hiljade konvertibilnih maraka (3.000,00 KM), drugostepeni sud odlučuje u vijeću sastavljenom od trojice sudija"
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do' inclusive, 'veća od' strict.",
+    "The paragraphs speak only of decisions that imposed a fine; appeals against other decisions are outside the domain."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

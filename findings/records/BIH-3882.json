@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3882",
+  "title": "Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (state Zakon o prekršajima čl. 32 st. 1 tač. b): the hearing may be eight days after the order is issued (čl. 28 st. 6), while his time to ask runs eight days from delivery",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 32 st. 1 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "se pojavi pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 28 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 28 st. 1 tač. l",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam dana od dana uručenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 29 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "smatrat će se da je dostavljanje izvršeno po proteku pet radnih dana ako se uručenje vrši u Bosni i Hercegovini i 10 radnih dana ako se uručenje vrši van teritorije Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. For an order posted abroad the law itself presumes delivery only after ten working days, when a hearing set for the eighth day is over. Text: the Parliamentary Assembly's unofficial consolidated text. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery",
+    "why_impossible": "the day on which the defendant must appear is already past when he learns of it and when his request can first be made"
+  }
+}

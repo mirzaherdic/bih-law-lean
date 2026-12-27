@@ -383017,5 +383017,502 @@
         }
       ]
     }
+  },
+  "brcko-prekrsaji-30": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c30_1_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c30_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c30_1_a c30_1_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c30_1_b c30_1_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "brcko-prekrsaji-72": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c72_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c72_2 c72_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c72_3 c72_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-prekrsaji-213": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 213 st. 2",
+              "čl. 213 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 213 st. 3",
+              "čl. 213 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c213_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c213_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ],
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c213_2 c213_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c213_3 c213_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-prekrsaji-99": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0,
+                16
+              ],
+              "čl. 99 st. 1 tač. 1",
+              "čl. 99 st. 1 tač. 2"
+            ],
+            [
+              [
+                0,
+                16
+              ],
+              "čl. 99 st. 1 tač. 2",
+              "čl. 99 st. 1 tač. 1"
+            ],
+            [
+              [
+                3001,
+                0
+              ],
+              "čl. 99 st. 1 tač. 1",
+              "čl. 99 st. 1 tač. 2"
+            ],
+            [
+              [
+                3001,
+                0
+              ],
+              "čl. 99 st. 1 tač. 2",
+              "čl. 99 st. 1 tač. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c99_1_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                3001,
+                0
+              ]
+            ]
+          }
+        ],
+        "c99_1_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                16
+              ],
+              [
+                3001,
+                0
+              ],
+              [
+                3001,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c99_1_1 c99_1_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "c99_1_2 c99_1_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0,
+                16
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001,
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3001,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

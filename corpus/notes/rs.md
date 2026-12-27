@@ -200,7 +200,7 @@ Acts: `rs/zakon-o-prekrsajima-republike-srpske`
 
 - **Norms**: 986, every paragraph and list item of the 245 articles with text (čl. 232 to 234 are deleted). Conventions: `corpus/conventions/misdemeanours.md` (MH-100).
 - **Stale or wrong references, as printed** (the norm's `action` or `conditions` says so): čl. 116 st. 1 (čl. 104 for čl. 114), čl. 162 st. 8 (st. 6 for the time limit of st. 7), čl. 188 st. 3 (st. 1 for the decision of st. 2).
-- **Leads, not searched** (seen at extraction, for MH-102):
+- **Leads** (seen at extraction; searched in MH-102, `documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md`: the first is BIH-3867, the others were dropped):
   - A defendant absent from a hearing set on a request for a court decision: čl. 187 st. 1 has the court decide on the evidence, čl. 188 st. 1 and 2 make the misdemeanour order final.
   - A legal person that ceases to exist during the proceedings: čl. 32 st. 1 makes its successor liable, čl. 181 tač. 3 discontinues the proceedings with no exception for a successor.
   - čl. 139: the notice gives five days to collect a document (st. 2), delivery is presumed after eight (st. 5).

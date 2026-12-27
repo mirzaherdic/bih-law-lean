@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3874",
+  "title": "Limitation of a misdemeanour with a small fine and a longer prison term: one year (RS Zakon o prekršajima čl. 99 st. 1 tač. 1) vs two years (tač. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 99 st. 1 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Prekršajni postupak ne može se pokrenuti ni voditi: … za prekršaje za koje je propisana novčana kazna do 3.000 KM ili kazna zatvora u trajanju do 15 dana, kada protekne godinu dana"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 99 st. 1 tač. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "za prekršaje za koje je propisana novčana kazna veća od 3.000 KM ili kazna zatvora u trajanju dužem od 15 dana, kada proteknu dvije godine"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 39 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Za prekršaj se može propisati kazna zatvora ili novčana kazna, koje se mogu izreći i zajedno."
+    }
+  ],
+  "explanation": "Who: the authorised body, the court and the defendant. Witness: a misdemeanour with a fine of up to 1.500 KM or prison of up to 30 days (both within čl. 42 and 43), 18 months after the act. By its fine it falls under tač. 1 and is barred; by its prison term it falls under tač. 2, which gives two years. Each point joins fine and prison with 'ili', so a misdemeanour with both can meet one half of each. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji99, genuine_c99_1_1_c99_1_2); also the other way round (fine over 3.000 KM, prison up to 15 days). Doubts: (1) both points forbid, and stopping after one year keeps both: the clash is with the permission that tač. 2 implies; (2) the heavier penalty may be taken to decide, but the law does not say so; (3) no RS law now in corpus/ prescribes such a misdemeanour, so the case rests on what čl. 39 and 42 allow. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27"
+}

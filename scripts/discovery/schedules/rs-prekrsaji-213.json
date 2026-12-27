@@ -1,0 +1,131 @@
+{
+  "act_dir": "rs/zakon-o-prekrsajima-republike-srpske",
+  "act": "Zakon o prekršajima Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+  "version": "63/14; čl. 213 never amended; not an official consolidated text",
+  "id": "rs-prekrsaji-213",
+  "module": "RsPrekrsaji213",
+  "title": "RS Zakon o prekršajima čl. 213 st. 2 and 3: single judge or panel on appeal, by the penalty imposed",
+  "situation": {
+    "name": "Appeal",
+    "doc": "An appeal against a decision that imposed a fine or prison, or both (čl. 39 st. 1)."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "izrečena novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 213 st. 2",
+        "quote": "izrečena novčana kazna do 3.000 KM"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "hasFine",
+      "kind": "bool",
+      "name": "izrečena je novčana kazna",
+      "evidence": {
+        "article": "čl. 39 st. 1",
+        "quote": "koje se mogu izreći i zajedno"
+      }
+    },
+    {
+      "field": "hasPrison",
+      "kind": "bool",
+      "name": "izrečena je kazna zatvora",
+      "evidence": {
+        "article": "čl. 213 st. 3",
+        "quote": "izrečena kazna zatvora"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Bench",
+    "doc": "who decides the appeal in the second-instance court",
+    "values": [
+      {
+        "ctor": "sudija",
+        "label": "sudija pojedinac"
+      },
+      {
+        "ctor": "vijece",
+        "label": "vijeću"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every appeal against a decision that imposed a fine or prison",
+    "evidence": {
+      "article": "čl. 213 st. 2",
+      "quote": "Po žalbi na rješenje prvostepenog suda"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 213 st. 2",
+      "norm": "rs/zakon-o-prekrsajima-republike-srpske#cl-213-2",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000
+        ]
+      ],
+      "given": [
+        [
+          "hasFine",
+          true,
+          "izrečena novčana kazna"
+        ]
+      ],
+      "out": "sudija",
+      "evidence": "Po žalbi na rješenje prvostepenog suda kojim je izrečena novčana kazna do 3.000 KM odlučuje sudija pojedinac drugostepenog suda"
+    },
+    {
+      "cite": "čl. 213 st. 3",
+      "norm": "rs/zakon-o-prekrsajima-republike-srpske#cl-213-3",
+      "when": [],
+      "given": [
+        [
+          "hasPrison",
+          true,
+          "izrečena kazna zatvora"
+        ]
+      ],
+      "out": "vijece",
+      "evidence": "Po žalbama na rješenja prvostepenog suda kojim je izrečena kazna zatvora ili novčana kazna veća od 3.000 KM, drugostepeni sud odlučuje u vijeću sastavljenom od troje sudija",
+      "or": [
+        {
+          "when": [
+            [
+              "gt",
+              "fine",
+              3000
+            ]
+          ],
+          "given": [
+            [
+              "hasFine",
+              true,
+              "novčana kazna veća od 3.000 KM"
+            ]
+          ],
+          "evidence": "Po žalbama na rješenja prvostepenog suda kojim je izrečena kazna zatvora ili novčana kazna veća od 3.000 KM, drugostepeni sud odlučuje u vijeću sastavljenom od troje sudija"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do 3.000 KM' inclusive, 'veća od' strict.",
+    "Decisions that imposed neither fine nor prison (a warning, a dismissal) are outside st. 2 and 3; čl. 112 governs them. A gap reported there is not one."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

@@ -7720,6 +7720,52 @@
       "known": []
     },
     {
+      "id": "brcko-prekrsaji-30",
+      "title": "Brčko Zakon o prekršajima čl. 30 st. 1: limitation period for starting and conducting misdemeanour proceedings",
+      "module": "BihLaw.Discovery.BrckoPrekrsaji30",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "brcko-prekrsaji-72",
+      "title": "Brčko Zakon o prekršajima čl. 72 st. 2 and 3: single judge or panel on appeal, by the fine imposed",
+      "module": "BihLaw.Discovery.BrckoPrekrsaji72",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "brcko-pz-226",
       "title": "Brčko Porodični zakon čl. 226 and 284: interim maintenance ordered ex officio or only on a proposal, by who claims it",
       "module": "BihLaw.Discovery.BrckoPz226",
@@ -35356,6 +35402,214 @@
           ],
           "unreachable": [],
           "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-prekrsaji-213",
+      "title": "RS Zakon o prekršajima čl. 213 st. 2 and 3: single judge or panel on appeal, by the penalty imposed",
+      "module": "BihLaw.Discovery.RsPrekrsaji213",
+      "rules": 2,
+      "features": [
+        {
+          "field": "hasFine",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 39 st. 1"
+        },
+        {
+          "field": "hasPrison",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 213 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "hasFine": false,
+                "hasPrison": false
+              },
+              "point": [
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 213 st. 2",
+                "čl. 213 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "hasFine": true,
+                  "hasPrison": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "hasFine": true,
+                  "hasPrison": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "hasFine": false,
+                  "hasPrison": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3875",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-prekrsaji-99",
+      "title": "RS Zakon o prekršajima čl. 99 st. 1: limitation period for starting and conducting misdemeanour proceedings, by the fine or the prison term prescribed",
+      "module": "BihLaw.Discovery.RsPrekrsaji99",
+      "rules": 2,
+      "features": [
+        {
+          "field": "hasFine",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 39 st. 1"
+        },
+        {
+          "field": "hasPrison",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 39 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {
+                "hasFine": false,
+                "hasPrison": false
+              },
+              "point": [
+                0,
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 99 st. 1 tač. 1",
+                "čl. 99 st. 1 tač. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "hasFine": true,
+                  "hasPrison": true
+                },
+                "point": [
+                  0,
+                  16
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "hasFine": false,
+                  "hasPrison": true
+                },
+                "point": [
+                  0,
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "hasFine": false,
+                  "hasPrison": true
+                },
+                "point": [
+                  0,
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3874",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
         }
       ],
       "removed_by_exceptions": [],

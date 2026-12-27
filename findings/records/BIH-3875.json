@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3875",
+  "title": "Appeal against a decision imposing prison together with a fine of up to 3.000 KM: a single judge (RS Zakon o prekršajima čl. 213 st. 2) vs a panel of three (čl. 213 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 213 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Po žalbi na rješenje prvostepenog suda kojim je izrečena novčana kazna do 3.000 KM odlučuje sudija pojedinac drugostepenog suda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 213 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Po žalbama na rješenja prvostepenog suda kojim je izrečena kazna zatvora ili novčana kazna veća od 3.000 KM, drugostepeni sud odlučuje u vijeću sastavljenom od troje sudija"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 39 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "koje se mogu izreći i zajedno"
+    }
+  ],
+  "explanation": "Who: the second-instance court. Witness: a decision that imposes 20 days of prison and a fine of 500 KM (čl. 39 st. 1 allows both together, čl. 48 st. 2 tač. 3 for several misdemeanours). It imposed a fine of up to 3.000 KM (st. 2: single judge) and prison (st. 3: panel). Neither condition contains the other. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji213, genuine_c213_2_c213_3). Doubt: read by its purpose st. 2 means decisions that imposed only a fine; čl. 112 st. 1 makes the single judge the rule and the panel the exception, which also points to the panel. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27"
+}

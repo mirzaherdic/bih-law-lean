@@ -1,0 +1,167 @@
+{
+  "act_dir": "rs/zakon-o-prekrsajima-republike-srpske",
+  "act": "Zakon o prekršajima Republike Srpske",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+  "version": "63/14; čl. 99 st. 1 never amended (110/16 replaced only st. 2); not an official consolidated text",
+  "id": "rs-prekrsaji-99",
+  "module": "RsPrekrsaji99",
+  "title": "RS Zakon o prekršajima čl. 99 st. 1: limitation period for starting and conducting misdemeanour proceedings, by the fine or the prison term prescribed",
+  "situation": {
+    "name": "Misdemeanour",
+    "doc": "A misdemeanour, by the fine and the prison term prescribed for it; both may be prescribed (čl. 39 st. 1)."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "propisana novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 99 st. 1 tač. 1",
+        "quote": "novčana kazna do 3.000 KM"
+      }
+    },
+    {
+      "field": "prison",
+      "name": "propisana kazna zatvora",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 99 st. 1 tač. 1",
+        "quote": "kazna zatvora u trajanju do 15 dana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "hasFine",
+      "kind": "bool",
+      "name": "propisana je novčana kazna",
+      "evidence": {
+        "article": "čl. 39 st. 1",
+        "quote": "Za prekršaj se može propisati kazna zatvora ili novčana kazna"
+      }
+    },
+    {
+      "field": "hasPrison",
+      "kind": "bool",
+      "name": "propisana je kazna zatvora",
+      "evidence": {
+        "article": "čl. 39 st. 1",
+        "quote": "Za prekršaj se može propisati kazna zatvora ili novčana kazna"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the time after which proceedings can no longer be started or conducted",
+    "values": [
+      {
+        "ctor": "jedna",
+        "label": "godinu dana"
+      },
+      {
+        "ctor": "dvije",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every misdemeanour, whatever is prescribed for it",
+    "evidence": {
+      "article": "čl. 99 st. 1",
+      "quote": "Prekršajni postupak ne može se pokrenuti ni voditi:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 99 st. 1 tač. 1",
+      "norm": "rs/zakon-o-prekrsajima-republike-srpske#cl-99-1-t1",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000
+        ]
+      ],
+      "given": [
+        [
+          "hasFine",
+          true,
+          "propisana novčana kazna"
+        ]
+      ],
+      "out": "jedna",
+      "evidence": "za prekršaje za koje je propisana novčana kazna do 3.000 KM ili kazna zatvora u trajanju do 15 dana, kada protekne godinu dana od dana kada je prekršaj izvršen",
+      "or": [
+        {
+          "when": [
+            [
+              "le",
+              "prison",
+              15
+            ]
+          ],
+          "given": [
+            [
+              "hasPrison",
+              true,
+              "kazna zatvora"
+            ]
+          ],
+          "evidence": "za prekršaje za koje je propisana novčana kazna do 3.000 KM ili kazna zatvora u trajanju do 15 dana, kada protekne godinu dana od dana kada je prekršaj izvršen"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 99 st. 1 tač. 2",
+      "norm": "rs/zakon-o-prekrsajima-republike-srpske#cl-99-1-t2",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000
+        ]
+      ],
+      "given": [
+        [
+          "hasFine",
+          true,
+          "propisana novčana kazna"
+        ]
+      ],
+      "out": "dvije",
+      "evidence": "za prekršaje za koje je propisana novčana kazna veća od 3.000 KM ili kazna zatvora u trajanju dužem od 15 dana, kada proteknu dvije godine od dana kada je prekršaj izvršen",
+      "or": [
+        {
+          "when": [
+            [
+              "gt",
+              "prison",
+              15
+            ]
+          ],
+          "given": [
+            [
+              "hasPrison",
+              true,
+              "kazna zatvora"
+            ]
+          ],
+          "evidence": "za prekršaje za koje je propisana novčana kazna veća od 3.000 KM ili kazna zatvora u trajanju dužem od 15 dana, kada proteknu dvije godine od dana kada je prekršaj izvršen"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM and days; 'do' inclusive, 'veća od' and 'dužem od' strict.",
+    "For a penalty prescribed as a range the measure is read as its upper end.",
+    "A case with neither fine nor prison has no penalty to measure; čl. 38 and 39 leave no such misdemeanour, so a gap reported there is not one.",
+    "The longer periods another law may set (st. 2) are not modelled."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

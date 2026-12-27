@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3880",
+  "title": "Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (Brčko Zakon o prekršajima čl. 39 st. 1 tač. b): the hearing may be eight days after the order is issued (čl. 35 st. 6), while his time to ask runs eight days from delivery",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 39 st. 1 tač. b",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "Okrivljeni koji primi prekršajni nalog i želi da se o predmetu odluči pred sudom dužan je: … da se pojavi pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 35 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "koje ne može biti kraće od osam dana od dana izdavanja prekršajnog naloga"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 35 st. 1 tač. m",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam (8) dana od dana uručenja"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 46 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "smatra se da je prihvatio odgovornost za prekršaj propuštanjem"
+    }
+  ],
+  "explanation": "Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. The absence then counts as acceptance and the order becomes final (čl. 46). Text: the Assembly's texts consolidated by hand in corpus/, not official. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery",
+    "why_impossible": "the day on which the defendant must appear is already past when he learns of it and when his request can first be made"
+  }
+}

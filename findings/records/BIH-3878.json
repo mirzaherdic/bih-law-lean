@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3878",
+  "title": "Unpaid fine for a misdemeanour under a law of BiH, tried in Republika Srpska: replaced by prison of up to 60 days (RS Zakon o prekršajima čl. 235 st. 1, 3) vs detention of at most 15 days, never for a person who cannot pay (state Zakon o prekršajima čl. 43 st. 2, 3)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 235 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "ta novčana kazna se bez odgađanja, a po isteku roka od tri godine, računajući od dana kada su prekršajni nalog ili rješenje o prekršaju postali konačni, odnosno pravosnažni, zamjenjuje kaznom zatvora"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 235 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "za svakih početih 50 KM određuje jedan dan zatvora, s tim što u tom slučaju kazna zatvora ne može biti kraća od jednog dana, ni duža od 60 dana"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Ovaj zakon važi na teritoriji Republike Srpske ako su prekršaji propisani zakonima i drugim propisima Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 43 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Sud može odrediti lišavanje slobode do 15 dana. Vrijeme za koje je kažnjeni lišen slobode neće uticati na plaćanje iznosa koji duguje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20",
+      "article": "čl. 43 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs",
+      "quote": "Lišavanje slobode po odredbama ovog člana ne može biti određeno kažnjenom koji može dokazati da nije u mogućnosti platiti novčanu kaznu."
+    }
+  ],
+  "explanation": "Who: a court in Republika Srpska and a person fined under a law of BiH (road traffic, residence, border control). Witness: a fine of 3.000 KM, unpaid after three years because the person has no means. The RS law, which applies itself to misdemeanours under laws of BiH (čl. 7 st. 1, čl. 109), orders the court to replace it with 60 days of prison, and the debt is then struck off (čl. 235 st. 7). Under the state law, whose chapter VII governs the enforcement of fines, deprivation of liberty is a means of pressure of at most 15 days, leaves the debt standing and is excluded for a person who cannot pay. Up to 15 days for one able to pay, the two still differ on the debt. Priority: the state law is the higher act for state misdemeanours. Doubt (main): state čl. 8 st. 1 has the courts apply the entity misdemeanour law when they deal with state misdemeanours; if that reaches enforcement, čl. 43 yields to čl. 235, but then the state chapter VII would have no effect. The RS law had such detention too (čl. 232) until the RS Constitutional Court struck it down (corpus/notes/rs.md). In MH-1478 the state law's own rules were read as special to that reference. The FBiH and Brčko laws keep detention of up to 15 days, as the state law does (Brčko čl. 90). Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27"
+}

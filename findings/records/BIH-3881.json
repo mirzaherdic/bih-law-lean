@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3881",
+  "title": "Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (FBiH Zakon o prekršajima čl. 59 st. 1 tač. 2): the hearing may be eight days after the order is issued (čl. 55 st. 6), while his time to ask runs eight days from delivery",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 59 st. 1 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "pojaviti se pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 55 st. 1 tač. 12",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku osam dana od dana uručenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 66 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "prekršajni nalog postat će konačan i izvršan s danom kada je usmeni pretres trebao biti održan"
+    }
+  ],
+  "explanation": "Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. The absence then counts as acceptance and the order becomes final as of the day of the hearing (čl. 66). BIH-1784 concerns other provisions. Text: the Government's register, 19/25 applied in corpus/, not official. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery",
+    "why_impossible": "the day on which the defendant must appear is already past when he learns of it and when his request can first be made"
+  }
+}

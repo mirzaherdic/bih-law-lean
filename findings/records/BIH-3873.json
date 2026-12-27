@@ -1,0 +1,52 @@
+{
+  "id": "BIH-3873",
+  "title": "Police detention of up to 12 hours before the decision: counted into the penalty (RS Zakon o prekršajima čl. 50 st. 1), but the law says how much it counts only for more than 12 and less than 24 hours (čl. 50 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 50 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Vrijeme za koje je počinilac prekršaja zadržan prije donošenja odluke uračunava se u izrečenu kaznu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 50 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Zadržavanje koje je trajalo duže od 12 časova, a kraće od 24 časa, računa se kao jedan dan zatvora, odnosno 50 KM novčane kazne."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 170 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "ovlašćeni policijski službenik može počinioca prekršaja zadržati najduže 12 časova"
+    }
+  ],
+  "explanation": "Who: the court that sets the penalty of a person held before the decision. Witness: held for ten hours, fined 200 KM. St. 1 orders the time to be counted; st. 2 gives a rate only between 12 and 24 hours. Detention is normally at most 12 hours (čl. 170 st. 3, čl. 171) and passes them only when sobering up is added (čl. 170 st. 4), so the usual case has no rate. Prison is imposed in whole days (čl. 42 st. 3), so ten hours cannot be taken off directly. Doubt: st. 2 may mean, *a contrario*, that shorter detention is not counted, though st. 1 has no such limit. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27",
+  "defect": {
+    "domain": "detention before the decision that st. 1 orders to be counted into the penalty",
+    "domain_norm": 1,
+    "situation": "a person held for ten hours before the decision and then fined 200 KM",
+    "searched": [
+      "čl. 50 (the only article on counting detention)",
+      "čl. 170–172 (detention)",
+      "čl. 42–49 (penalties and their measure)",
+      "the whole text of the law for 'uračun' and 'zadržav'"
+    ],
+    "not_discretion": "St. 1 is a duty ('uračunava se') and st. 2 fixes the rate itself for the case it covers; no provision leaves the rate to the court."
+  }
+}

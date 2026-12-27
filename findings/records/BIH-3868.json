@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3868",
+  "title": "Two protective measures in one misdemeanour order: only one besides seizure (RS Zakon o prekršajima čl. 60 st. 4) vs a driving ban and a ban on attending sports events may both be imposed (čl. 148 st. 5, as amended by 90/23)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 60 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Ovlašćeni organ može prekršajnim nalogom izreći samo jednu zaštitnu mjeru u najkraćem predviđenom trajanju, kao i zaštitnu mjeru oduzimanja predmeta."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 148 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Prekršajnim nalogom uz kaznu se mogu izreći samo zaštitne mjere zabrane upravljanja motornim vozilom u najkraćem propisanom trajanju, zabrane prisustvovanja određenim sportskim priredbama u najkraćem propisanom trajanju i zaštitna mjera oduzimanja predmeta, kao i kazneni bodovi."
+    }
+  ],
+  "explanation": "Who: the authorised body that issues the order. Witness: an order with both the driving ban and the sports ban. Čl. 148 st. 5 lists the measures an order may carry, joined by 'i'; čl. 60 st. 4 allows one measure besides seizure. Until 90/23 (čl. 3) the list held one measure besides seizure and the two agreed. In the other direction čl. 60 st. 4 allows any one measure, čl. 148 st. 5 only the listed kinds, so neither provision is the narrower. Doubt: read together, čl. 148 st. 5 may limit the kind and čl. 60 st. 4 the number, and then nothing collides. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27"
+}

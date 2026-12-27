@@ -1,0 +1,40 @@
+{
+  "id": "BIH-3877",
+  "title": "RS employer who is a natural person: fine of up to 50.000 KM for employing a foreigner without a permit (Zakon o zapošljavanju stranih državljana i lica bez državljanstva čl. 15 st. 1) vs no fine over 10.000 KM for a natural person or 20.000 KM for an entrepreneur (Zakon o prekršajima čl. 43 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zapošljavanju stranih državljana i lica bez državljanstva",
+      "gazette": "Službeni glasnik Republike Srpske 24/09, 117/11, 56/22",
+      "article": "čl. 15 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip",
+      "quote": "Novčanom kaznom od 500 do 50.000 KM kazniće se za prekršaj poslodavac"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zapošljavanju stranih državljana i lica bez državljanstva",
+      "gazette": "Službeni glasnik Republike Srpske 24/09, 117/11, 56/22",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip",
+      "quote": "Poslodavcem, u smislu ovog zakona, smatra se pravno ili fizičko lice koje obavlja privrednu ili drugu djelatnost i zapošljava radnike"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o prekršajima Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+      "article": "čl. 43 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+      "quote": "Za prekršaj propisan zakonom novčana kazna ne može se propisati za fizičko lice u iznosu većem od 10.000 KM, za odgovorno lice u pravnom licu i preduzetniku u iznosu većem od 20.000 KM"
+    }
+  ],
+  "explanation": "Who: a natural person who carries on an activity and employs a foreigner, and the court. Witness: a café owner registered as an entrepreneur is fined 30.000 KM for a worker without a permit. The employment law sets one range for every employer; the misdemeanour law caps the fine at 10.000 KM for a natural person and 20.000 KM for the entrepreneur. Shape of BIH-3737. Priority: same order and rank; the employment law is special and earlier (24/09; neither 117/11 nor 56/22 touched čl. 15), the misdemeanour law general and later (63/14, čl. 43 never amended), and has no clause on contrary laws, so the principles point opposite ways. Doubts: (1) 'ne može se propisati' speaks to the legislator and may leave an older law alone; (2) the words of čl. 43 can be read as naming the responsible person 'u preduzetniku' and not the entrepreneur; the 10.000 KM limit for a natural person would then apply to him, and the clash remains. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27"
+}

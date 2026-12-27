@@ -1,0 +1,91 @@
+{
+  "act_dir": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih",
+  "act": "Zakon o prekršajima Brčko distrikta BiH",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+  "version": "24/07; čl. 30 never amended; not an official consolidated text",
+  "id": "brcko-prekrsaji-30",
+  "module": "BrckoPrekrsaji30",
+  "title": "Brčko Zakon o prekršajima čl. 30 st. 1: limitation period for starting and conducting misdemeanour proceedings",
+  "situation": {
+    "name": "Misdemeanour",
+    "doc": "A misdemeanour, by the fine prescribed for it (the only penalty of the law, čl. 11 st. 1)."
+  },
+  "measures": [
+    {
+      "field": "fine",
+      "name": "propisana novčana kazna",
+      "unit": "KM",
+      "evidence": {
+        "article": "čl. 30 st. 1 tač. a",
+        "quote": "novčana kazna do tri hiljade konvertibilnih maraka (3.000,00 KM)"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the time after which proceedings can no longer be started or conducted",
+    "values": [
+      {
+        "ctor": "jedna",
+        "label": "godinu dana"
+      },
+      {
+        "ctor": "dvije",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every misdemeanour, whatever the fine prescribed for it",
+    "evidence": {
+      "article": "čl. 30 st. 1",
+      "quote": "Prekršajni postupak ne može se pokrenuti ni voditi:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 30 st. 1 tač. a",
+      "norm": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih#cl-30-1-ta",
+      "when": [
+        [
+          "le",
+          "fine",
+          3000,
+          {
+            "shared": "novčana kazna do"
+          }
+        ]
+      ],
+      "out": "jedna",
+      "evidence": "za prekršaje za koje je propisana novčana kazna do tri hiljade konvertibilnih maraka (3.000,00 KM) kad protekne godinu dana od dana kada je prekršaj izvršen"
+    },
+    {
+      "cite": "čl. 30 st. 1 tač. b",
+      "norm": "brcko/zakon-o-prekrsajima-brcko-distrikta-bih#cl-30-1-tb",
+      "when": [
+        [
+          "gt",
+          "fine",
+          3000,
+          {
+            "shared": "novčana kazna veća od"
+          }
+        ]
+      ],
+      "out": "dvije",
+      "evidence": "za prekršaje za koje je propisana novčana kazna veća od tri hiljade konvertibilnih maraka (3.000,00 KM) kad proteknu dvije godine od dana kada je prekršaj izvršen"
+    }
+  ],
+  "readings": [
+    "Amounts in whole KM; 'do' inclusive, 'veća od' strict.",
+    "For a fine prescribed as a range the measure is read as its upper end.",
+    "The longer periods another law may set (st. 2) are not modelled."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

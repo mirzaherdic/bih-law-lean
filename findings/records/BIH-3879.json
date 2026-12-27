@@ -1,0 +1,62 @@
+{
+  "id": "BIH-3879",
+  "title": "Limitation period for enforcing a fine: čl. 32 st. 1 says when it starts, st. 2 what interrupts it, but no provision says how long it is (Brčko Zakon o prekršajima čl. 30–32)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 32 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "a zastarjelost za izvršenje kazne, odnosno zaštitne mjere od dana pravosnažnosti rješenja kojim je kazna, odnosno zaštitna mjera izrečena"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 31",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "Zastarjelost izvršenja zaštitnih mjera propisanih ovim zakonom nastupa kad protekne jedna godina"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 32 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "zastarjelost u svakom slučaju nastaje kada protekne dva puta onoliko vremena koliko je predviđeno u članovima 30 i 31 ovog zakona"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o prekršajima Brčko distrikta BiH",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22",
+      "article": "čl. 86 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf",
+      "quote": "Novčana kazna i troškovi postupka brišu se iz registra novčanih kazni po proteku pet godina"
+    }
+  ],
+  "explanation": "Who: the person fined, the court and the Tax Administration that collects. Witness: a fine final for four years, not paid. The law names a limitation of the enforcement of a fine, fixes its start and its interruption, but čl. 30 gives periods only for the proceedings and čl. 31 only for protective measures; čl. 32 st. 3 doubles those two. Shape of BIH-1782 (FBiH). The RS law gives five years (čl. 100). Doubts: (1) deletion from the register after five years (čl. 86 st. 3) may be read as the end of enforcement, though it speaks of the record; (2) čl. 9 lists the provisions of the Criminal Code that apply, and limitation is not among them. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "found_in": "MH-102",
+  "found_at": "2026-12-27",
+  "defect": {
+    "domain": "the limitation periods for proceedings and for the enforcement of fines and protective measures",
+    "domain_norm": 1,
+    "situation": "a fine of 1.000 KM final for four years and not paid: may it still be enforced?",
+    "searched": [
+      "čl. 30–32 (all provisions on limitation)",
+      "čl. 86–91 (register, collection, detention for non-payment)",
+      "čl. 9 (provisions of the Criminal Code that apply)",
+      "the whole text of the law for zastar- and its forms",
+      "amending laws 29/16 and 6/22"
+    ],
+    "not_discretion": "The law treats limitation as fixed by law ('zastarjelost u svakom slučaju nastaje'); no provision lets the court or the body set the period."
+  }
+}

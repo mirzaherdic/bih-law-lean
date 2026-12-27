@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1512** (cross-checked: **1512**) · Candidates: **1265** · Rejected: **816**
+Certified: **1512** (cross-checked: **1512**) · Candidates: **1281** · Rejected: **816**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -26611,6 +26611,23 @@ Addressee: the Central Election Commission, which declares who is elected. Witne
 - **BiH (state)**, Ustav Bosne i Hercegovine, čl. II st. 2 (Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09) [source](https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf)
   > Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima.
 
+### BIH-3878 · Unpaid fine for a misdemeanour under a law of BiH, tried in Republika Srpska: replaced by prison of up to 60 days (RS Zakon o prekršajima čl. 235 st. 1, 3) vs detention of at most 15 days, never for a person who cannot pay (state Zakon o prekršajima čl. 43 st. 2, 3)
+
+Severity: high · Kind: duty conflict · Scope: entity vs state
+
+Who: a court in Republika Srpska and a person fined under a law of BiH (road traffic, residence, border control). Witness: a fine of 3.000 KM, unpaid after three years because the person has no means. The RS law, which applies itself to misdemeanours under laws of BiH (čl. 7 st. 1, čl. 109), orders the court to replace it with 60 days of prison, and the debt is then struck off (čl. 235 st. 7). Under the state law, whose chapter VII governs the enforcement of fines, deprivation of liberty is a means of pressure of at most 15 days, leaves the debt standing and is excluded for a person who cannot pay. Up to 15 days for one able to pay, the two still differ on the debt. Priority: the state law is the higher act for state misdemeanours. Doubt (main): state čl. 8 st. 1 has the courts apply the entity misdemeanour law when they deal with state misdemeanours; if that reaches enforcement, čl. 43 yields to čl. 235, but then the state chapter VII would have no effect. The RS law had such detention too (čl. 232) until the RS Constitutional Court struck it down (corpus/notes/rs.md). In MH-1478 the state law's own rules were read as special to that reference. The FBiH and Brčko laws keep detention of up to 15 days, as the state law does (Brčko čl. 90). Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 235 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > ta novčana kazna se bez odgađanja, a po isteku roka od tri godine, računajući od dana kada su prekršajni nalog ili rješenje o prekršaju postali konačni, odnosno pravosnažni, zamjenjuje kaznom zatvora
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 235 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > za svakih početih 50 KM određuje jedan dan zatvora, s tim što u tom slučaju kazna zatvora ne može biti kraća od jednog dana, ni duža od 60 dana
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 7 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Ovaj zakon važi na teritoriji Republike Srpske ako su prekršaji propisani zakonima i drugim propisima Bosne i Hercegovine
+- **BiH (state)**, Zakon o prekršajima, čl. 43 st. 2 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Sud može odrediti lišavanje slobode do 15 dana. Vrijeme za koje je kažnjeni lišen slobode neće uticati na plaćanje iznosa koji duguje.
+- **BiH (state)**, Zakon o prekršajima, čl. 43 st. 3 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > Lišavanje slobode po odredbama ovog člana ne može biti određeno kažnjenom koji može dokazati da nije u mogućnosti platiti novčanu kaznu.
+
 ### BIH-0022 · Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)
 
 Severity: medium · Kind: permission conflict · Scope: entity vs state · Proven once: `BihLaw.Findings.Bih0022.conflict`; the cross-check (`BihLaw.Findings.Bih0022CrossCheck`) did not confirm it as a genuine conflict, see the explanation
@@ -39112,6 +39129,121 @@ Who: the authority that approves or supervises independent social work, and the 
 - **Republika Srpska**, Закон о кривичном поступку Републике Српске, čl. 18 (Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip)
   > Када је прописано да покретање кривичног поступка има за посљедицу ограничење одређених права, ове посљедице, ако овим законом није другачије одређено, наступају потврђивањем оптужнице, а за кривична дјела за која је прописана као главна казна новчана казна или затвор до пет година - од дана када је донесена осуђујућа пресуда, без обзира на то да ли је постала правоснажна.
 
+### BIH-3867 · Defendant who asked for a court decision on a misdemeanour order and misses the hearing: the court decides on the evidence in his absence (RS Zakon o prekršajima čl. 187 st. 1, as amended by 90/23) vs the court only declares the order final (čl. 188 st. 1, 2)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Who: the first-instance court and the defendant. Witness: a defendant asks in time for a court decision on an order, is duly summoned and stays away without a reason. Čl. 187 has the court weigh the evidence and decide (it may acquit, or impose another penalty); čl. 188 has it declare the order final without looking at the evidence. One hearing cannot end both ways. Until 90/23 (čl. 6) čl. 187 spoke only of a hearing on a request to open proceedings and the two articles divided the cases; 90/23 added 'i zahtjeva za sudsko odlučivanje' and left čl. 188, and čl. 134 st. 1, which names both outcomes, as they were. Priority: one act; the conditions cross (čl. 187 needs a due summons and no excuse and covers requests to open proceedings too; čl. 188 needs neither and covers only requests for a court decision). Doubts: (1) the later wording of čl. 187 may be taken to prevail; (2) čl. 187 could be left with the defendant who accepted responsibility in writing. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 187 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Ako na pretres koji je zakazan na osnovu zahtjeva za pokretanje prekršajnog postupka i zahtjeva za sudsko odlučivanje ne dođe okrivljeni koji je uredno pozvan i ne opravda izostanak
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 187 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > donijeti odluku u odsustvu okrivljenog
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 188 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Ako na pretres, koji je zakazan na osnovu zahtjeva za sudsko odlučivanje, ne dođe okrivljeni, smatraće se da je prihvatio odgovornost za prekršaj propuštanjem.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 188 st. 2 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > U slučaju iz stava 1. ovog člana sud će rješenjem utvrditi da je prekršajni nalog konačan i izvršan danom donošenja rješenja, zbog propuštanja pojavljivanja okrivljenog.
+
+### BIH-3874 · Limitation of a misdemeanour with a small fine and a longer prison term: one year (RS Zakon o prekršajima čl. 99 st. 1 tač. 1) vs two years (tač. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: the authorised body, the court and the defendant. Witness: a misdemeanour with a fine of up to 1.500 KM or prison of up to 30 days (both within čl. 42 and 43), 18 months after the act. By its fine it falls under tač. 1 and is barred; by its prison term it falls under tač. 2, which gives two years. Each point joins fine and prison with 'ili', so a misdemeanour with both can meet one half of each. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji99, genuine_c99_1_1_c99_1_2); also the other way round (fine over 3.000 KM, prison up to 15 days). Doubts: (1) both points forbid, and stopping after one year keeps both: the clash is with the permission that tač. 2 implies; (2) the heavier penalty may be taken to decide, but the law does not say so; (3) no RS law now in corpus/ prescribes such a misdemeanour, so the case rests on what čl. 39 and 42 allow. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 99 st. 1 tač. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Prekršajni postupak ne može se pokrenuti ni voditi: … za prekršaje za koje je propisana novčana kazna do 3.000 KM ili kazna zatvora u trajanju do 15 dana, kada protekne godinu dana
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 99 st. 1 tač. 2 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > za prekršaje za koje je propisana novčana kazna veća od 3.000 KM ili kazna zatvora u trajanju dužem od 15 dana, kada proteknu dvije godine
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 39 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Za prekršaj se može propisati kazna zatvora ili novčana kazna, koje se mogu izreći i zajedno.
+
+### BIH-3876 · Proof of misdemeanour penalties from a natural person: required with the application by the Banking Agency's decision (čl. 17 st. 2 tač. 2, čl. 26 st. 9 tač. 7, čl. 28 st. 4 tač. 9) vs nobody may ask citizens for proof that they were or were not penalised (RS Zakon o prekršajima čl. 228 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a natural person who wants a qualifying holding in a bank, or is proposed for its supervisory board or management. Witness: a person who applies for consent to buy a qualifying holding, asked by the Agency for a certificate from the misdemeanour record. The decision (96/25) makes that proof part of the application; the misdemeanour law denies everyone the right to ask for it. The Agency can get the data itself on a reasoned request where a justified interest rests on a law (čl. 228 st. 3). Priority: the law is the higher act. The banking law (4/17) has the Agency lay down the procedure for a qualifying holding (čl. 44 st. 4) and names no misdemeanour among its criteria (čl. 44 st. 1). Doubts: (1) for čl. 26 and 28 the applicant is the bank, not the candidate, and the banking law itself asks for documents that prove the conditions for the supervisory board and the management (čl. 61 st. 3, čl. 70 st. 5), one of which is about repeated misdemeanours (čl. 69 st. 2 tač. 3): being later and special, it may cover them; čl. 17 asks the person directly and has no such basis; (2) čl. 228 st. 5 does not say 'for misdemeanours', but stands in the article on the misdemeanour record. The same rule is in the state law (čl. 39 st. 5) and the Brčko law (čl. 85 st. 5). Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској, čl. 17 st. 2 tač. 2 (Službeni glasnik Republike Srpske 96/25, 18/26) [source](https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf)
+  > доказ из евиденција надлежних органа да ли је кандидату изречена казна, мјера или прекршајна санкција за дјела из т. 15. и 16. Упитника
+- **Republika Srpska**, Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској, čl. 26 st. 9 tač. 7 (Službeni glasnik Republike Srpske 96/25, 18/26) [source](https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf)
+  > доказ из евиденција надлежних органа да ли је кандидату изречена казна, мјера или прекршајна санкција за дјела из т. 15. и 16. Упитника
+- **Republika Srpska**, Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској, čl. 28 st. 4 tač. 9 (Službeni glasnik Republike Srpske 96/25, 18/26) [source](https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf)
+  > доказ из евиденција надлежних органа да ли је кандидату изречена казна, мјера или прекршајна санкција за дјела из т. 15. и 16. Упитника
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 228 st. 5 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Niko nema pravo da traži od građana da podnesu dokaze o svojoj kažnjivosti ili nekažnjivosti.
+
+### BIH-3877 · RS employer who is a natural person: fine of up to 50.000 KM for employing a foreigner without a permit (Zakon o zapošljavanju stranih državljana i lica bez državljanstva čl. 15 st. 1) vs no fine over 10.000 KM for a natural person or 20.000 KM for an entrepreneur (Zakon o prekršajima čl. 43 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: a natural person who carries on an activity and employs a foreigner, and the court. Witness: a café owner registered as an entrepreneur is fined 30.000 KM for a worker without a permit. The employment law sets one range for every employer; the misdemeanour law caps the fine at 10.000 KM for a natural person and 20.000 KM for the entrepreneur. Shape of BIH-3737. Priority: same order and rank; the employment law is special and earlier (24/09; neither 117/11 nor 56/22 touched čl. 15), the misdemeanour law general and later (63/14, čl. 43 never amended), and has no clause on contrary laws, so the principles point opposite ways. Doubts: (1) 'ne može se propisati' speaks to the legislator and may leave an older law alone; (2) the words of čl. 43 can be read as naming the responsible person 'u preduzetniku' and not the entrepreneur; the 10.000 KM limit for a natural person would then apply to him, and the clash remains. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o zapošljavanju stranih državljana i lica bez državljanstva, čl. 15 st. 1 (Službeni glasnik Republike Srpske 24/09, 117/11, 56/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip)
+  > Novčanom kaznom od 500 do 50.000 KM kazniće se za prekršaj poslodavac
+- **Republika Srpska**, Zakon o zapošljavanju stranih državljana i lica bez državljanstva, čl. 3 st. 1 (Službeni glasnik Republike Srpske 24/09, 117/11, 56/22) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip)
+  > Poslodavcem, u smislu ovog zakona, smatra se pravno ili fizičko lice koje obavlja privrednu ili drugu djelatnost i zapošljava radnike
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 43 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Za prekršaj propisan zakonom novčana kazna ne može se propisati za fizičko lice u iznosu većem od 10.000 KM, za odgovorno lice u pravnom licu i preduzetniku u iznosu većem od 20.000 KM
+
+### BIH-3879 · Limitation period for enforcing a fine: čl. 32 st. 1 says when it starts, st. 2 what interrupts it, but no provision says how long it is (Brčko Zakon o prekršajima čl. 30–32)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the person fined, the court and the Tax Administration that collects. Witness: a fine final for four years, not paid. The law names a limitation of the enforcement of a fine, fixes its start and its interruption, but čl. 30 gives periods only for the proceedings and čl. 31 only for protective measures; čl. 32 st. 3 doubles those two. Shape of BIH-1782 (FBiH). The RS law gives five years (čl. 100). Doubts: (1) deletion from the register after five years (čl. 86 st. 3) may be read as the end of enforcement, though it speaks of the record; (2) čl. 9 lists the provisions of the Criminal Code that apply, and limitation is not among them. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- Intended domain: the limitation periods for proceedings and for the enforcement of fines and protective measures
+- declared in: Zakon o prekršajima Brčko distrikta BiH, čl. 32 st. 1
+- Situation with no applicable outcome: a fine of 1.000 KM final for four years and not paid: may it still be enforced?
+- Provisions read: čl. 30–32 (all provisions on limitation); čl. 86–91 (register, collection, detention for non-payment); čl. 9 (provisions of the Criminal Code that apply); the whole text of the law for zastar- and its forms; amending laws 29/16 and 6/22
+- Why not silence or a discretion: The law treats limitation as fixed by law ('zastarjelost u svakom slučaju nastaje'); no provision lets the court or the body set the period.
+
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 32 st. 1 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > a zastarjelost za izvršenje kazne, odnosno zaštitne mjere od dana pravosnažnosti rješenja kojim je kazna, odnosno zaštitna mjera izrečena
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 31 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > Zastarjelost izvršenja zaštitnih mjera propisanih ovim zakonom nastupa kad protekne jedna godina
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 32 st. 3 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > zastarjelost u svakom slučaju nastaje kada protekne dva puta onoliko vremena koliko je predviđeno u članovima 30 i 31 ovog zakona
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 86 st. 3 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > Novčana kazna i troškovi postupka brišu se iz registra novčanih kazni po proteku pet godina
+
+### BIH-3880 · Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (Brčko Zakon o prekršajima čl. 39 st. 1 tač. b): the hearing may be eight days after the order is issued (čl. 35 st. 6), while his time to ask runs eight days from delivery
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. The absence then counts as acceptance and the order becomes final (čl. 46). Text: the Assembly's texts consolidated by hand in corpus/, not official. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- Duty: Zakon o prekršajima Brčko distrikta BiH, čl. 39 st. 1 tač. b
+- Situation in its scope: an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery
+- Why it cannot be met: the day on which the defendant must appear is already past when he learns of it and when his request can first be made
+
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 39 st. 1 tač. b (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > Okrivljeni koji primi prekršajni nalog i želi da se o predmetu odluči pred sudom dužan je: … da se pojavi pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 35 st. 6 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > koje ne može biti kraće od osam dana od dana izdavanja prekršajnog naloga
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 35 st. 1 tač. m (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam (8) dana od dana uručenja
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 46 st. 1 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > smatra se da je prihvatio odgovornost za prekršaj propuštanjem
+
+### BIH-3881 · Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (FBiH Zakon o prekršajima čl. 59 st. 1 tač. 2): the hearing may be eight days after the order is issued (čl. 55 st. 6), while his time to ask runs eight days from delivery
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. The absence then counts as acceptance and the order becomes final as of the day of the hearing (čl. 66). BIH-1784 concerns other provisions. Text: the Government's register, 19/25 applied in corpus/, not official. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- Duty: Zakon o prekršajima, čl. 59 st. 1 tač. 2
+- Situation in its scope: an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery
+- Why it cannot be met: the day on which the defendant must appear is already past when he learns of it and when his request can first be made
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 59 st. 1 tač. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > pojaviti se pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu
+- **Federation of BiH**, Zakon o prekršajima, čl. 55 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga
+- **Federation of BiH**, Zakon o prekršajima, čl. 55 st. 1 tač. 12 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku osam dana od dana uručenja
+- **Federation of BiH**, Zakon o prekršajima, čl. 66 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > prekršajni nalog postat će konačan i izvršan s danom kada je usmeni pretres trebao biti održan
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -45248,6 +45380,112 @@ Who: the prosecutor. Witness: an order that no investigation will be conducted i
   > Ако тужилац донесе наредбу о неспровођењу истраге, обустави истрагу, или одустане од кривичног гоњења до потврђивања оптужнице, дужан је да у року од осам дана од дана доношења наредбе о томе обавијести оштећеног и поучи оштећеног да може поднијети притужбу главном окружном тужиоцу.
 - **Republika Srpska**, Закон о кривичном поступку Републике Српске, čl. 224 st. 5 (Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip)
   > О неспровођењу истраге, као и о разлозима за то, тужилац ће обавијестити оштећеног и подносиоца пријаве у року од три дана.
+
+### BIH-3868 · Two protective measures in one misdemeanour order: only one besides seizure (RS Zakon o prekršajima čl. 60 st. 4) vs a driving ban and a ban on attending sports events may both be imposed (čl. 148 st. 5, as amended by 90/23)
+
+Severity: low · Kind: permission conflict · Scope: amendment
+
+Who: the authorised body that issues the order. Witness: an order with both the driving ban and the sports ban. Čl. 148 st. 5 lists the measures an order may carry, joined by 'i'; čl. 60 st. 4 allows one measure besides seizure. Until 90/23 (čl. 3) the list held one measure besides seizure and the two agreed. In the other direction čl. 60 st. 4 allows any one measure, čl. 148 st. 5 only the listed kinds, so neither provision is the narrower. Doubt: read together, čl. 148 st. 5 may limit the kind and čl. 60 st. 4 the number, and then nothing collides. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 60 st. 4 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Ovlašćeni organ može prekršajnim nalogom izreći samo jednu zaštitnu mjeru u najkraćem predviđenom trajanju, kao i zaštitnu mjeru oduzimanja predmeta.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 148 st. 5 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Prekršajnim nalogom uz kaznu se mogu izreći samo zaštitne mjere zabrane upravljanja motornim vozilom u najkraćem propisanom trajanju, zabrane prisustvovanja određenim sportskim priredbama u najkraćem propisanom trajanju i zaštitna mjera oduzimanja predmeta, kao i kazneni bodovi.
+
+### BIH-3869 · Juvenile who committed a misdemeanour together with adults: his proceedings are separated (RS Zakon o prekršajima čl. 82 st. 1) vs they may be conducted together with the adults' (čl. 82 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Who: the judge of the case. Witness: a juvenile and an adult break a window together. St. 1 orders separation without a condition; st. 2 allows joint proceedings and gives no condition either, such as the reasons that usually justify joinder. Both cover the same case. Doubt: st. 2 may be meant as an exception to st. 1 (st. 3 speaks of a decision on joinder or separation), but its words do not say when it applies. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 82 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Kada je maloljetnik učestvovao u izvršenju prekršaja zajedno sa punoljetnim licima, postupak prema njemu će se razdvojiti i sprovesti po odredbama čl. 73. do 98. ovog zakona.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 82 st. 2 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Postupak prema maloljetniku može se voditi zajedno sa postupkom protiv punoljetnih lica i sprovodi se po odredbama poglavlja o maloljetnicima iz ovog zakona.
+
+### BIH-3870 · Protective measure in a conditional sentence: not carried out during the probation period (RS Zakon o prekršajima čl. 55 st. 1) vs carried out (čl. 55 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Čl. 57 st. 3 treats the measure of a revoked sentence as only 'utvrđena', čl. 60 st. 2 has measures imposed 'uz' a conditional sentence. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 55 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Uslovnom osudom sud počiniocu utvrđuje kaznu i zaštitnu mjeru ili samo kaznu ili samo zaštitnu mjeru i istovremeno određuje da se ona neće izvršiti
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 55 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Zaštitne mjere izrečene uz uslovnu osudu izvršavaju se.
+
+### BIH-3871 · Protective measure in a conditional sentence: not carried out during the probation period (Brčko Zakon o prekršajima čl. 15 st. 1) vs carried out (čl. 15 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 15 st. 1 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > Uslovnom osudom sud okrivljenom utvrđuje novčanu kaznu, odnosno zaštitnu mjeru i istovremeno određuje da se te sankcije neće izvršiti
+- **Brčko District**, Zakon o prekršajima Brčko distrikta BiH, čl. 15 st. 3 (Službeni glasnik Brčko distrikta BiH 24/07, 6/12, 11/12, 29/16, 6/22) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20prekrs--ajima%20Brc--ko%20Distrikta%20BiH/000%2024-07%20Zakon%20o%20prekrs--ajima%20Brc--ko%20distrikta%20BiH.pdf)
+  > Zaštitne mjere izrečene uz uslovnu osudu izvršavaju se.
+
+### BIH-3872 · Protective measure in a conditional sentence: not carried out during the probation period (FBiH Zakon o prekršajima čl. 25 st. 1) vs carried out (čl. 25 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the body that carries out the measure, and the driver or trader it hits. Witness: a conditional sentence that contains a driving ban of three months. Under st. 1 the court determines the measure and orders that it is not carried out unless the condition is broken; under st. 3 protective measures imposed with a conditional sentence are carried out. St. 3 is as wide as st. 1 for these measures, so read as an exception it leaves nothing of 'zaštitnu mjeru' in st. 1. Doubt: a measure 'determined' within the sentence (suspended) may differ from one 'imposed with' it (carried out); the law does not say how the court chooses. Text: the Government's register, 19/25 applied in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Federation of BiH**, Zakon o prekršajima, čl. 25 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Uvjetnom osudom sud okrivljenom utvrđuje novčanu kaznu i/ili zaštitnu mjeru i istovremeno određuje da se ona neće izvršiti
+- **Federation of BiH**, Zakon o prekršajima, čl. 25 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zaštitne mjere izrečene uz uvjetnu osudu se izvršavaju.
+
+### BIH-3873 · Police detention of up to 12 hours before the decision: counted into the penalty (RS Zakon o prekršajima čl. 50 st. 1), but the law says how much it counts only for more than 12 and less than 24 hours (čl. 50 st. 2)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the court that sets the penalty of a person held before the decision. Witness: held for ten hours, fined 200 KM. St. 1 orders the time to be counted; st. 2 gives a rate only between 12 and 24 hours. Detention is normally at most 12 hours (čl. 170 st. 3, čl. 171) and passes them only when sobering up is added (čl. 170 st. 4), so the usual case has no rate. Prison is imposed in whole days (čl. 42 st. 3), so ten hours cannot be taken off directly. Doubt: st. 2 may mean, *a contrario*, that shorter detention is not counted, though st. 1 has no such limit. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- Intended domain: detention before the decision that st. 1 orders to be counted into the penalty
+- declared in: Zakon o prekršajima Republike Srpske, čl. 50 st. 1
+- Situation with no applicable outcome: a person held for ten hours before the decision and then fined 200 KM
+- Provisions read: čl. 50 (the only article on counting detention); čl. 170–172 (detention); čl. 42–49 (penalties and their measure); the whole text of the law for 'uračun' and 'zadržav'
+- Why not silence or a discretion: St. 1 is a duty ('uračunava se') and st. 2 fixes the rate itself for the case it covers; no provision leaves the rate to the court.
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 50 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Vrijeme za koje je počinilac prekršaja zadržan prije donošenja odluke uračunava se u izrečenu kaznu.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 50 st. 2 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Zadržavanje koje je trajalo duže od 12 časova, a kraće od 24 časa, računa se kao jedan dan zatvora, odnosno 50 KM novčane kazne.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 170 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > ovlašćeni policijski službenik može počinioca prekršaja zadržati najduže 12 časova
+
+### BIH-3875 · Appeal against a decision imposing prison together with a fine of up to 3.000 KM: a single judge (RS Zakon o prekršajima čl. 213 st. 2) vs a panel of three (čl. 213 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: the second-instance court. Witness: a decision that imposes 20 days of prison and a fine of 500 KM (čl. 39 st. 1 allows both together, čl. 48 st. 2 tač. 3 for several misdemeanours). It imposed a fine of up to 3.000 KM (st. 2: single judge) and prison (st. 3: panel). Neither condition contains the other. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji213, genuine_c213_2_c213_3). Doubt: read by its purpose st. 2 means decisions that imposed only a fine; čl. 112 st. 1 makes the single judge the rule and the panel the exception, which also points to the panel. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 213 st. 2 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Po žalbi na rješenje prvostepenog suda kojim je izrečena novčana kazna do 3.000 KM odlučuje sudija pojedinac drugostepenog suda.
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 213 st. 3 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > Po žalbama na rješenja prvostepenog suda kojim je izrečena kazna zatvora ili novčana kazna veća od 3.000 KM, drugostepeni sud odlučuje u vijeću sastavljenom od troje sudija
+- **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 39 st. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
+  > koje se mogu izreći i zajedno
+
+### BIH-3882 · Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (state Zakon o prekršajima čl. 32 st. 1 tač. b): the hearing may be eight days after the order is issued (čl. 28 st. 6), while his time to ask runs eight days from delivery
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: the defendant who gets the order by post. Witness: an order issued on 1 March names a hearing on 9 March and is delivered on 10 March. He may ask for a court decision until 18 March, and must then have appeared on 9 March. The smallest distance to the hearing is counted from the issue of the order, the time to ask from its delivery, and nothing ties the two or makes the court set a new day where the order names one. Even with delivery before the hearing, a request on the last day comes too late for it. For an order posted abroad the law itself presumes delivery only after ten working days, when a hearing set for the eighth day is over. Text: the Parliamentary Assembly's unofficial consolidated text. Doubts: (1) a sensible body sets a later day, and personal delivery avoids the problem, but the defendant controls neither (unlike in BIH-1781, where the bound body could choose); (2) the court may be expected to set a new day, or *restitutio* may be granted. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).
+
+- Duty: Zakon o prekršajima, čl. 32 st. 1 tač. b
+- Situation in its scope: an order that names a hearing on the eighth day after its issue and is delivered by post after that day, with a request for a court decision made within eight days of delivery
+- Why it cannot be met: the day on which the defendant must appear is already past when he learns of it and when his request can first be made
+
+- **BiH (state)**, Zakon o prekršajima, čl. 32 st. 1 tač. b (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > se pojavi pred sudom na dan i u vrijeme određeno za usmeni pretres po prekršajnom nalogu
+- **BiH (state)**, Zakon o prekršajima, čl. 28 st. 6 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > koji ne može biti kraći od osam dana od datuma izdavanja prekršajnog naloga
+- **BiH (state)**, Zakon o prekršajima, čl. 28 st. 1 tač. l (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam dana od dana uručenja
+- **BiH (state)**, Zakon o prekršajima, čl. 29 st. 3 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
+  > smatrat će se da je dostavljanje izvršeno po proteku pet radnih dana ako se uručenje vrši u Bosni i Hercegovini i 10 radnih dana ako se uručenje vrši van teritorije Bosne i Hercegovine
 
 ## Rejected candidates
 
