@@ -1,0 +1,84 @@
+{
+ "act_dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+ "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+ "version": "63/18 with 55/23 and 29/26 applied in this project (no official consolidated text)",
+ "id": "rs-zikps-188",
+ "module": "RsZikps188",
+ "title": "RS law on the execution of sanctions čl. 188 st. 2: waiting time before a new request for conditional release, by the length of the sentence",
+ "situation": {
+  "name": "NewRequest",
+  "doc": "A prisoner whose conditional release was refused, by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 188 st. 2",
+    "quote": "U slučaju odbijanja prijedloga ili molbe za uslovni otpust, novi prijedlog ili molba ne može se podnijeti prije isteka četiri mjeseca, ako je riječ o kazni zatvora do dvije godine"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Wait",
+  "doc": "time before which no new request or proposal may be filed",
+  "values": [
+   {
+    "ctor": "m4",
+    "label": "četiri mjeseca"
+   },
+   {
+    "ctor": "m6",
+    "label": "šest mjeseci"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every prison sentence",
+  "evidence": {
+   "article": "čl. 188 st. 2",
+   "quote": "U slučaju odbijanja prijedloga ili molbe za uslovni otpust"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 188 st. 2 clause 1",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-188-2",
+   "when": [
+    [
+     "le",
+     "length",
+     2
+    ]
+   ],
+   "out": "m4",
+   "evidence": "U slučaju odbijanja prijedloga ili molbe za uslovni otpust, novi prijedlog ili molba ne može se podnijeti prije isteka četiri mjeseca, ako je riječ o kazni zatvora do dvije godine"
+  },
+  {
+   "cite": "čl. 188 st. 2 clause 2",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-188-2.2",
+   "when": [
+    [
+     "ge",
+     "length",
+     2
+    ]
+   ],
+   "out": "m6",
+   "evidence": "šest mjeseci, ako je riječ o kazni zatvora od dvije godine i više, računajući od dana konačnosti rješenja."
+  }
+ ],
+ "readings": [
+  "Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold.",
+  "'do dvije godine' includes two years, as in the certified findings on 'do'; 'od dvije godine i više' includes them in terms."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

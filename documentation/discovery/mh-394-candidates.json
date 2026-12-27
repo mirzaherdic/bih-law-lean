@@ -27754,6 +27754,189 @@
       }
     },
     {
+      "schedule": "rs-zikps-142",
+      "pair": [
+        "čl. 142 st. 1 tač. 1",
+        "čl. 142 st. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "listed": false,
+          "risk": false
+        },
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsZikps142",
+        "theorem": "BihLaw.Discovery.RsZikps142.genuine_c142_1_1_c142_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3936",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS law on the execution of sanctions čl. 142 st. 1 to 3: čl. 142 st. 1 tač. 1 and čl. 142 st. 2 both apply at trajanje kazne zatvora = 10 godina (listed = false, risk = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 142 st. 1 tač. 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "koji su osuđeni na kaznu zatvora u trajanju od deset i više godina, bez obzira na vrstu krivičnog djela,"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 142 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zikps-142: at trajanje kazne zatvora = 10 godina (listed = false, risk = false) both čl. 142 st. 1 tač. 1 and čl. 142 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od pet do deset godina' and 'do pet godina' include their ends, as in the certified findings on 'od … do'; 'deset i više' includes ten in terms. 'Drugim zatvorenicima' in st. 3 is not used as a condition here: st. 3 names its own length and its own exceptions. Read as 'those not in st. 2', it would settle the case of exactly five years; the candidate says so. Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-zikps-142",
+      "pair": [
+        "čl. 142 st. 2",
+        "čl. 142 st. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "listed": false,
+          "risk": false
+        },
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsZikps142",
+        "theorem": "BihLaw.Discovery.RsZikps142.genuine_c142_2_c142_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3937",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS law on the execution of sanctions čl. 142 st. 1 to 3: čl. 142 st. 2 and čl. 142 st. 3 both apply at trajanje kazne zatvora = 5 godina (listed = false, risk = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 142 st. 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 142 st. 3",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "Drugim zatvorenicima koji su osuđeni na kaznu zatvora do pet godina, osim lica iz stava 1. t. 2) i 3) ovog člana, može se odobriti pogodnost koja se koristi van kruga Ustanove nakon izdržane jedne četvrtine pravosnažno izrečene kazne zatvora."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zikps-142: at trajanje kazne zatvora = 5 godina (listed = false, risk = false) both čl. 142 st. 2 and čl. 142 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od pet do deset godina' and 'do pet godina' include their ends, as in the certified findings on 'od … do'; 'deset i više' includes ten in terms. 'Drugim zatvorenicima' in st. 3 is not used as a condition here: st. 3 names its own length and its own exceptions. Read as 'those not in st. 2', it would settle the case of exactly five years; the candidate says so. Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-zikps-188",
+      "pair": [
+        "čl. 188 st. 2 clause 1",
+        "čl. 188 st. 2 clause 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          2
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.RsZikps188",
+        "theorem": "BihLaw.Discovery.RsZikps188.genuine_c188_2_k1_c188_2_k2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3938",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "RS law on the execution of sanctions čl. 188 st. 2: čl. 188 st. 2 clause 1 and čl. 188 st. 2 clause 2 both apply at trajanje kazne zatvora = 2 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 188 st. 2 clause 1",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "U slučaju odbijanja prijedloga ili molbe za uslovni otpust, novi prijedlog ili molba ne može se podnijeti prije isteka četiri mjeseca, ako je riječ o kazni zatvora do dvije godine"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+            "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+            "article": "čl. 188 st. 2 clause 2",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+            "quote": "šest mjeseci, ako je riječ o kazni zatvora od dvije godine i više, računajući od dana konačnosti rješenja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zikps-188: at trajanje kazne zatvora = 2 godina both čl. 188 st. 2 clause 1 and čl. 188 st. 2 clause 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold. 'do dvije godine' includes two years, as in the certified findings on 'do'; 'od dvije godine i više' includes them in terms. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "rs-zjo-30",
       "pair": [
         "čl. 9 st. 1",
@@ -29926,6 +30109,68 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on state-zds-65: at radni staž osiguranja = 10 godina both čl. 65 st. 2 tač. b and čl. 65 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "state-ziks-174",
+      "pair": [
+        "čl. 174 st. 2",
+        "čl. 174 st. 2 sentence 1"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "listed": false,
+          "risk": false
+        },
+        "point": [
+          8
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.StateZiks174",
+        "theorem": "BihLaw.Discovery.StateZiks174.genuine_c174_2_c174_2_s1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3934",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State law on the execution of sanctions čl. 174 st. 2: čl. 174 st. 2 and čl. 174 st. 2 sentence 1 both apply at trajanje kazne zatvora = 8 godina (listed = false, risk = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+            "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+            "article": "čl. 174 st. 2",
+            "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+            "quote": "(2) Licima koja su osuđena na kaznu zatvora od osam do deset godina, a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana i nisu višestruki povratnici, alkoholičari ili narkomani, pogodnosti koje se koriste van kruga zavoda mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+            "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+            "article": "čl. 174 st. 2 sentence 1",
+            "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+            "quote": "(2) Licima koja su osuđena na kaznu zatvora od osam do deset godina, a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana i nisu višestruki povratnici, alkoholičari ili narkomani, pogodnosti koje se koriste van kruga zavoda mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora, a za lica osuđena na kaznu zatvora od pet do osam godina zatvora, pogodnosti koje se koriste van kruga zavoda, mogu se odobriti nakon izdržane jedne trećine kazne zatvora."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on state-ziks-174: at trajanje kazne zatvora = 8 godina (listed = false, risk = false) both čl. 174 st. 2 and čl. 174 st. 2 sentence 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'od osam do deset' and 'od pet do osam godina' include both ends, as in the certified findings on 'od … do'. The second clause of st. 2 does not repeat the exceptions of the first (offences of st. 1, multiple recidivists, alcoholics, addicts). It is the second half of one sentence and st. 1 forbids the benefit to those persons in terms, so the exceptions are read into it. 'krivična djela iz tač. 1. i 2.': tač. 2 names a length and no offence, so only the offences of tač. 1 are meant. Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold. St. 2 is one sentence with two rules; the tool splits it at every ', a ', which would cut the first rule in two, so 'čl. 174 st. 2' names its first rule and 'čl. 174 st. 2 sentence 1' its second. Not modelled: čl. 174 st. 1 (the outcome stands in the lead-in of a list numbered '1.', which the tool does not read; by hand: st. 2 excepts the offences and the persons of st. 1, and 'preko deset' begins above 'do deset', so st. 1 and st. 2 share no case); čl. 174 st. 3 ('ostalim zatvorenicima': a residual rule without a condition of its own).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

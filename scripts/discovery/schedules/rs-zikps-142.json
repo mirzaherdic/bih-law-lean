@@ -1,0 +1,186 @@
+{
+ "act_dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+ "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+ "version": "63/18 with 55/23 and 29/26 applied in this project (no official consolidated text)",
+ "id": "rs-zikps-142",
+ "module": "RsZikps142",
+ "title": "RS law on the execution of sanctions čl. 142 st. 1 to 3: part of the sentence to be served before benefits outside the prison, by the sentence, the offence and the person",
+ "situation": {
+  "name": "OutsideBenefit",
+  "doc": "A prisoner who asks for an ordinary benefit used outside the prison (not an extraordinary one, st. 5), by the length of the sentence in years, the offence and the person."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 142 st. 1 tač. 1",
+    "quote": "koji su osuđeni na kaznu zatvora u trajanju od deset i više godina, bez obzira na vrstu krivičnog djela,"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "listed",
+   "kind": "bool",
+   "name": "krivično djelo iz stava 1. tačka 2)",
+   "evidence": {
+    "article": "čl. 142 st. 1 tač. 2",
+    "quote": "zbog počinjenih krivičnih djela genocida, ratnog zločina, zločina protiv čovječnosti"
+   }
+  },
+  {
+   "field": "risk",
+   "kind": "bool",
+   "name": "povratnik, alkoholičar ili narkoman",
+   "evidence": {
+    "article": "čl. 142 st. 1 tač. 3",
+    "quote": "povratnicima u vršenju krivičnih djela, alkoholičarima i narkomanima"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Part",
+  "doc": "the part of the sentence before which no benefit is granted",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "jedne polovine"
+   },
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   },
+   {
+    "ctor": "quarter",
+    "label": "jedne četvrtine"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every prison sentence for a term of years",
+  "evidence": {
+   "article": "čl. 142 st. 1",
+   "quote": "Nakon izdržane jedne polovine pravosnažno izrečene kazne zatvora, pogodnosti koje se koriste van kruga Ustanove mogu se odobravati zatvorenicima:"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 142 st. 1 tač. 1",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-142-1-t1",
+   "given": [],
+   "when": [
+    [
+     "ge",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "koji su osuđeni na kaznu zatvora u trajanju od deset i više godina, bez obzira na vrstu krivičnog djela,"
+  },
+  {
+   "cite": "čl. 142 st. 1 tač. 2",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-142-1-t2",
+   "given": [
+    [
+     "listed",
+     true,
+     "zbog počinjenih krivičnih djela genocida, ratnog zločina, zločina protiv čovječnosti"
+    ]
+   ],
+   "when": [
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "koji su osuđeni na kaznu zatvora u trajanju do deset godina zbog počinjenih krivičnih djela genocida, ratnog zločina, zločina protiv čovječnosti"
+  },
+  {
+   "cite": "čl. 142 st. 1 tač. 3",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-142-1-t3",
+   "given": [
+    [
+     "risk",
+     true,
+     "povratnicima u vršenju krivičnih djela, alkoholičarima i narkomanima"
+    ]
+   ],
+   "when": [],
+   "out": "half",
+   "evidence": "povratnicima u vršenju krivičnih djela, alkoholičarima i narkomanima, bez obzira na visinu izrečene kazne zatvora."
+  },
+  {
+   "cite": "čl. 142 st. 2",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-142-2",
+   "given": [
+    [
+     "listed",
+     false,
+     "osim lica iz stava 1. t. 2) i 3) ovog člana"
+    ],
+    [
+     "risk",
+     false,
+     "osim lica iz stava 1. t. 2) i 3) ovog člana"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "length",
+     5
+    ],
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "third",
+   "evidence": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
+  },
+  {
+   "cite": "čl. 142 st. 3",
+   "norm": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske#cl-142-3",
+   "given": [
+    [
+     "listed",
+     false,
+     "osim lica iz stava 1. t. 2) i 3) ovog člana"
+    ],
+    [
+     "risk",
+     false,
+     "osim lica iz stava 1. t. 2) i 3) ovog člana"
+    ]
+   ],
+   "when": [
+    [
+     "le",
+     "length",
+     5
+    ]
+   ],
+   "out": "quarter",
+   "evidence": "Drugim zatvorenicima koji su osuđeni na kaznu zatvora do pet godina, osim lica iz stava 1. t. 2) i 3) ovog člana, može se odobriti pogodnost koja se koristi van kruga Ustanove nakon izdržane jedne četvrtine pravosnažno izrečene kazne zatvora."
+  }
+ ],
+ "readings": [
+  "'od pet do deset godina' and 'do pet godina' include their ends, as in the certified findings on 'od … do'; 'deset i više' includes ten in terms.",
+  "'Drugim zatvorenicima' in st. 3 is not used as a condition here: st. 3 names its own length and its own exceptions. Read as 'those not in st. 2', it would settle the case of exactly five years; the candidate says so.",
+  "Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

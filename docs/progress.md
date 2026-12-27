@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2623 · State, RS and Brčko laws on the execution of criminal sanctions searched; 13 candidates (BIH-3933 to 3945), three certify issues filed
 - 2026-12-27 · MH-2629 · Norms of the RS Zakon o izvršnom postupku, čl. 1 to 115 (607), every paragraph and list item linked; čl. 116 to 233 are MH-2630
 - 2026-12-27 · MH-2626 · Norms of the RS Zakon o parničnom postupku, part 3 (čl. 268 to 382b): 549 norms, every paragraph and list item linked; differences from the FBiH law and leads for MH-2628 in corpus/notes/rs--civil-procedure.md
 - 2026-12-27 · MH-2633 · Cross-check: BIH-3886 to 3889 (state and Brčko enforcement laws: compensation for bodily impairment, guaranteed salary above 1.000 KM) proved twice; none certified, all four stay candidates on readings the text leaves open

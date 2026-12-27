@@ -36547,6 +36547,208 @@
       "known": []
     },
     {
+      "id": "rs-zikps-142",
+      "title": "RS law on the execution of sanctions čl. 142 st. 1 to 3: part of the sentence to be served before benefits outside the prison, by the sentence, the offence and the person",
+      "module": "BihLaw.Discovery.RsZikps142",
+      "rules": 5,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 142 st. 1 tač. 2"
+        },
+        {
+          "field": "risk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 142 st. 1 tač. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 142 st. 1 tač. 1",
+                "čl. 142 st. 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  11
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  5
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3936",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 142 st. 2",
+                "čl. 142 st. 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  6
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3937",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "rs-zikps-188",
+      "title": "RS law on the execution of sanctions čl. 188 st. 2: waiting time before a new request for conditional release, by the length of the sentence",
+      "module": "BihLaw.Discovery.RsZikps188",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 188 st. 2 clause 1",
+                "čl. 188 st. 2 clause 2"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  2
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3938",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-zjo-30",
       "title": "RS Zakon o javnom okupljanju čl. 9 st. 1 and čl. 30 st. 1, 2: whether an organised gathering is reported",
       "module": "BihLaw.Discovery.RsZjo30",
@@ -39580,6 +39782,131 @@
                 {
                   "id": "BIH-2489",
                   "status": "rejected",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-ziks-150",
+      "title": "State law on the execution of sanctions čl. 150 st. 3: longest stay in the reception department, by the length of the sentence",
+      "module": "BihLaw.Discovery.StateZiks150",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-ziks-174",
+      "title": "State law on the execution of sanctions čl. 174 st. 2: part of the sentence to be served before benefits outside the prison, by the length of the sentence",
+      "module": "BihLaw.Discovery.StateZiks174",
+      "rules": 2,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 174 st. 1"
+        },
+        {
+          "field": "risk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 174 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 174 st. 1",
+          "status": "unsupported",
+          "why": "the outcome stands in the lead-in of a list numbered '1.', which the tool does not read; by hand: st. 2 excepts the offences and the persons of st. 1, and 'preko deset' begins above 'do deset', so st. 1 and st. 2 share no case"
+        },
+        {
+          "article": "čl. 174 st. 3",
+          "status": "unsupported",
+          "why": "'ostalim zatvorenicima': a residual rule without a condition of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 174 st. 2",
+                "čl. 174 st. 2 sentence 1"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  8
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  9
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "listed": false,
+                  "risk": false
+                },
+                "point": [
+                  5
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3934",
+                  "status": "candidate",
                   "kind": "duty_conflict",
                   "scope": "intra_act"
                 }

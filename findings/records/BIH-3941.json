@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3941",
+  "title": "Search of another person's home for an escaped prisoner who serves a misdemeanour sentence: allowed without a court order (RS law on the execution of sanctions čl. 183 st. 2) vs only to catch the perpetrator of a criminal offence or to save people and property (Ustav Republike Srpske čl. 24 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 183 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "U cilju neposrednog hvatanja odbjeglog lica, pripadnik službe obezbjeđenja i bez naredbe nadležnog suda o pretresanju, može ući u tuđi stan i ostale prostorije i po potrebi izvršiti pretres"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 199 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Kazna zatvora izrečena u prekršajnom postupku izvršava se prema odredbama ovog zakona, ako posebnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Zakonom se može propisati da službeno lice na osnovu naloga suda može ući u stan ili druge prostorije protiv volje njihovog držaoca i izvršiti pretres."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 24 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
+    }
+  ],
+  "explanation": "Who: the prison guard. Witness: a person serving a prison sentence imposed in misdemeanour proceedings walks away from a work site and hides in a friend's flat; the friend refuses entry; nobody is in danger; the guard enters and searches without a court order. Čl. 183 st. 2 allows it for every escaped prisoner, and čl. 199 st. 1 applies the law to misdemeanour sentences. The Constitution allows a search without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. Escape is an offence only with force or a threat (RS Krivični zakonik čl. 344). Inference: 'zatvorenik' in čl. 183 is read to include persons serving misdemeanour sentences through čl. 199. For a prisoner convicted of a crime 'učinilac krivičnog djela' fits and nothing collides. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed here. Doubt: Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention); not taken in BIH-3757 and 3758. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "found_in": "MH-2623",
+  "found_at": "2026-12-27"
+}

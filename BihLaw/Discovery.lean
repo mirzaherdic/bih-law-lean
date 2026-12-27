@@ -262,6 +262,8 @@ import BihLaw.Discovery.RsPz35
 import BihLaw.Discovery.RsStrajk6
 import BihLaw.Discovery.RsZdm56
 import BihLaw.Discovery.RsZdm72
+import BihLaw.Discovery.RsZikps142
+import BihLaw.Discovery.RsZikps188
 import BihLaw.Discovery.RsZjo30
 import BihLaw.Discovery.RsZkp202
 import BihLaw.Discovery.RsZlp24
@@ -294,6 +296,8 @@ import BihLaw.Discovery.StateKz17
 import BihLaw.Discovery.StateKz216
 import BihLaw.Discovery.StatePrekrsaji22
 import BihLaw.Discovery.StateZds65
+import BihLaw.Discovery.StateZiks150
+import BihLaw.Discovery.StateZiks174
 import BihLaw.Discovery.StateZip135
 import BihLaw.Discovery.StateZkom20
 import BihLaw.Discovery.StateZpp170

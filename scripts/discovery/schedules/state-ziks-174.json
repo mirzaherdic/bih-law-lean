@@ -1,0 +1,148 @@
+{
+ "act_dir": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+ "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+ "version": "official consolidated text 22/16",
+ "id": "state-ziks-174",
+ "module": "StateZiks174",
+ "title": "State law on the execution of sanctions čl. 174 st. 2: part of the sentence to be served before benefits outside the prison, by the length of the sentence",
+ "situation": {
+  "name": "OutsideBenefit",
+  "doc": "A prisoner who asks for a benefit used outside the prison (not čl. 169 tač. 4, st. 5), by the length of the sentence in years, the offence and the person."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 174 st. 2",
+    "quote": "Licima koja su osuđena na kaznu zatvora od osam do deset godina, a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana i nisu višestruki povratnici, alkoholičari ili narkomani, pogodnosti koje se koriste van kruga zavoda mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "listed",
+   "kind": "bool",
+   "name": "krivično djelo iz stava (1) tačka 1.",
+   "evidence": {
+    "article": "čl. 174 st. 1",
+    "quote": "za krivična djela genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+   }
+  },
+  {
+   "field": "risk",
+   "kind": "bool",
+   "name": "alkoholičar, narkoman ili višestruki povratnik",
+   "evidence": {
+    "article": "čl. 174 st. 1",
+    "quote": "Alkoholičarima, narkomanima i višestrukim povratnicima."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Part",
+  "doc": "the part of the sentence before which no benefit is granted",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "jedne polovine"
+   },
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "čl. 174 st. 1 (three fifths, for listed offences, over ten years and for persons at risk) and the residual st. 3 ('ostalim zatvorenicima', after a quarter) take the cases st. 2 leaves",
+ "rules": [
+  {
+   "cite": "čl. 174 st. 2",
+   "norm": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera#cl-174-2",
+   "given": [
+    [
+     "listed",
+     false,
+     "a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana"
+    ],
+    [
+     "risk",
+     false,
+     "nisu višestruki povratnici, alkoholičari ili narkomani"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "length",
+     8
+    ],
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "(2) Licima koja su osuđena na kaznu zatvora od osam do deset godina, a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana i nisu višestruki povratnici, alkoholičari ili narkomani, pogodnosti koje se koriste van kruga zavoda mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora"
+  },
+  {
+   "cite": "čl. 174 st. 2 sentence 1",
+   "norm": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera#cl-174-2.2",
+   "given": [
+    [
+     "listed",
+     false,
+     "a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana"
+    ],
+    [
+     "risk",
+     false,
+     "nisu višestruki povratnici, alkoholičari ili narkomani"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "length",
+     5
+    ],
+    [
+     "le",
+     "length",
+     8
+    ]
+   ],
+   "out": "third",
+   "evidence": "(2) Licima koja su osuđena na kaznu zatvora od osam do deset godina, a nisu počinila krivična djela iz tač. 1. i 2. stava (1) ovog člana i nisu višestruki povratnici, alkoholičari ili narkomani, pogodnosti koje se koriste van kruga zavoda mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora, a za lica osuđena na kaznu zatvora od pet do osam godina zatvora, pogodnosti koje se koriste van kruga zavoda, mogu se odobriti nakon izdržane jedne trećine kazne zatvora."
+  }
+ ],
+ "readings": [
+  "'od osam do deset' and 'od pet do osam godina' include both ends, as in the certified findings on 'od … do'.",
+  "The second clause of st. 2 does not repeat the exceptions of the first (offences of st. 1, multiple recidivists, alcoholics, addicts). It is the second half of one sentence and st. 1 forbids the benefit to those persons in terms, so the exceptions are read into it.",
+  "'krivična djela iz tač. 1. i 2.': tač. 2 names a length and no offence, so only the offences of tač. 1 are meant.",
+  "Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold.",
+  "St. 2 is one sentence with two rules; the tool splits it at every ', a ', which would cut the first rule in two, so 'čl. 174 st. 2' names its first rule and 'čl. 174 st. 2 sentence 1' its second."
+ ],
+ "outside": [
+  {
+   "article": "čl. 174 st. 1",
+   "quote": "(1) Sljedećim licima ne mogu se odobravati pogodnosti koje će se koristiti van kruga zavoda, prije nego izdrže tri petine izrečene kazne zatvora:",
+   "status": "unsupported",
+   "why": "the outcome stands in the lead-in of a list numbered '1.', which the tool does not read; by hand: st. 2 excepts the offences and the persons of st. 1, and 'preko deset' begins above 'do deset', so st. 1 and st. 2 share no case"
+  },
+  {
+   "article": "čl. 174 st. 3",
+   "quote": "Pogodnosti koje se koriste van kruga zavoda mogu se odobravati ostalim zatvorenicima nakon izdržane jedne četvrtine kazne zatvora.",
+   "status": "unsupported",
+   "why": "'ostalim zatvorenicima': a residual rule without a condition of its own"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

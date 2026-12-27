@@ -1,0 +1,83 @@
+{
+ "act_dir": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+ "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+ "version": "official consolidated text 22/16",
+ "id": "state-ziks-150",
+ "module": "StateZiks150",
+ "title": "State law on the execution of sanctions čl. 150 st. 3: longest stay in the reception department, by the length of the sentence",
+ "situation": {
+  "name": "Reception",
+  "doc": "A person received into a prison, by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 150 st. 3",
+    "quote": "Lice osuđeno na kaznu zatvora do jedne godine zadržat će se u prijemnom odjeljenju do 15 dana"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Stay",
+  "doc": "longest stay in the reception department",
+  "values": [
+   {
+    "ctor": "d15",
+    "label": "do 15 dana"
+   },
+   {
+    "ctor": "d30",
+    "label": "najduže 30 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every prison sentence",
+  "evidence": {
+   "article": "čl. 150 st. 1",
+   "quote": "(1) Osuđeno lice prima se u zavod na osnovu uputnog akta Suda."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 150 st. 3 clause 1",
+   "norm": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera#cl-150-3",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "out": "d15",
+   "evidence": "Lice osuđeno na kaznu zatvora do jedne godine zadržat će se u prijemnom odjeljenju do 15 dana"
+  },
+  {
+   "cite": "čl. 150 st. 3 clause 2",
+   "norm": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera#cl-150-3.2",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "out": "d30",
+   "evidence": "lica osuđena preko jedne godine zatvora najduže 30 dana."
+  }
+ ],
+ "readings": [
+  "Lengths are counted in whole years; a sentence of some years and months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

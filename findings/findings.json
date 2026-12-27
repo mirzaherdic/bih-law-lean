@@ -209962,5 +209962,633 @@
       "theorem": "BihLaw.Findings.Bih3932.not_genuine"
     },
     "rejected_reason": "The procedure law itself gives way, proved in Lean (MH-109): BihLaw.Findings.Bih3932.not_genuine (settled). Its čl. 1 applies its rules 'ako posebnim zakonom nije drugačije propisano', and čl. 111 of the state data protection law provides otherwise for these claims: the person may authorise a non-profit body or association to act for them. Čl. 110 st. 2 of the state law sends to the procedure law, so also to its čl. 1. The list of čl. 50 st. 1 stands for all other claims and representatives (list_kept). That čl. 1 also takes in a special law of the state is an inference from its open words; without it the conflict would be genuine (conflict_without_clause). If čl. 110 st. 2 instead took over the list, nothing would collide either (no_collision_if_list_taken_over)."
+  },
+  {
+    "id": "BIH-3933",
+    "title": "Compulsory psychiatric or addiction treatment imposed with a prison sentence: carried out in the prison (state law on the execution of sanctions čl. 232 st. 1, 233 st. 1) vs carried out before the sentence, in the Institute for Forensic Psychiatry (čl. 234 st. 1, 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 232 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Mjera sigurnosti obaveznog psihijatrijskog liječenja koja se izriče uz kaznu zatvora izvršava se u zavodu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 233 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Mjera sigurnosti obaveznog liječenja od ovisnosti, izrečena uz bezuslovnu kaznu zatvora, izvršava se u zavodu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 234 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Izvršenje mjera sigurnosti iz čl. 232. i 233. ovog zakona prethodi izdržavanju kazne zatvora, odnosno prvo se izvršava mjera sigurnosti."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 234 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Mjera iz stava (1) ovog člana izvršava se u Zavodu za forenzičku psihijatriju, a izuzetno u drugoj zdravstvenoj ustanovi i samo u slučaju nemogućnosti takvog upućivanja, lice se može privremeno uputiti u posebni forenzički odjel zavoda"
+      }
+    ],
+    "explanation": "Who: the Court of BiH and the prison, for a person sentenced to prison together with one of the two measures. Witness: a person is sentenced to four years with compulsory psychiatric treatment, and the Institute for Forensic Psychiatry has a free place. Čl. 232 st. 1 has the measure carried out in the prison ('u zavodu'); čl. 234 has the measures of čl. 232 and 233 carried out first, before the sentence, in the Institute, by exception in another health institution, and in the prison's forensic ward only for a time and only where neither is possible. No place of treatment meets both. Priority: one act, no clause on priority. Čl. 234 names čl. 232 and 233 and so knows them, but writes no exception to them. Doubts: (1) čl. 234 may come from a later amendment and then prevail as the later rule; the consolidated text does not show which amendment wrote which article, so the dates must be found; (2) čl. 232 st. 1 and 233 st. 1 cover only measures beside a prison sentence, čl. 234 also those of st. 2 by its reference, but its own words ('prethodi izdržavanju kazne zatvora') fit only the same case, so neither is clearly the special rule; (3) 'zavod' is the act's short name for a prison; if it could mean the Institute in čl. 232, nothing would collide. The Criminal Code (čl. 71) speaks of the measure beside the sentence and does not decide the place. Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3934",
+    "title": "Prisoner sentenced to exactly eight years: benefits outside the prison after one half of the sentence vs after one third (state law on the execution of sanctions čl. 174 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 174 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Licima koja su osuđena na kaznu zatvora od osam do deset godina … mogu se odobriti nakon izdržane jedne polovine izrečene kazne zatvora"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 174 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "za lica osuđena na kaznu zatvora od pet do osam godina zatvora, pogodnosti koje se koriste van kruga zavoda, mogu se odobriti nakon izdržane jedne trećine kazne zatvora"
+      }
+    ],
+    "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly eight years for robbery, no recidivist, alcoholic or addict, asks for a weekend at home after three years. Under the first rule of the paragraph the benefit can be granted only after four years (a half), under the second after two years and eight months (a third). Both bands name eight years. Inference: 'mogu se odobriti nakon' fixes the earliest time, so before a half the first rule keeps the director from granting what the second allows. Priority: one sentence of one paragraph, no clause, bands that cross. Found by the schedule state-ziks-174 at eight years and nowhere else. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3935",
+    "title": "Juvenile sentenced to one year of juvenile prison: mandatory conditional release after two thirds (state law on the execution of sanctions čl. 201 st. 1 with čl. 212) vs no release before one year in the institution (Krivični zakon BiH čl. 109 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 201 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "U pogledu izrečenih kazni zatvora do dvije godine, zatvorenik će nakon izdržane dvije trećine kazne dobiti obavezni uslovni otpust"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 212",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Odredbe ovog zakona primjenjuju se i na izvršenje kazne maloljetničkog zatvora, osim ako odredbama čl. 213. do 219. ovog zakona nije drugačije propisano."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Krivični zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+        "article": "čl. 109 st. 5",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+        "quote": "Osuđeni maloljetnik može biti uvjetno otpušten s izdržavanja kazne ako je izdržao trećinu kazne, ali ne prije nego što je proveo jednu godinu u kazneno-popravnoj ustanovi."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Krivični zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+        "article": "čl. 96 st. 1",
+        "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+        "quote": "Kazna maloljetničkog zatvora ne može biti kraća od jedne ni duža od deset godina"
+      }
+    ],
+    "explanation": "Who: the prison director (čl. 201 st. 2). Witness: a juvenile sentenced by the Court of BiH to one year of juvenile prison, the shortest such sentence, behaves well, uses benefits, is never punished (st. 3 does not apply), and has served eight months. Čl. 201 st. 1, applied to juvenile prison by čl. 212 (čl. 213 to 219 say nothing on release), has the prisoner released; the code forbids conditional release before a year in the institution. It touches only sentences below a year and a half: two thirds of that is a year. Priority: the code (3/03) is the special rule for juveniles, the law on execution the later one; they point opposite ways and neither refers to the other on this point. Doubts: (1) čl. 201 st. 1 asks for 'zakonskih uslova iz člana 44. Krivičnog zakona'; if that takes over the code's conditions of release as a whole, čl. 109 st. 5 included, nothing collides; it names čl. 44 only, the rule for adults; (2) 'kazni zatvora' may mean prison for adults only; čl. 212 extends the act's rules to juvenile prison. Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3936",
+    "title": "Prisoner sentenced to exactly ten years: benefits outside the prison after one half of the sentence vs after one third (RS law on the execution of sanctions čl. 142 st. 1 tač. 1 and st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Nakon izdržane jedne polovine pravosnažno izrečene kazne zatvora, pogodnosti koje se koriste van kruga Ustanove mogu se odobravati zatvorenicima:"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 1 tač. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "koji su osuđeni na kaznu zatvora u trajanju od deset i više godina, bez obzira na vrstu krivičnog djela"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
+      }
+    ],
+    "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly ten years for tax evasion, no recidivist, alcoholic or addict, asks for a benefit after four years. St. 1 tač. 1 ('deset i više') allows it only after five years, st. 2 ('od pet do deset') after three years and four months. St. 2 excepts the persons of st. 1 tač. 2 and 3 and leaves out tač. 1, so the text does not take the case out of st. 2. Inference: 'nakon izdržane' fixes the earliest time. Priority: one article, no clause, neither band contains the other. Doubt: the omission of tač. 1 may show that the drafters thought the bands did not meet. Found by the schedule rs-zikps-142. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3937",
+    "title": "Prisoner sentenced to exactly five years: benefits outside the prison after one third of the sentence vs after one quarter (RS law on the execution of sanctions čl. 142 st. 2 and 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Nakon izdržane jedne trećine pravosnažno izrečene kazne zatvora, osim lica iz stava 1. t. 2) i 3) ovog člana, mogu se odobriti pogodnosti koje se koriste van kruga Ustanove licima koja su osuđena na kaznu zatvora u trajanju od pet do deset godina."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Drugim zatvorenicima koji su osuđeni na kaznu zatvora do pet godina, osim lica iz stava 1. t. 2) i 3) ovog člana, može se odobriti pogodnost koja se koristi van kruga Ustanove nakon izdržane jedne četvrtine pravosnažno izrečene kazne zatvora."
+      }
+    ],
+    "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly five years for fraud, no recidivist, alcoholic or addict, asks for a benefit after a year and a half. St. 2 ('od pet do deset') allows it only after a year and eight months (a third), st. 3 ('do pet') after a year and three months (a quarter). Inference: 'nakon izdržane' fixes the earliest time. Priority: one article, no clause, neither band contains the other. Main doubt: st. 3 begins 'Drugim zatvorenicima'; read as 'those not covered by st. 1 and 2', it leaves exactly five years to st. 2 and nothing collides. Against it, st. 3 names its own length and repeats the exceptions, which a residual rule would not need. Found by the schedule rs-zikps-142. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3938",
+    "title": "Conditional release refused, sentence of exactly two years: a new request after four months vs after six months (RS law on the execution of sanctions čl. 188 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 188 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "novi prijedlog ili molba ne može se podnijeti prije isteka četiri mjeseca, ako je riječ o kazni zatvora do dvije godine"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 188 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "šest mjeseci, ako je riječ o kazni zatvora od dvije godine i više, računajući od dana konačnosti rješenja"
+      }
+    ],
+    "explanation": "Who: the prisoner who asks again, and the Commission that must take or reject the request as early. Witness: a prisoner sentenced to exactly two years, refused with final effect on 1 March, asks again on 1 August, five months later. By the first rule the waiting time (four months) is over, by the second (six months) the request is too early. 'Do dvije godine' and 'od dvije godine i više' both name two years. Inference: a time 'before which' no request may be filed implies that it may be filed after it; read as two bare prohibitions, both are kept by waiting six months, and then nothing collides. Priority: one sentence, no clause, neither band contains the other. Found by the schedule rs-zikps-188. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3939",
+    "title": "Prisoner who returns up to 24 hours late from a benefit outside the prison: escape (RS law on the execution of sanctions čl. 184 st. 3) vs escape only when the delay is over 24 hours (čl. 142 st. 8)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 184 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Bjekstvom se smatra i svako samovoljno udaljenje iz Ustanove ili odjeljenja Ustanove, nedolazak na vrijeme sa odobrenog korišćenja pogodnosti van Ustanove"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 142 st. 8",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Svako neopravdano kašnjenje sa odobrene pogodnosti duže od 24 sata, kao i svako samovoljno udaljavanje iz Ustanove, smatra se bjekstvom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 157 st. 1 tač. 12",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "neopravdano kašnjenje sa pogodnosti van kruga Ustanove"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 184 st. 5",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Vrijeme provedeno u bjekstvu ne računa se u izdržanu kaznu zatvora."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 184 st. 6",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "U slučaju bjekstva zatvorenika, direktor Ustanove podnosi nadležnom organu unutrašnjih poslova naredbu za raspisivanje potjernice"
+      }
+    ],
+    "explanation": "Who: the prison director and the disciplinary commission. Witness: a prisoner comes back from a weekend three hours late without a good reason. Čl. 184 st. 3 makes any failure to return on time an escape: a wanted notice (st. 6), the time does not count as served (st. 5), a serious offence with the loss of benefits for at least a year after solitary confinement (čl. 157 st. 1 tač. 3, 158 st. 8). Čl. 142 st. 8 makes only an unjustified delay of more than 24 hours an escape; a shorter one is the separate offence of delay (čl. 157 st. 1 tač. 12). Inference, and the main doubt: čl. 142 st. 8 does not say that a shorter delay is no escape; that is read a contrario from the limit of 24 hours, which would otherwise have no effect, and from tač. 12, which would otherwise repeat tač. 3. If čl. 142 st. 8 only gives one case of escape and čl. 184 st. 3 ('i') adds others, nothing collides. A second reading, 'na vrijeme' in čl. 184 as 'within the 24 hours of čl. 142', would also remove it, but the text of čl. 184 does not say so. Priority: one act, no clause; čl. 142 is on benefits, čl. 184 on escape. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3940",
+    "title": "Letters and telephone calls of prisoners: the prison director may order their control (RS law on the execution of sanctions čl. 96 st. 2) vs the secrecy of correspondence may be departed from only on a court decision (Ustav Republike Srpske čl. 22 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 96 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "ako to nalažu razlozi bezbjednosti, direktor Ustanove može donijeti odluku da se pisma i telefonski razgovori kontrolišu, o čemu obavještava zatvorenika"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 198 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Zatvorenicima koji izdržavaju kaznu doživotnog zatvora može se vršiti kontrola pisama i telefonskih razgovora"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 22 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Sloboda i tajnost dopisivanja i drugih oblika opštenja su nepovredivi."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 22 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se može propisati da se samo na osnovu odluke suda može odstupiti od načela nepovredivosti slobode i tajnosti dopisivanja i drugih oblika opštenja, ako je to neophodno radi provođenja krivičnog postupka ili radi bezbjednosti Republike."
+      }
+    ],
+    "explanation": "Who: the director of a closed prison. Witness: for reasons of order in the prison the director decides that all letters of a convicted prisoner to a friend are read; no court has decided anything. The law allows it; the Constitution lets a law depart from the secrecy of letters and other communication only on the basis of a court decision, and only for criminal proceedings or the security of the Republic. Čl. 198 st. 2 allows the same for prisoners serving life, without any reason. Čl. 96 st. 4 (denying letters and calls) touches the freedom of correspondence in the same way. The Constitution makes no exception for prisoners. Same constitutional rule as in the certified BIH-3756 (seizure of letters by the prosecutor). Doubts: (1) the judgment that imposed the prison sentence may be thought to be the court decision; it decides on liberty and says nothing on letters; (2) Constitution čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 to 11 of the European Convention, which asks for no court; not taken in BIH-3756, since the Convention does not limit wider rights; (3) 'kontrolišu' may mean a check for forbidden objects without reading; for telephone calls that reading is not possible. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3941",
+    "title": "Search of another person's home for an escaped prisoner who serves a misdemeanour sentence: allowed without a court order (RS law on the execution of sanctions čl. 183 st. 2) vs only to catch the perpetrator of a criminal offence or to save people and property (Ustav Republike Srpske čl. 24 st. 2, 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 183 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "U cilju neposrednog hvatanja odbjeglog lica, pripadnik službe obezbjeđenja i bez naredbe nadležnog suda o pretresanju, može ući u tuđi stan i ostale prostorije i po potrebi izvršiti pretres"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 199 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Kazna zatvora izrečena u prekršajnom postupku izvršava se prema odredbama ovog zakona, ako posebnim zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se može propisati da službeno lice na osnovu naloga suda može ući u stan ili druge prostorije protiv volje njihovog držaoca i izvršiti pretres."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 24 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Službeno lice može, pod uslovima utvrđenim zakonom, ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
+      }
+    ],
+    "explanation": "Who: the prison guard. Witness: a person serving a prison sentence imposed in misdemeanour proceedings walks away from a work site and hides in a friend's flat; the friend refuses entry; nobody is in danger; the guard enters and searches without a court order. Čl. 183 st. 2 allows it for every escaped prisoner, and čl. 199 st. 1 applies the law to misdemeanour sentences. The Constitution allows a search without a court decision only to catch the perpetrator of a criminal offence or to save people and property; this prisoner has committed none. Escape is an offence only with force or a threat (RS Krivični zakonik čl. 344). Inference: 'zatvorenik' in čl. 183 is read to include persons serving misdemeanour sentences through čl. 199. For a prisoner convicted of a crime 'učinilac krivičnog djela' fits and nothing collides. The law also does not ask for the two witnesses of čl. 24 st. 2 (see the certified BIH-3757); it does not forbid them, so that is not claimed here. Doubt: Constitution čl. 49 st. 5 (čl. 24 exercised in line with the European Convention); not taken in BIH-3757 and 3758. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3942",
+    "title": "Prisoner transferred to another prison against their will: no appeal and no administrative dispute (RS law on the execution of sanctions čl. 149 st. 2, 6 st. 3) vs the right to an appeal or another legal remedy (Ustav Republike Srpske čl. 16 st. 2, 113)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 149 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Protiv rješenja iz stava 1. ovog člana nije dozvoljena žalba."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 6 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Protiv pojedinačnih akata, kojima se po odredbama ovog zakona rješava o pravima i obavezama lica prema kojima se izvršava sankcija, ne može se voditi upravni spor."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 188 st. 1",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+        "quote": "Protiv rješenja Komisije iz člana 187. ovog zakona nije dozvoljena žalba."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 16 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Svakome je zajamčeno pravo na žalbu ili drugo pravno sredstvo protiv odluke kojom se rješava o njegovom pravu ili na zakonom zasnovanom interesu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 113 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Zakonom se, izuzetno, može isključiti žalba, ako je na drugi način obezbijeđena zaštita prava i zakonitosti."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 113 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Samo zakonom se može, izuzetno, u određenim vrstama upravnih stvari, isključiti upravni spor."
+      }
+    ],
+    "explanation": "Who: the authority that receives the remedy, and the prisoner. Witness: on the director's proposal the minister transfers a prisoner to a prison far from the family; the prisoner appeals and then sues. The law has both rejected: no appeal (čl. 149 st. 2), no administrative dispute against any individual act under it (čl. 6 st. 3). The Constitution guarantees everyone an appeal or another remedy against a decision on a right or a lawful interest, and lets a law exclude the appeal only if protection is ensured in another way. Excluding both leaves none. The same holds for čl. 148 st. 2 and 5, 149 st. 7, 150 st. 4 and 6, 188 st. 1 (conditional release) and 191 st. 7. Doubts: (1) a transfer may be thought to decide on no right or lawful interest of the prisoner; čl. 6 st. 3 itself speaks of acts on 'pravima i obavezama', and čl. 148 gives the prisoner a request of their own; (2) the main one: the law gives every prisoner a complaint to the director, and then to the Ministry or the ombudsman (čl. 100 st. 1, 2); if that is 'drugo pravno sredstvo', nothing collides. Against it: the Ministry is the author of the ruling on the transfer, the law sets no time and no power to set the ruling aside, and an ombudsman only recommends (an inference, their law was not read for this); (3) čl. 113 st. 4 allows a law to exclude the dispute by exception 'u određenim vrstama upravnih stvari'; this law excludes it for all its acts, but that alone is not the claim. BIH-1859 and 3523 are about the same silence in the FBiH and Brčko laws and were measured against the laws on procedure, not a constitution. Priority: the Constitution stands above the law (čl. 108 st. 1), which does not cure the law. Text: 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3943",
+    "title": "Detention ordered by the Court of BiH: the Court must first ask for the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 3) vs the Court orders detention at once on a sentence of five years or more, by its own ruling (Zakon o krivičnom postupku BiH čl. 138 st. 1, 134 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 243 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
+        "quote": "dužni su, prije donošenja rješenja o određivanju pritvora ili premještaja pritvorenika u Ustanove, tražiti saglasnost ministra, kojom se određuje pritvorska jedinica u koju se pritvoreno lice može primiti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
+        "article": "čl. 138 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
+        "quote": "Ako izrekne presudu na kaznu zatvora od pet godina ili težu kaznu, Sud će odmah odrediti ili produžiti pritvor."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
+        "article": "čl. 134 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
+        "quote": "Pritvor se određuje rješenjem Suda, a na prijedlog Tužitelja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 257",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Sud pojedince može pritvarati u pritvorske jedinice zavoda bilo kojeg od entiteta"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 125 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Rješenje o premještaju pritvorenika iz stava (1) ovog člana donosi Sud ili drugi sud u Bosni i Hercegovini kad je na njega Sud prenio vođenje postupka."
+      }
+    ],
+    "explanation": "Who: the Court of BiH. Witness: the Court sentences an accused who is at liberty to six years and wants them held in a detention unit in Republika Srpska; the RS minister has not answered. The procedure law has the Court order detention at once; the RS law has it ask for the minister's consent before the ruling is made. The state law on execution lets the Court use the detention units of either entity (čl. 257) and gives it alone the ruling on a transfer (čl. 125 st. 2). Inferences: 'tražiti saglasnost' is read as a duty to have it, not only to ask, since the consent names the unit that may receive the person; 'odmah' leaves no room to wait for it. Doubts: (1) if asking is enough, both can be done within minutes; (2) the consent may be read as a matter of free places only, which leaves the decision on detention to the Court; the text puts it before the ruling 'o određivanju pritvora'; (3) čl. 243 st. 5 of the RS law itself applies the state law to detention ordered by the Court of BiH; it speaks of the execution, st. 3 of the ruling before it, and st. 3 would have no effect if st. 5 set it aside; (4) the Court can choose an institution elsewhere, which avoids the RS law but gives up what čl. 257 allows. Priority: the law of Republika Srpska against a law of the state on the state's own court; decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3944",
+    "title": "Prisoner of the Court of BiH sent or transferred to a prison in Republika Srpska: only with the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 2, 4) vs decided by the Court and the state minister alone (state law on the execution of sanctions čl. 60, 184 st. 2, 185 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 243 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
+        "quote": "dužni su, prije upućivanja lica na izdržavanje kazne zatvora, tražiti saglasnost ministra, kojom se određuje Ustanova u koju se lice upućuje na izdržavanje kazne zatvora"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+        "article": "čl. 243 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
+        "quote": "donosi se uz saglasnost ministra, kojom se određuje u koju Ustanovu se zatvorenik može premjestiti na izdržavanje kazne zatvora u Republici Srpskoj"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 60 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Krivično odjeljenje Suda dužno je preduzeti potrebne radnje radi izvršenja mjere pritvora i kazne zatvora odmah nakon izvršnosti odluke."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 137 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "institucije iz člana 257. ovog zakona, odnosno institucije koje odredi Ministarstvo pravde Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 184 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "O premještaju zatvorenika odlučuje ministar pravde uz pribavljeno mišljenje zavoda."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 185 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Ministar pravde može donijeti odluku o premještaju i bez prijedloga upravnika zavoda."
+      }
+    ],
+    "explanation": "Who: the Court of BiH and the Minister of Justice of BiH. Witness: for security reasons the state minister decides to move a prisoner of the Court of BiH to a named prison in Republika Srpska; the RS minister refuses, or names another prison. The state law gives the decision to the state minister, who needs an opinion of the prison at most (čl. 184 st. 2) or not even a proposal (čl. 185 st. 2), and the choice of institutions to the state ministry (čl. 137 st. 2); the RS law makes the ruling depend on the RS minister's consent, which also names the prison. For the first sending the Court must act at once after its decision becomes enforceable (čl. 60 st. 2), the RS law has it ask first. Inference: a consent can be refused. Doubts: (1) čl. 243 st. 7 of the RS law speaks of an agreement of the ministries; such an agreement may settle the practice; it is not in the corpus; (2) čl. 243 st. 5 of the RS law applies the state law to these sentences; it speaks of the execution, st. 2 and 4 of the sending and the transfer, and they would have no effect if st. 5 set them aside; (3) the state law does not say in terms that no consent of others is needed. Čl. 243 st. 3 (detention) is a candidate of its own, since the procedure law decides it. Priority: the law of Republika Srpska against a law of the state on the state's own court; decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3945",
+    "title": "Sanctions imposed by the Court of BiH and served in the Brčko District: executed under the Brčko law (Brčko law on the execution of sanctions čl. 1 st. 4) vs under the state law wherever they are served (state law on the execution of sanctions čl. 1 st. 1, 6)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 31/11",
+        "article": "čl. 1 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20BiH/000%2031-11%20Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Prema odredbama ovog zakona izvršit će se i sankcije izrečene od Suda BiH i sudova entiteta za djela predviđena krivičnim zakonodavstvom u Bosni i Hercegovini."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 31/11",
+        "article": "čl. 48",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20BiH/000%2031-11%20Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "U pogledu postupanja po molbi ili prijedlogu za rješavanje o uslovnom otpustu zatvorenika osuđenog od Suda BiH ili entitetskih sudova po osnovu zakona BiH i entiteta, primjenjivat će se odredbe Zakona o izvršenju krivičnih sankcija, pritvora i drugih mjera Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Ovim zakonom uređuje se izvršenje krivičnih sankcija, pritvora i drugih mjera koje izrekne Sud Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+        "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+        "article": "čl. 1 st. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+        "quote": "Sankcije izrečene od strane Suda Bosne i Hercegovine izvršavat će se prema odredbama ovog zakona čak i kada se služe u entitetskom zavodu."
+      }
+    ],
+    "explanation": "Who: the authority of the District that executes a sanction of the Court of BiH, for example community work of a person who lives in Brčko. Witness: the Court of BiH replaces a sentence by community work and the person does it in Brčko. The Brčko law has the sanction executed under its own provisions; the state law regulates the execution of every sanction of the Court of BiH and keeps that rule where it is served in an entity's institution. Where the two laws have different rules on a point, one of them is broken; for the formal proof one such point must be chosen, or the two rules on the applicable law compared as they stand. Čl. 48 of the Brčko law applies the state law to conditional release only, which shows that čl. 1 st. 4 is meant for the rest. Doubts: (1) čl. 1 st. 6 of the state law names an 'entitetski zavod', and the District is no entity; st. 1 covers it without naming a place; (2) where the Brčko law says the same as the state law, both are kept; (3) čl. 78 of the Brčko law applies the state law only to what it does not regulate. The part on entity courts is not claimed: a law of the District does not bind them, nor theirs the District. Priority: the state law on the state's own court prevails over a law of the District (BiH Constitution čl. III st. 3 b; for the District Amandman I, čl. VI.4, which places it under the competences of the institutions of BiH), and it is the one to apply, which does not cure the District's law. Text: Brčko 31/11; state 22/16 (official consolidated text). Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+    "found_in": "MH-2623",
+    "found_at": "2026-12-27"
   }
 ]

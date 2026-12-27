@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3945",
+  "title": "Sanctions imposed by the Court of BiH and served in the Brčko District: executed under the Brčko law (Brčko law on the execution of sanctions čl. 1 st. 4) vs under the state law wherever they are served (state law on the execution of sanctions čl. 1 st. 1, 6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 31/11",
+      "article": "čl. 1 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20BiH/000%2031-11%20Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Prema odredbama ovog zakona izvršit će se i sankcije izrečene od Suda BiH i sudova entiteta za djela predviđena krivičnim zakonodavstvom u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 31/11",
+      "article": "čl. 48",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20BiH/000%2031-11%20Zakon%20o%20izvrs--enju%20krivic--nih%20sankcija%2C%20pritvora%20i%20drugih%20mjera%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "U pogledu postupanja po molbi ili prijedlogu za rješavanje o uslovnom otpustu zatvorenika osuđenog od Suda BiH ili entitetskih sudova po osnovu zakona BiH i entiteta, primjenjivat će se odredbe Zakona o izvršenju krivičnih sankcija, pritvora i drugih mjera Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "Ovim zakonom uređuje se izvršenje krivičnih sankcija, pritvora i drugih mjera koje izrekne Sud Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 1 st. 6",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "Sankcije izrečene od strane Suda Bosne i Hercegovine izvršavat će se prema odredbama ovog zakona čak i kada se služe u entitetskom zavodu."
+    }
+  ],
+  "explanation": "Who: the authority of the District that executes a sanction of the Court of BiH, for example community work of a person who lives in Brčko. Witness: the Court of BiH replaces a sentence by community work and the person does it in Brčko. The Brčko law has the sanction executed under its own provisions; the state law regulates the execution of every sanction of the Court of BiH and keeps that rule where it is served in an entity's institution. Where the two laws have different rules on a point, one of them is broken; for the formal proof one such point must be chosen, or the two rules on the applicable law compared as they stand. Čl. 48 of the Brčko law applies the state law to conditional release only, which shows that čl. 1 st. 4 is meant for the rest. Doubts: (1) čl. 1 st. 6 of the state law names an 'entitetski zavod', and the District is no entity; st. 1 covers it without naming a place; (2) where the Brčko law says the same as the state law, both are kept; (3) čl. 78 of the Brčko law applies the state law only to what it does not regulate. The part on entity courts is not claimed: a law of the District does not bind them, nor theirs the District. Priority: the state law on the state's own court prevails over a law of the District (BiH Constitution čl. III st. 3 b; for the District Amandman I, čl. VI.4, which places it under the competences of the institutions of BiH), and it is the one to apply, which does not cure the District's law. Text: Brčko 31/11; state 22/16 (official consolidated text). Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "found_in": "MH-2623",
+  "found_at": "2026-12-27"
+}

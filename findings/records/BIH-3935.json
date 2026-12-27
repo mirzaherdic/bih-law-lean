@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3935",
+  "title": "Juvenile sentenced to one year of juvenile prison: mandatory conditional release after two thirds (state law on the execution of sanctions čl. 201 st. 1 with čl. 212) vs no release before one year in the institution (Krivični zakon BiH čl. 109 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 201 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "U pogledu izrečenih kazni zatvora do dvije godine, zatvorenik će nakon izdržane dvije trećine kazne dobiti obavezni uslovni otpust"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
+      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
+      "article": "čl. 212",
+      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
+      "quote": "Odredbe ovog zakona primjenjuju se i na izvršenje kazne maloljetničkog zatvora, osim ako odredbama čl. 213. do 219. ovog zakona nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 109 st. 5",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Osuđeni maloljetnik može biti uvjetno otpušten s izdržavanja kazne ako je izdržao trećinu kazne, ali ne prije nego što je proveo jednu godinu u kazneno-popravnoj ustanovi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Krivični zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
+      "article": "čl. 96 st. 1",
+      "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_37_03_-_bos.pdf",
+      "quote": "Kazna maloljetničkog zatvora ne može biti kraća od jedne ni duža od deset godina"
+    }
+  ],
+  "explanation": "Who: the prison director (čl. 201 st. 2). Witness: a juvenile sentenced by the Court of BiH to one year of juvenile prison, the shortest such sentence, behaves well, uses benefits, is never punished (st. 3 does not apply), and has served eight months. Čl. 201 st. 1, applied to juvenile prison by čl. 212 (čl. 213 to 219 say nothing on release), has the prisoner released; the code forbids conditional release before a year in the institution. It touches only sentences below a year and a half: two thirds of that is a year. Priority: the code (3/03) is the special rule for juveniles, the law on execution the later one; they point opposite ways and neither refers to the other on this point. Doubts: (1) čl. 201 st. 1 asks for 'zakonskih uslova iz člana 44. Krivičnog zakona'; if that takes over the code's conditions of release as a whole, čl. 109 st. 5 included, nothing collides; it names čl. 44 only, the rule for adults; (2) 'kazni zatvora' may mean prison for adults only; čl. 212 extends the act's rules to juvenile prison. Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "found_in": "MH-2623",
+  "found_at": "2026-12-27"
+}

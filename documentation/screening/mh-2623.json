@@ -1,0 +1,336 @@
+{
+ "issue": "MH-2623",
+ "kind": "sweep",
+ "title": "State, RS and Brčko laws on the execution of criminal sanctions within themselves and against the criminal codes, procedure laws, juvenile and misdemeanour laws and the RS Constitution",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+   "fingerprint": "68860606e7e6320aaa2445bfc59f451bc44842b926426cb97fc1d2de8cfcc955",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+   "fingerprint": "929e34cff27bba5b767348f5d4638ba66aca7fb2f4b6711c0884036b9ea78e1c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "48f8885f85d03e12ec5c53ee2d204ee5f23fc7876075366d2b29b239a45f83c6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+   "fingerprint": "d412f38e29b6c417711a137d81cb59b6a4427228984c7ded9fc6182096c29a0c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+   "fingerprint": "65cf423dcfc6f1b6bb68ca6b06d26bcf8b51f24e2da48ece0836e0c23be9e148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2fec164e6635ffe182e24a0038b22fcde8463a9f7a310e4661b6226b711f969d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "state law čl. 1–260",
+     "RS law čl. 1–248",
+     "Brčko law čl. 1–80"
+    ],
+    "note": "All articles of the three laws read against each other within each law, and against the codes, procedure, juvenile and misdemeanour laws and the RS Constitution as listed in the leads file. RS and Brčko against the state law only where it governs sanctions of the Court of BiH.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "findings": [
+     "BIH-3933",
+     "BIH-3935",
+     "BIH-3939",
+     "BIH-3940",
+     "BIH-3941",
+     "BIH-3942",
+     "BIH-3943",
+     "BIH-3944",
+     "BIH-3945"
+    ],
+    "related": [
+     "BIH-3756",
+     "BIH-3757",
+     "BIH-3758",
+     "BIH-1859",
+     "BIH-3523"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "the state, RS and Brčko laws on the execution of sanctions as a whole"
+    ],
+    "note": "The part MH-96 left open: the three laws on execution against their own procedure laws, beyond detention.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "findings": [
+     "BIH-3943"
+    ],
+    "acts": [
+     "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS law čl. 142 st. 1–3",
+     "state law čl. 174 st. 2"
+    ],
+    "note": "Kind of offence and of person as yes/no features beside the length of the sentence.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-zikps-142.json",
+     "scripts/discovery/schedules/state-ziks-174.json",
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zikps-142 rs-zikps-188 state-ziks-150 state-ziks-174"
+    ],
+    "findings": [
+     "BIH-3934",
+     "BIH-3936",
+     "BIH-3937"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "state law čl. 174 st. 1",
+     "comparisons across two acts"
+    ],
+    "note": "The outcome stands in the lead-in of a list numbered '1.', and one schedule takes one act; read by hand.",
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "RS law čl. 142 st. 1–3",
+     "RS law čl. 188 st. 2",
+     "state law čl. 174 st. 2"
+    ],
+    "note": "Lengths of the sentence: shared endpoints at ten, five, two and eight years; no gap in the RS schedules. Gaps of state čl. 174 not searched: st. 3 is residual.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-zikps-142.json",
+     "scripts/discovery/schedules/rs-zikps-188.json",
+     "scripts/discovery/schedules/state-ziks-174.json",
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zikps-142 rs-zikps-188 state-ziks-150 state-ziks-174"
+    ],
+    "findings": [
+     "BIH-3934",
+     "BIH-3936",
+     "BIH-3937",
+     "BIH-3938"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state law čl. 150 st. 3"
+    ],
+    "note": "Reception department: no overlap, no gap.",
+    "evidence": [
+     "scripts/discovery/schedules/state-ziks-150.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zikps-142 rs-zikps-188 state-ziks-150 state-ziks-174"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS law čl. 83 st. 5",
+     "RS law čl. 119, state law čl. 106 (shares of pay)",
+     "fractions of a sentence in the three laws"
+    ],
+    "note": "'Do godinu dana' has no number the tool reads; fractions and shares are computed values. Read by hand: no defect in čl. 83 st. 5.",
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state law čl. 1–260",
+     "RS law čl. 1–248",
+     "Brčko law čl. 1–80"
+    ],
+    "note": "Read. No condition that can never hold; stale and wrong references are mechanical.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state law čl. 1–260",
+     "RS law čl. 1–248",
+     "Brčko law čl. 1–80"
+    ],
+    "note": "Read. The windows for proposals (state čl. 195, RS čl. 193 st. 4, 5) can be met for short sentences.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "definitions and short names of the three laws"
+    ],
+    "note": "48 definitions, 17 aliases, 56 uses. No term defined twice in one scope; the circles are short names that name themselves (Sud, zavod, osuđeni, povratnik, službena tajna) and are harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera corpus/rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske corpus/brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state law čl. 1–260",
+     "RS law čl. 1–248",
+     "Brčko law čl. 1–80"
+    ],
+    "note": "Read. The Brčko law leaves what it does not regulate to the state law (čl. 78). RS čl. 229 st. 3 bans what the code lets it except, which is an outcome and no gap.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state law čl. 1–260",
+     "RS law čl. 1–248",
+     "Brčko law čl. 1–80"
+    ],
+    "note": "Read. The execution laws are later than the rules of the codes compared unless the leads file says otherwise (KZ BiH čl. 44 st. 5 by 35/18; Brčko juvenile law 44/11). The consolidated state text does not show which amendment wrote which article: open in BIH-3933. RS čl. 243 is that of 29/26.",
+    "evidence": [
+     "documentation/leads/mh-2623-execution-of-sanctions.md"
+    ],
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole; the compositions of the commissions add up.",
+    "acts": [
+     "state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera",
+     "rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske",
+     "brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine"
+    ]
+   }
+  ]
+ }
+}
