@@ -4006,8 +4006,10 @@ import BihLaw.Findings.Bih3708
 import BihLaw.Findings.Bih3709
 import BihLaw.Findings.Bih3709CrossCheck
 import BihLaw.Findings.Bih3710
+import BihLaw.Findings.Bih3710CrossCheck
 import BihLaw.Findings.Bih3711
 import BihLaw.Findings.Bih3712
+import BihLaw.Findings.Bih3712CrossCheck
 import BihLaw.Findings.Bih3713
 import BihLaw.Findings.Bih3714
 import BihLaw.Findings.Bih3715

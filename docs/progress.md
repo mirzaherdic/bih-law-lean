@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2543 · Cross-check: BIH-3710 and BIH-3712 certified (impossible duties in the RS bankruptcy and liquidation laws); no follow-up
 - 2026-12-27 · MH-2541 · Cross-check of four findings in the Brčko family law: BIH-3704, 3705, 3706 certified; BIH-3709 (contacts: guardianship authority or court) proved twice but stays a candidate, since both sessions found that lex specialis turns on a reading the text leaves open.
 - 2026-12-27 · MH-2540 · Cross-check: BIH-3700 (RS maintenance limits), BIH-3701 (RS marriage contract register, impossible duty) and BIH-3707 (Brčko vanbračna zajednica, definition defect) proved a second time and certified
 - 2026-12-27 · MH-2539 · Cross-check of BIH-3587 to BIH-3590 (state against entity criminal codes: terrorism, trafficking of foreign victims, money laundering); all four certified
