@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2613 · Cross-check of company batch 6 (Brčko): BIH-3920, 3921, 3923 certified; BIH-3922 proved twice, stays a candidate (the result turns on how čl. 53 st. 4 is read)
 - 2026-12-27 · MH-109 · BIH-3928, 3929, 3930 (cameras in residential buildings: majority under the property laws of FBiH, RS, Brčko vs 2/3 of the shares under the state data protection law) proved once on one open term; BIH-3931, 3932 (association as court representative) rejected: the procedure laws give way to a special law. BIH-3926, 3927 have no proof predicate and stay candidates
 - 2026-12-27 · MH-2607 · Cross-check: BIH-3906, 3911, 3912 certified; BIH-3910 proved twice, stays a candidate (whether čl. 12 st. 2 of the RS registration law speaks of companies only is open)
 - 2026-12-27 · MH-2608 · Cross-check: BIH-3915, BIH-3916, BIH-3917 certified; both formalizations agree on each, differences in the explanations; cross-border mergers named as outside the scope of BIH-3916.
