@@ -278,17 +278,24 @@ def render(findings: list[dict], snapshot: str, commit: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contradictions in the legislation of Bosnia and Herzegovina: findings</title>
 <meta name="description" content="Searchable findings of conflicts and defects in the laws of Bosnia and Herzegovina, its entities, Brčko District and cantons, with the exact provisions, sources and Lean proofs.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%231f4e8c%22/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%2394651f%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#results">Skip to the findings</a>
 <header class="site">
 <div class="wrap">
-<h1>Contradictions in the legislation of Bosnia and Herzegovina</h1>
+<nav class="site-nav" aria-label="Site navigation"><strong>● bih-law-lean</strong><span><a href="#results">Findings</a><a href="{esc(blob(ref, 'docs/method.md'))}">Method</a><a href="findings.json">JSON</a><a href="{esc(REPO)}">GitHub</a></span></nav>
+<h1>Making law computable.</h1>
 <p class="lede">Conflicts between norms and other defects found in the laws and bylaws of the state, the Federation
 of BiH, Republika Srpska, Brčko District and the cantons, each with the exact provisions, quotes, official sources
 and, where proved, the Lean theorem.</p>
+<section class="metrics" aria-label="Finding statistics">
+<div class="metric"><span>Total findings</span><strong>{len(findings):,}</strong></div>
+<div class="metric"><span>Certified</span><strong>{st['certified']:,}</strong></div>
+<div class="metric"><span>Candidates</span><strong>{st['candidate']:,}</strong></div>
+<div class="metric"><span>Rejected</span><strong>{st['rejected']:,}</strong></div>
+</section>
 <p class="snapshot">Snapshot of <time datetime="{esc(snapshot)}">{esc(snapshot)}</time>{commit_html}:
 <strong>{len(findings)}</strong> findings, {st['certified']} certified, {st['candidate']} candidates,
 {st['rejected']} rejected. <a href="findings.json" download>Download the data (findings.json)</a> ·
