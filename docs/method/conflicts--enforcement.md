@@ -4,7 +4,7 @@ Part of `docs/method/conflicts.md`. Read when a norm of an enforcement procedure
 
 ## Enforcement procedure laws
 
-Decided in MH-2590 on the laws of the FBiH, the state and Brčko (BIH-3883, 3884, 3890, rejected; BIH-3885, 3891, proved once). All are inferences: say so, and prove the other reading as a control.
+Decided in MH-2590 on the laws of the FBiH, the state and Brčko (BIH-3883, 3884, 3890, rejected; BIH-3885, certified, and BIH-3891, a candidate proved twice, in MH-2614). All are inferences: say so, and prove the other reading as a control.
 
 - **A rule for a right 'neither notified nor proved' against a presumption of that right** (the partner's half of things in a couple's home): the civil procedure law applies in enforcement (FBiH čl. 21, Brčko čl. 23), and what a law presumes needs no
   proof (FBiH čl. 125 st. 3, Brčko čl. 248 st. 3). The first rule's condition is not met, so nothing collides.
