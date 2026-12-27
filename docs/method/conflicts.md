@@ -341,6 +341,8 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **Biometric data**: čl. 57a and 57b add conditions and lift no ban of čl. 11, whose exceptions are in its st. 2.
 - **A request for one's own data under an access law is also a request under čl. 17** (MH-2488, MH-2569, BIH-3822, 3823, certified): čl. 53 st. 2 applies the state law there and čl. 17 asks for no citation. An inference: prove the other
   reading as a control. The first copy is of the data, not of the paper: count the pages the data take. Whether a charge is a restriction čl. 25 st. 1 admits is an `OpenTerm`.
+- **An association as representative (čl. 111) against the closed lists of the civil procedure laws** (MH-109, BIH-3931, 3932, rejected): those laws apply 'ako posebnim zakonom nije drugačije' provided (FBiH and Brčko čl. 1), so their list
+  gives way (`yields`). That čl. 1 takes in a special state law is an inference: prove the conflict without the clause as a control. Read čl. 1 before filing another special rule against a procedure law.
 - **A clause of the other law that it is applied 'shodno propisima o zaštiti ličnih podataka'** (Brčko access law čl. 6 st. 4) makes a mere power of that law give way (`yields`; BIH-3824, rejected), with the reading without it as a control.
 
 ## Profit tax: income with its own treatment, and two statuses of one company
