@@ -10,3 +10,4 @@ are read by issue type (the skill's step 2). The plan is `docs/roadmap.md`, less
 - Never edit the main checkout; work in `.worktrees/<issue>`.
 - Keep Markdown files that sessions read under 40,000 characters: split by subject in the same PR (`docs/method.md`, "File size").
 - Never cite a legal text you have not read in `corpus/`.
+- The owner cannot supply scans, downloads or gazette pages: a text no agent can find is unavailable. Record what was searched and go on; never hand back to ask for it.

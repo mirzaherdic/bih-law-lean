@@ -143,6 +143,9 @@ An issue is `implemented` only when its PR is merged to `main`.
   already done or no longer makes sense. Still do step 4.
 - **Hand back** (`outcome: handed_back`) only for what the owner alone can fix: a missing
   credential, an issue outside Tier 1 (step 1), a broken runner host, a repository setting that refuses the merge, a decision the roadmap does not settle.
+  A source text you cannot find is never one: the owner cannot supply scans, downloads or gazette pages either. Record it as
+  unavailable with what you searched (`corpus/sources/`; for a Tier 1 act also its register entry, `documentation/tier1-queue.md`),
+  finish the rest, and report `implemented`, or `closed` when nothing else was left to do.
   The merge queue's attempt limit alone is not one (step 5.2). Prefer skipping a
   blocked part, filing it as its own issue when it is in Tier 1, and finishing the rest.
 
