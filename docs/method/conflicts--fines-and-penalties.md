@@ -59,6 +59,17 @@ The misdemeanour laws of RS (čl. 55), Brčko (čl. 15) and the FBiH (čl. 25) l
 3872, rejected): a measure only determined ('utvrđuje', after a revocation 'već utvrđena') is suspended, one imposed ('izrečena') beside the sentence is carried out, so no measure is under both. An inference from the verbs: say so, and prove as
 controls the conflict if every measure is under both, and the settled pair if st. 3 is an exception of st. 1 as a whole.
 
+## The misdemeanour law of Republika Srpska
+
+RS Zakon o prekršajima (63/14 to 90/23). Decided in MH-2594 (BIH-3868, 3874, 3876, 3877, proved once; BIH-3875, rejected):
+
+- **Its limits on fines** (čl. 43, 26. 7. 2014) against an earlier special law: a candidate, on the shape of BIH-3737. No clause like the FBiH čl. 113 st. 2, so prove the reading that they bind only the legislator as a control.
+- **Single judge or panel**: čl. 112 st. 1 ('osim u slučajevima predviđenim ovim zakonom, kada odlučuje vijeće') is an exception of čl. 213 st. 2 wherever st. 3 gives the case to a panel. An inference: prove čl. 213 alone as a control. The FBiH and Brčko laws
+  have no čl. 112 to copy this from: read them on their own.
+- **Limitation (čl. 99 st. 1)**: two points that both forbid collide only through the permission the longer period implies. The rule that the heaviest penalty decides is in the RS Krivični zakonik (čl. 95 st. 2), not here. Prove both as controls.
+- **'Niko nema pravo da traži od građana'** (čl. 228 st. 5): read as the same sentence of the FBiH criminal procedure law (BIH-2149 to 2151). It protects the citizen asked, not a bank or another legal person asked about them. Look for a law that lets the
+  body prescribe the documents, and prove it as an exception as a control.
+
 ## The milder later law and misdemeanours
 
 A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):

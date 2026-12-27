@@ -25,7 +25,11 @@
       "quote": "Prekršajnim nalogom uz kaznu se mogu izreći samo zaštitne mjere zabrane upravljanja motornim vozilom u najkraćem propisanom trajanju, zabrane prisustvovanja određenim sportskim priredbama u najkraćem propisanom trajanju i zaštitna mjera oduzimanja predmeta, kao i kazneni bodovi."
     }
   ],
-  "explanation": "Who: the authorised body that issues the order. Witness: an order with both the driving ban and the sports ban. Čl. 148 st. 5 lists the measures an order may carry, joined by 'i'; čl. 60 st. 4 allows one measure besides seizure. Until 90/23 (čl. 3) the list held one measure besides seizure and the two agreed. In the other direction čl. 60 st. 4 allows any one measure, čl. 148 st. 5 only the listed kinds, so neither provision is the narrower. Doubt: read together, čl. 148 st. 5 may limit the kind and čl. 60 st. 4 the number, and then nothing collides. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "explanation": "Who: the authorised body that issues the order. Witness: one misdemeanour for which a law prescribes both a driving ban and a ban on attending sports events; the order carries the fine and both bans. Proved in Lean in MH-2594 (Bih3868.conflict). Čl. 148 st. 5 lists both among the measures an order may carry, joined by 'i'; čl. 60 st. 4 allows one besides seizure. Until 90/23 (čl. 3) the list held one measure besides seizure and the two agreed (no_conflict_before_2023). Both paragraphs govern every order, in one act without a clause. Several misdemeanours in concurrence are not covered: čl. 148 st. 6, also changed by 90/23, allows both bans there, is narrower than čl. 60 st. 4 and is written as its exception (no_collision_in_concurrence). Doubts: (1) čl. 148 st. 5 may only limit the kind of measure ('samo') and čl. 60 st. 4 the number; then nothing collides (no_conflict_if_only_a_limit), and the text does not decide; (2) if the two bans together are compared alone, čl. 148 st. 5 is the special rule and prevails (settled_if_two_bans_compared_alone); (3) no law in corpus/ prescribes both bans for one misdemeanour, so the case rests on what čl. 58 and 59 allow, and most real cases will be concurrence. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
   "found_in": "MH-102",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3868",
+    "theorem": "BihLaw.Findings.Bih3868.conflict"
+  }
 }

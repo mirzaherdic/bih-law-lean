@@ -3,7 +3,7 @@
   "title": "Appeal against a decision imposing prison together with a fine of up to 3.000 KM: a single judge (RS Zakon o prekršajima čl. 213 st. 2) vs a panel of three (čl. 213 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the second-instance court. Witness: a decision that imposes 20 days of prison and a fine of 500 KM (čl. 39 st. 1 allows both together, čl. 48 st. 2 tač. 3 for several misdemeanours). It imposed a fine of up to 3.000 KM (st. 2: single judge) and prison (st. 3: panel). Neither condition contains the other. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji213, genuine_c213_2_c213_3). Doubt: read by its purpose st. 2 means decisions that imposed only a fine; čl. 112 st. 1 makes the single judge the rule and the panel the exception, which also points to the panel. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
   "found_in": "MH-102",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3875",
+    "theorem": "BihLaw.Findings.Bih3875.not_genuine"
+  },
+  "rejected_reason": "The act itself decides, proved in Lean (MH-2594): BihLaw.Findings.Bih3875.not_genuine. Čl. 112 st. 1 has the single judge sit at first and second instance 'osim u slučajevima predviđenim ovim zakonom, kada odlučuje vijeće', and st. 2 has the panel decide in the cases the law prescribes. Čl. 213 st. 3 prescribes the panel for every decision that imposes prison, so it takes a decision with prison and a small fine out of čl. 213 st. 2, which is a case of the single judge and does not say that it applies in spite of that. This is an inference: the clause stands in čl. 112, not in čl. 213 st. 2. St. 2 keeps the decisions that impose only a small fine (single_keeps_cases). Read without čl. 112 the two paragraphs would collide (conflict_without_112)."
 }

@@ -31,6 +31,8 @@ on the spot, body as offender and proof of (non-)punishment by text search (Cyri
 | BIH-3881 | Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (FBiH Zakon o prekršajima čl. 59 st. 1 tač. 2): the hearing may be eight days after the order is issued (čl. 55 st. 6), while his time to ask runs eight days from delivery | impossible_duty |
 | BIH-3882 | Defendant who asks for a court decision must appear at the hearing named in the misdemeanour order (state Zakon o prekršajima čl. 32 st. 1 tač. b): the hearing may be eight days after the order is issued (čl. 28 st. 6), while his time to ask runs eight days from delivery | impossible_duty |
 
+Certified in part in MH-2594: BIH-3868, 3874, 3876 (narrowed to čl. 17 of the decision) and 3877 proved once; BIH-3875 rejected (čl. 112 st. 1 gives the case to the panel). The pair 'čl. 112 vs 213' below was dropped only as a gap.
+
 ## Read and dropped: other acts
 
 - **Later and special, settled:** RS tax procedure law (78/20) čl. 118 st. 1 (fines the body that keeps a register, against ZP čl. 21 st. 2); RS labour law čl. 264–267a (up to 200.000 KM for any employer); RS banking law (4/17) čl. 284 st. 3, 285 st. 3
