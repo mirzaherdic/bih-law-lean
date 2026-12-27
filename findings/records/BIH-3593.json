@@ -3,7 +3,7 @@
   "title": "Contribution base of a textile, clothing or leather worker sent by a Republika Srpska employer to work abroad: 25% of the average gross wage (RS Zakon o doprinosima čl. 16 st. 1) vs the lowest wage (čl. 16a)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "lica koja su zaposlena kod poslodavca sa sjedištem u Republici Srpskoj, prijavljena u Jedinstveni sistem registracije, kontrole i naplate doprinosa i od strane tog poslodavca upućena na rad u inostranstvo"
     }
   ],
-  "explanation": "Who: the employer. Witness: a leather worker of a Republika Srpska company, paid less than the average gross wage and sent to work at a plant abroad, in a month in which the lowest wage is not exactly a quarter of last year's average gross wage. The person fits čl. 3 st. 1 tač. 12 and tač. 13. Čl. 16 st. 1 and čl. 16a each fix one base, and the two amounts differ. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers at home; posted workers of other trades). Čl. 16a is later (56/22); it is not narrower. Settled in MH-2441: the act does not say that tač. 12 or tač. 13 takes a person out of the other. Each names employees by a mark the other does not mention, with one fixed base each, and čl. 24 st. 1 and 2 name both bases side by side. That čl. 16a is later does not decide, since both stand in one act; 'dok traje upućivanje' limits tač. 13 in time and does not suspend tač. 12. Either exclusive reading would leave no conflict (no_conflict_if_item13_exclusive, no_conflict_if_item12_exclusive), and so would a month in which the two amounts are equal (no_collision_if_equal). The wage amounts are set by acts not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
+  "explanation": "Who: the employer. Witness: a leather worker of a Republika Srpska company, paid less than the average gross wage and sent to work at a plant abroad, in a month in which the lowest wage is not exactly a quarter of last year's average gross wage. The person fits čl. 3 st. 1 tač. 12 and tač. 13. Čl. 16 st. 1 and čl. 16a each fix one base, and the two amounts differ. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers at home; posted workers of other trades). Čl. 16a is later (56/22); it is not narrower. Settled in MH-2441: the act does not say that tač. 12 or tač. 13 takes a person out of the other. Each names employees by a mark the other does not mention, with one fixed base each, and čl. 24 st. 1 and 2 name both bases side by side. That čl. 16a is later does not decide, since both stand in one act; 'dok traje upućivanje' limits tač. 13 in time and does not suspend tač. 12. Either exclusive reading would leave no conflict (no_conflict_if_item13_exclusive, no_conflict_if_item12_exclusive), and so would a month in which the two amounts are equal (no_collision_if_equal). The wage amounts are set by acts not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441. CROSS-CHECK (MH-2527, BihLaw.Findings.Bih3593CrossCheck.conflict, written before the first module was opened): certified. The second formalization proves the same conflict on the same conditions: textile, clothing or leather work with a wage below the average (tač. 12), an employer with its seat in the Republic, registration in the single system and a posting abroad that lasts (tač. 13), and the same two bases; both show that they collide in every month in which the lowest wage is not exactly a quarter of the average. Differences, none of which removes the conflict: (1) the second writes residence (čl. 3 st. 1, čl. 9 st. 1 and 3) and registration as conditions, the first puts them into the situation type; (2) the second adds the exemption of čl. 21 st. 1 as an exception of both norms; the witness's wage is taxable income; (3) the first also proves the control that tač. 12 takes its persons out of tač. 13, the second the control that tač. 12 ends with the posting. Neither session found words in the act for a reading that orders the two items.",
   "found_in": "MH-2349",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3593",
-    "theorem": "BihLaw.Findings.Bih3593.conflict"
+    "theorem": "BihLaw.Findings.Bih3593.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3593CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3593CrossCheck.conflict",
+      "issue": "MH-2527"
+    }
   }
 }

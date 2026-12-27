@@ -3,7 +3,7 @@
   "title": "Contribution base of a textile, clothing or leather worker employed in Republika Srpska by a non-resident employer: 25% of the average gross wage (RS Zakon o doprinosima čl. 16 st. 1) vs at least the average gross wage (čl. 13 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "koje je na teritoriji Republike zaposleno kod pravnog ili fizičkog lica – nerezidenta Republike"
     }
   ],
-  "explanation": "Who: the payer of contributions. Witness: a worker sewing clothes in Republika Srpska for a foreign company without a seat there, with a wage below the average gross wage. The person fits čl. 3 st. 1 tač. 12 (textile work, wage below the average) and tač. 4 (employed in the Republic by a non-resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage, čl. 13 st. 2 at no less than the whole of it, for every value of that wage. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers of residents; other workers of non-residents), and both paragraphs are from 114/17, so neither lex specialis nor lex posterior decides. Settled in MH-2441: the act does not say that tač. 12 takes a person out of tač. 4. Tač. 1 and 4 divide employees by the employer, tač. 12 by trade and wage, and it names no employer; it has its use through čl. 10 st. 2 without excluding anybody. The ground on which BIH-3591 was rejected (a floor of the general base only) does not reach čl. 13 st. 2, which is a base of its own with its own day of payment (čl. 24 st. 1 and 4). Two readings remain possible and would leave no conflict: tač. 12 excludes tač. 4 (no_conflict_if_item12_exclusive), or it means employees of residents only (no_conflict_if_item12_residents_only). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
+  "explanation": "Who: the payer of contributions. Witness: a worker sewing clothes in Republika Srpska for a foreign company without a seat there, with a wage below the average gross wage. The person fits čl. 3 st. 1 tač. 12 (textile work, wage below the average) and tač. 4 (employed in the Republic by a non-resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage, čl. 13 st. 2 at no less than the whole of it, for every value of that wage. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers of residents; other workers of non-residents), and both paragraphs are from 114/17, so neither lex specialis nor lex posterior decides. Settled in MH-2441: the act does not say that tač. 12 takes a person out of tač. 4. Tač. 1 and 4 divide employees by the employer, tač. 12 by trade and wage, and it names no employer; it has its use through čl. 10 st. 2 without excluding anybody. The ground on which BIH-3591 was rejected (a floor of the general base only) does not reach čl. 13 st. 2, which is a base of its own with its own day of payment (čl. 24 st. 1 and 4). Two readings remain possible and would leave no conflict: tač. 12 excludes tač. 4 (no_conflict_if_item12_exclusive), or it means employees of residents only (no_conflict_if_item12_residents_only). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441. CROSS-CHECK (MH-2527, BihLaw.Findings.Bih3592CrossCheck.conflict, written before the first module was opened): certified. The second formalization proves the same conflict on the same conditions: textile, clothing or leather work with a wage below the average (tač. 12), employment in the Republic by a non-resident without a treaty that rules otherwise (tač. 4), and the same two bases; both prove it for every value of the average. Differences, none of which removes the conflict: (1) the second writes residence (čl. 3 st. 1, čl. 9) and work on the territory of the Republic as conditions, the first puts them into the situation type; (2) the second counts international organizations and foreign missions among the employers of tač. 4, as the text does, the first formalizes only the case of a non-resident person; (3) the treaty clause is an exception in the second, a condition in the first; (4) the second adds the exemption of čl. 21 st. 1 as an exception of both norms; the witness's wage is taxable income. Both name the same two readings on which nothing collides, and neither found words in the act for them.",
   "found_in": "MH-2349",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3592",
-    "theorem": "BihLaw.Findings.Bih3592.conflict"
+    "theorem": "BihLaw.Findings.Bih3592.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3592CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3592CrossCheck.conflict",
+      "issue": "MH-2527"
+    }
   }
 }

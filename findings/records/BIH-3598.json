@@ -3,7 +3,7 @@
   "title": "Where an entrepreneur whose shop and home are in different municipalities pays contributions: by the seat of the payer (RS Zakon o doprinosima čl. 26 st. 1) vs by the payer's place of residence, as a natural person (čl. 26 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "Fizička lica koja su u smislu ovog zakona uplatioci doprinosa, uplatu doprinosa vrše prema mjestu prebivališta."
     }
   ],
-  "explanation": "Who: a natural person who employs workers. Witness: a baker with a registered shop in Prijedor who lives in Banja Luka and pays the contributions of two employees. St. 1 has them paid by the seat of the payer; st. 4 by the place where the payer lives. An entrepreneur has a registered seat: čl. 34 st. 1 and 3 of the tax procedure law register natural persons with an independent activity by their main place of business, 'mjesto poslovanja u registrovanom sjedištu poreskog obveznika'. St. 5 is worded as an exception to st. 1, 2 and 3; st. 4 is not worded as an exception to anything. The conditions cross (companies; natural persons without a seat, such as farmers), and both paragraphs are from 114/17. Settled in MH-2441: a natural person can have a seat in the words of this law ('fizičkog lica sa sjedištem', čl. 3 st. 1 tač. 1), and the natural person who employs is a payer (čl. 17), so both paragraphs reach the baker. Two readings would order them and the text decides for neither: st. 1 as the rule for all payers, with st. 4 as the special one (settled_if_seat_rule_covers_all), or st. 4 for natural persons without a seat only (no_conflict_if_residence_only_without_seat). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
+  "explanation": "Who: a natural person who employs workers. Witness: a baker with a registered shop in Prijedor who lives in Banja Luka and pays the contributions of two employees. St. 1 has them paid by the seat of the payer; st. 4 by the place where the payer lives. An entrepreneur has a registered seat: čl. 34 st. 1 and 3 of the tax procedure law register natural persons with an independent activity by their main place of business, 'mjesto poslovanja u registrovanom sjedištu poreskog obveznika'. St. 5 is worded as an exception to st. 1, 2 and 3; st. 4 is not worded as an exception to anything. The conditions cross (companies; natural persons without a seat, such as farmers), and both paragraphs are from 114/17. Settled in MH-2441: a natural person can have a seat in the words of this law ('fizičkog lica sa sjedištem', čl. 3 st. 1 tač. 1), and the natural person who employs is a payer (čl. 17), so both paragraphs reach the baker. Two readings would order them and the text decides for neither: st. 1 as the rule for all payers, with st. 4 as the special one (settled_if_seat_rule_covers_all), or st. 4 for natural persons without a seat only (no_conflict_if_residence_only_without_seat). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441. CROSS-CHECK (MH-2527, BihLaw.Findings.Bih3598CrossCheck.conflict, written before the first module was opened): certified. The second formalization proves the same conflict on the same conditions: a payer with a seat in the Republic (st. 1) and a payer who is a natural person (st. 4), with seat and home in different municipalities. Differences, none of which removes the conflict: (1) st. 3 (Brčko insured persons) and st. 5 (institutions and public companies of BiH) are exceptions in the second, left out of the situation type in the first; the witness is neither case; (2) that an entrepreneur has a seat rests in both on čl. 34 of the tax procedure law; the second adds čl. 64 st. 2 of the income tax law ('poslovno sjedište'), the first the words of čl. 3 st. 1 tač. 1 of this law ('fizičkog lica sa sjedištem'), which are the stronger ground; (3) that an entrepreneur who employs is a payer rests in both on čl. 17; the second adds čl. 61 st. 3 of the income tax law; (4) the second adds the control that nothing collides if only legal persons had a seat. Both prove the two readings that would order the paragraphs, and both find them against the words: st. 1 speaks of a seat 'koje se nalazi u Republici', which a payer without a seat does not have, and st. 4 speaks of natural persons without setting apart those with a seat. The rulebook of čl. 27 on the payment of contributions is not in corpus/; as a bylaw it could not order the two paragraphs.",
   "found_in": "MH-2349",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3598",
-    "theorem": "BihLaw.Findings.Bih3598.conflict"
+    "theorem": "BihLaw.Findings.Bih3598.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3598CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3598CrossCheck.conflict",
+      "issue": "MH-2527"
+    }
   }
 }

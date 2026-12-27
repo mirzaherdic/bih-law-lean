@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2527 · Cross-check of BIH-3592, 3593 and 3598 (RS Zakon o doprinosima): second formalizations prove all three; certified
 - 2026-12-27 · MH-2529 · Cross-check: BIH-3635, 3636, 3637, 3638 certified (Brčko Krivični zakon, trafficking against milder offences); BIH-3640 proved twice, stays a candidate (whether lex specialis decides is open)
 - 2026-12-27 · MH-2525 · BIH-0010 (Brčko: appeal against first-instance acts of the Mayor and the Government) decided again and proved once; the closed reading and the exception reading kept as controls; cross-check filed
 - 2026-12-27 · MH-2530 · Cross-check of BIH-3689 and BIH-3693 (bankruptcy laws of FBiH and Brčko, čl. 131 st. 5: 15 days from the conclusion of the lease); both certified
