@@ -4394,7 +4394,9 @@ import BihLaw.Findings.Bih3937
 import BihLaw.Findings.Bih3938
 import BihLaw.Findings.Bih3939
 import BihLaw.Findings.Bih3940
+import BihLaw.Findings.Bih3940CrossCheck
 import BihLaw.Findings.Bih3941
+import BihLaw.Findings.Bih3941CrossCheck
 import BihLaw.Findings.Bih3942
 import BihLaw.Findings.Bih3943
 import BihLaw.Findings.Bih3944
