@@ -110,6 +110,14 @@ Decided in MH-2367 (BIH-3337), MH-2375 (BIH-3371 to 3373) and MH-2377 (BIH-3331,
   of the agreements of Aneks I to all persons without discrimination; a finding on the Covenant against a state law needs that norm and its open term (`BihLaw/Findings/Bih3371.lean`, not to be opened in its cross-check).
 - **A duty of an authority to refuse** is met by the authority's duty under the treaty (Ustav BiH čl. II st. 6): a `duty_conflict`. A ban on the person's own act is a `permission_conflict`.
 
+## A law that refers a matter to another law
+
+One article of a law says that a matter is laid down by another law ('Odredbama Zakona o … propisani su …'), and another of its articles has a rule that meets that law. Decided in MH-2439 on the law on courts of Brčko, čl. 38 st. 1 (BIH-3605, 3607, rejected; BIH-3606, proved once):
+
+- **Look for such an article before certifying**, and read the law's own rule with it: write the reference as an `Exception` where the rule keeps a field of its own beside it. It is no clause 'osim ako', so an
+  inference: say so and prove the conflict without the reference as a control.
+- **Not where the reference would empty the rule**: then the law says two things, and the conflict stays, with the other reading as a control.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):

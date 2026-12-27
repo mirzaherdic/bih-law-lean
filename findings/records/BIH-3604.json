@@ -1,6 +1,6 @@
 {
   "id": "BIH-3604",
-  "title": "Judge of a Brčko court who causes damage by a decision or other act in office through gross negligence: the District may claim the compensation back (Zakon o sudovima čl. 67 st. 2) vs no civil liability for acts and opinions in office (Statut Brčko distrikta čl. 74)",
+  "title": "Judge of a Brčko court who causes damage in office through gross negligence: the District may claim the compensation back (Zakon o sudovima čl. 67 st. 2) vs no civil liability for acts and opinions in office (Statut Brčko distrikta čl. 74)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
@@ -25,7 +25,11 @@
       "quote": "ne mogu biti krivično ni građanskopravno odgovorni za djela počinjena i mišljenja izražena u vršenju svojih dužnosti"
     }
   ],
-  "explanation": "Who: the District and a judge. Witness: the District has paid damages for harm that a judge caused by an unlawful act in office through gross negligence, and within six months (st. 3) claims the sum from the judge. The law allows the claim; the Statute says that judges cannot be liable under civil law for acts done and opinions expressed in office. Priority: the Statute stands above the District's laws (čl. 40 st. 1), so the pair is an unlawful subordinate rule; scope law_vs_law because there is no scope for a constitution inside one order. For court staff čl. 67 st. 2 stays good: čl. 74 does not name them. Doubts: (1) the claim for reimbursement may be seen as an internal claim of the employer and not as civil liability; (2) immunity may be read as not covering intent, which leaves gross negligence. Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "explanation": "Who: the District and a judge. Witness: the District has paid damages for harm that a judge caused by an unlawful act in office through gross negligence, and within six months (st. 3) claims the sum from the judge. The law allows the claim; the Statute says that judges cannot be liable under civil law for acts done and opinions expressed in office. Priority: the Statute stands above the District's laws (čl. 40 st. 1), so the pair is an unlawful subordinate rule; scope law_vs_law because there is no scope for a constitution inside one order. For court staff čl. 67 st. 2 stays good: čl. 74 does not name them. Doubts: (1) the claim for reimbursement may be seen as an internal claim of the employer and not as civil liability; (2) immunity may be read as not covering intent, which leaves gross negligence. Record: documentation/leads/mh-2348-courts-rs-brcko.md. Proved once in MH-2439 (BihLaw.Findings.Bih3604.conflict). The witness is no decision: a judge loses an original document from the file through gross negligence, the District pays the party's loss and claims it back a month later. It is chosen so because čl. 38 st. 1 of the law on courts refers 'imunitet u vršenju funkcije' to the state law, whose čl. 87 st. 1 covers opinions and decisions only (BIH-3605, rejected); the Statute covers every act in office, so the conflict stands beside that reference (conflict_beside_reference). Doubt (1) stays: if čl. 74 excludes only liability to the injured person, nothing collides (no_collision_if_external_only). Its words make no such difference, and the claim rests on the same damage, fault and causation. Doubt (2) is without effect, since the witness has no intent. The Statute's norm is the one to apply (statute_prevails).",
   "found_in": "MH-2348",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3604",
+    "theorem": "BihLaw.Findings.Bih3604.conflict"
+  }
 }

@@ -283,7 +283,8 @@ Built by `scripts/corpus/courts_rs_brcko.py` from the Assembly's register (`skup
 | Zakon o sudovima Brčko distrikta BiH | 18/20, official consolidated text | '05B18-20 …' |
 | Zakon o postupku ocjene usklađenosti pravnih akata Brčko Distrikta BiH | 20/10 | '000 20-10 … - Nalog Supervizora' |
 
-The register also holds 19/07, its correction 20/07, 39/09 and 31/11, which the consolidated text covers; it lists nothing later for either act. The gazette has no free act lists to
+The register's folder 'Osnovni tekst zakona sa izmjenama' also holds 19/07, its correction 20/07, 39/09 and 31/11, which the consolidated text covers. Read in MH-2439 (2026-12-27): 39/09 (Supervisor's order)
+replaced čl. 6 and 23 and struck 'ustavnosti,' in čl. 21 st. 3; 31/11 replaced čl. 38 st. 1 and čl. 42; 20/07 corrects numbers in the Serbian and Croatian editions of čl. 43. All else is of 19/07. The register lists nothing later for either act. The gazette has no free act lists to
 check it against, and its pages were not read.
 
 ## Strike and safety at work (MH-2325)

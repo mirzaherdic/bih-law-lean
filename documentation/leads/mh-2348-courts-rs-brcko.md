@@ -75,3 +75,18 @@ Limits of the texts: the RS laws are the National Assembly's adopted texts, not 
 - **Dead rules, impossible duties**: every article read; none found. The transitional rules of ZS RS čl. 95–100a and ZUSt čl. 77 are spent or wait for čl. 99, which is not a contradiction in their words.
 - **Gaps**: every municipality of čl. 26 ZS RS has a court and every kind of case a first-instance court in both laws.
 - **Finite cases, thresholds**: the kinds of case stand in items under letters and in dashes, which the schedule tool cannot cite; read by hand (ten-year line: 'do deset' / 'veća od deset' in RS, one court in Brčko).
+
+## Decided in MH-2439
+
+The amending acts of the law on courts of Brčko were read in the Assembly's register (19/07, 20/07, 39/09, 31/11; `corpus/sources/brcko.md`).
+
+| Id | Result | Ground |
+|---|---|---|
+| BIH-3601 | rejected, settled | the item of čl. 21 is of 19/07, shortened by 39/09; 31/11 changed only čl. 38 st. 1 and čl. 42; the review law (20/10) is later |
+| BIH-3602 | candidate | open: whether čl. 25 of the law on administrative procedure is narrower than the review law or crosses with it |
+| BIH-3603 | rejected, no collision | civil procedure čl. 1 gives way to a special law |
+| BIH-3604 | proved once | witness is no decision, so čl. 38 st. 1 does not reach it |
+| BIH-3605, 3607 | rejected, no collision | courts law čl. 38 st. 1 refers judges' immunity and discipline to the state law; not considered in the search |
+| BIH-3606 | proved once | the same reference would empty čl. 41 st. 3; if the Council holds the work compatible |
+
+For BIH-3608 and 3610 (competence): čl. 38 st. 1 also names discipline and the criteria for evaluating judges, and čl. 42 is of 31/11.

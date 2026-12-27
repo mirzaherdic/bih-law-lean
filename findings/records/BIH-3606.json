@@ -34,7 +34,19 @@
       "quote": "Sudija ili tužilac može ostvariti prihod za vršenje dodatnih aktivnosti iz stava (1) ovog člana."
     }
   ],
-  "explanation": "Who: a judge of a Brčko court. Witness: the judge teaches at a law faculty for pay in the evening. The state law allows it, the District's law forbids any other work. The Statute has the same ban (čl. 73 st. 4) and is the subject of BIH-2372; this record is about the law. Priority: laws of the District must agree with the laws of BiH (Statut čl. 1 st. 4). Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Čl. 83 has its present wording from 63/23 (published 15. 9. 2023), so the permission is itself later than the District's law, which speaks for the state law. Doubt: a stricter ban may be read as an added condition; the permission of the state law then has nothing left for paid work. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "explanation": "Who: a judge of a Brčko court. Witness: the judge teaches at a law faculty for pay in the evening. The state law allows it, the District's law forbids any other work. The Statute has the same ban (čl. 73 st. 4) and is the subject of BIH-2372; this record is about the law. Priority: laws of the District must agree with the laws of BiH (Statut čl. 1 st. 4). Override: čl. 93 of the state law ends provisions of the laws of the entities and of the District that do not agree with it, and would settle the pair for the state law; but the law on courts is later (2007) and čl. 93 speaks of laws in force and to be brought into line, so whether it reaches a later law is open. Čl. 83 has its present wording from 63/23 (published 15. 9. 2023), so the permission is itself later than the District's law, which speaks for the state law. Doubt: a stricter ban may be read as an added condition; the permission of the state law then has nothing left for paid work. Text of the state law: the Parliamentary Assembly's unofficial consolidated text (see its meta.json). Record: documentation/leads/mh-2348-courts-rs-brcko.md. Proved once in MH-2439 (BihLaw.Findings.Bih3606.conflict): a judge of the Basic Court teaches in the evening for 20 percent of the yearly net pay, if the Council holds the teaching compatible with the office. A further doubt: čl. 38 st. 1 of the law on courts says that 'nespojivost dužnosti sudija s drugim dužnostima' is laid down by the state law. For immunity and discipline that reference is read as an exception of the law's own rules (BIH-3605, 3607, rejected), because those rules keep a field beside it. Čl. 41 st. 3 speaks of judges only and of nothing but other functions and work; as an exception the reference would leave of it only what the state law forbids anyway, so it is not read so here. If it were, nothing would collide (no_collision_if_reference_excepts); nor would it if čl. 93 of the state law reached this later law (no_collision_if_ended). Čl. 41 st. 3 is in the words of 19/07 (read in the Assembly's register; 39/09 and 31/11 left it alone).",
   "found_in": "MH-2348",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3606",
+    "theorem": "BihLaw.Findings.Bih3606.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "spojive sa sudijskom ili tužilačkom funkcijom",
+      "article": "čl. 83 st. 1",
+      "decided_by": "the High Judicial and Prosecutorial Council, by a binding opinion (čl. 85)",
+      "why": "the law names kinds of activity but gives no test of compatibility"
+    }
+  ]
 }
