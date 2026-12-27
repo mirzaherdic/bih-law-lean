@@ -43,7 +43,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a soldier who during a state of war refuses to take a weapon as ordered. Čl. 246b has one paragraph and one offence. Čl. 246p st. 1 names 'člana 246 b.' and gives one to ten years; st. 3 names 'člana 246 b. stava (1)' and gives at least five years or long-term imprisonment. The conditions are the same, both from 53/06. Two years are allowed by st. 1 and forbidden by st. 3; twelve the other way round. Doubts: (1) čl. 246b may have had two paragraphs in the draft; as published it has one, so 'stava (1)' can mean only that offence; (2) a court could apply the milder paragraph, a rule the act does not state for two provisions in force together. No question of concurrence: it is one offence of one article. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a soldier who during a state of war refuses to take a weapon as ordered. Čl. 246b has one paragraph and one offence. Čl. 246p st. 1 names 'člana 246 b.' and gives one to ten years; st. 3 names 'člana 246 b. stava (1)' and gives at least five years or long-term imprisonment. The conditions are the same, both from 53/06. Two years are allowed by st. 1 and forbidden by st. 3; twelve the other way round. Doubts: (1) čl. 246b may have had two paragraphs in the draft; as published it has one, so 'stava (1)' can mean only that offence; (2) a court could apply the milder paragraph, a rule the act does not state for two provisions in force together. No question of concurrence: it is one offence of one article. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Formalized in MH-2450 (BihLaw.Findings.Bih3564.conflict). Witness: in a state of war a soldier refuses the rifle they are ordered to take, and the court finds no justified reason ('bez opravdanog razloga' is an open term and a hypothesis of the theorem). Twelve years are within the band of st. 3 and above the ceiling of st. 1, so mitigation (čl. 49, 50) does not touch the result. The two paragraphs have the same conditions, so lex specialis does not order them. Every other offence that čl. 246p lists stands in one of its paragraphs only. If 'stava (1)' were read as a paragraph that does not exist, st. 3 would not reach čl. 246b and nothing would collide (no_collision_if_no_first_paragraph); that reading empties words of the law and is not taken.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3564",
+    "theorem": "BihLaw.Findings.Bih3564.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "bez opravdanog razloga",
+      "article": "čl. 246b",
+      "decided_by": "the court trying the case",
+      "why": "the law does not say which reasons for refusing a weapon are justified"
+    }
+  ]
 }

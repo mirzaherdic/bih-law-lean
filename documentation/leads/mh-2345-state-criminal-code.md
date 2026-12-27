@@ -46,6 +46,8 @@ the state's rule on several offences (FBiH čl. 54 st. 1). Provisions of one act
 
 The weakest, where the doubt on *lex specialis* is the main question: BIH-3567, 3569, 3570, 3575, 3577.
 
+Decided in MH-2450: BIH-3566 and 3567 rejected (the special offence prevails; čl. 164 st. 2 reaches anyone, so čl. 163 st. 1 lies within čl. 164); BIH-3564, 3565 and 3580 proved once.
+
 ## The leads of the notes file
 
 - **čl. 50 st. 1 tač. d), e)**: BIH-3559. **čl. 246p st. 1, 3**: BIH-3564.

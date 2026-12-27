@@ -52,7 +52,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a soldier who by negligence breaks the rules of guard duty, so that someone is gravely injured. That is the offence of st. 3 committed by negligence: st. 5 tač. c) gives up to three years. It is also an offence of st. 5 that caused the result of st. 3: st. 6 gives three months to five years. Four years are allowed by st. 6 and above the maximum of tač. c). For a death (tač. d, up to five years) the two differ at the bottom: two months are allowed by tač. d) and forbidden by st. 6. The conditions do not order the two: st. 6 names every offence of st. 5 with the result of st. 3 or 4, which is what tač. c) and d) describe. Doubt: st. 6 could be read as the case where only the breach was negligent and the result came by chance, or tač. c), d) as negligence towards the result only; the text makes no such difference. All of 53/06. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a soldier who by negligence breaks the rules of guard duty, so that someone is gravely injured. That is the offence of st. 3 committed by negligence: st. 5 tač. c) gives up to three years. It is also an offence of st. 5 that caused the result of st. 3: st. 6 gives three months to five years. Four years are allowed by st. 6 and above the maximum of tač. c). For a death (tač. d, up to five years) the two differ at the bottom: two months are allowed by tač. d) and forbidden by st. 6. The conditions do not order the two: st. 6 names every offence of st. 5 with the result of st. 3 or 4, which is what tač. c) and d) describe. Doubt: st. 6 could be read as the case where only the breach was negligent and the result came by chance, or tač. c), d) as negligence towards the result only; the text makes no such difference. All of 53/06. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Formalized in MH-2450 (BihLaw.Findings.Bih3565.conflict; for a death conflict_death). Witness: a sentry carelessly leaves a gate open, which gravely endangers the service (an open term, a hypothesis of the theorem), and someone is gravely injured: four years, within st. 6 and above the ceiling of tač. c). What the result rests on: tač. c) and d) are compared together with st. 6, and then the conditions are the same. Taken one by one, each point is narrower than st. 6 and would prevail (settled_c_alone, settled_d_alone), but st. 6 would then have no case at all (nothing_left_for_paragraph6). St. 5 taken as a whole is wider than st. 6, which would prevail (settled_whole_paragraph5), but then tač. c) and d) would have none (nothing_left_for_c_and_d). Lex specialis points both ways and each way strikes out words of the law. Čl. 246p also keeps the two apart: in wartime it puts st. 5 in its st. 1 (one to ten years) and st. 6 in its st. 2 (at least three). If tač. c) and d) meant a deliberate breach with a negligent result, nothing would collide (no_collision_if_split_by_fault); the article does not say so. The conflict after a death rests on a floor and supposes no mitigating circumstances.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3565",
+    "theorem": "BihLaw.Findings.Bih3565.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "prouzrokuje teške posljedice za službu ili službu teško ugrozi",
+      "article": "čl. 246d st. 1",
+      "decided_by": "the court trying the case",
+      "why": "the law does not say when consequences for the service, or a danger to it, are grave"
+    }
+  ]
 }
