@@ -167,7 +167,8 @@ theorem no_collision_if_two (c : Case) :
 def cl9Wide : Norm Case FineKM :=
   mustFine "čl. 9 st. 1, 2" (fun c => c.responsible = true ∧ c.toGetThrough = true ∧ c.goods ≠ .free) 800 4000
 
-/-- On that reading čl. 4 is strictly narrower and prevails. -/
+/-- On that reading čl. 4 is strictly narrower and prevails, but only because `toGetThrough` stands both for the aim of čl. 4 and for the import achieved or attempted of
+čl. 9. Kept apart, the conditions cross on that reading too (cross-check MH-2508, `Bih3405CrossCheck.conflict_if_cl9_covers_all_goods`). -/
 theorem settled_if_cl9_covers_all_goods : Settled cl4 cl9Wide :=
   settled_specialis_within_act rfl rfl rfl
     ⟨fun _ h => ⟨h.1, h.2.2.1, h.2.2.2⟩, { witness with byDocument := false }, ⟨rfl, rfl, by decide⟩, fun h => Bool.noConfusion h.2.1⟩
