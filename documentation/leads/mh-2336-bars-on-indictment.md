@@ -58,6 +58,11 @@ Readings the certifying session has to take, said in each finding:
 - **K10 civil service**: whether 'kazna od najmanje dvije godine' and the list of offences also limit the proceedings; compare BIH-2215.
 - **Notaries**: in force before the ZKP, applied only after it (below).
 
+**Schools and preschools (MH-2433)**: BIH-3425, 3426, 3443, 3453 and 3458 proved once, on the reading of MH-2333; what they share is in `BihLaw/Findings/Bih3425.lean`. BIH-3458 names the confirmed
+indictment and is the strongest. The other four say only 'ne vodi se krivični postupak' and name no day, so čl. 19 can be read as giving it and nothing collides (`no_collision_if_zkp_sets_the_day`;
+`mh-1947-bars-on-indictment.md`, "Cross-check of batch 1"). 'Ne vodi se' states a fact on the day of the decision, a little stronger than 'pokrenut'; the words do not decide. The later batches with these words need
+the same control.
+
 ## Federal laws
 
 The ZKP was published in 35/03 (28. 7. 2003) and is in force since 1. 8. 2003. A later federal law that ties a bar to the proceedings is later and more special: settled.

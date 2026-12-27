@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2433 · Bars because of criminal proceedings in schools and preschools (USK, BPK, TK, ŽZH) against FBiH ZKP čl. 19: BIH-3425, 3426, 3443, 3453, 3458 proved once; four of them name no day, the reading that čl. 19 gives it is proved as a control
 - 2026-12-27 · MH-2428 · BPK Constitution, batch 3: BIH-3513, 3514, 3517, 3518 proved once; BIH-3515, 3516 reviewed and kept as competence
 - 2026-12-27 · MH-2429 · Cross-check: BIH-3302, 3303, 3304, 3305 certified (heads of the cantonal police: candidates charged with lesser offences, against FBiH ZKP čl. 19)
 - 2026-12-27 · MH-2426 · Constitution of Zeničko-dobojski kanton, batch 1: BIH-3502 (seats of a list), BIH-3503 (list of vital interests) and BIH-3507 (accused of war crimes) proved once; BIH-3504 and BIH-3508 rejected with theorems
