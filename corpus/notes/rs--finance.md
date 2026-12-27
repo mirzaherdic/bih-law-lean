@@ -13,8 +13,21 @@ Act: `rs/zakon-o-privrednim-drustvima` (127/08 with 58/09, 100/11, 67/13, 100/17
   - squeeze-out: default interest runs from the delivery of the court's decision to the company (čl. 438a st. 3) or from the entry in the register (čl. 438v st. 7);
   - čl. 210 st. 6: 'Дивиденда из става 3. тачка г)', but since 67/13 the dividend is item д) and г) are the statutory reserves;
   - fine: čl. 441 st. 1 е) punishes not paying 'најмање половину новчаног дијела' and cites čl. 107 st. 1, but the half and its due dates are in čl. 107 st. 2, which applies only from 5.000 KM; st. 1 (at least 1 KM) knows no half. The other references of čl. 441 were not all checked against the amended articles.
-- **Norms (MH-2575)**: čl. 1 to 178, 791 norms, every paragraph and list item; čl. 179 on is MH-2576 (`norms_partial`, also in the recipe in `company.py`). Written by hand in `scripts/corpus/rs_companies_norms/`; change them there and run
+- **Norms (MH-2575, MH-2576)**: the whole law, čl. 1 to 178 (791 norms) and 179 to 446 (1423), every paragraph and list item. Written by hand in `scripts/corpus/rs_companies_norms/`; change them there and run
   `rs_companies_norms.py`, never in `norms.jsonl`. Conventions: `corpus/conventions/company.md`. The lists of čl. 11 st. 2, 34 st. 1 and 78 st. 2 join their items by 'и'; each item has its own norm with a condition that says so.
+- **References that do not fit, čl. 179 on (MH-2576)**, kept as printed (in brackets what the subject suggests): čl. 247 st. 6 (st. 4; the reports are in st. 5); čl. 274 st. 2 (čl. 272 st. 5 and 6; the content and materials are in st. 2, 9 and 10); čl. 318 st. 2 а) (čl. 272 st. 5; st. 2);
+  čl. 407 (čl. 391 'став 1'; it has one paragraph); čl. 416 st. 6 (applies 'ст. 1. до 6.', itself included); čl. 435 st. 8 (the request 'из става 4'; st. 1 and 3); čl. 441 st. 1 е) (čl. 187 st. 3; the half is in st. 4) and п) (čl. 348; the report and final balance are in čl. 350), st. 3 љ) (čl. 278; perhaps 268).
+- **Leads from čl. 179 on (MH-2576), for MH-83, not searched**:
+  - repeated general meeting: at the latest 15 days after the postponement (čl. 283 st. 2), but the call goes out at the latest 30 days before an annual and 15 before an extraordinary meeting (čl. 272 st. 1), with no rule for a repeated one;
+  - simplified reduction of capital: the rules protecting creditors do not apply (čl. 262 st. 3, 263 st. 1), yet čl. 262 st. 4 and 263 st. 3 apply čl. 261, whose st. 2 forbids registration before the creditors' claims of čl. 259 are met;
+  - dividend day: the management board sets it when the founding act does not (čl. 213 st. 1), or only when the founding act authorises it (čl. 304 st. 1 и);
+  - vacant place on the management board: co-optation (čl. 302 st. 2) next to election by the general meeting (čl. 281 st. 1 ђ, 300 st. 1);
+  - a decision enters into force on the day it is taken (čl. 290, 331 st. 1), but one on the matters of čl. 435 st. 1 only when the dissenting shareholders are paid (čl. 435 st. 5; perhaps the special rule);
+  - liquidation: a known creditor has at least 120 days to report a claim (čl. 341 st. 2 б), while claims are precluded 30 days after the last public notice (čl. 342 st. 3 а), which does not leave known creditors out;
+  - squeeze-out: the money goes on a bank account or is guaranteed before the meeting (čl. 438a st. 4) and is paid to the account of the Central Registry (čl. 438v st. 6), perhaps two steps;
+  - čl. 416đ st. 13: no report is due 'у случајевима из ст. 5. и 12.', though each of them drops only one of its two parts (st. 3);
+  - čl. 322 st. 3: the audit committee of a joint-stock company is dismissed by the 'скупштина чланова друштва', but elected by its general meeting (st. 1) and dismissed 'на исти начин' (st. 4);
+  - lists joined by 'и' whose items look like alternatives: čl. 204 st. 6, 295 st. 1, 296, 329, 358 st. 1.
 - **More leads from the extraction (MH-2575), for MH-83, not searched**:
   - amending the members' agreement: two thirds of the votes (čl. 141 st. 2) or only unanimously (čl. 168 st. 3);
   - deciding on a member's request to leave: two months from delivery (čl. 174 st. 3) or 60 days from receipt (čl. 175a st. 1, after which the member may sue);

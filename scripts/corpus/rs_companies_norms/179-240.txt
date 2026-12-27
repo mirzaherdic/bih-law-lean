@@ -1,0 +1,341 @@
+# RS law on companies, čl. 179 to 240: joint-stock company: founding, shares, dividends, own shares, basic capital and its increase by new contributions (MH-2576). Format and codes: rs_companies_norms.py.
+179.1 | d | JSC | is a company founded by one or more legal and/or natural persons as shareholders to carry out an activity under a common business name, whose basic capital is fixed and divided into shares
+179.2 | o | JSC | answers for its obligations with all its property
+179.3 | d | SHR | does not answer for the obligations of the company, except up to the amount of the agreed and unpaid contribution
+180.1.@ | o | FA | contains in particular: $
+- a name and residence or business name and seat of each founder
+- b the company's business name and seat
+- v the activity
+- g whether the company is open or closed
+- d the subscribed and paid basic capital and how it is brought in
+- đ the number, nominal value, types and classes of shares the company may issue and the rights of each class
+- e the number of shares of each type and class
+- ž the founder giving a non-cash contribution, its description and the number and type of shares for it
+- z the duration of the company unless it is founded for an indefinite time
+- i the total or estimated founding costs falling on the company
+- j special benefits given to founders or others who took part in the founding
+180.2.@ | p | FA | contain also: $
+- a names and addresses of the first director or members of the first management board
+- b an authorisation of the management board to issue authorised (unissued) shares
+- v limits on the transfer of shares of a closed company
+- g other matters that under this Law may be part of the founding act or the statute
+181.1 | p | JSC | have, besides the founding act, a statute regulating its business and management in more detail
+181.2 | d | ST | is not submitted with the application for registration
+181.3 | o | ST | is made in written form
+181.4 | d | ST | the statute and its amendments have legal effect towards the shareholders from the day of adoption | the statute does not provide otherwise
+181.5 | c | B | adopts or amends the statute | the founding act does not expressly give the general meeting the power to adopt or amend the statute
+182 | d | FA | prevails over the statute | the founding act and the statute do not agree
+183.1 | o | FA | states the special benefits given to a founder or a third person, the person they are given to and the ground, and the time limit if they are given for a limited time
+183.2 | d | special benefits (posebne pogodnosti) | end with the expiry of the time for which they were given or by an amendment of the founding act
+183.3 | d | contracts on special benefits (ugovori o posebnim pogodnostima) | are without effect | the special benefits are not laid down by the founding act |  | Ако посебне...уређују.
+183.3 | d | FA | amendments of the founding act after registration cannot validly give such contracts effect towards the company | the special benefits were not laid down by the founding act |  | Измјенама оснивачког
+184.1 | p | FA | provide that the founding costs are borne by the company or by the founders
+184.2 | o | F | bear the founding costs | the founding act does not provide otherwise
+184.3 | p | F | be granted reimbursement of the founding costs, only up to the amount set by the founding act
+185.1 | x | JSC | give loans, credits, other financial support or security for the acquisition of its own shares
+185.2 | d | LAW | the prohibition of st. 1 does not apply to current legal transactions of financial organisations, nor to advances, credits or security given by the company for the acquisition of shares by employees of the company or of affiliated companies
+185.3 | p | JSC | make the dispositions of st. 2, within the limits on payments laid down by this Law
+186.1 | o | VAL | one or more valuers draw up a valuation report before the registration of the company | a shareholder brings in non-cash contributions
+186.2 | d | VAL | may be an authorised natural person or a company authorised for such work under the law
+186.3 | o | valuation report (izvještaj o procjeni) | contains a description of each non-cash contribution and of the valuation method used, and establishes whether the value found corresponds to the number and nominal value of the shares
+186.4 | o | JSC | submit the valuer's report to the registration court with the application for registration
+186.5 | o | CC | value contributions in things and rights in accordance with čl. 14
+187.1 | p | SHR | bring in a contribution in exchange for shares in money or in property rights |  |  | Улог у акционарско...имовинским правима
+187.1 | x | SHR | bring in work and services to the company, performed or future, as a contribution | except st. 2 |  | али не и у раду...будући
+187.2 | p | SHR | bring in performed work and services for the company as a non-cash contribution | the company is a closed joint-stock company; the founding act so provides
+187.3 | p | SHR | bring in shares of an open joint-stock company as a contribution to another company | only in the case of affiliation of companies under čl. 357
+187.4 | o | SHR | pay at least 50 % of the nominal value of the subscribed shares by the registration of the company | the agreed contribution is in money | paid_before_registration_percent_min=50 | Уговорени улози...уписаних акција
+187.4 | o | SHR | pay the rest of the cash contribution at the latest within two years of registration | the agreed contribution is in money | deadline_years=2; deadline_from=registration of the company | а остатак
+187.5 | d | LAW | shares or other securities acquired by bringing in rights are paid by transferring those rights into the property of the company
+188.1 | d | JSC | may be closed or open
+188.2 | d | CC | is founded simultaneously, by subscribing and paying all shares at the founding at the same time
+188.3 | d | OC | is founded successively, by a public call to third persons to subscribe and pay shares
+189.1 | d | CC | is a company whose shares are issued only to its founders or to a limited number of other persons, in accordance with the law
+189.2 | x | CC | subscribe shares by public offer or offer its shares publicly in another way
+189.3 | p | CC | become an open company | it issues a public call for the subscription and payment of shares, or publishes a prospectus for listing its shares on a stock exchange and other regulated public market, under the securities market rules |  |  | ~sec
+189.4 | d | LAW | the provisions on turning an open company into a closed one apply accordingly to the decision on turning a closed company into an open one |  |  |  | čl. 191a
+190.1 | p | FA; ST | lay down limits on the transfer of shares of a closed company, including those of čl. 121 for the limited liability company
+190.2 | d | LAW | shares of a closed company are deemed freely transferable | the founding act or statute lays down no limits on the transfer
+191.1 | d | JSC | is deemed open if the founders make a public call for the subscription and payment of shares at the founding, or the company makes it afterwards
+191.2 | p | F; JSC | make the public call by a public offer and prospectus, in accordance with this Law and the securities market law |  |  |  | ~sec
+191.3 | o | OC | is listed on a stock exchange and other regulated public markets in accordance with the securities market law |  |  |  | ~sec
+191.4 | x | OC | limit the transfer of shares
+191a.1 | p | GM | decide to turn the open company into a closed one by a two-thirds majority of the votes of the shareholders present and those voting in writing | the conditions of čl. 283 are met; unless the founding act or statute sets a higher number of votes | majority=two thirds of the votes present and cast in writing
+191a.2 | p | GM | take the decision of st. 1 in the way and under the conditions laid down by the securities market rules |  |  |  | ~sec
+191a.3 | o | decision on turning an open company into a closed one (odluka o pretvaranju) | contains an irrevocable statement by which the company undertakes to buy the shares of dissenting shareholders on their request under čl. 435 and 436 |  |  | Одлука из става...овог закона
+191a.3 | p | SHR | have their shares bought | the shareholder did not take part in the general meeting |  | право на откуп акција имају...скупштине
+191a.4 | c | SC | approves the turning of an open joint-stock company into a closed one, which requires its approval |  |  |  | ~sec
+192.1 | d | LAW | the founding (first) issue of shares of an open company is successful if the shares offered are subscribed in the number set as successful by the public offer and marked so in the prospectus, or if the subscribed shares are paid at least in the amount of čl. 187 st. 4
+192.2 | d | LAW | the founding of the company is deemed to have failed | the shares of the public offer and prospectus are not subscribed and paid in accordance with st. 1 |  | Ако се...није успјело
+192.2 | o | F | jointly and severally return the paid amounts to the subscribers without delay | the shares of the public offer and prospectus are not subscribed and paid in accordance with st. 1 |  | оснивачи су обавезни
+193.1 | o | F | convene and hold the founding meeting within 60 days | the company is founded publicly; the issue succeeded | deadline_days=60; deadline_from=expiry of the time for subscribing shares set in the public offer and prospectus
+193.2 | o | F | convene the founding meeting by a written call to each subscriber, in accordance with the provisions on convening the general meeting
+193.3 | o | F | attach to the written call the founding act, the reports of the founders and valuers with the report on founding costs, the list of shares by subscriber and the list of persons who as founders took over shares without subscription, with the number and type of shares taken
+193.4 | c | C | in non-contentious procedure may extend the time for holding the meeting by 30 days | on the request of founders holding at least 1/10 of the subscribed shares | extension_days=30; founders_share_percent_min=10
+194.1 | p | SUB | take part with the right to vote in the founding meeting | the shares are fully paid
+194.2 | d | FM | the quorum for holding the meeting and for valid decisions is a simple majority of the paid shares that give the right to vote on matters of its competence |  | quorum=simple majority of paid voting shares
+194.3 | o | F | the founder with the most paid shares opens the founding meeting; if there are several such subscribers, the one who paid the subscribed shares first
+194.4 | o | person opening the founding meeting (lice koje otvara skupštinu) | draws up the list of the subscribers present and their proxies and establishes whether the conditions of st. 1 and 2 for holding the meeting are met
+194.5 | p | F | convene the meeting again in the same way, with at least 8 and at most 15 days between the first and the second convening | the founding meeting has no quorum under st. 2 | interval_days_min=8; interval_days_max=15
+195.1 | d | LAW | the founding of the company is deemed to have failed | the founders do not convene the founding meeting in time under čl. 193, or it is not held in accordance with this Law or did not take the prescribed decisions |  | Ако оснивачи...није успјело
+195.1 | o | F | answer jointly and severally to the subscribers for the return of the paid amounts | the founding is deemed to have failed under this paragraph |  | када оснивачи одговарају
+195.2 | o | F | call the subscribers, by a notice published in the same way as the public offer, to take back their payments within 15 days | the founding failed | deadline_days=15; deadline_from=expiry of the last day for holding the founding meeting
+195.3 | c | C | decides in non-contentious procedure on publishing the notice | the founders do not act under st. 2; on the request of a subscriber
+196.1 | o | FM | elects a president, a notary as keeper of the minutes and two vote counters, after which the reports on the founding and on the valuation are read
+196.2 | d | LAW | the annexes and reports of st. 1 are read only on the request of subscribers holding at least 10 % of all votes of the subscribers present or represented |  | votes_percent_min=10
+196.3 | o | NOT | keeps the minutes of the founding meeting |  |  | Записник о раду...као записничар
+196.3 | o | president of the founding meeting; NOT; vote counters; F | sign the minutes of the founding meeting |  |  | потписује предсједник
+197.1.@ | c | FM | $
+- a establishes whether the shares were duly subscribed and paid and the non-cash contributions brought in
+- b elects the first director or the members of the first management board | the founders did not do so in the founding act
+- v decides on special rights of the founders and approves special benefits to founders or others
+- g decides on accepting the valuation of non-cash contributions (in things and rights)
+- d decides on approving contracts the founders concluded before registration in connection with the founding
+- đ establishes the amount of the founding costs
+197.2 | p | FM | accept the excess of subscribed shares or a part of it | more shares were subscribed than offered in the public offer |  | Ако је број...његов дио.
+197.2 | p | SUB | have priority if they subscribed shares earlier; if several subscribed at the same time, the excess is accepted in proportion to their subscribed shares that are not excess | the meeting decides to accept a part of the excess |  | Ако скупштина одлучи
+197.3 | p | SHR | vote at the founding meeting from the moment the decision on accepting the excess is taken | the founding meeting accepts the excess of subscribed and paid shares; the shareholder subscribed and paid such shares
+198.1 | d | LAW | each ordinary share gives one vote at the founding meeting |  | votes_per_share=1
+198.2 | c | FM | decides by a majority of the votes of holders of ordinary shares | unless this Law or the founding act sets a higher number of votes | majority=majority of votes of ordinary shares
+198.3 | o | FM | votes separately on accepting the valuation of each non-cash contribution |  |  | Оснивачка скупштина...такав улог.
+198.3 | x | F; SUB | vote on accepting the valuation of non-cash contributions; their votes do not count in the quorum or the majority | the founder or subscriber holds shares on the basis of a non-cash contribution |  | Оснивачи и уписници
+198.4 | o | SUB | all subscribers of paid shares agree to the change of the amount of basic capital in the founding act (accepting the excess of subscribed shares) | the founding act and the prospectus do not provide otherwise | majority=consent of all subscribers of paid shares
+198.5 | x | F | vote on approving the founding costs | the founder had founding costs |  | На оснивачкој...трошкова оснивања друштва
+198.5 | x | persons with special contracts with the company | vote on that contract | the contract is subject to approval by the founding meeting |  | лица која имају
+199.1 | p | JSC | issue ordinary (regular) and preferred (priority) shares
+199.2 | o | JSC | have at least one ordinary share |  | count_min=1
+199.3 | d | ordinary shares (obične akcije) | always form one class of shares
+199.4 | p | preferred shares (povlašćene akcije) | be divided into two or more classes with different rights (rates of dividend, participating or cumulative rights to dividends, rights to payment of property at liquidation)
+199.5 | d | ordinary shares (obične akcije) | have the same nominal value
+199.6 | d | preferred shares (povlašćene akcije) | have the same nominal value within one class
+199.7 | p | JSC | issue registered shares (akcije na ime) only
+200.1 | p | JSC | have authorised (unissued) shares besides the issued ones
+200.2 | o | FA | sets the number of authorised ordinary shares and of authorised preferred shares of each class |  |  | Број одобрених обичних...акционарског друштва.
+200.2 | x | JSC | have more authorised shares than 50 % of the number of issued ordinary shares at the time the founding act set the number |  | authorised_shares_percent_max=50 | Број одобрених акција акционарског
+200.3 | p | JSC | issue all or a part of its authorised ordinary shares, and none, a part or all of the authorised preferred shares of any class
+200.4 | c | GM | decides on the number, time and other conditions of any issue of shares | unless the founding act transfers this power to the management board |  | Одлука о броју...скупштини акционара
+200.4 | c | B | may decide on the issue of shares in accordance with the founding act | the founding act transfers this power to the management board |  | овлашћење није пренесено
+200.5 | d | LAW | the authorisation of st. 4 covers issuing authorised shares to increase the basic capital by new contributions, in money only, and in no case issuing authorised shares for an increase from the company's own funds
+200.6 | x | GM | authorise the management board to issue authorised shares for more than five years from the setting of their number in the founding act |  | period_years_max=5 | Овлашћење управном...оснивачком акту
+200.6 | p | GM | renew the five-year period once or several times |  |  | скупштина акционара може тај
+200.7 | o | JSC | issue shares in accordance with the securities market law |  |  |  | ~sec
+201.1 | o | F; OC | register issues of shares and other securities issued by public offer, in accordance with the securities market law and the acts of the Securities Commission |  |  |  | ~sec
+201.2 | o | JSC | enter the issued shares and other securities and the identity of the shareholders in the Central Registry |  |  |  | ~sec
+201.3 | o | JSC | enter the issued shares and the identity of the shareholders in the book of shareholders
+201.4 | o | book of shareholders (knjiga akcionara) | contains in particular: name and residence or business name and seat; tax identification number of each shareholder and co-owner of shares and of representatives of shares and other securities; the shareholder's bank account number; the agreed and paid contributions and additional contributions; pledges of shares; transfers with the names of transferor and acquirer; and changes of these data
+201.5 | o | CEN | the book of shareholders is kept as an electronic record in the Central Registry
+201.6 | o | JSC | inform the Central Registry of the data of st. 3 and 4 and their changes |  |  |  | ~sec
+201.7 | p | SHR | inspect the book of shareholders and obtain an extract from it
+201.8 | o | DIR; B | answer for the correct and timely entry of shares and for keeping the book of shareholders and its accuracy, and for damage caused to a shareholder or third person by omitting this duty
+202.1 | d | SHR | the person entered in the Central Registry is deemed shareholder towards the company and third persons |  |  |  | ~sec
+202.2 | d | LAW | the entry in the Central Registry is decisive | the book of shareholders and the Central Registry do not agree
+202.3 | d | LAW | shares are entered in the Central Registry in the way laid down by the securities market law |  |  |  | ~sec
+203.1.@ | p | SHR | $
+- a have access to the legal acts and other documents and information of the company | holder of an ordinary share; the same rights for each ordinary share
+- b take part in the general meeting | holder of an ordinary share
+- v vote in the general meeting, one share always giving one vote | holder of an ordinary share | votes_per_share=1
+- g receive dividends | holder of an ordinary share; after dividends on all issued preferred shares are paid in full
+- d take part in the distribution of the liquidation surplus | holder of an ordinary share; after payment of the creditors and of the holders of any preferred shares
+- đ acquire with priority shares of new issues and convertible bonds | holder of an ordinary share
+- e dispose of shares of all kinds in accordance with the law | holder of an ordinary share
+203.2 | x | JSC | convert ordinary shares into preferred shares or other securities
+203.3 | p | SHR | transfer by contract to third persons the rights of st. 1 g), d) and đ) (dividends, liquidation surplus, priority acquisition)
+204.1 | d | preferred shares (povlašćene akcije) | give the shareholder the same rights within each class
+204.2 | o | FA | lays down the rights of holders of preferred shares
+204.3 | p | PSH | have priority over ordinary shares in the payment of dividends (which may be participating and cumulative) and in payment at the liquidation of the company |  |  |  | ~sec
+204.4 | p | PSH | convert the shares into ordinary shares or another class of preferred shares, and sell them to the company at a set price | under the conditions and in the cases laid down by the founding act
+204.5 | p | PSH | have one vote per share at any general meeting on matters that require a group vote of the class |  | votes_per_share=1
+*204.6 | p | FA | give holders of preferred shares the right to vote together with holders of ordinary shares | if a) the preferred share is converted into an ordinary share (they may have as many votes as the ordinary shares into which it can be converted) and b) dividends acquired and claimed on preferred shares are not paid, until they are paid
+204.7 | x | PSH | vote in the general meeting together with holders of ordinary shares | except in the cases of st. 6
+204.8 | x | PSH | have a number of votes equal to or greater than that of the holders of ordinary shares
+204.9 | p | PSH | attend the general meeting and take part in the debate
+204.10 | p | PSH | have the same access to acts, other documents and information held by the company as holders of ordinary shares
+205.1 | p | JSC | issue other securities besides shares, including convertible bonds and warrants | the founding act does not provide otherwise
+205.2 | d | warrants (varanti) | are securities that give their holder the right to acquire a set number of shares of a set type and class at a set price
+205.3 | x | JSC | issue more convertible bonds and warrants than there are authorised (unissued) shares
+205.4 | o | JSC | inform the Central Registry of the number of authorised shares needed to secure the rights of holders of these securities
+205.5 | o | JSC | keep the number of authorised shares of the type and class sufficient to secure the rights of holders of these securities
+205.6 | c | GM | decides on issuing convertible bonds or warrants, setting the number, time, acquisition price and other conditions | unless the founding act or a decision of the general meeting authorises the management board
+205.7 | c | GM | decides on issuing bonds, setting the number, time, acquisition price and other conditions | unless the founding act or a decision of the general meeting authorises the management board
+205.8 | x | JSC | issue convertible bonds at a value lower than the nominal value of the shares they are exchanged for
+205.9 | o | JSC | issue bonds and convertible bonds in accordance with the securities market law and the acts of the Securities Commission |  |  |  | ~sec
+205.10 | p | holder of convertible bonds or warrants (imalac zamjenljivih obveznica i varanata) | have the shareholders' rights to information and to inspect the company's books and documents | the decision on the issue or an agreement with them does not provide otherwise
+206 | o | JSC | pay the dividend on partly paid shares in proportion to the amount paid, counting from the day the right to dividends was acquired
+207.1 | x | JSC | sell shares at a price lower than their nominal value | except the cases of st. 2
+207.2.@ | p | JSC | $
+- a sell shares below the nominal value, but not below the book value | the book value of the share is lower than the nominal value
+- b sell shares below the nominal value, but not below the market value (or the book value, if the market value is lower than it) | sale of ordinary shares in the exercise of the priority right of existing shareholders, or to a stock-exchange intermediary for resale (underwriting)
+- v sell shares below the nominal value | issue of shares in a reorganisation of the company
+207.3 | p | JSC | issue warrants or convertible bonds with the right to acquire a set number of shares on a set day or in a set period at a price that at their issue is not lower than the book value | except the cases of st. 2 b)
+207.4 | d | LAW | the difference is capital reserves (issue premium) if the selling price is above the nominal value, and an issue loss (disagio) if it is below
+208.1 | p | SHR | acquire with priority shares of new issues in proportion to the nominal value of the shares held on the record date set under čl. 213
+208.2 | d | LAW | shareholders exercise the priority right by a decision of the general meeting in accordance with the founding act or statute
+208.3 | d | issue of shares (izdavanje akcija) | includes issue to an underwriter or other financial organisation for further sale |  |  |  | ~sec
+208.4 | o | JSC | inform all shareholders in writing of the intention to issue shares of st. 1 |  |  |  | ~sec
+208.5 | o | notice of the issue (obavještenje) | contains in particular the number of shares issued, the proposed price, and the time and way of using the priority right |  |  | Обавјештење из...стицања.
+208.5 | x | JSC | set a time for exercising the priority right shorter than 15 days |  | deadline_days_min=15; deadline_from=start of subscription and payment of the issue | Рок у коме
+208.6 | p | SHR; holder of a warrant or convertible bonds | acquire with priority new issues of shares | in accordance with the decision of the general meeting; the shareholder holds ordinary shares
+*208.7 | d | LAW | the person of st. 6 has no priority right to acquire a) preferred shares, except those convertible into ordinary shares or carrying the right to subscribe or acquire ordinary shares, and b) authorised shares set by the founding act that are issued within six months of the registration of the company |  | deadline_months=6; deadline_from=registration of the company
+208.8 | p | PSH | acquire with priority shares of new issues of the same class | in accordance with the decision of the general meeting
+208.9 | c | GM | alone may limit or exclude the priority right, on the proposal of the management board |  |  | Право пречег...управног одбора.
+208.9 | o | B | submit to the general meeting a written report giving the reasons for limiting or excluding the priority right and explaining the proposed issue price |  |  | Управни одбор подноси
+208.10 | d | LAW | the decision limiting or excluding the priority right is part of the decision on the capital increase and is entered in the register together with the increase
+208.11 | p | B | limit or exclude the priority right when issuing new issues of authorised shares | within the authorisations of čl. 200 st. 4 to 6
+208.12 | p | SHR | transfer the priority right to a third person in accordance with the securities market rules |  |  |  | ~sec
+209.1 | d | LAW | a share may have one or more owners; co-owners of a share are deemed one shareholder
+209.2 | o | COW | exercise the vote and other rights in the company only through a common proxy | the founding act or statute does not provide otherwise |  | Сувласници акције остварују...одређено.
+209.2 | o | COW | inform the company in writing of the common proxy for entry in the book of shareholders and the Central Registry |  |  | Сувласници акције о
+209.3 | d | LAW | a notice given by the company to the common proxy is deemed given to all co-owners |  |  | Обавјештење дато...акције.
+209.3 | d | LAW | a notice given to any co-owner is deemed given to all | the co-owners did not appoint a common proxy and did not inform the company |  | Ако сувласници
+209.4 | o | COW | answer jointly and severally to the company for obligations concerning the share
+209.5 | d | LAW | legal acts of the company towards one co-owner have effect towards all
+210.1 | p | JSC | approve the payment of dividends yearly by decision of the annual general meeting or at any time between annual meetings | the founding act does not provide otherwise
+210.2 | c | B | may decide to approve the payment of dividends | the founding act so provides, or the general meeting authorises it in accordance with the founding act
+*210.3 | o | JSC | distribute the profit, after adopting the financial report for the previous business year, in this order: a) covering losses carried over from earlier years, b) covering the issue loss from issuing shares below nominal value, v) statutory (legal) reserves, g) reserves under the founding act, if set, d) the dividend
+210.4 | p | SHR | receive a dividend | unless the general meeting decides, in accordance with the law, founding act or statute, that the profit stays undistributed and is carried over
+210.5 | d | SHR | becomes a creditor of the company for the amount of the dividend | after the decision on paying the dividend is taken
+210.6 | o | JSC | pay the dividend on shares of any type or class to all shareholders in proportion to the nominal value of the shares | except partly paid shares under čl. 206
+210.7 | d | LAW | an agreement or contract by which the company gives some shareholders special benefits in the payment of dividends is null and void
+210.8 | p | GM | decide that up to 20 % of the undistributed profit is distributed in shares to employees, in the way and by the criteria of the founding act or statute |  | profit_percent_max=20
+210.9 | c | GM | takes the decision of st. 8 by the votes of shareholders who do not acquire a right to shares from profit
+210.10 | p | employee (zaposleni) | acquire shares from profit under st. 8 | together with the new shares the employee holds not more than 5 % of the basic capital | capital_share_percent_max=5
+211.1 | p | JSC | pay dividends in money and in shares of the company
+*211.2 | o | JSC | pay dividends in shares a) by issuing shares pro rata to the share in the capital, and b) where shares of one type and class are to be issued as dividend on another and shares in which the dividend is paid already exist, only after approval by a qualified majority of the votes of the types and classes in which the dividend is to be paid
+211.3 | d | LAW | the amount of a dividend paid in shares equals the nominal value of the shares issued for it
+211.4 | o | JSC | treat all shareholders equally when paying a dividend in money, without preferring some shareholders
+211.5 | p | JSC | have a cash dividend registered in the Central Registry
+211.6 | o | JSC | deposit the money on the special-purpose account of the Central Registry | the cash dividend is registered under st. 5 |  | У случају...Централног регистра
+211.6 | o | CEN | pays the dividend to all persons who were shareholders on the dividend day | the cash dividend is registered under st. 5 |  | који врши исплату
+*212 | p | OC | pay dividends during the business year | a) interim accounts drawn up for that purpose show sufficient available funds; b) the amount does not exceed the total profit since the end of the last business year with a financial report, plus undistributed profit and amounts withdrawn from reserves usable for this purpose, minus established losses and the amount that must go to reserves; v) the decision is based on audited half-yearly financial reports
+213.1 | p | FA | set the day or the method of setting the day by which the list of shareholders entitled to dividends or other payments, including the liquidation share, is established |  |  | Оснивачким актом...удјела.
+213.1 | c | B | sets the dividend day or the method of setting it | the founding act does not set it |  | Ако оснивачким...управног одбора.
+213.1 | o | JSC | make dividends and other payments to the persons who were shareholders on the dividend day (record date) |  |  | Дивиденде и друга плаћања врше
+213.2 | x | FA; B | set the dividend day within less than twenty days from the decision on paying the dividend |  | deadline_days_min=20; deadline_from=decision on paying the dividend
+214.1.@ | o | decision approving the dividend (odluka o odobrenju dividendi) | contains $
+- a the amount of the dividend
+- b the dividend day for which the list of entitled shareholders is made
+214.2 | p | SHR | keep the right to the dividend | the shares are transferred after the dividend day and before the day of payment
+215.1 | x | JSC | subscribe its own shares, directly or through another person acquiring them for its account
+215.2 | x | controlled company (zavisno društvo) | subscribe shares of its parent company, directly or through another person acquiring them for its account
+215.3 | d | person who subscribed or acquired the shares (lice koje je upisalo akcije) | is deemed to have taken them over for its own account and answers personally for paying their market value, also where it has a different agreement with the company | the shares were subscribed or acquired contrary to st. 1 and 2
+215.4 | d | LAW | any agreement on compensating or indemnifying the person of st. 3 is null and void
+216.1 | d | own shares (sopstvene akcije) | are shares the joint-stock company acquires from its shareholders
+216.2 | p | JSC | acquire own shares or other securities it issued, directly or through another person acting in its own name and for the company's account | within the limits of the founding act and the limits on payments of this Law
+216.3 | p | JSC | acquire its preferred shares as own shares, or other securities that are not ordinary shares, in part or in full
+216.4 | p | JSC | acquire only a part of the ordinary shares as own shares
+*216.5 | p | OC | acquire shares it issued so that their total nominal value, with those acquired earlier and indirectly, does not exceed 10 % of its basic capital | the limit does not apply: a) if the company has reserves usable for this and uses them; b) to fully paid shares acquired without consideration; v) to shares acquired in a forced sale under a court decision for a shareholder's debt to the company, if there is no other way of collection; g) to status changes | capital_share_percent_max=10
+216.6 | x | OC | acquire own shares by agreement with a shareholder; only by an offer to all shareholders pro rata
+216.7 | o | CC | acquire own shares or other securities at their value established under this Law | the founding act or a contract with the holder at the time of issue does not provide otherwise
+217.1 | c | GM | decides on acquiring own shares or other securities of the company
+217.2 | o | GM | states in the decision the maximum number of shares, the time of the authorisation (not longer than 18 months), the purchase price or how it is set, and the name of the shareholder whose shares are acquired | the name: unless the shares are acquired from all shareholders pro rata | authorisation_months_max=18
+217.3 | p | GM | authorise the management board to set the time of acquisition, the number of shares, the purchase price, the procedure and other matters | the board's decisions do not depart from the instructions in the decision of the meeting; the shareholders are informed of the acquisition at the next session
+217.4.@ | c | B | $
+- a decides on acquiring warrants, convertible bonds or other securities that are not shares | the founding act does not reserve it to the general meeting
+- b decides on acquiring up to 5 % of any class of shares issued only to be given to employees of the company or an affiliated company | the founding act does not reserve it to the general meeting | class_percent_max=5
+- v decides on acquiring shares or other securities | the acquisition is necessary to prevent greater and immediate damage to the company; the founding act does not reserve it to the general meeting
+217.5 | o | B | submit to the first general meeting a detailed report on the reasons, the number and nominal value, the percentage of own shares in the basic capital and the price | in the case of st. 4
+218.1 | o | JSC | deliver the offer to all shareholders | the company acquires own shares of a type or class from all shareholders |  |  | ~sec
+218.2 | o | offer to acquire shares (ponuda) | contains the number of shares, the purchase price or how it is set, the way and date of payment, and the procedure and last day for shareholders to offer their shares |  |  | Понуда из...продају друштву.
+218.2 | o | JSC | set the last day at least 30 days after the delivery of the last written offer | the company has fewer than 200 shareholders | deadline_days_min=30; deadline_from=delivery of the last written offer; shareholders_below=200 | Ако друштво има мање...понуде.
+218.2 | d | offer to acquire shares (ponuda) | is valid for 30 days from publication in at least one daily newspaper available in the whole of Republika Srpska | the company has more than 200 shareholders | validity_days=30; validity_from=publication in a daily newspaper; shareholders_above=200 | Ако друштво има више
+218.3 | o | JSC | acquire the shares from each shareholder in proportion to the shares offered | the shares offered for sale exceed the number the company acquires; except to avoid acquiring a fraction of a share
+218.4 | p | JSC | decide to acquire also a larger number of shares than first foreseen, up to the number offered | the shares offered for sale exceed the number the company offered to acquire
+219.1 | p | JSC | transfer the acquired own shares again to other persons, in accordance with this Law and the securities market law |  |  |  | ~sec
+219.2 | o | JSC | sell own shares acquired up to 10 % of the basic capital within one year |  | deadline_years=1; deadline_from=acquisition; capital_share_percent_max=10 | Сопствене акције...од дана стицања
+219.2 | o | JSC | sell own shares acquired above 10 % of the basic capital within three years |  | deadline_years=3; deadline_from=acquisition; capital_share_percent_above=10 | акције које стекне у складу
+219.3 | o | B | cancel the own shares without a special decision of the general meeting, under the provisions on reducing the basic capital in the regular procedure | the own shares are not sold within the times of st. 2
+219.4.@ | p | JSC | $
+- a leave the nominal value of own shares in the basic capital, or exclude it and increase by that amount the reserves that cannot be paid to shareholders | while the company holds the own shares
+219.4.@ | d | own shares (sopstvene akcije) | $
+- b give no right to vote and do not count in the quorum of the general meeting | while the company holds them
+- v give no right to a dividend or other receipts | while the company holds them; except in the case of čl. 248
+220.1 | p | JSC | take its own shares in pledge, directly or indirectly, or pledge the paid amount of shares | the total claims secured by the pledge are lower than the paid value of the shares
+220.2 | d | LAW | taking the company's shares in pledge, by the company or a person acting for its account, is subject to the limits on acquiring own shares
+221 | o | JSC | report the acquisition of own shares and the taking of shares in pledge to the Central Registry for entry, and enter it in the book of shareholders if it keeps one
+*222.1 | p | FA | provide a) that the company has the duty and/or right to withdraw and cancel its preferred shares of one or more classes in a set period or in set cases, in whole or in part, and b) that shareholders must sell those shares to the company under the conditions of a) | for a): the company has reserves usable for this purpose
+222.2 | p | JSC | issue warrants or convertible bonds under conditions that give the company the duty and/or right to withdraw and cancel them in a set period or cases, in whole or in part | the company has reserves usable for this purpose
+222.3 | o | JSC | withdraw and cancel preferred shares, warrants and convertible bonds in proportion to the number each holder has in the class | except where this would require dividing a share
+222.4 | o | JSC | buy out warrants and convertible bonds as soon as it is established that it has enough earmarked reserves | it has not enough earmarked reserves to carry out the decision on the buy-out
+222.5 | o | JSC | buy out warrants and convertible bonds at the value set at the time of their issue
+223 | o | JSC | buy out preferred shares at their market value or, if there is none, at the value set by the management board or by an authorised valuer chosen by the general meeting, the management board or the dissenting shareholders
+224 | o | JSC | report the buy-out of preferred shares, warrants and convertible bonds to the Central Registry for entry, and enter it in the book of shareholders if it keeps one |  |  |  | ~sec
+225.1 | x | CC | make payments to its shareholders | after the payment the net assets would be lower than the basic capital increased by the reserves usable for payments to shareholders
+*225.2 | x | OC | make payments to its shareholders in the case of a reduction of the basic capital in the regular procedure | a) after the payment the net assets would be lower than the basic capital increased by the reserves usable for payments to shareholders; and b) for dividends, the amount would exceed the profit of the past business year increased by undistributed profit and the amount withdrawn from reserves, increased by the amount that must go to reserves in the current year
+*225.3 | x | CC; OC | make payments to its shareholders | a) after the payment the company would be unable to pay its debts falling due in regular business; or b) on the day of payment any due dividend on preferred shares would not be paid in full
+225.4 | p | JSC | make payments to its shareholders by way of exception from st. 1 to 3 | the financial reports drawn up under the law on accounting and auditing show that the payment is reasonable in the circumstances |  |  | ~acc
+226.1 | o | SHR | return to the company a payment received contrary to this Law | the shareholder knew or in the circumstances had to know that the payment was prohibited
+226.2 | o | DIR; B | answer besides the shareholder in the case of st. 1, under the provisions on their property liability
+227.1 | p | SHR | claim the return of a loan in bankruptcy proceedings only as a bankruptcy creditor with an unsecured claim | in a business crisis the shareholder gave the company a loan instead of increasing the equity as a good businessman would |  |  | ~st
+227.2 | p | T | claim the return of the loan in bankruptcy proceedings as an unsecured creditor for the amount it did not succeed in satisfying from the security | in the time of st. 1 it gave the company a loan instead of the shareholders providing equity; a shareholder gave it security for the loan
+227.3 | d | LAW | st. 1 and 2 apply also to other legal transactions of shareholders and third persons that correspond to giving such a loan
+227.4 | d | LAW | st. 1 to 3 do not apply to a shareholder whose share does not exceed 1/10 of the basic capital and who is not a director or member of the management board |  | capital_share_percent_max=10
+227.5 | o | SHR | return to the company the amount it paid on the loan | the shareholder gave security for the loan; the company returned the loan in the last year before the petition to open bankruptcy or after it, in the cases of st. 1 to 3 | lookback_years=1; lookback_from=petition to open bankruptcy proceedings
+227.6 | d | LAW | the obligation of st. 5 exists up to the amount of the shareholder's security at the time the loan was returned
+227.7 | d | SHR | is freed of the obligation of st. 5 | the shareholder puts the object of the security at the company's disposal
+227.8 | d | LAW | st. 1 to 7 apply also to other legal transactions of giving a loan in the sense of the law of obligations
+228.1 | o | CC | have a minimum cash contribution of the basic capital of 20.000 KM on the day of entry in the register |  | capital_min_km=20000
+228.2 | o | OC | have a minimum cash contribution of the basic capital of 50.000 KM on the day of entry in the register |  | capital_min_km=50000
+228.3 | p | special law (posebni zakon) | set a higher cash part of the minimum basic capital for financial and insurance organisations and companies carrying out activities laid down by law as joint-stock companies
+228.4 | o | CC | register an increase of the basic capital from its own funds and a reduction of it once a year |  | frequency_per_year=1
+228.5 | d | LAW | the provisions on the increase, reduction and maintenance of basic capital and on the general meeting in case of loss of an open company apply accordingly to a closed company
+228.6 | p | GM | increase the basic capital of a closed company by new contributions in money or non-cash
+228.7 | p | CC | increase the basic capital by converting claims into shares
+228.8 | x | CC | increase the basic capital under st. 7 in one year by more than half of the basic capital existing when the general meeting decides |  | increase_percent_max=50
+229.1 | p | JSC | issue ordinary and preferred shares
+229.2 | o | JSC | issue shares with a nominal value of at least one KM and, if higher, divisible by ten |  | nominal_value_km_min=1
+229.3 | x | JSC | issue shares in a total value lower than the lowest basic capital of čl. 228
+229.4 | d | LAW | the share of shares in the basic capital is the ratio of their nominal value to the total nominal value of all paid shares
+230.1 | p | JSC | divide each share of a class into two or more shares of the same class, reducing their nominal value, without changing the basic capital
+230.2 | p | JSC | join all shares of a class into fewer shares of the class, increasing their nominal value, without changing the basic capital
+230.3 | p | JSC | cancel own shares acquired or bought out of reserves, the nominal value of the other shares rising by the reserves used, without changing the basic capital
+230.4 | p | JSC | join and divide shares under st. 1 to 3 | the rights of holders of warrants and convertible bonds are not infringed
+230.5 | o | JSC | buy out the parts of shares at market value or, if there is none, at the value set by an independent valuer | joining leaves parts of shares with a nominal value below that of čl. 229 st. 2
+230.6 | d | LAW | joining and dividing shares entails amending the founding act as to the number and nominal value of shares
+230.7 | o | JSC | keep the net capital at all times at or above the minimum basic capital of čl. 228
+230.8 | o | JSC | restore the net capital within six months | the net capital fell below the value of st. 7 for any reason; unless the company changes its legal form within that time | deadline_months=6; deadline_from=the fall of the net capital
+230.9 | d | LAW | liquidation proceedings are opened | the company does not act in time and in the way of st. 8
+231.1 | d | LAW | the reserves of a joint-stock company are legal reserves, capital reserves, reserves under the founding act and other reserves
+231.2 | o | JSC | put into the legal reserves 5 % of the profit of the current year, reduced by the loss of the previous year, until they reach with the capital reserves at least 10 % of the basic capital or the larger part set by the founding act or statute |  | profit_percent=5; reserves_percent_min=10
+231.3 | d | legal reserves (zakonske rezerve) | are used to cover a loss and, if they exceed the amount of the previous paragraph, may be used to increase the basic capital
+231.4.@ | o | JSC | put into the capital reserves: $
+- a the part of the amount paid for shares above their nominal amount
+- b the part of the amount paid for convertible bonds or bonds with a share purchase option above their nominal amount
+- v additional payments by members for special rights in the company
+- g the amount of a simplified reduction of the basic capital made to put funds into the capital reserves
+231.5 | d | capital reserves (rezerve kapitala) | are used to cover a loss and an issue loss from issuing shares below nominal value, and may be used to increase the basic capital under čl. 247 st. 7
+231.6 | p | FA | provide for reserves under the founding act, their amount and purposes |  |  | Акционарско друштво може...те резерве.
+231.6 | x | JSC | put into the reserves under the founding act amounts that do not come from the company's profit |  |  | У статутарне резерве
+232.1 | c | GM | decides on increasing the basic capital of an open company |  |  | Основни капитал...скупштине акционара
+232.1 | c | B | may decide on the increase | authorised capital, under čl. 200 st. 4 to 6 |  | осим у случају одобреног
+232.2 | d | LAW | a decision of the general meeting changing the basic capital entails an amendment of the founding act in the part on basic capital
+232.3 | o | decision on increasing the basic capital (odluka o povećanju osnovnog kapitala) | sets the amount and way of the increase, the time of payment and other matters under the securities market law | open joint-stock company |  |  | ~sec
+232.4 | x | GM; B | decide on a new issue for new contributions before the shares subscribed in the previous successful issue are fully paid | unless the founding act or the decision on the issue allows an increase once at least 9/10 of the subscribed shares are paid | paid_percent_min=90
+232.5 | d | LAW | the limit of st. 4 does not apply to an increase at status changes or by issuing shares to employees of the company and affiliated companies
+233.1.@ | p | OC | increase the basic capital $
+- a by new contributions
+- b by converting convertible bonds into shares and by subscription under the rights of warrant holders (conditional increase)
+- v from the company's own funds
+233.2 | o | OC | issue new shares or increase the nominal value of the existing shares when increasing the basic capital
+234.1 | p | OC | issue shares at an increase of basic capital by a private (closed) or public (open) issue
+234.2 | d | private issue (privatna emisija) | is an issue meant for existing shareholders and holders of warrants and convertible bonds and/or a limited number of institutional investors whose status the Securities Commission establishes |  |  |  | ~sec
+234.3 | d | public issue (javna emisija) | is an issue in which shares are subscribed and paid on the basis of a public offer to an indefinite number of persons
+234.4 | p | CC | make a private issue |  |  | Затворено акционарско...приватну емисију
+234.4 | p | OC | make a private issue besides a public one |  |  | отворено акционарско друштво поред
+236.1 | o | OC | increase the basic capital by new contributions in money only, in accordance with the decision on the increase
+236.2 | d | LAW | the decision of st. 1 is null and void | the capital increase is not entered in the register within six months | deadline_months=6; deadline_from=the decision
+236.3 | d | LAW | the time of st. 2 does not run while an action challenging the decision is pending and until the approval of the Securities Commission is obtained
+237.1 | o | OC | subscribe and issue shares of an issue increasing the basic capital by new contributions in accordance with this Law and the securities market law |  |  |  | ~sec
+237.2 | d | LAW | the issue is successful if the conditions of the decision on the issue and of the published prospectus are met |  |  |  | ~sec
+237.3 | o | SUB | pay the subscribed shares in accordance with the decision on the issue, this Law and the securities market law |  |  |  | ~sec
+237.4 | p | OC | issue shares for new contributions also to underwriters |  |  |  | ~sec
+237.5 | d | LAW | the excess of the selling price over the nominal value of new shares is the issue premium
+237.6 | o | SUB | pay the excess before the registration of the increase | shares of the new issue are issued above nominal value
+238.1 | o | OC | inform the Securities Commission | the issue of shares for new contributions succeeded |  |  | ~sec
+238.2 | o | OC | submit a request to the Central Registry for entry of the newly issued shares | after receipt of the Securities Commission's decision on the success of the issue |  |  | ~sec
+238.3 | o | JSC | enter the changes of st. 1 also in the book of shareholders
+239.1 | d | LAW | shares are acquired by entry on the shareholders' ownership accounts in the Central Registry
+239.2 | p | SUB | acquire new shares only after the entry of the previous issue in the Central Registry |  |  | Нове акције могу...претходне емисије.
+239.2 | d | LAW | new shares issued before that entry are null and void |  |  | Нове акције издате...ништаве су
+239.2 | o | issuer (izdavalac); B | answer jointly and severally to the holders for damage from such an issue |  |  | за штету из
+240.1 | o | OC | register and publish the increase of the basic capital by new contributions in accordance with the law on the registration of business entities |  |  |  | ~reg
+240.2 | d | LAW | the basic capital is increased on the day the increase is registered in the register of business entities

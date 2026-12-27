@@ -1,0 +1,280 @@
+# RS law on companies, čl. 293 to 337: joint-stock company: challenging decisions, management and executive board, audit, documents, end (MH-2576). Format and codes: rs_companies_norms.py.
+293.1.@ | d | LAW | besides the cases of čl. 236 st. 2, 241 st. 3, 247 st. 3, 248 st. 2 and 265 st. 3, a decision of the general meeting is null and void if $
+- a it was taken at a meeting not convened under čl. 272, unless all shareholders took part
+- b a shareholder whose vote should have been excluded under čl. 291 or was prohibited by law took part in it
+- v it was not put on the agenda under čl. 275
+- g its content breaches rules that exclusively or mainly protect the company's creditors or were made to protect the public interest
+- d it is contrary to morality
+- đ a final judgment on an action to challenge it declared it null and void
+*293.2 | p | person entitled to sue (ovlašćeni tužilac) | challenge a decision of the general meeting in the competent court | any of: a) the decision is null and void under st. 1; b) it was not taken in the way laid down by this Law, the founding act or statute; v) it is contrary to the law, founding act or statute; g) other cases laid down by this Law
+293.3 | p | SHR | bring the action of st. 2 | the shareholder voted against the decision at the meeting, or was not duly called to it, or was otherwise prevented from attending
+293.4 | p | BM | bring the action of st. 1 and 2
+293.5 | d | LAW | an action to challenge a decision does not prevent its registration |  |  | Тужба за...регистрацију
+293.5 | p | RC | postpone the entry | it assesses this as justified |  | регистарски суд може
+293.6 | p | C | order that a note of the dispute be registered | the challenged decision is registered; on the proposal of a person of st. 3 and 4
+*294.1 | p | person entitled to sue (ovlašćeni tužilac) | challenge the decision electing the director or members of the management board | besides čl. 293, any of: a) the board is composed contrary to the law, founding act or statute; b) a person not proposed in accordance with them was elected; v) more members were elected than the law or statute sets; g) the elected person did not meet the prescribed conditions at the time of election
+294.2 | d | LAW | st. 1 applies also to challenging the election of members of the audit committee, the internal auditor and members of the executive board
+*295.1 | p | person entitled to sue (ovlašćeni tužilac) | challenge the decision adopting the financial reports | besides čl. 293: a) the content of the reports is contrary to rules that exclusively or mainly protect the company's creditors; and b) the independent audit required by law was not made or was not made by authorised persons
+295.2 | d | LAW | challenging the decisions on establishing the financial reports or the management board's proposal of them entails challenging the decisions on the distribution of profit based on them
+*295a.1 | p | SHR | challenge the decision on the distribution of profit | besides čl. 293; the decision pays no dividend although it should have been paid in the circumstances in which the company operates; a) a positive assessment of a good businessman was obtained; b) a decision on paying a dividend was mandatory under the company's dividend policy, set by the standards of corporate governance
+*295a.2 | d | assessment of a good businessman (procjena dobrog privrednika) | is an assessment based on the independent auditor's opinion that paying the dividend would not lead to a) net assets lower than the basic capital increased by the reserves usable for payments and reduced by the amount to be put in reserves for the year of payment, or b) the company being unable to pay debts expected to fall due in the regular course of business
+295a.3 | p | SHR | bring the action of st. 1 | shareholders with a total share of at least 10 % in the basic capital | minority_share_percent_min=10
+*296 | d | LAW | a decision of the general meeting cannot be challenged if a) not acting under the founding act or statute causes a minor infringement of the rights of the plaintiff or another or has no significant legal consequence, b) the challenge substantially limits rights third persons acquired in good faith, and v) the ground is convening contrary to the law, founding act and statute that was remedied under čl. 273 and 274
+297.1 | o | plaintiff (tužilac) | bring the action to challenge a decision of the general meeting against the company
+297.2 | o | plaintiff (tužilac) | bring the action within 30 days of learning of the decision and at the latest within six months of its adoption, or within 90 days of its adoption for an open company whose shares are listed on the official stock-exchange market |  | deadline_days=30; deadline_from=learning of the decision; deadline_months_objective=6; deadline_days_objective_listed=90; deadline_objective_from=adoption of the decision
+297.3 | d | LAW | the time of st. 2 starts on the day after the general meeting was closed if the plaintiff was present, and otherwise on the day after the plaintiff could have learned of the decision
+297.4 | c | CEO | or a person authorised by the founding act represents the company in the action | the plaintiff is a shareholder |  | Акционарско друштво по...тужилац акционар
+297.4 | p | special proxy (poseban punomoćnik) | represent the company in the action, appointed by the general meeting under the founding act or statute or, in the circumstances of the case, by the court in non-contentious procedure | the plaintiff is a member of the management board |  | а када је тужбу
+297.5 | p | C | order the plaintiff to deposit security for the damage the action could cause to the company | on the company's request; at the court's free assessment
+297.6 | p | C | issue an interim measure to prevent the enforcement of the challenged decision | it is probable that its enforcement could cause considerable damage to the company
+297.7 | o | C | join several proceedings for challenging a decision of the general meeting |  |  | Ако се...спајају.
+297.7 | d | LAW | proceedings for challenging a decision of the general meeting are urgent |  |  | Поступак по тужби
+297.8 | p | C | set a reasonable time for bringing the challenged decision into line with the law, founding act or statute | it assesses this as necessary and possible |  | Суд може...и могуће
+297.8 | o | C | carry out the proceedings on the action | it does not assess the alignment as necessary and possible, or the decision was not aligned in the time set |  | у противном
+297.9 | o | C | set a time for the management board to provide evidence | the company objects that the infringement is minor or has no significant legal consequence under čl. 296 |  | У случају да...доказе.
+297.9 | o | C | reject the objection and continue as if it had not been made | the management board does not act in the time set |  | Уколико управни
+297.10 | p | SHR | be an intervener in the dispute
+297.11 | d | LAW | a judgment annulling a decision of the general meeting has effect for and against every shareholder and binds relations between shareholders and the company and between the company and the members of its bodies
+297.12 | o | plaintiff (tužilac) | answer jointly and severally to the company for the damage caused | the action was refused for lack of grounds; the plaintiff brought it in bad faith or by gross negligence
+297.13 | o | C | deliver ex officio to the registration court the judgment declaring the decision null and void, for registration and publication in the same way as the decision | the challenged decision was registered
+297.14 | o | JSC | submit to the register with the judgment the full text of the notarised amended founding act, taking account of the judgment and all amendments so far | the challenged decision concerns a change of the founding act
+298.1 | o | CC | have a director or a management board
+298.2 | o | OC | have a management board
+298.3 | d | LAW | the provisions on the management board of an open company apply also to the director of a closed company | the closed company has no management board
+299.1 | o | FA | sets the number of members of the management board of an open company
+299.2 | o | OC | have a management board of at least three and at most 15 members |  | members_min=3; members_max=15
+300.1.@ | o | SHR | $
+- a elect the members of the management board at the annual meeting
+300.1.@ | p | SHR | $
+- b elect the members of the management board at any extraordinary meeting | convened for that election
+300.2 | p | B; SHR; appointments committee (komisija za imenovanje), if formed | propose candidates for members of the management board (authorised proposers)
+300.3 | d | SHR | has for each member of the management board as many votes as shares held
+300.4 | d | OC | elects the members of the management board by cumulative voting | the founding act or statute does not provide otherwise
+300.5 | d | cumulative voting (kumulativno glasanje) | is voting in which each shareholder or proxy multiplies its votes by the number of board members elected and may give all votes to one candidate or distribute them without limit among all candidates
+300.6 | p | FA; ST | provide for cumulative voting for the management board of a closed company
+301.1 | o | OC | have in the management board a majority of non-executive members, at least two of them independent | its shares are listed on the official stock-exchange market | independent_members_min=2
+301.2 | o | authorised proposers (ovlašćeni predlagači) | propose at least three candidates for non-executive members of the management board |  | candidates_min=3
+*301.3 | d | independent member of the management board (nezavisni član) | is a person who, alone or with family members, in the two previous years: a) was not employed by the company; b) did not pay to or receive from it more than 20.000 KM; v) does not own, directly or indirectly, more than 10 % of a person that paid to or received from the company more than that amount; g) does not hold, directly or indirectly, with affiliated persons, shares of more than 10 % of the basic capital; d) was not director or management board member, except as an independent member; đ) was not the company's independent auditor |  | lookback_years=2; amount_km_max=20000; capital_share_percent_max=10
+301.4 | d | non-executive member of the management board (neizvršni član) | is a person who is not a member of the executive board
+302.1 | d | DIR; BM | has a term of at most five years, with possible re-election, which may end at any annual meeting if the annual business report is not adopted | includes members elected to a vacant place | term_years_max=5
+302.2 | o | B | fill a vacant place by co-optation at its next session | the founding act or statute does not provide otherwise
+302.3 | o | remaining members of the management board (preostali članovi upravnog odbora) | convene the general meeting to fill the vacant places | the number of members falls below half of that set in the founding act or statute; the board does not fill the places under st. 2
+303.1 | c | B | elects its president from among its members by a majority of all members | unless the founding act or statute sets another majority | majority=majority of all members
+303.2 | p | B | dismiss its president and elect a new one at any time
+303.3 | p | PR | have the rights and duties of the president of the company | the founding act and statute so provide
+303.4 | o | PR | convenes and chairs the sessions of the board and answers for keeping the minutes
+303.5 | o | another member of the board elected by a majority of those present | chairs the sessions | until the president is elected, or in the president's absence
+304.1.@ | c | B | $
+- a manages the development and strategy of the company and supervises the executive directors and administration
+- b establishes or approves the business plan
+- v adopts the six-monthly financial reports
+- g convenes the general meeting and establishes the proposed agenda
+- d gives and revokes procuration (prokura)
+- đ establishes proposals of decisions of the general meeting and controls their implementation
+- e issues shares within the limit of the founding act and this Law
+- ž issues convertible bonds, bonds, warrants or other securities within the limit of the founding act and this Law
+- z elects and dismisses the executive directors, approves the conditions of their contracts and sets their remuneration
+- i sets the amount and day of the dividend and the day and procedure of payment | the founding act authorises it
+- j decides on other matters under this Law, the founding act or statute
+304.2 | d | LAW | matters of the management board's competence may be transferred to the general meeting only by decision of the management board | the founding act or statute does not provide otherwise
+305 | o | DIR; B | answer for keeping the business books and for internal supervision of business in accordance with the law
+306.1 | o | B | hold at least four regular sessions a year, one of them at the latest 60 days before the annual general meeting |  | frequency_per_year_min=4; deadline_days_before=60
+306.2 | p | PR | convene extraordinary sessions on its own initiative or on the request of one third of the members |  | board_share_min=1/3 | Поред редовних...управног одбора.
+306.2 | p | one third of the members of the management board | convene the session | the president does not convene it on their written request |  | Ако предсједник
+306.3 | o | PR | deliver the written call to all members at the latest ten days before an extraordinary session | except urgent cases set by the statute, when the time may be shorter | deadline_days_before=10 | Писани позив...и краћи.
+306.3 | d | LAW | the presence of a member not duly called remedies the defect in convening | unless the member attends to object to the unlawful convening |  | Присуство члана
+306.4 | p | B | adopt rules of procedure on its work | unless this is laid down by the founding act or statute
+306.5 | p | PR | deliver the call and all materials by e-mail | the board's rules of procedure, the founding act or statute so provide
+307.1 | p | B | hold sessions by conference call or other audio and visual equipment, the participants being deemed present | all participants can hear and talk to each other; the founding act or statute does not exclude it
+307.2 | p | B | take without a session any decision it may take at a session | the founding act or statute provides that the board decides at sessions; no member expresses disagreement in writing
+308.1 | p | B | form two committees with at least three members for insight, research, recommendations or other acts within its competence | open company whose shares are listed on the official stock-exchange market | members_min=3; count_max=2
+308.2 | o | committees of the management board (komisije upravnog odbora) | decide by a majority of the votes of all members
+*308.3 | d | committees of the management board (komisije upravnog odbora) | are a) the appointments committee, which proposes members of the management board or executive board and gives recommendations on them, also for the agenda of the next annual meeting, and b) the remuneration committee, which proposes the policy on remuneration of the management board, executive board and internal auditors and recommends the amount for each member, taking account of total remuneration, pay, rewards, expenses and employees' earnings and the statutory standards
+308.4 | d | LAW | the conditions of election, number, term, dismissal, remuneration, sessions and other matters of status of committee members are laid down by decision of the management board or the statute
+309.1 | o | B | adopt a written code of conduct or accept the corporate governance standards of the Securities Commission, covering at least the expertise and independence of directors or board members, moral standards, their responsibility including attendance and care in studying materials, rules on publishing and disclosing conflicts of interest, remuneration policy, succession planning for board and executive board members and other important governance matters | open joint-stock company
+309.2 | o | JSC | publish the code of conduct on its website and make it available in print to every shareholder who asks for it
+309.3 | o | B | give at each annual meeting, in the annual business report, a statement on the compliance of the organisation and work with the code of conduct and explain any non-compliance
+309.4.@ | o | report of st. 3 (izvještaj) | contains at least $
+- a data on the code of conduct the company must apply or the corporate governance standards it applies voluntarily
+- b whether it departs from the code and why
+- v the basic features of internal supervision and risk management for financial reporting
+- g data on affiliated persons
+- d data on the directors, board members and members of its committees
+310.1 | d | B | the quorum is a majority of all members | unless the founding act or statute sets a higher number | quorum=majority of all members
+310.2 | d | B | a decision is deemed taken if a majority of the members present vote for it | unless the founding act or statute sets a higher number | majority=majority of members present
+310.3 | o | B | enter its decisions without delay in the book of decisions
+310.4 | d | LAW | decisions of the management board enter into force on the day they are taken
+310.5 | d | PR | has the casting vote | the votes are equally divided; the founding act or statute does not provide otherwise
+311 | d | LAW | the provisions excluding a shareholder's vote in the general meeting apply accordingly to a member's vote in the management board
+312.1 | o | B | keep minutes of its sessions, submitted to it for adoption at the next session |  |  | На сједницама...сједници.
+312.1 | o | PMB or the person who chaired the session; keeper of the minutes (zapisničar) | sign the minutes |  |  | Записник потписују
+312.2 | o | B | draw up the minutes within ten days |  | deadline_days=10; deadline_from=the session
+312.3 | o | minutes of the management board (zapisnik) | contain the time and place, the members present and absent, the agenda, the matters voted on and the result of each vote, a summary of the debate with the name of each member voting "for", "against" or abstaining, and the decisions
+312.4 | d | LAW | failure to act under st. 1 to 3 does not affect the validity of other acts and decisions stated in the minutes
+313.1 | p | JSC | have one or more executive directors, their number being set by the founding act or statute
+313.2 | c | ED | run the company's business and are its legal representatives | unless the founding act or statute provides that only certain executive directors represent the company
+313.3 | o | B | appoint one of the executive directors as general director | the company has several executive directors
+313.4 | d | ED | are elected from the members of the management board or other persons; those elected from the board must be fewer than half of its members
+313.5 | o | JSC | form an executive board | it has more than two executive directors | executive_directors_above=2
+313.6 | c | EB | carries out the decisions of the management board and deals with all matters of running the business and current affairs | except matters of the management board and the general meeting
+313.7 | o | EB | respect all limits on its powers laid down by the law, the founding act or any decision of the general meeting or management board
+313.8 | p | FA; ST; B | set special functions, powers, duties and titles of executive board members and special procedures for its sessions and decisions
+313.9 | p | B | dismiss members of the executive board at any time, with or without a special reason | in the board's assessment it is in the best interest of the company; the dismissal cannot infringe the contractual rights of the person dismissed
+313.10 | d | LAW | the provisions on the executive board apply accordingly to executive directors
+314.1 | c | B | elects the general director
+314.2 | d | CEO | is the president of the executive board | the company has an executive board
+314.3 | o | CEO | convenes and chairs the sessions of the executive board, organises its work and sees to the minutes
+314.4 | c | CEO | represents the company without a special power of attorney | after entry in the register of business entities
+314.5 | p | other members of the management board or executive board | represent the company besides the general director | the founding act so provides
+314.6 | p | persons representing the company (lica iz st. 4 i 5) | act individually | several persons represent the company; the founding act does not provide otherwise and this is registered and published |  |  | ~reg
+314.7 | p | B | dismiss the general director in the way and procedure of čl. 313 st. 9
+315.1.@ | o | B | $
+- a report to the general meeting on the intended business policy and other principal matters of running the business, including departures from earlier ones and the reasons, at least once a year |  | frequency_per_year_min=1
+- b report on the economy, profitability and solvency of the company at the annual meeting
+- v report on the business and financial position and, in case of loss, propose measures to cover it
+- g report on important business events or transactions that could be of great importance for profitability and solvency, so that the meeting can take a position in time
+315.2 | d | LAW | the report of st. 1 has the same content for the parent company and all controlled companies
+315.3 | o | B | deliver reports on other matters important for the business | on the request of the general meeting
+315.4 | o | B | draw up its reports to the general meeting in writing, complete and true
+315.5 | p | B; BM | ask the executive board at any time for information on transactions that could have a greater influence on the business and relations with other companies and on any other matter under this Law
+315.6 | o | EB | inform the management board constantly and fully on the matters of st. 5
+316.1 | x | independent members of the management board (nezavisni članovi) | be employed by the company
+316.2 | d | EB | its members are employed by the company
+316.3 | p | non-executive members of the management board (neizvršni članovi) | be employed by the company
+316.4 | o | members of the management board not employed by the company | carry out their duties on the basis of a special contract with the company setting the remuneration and other mutual rights and duties
+316.5 | c | GM | gives prior consent to the contract of st. 4
+316.6 | c | GM | approves the contract with members of the executive board that has the elements of st. 4 |  |  | Уговор са...скупштина акционара.
+316.6 | o | OC | publish the remuneration paid to each member of the management board and executive board in accordance with the law |  |  | У случају отвореног
+317.1 | p | BM; member of the executive board | resign at any time by written notice to the management board or its president
+317.2 | d | LAW | the resignation has effect from the day it is submitted | unless it states a later date
+317.3 | d | LAW | membership of the management board ends by resignation; no special decision of a body of the company is needed
+317.4 | p | member who resigned | revoke the resignation only with the consent of the management board
+317.5 | d | LAW | st. 1 to 4 apply also to the resignation of a member of the executive board
+318.1 | p | GM | dismiss a member of the management board, with or without reasons | the shareholders consider it in the best interest of the company
+*318.2 | d | LAW | the dismissal of a management board member has effect if approved by at least a majority of the votes of the shares voting for the election of the board member | a) the notice of the general meeting under čl. 272 st. 5 states that its purpose is, among others, a vote on the dismissal; b) with cumulative voting and not all members dismissed, the votes for dismissal would suffice for election in cumulative voting for the whole board | majority=majority of votes of shares voting for the election of board members
+318.3 | d | LAW | the dismissal cannot infringe rights unconnected with membership that the member may have after it under a contract with the company; election or status as a member cannot be a ground for any such right
+318.4 | p | B | dismiss a member of the executive board, with or without reasons | the board believes it is in the best interest of the company; st. 3 applies
+319.1 | d | BM | is deemed to agree with a decision taken at a session it attends | unless it expresses disagreement and enters it in the minutes |  | Члан управног...записник сједнице.
+319.1 | d | person not present at the session (lice koje nije prisutno) | is deemed to agree with the decision | unless it states disagreement in writing to the person who chaired or kept the minutes, at once after being informed of the decision |  | Лице које није
+*319.2 | o | B; EB | the members answer to the company for damage caused by breach of duty | in particular if, in breach of law, they a) returned a contribution to a shareholder; b) paid interest or dividends to a shareholder; v) caused the company to subscribe, pledge, acquire and cancel own shares or withdraw and cancel shares; g) granted a loan or credit; d) made a payment during liquidation; đ) caused the company to do business after the decision on its end, except business needed for liquidation or bankruptcy; e) breached the duties of čl. 32 to 34, 36 and 38
+319.3 | d | LAW | a breach of duty of st. 2 is a ground for dismissing members of the management board and executive board
+320.1 | p | FA; ST | provide that an open company has internal audit and an audit committee |  |  | Оснивачким актом или статутом отвореног акционарског друштва може се одредити
+320.1 | o | FA; ST | provide that the company has internal audit | open company whose shares are listed on the official stock-exchange market |  | а код отвореног...интерну ревизију
+320.2 | p | FA; ST | provide that a closed company has an internal auditor or an audit committee
+321.1 | o | AU | has at least three members and an odd number of members |  | members_min=3
+321.2 | d | IA | is a person employed by the company who meets the conditions of the company's act
+322.1 | c | GM | elects the members of the audit committee from independent persons not affiliated with the company, under the conditions of the company's acts
+322.2 | d | LAW | the first members of the audit committee are appointed by the founding act or a special decision of the founders
+322.3 | p | general meeting of members of the company (skupština članova društva) | dismiss members of the audit committee, with or without stating reasons
+322.4 | d | LAW | members of the audit committee are dismissed in the same way as they were elected
+322.5 | d | LAW | the dismissal does not affect rights the members have after it under a special contract with the company; the contract cannot exclude the company's right of st. 3
+323.1.@ | c | AU | $
+- a adopts the work plan of internal audit
+- b considers its reports and gives recommendations
+- v reports to the management board on carrying out the recommendations
+- g reports to the general meeting on accounting, reports and financial business of the company and its affiliated companies
+- d states its view on the proposed decision on the distribution of profit
+- đ reports on compliance with statutory and other regulatory requirements
+- e proposes the independent auditor to the general meeting | the company must have its financial reports audited
+323.2.@ | o | IA | $
+- a control and report to the audit committee on the credibility and completeness of financial reports
+- b control and report to it on the information given to shareholders
+- v control and report to it on contracts between the company and members of the management board and affiliated persons
+- d control compliance with the code of conduct
+- đ control the handling of objections of shareholders, members of bodies or others on a) to d)
+323.3 | o | AU | report to the shareholders at each annual meeting, and at an extraordinary one when it considers it appropriate and necessary or the management board asks for it
+323.4 | p | IA | examine all documents of the company, check their credibility and data, demand reports and explanations from the management board and employees and examine the state of the company's property
+323.5 | o | AU | deliver a special report to the general meeting on contracts between the company and affiliated persons
+323.6 | p | IA; AU | engage other experts and set reasonable remuneration for them
+323.7 | o | IA; AU | carry out the work of st. 1 to 6 and other work in accordance with the law, founding act and statute
+323.8 | o | IA | carry out the work of st. 1 | a closed company has internal audit but no audit committee
+323.9 | o | IA | deliver the reports of st. 2 to the general meeting | a closed company has internal audit but no audit committee
+324.1 | o | OC | have an independent auditor whose position and powers are laid down by the law on accounting and auditing |  |  |  | ~acc
+324.2 | o | GM | elect the independent auditor of an open company at the regular annual meeting of the current year for the audit of the reports of the next business year
+324.3 | p | IND | be elected for a period set under the law on accounting and auditing |  |  |  | ~acc
+324.4 | o | JSC | inform the independent auditor of the general meeting or of decision-making without a session at the same time as the shareholders, so that it can take part
+325.1 | p | GM | elect an expert commissioner to examine the financial reports and business books of the last three years | on the proposal of minority shareholders holding at least 20 % of the shares of the basic capital | minority_share_percent_min=20; lookback_years=3 | На приједлог...три године.
+325.1 | x | BM | vote on the election of the expert commissioner in its own or another's name | the examination concerns the work of the board or a member of it, or is connected with starting a court dispute between the company and any of them |  | У гласању
+325.2 | o | C | appoint one or more expert commissioners in non-contentious procedure | the general meeting did not elect one on the request of the shareholders of st. 1; on their request; a breach of the law or founding act is made probable
+325.3 | o | SHR | submit the request of st. 2 to the court within 15 days |  | deadline_days=15; deadline_from=the general meeting at which the proposal was refused
+325.4 | o | C | take statements of the management board members before appointing the expert commissioner
+325.5 | p | C | make the appointment conditional on appropriate security deposited by the applicant
+325.6 | d | EC | may be an auditor who meets the conditions of the law on accounting and auditing |  |  |  | ~acc
+325.7 | d | LAW | the term, rights, duties, liability and other matters of status of the expert commissioner are laid down in the statute or the decision on the election
+325.8 | p | C | order the Central Registry in non-contentious procedure to note a prohibition of transfer of the shares of the shareholder who started the proceedings for appointing the expert commissioner, until the commissioner's work ends | on the request of the company
+326.1 | p | EC | examine the business books and documents and ask for information and statements from management board members and employees to establish the state of business |  |  | Стручни повјереник...у друштву.
+326.1 | o | persons asked for information by the expert commissioner | give the information and statements without delay and truthfully |  |  | Лица од којих
+326.2 | c | GM | sets the remuneration of the expert commissioner it elects |  |  | Накнаду за...одређује скупштина
+326.2 | c | C | sets the remuneration of the expert commissioner it appoints |  |  | а накнаду за
+327.1 | o | EC | deliver the report on the special audit without delay to the management board and the audit committee
+327.2 | p | SHR | inspect the expert commissioner's report and the documents attached | the shareholders requested the appointment from the court
+327.3 | o | JSC | make the report and documents available on its business premises to interested persons entitled to inspect them
+327.4 | o | B; AU | submit the expert commissioner's report to the next general meeting and ask it to decide on it after it is read in full
+327.5 | o | JSC | convene an extraordinary general meeting without delay | the report shows substantial breaches of the law, founding act or statute |  | Ако из...скупштина акционара.
+327.5 | p | C | order the company to hold a general meeting in a set time | on the basis of the expert commissioner's findings; on the request of the minority shareholders of čl. 268 st. 1 v) |  | На основу налаза
+327.6 | o | B; AU | state their view at the general meeting on all irregularities established and on the measures proposed by the expert commissioner or intended by themselves | the general meeting discusses the findings |  | На скупштини...предузму.
+327.6 | o | B | state its view also on the company's right to compensation of damage | the general meeting discusses the findings |  | Управни одбор акционарског
+327.7 | d | LAW | the request for the special audit is deemed unjustified | the report establishes that the financial reports are correct or the business books properly kept
+327.8 | o | SHR | answer jointly and severally to the company for the damage caused | the case of st. 7; the shareholders asked for the special audit in bad faith or by gross negligence
+328.1 | p | OC | have a secretary, elected by the management board
+328.2 | o | ST | sets the term of the secretary of an open company
+328.3 | d | LAW | the pay and other rights of the secretary are laid down by a contract with the management board, on the proposal of its president
+328.4 | o | SEC | answers for keeping the books of shareholders, preparing the sessions and keeping the minutes of the general meeting, management board, executive board and audit committee, the registers of minutes, and keeping the documents laid down by this Law and the statute | except financial reports
+328.5 | o | SEC | answers for organising the work and following the implementation of the decisions of the general meeting, management board and audit committee
+*329 | p | B | amend the founding act without a general meeting | the amendments concern a) a change of persons authorised to represent the company or other changes that do not affect the rights of any shareholder, and b) an increase of the number of issued shares and of basic capital by shares issued by the management board under čl. 200 st. 4 to 6
+330.1 | p | GM | amend the founding act by a two-thirds majority of those present and those voting in writing holding voting shares | on the proposal of the management board; the conditions of čl. 283 are met | majority=two thirds of the votes present and cast in writing
+330.2 | o | B | deliver with the proposal a written explanation, a statement that the amendments will be on the agenda, and a notice of the right of dissenting shareholders to the value of their shares | the notice: if the amendments reduce shareholders' rights under the founding act and this Law
+330.3 | d | LAW | the amendment is deemed adopted if a qualified majority of each class entitled to a group vote and the qualified majority of čl. 284 st. 2 voted for it | holders of preferred shares have the right to vote as a class on amendments of the founding act
+330.4 | p | GM | authorise the management board to draw up a consolidated text of the founding act on the basis of the decisions adopted
+331.1 | d | LAW | amendments of the founding act are deemed made on the day of adoption
+331.2 | o | JSC | register and publish the amendments in accordance with the law and attach to the application a consolidated text with a notary's certificate that the amended provisions agree with the decision
+332.@ | p | SHR | holders of any class vote as a group on $
+- a increasing or reducing the authorised shares of the class
+- b changing any right or privilege of the class
+- v rights of holders of other shares to exchange or convert them into shares of the class
+- g changing the shares of the class into a different number or another class
+- d issuing a new class with rights superior or substantially equal, or raising the rights of a class that is or becomes equal or superior to it
+- đ limiting or denying the existing priority right
+- e cancelling or otherwise affecting cumulative dividends of the class
+- ž limiting or denying the voting right of the class
+- z other changes affecting the rights or preferences of the class
+333.1.@ | o | JSC | keep $
+- a the engrossment of the founding act and its amendments
+- b the statute, if any, and its amendments
+- v the registration decision
+- g internal documents approved by the general meeting and other bodies
+- d the act forming each business unit and agency
+- đ documents proving ownership and other rights
+- e minutes and decisions of the general meeting and management board
+- ž financial and business reports and the independent auditor's report
+- z a list with names and addresses of the management board members and persons authorised to represent the company, jointly or individually
+- i a list with names and addresses of the audit committee, internal auditor and independent auditor, if any
+333.2 | o | JSC | keep the documents of st. 1 at its seat
+333.3 | o | JSC | keep the engrossment of the founding act and its amendments permanently |  |  | Акционарско друштво...трајно
+333.3 | o | JSC | keep the other documents of st. 1 at least five years, and after that under the rules on archives |  | retention_years_min=5 | а остала документа
+334.1 | o | body competent for running the company's business (organ nadležan za vođenje poslova) | make the documents of čl. 333 st. 1 a) to g) and i) and the financial reports available to every shareholder, and to a former shareholder for the period of holding shares, for inspection and copying at their own cost during working hours | on written request
+334.2 | d | LAW | the obligation of st. 1 is deemed fulfilled | the company enables free access to and downloading of the documents from its website without charge
+334.3 | d | LAW | the shareholder's right of st. 1 may be limited only as far as needed for the usual identification of the shareholder
+335.1 | p | person entitled to inspect (lice koje ima pravo na uvid) | ask the court in non-contentious procedure to enable the exercise of the right | the management board members refuse to make the documents available within five days | deadline_days=5; deadline_from=submission of the written request
+335.2 | o | C | decide on the request within three days |  | deadline_days=3; deadline_from=submission of the request
+335.3 | x | person with access to the documents | publish and use them in a way that would harm the company or its reputation | except st. 4
+335.4 | p | person with access to the documents | publish the documents and confidential information | the law so provides
+336.@ | d | JSC | ends $
+- a by expiry of the time it was founded for
+- b by a final decision of the general meeting taken by a qualified majority
+- v by a final decision of the competent court ordering deletion ex officio
+- g by the bankruptcy court's decision opening and closing bankruptcy that refuses to open the main proceedings because the estate cannot cover the costs
+- d by bankruptcy
+- đ in other cases laid down by the law and the founding act as a ground for its end
+*337.1 | p | C | order the end of the company or other measures | on the request of minority shareholders holding at least 20 % of the shares of the basic capital; any of: a) the management board members cannot run the business because of a division or other reasons and the shareholders cannot end the blockade; b) the shareholders are deadlocked and at two or more consecutive annual meetings failed to elect the management board; v) the members of the management board or other bodies act unlawfully or dishonestly towards the applicants; g) the company's property is wasted and reduced | minority_share_percent_min=20; consecutive_meetings_min=2
+337.2 | p | C | start proceedings for the end of the company or, if the ground can be removed, leave it up to one year to remove the irregularities | on the request of st. 1 | deadline_years_max=1
+337.3 | d | LAW | proceedings for the end of the company by liquidation are started, and the court may appoint the liquidation trustee | the irregularities are not removed in the time of st. 2
+337.4.@ | p | C | order one or more measures, in particular $ | the court does not start proceedings for the end of the company
+- a dismissal of any member of the management or executive board
+- b election of a member of either
+- v appointment of a temporary representative
+- g independent audit of the accounts and an inventory of property
+- d payment of a dividend
+- đ purchase by the company of the applicants' shares at the value the court sets on the finding of an independent valuer
+- e compensation of damage to any person who suffered it
+337.5 | o | SHR | submit the request of st. 1 against the company | minority shareholders

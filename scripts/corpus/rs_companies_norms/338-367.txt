@@ -1,0 +1,115 @@
+# RS law on companies, čl. 338 to 367: voluntary liquidation; connected companies (MH-2576). Format and codes: rs_companies_norms.py.
+338.@ | d | voluntary liquidation (dobrovoljna likvidacija) | is carried out under this Law when the company has enough funds to cover all its obligations, in particular $
+- a if the natural and other conditions for the activity cease to exist
+- b by expiry of the time it was founded for
+- v if the partners, members or shareholders so decide
+339.1.@ | c | partners of a general partnership (ortaci) | $
+- a decide on liquidation unanimously | unless the founding act provides for a majority of votes | majority=unanimity
+339.1.@ | c | general partners of a limited partnership (komplementari) | $
+- b decide on liquidation unanimously | unless the founding act provides for a majority of votes | majority=unanimity
+339.1.@ | c | general meeting of members of a limited liability company (skupština članova) | $
+- v decides on liquidation under čl. 141 st. 2
+339.1.@ | c | GM | $
+- g decides on liquidation by a qualified majority under čl. 284 st. 2 |  | majority=2/3 of votes present and cast in writing
+339.2 | d | LAW | the provisions of this Law, the founding act, contract of partners or members and statute on notice and decision-making apply also to deciding on liquidation
+340 | o | CO | register and publish the decision starting liquidation in accordance with the law on the registration of business entities |  |  |  | ~reg
+341.1 | o | CO | deliver to known creditors a written notice with a copy of the registration application on starting the end of the company by liquidation
+341.2.@ | o | notice to known creditors (obavještenje) | contains in particular $
+- a the postal address for reporting claims
+- b the time in which the company must receive the report, not shorter than 120 days from delivery of the notice |  | deadline_days_min=120; deadline_from=delivery of the written notice
+- v a warning that the claim will be precluded if not reported in time
+341.3 | d | claim against a company in liquidation (potraživanje) | is precluded if it was not reported in the time of st. 2 b), or if the creditor whose claim was disputed does not start court proceedings within 30 days |  | deadline_days=30; deadline_from=receipt of the decision disputing the claim
+341.4 | d | LAW | st. 3 does not cover a claim that arose after the decision on liquidation took effect
+342.1 | o | LIQ | publish a notice of the decision on liquidation in accordance with čl. 340
+342.2.@ | o | notice of liquidation (obavještenje) | $
+- a is published at least three times at intervals of at least 15 and at most 30 days |  | publications_min=3; interval_days_min=15; interval_days_max=30
+- b refers to this article
+- v contains the postal address for reporting claims
+- g warns that the claim will be precluded if the creditor does not report it or start court proceedings
+342.3.@ | d | claims of creditors (potraživanja povjerilaca) | $
+- a are precluded if not reported within 30 days of the last notice |  | deadline_days=30; deadline_from=publication of the last notice
+- b are precluded if disputed and the creditors do not start proceedings in the competent court within 30 days |  | deadline_days=30; deadline_from=receipt of the notice disputing the claims
+343.1 | x | LIQ | undertake new business; only business connected with liquidation, such as sale of property, payment of creditors, collection of claims and other business needed for liquidation
+343.2 | x | LIQ | pay dividends or distribute property to partners, members or shareholders before all claims of creditors are paid
+344.1 | c | persons who had the same powers before liquidation | run the business in liquidation | the company does not choose another person or persons
+344.2 | d | LA | is the person or persons with powers in the liquidation of the company
+344.3 | p | C | appoint another liquidation trustee to replace the one chosen by the company or to act jointly | on the request of any person of st. 1; for justified reasons
+345 | p | LA | be dismissed in the same way as chosen or appointed
+346 | o | LIQ | register and publish the choice, appointment or dismissal of the liquidation trustee in accordance with the law on the registration of business entities |  |  |  | ~reg
+347.1 | o | LA | complete the current business, collect claims, settle obligations and turn the company's property into money
+347.2 | o | LA | answers for running the company's business within its powers
+347.3 | c | LA | represents the company in liquidation
+348.1 | o | LA | draw up the opening liquidation balance sheet within 60 days and submit it to the partners or general partners or the meeting of members or shareholders for adoption |  | deadline_days=60; deadline_from=opening of the liquidation | Ликвидациони управник...усвајање.
+348.1 | o | opening liquidation balance sheet (početni likvidacioni bilans stanja) | states the assets and liabilities, the acts needed for the liquidation and the time needed to complete it |  |  | У билансу стања
+348.2 | o | LA | include all property of the company in the balance sheet at its market price or estimated value
+348.3 | o | LA | submit an interim report on its acts, with the reasons why the liquidation goes on, and a financial report, after each business year in the time laid down by the law on accounting and auditing |  |  |  | ~acc
+349.1 | o | LA | stop the liquidation at once and start bankruptcy proceedings | it establishes that the property is not enough to satisfy all claims of creditors
+349.2 | o | LA | inform the register of business entities for registration and publication | the liquidation was stopped under st. 1 |  |  | ~reg
+350.1 | o | LA | draw up a report on the liquidation, the final liquidation balance sheet and a proposal for dividing the liquidation remainder | after the debts are settled
+350.2 | o | final liquidation balance sheet (završni likvidacioni bilans) | shows the sources of income and their use, the property sold and the income from it, whether matters remain to be settled and a proposal for them, the costs of liquidation and the trustee's remuneration
+350.3 | c | partners; meeting of members or shareholders | adopt the report and final liquidation balance sheet | the decision starting the liquidation or the court's decision does not provide otherwise
+351.1 | o | LA | distribute the property left after the claims of creditors and other claims to the partners, members and shareholders
+*351.2 | o | LA | distribute by priority: a) to partners, members or holders of preferred shares with a right of priority in liquidation, b) to partners and members in proportion to their shares and to shareholders in proportion to the shares held | the founding act, contract of members or partners, statute or the competent court's decision does not provide otherwise
+351.3 | o | limited partners, members of a limited liability company and shareholders | return payments received in good faith after the company followed the procedure of čl. 341 and/or 342 | this is needed to satisfy the company's creditors
+351.4 | o | LA | postpone the distribution until the final settlement of the dispute | a dispute on the distribution of property to partners, members or shareholders; unless the court decides otherwise
+352.1 | p | LA | receive appropriate reimbursement of costs and remuneration for work |  |  | Ликвидациони управник...за рад.
+352.1 | c | partners; meeting of members or shareholders; C | set the costs and remuneration, the court in case of a dispute |  |  | Висину трошкова
+352.2 | d | LA | is deemed a creditor of the company in liquidation for the claims of st. 1
+352.3 | o | LIQ | pay the trustee's costs and remuneration during the liquidation | this does not affect settling obligations to creditors
+353.1 | o | LA | deliver the reports and decisions without delay to the company's seat and the register, with the request that the company be deleted | the liquidation is completed; the partners, general partners or the meeting of members or shareholders approved the financial report as of the end of liquidation and the report on its conduct |  |  | ~reg
+353.2 | o | LA | complete the procedure under st. 1 without approval of the reports | after the liquidation the partners or general partners do not meet, or the meeting of members or shareholders is not held for lack of a quorum
+353.3 | d | LAW | the business books and documents of a company ended by liquidation are kept under the rules on archives
+353.4 | o | LA | register who keeps the business books and documents in accordance with the law on the registration of business entities | ~n |  |  | ~reg
+353.5 | p | interested persons (zainteresovana lica) | inspect the books and documents of a company ended by liquidation that are public and accessible under the law
+353.6 | o | C | appoint the former or a new liquidation trustee again | it is later established that further acts are needed; on the proposal of a person with a legal interest
+354.1 | o | LA | answer to partners, members, shareholders and creditors for damage caused in carrying out its duties, under čl. 32 to 34, 36 and 37
+354.2 | d | LA | does not answer to creditors, partners, members or shareholders for losses, obligations or falls in value resulting from conscientious and reasonable business decisions on the liquidation
+354.3 | d | LAW | claims for the trustee's liability of st. 1 become time-barred in one year |  | limitation_years=1; limitation_from=deletion of the company from the register of business entities
+354.4 | o | LA | answer jointly and severally | several liquidation trustees are responsible for the same damage
+355.1 | o | partners of a general partnership; general partners of a limited partnership | answer jointly and severally for unsettled obligations of the company | after the liquidation and the deletion of the company from the register
+355.2 | o | limited partners; members of a limited liability company; SHR | answer jointly and severally for unsettled obligations of the company up to the amount received from the liquidation remainder | after the liquidation and the deletion of the company from the register
+356 | o | RC | inform the tax authority of the deletion of the company from the register
+*357.1 | d | affiliated companies (povezana privredna društva) | are two or more companies connected a) by a share in the basic capital or partnership shares (connected by capital), b) by contract, v) by capital and contract (mixed)
+357.2 | d | affiliated companies (povezana privredna društva) | comprise one parent (controlling) company and one or more controlled (subordinate) companies
+357.3 | d | affiliated companies (povezana privredna društva) | are organised as a concern, holding, group of companies or another form under this Law
+357.4 | d | concern (koncern) | is affiliated companies whose parent company has as its main activity a business activity besides managing the controlled companies
+357.5 | d | holding | is affiliated companies whose parent company has only the activity of managing and financing the controlled companies
+357.6 | d | group of companies (grupa društava) | is affiliated companies whose parent company carries out the activities of st. 4 and 5
+357.7 | p | CO | connect by contract in other forms of association (consortium, cluster, business union, business system, pool etc.) to ease and promote their activities, without the members making a profit from it; the association may be founded without basic capital
+357.8 | x | CO | affiliate contrary to the rules on the protection of competition |  |  |  | ~comp
+*358.1 | d | controlling member or shareholder (kontrolni član, kontrolni akcionar) | is a person who alone or acting in concert a) has more than 50 % of the voting rights in the company on the basis of ordinary shares (majority share) and b) otherwise exercises controlling influence on the management and business as a member or shareholder or under a contract |  | votes_percent_above=50
+358.2 | d | person with a significant share (značajno učešće) | is a person who alone or with others has more than 20 % of the votes in the company's meeting |  | votes_percent_above=20
+*359.1 | d | acting in concert (zajedničko djelovanje) | is a) an act of two or more persons under an agreement to acquire, cede or exercise voting rights in a company and b) the use of voting rights to exercise joint influence on management, business operations or the election of statutory bodies (or most of their members), or such influence in another way
+*359.2 | d | persons acting in concert (lica koja djeluju zajedno) | are a) a legal person and its management body or a member of it, persons directly subordinate to its management or executive board, its representatives and liquidation trustees and persons affiliated with them, and b) persons that form affiliated companies
+*359.3 | d | persons acting in concert (lica koja djeluju zajedno) | are a) a limited liability company and its members or only its members, b) a general partnership and its partners or only its partners, v) a limited partnership and its general partners or all its partners, g) affiliated persons, d) other companies and forms of organisation under the law on their position
+360.1 | o | company or person that becomes or ceases to be the controlling member or shareholder | inform that company, the Securities Commission and the authority for the protection of competition |  |  |  | ~comp
+360.2 | d | LAW | the obligation of st. 1 exists also in other situations under the securities market law |  |  |  | ~sec
+361 | o | controlled company (zavisno društvo) | state the parent company's business name in its business name, memorandum and other business documents | a special law does not provide otherwise
+362.1 | d | LAW | čl. 32 to 34, 36 and 37 apply to the liability of the parent company to the controlled company
+362.2 | o | directors of the parent company (direktori matičnog društva) | answer to the controlled company under čl. 32 to 34, 36 and 37
+363.1 | o | B | submit a consolidated annual report to the annual meeting of shareholders or members | parent company with its seat in Republika Srpska that has controlled companies in or outside it; at least one of them is a company of capital
+363.2 | o | consolidated annual report (konsolidovani godišnji izvještaj) | shows at least the development, results and financial position of the consolidated companies as a whole with the main risks, analyses them according to the extent and complexity of the business, and includes financial and other indicators, on the environment and workers too, and explanations of amounts in the consolidated financial reports
+363.3.@ | o | consolidated annual report (konsolidovani godišnji izvještaj) | contains $
+- a all important events between the companies after the business year
+- b their expected development as a whole
+- v activities on future development
+- g the number and nominal amount of all shares held by the parent, the controlled company or a person acting for their account
+- d data on financial instruments and data relevant for assessing assets, obligations, financial position, profit and loss and financial risk management including hedging
+- đ the main features of internal supervision and risk management in preparing consolidated financial reports | securities of any of the companies are traded on a stock exchange or other regulated public market
+363.4 | o | parent company (matično društvo) | publish the report of st. 1 on the stock exchange or its website
+363.5 | o | B | prepare for the annual meeting a written report on relations with the other companies connected by capital in the previous business year, as part of the business report | management board of the controlled company
+363.6 | d | LAW | the independent audit is mandatory also for the management board's report on relations with the other companies connected by capital | the independent audit of the controlled company's financial reports is mandatory by law |  |  | ~acc
+363.7 | p | members or shareholders of companies connected by capital | have full information on the structure of the group, the system of management, the persons who manage it, the business within it and the principles of resolving conflicts of interest
+364.1 | o | parent company (matično društvo) | answer for damage caused to the controlled company by not performing or wrongly performing the contract | they concluded a contract on special relations covering management of the controlled company by the parent or on the transfer of profit to it
+364.2 | o | parties to the contract | register the contract in the register where the controlled company is registered and publish it | ~n |  |  | ~reg
+364.3 | d | contract on special relations or transfer of profit (ugovor iz stava 1) | becomes valid by registration and publication of the registration
+365.1 | o | contract on special relations or transfer of profit (ugovor iz člana 364) | is made in written form and contains in particular the rights and duties of the parent, protection of the controlled company, the extent of profit transfer and compensation, covering of its losses by the parent, protection of its other shareholders or members, and protection of its creditors after the contract ends
+365.2 | d | LAW | čl. 362 applies to the liability of the parent company, the directors of both companies and persons acting in concert with them for damage to the controlled company, without limiting other remedies for breach of contract under the law of obligations |  |  |  | ~oo
+366.1 | c | meetings of the parent and all controlled companies (skupštine) | adopt the contract of čl. 364 by a qualified majority under čl. 284 st. 2 |  | majority=2/3 of votes present and cast in writing
+366.2 | o | partners with unlimited liability (ortaci sa neograničenom odgovornošću) | all agree to the contract | the party is a general or limited partnership; the founding act or contract of partners does not provide otherwise
+366.3.@ | o | CO | leave every shareholder or member enough time before or during the meeting to inspect on its premises $
+- a the proposed text of the contract
+- b other important information on it and on the business of all other parties
+366.4 | o | CO | attach a copy of the concluded contract to the minutes of the meeting
+367.1 | d | contract on special relations or transfer of profit (ugovor iz člana 364) | ends by termination, expiry or otherwise in accordance with the contract and the law of obligations |  |  |  | ~oo
+367.2 | o | parties to the contract | register and publish the end of the contract | ~n |  |  | ~reg

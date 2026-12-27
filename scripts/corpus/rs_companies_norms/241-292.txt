@@ -1,0 +1,277 @@
+# RS law on companies, čl. 241 to 292: joint-stock company: conditional increase, increase from own funds, reduction of capital, general meeting (MH-2576). Format and codes: rs_companies_norms.py.
+241.1 | p | GM | decide on a conditional increase of the basic capital, together with the decision on issuing convertible bonds and warrants, for the amount covering the conversion rights of their holders
+241.2 | x | GM | increase the basic capital conditionally by more than half of the basic capital of the open company existing when the decision is taken |  | increase_percent_max=50
+241.3 | d | LAW | a decision of the general meeting contrary to the decision on the conditional increase is null and void
+242.@ | o | decision on the conditional increase of the basic capital (odluka o uslovnom povećanju osnovnog kapitala) | states $ | open joint-stock company
+- a the purpose of the increase
+- b the persons with priority in subscribing shares (holders of warrants and convertible bonds)
+- v the time in which the increase is carried out and the conditions for using the rights
+- g the issue price or the methods of setting it for holders of warrants
+- d the distribution of the rights of b), the time in which their holders may use them and the waiting time before first use, which may not be shorter than two years from the decision |  | waiting_years_min=2; waiting_from=the decision
+243.1 | d | holder of convertible bonds (imalac zamjenljivih obveznica) | exercises the right to subscribe by a written statement converting the bonds into shares; the statement replaces the subscription and payment of shares
+243.2 | d | holder of warrants (imalac varanata) | exercises the right to subscribe shares by a written statement subscribing shares at a new issue for an increase of basic capital by new contributions
+243.3 | o | statement of st. 1 and 2 (izjava o upisu akcija) | states the number of shares subscribed and their nominal value, the class if several classes are issued, and the day of the decision
+243.4 | d | LAW | a statement of subscription that lacks the data of st. 3 or limits the obligation of the person giving it is null and void
+243.5 | x | person who gave the statement (davalac izjave) | rely on the nullity of the statement | shares were issued despite the nullity; on its basis the person exercised the rights and fulfilled the obligations of a shareholder
+243.6 | d | LAW | limits not contained in the statement of subscription have no effect towards the company
+244.1 | o | OC | inform the Securities Commission of the end of the procedure of čl. 243 |  |  |  | ~sec
+244.2 | o | OC | submit a request to the Central Registry for entry of the newly issued shares | after receipt of the Securities Commission's decision on the success of the issue |  |  | ~sec
+244.3 | o | JSC | enter the data of st. 2 also in the book of shareholders
+245.1 | d | acquisition of shares (sticanje akcija) | is the entry on the shareholders' ownership accounts in the Central Registry
+245.2 | p | B | issue shares in exchange for convertible bonds | open joint-stock company; the difference between the higher amount for which the bonds were issued and the amount for which the shares are issued is covered from other reserves usable for that purpose, or by an additional payment of the person entitled to the exchange
+246.1 | o | representatives of the open joint-stock company (zastupnici) | submit the application for registration of the increase of the basic capital
+246.2 | o | representatives of the open joint-stock company (zastupnici) | attach to the application the other evidence and documents laid down by the law on the registration of business entities |  |  |  | ~reg
+247.1 | p | GM | increase the basic capital of an open company by converting reserves and undistributed profit into basic capital
+247.2 | o | decision on the increase from the company's own funds (odluka o povećanju iz sredstava društva) | contains the amount of the increase, the amount of reserves, which reserves are converted, and whether new shares are issued or the nominal value is increased
+247.3 | d | LAW | the decision on the increase is null and void | the increase is not entered in the register within three months | deadline_months=3; deadline_from=the decision
+247.4 | x | JSC | convert reserves and undistributed profit into basic capital | the financial reports on which the decision is based show a loss |  | Резерве и нераспоређена...губитак.
+247.4 | p | JSC | convert earmarked reserves into basic capital only if this accords with their purpose |  |  | Резерве за одређену
+247.5 | o | GM | base the decision on the last financial reports of the previous business year | open joint-stock company; the reports are confirmed by an independent auditor and adopted at most 90 days before the application for entry of the increase | age_days_max=90; age_until=application for entry of the increase in the register
+247.6 | d | LAW | the independent auditor the general meeting appointed for the last financial reports is deemed appointed | the general meeting of an open company does not appoint special independent auditors for the reports of st. 4
+247.7 | o | JSC | show in the financial reports the undistributed profit and reserves converted into basic capital |  |  | Нераспоређена добит...извјештајима.
+247.7 | p | JSC | convert legal reserves into basic capital only if together with the capital reserves they exceed the percentage of basic capital of čl. 231 st. 2 |  |  | Законске резерве се
+248.1.@ | p | SHR | $
+- a acquire shares from an increase of basic capital of an open company from its own funds | shareholder on the record date set under čl. 213
+248.1.@ | p | employee (zaposleni) | $
+- b acquire shares from an increase of basic capital of an open company from its own funds | registered in the Single system of registration, control and collection of contributions on the day of the decision; in the way and by the criteria of the founding act or statute, under čl. 210 st. 8
+248.2 | d | LAW | a decision of the general meeting not in accordance with st. 1 is null and void
+248.3 | p | SUB; SHR | have the right of st. 1 in proportion to the paid part's share in the basic capital | the shares are partly paid
+248.4 | d | own shares (sopstvene akcije) | have the right of st. 1 in proportion to their share in the existing basic capital
+249.1 | p | SHR | transfer and inherit the right to a part of a new share | the right was acquired at an increase of the basic capital of an open company from its own funds
+249.2 | p | SHR | use the rights from a new share | the rights to parts forming a whole share are united in one shareholder, or several holders of parts forming a whole share decide to use the rights together
+250 | d | LAW | new shares from an increase of basic capital of an open company from its own funds take part in the right to a dividend and in the division of the liquidation estate
+251.1 | o | OC | inform the Securities Commission of the end of the procedure of čl. 247 and 248 |  |  |  | ~sec
+251.2 | o | OC | inform the Central Registry without delay, for entry of the new shares and their shareholders or of the increase of nominal value | after receipt of the Securities Commission's decision
+251.3 | o | OC | enter the data of st. 2 in the book of shareholders | it keeps a book of shareholders
+252.1 | o | CEN | new shares from the increase from own funds are entered on the shareholders' ownership accounts after the entry of čl. 251 st. 2
+252.2 | d | LAW | new shares issued to shareholders before the entry in the Central Registry are null and void |  |  | Нове акције...ништаве су
+252.2 | o | issuer (emitent); B | answer jointly and severally to the holders for damage from such an issue |  |  | за штету од
+253.1 | c | GM | decides on reducing the basic capital of an open company by cancelling own shares or shares on other grounds of the founding act
+253.2 | o | decision on reducing the basic capital (odluka o smanjenju osnovnog kapitala) | sets the extent, aim, kind and way of carrying out the reduction | open joint-stock company
+253.3 | d | LAW | the decision on reducing the basic capital of an open company amends the founding act
+254.1 | p | OC | reduce the basic capital in the regular procedure, the simplified procedure and the procedure of conversion into reserves
+254.2 | p | OC | reduce the basic capital on one ground at the same time as it increases it on another, under čl. 265 st. 2
+255.@ | d | LAW | in the regular procedure the basic capital of an open company is reduced $
+- a by cancelling own shares and withdrawing and cancelling shares held by shareholders
+- b by reducing the nominal value of shares
+- v by repaying the amount paid on shares not fully paid and not issuing those shares
+256.1 | o | OC | cancel first the own shares that must be cancelled under čl. 219 st. 3 when reducing the basic capital
+256.2 | p | OC | reduce the basic capital by withdrawing shares from shareholders and cancelling them under čl. 222 to 224 | it has no own shares
+256.3 | p | OC | withdraw and cancel shares and reduce the basic capital on that ground in accordance with the provisions on protecting creditors
+256.4.@ | d | LAW | st. 3 does not apply where the capital is not reduced: $
+- a fully paid shares given to the company free of charge are withdrawn and cancelled at the same time
+- b fully paid shares are withdrawn and cancelled by payment from funds available for this, within the limits of čl. 225
+- v the nominal value of the remaining shares is increased enough to avoid a reduction and the cancelled shares were acquired from funds available for this under čl. 225
+- g new shares are issued at the same time in the nominal value of the withdrawn ones, under the provisions on minimum basic capital
+257 | d | LAW | čl. 256 applies accordingly to a reduction by lowering the nominal value and by repaying the amount paid on shares not fully paid and not issuing them
+258.1 | x | GM | infringe the equality of shareholders of the same class by the decision reducing the basic capital in the regular procedure | open joint-stock company
+258.2 | o | OC | ensure equality of shareholders of the same class by proportionate withdrawal and cancellation of shares, by proportionate reduction of the nominal value of all shares of the class, or by buying shares on the stock exchange and other regulated markets or by a public offer to shareholders |  |  | Равноправност акционара...основног капитала. | ~sec
+258.2 | o | offer to buy shares (ponuda za kupovinu akcija) | states the number of shares bought out |  |  | Понуда за куповину
+258.3 | o | GM | change the decision on the amount of the reduction or choose another way of reducing the capital | the amount was fixed in the decision and is not reached by withdrawing shares on the stock exchange, other regulated markets or by public offer; open joint-stock company
+258.4 | d | LAW | equality of shareholders of the same class is ensured also by not issuing unpaid shares to shareholders in default and repaying to them the amounts paid for those shares
+259.1 | o | OC | publish the decision on reducing the basic capital in the regular procedure twice, at an interval of 30 days, in at least one daily newspaper available in the whole of Republika Srpska, with a call to creditors to report their claims |  | publications=2; interval_days=30
+259.2 | p | creditor (povjerilac) | request security for claims not yet due (or payment, if the decision so provides) within 90 days | the claim arose before the last publication of the decision | deadline_days=90; deadline_from=second publication of the decision | Повјериоци чија...те одлуке.
+259.2 | x | creditor (povjerilac) | request security | in bankruptcy the creditor would have priority satisfaction from the estate, or the claim is secured |  | Обезбјеђење не могу
+259.3 | p | OC | make payments to shareholders after 90 days from the second publication of the decision and after giving security to or satisfying the creditors who reported claims in time | reduction in the regular procedure | waiting_days_min=90; waiting_from=second publication of the decision
+260.1 | o | OC | inform the Securities Commission of the reduction carried out, for entry of the change |  |  |  | ~sec
+260.2 | o | OC | inform the Central Registry without delay, for entry of the lower number of shares or lower nominal value, or deletion of partly paid shares whose amount was repaid | after receipt of the Securities Commission's decision
+260.3 | o | JSC | enter the reduction also in the book of shareholders
+261.1 | o | OC | apply for registration of the reduction in the regular procedure and publish it in Službeni glasnik Republike Srpske |  |  |  | ~reg
+261.2 | x | OC | register the reduction in the regular procedure before the creditors' claims of čl. 259 are met
+261.3 | d | LAW | the basic capital is reduced on the day of registration by the nominal amount of the withdrawn and cancelled shares or by the reduction of nominal value
+261.4 | o | OC | publish the reduction in Službeni glasnik Republike Srpske within 15 days |  | deadline_days=15; deadline_from=entry in the register of business entities
+262.1 | p | OC | reduce the basic capital in a simplified way to adjust it to a lower value of net assets in order to cover losses | the decision states that the capital is reduced for this aim
+262.2 | p | OC | carry out the simplified reduction only if it has no undistributed profit and has legal reserves in accordance with čl. 231 st. 2
+262.3 | d | LAW | the provisions on calling creditors and protecting them at a regular reduction do not apply to the simplified reduction
+262.4 | d | LAW | čl. 255 to 258, 260 and 261 apply to the simplified reduction
+263.1 | d | LAW | the provisions on calling creditors and protecting them do not apply to a reduction by transfer into reserves of at most 10 % of the basic capital, to cover future losses or to increase the basic capital from own funds | open joint-stock company | reduction_percent_max=10
+263.2 | o | OC | put into the reserves an amount equal to the nominal value of the shares withdrawn and cancelled in this reduction
+263.3 | d | LAW | čl. 255 to 258, 260 and 261 apply to the reduction of st. 1
+264.1 | o | GM | take the decision on reducing the basic capital at the same time as the decision adopting the financial report
+264.2 | o | OC | publish the information on the reduction in accordance with the securities market rules |  |  |  | ~sec
+265.1 | p | OC | reduce the basic capital in the regular procedure only to the minimum basic capital of čl. 228 st. 2 | except st. 2 |  | Основни капитал...овог закона.
+265.1 | d | LAW | liquidation or bankruptcy proceedings are started | the basic capital is reduced below the minimum |  | У случају смањења
+265.2 | p | OC | reduce the basic capital in the regular procedure below the minimum | at the same time it decides to increase the capital on another ground so that it reaches the minimum
+265.3 | d | LAW | the decisions on the simultaneous reduction and increase are null and void | the increase or reduction is not registered within 120 days | deadline_days=120; deadline_from=the decision | Одлуке о смањењу...доношења.
+265.3 | d | LAW | the time does not run while an action challenging the decision on the reduction or increase is pending |  |  | Овај рок не
+265.4 | d | LAW | čl. 229 on the minimum nominal value of shares applies also to a simultaneous reduction and increase
+266.1 | d | GM | consists of the shareholders
+266.2 | p | SHR | take part in the general meeting in person or by proxy, vote if holding voting shares, submit proposals, receive answers and ask questions on the agenda | in accordance with the statute and this Law
+266.3 | d | LAW | čl. 131 st. 2 to 4 on the single-member limited liability company applies accordingly to a joint-stock company with one shareholder
+266.4 | o | DIR; B; IND | attend and take part in the general meeting | as a rule
+267.1 | o | JSC | convene and hold the general meeting once a year (annual meeting), at the latest within six months |  | deadline_months=6; deadline_from=end of the business year; frequency_per_year=1
+267.2 | o | JSC | hold the annual meeting on the day and at the time set by the founding act or a decision of the management board
+267.3 | o | JSC | hold the annual meeting at the seat of the company | the call, for a more economical organisation, or the founding act does not provide otherwise
+267.4 | d | LAW | not holding the annual meeting at the time of st. 2 does not affect the validity of other acts of the company
+268.1.@ | p | JSC | $
+- a convene an extraordinary general meeting | on the request of 1/3 of the members of the management board or of another person authorised by the founding act | board_share_min=1/3
+- b convene an extraordinary general meeting | on the request of the liquidator; the company is in liquidation
+- v convene an extraordinary general meeting | on the written request of shareholders with at least 10 % of the shares voting on the matter proposed | minority_share_percent_min=10
+268.2 | o | SHR | date and sign the request of st. 1 v) by all applicants and state the proposed agenda, the identity of the shareholders, the number of shares of each and the aim or aims of the meeting | request for an extraordinary meeting
+268.3 | d | LAW | the request of st. 1 v) is deemed received if it is addressed and delivered to the management board at the seat stated in the founding act
+268.4 | d | LAW | the day for establishing which shareholders may request the extraordinary meeting is the date of the first signature on the request
+268.5 | o | B | decide to accept or refuse convening the extraordinary meeting within ten days |  | deadline_days=10; deadline_from=receipt of the request | Управни одбор акционарског...пријема захтјева.
+268.5 | o | B | inform every person who requested the meeting, at the address in the request, within seven days |  | deadline_days=7; deadline_from=the decision on the request | Управни одбор дужан је да на...скупштине.
+268.5 | o | B | state the reasons in a decision refusing to convene the meeting |  |  | Одлука о одбијању
+*268.6 | o | B | refuse the request to convene the meeting | any of: a) it was not submitted in accordance with st. 1 v) and st. 2 to 5; b) the applicants do not hold or represent the prescribed percentage of votes; v) none of the matters proposed for the agenda is within the competence of the general meeting
+268.7 | p | GM | decide at the extraordinary meeting only on the matters stated in the request
+269.1 | c | C | in non-contentious procedure may order the annual general meeting to be held | it was not held in the prescribed time; on the request of a shareholder entitled to attend and vote, the director or a member of the management board |  | Ако се...управног одбора друштва.
+269.1 | c | C | may appoint a temporary representative to convene and chair the meeting and set its place, date and agenda | the case of the order to hold the annual meeting |  | Суд има овлашћење
+269.2 | c | C | in non-contentious procedure may order the extraordinary general meeting to be held | it was not held within 30 days of receipt of the request or on the day set by the management board under čl. 268 st. 5; on the request of any shareholder who signed the request to convene | deadline_days=30; deadline_from=receipt of the request to convene
+269.3 | o | C | decide in the cases of st. 1 and 2 within 48 hours |  | deadline_hours=48; deadline_from=receipt of the request
+269.4 | o | JSC | bear the costs of any general meeting held by order of the court
+269.5 | d | LAW | an appeal against the decision of st. 3 does not stay its enforcement
+270 | p | CC | hold an extraordinary general meeting without convening it and publishing the agenda | all shareholders with voting rights attend; no shareholder objects; the founding act and statute do not provide otherwise
+271 | o | JSC | convene the general meeting without delay | in drawing up the financial reports or otherwise it is established that the company operates at a loss
+272.1 | o | JSC | send each shareholder a written call to the general meeting at the latest 30 and at the earliest 60 days before it | annual meeting; except st. 7 | deadline_days_before_min=30; deadline_days_before_max=60 | Писани позив...сједнице скупштине
+272.1 | o | JSC | send each shareholder a written call to an extraordinary meeting at the latest 15 and at the earliest 30 days before it | extraordinary meeting; except st. 7 | deadline_days_before_min=15; deadline_days_before_max=30 | а писани позив
+272.2.@ | o | written call to the general meeting (pisani poziv) | contains $
+- a the date of sending
+- b the time and place
+- v the proposed agenda, marking the items for decision, the class and number of shares voting and the majority needed
+- g how the materials can be obtained
+- d instruction on the shareholders' rights to take part and the rules for exercising them
+- đ the rights to propose changes to the agenda and ask questions with their time limits (the limits alone suffice if the call says that details are on the company's website)
+- e the procedure for voting by proxy, in particular how notice of appointing a proxy can be sent electronically
+- ž notice of decisions that are a disposal of large property
+272.3 | o | president of the management board (predsjednik upravnog odbora) or another person authorised to convene the meeting | deliver the call or organise its delivery
+272.4 | o | JSC | deliver the call to each shareholder entitled to vote by post, or by e-mail if the shareholder gave written consent | except st. 7
+272.5 | d | day of delivery of the call (dan dostavljanja poziva) | is the day of sending by registered post or by e-mail
+272.6 | o | JSC | publish the call also on its website during the time of st. 1
+272.7 | p | JSC | publish the call to an annual meeting without interruption on the website of the stock exchange and its own website for at least 30 and at most 60 days before it, instead of individual calls | the founding act or statute so provides | publication_days_min=30; publication_days_max=60 | Изузетно од...годишње скупштине
+272.7 | p | JSC | publish the call to an extraordinary meeting in the same way for at least 15 and at most 30 days before it, instead of individual calls | the founding act or statute so provides | publication_days_min=15; publication_days_max=30 | а у случају ванредне
+272.8 | p | FA; ST | provide that the call is also published in at least one daily newspaper available in the whole of Republika Srpska
+272.9 | o | materials for the meeting (materijali za sjednicu) | include the financial reports with the independent auditor's report, the management board's business report, the text of any proposed change of the founding act, a description of any contract or legal transaction proposed for approval, and other acts and materials under the founding act, this Law, the securities market law and other laws |  |  |  | ~sec
+*272.10 | o | JSC | make the materials available to shareholders in one or more of these ways: a) delivered with the call or published on the stock exchange's website, b) copies obtainable at the seat during regular working hours, v) published on the company's website for downloading in full | regardless of how the call is delivered
+272.11 | p | FA; ST | provide for other ways of making the materials available to shareholders
+272.12 | o | JSC | bear all costs of publishing and sending the call
+273 | d | LAW | the notice of čl. 272 st. 4 has the effect of a written call sent | written notice to shareholders is mandatory by law, founding act or statute; the shareholder waived it in writing
+274.1 | x | SHR | object to the absence of or a defect in the notice convening the meeting | the shareholder attends the meeting; except st. 2
+274.2 | p | SHR | make a reasoned objection to a notice that lacks annexes under čl. 272 st. 5 and 6, in writing at the start or during the meeting or by an act at the meeting | the shareholder attends the meeting
+274.3 | d | LAW | the objection is decided on in the way laid down by the statute and the rules of procedure of the general meeting
+275.1 | p | GM | decide only on agenda items validly published and put on the agenda; other matters may be discussed
+275.2 | p | SHR | propose and demand that at most two new matters be put on the agenda | the shareholder or shareholders hold at least 10 % of the shares voting for the election of the management board | minority_share_percent_min=10; count_max=2
+275.3 | o | SHR | make the proposal in writing within seven days of the publication of the annual call | annual meeting | deadline_days=7; deadline_from=publication of the call to the annual meeting | Приједлог из...сједнице скупштине
+275.3 | o | SHR | make the proposal in writing within five days of the publication of the call | extraordinary meeting | deadline_days=5; deadline_from=publication of the call to the extraordinary meeting | односно у року од пет
+275.4 | o | SHR | state in the proposal, delivered to the management board at the seat, the reasons, the proposed decision, the names of the shareholders and the number of their votes
+275.5 | x | SHR | be counted in more than one group holding the percentage of votes
+275.6 | c | C | in non-contentious procedure may order that the shareholders' request be met | the management board does not answer within 72 hours of receipt or refuses the request; on the request of any of the shareholders submitted within a further 48 hours | deadline_hours=48; deadline_from=expiry of the 72 hours or the refusal; board_deadline_hours=72 | Ако управни...удовољи
+275.6 | o | C | decide on the request within 48 hours |  | deadline_hours=48; deadline_from=receipt of the request | о чему доноси
+276.1 | o | PGM | chairs the general meeting
+276.2 | d | PGM | is elected at the start of the session | the proposal is on the agenda in accordance with this Law
+276.3 | d | PGM | is elected in accordance with the founding act or statute
+276.4 | c | GM | adopts the rules of procedure on the proposal of its president
+277.1 | d | LAW | the rights to take part and vote are exercised on the basis of the list of shareholders issued by the Central Registry, stating the share mark, the owners, and the number and nominal value of shares as on the tenth day before the meeting; that day is published in the call |  | record_days_before=10
+277.2 | o | JSC | keep the list of shareholders available at the seat to all shareholders entitled to vote, for inspection, copying and objections to any irregularity
+278.1 | p | SHR | vote in person or through one proxy | in accordance with the law and the statute
+278.2 | p | SHR | give a written power of attorney to a named person, stating the full name and the number, type and class of shares it covers |  |  | Акционар може...даје пуномоћ.
+278.2 | p | SHR | give the power of attorney electronically | the authenticity of the statement is ensured; the founding act or statute so provides |  | Пуномоћ се може дати и
+278.3 | o | SHR | give the power of attorney to the proxy and deliver it to the seat of the company
+278.4 | p | SHR | give the power of attorney for one or more meetings, for a limited time or until revoked; if given for one or more meetings it is valid also for a repeated meeting whatever the reason of the repetition
+278.5 | o | PX | act according to the instructions or orders in the power of attorney | it contains instructions or orders |  | Ако пуномоћ...по њима
+278.5 | o | PX | vote conscientiously and in the best interest of the shareholder | the power of attorney contains no instruction |  | а ако пуномоћ не
+278.6 | x | DIR; B; EB; controlling shareholder (kontrolni akcionar) | be a proxy for shareholders employed by the company and for affiliated persons
+278.7 | p | SHR | keep the right to take part and vote | the shares were transferred before the meeting and after the day of establishing the shareholders under čl. 277
+278.8 | o | PX | inform the shareholders who gave the power of attorney of the voting
+278.9 | x | SHR; PX | exclude or limit in advance the proxy's liability for exercising the right to vote under st. 5 and 8
+278.10 | p | SHR | revoke the power of attorney at any time before the vote, by a written revocation delivered to the company and the proxy, or tacitly by attending and voting in person
+278a.1 | p | KB | vote for its clients at the general meeting only on the basis of a written power of attorney | it is entered in the Central Registry as shareholder in its own name and for the account of clients |  | Кастоди банка која...писане пуномоћи
+278a.1 | o | KB | present the power of attorney when joining the session |  |  | коју је дужна
+278a.2 | p | KB | vote for each of its clients separately
+278a.3 | o | KB | deliver to the client voting proposals on each agenda item and call on the client to give instructions, with the warning that without instructions it will vote as proposed
+278a.4 | o | KB | deliver to the client a form for voting instructions or a power of attorney, which may be electronic
+278a.5 | o | KB | act only in the client's interest when making voting proposals, so that its interests in other business do not influence them
+278a.6 | o | KB | keep copies of all voting instructions and powers of attorney, in paper or electronic form, for three years |  | retention_years=3; retention_from=the general meeting | Кастоди банка је...скупштине акционара
+278a.6 | o | KB | inform the client who gave instructions whether the orders and instructions were followed |  |  | те да клијента
+278a.7 | d | LAW | the provisions on custody banks apply accordingly to other persons who, in their business, vote at the general meeting by power of attorney of their clients
+278a.8 | x | KB; other persons voting by power of attorney | exclude or limit their obligations in advance
+279.1 | c | PGM | appoints the keeper of the minutes, two shareholders who certify the minutes and the members of the voting committee | the founding act, statute or other general act does not provide otherwise
+279.2.@ | o | VC | $ | the committee has at least three members | members_min=3
+- a establishes the list of shareholders present and represented and their proxies and verifies the proxies' identity
+- b establishes the total votes and those of each shareholder and proxy
+- v establishes the validity of each power of attorney
+- g counts the votes
+- d establishes and announces the results
+- đ hands the ballots to the company archive
+- e does other work under the rules of procedure of the meeting
+279.3 | o | VC | act impartially and conscientiously towards all shareholders and submit a signed written report, which is evidence of the results |  |  | Комисија за гласање...скупштине акционара
+279.3 | p | SHR | contest the report of the voting committee | the shareholder acts in good faith |  | који може да
+279.4 | x | DIR; B; EB; candidates for these bodies; affiliated persons | be members of the voting committee | the company has more than 50 shareholders | shareholders_above=50
+280.1 | o | B | give the shareholders at each annual meeting an up-to-date and complete report on the state and business of the company, in particular on its financial position
+280.2 | o | B | state in the report the reasons for acquiring own shares, their number and nominal value, whether they were acquired for consideration and the amount, the number of own shares already held and the number issued again | the company acquired own shares
+280.3 | p | SHR | demand that the refusal of information and its reason be recorded in the minutes | information under st. 1 and 2 was denied
+280.4 | p | SHR | seek the right to information in the competent court within 15 days | the information was refused at the meeting | deadline_days=15; deadline_from=the general meeting at which the information was refused
+281.1.@ | c | GM | $
+- a decides on amendments of the founding act, including changes of the authorised number of shares, of the rights or privileges of any type or class, and increases or reductions of basic capital | except changes the management board may make under this Law
+- b decides on status changes, change of legal form and acquisition and disposal of large property
+- v decides on the distribution of profit and covering losses | the founding act or statute does not provide otherwise
+- g adopts the financial reports with the independent auditor's report, and the management board's reports on them
+- d decides on the policy of remuneration and rewards of members of the management board
+- đ elects and dismisses the members of the management board
+- e decides on the end of the company
+- ž elects and dismisses the independent auditor and the audit committee
+- z decides on matters submitted by the management board under this Law
+- i decides on expenses for rewarding the director or management board members by issue of shares, warrants and other financial and non-financial benefits
+- j decides on other matters stated in this Law or the founding act
+281.2 | o | JSC | enter the decisions of the general meeting without delay in the book of decisions
+282.1 | o | B | submit to the annual meeting for adoption the financial and business reports, the independent auditor's report and other reports under the law
+282.2 | d | LAW | adoption of the reports by the general meeting does not affect the rights of shareholders | the reports later prove inaccurate or wrong
+282.3 | o | business report (izvještaj o poslovanju) | shows objectively the development, results and financial position of an open company with its main risks, contains an analysis of results and financial position with other indicators where needed, including on the environment and workers, and where needed explains the amounts of the annual financial reports
+282.4.@ | o | business report (izvještaj o poslovanju) | shows also $
+- a all important events after the end of the business year
+- b the expected development
+- v activities on future development
+- g data on acquiring own shares
+- d data on business units
+- đ data on the use of financial instruments and data relevant for assessing assets, obligations, financial position, profit and loss, and financial risk management and policies including hedging
+282.5 | o | OC | include in the annual business report the statement of compliance of čl. 309 st. 3 | its shares are listed on the official stock-exchange market
+283.1 | d | GM | the quorum is the shareholders holding a majority of all shares voting on the matter; votes of shareholders who may vote in writing are counted | unless the founding act or statute sets a higher number of votes | quorum=majority of all voting shares
+283.2 | p | JSC | convene the meeting again with the same agenda within 15 days | the meeting was postponed for lack of a quorum | deadline_days=15; deadline_from=day of the postponement | Ако је сједница...скупштине).
+283.2 | d | GM | the quorum of a repeated meeting is 1/3 of all votes of voting shares | unless the founding act sets a higher number of votes | quorum=1/3 of all votes of voting shares | Кворум за поновљену
+283.3 | o | JSC | convene and hold a new general meeting | the repeated meeting has no quorum or is not held in the prescribed time
+283.4 | o | JSC | establish the quorum before opening the debate on the agenda, on the basis of the voting committee's list under čl. 279 st. 2 a) and b)
+283.5 | d | LAW | a change of the founding act altering the quorum or the voting conditions is adopted by the votes required by the existing rule, or by the proposed one if the proposed quorum is higher
+283.6 | p | GM | decide only on agenda items for which there is a quorum | the quorum is set for certain matters |  | Ако скупштина...постоји кворум.
+283.6 | p | GM | decide on the time of the repeated session under st. 2 and 3 | duly convened |  | Прописно сазвана
+283.7 | d | LAW | the quorum for a class vote is established under st. 1 to 6 | the founding act or this Law provides for a vote of shareholders of a class
+284.1 | c | GM | decides by a simple majority of the votes of shareholders present in person or by proxy entitled to vote on the matter | there is a quorum; unless this Law or the founding act sets a higher number of votes or votes of a class | majority=simple majority of votes present
+284.2 | d | qualified majority (kvalifikovana većina) | is the affirmative vote of at least 2/3 of the votes of those present and those voting in writing holding shares voting on the matter | this Law prescribes a qualified majority; the conditions of čl. 283 are met | majority=2/3 of votes present and cast in writing
+284.3 | p | FA; ST | provide that the decisions of st. 2 are taken by a majority of the votes of all shares voting on the matter, not lower than a simple majority of all voting shares and of all shares of each class voting on it
+285.1 | d | LAW | each issued ordinary share gives one vote on all matters; an issued preferred share, where it gives a vote, only within the limits of čl. 204 st. 6 and in accordance with the founding act | this Law does not provide otherwise | votes_per_share=1
+285.2 | d | LAW | own shares held by the company and securities that are not shares give no vote
+285.3 | d | LAW | shares give no vote if their shareholder is, directly or indirectly, another company whose voting this company controls through shares held in it (controlled company)
+286.1 | d | LAW | a contract by which a shareholder or proxy undertakes to vote as instructed by the company, a management board member, the director or an executive board member is null and void
+286.2 | d | LAW | a contract by which a shareholder undertakes to vote in a certain way or not to vote in exchange for benefits or services from the company, a management board member, the director or an executive board member is null and void
+287 | p | GM | hold sessions by conference call or other audio and visual equipment, the participants being deemed present | the company has at most ten shareholders; all participants can hear and talk to each other | shareholders_max=10
+288.1.@ | o | GM | vote by ballot, which may be adapted for computer processing, on $ | the company has more than 100 shareholders, or shareholders with at least 10 % of the shares present or represented voting on the matter so demand | shareholders_above=100; minority_share_percent_min=10
+- a the election or dismissal of the director or members of the management board, the independent auditor and the liquidation trustee
+- b the financial reports, business reports and the reward system of the director or members of the management board
+288.2.@ | o | ballot (glasački listić) | contains $
+- a the company's business name, the date and time of the meeting
+- b the matters voted on in the order of the agenda
+- v the choice "for", "against" or "abstained" on each
+- g in a vote on the director or management board the name of each candidate and of the body
+288.3.@ | d | LAW | in a vote by ballot a vote counts only if $
+- a on matters other than elections, one of the three options is marked
+- b on the election or dismissal of the director or board members without cumulative voting, the candidates voted for do not exceed the number of members elected
+- v with cumulative voting, the shareholder's votes for all candidates do not exceed the shareholder's total votes
+288.4 | d | LAW | invalidity of the vote on one matter does not affect the vote on other matters of the same ballot
+288.5 | p | GM | vote publicly by show of hands or another public way | the cases not covered by st. 1
+289.1 | p | SHR | vote on the basis of shares given in pledge, as the pledgor
+289.2 | p | proxy or legal representative of the company | vote on the basis of the shares the company holds in another company
+289.3 | p | legal representative (zakonski zastupnik) | vote on the basis of the shares of a deceased person, a minor or another person without legal capacity, without transfer of the shares to the representative's name
+289.4 | p | bankruptcy or liquidation trustee (stečajni ili likvidacioni upravnik) | vote on the basis of the shares held for the bankruptcy debtor, without transferring them to its own name | authorised by a court decision
+*290 | d | LAW | a decision of the general meeting enters into force on the day it is taken | except a) if the decision sets another date; b) where the law expressly provides that it enters into force when registered and published, in which case that day counts
+291.1.@ | x | SHR | vote on $
+- a release from or reduction of its obligations and those of its affiliated persons to the company
+- b starting or giving up a dispute against it or its affiliated persons
+- v approving transactions with a conflict of interest between it or its affiliated persons and the company
+- g limiting or excluding the priority right by a private issue, if the shareholder or an affiliated person is the buyer known in advance
+291.2 | d | LAW | the limit on voting of st. 1 does not apply to a shareholder and its representative or proxy | the decision is on its election or dismissal as member of the management board, director or liquidator
+291.3 | d | LAW | votes excluded in a case do not count for the quorum
+292.1 | o | keeper of the minutes (zapisničar) | enters each decision of the general meeting in the minutes
+292.2 | o | PGM | answers for the proper drawing up of the minutes
+292.3 | o | keeper of the minutes (zapisničar) | draws up the minutes within 15 days |  | deadline_days=15; deadline_from=the general meeting
+292.4 | o | minutes of the general meeting (zapisnik) | contain in particular the place and day, the agenda, the names of the keeper of the minutes, chair and voting committee, the quorum, the result "for", "against" and "abstained" for each decision, the way of voting, a summary of the discussion and the list of decisions
+292.5 | o | minutes of the general meeting (zapisnik) | include the list of participants and the evidence of proper convening
+292.6 | o | PGM; two shareholders certifying the minutes (ovjerači zapisnika); keeper of the minutes (zapisničar) | sign the minutes

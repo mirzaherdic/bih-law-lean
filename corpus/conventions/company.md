@@ -34,7 +34,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   when counted back from an assembly, `ownership_share_percent` and `minority_share_percent_min` for shares in a company.
 - More English words: `firma` firm, `poslovno ime` business name, `podružnica` branch, `spajanje` consolidation, `pripajanje` merger, `podjela` division, `osnovni kapital` basic capital,
   `prokura` procuration, `zaključak` conclusion (procedural order), `rješenje` decision, `izvod` extract.
-- RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576 the rest; codes in `WHO` and `SAID` of `scripts/corpus/rs_companies_norms.py`) uses these addressees: `company (privredno društvo)` in the general part,
+- RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576, čl. 179 to 446; codes in `WHO` and `SAID` of `scripts/corpus/rs_companies_norms.py`) uses these addressees: `company (privredno društvo)` in the general part,
   then the legal form (`general partnership (ortačko društvo)`, `limited partnership (komanditno društvo)`, `limited liability company (…)`, `joint-stock company (akcionarsko društvo)`); `partner of a general partnership (ortak)`,
   `general partner (komplementar)`, `limited partner (komanditor)`, `member of a limited liability company (član društva)`, `shareholder (akcionar)`, together `partner, member or shareholder (…)`; `assembly of members (skupština članova)`,
   `director or management board (direktor ili upravni odbor)`, `audit committee (odbor za reviziju)`, `internal auditor (interni revizor)`; `person with duties to the company (lice iz čl. 31 st. 1)`; `Central Registry (Centralni registar)`.
@@ -48,3 +48,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Value keys: `capital_share_percent_min` (a share in the basic capital), `votes_percent_min`, `members_max`, `founders_min`, `capital_min_km`; `limitation_months` / `limitation_years_objective` for claims that become time-barred, `deadline_months` /
     `deadline_years_objective` for the time to bring an action, each with its `…_from`; `deadline_years_max_by_founding_act`; `deadline_days_before_min` / `…_max` for an invitation.
   - English words: `udio` share, `ulog` contribution, `sopstveni udio` own share, `istupanje` leaving, `isključenje` exclusion, `pravo prečeg sticanja` pre-emption, `imovina velike vrijednosti` large property, `prokura` procuration.
+  - **Joint-stock company and later chapters (MH-2576)**: `joint-stock company`, or `open …` / `closed joint-stock company (otvoreno / zatvoreno akcionarsko društvo)` where the article is about one of them only; `general meeting of shareholders (skupština akcionara)`
+    (never "assembly", which is that of a limited liability company), `founding meeting (osnivačka skupština)`, `management board (upravni odbor)`, `executive board (izvršni odbor)`, `general director (generalni direktor)`, `acquiring company (društvo sticalac)`,
+    `merged company (društvo prestalo pripajanjem)`, `buyer of minority shares (otkupilac)`, `dissenting shareholder (nesaglasni akcionar)`, `liquidation trustee (likvidacioni upravnik)`.
+  - **Lists that work only as a whole** (conditions met together, an order of payment, a definition with cumulative marks) are one norm that names every item, with a `covered` record; the action or a condition keeps the letters a), b), v), g) … of the text.
+  - **What a decision, call, report or contract contains** is an `obligation` of that paper, one per item.
+  - **Majority of the general meeting** is part of the `competence` ('majority' in `values`); 'kvalifikovana većina' of čl. 284 st. 2 is `2/3 of votes present and cast in writing`.
+  - **Fines** (čl. 441): one `prohibition` per item with `fine_min_km` and `fine_max_km`; `refs` keep the articles the item cites, also where they do not fit.
+  - More value keys: `minority_share_percent_min` (what a minority needs to use a right), `votes_percent_above`, `increase_percent_max`, `cash_supplement_percent_max`, `waiting_days_min` (an act allowed only after a time), `interval_days_min` / `…_max`, `publications_min`,
+    `deadline_weeks_before`, `deadline_months_before`, `deadline_months_objective`, `interest_from`, `retention_years`, `validity_months`.
+  - More English words: `spajanje uz pripajanje` merger (by acquisition), `spajanje uz osnivanje` consolidation, `podjela` division, `odvajanje` separation, `sopstvene akcije` own shares, `odobrene akcije` authorised shares, `zamjenljive obveznice` convertible bonds, `dan dividende` dividend day.

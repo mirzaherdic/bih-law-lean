@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes norms.jsonl and coverage.jsonl of the RS law on companies (company.py, entry rs-companies; MH-2575: čl. 1 to 178).
+"""Writes norms.jsonl and coverage.jsonl of the RS law on companies (company.py, entry rs-companies; MH-2575: čl. 1 to 178, MH-2576: čl. 179 to 446).
 
   python3 scripts/corpus/rs_companies_norms.py
 
@@ -18,7 +18,7 @@ The norms are written by hand, after reading each article, in rs_companies_norms
   the paragraph, the quote being the item. In the lines the letters are Latin ('đ', 'lj').
 
 Provisions of the same act cited in the quote are added to `refs`. Both files are overwritten: run it again after a rebuild of the text.
-The articles after the last file are not extracted yet (meta.json, `norms_partial`): a later part adds its file and its ISSUES row.
+A new file needs its row in ISSUES.
 """
 import json
 import re
@@ -35,7 +35,9 @@ from state_police_officers_norms import MODALITY, cut  # noqa: E402
 NAME = "rs/zakon-o-privrednim-drustvima"
 FOLDER = HERE.parents[1] / "corpus" / NAME
 SOURCES = HERE / "rs_companies_norms"
-ISSUES = {"1-47": "MH-2575", "48-98": "MH-2575", "99-130": "MH-2575", "131-178": "MH-2575"}   # file -> issue, in the act's order
+ISSUES = {"1-47": "MH-2575", "48-98": "MH-2575", "99-130": "MH-2575", "131-178": "MH-2575",
+          "179-240": "MH-2576", "241-292": "MH-2576", "293-337": "MH-2576", "338-367": "MH-2576", "368-416": "MH-2576",
+          "417-440": "MH-2576", "441-446": "MH-2576"}   # file -> issue, in the act's order
 WHO = {
     "LAW": "this Law", "ANY": "any person", "CO": "company (privredno društvo)", "F": "founder (osnivač)", "CR": "creditor of the company (povjerilac društva)",
     "GP": "general partnership (ortačko društvo)", "P": "partner of a general partnership (ortak)", "LP": "limited partnership (komanditno društvo)",
@@ -51,6 +53,15 @@ WHO = {
     "S": "share in a limited liability company (udio)", "OS": "own share of the company (sopstveni udio)", "CO-O": "co-owners of a share (suvlasnici udjela)",
     "DUT": "person with duties to the company (lice iz čl. 31 st. 1)", "BU": "business unit (poslovna jedinica, ogranak)", "NAME": "business name (poslovno ime)",
     "CAP": "basic capital (osnovni kapital)", "T": "third party (treće lice)", "MIN": "minutes (zapisnik)",
+    # čl. 179 on
+    "OC": "open joint-stock company (otvoreno akcionarsko društvo)", "CC": "closed joint-stock company (zatvoreno akcionarsko društvo)", "ST": "statute (statut)",
+    "GM": "general meeting of shareholders (skupština akcionara)", "FM": "founding meeting (osnivačka skupština)", "PGM": "president of the general meeting (predsjednik skupštine)",
+    "SUB": "subscriber of shares (upisnik akcija)", "PSH": "holder of preferred shares (akcionar sa povlašćenim akcijama)", "COW": "co-owners of a share (suvlasnici akcije)",
+    "PX": "proxy of a shareholder (punomoćnik)", "KB": "custody bank (kastodi banka)", "VC": "voting committee (komisija za glasanje)", "SC": "Securities Commission (Komisija za hartije od vrijednosti)",
+    "DIR": "director (direktor)", "CEO": "general director (generalni direktor)", "ED": "executive directors (izvršni direktori)", "EB": "executive board (izvršni odbor)",
+    "SEC": "secretary of the company (sekretar)", "EC": "expert commissioner (stručni povjerenik)", "VAL": "authorised valuer (ovlašćeni procjenjivač)", "NOT": "notary (notar)",
+    "RC": "registration court (registarski sud)", "LIQ": "company in liquidation (privredno društvo u likvidaciji)", "LA": "liquidation trustee (likvidacioni upravnik)",
+    "ACQ": "acquiring company (društvo sticalac)", "MRG": "merged company (društvo prestalo pripajanjem)", "BUY": "buyer of minority shares (otkupilac)", "MINS": "minority shareholder (manjinski akcionar)",
 }
 SAID = {
     "~f": "the founding act does not provide otherwise", "~fp": "the founding act or the partnership agreement does not provide otherwise",
@@ -61,6 +72,7 @@ SAID = {
     "~law": "this Law does not provide otherwise",
     "~n": "the text names no actor (passive)", "~reg": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
     "~oo": "Zakon o obligacionim odnosima", "~st": "Zakon o stečaju", "~sec": "law on the securities market",
+    "~acc": "law on accounting and auditing", "~comp": "law on the protection of competition", "~not": "law on notaries",
 }
 LETTERS = dict(zip("абвгдђежзијклљмнњопрстћуфхцчџш", "a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š".split()))
 LATIN = str.maketrans(LETTERS | {k.upper(): v.capitalize() for k, v in LETTERS.items()})
@@ -154,9 +166,8 @@ def main() -> int:
     final = list(acts).index(norms[-1]["article"].split(" st.")[0])
     done = set(list(acts)[:final + 1])
     act = coverage.load(FOLDER)
-    # check_norms on the whole act skips "no norm for čl. N" while `norms_partial` is set: said here for the articles written so far.
     problems = check_norms.check(FOLDER, FOLDER / "norms.jsonl") + act.problems
-    problems += [f"no norm for {n}" for n in done - {x["article"].split(" st.")[0] for x in norms}]
+    problems += [f"no norm for {n}" for n in done - {x["article"].split(" st.")[0] for x in norms} if acts[n] != ["(брисано)"]]
     problems += [f"{u.key}: {u.cls} ({u.why})" for e in act.entries for u in e.units
                  if u.cls in ("unread", "ambiguous") and re.match(r"čl\. \d+\w*", u.key)[0] in done]
     print("\n".join(problems) or "no problem, every unit read")

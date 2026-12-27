@@ -1,0 +1,146 @@
+# RS law on companies, čl. 417 to 440: change of legal form, large property, dissenting shareholders, transfer of minority shares (MH-2576). Format and codes: rs_companies_norms.py.
+417 | d | change of legal form (promjena pravne forme) | is the passage from one legal form to another in accordance with this Law
+418.1 | p | CO | change its legal form during voluntary liquidation | until the division and payment of the liquidation remainder to partners, members or shareholders begins
+418.2 | o | CO | stop the liquidation and register and publish this | it takes the decision of st. 1
+419.1 | o | CO | register and publish the change of legal form
+419.2 | d | CO | continues after the change as the same legal person in another legal form
+420.1 | d | LAW | the provisions on founding the form of company concerned apply to the change of legal form | this Law does not provide otherwise
+420.2 | d | LAW | the decision on the change of legal form cannot be challenged because the exchange ratio of shares was wrongly set
+421.1 | c | B | establishes the proposed decision on changing the legal form into a limited liability company |  |  | управни одбор акционарског друштва утврђује...овим законом
+421.1 | c | GM | adopts the decision on the change of legal form |  |  | одлуку о промјени правне форме усваја...акционара
+421.1.@ | o | JSC | $
+- b inform the shareholders of the general meeting under čl. 272 at least 30 days before it | change into a limited liability company | deadline_days_before=30
+421.2.@ | o | notice of the general meeting (obavještenje) | states in particular the reason for convening and the place at the seat where shareholders can inspect $
+- a the proposed decision and the management board's report on the conditions, the legal and economic grounds and any problem
+- b the management board's recommendation and its reasons
+- v a notice of the shareholders' right not to accept the change and to demand valuation and purchase of their shares
+421.3 | c | GM | adopts the decision by a qualified majority under čl. 284 st. 2 |  | majority=2/3 of votes present and cast in writing
+421.4 | c | SHR | shareholders of each class whose rights are reduced adopt the decision by the qualified majority of st. 3 in a class vote | the company has several classes of shares
+421.5.@ | o | JSC | meet these requirements for the change into a limited liability company: $ |  |  |  | ~sec
+- a the conditions for turning an open company into a closed one under the securities market rules
+- b the approval of the Securities Commission
+422.@ | o | decision on the change of legal form (odluka o promjeni pravne forme) | contains in particular $
+- a the business name, seat and address of the joint-stock company and of the limited liability company
+- b the conditions of the change
+- v the way and conditions of converting shares into shares of the limited liability company, money or other property, and how these are given to shareholders
+- g other data under the law, founding act, statute or contract of members
+423.1 | o | JSC | submit the application with annexes for registration and publication of the change of legal form | the procedure of čl. 421 is completed |  |  | ~reg
+423.2 | o | RC | register and publish the decision on the change of legal form and the founding act of the limited liability company | the conditions of st. 1 are met; ~n
+424.@ | d | LAW | registration of the change into a limited liability company has these effects: $
+- a the company is that identified in the decision as a limited liability company and the joint-stock company ceases to exist
+- b the limited liability company takes over all its property and obligations
+- v court and other proceedings and claims against it continue against the limited liability company, its legal successor
+- g its shares are converted into shares of the limited liability company, bonds, money or other property under čl. 422
+- d holders of convertible bonds, warrants, other bonds and similar securities are given at least the same special rights | the decision on the issue or an agreement with the holders under čl. 205 st. 10 does not provide otherwise
+425.1 | p | JSC | change its legal form into a general or limited partnership by a unanimous decision of all shareholders who become partners with unlimited liability |  | majority=unanimity of shareholders becoming partners with unlimited liability
+425.2 | o | GM | state in the decision which shareholders are limited partners and which general partners | change into a limited partnership
+425.3 | o | JSC | inform the Securities Commission of the decision within seven days |  | deadline_days=7; deadline_from=the decision
+426.@ | d | LAW | registration of the change into a general or limited partnership and its publication have these effects: $
+- a the company continues as a partnership and ceases as a joint-stock company
+- b the partnership is its legal successor
+- v all powers of its bodies end
+- g other legal effects follow from the nature of the partnership
+427.1 | d | LAW | the provisions on the change of a joint-stock company into a limited liability company apply also to the reverse change | the provisions on the limited liability company do not provide otherwise
+427.2 | d | LAW | the provisions on the minimum basic capital of a joint-stock company and the minimum nominal value of a share apply to the change of a limited liability company into a joint-stock company
+428.1 | o | D | attach for registration the decision electing the management board or director of the joint-stock company | change into a joint-stock company
+428.2 | o | D | publish the registration of the change into a joint-stock company | ~n |  |  | ~reg
+429.1 | d | LAW | after registration the limited liability company continues as a joint-stock company; its shares become shares of the joint-stock company and third persons' rights in them become rights in those shares
+429.2 | d | LAW | shares of the limited liability company are exchanged by cancellation in the book of shares and entry in the Central Registry
+429.3 | c | SC | approves the conversion of shares of a limited liability company into shares, and the joining of shares of open joint-stock companies, which require its approval
+430 | d | LAW | the provisions on the change of a joint-stock company into a general or limited partnership apply to the change of a limited liability company into one
+431.1 | p | GP; LP | change its legal form into a limited liability company or joint-stock company by decision of all partners or all general partners |  | majority=unanimity
+431.2 | o | partners with joint and several liability (ortaci) | keep the same liability for obligations the company took on before the registration of the change and its publication
+431.3 | d | LAW | the provisions on the change of legal form of those companies apply to the effects of the change of a partnership into a limited liability or joint-stock company
+432.1 | d | LAW | the change of a general into a limited partnership and the reverse is valid if all partners accept it, besides the general conditions for a change of legal form |  | majority=unanimity
+432.2 | d | LAW | the provisions on the change of legal form of those companies apply to the effects of the change of a general into a limited partnership and the reverse
+433.1 | d | acquisition and disposal of high-value property (sticanje i raspolaganje imovinom velike vrijednosti) | is one or more connected transfers by which the company acquires or disposes of property whose market value at the time of the decision is at least 30 % of the value of business property in the last annual balance sheet |  | asset_value_percent_min=30
+433.2 | d | acquisition or disposal (sticanje ili raspolaganje) | is acquisition or disposal in any way, in particular sale, lease, exchange, pledge or mortgage, and exchange for a contribution in another company
+433.3 | d | property (imovina) | includes in particular ownership and other real rights, industrial property or contractual rights, shares in other companies and money
+433.4 | d | acquisition and disposal (sticanje i raspolaganje) | cover all single or connected transfers of st. 1 made within one calendar year |  | period_years=1
+434.1.@ | o | B | $
+- a adopt a decision recommending the transaction acquiring or disposing of large property
+434.1.@ | o | JSC | $
+- b inform the shareholders under čl. 272 of the general meeting at the latest 30 days before it | acquisition or disposal of large property | deadline_days_before=30
+434.2 | o | notice of the general meeting (obavještenje) | states the reason for convening
+434.3.@ | o | notice of the general meeting (obavještenje) | includes $
+- a a report on the conditions of the transaction
+- b the management board's recommendation and its reasons
+- v a notice of the shareholders' right not to accept the contract and to valuation and compensation of their shares
+434.4 | c | GM | decides on the transaction by a qualified majority of the shareholders entitled to vote on it and a qualified majority of each class whose rights the transaction changes
+434.5 | o | JSC | attach to the minutes a copy of the notarised contract on acquiring or disposing of large property
+*435.1 | p | SHR | demand that the company buy its shares | the shareholder votes against or abstains from a decision a) changing the founding act so as to reduce its rights, b) on a status change, v) on a change of legal form, g) on a change of the company's duration, d) turning an open company into a closed one, đ) approving the acquisition or disposal of large property, e) changing its other rights, if the founding act gives this right for that reason, ž) withdrawing one or more classes of shares from the regulated market |  |  | ~sec
+435.2 | d | JSC | need not buy the shares of the dissenting shareholder | the general meeting decides on matters of st. 1 because of a duty to align business arising from international treaties or obligations taken on in the stabilisation and association with the European Union
+435.3 | p | SHR | have the shares bought | the shareholder did not attend the meeting deciding on the matters of st. 1; it submits the request in the time of st. 8 b)
+435.4 | x | dissenting shareholder (nesaglasni akcionar) | contest the decision for which it requested the purchase of its shares | unless the decision is fraudulent or contrary to the law, or a gross breach of the duty of care and the business judgment rule of čl. 32
+435.5 | o | decision on matters of st. 1 (odluka) | contains a provision that it enters into force when the president of the management board, or the director if there is no board, states in writing that all dissenting shareholders were paid the value of their shares in full under st. 9 to 15 or that there were none
+435.6.@ | o | materials for the general meeting (materijali za skupštinu) | include $
+- a a notice of the rights of dissenting shareholders to the purchase of their shares and a request form with fields for the name or business name, residence or seat, and the number and class of shares
+- b the market value of the shares
+- v the assessed value as of the decision convening the meeting | the trading volumes of čl. 436 st. 1 were not reached
+435.7 | d | LAW | the market value of shares is established under čl. 436 st. 1, and the assessed value under čl. 186 with the International Valuation Standards (IVS)
+435.8.@ | p | dissenting shareholder (nesaglasni akcionar) | $
+- a deliver the request to the president of the general meeting, or a person the president authorises, at the meeting deciding on the matters of st. 1 | it intends to exercise the right to have the shares bought
+- b deliver the request to the company within 15 days | it intends to exercise the right to have the shares bought | deadline_days=15; deadline_from=closing of the general meeting
+435.9 | o | JSC | pay the dissenting shareholder the market value of the shares, or the assessed value if the trading volumes for the market value were not reached, within 60 days |  | deadline_days=60; deadline_from=expiry of the time of st. 8 b)
+435.10 | d | LAW | the transfer of the shares paid under st. 9 is carried out in accordance with the rules of the Central Registry
+435.11.@ | p | dissenting shareholder (nesaglasni akcionar) | $
+- a sue the company for the difference up to the full value of the shares | it considers that the company paid less than that value because a value of st. 6 b) and v) was wrongly established, or the company paid only in part
+- b sue the company for the full value of the shares | the company did not pay although the request was submitted under st. 8
+435.12 | o | dissenting shareholder (nesaglasni akcionar) | bring the action within 30 days of the payment, or of the expiry of the time for payment if it was not made |  | deadline_days=30; deadline_from=the payment, or expiry of the time for payment
+435.13 | o | C | join the proceedings | more than one action of st. 11 was brought
+435.14 | o | JSC | recognise and pay the same value of shares to all other dissenting shareholders of the same class, whether or not they sued | a final judgment on an action of st. 11 obliges the company to pay the difference or the full value
+435.15 | p | dissenting shareholder (nesaglasni akcionar) | sue for the difference up to the full value or the value established by the judgment | the company does not act under st. 14 in the time for enforcing the judgment
+*436.1 | d | market value of shares of an open company (tržišna vrijednost akcija) | is the weighted average price on the stock exchange or other regulated market in the six months before the decision establishing it | in that period: a) the trading volume of the class was at least 3 % of the issued shares of the class; b) there was trading on more than one third of the possible trading days in each month; v) in at least three months the volume was at least 1 % of the issued shares of the class a month, excluding takeover bids and block trades | period_months=6; volume_percent_min=3; monthly_volume_percent_min=1; months_min=3 |  | ~sec
+436.2 | o | OC | establish the value of its shares by valuation under čl. 186 with the International Valuation Standards (IVS)
+436.3 | d | LAW | the market value and the valuation are valid for three months, and must be valid on the day of the general meeting's decision for which they are established |  | validity_months=3; validity_from=establishment of the value or the valuation date
+436.4 | o | CC | establish the value of its shares under čl. 186 st. 5 with the International Valuation Standards (IVS)
+437.1 | p | founding act or contract of members or partners; contract on reorganisation | provide the shareholders' special rights of čl. 435 and 436 also for members of a limited liability company and partners of a general or limited partnership
+437.2 | d | LAW | čl. 435 and 436 apply to the members and partners, their shares and the compensation for them, within the limits of those acts | the case of st. 1
+438.1 | p | GM | decide to transfer the shares of the other shareholders to a shareholder (buyer), regardless of encumbrances, prohibitions, limits and rights of third persons, for a cash compensation set by the provisions on paying dissenting shareholders | on the proposal of a shareholder holding shares of at least 90 % of the basic capital | capital_share_percent_min=90
+438.2 | d | LAW | the buyer's share is the ratio of the nominal amount of all its shares to the basic capital, from which the value of the company's own shares is deducted; shares another person holds for the company's account count as own shares
+438.3 | d | LAW | shares of a company subordinate to the buyer, or held by another for the account of the buyer or of that company, count as the buyer's, and for a company subordinate to a natural person also shares in that person's property
+438a.1 | o | BUY | set the compensation to minority shareholders by the provisions on paying dissenting shareholders, taking account of the company's property and financial situation at the time of the decision |  |  | Откупилац одређује...скупштини акционара
+438a.1 | o | body competent for running the company's business (organ nadležan za vođenje poslova) | let the buyer inspect all documents available and give all information needed for setting the compensation |  |  | а орган надлежан
+438a.2 | o | BUY | take account of the end of special benefits of shareholders when setting the compensation | the special benefits end because of the decision on the transfer
+438a.3 | d | LAW | default interest is charged on the compensation from the day the court's decision on entering the transfer decision is delivered to the company until payment to the minority shareholders; this does not exclude the buyer's liability for damage |  | interest_from=delivery to the company of the court's decision on the entry
+438a.4 | o | BUY | set aside on a special-purpose bank account the money for the compensation, or hand over a bank guarantee by which the bank jointly and severally guarantees that the buyer will pay the compensation with interest without delay after the entry of the decision in the register | before the management board convenes the general meeting
+438b.1 | o | notice convening the general meeting (obavještenje o sazivanju skupštine) | contains the business name and seat or the name and residence of the buyer and the compensation it offers | the agenda contains the proposed decision on the transfer of shares
+438b.2 | o | BUY | deliver to the general meeting a written report setting out the preconditions for the transfer and explaining the appropriateness of the cash compensation
+438b.3 | o | IND | examine the appropriateness of the compensation, appointed by the court on the buyer's proposal; čl. 377 applies accordingly | unless all minority shareholders waive the audit report in a statement certified by a notary
+438b.4.@ | o | JSC | enable shareholders to inspect at the seat before the general meeting $
+- a the proposed decision
+- b the annual reports of čl. 282 for the three previous business years |  | reports_years=3
+- v the buyer's written report
+- g the audit report
+438b.5 | o | JSC | give every shareholder on request a free transcript of the documents of st. 4 a), v) and g) at the latest on the next working day |  | deadline_working_days=1; deadline_from=the request
+438b.6 | o | BUY | explain orally at the start of the meeting the proposed decision and how the compensation was calculated |  |  | На почетку...накнаде.
+438b.6 | o | BUY | inform the minority shareholders before the vote of all essential changes of the company's property since the proposed decision was drawn up; any change that would alter the compensation is essential |  |  | Прије одлучивања...скупштине.
+438b.7 | d | LAW | the provisions on the class vote of holders of preferred shares do not apply to the vote on the transfer of shares
+438v.1.@ | o | body competent for running the company's business (organ nadležan za vođenje poslova) | $
+- a submit the application for entry of the transfer decision within 15 days | no action challenging the decision was brought | deadline_days=15; deadline_from=expiry of the time for an action challenging the decision
+- b submit the application for entry of the transfer decision within 15 days | an action challenging the decision was brought | deadline_days=15; deadline_from=finality of the court decision on the action
+438v.2 | o | body competent for running the company's business (organ nadležan za vođenje poslova) | attach the minutes drawn up by a notary, the decision on the transfer and the documents of čl. 438b st. 4 a), v) and g), in the original or a certified photocopy
+438v.3 | o | C | establish ex officio whether the decision was challenged in time
+438v.4 | o | C | refuse the application for entry of the transfer decision | an action challenging the decision was brought
+438v.5 | o | body competent for running the company's business (organ nadležan za vođenje poslova) | deliver to the Central Registry without delay the registration court's decision on the entry | the transfer decision was entered in the register
+438v.6 | o | BUY | pay the money for the compensation to the special-purpose account of the Central Registry, by which it fulfils its obligation to the minority shareholders
+438v.7 | d | LAW | default interest is charged on the compensation from the entry of the transfer decision in the register of business entities until payment to the minority shareholders |  | interest_from=entry of the transfer decision in the register
+438v.8 | o | CEN | the way and time of paying the compensation and the transfer of the shares follow the general acts of the Central Registry
+438v.9 | d | MINS | keeps its legal interest | before the general meeting that decided on the transfer it brought an action to pursue a legal interest arising from ownership of the shares
+438v.10 | o | CEN | withhold the compensation until the secured claim is settled | an encumbrance or right securing a third person's claim is entered on the minority shareholders' shares
+438v.11 | o | CEN | enter the transferred shares on the buyer's account free of encumbrances, prohibitions of disposal, limits and rights of third persons
+438g.1 | d | LAW | the time for an action challenging the transfer decision is 30 days from the decision, by way of exception from the provisions on challenging decisions of the general meeting |  | deadline_days=30; deadline_from=the decision on the transfer
+438g.2 | d | LAW | the transfer decision cannot be challenged on the ground that the compensation offered by the buyer is not appropriate
+438d.1 | p | MINS | propose within 30 days that the court set the appropriate compensation in non-contentious procedure | the compensation offered is not appropriate | deadline_days=30; deadline_from=entry of the transfer decision in the register
+438d.2 | p | MINS | make the proposal of st. 1 also when the buyer did not pay the compensation properly (interest not charged, not paid in full etc.) or did not offer it under čl. 439 st. 1
+438d.3 | o | C | join the proceedings into one | more than one request of st. 1 was submitted
+438d.4 | o | C | inform the Central Registry at once for its records | a request under st. 1 was submitted
+438d.5 | o | CEN | payment of the compensation goes on in the amount set in the company's decision until a final court decision sets the appropriate compensation | ~n
+438d.6 | o | C | deliver to the Central Registry the final decision setting the appropriate compensation
+438d.7 | o | BUY | pay all minority shareholders the same value of shares, whether or not they submitted a request | the compensation set by the court is higher than that set by the company
+438d.8 | o | BUY | pay the difference with default interest to the special-purpose account of the Central Registry within 30 days | the compensation set by the court is higher than that set by the buyer | deadline_days=30; deadline_from=finality of the court decision
+438d.9 | d | LAW | default interest is charged on the difference from the entry of the transfer decision in the register until the difference is paid to the special-purpose account of the Central Registry |  | interest_from=entry of the transfer decision in the register
+439.1 | o | SHR | offer a minority shareholder an appropriate cash compensation for its shares within 30 days | the shareholder acquired shares of at least 90 % of the basic capital; on the written request of any remaining shareholder | capital_share_percent_min=90; deadline_days=30; deadline_from=receipt of the request
+439.2 | d | LAW | čl. 438a st. 1, 438d and 440 apply accordingly to setting the appropriate compensation
+440.1 | d | LAW | the shareholders' right to the cash compensation and any difference in price becomes time-barred in ten years |  | limitation_years=10; limitation_from=entry of the transfer decision in the register, or finality of the court decision of čl. 438d st. 6
+440.2 | d | LAW | the money deposited for the compensation passes to the budget of Republika Srpska | the time of st. 1 has expired

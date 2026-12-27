@@ -1,0 +1,288 @@
+# RS law on companies, čl. 368 to 416n: reorganisation: status changes, also cross-border (MH-2576). Format and codes: rs_companies_norms.py.
+368 | d | reorganisation (reorganizacija) | is a status change of a company and a change of its legal form
+369.1 | d | status change (statusna promjena) | is consolidation or merger (spajanje), division (podjela) and separation (odvajanje)
+369.2 | p | CO | combine in a status change consolidation and division, or consolidation and separation
+369.3 | d | LAW | a decision on a status change cannot be challenged because of the exchange ratio of shares established under this Law
+369.4 | d | LAW | the provisions on a change of legal form apply also to the status change for the company whose legal form it changes | companies of different legal forms take part
+369.5 | x | CO | carry out status changes contrary to the law on the protection of competition |  |  |  | ~comp
+370.1 | o | CO | draw up a financial report (final account) as of the day of consolidation, division or separation; on its basis the opening balance sheet is drawn up, which is the ground for entry of the status change | it takes part in the status change |  |  | ~acc
+370.2 | o | CO | submit the application for registration of the status change within eight months |  | deadline_months=8; deadline_from=the day of the change of st. 1
+371 | p | CO | carry out status changes also when one or more of the companies are in liquidation | those companies have not begun to divide property to their shareholders or members and decide to end the liquidation
+*372.1 | d | consolidation or merger (spajanje) | is a) merger by acquisition (spajanje uz pripajanje) and b) consolidation by founding (spajanje uz osnivanje)
+372.2 | d | merger by acquisition (spajanje uz pripajanje) | is a status change by which a company ceases without liquidation, transferring all its property and obligations to an existing acquiring company, in exchange for shares of it issued to its shareholders or members and, if needed, a cash supplement of at most 10 % of the nominal value of those shares |  | cash_supplement_percent_max=10
+372.3 | d | consolidation by founding (spajanje uz osnivanje) | is a status change by which two or more companies cease without liquidation, transferring all their property and obligations to a new company, in exchange for its shares issued to their shareholders or members and, if needed, a cash supplement of at most 10 % of the nominal value of those shares |  | cash_supplement_percent_max=10
+*373.1 | d | division (podjela) | is a) division by acquisition, b) division by founding, v) division by acquisition and by founding
+373.2 | d | division by acquisition (podjela uz pripajanje) | is a status change by which a company ceases without liquidation, transferring all its property and obligations to two or more existing acquiring companies in exchange for their shares issued to its shareholders or members and, if needed, a cash payment of at most 10 % of the nominal value of those shares |  | cash_supplement_percent_max=10
+373.3 | d | division by founding (podjela uz osnivanje) | is a status change by which a company ceases without liquidation, transferring all its property and obligations to two or more new companies thereby founded, or to two or more companies that join with an existing company into new companies, in exchange for their shares issued to its shareholders or members and, if needed, a cash supplement of at most 10 % of the nominal value of those shares |  | cash_supplement_percent_max=10
+*374.1 | d | separation (odvajanje) | is a) separation by acquisition, b) separation by founding, v) separation by acquisition and by founding
+374.2 | d | separation by acquisition (odvajanje uz pripajanje) | is a status change by which the dividing company, which continues to exist, transfers one or more parts of its property and the corresponding obligations to one or more existing companies, all or some of its shareholders or members becoming those of the acquiring companies by exchange of shares, with equality preserved and, if needed, a cash payment of at most 10 % of the nominal value of the shares issued; its basic capital falls by that amount without the provisions on reduction in the regular procedure |  | cash_supplement_percent_max=10
+374.3 | d | separation by founding (odvajanje uz osnivanje) | is a status change by which the dividing company transfers one or more parts of its property and the corresponding obligations to one or more newly founded companies, or to companies with which it joins into a new one, in exchange for their shares issued to its shareholders or members and, if needed, a cash payment of at most 10 % of the nominal value of those shares; its basic capital falls by that amount without the provisions on reduction in the regular procedure |  | cash_supplement_percent_max=10
+374.4 | d | LAW | the provisions on division by acquisition and by founding apply to separation | this Law does not provide otherwise
+375.1 | o | B | prepare the draft merger contract in writing | companies taking part in the merger
+375.2.@ | o | merger contract (ugovor o spajanju uz pripajanje) | contains $
+- a the kind, business name, seat and address of each company
+- b the exchange ratio and the amount of any cash payment
+- v the way of allotting shares to shareholders of the merged company
+- g the day from which its business is deemed done for the acquiring company's account
+- d the special rights the acquiring company gives to holders of special shares and other securities, or the measures proposed
+- đ the rights given to the director or board member of any participating company
+- e other data contained in the founding act under this Law
+375.3 | o | merger contract (ugovor o spajanju uz pripajanje) | includes the proposed amendments of the founding act and the proposed statute of the acquiring company after the merger
+376.1 | o | B | draw up a detailed written report explaining the merger contract, analysing profitability and the market position of both participants, stating the legal and economic grounds and explaining the exchange ratio | management board of each company taking part in the merger
+376.2 | o | report of the management board (izvještaj upravnog odbora) | describes also the special difficulties in valuing the property or capital | if needed
+376.3 | o | B | inform the general meeting of significant changes of property and obligations between signing the merger contract and the day of the meeting | management board of each company taking part in the merger
+377.1 | o | IND | audit the merger contract and the management board's report, appointed by the competent court in non-contentious procedure on the joint proposal of the management boards | one or more independent auditors of each company taking part in the merger
+377.2.@ | o | IND | draw up a written report on the merger and submit it to the companies within two months, containing in particular $ |  | deadline_months=2; deadline_from=appointment
+- a a reasoned review of all important parts of property and obligations
+- b the method used to value the net capital for the exchange ratio, the reasons for it and whether it suits the case
+- v special difficulties in valuation, if any
+377.3 | p | IND | ask all participating companies for the data and documents needed for the audit and take all other acts needed to check their truth
+378 | o | AU | draw up its own written report on the reports of the management board and the auditor on the merger contract, which are delivered to it | the companies taking part in the merger have an audit committee
+379 | o | CO | deliver the draft merger contract to the register of business entities and publish it at the latest 30 days before the general meeting deciding on it, for each merged company and the acquiring company |  | deadline_days_before=30 |  | ~reg
+380.1.@ | o | CO | enable shareholders to inspect at its seat, at the latest 30 days before the general meeting deciding on the merger, $ |  | deadline_days_before=30
+- a the draft merger contract
+- b the amendments of the founding act and statute of the acquiring company
+- v the financial reports of all merging companies for the last three years |  | reports_years=3
+- g a special accounting report showing the state at most 90 days before the draft contract | the last financial report concerns a business year that ended more than six months before the draft contract | report_age_days_max=90
+- d the management boards' reports or their joint report
+- đ the report on the independent audit or the joint one
+380.2 | o | CO | draw up the special accounting report by the same method and in the same form as the last financial report
+380.3 | p | CO | base the valuations of the special accounting report only on changes in the books against the last financial report, without an inventory
+380.4 | o | special accounting report (poseban računovodstveni izvještaj) | shows the book decreases and increases in the value of assets since the last financial report and significant changes of their real value not shown in the books
+380.5 | o | CO | give every shareholder on request a free transcript or copy of each document of st. 1, in full or as extracts
+381.1 | c | GM | decides on adopting the merger contract in each participating company by a qualified majority under čl. 284 st. 2 |  | majority=2/3 of votes present and cast in writing
+381.2 | c | SHR | shareholders of each class whose rights are infringed also adopt the contract by a class vote under st. 1 | the participating companies have several classes of shares
+381.3 | o | GM | adopt the draft merger contract in identical text in all participating companies
+381.4 | o | CO | have the contract certified by a notary and signed by the authorised representatives | after the general meetings adopt it
+381.5 | o | GM | adopt in the same way, with the decision approving the contract, all needed amendments of the founding act and statute of the acquiring company
+381.6 | o | CO | attach the merger contract to the minutes of the general meeting of each participating company
+*382.1 | p | B | decide on the merger for the acquiring company without its general meeting | a) the draft contract is published at the latest 30 days before the general meeting of the merged company should be held; b) shareholders of the acquiring company can inspect at its seat, at the latest 30 days before that meeting, the draft contract, the financial reports of all companies for the last three years, the special accounting report for the current year, the management board's report and the audit report; v) no shareholder or shareholders of the acquiring company with at least 5 % of its basic capital demand its general meeting within 30 days of the merged company's meeting that adopted the draft | deadline_days_before=30; minority_share_percent_min=5; objection_days=30; objection_from=the general meeting of the merged company |  | ~reg
+382.2 | d | LAW | the conditions of st. 1 must be met cumulatively
+*383.1 | d | LAW | the increase of basic capital of the acquiring company follows the provisions on an increase by new contributions, but the allotment of shares to shareholders of merged companies is not subject to a) the prohibition of an increase until subscribed contributions are fully brought in, b) the conditions for subscribing new shares, the Securities Commission's approval of the issue, public offer, prospectus, evidence of contributions with the application and other provisions incompatible with the exchange, v) the priority right of existing shareholders
+383.2 | o | SHR | continue to pay the subscribed shares in the acquiring company under the conditions of the subscription, up to their nominal value | the shares in the merged company were not fully paid before the exchange
+384.1 | x | ACQ | increase its basic capital by the amount of the shares it holds in the merged companies and of those they hold in it
+384.2 | d | LAW | shares of the merged companies in the acquiring company, and the reverse, are deemed own shares of the acquiring company after registration of the merger
+384.3.@ | x | ACQ | issue its shares in the merger for $
+- a shares in the merged companies it owns itself or through a third person holding them for its account
+- b own shares of the merged companies, held directly or through a third person for their account
+384.4 | o | ACQ | dispose of the own shares of st. 2 in accordance with čl. 219 st. 2
+384.5 | p | ACQ | give the shareholders of the merged companies the shares those companies hold in it, instead of issuing new shares, at the exchange ratio of the contract | with the consent of the merged companies
+385 | o | ACQ | show in its financial report after the merger the values shown in the financial reports of the merged companies
+386.1 | p | CR | demand in writing security for or satisfaction of unsettled valid claims, due or not due, from the participating company that is its debtor, within 30 days | the claim arose before the publication of the draft merger contract | deadline_days=30; deadline_from=publication of the draft merger contract
+386.2 | p | CR | demand in writing security for claims not yet due within six months | the creditor did not make a demand in the time of st. 1; it makes probable that the merger endangers satisfaction | deadline_months=6; deadline_from=publication of the registration of the merger
+386.3 | d | CR | has no rights of st. 1 and 2 | the claim is sufficiently secured, or the creditor would have priority satisfaction in bankruptcy
+386.4 | o | CO | inform the creditors in the publications of st. 1 and 2 of the right to security or satisfaction
+386.5 | p | CO | give security to the creditors of the merged and acquiring companies by various instruments
+386.6 | o | B | manage the property of each merged company separately until the claims of the creditors of st. 1 and 2 are satisfied or sufficiently secured | management board of the acquiring company
+386.7 | d | CR | has priority in satisfaction from the property of the company that was its original debtor over creditors of the other merging companies
+386.8 | p | CR | bring an action in the competent court to challenge the merger decision | the creditor considers that the merger endangers satisfaction of its claim
+386.9 | p | C | annul the merger on the action of creditors | the management board of the acquiring company does not act under st. 1 to 7; the court establishes that the merger substantially endangers satisfaction
+387 | d | LAW | čl. 386 applies also to the claims of holders of bonds and other securities issued by the merged companies | the decision on the issue or an agreement with the holders under čl. 205 st. 10 does not provide otherwise
+388.1 | o | ACQ | ensure to holders of securities with special rights issued by the merged company that are not shares (convertible bonds, warrants, bonds and others) at least the same special rights after the merger | the decision on the issue or an agreement with the holders under čl. 205 st. 10 does not provide otherwise
+388.2 | o | ACQ | pay the holders a special cash compensation for the loss or change of the rights, at their market value or, if there is none, at the value confirmed by the independent auditor of the merger | it does not act under st. 1
+389.1 | o | MRG; ACQ | submit the application for registration of the merger |  |  |  | ~reg
+389.2 | o | C | not interrupt the registration of the merger | proceedings challenging the merger decision were started; the court assesses that the interest in urgent decision prevails and the other conditions are met
+389.3 | o | C | take account of the rights protected in the challenge, the probability of the plaintiff's success and the damage the companies would suffer from delay | deciding whether the interest in urgent decision prevails
+390.1 | o | CO | register the merger and publish the registration in accordance with the law on the registration of business entities |  |  |  | ~reg
+390.2 | o | ACQ | increase its basic capital at the same time as the entry of the merger and register the increase
+390.3 | o | ACQ | enter the shares given to shareholders of the merged company in the Central Registry in their names
+391.@ | d | LAW | registration of the merger has these effects: $
+- a the property of the merged company with unsettled claims on third persons passes to the acquiring company
+- b its debts and other obligations pass to the acquiring company as new debtor
+- v unsettled mutual claims end by merger of debtor and creditor
+- g its shareholders become shareholders of the acquiring company
+- d it ceases without liquidation
+- đ its shares are withdrawn and cancelled in exchange for shares or, if the contract so provides, money
+- e third persons' rights limiting ownership of its shares pass to the shares issued instead or to the claim to cash compensation
+- ž licences, concessions, privileges and exemptions pass to the acquiring company | the rules on them do not provide otherwise
+- z the duties of proxies of its shareholders in the general meeting and of members of the management board and audit committee end and may continue only under the merger contract
+- i its employees continue to work in the acquiring company under labour rules and the contract
+392.1 | d | merger in the simplified procedure (spajanje uz pripajanje u pojednostavljenom postupku) | is the merger of one or more subordinate companies in which the acquiring company has at least 90 % of the voting shares, on the decision of the merged company's general meeting alone, without a decision of the acquiring company's meeting and without independent audit |  | votes_percent_min=90
+*392.2 | d | LAW | the decision of the acquiring company's general meeting, the management board's report and the audit report are not needed | a) the draft contract is published at the latest 30 days before the controlled company's general meeting deciding on the merger, and for an open company also in at least one daily newspaper sold in the whole of Republika Srpska; b) shareholders of the acquiring company can inspect at its seat, at least 30 days before that meeting, the draft contract, the financial reports of the merged companies for the last three years and the special accounting report for the current year, if mandatory; v) no shareholder or shareholders of the acquiring company with at least 5 % of the voting shares demand its general meeting within 30 days of the meeting that adopted the draft | deadline_days_before=30; minority_share_percent_min=5; objection_days=30; objection_from=the general meeting of the merged company
+392.3 | d | ACQ | is deemed to have a 90 % share in the basic capital of the controlled company also when other persons hold it in their own name for its account |  | capital_share_percent_min=90
+392.4 | d | LAW | the provisions on merger in the regular procedure apply to matters not regulated in st. 1 to 3
+393.1 | p | fully controlled company (potpuno zavisno društvo) | merge by decision of its general meeting into the parent company, its only shareholder, under čl. 392
+393.2 | d | LAW | the provisions on the liability of management board members and the independent auditor and other provisions incompatible with this merger do not apply, and the acquiring company does not become its own shareholder | a fully controlled company merges into the parent company
+394.1 | d | LAW | the provisions on merger of joint-stock companies apply to merger of limited liability companies | this Law does not provide otherwise
+394.2 | d | LAW | a member of a limited liability company is deemed a shareholder, and its share in the basic capital the total of all shares one shareholder has in a joint-stock company
+395.1 | d | B; DIR | of a limited liability company taking part in a merger need not deliver the draft merger contract to the register of business entities, and does not publish it | preparation of the meeting of members |  |  | ~reg
+395.2.@ | o | B; DIR | deliver free of charge to each member personally, at the latest 15 days before the meeting deciding on the merger, $ | limited liability company | deadline_days_before=15
+- a the draft contract
+- b the financial reports of the participating companies for the last three years |  | reports_years=3
+- v financial reports showing their state at most 90 days before the draft contract | the last financial report concerns a business year that ended more than six months before the draft contract | report_age_days_max=90
+- g the directors' or management boards' reports or a joint report
+- d the independent auditor's report, if the audit is mandatory
+396.1 | p | CO | one or more joint-stock companies may merge into a limited liability company, and one or more limited liability companies into a joint-stock company
+396.2 | d | LAW | the provisions on merger of joint-stock companies apply accordingly to the merger of st. 1
+397.1 | o | merger contract (ugovor o spajanju uz pripajanje) | sets the nominal value of the share given to each shareholder as a new member | a joint-stock company merges into a limited liability company
+397.2 | o | OC | meet the conditions for becoming a closed company under this Law and the securities market law | it merges into a limited liability company |  |  | ~sec
+397.3 | o | ACQ | state in the merger contract all shareholders as new members to whom own shares are given and the nominal value of each share | a limited liability company gives own shares to the shareholders of the merged joint-stock company instead of new ones
+398 | o | merger contract (ugovor o spajanju uz pripajanje) | sets the nominal value of each member's share and the number of shares given in the acquiring company at the agreed ratio | a limited liability company merges into a joint-stock company
+399.1 | d | LAW | the provisions on merger by acquisition of joint-stock companies apply to their consolidation by founding | this Law does not provide otherwise
+399.2 | d | LAW | the consolidated companies are deemed merged companies, the new company the acquiring company, and the consolidation contract the merger contract
+399.3 | x | CO | consolidate by founding without a decision of the general meeting of the ceasing companies or by the provisions on merger in the simplified procedure
+399.4 | d | consolidation contract (ugovor o spajanju uz osnivanje) | is the founding act of the new company
+399.5 | o | consolidation contract (ugovor o spajanju uz osnivanje) | names as parties the consolidated companies, with their business name, seat, legal form and activity; they cease and their shareholders become shareholders of the new company
+399.6 | o | consolidation contract (ugovor o spajanju uz osnivanje) | contains, besides the elements of a merger contract, those of the founding act of a joint-stock company
+399.7 | o | consolidation contract (ugovor o spajanju uz osnivanje) | takes over from the founding acts of the ceasing companies the provisions on special rights, founding costs, contributions in things and rights and their bringing in
+399.8 | d | LAW | the provisions on founding a joint-stock company and the securities market law apply to founding the new company |  |  |  | ~sec
+399.9 | o | companies ceasing by consolidation (društva koja prestaju spajanjem) | submit the application for registration of their end and of the founding of the new company
+399.10 | o | RC | delete the ceasing companies from the register on the day the new company is registered
+400 | d | LAW | the provisions on merger of limited liability companies and on consolidation by founding of joint-stock companies apply to consolidation by founding of limited liability companies
+401.1 | p | CO | one or more joint-stock companies and one or more limited liability companies may consolidate by founding
+401.2 | d | LAW | the provisions on merger between joint-stock and limited liability companies apply to the consolidation of st. 1
+401.3 | d | LAW | the consolidated companies are deemed merged companies, the new company the acquiring company, and the consolidation contract the merger contract | this Law does not provide otherwise
+401.4 | d | LAW | the provisions on merger of a joint-stock company into a limited liability company apply accordingly to the joint-stock company | a new limited liability company is founded |  | Ако се спајањем из...одговорношћу.
+401.4 | d | LAW | the provisions on merger of a limited liability company into a joint-stock company apply to the limited liability company | a new joint-stock company is founded |  | Ако се спајањем уз оснивање
+401.5 | x | CO | consolidate by founding without a decision of the general meeting of the ceasing companies or by the provisions on merger in the simplified procedure
+401.6 | d | consolidation contract (ugovor o spajanju uz osnivanje) | is the founding act of the new company
+401.7 | o | consolidation contract (ugovor o spajanju uz osnivanje) | names as founders the ceasing companies, with their business name, seat, form and activity; their shareholders or members become those of the new company
+401.8 | o | consolidation contract (ugovor o spajanju uz osnivanje) | contains, besides the elements of a merger contract, those of the founding act of a joint-stock or limited liability company
+401.9 | o | consolidation contract (ugovor o spajanju uz osnivanje) | takes over from the founding acts of the ceasing companies the provisions on special rights, founding costs, contributions in things and rights and their bringing in | a new joint-stock company is founded
+401.10 | d | LAW | the provisions on founding a joint-stock company and the securities market law apply | a new joint-stock company is founded |  |  | ~sec
+401.11 | o | consolidation contract (ugovor o spajanju uz osnivanje) | contains, besides the elements of a merger contract, those of the founding act of a limited liability company | a new limited liability company is founded
+401.12 | d | LAW | the provisions on registering the founding of joint-stock companies and publishing it apply to the consolidation of a joint-stock and a limited liability company
+402 | d | LAW | the provisions on merger by acquisition apply to division by acquisition of joint-stock companies | this Law does not provide otherwise
+403.1 | o | B | draw up the draft contract of division by acquisition in writing | management board of the company ceasing by division
+403.2.@ | o | contract of division by acquisition (ugovor o podjeli uz pripajanje) | contains $
+- a the business name, form and seat of each participating company
+- b the exchange ratio and any cash payment
+- v the way of allotting shares of the acquiring company
+- g the day from which shareholders share in its profit, with any special conditions
+- d the day from which the business of the divided company is deemed done for the acquiring company's account
+- đ special rights given to holders of preferred shares and other privileged securities or the measures proposed
+- e rights the director or board members have or acquire
+- ž the property and obligations passing to each acquiring company
+- z the way of allotting shares to shareholders of the divided company and its criterion
+403.3 | o | draft contract of division (nacrt ugovora o podjeli) | includes the proposed amendments of the founding acts and statutes of the acquiring companies
+404.1 | d | LAW | assets not allotted to any acquiring company by the contract, and that cannot be allotted under it, go to all acquiring companies in proportion to their part in the net assets of the divided company under the contract
+404.2 | o | ACQ | all acquiring companies answer jointly and severally for obligations of the divided company not distributed by the contract and that cannot be distributed under it
+405.1 | c | GM | adopts the contract of division by acquisition in the participating companies by a qualified majority under čl. 284 st. 2 |  | majority=2/3 of votes present and cast in writing
+405.2 | c | SHR | shareholders of each class whose rights are infringed by the division adopt the contract by a class vote under st. 1 | the company ceasing by division has several classes of shares
+405.3 | o | CO | have the contract of division certified by a notary and signed by the representatives of each participating company
+405.4 | o | CO | attach the contract of division to the minutes of the general meeting of each participating company
+*406.1 | p | B | decide on the division for the acquiring companies without their general meetings | a) the contract is published under čl. 379 at least 30 days before the general meeting of the divided company; b) shareholders of each acquiring company can inspect all documents of čl. 392; v) no shareholder or shareholders of an acquiring company with at least 5 % of the capital demanded its general meeting within 30 days of the divided company's meeting that adopted the draft | deadline_days_before=30; minority_share_percent_min=5; objection_days=30; objection_from=the general meeting of the divided company
+406.2 | d | LAW | the conditions of st. 1 must be met cumulatively
+407 | d | LAW | čl. 391 item đ) on exchange, withdrawal and cancellation of shares in a merger applies accordingly to exchanging the shares of the divided company for those of the acquiring companies
+408 | o | ACQ | each acquiring company answers jointly and severally for obligations of the divided company that existed before the registration of the division and its publication | unless otherwise agreed with a creditor
+409.1 | o | company ceasing by division (društvo koje prestaje podjelom); ACQ | submit the application for registration of the division |  |  |  | ~reg
+409.2 | o | RC | not interrupt the registration of the division | proceedings challenging the division decision were started; the court assesses that the interest in urgent decision prevails and the other conditions are met
+409.3 | o | RC | take account of the rights protected in the challenge, the probability of the plaintiff's success and the damage the companies would suffer from delay | deciding whether the interest of st. 2 prevails
+410 | o | CO | register the division and publish the registration in accordance with the law on the registration of business entities |  |  |  | ~reg
+411.@ | d | LAW | registration of the division has these effects: $
+- a the property of the divided company with unsettled claims and other rights and obligations to third persons passes to the acquiring companies under the contract
+- b its shareholders become shareholders of one or more acquiring companies
+- v its employees continue to work in the acquiring companies under labour rules and the contract
+- g it ceases to exist
+412.1 | d | LAW | the provisions on division by acquisition, on founding the form of company concerned and on consolidation by founding apply accordingly to division by founding of a new company
+412.2 | c | GM | adopts the contract of division by founding as the founding act of the new company | general meeting of the company ceasing by division
+412.3 | o | contract of division by founding (ugovor o podjeli uz osnivanje) | names the company ceasing by division as founder, with the business name, seat, legal form and activity of it and of each new company; its shareholders become shareholders of the new company
+413.1 | d | LAW | the provisions on division by acquisition apply to separation by acquisition of a joint-stock company, and those on division by founding (or joining an existing company and founding new ones) to separation by founding | this Law does not provide otherwise
+413.2 | o | draft contract of separation (nacrt ugovora o odvajanju) | regulates also how the basic capital and shares of the dividing company are reduced
+413.3 | o | CO | attach to the draft contract of separation the final account of the dividing company, the opening balance sheet of the new or acquiring companies, and the opening balance sheet of the dividing company showing its property and obligations after the separation
+413.4 | o | CO | submit the application for registration within eight months |  | deadline_months=8; deadline_from=drawing up the final and opening balance sheets
+413.5 | o | CO | amend the founding act of the dividing company in accordance with the provisions on amending it
+413.6 | o | RC | register the founding or merger only after the reduction of the basic capital of the dividing company is entered | separation by founding or by acquisition of joint-stock companies
+414 | d | LAW | the provisions on division and separation of joint-stock companies apply to limited liability companies
+415.1 | p | CO | divide a joint-stock company or separate its business unit into two or more limited liability companies or a combination of the two forms, and divide a limited liability company or separate a part of it into two or more joint-stock companies or a combination
+415.2 | d | LAW | the provisions on division and separation of joint-stock and limited liability companies apply accordingly to st. 1
+416.1 | p | GP; LP | consolidate with a limited liability company and a joint-stock company
+416.2 | d | LAW | the provisions on consolidation of limited liability companies apply to the consolidation of st. 1 | this Law does not provide otherwise
+416.3 | d | LAW | the provisions on consolidation of a joint-stock company apply to its part in a consolidation with a general or limited partnership, whether it is the acquiring or a ceasing company | this Law does not provide otherwise
+416.4 | o | OC | meet the conditions for becoming a closed company under this Law and the securities market law | it merges into a general or limited partnership or consolidates with it into a new one |  |  | ~sec
+416.5 | o | CO | take the decision on consolidation with a general or limited partnership in each company with the consent of the members or shareholders who become jointly and severally liable to third persons for the obligations of the successor
+416.6 | d | LAW | st. 1 to 6 and the provisions on division and separation of limited liability and joint-stock companies apply to division and separation of partnerships and to divisions from which partnerships arise
+416a.1 | d | cross-border merger (prekogranično pripajanje) | is a merger in which at least two companies take part, at least one of them a company of čl. 99 or 179 registered in Republika Srpska and at least one a company of capital registered in a member state of the European Union or another state
+416a.2 | d | LAW | one or more companies of st. 1 merge into another by transferring all property and obligations to it, and cease without liquidation
+416b.1 | d | cross-border consolidation (prekogranično spajanje) | is a consolidation in which at least two companies take part, at least one of them a company of čl. 99 or 179 registered in Republika Srpska and at least one a company of capital registered in another state
+416b.2 | d | LAW | two or more companies of st. 1 consolidate by founding a new company and transferring all property and obligations to it, and cease without liquidation
+416v.1 | x | cooperatives (zadruge) | take part in a cross-border merger or consolidation, even when founded as a company of capital under the law of another state
+416v.2 | x | investment fund management companies; investment funds | take part in a cross-border merger or consolidation
+416v.3 | d | LAW | the provisions on merger by acquisition and consolidation by founding apply accordingly to cross-border mergers and consolidations | this subsection does not provide otherwise
+416g.1 | o | competent bodies of the participating companies (nadležni organi društava) | prepare the common draft merger contract
+416g.2.@ | o | common draft merger contract (zajednički nacrt ugovora o pripajanju) | contains $
+- a the legal form, business names and seats of all companies and those proposed for the resulting company
+- b the conditions and ratio of exchange and any cash payment
+- v the way of taking over shares and the date from which they give a right to profit
+- g the date from which the transferor's transactions are treated in accounting as the acquiring company's
+- d the expected effects on the transferor's employees
+- đ the rights given to members with special rights and holders of other securities or the measures proposed
+- e special benefits to members of the competent bodies
+- ž the proposed amendments of the founding act or statute of the acquiring company
+- z if applicable, information on the procedures for employee participation
+- i the valuation and description of the property and obligations transferred and how they are transferred
+- j the dates of the financial reports on which the merger is based
+- k the cash compensation to members opposing the decision, set by the provisions on paying dissenting shareholders
+- l protective measures offered to creditors, such as pledges
+416g.3 | d | common draft merger contract (zajednički nacrt ugovora o pripajanju) | need not contain the data of st. 2 b) and v) | the acquiring company holds all shares of the merged company
+416d.1 | o | CO | make the common draft merger contract available in written or electronic form on its website, if it has one, and deliver it to the register of business entities for publication on the register's website, at the latest one month before the general meeting deciding on the merger |  | deadline_months_before=1
+416d.2.@ | o | CO | publish with the common draft $
+- a the registers of the participating companies and their numbers
+- b a notice to creditors and minority members on how they can exercise their rights and when and where they can inspect free of charge the documents of čl. 416g
+- v a notice to members, employees' representatives or employees when and where they can inspect free of charge the competent body's report and by when they can give an opinion on the draft, not shorter than five working days before the general meeting |  | opinion_working_days_before_min=5
+- g a notice to members when and where they can inspect free of charge the independent auditor's report
+416đ.1 | o | B; DIR | draw up a report explaining the legal and economic aspects of the cross-border merger and its effects on employees | company taking part in the merger
+416đ.2 | o | report of the competent body (izvještaj nadležnog organa) | explains in particular the effects of the cross-border merger on the company's future business
+416đ.3 | d | report of the competent body (izvještaj nadležnog organa) | has two parts: for the members or shareholders and for the employees
+416đ.4.@ | o | report of the competent body, part for members or shareholders | states $
+- a the cash compensation and the method of calculating it
+- b the exchange ratio and the methods of calculating it, if applicable
+- v the effects of the merger on members or shareholders
+- g the rights and protective measures available to them under this Law
+416đ.5 | d | report of the competent body, part for members or shareholders | is not mandatory | all members or shareholders agreed to waive it
+416đ.6 | d | single-member companies (jednočlana privredna društva) | need not draw up the part of the report for the member or shareholder
+416đ.7.@ | o | report of the competent body, part for employees | states $
+- a the effects of the merger on employment and, if applicable, measures to protect employment rights
+- b all essential changes of the applicable conditions of employment or places of business
+- v how a) and b) affect controlled companies
+416đ.8 | o | CO | make the report with the common draft available electronically to members or shareholders and employees' representatives or employees of all merging companies at the latest six weeks before the general meeting deciding on the merger |  | deadline_weeks_before=6
+416đ.9 | p | members or shareholders; employees' representatives or employees | give an opinion on the report at the latest five working days before the general meeting |  | deadline_working_days_before=5
+416đ.10 | o | CO | make the report available electronically to members or shareholders and employees' representatives or employees of the other merging companies at the latest six weeks before the general meeting | the acquiring company's meeting need not decide on the common draft because of the simplified procedure | deadline_weeks_before=6
+416đ.11 | o | CO | attach the opinion of the persons of st. 9 to the report | the competent body receives it in time
+416đ.12 | d | report of the competent body, part for employees | is not mandatory | the company merges with its controlled companies, which have no employees other than those in their management
+416đ.13 | d | B; DIR | need not draw up the report | in the cases of st. 5 and 12
+416e.1 | o | CO | each participating company appoints an independent auditor to audit the common draft, who draws up a report on the merger at the latest one month before the general meeting deciding on it | except st. 4, 5 and 8 | deadline_months_before=1
+416e.2 | o | CO | make the independent auditor's report available to members or shareholders of the other merging companies at the latest one month before the general meeting | the acquiring company's meeting need not decide on the common draft because of the simplified procedure | deadline_months_before=1
+416e.3 | o | C | appoint the auditor for the company in non-contentious procedure | the competent body of a participating company registered in Republika Srpska does not appoint one; on the request of the company or a member of it
+416e.4 | p | CO | all participating companies may by agreement appoint one independent auditor, who draws up a joint report
+416e.5 | d | LAW | no report of the independent auditor is drawn up | all members or shareholders of the participating companies expressly agree
+416e.6 | o | C | appoint an independent auditor who draws up a joint report for all companies, and set the time for delivering it to them | on the joint request of all participating companies
+*416e.7 | o | IND | draw up the report in writing with an opinion on whether the cash compensation of čl. 416g st. 2 k) and the exchange ratio are fair and appropriate, and explain a) the methods used for the cash compensation, b) the valuation methods used for the exchange ratio and the weights given to the values, v) whether the methods are appropriate, the values obtained, the relative importance of the methods and, if the companies used different ones, whether that was justified, g) circumstances that made the valuation and audit difficult, if any
+416e.8 | d | single-member companies (jednočlana privredna društva) | need not appoint an independent auditor for the common draft and the report
+416e.9 | p | IND | obtain from the merging companies all data and documents needed for its duties
+416ž.1 | c | GM | decides in each participating company on adopting the common draft and whether the founding act and any statute need amending | after being informed of the reports of čl. 416đ and 416e and of any opinion of the employees' representatives
+416ž.2 | p | GM | make the merger conditional on an urgent agreement on how employees take part in decision-making in the acquiring company | if applicable under the rules on employee participation
+416ž.3 | d | LAW | the merger is carried out only if the general meetings of the foreign companies expressly accept the possibility of court proceedings in Republika Srpska examining the exchange ratio or the special rights of shareholders or members | the merging company is registered in Republika Srpska; companies from states where such proceedings, which do not prevent registration, are not provided for take part
+416ž.4 | d | LAW | the decision in the proceedings of st. 3 binds the acquiring company and all its members or shareholders
+416ž.5 | d | common draft merger contract (zajednički nacrt ugovora o pripajanju) | is deemed the merger contract | the general meetings of all participating companies decide to adopt it
+*416ž.6 | d | LAW | the decision of the general meeting on the merger cannot be challenged on the ground that a) the exchange ratio of čl. 416g st. 2 b) is inappropriate, b) the cash compensation of čl. 416g st. 2 k) is inappropriate, v) the published data on them are not in accordance with this Law
+416z.1 | p | CR | ask the competent court to set appropriate measures within three months | the claim arose before the publication of the common draft and was not yet due; the creditor is not satisfied with the measures offered under čl. 416g st. 2 l); it can prove that the cross-border merger endangers satisfaction and that the merging companies did not ensure appropriate measures | deadline_months=3; deadline_from=publication of the common draft
+416z.2 | d | LAW | st. 1 does not apply to settling or securing monetary and non-monetary obligations to tax and other public authorities or institutions
+416i.1 | o | NOT | issue a notarial document that all acts of the merger were carried out in accordance with this Law and the prescribed conditions are met | on the request of a participating company registered in Republika Srpska |  |  | ~not
+416i.2.@ | o | CO | attach to the request $
+- a the common draft
+- b the reports of the competent body and the independent auditor under čl. 416đ and 416e
+- v the opinion under čl. 416d st. 2 v)
+- g the decision of the general meeting adopting the common draft
+416i.3 | p | NOT | ask the company for all data and documents and take all other acts to check that the conditions are met
+416i.4 | o | NOT | state in the document that the court proceedings are pending | court proceedings of čl. 416ž st. 3
+416j.1 | o | ACQ | submit for registration also the decision adopting the common draft, the merger contract, the notarial document of čl. 416i and a certificate of the competent authority of the other state that the conditions for the cross-border merger under its law are met, not older than six months | the acquiring company is registered in Republika Srpska | document_age_months_max=6; document_age_from=issue of the document |  | ~reg
+416j.2 | o | RC | inform without delay the competent authority of the other state where a participating company is registered of the registration
+416j.3 | x | RC | register the deletion of the merged company before receiving information that the merger was registered from the registration authority of the state of the acquiring company | the merged company is registered in Republika Srpska |  |  | ~reg
+416j.4 | d | LAW | the merger takes effect on the day it is registered in the register of business entities | the acquiring company is registered in Republika Srpska
+416j.5 | d | LAW | the merger takes effect under the law of the state where the acquiring company is registered | the merged company is registered in Republika Srpska
+416j.6.@ | o | RC | enter in the register $
+- a that the acquiring company arose by a cross-border merger, with its number, business name and legal form
+- b the date of its entry
+- v that the merged company is deleted because of a cross-border merger, with its number, business name and legal form
+- g the date of its deletion
+- d the number, business name and legal form of all merging companies
+416k.1 | d | LAW | the effects of čl. 391 arise on the day the merger takes effect
+416k.2 | o | ACQ | meet the special conditions and procedures needed for the transfer of property and obligations to have effect towards third persons | the law of other states where the companies are registered requires them
+*416l.1 | d | LAW | a) čl. 416g st. 2 b), v) and k) and čl. 416e do not apply, and b) čl. 416đ and čl. 416ž st. 1 do not apply to the merging companies | the acquiring company is the only member or shareholder of the merging company and issues no new shares in the cross-border merger
+416l.2 | d | LAW | the general meeting of the acquiring company does not decide on adopting the common draft, and the merging company need not draw up the reports of čl. 416đ and 416e | the acquiring company is registered in Republika Srpska and has at least 90 %, but not all, of the shares and other voting securities of the merging company; except the case of čl. 392 st. 2 v) | capital_share_percent_min=90
+416l.3 | o | CO | make the common draft and the reports of the competent body and the independent auditor available under čl. 416d at the latest one month before the session of the management board | the management board decides on the merger without the general meeting under čl. 382 | deadline_months_before=1
+416lj.1 | p | employees of the participating companies (zaposleni) | take part in decision-making in the acquiring company registered in Republika Srpska | if applicable under the rules on employee participation
+416lj.2 | p | employees of the merging company registered in Republika Srpska (zaposleni) | take part in decision-making in the acquiring company registered in another state | in accordance with the rules of st. 1
+416m | x | C | declare the registration of the merger null and void | after it took effect; the acquiring company is registered in Republika Srpska; ~n
+416n | d | LAW | the provisions on cross-border mergers apply accordingly to cross-border consolidations

@@ -36,7 +36,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Company laws (MH-2574 …) | `conventions/company.md` |
 | What the statute may change: 'ako statutom nije drugačije određeno' is a condition of the rule; 'statutom se može odrediti' is a competence of the statute (the RS norms, MH-2575 …) | `conventions/company.md` |
 | Laws on the registration of business entities (MH-81 …) | `conventions/company.md` |
-| RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576 the rest; codes in WHO and SAID of scripts/corpus/rs_companies_norms.py) | `conventions/company.md` |
+| RS Zakon o privrednim društvima (MH-2575, čl. 1 to 178; MH-2576, čl. 179 to 446; codes in WHO and SAID of scripts/corpus/rs_companies_norms.py) | `conventions/company.md` |
 | Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) | `conventions/contracts.md` |
 | Bills of exchange and cheques (MH-2066, the FBiH Zakon o mjenici and Zakon o čeku) | `conventions/contracts.md` |
 | Legal effects (MH-2010) | `conventions/contracts.md` |
