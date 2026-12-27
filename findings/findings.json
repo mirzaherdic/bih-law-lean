@@ -186515,9 +186515,13 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a person who, without the consent the law requires, posts on a social network an intimate photograph of a child who is a member of their family, meaning to harm the child's reputation, so that classmates mock the child. A fine is allowed by čl. 189 st. 2 and forbidden by čl. 156a st. 2; two and a half years the other way round. The conditions cross: čl. 156a covers persons of any age and also papers and recordings, čl. 189 any fact of a child's life and asks distress, mockery or danger. The victim who is a child gets the milder band. Doubt: čl. 189 may be read as the special offence for children; it is not strictly narrower, since it asks neither a personal photograph nor a want of consent. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a person who once posts on a social network, without the consent the law requires, a private photograph of a child of their family (crying at home, nothing sexual: for that čl. 170a and 175 have their own bands), to harm the child's reputation, so that classmates mock the child. Čl. 156a st. 2 allows two and a half years; čl. 189 st. 2 a fine or no more than two. The other way round čl. 189 allows a fine and čl. 156a st. 2 does not, unless there is a ground for mitigation (čl. 54 st. 1 tač. 7). The victim who is a child gets the milder band. The conditions cross: čl. 156a covers persons of any age and does not ask that the person be distressed or that many see it; čl. 189 any fact of a child's life, and asks for a breach of regulations, not for a personal photograph or a want of consent. They cross also if the aim to harm is asked for against family members too, and on the photograph alone (conflict_if_intent_needed). Main doubt: čl. 189 may be the special offence for children. It would be, and displace čl. 156a st. 1 with its st. 2, if every photograph of a child published contrary to regulations were personal and without consent (settled_if_child_photograph_always_personal); not taken, since a rule can forbid the publication although parent and child agree. The two articles stand in different chapters. Read as one offence described twice; if a court saw two, čl. 56 st. 1 has a sentence for each and nothing collides (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341, formalized in MH-2464 (BihLaw.Findings.Bih3492.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3492",
+      "theorem": "BihLaw.Findings.Bih3492.conflict"
+    }
   },
   {
     "id": "BIH-3493",
@@ -188476,9 +188480,13 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a father who again and again beats and humiliates his daughter of eight. One year is allowed by čl. 187 st. 2 and forbidden by čl. 190 st. 3; seven years the other way round. The conditions cross: čl. 187 also reaches persons outside the family, such as a teacher, čl. 190 also threats and insolent conduct that are no ill-treatment, and adults as victims. Both stand in the chapter on marriage and the family. Doubt: whether every ill-treatment by a parent is 'nasilje' or 'bezobzirno ponašanje' under čl. 190 st. 1; the witness is. The like pair of the FBiH code is certified (BIH-2226). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a father who one evening beats and humiliates his daughter of eight, without a grievous injury. Čl. 190 st. 3 allows nine years (two to ten), čl. 187 st. 2 no more than five; one year the other way round. Nine years are also above the eight of čl. 187 st. 3 for a grievous injury (conflict_grievous). The conditions cross: čl. 187 also reaches persons outside the family, such as a teacher; čl. 190 also threats and insolent conduct that are no ill-treatment, and adults (čl. 362 st. 1 names 'zlostavljanjem drugog, vršenjem nasilja' side by side). They cross also if 'drugo lice' means only a person with care of the child (conflict_if_carer_only). Doubts, each proved as a control: if every act of čl. 190 against a child were ill-treatment, čl. 190 would be the narrower and prevail (settled_if_violence_is_ill_treatment); if čl. 187 were a rule for the family only, čl. 187 (settled_if_family_only), which its words exclude. Once is enough for 'zlostavlja' (čl. 123 st. 1 tač. 22). A continued offence may go half above the ceiling (čl. 57 st. 5), to seven and a half years: still below nine (conflict_if_continued). Mitigation (čl. 53, 54) lowers floors only. The main doubt is joinder; for one offence speaks that both articles stand in one chapter and both grade the hurt done to a child. The like pair of the FBiH code is certified (BIH-2226). Read as one offence described twice; if a court saw two, čl. 56 st. 1 has a sentence for each and nothing collides (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341, formalized in MH-2464 (BihLaw.Findings.Bih3530.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3530",
+      "theorem": "BihLaw.Findings.Bih3530.conflict"
+    }
   },
   {
     "id": "BIH-3531",
@@ -188525,16 +188533,20 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a parent who by serious threats takes their child to a street in another town every day to beg and lives off what it gets. Čl. 187 st. 2 names the forcing of a child to beg and gives at most five years; čl. 146 st. 1 and 2 name transporting or keeping a child for forced begging by threats and give at least eight. No sentence meets both. The conditions cross: čl. 187 needs no transport, keeping or purpose of exploitation, čl. 146 reaches anyone and other purposes. Doubt: 'preveze' and 'drži' may be read as the acts of a trafficker only, or čl. 187 as the special offence of a parent. The like pair of the FBiH code is certified (BIH-2230). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a parent who by serious threats drives their child to another town to beg there and lives off what it gets. Čl. 187 st. 2 gives at most five years for forcing a child to beg; čl. 146 st. 2 at least eight for transporting or keeping a child for forced begging by a serious threat. No sentence meets both. The conditions cross, also on begging alone (conflict_same_alternative): čl. 187 needs no transport, keeping or purpose of exploitation (a neighbour who makes a child beg on the spot); čl. 146 is met before any begging. Doubts: (1) if whoever forces a child to beg always also keeps it for exploitation, čl. 187 is the narrower and prevails (settled_if_forcing_is_trafficking); not taken, since the acts and the purpose of čl. 146 are conditions of their own. (2) 'Preveze' and 'drži' may be read as the acts of a trafficker only; čl. 146 says 'ko', and st. 2 names abuse of trust and dependence. (3) Mitigation: where the court finds a ground (čl. 53), eight years can go down to five (čl. 54 st. 1 tač. 2), which čl. 187 allows, and nothing collides (no_collision_if_mitigated); the witness has no such ground. This differs from the FBiH pair (BIH-2230, certified). (4) Joinder, the main doubt: the two articles stand in different chapters. Were daily begging a continued offence (čl. 57 st. 5), čl. 187 would reach seven and a half years, still below eight (ranges_apart_if_continued). Read as one offence described twice; if a court saw two, čl. 56 st. 1 has a sentence for each and nothing collides (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341, formalized in MH-2464 (BihLaw.Findings.Bih3531.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3531",
+      "theorem": "BihLaw.Findings.Bih3531.conflict"
+    }
   },
   {
     "id": "BIH-3532",
     "title": "RS Krivični zakonik: recruiting a child for prostitution for gain: six months to five years and a fine (čl. 169 st. 1) vs five to twenty years as trafficking in children (čl. 146 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -188567,7 +188579,12 @@
     ],
     "explanation": "Who: a person who recruits a girl of sixteen for sexual services to earn from them. Two years is allowed by čl. 169 st. 1 and forbidden by čl. 146 st. 1; ten years the other way round, and čl. 169 orders a fine for which čl. 146 has no basis. The code has no separate offence of inducing a child to prostitution; čl. 169 says 'drugoga' and does not except children. The conditions cross: čl. 169 covers adults and needs gain, čl. 146 covers other purposes and needs none. Doubt: čl. 169 may be read as meant for adults only, because a child is the subject of čl. 146 and čl. 169 does not name it as a graver form. The like pair for recording pornography is čl. 175 st. 1 (six months to five years) against čl. 146 st. 1. The like pair of the FBiH code is certified (BIH-2228). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3532",
+      "theorem": "BihLaw.Findings.Bih3532.not_genuine"
+    },
+    "rejected_reason": "Čl. 169 st. 1 does not govern the case, proved in Lean (MH-2464): BihLaw.Findings.Bih3532.child_offence_prevails, not_genuine. The finding was filed on the ground that the code has no separate offence of inducing a child to prostitution. It has one: čl. 180 st. 1 punishes the act in the words of čl. 169 where the victim is a child and the offender knew or had to and could know it (one to eight years and a fine). It is strictly narrower and prevails by lex specialis, and every case of čl. 146 st. 1 that would fall under čl. 169 falls under it. By their words alone čl. 146 and čl. 169 collide (literal_collision). The bands that do meet are those of čl. 146 st. 1 and čl. 180 st. 1: BIH-3828."
   },
   {
     "id": "BIH-3533",
@@ -188632,7 +188649,7 @@
     "title": "RS Krivični zakonik: grievous injury of a family member in a provoked rage: up to three years (čl. 132 st. 5) vs two to ten years as domestic violence (čl. 190 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -188674,7 +188691,12 @@
     ],
     "explanation": "Who: a father whose son of seventeen attacks him and who, in the rage this causes, gravely injures the son by violence. One year is allowed by čl. 132 st. 5 and forbidden by čl. 190 st. 3; seven years the other way round. The conditions cross: provocation by anyone; violence against a family member without provocation. Čl. 190 knows no privilege for provocation. The victim is a child under the code, so the ground 'učinjena prema djetetu' is met as well. Doubt: čl. 190 may be a second offence (the peace of the family), or conduct provoked by the victim no domestic violence. The like pair of the FBiH code is certified (BIH-2232). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3534",
+      "theorem": "BihLaw.Findings.Bih3534.not_genuine_child"
+    },
+    "rejected_reason": "Two offences, each with its own sentence, proved in Lean (MH-2464): BihLaw.Findings.Bih3534.not_genuine_injury, not_genuine_child. The injury of čl. 132 st. 5 is intended. Čl. 34 allows the graver sentence for a graver consequence where the offender was negligent about it, and for an intended one only 'ako time nisu ostvarena obilježja nekog drugog krivičnog djela'; an intended grievous injury has the features of čl. 132, so the ground 'nastupila teška tjelesna povreda' of čl. 190 st. 3 does not reach it. What is left is the ground of a child victim. That description leaves out the intended grievous injury, and čl. 132 leaves out the family tie, the child and the peace of the family: each has a harm the other lacks, so there are two offences and čl. 56 st. 1 has a sentence fixed for each within its own band. This is an inference, since čl. 34 speaks of the graver consequence and not of joinder; were the act one offence described twice, the conflict would be genuine (conflict_if_one_offence). The certified FBiH pair (BIH-2232) lies inside one article and does not raise this question."
   },
   {
     "id": "BIH-3535",
@@ -202445,5 +202467,58 @@
     "status": "candidate",
     "found_in": "MH-2456",
     "found_at": "2026-12-26"
+  },
+  {
+    "id": "BIH-3828",
+    "title": "RS Krivični zakonik: recruiting a child for prostitution for gain: one to eight years and a fine (čl. 180 st. 1) vs five to twenty years as trafficking in children (čl. 146 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 180 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Ko, radi zarade ili druge koristi, dijete navodi, podstiče ili namamljuje na pružanje seksualnih usluga … a znao je ili je morao i mogao znati da se radi o djetetu, kazniće se kaznom zatvora od jedne do osam godina i novčanom kaznom."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 146 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Ko vrbuje, preveze, prebaci, preda, proda, kupi, posreduje u prodaji, sakriva, drži ili prihvati dijete radi iskorištavanja ili eksploatacije njegovog rada, vršenja krivičnog djela, prostitucije ili drugih oblika seksualnog iskorištavanja … kazniće se kaznom zatvora od pet do dvadeset godina."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 44 st. 5",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Za krivična djela učinjena iz koristoljublja novčana kazna kao sporedna kazna može se izreći i kad nije propisana zakonom"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 52 st. 1",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3828",
+      "theorem": "BihLaw.Findings.Bih3828.conflict"
+    },
+    "explanation": "Who: a person who without force or deceit recruits a girl of sixteen, whose age they know, for sexual services, to earn from them. Čl. 146 st. 1 allows ten years, čl. 180 st. 1 no more than eight; two years the other way round. Six years with a fine are within both bands (six_years_and_fine_within_both): čl. 180 orders the fine, and under čl. 146 it may be added where the act is for gain (čl. 44 st. 5). The conditions cross, also on prostitution alone (conflict_same_alternative): čl. 146 needs no gain; čl. 180 also reaches who only should have known the age, and who helps to run the services without recruiting or keeping the child. Two doubts on specialty point opposite ways, each proved as a control: if exploitation by prostitution is always for gain, čl. 146 is the narrower (settled_if_always_for_gain); if čl. 180 is cut to those who recruit a child knowing its age, čl. 180 is (settled_if_only_recruiters_compared). Neither is taken: čl. 146 says nothing on gain, and the clause on the age is one condition on fault. The two articles stand in different chapters (freedoms and rights; sexual abuse of a child). The like pair of the FBiH code is certified (BIH-2228). It takes the place of BIH-3532, which compared čl. 169. Read as one offence described twice; if a court saw two, čl. 56 st. 1 has a sentence for each and nothing collides (no_collision_if_two). A range is read as in BIH-0096: a permission to impose any sentence within it and a duty to stay within it (čl. 52 st. 1). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found and formalized in MH-2464 (BihLaw.Findings.Bih3828.conflict).",
+    "found_in": "MH-2464",
+    "found_at": "2026-12-27"
   }
 ]

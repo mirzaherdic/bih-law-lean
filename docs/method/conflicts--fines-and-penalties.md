@@ -134,6 +134,11 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   stays a `candidate` (BIH-2227); look for another ground of the paragraph, as a child victim in čl. 222 st. 3 (BIH-2224).
 - **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
   meets both readings before resting the finding on one.
+- **A graver consequence that was intended, in the RS code** (MH-2464, BIH-3534, rejected): RS Krivični zakonik čl. 34 allows the graver sentence for a graver consequence brought about by negligence, and for an intended one only
+  'ako time nisu ostvarena obilježja nekog drugog krivičnog djela'. So 'ako je usljed djela … nastupila teška tjelesna povreda' does not reach an intended injury that čl. 132 punishes, and that injury is a harm the other description leaves out:
+  two offences. An inference: say so and prove one offence as a control. Read čl. 34 for every RS pair with čl. 131 to 133, also where another ground (a child victim) is met (BIH-3528).
+- **RS rules that move a band**: čl. 54 st. 1 (eight years go down to five, five to three), čl. 57 st. 5 (a continued offence, half above the ceiling, not for the offences of st. 2), čl. 44 st. 5 (a fine beside prison for any offence for gain).
+- **A pair taken over from another code**: look first through the headings (`show.py toc`) for a special offence of this code (RS čl. 180 beside čl. 169: BIH-3532, rejected).
 - **The RS Krivični zakonik** (MH-2463): the same tests, with čl. 52 st. 1 (range) and čl. 56 st. 1 (several offences). Prison lasts from three months to thirty years (čl. 46 st. 1), which fills in a
   missing limit. Čl. 54 st. 3 excludes mitigation for čl. 165, 167, 172, 299 and 300: their minimum is firm. Čl. 172 st. 3 (at least eight years) also covers a 'velika nesrazmjera u zrelosti i uzrastu', a question for
   the court: with an adult and a child under fifteen, prove a pair with čl. 172 st. 2 for both answers.

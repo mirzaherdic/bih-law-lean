@@ -1,0 +1,131 @@
+{
+ "issue": "MH-2464",
+ "kind": "sweep",
+ "title": "Certify MH-2464, RS Krivični zakonik batch 2: one pair found while certifying (the search of the code is MH-2341)",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "rs/krivicni-zakonik-republike-srpske",
+   "fingerprint": "33c177496e327519b90719509a6aecdbf7416ea7ed0894b4f9dfa5b638c1aa95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "The three offences read against each other when BIH-3532 was decided. Čl. 180 displaces čl. 169 for a child, so the pair with čl. 146 is čl. 180. Nothing else of the code was searched again here.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ],
+    "findings": [
+     "BIH-3828"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "The conditions are yes/no facts, but the result turns on which offence is special, which the search does not decide. Formalized by hand in BihLaw/Findings/Bih3828.lean.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "No amounts or periods among the conditions; the ranges of the sentences are compared in the Lean module.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "The conditions of each of the three paragraphs read together: each can be met.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "The court can stay within each range; six years with a fine lie within both čl. 146 st. 1 and čl. 180 st. 1.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "The only defined term is dijete (čl. 123 st. 1 tač. 7), defined once.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "Offences have no express domain that every case must fall in.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "Provisions of one act, all in force in the text read.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Krivični zakonik Republike Srpske čl. 146 st. 1, 169 st. 1, 180 st. 1"
+    ],
+    "note": "No duties on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2341-rs-criminal-code.md"
+    ]
+   }
+  ]
+ }
+}

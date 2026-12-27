@@ -42,9 +42,9 @@ form and joinder (čl. 56) were asked first; a remaining doubt is written in the
 | BIH-3529 | high | light bodily injury of one's own child: a fine or up to one year (čl. 131 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3) |
 | BIH-3530 | high | ill-treatment of a child by a parent: six months to five years (čl. 187 st. 2) vs two to ten years as domestic violence (čl. 190 st. 3) |
 | BIH-3531 | high | parent who by threats makes their child beg: six months to five years (čl. 187 st. 2) vs at least eight years as trafficking in children (čl. 146 st. 2) |
-| BIH-3532 | high | recruiting a child for prostitution for gain: six months to five years and a fine (čl. 169 st. 1) vs five to twenty years as trafficking in children (čl. 146 st. 1) |
+| BIH-3532 | high | recruiting a child for prostitution for gain: six months to five years and a fine (čl. 169 st. 1) vs five to twenty years as trafficking in children (čl. 146 st. 1). **Rejected in MH-2464**: čl. 180 governs the child; the pair čl. 180 st. 1 / čl. 146 st. 1 is BIH-3828. |
 | BIH-3533 | medium | killing a pregnant woman in a provoked rage: two to twelve years (čl. 126) vs at least ten years or life imprisonment (čl. 125 st. 1 tač. 7) |
-| BIH-3534 | medium | grievous injury of a family member in a provoked rage: up to three years (čl. 132 st. 5) vs two to ten years as domestic violence (čl. 190 st. 3) |
+| BIH-3534 | medium | grievous injury of a family member in a provoked rage: up to three years (čl. 132 st. 5) vs two to ten years as domestic violence (čl. 190 st. 3). **Rejected in MH-2464**: two offences (čl. 34). |
 | BIH-3535 | medium | official who refuses someone the use of their language because of their nationality: six months to five years (čl. 139 st. 3) vs a fine or up to two years (čl. 140 st. 2) |
 | BIH-3536 | medium | representative of a company who deceives a bank and so obtains a loan of up to 10,000 KM for it: one to five years (čl. 272a st. 1) vs up to three years (čl. 274 st. 1) |
 | BIH-3537 | medium | responsible person who by false data keeps a tax of 20,000 KM from being paid, for the company's gain: six months to five years (čl. 248 st. 1 tač. 4) vs one to five years (čl. 264 st. 1) |
@@ -57,6 +57,8 @@ form and joinder (čl. 56) were asked first; a remaining doubt is written in the
 | BIH-3544 | low | person responsible for a building site who breaks safety rules and endangers lives: six months to five years (čl. 395 st. 1) vs one to five years (čl. 396 st. 2) |
 | BIH-3545 | high | forced intercourse with a child over fifteen in the perpetrator's care: five to fifteen years (čl. 165 st. 2) vs two to eight years (čl. 173 st. 1) |
 | BIH-3546 | high | forcing another sexual act on a child over fifteen in the perpetrator's care: up to three years (čl. 171) vs six months to five years (čl. 173 st. 4) |
+
+Added in MH-2464: BIH-3828 (high), recruiting a child for prostitution for gain, one to eight years and a fine (čl. 180 st. 1) vs five to twenty years (čl. 146 st. 1).
 
 ## 2. Candidates against other acts
 

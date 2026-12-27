@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: recruiting a child for prostitution for gain: six months to five years and a fine (čl. 169 st. 1) vs five to twenty years as trafficking in children (čl. 146 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a person who recruits a girl of sixteen for sexual services to earn from them. Two years is allowed by čl. 169 st. 1 and forbidden by čl. 146 st. 1; ten years the other way round, and čl. 169 orders a fine for which čl. 146 has no basis. The code has no separate offence of inducing a child to prostitution; čl. 169 says 'drugoga' and does not except children. The conditions cross: čl. 169 covers adults and needs gain, čl. 146 covers other purposes and needs none. Doubt: čl. 169 may be read as meant for adults only, because a child is the subject of čl. 146 and čl. 169 does not name it as a graver form. The like pair for recording pornography is čl. 175 st. 1 (six months to five years) against čl. 146 st. 1. The like pair of the FBiH code is certified (BIH-2228). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3532",
+    "theorem": "BihLaw.Findings.Bih3532.not_genuine"
+  },
+  "rejected_reason": "Čl. 169 st. 1 does not govern the case, proved in Lean (MH-2464): BihLaw.Findings.Bih3532.child_offence_prevails, not_genuine. The finding was filed on the ground that the code has no separate offence of inducing a child to prostitution. It has one: čl. 180 st. 1 punishes the act in the words of čl. 169 where the victim is a child and the offender knew or had to and could know it (one to eight years and a fine). It is strictly narrower and prevails by lex specialis, and every case of čl. 146 st. 1 that would fall under čl. 169 falls under it. By their words alone čl. 146 and čl. 169 collide (literal_collision). The bands that do meet are those of čl. 146 st. 1 and čl. 180 st. 1: BIH-3828."
 }

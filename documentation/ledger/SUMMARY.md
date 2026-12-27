@@ -14,12 +14,12 @@ Acts: 929 (897 with extracted norms). Techniques: 10. Pairs: 9290.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 20 | 32 | 127 | 324 | 0 | 0 | 0 | 426 | 503 |
 | finite_case | 13 | 32 | 174 | 236 | 12 | 119 | 311 | 32 | 455 |
-| threshold_grid | 26 | 32 | 189 | 240 | 42 | 174 | 216 | 10 | 487 |
+| threshold_grid | 26 | 32 | 189 | 239 | 42 | 174 | 217 | 10 | 486 |
 | dead_rule | 18 | 32 | 66 | 309 | 0 | 0 | 10 | 494 | 425 |
 | impossible_duty | 19 | 32 | 66 | 320 | 0 | 0 | 11 | 481 | 437 |
-| definition_defect | 17 | 0 | 100 | 90 | 0 | 0 | 121 | 601 | 207 |
-| gap | 19 | 32 | 69 | 412 | 0 | 0 | 16 | 381 | 532 |
-| temporal_scope | 20 | 32 | 64 | 459 | 3 | 0 | 33 | 318 | 575 |
+| definition_defect | 17 | 0 | 100 | 89 | 0 | 0 | 122 | 601 | 206 |
+| gap | 19 | 32 | 69 | 411 | 0 | 0 | 17 | 381 | 531 |
+| temporal_scope | 20 | 32 | 64 | 458 | 3 | 0 | 34 | 318 | 574 |
 | joint_compliance | 11 | 32 | 189 | 128 | 0 | 40 | 528 | 1 | 360 |
 | amendment_regression | 4 | 0 | 323 | 3 | 0 | 124 | 443 | 32 | 330 |
 
@@ -36,7 +36,7 @@ Acts: 929 (897 with extracted norms). Techniques: 10. Pairs: 9290.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
-| other | 76 | 160 | 721 | 1035 | 18 | 210 | 991 | 1669 | 1992 |
+| other | 76 | 160 | 721 | 1031 | 18 | 210 | 995 | 1669 | 1988 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 87 | 137 | 0 | 23 | 56 | 72 | 239 |
@@ -59,7 +59,7 @@ Acts: 929 (897 with extracted norms). Techniques: 10. Pairs: 9290.
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 72 | 385 | 601 | 12 | 109 | 396 | 694 | 1119 |
-| rs | 5 | 40 | 386 | 514 | 0 | 56 | 152 | 217 | 945 |
+| rs | 5 | 40 | 386 | 510 | 0 | 56 | 156 | 217 | 941 |
 | state | 44 | 56 | 257 | 559 | 2 | 95 | 444 | 683 | 916 |
 
 ## Acts with recorded analysis
@@ -589,7 +589,7 @@ Acts: 929 (897 with extracted norms). Techniques: 10. Pairs: 9290.
 | `fbih/zakon-o-zdravstvenoj-zastiti` | partial | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
-| `rs/krivicni-zakonik-republike-srpske` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
+| `rs/krivicni-zakonik-republike-srpske` | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable | not_applicable | not_applicable | pending |
 | `rs/odluka-o-izracunavanju-kapitala-banaka` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -1190,6 +1190,7 @@ Acts: 929 (897 with extracted norms). Techniques: 10. Pairs: 9290.
 - `documentation/screening/mh-238.json (MH-238)`
 - `documentation/screening/mh-2444.json (MH-2444)`
 - `documentation/screening/mh-2456.json (MH-2456)`
+- `documentation/screening/mh-2464.json (MH-2464)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
