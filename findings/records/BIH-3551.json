@@ -3,7 +3,7 @@
   "title": "Case before the Constitutional Court of BiH decided without a public hearing: allowed unless the Court finds one necessary (Pravila Ustavnog suda čl. 46 st. 1, čl. 14) vs the Court is to hold public hearings (Ustav BiH čl. VI st. 2 tač. b)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: the Constitutional Court. Witness: the Court decides a dispute between the entities on the file, in a session closed to the public, because no judge proposes a hearing. The Rules allow it: a public hearing is held only when a question has to be discussed directly (čl. 46 st. 1, read a contrario; st. 2 leaves the need to the Court), and every other session is closed (čl. 14). The Constitution says 'Sud će voditi javne rasprave'. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt, and a serious one: the constitutional sentence may only say that the hearings the Court holds are public, not that every case needs one; on that reading nothing collides. For the strict reading speaks that the same sentence states two more duties for all decisions (reasons and publication). The certify session must choose the reading first; the a contrario permission is an inference too. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision, proved in Lean (MH-2437): BihLaw.Findings.Bih3551.no_conflict. 'Sud će voditi javne rasprave' is read as saying that the hearings the Court holds are public. The sentence names no case in which one has to be held; its second half has an object that takes in every decision ('svoje odluke'), the first has none; and the same tač. b leaves the rules of procedure to the Court. Read as a task to hold public hearings at all, it is met by čl. 46 st. 1, which has them held where a question needs direct debate. This is an inference from the words, not a clause: if every case needed a public hearing, a dispute decided on the file would collide (control conflict_if_in_every_case), and even then the permission of čl. 46 is only drawn from its condition.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3551",
+    "theorem": "BihLaw.Findings.Bih3551.no_conflict"
+  }
 }

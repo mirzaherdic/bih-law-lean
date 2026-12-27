@@ -188930,9 +188930,13 @@
         "quote": "Sudije koje će biti imenovani nakon prvog saziva služiće do navršenih 70 godina života, izuzev ako podnesu ostavku ili budu s razlogom razriješeni na osnovu konsenzusa ostalih sudija."
       }
     ],
-    "explanation": "Addressee: a judge appointed after the first composition of the Court. Witness: the judge turns 70 and the parliament that elects the successor has not done so. The Rules (čl. 99a, added by 41/24) say the judge 'će nastaviti vršiti sudijsku dužnost' until a new judge takes over; the Constitution has the judge serve 'do navršenih 70 godina života' and names only two exceptions, resignation and dismissal, both of which end the office earlier. The Rules themselves call age 70 the end of the term ('prestanka mandata sudije zbog starosne dobi') and the time after it an extension. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt: the constitutional sentence can be read as fixing the length of the term and not as forbidding a temporary continuation where the seat would stay empty, a purpose the Court may invoke to keep its quorum (čl. VI st. 2 tač. a). Against that: the Constitution lists its exceptions and has none for a late election. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: a judge appointed after the first composition of the Court. Witness: the judge turns 70 and the parliament that elects the successor has not done so. The Rules (čl. 99a, added by 41/24) say the judge 'će nastaviti vršiti sudijsku dužnost' until a new judge takes over; the Constitution has the judge serve 'do navršenih 70 godina života' and names only two exceptions, resignation and dismissal, both of which end the office earlier. The Rules themselves call age 70 the end of the term ('prestanka mandata sudije zbog starosne dobi') and the time after it an extension. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt: the constitutional sentence can be read as fixing the length of the term and not as forbidding a temporary continuation where the seat would stay empty, a purpose the Court may invoke to keep its quorum (čl. VI st. 2 tač. a). Against that: the Constitution lists its exceptions and has none for a late election. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). Proved once in MH-2437 (BihLaw.Findings.Bih3547.conflict): the judge has to go on under čl. 99a and is no longer a judge under čl. VI st. 1 tač. c. Reading taken: the sentence fixes how long a judge is one; its two exceptions end the office earlier, and the Rules themselves say that the duty 'prestaje zbog godina starosti' (čl. 99 st. 4) and call the time after it a term 'produžen' (čl. 99a st. 2). Read only as a guarantee of the office until 70, nothing collides (no_collision_if_guarantee).",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3547",
+      "theorem": "BihLaw.Findings.Bih3547.conflict"
+    }
   },
   {
     "id": "BIH-3548",
@@ -188979,9 +188983,13 @@
         "quote": "Većina svih članova suda sačinjava kvorum."
       }
     ],
-    "explanation": "Addressee: the Constitutional Court. Witness: an appellant asks for the enforcement of a judgment to be put off; the three judges of the Small Chamber meet and grant it. The Rules allow this: the chamber has three members, all of them are its quorum, and it decides on such requests; the decision on an interim measure is a decision of the Court (čl. 57 st. 2 tač. e) and binds until the final one (čl. 64 st. 4). The Constitution gives the Court one quorum, the majority of all its members, that is five of nine (čl. VI st. 1), and does not speak of chambers. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt: the Constitution lets the Court adopt its own rules (čl. VI st. 2 tač. b), and the quorum may be read as that of the full Court only, which leaves the Court free to form chambers for provisional and procedural matters. The Rules keep to five judges for the Plenary Session and for the Grand Chamber (čl. 10 st. 3, čl. 11), which suggests that they read the quorum as binding for decisions on cases. The decision on administrative questions is not part of this finding. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the Constitutional Court. Witness: an appellant asks for the enforcement of a judgment to be put off; the three judges of the Small Chamber meet and grant it. The Rules allow this: the chamber has three members, all of them are its quorum, and it decides on such requests; the decision on an interim measure is a decision of the Court (čl. 57 st. 2 tač. e) and binds until the final one (čl. 64 st. 4). The Constitution gives the Court one quorum, the majority of all its members, that is five of nine (čl. VI st. 1), and does not speak of chambers. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt: the Constitution lets the Court adopt its own rules (čl. VI st. 2 tač. b), and the quorum may be read as that of the full Court only, which leaves the Court free to form chambers for provisional and procedural matters. The Rules keep to five judges for the Plenary Session and for the Grand Chamber (čl. 10 st. 3, čl. 11), which suggests that they read the quorum as binding for decisions on cases. The decision on administrative questions is not part of this finding. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). Proved once in MH-2437 (BihLaw.Findings.Bih3548.conflict). Decided first, whom the quorum binds: every decision made as a decision of the Court. A quorum is the number without which a body cannot decide, the Constitution knows one Court and no chambers, and the Rules count the interim measure among the 'Odluke Ustavnog suda' (čl. 57 st. 2 tač. e) and the session of the Small Chamber among the Court's sessions (čl. 8). This is an inference, no text says it: if the quorum is that of the full Court only, nothing collides (no_collision_if_full_court). The words 'o kojima se ne odlučuje u sjednicama Ustavnog suda' are read with the administrative questions; were they to limit the requests too, the witness meets them.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3548",
+      "theorem": "BihLaw.Findings.Bih3548.conflict"
+    }
   },
   {
     "id": "BIH-3549",
@@ -189010,9 +189018,13 @@
         "quote": "Većina svih članova suda sačinjava kvorum."
       }
     ],
-    "explanation": "Addressee: the president of the Court. Witness: during the holidays an appellant asks for an eviction to be stopped, no session can be called, and the president orders the measure alone. The Rules allow it; the measure binds until the final decision (čl. 64 st. 4), and no provision asks for a later confirmation by the Court. The Constitution makes the majority of all members the quorum, and one judge is not five. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubts: (1) the quorum may be read as a rule on sessions only, so that a measure ordered without a session is outside it; (2) an urgent provisional order may be seen as conduct of the proceedings, which the Court may leave to its president under čl. VI st. 2 tač. b. The same constitutional rule is set against the Small Chamber in a separate finding, because the two powers have different holders and conditions. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the president of the Court. Witness: during the holidays an appellant asks for an eviction to be stopped, no session can be called, and the president orders the measure alone. The Rules allow it; the measure binds until the final decision (čl. 64 st. 4), and no provision asks for a later confirmation by the Court. The Constitution makes the majority of all members the quorum, and one judge is not five. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubts: (1) the quorum may be read as a rule on sessions only, so that a measure ordered without a session is outside it; (2) an urgent provisional order may be seen as conduct of the proceedings, which the Court may leave to its president under čl. VI st. 2 tač. b. The same constitutional rule is set against the Small Chamber in a separate finding, because the two powers have different holders and conditions. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). Proved once in MH-2437 (BihLaw.Findings.Bih3549.conflict), decided alike with BIH-3548: the quorum is read as binding every decision made as a decision of the Court, and the Rules treat the president's measure as one ('Odluka o mjeri iz st. (1) i (2)', čl. 64 st. 3; čl. 57 st. 2 tač. e). The witness meets čl. 64 st. 5 (a stay was asked for before). Doubt (1) is proved as a control: if the quorum is a rule on sessions only, nothing collides (no_collision_if_sessions_only). It is the president's case only, so this finding is weaker than BIH-3548; the reading that keeps the quorum for the full Court removes both. The cross-check should decide whether the reading holds.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3549",
+      "theorem": "BihLaw.Findings.Bih3549.conflict"
+    }
   },
   {
     "id": "BIH-3550",
@@ -189050,16 +189062,20 @@
         "quote": "Sud će voditi javne rasprave, a svoje odluke će javno obrazlagati i objavljivati."
       }
     ],
-    "explanation": "Addressee: the Constitutional Court. Witness: the Court rejects an appeal as manifestly ill-founded and decides not to publish the decision; it goes to the parties only. The Rules let the Court decide on publication each time it adopts a decision (čl. 71 st. 1; čl. 33 st. 3 has the operative part say whether the decision is published) and speak of decisions 'koji se ne objavljuju' (čl. 67 st. 4). The Constitution says of its decisions, without exception, that the Court 'će … objavljivati' them. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubts: (1) čl. 71 st. 1 speaks of the official gazettes, so a decision left out there could still be published in another way, for example on the Court's website or in its publications (čl. 13 st. 2 tač. f and g); but no provision of the Rules requires that, and čl. 67 st. 4 has decisions that are not published at all. (2) Čl. 67 st. 4 may concern mainly procedural rulings; it names 'odluke' as well. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the Constitutional Court. Witness: the Court rejects an appeal as manifestly ill-founded and decides not to publish the decision; it goes to the parties only. The Rules let the Court decide on publication each time it adopts a decision (čl. 71 st. 1; čl. 33 st. 3 has the operative part say whether the decision is published) and speak of decisions 'koji se ne objavljuju' (čl. 67 st. 4). The Constitution says of its decisions, without exception, that the Court 'će … objavljivati' them. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubts: (1) čl. 71 st. 1 speaks of the official gazettes, so a decision left out there could still be published in another way, for example on the Court's website or in its publications (čl. 13 st. 2 tač. f and g); but no provision of the Rules requires that, and čl. 67 st. 4 has decisions that are not published at all. (2) Čl. 67 st. 4 may concern mainly procedural rulings; it names 'odluke' as well. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). Proved once in MH-2437 (BihLaw.Findings.Bih3550.conflict) with the weaker constitutional duty, that a decision be published somewhere. Decisions with a separate opinion (čl. 43 st. 4) and those that end the force of provisions (čl. 61 st. 3, 6) are exceptions, since the Rules want them published; the witness is neither. Doubt (1) is proved as a control: if čl. 13 st. 2 tač. f ordered another publication of what the gazettes leave out, nothing would collide (no_collision_if_published_otherwise); that point lists ways to keep the proceedings public and does not speak of every decision.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3550",
+      "theorem": "BihLaw.Findings.Bih3550.conflict"
+    }
   },
   {
     "id": "BIH-3551",
     "title": "Case before the Constitutional Court of BiH decided without a public hearing: allowed unless the Court finds one necessary (Pravila Ustavnog suda čl. 46 st. 1, čl. 14) vs the Court is to hold public hearings (Ustav BiH čl. VI st. 2 tač. b)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -189092,14 +189108,19 @@
     ],
     "explanation": "Addressee: the Constitutional Court. Witness: the Court decides a dispute between the entities on the file, in a session closed to the public, because no judge proposes a hearing. The Rules allow it: a public hearing is held only when a question has to be discussed directly (čl. 46 st. 1, read a contrario; st. 2 leaves the need to the Court), and every other session is closed (čl. 14). The Constitution says 'Sud će voditi javne rasprave'. Priority: the Constitution is the higher act (čl. VI st. 2 tač. b is the authority for the Rules, and čl. 1 of the Rules says they regulate 'u skladu sa Ustavom'); that names the norm to apply but does not settle the conflict. Doubt, and a serious one: the constitutional sentence may only say that the hearings the Court holds are public, not that every case needs one; on that reading nothing collides. For the strict reading speaks that the same sentence states two more duties for all decisions (reasons and publication). The certify session must choose the reading first; the a contrario permission is an inference too. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No collision, proved in Lean (MH-2437): BihLaw.Findings.Bih3551.no_conflict. 'Sud će voditi javne rasprave' is read as saying that the hearings the Court holds are public. The sentence names no case in which one has to be held; its second half has an object that takes in every decision ('svoje odluke'), the first has none; and the same tač. b leaves the rules of procedure to the Court. Read as a task to hold public hearings at all, it is met by čl. 46 st. 1, which has them held where a question needs direct debate. This is an inference from the words, not a clause: if every case needed a public hearing, a dispute decided on the file would collide (control conflict_if_in_every_case), and even then the permission of čl. 46 is only drawn from its condition.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3551",
+      "theorem": "BihLaw.Findings.Bih3551.no_conflict"
+    }
   },
   {
     "id": "BIH-3552",
     "title": "Provisions found unconstitutional for which the Constitutional Court of BiH set a time limit for alignment: cease to apply the day after that decision is published (Pravila Ustavnog suda čl. 61 st. 6) vs only by a further decision when the time limit has passed without alignment (čl. 61 st. 5)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -189132,14 +189153,19 @@
     ],
     "explanation": "Addressees: the Court and everyone who applies the provision. Witness: the Court finds an article of a law unconstitutional and gives the parliament six months; the decision is published on 1 March. By st. 6, as printed, the article ceases to apply on 2 March, because the decision 'iz stava (4)' is the one that sets the time limit. By st. 5 it stays in force during the time limit and ceases only when the Court finds, by a second decision, that nothing was done; otherwise the time limit and that second decision would have no use. On 2 March the article is to be applied and not to be applied. Priority: none; both paragraphs stand in one article of one act and have the same date and cases. Doubt: st. 6 was most probably meant to cite the decision of st. 5, and read so nothing collides. The finding therefore rests on the reference as printed; the reference linter cannot see it, since st. 4 exists and does speak of a decision. The certify session should prove both readings and may reject on the corrected one. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "The reference in čl. 61 st. 6 ('odluke iz stava (4)') is read as corrected, to the decision of st. 5; so read, both paragraphs are met by the same day, proved in Lean (MH-2437): BihLaw.Findings.Bih3552.no_conflict. As in BIH-1086 the article itself excludes the printed number. St. 5 names the decision that says the provisions cease to apply and gives no day; st. 6 gives the day; st. 3 has the same rule for the ordinary case. With st. 4 the provisions would be gone before the time limit ran, the decision of st. 5 would always come too late (paragraph5_idle), and the exception of st. 4 would end in the result of st. 3. As printed the two paragraphs do collide (control conflict_as_printed): a drafting slip the Court should correct, not two rules.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3552",
+      "theorem": "BihLaw.Findings.Bih3552.no_conflict"
+    }
   },
   {
     "id": "BIH-3553",
     "title": "Election of a vice-president of the Constitutional Court of BiH: from among all judges (Pravila Ustavnog suda čl. 86 st. 2) vs under the rule for the president, from among the judges elected by the entities' parliaments (čl. 86 st. 6 with čl. 83 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -189172,7 +189198,12 @@
     ],
     "explanation": "Addressee: the Court in the Plenary Session that elects its vice-presidents. Witness: a judge appointed by the president of the European Court of Human Rights is proposed as one of the three vice-presidents. St. 2 allows it: a vice-president is chosen 'iz reda svih sudija'. St. 6 applies čl. 83 to vice-presidents without any limit, and čl. 83 st. 1 has the post go round among the judges elected by the parliaments of the entities, which excludes that judge. Priority: none is stated; both paragraphs stand in one article and have the same cases. Doubt: st. 2 is the paragraph written for the pool of vice-presidents, so st. 6 is naturally read as taking over the rest of čl. 83 only (secret ballot, change of peoples between terms, second round), and čl. 12 st. 1 ('dva potpredsjednika iz reda sudija koje su izabrali … entitetā') supports it, since it would be needless if all vice-presidents came from those judges. On that reading nothing collides; st. 6 does not say 'shodno'. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No collision, proved in Lean (MH-2437): BihLaw.Findings.Bih3553.no_conflict. Čl. 86 st. 6 is read as taking over čl. 83 without its circle of judges, for which čl. 86 has its own rule in st. 2. Taken whole, st. 6 would leave st. 2 without effect: 'svih sudija' would add nobody (paragraph2_idle). Čl. 12 st. 1 agrees, since it picks out 'dva potpredsjednika iz reda sudija koje su izabrali nadležni zakonodavni organi entitetā', which would say nothing if all three came from them. St. 6 keeps the change between the peoples and the second round of voting. This is an inference from the articles, since st. 6 does not say 'shodno'; taken whole it would collide (control conflict_if_whole).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3553",
+      "theorem": "BihLaw.Findings.Bih3553.no_conflict"
+    }
   },
   {
     "id": "BIH-3554",

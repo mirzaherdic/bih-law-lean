@@ -3,7 +3,7 @@
   "title": "Election of a vice-president of the Constitutional Court of BiH: from among all judges (Pravila Ustavnog suda čl. 86 st. 2) vs under the rule for the president, from among the judges elected by the entities' parliaments (čl. 86 st. 6 with čl. 83 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: the Court in the Plenary Session that elects its vice-presidents. Witness: a judge appointed by the president of the European Court of Human Rights is proposed as one of the three vice-presidents. St. 2 allows it: a vice-president is chosen 'iz reda svih sudija'. St. 6 applies čl. 83 to vice-presidents without any limit, and čl. 83 st. 1 has the post go round among the judges elected by the parliaments of the entities, which excludes that judge. Priority: none is stated; both paragraphs stand in one article and have the same cases. Doubt: st. 2 is the paragraph written for the pool of vice-presidents, so st. 6 is naturally read as taking over the rest of čl. 83 only (secret ballot, change of peoples between terms, second round), and čl. 12 st. 1 ('dva potpredsjednika iz reda sudija koje su izabrali … entitetā') supports it, since it would be needless if all vice-presidents came from those judges. On that reading nothing collides; st. 6 does not say 'shodno'. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision, proved in Lean (MH-2437): BihLaw.Findings.Bih3553.no_conflict. Čl. 86 st. 6 is read as taking over čl. 83 without its circle of judges, for which čl. 86 has its own rule in st. 2. Taken whole, st. 6 would leave st. 2 without effect: 'svih sudija' would add nobody (paragraph2_idle). Čl. 12 st. 1 agrees, since it picks out 'dva potpredsjednika iz reda sudija koje su izabrali nadležni zakonodavni organi entitetā', which would say nothing if all three came from them. St. 6 keeps the change between the peoples and the second round of voting. This is an inference from the articles, since st. 6 does not say 'shodno'; taken whole it would collide (control conflict_if_whole).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3553",
+    "theorem": "BihLaw.Findings.Bih3553.no_conflict"
+  }
 }

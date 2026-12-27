@@ -3,7 +3,7 @@
   "title": "Provisions found unconstitutional for which the Constitutional Court of BiH set a time limit for alignment: cease to apply the day after that decision is published (Pravila Ustavnog suda čl. 61 st. 6) vs only by a further decision when the time limit has passed without alignment (čl. 61 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressees: the Court and everyone who applies the provision. Witness: the Court finds an article of a law unconstitutional and gives the parliament six months; the decision is published on 1 March. By st. 6, as printed, the article ceases to apply on 2 March, because the decision 'iz stava (4)' is the one that sets the time limit. By st. 5 it stays in force during the time limit and ceases only when the Court finds, by a second decision, that nothing was done; otherwise the time limit and that second decision would have no use. On 2 March the article is to be applied and not to be applied. Priority: none; both paragraphs stand in one article of one act and have the same date and cases. Doubt: st. 6 was most probably meant to cite the decision of st. 5, and read so nothing collides. The finding therefore rests on the reference as printed; the reference linter cannot see it, since st. 4 exists and does speak of a decision. The certify session should prove both readings and may reject on the corrected one. Text: the Rules from the gazette's consolidated text 94/14 with 47/23 and 41/24 applied by the project; the Constitution from the Constitutional Court's Bosnian text, a translation (the English original is not in the corpus). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "The reference in čl. 61 st. 6 ('odluke iz stava (4)') is read as corrected, to the decision of st. 5; so read, both paragraphs are met by the same day, proved in Lean (MH-2437): BihLaw.Findings.Bih3552.no_conflict. As in BIH-1086 the article itself excludes the printed number. St. 5 names the decision that says the provisions cease to apply and gives no day; st. 6 gives the day; st. 3 has the same rule for the ordinary case. With st. 4 the provisions would be gone before the time limit ran, the decision of st. 5 would always come too late (paragraph5_idle), and the exception of st. 4 would end in the result of st. 3. As printed the two paragraphs do collide (control conflict_as_printed): a drafting slip the Court should correct, not two rules.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3552",
+    "theorem": "BihLaw.Findings.Bih3552.no_conflict"
+  }
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2437 · Rules of the Constitutional Court of BiH: BIH-3547, 3548, 3549, 3550 proved once; BIH-3551, 3552, 3553 rejected with theorems
 - 2026-12-27 · MH-2427 · Courts and judges in the constitutions of ZDK and BPK: BIH-3506, 3510, 3511, 3512 proved once; BIH-3505, 3509 reviewed and kept as competence
 - 2026-12-27 · MH-2435 · BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444, 3454 proved once (police boards, commissioners and directors barred while criminal proceedings run vs FBiH ZKP čl. 19); dismissal of members in office added to seven of them
 - 2026-12-27 · MH-2431 · RS and Brčko laws on administrative disputes: BIH-3519, 3520, 3521 proved once; BIH-3522, 3523 rejected with theorems; BIH-0010 reopened as candidate (its rejection rested on a closed reading of čl. 4 of the Brčko disputes law)
