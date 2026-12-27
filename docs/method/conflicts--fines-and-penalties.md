@@ -137,6 +137,9 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   paragraphs and is no clause of priority: an inference, so prove both orders as controls. One act is enough and several are one offence (čl. 123 st. 1 tač. 22); acts joined into a continuing offence are judged by the gravest form (čl. 57 st. 3), an exception.
 - **'U vršenju službe' and 'zloupotrebom službenog položaja ili ovlaštenja' in the RS code** (MH-2465): two conditions, used apart (čl. 149 st. 3, 155 st. 3; čl. 139 st. 3, 140 st. 2, 143 st. 2) and together only in
   čl. 329. An offence that asks for both is special to one that asks for service alone (BIH-3486, rejected). An inference: prove as a control what follows if every such act in service were an abuse.
+- **The attempt and specialis** (state code čl. 26; MH-2537, BIH-3576, 3578, 3579, certified): where one article punishes the aim and the other the result, compare the articles by their own conditions; the
+  attempt is a rule of its own. Then prove as a control what follows if it counts: if the conditions still cross by another condition (a person, a charge, a body only one article reaches), certify; if they cross by the result alone, the
+  doubt keeps the finding a `candidate`.
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
 - **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,

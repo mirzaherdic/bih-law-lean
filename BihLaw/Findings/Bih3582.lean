@@ -117,6 +117,12 @@ theorem not_special_to_basic_form : ∃ s, boughtBreach.scope s ∧ ¬ Abuse s :
   ⟨{ witness with bribe := 0 }, ⟨rfl, rfl, rfl⟩,
     fun h => h.2.2.elim (fun h => absurd h (by decide)) (fun h => Bool.noConfusion h)⟩
 
+/-- Added in the cross-check (MH-2537). The same where the bribe was paid: by čl. 219b st. 6 the offence of st. 5 exists 'bez obzira na to jesu li
+učinilac … ispunjavali uvjete da djeluju, iz razloga što nisu preuzeli dužnost ili nisu bili nadležni', and such a person has no position or powers to use
+in the sense of čl. 220 st. 1. -/
+theorem not_special_to_basic_form_when_paid : ∃ s, boughtBreach.scope s ∧ 50000 < s.bribe ∧ ¬ Abuse s :=
+  ⟨{ witness with usesPosition := false }, ⟨rfl, rfl, rfl⟩, by decide, fun h => Bool.noConfusion h.1⟩
+
 /-- Čl. 220 st. 3 if čl. 219b st. 5 displaced it whatever the amount. -/
 def abuse3IfDisplaced : Norm Case Nat :=
   { abuse3 with exceptions := [{ source := kzSource "čl. 219b st. 5", holds := boughtBreach.scope }] }

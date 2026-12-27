@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2537 · Cross-check: BIH-3576, BIH-3578, BIH-3579, BIH-3581 and BIH-3582 (penalty bands of the state Krivični zakon) certified; controls on the attempt and on čl. 219b st. 6 added to the first modules of BIH-3579 and BIH-3582
 - 2026-12-27 · MH-2534 · Cross-check: BIH-3564, 3565 and 3580 certified (state Krivični zakon, offences against the Armed Forces: two penalty ranges for one offence)
 - 2026-12-27 · MH-2532 · Cross-check: BIH-3611 certified (judge in Republika Srpska with a foreign bar examination); BIH-3612 stays a candidate (proved twice only on the reading that čl. 11 of the law on juveniles does not reach the law on courts)
 - 2026-12-27 · MH-2531 · Cross-check of BIH-3411 to 3414: BIH-3411 certified (keeper's removal of goods from a customs warehouse, one duty of ZCPBiH čl. 118); BIH-3412, 3413 and 3414 proved twice but stay candidates (one misdemeanour or two is open)

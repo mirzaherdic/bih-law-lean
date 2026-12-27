@@ -186,6 +186,23 @@ theorem settled_if_attempt_and_only_state_officials :
     ⟨by intro x; simp [onPart, official1WithAttempt, basic, witness], (false, true), by simp [onPart, official1WithAttempt, basic, witness], by simp [onPart, justice]⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
+/-- Added in the cross-check (MH-2537). The attempt counts and only force against police officers is compared, by their body, the proceedings and the
+result. The conditions still cross: čl. 241 st. 2 speaks of every 'organ za provođenje zakona', čl. 241a of the state's institutions alone. So for a
+police officer of the state the conflict stands also on the division that settles it for judges and prosecutors. -/
+theorem conflict_police_if_attempt_counts :
+    GenuineConflict (onPart (fun x : Bool × Bool × Bool =>
+        { witness with official := .lawEnforcement, stateInstitution := x.1, inCriminalProceedings := x.2.1, succeeded := x.2.2 }) justice)
+      (onPart (fun x : Bool × Bool × Bool =>
+        { witness with official := .lawEnforcement, stateInstitution := x.1, inCriminalProceedings := x.2.1, succeeded := x.2.2 }) official1WithAttempt) :=
+  ⟨(true, true, true),
+    ⟨by simp [Norm.applies, onPart, justice, witness],
+      by simp [Norm.applies, onPart, official1WithAttempt, official1, aggravated, atArrest, basic, witness],
+      60, by simp [onPart, justice, bandJustice, witness], by simp [onPart, official1WithAttempt, official1, bandOfficial1, witness]⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := (false, true, true)) (by simp [onPart, justice, witness]) (by simp [onPart, official1WithAttempt, basic, witness]))
+      (not_moreSpecific_of (t := (true, false, true)) (by simp [onPart, official1WithAttempt, basic, witness]) (by simp [onPart, justice, witness]))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
+
 /-! ## Were they two offences
 
 Čl. 53 st. 1: 'Ako je počinilac jednom radnjom ili s više radnji počinio više krivičnih djela za koja mu se istovremeno sudi, sud će prvo utvrditi kazne za
