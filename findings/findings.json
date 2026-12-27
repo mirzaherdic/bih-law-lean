@@ -202826,9 +202826,21 @@
         "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
       }
     ],
-    "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The Federation's law covers requests for one's own personal information (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the Federation's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The minister's instruction on the costs (čl. 16 st. 1) is not in the corpus; it may contain an exemption. Čl. 25 st. 3 lets no later law restrict the rights of this law; the state law widens them. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "explanation": "Who: a public body that opened a file on a person in December 2025 and is asked for the first time, in June 2026 and under the law on access to information, for a copy of that person's own data, which takes sixty pages. The Federation's law (32/01 with 48/11 applied by hand) covers requests for one's own personal information (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3). The body cannot both wait for payment and hand over the copy free. Proved once in MH-2488, on one open term: that the charge is not a restriction which čl. 25 st. 1 of the state law admits ('neophodna i proporcionalna mjera' for a listed aim, among them an important financial interest). Readings: (1) a request for one's own data under the access law is also a request under čl. 17: by čl. 53 st. 2 the state law applies when the access laws are applied, čl. 17 asks for no form and no citation, and čl. 14 st. 2 has the controller make the exercise of the right easier. An inference; if the request had to name the state law, nothing collides (control). (2) Čl. 17 st. 3 gives a copy of the data, not of every sheet, so the pages counted are those a full and faithful copy of the person's own data takes; up to ten pages both laws give it free (control). A paper copy is meant; an electronic one may cost nothing. (3) Čl. 116 st. 1 (other laws to be aligned by 8. 3. 2027) is an order to lawmakers and suspends nothing; st. 2 gives controllers that time for processing already begun, so for older files the conflict starts on that day (conflict_after_alignment). Support, not binding in BiH: the state law aligns itself with the EU's General Data Protection Regulation (čl. 1 st. 2), and on the same words there the Court of Justice of the EU held that a national law may not make the person bear the cost of the first copy to protect the controller's economic interests, and that the copy must reproduce all the data fully and faithfully (C-307/22, 26 October 2023, paragraphs 52, 69, 72 to 75). Priority: the two laws belong to different legal orders and neither gives way; čl. 25 st. 2 of the access law spares only the laws on court procedure, testimony and administrative fees, and čl. 25 st. 3 lets no later law restrict its rights, while the state law widens them. The minister's instruction on the costs (čl. 16 st. 1) was looked for and not found; it may contain an exemption. A guide of a public academy in Sarajevo (February 2021) charges 0,50 KM for each page after the tenth and makes no exception for personal information. State twin of the question: BIH-3031. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
     "found_in": "MH-2361",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3822",
+      "theorem": "BihLaw.Findings.Bih3822.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neophodnu i proporcionalnu mjeru u demokratskom društvu",
+        "article": "čl. 25 st. 1",
+        "decided_by": "the Personal Data Protection Agency of BiH and the courts",
+        "why": "čl. 25 st. 1 of the state law lists the aims for which a special law may restrict the rights and leaves the weighing to whoever applies it"
+      }
+    ]
   },
   {
     "id": "BIH-3823",
@@ -202893,16 +202905,28 @@
         "quote": "primjenjuje se prilikom primjene propisa o slobodi pristupa informacijama u Bosni i Hercegovini"
       }
     ],
-    "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The RS law covers requests for personal information made by the person concerned (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the RS law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The minister's instruction on the costs (čl. 16) is not in the corpus; it may contain an exemption. The priority clause of the RS law (čl. 25 st. 1) speaks of laws in force in Republika Srpska; it does not bind the state's lawmaker. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "explanation": "Who: a public body that opened a file on a person in December 2025 and is asked for the first time, in June 2026 and under the law on access to information, for a copy of that person's own data, which takes sixty pages. The RS law covers requests for personal information made by the person concerned (čl. 11 st. 3), makes no exception for them, frees only the first ten pages and has the copy made after payment. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3). The body cannot both wait for payment and hand over the copy free. Proved once in MH-2488, on one open term: that the charge is not a restriction which čl. 25 st. 1 of the state law admits ('neophodna i proporcionalna mjera' for a listed aim, among them an important financial interest). Readings: (1) a request for one's own data under the access law is also a request under čl. 17: by čl. 53 st. 2 the state law applies when the access laws are applied, čl. 17 asks for no form and no citation, and čl. 14 st. 2 has the controller make the exercise of the right easier. An inference; if the request had to name the state law, nothing collides (control). (2) Čl. 17 st. 3 gives a copy of the data, not of every sheet, so the pages counted are those a full and faithful copy of the person's own data takes; up to ten pages both laws give it free (control). A paper copy is meant; an electronic one may cost nothing. (3) Čl. 116 st. 1 (other laws to be aligned by 8. 3. 2027) is an order to lawmakers and suspends nothing; st. 2 gives controllers that time for processing already begun, so for older files the conflict starts on that day (conflict_after_alignment). Support, not binding in BiH: the state law aligns itself with the EU's General Data Protection Regulation (čl. 1 st. 2), and on the same words there the Court of Justice of the EU held that a national law may not make the person bear the cost of the first copy to protect the controller's economic interests, and that the copy must reproduce all the data fully and faithfully (C-307/22, 26 October 2023, paragraphs 52, 69, 72 to 75). Priority: the two laws belong to different legal orders. Čl. 25 st. 1 of the RS law puts it before other laws in force in Republika Srpska; an entity's law cannot give itself priority over a state law, so the clause settles nothing. Čl. 25 st. 2 spares only the laws on court procedure, professional privilege and administrative fees. The ministry's instruction on the costs (čl. 16) was looked for and not found; it may contain an exemption. State twin of the question: BIH-3031. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
     "found_in": "MH-2361",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3823",
+      "theorem": "BihLaw.Findings.Bih3823.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neophodnu i proporcionalnu mjeru u demokratskom društvu",
+        "article": "čl. 25 st. 1",
+        "decided_by": "the Personal Data Protection Agency of BiH and the courts",
+        "why": "čl. 25 st. 1 of the state law lists the aims for which a special law may restrict the rights and leaves the weighing to whoever applies it"
+      }
+    ]
   },
   {
     "id": "BIH-3824",
     "title": "Copy of one's own file: the institution may charge the person all material costs (Brčko Zakon o slobodi pristupa informacijama čl. 25 st. 3) vs the first copy of one's own personal data is free of charge (state Zakon o zaštiti ličnih podataka čl. 14 st. 5, 17 st. 3)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -202913,6 +202937,15 @@
         "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
         "article": "čl. 25 st. 3",
         "quote": "Institucija Distrikta može tražiti od podnosioca zahtjeva naknadu svih materijalnih troškova, kao što su troškovi umnožavanja, skeniranja ili troškovi nosača podataka, kao i za naknadu troškova dostave tražene informacije."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o slobodi pristupa informacijama u Brčko distriktu Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 38/25",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH/01B38-25%20%20Zakon%20o%20slobodi%20pristupa%20informacijama%20u%20Brc--ko%20distriktu%20BiH.pdf",
+        "article": "čl. 6 st. 4",
+        "quote": "Institucije Distrikta te svako fizičko ili pravno lice na koje se odnose odredbe ovog zakona dužni su dosljedno postupiti shodno propisima o zaštiti ličnih podataka."
       },
       {
         "jurisdiction": "state",
@@ -202944,7 +202977,12 @@
     ],
     "explanation": "Who: a public body asked for the first time by a person, under the law on access to information, for a copy of that person's own file of sixty pages. The District's law lets the institution charge copying, scanning and delivery from the first page and makes no exception for one's own data. The state data protection law gives everyone the first copy of the data kept on them free of charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or for further copies (čl. 17 st. 3), and this is neither. By its čl. 53 st. 2 it applies when the access laws are applied. Doubts for the certify session: (1) whether a request filed under the access law is also a request under čl. 17; the witness asks for own data and names no other law; (2) čl. 17 st. 3 gives a copy of the data, which need not be a copy of every page of the file; where the data can be given in a shorter form free of charge, the body may meet both laws by adding it; (3) čl. 25 of the state law lets a special law restrict these rights, for listed aims and in proportion: the District's law names no such aim, and covering the cost of copying is not one unless 'finansijski interes' takes it in; (4) the state law applies since the beginning of October 2025 (čl. 120) and gives other laws two years from entry into force, until March 2027, to be aligned (čl. 116 st. 1); whether an unaligned rule collides before that is open. The charge is a permission: an institution that waives it honours both laws. The mayor's decision on the amounts (čl. 25 st. 5) is not in the corpus. The District's law is the later one (38/25 against 12/25); between a District and a state law the date does not settle the pair. State twin of the question: BIH-3031 (a fee for one's own data at the state identification agency). Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
     "found_in": "MH-2361",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3824",
+      "theorem": "BihLaw.Findings.Bih3824.not_genuine"
+    },
+    "rejected_reason": "The District's law itself gives way, proved in Lean (MH-2488): BihLaw.Findings.Bih3824.not_genuine (settled). Čl. 25 st. 3 only allows the institution to charge, and čl. 6 st. 4 of the same law obliges it to act consistently with the rules on personal data protection in all it does under that law. Those rules, in the state law 12/25 passed before the District's 38/25, give the first copy of one's own data free of charge. So the power is used where they allow a fee: for other information, further copies, excessive requests (power_kept). This is an inference from a general clause, not an 'osim ako': if čl. 6 st. 4 protected only the data of third persons, or said nothing about costs, the conflict would be genuine (conflict_without_clause). The laws of FBiH and RS have no such clause (BIH-3822, BIH-3823)."
   },
   {
     "id": "BIH-3825",
