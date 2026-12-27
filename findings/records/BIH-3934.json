@@ -3,7 +3,7 @@
   "title": "Prisoner sentenced to exactly eight years: benefits outside the prison after one half of the sentence vs after one third (state law on the execution of sanctions čl. 174 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "za lica osuđena na kaznu zatvora od pet do osam godina zatvora, pogodnosti koje se koriste van kruga zavoda, mogu se odobriti nakon izdržane jedne trećine kazne zatvora"
     }
   ],
-  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly eight years for robbery, no recidivist, alcoholic or addict, asks for a weekend at home after three years. Under the first rule of the paragraph the benefit can be granted only after four years (a half), under the second after two years and eight months (a third). Both bands name eight years. Inference: 'mogu se odobriti nakon' fixes the earliest time, so before a half the first rule keeps the director from granting what the second allows. Priority: one sentence of one paragraph, no clause, bands that cross. Found by the schedule state-ziks-174 at eight years and nowhere else. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md. Formalized in MH-2634 (GenuineConflict; kind changed to permission_conflict: the second rule allows the grant, the first keeps the director from it). The act writes 'preko' where it means above (čl. 150 st. 3, 174 st. 1 tač. 2), which supports counting eight years into 'do osam'. Proved as controls: the bands share eight years only; nothing collides if 'do osam' stops below eight, or if 'mogu se odobriti nakon' is a bare permission that forbids nothing. Against the last: the article is headed 'Ograničenja' and st. 5 calls its rules 'kriteriji'. St. 1, 5 and 9 are written as exceptions.",
+  "explanation": "Who: the prison director who decides on a benefit outside the prison. Witness: a prisoner sentenced to exactly eight years for robbery, no recidivist, alcoholic or addict, asks for a weekend at home after three years. Under the first rule of the paragraph the benefit can be granted only after four years (a half), under the second after two years and eight months (a third). Both bands name eight years. Inference: 'mogu se odobriti nakon' fixes the earliest time, so before a half the first rule keeps the director from granting what the second allows. Priority: one sentence of one paragraph, no clause, bands that cross. Found by the schedule state-ziks-174 at eight years and nowhere else. Doubt: that a band 'do X' or 'od X do Y' includes its ends is a reading, the one of the certified findings on such bands (BIH-0270 to 0272). Text: the official consolidated text 22/16. Lead: documentation/leads/mh-2623-execution-of-sanctions.md. Formalized in MH-2634 (GenuineConflict; kind changed to permission_conflict: the second rule allows the grant, the first keeps the director from it). The act writes 'preko' where it means above (čl. 150 st. 3, 174 st. 1 tač. 2), which supports counting eight years into 'do osam'. Proved as controls: the bands share eight years only; nothing collides if 'do osam' stops below eight, or if 'mogu se odobriti nakon' is a bare permission that forbids nothing. Against the last: the article is headed 'Ograničenja' and st. 5 calls its rules 'kriteriji'. St. 1, 5 and 9 are written as exceptions. Cross-check (MH-2638): certified. The second formalization (BihLaw.Findings.Bih3934CrossCheck.conflict, written before the first module was opened) proves the same genuine conflict on the same readings: both bands include eight years, 'mogu se odobriti nakon' fixes the earliest time, eight years with three served as the witness, and no priority because the bands cross. Differences, none of which removes the collision: (1) the second has čl. 175 (benefits withheld in exceptional circumstances) and čl. 176 (persons deprived of citizenship or declared dangerous) as exceptions of the second rule; the first left them out and now carries them. (2) The second asks that the director has found the prisoner to deserve a benefit (čl. 168 st. 1); the first leaves this implicit. It is common to every benefit and does not turn on the time served. (3) The emergency leave of st. 5 is an exception in the first and part of the conduct in the second; the served third is in the conduct in the first and in the scope in the second. (4) The second writes out st. 1 tač. 2 (over ten years), which no sentence in the band meets. Both prove that the bands meet at eight years only and that nothing collides on the exclusive reading or on the bare permission. The doubt about the ends of the bands remains a doubt of reading.",
   "found_in": "MH-2623",
   "found_at": "2026-12-27",
   "lean": {
     "module": "BihLaw.Findings.Bih3934",
-    "theorem": "BihLaw.Findings.Bih3934.conflict"
+    "theorem": "BihLaw.Findings.Bih3934.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3934CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3934CrossCheck.conflict",
+      "issue": "MH-2638"
+    }
   }
 }

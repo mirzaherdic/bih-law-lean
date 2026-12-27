@@ -23,6 +23,8 @@ Modelling choices.
 * The second rule does not repeat the conditions on offences and persons; st. 1 (three fifths for listed offences, alcoholics, addicts and multiple recidivists) is its exception.
   In the first rule 'krivična djela iz tač. 1. i 2.' means those of tač. 1: tač. 2 names a length, no offence.
 * St. 5 takes the leave for illness, death and the like (čl. 169 tač. 4) out of both rules; st. 9 bars every benefit during treatment outside the prison.
+* Added after the cross-check (MH-2638): čl. 175 (benefits withheld in exceptional circumstances) and čl. 176 (persons deprived of citizenship or declared dangerous to national security) are exceptions of the
+  second rule too (`generalBars`).
 -/
 
 namespace BihLaw.Findings.Bih3934
@@ -43,6 +45,8 @@ structure Prisoner where
   extraordinary : Bool
   /-- In treatment in a health institution outside the prison (st. 9). -/
   inTreatment : Bool
+  /-- Benefits are withheld (čl. 175), or the prisoner has the status of čl. 176. -/
+  barred : Bool
   deriving Repr
 
 /-- `n` years, in months. -/
@@ -60,6 +64,10 @@ def extraordinaryLeave : Exception Prisoner :=
 /-- St. 9: 'Za vrijeme boravka na liječenju … ne mogu odobravati vanzavodske pogodnosti.' -/
 def treatment : Exception Prisoner :=
   { source := src "čl. 174 st. 9", holds := fun p => p.inTreatment = true }
+
+/-- Čl. 175 st. 1: 'korištenje pogodnosti može se uskratiti'; čl. 176: 'neće se odobravati pogodnosti van kruga zavoda' (added in MH-2638). -/
+def generalBars : Exception Prisoner :=
+  { source := src "čl. 175, 176", holds := fun p => p.barred = true }
 
 /-- St. 1 tač. 1 and 3: three fifths for the listed offences and persons. -/
 def stricterRule : Exception Prisoner :=
@@ -83,7 +91,7 @@ instance (p : Prisoner) : Decidable (afterHalf.scope p) :=
 def afterThird : Norm Prisoner Bool :=
   { source := src "čl. 174 st. 2"
     scope := fun p => fiveToEight.Contains p.sentence
-    exceptions := [stricterRule, extraordinaryLeave, treatment]
+    exceptions := [stricterRule, extraordinaryLeave, treatment, generalBars]
     deontic := .permission fun p grant => grant = true ∧ p.sentence.val ≤ 3 * p.served.val }
 
 instance (p : Prisoner) : Decidable (afterThird.scope p) :=
@@ -92,12 +100,12 @@ instance (p : Prisoner) : Decidable (afterThird.scope p) :=
 /-- Eight years for robbery, three years served, none of the listed persons, a weekend at home. -/
 def witness : Prisoner :=
   { sentence := years 8, served := years 3, listedOffence := false, personAtRisk := false,
-    extraordinary := false, inTreatment := false }
+    extraordinary := false, inTreatment := false, barred := false }
 
 theorem collide : Collide afterHalf afterThird witness := by
   refine ⟨⟨by decide, ?_⟩, ⟨by decide, ?_⟩, true, ?_, ?_⟩
   · simp [afterHalf, extraordinaryLeave, witness]
-  · simp [afterThird, stricterRule, extraordinaryLeave, treatment, witness]
+  · simp [afterThird, stricterRule, extraordinaryLeave, treatment, generalBars, witness]
   · exact ⟨rfl, by decide⟩
   · intro h
     exact absurd (h rfl) (by decide)

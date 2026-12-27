@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2638 · Cross-checked BIH-3934 (state law on the execution of sanctions čl. 174 st. 2, exactly eight years) and BIH-3936 (RS law čl. 142, exactly ten years): both certified. The bars of čl. 175 and 176 added to the first module of BIH-3934.
 - 2026-12-27 · MH-2639 · Cross-check: BIH-3933, BIH-3943, BIH-3944, BIH-3945 proved a second time and certified (3943 and 3944 on open terms)
 - 2026-12-27 · MH-2637 · Cross-check: BIH-3940 and BIH-3941 certified (second formalizations written blind)
 - 2026-12-27 · MH-2630 · Norms of the RS Zakon o izvršnom postupku, čl. 116 to 233: 374, every paragraph and list item linked (part 1, čl. 1 to 115: MH-2629)
