@@ -25,3 +25,23 @@ Act: `rs/zakon-o-parnicnom-postupku`
   - čl. 240 st. 1 tač. 1, 3 (breaches before the second-instance court only) beside čl. 249 st. 2, 3 and 265 st. 2 (also before the first);
   - čl. 254 st. 3 ('увијек') beside st. 2 (the value of čl. 237);
   - čl. 247 st. 4, 5 after U-101/20: how far a rejection of the revision must be explained now rests on čl. 200 st. 1.
+
+## Zakon o parničnom postupku: norms of čl. 383 to 461 (MH-2627)
+
+Act: `rs/zakon-o-parnicnom-postupku`
+
+- **Norms**: 273, every paragraph and list item of costs, contempt of court, legal assistance, labour, possession, small-claims, commercial, family and marital disputes, arbitration, collective claims and the final provisions.
+  The wording started from the parallel FBiH law (MH-2023); every provision was read against the RS text and its numbers, bodies and references taken from it.
+- **Čl. 412** (imprisonment instead of an unpaid fine) has its norm as printed in 58/03, with a condition naming the doubt: a decision of the Constitutional Court of RS in 45/09, not found, may concern it (`meta.json`). Check before any finding rests on it.
+- **Čl. 456a**: 'ovog zakona' is 61/13, whose čl. 108 inserted the article; both norms say so. Čl. 433j st. 3 is read so that the words after 'glavnu raspravu' (divorce by consent, spouses without minor children) limit only the main trial scheduled at once.
+- **Lettered articles** of the collective claim follow the RS alphabet: FBiH čl. 453c, d, e, f, g, h are RS čl. 453v, g, d, đ, e, ž.
+- **Differs from the Federation**:
+  - čl. 395: the Centre for the Provision of Free Legal Aid is named beside the Attorney's Office, and costs awarded in its cases go to the Centre, as revenue of the budget;
+  - čl. 433a to 433ž (commercial disputes) and 433z to 433m (family and marital disputes) have no counterpart there;
+  - čl. 453a st. 3 only gives way to a special law (no paragraph applying the rest of the Law); čl. 453g lets the other authorised claimants intervene as ordinary interveners, not as unique joint litigants;
+  - čl. 459 repeals the earlier law whole; the Federation kept its čl. 404 to 424.
+- **Leads, read but not searched or decided**:
+  - čl. 433m st. 1 (no revision against a final judgment dissolving or annulling a marriage) and st. 2 (a revision always allowed in family disputes): one judgment can decide both;
+  - čl. 433k st. 1 gives the court its inquiry powers only where the parties have minor common or adopted children, also in disputes on paternity, where that is what is disputed;
+  - čl. 460 cites čl. 217 st. 3 for a time limit that stands in st. 4 since 61/13 (transitional, spent);
+  - čl. 413 lists the penalties whose appeal does not stay enforcement without čl. 409 (as in the FBiH law).
