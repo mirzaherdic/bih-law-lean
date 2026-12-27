@@ -3,7 +3,7 @@
   "title": "Act of the Assembly of Unsko-sanski kanton that the Constitutional Court finds to concern a vital national interest: deemed not adopted (Constitution of the canton čl. V.A.16 st. 4) vs deemed adopted (čl. V.A.16 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressee: the Assembly and whoever publishes its acts, after the judgment. Witness: a club of one people declares a school law a matter of vital interest by two thirds, the majority in every club fails, and the Constitutional Court of the Federation decides that the law does concern the vital interest. By st. 4 the law is not adopted and goes back to its proposer; by st. 5, whose condition is the same, it is adopted. Both paragraphs stand in one article of one act, so neither rank nor date nor specialty chooses. How it arose: st. 5 is printed without the negation that the federal Constitution (čl. V.7b st. 5) and the Constitution of Tuzlanski kanton (čl. 26c st. 4) have. The words are the same in Amendment XXXVII (3/03) and in the official consolidated text (1/04), so this is the gazette's text and not an error of the corpus. Doubts: (1) an evident misprint may be corrected by interpretation, since st. 5 would otherwise repeat the case of st. 4 and leave the opposite judgment without an outcome; read with 'ne', nothing collides; (2) 'vitalnom nacionalnom interesu' in st. 4 and 'vitalnom interesu' in st. 5 are taken as one notion, as in the federal text. The same missing word leaves the case in which the Court finds no vital interest without an outcome in the canton's own text; there čl. V.7b st. 5 of the federal Constitution applies. Priority against the federal text: the federal Constitution is higher and agrees with st. 4. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3461",
+    "theorem": "BihLaw.Findings.Bih3461.not_genuine"
+  },
+  "rejected_reason": "A missing 'ne', not a conflict, proved in Lean (MH-2422): BihLaw.Findings.Bih3461.not_genuine. St. 5 is read 'da se ne radi o vitalnom interesu', because the article itself shows that this is meant: the Court answers a question with two answers (st. 2, 'da li'), st. 4 has taken the answer 'yes', and st. 5 opens another case with the opposite outcome; as printed, it would undo st. 4 in every case and leave the answer 'no' without any outcome (printed_leaves_gap); and 'odnosno usvaja prostom većinom' lifts the clubs' majorities of st. 1, which has a sense only where no vital interest is at stake. The federal rule for the cantons, which the article repeats paragraph by paragraph, has the word (Ustav FBiH čl. V.7b st. 5; so čl. IV.A.18a tač. 8, to which st. 3 sends). Read so, no ruling falls under both paragraphs, and every ruling has one outcome (corrected_covers). This is an inference from the article, not a clause; the treatment is that of BIH-2160, a wrong number that its own act corrects. By the letter the collision would be genuine (literal_genuine). The drafting slip remains and should be corrected by an amendment. Reopen only if a court applies st. 5 as printed."
 }

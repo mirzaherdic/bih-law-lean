@@ -32,9 +32,39 @@
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=7f502a56-a196-4c38-a420-2bd3d2e5a9d3&langTag=bs",
       "article": "čl. 87 st. 1",
       "quote": "za mišljenja koja daje ili za odluke koje donese u okviru svojih službenih dužnosti"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. V.C.14 st. 3",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet za suce kantonalnog suda utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. VI.17 st. 3",
+      "quote": "Uslovi obavljanja funkcije, uključujući imunitet, utvrđuju se zakonom Federacije."
     }
   ],
-  "explanation": "The twin of BIH-2374, BIH-3265 and BIH-3275. Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only charges; (3) čl. V.C.14 st. 3 and VI.17 st. 3 of the same Constitution leave the immunity of the judges to a law of the Federation, while čl. V.C.8 still states it itself; read as giving way to that law, čl. V.C.8 may settle the pair (the same doubt as in BIH-3275, where the texts say 'zakon'). Priority: different legal orders. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "explanation": "The twin of BIH-2374, BIH-3265 and BIH-3275. Addressee: the prosecutor. Witness: a judge is suspected of having falsified a record in a case assigned to them, an act in office that is neither an opinion nor a decision; an investigation is opened. The state law protects a judge only for opinions and decisions in office and says that immunity does not prevent or delay an investigation; the canton's Constitution forbids criminal prosecution for any act in office. Possible override: čl. 93 of the state law ends provisions of laws that do not agree with it; it names laws, not constitutions. Doubts: (1) st. 2 speaks of investigations conducted 'u skladu sa zakonom'; (2) an investigation may be thought to come before prosecution, so that the wider immunity bars only charges; (3) čl. V.C.14 st. 3 and VI.17 st. 3 of the same Constitution leave the immunity of the judges to a law of the Federation, while čl. V.C.8 still states it itself. Priority: different legal orders. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md. Proved once in MH-2422 (BihLaw.Findings.Bih3462.conflict), on the model of BIH-2374 and BIH-3275, for an act in office that is neither opinion nor decision, on well-founded suspicion, and for a decision in office (conflict_decision). DECIDED ALIKE WITH BIH-2373, 2374, 3265 AND 3275: the cross-check of BIH-2373 (MH-2183) left it a candidate on readings the text leaves open. THE READING IT RESTS ON is doubt (2): an investigation is taken to be part of 'krivično gonjenje'. For it: ZKP čl. 223 treats opening or continuing an investigation as a step of the prosecution, and čl. 231 st. 3 rules an investigation out where prosecution is excluded. Against it: čl. 87 itself forbids prosecution in st. 1 and lets the investigation go on in st. 2; read so, only charges are barred and nothing collides (no_collision_if_from_indictment). On doubt (1): if 'u skladu sa zakonom' takes in ZKP čl. 231 st. 3, the immunity itself makes the investigation unlawful and nothing collides (no_collision_if_immunity_makes_unlawful). Because these readings are real alternatives, a cross-check that proves the conflict on the first only does not by itself make the finding certain. On doubt (3) this canton differs from Posavina, whose text says 'zakonom': here the immunity is left to a 'zakon Federacije', and the state law is none, so even if čl. V.C.8 gave way to such a law the pair would stay open (conflict_if_left_to_federation_law). Only if those words are stretched to the state law that now regulates the judges is it settled for the state law (settled_if_left_to_any_law).",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3462",
+    "theorem": "BihLaw.Findings.Bih3462.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "osnovana sumnja da je izvršeno krivično djelo",
+      "article": "čl. 231 st. 1 Zakona o krivičnom postupku FBiH",
+      "decided_by": "the prosecutor who orders the investigation",
+      "why": "whether the evidence gathered points to an offence is weighed in each case"
+    }
+  ]
 }

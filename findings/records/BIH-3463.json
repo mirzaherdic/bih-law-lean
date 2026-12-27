@@ -50,9 +50,75 @@
       "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
       "article": "čl. V.C.8 st. 3",
       "quote": "Predsjednik najvišeg suda Kantona ne može biti pritvoren ni lišen slobode bez predhodnog odobrenja sjednice tog suda."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. V.C.14 st. 3",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet za suce kantonalnog suda utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "constitution",
+      "act": "Ustav Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 1/04 (prečišćeni tekst; Sl. list 1/95, 2/97, Sl. glasnik 9/99, 5/00, 3/03, 11/03), 11/04",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2004/sl_gl_1.pdf",
+      "article": "čl. VI.17 st. 3",
+      "quote": "Uslovi obavljanja funkcije, uključujući imunitet, utvrđuju se zakonom Federacije."
     }
   ],
-  "explanation": "The question of BIH-1861, BIH-2286 (both certified) and BIH-3271 for judges instead of deputies; no other constitution read in this project has this rule for judges. Addressee: the police, the prosecutor and the court. Witness: a municipal judge suspected of taking a bribe is about to flee; the police find the judge at night, and the president of the cantonal court has approved nothing. ZKP čl. 153 st. 1 allows the arrest at once, čl. V.C.8 st. 2 forbids it before the approval. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest. The state law on the High Judicial and Prosecutorial Council protects a judge from arrest only for opinions and decisions in office (čl. 87 st. 1) and knows no approval by a court president. Priority: two legal orders and no clause of either yields. Doubts: (1) whether a cantonal constitution can bind federal bodies in criminal procedure; unlike čl. 25 st. 2 of the Posavina Constitution, čl. V.C.8 does not name the bodies it addresses; (2) whether čl. V.C.14 st. 3 and VI.17 st. 3 (immunity set by a law of the Federation) take the approval away; the federal law on immunity (čl. 3) does not name judges. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md.",
+  "explanation": "The question of BIH-1861, BIH-2286 (both certified) and BIH-3271 for judges instead of deputies; no other constitution read in this project has this rule for judges. Addressee: the police, the prosecutor and the court. Witness: a municipal judge suspected of taking a bribe is about to flee; the police find the judge at night, and the president of the cantonal court has approved nothing. ZKP čl. 153 st. 1 allows the arrest at once, čl. V.C.8 st. 2 forbids it before the approval. ZKP čl. 223 speaks of approvals 'za krivično gonjenje', not of arrest. The state law on the High Judicial and Prosecutorial Council protects a judge from arrest only for opinions and decisions in office (čl. 87 st. 1) and knows no approval by a court president. Priority: two legal orders and no clause of either yields. Doubts: (1) whether a cantonal constitution can bind federal bodies in criminal procedure; unlike čl. 25 st. 2 of the Posavina Constitution, čl. V.C.8 does not name the bodies it addresses; (2) whether čl. V.C.14 st. 3 and VI.17 st. 3 (immunity set by a law of the Federation) take the approval away; the federal law on immunity (čl. 3) does not name judges. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md. Proved once in MH-2422 (BihLaw.Findings.Bih3463.conflict) for the police and a judge, for the court that orders detention (conflict_detention) and for the president of the cantonal court, whose arrest needs the approval of that court's session (conflict_president), on the federal norms of BIH-1861. The witness is a judge in hiding, suspected of a bribe. As there: ZKP čl. 223 is not read as reaching an arrest (if it did, nothing would collide: no_collision_if_223_extends), and čl. 8 of the law on immunity ends procedural bars to prosecution, not this approval, without which a judge can still be investigated, charged and tried at liberty (no_collision_if_repealed). For opinions and decisions in office the state law (čl. 87 st. 1) itself forbids the arrest, so they are outside the finding. Doubt (1): čl. V.C.8 st. 2 and 3 are worded without an addressee and are read as binding whoever takes the liberty; if a canton cannot bind these bodies, its provision is the defective one, but the texts still collide. Doubt (2) is one that BIH-1861 does not have: the ZKP is itself a 'zakon Federacije'. Čl. V.C.14 st. 3 and VI.17 st. 3 are not taken as a clause by which čl. V.C.8 gives way to it, since they do not say so and the ZKP has no rule on the immunity of judges. If they are so read, and the silence of the federal laws is taken as the answer, the pair is settled for the ZKP (settled_if_left_to_federation_law). A cross-check should decide whether that reading is a real alternative; if it is, the finding stays a candidate.",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3463",
+    "theorem": "BihLaw.Findings.Bih3463.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "osnovi sumnje",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 153 st. 1",
+      "decided_by": "the police body, then the prosecutor (čl. 153 st. 5)",
+      "why": "whether the known facts point to the person is a judgment on the evidence of the case"
+    },
+    {
+      "term": "osnovana sumnja",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "čl. 21 m) calls it a higher degree of suspicion based on collected evidence; the degree is weighed in each case (needed for the court's detention only)"
+    },
+    {
+      "term": "samo ako se isti cilj ne može ostvariti drugom mjerom",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 145 st. 1",
+      "decided_by": "the judge for preliminary proceedings, under appeal to the panel",
+      "why": "whether a milder measure is enough depends on the case (needed for the court's detention only)"
+    },
+    {
+      "term": "druge okolnosti koje ukazuju na opasnost od bjekstva",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. a",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness, who is in hiding ('ako se krije')"
+    },
+    {
+      "term": "osnovana bojazan … ili ako naročite okolnosti ukazuju da će ometati krivični postupak",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. b",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    },
+    {
+      "term": "naročite okolnosti opravdavaju bojazan da će ponoviti krivično djelo",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. c",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    },
+    {
+      "term": "u vanrednim okolnostima … stvarnom prijetnjom narušavanja javnog reda",
+      "article": "Zakon o krivičnom postupku Federacije BiH čl. 146 st. 1 tač. d",
+      "decided_by": "the police body for an arrest, the court for detention",
+      "why": "a prognosis from the circumstances; not needed by the witness"
+    }
+  ]
 }
