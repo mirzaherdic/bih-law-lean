@@ -12,6 +12,9 @@ has) and BIH-3460 (removal of a notary in office).
 - **K10**: if the least measure of two years limits the proceedings too, only heavier offences before the indictment is confirmed are left.
 - **Notaries**: the entry into force (28. 9. 2002) counts, not the first day of application, so the law is the earlier one. As in BIH-3312, the later ZKP settles the pair if the times of čl. 19 are conditions.
 
+**Cross-check of BIH-3451 and 3460 (MH-2515)**: both proved twice, both stay candidates. BIH-3451 for the reason of BIH-2682 and 3311: 'u slučaju pokretanja' names no day, so čl. 19 can give it
+(`no_collision_if_completed` in `Bih3451CrossCheck.lean`). BIH-3460 for the reason of BIH-3312: if the second sentence of čl. 19 is a rule of its own, the later ZKP settles the pair (`settled_if_second_sentence_alone`).
+
 ## Candidates
 
 | Id | Order | Provision | Who |
