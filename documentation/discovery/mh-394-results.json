@@ -37465,6 +37465,643 @@
       "known": []
     },
     {
+      "id": "rs-zpp-203",
+      "title": "RS Zakon o parničnom postupku čl. 203, 422, 426, 433, 433e, 433lj: the time limit for an appeal against a judgment of first instance",
+      "module": "BihLaw.Discovery.RsZpp203",
+      "rules": 7,
+      "features": [
+        {
+          "field": "bill",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 203 st. 1"
+        },
+        {
+          "field": "labour",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 422"
+        },
+        {
+          "field": "possession",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 426 st. 4"
+        },
+        {
+          "field": "small",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 433 st. 1"
+        },
+        {
+          "field": "commercial",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 433a"
+        },
+        {
+          "field": "family",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 433z"
+        }
+      ],
+      "assignments": 64,
+      "exceptions": [
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 203 st. 1",
+          "when": {
+            "bill": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 422",
+          "when": {
+            "labour": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 426 st. 2",
+          "when": {
+            "possession": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 433 st. 3",
+          "when": {
+            "small": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 433e",
+          "when": {
+            "commercial": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 203 st. 1 sentence 1",
+          "exception": "čl. 433lj",
+          "when": {
+            "family": true
+          },
+          "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 433lj"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 433lj",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 433e"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": true,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 433e",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 433 st. 3"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": true,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 433 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 426 st. 2"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": true,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 426 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 422"
+              ],
+              "witness": {
+                "assignment": 16,
+                "features": {
+                  "bill": false,
+                  "labour": true,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 422",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 203 st. 1 sentence 1",
+                "čl. 203 st. 1 sentence 2"
+              ],
+              "witness": {
+                "assignment": 32,
+                "features": {
+                  "bill": true,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 203 st. 1 sentence 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false,
+                  "commercial": false,
+                  "family": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 433lj"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": false,
+              "small": false,
+              "commercial": false,
+              "family": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 433e"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": false,
+              "small": false,
+              "commercial": true,
+              "family": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 433 st. 3"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": false,
+              "small": true,
+              "commercial": false,
+              "family": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 426 st. 2"
+          ],
+          "witness": {
+            "assignment": 8,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": true,
+              "small": false,
+              "commercial": false,
+              "family": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 422"
+          ],
+          "witness": {
+            "assignment": 16,
+            "features": {
+              "bill": false,
+              "labour": true,
+              "possession": false,
+              "small": false,
+              "commercial": false,
+              "family": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 203 st. 1 sentence 1",
+            "čl. 203 st. 1 sentence 2"
+          ],
+          "witness": {
+            "assignment": 32,
+            "features": {
+              "bill": true,
+              "labour": false,
+              "possession": false,
+              "small": false,
+              "commercial": false,
+              "family": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "rs-zpp-429",
+      "title": "RS Zakon o parničnom postupku čl. 429, 430, 432: small claims procedure or the ordinary one, by the amount claimed",
+      "module": "BihLaw.Discovery.RsZpp429",
+      "rules": 4,
+      "features": [
+        {
+          "field": "excluded",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 430"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 429 st. 1",
+          "exception": "čl. 430",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+        },
+        {
+          "rule": "čl. 432 st. 2",
+          "exception": "čl. 430",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 429 st. 1",
+                "čl. 430"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 430",
+                "čl. 432 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 429 st. 1",
+            "čl. 430"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 430",
+            "čl. 432 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "rs-zus-15",
       "title": "RS Zakon o upravnim sporovima čl. 15 st. 2–3: the time limit for the claim that starts an administrative dispute",
       "module": "BihLaw.Discovery.RsZus15",

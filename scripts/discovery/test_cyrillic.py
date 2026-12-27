@@ -135,6 +135,11 @@ class Act(unittest.TestCase):
         self.assertEqual(R.locate(arts, "čl. 1 st. 3 tač. c"), "ц) за удружење.")
         self.assertTrue(R.lead_in(arts, "čl. 1 st. 3 tač. c").endswith("КМ:"))
 
+    def test_inserted_articles_with_a_digraph_or_a_cyrillic_letter_are_cited(self):
+        for cite in ("čl. 433lj", "čl. 433nj st. 2", "čl. 433đ", "čl. 433e"):
+            self.assertTrue(R.CITE.match(cite), cite)
+        self.assertEqual(R.CITE.match("čl. 433lj").group(1), "čl. 433lj")
+
     def test_schedule_validates(self):
         self.assertEqual(R.validate(schedule(), self.root), [])
 

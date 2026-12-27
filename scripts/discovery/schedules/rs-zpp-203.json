@@ -1,0 +1,234 @@
+{
+ "act_dir": "rs/zakon-o-parnicnom-postupku",
+ "act": "Закон о парничном поступку",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+ "version": "58/03 with the amendments to 29/26 applied by script (not an official consolidation)",
+ "id": "rs-zpp-203",
+ "module": "RsZpp203",
+ "title": "RS Zakon o parničnom postupku čl. 203, 422, 426, 433, 433e, 433lj: the time limit for an appeal against a judgment of first instance",
+ "situation": {
+  "name": "Appeal",
+  "doc": "An appeal against a first-instance decision on the claim, by the kinds of dispute that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "bill",
+   "kind": "bool",
+   "name": "mjenični ili čekovni spor",
+   "evidence": {
+    "article": "čl. 203 st. 1",
+    "quote": "У мјеничним и чековним споровима овај рок је 15 дана."
+   }
+  },
+  {
+   "field": "labour",
+   "kind": "bool",
+   "name": "parnica iz radnih odnosa",
+   "evidence": {
+    "article": "čl. 422",
+    "quote": "Рок за подношење жалбе на пресуду, односно рјешење из радних односа износи 15 дана."
+   }
+  },
+  {
+   "field": "possession",
+   "kind": "bool",
+   "name": "parnica zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 426 st. 4",
+    "quote": "Против рјешења донијетих у парницама због сметања посједа ревизија није дозвољена."
+   }
+  },
+  {
+   "field": "small",
+   "kind": "bool",
+   "name": "spor male vrijednosti",
+   "evidence": {
+    "article": "čl. 433 st. 1",
+    "quote": "Пресуда или рјешење којим се завршава спор мале вриједности"
+   }
+  },
+  {
+   "field": "commercial",
+   "kind": "bool",
+   "name": "privredni spor",
+   "evidence": {
+    "article": "čl. 433a",
+    "quote": "У поступку у привредним споровима примјењују се одредбе овог закона"
+   }
+  },
+  {
+   "field": "family",
+   "kind": "bool",
+   "name": "porodični ili bračni spor",
+   "evidence": {
+    "article": "čl. 433z",
+    "quote": "У поступку у породичним и брачним споровима примјењују се одредбе овог закона"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealLimit",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "thirtyDays",
+    "label": "30 дана"
+   },
+   {
+    "ctor": "fifteenDays",
+    "label": "15 дана"
+   }
+  ]
+ },
+ "no_domain_why": "every first-instance judgment falls under čl. 203 st. 1 unless a shorter limit is set, so no kind of dispute can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 203 st. 1 sentence 1",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-203-1",
+   "given": [],
+   "when": [],
+   "out": "thirtyDays",
+   "evidence": "Против пресуде донијете у првом степену странке могу изјавити жалбу у року од 30 дана од дана доношења пресуде, односно, ако се пресуда доставља у складу са одредбама овог закона о достављању, 30 дана након достављања преписа пресуде, ако у овом закону није одређен други рок",
+   "unless": [
+    {
+     "field": "bill",
+     "is": true,
+     "cite": "čl. 203 st. 1",
+     "words": "У мјеничним и чековним споровима овај рок је 15 дана.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "labour",
+     "is": true,
+     "cite": "čl. 422",
+     "words": "Рок за подношење жалбе на пресуду, односно рјешење из радних односа износи 15 дана.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "possession",
+     "is": true,
+     "cite": "čl. 426 st. 2",
+     "words": "Рок за подношење жалбе износи 15 дана.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "small",
+     "is": true,
+     "cite": "čl. 433 st. 3",
+     "words": "Против првостепене пресуде, односно рјешења из става 1. овог члана странке могу изјавити жалбу у року од 15 дана.",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "commercial",
+     "is": true,
+     "cite": "čl. 433e",
+     "words": "Против првостепене пресуде странке могу изјавити жалбу у року од 15 дана",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "family",
+     "is": true,
+     "cite": "čl. 433lj",
+     "words": "Против првостепене пресуде странке могу изјавити жалбу у року од 15 дана",
+     "reading": "čl. 203 st. 1 gives way to another time limit of this law"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 203 st. 1 sentence 2",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-203-1.3",
+   "given": [
+    [
+     "bill",
+     true,
+     "У мјеничним и чековним споровима"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "У мјеничним и чековним споровима овај рок је 15 дана."
+  },
+  {
+   "cite": "čl. 422",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-422",
+   "given": [
+    [
+     "labour",
+     true,
+     "из радних односа"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Рок за подношење жалбе на пресуду, односно рјешење из радних односа износи 15 дана."
+  },
+  {
+   "cite": "čl. 426 st. 2",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-426-2",
+   "given": [
+    [
+     "possession",
+     true,
+     "Рок за подношење жалбе"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Рок за подношење жалбе износи 15 дана."
+  },
+  {
+   "cite": "čl. 433 st. 3",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-433-3",
+   "given": [
+    [
+     "small",
+     true,
+     "Против првостепене пресуде, односно рјешења из става 1. овог члана"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Против првостепене пресуде, односно рјешења из става 1. овог члана странке могу изјавити жалбу у року од 15 дана."
+  },
+  {
+   "cite": "čl. 433e",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-433e",
+   "given": [
+    [
+     "commercial",
+     true,
+     "Против првостепене пресуде"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Против првостепене пресуде странке могу изјавити жалбу у року од 15 дана"
+  },
+  {
+   "cite": "čl. 433lj",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-433lj",
+   "given": [
+    [
+     "family",
+     true,
+     "Против првостепене пресуде"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Против првостепене пресуде странке могу изјавити жалбу у року од 15 дана"
+  }
+ ],
+ "readings": [
+  "Čl. 426 st. 2 stands in chapter XXVIII, on suits for disturbance of possession, čl. 433e in chapter XXIX.a), on commercial disputes, čl. 433lj in chapter XXIXb, on family and matrimonial disputes; each limit is for the disputes of its chapter.",
+  "The kinds may meet (a small commercial claim); the grid does not assume that they exclude each other.",
+  "The limits are compared as limits, whatever day starts them (čl. 185 st. 3, 203 st. 1, 324)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

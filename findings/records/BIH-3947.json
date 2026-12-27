@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3947",
+  "title": "Submission e-mailed after 14.00 on the last day of a time limit: handed in at the time of the signature (RS Zakon o parničnom postupku čl. 325 st. 3) vs received on the next working day (čl. 337v st. 2)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о парничном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+      "article": "čl. 325 st. 3",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/28_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D1%87%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Ако је поднесак упућен електронском поштом, као вријеме предаје суду сматра се вријеме које је назначено на верификацији квалификованог електронског потписа."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о парничном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+      "article": "čl. 337v st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zakona_o_parnicnom_postupku_la.zip",
+      "quote": "даном пријема документа сматра се онај дан када је електронским путем документ примљен, односно први наредни радни дан уколико је електронска пошта у суду примљена послије 14.00 часова"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о парничном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+      "article": "čl. 325 st. 1",
+      "url": "https://web.archive.org/web/20230314105602id_/https://www.rgurs.org/uploads/laws/28_1.%20%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BF%D0%B0%D1%80%D0%BD%D0%B8%D1%87%D0%BD%D0%BE%D0%BC%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%BA%D1%83%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "quote": "Кад је поднесак везан за рок, сматра се да је поднијет у року ако је прије него што рок истекне предат надлежном суду."
+    }
+  ],
+  "explanation": "Addressee: the court that decides whether a submission is in time. Witness: an appeal is e-mailed with a qualified electronic signature at 15.00 on the last day. Under čl. 325 st. 3 it is handed in at the time shown on the verification of the signature, so on the last day and in time (st. 1). Under čl. 337v st. 2 the document is received on the next working day, so late. The appeal is examined or rejected as out of time (čl. 225 st. 1) according to the rule taken. Priority: čl. 325 st. 3 is of 58/03 and no amendment changed it; čl. 337v is of 27/24, later. Čl. 325 st. 3 is the narrower rule (submissions tied to a time limit), čl. 337v st. 2 covers every electronic document of a party, so the later general rule does not simply displace the earlier special one, and 27/24 repeals nothing here. Doubts: (1) čl. 325 speaks of handing in ('predaja'), čl. 337v of receipt ('prijem'), and a court may keep the second for other purposes than time limits; yet for telefax čl. 325 st. 2 makes the day of receipt the day of handing in, and čl. 337v st. 2 names no purpose; (2) read as the later and complete rule on electronic filing, čl. 337v st. 2 would prevail. The two readings point opposite ways. Text: the corpus's consolidation, not an official one. Found in MH-2628 (documentation/leads/mh-2628-rs-civil-procedure.md).",
+  "explanation_bs": "Podnesak poslan elektronskom poštom poslije 14 časova posljednjeg dana roka po članu 325. stav 3. predat je u vrijeme potpisa, dakle blagovremeno, a po članu 337v stav 2. primljen je tek narednog radnog dana. Od toga zavisi da li je žalba na vrijeme.",
+  "found_in": "MH-2628",
+  "found_at": "2026-12-27"
+}

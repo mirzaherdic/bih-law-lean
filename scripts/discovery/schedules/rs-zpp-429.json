@@ -1,0 +1,141 @@
+{
+ "act_dir": "rs/zakon-o-parnicnom-postupku",
+ "act": "Закон о парничном поступку",
+ "jurisdiction": "rs",
+ "rank": "law",
+ "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+ "version": "58/03 with the amendments to 29/26 applied by script (not an official consolidation)",
+ "id": "rs-zpp-429",
+ "module": "RsZpp429",
+ "title": "RS Zakon o parničnom postupku čl. 429, 430, 432: small claims procedure or the ordinary one, by the amount claimed",
+ "situation": {
+  "name": "MoneyClaim",
+  "doc": "A money claim as it stands in the first-instance proceedings, by its amount and by whether the dispute is one of those čl. 430 leaves out."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos tužbenog zahtjeva",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 429 st. 1",
+    "quote": "спорови у којима се тужбени захтјев односи на потраживање у новцу који не прелази износ од 5.000 конвертибилних марака"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "excluded",
+   "kind": "bool",
+   "name": "spor o nepokretnosti, iz radnih odnosa ili zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 430",
+    "quote": "Не сматрају се споровима мале вриједности, у смислу одредаба овог закона, спорови о непокретностима, спорови из радних односа и спорови због сметања посједа."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Procedure",
+  "doc": "the procedure that applies",
+  "values": [
+   {
+    "ctor": "small",
+    "label": "мале вриједности"
+   },
+   {
+    "ctor": "ordinary",
+    "label": "редовном поступку",
+    "spellings": [
+     "редовном поступку",
+     "Не сматрају се споровима мале вриједности"
+    ]
+   }
+  ]
+ },
+ "no_domain_why": "that a claim above 5.000 KM from the start follows the ordinary procedure is said by no article of the chapter and follows from čl. 428; a domain would assume it",
+ "rules": [
+  {
+   "cite": "čl. 429 st. 1",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-429-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "Спорови мале вриједности, у смислу одредаба овог закона, јесу спорови у којима се тужбени захтјев односи на потраживање у новцу који не прелази износ од 5.000 конвертибилних марака.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 430",
+     "words": "Не сматрају се споровима мале вриједности",
+     "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 430",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-430",
+   "given": [
+    [
+     "excluded",
+     true,
+     "спорови о непокретностима, спорови из радних односа и спорови због сметања посједа"
+    ]
+   ],
+   "when": [],
+   "out": "ordinary",
+   "evidence": "Не сматрају се споровима мале вриједности, у смислу одредаба овог закона, спорови о непокретностима, спорови из радних односа и спорови због сметања посједа."
+  },
+  {
+   "cite": "čl. 432 st. 1",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-432-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "ordinary",
+   "evidence": "Ако тужилац преиначи тужбени захтјев тако да вриједност предмета спора прелази износ од 5.000 конвертибилних марака, поступак ће се довршити по одредбама овог закона о редовном поступку."
+  },
+  {
+   "cite": "čl. 432 st. 2",
+   "norm": "rs/zakon-o-parnicnom-postupku#cl-432-2",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "смањи тужбени захтјев тако да више не прелази износ од 5.000 конвертибилних марака, даљи поступак спровешће се по одредбама овог закона о поступку у споровима мале вриједности.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 430",
+     "words": "Не сматрају се споровима мале вриједности",
+     "reading": "čl. 430 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Čl. 432 speaks of a change of the claim; the amount is the one after the change.",
+  "Čl. 430 has no words on the ordinary procedure; that it follows is the reading of \"ne smatraju se\".",
+  "Čl. 429 st. 2 and 3 (a money sum accepted instead, a movable thing) use the same amount and are not modelled."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

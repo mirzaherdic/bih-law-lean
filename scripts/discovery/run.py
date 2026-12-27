@@ -156,7 +156,7 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 # MH-538: a rule read a contrario from its provision carries ' (a contrario)' (docs/method/discovery.md, "Deterministic discovery")
 # MH-714: a lettered sub-item of a numbered item ('čl. 10 tač. 1 c': item '1.', its sub-item 'c)')
 # MH-198: a numbered sub-item of a lettered item ('čl. 101 st. 2 tač. b 3': item 'b)', its sub-item '3)')
-CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+(?: [0-9]+)?|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
+CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*(?:lj|nj|dž|[a-zčćšđž])?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+(?: [0-9]+)?|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
                   r"(?: clause ([0-9]+))?( \(a contrario\))?(?: row ([0-9]+))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)

@@ -1,0 +1,235 @@
+{
+ "issue": "MH-2628",
+ "kind": "sweep",
+ "title": "RS Zakon o parničnom postupku within itself and against the RS laws that lean on it (family, bankruptcy, liquidation, enforcement, courts, labour, property, obligations)",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-parnicnom-postupku",
+   "fingerprint": "5e36d50e924bde3789cf867a20693d679a283cdae775fa71b1ce6bf893a29535",
+   "coverage": {
+    "paragraphs_unread": 296,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 31,
+    "items_ambiguous": 0
+   },
+   "coverage_note": "Čl. 1–129a (MH-2624, handed back) have no norms. Their text was read from articles.jsonl for every technique, so nothing in the law was left unsearched; search again on the norms only if extraction shows a reading missed here."
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Read whole within itself (ZPP = RS Zakon o parničnom postupku); pairs dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3946",
+     "BIH-3947",
+     "BIH-3948",
+     "BIH-3950"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP against the provisions of the RS Constitution and the RS laws on the family, bankruptcy, liquidation, enforcement, courts, labour, defamation, non-contentious procedure, real rights, obligations, administrative disputes and registration that lean on it"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Those provisions were found by search and read; the acts were not read whole."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 203 st. 1",
+     "ZPP čl. 422, 426 st. 2, 433 st. 3, 433e, 433lj"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zpp-203.json",
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Time limit for an appeal by kind of dispute: no collision with the priority clause of čl. 203 st. 1; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zpp-203"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 1–202, 204–421, 423–425, 427–432, 433a–433đ, 433ž–433l, 433m–461"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "No further list of cases with one outcome each that needs a grid; the outcomes of an appeal (čl. 224 to 229) were read by hand, see gap."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 429, 430, 432"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/rs-zpp-429.json",
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Small claims or ordinary procedure at 5.000 KM: no collision once čl. 430 is read as the exception it is; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-zpp-429"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 1–428, 431, 433–461"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "No amounts or ages compared with each other. Read by hand: the revision limits of čl. 237, and fines and time limits, stand alone."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Every condition read; čl. 460 is spent, and the wrong references have one evident reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Every duty and period read. Čl. 349 st. 3 (registered seat of an unregistered person) is a drafting slip, see the leads file.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "The tool finds two phrases and no circle or duplicate; the terms the law explains (čl. 66, 334, 429, 433b) were read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-parnicnom-postupku"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPP čl. 217 st. 3, 224 st. 2, 226, 227 st. 1, 229"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Outcome of an appeal when a breach is repeated after one annulment.",
+    "findings": [
+     "BIH-3949"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 1–216, 218–223, 225, 228, 230–461"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Read for duties to decide without an outcome; none beyond the one above."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "Čl. 454 to 461 read with čl. 456a (61/13 čl. 108). The earlier versions were not searched as laws of their own.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPP čl. 1–461 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2628-rs-civil-procedure.md"
+    ],
+    "acts": [
+     "rs/zakon-o-parnicnom-postupku"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

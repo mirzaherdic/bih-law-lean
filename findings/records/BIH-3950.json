@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3950",
+  "title": "Judgment that dissolves a marriage and decides on custody and maintenance of the child: revision not allowed (RS Zakon o parničnom postupku čl. 433m st. 1) vs always allowed in family disputes (st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о парничном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+      "article": "čl. 433m st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zakona_o_parnicnom_postupku_la.zip",
+      "quote": "Против правоснажне пресуде којом је брак странака разведен или поништен, ревизија није дозвољена."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о парничном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 109/21, 27/24, 29/26",
+      "article": "čl. 433m st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zakona_o_parnicnom_postupku_la.zip",
+      "quote": "У породичним споровима ревизија је увијек дозвољена."
+    }
+  ],
+  "explanation": "Addressee: the parties, and the court that decides whether a revision is admissible. Witness: one judgment dissolves the marriage of parents of a minor and decides on custody, contact and maintenance, as the Porodični zakon orders (čl. 53 st. 4). A parent files a revision against the part on the child. The judgment is one 'kojom je brak stranaka razveden', so st. 1 bars the revision. The part on the child is a family dispute as the heading of the chapter defines the term (parental care, contact, maintenance of minors), so st. 2 always allows it. Priority: both paragraphs are of 27/24 čl. 17, neither names the other, and the conditions cross (st. 1 by the content of the judgment, st. 2 by the dispute). Doubt, a strong one: st. 1 may cover only the part on the marriage. The heading keeps family and matrimonial disputes apart, Porodični zakon čl. 76 speaks of a revision that leaves the part on the end of the marriage untouched, and its čl. 107 st. 4 always allows a revision in disputes on custody and contact. Čl. 433m st. 1 names the whole judgment and not a part. If that reading is taken, nothing collides. Text: the corpus's consolidation, not an official one. Found in MH-2628 (documentation/leads/mh-2628-rs-civil-procedure.md).",
+  "explanation_bs": "Protiv presude kojom je brak razveden revizija nije dozvoljena, a u porodičnim sporovima je uvijek dozvoljena. Ista presuda često odlučuje i o djeci, pa nije jasno da li je za taj dio revizija dozvoljena.",
+  "found_in": "MH-2628",
+  "found_at": "2026-12-27"
+}
