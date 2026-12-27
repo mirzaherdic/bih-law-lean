@@ -22,6 +22,9 @@ A missing article is a gap of the sources, never counted as a defect. ZOO is the
 
 Brčko has no pledge pair: čl. 126 of its ownership law leaves pledges on movables and rights to a special law.
 
+**Answered in MH-2442**: BIH-3613 to 3618 are rejected. The licensor's and the insurer's rights to rescind do not collide with the trustee's choice (two permissions); the silence of the trustee and the end of the mandate cross with the older rule, and the later
+bankruptcy law settles them.
+
 ## FBiH records that also cover RS and Brčko
 
 BIH-3356, BIH-3358 to BIH-3366 and BIH-3386 to BIH-3391: every cited article of the law on obligations is in both texts with the same words. BIH-3357 covers RS only: čl. 374 is missing in the Brčko text. BIH-3392 has its counterparts in BIH-3613 and BIH-3616.
@@ -62,4 +65,5 @@ BIH-3393 has none, see below.
 
 ## For the FBiH
 
-Not in scope here and not judged: the FBiH law has čl. 711 st. 3, 770, 973 and 976 with the same words, and čl. 124 and 134 of its bankruptcy law and čl. 147 and 153 of its law on real rights read like the RS ones. MH-2097 and MH-2094 did not compare these pairs.
+Not in scope here and not judged: the FBiH law has čl. 711 st. 3, 770, 973 and 976 with the same words, and čl. 124 and 134 of its bankruptcy law and čl. 147 and 153 of its law on real rights read like the RS ones. MH-2097 and MH-2094 did not compare these pairs. The pairs of čl. 711 st. 3 and 770 have
+the answer of MH-2442 (BIH-3614, 3615) if the FBiH words are the same; they were not formalized.

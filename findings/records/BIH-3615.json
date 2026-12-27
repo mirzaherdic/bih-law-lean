@@ -3,7 +3,7 @@
   "title": "RS: mandate given so that the mandatary can satisfy its own claim: it does not end by the principal's bankruptcy (Zakon o obligacionim odnosima čl. 770) vs every mandate on assets of the estate ends when bankruptcy proceedings open (Zakon o stečaju čl. 129 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: a creditor that holds a mandate from its debtor, and the debtor's bankruptcy trustee. Witness: a company owes a supplier and gives it a mandate to sell goods of the company and to keep the price up to the debt; before the sale bankruptcy proceedings are opened over the company; the goods belong to the estate. Čl. 770: the mandate goes on, and the supplier may sell. čl. 129 st. 1: the mandate has ended with the opening, and the supplier may act only until the trustee takes over, to avert damage (st. 2), or in good faith (st. 4). The mandate cannot both have ended and go on. Priority: čl. 768 of the older law already ends a mandate by bankruptcy and čl. 770 is its exception for this one kind of mandate; the bankruptcy law is later and general and repeats the rule without the exception. Čl. 770 is earlier and special. Doubts: (1) the conditions may be held to cross, since čl. 770 also covers mandates on assets outside the estate and čl. 129 all purposes; then the later law settles the pair. (2) The creditor's gain may be open to challenge or barred by the rules on equal satisfaction of creditors; that limits what it may keep, not whether the mandate exists. (3) A court may read čl. 129 as covering only mandates in the principal's interest. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
   "found_in": "MH-2350",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2442): BihLaw.Findings.Bih3615.not_genuine. The two rules collide (collide), but the conditions cross (conditions_cross): čl. 770 asks for the purpose of the mandate and not what assets it concerns; čl. 129 st. 1 asks for assets of the estate ('koji se odnosi na imovinu koja ulazi u stečajnu masu') and not for the purpose. Assets outside the estate exist: it holds the debtor's assets 'ako drugim propisima nije predviđeno drugačije' (čl. 84 st. 1), and the debtor may be an individual. So lex specialis does not order them, and the later bankruptcy law (in force 10. 3. 2016; the law on obligations 1. 10. 1978) prevails (settled): the mandate has ended, save for its own exceptions (st. 2, damage to avert until the trustee takes over; st. 4, a mandatary who does not know), written as such. The reading not taken, proved as a control: with the words on the estate read as a limit on the effect and not as a condition of the rule, čl. 770 is the special and earlier rule and the conflict is genuine (genuine_if_estate_limits_the_effect). The words describe which mandates end, so they are compared as a condition; this is a reading, not a clause.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3615",
+    "theorem": "BihLaw.Findings.Bih3615.not_genuine"
+  }
 }

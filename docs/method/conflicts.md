@@ -85,12 +85,14 @@ act. Decided in MH-1996 for the revised European Social Charter čl. 8 st. 2 (BI
 
 ## The bankruptcy law against rights from another law
 
-FBiH Zakon o stečaju (53/21) against the older law on obligations. Decided in MH-2382 (BIH-3392, 3393, rejected):
+FBiH Zakon o stečaju (53/21) against the older law on obligations. Decided in MH-2382 (BIH-3392, 3393, rejected), and in MH-2442 for the laws of RS (16/16) and Brčko (BIH-3613 to 3618, rejected):
 
 - **The trustee's choice (čl. 124 st. 1) is a permission.** It does not take from the partner a right to end the contract that a law gives: where the bankruptcy law wants that, it writes 'ne može otkazati' (čl. 64 st. 1, 132),
   and čl. 136 voids only contracts. An inference: say so, and prove the bound partner as a control.
 - **A ban for a phase or after a silence** ('Tokom trajanja prethodnog postupka', 'Ako … ne dostavi izjavu') has that phase or silence as a condition, in `scope`. A special contract rule without it then crosses with the ban, and the later
   bankruptcy law prevails. With the condition moved into the conduct, the contract rule would be special and earlier and the conflict genuine: prove that as a control. A contract rule itself written for the same phase is narrower: keep it.
+- **A mandate for the mandatary's own claim** (law on obligations čl. 770) against the end of mandates on assets of the estate (RS čl. 129, Brčko čl. 134): the assets are a condition, so the conditions cross and the bankruptcy law prevails. Prove the
+  words as a limit on the effect as a control.
 - **'Trajni obligacioni odnos'** (čl. 64) is not defined. Look first whether the result depends on it.
 
 ## A fixed ban against a treaty freedom with limits

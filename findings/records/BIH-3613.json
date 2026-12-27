@@ -3,7 +3,7 @@
   "title": "RS: insurance contract after the policyholder's bankruptcy: it continues and the insurer may rescind for three months (Zakon o obligacionim odnosima čl. 923 st. 1) vs the bankruptcy trustee alone chooses whether it is performed (Zakon o stečaju čl. 119 st. 1, 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "The RS counterpart of BIH-3392 (FBiH), with the bankruptcy law of this order. Who: an insurer and the bankruptcy trustee of the policyholder. Witness 1: a company with a running property insurance, premium paid in part, goes bankrupt; the trustee chooses performance, pays the rest and demands cover; two months after the opening the insurer rescinds. The insurance rule gives the insurer that right ('svaka strana'); the bankruptcy law lets the trustee demand performance from the other side, who has no choice of its own. The insurer cannot both be free of the contract and be bound to perform it. Witness 2: the insurer calls on the trustee, who does not answer in the 15 days of st. 2. The trustee may no longer demand performance (st. 3), yet the insurance 'continues' until somebody rescinds. Priority: čl. 923 is earlier and special (one contract); the bankruptcy law is later and general, and has its own exceptions for some contracts (lease, work, mandate), none for insurance. čl. 131 forbids contract terms that exclude čl. 119 to 130 and says nothing about another law. Doubts: a court may hold that čl. 923 is lex specialis and survives, which settles both witnesses, or that the right to rescind is a term of the contract the trustee chose to perform. A fully paid contract is not a case of čl. 119 and is outside the finding. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
   "found_in": "MH-2350",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3613.not_genuine. The answer of BIH-3392 (FBiH), on articles that read the same. (1) The insurer rescinds after the trustee chose performance: nothing collides (no_collision_rescission). Čl. 119 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 59 st. 1 for the preliminary proceedings and čl. 127 for leases ('ne može otkazati'). Čl. 131 forbids contracts that exclude čl. 119 to 130, not rights from a law. This is an inference from the structure of the law, not a clause. (2) The insurer called on the trustee, who was silent for the 15 days, and an insured event happens: čl. 923 st. 1 with čl. 919 st. 1 lets the estate ask for the sum, čl. 119 st. 3 forbids the trustee to demand performance. These collide (collide_silence), but the conditions cross (conditions_cross): čl. 923 needs neither call nor silence, čl. 119 st. 3 covers every contract of the debtor. So the later bankruptcy law (in force 10. 3. 2016; the law on obligations 1. 10. 1978) prevails (settled_silence). The readings not taken, proved as controls: the trustee's choice binds the partner (genuine_if_partner_bound), or čl. 119 is compared as one regime with the call and the silence as limits on the claim (genuine_if_one_regime); in both čl. 923 would be the special and earlier rule and the conflict genuine.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3613",
+    "theorem": "BihLaw.Findings.Bih3613.not_genuine"
+  }
 }

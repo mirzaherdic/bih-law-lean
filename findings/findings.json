@@ -192305,7 +192305,7 @@
     "title": "RS: insurance contract after the policyholder's bankruptcy: it continues and the insurer may rescind for three months (Zakon o obligacionim odnosima čl. 923 st. 1) vs the bankruptcy trustee alone chooses whether it is performed (Zakon o stečaju čl. 119 st. 1, 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192338,14 +192338,19 @@
     ],
     "explanation": "The RS counterpart of BIH-3392 (FBiH), with the bankruptcy law of this order. Who: an insurer and the bankruptcy trustee of the policyholder. Witness 1: a company with a running property insurance, premium paid in part, goes bankrupt; the trustee chooses performance, pays the rest and demands cover; two months after the opening the insurer rescinds. The insurance rule gives the insurer that right ('svaka strana'); the bankruptcy law lets the trustee demand performance from the other side, who has no choice of its own. The insurer cannot both be free of the contract and be bound to perform it. Witness 2: the insurer calls on the trustee, who does not answer in the 15 days of st. 2. The trustee may no longer demand performance (st. 3), yet the insurance 'continues' until somebody rescinds. Priority: čl. 923 is earlier and special (one contract); the bankruptcy law is later and general, and has its own exceptions for some contracts (lease, work, mandate), none for insurance. čl. 131 forbids contract terms that exclude čl. 119 to 130 and says nothing about another law. Doubts: a court may hold that čl. 923 is lex specialis and survives, which settles both witnesses, or that the right to rescind is a term of the contract the trustee chose to perform. A fully paid contract is not a case of čl. 119 and is outside the finding. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3613.not_genuine. The answer of BIH-3392 (FBiH), on articles that read the same. (1) The insurer rescinds after the trustee chose performance: nothing collides (no_collision_rescission). Čl. 119 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 59 st. 1 for the preliminary proceedings and čl. 127 for leases ('ne može otkazati'). Čl. 131 forbids contracts that exclude čl. 119 to 130, not rights from a law. This is an inference from the structure of the law, not a clause. (2) The insurer called on the trustee, who was silent for the 15 days, and an insured event happens: čl. 923 st. 1 with čl. 919 st. 1 lets the estate ask for the sum, čl. 119 st. 3 forbids the trustee to demand performance. These collide (collide_silence), but the conditions cross (conditions_cross): čl. 923 needs neither call nor silence, čl. 119 st. 3 covers every contract of the debtor. So the later bankruptcy law (in force 10. 3. 2016; the law on obligations 1. 10. 1978) prevails (settled_silence). The readings not taken, proved as controls: the trustee's choice binds the partner (genuine_if_partner_bound), or čl. 119 is compared as one regime with the call and the silence as limits on the claim (genuine_if_one_regime); in both čl. 923 would be the special and earlier rule and the conflict genuine.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3613",
+      "theorem": "BihLaw.Findings.Bih3613.not_genuine"
+    }
   },
   {
     "id": "BIH-3614",
     "title": "RS: licensee's bankruptcy: the licensor may rescind the licence contract (Zakon o obligacionim odnosima čl. 711 st. 3) vs the bankruptcy trustee may choose performance and demand it from the other side (Zakon o stečaju čl. 119 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192369,14 +192374,19 @@
     ],
     "explanation": "Who: the licensor and the bankruptcy trustee of the licensee. Witness: a producer uses a patent under a licence with a yearly fee; three years of the term are left when bankruptcy proceedings are opened over it; the trustee continues production, declares that the contract will be performed and demands the further use of the patent; the licensor rescinds because of the bankruptcy. Čl. 711 st. 3 allows that without any other ground; čl. 119 st. 1 gives the choice to the trustee and binds the other side to perform. The licensor cannot be both free and bound. Priority: čl. 711 st. 3 is earlier and special (one contract, bankruptcy as its own case); the bankruptcy law is later and general, regulates the effect of bankruptcy on contracts as a whole and has exceptions for some contracts, none for a licence. čl. 131 forbids contract terms that exclude čl. 119 to 130, which shows how firm the choice is meant to be, but it does not speak of another law. Doubts: a court may hold that čl. 711 st. 3 is lex specialis and survives; it may read 'može raskinuti' as open only while the trustee has not chosen. A licence that both sides have fully performed (a single fee, paid) is not a case of čl. 119. The case of regular liquidation is outside the finding. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3614.not_genuine. The licensor who rescinds after the trustee chose performance breaks no rule (no_collision). Čl. 119 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 59 st. 1 for the preliminary proceedings and čl. 127 for leases ('ne može otkazati'). Čl. 131 forbids contracts that exclude čl. 119 to 130, not rights from a law. The trustee may demand performance while the licence lasts, and the licensor may end it. This is an inference from the structure of the law, not a clause. The reading not taken, proved as a control: if the trustee's choice bound the partner (genuine_if_partner_bound), čl. 711 st. 3 would be the special and earlier rule and the conflict genuine; that control takes a running licence as always unperformed on the licensor's side (čl. 694 st. 3).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3614",
+      "theorem": "BihLaw.Findings.Bih3614.not_genuine"
+    }
   },
   {
     "id": "BIH-3615",
     "title": "RS: mandate given so that the mandatary can satisfy its own claim: it does not end by the principal's bankruptcy (Zakon o obligacionim odnosima čl. 770) vs every mandate on assets of the estate ends when bankruptcy proceedings open (Zakon o stečaju čl. 129 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192400,14 +192410,19 @@
     ],
     "explanation": "Who: a creditor that holds a mandate from its debtor, and the debtor's bankruptcy trustee. Witness: a company owes a supplier and gives it a mandate to sell goods of the company and to keep the price up to the debt; before the sale bankruptcy proceedings are opened over the company; the goods belong to the estate. Čl. 770: the mandate goes on, and the supplier may sell. čl. 129 st. 1: the mandate has ended with the opening, and the supplier may act only until the trustee takes over, to avert damage (st. 2), or in good faith (st. 4). The mandate cannot both have ended and go on. Priority: čl. 768 of the older law already ends a mandate by bankruptcy and čl. 770 is its exception for this one kind of mandate; the bankruptcy law is later and general and repeats the rule without the exception. Čl. 770 is earlier and special. Doubts: (1) the conditions may be held to cross, since čl. 770 also covers mandates on assets outside the estate and čl. 129 all purposes; then the later law settles the pair. (2) The creditor's gain may be open to challenge or barred by the rules on equal satisfaction of creditors; that limits what it may keep, not whether the mandate exists. (3) A court may read čl. 129 as covering only mandates in the principal's interest. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2442): BihLaw.Findings.Bih3615.not_genuine. The two rules collide (collide), but the conditions cross (conditions_cross): čl. 770 asks for the purpose of the mandate and not what assets it concerns; čl. 129 st. 1 asks for assets of the estate ('koji se odnosi na imovinu koja ulazi u stečajnu masu') and not for the purpose. Assets outside the estate exist: it holds the debtor's assets 'ako drugim propisima nije predviđeno drugačije' (čl. 84 st. 1), and the debtor may be an individual. So lex specialis does not order them, and the later bankruptcy law (in force 10. 3. 2016; the law on obligations 1. 10. 1978) prevails (settled): the mandate has ended, save for its own exceptions (st. 2, damage to avert until the trustee takes over; st. 4, a mandatary who does not know), written as such. The reading not taken, proved as a control: with the words on the estate read as a limit on the effect and not as a condition of the rule, čl. 770 is the special and earlier rule and the conflict is genuine (genuine_if_estate_limits_the_effect). The words describe which mandates end, so they are compared as a condition; this is a reading, not a clause.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3615",
+      "theorem": "BihLaw.Findings.Bih3615.not_genuine"
+    }
   },
   {
     "id": "BIH-3616",
     "title": "Brčko: insurance contract after the policyholder's bankruptcy: it continues and the insurer may rescind for three months (Zakon o obligacionim odnosima čl. 923 st. 1) vs the bankruptcy trustee alone chooses whether it is performed (Zakon o stečaju čl. 124 st. 1, 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192440,14 +192455,19 @@
     ],
     "explanation": "The Brčko counterpart of BIH-3392 (FBiH), with the bankruptcy law of this order. Who: an insurer and the bankruptcy trustee of the policyholder. Witness 1: a company with a running property insurance, premium paid in part, goes bankrupt; the trustee chooses performance, pays the rest and demands cover; two months after the opening the insurer rescinds. The insurance rule gives the insurer that right ('svaka strana'); the bankruptcy law lets the trustee demand performance from the other side, who has no choice of its own. The insurer cannot both be free of the contract and be bound to perform it. Witness 2: the insurer calls on the trustee, who does not answer in the 15 days of st. 2. The trustee may no longer demand performance (st. 3), yet the insurance 'continues' until somebody rescinds. Priority: čl. 923 is earlier and special (one contract); the bankruptcy law is later and general, and has its own exceptions for some contracts (lease, work, mandate), none for insurance. čl. 136 st. 1 forbids contract terms that exclude čl. 124 to 135 and says nothing about another law. Doubts: a court may hold that čl. 923 is lex specialis and survives, which settles both witnesses, or that the right to rescind is a term of the contract the trustee chose to perform. A fully paid contract is not a case of čl. 124 and is outside the finding. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md); the finding rests on it. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3616.not_genuine. The answer of BIH-3392 (FBiH), on articles that read the same. (1) The insurer rescinds after the trustee chose performance: nothing collides (no_collision_rescission). Čl. 124 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 64 st. 1 for the preliminary proceedings and čl. 132 for leases ('ne može otkazati'). Čl. 136 st. 1 voids contracts that exclude čl. 124 to 135, not rights from a law. This is an inference from the structure of the law, not a clause. (2) The insurer called on the trustee, who was silent for the 15 days, and an insured event happens: čl. 923 st. 1 with čl. 919 st. 1 lets the estate ask for the sum, čl. 124 st. 3 forbids the trustee to demand performance. These collide (collide_silence), but the conditions cross (conditions_cross): čl. 923 needs neither call nor silence, čl. 124 st. 3 covers every contract of the debtor. So the later bankruptcy law (in force 29. 6. 2019; the law on obligations 1. 10. 1978) prevails (settled_silence). The readings not taken, proved as controls: the trustee's choice binds the partner (genuine_if_partner_bound), or čl. 124 is compared as one regime with the call and the silence as limits on the claim (genuine_if_one_regime); in both čl. 923 would be the special and earlier rule and the conflict genuine. That the SFRJ law applies in the District is an inference (corpus/sources/brcko.md); the rejection does not depend on it, since without that law there is no second norm.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3616",
+      "theorem": "BihLaw.Findings.Bih3616.not_genuine"
+    }
   },
   {
     "id": "BIH-3617",
     "title": "Brčko: licensee's bankruptcy: the licensor may rescind the licence contract (Zakon o obligacionim odnosima čl. 711 st. 3) vs the bankruptcy trustee may choose performance and demand it from the other side (Zakon o stečaju čl. 124 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192471,14 +192491,19 @@
     ],
     "explanation": "Who: the licensor and the bankruptcy trustee of the licensee. Witness: a producer uses a patent under a licence with a yearly fee; three years of the term are left when bankruptcy proceedings are opened over it; the trustee continues production, declares that the contract will be performed and demands the further use of the patent; the licensor rescinds because of the bankruptcy. Čl. 711 st. 3 allows that without any other ground; čl. 124 st. 1 gives the choice to the trustee and binds the other side to perform. The licensor cannot be both free and bound. Priority: čl. 711 st. 3 is earlier and special (one contract, bankruptcy as its own case); the bankruptcy law is later and general, regulates the effect of bankruptcy on contracts as a whole and has exceptions for some contracts, none for a licence. čl. 136 st. 1 forbids contract terms that exclude čl. 124 to 135, which shows how firm the choice is meant to be, but it does not speak of another law. Doubts: a court may hold that čl. 711 st. 3 is lex specialis and survives; it may read 'može raskinuti' as open only while the trustee has not chosen. A licence that both sides have fully performed (a single fee, paid) is not a case of čl. 124. The case of regular liquidation is outside the finding. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md); the finding rests on it. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3617.not_genuine. The licensor who rescinds after the trustee chose performance breaks no rule (no_collision). Čl. 124 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 64 st. 1 for the preliminary proceedings and čl. 132 for leases ('ne može otkazati'). Čl. 136 st. 1 voids contracts that exclude čl. 124 to 135, not rights from a law. The trustee may demand performance while the licence lasts, and the licensor may end it. This is an inference from the structure of the law, not a clause. The reading not taken, proved as a control: if the trustee's choice bound the partner (genuine_if_partner_bound), čl. 711 st. 3 would be the special and earlier rule and the conflict genuine; that control takes a running licence as always unperformed on the licensor's side (čl. 694 st. 3). That the SFRJ law applies in the District is an inference (corpus/sources/brcko.md); the rejection does not depend on it, since without that law there is no second norm.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3617",
+      "theorem": "BihLaw.Findings.Bih3617.not_genuine"
+    }
   },
   {
     "id": "BIH-3618",
     "title": "Brčko: mandate given so that the mandatary can satisfy its own claim: it does not end by the principal's bankruptcy (Zakon o obligacionim odnosima čl. 770) vs every mandate on assets of the estate ends when bankruptcy proceedings open (Zakon o stečaju čl. 134 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -192502,7 +192527,12 @@
     ],
     "explanation": "Who: a creditor that holds a mandate from its debtor, and the debtor's bankruptcy trustee. Witness: a company owes a supplier and gives it a mandate to sell goods of the company and to keep the price up to the debt; before the sale bankruptcy proceedings are opened over the company; the goods belong to the estate. Čl. 770: the mandate goes on, and the supplier may sell. čl. 134 st. 1: the mandate has ended with the opening, and the supplier may act only until the trustee takes over, to avert damage (st. 2), or in good faith (st. 4). The mandate cannot both have ended and go on. Priority: čl. 768 of the older law already ends a mandate by bankruptcy and čl. 770 is its exception for this one kind of mandate; the bankruptcy law is later and general and repeats the rule without the exception. Čl. 770 is earlier and special. Doubts: (1) the conditions may be held to cross, since čl. 770 also covers mandates on assets outside the estate and čl. 134 all purposes; then the later law settles the pair. (2) The creditor's gain may be open to challenge or barred by the rules on equal satisfaction of creditors; that limits what it may keep, not whether the mandate exists. (3) A court may read čl. 134 as covering only mandates in the principal's interest. That the SFRJ law applies in the District as its own law is an inference (corpus/sources/brcko.md); the finding rests on it. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
     "found_in": "MH-2350",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2442): BihLaw.Findings.Bih3618.not_genuine. The two rules collide (collide), but the conditions cross (conditions_cross): čl. 770 asks for the purpose of the mandate and not what assets it concerns; čl. 134 st. 1 asks for assets of the estate ('koji se odnosi na imovinu koja ulazi u stečajnu masu') and not for the purpose. Assets outside the estate exist: it holds the debtor's assets 'ako drugim propisima nije predviđeno drugačije' (čl. 89 st. 1), and the debtor may be an individual. So lex specialis does not order them, and the later bankruptcy law (in force 29. 6. 2019; the law on obligations 1. 10. 1978) prevails (settled): the mandate has ended, save for its own exceptions (st. 2, damage to avert until the trustee takes over; st. 4, a mandatary who does not know), written as such. The reading not taken, proved as a control: with the words on the estate read as a limit on the effect and not as a condition of the rule, čl. 770 is the special and earlier rule and the conflict is genuine (genuine_if_estate_limits_the_effect). The words describe which mandates end, so they are compared as a condition; this is a reading, not a clause. That the SFRJ law applies in the District is an inference (corpus/sources/brcko.md); the rejection does not depend on it, since without that law there is no second norm.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3618",
+      "theorem": "BihLaw.Findings.Bih3618.not_genuine"
+    }
   },
   {
     "id": "BIH-3619",

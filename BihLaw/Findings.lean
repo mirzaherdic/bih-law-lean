@@ -3711,6 +3711,12 @@ import BihLaw.Findings.Bih3606
 import BihLaw.Findings.Bih3607
 import BihLaw.Findings.Bih3611
 import BihLaw.Findings.Bih3612
+import BihLaw.Findings.Bih3613
+import BihLaw.Findings.Bih3614
+import BihLaw.Findings.Bih3615
+import BihLaw.Findings.Bih3616
+import BihLaw.Findings.Bih3617
+import BihLaw.Findings.Bih3618
 
 /-!
 # BihLaw.Findings

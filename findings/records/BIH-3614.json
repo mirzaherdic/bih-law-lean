@@ -3,7 +3,7 @@
   "title": "RS: licensee's bankruptcy: the licensor may rescind the licence contract (Zakon o obligacionim odnosima čl. 711 st. 3) vs the bankruptcy trustee may choose performance and demand it from the other side (Zakon o stečaju čl. 119 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the licensor and the bankruptcy trustee of the licensee. Witness: a producer uses a patent under a licence with a yearly fee; three years of the term are left when bankruptcy proceedings are opened over it; the trustee continues production, declares that the contract will be performed and demands the further use of the patent; the licensor rescinds because of the bankruptcy. Čl. 711 st. 3 allows that without any other ground; čl. 119 st. 1 gives the choice to the trustee and binds the other side to perform. The licensor cannot be both free and bound. Priority: čl. 711 st. 3 is earlier and special (one contract, bankruptcy as its own case); the bankruptcy law is later and general, regulates the effect of bankruptcy on contracts as a whole and has exceptions for some contracts, none for a licence. čl. 131 forbids contract terms that exclude čl. 119 to 130, which shows how firm the choice is meant to be, but it does not speak of another law. Doubts: a court may hold that čl. 711 st. 3 is lex specialis and survives; it may read 'može raskinuti' as open only while the trustee has not chosen. A licence that both sides have fully performed (a single fee, paid) is not a case of čl. 119. The case of regular liquidation is outside the finding. The quotes from the Zakon o obligacionim odnosima are ekavian: the corpus text comes from a copy of a Serbian Government body, not a gazette page, so a reading that turns on a single word needs the gazette. Found in MH-2350 (documentation/leads/mh-2350-obligations-rs-brcko.md).",
   "found_in": "MH-2350",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict, proved in Lean (MH-2442): BihLaw.Findings.Bih3614.not_genuine. The licensor who rescinds after the trustee chose performance breaks no rule (no_collision). Čl. 119 st. 1 of the Zakon o stečaju is a permission of the trustee ('može … da zahtijeva ispunjenje'); it does not forbid the partner to use a right to end the contract that another law gives. Where that law wants such a ban it writes it: čl. 59 st. 1 for the preliminary proceedings and čl. 127 for leases ('ne može otkazati'). Čl. 131 forbids contracts that exclude čl. 119 to 130, not rights from a law. The trustee may demand performance while the licence lasts, and the licensor may end it. This is an inference from the structure of the law, not a clause. The reading not taken, proved as a control: if the trustee's choice bound the partner (genuine_if_partner_bound), čl. 711 st. 3 would be the special and earlier rule and the conflict genuine; that control takes a running licence as always unperformed on the licensor's side (čl. 694 st. 3).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3614",
+    "theorem": "BihLaw.Findings.Bih3614.not_genuine"
+  }
 }
