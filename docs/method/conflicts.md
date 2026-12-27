@@ -197,6 +197,13 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
 - **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
 
+## A canton's list that calls itself identical to a federal one
+
+Decided in MH-2571 on the vital national interests (BIH-3465, proved twice, left a candidate; BIH-3466, certified):
+
+- **'Identična je listi sadržanoj u … Ustava Federacije i definisana je na sljedeći način'**: after the federal list was amended, the words can mean the federal list of today or the list written out. The text does not decide, and the conflict rests on it:
+  prove both, and leave the finding a `candidate`. A canton's list that names no other list is its own, and the pair can be certified.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):
