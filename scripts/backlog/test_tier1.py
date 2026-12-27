@@ -151,9 +151,11 @@ class FakeLinear:
     def __init__(self, queue):
         self.queue, self.issues, self.created, self.relations, self.pages = queue, [], [], [], 0
 
-    def put(self, identifier, title, state="Todo", description="", kind="unstarted"):
+    def put(self, identifier, title, state="Todo", description="", kind="unstarted", labels=None):
         self.issues.append({"identifier": identifier, "title": title, "description": description,
-                            "state": {"name": state}, "type": kind})
+                            "state": {"name": state}, "type": kind,
+                            "labels": {"nodes": [{"id": label} for label in
+                                                  ([self.queue.TIER1_LABEL_ID] if labels is None else labels)]}})
 
     def __call__(self, query, variables):
         if "issueCreate" in query:
@@ -228,6 +230,7 @@ class QueueTest(unittest.TestCase):
                 self.assertEqual(self.add(title, *options)[0], 0)
                 issue = self.linear.created[0]
                 self.assertEqual(issue["priority"], expected)
+                self.assertEqual(issue["labelIds"], ["label", self.queue.TIER1_LABEL_ID])
                 self.linear.issues.clear()
                 self.linear.put("MH-9000", title, description=issue["description"])
                 self.assertEqual(self.run_cli("check", "MH-9000")[0], 0)
@@ -299,6 +302,17 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(code, 2)
         self.assertIn("3 open, 2 may not run", out)
         self.assertEqual(self.linear.created, [])
+
+    def test_label_is_required_even_for_approved_and_guarded_issues(self):
+        self.linear.put("MH-77", "Find candidates: tax", labels=["label"])
+        self.linear.put("MH-8002", "Find candidates: x", description=tier1.block(ref(acts=[LABOUR])), labels=["label"])
+        for issue in ("MH-77", "MH-8002"):
+            code, out = self.run_cli("check", issue)
+            self.assertEqual(code, 2)
+            self.assertIn("missing the BiH Law tier / Tier 1 label", out)
+        code, out = self.run_cli("audit")
+        self.assertEqual(code, 2)
+        self.assertIn("2 open, 2 may not run", out)
 
     def test_an_empty_queue_stays_empty_and_opens_the_final_audit(self):
         self.linear.put("MH-239", "Final audit", "Backlog", kind="backlog")

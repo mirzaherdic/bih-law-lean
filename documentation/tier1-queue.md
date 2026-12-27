@@ -36,7 +36,8 @@ python3 scripts/queue.py add --title "Ingest …" --body-file body.md --dependen
  "finding": "BIH-0101"}
 ```
 
-`add` writes the reference as a JSON block at the end of the body; do not write or edit it by hand. It refuses (exit 2,
+`add` writes the reference as a JSON block at the end of the body; do not write or edit it by hand. It creates the
+issue with both `BiH-Law` and `BiH Law tier / Tier 1` labels in the same mutation. It refuses (exit 2,
 nothing filed) when:
 
 - there is no reference, or an act, gap, provision or finding in it does not exist or is not approved;
@@ -95,8 +96,8 @@ queue: only the owner moves them.
 
 ## Before a session starts
 
-`python3 scripts/queue.py check MH-123` (deliver skill, step 1) admits an issue approved before the cutover, an issue of
-the owner's list, or one whose block still holds. Everything else is handed back to the Backlog. This also stops issues
+`python3 scripts/queue.py check MH-123` (deliver skill, step 1) requires the Tier 1 label and admits an issue approved before the cutover, an issue of
+the owner's list, or one whose block still holds. The label is necessary but never sufficient by itself. Everything else is handed back to the Backlog. This also stops issues
 filed by an old copy of `queue.py` in a worktree from before MH-2298, or by hand. MH-239 is admitted only when nothing else is open.
 
 To add work of their own, the owner files it with `queue.py add`, or adds its number to `owner_issues` with the hash.
