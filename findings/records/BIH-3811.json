@@ -3,7 +3,7 @@
   "title": "Unequal representation of the sexes in public bodies counts as discrimination (state Zakon o ravnopravnosti spolova čl. 20 st. 3), but representation is already equal when 'one of the sexes' has at least 40 % (st. 2), and one of two sexes always has at least half",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "rule_norm": 1,
     "condition": "ne postoji ravnopravna zastupljenost iz stava (2) ovog člana",
     "why_unsatisfiable": "every member is of one of two sexes, so the shares add up to 100 % and one of them is at least 50 %; then one of the sexes has at least 40 % and st. 2 says the representation is equal"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3811",
+    "theorem": "BihLaw.Findings.Bih3811.live"
+  },
+  "rejected_reason": "Proved in Lean (MH-2482): BihLaw.Findings.Bih3811.live (¬ DeadRule). 'Jedan od spolova' in čl. 20 st. 2 is read as each sex, so also the less represented one; a board of seven men and no woman then falls under st. 3. The texts themselves point there: čl. 20 st. 1 asks for the representation of both sexes, st. 3 and 4 assume it can be missing and order special measures, čl. 9 tač. b speaks of both sexes equally present. The Izborni zakon uses the same words: čl. 4.19 st. 3 goes on with the less represented sex, and čl. 2.14 st. 1 applies this law to election commissions except those of three, where one third is enough. That exception has a use only if 40 % is asked of the less represented sex, since on the literal reading every body already has it (literal_always). This is an inference from the texts, not a definition. On the literal reading st. 3 would be dead (dead_if_literal). What remains is poor wording."
 }

@@ -3,7 +3,7 @@
   "title": "Municipal election commission of three members: the council must secure at least 40 % of each sex (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2), but three members (Izborni zakon čl. 2.12 st. 1) split only 3 to 0 or 2 to 1",
   "kind": "impossible_duty",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -59,14 +59,28 @@
       "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
       "article": "čl. 20 st. 3",
       "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 2.14 st. 1",
+      "quote": "Sastav izbornih komisija osigurava zastupljenost polova u skladu sa Zakonom o ravnopravnosti polova u Bosni i Hercegovini … osim ako se izborna komisija sastoji od tri člana kada ravnopravna zastupljenost postoji u slučaju kada je jedan od polova zastupljen s 1/3 od ukupnog broja članova."
     }
   ],
-  "explanation": "Who: the municipal council that appoints the commission (Izborni zakon čl. 2.12 st. 5). Read as it was surely meant, čl. 20 st. 2 asks for at least 40 % of the less represented sex, and st. 3 calls anything less discrimination. In a commission of three the less represented sex has at most one seat, 33.3 %. The number is set by the Central Election Commission (čl. 2.12 st. 2), so the council cannot choose five (2 of 5 is 40 %) or seven (3 of 7). The Izborni zakon saw the problem and accepts one third, but only for polling boards of three (čl. 2.19 st. 13); for commissions it says nothing. The three-member Presidency is in the same position. Doubts: (1) on the literal reading of st. 2 (one of the sexes, whichever) every body meets it, and nothing is impossible: that is the dead-rule finding on st. 3, and the two are alternatives; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures; st. 3 speaks against it; (3) čl. 2.19 st. 13 may be applied by analogy; (4) the Central Election Commission, itself bound by čl. 20, could set five. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "explanation": "Who: the municipal council that appoints the commission (Izborni zakon čl. 2.12 st. 5). Read as it was surely meant, čl. 20 st. 2 asks for at least 40 % of the less represented sex, and st. 3 calls anything less discrimination. In a commission of three the less represented sex has at most one seat, 33.3 %. The number is set by the Central Election Commission (čl. 2.12 st. 2), so the council cannot choose five (2 of 5 is 40 %) or seven (3 of 7). The Izborni zakon saw the problem and accepts one third for polling boards of three (čl. 2.19 st. 13) and also for election commissions of three (čl. 2.14 st. 1), which the search in MH-2361 overlooked. The three-member Presidency is in the same position. Doubts: (1) on the literal reading of st. 2 (one of the sexes, whichever) every body meets it, and nothing is impossible: that is the dead-rule finding on st. 3, and the two are alternatives; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures; st. 3 speaks against it; (3) čl. 2.19 st. 13 may be applied by analogy; (4) the Central Election Commission, itself bound by čl. 20, could set five. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
   "found_in": "MH-2361",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "The Central Election Commission has set three members for a small municipality; the council appoints the commission.",
     "why_impossible": "of three members the less represented sex has none or one, at most 33.3 %, which is below the 40 % of st. 2"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3812",
+    "theorem": "BihLaw.Findings.Bih3812.not_impossible"
+  },
+  "rejected_reason": "Proved in Lean (MH-2482): BihLaw.Findings.Bih3812.not_impossible (¬ ImpossibleDuty). The Izborni zakon has an express exception for this very body: by čl. 2.14 st. 1 an election commission of three has equal representation when one of the sexes has one third of the members. The council meets it by appointing one woman or one man among three (one_third_not_impossible), and commissions of five and seven can reach 40 %. Čl. 2.14 names the gender equality law with its text of 32/10, so it is the later and special rule, of the same rank. The candidate had overlooked it. Without the exception the duty could not be met (impossible_without_exception), on the reading of čl. 20 st. 2 taken in BIH-3811 (at least 40 % of the less represented sex)."
 }

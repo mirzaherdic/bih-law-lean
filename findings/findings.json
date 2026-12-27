@@ -202272,7 +202272,7 @@
     "title": "Unequal representation of the sexes in public bodies counts as discrimination (state Zakon o ravnopravnosti spolova čl. 20 st. 3), but representation is already equal when 'one of the sexes' has at least 40 % (st. 2), and one of two sexes always has at least half",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -202301,14 +202301,19 @@
       "rule_norm": 1,
       "condition": "ne postoji ravnopravna zastupljenost iz stava (2) ovog člana",
       "why_unsatisfiable": "every member is of one of two sexes, so the shares add up to 100 % and one of them is at least 50 %; then one of the sexes has at least 40 % and st. 2 says the representation is equal"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3811",
+      "theorem": "BihLaw.Findings.Bih3811.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-2482): BihLaw.Findings.Bih3811.live (¬ DeadRule). 'Jedan od spolova' in čl. 20 st. 2 is read as each sex, so also the less represented one; a board of seven men and no woman then falls under st. 3. The texts themselves point there: čl. 20 st. 1 asks for the representation of both sexes, st. 3 and 4 assume it can be missing and order special measures, čl. 9 tač. b speaks of both sexes equally present. The Izborni zakon uses the same words: čl. 4.19 st. 3 goes on with the less represented sex, and čl. 2.14 st. 1 applies this law to election commissions except those of three, where one third is enough. That exception has a use only if 40 % is asked of the less represented sex, since on the literal reading every body already has it (literal_always). This is an inference from the texts, not a definition. On the literal reading st. 3 would be dead (dead_if_literal). What remains is poor wording."
   },
   {
     "id": "BIH-3812",
     "title": "Municipal election commission of three members: the council must secure at least 40 % of each sex (state Zakon o ravnopravnosti spolova čl. 20 st. 1, 2), but three members (Izborni zakon čl. 2.12 st. 1) split only 3 to 0 or 2 to 1",
     "kind": "impossible_duty",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -202364,16 +202369,30 @@
         "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
         "article": "čl. 20 st. 3",
         "quote": "Diskriminacijom po osnovu spola smatra se situacija kada ne postoji ravnopravna zastupljenost iz stava (2) ovog člana."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Izborni zakon Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+        "article": "čl. 2.14 st. 1",
+        "quote": "Sastav izbornih komisija osigurava zastupljenost polova u skladu sa Zakonom o ravnopravnosti polova u Bosni i Hercegovini … osim ako se izborna komisija sastoji od tri člana kada ravnopravna zastupljenost postoji u slučaju kada je jedan od polova zastupljen s 1/3 od ukupnog broja članova."
       }
     ],
-    "explanation": "Who: the municipal council that appoints the commission (Izborni zakon čl. 2.12 st. 5). Read as it was surely meant, čl. 20 st. 2 asks for at least 40 % of the less represented sex, and st. 3 calls anything less discrimination. In a commission of three the less represented sex has at most one seat, 33.3 %. The number is set by the Central Election Commission (čl. 2.12 st. 2), so the council cannot choose five (2 of 5 is 40 %) or seven (3 of 7). The Izborni zakon saw the problem and accepts one third, but only for polling boards of three (čl. 2.19 st. 13); for commissions it says nothing. The three-member Presidency is in the same position. Doubts: (1) on the literal reading of st. 2 (one of the sexes, whichever) every body meets it, and nothing is impossible: that is the dead-rule finding on st. 3, and the two are alternatives; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures; st. 3 speaks against it; (3) čl. 2.19 st. 13 may be applied by analogy; (4) the Central Election Commission, itself bound by čl. 20, could set five. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "explanation": "Who: the municipal council that appoints the commission (Izborni zakon čl. 2.12 st. 5). Read as it was surely meant, čl. 20 st. 2 asks for at least 40 % of the less represented sex, and st. 3 calls anything less discrimination. In a commission of three the less represented sex has at most one seat, 33.3 %. The number is set by the Central Election Commission (čl. 2.12 st. 2), so the council cannot choose five (2 of 5 is 40 %) or seven (3 of 7). The Izborni zakon saw the problem and accepts one third for polling boards of three (čl. 2.19 st. 13) and also for election commissions of three (čl. 2.14 st. 1), which the search in MH-2361 overlooked. The three-member Presidency is in the same position. Doubts: (1) on the literal reading of st. 2 (one of the sexes, whichever) every body meets it, and nothing is impossible: that is the dead-rule finding on st. 3, and the two are alternatives; (2) 'osigurat će i promovirati' may be read as a duty to strive, and st. 4 answers a shortfall with special measures; st. 3 speaks against it; (3) čl. 2.19 st. 13 may be applied by analogy; (4) the Central Election Commission, itself bound by čl. 20, could set five. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
     "found_in": "MH-2361",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "The Central Election Commission has set three members for a small municipality; the council appoints the commission.",
       "why_impossible": "of three members the less represented sex has none or one, at most 33.3 %, which is below the 40 % of st. 2"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3812",
+      "theorem": "BihLaw.Findings.Bih3812.not_impossible"
+    },
+    "rejected_reason": "Proved in Lean (MH-2482): BihLaw.Findings.Bih3812.not_impossible (¬ ImpossibleDuty). The Izborni zakon has an express exception for this very body: by čl. 2.14 st. 1 an election commission of three has equal representation when one of the sexes has one third of the members. The council meets it by appointing one woman or one man among three (one_third_not_impossible), and commissions of five and seven can reach 40 %. Čl. 2.14 names the gender equality law with its text of 32/10, so it is the later and special rule, of the same rank. The candidate had overlooked it. Without the exception the duty could not be met (impossible_without_exception), on the reading of čl. 20 st. 2 taken in BIH-3811 (at least 40 % of the less represented sex)."
   },
   {
     "id": "BIH-3813",
@@ -202701,7 +202720,7 @@
     "title": "Legal person that publicly presents a woman in a humiliating way because of her sex: fined 1.000 to 30.000 KM (state Zakon o ravnopravnosti spolova čl. 30 st. 1 tač. f) vs 1.500 to 5.000 KM for harassment (state Zakon o zabrani diskriminacije čl. 19 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -202750,9 +202769,14 @@
         "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the court that fines a television company which in one broadcast mocks a named employee because she is a woman; she had objected, and at work she is now met with ridicule. The gender equality law allows a fine of 20.000 KM, the discrimination law stops at 5.000 KM; 1.200 KM is allowed by the first and too low for the second. For the responsible person the ranges are 100 to 1.000 KM (čl. 30 st. 2) and 700 to 1.500 KM (čl. 19 st. 2), so there the gender law is the milder one. Both bans are the state's, on the same act and the same harm. Priority, for the certify session: (1) čl. 24 st. 1 puts the discrimination law first in proceedings under it; whether misdemeanour proceedings are such is an inference (docs/method/conflicts.md, 'The priority clause of the state discrimination law'); (2) the later date: the discrimination law is 59/09, the last change of the gender law 102/09, of 29. 12. 2009; the consolidated text does not show whether tač. f or the amounts come from it, and 102/09 is not in the corpus. If they are later, date and clause point opposite ways, as in BIH-1600; if they are of 2003, both favour the discrimination law and the pair is settled; (3) specialis: tač. f names sex and publicity, čl. 19 all grounds and any conduct, but asks for an unwanted act that also creates a hostile environment, so the conditions seem to cross; (4) if they are two misdemeanours, nothing collides. The other points of čl. 30 punish failing to take measures, not the act of discrimination, and are not compared. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+    "explanation": "Who: the court that fines a television company which in one broadcast mocks a named employee because she is a woman; she had objected, and at work she is now met with ridicule. The gender equality law allows a fine of 20.000 KM, the discrimination law stops at 5.000 KM; 1.200 KM is allowed by the first and too low for the second. For the responsible person the ranges are 100 to 1.000 KM (čl. 30 st. 2) and 700 to 1.500 KM (čl. 19 st. 2), so there the gender law is the milder one. Both bans are the state's, on the same act and the same harm. Priority, for the certify session: (1) čl. 24 st. 1 puts the discrimination law first in proceedings under it; whether misdemeanour proceedings are such is an inference (docs/method/conflicts.md, 'The priority clause of the state discrimination law'); (2) the later date: the discrimination law is 59/09, the last change of the gender law 102/09, of 29. 12. 2009; MH-2482 read 16/03 and 102/09 in the OHR's English translation: tač. f and the amounts are of 2003 (then čl. 28 item 6), and 102/09 did not touch them. If they are later, date and clause point opposite ways, as in BIH-1600; if they are of 2003, both favour the discrimination law and the pair is settled; (3) specialis: tač. f names sex and publicity, čl. 19 all grounds and any conduct, but asks for an unwanted act that also creates a hostile environment, so the conditions seem to cross; (4) if they are two misdemeanours, nothing collides. The other points of čl. 30 punish failing to take measures, not the act of discrimination, and are not compared. Found in MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
     "found_in": "MH-2361",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3821",
+      "theorem": "BihLaw.Findings.Bih3821.not_genuine"
+    },
+    "rejected_reason": "Settled for the discrimination law, proved in Lean (MH-2482): BihLaw.Findings.Bih3821.settled and not_genuine, for each paragraph of its čl. 19 that fines a legal person (st. 1, 4, 5). The two ranges do collide: 20.000 KM is allowed by one and too high for the other (collide). But the fine of the gender equality law is of 2003: 16/03 had it as čl. 28 item 6 with the same amounts, and 102/09 replaced čl. 27 and left čl. 28 alone (both read in the English translation of the OHR; the gazette's own text was not available). The discrimination law (59/09, in force 5. 8. 2009) is later. Neither rule is narrower: a humiliating advertisement with a person who agreed to it falls only under tač. f, harassment because of religion only under čl. 19 (not_narrower, not_narrower_zzd). So lex posterior decides. Čl. 24 st. 1 of the discrimination law points the same way; that it reaches misdemeanour proceedings is an inference, and the result stands without it (settled_with). Readings not taken: had 102/09 written the fine, date and clause would disagree (genuine_if_later); were every case of tač. f also a case of čl. 19, lex specialis would point back (genuine_if_narrower). Were there two misdemeanours, nothing would collide (no_collision_if_two)."
   },
   {
     "id": "BIH-3822",

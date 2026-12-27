@@ -19,7 +19,8 @@ The four labour laws were searched by keyword for rules that name a sex.
 | BIH-3821 | Humiliating public presentation because of sex: ZRS čl. 30 st. 1 f (1.000 to 30.000 KM) vs ZZD čl. 19 st. 1 (1.500 to 5.000 KM) |
 | BIH-3822, 3823, 3824 | Copy of one's own file: charged under the FBiH, RS and Brčko access laws vs free under ZZLP čl. 14, 17 |
 
-BIH-3811 and 3812 rest on opposite readings of čl. 20 st. 2; at most one of them stands. The FBiH, RS and Brčko findings of a row are twins, each against the state law, never against each other.
+BIH-3811, 3812 and 3821 were rejected in MH-2482: čl. 20 st. 2 means the less represented sex; the Izborni zakon čl. 2.14 st. 1 (overlooked in this search) sets one third for election commissions of three;
+the fine of čl. 30 is of 16/03, so the discrimination law is later and prevails. The FBiH, RS and Brčko findings of a row are twins, each against the state law, never against each other.
 
 ## Read and not recorded: gender equality law
 
@@ -58,4 +59,4 @@ request at all. The two conclusions come first in the order of the act. Čl. 24 
 
 ## Not in the corpus
 
-The instructions on copying costs (FBiH, RS), the Brčko mayor's decision on costs, the amending law 102/09 of the gender equality law, and its rules of 72/12 on complaints.
+The instructions on copying costs (FBiH, RS), the Brčko mayor's decision on costs, the amending law 102/09 of the gender equality law (read in translation for dates in MH-2482: `corpus/sources/state.md`), and its rules of 72/12 on complaints.

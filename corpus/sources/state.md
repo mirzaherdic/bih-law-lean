@@ -262,4 +262,8 @@ the Agency as issuing body (`gazette_toc.py --body 'AGENCIJA ZA ZASTITU'`: 70/25
 | 72/12, 'Jedinstvena pravila …' of the Ministry for Human Rights and Refugees | act list of 72/12 | A bylaw, not an amendment; not ingested |
 
 - **Amendment check**: act lists of Službeni glasnik BiH 2009–2026 (`gazette_toc.py --match "RAVNOPRAVNOSTI S?POLOVA"`): nothing after 32/10; inconclusive issues in `meta.json`.
-- **Not read**: the PDF of the gazette (subscription); decisions of the Constitutional Court of BiH on this law.
+- **Dates of single articles** (MH-2482, 2026-12-27): the original law 16/03 (published 16. 6. 2003, in force on the eighth day) and 102/09 were read in the English translations of the OHR,
+  `https://www.ohr.int/ohr-dept/legal/laws-of-bih/pdf/008 - HUMAN RIGHTS OMBUDSMAN OF BOSNIA AND HERZEGOVINA/`, files `BH LAW ON GENDER EQUALITY IN BOSNIA AND HERZEGOVINA 16-03.pdf` and
+  `BH Law on Amendments to the Law on Gender Equality 102-09.pdf`. Used for dates only, not ingested. 102/09 replaced čl. 1, 3, 4, 15, 19, 21, 23, 25, 27 and parts of čl. 2 (old numbers), added čl. 3a to 3e and deleted čl. 17, 20, 24.
+  So today's čl. 20 (old 15: the 40 %) and čl. 29 (old 27: the criminal offence) have the text of 102/09, and čl. 30 (old 28: the fines, tač. f and the amounts among them) that of 16/03.
+- **Not read**: the PDF of the gazette (subscription); decisions of the Constitutional Court of BiH on this law; 16/03 and 102/09 in an official language.

@@ -217,6 +217,8 @@ State Zakon o zabrani diskriminacije (59/09, 66/16) čl. 24 st. 1: 'U slučaju n
   It does not reach what an employer or a superior decides before any proceeding: leave the clause out of `overrides` there.
 - **Dates**: čl. 19 to 23 and 24 st. 1 to 3 are from 59/09 (in force 5. 8. 2009). An older state law whose conditions cross with it gives way by *posterior* alone (BIH-3166, 3171, rejected).
 - **A later state law** in such proceedings: the clause and the later date point opposite ways, as in BIH-1600.
+- **The gender equality law** (32/10; MH-2482): its fines (čl. 30) are of 16/03 and give way to čl. 19 (BIH-3821, rejected); its čl. 20 and 29 are of 102/09, so later. 'Jedan od spolova … 40%' (čl. 20 st. 2) means the less represented
+  sex, an inference (BIH-3811, rejected). For election commissions and polling boards of three read Izborni zakon čl. 2.14 and 2.19 (BIH-3812, rejected).
 
 ## Special bases, floors and exemptions in the RS law on contributions
 
