@@ -34,7 +34,11 @@
       "quote": "Ako mandat kandidata sa liste političke stranke, koalicije, ili nezavisnih kandidata prestane u skladu sa članom 1.10 ovog zakona, mandat se dodjeljuje sljedećem kandidatu, u skladu sa članom 13.5 stav (4) ovog zakona."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the election authority that allots a list's seats in the assembly of any of the ten cantons. Witness: a list wins one seat; its fifth candidate has 30 % of its valid votes, its first 15 %. The Federation's Constitution seats the first, the state law the fifth. Seven findings record the same clash with the constitution of one canton (BIH-1565, 1826, 3021, 3262, 3273, 3464, 3502; BIH-1565 also quotes čl. V.5 st. 4). This one is the federal rule itself, which also binds the cantons whose constitutions have no such rule. Readings and priority as in BIH-1565: two legal orders, neither yields.",
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the election authority that allots a list's seats in the assembly of any of the ten cantons. Witness: a list wins one seat; its fifth candidate has 30 % of its valid votes, its first 15 %. The Federation's Constitution seats the first, the state law the fifth. Seven findings record the same clash with the constitution of one canton (BIH-1565, 1826, 3021, 3262, 3273, 3464, 3502; BIH-1565 also quotes čl. V.5 st. 4). This one is the federal rule itself, which also binds the cantons whose constitutions have no such rule. Readings and priority as in BIH-1565: two legal orders, neither yields. Proved once in MH-2474 (theorem conflict). Witness there: a party's list with 1,000 votes and one seat, the first candidate with 150 votes and the fifth with 300, the most of all. Both readings of 'prema broju dobivenih glasova' collide (conflict, conflict_votes_reading), and so do the replacements (conflict_replacement: čl. V.5 st. 4, last sentence, against čl. 13.6 st. 1). Limits: only lists of registered parties; municipal councils (čl. 13.5 st. 5) are outside. The certified BIH-1565 is the same clash with the constitution of one canton.",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3741",
+    "theorem": "BihLaw.Findings.Bih3741.conflict"
+  }
 }

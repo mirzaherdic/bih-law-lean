@@ -1,8 +1,8 @@
 {
   "id": "BIH-3742",
-  "title": "Candidate for the Presidency of BiH who does not declare as Bosniak, Croat or Serb, or a Serb in the Federation and a Bosniak or Croat in Republika Srpska: excluded (Ustav BiH čl. V; Izborni zakon BiH čl. 8.1) vs rights enjoyed without discrimination on national origin (Ustav BiH čl. II st. 4; Protocol 12 čl. 1; Covenant on Civil and Political Rights čl. 25)",
+  "title": "Candidate for the Presidency of BiH who does not declare as Bosniak, Croat or Serb, or a Serb in the Federation and a Bosniak or Croat in Republika Srpska: excluded (Ustav BiH čl. V; Izborni zakon BiH čl. 8.1) vs rights set by law enjoyed without discrimination on national origin (Protocol 12 to the European Convention čl. 1, directly applicable under Ustav BiH čl. II st. 2; čl. II st. 4)",
   "kind": "permission_conflict",
-  "scope": "intra_act",
+  "scope": "law_vs_law",
   "status": "candidate",
   "severity": "high",
   "norms": [
@@ -17,6 +17,24 @@
     },
     {
       "jurisdiction": "state",
+      "rank": "law",
+      "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovinsko stanje, rođenje ili drugi status."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "article": "čl. II st. 2",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "state",
       "rank": "constitution",
       "act": "Ustav Bosne i Hercegovine",
       "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
@@ -27,11 +45,11 @@
     {
       "jurisdiction": "state",
       "rank": "law",
-      "act": "Protokol broj 12 uz Konvenciju za zaštitu ljudskih prava i osnovnih sloboda",
-      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
-      "article": "čl. 1 st. 1",
-      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
-      "quote": "Uživanje svih prava utvrđenih zakonom osigurano je bez diskriminacije po bilo kojem osnovu kao što je pol, rasa, boja kože, jezik, vjeroispovijest, političko ili drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovinsko stanje, rođenje ili drugi status."
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 8.1 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Članove Predsjedništva Bosne i Hercegovine, koji se neposredno biraju sa teritorije Federacije Bosne i Hercegovine - jednog Bošnjaka i jednog Hrvata, biraju birači upisani u Centralni birački spisak da glasaju u Federaciji Bosne i Hercegovine."
     },
     {
       "jurisdiction": "state",
@@ -41,18 +59,21 @@
       "article": "čl. 25",
       "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf",
       "quote": "Svaki građanin ima pravo i mogućnost, bez ikakve diskriminacije pomenute u članu 2. i bez neosnovanih organičenja: … da bira i bude biran na povremenim istinskim, općim, jednakim i tajnim izborima"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Izborni zakon Bosne i Hercegovine",
-      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
-      "article": "čl. 8.1 st. 1",
-      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
-      "quote": "Članove Predsjedništva Bosne i Hercegovine, koji se neposredno biraju sa teritorije Federacije Bosne i Hercegovine - jednog Bošnjaka i jednog Hrvata, biraju birači upisani u Centralni birački spisak da glasaju u Federaciji Bosne i Hercegovine."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: a citizen who wants to stand, and the election commission that certifies candidates. Witness: a citizen of the Federation who declares as Roma, or as none of the three peoples. The Constitution leaves no seat for that person; the Covenant, listed in Annex I item 7 and so covered by čl. II st. 4, gives every citizen the right to be elected without discrimination, and čl. II st. 2 gives the Convention's protocols direct effect and priority over all other law. Doubt: whether čl. V, as the special rule of the same act, limits čl. II st. 4. Against that, čl. II st. 2 and 4 take in outside instruments that state no such exception. The High Representative's decision 31/23 calls the state of affairs discrimination and refers to the judgments in the Sejdić and Finci group; those judgments are not in the corpus and were not read.",
+  "explanation": "Proved once in MH-2474. Addressee: a citizen who wants to stand, and the election commission that certifies candidates. Witness: a citizen of the Federation who declares as Roma, or as none of the three peoples, and meets every other condition. Čl. V has no seat for that person; the right to be elected is set by law for every citizen of age (Izborni zakon čl. 1.4 st. 1), and the Protocol secures such rights without discrimination. Why the doubt of the search does not decide the case: whether čl. V, as the special rule of the same act, limits the ban on discrimination of čl. II st. 4 is a real question, but only for that pair. Protocol 12 is another act of another rank, applies directly (čl. II st. 2) and has no exception for such rules. So the main theorem (conflict) sets čl. V against the Protocol. The pair within the Constitution is proved to collide if the two provisions stand side by side (conflict_within_constitution, which also supposes that the ban has a case in another office) and not to collide if čl. V limits čl. II st. 4 (no_collision_if_seat_rule_limits); the finding does not rest on it. Which text prevails is disputed: čl. II st. 2 gives the protocols priority over all other law, while the Constitutional Court held in U 5/04 that the rights of the Convention cannot stand above the Constitution (as its decision U 14/12, § 47, reports). That names the norm to apply and cures nothing. Open term: whether the difference is discrimination. The European Court has answered that it is: Sejdić and Finci v. BiH [GC], 27996/06 and 34836/06, § 56 and point 7 (a Roma and a Jewish applicant); Zornić v. BiH, 3681/06, §§ 36, 37 and point 5 (no affiliation declared); Pilav v. BiH, 41939/07, §§ 41 to 49 and point 3 (a Bosniak living in Republika Srpska; theorem conflict_other_entity). The Constitutional Court had found the exclusion of a Bosniak from Republika Srpska from the Presidency justified in AP 2678/06 (2006, quoted in Pilav, § 14), before these judgments. The judgments support the hypothesis of the theorem and do not replace it; if the difference had a sufficient reason, nothing would collide (no_collision_if_justified). The Covenant (čl. 25) is cited and not modelled apart. Judgments read on hudoc.echr.coe.int, U 14/12 on ustavnisud.ba, 2026-12-27; they are not in the corpus. Lead: documentation/leads/mh-2357-constitutions.md (MH-2357).",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "bez diskriminacije",
+      "article": "Protokol broj 12 čl. 1 st. 1",
+      "decided_by": "the court: the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3742",
+    "theorem": "BihLaw.Findings.Bih3742.conflict"
+  }
 }

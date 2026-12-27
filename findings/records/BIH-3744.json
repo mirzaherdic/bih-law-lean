@@ -52,7 +52,19 @@
       "quote": "Bilo koja grupa od jedanaest delegata iz svakog od klubova konstitutivnih naroda u Domu naroda može predložiti kandidata iz reda odgovarajućeg konstitutivnog naroda."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: a citizen of the Federation who wants to hold one of the three offices, and the clubs that nominate. Witness: a citizen who declares as none of the three peoples. No club may nominate that person and no list may contain the name. The offices are rights set by law within Protocol 12, which applies directly and with priority (Ustav BiH čl. II st. 2); čl. III st. 3 b puts the entity constitutions under the Constitution of BiH. That names the norm to apply and does not settle the pair. The preamble of the decision 31/23 itself asks Parliament to end the discrimination of the Others. Doubt: whether the distinction has an objective justification, which the texts leave to the courts.",
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md); proved once in MH-2474. Addressee: a citizen who wants to hold one of the three offices, and the clubs that nominate. Witness: a citizen who declares as none of the three peoples. No club may propose that person, and a list of three with one candidate from each people has no place for them. The right to be elected is set by law for every citizen of age (Izborni zakon čl. 1.4 st. 1); Protocol 12 and čl. II st. 4 of the Constitution of BiH secure it without discrimination. The main theorem (conflict) is against the Protocol; conflict_constitution is against čl. II st. 4, and conflict_law sets čl. 9.13 and 9.14 of the election law against it. Priority: the Constitution of BiH stands above the Federation's (čl. III st. 3 b). That names the norm to apply; the Federation's text stands. Unlike the Presidency (BIH-3742), the Constitution of BiH itself does not ask for this composition. Open term: whether the difference is discrimination. The Constitutional Court of BiH has answered that it is, for the earlier text of the same rule: decision U 14/12 of 26 March 2015 (ustavnisud.ba, read 2026-12-27; not in the corpus), §§ 64 to 72 and 77, finds the then čl. IV.B.1 and IV.B.2 of the Federation's Constitution and čl. 9.13, 9.14 and 9.16 of the election law contrary to čl. II st. 4 and to Protocol 12 čl. 1; § 48 rejects the argument that they follow čl. V of the Constitution of BiH. It annulled nothing and set no time limit (§ 74); four of nine judges dissented. Amendment CXX wrote čl. IV.B.2 anew in 2022 and kept 'iz svakog konstitutivnog naroda'; the preamble of that decision says that U 14/12 is still not carried out. The decision supports the hypothesis of the theorem and does not replace it; if the difference had a sufficient reason, nothing would collide (no_collision_if_justified).",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "bez diskriminacije",
+      "article": "Protokol broj 12 čl. 1 st. 1",
+      "decided_by": "the court: the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3744",
+    "theorem": "BihLaw.Findings.Bih3744.conflict"
+  }
 }

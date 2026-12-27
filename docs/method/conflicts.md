@@ -130,6 +130,16 @@ Decided in MH-2367 (BIH-3337), MH-2375 (BIH-3371 to 3373) and MH-2377 (BIH-3331,
   of the agreements of Aneks I to all persons without discrimination; a finding on the Covenant against a state law needs that norm and its open term (`BihLaw/Findings/Bih3371.lean`, not to be opened in its cross-check).
 - **A duty of an authority to refuse** is met by the authority's duty under the treaty (Ustav BiH čl. II st. 6): a `duty_conflict`. A ban on the person's own act is a `permission_conflict`.
 
+## Seats and offices kept for the constituent peoples
+
+A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 (BIH-3742 to 3744, each proved once; the RS twin is BIH-3771):
+
+- **Against Protocol 12 čl. 1**, not only against čl. II st. 4 of the same Constitution: the Protocol is another act of another rank and applies directly (Ustav BiH čl. II st. 2), so the question whether the seat rule is the special rule of its act does not
+  reach it. Prove the pair within the Constitution on both readings.
+- **Which prevails is disputed** (čl. II st. 2 against the Constitutional Court's U 5/04, reported in U 14/12 § 47). It names the norm to apply and settles nothing: set no `outranks` over the Constitution of BiH.
+- **'Diskriminacija' is an `OpenTerm`** that courts have decided: Presidency and House of Peoples of BiH, Sejdić and Finci (27996/06), Zornić (3681/06), Pilav (41939/07, a people in the other entity, Presidency only); presidents and vice-presidents of both
+  entities, Constitutional Court U 14/12 (26. 3. 2015; ustavnisud.ba, `uploads/odluke/_bs/U-14-12-734865.pdf`). Read them for the office at hand, and keep the hypothesis.
+
 ## A law that refers a matter to another law
 
 One article of a law says that a matter is laid down by another law ('Odredbama Zakona o … propisani su …'), and another of its articles has a rule that meets that law. Decided in MH-2439 on the law on courts of Brčko, čl. 38 st. 1 (BIH-3605, 3607, rejected; BIH-3606, proved once):
