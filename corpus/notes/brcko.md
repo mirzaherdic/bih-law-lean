@@ -116,6 +116,7 @@ Acts: `brcko/zakon-o-vanparnicnom-postupku-brcko-distrikta-bosne-i-hercegovine` 
 - **Čl. 58 numbers its paragraphs (1) and (3)**; norms cite the printed numbers.
 - **Searched in MH-2353** (`documentation/leads/mh-2353-non-contentious-procedure.md`): BIH-3683, 3684 (boundaries, čl. 168, 169 vs Zakon o vlasništvu čl. 189; that law has no clause on contrary laws, unlike the FBiH
   Zakon o stvarnim pravima) and BIH-3686 (čl. 52). Legal capacity (čl. 27, 34, 36) is settled by lex specialis.
+- **Decided in MH-2457**: BIH-3683, 3684 proved once (earlier special against later general law); BIH-3686 rejected (the 7 days of the special law replace the 30 of čl. 52).
 
 ## Defamation, peaceful assembly, choice of entity citizenship (MH-2332)
 

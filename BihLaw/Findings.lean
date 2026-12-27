@@ -3753,6 +3753,11 @@ import BihLaw.Findings.Bih3636
 import BihLaw.Findings.Bih3637
 import BihLaw.Findings.Bih3638
 import BihLaw.Findings.Bih3640
+import BihLaw.Findings.Bih3682
+import BihLaw.Findings.Bih3683
+import BihLaw.Findings.Bih3684
+import BihLaw.Findings.Bih3685
+import BihLaw.Findings.Bih3686
 import BihLaw.Findings.Bih3689
 import BihLaw.Findings.Bih3690
 import BihLaw.Findings.Bih3693

@@ -195805,9 +195805,13 @@
         "quote": "U vanparničnom postupku u prvom stupnju odlučuje sudija pojedinac, ako zakonom nije drugačije određeno."
       }
     ],
-    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the municipal court and its associate. Witness: a minor of 16 asks for permission to marry and an associate of the court makes the ruling. Čl. 16 st. 3 of the procedure law allows it by name ('dozvole za zaključivanje braka'); čl. 313 st. 1 of the family law has the single judge decide in the non-contentious proceedings that the family law governs, permission to marry among them, and st. 2 leaves the associate only the taking of statements. Priority: čl. 16 st. 3 came with 73/05 (published 28. 12. 2005), after the family law was published (20. 6. 2005), and names the matter, so it is later and narrower. Against that, čl. 312 (and čl. 268 st. 2) of the family law put its own rules before those of the procedure law. The rules point opposite ways, as in BIH-1600. Doubts: (1) čl. 312 may be held not to bind the later legislator; (2) čl. 313 may be read as the general rule that čl. 16 st. 1 of the procedure law also has and that gives way to st. 3; the family law's own text has no such reservation; (3) the family law began to apply six months after its entry into force (čl. 388), at about the time of 73/05; the order of dates used here is that of publication and entry into force.",
+    "explanation": "Formalized and proved in MH-2457 (BihLaw.Findings.Bih3682.conflict : GenuineConflict). Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the municipal court and its associate. Witness: a minor of 16 asks for permission to marry and an associate of the court makes the ruling. Čl. 16 st. 3 of the procedure law allows it by name ('dozvole za zaključivanje braka'); čl. 313 st. 1 of the family law has the single judge decide in the non-contentious proceedings that law governs, permission to marry among them (čl. 340), and st. 2 leaves the associate only statements given outside a hearing. Priority: čl. 16 st. 3 came with 73/05 (in force 29. 12. 2005), after the family law (in force 28. 6. 2005, applied six months later), so it is the later rule. Against that, čl. 312 and čl. 268 st. 2 of the family law put its own rules before those of the procedure law. The rules point opposite ways, which docs/method/conflicts.md keeps as a finding where only the earlier law has a clause (BIH-1600). The lists of procedures cross, so neither norm is narrower (not_special); read item by item the procedure law is also the more special, and the result is the same (item_also_special). Doubts: (1) čl. 312 may be held not to bind the later legislator, and then the procedure law prevails (settled_if_clause_not_prospective). For that speaks that 73/05 names permission to marry a few months after the family law regulated it: if čl. 312 prevails, those words have no effect; (2) čl. 313 may be read as the general rule that čl. 16 st. 1 of the procedure law also has and that gives way to st. 3; the family law's own text has no such reservation. The law on courts (čl. 43 st. 2) lets an associate decide where a law says so and settles nothing. The correction 41/05 of the family law was not found and is not applied.",
     "found_in": "MH-2353",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3682",
+      "theorem": "BihLaw.Findings.Bih3682.conflict"
+    }
   },
   {
     "id": "BIH-3683",
@@ -195845,9 +195849,13 @@
         "quote": "ili su sporne, onda svaki od susjeda ima pravo da zahtijeva da sud u vanparničnom postupku (postupku uređenja međa) obnovi ili ispravi među."
       }
     ],
-    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District in proceedings on a boundary. Witness: neighbours dispute a strip of low value and agree on nothing; the entry in the register shows the stronger right up to line A, and one of them has last held the strip in peace up to line B. Čl. 168 st. 1 orders line A, čl. 189 st. 3 line B; the stronger right is left to a later suit (st. 6). Priority: the property law (11/01, in force 14. 10. 2001) is later than the procedure law (5/01) and has no clause on contrary laws; its čl. 210 does not end the procedure law. The procedure law's rule is earlier and narrower (low values only), so later and special point opposite ways. Doubts: (1) čl. 168 and 169 of the procedure law together cover every value, so the two regimes may be seen as equally wide, and then the later one prevails; (2) the exact day of entry into force of 5/01 is not known, but the law was adopted on 30. 4. 2001. The FBiH pair is settled by an express clause (Zakon o stvarnim pravima čl. 371 st. 3), which the Brčko law does not have.",
+    "explanation": "Formalized and proved in MH-2457 (BihLaw.Findings.Bih3683.conflict : GenuineConflict). Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District in proceedings on a boundary. Witness: the markers are gone, neighbours dispute a strip of low value and agree on nothing; the stronger right reaches to line A, and the last peaceful possession to line B. Čl. 168 st. 1 orders line A, čl. 189 st. 3 line B; ownership is left to a later suit (st. 6). Nothing collides where both bases give one line or no stronger right can be established (no_clash_without_other_right). Priority: the property law (11/01, in force 14. 10. 2001) is later than the procedure law (5/01, adopted 30. 4. 2001) and has no clause on contrary laws; its čl. 210 does not end the procedure law. The procedure law's rule is strictly narrower, so the earlier special and the later general law point opposite ways and neither prevails (earlier_is_special, later_property_law). Doubts: (1) čl. 168 and 169 of the procedure law together cover every value, so its rules on boundaries may be seen as one regime on the same matter as čl. 189, regulated anew by the later law; if they are taken as equally wide, the property law prevails (settled_if_as_wide). Taken word by word even the whole regime is narrower: čl. 164 asks for destroyed, damaged or moved markers, čl. 189 also reaches a disputed boundary whose markers stand (regime_also_special); (2) the exact day of entry into force of 5/01 is not known; the day of adoption is used, and the order of the two laws does not depend on it. The theorem covers proceedings a neighbour started, not those of an authority (čl. 165 st. 1). The FBiH pair is settled by an express clause (Zakon o stvarnim pravima čl. 371 st. 3), which the Brčko law does not have.",
     "found_in": "MH-2353",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3683",
+      "theorem": "BihLaw.Findings.Bih3683.conflict"
+    }
   },
   {
     "id": "BIH-3684",
@@ -195894,16 +195902,20 @@
         "quote": "Nakon što je sud u postupku uređenja međa obnovio ili ispravio među, zainteresovano lice može u parnici dokazivati vlasništvo i zahtijevati da se u skladu s njim označi međa."
       }
     ],
-    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District. Witness: neighbours dispute a building strip worth more than a small claim and reach no agreement. Čl. 169 orders the court to end the proceedings and send the proposer to a suit; čl. 189 gives each neighbour the right to have the boundary set in the same proceedings, without a limit of value, and sends to a suit only afterwards (st. 6). It cannot do both. Priority as in the companion finding on čl. 168: the property law (11/01) is later, without a clause on contrary laws; the procedure law's rule (5/01) is earlier and narrower. Doubts: (1) čl. 168 and 169 together cover every value, so the later law may simply prevail; (2) čl. 189 st. 1 may be read as giving the right to ask, with the procedure left to the other law; st. 3 and 6 say how the court decides and when a suit follows.",
+    "explanation": "Formalized and proved in MH-2457 (BihLaw.Findings.Bih3684.conflict : GenuineConflict). Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Who: the Basic Court of the District. Witness: the markers are gone, neighbours dispute a building strip worth more than a small claim and reach no agreement. Čl. 169 orders the court to end the proceedings and send the proposer to a suit; čl. 189 orders it to renew or correct the boundary in the same proceedings, without a limit of value and in the last resort by equity, and leaves a suit for afterwards (st. 6). It cannot do both. Priority: the property law (11/01, in force 14. 10. 2001) is later than the procedure law (5/01, adopted 30. 4. 2001) and has no clause on contrary laws; its čl. 210 does not end the procedure law. The procedure law's rule is strictly narrower, so the earlier special and the later general law point opposite ways and neither prevails (earlier_is_special, later_property_law). Doubts: (1) čl. 168 and 169 of the procedure law together cover every value, so its rules on boundaries may be seen as one regime on the same matter as čl. 189, regulated anew by the later law; if they are taken as equally wide, the property law prevails (settled_if_as_wide). (2) Čl. 189 st. 1 may be read as giving only the right to ask, with the procedure left to the other law; but st. 2 and 3 are orders to the court ('sud će obnoviti ili ispraviti među') and st. 6 says when a suit follows, so the theorem rests on them; (3) the exact day of entry into force of 5/01 is not known; the day of adoption is used, and the order of the two laws does not depend on it. The theorem covers proceedings a neighbour started, not those of an authority (čl. 165 st. 1).",
     "found_in": "MH-2353",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3684",
+      "theorem": "BihLaw.Findings.Bih3684.conflict"
+    }
   },
   {
     "id": "BIH-3685",
     "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (FBiH Zakon o vanparničnom postupku čl. 55), while the court may set any time up to one year (čl. 54 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -195925,21 +195937,26 @@
         "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od jedne godine."
       }
     ],
-    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the FBiH Zakon o zaštiti osoba sa duševnim smetnjama, now in corpus/, sets its own time. Its čl. 34 st. 1 has the extension proposed 15 days before the end of a placement of at most six months (čl. 33 st. 1), in the same non-contentious procedure (čl. 29). It is later (37/01, 52/11 against 2/98; 11/21 did not touch čl. 45 to 59 of this law) and narrower, so for a placement it governs the 30 days of čl. 55 give way and this finding falls. What could remain is a detention under čl. 45 that the special law does not cover; its čl. 22 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3826). To be rejected by the certify batch with a proof that the pair is settled.",
+    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the FBiH Zakon o zaštiti osoba sa duševnim smetnjama, now in corpus/, sets its own time. Its čl. 34 st. 1 has the extension proposed 15 days before the end of a placement of at most six months (čl. 33 st. 1), in the same non-contentious procedure (čl. 29). It is later (37/01, 52/11 against 2/98; 11/21 did not touch čl. 45 to 59 of this law) and narrower, so for a placement it governs the 30 days of čl. 55 give way and this finding falls. What could remain is a detention under čl. 45 that the special law does not cover; its čl. 22 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3826). Rejected in MH-2457.",
     "found_in": "MH-2353",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
       "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3685",
+      "theorem": "BihLaw.Findings.Bih3685.not_defect"
+    },
+    "rejected_reason": "Proved in Lean (MH-2457): BihLaw.Findings.Bih3685.not_defect (¬ ImpossibleDuty). The 30 days of čl. 55 no longer govern a detention. The FBiH Zakon o zaštiti osoba sa duševnim smetnjama (37/01, 52/11), čl. 34 st. 1 has the same institution propose the extension to the same court, in the same non-contentious procedure (čl. 29 st. 1), 15 days before the end. It is later than the procedure law (2/98) and narrower, so its time prevails (settled). A person who does not meet its čl. 22 may not be kept without consent and is let go (čl. 25 st. 2, 28 and 38), so there is no detention outside it to extend. That it is the complete rule on detention without consent is an inference from those articles: no clause says that čl. 55 no longer applies. By its own words čl. 55 could not be met for a detention of fewer than 30 days (impossible_without_special_law, the reading not taken). The special law's own time has the same weakness for still shorter detentions; that is BIH-3826, not decided here. So too in this finding's example if the need is found only after ten of the 21 days: the 15th day before the end is day 6, and only a need found by then can be proposed in time."
   },
   {
     "id": "BIH-3686",
     "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (Brčko Zakon o vanparničnom postupku čl. 52), while the court may set any time up to six months (čl. 51 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -195961,14 +195978,19 @@
         "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja, koje ne može biti duže od šest mjeseci."
       }
     ],
-    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), now in corpus/, sets its own time. Its čl. 25 has the extension proposed 7 days before the end of a placement of at most six months (čl. 24 st. 1), in the same non-contentious procedure (čl. 23). It is later (12/06 against 5/01; 36/17 did not touch čl. 42 to 56 of this law) and narrower, so for a placement it governs the 30 days of čl. 52 give way and this finding falls. What could remain is a detention under čl. 42 that the special law does not cover; its čl. 17 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3827). To be rejected by the certify batch with a proof that the pair is settled.",
+    "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), now in corpus/, sets its own time. Its čl. 25 has the extension proposed 7 days before the end of a placement of at most six months (čl. 24 st. 1), in the same non-contentious procedure (čl. 23). It is later (12/06 against 5/01; 36/17 did not touch čl. 42 to 56 of this law) and narrower, so for a placement it governs the 30 days of čl. 52 give way and this finding falls. What could remain is a detention under čl. 42 that the special law does not cover; its čl. 17 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3827). Rejected in MH-2457.",
     "found_in": "MH-2353",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
       "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3686",
+      "theorem": "BihLaw.Findings.Bih3686.not_defect"
+    },
+    "rejected_reason": "Proved in Lean (MH-2457): BihLaw.Findings.Bih3686.not_defect (¬ ImpossibleDuty). The 30 days of čl. 52 no longer govern a detention. The Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), čl. 25 has the same institution propose the extension to the same court, in the same non-contentious procedure (čl. 23 st. 1), 7 days before the end. It is later than the procedure law (5/01) and narrower, so its time prevails (settled). A person who does not meet its čl. 17 may not be kept without consent and is let go (čl. 20 st. 2, 22 and 29 st. 1), so there is no detention outside it to extend. That it is the complete rule on detention without consent is an inference from those articles: no clause says that čl. 52 no longer applies. By its own words čl. 52 could not be met for a detention of fewer than 30 days (impossible_without_special_law, the reading not taken). The special law's own time has the same weakness for still shorter detentions; that is BIH-3827, not decided here."
   },
   {
     "id": "BIH-3687",

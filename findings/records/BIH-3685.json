@@ -3,7 +3,7 @@
   "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (FBiH Zakon o vanparničnom postupku čl. 55), while the court may set any time up to one year (čl. 54 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja koje ne može biti duže od jedne godine."
     }
   ],
-  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the FBiH Zakon o zaštiti osoba sa duševnim smetnjama, now in corpus/, sets its own time. Its čl. 34 st. 1 has the extension proposed 15 days before the end of a placement of at most six months (čl. 33 st. 1), in the same non-contentious procedure (čl. 29). It is later (37/01, 52/11 against 2/98; 11/21 did not touch čl. 45 to 59 of this law) and narrower, so for a placement it governs the 30 days of čl. 55 give way and this finding falls. What could remain is a detention under čl. 45 that the special law does not cover; its čl. 22 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3826). To be rejected by the certify batch with a proof that the pair is settled.",
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the FBiH Zakon o zaštiti osoba sa duševnim smetnjama, now in corpus/, sets its own time. Its čl. 34 st. 1 has the extension proposed 15 days before the end of a placement of at most six months (čl. 33 st. 1), in the same non-contentious procedure (čl. 29). It is later (37/01, 52/11 against 2/98; 11/21 did not touch čl. 45 to 59 of this law) and narrower, so for a placement it governs the 30 days of čl. 55 give way and this finding falls. What could remain is a detention under čl. 45 that the special law does not cover; its čl. 22 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3826). Rejected in MH-2457.",
   "found_in": "MH-2353",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
     "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3685",
+    "theorem": "BihLaw.Findings.Bih3685.not_defect"
+  },
+  "rejected_reason": "Proved in Lean (MH-2457): BihLaw.Findings.Bih3685.not_defect (¬ ImpossibleDuty). The 30 days of čl. 55 no longer govern a detention. The FBiH Zakon o zaštiti osoba sa duševnim smetnjama (37/01, 52/11), čl. 34 st. 1 has the same institution propose the extension to the same court, in the same non-contentious procedure (čl. 29 st. 1), 15 days before the end. It is later than the procedure law (2/98) and narrower, so its time prevails (settled). A person who does not meet its čl. 22 may not be kept without consent and is let go (čl. 25 st. 2, 28 and 38), so there is no detention outside it to extend. That it is the complete rule on detention without consent is an inference from those articles: no clause says that čl. 55 no longer applies. By its own words čl. 55 could not be met for a detention of fewer than 30 days (impossible_without_special_law, the reading not taken). The special law's own time has the same weakness for still shorter detentions; that is BIH-3826, not decided here. So too in this finding's example if the need is found only after ten of the 21 days: the 15th day before the end is day 6, and only a need found by then can be proposed in time."
 }

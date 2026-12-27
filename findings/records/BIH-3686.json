@@ -3,7 +3,7 @@
   "title": "Health institution to propose a longer detention 30 days before the time set by the court ends (Brčko Zakon o vanparničnom postupku čl. 52), while the court may set any time up to six months (čl. 51 st. 1): with a time shorter than 30 days the moment has passed before the ruling",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,12 +25,17 @@
       "quote": "Kad sud odluči da se primljena osoba zadrži u zdravstvenoj ustanovi odredit će i vrijeme zadržavanja, koje ne može biti duže od šest mjeseci."
     }
   ],
-  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), now in corpus/, sets its own time. Its čl. 25 has the extension proposed 7 days before the end of a placement of at most six months (čl. 24 st. 1), in the same non-contentious procedure (čl. 23). It is later (12/06 against 5/01; 36/17 did not touch čl. 42 to 56 of this law) and narrower, so for a placement it governs the 30 days of čl. 52 give way and this finding falls. What could remain is a detention under čl. 42 that the special law does not cover; its čl. 17 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3827). To be rejected by the certify batch with a proof that the pair is settled.",
+  "explanation": "Found in MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). The law sets a longest time (six months) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 52 asks for a proposal on a day before the detention was ordered. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left; (2) times under 30 days may be rare; (3) answered in MH-2456: the Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), now in corpus/, sets its own time. Its čl. 25 has the extension proposed 7 days before the end of a placement of at most six months (čl. 24 st. 1), in the same non-contentious procedure (čl. 23). It is later (12/06 against 5/01; 36/17 did not touch čl. 42 to 56 of this law) and narrower, so for a placement it governs the 30 days of čl. 52 give way and this finding falls. What could remain is a detention under čl. 42 that the special law does not cover; its čl. 17 allows placement without consent only for danger, so none was found. The same defect in the special law is a finding of its own (BIH-3827). Rejected in MH-2457.",
   "found_in": "MH-2353",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
     "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention was ordered, so no proposal can be made on it"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3686",
+    "theorem": "BihLaw.Findings.Bih3686.not_defect"
+  },
+  "rejected_reason": "Proved in Lean (MH-2457): BihLaw.Findings.Bih3686.not_defect (¬ ImpossibleDuty). The 30 days of čl. 52 no longer govern a detention. The Brčko Zakon o zaštiti lica s mentalnim poremećajima (12/06), čl. 25 has the same institution propose the extension to the same court, in the same non-contentious procedure (čl. 23 st. 1), 7 days before the end. It is later than the procedure law (5/01) and narrower, so its time prevails (settled). A person who does not meet its čl. 17 may not be kept without consent and is let go (čl. 20 st. 2, 22 and 29 st. 1), so there is no detention outside it to extend. That it is the complete rule on detention without consent is an inference from those articles: no clause says that čl. 52 no longer applies. By its own words čl. 52 could not be met for a detention of fewer than 30 days (impossible_without_special_law, the reading not taken). The special law's own time has the same weakness for still shorter detentions; that is BIH-3827, not decided here."
 }
