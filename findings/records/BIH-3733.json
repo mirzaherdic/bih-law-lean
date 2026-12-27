@@ -3,7 +3,7 @@
   "title": "RS worker for safety (povjerenik) found unfit for a post of increased risk: the employer must move them to another post (Zakon o zaštiti na radu čl. 43 st. 3) vs may not move them while they hold the office (čl. 47 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "tokom obavljanja dužnosti ne može rasporediti na drugo radno mjesto ili drugom poslodavcu, otkazati mu ugovor o radu, smanjiti mu platu ili ga na drugi način dovesti u nepovoljniji položaj, ukoliko je povjerenik postupao u skladu sa svojim ovlašćenjima"
     }
   ],
-  "explanation": "Who: the employer of an elected workers' representative for safety (povjerenik) who works on a post of increased risk. Witness: the periodic examination finds that the representative no longer meets the special health conditions; they have acted within their powers throughout. Čl. 43 st. 3 obliges the employer to transfer them (fine 2.500 to 15.000 KM, čl. 64 st. 1 tač. u); čl. 47 st. 1 says the employer may not assign them to another post during the office. The law does not make consent of the representative or of the union an exception. Priority: one act, and the scopes cross (all unfit workers; all representatives), so neither is special or later. Doubts: (1) the ban ends '… ili ga na drugi način dovesti u nepovoljniji položaj': it may forbid only a transfer that is a disadvantage or a reprisal, and one ordered for health is neither; (2) the protection of life may be held to prevail. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3733, conflict). The ban names the transfer and makes one condition, that the representative acted within their powers. The witness also meets the reading that only a transfer for the worse is forbidden: the only post that suits the representative's health is a worse one (conflict_if_only_detriment); with an equal or better post nothing collides on that reading. If čl. 47 forbids only a reprisal for the office, nothing collides (no_collision_if_reprisal); that is the main doubt for the cross-check. Text: hand consolidation of 1/08 with 13/10, not official.",
+  "explanation": "Who: the employer of an elected workers' representative for safety (povjerenik) who works on a post of increased risk. Witness: the periodic examination finds that the representative no longer meets the special health conditions; they have acted within their powers throughout. Čl. 43 st. 3 obliges the employer to transfer them (fine 2.500 to 15.000 KM, čl. 64 st. 1 tač. u); čl. 47 st. 1 says the employer may not assign them to another post during the office. The law does not make consent of the representative or of the union an exception. Priority: one act, and the scopes cross (all unfit workers; all representatives), so neither is special or later. Doubts: (1) the ban ends '… ili ga na drugi način dovesti u nepovoljniji položaj': it may forbid only a transfer that is a disadvantage or a reprisal, and one ordered for health is neither; (2) the protection of life may be held to prevail. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3733, conflict). The ban names the transfer and makes one condition, that the representative acted within their powers. The witness also meets the reading that only a transfer for the worse is forbidden: the only post that suits the representative's health is a worse one (conflict_if_only_detriment); with an equal or better post nothing collides on that reading. If čl. 47 forbids only a reprisal for the office, nothing collides (no_collision_if_reprisal); that is the main doubt for the cross-check. Text: hand consolidation of 1/08 with 13/10, not official. Cross-checked in MH-2556 (BihLaw.Findings.Bih3733CrossCheck, conflict), written without seeing the first module. Same conditions for both norms (post of increased risk and unfit by the periodic examination; in office and within the powers), which cross. Differences that change nothing: the cross-check's ban also covers a move to another employer and dismissal, which čl. 47 st. 1 names, and its duty asks for a post that fits the worker's health. On the reading that only a move for the worse is forbidden, the cross-check proves that a fitting post no worse than the old one keeps both; the first module's witness has no such post, so the conflict stays there on that reading too. Only the first module treats the reprisal reading. It is not taken: čl. 47 st. 1 names the transfer itself, for the time of the office, gives no reason for which it is forbidden and has no exception for health or consent. It remains the main doubt; on it nothing collides.",
   "found_in": "MH-2356",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3733",
-    "theorem": "BihLaw.Findings.Bih3733.conflict"
+    "theorem": "BihLaw.Findings.Bih3733.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3733CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3733CrossCheck.conflict",
+      "issue": "MH-2556"
+    }
   }
 }

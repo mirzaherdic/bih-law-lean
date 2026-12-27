@@ -3,7 +3,7 @@
   "title": "Brčko employer that engages an authorised organisation for safety at work: it must still name a worker for safety in writing (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 13 st. 1 tač. a) vs a worker or an authorised organisation, as it chooses (čl. 37 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "aktom u pisanoj formi ne imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja (član 13 stav 1 tačka a))"
     }
   ],
-  "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3730, conflict). The 'ili' of čl. 37 st. 2 is read as giving the employer the choice: the act names nobody else who chooses, and čl. 68 st. 1 tač. g fines only the employer that did neither. This is weaker than the RS text ('može'); if čl. 37 is only a duty, naming a worker keeps both (control: no_collision_if_two_duties). The form-only reading of čl. 13 is the second control (no_collision_if_form_only). The small employer of čl. 37 st. 3 is an exception to both rules alike. Text: hand consolidation of 20/13 with 7/21, not official.",
+  "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3730, conflict). The 'ili' of čl. 37 st. 2 is read as giving the employer the choice: the act names nobody else who chooses, and čl. 68 st. 1 tač. g fines only the employer that did neither. This is weaker than the RS text ('može'); if čl. 37 is only a duty, naming a worker keeps both (control: no_collision_if_two_duties). The form-only reading of čl. 13 is the second control (no_collision_if_form_only). The small employer of čl. 37 st. 3 is an exception to both rules alike. Text: hand consolidation of 20/13 with 7/21, not official. Cross-checked in MH-2556 (BihLaw.Findings.Bih3730CrossCheck, conflict), written without seeing the first module. Same conditions (every employer of čl. 2 st. 1 tač. c), same duty, and the 'ili' of čl. 37 st. 2 read as the employer's choice in both. Differences that change nothing: the first module makes čl. 37 st. 3 an exception to both rules, the cross-check only to the duty of čl. 13, since that paragraph adds a third way and does not take away the organisation; the cross-check writes out all its conditions (activity, up to twenty workers, trained employer), the first names the number and that the employer does the work itself under that paragraph. Both witnesses have more than twenty workers, so the exception reaches neither. The control that two bare duties do not collide is proved only in the first module; the cross-check states it in words. The choice is supported by čl. 68 st. 1 tač. g and by čl. 39 and 40, which treat the organisation as a full alternative. The form-only reading of čl. 13 stays the main doubt; no words of čl. 13 or 67 say it.",
   "found_in": "MH-2356",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3730",
-    "theorem": "BihLaw.Findings.Bih3730.conflict"
+    "theorem": "BihLaw.Findings.Bih3730.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3730CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3730CrossCheck.conflict",
+      "issue": "MH-2556"
+    }
   }
 }

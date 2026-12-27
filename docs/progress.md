@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2556 · Cross-check: BIH-3729, 3730, 3733, 3737 certified; BIH-3728 (RS strike law, fine for not going to conciliation) proved twice but stays a candidate: its fine depends on a time limit the law no longer sets
 - 2026-12-27 · MH-2553 · Cross-check: BIH-3479, BIH-3480, BIH-3481, BIH-3482 and BIH-3493 (penalty ranges of the RS Krivični zakonik) certified
 - 2026-12-27 · MH-2555 · Cross-check: BIH-3499 certified (a rulebook's bar for a conviction no law lays down); BIH-3495 to 3498 stay candidates, as BIH-3584: whether the later RS criminal code settles the pair depends on what is compared
 - 2026-12-27 · MH-2554 · Cross-check: BIH-3695 certified; BIH-3688 and BIH-3692 proved twice but stay candidates (the text leaves open whether a recovered debtor's pre-bankruptcy ends 'bez uspjeha' and whether čl. 103 st. 4 still needs a reason)
