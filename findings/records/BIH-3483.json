@@ -34,7 +34,19 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a person who organises unlicensed betting as an occupation and gains considerably from it. Six years is allowed by st. 3 (considerable gain) and forbidden by st. 5 (habitual commission). The conditions cross: a single offence can bring the gain, and an occupation can bring little. The two grounds pull in opposite directions, since the added ground of st. 5 lowers the maximum. Doubt: st. 5 speaks of 'djela iz ovog člana', which includes those of st. 3, so it may be read as the special rule; then doing it habitually is a privilege. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a person who lives from unlicensed betting and makes 300,000 KM with it. Witness: six years, allowed by st. 3 (considerable gain) and above the maximum of st. 5 (living from such acts), five years. The conditions cross: a single act can bring the gain, and an occupation can bring little. Whether the gain is 'znatna' is for the court, since the code sets no amount; it is a hypothesis of the theorem. Main doubt: which paragraph gives way. The article has no word for it. St. 5 speaks of 'djela iz ovog člana' and so takes in those of st. 3; that puts the case under both paragraphs and does not say that st. 3 stops applying. Were st. 5 the special rule, living from such acts would lower the maximum for the same gain. Both readings are proved as controls: nothing collides if st. 3 takes the case (no_collision_if_graver_prevails) or if st. 5 does (no_collision_if_habit_prevails). As in BIH-2232, an unwritten priority is not supplied; a court may supply it. One act or many: 'bavi se' is a lasting verb, and čl. 123 st. 1 tač. 22 has such an offence exist whether the act is done once or several times, so one act by a person who lives from such acts falls under st. 5, and it is one offence with the act that st. 3 grades; were they two, čl. 56 would join them and nothing would collide (no_collision_if_two). Several acts joined into a continuing offence are judged by the gravest form, st. 3 (čl. 57 st. 3), written as an exception (no_collision_if_continuing); the witness is one act. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2466 (BihLaw.Findings.Bih3483.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3483",
+    "theorem": "BihLaw.Findings.Bih3483.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "znatna",
+      "article": "čl. 231 st. 3",
+      "decided_by": "the court trying the case",
+      "why": "the code sets no amount from which a gain or damage is considerable"
+    }
+  ]
 }
