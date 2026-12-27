@@ -3,7 +3,7 @@ import BihLaw.Findings.Bih3756
 /-!
 # BIH-3761: the main hearing on compulsory psychiatric treatment held without an accused who is too ill to attend (RS Zakon o krivičnom postupku čl. 383a st. 2) vs an accused may not be tried in their absence (Ustav Republike Srpske čl. 18 st. 3)
 
-Formalized in MH-2479.
+Formalized in MH-2479; the exception of čl. 382 added in the cross-check (MH-2563): where the illness set in after the offence the court interrupts the proceedings and holds no hearing.
 
 **The code**: čl. 383 st. 6: the court decides on the proposal 'послије одржаног главног претреса'. Čl. 383a st. 2 (91/17): 'Оптужени ће бити позван ако је његово стање такво да може присуствовати главном претресу. … а оптужени ће бити саслушан ако то
 његово стање дозвољава.' So an accused whose state does not allow it is not called, and nothing tells the court to wait: the hearing is held without them. Čl. 383b st. 1: the court then finds 'да је оптужени учинио одређено противправно дјело' and orders
@@ -31,6 +31,8 @@ structure Case where
   ableToAttend : Bool
   /-- the court knows where the accused is -/
   whereaboutsKnown : Bool
+  /-- the mental illness that makes them unfit set in after the offence (čl. 382 st. 1) -/
+  illnessAfterOffence : Bool
   deriving Repr
 
 /-- Whether the main hearing is held and the case decided without the accused. -/
@@ -47,10 +49,16 @@ def unavailable : OpenTerm Case :=
     decidedBy := "the court holding the main hearing, and the Constitutional Court of Republika Srpska"
     why := "neither the Constitution nor the code says whether a person whose whereabouts are known but who is too ill to attend is available to the court" }
 
+/-- ZKP čl. 382 st. 1: 'Ако је код оптуженог након извршења кривичног дјела наступила таква душевна болест да није способан да учествовује у поступку, суд ће рјешењем, …, прекинути поступак'. -/
+def interruption : Exception Case :=
+  { source := zkpSource "čl. 382 st. 1"
+    holds := fun s => s.illnessAfterOffence = true ∧ s.ableToAttend = false }
+
 /-- ZKP čl. 383a st. 2 with čl. 383 st. 6 (quoted above). Allowed: to hold the hearing without the accused. -/
 def mayHoldWithout : Norm Case InAbsence :=
   { source := zkpSource "čl. 383a st. 2"
     scope := fun s => s.psychiatricProposal = true ∧ s.ableToAttend = false
+    exceptions := [interruption]
     deontic := .permission fun _ c => c = true }
 
 /-- Constitution čl. 18 st. 3 (quoted above), with st. 4 as its exception: the accused is not available to the court, and a law provides for the case, as čl. 383a does. On the narrower reading a case that can end only in a measure is no trial. -/
@@ -60,10 +68,10 @@ def notInAbsence (r : Reading) : Norm Case InAbsence :=
     exceptions := [{ source := ustavSource "čl. 18 st. 4", holds := fun s => unavailable.Holds s }]
     deontic := .duty fun _ c => c = false }
 
-/-- The accused lies in a psychiatric ward of the town and cannot attend. -/
-def witness : Case := ⟨true, false, true⟩
+/-- The accused, ill since before the act, lies in a psychiatric ward of the town and cannot attend. -/
+def witness : Case := ⟨true, false, true, false⟩
 
-theorem law_applies : mayHoldWithout.applies witness := Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩
+theorem law_applies : mayHoldWithout.applies witness := ⟨⟨rfl, rfl⟩, by simp [mayHoldWithout, interruption, witness]⟩
 
 theorem const_applies (h : ¬ unavailable.Holds witness) : (notInAbsence .accused).applies witness :=
   ⟨fun hr => Reading.noConfusion hr, by
@@ -72,7 +80,7 @@ theorem const_applies (h : ¬ unavailable.Holds witness) : (notInAbsence .accuse
     subst this
     exact h⟩
 
-/-- The witness in words: a person accused of a violent act lies in a psychiatric ward in the town of the court, too ill to attend. The court does not call them, holds the main hearing, finds that they did the act and orders placement in an institution.
+/-- The witness in words: a person accused of a violent act, ill since before it, lies in a psychiatric ward in the town of the court, too ill to attend. The court does not call them, holds the main hearing, finds that they did the act and orders placement in an institution.
 ZKP čl. 383a st. 2 lets it do so. If a person lying in a known ward is not 'nije dostupan sudu', the Constitution forbids trying them in their absence. -/
 theorem conflict (h : ¬ unavailable.Holds witness) : GenuineConflict mayHoldWithout (notInAbsence .accused) :=
   ⟨witness, ⟨law_applies, const_applies h, true, rfl, fun hc => Bool.noConfusion hc⟩, unsettled rfl rfl id id⟩

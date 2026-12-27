@@ -4150,9 +4150,13 @@ import BihLaw.Findings.Bih3758CrossCheck
 import BihLaw.Findings.Bih3759
 import BihLaw.Findings.Bih3759CrossCheck
 import BihLaw.Findings.Bih3760
+import BihLaw.Findings.Bih3760CrossCheck
 import BihLaw.Findings.Bih3761
+import BihLaw.Findings.Bih3761CrossCheck
 import BihLaw.Findings.Bih3762
+import BihLaw.Findings.Bih3762CrossCheck
 import BihLaw.Findings.Bih3763
+import BihLaw.Findings.Bih3763CrossCheck
 import BihLaw.Findings.Bih3764
 import BihLaw.Findings.Bih3764CrossCheck
 import BihLaw.Findings.Bih3765

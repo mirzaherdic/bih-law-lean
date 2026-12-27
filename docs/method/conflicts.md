@@ -299,7 +299,7 @@ RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code
 
 ## The Constitution of Republika Srpska against a law of the entity
 
-Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certified in MH-2562; BIH-3760 to 3763, proved once; BIH-3777, rejected):
+Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certified in MH-2562; BIH-3760 to 3763, certified in MH-2563; BIH-3777, rejected):
 
 - **Rank does not settle** (čl. 108 st. 1), so the pair turns on what the Constitution's words cover. An exception for urgency it writes in one article (čl. 15 st. 4, 24 st. 3) is not read into another (čl. 22).
 - **Čl. 49 st. 5 and 6** (one sentence in the source) has čl. 13, 22 to 26, 28 and 30 exercised in line with čl. 8 to 11 of the Convention. It does not take away what the Constitution gives beyond them (Convention čl. 53; čl. 49 st. 3). An inference: say so and prove the other reading as a control.

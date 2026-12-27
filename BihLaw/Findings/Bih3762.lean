@@ -3,7 +3,7 @@ import BihLaw.Findings.Bih3756
 /-!
 # BIH-3762: no compensation for a person whose improper conduct led to an unlawful detention (RS Zakon o krivičnom postupku čl. 412 st. 3) vs the right of everyone unlawfully and groundlessly deprived of liberty (Ustav Republike Srpske čl. 17 st. 2)
 
-Formalized in MH-2479.
+Formalized in MH-2479; the witness's words changed in the cross-check (MH-2563).
 
 **The code**, čl. 412: st. 1 'Право на накнаду штете припада и лицу које: … в) је усљед грешке или незаконитог рада органа неосновано лишено слободе …'. St. 3 'Накнада штете не припада лицу које је својим недопуштеним поступцима проузроковало лишење
 слободе. У случајевима из става 1. тачка а) овог члана искључено је право на накнаду штете иако су постојале околности …'. Čl. 409 st. 1 and 2 (with čl. 412 st. 4): three years, and first to the Ministry of Justice.
@@ -60,7 +60,7 @@ theorem law_applies : (exclusion .every).applies witness := Norm.applies_of_no_e
 
 theorem const_applies : right.applies witness := Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩
 
-/-- The witness in words: a person pressed a witness in a case, which is improper on any view. They were then detained although there was no well-founded suspicion that they had committed an offence, which čl. 197 st. 1 requires: unlawfully and without
+/-- The witness in words: a person did something a regulation forbids as a misdemeanour, which is improper but no criminal offence. They were detained for it although there was no well-founded suspicion that they had committed an offence, which čl. 197 st. 1 requires: unlawfully and without
 grounds. They suffered damage and claim compensation in time. ZKP čl. 412 st. 3 has it refused because their conduct led to the detention; the Constitution has it granted. -/
 theorem conflict : GenuineConflict (exclusion .every) right := by
   refine ⟨witness, ⟨law_applies, const_applies, ?_⟩, unsettled rfl rfl id id⟩

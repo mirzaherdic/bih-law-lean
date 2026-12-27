@@ -201254,7 +201254,7 @@
     "title": "Defence counsel whose submission insults the court or is aimed at delay: fined (RS Zakon o krivičnom postupku čl. 61, 218 st. 1) vs counsel cannot be called to account for acts taken in the defence (Ustav Republike Srpske čl. 19 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -201285,20 +201285,39 @@
         "quote": "Суд ће новчаном казном до 5.000 КМ казнити тужиоца, браниоца, пуномоћника, законског заступника и оштећеног који у поднеску или усмено вријеђа суд."
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3760.conflict : GenuineConflict). Who: the court. Witness: counsel files one more motion to hear witnesses for the accused; the court finds it plainly meant to delay the case and fines counsel 1.000 KM. The code allows a fine of up to 5.000 KM, and orders one for an insult in a submission (čl. 61; conflict_insult). The Constitution says without exception that counsel cannot be called to account for acts taken in the defence. Doubts and how they were decided. (1) The main one: an insult, or abuse of procedure, may be thought to fall outside 'acts taken in the defence'; then nothing collides (no_collision_if_abuse_excluded). Not taken for motions, which are acts of defence by their nature; for insults the objection is stronger. (2) 'Odgovornost' may be thought to mean only criminal or civil liability; then nothing collides (no_collision_if_criminal_or_civil). Not taken: the text has no such limit, while čl. 126 st. 1 on judges names 'krivičnom ili građanskom postupku'. The fines for disorder in the courtroom (čl. 257 st. 3 and 4) are left out: disturbing order is not an act of defence. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3760.conflict : GenuineConflict), on the hypothesis that the court finds the motion plainly aimed at delay (open term; for čl. 61, that it finds an insult). Who: the court. Witness: counsel files one more motion to hear witnesses for the accused; the court finds it plainly meant to delay the case and fines counsel 1.000 KM. The code allows a fine of up to 5.000 KM, and orders one for an insult in a submission (čl. 61; conflict_insult). The Constitution says without exception that counsel cannot be called to account for acts taken in the defence. Doubts and how they were decided. (1) The main one: an insult, or abuse of procedure, may be thought to fall outside 'acts taken in the defence'; then nothing collides (no_collision_if_abuse_excluded). Not taken for motions, which are acts of defence by their nature; for insults the objection is stronger. (2) 'Odgovornost' may be thought to mean only criminal or civil liability; then nothing collides (no_collision_if_criminal_or_civil). Not taken: the text has no such limit, while čl. 126 st. 1 on judges names 'krivičnom ili građanskom postupku'. The fines for disorder in the courtroom (čl. 257 st. 3 and 4) are left out: disturbing order is not an act of defence. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2563, BihLaw.Findings.Bih3760CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict, and the same one for čl. 61 (conflict_insult), on the same reading: a motion filed for the accused is an act taken in the defence, and a fine calls counsel to account. Each witness is a case of both modules. Differences, none of which removes the conflict: (1) the first had 'очигледно усмјерени на одуговлачење' and 'вријеђа суд' as plain facts; only the court can find them, so they are open terms in the second, and the first was corrected; its theorems now take the finding as a hypothesis. (2) The first left out 'током поступка' (čl. 218) and 'у поднеску или усмено' (čl. 61); added there. (3) The second has all the persons the two articles name and limits the immunity to counsel; the first speaks of counsel only. (4) That abuse or an insult is no act of defence is a control in both; that 'odgovornost' means only criminal or civil liability is a control of the first only. The second session finds no words for either in čl. 19. The first of them stays the main objection: a court could hold that an insult is not part of the defence. On independence: before writing its modules the second session had read the section on the Constitution of Republika Srpska in docs/method/conflicts.md, which a cross-check has to read; it names BIH-3756 to 3763 as proved once and says that rank does not settle, but gives none of the conditions or readings of this finding.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3760",
-      "theorem": "BihLaw.Findings.Bih3760.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3760.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3760CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3760CrossCheck.conflict",
+        "issue": "MH-2563"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "очигледно усмјерени на одуговлачење кривичног поступка",
+        "article": "čl. 218 st. 1",
+        "decided_by": "the court conducting the criminal proceedings",
+        "why": "the code gives no test of when an act is evidently aimed at delay"
+      },
+      {
+        "term": "вријеђа суд",
+        "article": "čl. 61",
+        "decided_by": "the court conducting the criminal proceedings, on appeal the higher court",
+        "why": "the code does not say which words insult the court"
+      }
+    ]
   },
   {
     "id": "BIH-3761",
     "title": "Main hearing on compulsory psychiatric treatment when the accused is too ill to attend, in Republika Srpska: held without calling them (Zakon o krivičnom postupku čl. 383a st. 2) vs an accused may not be tried in their absence (Ustav Republike Srpske čl. 18 st. 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -201338,12 +201357,17 @@
         "quote": "Ако суд на основу изведених доказа утврди да је оптужени учинио одређено противправно дјело"
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3761.conflict : GenuineConflict). Who: the court. Witness: a person accused of a violent act lies in a psychiatric ward in the town of the court, too ill to attend; the court does not call them, holds the main hearing, finds that they did the act and orders placement in an institution. The code provides for this (čl. 383a st. 2, added by 91/17). The Constitution forbids trying an accused in their absence and lets a law allow it only for one 'koji nije dostupan sudu' (čl. 18 st. 4). The conflict exists if a person whose whereabouts the court knows but who is too ill to come is not 'nije dostupan sudu': the texts do not say, so it is an open term and a hypothesis of the theorem. If they are, čl. 18 st. 4 covers the code and nothing collides (no_collision_if_unavailable). A further doubt: these proceedings end in a measure and not in a conviction, so they may be thought not to be a trial (no_collision_if_guilt_only). Not taken: the code calls the person the accused by definition (čl. 20 tač. b), holds a main hearing, has the court find that they did the act, and lets it end in a judgment of acquittal (čl. 383b st. 4). Counsel is mandatory (čl. 383 st. 4), which softens the breach but does not make the accused present. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3761.conflict : GenuineConflict). Who: the court. Witness: a person accused of a violent act, ill since before it, lies in a psychiatric ward in the town of the court, too ill to attend; the court does not call them, holds the main hearing, finds that they did the act and orders placement in an institution. The code provides for this (čl. 383a st. 2, added by 91/17). The Constitution forbids trying an accused in their absence and lets a law allow it only for one 'koji nije dostupan sudu' (čl. 18 st. 4). The conflict exists if a person whose whereabouts the court knows but who is too ill to come is not 'nije dostupan sudu': the texts do not say, so it is an open term and a hypothesis of the theorem. If they are, čl. 18 st. 4 covers the code and nothing collides (no_collision_if_unavailable). A further doubt: these proceedings end in a measure and not in a conviction, so they may be thought not to be a trial (no_collision_if_guilt_only). Not taken: the code calls the person the accused by definition (čl. 20 tač. b), holds a main hearing, has the court find that they did the act, and lets it end in a judgment of acquittal (čl. 383b st. 4). Counsel is mandatory (čl. 383 st. 4), which softens the breach but does not make the accused present. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2563, BihLaw.Findings.Bih3761CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: a main hearing on a proposal for compulsory treatment, an accused whose state does not let them attend, and a decision on the act and the measure without them. Differences: (1) the second, as first committed, took it as a plain fact that the accused is not 'nije dostupan sudu', and so proved the conflict without a hypothesis; that hid a question the texts leave open. The first module's open term is right, and the second now has it too, as a hypothesis of conflict. Both sessions read the words as fitting someone the court cannot reach, not someone ill in a known ward, but the finding is a conflict only if the court reads them so. (2) The second has čl. 382 st. 1 as an exception: where the illness set in after the offence, the court interrupts the proceedings and holds no hearing. The first left it out; it was added there, and its witness is now said to have been ill since before the act. This narrows the finding and does not remove it. (3) That these proceedings are no trial because they cannot end in a conviction is a control in both, and rejected in both on the same grounds (čl. 20 tač. b, 383b st. 1 and 4). (4) The second models calling the accused, holding the hearing and their presence apart, the first in one. That čl. 383a st. 2 allows the hearing without the accused is read in both from its condition, not from an express permission. On independence: before writing its modules the second session had read the section on the Constitution of Republika Srpska in docs/method/conflicts.md, which a cross-check has to read; it names BIH-3756 to 3763 as proved once and says that rank does not settle, but gives none of the conditions or readings of this finding.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3761",
-      "theorem": "BihLaw.Findings.Bih3761.conflict"
+      "theorem": "BihLaw.Findings.Bih3761.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3761CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3761CrossCheck.conflict",
+        "issue": "MH-2563"
+      }
     },
     "open_terms": [
       {
@@ -201359,7 +201383,7 @@
     "title": "Person unlawfully detained in Republika Srpska who had caused the detention by improper conduct: no compensation (Zakon o krivičnom postupku čl. 412 st. 3) vs everyone unlawfully deprived of liberty has a right to it (Ustav Republike Srpske čl. 17 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -201390,12 +201414,17 @@
         "quote": "је усљед грешке или незаконитог рада органа неосновано лишено слободе"
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3762.conflict : GenuineConflict). Of the kind of BIH-3368 (Federation, against the Convention). Who: the Ministry of Justice and the court that decide on the claim. Witness: a person pressed a witness and was then detained without a well-founded suspicion of an offence, so unlawfully and without grounds; they suffered damage and claim in time. The code names such a person among those entitled (čl. 412 st. 1 tač. v) and then refuses compensation because their conduct led to the detention; the Constitution gives everyone unlawfully and groundlessly deprived of liberty a right to it, with no exception for conduct. The words 'zakonom utvrđena' govern the other rights, not compensation, and čl. 49 st. 2 lets a law lay down only the manner of using a right. Doubts and how they were decided. (1) The main one, causation: if the error of the authority, not the conduct, caused an unlawful detention, st. 3 never meets tač. v and nothing collides (no_collision_if_lawful_only). Not taken: the text does not say so, and both can be causes. (2) Which detentions st. 3 means: its second sentence names st. 1 tač. a and its first has no limit. Where the detention was lawful čl. 17 st. 2 gives nothing and st. 3 is free to refuse (no_collision_if_lawful). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3762.conflict : GenuineConflict). Of the kind of BIH-3368 (Federation, against the Convention). Who: the Ministry of Justice and the court that decide on the claim. Witness: a person did something a regulation forbids as a misdemeanour, no criminal offence, and was detained for it without a well-founded suspicion of an offence, so unlawfully and without grounds; they suffered damage and claim in time. The code names such a person among those entitled (čl. 412 st. 1 tač. v) and then refuses compensation because their conduct led to the detention; the Constitution gives everyone unlawfully and groundlessly deprived of liberty a right to it, with no exception for conduct. The words 'zakonom utvrđena' govern the other rights, not compensation, and čl. 49 st. 2 lets a law lay down only the manner of using a right. Doubts and how they were decided. (1) The main one, causation: if the error of the authority, not the conduct, caused an unlawful detention, st. 3 never meets tač. v and nothing collides (no_collision_if_lawful_only). Not taken: the text does not say so, and both can be causes. (2) Which detentions st. 3 means: its second sentence names st. 1 tač. a and its first has no limit. Where the detention was lawful čl. 17 st. 2 gives nothing and st. 3 is free to refuse (no_collision_if_lawful). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2563, BihLaw.Findings.Bih3762CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: a deprivation of liberty both unlawful and groundless, the person's own improper conduct as its cause, a claim in time. Both read the first sentence of st. 3 as covering every case of st. 1 and 2. Differences, none of which removes the conflict: (1) the second takes a deprivation of liberty by the police and spells out 'nezakonito i bez osnova' by čl. 204 st. 1 (no grounds for suspicion and no reason of čl. 197), so the code itself gives compensation by čl. 412 st. 2 but for st. 3; the first has the two words as facts and rests on st. 1 tač. v. The second is the narrower: its witness is a case of the first, while a detention ordered where a reason of čl. 197 exists is a case of the first only. (2) Witness: the first's person had pressed a witness, which can itself be an offence (RS Krivični zakonik čl. 336 st. 2) and so give the suspicion that must be missing; it was replaced by a misdemeanour, as in the second. The second's text first named an insult to police officers as forbidden by the rules on public order, which are not in corpus/; also replaced. No proof changed. (3) That an unlawful detention is caused by the authority alone is a control in both; the second also has as a control that 'zakonom utvrđena' covers compensation (no_collision_if_law_sets_conditions). Causation stays the main objection. On independence: before writing its modules the second session had read the section on the Constitution of Republika Srpska in docs/method/conflicts.md, which a cross-check has to read; it names BIH-3756 to 3763 as proved once and says that rank does not settle, but gives none of the conditions or readings of this finding.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3762",
-      "theorem": "BihLaw.Findings.Bih3762.conflict"
+      "theorem": "BihLaw.Findings.Bih3762.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3762CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3762CrossCheck.conflict",
+        "issue": "MH-2563"
+      }
     }
   },
   {
@@ -201403,7 +201432,7 @@
     "title": "Person wrongly convicted in Republika Srpska after deliberately giving a false confession: no compensation (Zakon o krivičnom postupku čl. 408 st. 2) vs everyone convicted without justification has a right to it (Ustav Republike Srpske čl. 17 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -201425,12 +201454,17 @@
         "quote": "Lice koje je neopravdano osuđeno ili nezakonito i bez osnova lišeno slobode, ima pravo na rehabilitaciju, naknadu štete, javno izvinjenje i druga zakonom utvrđena prava."
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3763.conflict : GenuineConflict). Who: the Ministry of Justice and the court that decide on the claim. Witness: a parent, pressed by nobody, confesses to the offence of their child, is convicted and serves the sentence; the case is reopened and they are finally acquitted. The code refuses compensation; the Constitution gives the person convicted without justification a right to it without a condition. Doubts and how they were decided. (1) The main one: a conviction the person brought about on purpose may be said not to be 'neopravdana' as far as the state is concerned; then nothing collides (no_collision_if_self_inflicted_excluded). Not taken: the code itself defines 'неоправдана осуда' without a look at the person's conduct (čl. 408 st. 1), and st. 2 takes the right away from someone who would otherwise have it. (2) The exclusion follows a general principle, and Protocol 7 to the European Convention, čl. 3, has a like one for a person responsible for the undisclosed fact; it is a minimum standard and does not limit a wider right in the entity's Constitution. Hence low. A coerced confession keeps the right in the code too (no_collision_if_coerced). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3763.conflict : GenuineConflict). Who: the Ministry of Justice and the court that decide on the claim. Witness: a parent, pressed by nobody, confesses to the offence of their child, is convicted and serves the sentence; the case is reopened and they are finally acquitted. The code refuses compensation; the Constitution gives the person convicted without justification a right to it without a condition. Doubts and how they were decided. (1) The main one: a conviction the person brought about on purpose may be said not to be 'neopravdana' as far as the state is concerned; then nothing collides (no_collision_if_self_inflicted_excluded). Not taken: the code itself defines 'неоправдана осуда' without a look at the person's conduct (čl. 408 st. 1), and st. 2 takes the right away from someone who would otherwise have it. (2) The exclusion follows a general principle, and Protocol 7 to the European Convention, čl. 3, has a like one for a person responsible for the undisclosed fact; it is a minimum standard and does not limit a wider right in the entity's Constitution. Hence low. A coerced confession keeps the right in the code too (no_collision_if_coerced). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2563, BihLaw.Findings.Bih3763CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: a final conviction, a later final acquittal on an extraordinary remedy, the conviction caused on purpose by the person, no coercion (an exception in both), a claim in time. The witnesses are alike and each is a case of both modules. Differences, none of which removes the conflict: (1) the second writes out čl. 408 st. 1 with its other outcomes and its exceptions a and b, and asks for the Constitution's norm that the person is innocent and was acquitted; the first has one field for the acquittal. The second is the narrower. (2) That a conviction the person brought about is not 'neopravdana' is a control in both, and not taken in both for the same reason: the code calls it so under its heading and in st. 1. It stays the main objection. (3) The second also has as a control that 'zakonom utvrđena' covers compensation (no_collision_if_law_sets_conditions). On independence: before writing its modules the second session had read the section on the Constitution of Republika Srpska in docs/method/conflicts.md, which a cross-check has to read; it names BIH-3756 to 3763 as proved once and says that rank does not settle, but gives none of the conditions or readings of this finding.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3763",
-      "theorem": "BihLaw.Findings.Bih3763.conflict"
+      "theorem": "BihLaw.Findings.Bih3763.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3763CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3763CrossCheck.conflict",
+        "issue": "MH-2563"
+      }
     }
   },
   {
