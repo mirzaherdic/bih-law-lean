@@ -53,7 +53,7 @@ The first doubt is answered in `docs/method/conflicts.md`, "A fixed ban against 
 
 ## Certified: associations (MH-2376)
 
-BIH-3374, 3375 and 3376 are proved once. Necessity stays an open term, as in BIH-3337: the proof supposes that it fails for the witness.
+BIH-3374, 3375 and 3376 are proved once. Necessity stays an open term, as in BIH-3337: the proof supposes that it fails for the witness. The cross-check (MH-2493) proved all three again; they are certified.
 
 - BIH-3374, 3375: Convention čl. 14 was taken out, since čl. 11 alone carries the proof. The lists of founders and members are read as closed.
 - BIH-3376: the reference to čl. 50 is a slip for čl. 51. 'Nastavi da djeluje' has two readings, and the witness falls under both.

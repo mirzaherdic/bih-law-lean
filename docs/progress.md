@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2493 · Cross-check certifies BIH-3374, 3375 and 3376 (FBiH law on associations against the freedom of association); each rests on the open term of necessity
 - 2026-12-27 · MH-2487 · State gender equality law čl. 29 against the FBiH, RS and Brčko criminal codes: BIH-3814 to 3820 proved once (one offence described twice); BIH-3814 corrected to čl. 203a st. 3 (hatred includes sex).
 - 2026-12-27 · MH-2489 · Cross-check of BIH-3367, 3368, 3369: all three certified; first module of 3367 corrected (čl. 67 st. 2, 3), point b of 3369 now an open term
 - 2026-12-27 · MH-2482 · BIH-3811, BIH-3812 and BIH-3821 rejected with Lean theorems: the 40 % of the state gender equality law means the less represented sex, election commissions of three have their own one-third rule, and the fines of 2003 give way to the discrimination law
