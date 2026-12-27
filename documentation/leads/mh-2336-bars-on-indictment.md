@@ -67,6 +67,10 @@ has) and BIH-3460 (removal of a notary in office).
 - **No day named**: all but the entry rule of Posavina (BIH-3441, 'ili potvrđena optužnica') say only 'pokrenut' or 'ne vodi', so the reading that čl. 19 gives the first day stays open (`no_collision_if_zkp_sets_the_day`).
 - **Police board of USK**: čl. 125b st. 4 tač. a orders the dismissal of a member who no longer meets a condition of čl. 125. Added to BIH-3427; it does not depend on whether čl. 19 covers rights still to be acquired.
 
+**Cross-check (MH-2516)**: BIH-3441 certified for the entry rule only (čl. 57 tač. f names the confirmed indictment); its promotion rule, čl. 84 st. 1 tač. e, is taken out. BIH-3427, 3430, 3437 and 3445 are
+proved twice on the literal reading and stay candidates: 'pokrenut' and 'ne vodi' name no day, so čl. 19 can be read as giving it (as BIH-3306). This holds for the dismissal from the USK police board too. The same
+question decides BIH-3447, 3449, 3455 and 3459.
+
 **Batch 4 (MH-2435)**: BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444 and 3454 proved once; shared parts in `BihLaw/Findings/Bih3428.lean`.
 
 - **A member already on a board is dismissed on the same condition** ('prestane ispunjavati bilo koji od uslova na osnovu kojih je imenovan'): USK čl. 34, ZDK čl. 32 and 59, KS čl. 31, K10 čl. 33 and 63, Posavina

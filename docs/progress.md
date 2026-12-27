@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2516 · Cross-check of BIH-3427, 3430, 3437, 3441, 3445: BIH-3441 certified, narrowed to entry into the police (čl. 57 tač. f); the other four proved twice on the literal reading and stay candidates, because their provisions name no day and ZKP čl. 19 can be read as giving it
 - 2026-12-27 · MH-2514 · Cross-check of BIH-3424, 3435, 3439, 3452, 3457 (candidates for the civil service charged with a lesser offence): all five proved a second time; BIH-3457 certified; the other four stay candidates, because their acts name no stage of the proceedings and ZKP čl. 19 can be read as giving the first day of the bar
 - 2026-12-27 · MH-2515 · Cross-check of BIH-3451 (weapon taken away, SBK) and BIH-3460 (notary removed): both proved twice; both stay candidates, because the text leaves open a reading of ZKP čl. 19 on which nothing collides or the later ZKP settles the pair.
 - 2026-12-27 · MH-2505 · Certify batch 2 of the constitutions of Unsko-sanski and Tuzlanski kanton: BIH-3465, 3466, 3468, 3469, 3474 proved once (3474 restated from competence to duty_conflict)

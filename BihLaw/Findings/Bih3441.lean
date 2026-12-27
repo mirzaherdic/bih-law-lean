@@ -1,7 +1,7 @@
 import BihLaw.Findings.Bih3427
 
 /-!
-# BIH-3441: Candidate for the police or police officer up for promotion in Županija Posavska charged with an offence punishable by up to five years: not eligible once criminal proceedings run (Zakon o policijskim službenicima čl. 57 tač. f, čl. 84 st. 1 tač. e) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+# BIH-3441: Candidate for the police in Županija Posavska charged with an offence punishable by up to five years: not eligible once the indictment is confirmed (Zakon o policijskim službenicima čl. 57 tač. f) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
 
 Formalized in MH-2434. Cantonal act: Zakon o policijskim službenicima Županije Posavske (Narodne novine Županije Posavske 17/25). Federal act: Zakon o krivičnom postupku Federacije Bosne i
 Hercegovine ("ZKP", Službene novine Federacije BiH 35/03 to
@@ -10,6 +10,9 @@ Hercegovine ("ZKP", Službene novine Federacije BiH 35/03 to
 * čl. 57 tač. f: 'Opći uvjeti koje moraju ispunjavati kandidati za policijskog službenika su: … da protiv njega nije pokrenut kazneni postupak ili potvrđena optužnica;' Čl. 56 st. 1:
   candidates who do not meet the conditions are excluded.
 * čl. 84 st. 1 tač. e: 'Policijski službenik može biti unapređen u viši čin pod uvjetom da je: … da se protiv njega ne vodi kazneni ili stegovni postupak za težu povredu službene dužnosti;'
+
+**Narrowed in the cross-check (MH-2516)** to čl. 57 tač. f. The promotion rule of čl. 84 names no day, so the reading that čl. 19 gives it stays open; it is proved below on the
+literal reading (`conflict_promotion`) and is not part of the certified claim.
 
 **Shared parts.** The person, the decision, the norm of ZKP čl. 19 (quoted there), its exception, **the decision that a bar on a post is a 'ograničenje određenih prava'** and the controls on
 the other readings are in `BihLaw/Findings/Bih3299.lean`; the entry condition and its controls are in `BihLaw/Findings/Bih3306.lean`; the reading of the promotion rules and of a bar that
