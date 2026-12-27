@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2555 · Cross-check: BIH-3499 certified (a rulebook's bar for a conviction no law lays down); BIH-3495 to 3498 stay candidates, as BIH-3584: whether the later RS criminal code settles the pair depends on what is compared
 - 2026-12-27 · MH-2554 · Cross-check: BIH-3695 certified; BIH-3688 and BIH-3692 proved twice but stay candidates (the text leaves open whether a recovered debtor's pre-bankruptcy ends 'bez uspjeha' and whether čl. 103 st. 4 still needs a reason)
 - 2026-12-27 · MH-2545 · Cross-check: BIH-3713 to 3716 (RS company law and liquidation law on voluntary liquidation) proved a second time; all four certified
 - 2026-12-27 · MH-2552 · Blind cross-check of five pairs of penalty bands in the RS Krivični zakonik: BIH-3488, 3490, 3494, 3540, 3541 certified

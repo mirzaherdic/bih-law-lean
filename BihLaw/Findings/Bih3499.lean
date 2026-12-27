@@ -129,4 +129,12 @@ theorem no_collision_both_lists :
       ⟨rfl, trivial, trivial, fun t ht => by cases ht; decide, hb.1.2.2.2, rfl⟩
   · exact fun ⟨hf, hb, _⟩ => hf.2 schoolBar (by simp [schoolLaw]) ⟨trivial, hb.1.2.2.2⟩
 
+/-- The other way to read čl. 102 st. 4, added at the cross-check (MH-2555): 'za krivična djela …' qualifies only the pending proceedings and any conviction bars. A law would then bar the witness too, and
+nothing would collide. Not taken: the text of 41/18 read 'osuđivano za krivična djela učinjena protiv …', and 55/23 čl. 26 put 'ili ako je protiv njega pokrenut krivični postupak' between the verb and the list. -/
+theorem no_collision_if_any_conviction_bars :
+    ¬ Collide (kz true laidDown) rulebook trafficker ∧
+      ¬ Collide { schoolLaw with exceptions := [{ source := schoolSource "čl. 102 st. 4", holds := fun p => ¬ p.Deleted }] } rulebook trafficker :=
+  ⟨no_collision_within_five_years trivial (fun t ht => by cases ht; decide) rfl,
+    not_collide_of_defeated_left ⟨_, List.mem_cons_self .., trafficker_not_deleted⟩⟩
+
 end BihLaw.Findings.Bih3499
