@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2546 · Cross-check: BIH-3492, 3530, 3531 and 3828 (RS criminal code: child's photograph, ill-treatment, forced begging, child prostitution) proved a second time and certified; nothing left to file
 - 2026-12-27 · MH-2536 · Cross-check of two pairs of the state criminal code: BIH-3568 (killing a wounded enemy, čl. 177 / 174) certified; BIH-3570 (protected cultural objects, čl. 183 / 173) proved twice, stays a candidate because the result depends on what 'napad' means.
 - 2026-12-27 · MH-2535 · Cross-check of the state Krivični zakon: BIH-3571, 3574, 3577 certified; BIH-3573 proved twice but stays a candidate (what čl. 189a st. 3 refers to čl. 250 is open)
 - 2026-12-27 · MH-2544 · Cross-check: BIH-3682, BIH-3683 and BIH-3684 certified; new doubt recorded on 3683 and 3684 (who counts as 'susjed' in čl. 189)
