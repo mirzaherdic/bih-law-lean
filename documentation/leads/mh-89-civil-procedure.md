@@ -18,6 +18,8 @@
 | BIH-3846 | B čl. 34 st. 1 vs čl. 37 | Two exclusive venues for a lease dispute on the occasion of enforcement (as BIH-3332) |
 | BIH-3847 | S čl. 191 st. 2, 184 st. 3, 193, 194 st. 1, 196 | Gap: no outcome when a breach is repeated after one annulment (as BIH-3334); a gap stays a candidate |
 
+Outcome in MH-90: BIH-3844, 3845 and 3846 proved once, BIH-3847 kept as a candidate.
+
 B čl. 35, 36 vs 37 (ships and aircraft) has the shape of BIH-3846 and belongs to it. B has no limit of one annulment, so no such gap.
 
 ## 3. Left open
