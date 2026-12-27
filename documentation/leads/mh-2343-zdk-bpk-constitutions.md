@@ -34,6 +34,8 @@ The paragraph numbers of articles no amendment touched follow the English transl
 | BIH-3517 | National structure of the police of Bosansko-podrinjski kanton: by the last census (Zakon o unutrašnjim poslovima čl. 4; Zakon o policijskim službenicima čl. 4 st. 1) vs by the 1991 census until Annex 7 is fully implemented (Constitution of the canton čl. 35 tač. f) | duty_conflict | medium |
 | BIH-3518 | Monthly flat payment of the deputies of the Assembly of Bosansko-podrinjski kanton: its amount set by a decision of an Assembly committee (Zakon o plaćama i naknadama u organima vlasti čl. 8 st. 2) vs the deputies' compensation set by a law of the canton and unchanged during the term (Constitution of the canton čl. 26) | duty_conflict | medium |
 
+Result of MH-2427: BIH-3506, 3510, 3511, 3512 proved once (candidates until the cross-check); BIH-3505, 3509 reviewed and kept as `competence`.
+
 ## Pairs read and dropped
 
 Same defect as elsewhere, absent here:
