@@ -207778,17 +207778,21 @@
         "quote": "Povjerioci mogu zahtijevati osiguranje potraživanja u roku 90 dana od dana prijema obaviještenja iz stava (1) ovog člana ili 90 dana od dana drugog objavljivanja odluke iz člana 161. stav (1) ovog zakona."
       }
     ],
-    "explanation": "Addressee: the Securities Commission. Witness: the general meeting decides a reduction on 1 March and the company asks for approval on 10 March. By čl. 163 st. 2 the Commission must decide AND enter the reduction by 9 April. By čl. 166 the request for entry comes only after the creditors' 90 days have run, and the Commission enters the reduction only with the auditor's report or proof of an agreement with the creditors; on 9 April neither the time has passed nor is the proof there. It cannot enter and not enter. Same act and date (81/15); čl. 163 excepts only čl. 170, not čl. 166. Doubts: (1) čl. 166 can be read as the special rule on the entry, with čl. 163 st. 2 left for the approval, but čl. 163 st. 2 names the entry itself; (2) čl. 164 st. 1 speaks of the entry of the decision, so two entries (decision, reduction) may be meant; čl. 163 st. 2 names 'smanjenje osnovnog kapitala' in the same words as čl. 166 st. 2; (3) if the notices and the agreement with creditors are all ready within the 30 days, only čl. 166 st. 1 stands in the way.",
-    "explanation_bs": "Komisija za vrijednosne papire mora u roku od 30 dana od zahtjeva i odlučiti i upisati smanjenje osnovnog kapitala (čl. 163 st. 2), a po čl. 166 upisuje ga tek na zahtjev podnesen nakon isteka 90 dana za povjerioce i samo uz izvještaj revizora ili dokaz o sporazumu s njima. Primjer: odluka 1. marta, zahtjev 10. marta; do 9. aprila upis je obavezan po jednoj, a nedopušten po drugoj odredbi. Sumnja: čl. 166 se može čitati kao posebno pravilo o upisu, ili zakon misli na dva različita upisa (odluke i smanjenja).",
+    "explanation": "Addressee: the Securities Commission. Witness: the general meeting decides a reduction on 1 March and the company asks for approval on 10 March. By čl. 163 st. 2 the Commission must decide AND enter the reduction by 9 April. By čl. 166 the request for entry comes only after the creditors' 90 days have run, and the Commission enters the reduction only with the auditor's report or proof of an agreement with the creditors; on 9 April neither the time has passed nor is the proof there. It cannot enter and not enter. Same act and date (81/15); čl. 163 excepts only čl. 170, not čl. 166. Doubts: (1) čl. 166 can be read as the special rule on the entry, with čl. 163 st. 2 left for the approval, but čl. 163 st. 2 names the entry itself; (2) čl. 164 st. 1 speaks of the entry of the decision, so two entries (decision, reduction) may be meant; čl. 163 st. 2 names 'smanjenje osnovnog kapitala' in the same words as čl. 166 st. 2; (3) if the notices and the agreement with creditors are all ready within the 30 days, only čl. 166 st. 1 stands in the way.\n\nProved in MH-84 (conflict): both articles name one act of the Commission in the same words and reach every reduction; the proof about the creditors is a limit on the entry ('samo ako'). Witness of the module: request on day 9, no shares withdrawn, agreement with the creditors proved on day 115; entry due by day 39 and barred until day 115. It rests on readings the text leaves open, each proved as a control: čl. 166 st. 2 as a rule for the cases where the proof is missing is narrower and prevails (settled_if_missing_proof_is_condition); two entries, of the decision (čl. 164 st. 1 'upisa odluke') and of the reduction, honour both (no_collision_if_two_entries); so does a refusal within the 30 days (no_collision_if_refusal), though čl. 163 names no ground for one and the company must file within 30 days of the decision, long before the creditors' 90 days end. Čl. 132 st. 2 counts 30 days for an entry from an orderly ('uredan') request; čl. 163 st. 2 counts from the request itself. When the proof is there in time nothing collides (no_collision_when_ready).",
+    "explanation_bs": "Komisija za vrijednosne papire mora u roku od 30 dana od zahtjeva i odlučiti i upisati smanjenje osnovnog kapitala (čl. 163 st. 2), a po čl. 166 upisuje ga tek na zahtjev podnesen nakon isteka 90 dana za povjerioce i samo uz izvještaj revizora ili dokaz o sporazumu s njima. Primjer: odluka 1. marta, zahtjev 10. marta; do 9. aprila upis je obavezan po jednoj, a nedopušten po drugoj odredbi. Sumnja: čl. 166 se može čitati kao posebno pravilo o upisu, ili zakon misli na dva različita upisa (odluke i smanjenja). Dokazano u MH-84; ishod zavisi od čitanja koja tekst ostavlja otvorenim (dva upisa, odbijanje zahtjeva, čl. 166 kao uže pravilo).",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3895",
+      "theorem": "BihLaw.Findings.Bih3895.conflict"
+    }
   },
   {
     "id": "BIH-3896",
     "title": "FBiH joint-stock company that uses part of the year's profit to increase its capital: allowed (Zakon o privrednim društvima čl. 152) vs increase from own funds only from the reserve fund (čl. 154 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -207831,14 +207835,19 @@
     "explanation": "Addressee: the general meeting. Witness: a company with a profit of 500.000 KM and a reserve fund at exactly the obligatory 25 % of capital. After the compulsory allocation the meeting decides to use 200.000 KM of the profit to raise the capital by raising the nominal value of the shares. Čl. 152 and 153 allow it. Čl. 154 st. 1 allows an increase from own funds 'samo iz fonda rezervi', and only above the obligatory level, and čl. 144 st. 1 says the same for the nominal value; there is nothing above that level. Čl. 152 itself is headed 'Povećanje iz vlastitih sredstava', so profit is one of the own funds čl. 154 speaks of. Same act and date. Doubts: (1) čl. 152 may be read as the special rule for profit, which leaves 'samo' in čl. 154 without its meaning; (2) the profit may be thought to pass through the reserve fund first (čl. 180 st. 2: the fund is formed from profit), but čl. 152 puts the allocation to the fund before the decision and speaks of using the profit. The registration law čl. 34 st. 4 also expects increases from 'neraspoređena dobit'.",
     "explanation_bs": "Skupština dioničkog društva može dio dobiti upotrijebiti za povećanje osnovnog kapitala (čl. 152 i 153), a čl. 154 st. 1 dopušta povećanje iz vlastitih sredstava samo iz fonda rezervi iznad obavezne visine; isto čl. 144 st. 1 kaže za povećanje nominalne vrijednosti. Društvo čiji je fond tačno na obaveznih 25 % po prvom pravilu smije, po drugom ne smije povećati kapital iz dobiti. Sumnja: čl. 152 može biti posebno pravilo za dobit, ili dobit prvo prolazi kroz fond rezervi.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3896",
+      "theorem": "BihLaw.Findings.Bih3896.settled"
+    },
+    "rejected_reason": "Settled by lex specialis within the act (MH-84, BihLaw.Findings.Bih3896.settled : Settled). Čl. 152 is headed 'Povećanje iz vlastitih sredstava', so every use of the year's profit is a case of čl. 154 st. 1; if čl. 154 prevailed, the meeting could never use what čl. 152 gives it. Čl. 152 is the narrower rule and prevails, and čl. 154 keeps the reserve fund and every other own source. The same holds against čl. 144 st. 1 for the case čl. 153 names itself, profit used by raising the nominal value (settled_nominal). An inference from the act's structure, not a clause. Readings not taken, on which the conflict would be genuine: equal cases (conflict_if_same_cases), and čl. 152 with both ways of čl. 153 compared whole with čl. 144 st. 1 (conflict_if_ways_compared_whole)."
   },
   {
     "id": "BIH-3897",
     "title": "Transfer of a share in an FBiH limited company before it is entered in the share book: no effect towards the company until entry (Zakon o privrednim društvima čl. 327 st. 1) vs effect towards the company from the contract (čl. 327 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -207863,12 +207872,17 @@
     "explanation": "Addressee: the company, asked whom it must treat as its member. Witness: A sells a share to B on 1 May; the management enters it on 1 June; a members' meeting is held on 15 May. By st. 1 the transfer works towards the company only from the entry, so A votes; by st. 2, as the transfer is not entered, it works towards the company from the day of the contract, so B votes. Same article and date. St. 2 cannot be a plain exception of st. 1: every transfer is unentered before its entry, so for the company st. 1 would never decide anything. Doubts: (1) st. 2 may mean only transfers that are never entered, or not entered through the management's fault; the text has no such limit; (2) st. 2 may be read as the rule for the company and st. 1 as the rule for third persons, but st. 1 names the company expressly.",
     "explanation_bs": "Prijenos udjela u d.o.o. djeluje prema društvu od upisa u knjigu udjela (čl. 327 st. 1), a ako nije upisan, djeluje prema društvu već od dana ugovora (st. 2). Između ugovora i upisa društvo po st. 1 mora članom smatrati prodavca, a po st. 2 kupca, npr. na skupštini održanoj u tom periodu. Kako je svaki prijenos prije upisa neupisan, st. 2 kao izuzetak ne bi ostavio ništa od st. 1 prema društvu. Sumnja: st. 2 možda misli samo na prijenose koji se uopće ne upišu.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3897",
+      "theorem": "BihLaw.Findings.Bih3897.settled"
+    },
+    "rejected_reason": "Settled by lex specialis within the article (MH-84, BihLaw.Findings.Bih3897.settled : Settled). Čl. 327 st. 2 opens with its own condition ('Ako nije upisan u knjigu udjela') and speaks of the company only, so every case of it is a case of st. 1, which covers all transfers and also third persons. St. 2 prevails: before the entry the transfer works towards the company and not towards third persons. St. 1 is not emptied, it decides everything about third persons (third_persons_keep_st1); only its word 'društvu' then adds nothing. An inference from the wording, not a clause. If st. 2 means only transfers that are never entered and st. 1 the others, nothing collides (no_collision_if_never_entered). Reading not taken, on which the conflict would be genuine: st. 1 only for transfers entered at some time, with st. 2 for those not entered on the day asked about (conflict_if_entry_is_condition)."
   },
   {
     "id": "BIH-3898",
     "title": "FBiH joint-stock company with capital of 4.000.000 KM and 40 shareholders that never made a public offer: not open (Zakon o privrednim društvima čl. 105 st. 3) vs open (čl. 105 st. 6)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "intra_act",
     "status": "candidate",
     "severity": "medium",
@@ -207910,10 +207924,14 @@
         "quote": "Otvoreno dioničko društvo ne može ograničiti prijenos dionica trećim licima."
       }
     ],
-    "explanation": "Addressee: a joint-stock company. Witness: a closed company with capital of 4.200.000 KM issued all its shares to its founders; by inheritance the number of shareholders rises from 39 to 40. By st. 6 it becomes open, because it meets one of the criteria of st. 3 (item b), and may no longer restrict the transfer of shares to third persons (st. 5). By st. 3 a company is open only if its shares were issued by public offer AND it meets a criterion; this one made none, so it stays closed and the bar of st. 5 does not reach its statute. Same article and date. Doubts: (1) 'kriterij' in st. 6 may be meant to take in the public offer; the word is used in st. 3 only for items a and b; (2) st. 6 may be read as the narrower rule on becoming open, with st. 3 for companies founded as open; then st. 3 is no definition. The securities law (Zakon o tržištu vrijednosnih papira čl. 179 st. 2) has a list of its own in which public offer, bank and capital with 40 shareholders are alternatives, which speaks for st. 6.",
-    "explanation_bs": "Po čl. 105 st. 3 dioničko društvo je otvoreno samo ako su dionice emitovane javnom ponudom i ako je uz to ispunjen jedan kriterij; po st. 6 zatvoreno društvo postaje otvoreno čim ispuni jedan od kriterija. Društvo sa 4.200.000 KM kapitala koje nasljeđivanjem dobije 40. dioničara, a nikad nije imalo javnu ponudu, po st. 6 je otvoreno i ne smije ograničiti prijenos dionica (st. 5), a po st. 3 nije. Sumnja: 'kriterij' u st. 6 možda obuhvata i javnu ponudu.",
+    "explanation": "Addressee: a joint-stock company. Witness: a closed company with capital of 4.200.000 KM issued all its shares to its founders; by inheritance the number of shareholders rises from 39 to 40. By st. 6 it becomes open, because it meets one of the criteria of st. 3 (item b), and may no longer restrict the transfer of shares to third persons (st. 5). By st. 3 a company is open only if its shares were issued by public offer AND it meets a criterion; this one made none, so it stays closed and the bar of st. 5 does not reach its statute. Same article and date. Doubts: (1) 'kriterij' in st. 6 may be meant to take in the public offer; the word is used in st. 3 only for items a and b; (2) st. 6 may be read as the narrower rule on becoming open, with st. 3 for companies founded as open; then st. 3 is no definition. The securities law (Zakon o tržištu vrijednosnih papira čl. 179 st. 2) has a list of its own in which public offer, bank and capital with 40 shareholders are alternatives, which speaks for st. 6.\n\nProved in MH-84 (conflict), as two duties of whoever applies the act (treat the company as not open, treat it as open), so the kind is now duty_conflict. St. 3 joins the public offer and a criterion with 'i', so a company without a public offer is not open; the cases of that half cross with those of st. 6, which also covers a closed company that did make an offer and meets a criterion later (there both agree, agree_after_offer). Two readings the text leaves open, proved as controls: st. 3 compared whole, as one rule for all joint-stock companies, makes st. 6 the narrower rule, which prevails (settled_if_definition_compared_whole); 'kriterij' in st. 6 with the public offer in it removes the collision (no_collision_if_offer_is_criterion). Čl. 279 st. 3 also uses 'jedan od kriterija za otvoreno dioničko društvo' for being open, without naming the public offer.",
+    "explanation_bs": "Po čl. 105 st. 3 dioničko društvo je otvoreno samo ako su dionice emitovane javnom ponudom i ako je uz to ispunjen jedan kriterij; po st. 6 zatvoreno društvo postaje otvoreno čim ispuni jedan od kriterija. Društvo sa 4.200.000 KM kapitala koje nasljeđivanjem dobije 40. dioničara, a nikad nije imalo javnu ponudu, po st. 6 je otvoreno i ne smije ograničiti prijenos dionica (st. 5), a po st. 3 nije. Sumnja: 'kriterij' u st. 6 možda obuhvata i javnu ponudu. Dokazano u MH-84; ako se st. 3 uzme kao jedno pravilo za sva dionička društva, st. 6 je uže i ima prednost.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3898",
+      "theorem": "BihLaw.Findings.Bih3898.conflict"
+    }
   },
   {
     "id": "BIH-3899",
@@ -207960,10 +207978,14 @@
         "quote": "Povećanje osnovnog kapitala vrši se na osnovu odluke koju, na prijedlog nadzornog odbora, donosi skupština dioničkog društva dvotrećinskom većinom zastupljenih dionica sa pravom glasa po svakoj klasi dionica."
       }
     ],
-    "explanation": "Addressee: the supervisory board. Witness: neither the statute nor a decision of the general meeting authorises the board; it approves an issue of new shares of the existing class worth a fifth of the capital. Čl. 257 tač. m lists this among its powers, up to one third, with a rule on the price and no word on an authorisation. By čl. 130 the board may decide on such an increase only when authorised, for at most five years; otherwise čl. 129 leaves the decision to the general meeting. Same act and date, and the same third (čl. 130 st. 2). Doubts: (1) čl. 257 tač. m may only describe the power that čl. 130 lets the company give; this is the likelier reading of the act as a whole, and the reason for the low severity; (2) 'odobrava' may mean consent to an issue others decide, but the item also lets the board fix the amount, time and price.",
-    "explanation_bs": "Po čl. 257 tač. m nadzorni odbor odobrava emisiju novih dionica postojeće klase do trećine kapitala, bez pomena ovlaštenja; po čl. 130 to može samo ako ga ovlasti statut ili skupština, najduže pet godina, a inače odlučuje skupština (čl. 129). Bez ovlaštenja odbor po jednoj odredbi smije, a po drugoj ne smije odlučiti. Sumnja: tač. m možda samo opisuje nadležnost koju čl. 130 dopušta da se odboru da.",
+    "explanation": "Addressee: the supervisory board. Witness: neither the statute nor a decision of the general meeting authorises the board; it approves an issue of new shares of the existing class worth a fifth of the capital. Čl. 257 tač. m lists this among its powers, up to one third, with a rule on the price and no word on an authorisation. By čl. 130 the board may decide on such an increase only when authorised, for at most five years; otherwise čl. 129 leaves the decision to the general meeting. Same act and date, and the same third (čl. 130 st. 2). Doubts: (1) čl. 257 tač. m may only describe the power that čl. 130 lets the company give; this is the likelier reading of the act as a whole, and the reason for the low severity; (2) 'odobrava' may mean consent to an issue others decide, but the item also lets the board fix the amount, time and price.\n\nProved in MH-84 (conflict): both articles speak to every supervisory board; class, amount and price are features of its decision, the authorisation a fact of the company. For a power of its own speaks item h of the same list, built the same way: transactions of 15 to 33 % of the assets are the board's, larger ones the meeting's (čl. 234 tač. j). Against it speak čl. 234 tač. b (the meeting decides on new shares of an existing class) and the fine of čl. 367 tač. d for an increase against čl. 130. Readings the text leaves open, proved as controls: item m only describes the power čl. 130 lets the company give (no_collision_if_item_describes); the issues of item m compared as cases with all increases by the board make item m the narrower rule, which prevails, so that no authorisation is needed (settled_if_issues_are_cases).",
+    "explanation_bs": "Po čl. 257 tač. m nadzorni odbor odobrava emisiju novih dionica postojeće klase do trećine kapitala, bez pomena ovlaštenja; po čl. 130 to može samo ako ga ovlasti statut ili skupština, najduže pet godina, a inače odlučuje skupština (čl. 129). Bez ovlaštenja odbor po jednoj odredbi smije, a po drugoj ne smije odlučiti. Sumnja: tač. m možda samo opisuje nadležnost koju čl. 130 dopušta da se odboru da. Dokazano u MH-84; za vlastitu nadležnost govori tač. h istog člana, a protiv nje čl. 234 tač. b i čl. 367 tač. d.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3899",
+      "theorem": "BihLaw.Findings.Bih3899.conflict"
+    }
   },
   {
     "id": "BIH-3900",

@@ -1,7 +1,7 @@
 {
   "id": "BIH-3898",
   "title": "FBiH joint-stock company with capital of 4.000.000 KM and 40 shareholders that never made a public offer: not open (Zakon o privrednim društvima čl. 105 st. 3) vs open (čl. 105 st. 6)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "medium",
@@ -43,8 +43,12 @@
       "quote": "Otvoreno dioničko društvo ne može ograničiti prijenos dionica trećim licima."
     }
   ],
-  "explanation": "Addressee: a joint-stock company. Witness: a closed company with capital of 4.200.000 KM issued all its shares to its founders; by inheritance the number of shareholders rises from 39 to 40. By st. 6 it becomes open, because it meets one of the criteria of st. 3 (item b), and may no longer restrict the transfer of shares to third persons (st. 5). By st. 3 a company is open only if its shares were issued by public offer AND it meets a criterion; this one made none, so it stays closed and the bar of st. 5 does not reach its statute. Same article and date. Doubts: (1) 'kriterij' in st. 6 may be meant to take in the public offer; the word is used in st. 3 only for items a and b; (2) st. 6 may be read as the narrower rule on becoming open, with st. 3 for companies founded as open; then st. 3 is no definition. The securities law (Zakon o tržištu vrijednosnih papira čl. 179 st. 2) has a list of its own in which public offer, bank and capital with 40 shareholders are alternatives, which speaks for st. 6.",
-  "explanation_bs": "Po čl. 105 st. 3 dioničko društvo je otvoreno samo ako su dionice emitovane javnom ponudom i ako je uz to ispunjen jedan kriterij; po st. 6 zatvoreno društvo postaje otvoreno čim ispuni jedan od kriterija. Društvo sa 4.200.000 KM kapitala koje nasljeđivanjem dobije 40. dioničara, a nikad nije imalo javnu ponudu, po st. 6 je otvoreno i ne smije ograničiti prijenos dionica (st. 5), a po st. 3 nije. Sumnja: 'kriterij' u st. 6 možda obuhvata i javnu ponudu.",
+  "explanation": "Addressee: a joint-stock company. Witness: a closed company with capital of 4.200.000 KM issued all its shares to its founders; by inheritance the number of shareholders rises from 39 to 40. By st. 6 it becomes open, because it meets one of the criteria of st. 3 (item b), and may no longer restrict the transfer of shares to third persons (st. 5). By st. 3 a company is open only if its shares were issued by public offer AND it meets a criterion; this one made none, so it stays closed and the bar of st. 5 does not reach its statute. Same article and date. Doubts: (1) 'kriterij' in st. 6 may be meant to take in the public offer; the word is used in st. 3 only for items a and b; (2) st. 6 may be read as the narrower rule on becoming open, with st. 3 for companies founded as open; then st. 3 is no definition. The securities law (Zakon o tržištu vrijednosnih papira čl. 179 st. 2) has a list of its own in which public offer, bank and capital with 40 shareholders are alternatives, which speaks for st. 6.\n\nProved in MH-84 (conflict), as two duties of whoever applies the act (treat the company as not open, treat it as open), so the kind is now duty_conflict. St. 3 joins the public offer and a criterion with 'i', so a company without a public offer is not open; the cases of that half cross with those of st. 6, which also covers a closed company that did make an offer and meets a criterion later (there both agree, agree_after_offer). Two readings the text leaves open, proved as controls: st. 3 compared whole, as one rule for all joint-stock companies, makes st. 6 the narrower rule, which prevails (settled_if_definition_compared_whole); 'kriterij' in st. 6 with the public offer in it removes the collision (no_collision_if_offer_is_criterion). Čl. 279 st. 3 also uses 'jedan od kriterija za otvoreno dioničko društvo' for being open, without naming the public offer.",
+  "explanation_bs": "Po čl. 105 st. 3 dioničko društvo je otvoreno samo ako su dionice emitovane javnom ponudom i ako je uz to ispunjen jedan kriterij; po st. 6 zatvoreno društvo postaje otvoreno čim ispuni jedan od kriterija. Društvo sa 4.200.000 KM kapitala koje nasljeđivanjem dobije 40. dioničara, a nikad nije imalo javnu ponudu, po st. 6 je otvoreno i ne smije ograničiti prijenos dionica (st. 5), a po st. 3 nije. Sumnja: 'kriterij' u st. 6 možda obuhvata i javnu ponudu. Dokazano u MH-84; ako se st. 3 uzme kao jedno pravilo za sva dionička društva, st. 6 je uže i ima prednost.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3898",
+    "theorem": "BihLaw.Findings.Bih3898.conflict"
+  }
 }

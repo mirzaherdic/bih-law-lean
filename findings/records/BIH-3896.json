@@ -3,7 +3,7 @@
   "title": "FBiH joint-stock company that uses part of the year's profit to increase its capital: allowed (Zakon o privrednim društvima čl. 152) vs increase from own funds only from the reserve fund (čl. 154 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -46,5 +46,10 @@
   "explanation": "Addressee: the general meeting. Witness: a company with a profit of 500.000 KM and a reserve fund at exactly the obligatory 25 % of capital. After the compulsory allocation the meeting decides to use 200.000 KM of the profit to raise the capital by raising the nominal value of the shares. Čl. 152 and 153 allow it. Čl. 154 st. 1 allows an increase from own funds 'samo iz fonda rezervi', and only above the obligatory level, and čl. 144 st. 1 says the same for the nominal value; there is nothing above that level. Čl. 152 itself is headed 'Povećanje iz vlastitih sredstava', so profit is one of the own funds čl. 154 speaks of. Same act and date. Doubts: (1) čl. 152 may be read as the special rule for profit, which leaves 'samo' in čl. 154 without its meaning; (2) the profit may be thought to pass through the reserve fund first (čl. 180 st. 2: the fund is formed from profit), but čl. 152 puts the allocation to the fund before the decision and speaks of using the profit. The registration law čl. 34 st. 4 also expects increases from 'neraspoređena dobit'.",
   "explanation_bs": "Skupština dioničkog društva može dio dobiti upotrijebiti za povećanje osnovnog kapitala (čl. 152 i 153), a čl. 154 st. 1 dopušta povećanje iz vlastitih sredstava samo iz fonda rezervi iznad obavezne visine; isto čl. 144 st. 1 kaže za povećanje nominalne vrijednosti. Društvo čiji je fond tačno na obaveznih 25 % po prvom pravilu smije, po drugom ne smije povećati kapital iz dobiti. Sumnja: čl. 152 može biti posebno pravilo za dobit, ili dobit prvo prolazi kroz fond rezervi.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3896",
+    "theorem": "BihLaw.Findings.Bih3896.settled"
+  },
+  "rejected_reason": "Settled by lex specialis within the act (MH-84, BihLaw.Findings.Bih3896.settled : Settled). Čl. 152 is headed 'Povećanje iz vlastitih sredstava', so every use of the year's profit is a case of čl. 154 st. 1; if čl. 154 prevailed, the meeting could never use what čl. 152 gives it. Čl. 152 is the narrower rule and prevails, and čl. 154 keeps the reserve fund and every other own source. The same holds against čl. 144 st. 1 for the case čl. 153 names itself, profit used by raising the nominal value (settled_nominal). An inference from the act's structure, not a clause. Readings not taken, on which the conflict would be genuine: equal cases (conflict_if_same_cases), and čl. 152 with both ways of čl. 153 compared whole with čl. 144 st. 1 (conflict_if_ways_compared_whole)."
 }

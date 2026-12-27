@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-84 · Company batch 1 (FBiH Zakon o privrednim društvima): BIH-3895, BIH-3898, BIH-3899 proved once; BIH-3896, BIH-3897 rejected as settled by lex specialis
 - 2026-12-27 · MH-2609 · Company batch 7: BIH-3925 (Brčko interest at the rate of Central Bank loans to banks, which it may not give) proved once as an impossible duty; the state law on the Central Bank read whole for exceptions, none for domestic banks; cross-check filed
 - 2026-12-27 · MH-2603 · Certify company batch 6 (Brčko): BIH-3920, 3921, 3922, 3923 proved once; BIH-3924 rejected (settled); BIH-3925 left for the next batch
 - 2026-12-27 · MH-2600 · Certify, company batch 3: BIH-3906, BIH-3910, BIH-3911, BIH-3912 proved as genuine conflicts (candidates until cross-checked); BIH-3905 rejected, the later company law prevails (Settled)

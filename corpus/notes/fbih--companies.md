@@ -12,6 +12,7 @@ Act: `fbih/zakon-o-privrednim-drustvima` (81/15, 75/21)
 - čl. 303: the title speaks of a joint-stock company without a supervisory board, the text (st. 2) of a limited liability company; the text is followed.
 - čl. 303 st. 1 applies the provisions on joint-stock companies to limited liability companies unless provided otherwise: before calling a silence in čl. 302–366 a gap, look at čl. 105–301.
 - čl. 372a was inserted by 75/21: 'prije stupanja na snagu ovog zakona' can mean the law of 2015 or the amending law. Not decided here.
+- **Decided in MH-84**: čl. 152 against 154 and 144 (BIH-3896) and čl. 327 st. 1 against 2 (BIH-3897) rejected as settled; čl. 163 against 166 (BIH-3895), čl. 105 st. 3 against 6 (BIH-3898) and čl. 257 tač. m against 130 (BIH-3899) proved once.
 - Leads for the candidate search (MH-83), read in the text but not searched or decided:
   - References that do not fit what they cite:
     - čl. 369 st. 1 item b) and čl. 370 item a) fine a failure to report a purchase of shares of a new issue 'u slučaju iz člana 202.'; čl. 202 is on the shareholders' pre-emptive right, the purchase by members of the boards is čl. 200.
