@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2500 · Cross-check: BIH-3371, 3372, 3373 certified (second blind formalizations; each rests on its open terms)
 - 2026-12-27 · MH-2498 · Cross-check of BIH-3321, 3322, 3324 and 3325: all four certified (election rally notice in USK and ZDK, weapon fine at an assembly in TK, time to sue against a ban in USK); exception of čl. 4 st. 3 added to Bih3324
 - 2026-12-27 · MH-2501 · Cross-check of BIH-3391 (savings book to bearer against the state law on money laundering): certified, with the open term whether such a book hides a client the bank has identified
 - 2026-12-27 · MH-2490 · Cross-check of BIH-3366 (FBiH ZOO čl. 677 st. 3 / 678): proved independently a second time, but not certified; stays a candidate because čl. 678 may mean only carriers with separate contracts

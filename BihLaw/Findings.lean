@@ -3603,8 +3603,11 @@ import BihLaw.Findings.Bih3369CrossCheck
 import BihLaw.Findings.Bih3370
 import BihLaw.Findings.Bih3370CrossCheck
 import BihLaw.Findings.Bih3371
+import BihLaw.Findings.Bih3371CrossCheck
 import BihLaw.Findings.Bih3372
+import BihLaw.Findings.Bih3372CrossCheck
 import BihLaw.Findings.Bih3373
+import BihLaw.Findings.Bih3373CrossCheck
 import BihLaw.Findings.Bih3374
 import BihLaw.Findings.Bih3374CrossCheck
 import BihLaw.Findings.Bih3375
