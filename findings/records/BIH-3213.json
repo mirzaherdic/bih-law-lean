@@ -3,7 +3,7 @@
   "title": "Services for non-business purposes (Zakon o PDV čl. 9): VAT base is the amount of the consideration (Zakon o PDV čl. 20 st. 7) vs the market value (Pravilnik o primjeni Zakona o PDV čl. 22 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "Poreznu osnovicu kod prometa usluga iz člana 9. Zakona čini tržišna vrijednost pruženih usluga"
     }
   ],
-  "explanation": "Who: a taxable person that lets its owners or staff use its assets or services. Witness: a building firm lets an employee use its excavator on a private plot at the firm's fixed charge of 600 KM; other firms ask 500 KM. The law's rule for the services of čl. 9 sets the base at 600 KM, the rulebook at 500 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). How čl. 20 st. 7 and st. 8 of the law relate is open: st. 8 sets market value whenever the consideration is below it or absent, their conditions cross, and st. 7 alone would leave a free service without a base. If st. 8 prevails, law and rulebook agree on every service paid below its market value (no_collision_below_market). The proof takes that reading, which only removes cases, and rests on a service paid above its market value, where st. 8 is not in play; that is why the title no longer speaks of a reduced consideration. If st. 7 prevails, the ordinary case collides too: a repair of an employee's car for 100 KM that is worth 300 KM (conflict_if_st7_prevails). Limits: under the first reading the cases are few. The witness falls under čl. 9 st. 1 tač. 1, which the rulebook (čl. 19 st. 1) also calls a service; whether the law makes it a supply of goods is BIH-3212. A case under tač. 2 (a repair at 350 KM, below the garage's usual 400 KM but above the market's 300 KM) collides as well, if 'smanjena naknada' is measured by the usual price. Čl. 22 st. 3 of the rulebook narrows st. 8 (BIH-0496). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212.",
+  "explanation": "Who: a taxable person that lets its owners or staff use its assets or services. Witness: a building firm lets an employee use its excavator on a private plot at the firm's fixed charge of 600 KM; other firms ask 500 KM. The law's rule for the services of čl. 9 sets the base at 600 KM, the rulebook at 500 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). How čl. 20 st. 7 and st. 8 of the law relate is open: st. 8 sets market value whenever the consideration is below it or absent, their conditions cross, and st. 7 alone would leave a free service without a base. If st. 8 prevails, law and rulebook agree on every service paid below its market value (no_collision_below_market). The proof takes that reading, which only removes cases, and rests on a service paid above its market value, where st. 8 is not in play; that is why the title no longer speaks of a reduced consideration. If st. 7 prevails, the ordinary case collides too: a repair of an employee's car for 100 KM that is worth 300 KM (conflict_if_st7_prevails). Limits: under the first reading the cases are few. The witness falls under čl. 9 st. 1 tač. 1, which the rulebook (čl. 19 st. 1) also calls a service; whether the law makes it a supply of goods is BIH-3212. A case under tač. 2 (a repair at 350 KM, below the garage's usual 400 KM but above the market's 300 KM) collides as well, if 'smanjena naknada' is measured by the usual price. Čl. 22 st. 3 of the rulebook narrows st. 8 (BIH-0496). The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212. Cross-check (MH-2405, BihLaw.Findings.Bih3213CrossCheck.conflict): certified. The second formalization, written without the first, proves the conflict on the same reading and the same kind of case: a use of a business asset under čl. 9 st. 1 tač. 1 paid above its market value (600 KM against 500 KM), with čl. 20 st. 8 as an exception of st. 7. Both show that below the market value and at it nothing collides, and that if st. 7 prevailed over st. 8 free or cheap use would collide as well. Differences, none of which removes the conflict: (i) the first covers all three points of čl. 9, the second only tač. 1; the rulebook's rule covers all; (ii) the second takes st. 8 to apply to every free service, also where no market value can be established, the first only where the consideration is below that value; both witnesses are paid; (iii) the second adds the case of a paid service without an establishable market value, where the rulebook takes the costs and the law the consideration (conflict_without_market). The conflict is confined to these few cases, hence the low severity.",
   "explanation_bs": "Za usluge iz čl. 9 zakon određuje osnovicu prema naknadi, a pravilnik prema tržišnoj vrijednosti.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3213",
-    "theorem": "BihLaw.Findings.Bih3213.conflict"
+    "theorem": "BihLaw.Findings.Bih3213.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3213CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3213CrossCheck.conflict",
+      "issue": "MH-2405"
+    }
   }
 }

@@ -3,7 +3,7 @@
   "title": "Business gift worth exactly 20 KM, or taken from the giver's own range: a gift of small value, not taxed (Zakon o PDV čl. 5 st. 2 tač. 2, st. 3) vs only a thing outside the giver's range and worth less than 20 KM (Pravilnik o primjeni Zakona o PDV čl. 13 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "smatra se dobro koje nije iz proizvodno - prodajnog asortimana obveznika i pojedinačne tržišne vrijednosti manje od 20,00 KM bez PDV-a"
     }
   ],
-  "explanation": "Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift (words added by 25/25), so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Settled in MH-2212: (1) the rulebook's value is without VAT and the law's price does not say; the witness is below 20 KM either way, and only the case of exactly 20 KM takes the price without VAT. (2) The law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, which the rulebook gives in čl. 13 st. 3 and the witness meets; a condition on where the gift comes from details none of them, and čl. 70 st. 2 lets the Authority only make rules for carrying out the law. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212.",
+  "explanation": "Who: firms that give small presents to business partners. Witness: a chocolate maker gives a partner one box of its own chocolates worth 12 KM at New Year, to promote its business. The law defines gifts of small value by price alone (not above 20 KM) and does not tax them; under the rulebook a product from the giver's own range is not such a gift (words added by 25/25), so VAT falls due. The same happens with a purchased pen set worth exactly 20,00 KM ('ne prelazi' against 'manje od'). Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Settled in MH-2212: (1) the rulebook's value is without VAT and the law's price does not say; the witness is below 20 KM either way, and only the case of exactly 20 KM takes the price without VAT. (2) The law's other conditions (promotion of business, only occasionally, not to the same person) leave room for detail, which the rulebook gives in čl. 13 st. 3 and the witness meets; a condition on where the gift comes from details none of them, and čl. 70 st. 2 lets the Authority only make rules for carrying out the law. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212. Cross-check (MH-2405, BihLaw.Findings.Bih3226CrossCheck.conflict): certified. The second formalization, written without the first, proves the conflict on the same conditions and the same witness (a producer's own product, 10 KM), and separately for exactly 20,00 KM (conflict_at_twenty). Both read the rulebook's definition as closing the exception, so that a gift outside it is taxed under čl. 5 st. 1. Differences, none of which removes the conflict: (i) the second asks also of the law's rule that the VAT was deductible, and of the rulebook's that the gift promotes the business; both witnesses meet both; (ii) the second proves that, if the law's 'cijena' includes 17 % VAT, a gift of up to 20,00 KM is always below the rulebook's limit (limit_harmless_with_vat): the case of exactly 20 KM then falls away and the conflict rests on the giver's own range alone, which is the main theorem in both modules.",
   "explanation_bs": "Zakon poklon male vrijednosti određuje samo cijenom do 20 KM, a pravilnik isključuje vlastite proizvode i poklon od tačno 20 KM.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3226",
-    "theorem": "BihLaw.Findings.Bih3226.conflict"
+    "theorem": "BihLaw.Findings.Bih3226.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3226CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3226CrossCheck.conflict",
+      "issue": "MH-2405"
+    }
   }
 }

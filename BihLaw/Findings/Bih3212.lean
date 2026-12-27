@@ -74,11 +74,14 @@ def lawSrc (article : String) : Source :=
   { jurisdiction := .state, rank := .law, act := "Zakon o porezu na dodatu vrijednost",
     gazette := "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25", article }
 
-/-- Čl. 5 st. 1, the limb on use, with čl. 20 st. 6. Conditions: goods of the business assets, VAT on them deductible,
-used for private purposes of the taxable person or its staff or for purposes unrelated to its business. -/
+/-- Čl. 5 st. 1, the limb on private use, with čl. 20 st. 6. Conditions: goods of the business assets, VAT on them or on
+their parts deductible, used for private purposes of the taxable person or its staff. Corrected in MH-2405: the first
+version left out the parts ('ili njihove sastavne dijelove') and added the limb on unrelated purposes, which made the
+conditions of the two norms look equal. -/
 def goodsSupply : Norm Dealing Return :=
   { source := lawSrc "čl. 5 st. 1, čl. 20 st. 6"
-    scope := fun s => s.businessAsset = true ∧ s.deductible = true ∧ s.act = .use ∧ s.purpose ≠ .business
+    scope := fun s => s.businessAsset = true ∧ (s.deductible = true ∨ s.partsDeductible = true) ∧ s.act = .use ∧
+      (s.purpose = .ownerPrivate ∨ s.purpose = .staffPrivate)
     deontic := .duty fun s r => r.base = s.purchasePrice }
 
 /-- Čl. 9 st. 1 tač. 1, with čl. 20 st. 7 (or st. 8). Conditions: use of goods of the business assets for non-business use
@@ -102,16 +105,21 @@ theorem clash {s : Dealing} (hc : s.purchasePrice ≠ s.consideration) (hm : s.p
   · exact hm (h₁.symm.trans h₂)
 
 theorem collide : Collide goodsSupply serviceSupply witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, by decide⟩,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, Or.inl rfl, rfl, Or.inl rfl⟩,
     Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, by decide⟩, clash (by decide) (by decide)⟩
 
 /-- The witness in words: a building firm deducted the VAT on an excavator. Its owner uses it for a weekend at the
 family house and pays the firm 500 KM, what such use costs on the market; similar machines cost 60.000 KM at that time.
 Under čl. 5 st. 1 the private use is a supply of goods with a base of 60.000 KM; under čl. 9 st. 1 tač. 1 the same use
-is a supply of services with a base of 500 KM. Compared on use alone, the two rules have the same conditions. -/
+is a supply of services with a base of 500 KM. The conditions of the two rules cross: only čl. 5 reaches goods whose
+parts alone carried deductible VAT, only čl. 9 the use by others. -/
 theorem conflict : GenuineConflict goodsSupply serviceSupply :=
-  ⟨witness, collide, unsettled_within_act rfl rfl (fun _ => Iff.rfl) (fun _ h => h) (fun _ h => h) (fun _ h => h)
-    (fun _ h => h)⟩
+  ⟨witness, collide, unsettled_within_act_of_incomparable rfl
+    (not_moreSpecific_of (t := { witness with deductible := false }) ⟨rfl, Or.inr rfl, rfl, Or.inl rfl⟩
+      (fun h => Bool.noConfusion h.2.1))
+    (not_moreSpecific_of (t := { witness with purpose := .otherNonBusiness }) ⟨rfl, rfl, rfl, by decide⟩
+      (fun h => h.2.2.2.elim Purpose.noConfusion Purpose.noConfusion))
+    (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
 /-! ### The readings not taken -/
 
@@ -137,7 +145,9 @@ theorem settled_if_residual : Settled goodsSupply serviceResidual := by
   refine ⟨⟨.express, rfl, Or.inl rfl⟩, ?_⟩
   intro β hp
   cases β with
-  | specialis => exact hp.2.2.2.elim fun _ h => h.2 h.1
+  | specialis =>
+    exact (hp.2.2.1 { witness with purpose := .otherNonBusiness } ⟨rfl, rfl, rfl, by decide⟩).2.2.2.elim
+      Purpose.noConfusion Purpose.noConfusion
   | posterior => exact hp.2.2.1 rfl
   | superior =>
     rcases hp.1 with ⟨_, h⟩ | ⟨_, h, _⟩ | h

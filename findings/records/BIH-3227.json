@@ -3,7 +3,7 @@
   "title": "Own construction work worth up to 10.000 KM a year by a firm without full deduction: a taxed supply of services (Zakon o PDV čl. 9 st. 1 tač. 3) vs taxed only above 10.000 KM per property and year (Pravilnik o primjeni Zakona o PDV čl. 19a)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "primjenjuje se na građevinske radove i bilo koje vrste renoviranja ili adaptacije nepokretne imovine čija vrijednost po nepokretnoj imovini prelazi 10.000 KM u jednoj kalendarskoj godini"
     }
   ],
-  "explanation": "Who: banks, insurers, schools and others that cannot deduct all input tax and have their own staff do building work. Witness: a bank registered for VAT has its own staff renovate two rooms of a branch it owns, worth 8.000 KM, the only works there that year. The law counts this as a supply for consideration, whatever its value; the rulebook applies the rule to works above 10.000 KM, so the bank may leave it unaccounted. A clinic, the first example, is no witness: čl. 24 tač. 10 exempts what persons with exempt activities under tač. 2 (health) and 9 (culture) supply only for their own needs. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). The rulebook permits here and commands nothing, so the kind is now permission_conflict. Reading it rests on: čl. 19a does not say 'samo' (čl. 22 st. 3 and čl. 63 st. 9 of the rulebook do), so the limit follows a contrario. Without it the threshold would do nothing, since the law covers works of every value; if čl. 19a only names a case, nothing collides (no_collision_if_only_example). It is read so for building work only; whether it also leaves out every other own service is open and not used. The 10.000 KM of the law's čl. 6 st. 3 defines the building of čl. 6 st. 2, a supply of goods, and does not limit čl. 9. What base the work has (čl. 20 st. 7 or 8) is the question of BIH-3213; if st. 7 alone applied, own work without consideration would have no base and the clash little effect. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212.",
+  "explanation": "Who: banks, insurers, schools and others that cannot deduct all input tax and have their own staff do building work. Witness: a bank registered for VAT has its own staff renovate two rooms of a branch it owns, worth 8.000 KM, the only works there that year. The law counts this as a supply for consideration, whatever its value; the rulebook applies the rule to works above 10.000 KM, so the bank may leave it unaccounted. A clinic, the first example, is no witness: čl. 24 tač. 10 exempts what persons with exempt activities under tač. 2 (health) and 9 (culture) supply only for their own needs. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). The rulebook permits here and commands nothing, so the kind is now permission_conflict. Reading it rests on: čl. 19a does not say 'samo' (čl. 22 st. 3 and čl. 63 st. 9 of the rulebook do), so the limit follows a contrario. Without it the threshold would do nothing, since the law covers works of every value; if čl. 19a only names a case, nothing collides (no_collision_if_only_example). It is read so for building work only; whether it also leaves out every other own service is open and not used. The 10.000 KM of the law's čl. 6 st. 3 defines the building of čl. 6 st. 2, a supply of goods, and does not limit čl. 9. What base the work has (čl. 20 st. 7 or 8) is the question of BIH-3213; if st. 7 alone applied, own work without consideration would have no base and the clash little effect. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212. Cross-check (MH-2405, BihLaw.Findings.Bih3227CrossCheck.conflict): certified. The second formalization, written without the first, proves the conflict on the same conditions, with the same exception (čl. 24 st. 1 tač. 10) and the same kind of witness (an insurer with partial deduction whose staff repaint its own offices, 5.000 KM). Both came separately to the reading a contrario, for the same reason: a sum with no effect below it would say nothing. Differences, none of which removes the conflict: (i) the second has a further exception of the law's rule, a building the taxpayer constructs and puts to its own use, which is a supply of goods (čl. 6 st. 1 tač. 1, čl. 8 st. 1); renovation and repainting are not that; (ii) the second writes out that the works are done by the taxpayer or its staff, and the conditions of čl. 9 st. 1 tač. 3, in the rulebook's rule too; the first takes them as given; (iii) only the first proves that nothing collides if čl. 19a merely names a case (no_collision_if_only_example).",
   "explanation_bs": "Zakon oporezuje vlastite usluge bez praga, a pravilnik to pravilo primjenjuje na građevinske radove tek preko 10.000 KM.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3227",
-    "theorem": "BihLaw.Findings.Bih3227.conflict"
+    "theorem": "BihLaw.Findings.Bih3227.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3227CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3227CrossCheck.conflict",
+      "issue": "MH-2405"
+    }
   }
 }

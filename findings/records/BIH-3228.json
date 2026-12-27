@@ -3,7 +3,7 @@
   "title": "Electricity a supplier exchanges with a household that has solar panels: an exchange taxed on the value of what is supplied (Zakon o PDV čl. 4 st. 3 tač. 7, čl. 20 st. 4) vs not an exchange, taxed only on the net difference (Pravilnik o primjeni Zakona o PDV čl. 10 st. 2, čl. 22 st. 9)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "čini pozitivna razlika između vrijednosti električne energije isporučene od strane poreznog obveznika licu koje nije porezni obveznik i vrijednosti električne energije koju je isporučilo lice koje nije porezni obveznik tom poreznom obvezniku"
     }
   ],
-  "explanation": "Who: electricity suppliers and households that produce power for themselves. Witness: in a month the household feeds in power worth 80 KM, which the supplier sells to other customers, and takes power worth 100 KM. Electricity is goods (law čl. 4 st. 2) and goods given for goods are a taxed exchange, whose base is the value of the goods: 100 KM. The rulebook says this is not an exchange and taxes 20 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Settled in MH-2212: (1) on the rulebook's view the household 'stores' its power in the grid. The law asks whether the right to dispose of the goods passes (čl. 4 st. 1); power fed in goes to other customers at once and is not kept apart, so it passes, and other power comes back. If no such right passed, nothing would collide (no_collision_if_only_stored); this is the reading the finding rests on. (2) If the power is credited as part payment, čl. 20 st. 1 and 3 give the same base: 80 KM in goods and 20 KM in money (same_base_as_payment_in_goods). (3) 'Vrijednost dobara … koje su predmet razmjene' does not say whose goods, but it is not the difference. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212.",
+  "explanation": "Who: electricity suppliers and households that produce power for themselves. Witness: in a month the household feeds in power worth 80 KM, which the supplier sells to other customers, and takes power worth 100 KM. Electricity is goods (law čl. 4 st. 2) and goods given for goods are a taxed exchange, whose base is the value of the goods: 100 KM. The rulebook says this is not an exchange and taxes 20 KM. Priority: a rulebook against its law; rank does not settle it (docs/method/conflicts.md). Settled in MH-2212: (1) on the rulebook's view the household 'stores' its power in the grid. The law asks whether the right to dispose of the goods passes (čl. 4 st. 1); power fed in goes to other customers at once and is not kept apart, so it passes, and other power comes back. If no such right passed, nothing would collide (no_collision_if_only_stored); this is the reading the finding rests on. (2) If the power is credited as part payment, čl. 20 st. 1 and 3 give the same base: 80 KM in goods and 20 KM in money (same_base_as_payment_in_goods). (3) 'Vrijednost dobara … koje su predmet razmjene' does not say whose goods, but it is not the difference. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md); proved once in MH-2212. Cross-check (MH-2405, BihLaw.Findings.Bih3228CrossCheck.conflict): certified. The second formalization, written without the first, proves the conflict on the same conditions of the rulebook and the same bases (100 KM against 60 KM), and that every case the rulebook covers collides (collide_everywhere). It also proves the conflict with čl. 20 st. 1 and 3, should electricity for electricity be no exchange for 'druga dobra' (conflict_in_kind). Differences, none of which removes the conflict: (i) the first makes the passing of the right to dispose of the electricity a condition of the law's rule, the second takes it as part of the mutual delivery. The storage view, on which nothing would collide, is not the rulebook's own: it calls both movements 'isporuka', which by its čl. 3 st. 1 is what passes the right of disposal, and taxes the difference as a supply; the storage it mentions is the household's aim. So the condition is met in the cases čl. 10 st. 2 describes; (ii) the second builds the base from the part exchanged and the part paid in money, which together are the value delivered (law_base), as in the first; (iii) if the household delivers more than it takes, the in-kind reading gives a base of what it delivered, the exchange reading of what the supplier delivered, the rulebook nothing; the clash stands either way.",
   "explanation_bs": "Zakon razmjenu dobara oporezuje na punu vrijednost, a pravilnik kod struje iz vlastitih solarnih elektrana samo na razliku.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3228",
-    "theorem": "BihLaw.Findings.Bih3228.conflict"
+    "theorem": "BihLaw.Findings.Bih3228.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3228CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3228CrossCheck.conflict",
+      "issue": "MH-2405"
+    }
   }
 }

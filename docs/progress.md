@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2405 · Cross-check of the VAT findings: BIH-3213, BIH-3226, BIH-3227 and BIH-3228 certified; BIH-3212 stays a candidate (whether čl. 9 is the special rule for private use is open), its first module corrected.
 - 2026-12-26 · MH-2402 · BIH-3200 (excise return fine of 300 KM against the 500 KM of the state Zakon o prekršajima) proved once; the reading on which the gravest rule of the procedure law removes the conflict is proved too, so it stays a candidate.
 - 2026-12-26 · MH-2404 · Cross-check: BIH-3217 (excise refund for alcohol in medicines), BIH-3219 (stamps not returned in 180 days) and BIH-3221 (heating oil at petrol stations) certified
 - 2026-12-26 · MH-2399 · Cross-check: BIH-3168 and BIH-3170 certified; BIH-3167 and BIH-3169 proved twice, stay candidates (each rests on one of two readings the text leaves open); čl. 38 st. 3 added to the first module of BIH-3168
