@@ -31,10 +31,49 @@
       "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 37/03, 54/04, 61/04, 30/05, 53/06, 55/06, 32/07, 8/10, 47/14, 22/15, 40/15, 35/18, 46/21, 31/23, 47/23",
       "article": "čl. 201 st. 5",
       "url": "https://tuzilastvobih.gov.ba/files/docs/Krivicni_zakon_BiH_izmjene_i_dopune_8_10_bos.pdf",
-      "quote": "nanošenje velike štete objektima Bosne i Hercegovine, vlade druge države ili javnim objektima, transportnom sistemu"
+      "quote": "Teroristički čin, u smislu ovog člana, podrazumijeva koju od sljedećih radnji, koja s obzirom na svoju prirodu ili kontekst može ozbiljno oštetiti državu ili međunarodnu organizaciju: a) napad na život osobe koji može prouzrokovati njezinu smrt"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 201 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Teroristički čin, u smislu ovog člana, podrazumijeva koju od sljedećih namjernih radnji koja, s obzirom na svoju prirodu ili okolnost može ozbiljno oštetiti državu ili međunarodnu organizaciju: a) napad na život osobe koji može prouzrokovati njenu smrt"
     }
   ],
-  "explanation": "Who: a person who in Sarajevo sets off a bomb in a railway station to seriously intimidate the population. Both codes list great damage to public objects and the transport system among terrorist acts, and both name this aim without tying it to a level of government (the other aims, forcing an authority and destroying its structures, are tied). Four years are allowed by the FBiH code and forbidden by the state code. The code of Brčko District (čl. 198 st. 1) starts at three years too; the financing of terrorism differs likewise (state čl. 202 st. 1: at least three; FBiH čl. 202 st. 1: one to ten). Priority: a state law and an entity law of the same rank in two legal orders. Neither text says which code a court takes where one act meets both, and no rule of precedence was found in the two codes or in the Zakon o Sudu BiH čl. 7, which gives the Court of BiH the offences of the state code and, under conditions, those of the entities, and lets it settle conflicts of jurisdiction. A difference between codes of two levels is no contradiction by itself (issue MH-2345); this pair is recorded because one act of one person meets both descriptions. Doubts: (1) each code may be read as protecting only its own level, which would part the cases; (2) the choice of court decides the code in practice, so the conflict is one for the person who may be tried under either; (3) if both are applied as two offences, nothing collides, but one act would be punished twice. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a person who in Sarajevo attacks somebody's life with an explosive device to seriously intimidate the population; nobody dies. Both codes list this act in the same words and name this aim without tying it to a level of government (the other aims, forcing an authority and destroying its structures, are tied). Four years are allowed by the FBiH code and are under the floor of the state code. The FBiH code itself asks for an act that can seriously harm 'državu ili međunarodnu organizaciju' (st. 4), as the state code does (st. 5): it is not written for harm to the Federation only. Terrorism is within the powers of the Federation (Ustav FBiH čl. III.1 tač. d; KZ FBiH čl. 1). The code of Brčko District (čl. 198 st. 1) starts at three years too; the financing of terrorism differs likewise (state čl. 202 st. 1: at least three; FBiH čl. 202 st. 1: one to ten); neither is formalized. Priority: a state law and an entity law of the same rank in two legal orders, so lex specialis and lex posterior do not apply, and neither text yields to the other. Each says of itself that it applies to everyone who commits an offence on its territory (state čl. 8 st. 1; FBiH čl. 12 st. 1). How a band is read: a permission for the court to choose within it and a duty to stay within it, as in BIH-0096; as two duties only the bands overlap, and a sentence in the common part (six years) meets both. Doubts, each proved as a control: (1) the choice of court. If each code spoke only to the courts of its own level, nothing would collide (no_collision_if_by_court). The Zakon o Sudu BiH čl. 7 gives the Court of BiH the offences of the state code and, where they endanger BiH or do harm outside the entity, those of the entity codes too, and does not say which code it then takes. (2) One offence or two. If the act were two offences, each band would bound its own sentence (no_collision_if_two); it is read as one offence described twice: the same person, act and harm. Čl. 4 of the state law on criminal procedure forbids a second trial for the same act. (3) With particularly mitigating circumstances the state floor falls to one year (čl. 50 st. 1 tač. b) and nothing collides (no_collision_if_mitigated); the witness has none. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Formalized in MH-2455.",
   "found_in": "MH-2345",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "open_terms": [
+    {
+      "term": "ozbiljnog zastrašivanja stanovništva",
+      "article": "čl. 201 st. 1 (state)",
+      "decided_by": "the court that tries the case",
+      "why": "the code gives no measure of seriousness"
+    },
+    {
+      "term": "s obzirom na svoju prirodu ili kontekst može ozbiljno oštetiti državu ili međunarodnu organizaciju",
+      "article": "čl. 201 st. 5 (state)",
+      "decided_by": "the court that tries the case",
+      "why": "the code gives no measure of serious harm"
+    },
+    {
+      "term": "ozbiljnog zastrašivanja stanovništva",
+      "article": "čl. 201 st. 1 (FBiH)",
+      "decided_by": "the court that tries the case",
+      "why": "the code gives no measure of seriousness"
+    },
+    {
+      "term": "s obzirom na svoju prirodu ili okolnost može ozbiljno oštetiti državu ili međunarodnu organizaciju",
+      "article": "čl. 201 st. 4 (FBiH)",
+      "decided_by": "the court that tries the case",
+      "why": "the code gives no measure of serious harm"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3587",
+    "theorem": "BihLaw.Findings.Bih3587.conflict"
+  }
 }

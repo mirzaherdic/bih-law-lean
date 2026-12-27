@@ -3717,6 +3717,10 @@ import BihLaw.Findings.Bih3574
 import BihLaw.Findings.Bih3575
 import BihLaw.Findings.Bih3577
 import BihLaw.Findings.Bih3580
+import BihLaw.Findings.Bih3587
+import BihLaw.Findings.Bih3588
+import BihLaw.Findings.Bih3589
+import BihLaw.Findings.Bih3590
 import BihLaw.Findings.Bih3591
 import BihLaw.Findings.Bih3592
 import BihLaw.Findings.Bih3593
