@@ -3,7 +3,7 @@
   "title": "Marriage contract concluded more than 60 days after the RS Porodični zakon entered into force: the notary must deliver it to the Central Register within 60 days of that entry into force (čl. 316 st. 3 with st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Notari pred kojima su zaključeni bračni ugovori prije stupanja na snagu ovog zakona dužni su dostaviti te ugovore u elektronskom obliku radi njihovog pohranjivanja u Centralni registar bračnih ugovora."
     }
   ],
-  "explanation": "Two spouses conclude a marriage contract before a notary in September 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, 1 September 2023 (čl. 349). The time had run out before the contract existed (defect). The same holds for exactly the contracts concluded after those 60 days (impossible_iff), that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force; then it can be kept (possible_if_only_existing). But those have their own rule in čl. 327 st. 2, which sets no time limit, st. 3 refers to all contracts of st. 1, and no article would then tell the notary to deliver a new contract. (2) A reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant and can be kept (possible_if_from_conclusion), but the text names the other day. (3) Not relied on: the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. The rulebook is not in the corpus. Found in MH-2352, formalized in MH-2458. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
+  "explanation": "Two spouses conclude a marriage contract before a notary in September 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, 1 September 2023 (čl. 349). The time had run out before the contract existed (defect). The same holds for exactly the contracts concluded after those 60 days (impossible_iff), that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force; then it can be kept (possible_if_only_existing). But those have their own rule in čl. 327 st. 2, which sets no time limit, st. 3 refers to all contracts of st. 1, and no article would then tell the notary to deliver a new contract. (2) A reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant and can be kept (possible_if_from_conclusion), but the text names the other day. (3) Not relied on: the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. The rulebook is not in the corpus. Found in MH-2352, formalized in MH-2458. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md. Cross-checked in MH-2540: an independent formalization proves the same impossible duty, with the same condition (a marriage contract concluded before the notary), the same compliance condition (delivery not before the conclusion, čl. 315 st. 1, and by day 60 from 1 September 2023) and the same witness (a contract of September 2026, day 1096). Differences, none of which changes the result: the second writes 'marriage contract' as a condition of its own, where the first has only marriage contracts as situations, and lets the notary also not deliver at all, which does not comply. Both prove that the duty could be met if st. 3 covered only contracts from before the law, or if the time ran from the conclusion, and both reject these readings for the same reasons (the reference to st. 1; čl. 327 st. 2).",
   "found_in": "MH-2352",
   "found_at": "2026-12-26",
   "defect": {
@@ -44,6 +44,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3701",
-    "theorem": "BihLaw.Findings.Bih3701.defect"
+    "theorem": "BihLaw.Findings.Bih3701.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3701CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3701CrossCheck.defect",
+      "issue": "MH-2540"
+    }
   }
 }

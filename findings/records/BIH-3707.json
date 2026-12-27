@@ -3,7 +3,7 @@
   "title": "Brčko Porodični zakon čl. 5 st. 1: 'vanbračna zajednica' is a union of persons who are not in a 'vanbračna zajednica' with others, so for a person living with two partners at once the definition fits either union and does not say which",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uslove iz člana 5 ovog zakona smatra se njihovom vanbračnom tekovinom."
     }
   ],
-  "explanation": "The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households, without children. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one (defect), and there is no least meaning (no_least). Maintenance (čl. 209) and property (čl. 240) depend on it. The proof rests on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 5 defines 'u smislu ovog zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (factual_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 21. This is a natural way out and čl. 212 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 5 does not state it; it would decide every case except two unions that met the conditions on the same day (earlier_decides, earlier_tie). (3) A court may hold that two such relations at once are no 'zajednica života'; the text does not say so. The words 'ako nemaju djecu', which FBiH čl. 3 lacks, are read with 'zajedničko dijete': three years, or a common child; the witness has no children, so nothing rests on it. The module takes the situations and meanings of Bih2101 with this law's source and words. Text: 23/07, no amending act found. Found in MH-2352, formalized in MH-2458 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households, without children. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one (defect), and there is no least meaning (no_least). Maintenance (čl. 209) and property (čl. 240) depend on it. The proof rests on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 5 defines 'u smislu ovog zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (factual_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 21. This is a natural way out and čl. 212 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 5 does not state it; it would decide every case except two unions that met the conditions on the same day (earlier_decides, earlier_tie). (3) A court may hold that two such relations at once are no 'zajednica života'; the text does not say so. The words 'ako nemaju djecu', which FBiH čl. 3 lacks, are read with 'zajedničko dijete': three years, or a common child; the witness has no children, so nothing rests on it. The module takes the situations and meanings of Bih2101 with this law's source and words. Text: 23/07, no amending act found. Found in MH-2352, formalized in MH-2458 (documentation/leads/mh-2352-family-codes-rs-brcko.md). Cross-checked in MH-2540: an independent formalization, which does not use Bih2101, proves the same failure on the same reading, with čl. 5 st. 1 as the only definition of the term in the act and the same conditions. Each module's witness is a case where the other's meanings differ too: in the first the two unions met the conditions on different days, in the second on the same day. Both prove that there is no least meaning, that the reading as any factual union fixes the meaning, and that a priority of the earlier union, which čl. 5 does not state, would leave unions that met the conditions on the same day undecided. Differences without effect: the second takes 'nisu u braku' as not married at all, the first as not married to another person (two people married to each other are in a marriage, čl. 4); the second takes the day the conditions were met from the three years and the birth of a child, the first as one fact. Only the first cites čl. 21 and 212 for the priority of the earlier union; reread, they do not state it for čl. 5.",
   "found_in": "MH-2352",
   "found_at": "2026-12-26",
   "defect": {
@@ -48,6 +48,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3707",
-    "theorem": "BihLaw.Findings.Bih3707.defect"
+    "theorem": "BihLaw.Findings.Bih3707.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3707CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3707CrossCheck.defect",
+      "issue": "MH-2540"
+    }
   }
 }
