@@ -25,12 +25,16 @@
       "quote": "Ovaj zakon stupio je na snagu 28. decembra 2010. godine, njegove dopune 02.maja 2017. godine i izmjene i dopune 04.jula 2020. godine."
     }
   ],
-  "explanation": "21/22 čl. 3 put the paragraph into čl. 45. Severity low: a slip of drafting (model BIH-0595). Doubts: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; the paragraph, however, stands in the act, whose own entry into force čl. 50 dates 28 December 2010. St. 3 (rulebook under čl. 38a, also 60 days 'od dana stupanja na snagu ovoga zakona') has the same fault, since čl. 38a too was added later; it is not a separate finding. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "explanation": "21/22 čl. 3 put the paragraph into čl. 45. Severity low: a slip of drafting (model BIH-0595). Doubts: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; the paragraph, however, stands in the act, whose own entry into force čl. 50 dates 28 December 2010. St. 3 (rulebook under čl. 38a, also 60 days 'od dana stupanja na snagu ovoga zakona') has the same fault, since čl. 38a too was added later; it is not a separate finding. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-78): proved as BihLaw.Findings.Bih3833.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0514 and 0595. The Assembly's print of 21/22 was read (skupstinabd.ba, a source of meta.json): čl. 3 st. 1 inserts the paragraph ('U članu 45 iza stava 1 dodaje se novi stav 2 koji glasi'), adopted on 22 June 2022; čl. 4, its only final article, sets entry into force on the eighth day after publication and application from 1 August 2022, and no period of its own for bylaws. Complying means harmonising a bylaw that departs from what 21/22 wrote by 26 February 2011 and not before 22 June 2022. The publication day of 21/22 is not on record; the theorem holds for any. Counted from 21/22's entry into force the duty can be met (amendingLaw_meetable). Whether a bylaw did depart is not verified (no bylaw of this act was looked for).",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
     "duty_norm": 1,
     "situation": "The Tax Directorate on the day 21/22 enters into force, with bylaws not yet harmonised with the amended law.",
     "why_impossible": "The act entered into force on 28 December 2010 (čl. 50), so 60 days ended on 26 February 2011, eleven years before the paragraph existed; no conduct after the duty arose meets the time."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3833",
+    "theorem": "BihLaw.Findings.Bih3833.defect"
   }
 }

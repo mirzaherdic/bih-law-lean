@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-78 · Certify, tax batch 1: BIH-3829 to 3833 (Brčko tax administration and income tax laws) each proved once; the readings they rest on proved as controls
 - 2026-12-27 · MH-2563 · Cross-check: BIH-3760, 3761, 3762 and 3763 certified (RS code of criminal procedure against the Constitution of Republika Srpska). First modules corrected: open terms for delay and insult (3760), čl. 382 as an exception (3761), witness (3762).
 - 2026-12-27 · MH-87 · Norms of the state law on civil procedure before the Court of BiH (1,251, 398 articles) and the Brčko law on civil procedure (1,403, 471 articles), every paragraph and list item linked; leads for MH-89 in documentation/leads/mh-87-civil-procedure.md; the three enforcement laws filed as MH-2577 and MH-2578
 - 2026-12-27 · MH-81 · Extract norms: company laws: the four registration laws have norms (state 116, FBiH 423, Brčko 426, RS 593), every paragraph and item linked; conventions/company.md; the three company laws follow in MH-2573 (FBiH), MH-2574 (Brčko), MH-2575 and MH-2576 (RS), which block MH-83
