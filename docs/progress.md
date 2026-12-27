@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2578 · Norms of the state (1,059) and Brčko (1,334) laws on enforcement procedure, every paragraph and list item linked or reviewed; leads for MH-2584 in documentation/leads/mh-2578-enforcement.md.
 - 2026-12-27 · MH-2576 · RS Zakon o privrednim društvima, čl. 179 to 446 (joint-stock company, liquidation, connected companies, reorganisation, dissenting shareholders, fines): 1423 norms, every paragraph and list item; the law is now complete (2214); leads for MH-83 in corpus/notes/rs--finance.md
 - 2026-12-27 · MH-2583 · Certify tax batch 3: BIH-3840 (collected written-off receivables of a bank) and BIH-3842 (90 days for the depreciation rulebook) proved; BIH-3841 (final withholding tax and permanent establishment) and BIH-3843 (resident and non-resident) rejected in Lean
 - 2026-12-27 · MH-89 · Searched the state and Brčko laws on civil procedure, each whole within itself and against the laws that lean on it: 4 candidates (BIH-3844 to 3847, one a gap), twins of the FBiH findings BIH-3332 to 3334; four schedules (small claims, appeal periods) with no collision; certify batch MH-90; search of the enforcement laws filed as MH-2584
