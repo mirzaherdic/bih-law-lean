@@ -3,7 +3,7 @@
   "title": "Holding people found at a crime scene for up to six hours so that they give statements (FBiH Zakon o krivičnom postupku čl. 235 st. 1) vs the closed list of grounds for depriving a person of liberty (European Convention čl. 5 st. 1)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima i u skladu sa zakonom propisanim postupkom:"
     }
   ],
-  "explanation": "Formalized and proved in MH-2371 (BihLaw.Findings.Bih3369.conflict : GenuineConflict), if the holding is found to be a deprivation of liberty (open term) and on the reading that no legal duty is left which it could enforce. Who: police officers at the scene of a crime. Witness: a passer-by who is not suspected of anything and has given their name is kept at the scene for five hours, not free to leave, until statements can be taken. Čl. 235 st. 1 gives the officer the right to hold them; the Convention forbids any deprivation of liberty outside its closed list. Doubts and how they were decided. (1) Deprivation of liberty or only a restriction of movement: it depends on type, duration, effects and manner (Iliya Stefanov v. Bulgaria, 65755/01, 22 May 2008, § 71); a short time does not exclude it (Guide on Article 5, 28 February 2025, § 12). Left to the court as an open term (no_collision_if_not_deprived). (2) Point b, the main doubt: it needs a specific and concrete duty not yet fulfilled (Guide §§ 73, 75; Bereza v. Ukraine, 67800/12, §§ 23, 28), and domestic law gives its content (Guide § 74). Against the finding: in Iliya Stefanov (§§ 73-75) the Court accepted about five hours in a police station for taking a witness's statement. But there the law obliged witnesses to appear and to remain at the disposal of the authorities (§ 73); in the Federation čl. 234 st. 2 frees everyone from giving the police a statement, except personal data, only the prosecutor or the court summons a witness (čl. 95 st. 2), and čl. 235 states a right of the officer, not a duty of the person. If the right to hold implies a duty to stay that satisfies point b, nothing collides (no_collision_if_staying_is_duty). (3) The officer 'ima pravo', so one who holds only suspects or people who refuse their personal data breaks neither rule (no_collision_if_ground): a permission against a prohibition. The Covenant (čl. 9 st. 1) forbids only arbitrary arrest and leaves the grounds to the law, so it is not relied on. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2; convention_prevails); that names the rule to apply, but the law still commands the opposite. Text of the Convention: an unofficial Bosnian translation; the cited words were compared with the Court's English text. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md.",
+  "explanation": "Formalized and proved in MH-2371 (BihLaw.Findings.Bih3369.conflict : GenuineConflict), if the holding is found to be a deprivation of liberty (open term) and if the officer's right to hold is not itself a duty of the person which point b lets the state enforce (open term since MH-2489). Who: police officers at the scene of a crime. Witness: a passer-by who is not suspected of anything and has given their name is kept at the scene for five hours, not free to leave, until statements can be taken. Čl. 235 st. 1 gives the officer the right to hold them; the Convention forbids any deprivation of liberty outside its closed list. Doubts and how they were decided. (1) Deprivation of liberty or only a restriction of movement: it depends on type, duration, effects and manner (Iliya Stefanov v. Bulgaria, 65755/01, 22 May 2008, § 71); a short time does not exclude it (Guide on Article 5, 28 February 2025, § 12). Left to the court as an open term (no_collision_if_not_deprived). (2) Point b, the main doubt: it needs a specific and concrete duty not yet fulfilled (Guide §§ 73, 75; Bereza v. Ukraine, 67800/12, §§ 23, 28), and domestic law gives its content (Guide § 74). Against the finding: in Iliya Stefanov (§§ 73-75) the Court accepted about five hours in a police station for taking a witness's statement. But there the law obliged witnesses to appear and to remain at the disposal of the authorities (§ 73); in the Federation čl. 234 st. 2 frees everyone from giving the police a statement, except personal data, only the prosecutor or the court summons a witness (čl. 95 st. 2), and čl. 235 states a right of the officer, not a duty of the person. If the right to hold implies a duty to stay that satisfies point b, nothing collides (no_collision_if_staying_is_duty). (3) The officer 'ima pravo', so one who holds only suspects or people who refuse their personal data breaks neither rule (no_collision_if_ground): a permission against a prohibition. The Covenant (čl. 9 st. 1) forbids only arbitrary arrest and leaves the grounds to the law, so it is not relied on. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2; convention_prevails); that names the rule to apply, but the law still commands the opposite. Text of the Convention: an unofficial Bosnian translation; the cited words were compared with the Court's English text. Leads: documentation/leads/mh-2084-treaties-criminal-procedure.md. Cross-check (MH-2489, BihLaw.Findings.Bih3369CrossCheck.conflict, GenuineConflict), written from the claim and corpus/ and committed before the first module and this explanation were opened, proves the same conflict on the same conditions: a person found at the scene who can give information, held at most six hours for a statement, not a suspect, personal data given, the holding a deprivation of liberty (the same open term). On the main doubt, point b, it came to the same reading by itself, from the same words of čl. 234 st. 2: there is no duty to make a statement that the holding could secure. Whether the right to hold is itself such a duty is, however, for a court to say, and Iliya Stefanov is near enough to leave it open. The first module had it as a reading; it is now an open term there (stayingIsDuty), listed in open_terms, and the theorem supposes that it is not met. In the second module it is part of the witness, for whom no ground of the list is met. Differences, none of which removes the conflict: (1) the first puts the length and purpose of the holding into the situation and asks whether to hold, the second puts them into the conduct, with the duty to inform the prosecutor; (2) the first writes points a to f as exceptions, the second as part of the duty; (3) witnesses: five hours in the first, six in the second.",
   "found_in": "MH-2084",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3369",
-    "theorem": "BihLaw.Findings.Bih3369.conflict"
+    "theorem": "BihLaw.Findings.Bih3369.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3369CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3369CrossCheck.conflict",
+      "issue": "MH-2489"
+    }
   },
   "open_terms": [
     {
@@ -47,6 +52,12 @@
       "article": "čl. 5 st. 1",
       "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
       "why": "it depends on the type, duration, effects and manner of the holding; the text gives no measure"
+    },
+    {
+      "term": "obaveze propisane zakonom",
+      "article": "čl. 5 st. 1 tač. b",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "ZKP čl. 235 gives the officer a right and names no duty of the person; the Convention does not say whether such a right is enough; the conflict holds only if it is not"
     }
   ]
 }
