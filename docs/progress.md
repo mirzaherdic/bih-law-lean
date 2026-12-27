@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2423 · Cross-check: BIH-3291 to BIH-3295 (labour law of Zapadnohercegovački kanton against the federal one) certified; BIH-3294 on the stated reading of 'može', BIH-3292 and 3293 conditional on open terms
 - 2026-12-27 · MH-2420 · Cross-check: BIH-3313 and BIH-3314 certified; BIH-3312 (lex specialis depends on how ZKP čl. 19 is divided) and BIH-3315 (depends on the HNK decree, BIH-1392) proved twice but stay candidates
 - 2026-12-27 · MH-2422 · Certify batch, constitution of Unsko-sanski kanton: BIH-3462, 3463 (judges' immunity and detention), 3464 (seats of a list), 3467 (councillors' immunity) proved once; BIH-3461 rejected (a missing 'ne' that the article itself corrects). The other nine candidates went to batches 2 and 3
 - 2026-12-27 · MH-2421 · Cross-check: BIH-3299, 3300 (narrowed to tač. b), 3301, 3310 certified; BIH-3311 stays a candidate ('pokrenut' names no day, so ZKP čl. 19 may set it)
