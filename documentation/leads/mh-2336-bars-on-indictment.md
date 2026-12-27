@@ -5,6 +5,13 @@ The common question (is a bar a 'ograničenje određenih prava' in the sense of 
 was not finished when this search was made. **If it answers no**, the bars fall together: all candidates below except BIH-3451 (taking of weapons an owner already
 has) and BIH-3460 (removal of a notary in office).
 
+**Batch 1 (MH-2432)**: BIH-3424, 3435, 3439, 3452, 3457, 3451 and 3460 proved once, on the common reading (yes, MH-2333). Shared parts for the civil service in `BihLaw/Findings/Bih3424.lean`.
+
+- **'Ne vodi se krivični postupak'** names no stage, so čl. 19 can be read as giving the first day of the bar, and then nothing collides (`no_collision_if_zkp_sets_the_day`, usable for the other batches). Not taken, but open:
+  BIH-3424, 3435, 3439, 3452. It is stronger against BIH-3451 ('u slučaju pokretanja', the words of čl. 19). BIH-3457 (confirmed indictment) and BIH-3460 (filed indictment) name the stage and are free of it.
+- **K10**: if the least measure of two years limits the proceedings too, only heavier offences before the indictment is confirmed are left.
+- **Notaries**: the entry into force (28. 9. 2002) counts, not the first day of application, so the law is the earlier one. As in BIH-3312, the later ZKP settles the pair if the times of čl. 19 are conditions.
+
 ## Candidates
 
 | Id | Order | Provision | Who |
