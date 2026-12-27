@@ -230,6 +230,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o parničnom postupku: norms of čl. 130 to 267 (MH-2625) | `notes/rs--civil-procedure.md` |
 | Zakon o parničnom postupku: norms of čl. 268 to 382b (MH-2626) | `notes/rs--civil-procedure.md` |
 | Zakon o parničnom postupku: norms of čl. 383 to 461 (MH-2627) | `notes/rs--civil-procedure.md` |
+| Zakon o izvršnom postupku: norms of čl. 116 to 233 (MH-2630) | `notes/rs--civil-procedure.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
 | Decrees on state aid (MH-2207) | `notes/rs--finance.md` |

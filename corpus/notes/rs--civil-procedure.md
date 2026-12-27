@@ -69,3 +69,24 @@ Act: `rs/zakon-o-parnicnom-postupku`
   - čl. 433k st. 1 gives the court its inquiry powers only where the parties have minor common or adopted children, also in disputes on paternity, where that is what is disputed;
   - čl. 460 cites čl. 217 st. 3 for a time limit that stands in st. 4 since 61/13 (transitional, spent);
   - čl. 413 lists the penalties whose appeal does not stay enforcement without čl. 409 (as in the FBiH law).
+
+## Zakon o izvršnom postupku: norms of čl. 116 to 233 (MH-2630)
+
+Act: `rs/zakon-o-izvrsnom-postupku` (the text and its sources: `corpus/notes/rs.md`, MH-2617)
+
+- **Norms**: 374, every paragraph and list item of enforcement on movables, claims, wages, accounts and shares, of non-monetary claims and of the final provisions. The wording started from the parallel FBiH law (MH-2577); every provision was
+  read against the RS text and its numbers, bodies and references taken from it. Conventions: those of the FBiH law, with `Central Register of Securities (Centralni registar hartija od vrijednosti)`.
+- **'Ovog zakona' of an amending law** (čl. 166 st. 8, 203 st. 4, 229a st. 1): a condition names the amending law, and `refs` the provisions its articles inserted (čl. 23 st. 2 and 31 st. 4 for čl. 203; čl. 7 and 166 st. 7 for čl. 229a). Čl. 231 has its norm with a condition that čl. 231a postpones it.
+- **Differs from the Federation**:
+  - čl. 125: after a failed seizure the creditor has three months to propose another; there 30 days to give an address or another object;
+  - čl. 131 st. 4: at the second auction not below one third of the valued price; there no limit at the second auction, one third for direct agreement (st. 6);
+  - čl. 129a: a conclusion on sale also for movables;
+  - čl. 138: the half also covers social assistance, child allowance and scholarships, which the FBiH čl. 138a exempts; no rule on the minimum pension or on budgets. Budget money is in čl. 166 st. 7 and 8 (119/26);
+  - čl. 166 st. 2, 3: a proxy needs no special power of attorney; čl. 203 st. 4 (enforcement also abroad) has no counterpart;
+  - čl. 226 to 228 (handing over of a child) and 229a, 231a (claims from 1992 to 1996) have no counterpart; the FBiH čl. 117a, 117b, 137a, 137b and 187a have none here.
+- **Leads, read but not searched or decided**:
+  - čl. 197 st. 4 sends to 'glave XVII' for enforcement on a claim to things, which is chapter XIII (the same slip in the FBiH law);
+  - čl. 166 st. 7 takes money for work of general interest out of 'this Article' only, while čl. 167 to 175 also enforce on accounts;
+  - čl. 119 st. 1 (the decision handed over just before the seizure, as a rule), st. 3 (the court may have it served before) and st. 4 (seizure after service only exceptionally);
+  - čl. 131 st. 1 applies čl. 89 st. 2 (half of the value at the first hearing) to movables, and čl. 131 st. 5 speaks of a sale by direct agreement for which čl. 131 sets no lowest price;
+  - čl. 231 and 231a: whether the special laws that end the postponement were passed.

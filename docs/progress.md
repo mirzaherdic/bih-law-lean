@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2630 · Norms of the RS Zakon o izvršnom postupku, čl. 116 to 233: 374, every paragraph and list item linked (part 1, čl. 1 to 115: MH-2629)
 - 2026-12-27 · MH-2636 · Execution of sanctions, batch 3: BIH-3933, 3943, 3944, 3945 proved once; BIH-3935 rejected (the later execution law prevails). State čl. 201 and 234 dated to 100/13; 3943 and 3944 narrowed to transfers, 3945 to the proceeds of forfeited objects
 - 2026-12-27 · MH-2634 · Certify execution of sanctions, batch 1: BIH-3934 (state čl. 174 st. 2, eight years) and BIH-3936 (RS čl. 142, ten years) proved once; BIH-3937, 3938, 3939 rejected with theorems
 - 2026-12-27 · MH-2635 · Execution of sanctions, batch 2: BIH-3940 (director's control of letters and calls) and BIH-3941 (home search for an escaped misdemeanour prisoner) proved once against the RS Constitution; BIH-3942 (transfer without appeal) rejected, two remedies remain
