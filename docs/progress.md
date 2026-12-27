@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2521 · Cross-check of the weapons laws: BIH-3456 certified for TK čl. 50 st. 2 only (weapon taken 'odmah'); BIH-3429, 3438, 3448, 3450 proved twice, stay candidates (the bar names no day)
 - 2026-12-27 · MH-2511 · Cross-check of BIH-3513, 3514, 3517, 3518 (constitution of Bosansko-podrinjski kanton): all four certified; differences in their explanations
 - 2026-12-27 · MH-2518 · Cross-check of BIH-3428, 3431, 3433, 3434, 3436 (police boards and complaints offices): all five proved twice on the literal reading and stay candidates, because 'ne vodi se krivični postupak' names no day and ZKP čl. 19 can be read as giving it
 - 2026-12-27 · MH-2519 · Cross-check of BIH-3440, BIH-3444, BIH-3454 (police boards, bars because of criminal proceedings): BIH-3440 certified (the act names the confirmed indictment); BIH-3444 and BIH-3454 proved twice but stay candidates, since they name no day and čl. 19 of the ZKP can be read as giving it

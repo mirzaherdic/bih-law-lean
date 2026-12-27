@@ -107,6 +107,8 @@ the same control.
   first day) is open there too and is proved as a control. In TK čl. 50 st. 2 takes the weapon 'odmah', which names the time.
 - **Withdrawals added**, which stay on the narrow reading of čl. 19 (only rights already held): USK čl. 21, 48; ZDK čl. 23, 37; K10 čl. 21, 48; Posavina čl. 20; BPK čl. 25, 50; HNK čl. 21, 46; SBK čl. 22; TK čl. 22, 48, 50.
   Not claimed: Posavina čl. 42 (st. 2 weighs milder cases), SBK čl. 46 (BIH-3451).
+- **Cross-check (MH-2521)**: BIH-3456 certified for TK čl. 50 st. 2 only ('odmah' names the time); its refusal and withdrawals (čl. 10, 22, 48) are taken out. BIH-3429, 3438, 3448 and 3450 are proved twice on the
+  literal reading and stay candidates: 'ne vodi se' names no day, so čl. 19 can be read as giving it (`no_conflict_if_zkp_sets_the_day` in each cross-check module). The withdrawals only refer to that condition and share the doubt.
 
 ## Federal laws
 

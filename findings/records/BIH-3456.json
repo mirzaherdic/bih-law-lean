@@ -1,47 +1,11 @@
 {
   "id": "BIH-3456",
-  "title": "Person in Tuzlanski kanton charged with an offence punishable by up to five years: approval to acquire a weapon refused, and an approval or weapon already held taken away, once criminal proceedings run (Zakon o oružju i municiji čl. 10 st. 2 tač. d, čl. 22 st. 3, čl. 48 st. 2, čl. 50 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "title": "Owner of a weapon in Tuzlanski kanton charged with an offence punishable by up to five years: weapon and papers are taken at once, before the criminal proceedings end (Zakon o oružju i municiji čl. 50 st. 2, čl. 10 st. 2 tač. d) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
-    {
-      "jurisdiction": "canton:Tuzlanski",
-      "rank": "law",
-      "act": "Zakon o oružju i municiji",
-      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
-      "article": "čl. 10 st. 2 tač. d",
-      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
-      "quote": "da nije osuđivana za kazneno djelo ili da se protiv iste osobe ne vodi kazneni postupak"
-    },
-    {
-      "jurisdiction": "canton:Tuzlanski",
-      "rank": "law",
-      "act": "Zakon o oružju i municiji",
-      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
-      "article": "čl. 10 st. 1",
-      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
-      "quote": "Nadležna policijska uprava izdat će fizičkoj osobi odobrenje za nabavljanje i posjedovanje vatrenog oružja i bitnih dijelova kategorije B ukoliko ispunjava opće i posebne uvjete iz stavaka (2) i (3) ovog članka."
-    },
-    {
-      "jurisdiction": "canton:Tuzlanski",
-      "rank": "law",
-      "act": "Zakon o oružju i municiji",
-      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
-      "article": "čl. 22 st. 3",
-      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
-      "quote": "Odobrenje iz stavka (1) ovog članka, će se ukinuti ako fizička osoba prestane ispunjavati uvjete iz članka 10. ovog zakona"
-    },
-    {
-      "jurisdiction": "canton:Tuzlanski",
-      "rank": "law",
-      "act": "Zakon o oružju i municiji",
-      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
-      "article": "čl. 48 st. 2",
-      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
-      "quote": "Vatreno oružje, bitni dijelovi, municija i isprave o oružju oduzimaju se od vlasnika oružja ako prestane ispunjavati uvjete iz članka 10."
-    },
     {
       "jurisdiction": "canton:Tuzlanski",
       "rank": "law",
@@ -50,6 +14,15 @@
       "article": "čl. 50 st. 2",
       "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
       "quote": "Oružje, bitni dijelovi, municija i isprave o oružju će se privremeno oduzeti odmah i prije okončanja upravnog, prekršajnog ili kaznenog postupka za kaznena djela i prekršaje iz članka 10. stavak (2) točke d) i e) ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o oružju i municiji",
+      "gazette": "Službene novine Tuzlanskog kantona 3/25, 10/26",
+      "article": "čl. 10 st. 2 tač. d",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/Zakoni-i-propisi-Uprava-policije/Zakon%20o%20oruzju%20i%20municiji%20TK.pdf",
+      "quote": "da nije osuđivana za kazneno djelo ili da se protiv iste osobe ne vodi kazneni postupak"
     },
     {
       "jurisdiction": "fbih",
@@ -70,11 +43,16 @@
       "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
     }
   ],
-  "explanation": "Who: the competent police body. Proved in Lean in MH-2436 (Bih3456.conflict, GenuineConflict). First case (conflict): the indictment of a person who applies for the approval is confirmed for a grave bodily injury by negligence (Krivični zakon FBiH, KZ, čl. 172 st. 5, up to three years), not in traffic; there is no detention, no ban by a court, no judgment and no other ground against the person. The approval is given only to a person against whom no criminal proceedings are conducted; only some negligent traffic offences are left out, so it has to be refused. Second case, added in MH-2436: the same indictment of a person who already has the approval (čl. 22 st. 3, conflict_approval_withdrawn) or the weapon and its document (čl. 48 st. 2, conflict_weapon_taken); the act takes them away on the same condition. Čl. 50 st. 2 also has the weapon taken 'odmah i prije okončanja' of proceedings for the same offences (conflict_weapon_taken_at_once). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars (MH-1947, confirmed in MH-2333; module Bih3299): not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. KZ čl. 121 st. 1 uses the word so: convicted persons 'mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude', so a right still to be acquired can be 'ograničeno'; KZ čl. 118 st. 2 lists bans on permits under 'zabrana sticanja određenih prava'; čl. 19 names no kind of right and leaves the prescribing to other acts. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking only of rights a person already has; then the first case falls (Bih3429.no_conflict_applicant_on_narrow_reading) and the second stays (conflict_withdrawal_on_narrow_reading); or the bar as a condition of the permit outside čl. 19, or čl. 19 as not reaching cantonal laws on such matters; then nothing collides (Bih3299.no_conflict_if_outside) and both cases fall. (2) The bar closes only the ground 'because of the proceedings': a refusal on another ground, also a final judgment, honours both laws (Bih3299.no_collision_with_other_ground), so the witness meets every other condition; an offence of negligence does not itself point to misuse of a weapon. (3) The bar may be seen as a measure of public safety and not as a consequence of the proceedings; but the act has a separate ground for persons who may misuse a weapon, which weighs the circumstances, while this one weighs nothing. (4) The weakest point: the act names no stage and no day ('ne vodi se'). Čl. 19 can be read as giving the first day of such a consequence; then the two laws complete each other and nothing collides (Bih3429.no_conflict_if_zkp_sets_the_day). BIH-3311 stays a candidate for that reason (MH-2421). For the conflict: the condition is a fact of the day of the decision, proved by a certificate of the court not older than 30 days (čl. 11 st. 6). In čl. 50 st. 2 the act names the time itself ('odmah'), so there this way out is not open; the paragraph is long, and its last words ('ili su učinjene vjerojatnim') may ask that the facts be made probable, which a confirmed indictment meets. The words do not decide it. 'Ili' ('nije osuđivan … ili da se … ne vodi') is read as asking for both conditions, decided once for USK, Kanton 10, HNK and TK (module Bih3429): čl. 11 st. 6 has both established for every applicant, and as true alternatives the point would admit a convicted person against whom nothing runs. Read so, a person never convicted would meet it and nothing would collide (Bih3429.no_conflict_if_either_condition_suffices). Persons and weapons of čl. 4 st. 3 and, for the application, the case of čl. 11 st. 9 (a further weapon on a valid weapon list) are exceptions. Detention and a court's ban on duties are left to the ZKP's own rules (written as an exception of čl. 19). For offences punishable by more than five years the laws agree once the indictment is confirmed (Bih3299.no_collision_heavier_confirmed). Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
+  "explanation": "Who: the competent police body. Proved in Lean in MH-2436 (Bih3456.conflict_weapon_taken_at_once, GenuineConflict). Witness: the indictment of a person who has a registered weapon and its document is confirmed for a grave bodily injury by negligence (Krivični zakon FBiH, KZ, čl. 172 st. 5, up to three years), not in traffic; there is no detention, no ban by a court, no judgment and no other ground against the person, and the weapon has nothing to do with the offence. Čl. 50 st. 2 has the weapon and its document taken 'odmah i prije okončanja … kaznenog postupka za kaznena djela … iz članka 10. stavak (2) točke d)', that is, for every offence but some negligent traffic offences. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars (MH-1947, confirmed in MH-2333; module Bih3299): not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. KZ čl. 121 st. 1 uses the word so: convicted persons 'mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude', so a right still to be acquired can be 'ograničeno'; KZ čl. 118 st. 2 lists bans on permits under 'zabrana sticanja određenih prava'; čl. 19 names no kind of right and leaves the prescribing to other acts. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as not reaching cantonal laws on such matters, or the taking as a measure of public safety and not a consequence of the proceedings; then nothing collides (Bih3299.no_conflict_if_outside). Against it: the same paragraph has separate grounds for danger, public safety and urgency, which weigh the circumstances, while this one asks only for the proceedings and the offence. Whether čl. 19 covers rights still to be acquired does not matter here: the owner already has the weapon. (2) The article names the time itself ('odmah'), so čl. 19 cannot be read as supplying the first day, as for the suspensions 'odmah' in BIH-2675 and 2681. 'I prije okončanja' alone would leave that open, since a judgment that is not final also comes before the end; 'odmah' does not. (3) The taking is temporary; it still keeps the weapon from its owner for the time of the proceedings, and čl. 19 makes no difference by duration. (4) The closing words 'a postojanje činjenica na kojima se zasniva rješenje je utvrđeno ili su učinjene vjerojatnim' are read as a condition of every case of the paragraph; a confirmed indictment meets it (ZKP čl. 243 st. 3, 'osnovana sumnja'). (5) A taking on another ground honours both laws (Bih3299.no_collision_with_other_ground): danger of misuse, čl. 50 st. 1 (a weapon linked to the offence), a final judgment, or the ZKP's own taking of objects (čl. 79). The witness has none. Weapons under čl. 4 st. 3 (armed forces, police and other bodies) are an exception. Detention and a court's ban on duties are left to the ZKP's own rules (written as an exception of čl. 19). For offences punishable by more than five years the laws agree once the indictment is confirmed (Bih3299.no_collision_heavier_confirmed). Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md. Cross-check (MH-2521, Bih3456CrossCheck.conflict_temporary): written and built before the first module and this explanation were opened, and unchanged since except for controls added in the comparison; the commit itself came just after the opening, because the first attempt to commit had failed unnoticed. Proves the same conflict on the same article: an owner of a weapon, proceedings running for an offence of tač. d, the same exception of čl. 4 st. 3, the same moments of čl. 19 and no priority rule between the two legal orders; each module's witness is a case of the other. Certified for čl. 50 st. 2 only; the claim is narrowed to it in the comparison. The refusal of the approval (čl. 10 st. 2 tač. d, čl. 23) and the withdrawals of čl. 22 st. 3 and čl. 48 st. 2 were part of it; both modules prove them too on the literal reading (Bih3456.conflict, conflict_approval_withdrawn, conflict_weapon_taken; Bih3456CrossCheck.conflict_refusal, conflict, conflict_weapon). But they name no day, so čl. 19 can be read as giving it, and then nothing collides (Bih3456CrossCheck.no_conflict_if_zkp_sets_the_day); the words do not decide this, as in BIH-3429 and 3311, so they are not certified. Differences, none of which changes the result: (a) The second writes the closing words on the facts as a condition; the first had left them out, and its text now says why the witness meets them. (b) The first lets the police name another ground, the second makes the absence of one a condition of čl. 19; the cases that collide are the same. (c) The first names detention and the court's ban (ZKP čl. 140a) as the ZKP's own rules; the second models no such measure. The first is more complete; neither witness has one. (d) The second writes out the traffic exception (negligence and bodily injury or material damage), the FBiH ZKP (čl. 1) and fines as the main punishment; the first has these in its situation type. Both sessions read the taking as a restriction of rights tied to the proceedings (doubt 1), an inference from čl. 19, not its words; KZ čl. 118 st. 1 tač. c names the taking of permits as the loss of a right.",
   "found_in": "MH-2336",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3456",
-    "theorem": "BihLaw.Findings.Bih3456.conflict"
+    "theorem": "BihLaw.Findings.Bih3456.conflict_weapon_taken_at_once",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3456CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3456CrossCheck.conflict_temporary",
+      "issue": "MH-2521"
+    }
   }
 }

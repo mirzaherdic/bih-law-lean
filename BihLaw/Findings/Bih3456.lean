@@ -1,7 +1,10 @@
 import BihLaw.Findings.Bih3429
 
 /-!
-# BIH-3456: Person in Tuzlanski kanton charged with an offence punishable by up to five years: approval to acquire a weapon refused, and an approval or weapon already held taken away, once criminal proceedings run (Zakon o oružju i municiji čl. 10 st. 2 tač. d, čl. 22 st. 3, čl. 48 st. 2, čl. 50 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+# BIH-3456: Owner of a weapon in Tuzlanski kanton charged with an offence punishable by up to five years: weapon and papers are taken at once, before the criminal proceedings end (Zakon o oružju i municiji čl. 50 st. 2, čl. 10 st. 2 tač. d) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+
+**Narrowed in the cross-check (MH-2521)** to čl. 50 st. 2 (`conflict_weapon_taken_at_once`). The refusal and the withdrawals under čl. 22 and 48
+(`conflict`, `conflict_approval_withdrawn`, `conflict_weapon_taken`) name no day, so čl. 19 can be read as giving it; they are not part of the finding.
 
 Formalized in MH-2436. Cantonal act: Zakon o oružju i municiji (Službene novine Tuzlanskog kantona 3/25, 10/26). Federal act: Zakon o krivičnom
 postupku Federacije Bosne i Hercegovine ("ZKP", Službene novine Federacije BiH 35/03 to 74/20), an unofficial consolidation in `corpus/`.
@@ -63,7 +66,8 @@ def approvalWithdrawn : Norm Person Decision := bar (tk "čl. 22 st. 3") (Holder
 /-- čl. 48 st. 2. Conditions: a person who has the weapon and its document; the case the point excludes has come about. -/
 def weaponTaken : Norm Person Decision := bar (tk "čl. 48 st. 2") (Holder RunningNotTraffic) [service (tk "čl. 4 st. 3")]
 
-/-- čl. 50 st. 2. Conditions: a person who has the weapon; proceedings for an offence of čl. 10 st. 2 tač. d are not ended. The other cases of the paragraph (misdemeanours, danger, urgency) are left out. -/
+/-- čl. 50 st. 2. Conditions: a person who has the weapon; proceedings for an offence of čl. 10 st. 2 tač. d are not ended. The other cases of the paragraph (misdemeanours, danger, urgency) are left out.
+The closing words 'a postojanje činjenica na kojima se zasniva rješenje je utvrđeno ili su učinjene vjerojatnim' are met by the witness: an indictment is confirmed only on 'osnovana sumnja' (ZKP čl. 243 st. 3). -/
 def weaponTakenAtOnce : Norm Person Decision := bar (tk "čl. 50 st. 2") (Holder OnlyRunningNotTraffic) [service (tk "čl. 4 st. 3")]
 
 /-- The witness in words: the indictment of a person who applies for the approval is confirmed for a grave bodily injury by negligence, punishable by up to three years, not in traffic. There is no detention, no ban by the
