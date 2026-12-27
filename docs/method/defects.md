@@ -62,7 +62,7 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     record it once, as `impossible_duty` of that norm, not as `duty_conflict`s with arbitrary partners.
   - Reject a candidate with a theorem where you can: `¬ DeadRule n` (`not_deadRule_of_scope`, a situation that
     meets the conditions) or `¬ ImpossibleDuty n` (`not_impossibleDuty_of_meetable`).
-  - **Before a dead rule, read the act's definitions of the terms its conditions use**: they may separate two articles whose words run together (MH-2447, BIH-3690, 3694, rejected: 'organizacioni dio' for the
+  - **Before a dead rule, read the act's definitions of the terms its conditions use**: they may separate two articles whose words run together (MH-2447, BIH-3690, 3694 and MH-2478, BIH-3795, rejected: 'organizacioni dio' for the
     centre of business in one article and for a unit in the next).
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).

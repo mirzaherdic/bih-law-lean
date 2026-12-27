@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2478 · BIH-3794 (reporting and examination hearings) and BIH-3795 (second international jurisdiction) of the RS bankruptcy law rejected with theorems, as their FBiH and Brčko twins; no cross-check needed
 - 2026-12-27 · MH-2475 · Constitutions, terms, pay and budget: BIH-3746, 3747, 3752 proved once; BIH-3745, 3751 rejected
 - 2026-12-27 · MH-2477 · State election law: BIH-3778, 3783, 3789, 3790, 3791 proved once; BIH-3779, 3781, 3782 rejected with theorems; BIH-3799, 3800 rejected as duplicates of 3790, 3791
 - 2026-12-27 · MH-2476 · BIH-3753 proved once (administrative disputes decided without the public; rests on the open term 'izuzetne situacije'); BIH-3754 rejected (two last days never clash; 'mjesec dana' read as a calendar month) and BIH-3755 rejected (one empty item of a list is no dead rule)

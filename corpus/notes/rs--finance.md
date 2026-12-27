@@ -30,6 +30,8 @@ Acts: `rs/zakon-o-stecaju`, `rs/zakon-o-likvidacionom-postupku`
   čl. 6 tač. 4 and 10 (liquidations laid down by other laws) covered them.
 - **Decided in MH-2461**: bankruptcy law čl. 126 st. 5 (BIH-3710) and liquidation law čl. 26 st. 5 (BIH-3712) proved once; 'okončanje' of a procedure is its end by the ruling of čl. 48, not the end of the sale. Liquidation law čl. 24 st. 2 tač. 2 to 4
   (BIH-3711) rejected: the certificates follow the official record, also when tax is owed (tax procedure law čl. 17), and the Tax Administration must give a court the data (čl. 4 st. 3 tač. 2).
+- **Decided in MH-2478**: bankruptcy law čl. 101 st. 2 and 5 (BIH-3794) rejected: st. 5 is the narrower rule, and čl. 221 has the same pair. Čl. 256 st. 1 (BIH-3795) rejected: čl. 15 tač. 27 and 28 make čl. 255 the
+  jurisdiction at the centre of business and čl. 256 the one at a unit. Both as in the FBiH and Brčko laws (`corpus/notes/fbih--insolvency.md`).
 
 ## Decrees on state aid (MH-2207)
 

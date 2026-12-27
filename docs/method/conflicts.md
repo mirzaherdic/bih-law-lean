@@ -110,7 +110,7 @@ RS Zakon o stvarnim pravima (124/08) against čl. 966 to 996 of the Zakon o obli
 
 ## A ban and a permission for one of its cases, in one article
 
-'Ne može se održati prije …, niti 15 dana od …', and further on 'mogu se održati istovremeno' (Zakon o stečaju čl. 106 st. 2, 5; MH-2446, BIH-3687, 3691, rejected): if every case of the permission is a case of the ban, the permission would
+'Ne može se održati prije …, niti 15 dana od …', and further on 'mogu se održati istovremeno' (Zakon o stečaju čl. 106 st. 2, 5; MH-2446, BIH-3687, 3691, rejected; RS čl. 101 st. 2, 5; MH-2478, BIH-3794, rejected): if every case of the permission is a case of the ban, the permission would
 never apply unless it is the exception. It is the narrower rule and prevails (`Settled`), provided the ban keeps other cases. An inference: say so, and prove the side-by-side reading as a control.
 
 ## A fixed ban against a treaty freedom with limits

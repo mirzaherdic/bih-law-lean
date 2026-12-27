@@ -3890,6 +3890,8 @@ import BihLaw.Findings.Bih3783
 import BihLaw.Findings.Bih3789
 import BihLaw.Findings.Bih3790
 import BihLaw.Findings.Bih3791
+import BihLaw.Findings.Bih3794
+import BihLaw.Findings.Bih3795
 import BihLaw.Findings.Bih3828
 
 /-!
