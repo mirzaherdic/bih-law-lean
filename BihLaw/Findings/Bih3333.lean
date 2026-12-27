@@ -26,6 +26,10 @@ submission, but only on one not sent back. The conditions cross, also for the de
 taken as one rule with both its limbs, and tač. 8 is cut down to the defects of čl. 336, is tač. 8 narrower (`settled_if_limbs_joined`). The limbs
 are different facts with different consequences, so they are compared one by one.
 
+**The proviso at the hearings** (added in the cross-check, MH-2484). Čl. 79 st. 2 and 98 st. 1 have the court act under čl. 67 'ako odredbama ovog zakona nije
+drugačije određeno' ('predviđeno'). They speak of the hearings; čl. 67 st. 1 itself, on the preliminary examination, has no such words, and that is where an
+incomplete claim is dealt with (čl. 69: only a complete claim is served). So it is an exception for the hearings alone (`no_collision_at_hearing`).
+
 **It matters.** A withdrawal undoes the interruption of limitation (Zakon o obligacionim odnosima čl. 389 st. 1); after a rejection a new claim within
 three months keeps it (čl. 390 st. 1).
 
@@ -68,6 +72,8 @@ structure Submission where
   /-- The court returned it, or called for the defect to be removed, with a time limit, which has passed. -/
   limitPassed : Bool
   response : Response
+  /-- Decided only at the preparatory or the main hearing (čl. 79 st. 2, 98 st. 1), not on the preliminary examination (čl. 67). -/
+  atHearing : Bool
   deriving DecidableEq, Repr
 
 inductive Outcome where
@@ -92,28 +98,35 @@ def deemedWithdrawn : Norm Submission Outcome :=
     exceptions := [appealScheme]
     deontic := .duty fun _ o => o = .withdrawn }
 
+/-- Čl. 79 st. 2 and 98 st. 1: at the hearings the court acts under čl. 67 'ako odredbama ovog zakona nije drugačije određeno' ('predviđeno'). Čl. 336 st. 3
+provides otherwise for a claim not sent back. -/
+def hearingProviso : Exception Submission :=
+  { source := zpp "čl. 79 st. 2, 98 st. 1", holds := fun s => s.atHearing = true ∧ s.defect = .incomplete ∧ s.response = .nothing }
+
 /-- Čl. 67 st. 1 tač. 8 with čl. 66 (quoted above), for the defects in `defects`. Conditions encoded: a claim; a defect of čl. 66; the court's time
 limit has passed; the defect was not removed. Compliant: a ruling rejects the claim. -/
 def rejectedFor (defects : Defect → Prop) : Norm Submission Outcome :=
   { source := zpp "čl. 67 st. 1 tač. 8"
     enacted := 20031105
     scope := fun s => s.kind = .claim ∧ defects s.defect ∧ s.limitPassed = true ∧ s.response ≠ .corrected
+    exceptions := [hearingProviso]
     deontic := .duty fun _ o => o = .rejected }
 
 /-- Tač. 8 as written: every defect of čl. 66. -/
 def rejected : Norm Submission Outcome := rejectedFor (· ≠ .none)
 
 /-- A claim without the facts it rests on, returned with eight days, never sent back. -/
-def neverSentBack : Submission := ⟨.claim, .incomplete, true, .nothing⟩
+def neverSentBack : Submission := ⟨.claim, .incomplete, true, .nothing, false⟩
 
 theorem genuine {defects : Defect → Prop} (h : defects .incomplete) : GenuineConflict deemedWithdrawn (rejectedFor defects) := by
-  refine ⟨neverSentBack, ⟨⟨⟨rfl, rfl, rfl⟩, ?_⟩, Norm.applies_of_no_exceptions rfl ⟨rfl, h, rfl, fun e => Response.noConfusion e⟩, ?_⟩,
+  refine ⟨neverSentBack, ⟨⟨⟨rfl, rfl, rfl⟩, ?_⟩, ⟨⟨rfl, h, rfl, fun e => Response.noConfusion e⟩, ?_⟩, ?_⟩,
     unsettled_within_act_of_incomparable rfl
-      (not_moreSpecific_of (t := ⟨.answer, .incomplete, true, .nothing⟩) ⟨rfl, rfl, rfl⟩ (fun e => Kind.noConfusion e.1))
-      (not_moreSpecific_of (t := ⟨.claim, .incomplete, true, .uncorrected⟩) ⟨rfl, h, rfl, fun e => Response.noConfusion e⟩
+      (not_moreSpecific_of (t := ⟨.answer, .incomplete, true, .nothing, false⟩) ⟨rfl, rfl, rfl⟩ (fun e => Kind.noConfusion e.1))
+      (not_moreSpecific_of (t := ⟨.claim, .incomplete, true, .uncorrected, false⟩) ⟨rfl, h, rfl, fun e => Response.noConfusion e⟩
         (fun e => Response.noConfusion e.2.2))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
   · simp [deemedWithdrawn, appealScheme, neverSentBack]
+  · simp [rejectedFor, hearingProviso, neverSentBack]
   · intro o ⟨h₁, h₂⟩
     exact Outcome.noConfusion (h₁.symm.trans h₂)
 
@@ -129,6 +142,10 @@ theorem no_collision_if_sent_back (s : Submission) (h : s.response = .uncorrecte
   rintro ⟨⟨⟨_, _, hr⟩, _⟩, _, _⟩
   rw [h] at hr
   cases hr
+
+/-- Control: at the hearings čl. 336 st. 3 goes first, so nothing collides. -/
+theorem no_collision_at_hearing (s : Submission) (h : s.atHearing = true) : ¬ Collide deemedWithdrawn rejected s :=
+  fun hc => hc.2.1.2 hearingProviso (List.Mem.head _) ⟨h, hc.1.1.1, hc.1.1.2.2⟩
 
 /-- The reading not taken: čl. 66 brings in čl. 336 with its st. 3, as an exception of tač. 8 for the claim not sent back. -/
 def rejectedUnlessNotReturned : Norm Submission Outcome :=
@@ -153,7 +170,7 @@ def bothLimbs : Norm Submission Outcome :=
 theorem settled_if_limbs_joined : Settled (rejectedFor (· = .incomplete)) bothLimbs :=
   settled_specialis_within_act rfl rfl rfl
     ⟨fun _ h => ⟨h.2.1, h.2.2.1, h.2.2.2⟩,
-      ⟨.answer, .incomplete, true, .nothing⟩, ⟨rfl, rfl, fun e => Response.noConfusion e⟩, fun e => Kind.noConfusion e.1⟩
+      ⟨.answer, .incomplete, true, .nothing, false⟩, ⟨rfl, rfl, fun e => Response.noConfusion e⟩, fun e => Kind.noConfusion e.1⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 end BihLaw.Findings.Bih3333

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2484 · Cross-check: BIH-3332 (rent claim from enforcement: two exclusive courts) and BIH-3333 (incomplete claim not sent back: withdrawn or rejected) certified; the hearing proviso of čl. 79 and 98 added to the first module of BIH-3333
 - 2026-12-27 · MH-2483 · Cross-check: BIH-3337 (on open terms), BIH-3344 and BIH-3345 certified; second modules prove the same conflict and impossible duties, a control added to the first module of BIH-3337
 - 2026-12-27 · MH-2481 · BIH-3805 to 3809 proved once (Brčko law on entity citizenship 32/09 against the state citizenship law)
 - 2026-12-27 · MH-2480 · BIH-3764, 3766, 3767, 3768, 3769, 3770 proved once (RS Constitution against the state election law); BIH-3765 rejected (60 and 90 days are two last days for one duty)
