@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2472 · BIH-3495 to 3499 proved once (RS Krivični zakonik against bars after a conviction in the laws on the Banking Agency, concessions, banks and labour disputes, and in the secondary-school admission rulebook)
 - 2026-12-27 · MH-2470 · BIH-3479, 3480, 3481, 3482, 3493 proved once (RS Krivični zakonik: protected objects, hunting, electricity, judges)
 - 2026-12-27 · MH-2459 · Brčko family code, batch 2: BIH-3704, 3705, 3706, 3709 proved once; BIH-3708 rejected (settled by lex specialis; residence is another subject)
 - 2026-12-27 · MH-2464 · RS Krivični zakonik, batch 2: BIH-3492, 3530, 3531 proved once; BIH-3532 rejected (čl. 180 governs the child) and replaced by BIH-3828, proved once; BIH-3534 rejected (two offences, čl. 34)
