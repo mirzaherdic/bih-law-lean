@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2421 · Cross-check: BIH-3299, 3300 (narrowed to tač. b), 3301, 3310 certified; BIH-3311 stays a candidate ('pokrenut' names no day, so ZKP čl. 19 may set it)
 - 2026-12-27 · MH-2417 · BIH-3405 to 3410 (two fine ranges for one act in the state law on customs misdemeanours) proved once; ZPIO čl. 103 st. 3 read as not binding the courts there; BIH-3406 stays a candidate on two open readings
 - 2026-12-27 · MH-2413 · Cross-check: BIH-3267, BIH-3272 and BIH-3277 certified (courts founded by a law of the canton or by the federal courts law, Kanton 10 and Posavina; the list of vital national interests, Posavina)
 - 2026-12-27 · MH-2415 · Cross-check certified BIH-3253 (who forms the Government of Kanton 10) and BIH-3254 (president of its Assembly), Constitution of the canton against the FBiH Constitution

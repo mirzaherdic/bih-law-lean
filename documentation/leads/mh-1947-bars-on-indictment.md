@@ -28,12 +28,18 @@ they fall on both other readings. They are worded as conditions ('mora ispunjava
 head of the police in office on the same ground: K10 čl. 46 st. 1 tač. g (with čl. 37 tač. f), USK čl. 51 tač. f, KS čl. 48 tač. f. Not claimed: the board only proposes it and the Government decides (K10
 čl. 46 st. 4; it may refuse, USK čl. 52 st. 2, KS čl. 49 st. 2), as MH-1592 held for USK and KS.
 
+**Cross-check of batch 1 (MH-2421)**: what a bar names decides the result, as for the suspensions (BIH-2682, 2687).
+
+- **It names a stage itself** ('potvrđena optužnica', 'vodi se istraga'): it sets the day against čl. 19, so the conflict stands. BIH-3299, 3301 and 3310 certified; BIH-3300 certified for tač. b only.
+- **It names only 'pokrenut … postupak' and no day**: čl. 19 can be read as giving the first day, and then nothing collides (`no_collision_if_zkp_sets_the_day` in `Bih3311CrossCheck.lean`). BIH-3311 stays a
+  candidate; tač. c (čl. 98) and d (čl. 141) of the ZDK school laws are taken out of BIH-3300. Weigh this for every other bar in these words.
+
 ## Candidates
 
 | Id | Order | Provision | Who |
 |---|---|---|---|
 | BIH-3299 | USK | Zakon o osnovnom odgoju i obrazovanju čl. 138 st. 12 tač. c, Zakon o srednjem obrazovanju čl. 145 st. 12 tač. c | head, acting head of a school |
-| BIH-3300 | ZDK | Zakon o osnovnoj školi čl. 98 st. 10 tač. b, c, Zakon o srednjoj školi čl. 141 st. 12 tač. b, d | head, acting head of a school |
+| BIH-3300 | ZDK | Zakon o osnovnoj školi čl. 98 st. 10 tač. b, Zakon o srednjoj školi čl. 141 st. 12 tač. b (c and d taken out, MH-2421) | head, acting head of a school |
 | BIH-3301 | KS | Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 109 st. 10, 14 | head, assistant head; a head in office is dismissed |
 | BIH-3302 | K10 | Zakon o unutarnjim poslovima čl. 37 tač. f | police commissioner |
 | BIH-3303 | Posavina | Zakon o unutarnjim poslovima čl. 36 tač. f | police director |

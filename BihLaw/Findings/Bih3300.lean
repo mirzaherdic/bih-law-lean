@@ -1,7 +1,7 @@
 import BihLaw.Findings.Bih3299
 
 /-!
-# BIH-3300: Candidate for head or acting head of a school in Zeničko-dobojski kanton charged with an offence punishable by up to five years: may not be appointed once proceedings are started or the indictment confirmed (Zakon o osnovnoj školi čl. 98 st. 10 tač. b, c, Zakon o srednjoj školi čl. 141 st. 12 tač. b, d) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
+# BIH-3300: Candidate for head or acting head of a school in Zeničko-dobojski kanton charged with an offence punishable by three months to five years: may not be appointed once the indictment is confirmed (Zakon o osnovnoj školi čl. 98 st. 10 tač. b, Zakon o srednjoj školi čl. 141 st. 12 tač. b) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)
 
 Formalized in MH-2333. Cantonal acts: Zakon o osnovnoj školi (Službene novine Zeničko-dobojskog kantona 3/18); Zakon o srednjoj školi (Službene novine Zeničko-dobojskog kantona 9/17). Federal act:
 Zakon o krivičnom postupku Federacije Bosne i Hercegovine ("ZKP", Službene novine Federacije BiH 35/03 to 74/20), an unofficial consolidation in `corpus/`.
