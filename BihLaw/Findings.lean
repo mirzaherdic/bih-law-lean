@@ -4243,8 +4243,11 @@ import BihLaw.Findings.Bih3841
 import BihLaw.Findings.Bih3842
 import BihLaw.Findings.Bih3843
 import BihLaw.Findings.Bih3844
+import BihLaw.Findings.Bih3844CrossCheck
 import BihLaw.Findings.Bih3845
+import BihLaw.Findings.Bih3845CrossCheck
 import BihLaw.Findings.Bih3846
+import BihLaw.Findings.Bih3846CrossCheck
 
 /-!
 # BihLaw.Findings

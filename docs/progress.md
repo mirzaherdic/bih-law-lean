@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2586 · Cross-check of the civil procedure findings: BIH-3844, 3845, 3846 certified (second formalizations written blind; differences in their explanations).
 - 2026-12-27 · MH-106 · Norms of the state Zakon o zaštiti ličnih podataka (12/25) complete: 709 norms on all 122 articles (618 new), every paragraph and item read; norms_partial removed; conventions in corpus/conventions/data-protection.md
 - 2026-12-27 · MH-96 · Criminal procedure laws of the state, RS and Brčko searched, FBiH law against the HNK and SBK internal affairs laws; 19 candidates (BIH-3848 to 3866)
 - 2026-12-27 · MH-90 · Certify civil procedure, batch 1: BIH-3844 and 3845 (incomplete claim not sent back: withdrawn or rejected, state and Brčko laws) and BIH-3846 (two exclusive venues for a rent suit born of an enforcement, Brčko law) proved once; gap BIH-3847 read again and kept as a candidate
