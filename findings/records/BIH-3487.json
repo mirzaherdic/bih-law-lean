@@ -52,7 +52,31 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a police officer who beats a suspect severely, causing great pain, to get a confession. Nine years is allowed by čl. 149 st. 3 and forbidden by čl. 328 st. 2. The conditions cross: čl. 149 st. 2 also reaches punishment, intimidation and discrimination and pain caused without severe violence, čl. 328 st. 2 also severe violence that causes no great pain and grave consequences of the statement. Doubts: (1) čl. 328 protects the administration of justice as well and may be a second offence; (2) if great pain is part of every 'teško nasilje', čl. 328 st. 2 is the special offence and the lower maximum prevails. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a police officer who beats a suspect severely, causing great pain, to get a confession. As torture by an official (čl. 149 st. 3 with st. 2) it is punished with one to ten years, as extortion of a statement with severe violence (čl. 328 st. 2) with one to eight. Nine years are allowed by the one and forbidden by the other. Formalized in MH-2465 (BihLaw.Findings.Bih3487.conflict). It rests on open terms: the court finds the pain great and the violence severe in the witness case; that each article has a case of its own supposes that some beating given as a punishment causes great pain and that some conviction on a confession got by a trick is a particularly grave consequence. The conditions cross: čl. 149 also covers pain inflicted to punish, intimidate or discriminate, čl. 328 st. 2 a statement got without pain that has very grave consequences. Doubts: (1) compared limb by limb, the limb on severe violence crosses with čl. 149 only if violence that hurts nobody can be severe, as when the suspect's home is wrecked before their eyes (conflict_by_limb); if severe violence always caused great pain, that limb would be special and its lower maximum would prevail (settled_if_violence_is_pain). (2) Main objection: čl. 328 stands in the chapter on official duty and may protect the taking of evidence too; then the act is two offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two). The reading taken is one offence described twice: the same official, violence and victim, and the same aim, a statement, which both articles name. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1); as two duties only, overlapping bands would not collide. The sentence is above a ceiling, which mitigation (čl. 53, 54) never lifts. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3487",
+    "theorem": "BihLaw.Findings.Bih3487.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "veliku bol ili teške patnje",
+      "article": "čl. 149 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code sets no measure of pain or suffering"
+    },
+    {
+      "term": "teškim nasiljem",
+      "article": "čl. 328 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code does not say when violence is severe"
+    },
+    {
+      "term": "naročito teške posljedice",
+      "article": "čl. 328 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code does not say which consequences are particularly grave"
+    }
+  ]
 }

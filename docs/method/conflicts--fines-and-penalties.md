@@ -130,6 +130,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   The same where the graver paragraph grades that offence by a kind of object it names ('mjenice, čeka', čl. 373 st. 2 against čl. 256; MH-1997, BIH-2250).
 - **A graver form against living from the offence ('ko se bavi vršenjem djela') in one article of the RS code** (MH-2466): two grounds that cross, treated as in BIH-2232. A reference to 'djela iz ovog člana' puts the graver case under both
   paragraphs and is no clause of priority: an inference, so prove both orders as controls. One act is enough and several are one offence (čl. 123 st. 1 tač. 22); acts joined into a continuing offence are judged by the gravest form (čl. 57 st. 3), an exception.
+- **'U vršenju službe' and 'zloupotrebom službenog položaja ili ovlaštenja' in the RS code** (MH-2465): two conditions, used apart (čl. 149 st. 3, 155 st. 3; čl. 139 st. 3, 140 st. 2, 143 st. 2) and together only in
+  čl. 329. An offence that asks for both is special to one that asks for service alone (BIH-3486, rejected). An inference: prove as a control what follows if every such act in service were an abuse.
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
 - **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,

@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: official who, by abuse of their position, ill-treats a person in a way that insults human dignity: six months to five years (čl. 149 st. 3) vs a fine or up to three years (čl. 329)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -43,7 +43,16 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a police officer who grossly ill-treats a detained person on duty. Both articles punish an official who in service ill-treats another or treats them in a way that insults human dignity. A fine is allowed by čl. 329 and forbidden by čl. 149 st. 3; four years the other way round. Both are of 64/17. Doubt: čl. 329 adds 'zloupotrebom svog položaja ili ovlaštenja' and 'grubo', and an official who ill-treats someone in service seems always to abuse the position, so the added words hardly narrow it; but if they do, čl. 329 is the special offence, displaces čl. 149 and gives the milder band to the graver conduct (settled, as in BIH-2261). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a police officer on duty who abuses the power over a detained person to ill-treat them grossly. Čl. 149 st. 3 gives six months to five years, čl. 329 a fine or up to three years; four years are allowed by the one and above the ceiling of the other. Rejected in MH-2465: čl. 329 is the special offence (rejected_reason). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2465): BihLaw.Findings.Bih3486.settled, no_conflict. The bands collide for an officer who abuses the office to ill-treat a detained person (collide), but every case of čl. 329 is a case of čl. 149 st. 1 by an official in service, and čl. 329 asks for more: abuse of position or powers, and gross ill-treatment. Abuse is a condition of its own: čl. 329 names both 'u vršenju službe' and 'zloupotrebom svog položaja ili ovlaštenja', and the code uses the two phrases apart (čl. 149 st. 3 and 155 st. 3 the first, čl. 139 st. 3, 140 st. 2 and 143 st. 2 the second), so an official who in service strikes a colleague in a quarrel falls under čl. 149 st. 3 alone. St. 3 of čl. 149 is no offence of its own but grades 'djelo iz st. 1', so the special offence displaces the whole article, as in BIH-2261. That the abuse then has the lower maximum is odd, but a matter for the legislator. This is an inference from the wording. Readings not taken, proved as controls: if every ill-treatment in service were an abuse, the conditions would be the same and the conflict genuine (conflict_if_always_abuse); if intimidation and bodily injury counted under čl. 329 also where they are not degrading, the conditions would cross (conflict_if_acts_stand_alone), but 'ili uopšte … postupa na način kojim se vrijeđa ljudsko dostojanstvo' and the heading make them cases of degrading treatment. If the two were separate offences (čl. 56), nothing would collide either (no_collision_if_two).",
+  "open_terms": [
+    {
+      "term": "na način kojim se vrijeđa ljudsko dostojanstvo",
+      "article": "čl. 149 st. 1, čl. 329",
+      "decided_by": "the criminal court",
+      "why": "the code gives no test of what insults human dignity; the rejection holds whatever the court decides"
+    }
+  ]
 }
