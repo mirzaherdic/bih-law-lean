@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2530 · Cross-check of BIH-3689 and BIH-3693 (bankruptcy laws of FBiH and Brčko, čl. 131 st. 5: 15 days from the conclusion of the lease); both certified
 - 2026-12-27 · MH-2528 · Blind cross-check of the Constitutional Court's Rules against the Constitution of BiH: BIH-3547, 3548, 3550 certified; BIH-3549 stays a candidate (whether the quorum binds an act made outside a session is left open)
 - 2026-12-27 · MH-2522 · Cross-check of BIH-3604 (a judge's repayment of damages against the immunity in the Statute of Brčko) and BIH-3606 (side work of a judge of a Brčko court): both certified; blind second formalizations prove the same conflicts
 - 2026-12-27 · MH-2524 · Cross-check: BIH-3519 and BIH-3520 certified (time for the claim after a wrong instruction to appeal, RS and Brčko); BIH-3521 stays a candidate (seat of the unit or of the body: the readings of čl. 5 are open)

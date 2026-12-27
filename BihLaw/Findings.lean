@@ -3946,10 +3946,12 @@ import BihLaw.Findings.Bih3686
 import BihLaw.Findings.Bih3687
 import BihLaw.Findings.Bih3688
 import BihLaw.Findings.Bih3689
+import BihLaw.Findings.Bih3689CrossCheck
 import BihLaw.Findings.Bih3690
 import BihLaw.Findings.Bih3691
 import BihLaw.Findings.Bih3692
 import BihLaw.Findings.Bih3693
+import BihLaw.Findings.Bih3693CrossCheck
 import BihLaw.Findings.Bih3694
 import BihLaw.Findings.Bih3695
 import BihLaw.Findings.Bih3696
