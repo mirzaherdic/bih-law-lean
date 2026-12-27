@@ -1,46 +1,19 @@
 {
   "id": "BIH-3943",
-  "title": "Detention ordered by the Court of BiH: the Court must first ask for the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 3) vs the Court orders detention at once on a sentence of five years or more, by its own ruling (Zakon o krivičnom postupku BiH čl. 138 st. 1, 134 st. 1)",
-  "kind": "duty_conflict",
+  "title": "Detainee of the Court of BiH moved to a detention unit in Republika Srpska: the Court decides by its own ruling (state law on the execution of sanctions čl. 125 st. 1, 2) vs the Court must first ask for the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 3)",
+  "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "medium",
   "norms": [
     {
-      "jurisdiction": "rs",
-      "rank": "law",
-      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
-      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
-      "article": "čl. 243 st. 3",
-      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
-      "quote": "dužni su, prije donošenja rješenja o određivanju pritvora ili premještaja pritvorenika u Ustanove, tražiti saglasnost ministra, kojom se određuje pritvorska jedinica u koju se pritvoreno lice može primiti"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
-      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
-      "article": "čl. 138 st. 1",
-      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
-      "quote": "Ako izrekne presudu na kaznu zatvora od pet godina ili težu kaznu, Sud će odmah odrediti ili produžiti pritvor."
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
-      "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
-      "article": "čl. 134 st. 1",
-      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
-      "quote": "Pritvor se određuje rješenjem Suda, a na prijedlog Tužitelja."
-    },
-    {
       "jurisdiction": "state",
       "rank": "law",
       "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
       "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
-      "article": "čl. 257",
+      "article": "čl. 125 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
-      "quote": "Sud pojedince može pritvarati u pritvorske jedinice zavoda bilo kojeg od entiteta"
+      "quote": "Ako je u interesu vođenja krivičnog postupka ili ako to zahtijevaju sigurnosni razlozi, pritvorenik se može premjestiti iz jednog u drugi zavod"
     },
     {
       "jurisdiction": "state",
@@ -50,9 +23,36 @@
       "article": "čl. 125 st. 2",
       "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
       "quote": "Rješenje o premještaju pritvorenika iz stava (1) ovog člana donosi Sud ili drugi sud u Bosni i Hercegovini kad je na njega Sud prenio vođenje postupka."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 243 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
+      "quote": "dužni su, prije donošenja rješenja o određivanju pritvora ili premještaja pritvorenika u Ustanove, tražiti saglasnost ministra, kojom se određuje pritvorska jedinica u koju se pritvoreno lice može primiti"
     }
   ],
-  "explanation": "Who: the Court of BiH. Witness: the Court sentences an accused who is at liberty to six years and wants them held in a detention unit in Republika Srpska; the RS minister has not answered. The procedure law has the Court order detention at once; the RS law has it ask for the minister's consent before the ruling is made. The state law on execution lets the Court use the detention units of either entity (čl. 257) and gives it alone the ruling on a transfer (čl. 125 st. 2). Inferences: 'tražiti saglasnost' is read as a duty to have it, not only to ask, since the consent names the unit that may receive the person; 'odmah' leaves no room to wait for it. Doubts: (1) if asking is enough, both can be done within minutes; (2) the consent may be read as a matter of free places only, which leaves the decision on detention to the Court; the text puts it before the ruling 'o određivanju pritvora'; (3) čl. 243 st. 5 of the RS law itself applies the state law to detention ordered by the Court of BiH; it speaks of the execution, st. 3 of the ruling before it, and st. 3 would have no effect if st. 5 set it aside; (4) the Court can choose an institution elsewhere, which avoids the RS law but gives up what čl. 257 allows. Priority: the law of Republika Srpska against a law of the state on the state's own court; decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "explanation": "Who: the Court of BiH. Witness: a detainee of the Court is in danger where they are held, and the Court orders their transfer to a detention unit in Republika Srpska without having asked the RS minister. The state law lets the Court make that ruling where the proceedings or security call for it; the RS law forbids it until the minister's consent has been sought. Proved in MH-2636, supposing that reasons of security require the transfer (open term). Changed there: the candidate set the RS rule against čl. 138 st. 1 of the criminal procedure law ('odmah odrediti'). That pair does not collide: the Court can order detention at once and hold the person elsewhere, and the RS law speaks only of a ruling that places them in Republika Srpska (detention_at_once_meets_both). The first placement there under čl. 257 of the state law is not claimed, since that article holds only until BiH has its own institutions. Readings, each with a control in the module: (1) 'tražiti saglasnost' is taken as asking only, which is enough; if the consent must also be given, the conflict stays (conflict_if_consent_needed). (2) The main objection: the state law says nothing of the consent of others, and its permission may leave room for it (no_collision_if_silence_leaves_room). It is read as a full rule because čl. 125 states the grounds, who decides and the appeal, and because the same law writes the consent of an entity's ministry where it wants one (čl. 214 st. 2, 3, juveniles): an inference. (3) Čl. 243 st. 5 of the RS law applies the state law to the execution of detention ordered by the Court of BiH; if that displaced st. 3, nothing would collide (no_collision_if_st5_displaces), but st. 2 to 4 would then be empty for the Court they name first. (4) Čl. 2 of the RS law applies it to persons in its prisons 'ako drugim zakonom nije drugačije propisano'; if the clause reached čl. 243 st. 3, the state law would prevail (settled_if_clause_of_article_2_reaches). Čl. 243 st. 3 speaks to courts about persons not yet there, and the clause would empty it too. The Court can honour both laws by asking first: the clash is between a permission and a prohibition. Priority: a law of Republika Srpska against a law of the state on the state's own court and its prisoners; the two belong to different legal orders, so neither the later nor the special rule settles the pair. Decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "open_terms": [
+    {
+      "term": "u interesu vođenja krivičnog postupka",
+      "article": "čl. 125 st. 1",
+      "decided_by": "the Court of BiH",
+      "why": "the law gives no criteria"
+    },
+    {
+      "term": "ako to zahtijevaju sigurnosni razlozi",
+      "article": "čl. 125 st. 1",
+      "decided_by": "the Court of BiH",
+      "why": "the law gives no criteria"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3943",
+    "theorem": "BihLaw.Findings.Bih3943.conflict"
+  }
 }

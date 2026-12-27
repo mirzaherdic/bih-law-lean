@@ -35,6 +35,8 @@ Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i
 
 - **Text.** The official consolidated text of 22/16. Norms: the whole act. Conventions: `conventions/criminal-law.md`. Written in `scripts/corpus/state_criminal_sanctions_norms_1_129.txt` and
   `state_criminal_sanctions_norms_130_260.txt`, which `state_criminal_sanctions_norms.py` reads.
+- **Who wrote what** (MH-2636; the amending acts are PDFs of the Prosecutor's Office of BiH, `tuzilastvobih.gov.ba/files/docs/`): čl. 201 (there čl. 178a) and čl. 234 to 241 (there čl. 210a to 210h) were added by 100/13 čl. 22 and 23, published 23. 12. 2013,
+  in force 31. 12. 2013. Čl. 232 and 233 are čl. 186 and 187 of 13/05 (in force 10. 3. 2005), unchanged since.
 - **Kept as printed.** čl. 87 has two sentences on proposing "sredstva" to the Ministry after the one on disability insurance; they seem to belong to the means of restraint of čl. 88 st. 1. čl. 115 st. 4 cites the punishments of 'stav (2) člana 114', which are in st. 1.
   čl. 119 st. 3 cites 'članu 88. (3)'; the doctor's order ending a placement in a separate room is in čl. 89 st. 3. čl. 90 st. 2 gives detainees 'pisma i koverte'. čl. 74 st. 2 has 12.500 and 14.500 'džula', as the FBiH law. čl. 79 st. 3 ends without a full stop.
   čl. 161 derogates from čl. 106, which says nothing of enforcement; the free use of the payment is in čl. 109. čl. 171 st. 2 cites čl. 18 (the managing officials). čl. 212 lists čl. 213 to 219 as the special rules, not čl. 220. čl. 222 says 'za vrijeme uslovnog

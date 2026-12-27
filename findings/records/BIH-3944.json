@@ -1,55 +1,19 @@
 {
   "id": "BIH-3944",
-  "title": "Prisoner of the Court of BiH sent or transferred to a prison in Republika Srpska: only with the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 2, 4) vs decided by the Court and the state minister alone (state law on the execution of sanctions čl. 60, 184 st. 2, 185 st. 2)",
-  "kind": "duty_conflict",
+  "title": "Prisoner of the Court of BiH moved to a prison in Republika Srpska: the state minister of justice decides (state law on the execution of sanctions čl. 185 st. 1, 2) vs only with the consent of the RS minister of justice (RS law on the execution of sanctions čl. 243 st. 4)",
+  "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
   "severity": "medium",
   "norms": [
     {
-      "jurisdiction": "rs",
-      "rank": "law",
-      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
-      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
-      "article": "čl. 243 st. 2",
-      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
-      "quote": "dužni su, prije upućivanja lica na izdržavanje kazne zatvora, tražiti saglasnost ministra, kojom se određuje Ustanova u koju se lice upućuje na izdržavanje kazne zatvora"
-    },
-    {
-      "jurisdiction": "rs",
-      "rank": "law",
-      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
-      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
-      "article": "čl. 243 st. 4",
-      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
-      "quote": "donosi se uz saglasnost ministra, kojom se određuje u koju Ustanovu se zatvorenik može premjestiti na izdržavanje kazne zatvora u Republici Srpskoj"
-    },
-    {
       "jurisdiction": "state",
       "rank": "law",
       "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
       "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
-      "article": "čl. 60 st. 2",
+      "article": "čl. 185 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
-      "quote": "Krivično odjeljenje Suda dužno je preduzeti potrebne radnje radi izvršenja mjere pritvora i kazne zatvora odmah nakon izvršnosti odluke."
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
-      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
-      "article": "čl. 137 st. 2",
-      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
-      "quote": "institucije iz člana 257. ovog zakona, odnosno institucije koje odredi Ministarstvo pravde Bosne i Hercegovine"
-    },
-    {
-      "jurisdiction": "state",
-      "rank": "law",
-      "act": "Zakon Bosne i Hercegovine o izvršenju krivičnih sankcija, pritvora i drugih mjera",
-      "gazette": "Službeni glasnik BiH 22/16 (prečišćeni tekst: 12/10, 100/13)",
-      "article": "čl. 184 st. 2",
-      "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
-      "quote": "O premještaju zatvorenika odlučuje ministar pravde uz pribavljeno mišljenje zavoda."
+      "quote": "premještaj zatvorenika u drugi zavod u entitetu u kome zatvorenik ima prebivalište, odnosno boravište radi efikasnije realizacije tretmana ili kada je to neophodno iz sigurnosnih razloga"
     },
     {
       "jurisdiction": "state",
@@ -59,9 +23,36 @@
       "article": "čl. 185 st. 2",
       "url": "https://www.sluzbenilist.ba/page/akt/nxzL3ohz4nh78h77xsoaU=",
       "quote": "Ministar pravde može donijeti odluku o premještaju i bez prijedloga upravnika zavoda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 243 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat%20Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20izvrsenju%20kriv%20i%20prekrs%20sankcija.zip",
+      "quote": "donosi se uz saglasnost ministra, kojom se određuje u koju Ustanovu se zatvorenik može premjestiti na izdržavanje kazne zatvora u Republici Srpskoj"
     }
   ],
-  "explanation": "Who: the Court of BiH and the Minister of Justice of BiH. Witness: for security reasons the state minister decides to move a prisoner of the Court of BiH to a named prison in Republika Srpska; the RS minister refuses, or names another prison. The state law gives the decision to the state minister, who needs an opinion of the prison at most (čl. 184 st. 2) or not even a proposal (čl. 185 st. 2), and the choice of institutions to the state ministry (čl. 137 st. 2); the RS law makes the ruling depend on the RS minister's consent, which also names the prison. For the first sending the Court must act at once after its decision becomes enforceable (čl. 60 st. 2), the RS law has it ask first. Inference: a consent can be refused. Doubts: (1) čl. 243 st. 7 of the RS law speaks of an agreement of the ministries; such an agreement may settle the practice; it is not in the corpus; (2) čl. 243 st. 5 of the RS law applies the state law to these sentences; it speaks of the execution, st. 2 and 4 of the sending and the transfer, and they would have no effect if st. 5 set them aside; (3) the state law does not say in terms that no consent of others is needed. Čl. 243 st. 3 (detention) is a candidate of its own, since the procedure law decides it. Priority: the law of Republika Srpska against a law of the state on the state's own court; decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "explanation": "Who: the Minister of Justice of BiH. Witness: a prisoner of the Court of BiH with residence in Republika Srpska must be moved for reasons of security, and the state minister decides on a prison there; the RS minister refuses, or names another prison. The state law gives the decision to the state minister, even without a proposal of the prison (čl. 185 st. 2); the RS law has the ruling made only with the RS minister's consent, which also names the prison. Proved in MH-2636, supposing that security requires the transfer (open term). Readings, each with a control in the module: (1) the main objection: the state law says nothing of the consent of others, and its permission may leave room for it (no_collision_if_silence_leaves_room). It is read as a full rule because čl. 184 and 185 state who decides, on what grounds and what must be heard before, and because the same law writes the consent of an entity's ministry where it wants one (čl. 214 st. 2, 3, juveniles): an inference. (2) Čl. 243 st. 5 of the RS law applies the state law to the execution of these sentences; if that displaced st. 4, nothing would collide (no_collision_if_st5_displaces), but st. 4 names the ministry of BiH and would be empty for it. (3) Čl. 2 of the RS law applies it to persons in its prisons 'ako drugim zakonom nije drugačije propisano'; if the clause reached čl. 243 st. 4, the state law would prevail (settled_if_clause_of_article_2_reaches). Čl. 243 st. 4 speaks to the ministry of BiH about a prisoner not yet there, and the clause would empty it too. (4) Čl. 243 st. 7 leaves to an agreement of the ministries only the means for the execution, not the consent. Changed in MH-2636: the first sending to prison (RS čl. 243 st. 2 against state čl. 60, 137, 257) is no longer claimed, because the state law does not say as clearly who chooses the prison and čl. 257 is transitional. The state minister can honour both laws where the consent is given: the clash is between a permission and a prohibition. Priority: a law of Republika Srpska against a law of the state on the state's own court and its prisoners; the two belong to different legal orders, so neither the later nor the special rule settles the pair. Decisions of the institutions of BiH bind the entities and prevail over their law (BiH Constitution čl. III st. 3 b), so the state law is the one to apply, which does not cure the entity law. Text: čl. 243 as replaced by 29/26, applied in this project. Lead: documentation/leads/mh-2623-execution-of-sanctions.md.",
   "found_in": "MH-2623",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "open_terms": [
+    {
+      "term": "radi efikasnije realizacije tretmana",
+      "article": "čl. 185 st. 1",
+      "decided_by": "the Minister of Justice of BiH",
+      "why": "the law gives no criteria"
+    },
+    {
+      "term": "kada je to neophodno iz sigurnosnih razloga",
+      "article": "čl. 185 st. 1",
+      "decided_by": "the Minister of Justice of BiH",
+      "why": "the law gives no criteria"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih3944",
+    "theorem": "BihLaw.Findings.Bih3944.conflict"
+  }
 }
