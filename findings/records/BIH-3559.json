@@ -3,7 +3,7 @@
   "title": "State Krivični zakon čl. 50 st. 1: where the lowest prison laid down is one year, the court may mitigate to three months (tač. d) or to thirty days (tač. e)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "sud će ublažiti kaznu u ovim granicama"
     }
   ],
-  "explanation": "Who: a court that mitigates the prison sentence for an offence whose lowest punishment is one year (for example čl. 163 st. 1, one to ten years). St. 1 binds it to the limits that follow. Tač. d) sets the floor at three months; tač. e), for the same lowest measure in the same words, at thirty days. Proved in MH-2449: a sentence of two months is allowed by e) and barred by d) (`conflict`); the conditions are identical (`same_scope`), so no priority rule decides. The witness mitigates because the law itself allows it (čl. 49 tač. a), not on the open ground of čl. 49 tač. b). Left out: an offender the court may release from punishment, for whom there is no limit (čl. 51 st. 2). Doubts: (1) a slip of drafting is likely: the correction 32/03 of the High Representative's text (3/03) has 'do jedne godine' in e); read as a lowest measure under one year, nothing collides (`no_collision_as_corrected`), and on the present text offences with such a lowest measure (three or six months) have no item at all. But the law the Assembly adopted, 37/03, has 'od jedne godine' in the copy of the Prosecutor's Office, and the consolidated text of a private publisher (paragraf.ba, read in MH-2449) has the same words; the gazette page itself was not read; (2) both items say 'može': if d) is only a power and no limit, nothing collides (`no_collision_if_power_only`), but the opening words 'u ovim granicama' make each item a limit; (3) in favour of the accused a court will probably take e), a rule the act does not state here. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a court that mitigates the prison sentence for an offence whose lowest punishment is one year (for example čl. 163 st. 1, one to ten years). St. 1 binds it to the limits that follow. Tač. d) sets the floor at three months; tač. e), for the same lowest measure in the same words, at thirty days. Proved in MH-2449: a sentence of two months is allowed by e) and barred by d) (`conflict`); the conditions are identical (`same_scope`), so no priority rule decides. The witness mitigates because the law itself allows it (čl. 49 tač. a), not on the open ground of čl. 49 tač. b). Left out: an offender the court may release from punishment, for whom there is no limit (čl. 51 st. 2). Doubts: (1) a slip of drafting is likely: the correction 32/03 of the High Representative's text (3/03) has 'do jedne godine' in e); read as a lowest measure under one year, nothing collides (`no_collision_as_corrected`), and on the present text offences with such a lowest measure (three or six months) have no item at all. But the law the Assembly adopted, 37/03, has 'od jedne godine' in the copy of the Prosecutor's Office, and the consolidated text of a private publisher (paragraf.ba, read in MH-2449) has the same words; the gazette page itself was not read; (2) both items say 'može': if d) is only a power and no limit, nothing collides (`no_collision_if_power_only`), but the opening words 'u ovim granicama' make each item a limit; (3) in favour of the accused a court will probably take e), a rule the act does not state here. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3559CrossCheck.conflict`): a second module, written without the first, proves the same conflict on the same conditions: a ground of čl. 49, a lowest measure of one year, no power to remit (čl. 51 st. 2), tač. d) as a limit and tač. e) as a power down to thirty days (witness: an attempt, čl. 26 st. 2, sentenced to 45 days; the first has two months). It reached by itself the same dependence on the words 'od jedne godine' of tač. e) (`no_conflict_if_below_one_year`). Differences, none of which removes a witness: the ground of čl. 49 tač. b) is an open term in the first and the court's own finding ('kad sud utvrdi') in the second, and both witnesses use tač. a); three months count 90 days in the first and at least 89 in the second; the first caps the permission of e) below one year. Doubt (1) stays: the likely slip does not change the text in force, and the gazette page of 37/03 was not read in this session either.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3559",
-    "theorem": "BihLaw.Findings.Bih3559.conflict"
+    "theorem": "BihLaw.Findings.Bih3559.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3559CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3559CrossCheck.conflict",
+      "issue": "MH-2533"
+    }
   },
   "open_terms": [
     {

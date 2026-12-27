@@ -190592,7 +190592,7 @@
     "title": "State Krivični zakon čl. 50 st. 1: where the lowest prison laid down is one year, the court may mitigate to three months (tač. d) or to thirty days (tač. e)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -190623,12 +190623,17 @@
         "quote": "sud će ublažiti kaznu u ovim granicama"
       }
     ],
-    "explanation": "Who: a court that mitigates the prison sentence for an offence whose lowest punishment is one year (for example čl. 163 st. 1, one to ten years). St. 1 binds it to the limits that follow. Tač. d) sets the floor at three months; tač. e), for the same lowest measure in the same words, at thirty days. Proved in MH-2449: a sentence of two months is allowed by e) and barred by d) (`conflict`); the conditions are identical (`same_scope`), so no priority rule decides. The witness mitigates because the law itself allows it (čl. 49 tač. a), not on the open ground of čl. 49 tač. b). Left out: an offender the court may release from punishment, for whom there is no limit (čl. 51 st. 2). Doubts: (1) a slip of drafting is likely: the correction 32/03 of the High Representative's text (3/03) has 'do jedne godine' in e); read as a lowest measure under one year, nothing collides (`no_collision_as_corrected`), and on the present text offences with such a lowest measure (three or six months) have no item at all. But the law the Assembly adopted, 37/03, has 'od jedne godine' in the copy of the Prosecutor's Office, and the consolidated text of a private publisher (paragraf.ba, read in MH-2449) has the same words; the gazette page itself was not read; (2) both items say 'može': if d) is only a power and no limit, nothing collides (`no_collision_if_power_only`), but the opening words 'u ovim granicama' make each item a limit; (3) in favour of the accused a court will probably take e), a rule the act does not state here. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: a court that mitigates the prison sentence for an offence whose lowest punishment is one year (for example čl. 163 st. 1, one to ten years). St. 1 binds it to the limits that follow. Tač. d) sets the floor at three months; tač. e), for the same lowest measure in the same words, at thirty days. Proved in MH-2449: a sentence of two months is allowed by e) and barred by d) (`conflict`); the conditions are identical (`same_scope`), so no priority rule decides. The witness mitigates because the law itself allows it (čl. 49 tač. a), not on the open ground of čl. 49 tač. b). Left out: an offender the court may release from punishment, for whom there is no limit (čl. 51 st. 2). Doubts: (1) a slip of drafting is likely: the correction 32/03 of the High Representative's text (3/03) has 'do jedne godine' in e); read as a lowest measure under one year, nothing collides (`no_collision_as_corrected`), and on the present text offences with such a lowest measure (three or six months) have no item at all. But the law the Assembly adopted, 37/03, has 'od jedne godine' in the copy of the Prosecutor's Office, and the consolidated text of a private publisher (paragraf.ba, read in MH-2449) has the same words; the gazette page itself was not read; (2) both items say 'može': if d) is only a power and no limit, nothing collides (`no_collision_if_power_only`), but the opening words 'u ovim granicama' make each item a limit; (3) in favour of the accused a court will probably take e), a rule the act does not state here. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3559CrossCheck.conflict`): a second module, written without the first, proves the same conflict on the same conditions: a ground of čl. 49, a lowest measure of one year, no power to remit (čl. 51 st. 2), tač. d) as a limit and tač. e) as a power down to thirty days (witness: an attempt, čl. 26 st. 2, sentenced to 45 days; the first has two months). It reached by itself the same dependence on the words 'od jedne godine' of tač. e) (`no_conflict_if_below_one_year`). Differences, none of which removes a witness: the ground of čl. 49 tač. b) is an open term in the first and the court's own finding ('kad sud utvrdi') in the second, and both witnesses use tač. a); three months count 90 days in the first and at least 89 in the second; the first caps the permission of e) below one year. Doubt (1) stays: the likely slip does not change the text in force, and the gazette page of 37/03 was not read in this session either.",
     "found_in": "MH-2345",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3559",
-      "theorem": "BihLaw.Findings.Bih3559.conflict"
+      "theorem": "BihLaw.Findings.Bih3559.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3559CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3559CrossCheck.conflict",
+        "issue": "MH-2533"
+      }
     },
     "open_terms": [
       {
@@ -190644,7 +190649,7 @@
     "title": "State Krivični zakon čl. 53 st. 2 tač. b: single prison sentence heavier than each sentence determined, below their sum and at most 20 years, in full years and months (čl. 42 st. 1, 2): no such sentence for 20 years and two years, nor for one year and one month",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -190693,7 +190698,7 @@
         "quote": "ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dostići zbir pojedinačnih kazni zatvora"
       }
     ],
-    "explanation": "Who: the Court of BiH when it sentences one person for several offences at once (čl. 53 st. 1), or adds a new sentence to an earlier one (čl. 55 st. 1). Witness 1: 20 years for one offence and two years for another: the single sentence must be over 20 years and may not be over 20 years. Tač. c) (long-term imprisonment) needs two sentences of more than ten years. Witness 2: one year and one month: the sentence must lie between 12 and 13 months, but above six months prison is imposed only in full months (čl. 42 st. 2). Proved in MH-2449: `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 42 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 54 st. 1), an independent sentence (čl. 55 st. 2) and the cases of tač. c). Tač. d) (at most eight years) is not modelled: it only narrows what complies. Same rule and same witnesses as in the FBiH code (BIH-2166, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will probably impose 20 years and absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 it could determine the second sentence differently, but the item applies to the sentences once determined. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: the Court of BiH when it sentences one person for several offences at once (čl. 53 st. 1), or adds a new sentence to an earlier one (čl. 55 st. 1). Witness 1: 20 years for one offence and two years for another: the single sentence must be over 20 years and may not be over 20 years. Tač. c) (long-term imprisonment) needs two sentences of more than ten years. Witness 2: one year and one month: the sentence must lie between 12 and 13 months, but above six months prison is imposed only in full months (čl. 42 st. 2). Proved in MH-2449: `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 42 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 54 st. 1), an independent sentence (čl. 55 st. 2) and the cases of tač. c). Tač. d) (at most eight years) is not modelled: it only narrows what complies. Same rule and same witnesses as in the FBiH code (BIH-2166, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will probably impose 20 years and absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 it could determine the second sentence differently, but the item applies to the sentences once determined. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3560CrossCheck.defect`): a second module, written without the first, proves the same impossible duty on the same two cases (20 years and two years, `impossible_at_twenty_years`; one year and one month, `impossible_at_one_month`) with the same compliance condition: above each sentence, below the sum, at most 20 years, full months above six. Differences, none of which removes a witness: tač. c) is an exception in the first module and another way to comply in the second (within čl. 42b, for an offender over 21), open in neither witness; the second states that the offences are tried together or an earlier sentence is taken over (čl. 55 st. 1), which the first has in its situation type; it requires each determined sentence to have the form of čl. 42 st. 2, which both witnesses have; a month counts 31 days in it and 30 in the first, which does not matter for full months. The exceptions of čl. 54 st. 1 and 55 st. 2 are in both. On doubt (2): under čl. 55 st. 1 an earlier sentence is taken 'kao već utvrđenu', so there the court cannot choose another length for it.",
     "found_in": "MH-2345",
     "found_at": "2026-12-26",
     "defect": {
@@ -190703,7 +190708,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3560",
-      "theorem": "BihLaw.Findings.Bih3560.defect"
+      "theorem": "BihLaw.Findings.Bih3560.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3560CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3560CrossCheck.defect",
+        "issue": "MH-2533"
+      }
     }
   },
   {
@@ -190711,7 +190721,7 @@
     "title": "State Krivični zakon čl. 53 st. 2 tač. a: single long-term imprisonment heavier than each sentence determined but at most 45 years: impossible where 45 years, the longest sentence (čl. 42b st. 1), is determined for one offence",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -190733,7 +190743,7 @@
         "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina"
       }
     ],
-    "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Proved in MH-2449 (`defect`: 45 years and five years of prison). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so the case is rare. Left out of the duty: a continued offence (čl. 54 st. 1) and an independent sentence (čl. 55 st. 2). Same rule as in the FBiH code (BIH-2167, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment is never the only punishment laid down (čl. 42b st. 2) and is barred for an offender under 21 (st. 3), but nothing else stops a court from determining 45 years where it is laid down. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Proved in MH-2449 (`defect`: 45 years and five years of prison). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so the case is rare. Left out of the duty: a continued offence (čl. 54 st. 1) and an independent sentence (čl. 55 st. 2). Same rule as in the FBiH code (BIH-2167, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment is never the only punishment laid down (čl. 42b st. 2) and is barred for an offender under 21 (st. 3), but nothing else stops a court from determining 45 years where it is laid down. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3561CrossCheck.defect`): a second module, written without the first, proves the same impossible duty on the same case (45 years of long-term imprisonment and five years of prison) with the same conditions (two or more offences, valid sentences, at least one of long-term imprisonment), the same exceptions (čl. 54 st. 1, 55 st. 2) and the same compliance condition (longer than each sentence, 21 to 45 full years). Added: 45 years comply whenever no determined sentence reaches 45 years, whatever the others are (`meetable_below_ceiling`), so the ceiling is the whole defect. Differences, none of which removes the witness: the second states that the offences are tried together or an earlier sentence is taken over (čl. 55 st. 1), which the first has in its situation type; its conduct is a sentence of either kind that must be long-term imprisonment, in the first only the years of one.",
     "found_in": "MH-2345",
     "found_at": "2026-12-26",
     "defect": {
@@ -190743,7 +190753,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3561",
-      "theorem": "BihLaw.Findings.Bih3561.defect"
+      "theorem": "BihLaw.Findings.Bih3561.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3561CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3561CrossCheck.defect",
+        "issue": "MH-2533"
+      }
     }
   },
   {
@@ -190751,7 +190766,7 @@
     "title": "State Krivični zakon: fine of a legal person for an offence that caused damage or brought a gain: up to ten or twenty times that amount (čl. 144 st. 1, 2) vs at most 5,000,000 KM or twice the amount (čl. 132 st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -190791,12 +190806,17 @@
         "quote": "Za krivična djela s propisanom kaznom zatvora preko tri godine, pravna osoba će se kazniti novčanom kaznom najmanje 2.500.000 KM ili do dvadeseterostrukog iznosa štete prouzrokovane ili imovinske koristi pribavljene krivičnim djelom."
       }
     ],
-    "explanation": "Who: a company convicted of an offence, and the Court of BiH that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 144 st. 1 allows a fine up to 10,000,000 KM; čl. 132 bars more than 5,000,000 KM (st. 1) and more than 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. Proved in MH-2449 (`conflict`), whether čl. 132 st. 2 raises, replaces or adds to the ceiling of st. 1. Is either the special rule? Read as neither: čl. 144 st. 1 and 2 divide all offences of legal persons into two parts, and a class stated in parts is compared whole (docs/method/conflicts.md); so compared the two articles govern the same fines (`same_scope`). The other reading: one paragraph of čl. 144 alone is narrower than čl. 132 and prevails (`settled_if_paragraph_alone`); but the same holds of the other paragraph, and čl. 132 st. 2 would never matter (`twofold_limit_idle`). If čl. 132 were the outer limit, the multiples of čl. 144 would be idle above twice the gain (`multiples_idle`). Left out: a fine beside confiscation of property (čl. 135 st. 2), one in a suspended sentence (čl. 136 st. 2) and a legal person in bankruptcy, on which no punishment is imposed (čl. 126 st. 1). Same rule as in the FBiH code (BIH-2168, certified), whose module was adapted after both texts were compared. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+    "explanation": "Who: a company convicted of an offence, and the Court of BiH that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 144 st. 1 allows a fine up to 10,000,000 KM; čl. 132 bars more than 5,000,000 KM (st. 1) and more than 2,000,000 KM (st. 2). A fine of 8,000,000 KM is allowed by the one and barred by the other. Proved in MH-2449 (`conflict`), whether čl. 132 st. 2 raises, replaces or adds to the ceiling of st. 1. Is either the special rule? Read as neither: čl. 144 st. 1 and 2 divide all offences of legal persons into two parts, and a class stated in parts is compared whole (docs/method/conflicts.md); so compared the two articles govern the same fines (`same_scope`). The other reading: one paragraph of čl. 144 alone is narrower than čl. 132 and prevails (`settled_if_paragraph_alone`); but the same holds of the other paragraph, and čl. 132 st. 2 would never matter (`twofold_limit_idle`). If čl. 132 were the outer limit, the multiples of čl. 144 would be idle above twice the gain (`multiples_idle`). Left out: a fine beside confiscation of property (čl. 135 st. 2), one in a suspended sentence (čl. 136 st. 2) and a legal person in bankruptcy, on which no punishment is imposed (čl. 126 st. 1). Same rule as in the FBiH code (BIH-2168, certified), whose module was adapted after both texts were compared. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3562CrossCheck.conflict`): a second module, written without the first, took the same reading by itself, čl. 144 st. 1 and 2 and čl. 132 st. 1 and 2 each compared whole, and proves the same conflict (property damage of 1,000,000 KM to another, a fine of 10,000,000 KM; under st. 2 the same, `conflict_over_three`). It found the same ground against čl. 144 as the special rule (`doubled_ceiling_idle_if_special`) and the same result of the reading not taken (`settled_if_paragraph_alone`). Added ground: čl. 46 st. 2 and 3 on fines of natural persons except 'slučajevima propisanim ovim zakonom', and čl. 132 has no such words. Differences, none of which removes a witness: a fine beside confiscation (čl. 135 st. 2) and one in a suspended sentence (čl. 136) are exceptions in the first and left out of the situation type in the second; damage and gain are two amounts in the second, one in the first; the second reads čl. 132 st. 2 as raising the ceiling, the reading most favourable to čl. 144, one of the three of the first; it reads the first limb of čl. 144 st. 2 only up to 5,000,000 KM, the first without a ceiling, and neither witness uses that limb.",
     "found_in": "MH-2345",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3562",
-      "theorem": "BihLaw.Findings.Bih3562.conflict"
+      "theorem": "BihLaw.Findings.Bih3562.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3562CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3562CrossCheck.conflict",
+        "issue": "MH-2533"
+      }
     }
   },
   {

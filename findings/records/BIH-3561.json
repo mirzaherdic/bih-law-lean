@@ -3,7 +3,7 @@
   "title": "State Krivični zakon čl. 53 st. 2 tač. a: single long-term imprisonment heavier than each sentence determined but at most 45 years: impossible where 45 years, the longest sentence (čl. 42b st. 1), is determined for one offence",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina"
     }
   ],
-  "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Proved in MH-2449 (`defect`: 45 years and five years of prison). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so the case is rare. Left out of the duty: a continued offence (čl. 54 st. 1) and an independent sentence (čl. 55 st. 2). Same rule as in the FBiH code (BIH-2167, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment is never the only punishment laid down (čl. 42b st. 2) and is barred for an offender under 21 (st. 3), but nothing else stops a court from determining 45 years where it is laid down. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Proved in MH-2449 (`defect`: 45 years and five years of prison). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so the case is rare. Left out of the duty: a continued offence (čl. 54 st. 1) and an independent sentence (čl. 55 st. 2). Same rule as in the FBiH code (BIH-2167, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment is never the only punishment laid down (čl. 42b st. 2) and is barred for an offender under 21 (st. 3), but nothing else stops a court from determining 45 years where it is laid down. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-check (MH-2533, `BihLaw.Findings.Bih3561CrossCheck.defect`): a second module, written without the first, proves the same impossible duty on the same case (45 years of long-term imprisonment and five years of prison) with the same conditions (two or more offences, valid sentences, at least one of long-term imprisonment), the same exceptions (čl. 54 st. 1, 55 st. 2) and the same compliance condition (longer than each sentence, 21 to 45 full years). Added: 45 years comply whenever no determined sentence reaches 45 years, whatever the others are (`meetable_below_ceiling`), so the ceiling is the whole defect. Differences, none of which removes the witness: the second states that the offences are tried together or an earlier sentence is taken over (čl. 55 st. 1), which the first has in its situation type; its conduct is a sentence of either kind that must be long-term imprisonment, in the first only the years of one.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3561",
-    "theorem": "BihLaw.Findings.Bih3561.defect"
+    "theorem": "BihLaw.Findings.Bih3561.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3561CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3561CrossCheck.defect",
+      "issue": "MH-2533"
+    }
   }
 }
