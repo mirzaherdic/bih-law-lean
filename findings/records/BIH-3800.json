@@ -3,7 +3,7 @@
   "title": "Election campaign rally in the open in the Brčko Distrikt: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs notice at the latest five days before, or 48 hours for reasons that could not be foreseen, with a fine (Brčko Zakon o mirnom okupljanju čl. 11 st. 1, 3, čl. 29 st. 1 tač. a)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no unforeseen reason, and notifies the police 30 hours before. State law allows the rally, with notice 24 hours before as the only condition; under the Brčko law the notice is late and a party, a legal person, is fined 500 to 5.000 KM. The rally is a 'mirno okupljanje' (čl. 2 tač. a: a gathering in a public place to express common opinions). Čl. 12 st. 1 tač. b exempts only party gatherings in a closed space, and a campaign rally is no spontaneous assembly. Shape of BIH-3322. Priority: laws of the Distrikt must agree with the laws of BiH (Statut čl. 1 st. 4), which names the rule to apply and does not settle a pair of two legal orders. Doubts: '24 sata prije' may be read as a minimum that leaves room for a longer notice, though st. 2 is written as the whole condition ('s tim što'); and the fine may reach only a missing notice, not a late one, although tač. a says 'u skladu s članom 11 stavom 1'. A late notice is no ground for a ban (čl. 15). Text: the Assembly's PDF of 29/20 (corpus). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Duplicate of BIH-3791: the same provisions, the same witness and the same claim, recorded in parallel by MH-2359 and MH-2360. BIH-3791 was proved once in MH-2477."
 }

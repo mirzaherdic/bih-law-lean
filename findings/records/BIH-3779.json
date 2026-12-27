@@ -3,7 +3,7 @@
   "title": "Statement of assets when a mandate ends by death: the elected person is fined if it is not filed within 30 days of the end of the mandate (Izborni zakon BiH čl. 19.10 tač. b with čl. 1.10 st. 1 tač. 3), although čl. 15.8 st. 1 exempts that case",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
   },
   "explanation": "Who: a person elected to any body whose mandate ends by death. The penal provision lists tač. 3 of čl. 1.10 st. 1 (death) among the ways a mandate ends after which the elected person must file the statement within 30 days. The dead cannot file it. Čl. 15.8 st. 1, which lays down the duty, leaves tač. 3 out, so the penal provision asks for what the duty does not; it leaves out tač. 4 instead (a final prison sentence), which čl. 15.8 includes. Doubts: (1) it is most likely a slip of the pen (3 for 4), and nobody will be fined; (2) čl. 19.10 may be read as punishing only breaches of čl. 15.8, whose exception then removes the case; the reference in brackets names st. 2, which holds no duty of the elected person. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
   "found_in": "MH-2359",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No impossible duty (BihLaw.Findings.Bih3779.not_impossible). The duty to file the statement is laid down in čl. 15.8 st. 1, which excepts the end of a mandate by death ('osim tačke 3'). Čl. 19.10 punishes breaches ('za povrede') and names čl. 15.8 in brackets; where that article asks for nothing, nothing is breached. This is an inference: the bracket names st. 2, which holds no duty of the elected person, and čl. 19.10 tač. b lists tač. 3 without the exception. Read as a duty of its own it would be impossible (control: impossible_if_own_duty). What remains is a wrong number in the list of čl. 19.10 tač. b, with no effect on anyone.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3779",
+    "theorem": "BihLaw.Findings.Bih3779.not_impossible"
+  }
 }

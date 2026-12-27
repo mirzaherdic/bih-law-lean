@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2477 · State election law: BIH-3778, 3783, 3789, 3790, 3791 proved once; BIH-3779, 3781, 3782 rejected with theorems; BIH-3799, 3800 rejected as duplicates of 3790, 3791
 - 2026-12-27 · MH-2476 · BIH-3753 proved once (administrative disputes decided without the public; rests on the open term 'izuzetne situacije'); BIH-3754 rejected (two last days never clash; 'mjesec dana' read as a calendar month) and BIH-3755 rejected (one empty item of a list is no dead rule)
 - 2026-12-27 · MH-2473 · Certify batch 10 of the RS Krivični zakonik: BIH-3500, 3501, 3524, 3533, 3489 proved once; BIH-3501 now rests on the RS Constitution čl. 110 st. 3, which the search had missed, and also on the Covenant
 - 2026-12-27 · MH-2474 · BIH-3740, 3741, 3742, 3743, 3744 proved once (lists for the federal House and cantonal assemblies; seats kept for the constituent peoples against Protocol 12); cross-check filed

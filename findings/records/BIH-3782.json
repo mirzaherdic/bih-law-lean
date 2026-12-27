@@ -3,7 +3,7 @@
   "title": "Member of a municipal election commission absent for a longer time for a good reason in the election period: replaced after a public notice (Izborni zakon BiH čl. 2.16 st. 2 with čl. 2.12 st. 5) vs by a substitute appointed without that procedure within seven days (čl. 2.15 st. 2, 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Addressee: the municipal council. Witness: a month before the elections a member of the commission falls ill for eight weeks. By čl. 2.16 st. 2, 3 illness is a good reason and the replacement is appointed under čl. 2.12 st. 5, by public notice. By čl. 2.15 a member 'spriječen obavljati funkciju' is replaced in the election period without that procedure, within seven days, until the regular member returns. The conditions cross: čl. 2.16 covers every period, čl. 2.15 st. 2 every reason. Doubts: (1) the seven days run from the end of the previous member's mandate, and an ill member keeps the mandate; but st. 3 has the substitute serve until the regular member returns, which only fits an absence; (2) the election-period sentence, added later, may be read as the special rule for all vacancies in that period; (3) the council could hold a public notice within seven days, but čl. 2.15 has it appoint 'bez provođenja postupka'. Text of the state law: technical consolidated text of May 2024 (internal use; corpus meta.json). Found in MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
   "found_in": "MH-2359",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Both can be honoured (BihLaw.Findings.Bih3782.not_genuine). Čl. 2.15 st. 3 says how they fit: the substitute appointed without the procedure serves until the regular member returns, or 'do izbora novog člana po postupku propisanom članom 2.12 stav (5)'. So the council appoints a substitute within seven days and holds the public notice of čl. 2.16 st. 2, whose member takes over for the rest of the absence; čl. 2.16 st. 2 sets no time and does not forbid a substitute in the meantime. Only if it allowed no other replacement would there be a conflict (control: conflict_if_notice_only). If the seven days never begin, because the absent member keeps the mandate, čl. 2.15 st. 2 asks for nothing.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3782",
+    "theorem": "BihLaw.Findings.Bih3782.not_genuine"
+  }
 }

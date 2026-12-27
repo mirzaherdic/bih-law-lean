@@ -3,7 +3,7 @@
   "title": "Election campaign rally in the open in Republika Srpska: may be held once the police are notified 24 hours before (Izborni zakon BiH čl. 7.1b st. 2) vs a report at the latest five days before, or 48 hours for specially justified reasons, and a ban if it is late (RS Zakon o javnom okupljanju čl. 9 st. 2, 4, čl. 13 st. 1 tač. b)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -72,5 +72,6 @@
   ],
   "explanation": "Who: a political party, coalition, list or independent candidate that calls a rally in the campaign, and the police. Witness: a party decides on Wednesday to hold a rally on a square on Friday evening, for no special reason, and notifies the police 30 hours before. State law gives it the right to hold the rally without approval, with notice 24 hours before as the only condition. Under the RS law the report is late, and the police must ban the rally. The rally is a 'mirno okupljanje': an organised gathering for the public expression of political convictions (čl. 8 st. 1). The law has no exception for the campaign; čl. 11 exempts only party gatherings in closed rooms. Shape of BIH-3321, 3322 and 3339 to 3343, and stronger than those, since here lateness is a ground of the ban and not only of a fine. Priority: an entity law and a state law; the later or special rule does not settle a pair of two legal orders. Doubt: '24 sata prije' may be read as a minimum that leaves room for a longer notice, though st. 2 is written as the whole condition ('s tim što'). Bans for danger are not part of the finding. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Duplicate of BIH-3790: the same provisions, the same witness and the same claim, recorded in parallel by MH-2359 and MH-2360. BIH-3790 was proved once in MH-2477."
 }
