@@ -3,7 +3,7 @@
   "title": "Security for a customs debt that does not ensure payment: the customs authority may refuse it (Zakon o carinskoj politici BiH čl. 219 st. 3) vs it must refuse it (čl. 221 st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the customs authority. Witness: a debtor offers another form of security allowed by the implementing decision (čl. 221 st. 1), and the authority finds that it neither ensures safe collection in time nor payment in the same way as a deposit or a guarantee. Čl. 219 st. 3: it may refuse the proposed form, so it may also accept it. Čl. 221 st. 3: it will refuse it. The conditions are worded differently but both hold in the witness; neither includes the other, and one act gives no lex posterior. Čl. 220 st. 2 repeats 'može odbiti' for a form that does not let the procedure work properly. Doubt: čl. 221 is titled 'Drugi oblici osiguranja' and may be the special rule for forms other than those of čl. 217, leaving čl. 219 (titled 'Jemac') for guarantors; then it prevails for the witness. Also 'može odbiti' may only give a power, which the duty of čl. 221 then binds, and not leave to accept. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
   "found_in": "MH-2237",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No collision, proved in Lean (MH-2411): BihLaw.Findings.Bih3421.not_genuine (čl. 219 st. 3) and not_genuine_220 (čl. 220 st. 2). 'Može odbiti' allows a refusal and gives no leave to accept what another article orders refused, so a refusal honours all of them. For forms other than a deposit or a guarantee the leave to accept stands in čl. 221 st. 2, only where payment is ensured in the same way, and st. 3 orders the refusal where it is not. The result is the same if čl. 221 st. 3 covers every form of security (not_genuine_any_form), so whether čl. 221 is the special rule need not be decided. This is an inference from the act's words, not a clause. Read as a choice to refuse or accept, čl. 219 st. 3 would collide with čl. 221 st. 3 and the conflict would be genuine (conflict_if_choice).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3421",
+    "theorem": "BihLaw.Findings.Bih3421.not_genuine"
+  }
 }

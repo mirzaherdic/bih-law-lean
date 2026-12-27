@@ -3,7 +3,7 @@
   "title": "Cost of destroying goods ceded to the state whose importer cannot be reached: no cost may fall on the state (Zakon o carinskoj politici BiH čl. 201 st. 5) vs the customs authority bears it (čl. 270 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: the customs authority, a body of the state. Witness: an importer cedes foreign food to the state (čl. 200 tač. c); it then proves unfit for health reasons and must be destroyed (čl. 270 st. 1), and the importer has been wound up and cannot be reached. Čl. 201 st. 5: destroying or ceding goods may cause no cost to the state. Čl. 270 st. 2: the customs authority bears the cost of the destruction. Goods seized or confiscated are not in the collision, since čl. 201 speaks of goods the holder destroys or cedes. Doubt: čl. 270 st. 2 can be read as the special rule for goods that are already the state's and whose owner is missing, with čl. 201 st. 5 only about the acts of destroying and ceding done by the holder as a customs-approved treatment; čl. 201 st. 5 may also mean only that the holder is charged first. The text states no exception in either article, and the later cost does follow from ceding the goods. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
   "found_in": "MH-2237",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex specialis for čl. 270 st. 2, proved in Lean (MH-2411): BihLaw.Findings.Bih3422.settled and not_genuine. Čl. 201 st. 5 is the general rule for ceded and destroyed goods; čl. 270 st. 2 is for goods of čl. 269 that cannot be sold or used, and says who pays when the owner and importer are unknown or cannot be reached. The list of čl. 269 st. 1 (seized, ceded, confiscated) names different facts, compared one by one (docs/method/conflicts.md), and ceded goods that cannot be sold or used are strictly narrower than ceded goods. If čl. 201 st. 5 means every destruction, the whole list is narrower too (settled_whole_list); if it means only the cost of the holder's own act of ceding or destroying, nothing collides (no_collision_if_holders_act). Only with čl. 201 limited to what a holder cedes or destroys and čl. 270 compared as one list would the conditions cross and the conflict be genuine (conflict_if_list_whole).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3422",
+    "theorem": "BihLaw.Findings.Bih3422.settled"
+  }
 }

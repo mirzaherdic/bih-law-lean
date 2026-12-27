@@ -182215,7 +182215,7 @@
     "title": "Declarant asks to amend a customs declaration after the goods are released: the customs authority must refuse (Zakon o carinskoj politici BiH čl. 77 st. 2 tač. c) vs it may amend at the declarant's request (čl. 92 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -182239,14 +182239,19 @@
     ],
     "explanation": "Who: the customs authority. Witness: a declarant whose goods were released yesterday finds a wrong weight in the accepted declaration and asks the authority to correct it. Čl. 77 st. 2 tač. c: the authority will not approve an amendment asked for after it released the goods to the declarant. Čl. 92 st. 1: after the release it may amend the declaration, also at the declarant's request. Both name the same request (the declarant's, to amend or add to the declaration) at the same time (after release), so neither is narrower and lex specialis does not decide; both stand in one act, so lex posterior does not; no clause orders them ('ne dovodeći u pitanje', 'osim'). Amending of its own motion is allowed by čl. 92 alone and is not in the collision. Doubt: the two may be read as two different powers, čl. 77 the declarant's amendment approved by the authority before release, čl. 92 (title 'Naknadna provjera carinske deklaracije') a correction the authority itself makes in a later check; then čl. 77 st. 2 tač. c only closes the first way. The text of čl. 92 st. 1 does not tie the amendment at request to a check already begun. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
     "found_in": "MH-2237",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Two powers, proved in Lean (MH-2411): BihLaw.Findings.Bih3420.not_genuine. Čl. 77 st. 1 lets the customs authority approve the declarant's amendment, and st. 2 ('neće odobriti') limits that power. Čl. 92 st. 1 is a power of its own: after release the authority itself amends the declaration, of its own motion or at the declarant's request. If čl. 77 st. 2 tač. c reached it, the words 'ili na zahtjev deklaranta' in čl. 92 could never be followed for a request filed after release (literal_leaves_no_use). Where the law bans a result after release it says so ('ne može se poništiti poslije puštanja robe deklarantu', čl. 78 st. 3). Čl. 92 is headed 'Naknadna provjera carinske deklaracije' and adds the control and measures that go with a later correction (st. 2, 3). This is an inference from the act's words, not a clause. The reading not taken, that čl. 77 st. 2 bans every amendment at request after release, would make the conflict genuine (conflict_literal).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3420",
+      "theorem": "BihLaw.Findings.Bih3420.not_genuine"
+    }
   },
   {
     "id": "BIH-3421",
     "title": "Security for a customs debt that does not ensure payment: the customs authority may refuse it (Zakon o carinskoj politici BiH čl. 219 st. 3) vs it must refuse it (čl. 221 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -182270,14 +182275,19 @@
     ],
     "explanation": "Who: the customs authority. Witness: a debtor offers another form of security allowed by the implementing decision (čl. 221 st. 1), and the authority finds that it neither ensures safe collection in time nor payment in the same way as a deposit or a guarantee. Čl. 219 st. 3: it may refuse the proposed form, so it may also accept it. Čl. 221 st. 3: it will refuse it. The conditions are worded differently but both hold in the witness; neither includes the other, and one act gives no lex posterior. Čl. 220 st. 2 repeats 'može odbiti' for a form that does not let the procedure work properly. Doubt: čl. 221 is titled 'Drugi oblici osiguranja' and may be the special rule for forms other than those of čl. 217, leaving čl. 219 (titled 'Jemac') for guarantors; then it prevails for the witness. Also 'može odbiti' may only give a power, which the duty of čl. 221 then binds, and not leave to accept. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
     "found_in": "MH-2237",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No collision, proved in Lean (MH-2411): BihLaw.Findings.Bih3421.not_genuine (čl. 219 st. 3) and not_genuine_220 (čl. 220 st. 2). 'Može odbiti' allows a refusal and gives no leave to accept what another article orders refused, so a refusal honours all of them. For forms other than a deposit or a guarantee the leave to accept stands in čl. 221 st. 2, only where payment is ensured in the same way, and st. 3 orders the refusal where it is not. The result is the same if čl. 221 st. 3 covers every form of security (not_genuine_any_form), so whether čl. 221 is the special rule need not be decided. This is an inference from the act's words, not a clause. Read as a choice to refuse or accept, čl. 219 st. 3 would collide with čl. 221 st. 3 and the conflict would be genuine (conflict_if_choice).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3421",
+      "theorem": "BihLaw.Findings.Bih3421.not_genuine"
+    }
   },
   {
     "id": "BIH-3422",
     "title": "Cost of destroying goods ceded to the state whose importer cannot be reached: no cost may fall on the state (Zakon o carinskoj politici BiH čl. 201 st. 5) vs the customs authority bears it (čl. 270 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -182319,7 +182329,12 @@
     ],
     "explanation": "Who: the customs authority, a body of the state. Witness: an importer cedes foreign food to the state (čl. 200 tač. c); it then proves unfit for health reasons and must be destroyed (čl. 270 st. 1), and the importer has been wound up and cannot be reached. Čl. 201 st. 5: destroying or ceding goods may cause no cost to the state. Čl. 270 st. 2: the customs authority bears the cost of the destruction. Goods seized or confiscated are not in the collision, since čl. 201 speaks of goods the holder destroys or cedes. Doubt: čl. 270 st. 2 can be read as the special rule for goods that are already the state's and whose owner is missing, with čl. 201 st. 5 only about the acts of destroying and ceding done by the holder as a customs-approved treatment; čl. 201 st. 5 may also mean only that the holder is charged first. The text states no exception in either article, and the later cost does follow from ceding the goods. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
     "found_in": "MH-2237",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled by lex specialis for čl. 270 st. 2, proved in Lean (MH-2411): BihLaw.Findings.Bih3422.settled and not_genuine. Čl. 201 st. 5 is the general rule for ceded and destroyed goods; čl. 270 st. 2 is for goods of čl. 269 that cannot be sold or used, and says who pays when the owner and importer are unknown or cannot be reached. The list of čl. 269 st. 1 (seized, ceded, confiscated) names different facts, compared one by one (docs/method/conflicts.md), and ceded goods that cannot be sold or used are strictly narrower than ceded goods. If čl. 201 st. 5 means every destruction, the whole list is narrower too (settled_whole_list); if it means only the cost of the holder's own act of ceding or destroying, nothing collides (no_collision_if_holders_act). Only with čl. 201 limited to what a holder cedes or destroys and čl. 270 compared as one list would the conditions cross and the conflict be genuine (conflict_if_list_whole).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3422",
+      "theorem": "BihLaw.Findings.Bih3422.settled"
+    }
   },
   {
     "id": "BIH-3423",

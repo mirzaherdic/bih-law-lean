@@ -3,7 +3,7 @@
   "title": "Declarant asks to amend a customs declaration after the goods are released: the customs authority must refuse (Zakon o carinskoj politici BiH čl. 77 st. 2 tač. c) vs it may amend at the declarant's request (čl. 92 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the customs authority. Witness: a declarant whose goods were released yesterday finds a wrong weight in the accepted declaration and asks the authority to correct it. Čl. 77 st. 2 tač. c: the authority will not approve an amendment asked for after it released the goods to the declarant. Čl. 92 st. 1: after the release it may amend the declaration, also at the declarant's request. Both name the same request (the declarant's, to amend or add to the declaration) at the same time (after release), so neither is narrower and lex specialis does not decide; both stand in one act, so lex posterior does not; no clause orders them ('ne dovodeći u pitanje', 'osim'). Amending of its own motion is allowed by čl. 92 alone and is not in the collision. Doubt: the two may be read as two different powers, čl. 77 the declarant's amendment approved by the authority before release, čl. 92 (title 'Naknadna provjera carinske deklaracije') a correction the authority itself makes in a later check; then čl. 77 st. 2 tač. c only closes the first way. The text of čl. 92 st. 1 does not tie the amendment at request to a check already begun. Text: 58/15 as published, no amendments; applied from 1. 8. 2022 (čl. 279 st. 1). Found in MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
   "found_in": "MH-2237",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Two powers, proved in Lean (MH-2411): BihLaw.Findings.Bih3420.not_genuine. Čl. 77 st. 1 lets the customs authority approve the declarant's amendment, and st. 2 ('neće odobriti') limits that power. Čl. 92 st. 1 is a power of its own: after release the authority itself amends the declaration, of its own motion or at the declarant's request. If čl. 77 st. 2 tač. c reached it, the words 'ili na zahtjev deklaranta' in čl. 92 could never be followed for a request filed after release (literal_leaves_no_use). Where the law bans a result after release it says so ('ne može se poništiti poslije puštanja robe deklarantu', čl. 78 st. 3). Čl. 92 is headed 'Naknadna provjera carinske deklaracije' and adds the control and measures that go with a later correction (st. 2, 3). This is an inference from the act's words, not a clause. The reading not taken, that čl. 77 st. 2 bans every amendment at request after release, would make the conflict genuine (conflict_literal).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3420",
+    "theorem": "BihLaw.Findings.Bih3420.not_genuine"
+  }
 }
