@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2625 · RS Zakon o parničnom postupku, čl. 130 to 267: 448 norms, every paragraph and list item covered (evidence, judgments, appeal, revision, reopening); differences from the FBiH law and leads in corpus/notes/rs--civil-procedure.md
 - 2026-12-27 · MH-2621 · State law on the execution of criminal sanctions (22/16): norms of čl. 130–260 (459 norms; the act now has 937), `norms_partial` removed; conventions, notes and leads for the candidate search (MH-2623)
 - 2026-12-27 · MH-2615 · Certify enforcement procedure, batch 2: BIH-3886 to 3889 proved once; BIH-3892 rejected with a theorem (the later labour law prevails); BIH-3894 left for batch 3
 - 2026-12-27 · MH-2614 · Cross-check of two enforcement findings: BIH-3885 certified (late appeal before the Court of BiH: panel or single judge); BIH-3891 (Brčko, satisfaction before finality) proved twice, stays a candidate because čl. 15 st. 5 can be read as the narrower rule
