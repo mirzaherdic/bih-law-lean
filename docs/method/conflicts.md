@@ -147,6 +147,13 @@ Decided in MH-2475:
 - **'Može obavljati najviše jednu …'** (election law čl. 1.8 st. 4, offices held together; MH-2558, BIH-3747, proved twice): a permission or only a limit. Čl. 1.10 st. 1 tač. 8 of that law ends a mandate for offices incompatible
   'kao što je predviđeno zakonom', not 'ovim zakonom', which speaks for a limit. The text leaves it open: the finding stays a `candidate`. Prove both readings.
 
+## The Constitution of Republika Srpska against the election law
+
+Decided in MH-2480 and MH-2564 (BIH-3764, 3766, 3767, certified):
+
+- **The Constitutional Court applies the state law** (U-29/25 §§ 64 to 68, end of the President's mandate; U-12/24 §§ 40 to 45, conduct of elections): that names the norm to apply and settles nothing. Neither decision discusses čl. 70, 72 or 87.
+- **Čl. 87 as a closed list, 'raspisuje' as the act of one body, the four years of čl. 72 as those of the deputies elected** are inferences: say so, and prove the other reading as a control.
+
 ## The quorum of the Constitutional Court of BiH
 
 Decided in MH-2528 on čl. VI st. 2 tač. a of the Constitution ('Većina svih članova suda sačinjava kvorum'):

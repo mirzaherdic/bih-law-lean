@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2564 · Cross-check: BIH-3764, BIH-3766, BIH-3767 certified (second formalizations; Constitutional Court decisions U-29/25, U-28/25, AP-3722/25, U-12/24 read)
 - 2026-12-27 · MH-2561 · Cross-check certifies BIH-3778, 3789, 3790, 3791; BIH-3783 proved twice, stays a candidate (rule on judges alone or whole list); its date of čl. 2.12 st. 4 corrected to 24/06
 - 2026-12-27 · MH-2558 · Cross-check: BIH-3746 (term of a replacement member of the Central Bank's board) and BIH-3752 (pay of the Federation's MPs raised during the term) certified; BIH-3747 (delegate and municipal councillor) stays a candidate: whether čl. 1.8 st. 4 of the election law permits or only limits is open
 - 2026-12-27 · MH-2560 · Cross-check certifies BIH-3500, 3501, 3524, 3533, 3489 (RS criminal code: mentor barred by a rulebook, milder new law, single sentence at thirty years, provoked killing of a pregnant woman, terrorist group disclosure)
