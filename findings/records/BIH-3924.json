@@ -3,7 +3,7 @@
   "title": "Brčko registration court whose order to correct an application is not followed within 15 days: it refuses the application (Zakon o registraciji poslovnih subjekata čl. 56 st. 3, 'odbiti') vs dismisses it (čl. 84 st. 2, 'odbacivanje')",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -46,5 +46,6 @@
   "explanation": "Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires; the court orders its correction in 15 days and nothing is done. By čl. 56 st. 3 it must refuse the application, by čl. 84 st. 2 it must dismiss it. The content of the documents is a formal condition (čl. 55 st. 2), so both rules meet the case. The law keeps the two decisions apart (čl. 61 st. 5, also čl. 68): refusal decides on the request, dismissal leaves it undecided. One court cannot make both rulings on one application. Same act and date. Severity low: either way there is no entry, and a new application stays possible. Doubts: (1) čl. 56 lists defects and čl. 84 all conditions, so čl. 56 might be the narrower rule and settle it; but its first case, a request that does not meet the conditions set by law, reaches as far as the material conditions of čl. 55 st. 3; (2) the words may be used loosely.",
   "explanation_bs": "Adresat: registarski sud. Primjer: osnivački akt priložen uz prijavu nema sadržaj propisan zakonom; sud naloži ispravku u roku od 15 dana, a podnosilac ne postupi. Prema čl. 56 st. 3 sud mora odbiti prijavu, prema čl. 84 st. 2 mora je odbaciti. Sadržaj isprava je formalni uslov (čl. 55 st. 2), pa oba pravila obuhvataju ovaj slučaj. Zakon te dvije odluke razlikuje (čl. 61 st. 5, i čl. 68): odbijanjem se odlučuje o zahtjevu, odbacivanjem ne. O jednoj prijavi sud ne može donijeti obje odluke. Isti zakon i datum. Težina mala: u oba slučaja nema upisa, a nova prijava je moguća. Sumnje: (1) čl. 56 nabraja nedostatke, a čl. 84 sve uslove, pa bi čl. 56 mogao biti uže pravilo; ali njegov prvi slučaj, zahtjev koji ne odgovara propisanim uslovima, seže jednako daleko kao materijalni uslovi iz čl. 55 st. 3; (2) riječi su možda upotrijebljene neprecizno.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "rejected_reason": "Settled by lex specialis within one act, proved in Lean (MH-2603): BihLaw.Findings.Bih3924.settled. Čl. 56 st. 2 lists four defects, of the request and of what the documents say or how they were made; each is a want of a formal or material condition of čl. 55, so a case of čl. 84 st. 2 too. Čl. 84 st. 2 also covers an applicant without authority, a wrong or unsigned form and a missing document. So čl. 56 st. 3 (refusal) prevails for its four defects and čl. 84 st. 2 (dismissal) keeps the others. An inference from the two lists; the act has no clause. If the first defect of čl. 56 took in every condition, the two rules would have the same cases and collide (conflict_if_same_cases); čl. 55 keeps the request apart from the application and its documents, and the other three defects would then be empty words. The FBiH twin BIH-3904 is treated the same way (MH-2599)."
 }
