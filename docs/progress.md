@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2577 · Norms of the FBiH law on enforcement procedure: 950 norms, 238 articles, every paragraph and item read; words of enforcement in the civil procedure conventions; leads for MH-89
 - 2026-12-27 · MH-82 · Company bylaws, norms (Tier 1 dependencies only): 68 norms for the FBiH decree on companies with state capital (26 articles and its List, every paragraph linked), the one act MH-80 found; the core provisions it decides (Zakon o privrednim društvima čl. 247, 249, 263, 265, 238 to 240) are in corpus/notes/fbih--companies.md. Still the text until April 2025: 25/25 and 97/25 are missing. The RS company law and the state Okvirni zakon delegate to no bylaw. Nothing filed
 - 2026-12-27 · MH-78 · Certify, tax batch 1: BIH-3829 to 3833 (Brčko tax administration and income tax laws) each proved once; the readings they rest on proved as controls
 - 2026-12-27 · MH-2563 · Cross-check: BIH-3760, 3761, 3762 and 3763 certified (RS code of criminal procedure against the Constitution of Republika Srpska). First modules corrected: open terms for delay and insult (3760), čl. 382 as an exception (3761), witness (3762).

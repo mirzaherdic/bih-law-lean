@@ -76,8 +76,11 @@ Part of `corpus/notes/fbih.md`. Norm conventions: `corpus/conventions/legal-prof
 - Leads noticed while reading: `documentation/leads/mh-2020-notaries.md`.
 ## Zakon o izvršnom postupku (MH-85)
 
-`corpus/fbih/zakon-o-izvrsnom-postupku` (32/03 to 19/25): 238 articles, no norms yet. Sources: `corpus/sources/fbih--environment.md`.
+`corpus/fbih/zakon-o-izvrsnom-postupku` (32/03 to 19/25): 238 articles, 950 norms (MH-2577), every paragraph and list item read. Sources: `corpus/sources/fbih--environment.md`.
 
 - **Old cases**: 19/25 čl. 19 keeps the text before 19/25 for cases with a decision allowing enforcement given before 22. 3. 2025. It is in no article of the corpus.
 - **Enforcement on budgets**: čl. 138 st. (5) to (8). 33/06 čl. 2, also in no article, lifts the limit of the present st. (5) and (6) for judgments on terrorism, murder and serious bodily injury.
 - Čl. 225 numbers its paragraphs (1) and (3). References of čl. 8, 50 and 63 to paragraph numbers were not changed when 19/25 renumbered the paragraphs: check each before citing it as a defect.
+- **References that miss** (read in MH-2577; the norms say "as printed" in `conditions`): čl. 50 st. (9) means st. (8); čl. 90 st. (3) cites conditions of čl. 69 st. (4), which has none since 19/25; čl. 197 st. (4) cites glava XVII, its own, where the claims to things are in glava XIII. Čl. 69 st. (10) lets the 'izvršenik' satisfy 'svoje potraživanje' from the usufruct.
+- Čl. 69 to 95 mix three layers (32/03, 46/16, 19/25). Take the date of a provision from the list of amendments in `meta.json` before comparing two of them.
+- Leads for the candidate search: `documentation/leads/mh-2577-fbih-enforcement.md`.
