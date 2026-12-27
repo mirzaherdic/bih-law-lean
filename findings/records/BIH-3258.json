@@ -3,7 +3,7 @@
   "title": "Presidents of the cantonal and municipal courts in Kanton 10: elected by the court itself (Constitution of the canton čl. 53, 74) vs selected and appointed by the High Judicial and Prosecutorial Council (FBiH Constitution čl. V.11 tač. 2, VI.7 tač. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Sudije općinskih sudova, uključujući i predsjednike sudova, odabira, imenuje, provodi disciplinski postupak protiv i smjenjuje Visoko sudsko i tužilačko vijeće Federacije u skladu sa zakonom."
     }
   ],
-  "explanation": "The twin of BIH-1560 and BIH-1816 (both certified), here for the municipal courts too. Addressee: the court and the Council when the office of president falls vacant. Witness: the president's term ends and each text gives the choice to another body. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: both articles say 'sukladno zakonu', and the law may give the choice to the Council (state law on the Council čl. 17 tač. 1, 18; BIH-1816 states what it says); then nothing is left of the election by the court. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3258.conflict, for the cantonal court). The president of a municipal court is conflict_municipal. The doubt is settled as in BIH-1560 and BIH-1816: 'sukladno zakonu' is read as governing how the court elects, not who elects, and is no clause by which čl. 53 or 74 gives way. The state law on the Council gives the courts no vote (čl. 17 tač. 1 'uključujući predsjednike sudova', čl. 18 tač. f, read again in this session); if the words let that law name the Council, nothing is left of 'bira' and the pair does not collide. An election by the court that the Council then confirms would not honour the federal articles, which give the Council the selection too.",
+  "explanation": "The twin of BIH-1560 and BIH-1816 (both certified), here for the municipal courts too. Addressee: the court and the Council when the office of president falls vacant. Witness: the president's term ends and each text gives the choice to another body. Priority: two legal orders; the federal Constitution is higher and cantonal constitutions must conform to it (čl. V.4), which names the norm to apply but does not remove the collision. Doubt: both articles say 'sukladno zakonu', and the law may give the choice to the Council (state law on the Council čl. 17 tač. 1, 18; BIH-1816 states what it says); then nothing is left of the election by the court. Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2262 (BihLaw.Findings.Bih3258.conflict, for the cantonal court). The president of a municipal court is conflict_municipal. The doubt is settled as in BIH-1560 and BIH-1816: 'sukladno zakonu' is read as governing how the court elects, not who elects, and is no clause by which čl. 53 or 74 gives way. The state law on the Council gives the courts no vote (čl. 17 tač. 1 'uključujući predsjednike sudova', čl. 18 tač. f, read again in this session); if the words let that law name the Council, nothing is left of 'bira' and the pair does not collide. An election by the court that the Council then confirms would not honour the federal articles, which give the Council the selection too. Cross-check (MH-2408, Bih3258CrossCheck.conflict, written before the first module was opened): proves the same conflict on the same case, the post of president of the cantonal court, and for a municipal court (conflict_municipal). Differences: (1) the second's situations are presidents' posts only; the first has judges' posts too and keeps them out of čl. 53 and 74. (2) The second separates who chooses from who issues the appointment and gives the Council both; if the Council only issued the appointment, both could be followed (no_collision_if_only_appoints), but the federal text says 'odabira' too. (3) Both, independently, read 'sukladno zakonu' as leaving to the law the way of the election and not who elects, so neither writes a clause by which čl. 53 or 74 gives way; the other reading stays described above. (4) The second also proves that the federal norm is the one to apply (federal_prevails, čl. V.4). No condition either leaves out removes the conflict.",
   "found_in": "MH-2254",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3258",
-    "theorem": "BihLaw.Findings.Bih3258.conflict"
+    "theorem": "BihLaw.Findings.Bih3258.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3258CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3258CrossCheck.conflict",
+      "issue": "MH-2408"
+    }
   }
 }
