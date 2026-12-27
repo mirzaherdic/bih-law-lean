@@ -29,7 +29,8 @@ namespace BihLaw.Findings.Bih3916
 
 open BihLaw
 
-/-- A merger by acquisition for whose entry in the register the companies apply. Entry is part of the situation: without it there is no merger. -/
+/-- A merger by acquisition for whose entry in the register the companies apply. Entry is part of the situation: without it there is no merger.
+Mergers of domestic companies only: a cross-border one has its own list of documents (čl. 54a of the registration law). -/
 structure Merger where
   /-- every company in the merger is a 'друштво са ограниченом одговорношћу' (čl. 394, 395); otherwise a joint-stock company takes part -/
   onlyLimitedLiability : Bool
