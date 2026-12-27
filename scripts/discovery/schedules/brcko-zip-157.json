@@ -1,0 +1,127 @@
+{
+ "act_dir": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+ "version": "official consolidated text, Službeni glasnik Brčko distrikta BiH 29/26",
+ "id": "brcko-zip-157",
+ "module": "BrckoZip157",
+ "title": "Brčko Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine čl. 157 st. 1 to 3: the largest share of a monthly salary that enforcement may take for an ordinary claim",
+ "situation": {
+  "name": "SalaryPart",
+  "doc": "A part of a debtor's monthly salary, up to 1.000 KM or above it, from which a claim on another ground than maintenance or the damage of st. 1 is enforced."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "above",
+   "kind": "bool",
+   "name": "dio plate preko 1.000 KM mjesečno",
+   "evidence": {
+    "article": "čl. 157 st. 2",
+    "quote": "Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+   }
+  },
+  {
+   "field": "guaranteed",
+   "kind": "bool",
+   "name": "zagarantovana plata",
+   "evidence": {
+    "article": "čl. 157 st. 3",
+    "quote": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share",
+  "doc": "the largest share enforcement may take of that part",
+  "values": [
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   },
+   {
+    "ctor": "quarter",
+    "label": "jedne četvrtine"
+   },
+   {
+    "ctor": "free",
+    "label": "bez ograničenja"
+   }
+  ]
+ },
+ "no_domain_why": "the paragraphs cover every salary by their own words; the search is for collisions, no article names a further domain to test for a gap",
+ "rules": [
+  {
+   "cite": "čl. 157 st. 1",
+   "norm": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-157-1",
+   "given": [],
+   "when": [],
+   "out": "third",
+   "evidence": "Izvršenje na plati, nadoknadi umjesto plate, nadoknadi za skraćeno radno vrijeme i nadoknadi zbog umanjenja plate i penzije, radi naplate potraživanja po osnovi zakonskog izdržavanja, nadoknade štete nastale zbog narušenja zdravlja ili smanjenja odnosno gubitka radne sposobnosti i nadoknade štete za izgubljeno izdržavanje zbog smrti davaoca izdržavanja može se provesti do iznosa od jedne polovine, a radi naplate potraživanja po drugoj osnovi do iznosa od jedne trećine plate, nadoknade umjesto plate ili penzije",
+   "unless": [
+    {
+     "field": "above",
+     "is": true,
+     "cite": "čl. 157 st. 2",
+     "words": "na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja",
+     "reading": "st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM"
+    },
+    {
+     "field": "guaranteed",
+     "is": true,
+     "cite": "čl. 157 st. 3",
+     "words": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom",
+     "reading": "st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 157 st. 2",
+   "norm": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-157-2",
+   "given": [
+    [
+     "above",
+     true,
+     "Ako su potraživanja veća od 1.000,00 KM mjesečno"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+  },
+  {
+   "cite": "čl. 157 st. 3",
+   "norm": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-157-3",
+   "given": [
+    [
+     "guaranteed",
+     true,
+     "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom"
+    ]
+   ],
+   "when": [],
+   "out": "quarter",
+   "evidence": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1 ovog člana može se provesti do iznosa od jedne trećine odnosno do iznosa jedne četvrtine takve plate."
+  }
+ ],
+ "readings": [
+  "Only claims 'po drugom osnovu' are entered (one third, one quarter); for maintenance and the damage of st. 1 the shares are one half and one third and the pattern is the same.",
+  "The share is read for each part of the salary, because st. 2 treats the first 1.000 KM and the rest differently.",
+  "Pensions, compensations and the incomes of the later paragraphs are left out."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [
+  {
+   "finding": "BIH-3889",
+   "pair": [
+    "čl. 157 st. 2",
+    "čl. 157 st. 3"
+   ],
+   "role": "found by this search (MH-2584)"
+  }
+ ]
+}

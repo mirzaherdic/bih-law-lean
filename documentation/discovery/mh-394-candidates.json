@@ -7330,6 +7330,66 @@
       }
     },
     {
+      "schedule": "brcko-zip-157",
+      "pair": [
+        "čl. 157 st. 2",
+        "čl. 157 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "above": true,
+          "guaranteed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BrckoZip157",
+        "theorem": "BihLaw.Discovery.BrckoZip157.genuine_c157_2_c157_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3889",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine čl. 157 st. 1 to 3: čl. 157 st. 2 and čl. 157 st. 3 both apply at  (above = true, guaranteed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+            "article": "čl. 157 st. 2",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+            "article": "čl. 157 st. 3",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+            "quote": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1 ovog člana može se provesti do iznosa od jedne trećine odnosno do iznosa jedne četvrtine takve plate."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on brcko-zip-157: at  (above = true, guaranteed = true) both čl. 157 st. 2 and čl. 157 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Only claims 'po drugom osnovu' are entered (one third, one quarter); for maintenance and the damage of st. 1 the shares are one half and one third and the pattern is the same. The share is read for each part of the salary, because st. 2 treats the first 1.000 KM and the rest differently. Pensions, compensations and the incomes of the later paragraphs are left out. Exceptions read: čl. 157 st. 1 unless čl. 157 st. 2 (st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM); čl. 157 st. 1 unless čl. 157 st. 3 (st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "brcko-zmo-12",
       "pair": [
         "čl. 12 st. 1 tač. a",
@@ -16779,6 +16839,66 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zdm-72: at navršene godine života u vrijeme pokretanja postupka, odnosno suđenja = 21 godina (joined = true) both čl. 72 st. 2 and čl. 79 st. 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Maloljetnik' in čl. 79 st. 6 is the person who was a juvenile at the time of the offence (čl. 2 st. 3), whatever the age at the trial, as in čl. 72 st. 1. The outcome concerns the provisions named in both paragraphs: čl. 76, 82, 94, 111 and 112, and čl. 81 st. 3. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "fbih-zip-138",
+      "pair": [
+        "čl. 138 st. 2",
+        "čl. 138 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "above": true,
+          "minimum": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZip138",
+        "theorem": "BihLaw.Discovery.FbihZip138.genuine_c138_2_c138_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3894",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o izvršnom postupku čl. 138 st. 1, 2, 4: čl. 138 st. 2 and čl. 138 st. 4 both apply at  (above = true, minimum = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku",
+            "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+            "article": "čl. 138 st. 2",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+            "quote": "Izuzetno od stava (1) ovog člana, izvršenje na minimalnoj i zagarantiranoj penziji može se provesti do iznosa od jedne trećine."
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku",
+            "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+            "article": "čl. 138 st. 4",
+            "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+            "quote": "Na dijelu potraživanja koji prelazi 1.000,00 KM mjesečno izvršenje se može provesti do iznosa od dvije trećine potraživanja."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zip-138: at  (above = true, minimum = true) both čl. 138 st. 2 and čl. 138 st. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The share is read for each part of the income, because st. 4 treats the first 1.000 KM and the rest differently. St. 2 names an exception to st. 1 only; whether it also stands against st. 4 is the question of the collision found. Budget money (st. 5 to 8) is left out. Exceptions read: čl. 138 st. 1 unless čl. 138 st. 4 (st. 4 keeps the limit of st. 1 to incomes up to 1.000 KM and sets its own share for the part above); čl. 138 st. 1 unless čl. 138 st. 2 (st. 2 is written as the exception to st. 1). Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -29806,6 +29926,66 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on state-zds-65: at radni staž osiguranja = 10 godina both čl. 65 st. 2 tač. b and čl. 65 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "state-zip-135",
+      "pair": [
+        "čl. 135 st. 2",
+        "čl. 135 st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "above": true,
+          "guaranteed": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.StateZip135",
+        "theorem": "BihLaw.Discovery.StateZip135.genuine_c135_2_c135_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-3888",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine čl. 135 st. 1 to 3: čl. 135 st. 2 and čl. 135 st. 3 both apply at  (above = true, guaranteed = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 18/03",
+            "article": "čl. 135 st. 2",
+            "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+            "quote": "Ako su potraživanja veća od 1.000 KM mjesečno, ograničenja se primjenjuju od iznosa potraživanja od 1.000 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 18/03",
+            "article": "čl. 135 st. 3",
+            "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+            "quote": "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1. ovog člana može se provesti do iznosa od jedne trećine, odnosno do iznosa od jedne četvrtine takve plaće."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on state-zip-135: at  (above = true, guaranteed = true) both čl. 135 st. 2 and čl. 135 st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Only claims 'po drugom osnovu' are entered (one third, one quarter); for maintenance and the damage of st. 1 the shares are one half and one third and the pattern is the same. The share is read for each part of the salary, because st. 2 treats the first 1.000 KM and the rest differently. Pensions, compensations and the incomes of the later paragraphs are left out. Exceptions read: čl. 135 st. 1 unless čl. 135 st. 2 (st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM); čl. 135 st. 1 unless čl. 135 st. 3 (st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1). Not modelled: .",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

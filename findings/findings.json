@@ -207155,6 +207155,449 @@
     }
   },
   {
+    "id": "BIH-3883",
+    "title": "Movable things in the home of a couple, debtor and silent spouse: the debtor is deemed the sole owner (FBiH Zakon o izvršnom postupku čl. 120 st. 3) vs both are deemed co-owners in equal shares (čl. 120 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku",
+        "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+        "article": "čl. 120 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+        "quote": "Ako treća lica ne obavijeste sud o svojim pravima na pokretnoj stvari u posjedu izvršenika koja je predmet izvršenja, niti dokažu svoja prava na njima, smatra se da takva prava trećih ne postoje i da je izvršenik vlasnik stvari koja se nalazi u njegovom posjedu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku",
+        "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+        "article": "čl. 120 st. 4",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+        "quote": "Smatra se da su bračni ili vanbračni drugovi suvlasnici u jednakim dijelovima svih pokretnih stvari koje se zateknu u njihovoj kući, stanu, poslovnoj prostoriji ili drugoj nepokretnosti."
+      }
+    ],
+    "explanation": "Who: the bailiff and the court enforcing against one spouse or partner on movable things in the couple's home. The other says nothing to the court. By st. 3 the debtor is deemed the sole owner of a thing in the debtor's possession, and rights of third persons are deemed not to exist, so the whole price goes to the creditor. By st. 4 the same thing is deemed owned by both in equal shares, so half of it is not the debtor's. Both deem ('smatra se'), and neither names a proof to the contrary or the other paragraph. The conditions cross: st. 3 also covers things outside a home and other third persons, st. 4 also covers things not in the debtor's possession. Doubts: (1) the spouse may be no 'treće lice', or st. 4 may itself be the notice, because the bailiff sees that a couple lives there; then st. 4 prevails for the home. (2) st. 3 asks for notice of 'svoja prava' and st. 4 may be the right the spouse has to notify. (3) A co-owner has the third party's objection, which can repair the result later. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "Ako se drug izvršenika ne javi sudu, po stavu 3. izvršenik je jedini vlasnik stvari u svom posjedu, a po stavu 4. drugovi su suvlasnici u jednakim dijelovima svih stvari u kući ili stanu."
+  },
+  {
+    "id": "BIH-3884",
+    "title": "Movable things in the home of a couple, debtor and silent spouse: the debtor is deemed the sole owner (Brčko Zakon o izvršnom postupku čl. 138 st. 3) vs both are deemed co-owners in equal shares (čl. 138 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 138 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako treća lica ne obavijeste sud o svojim pravima na pokretnoj stvari u posjedu izvršenika koja je predmet izvršenja niti dokažu svoja prava na njoj smatra se da takva prava trećih lica ne postoje i da je izvršenik vlasnik stvari koja se nalazi u njegovom posjedu."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 138 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Smatra se da su bračni ili vanbračni drugovi suvlasnici u jednakim dijelovima svih pokretnih stvari koje se zateknu u njihovoj kući, stanu, poslovnoj prostoriji ili drugoj nepokretnosti."
+      }
+    ],
+    "explanation": "Who: the bailiff and the court enforcing against one spouse or partner on movable things in the couple's home. The other says nothing to the court. By st. 3 the debtor is deemed the sole owner of a thing in the debtor's possession, and rights of third persons are deemed not to exist, so the whole price goes to the creditor. By st. 5 the same thing is deemed owned by both in equal shares, so half of it is not the debtor's. Both deem ('smatra se'), and neither names a proof to the contrary or the other paragraph. The conditions cross: st. 3 also covers things outside a home and other third persons, st. 5 also covers things not in the debtor's possession. Doubts: (1) the spouse may be no 'treće lice', or st. 5 may itself be the notice, because the bailiff sees that a couple lives there; then st. 5 prevails for the home. (2) st. 3 asks for notice of 'svoja prava' and st. 5 may be the right the spouse has to notify. (3) A co-owner has the third party's objection, which can repair the result later. St. 4 (things in the debtor's home belong to the debtor) is not cited: st. 5 is the narrower rule against it. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3885",
+    "title": "Late appeal (čl. 44) against an enforcement order of the Court of BiH: the panel gives the decision (state Zakon o izvršnom postupku pred Sudom BiH čl. 45 st. 2, čl. 10 st. 1) vs the single judge rejects, dismisses or grants it (čl. 45 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 45 st. 2",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Kad primi odgovor na žalbu ili kad protekne rok za odgovor, Vijeće će, prema okolnostima slučaja, zakazati ročište za raspravljanje o žalbi ili će donijeti rješenje bez određivanja ročišta, osim u slučaju iz člana 46. ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 45 st. 3",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Rješenjem o žalbi sudija pojedinac će žalbu odbaciti, odbiti ili prihvatiti osim u slučaju iz člana 46. ovog zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 10 st. 1",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Izvršni postupak i postupak obezbjeđenja provodi i odluke donosi sudija pojedinac Upravnog odjeljenja Suda (u daljem tekstu: sudija pojedinac), a po žalbi, odnosno prigovoru odlučuje Vijeće Upravnog odjeljenja Suda, sastavljeno od trojice sudija (u daljem tekstu: Vijeće)."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 42 st. 1",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "O žalbi protiv rješenja o izvršenju odlučuje Vijeće."
+      }
+    ],
+    "explanation": "Who: the single judge and the panel (Vijeće, three judges) of the Administrative Division, for an appeal of čl. 44. St. 2 gives the decision after the reply to the panel; st. 3 says the single judge rejects, dismisses or grants the same appeal. Both leave out only the case of čl. 46. Čl. 10 st. 1 and čl. 42 st. 1 name the panel. An unfounded appeal can be dismissed by one of them only. Čl. 42 st. 1 lets the single judge grant an appeal that is wholly founded; that explains 'prihvatiti' in st. 3, but not 'odbiti'. Same act, same conditions, so no priority rule orders them. Doubts: (1) st. 3 may be a drafting slip, left from a text in which one judge decided an objection. (2) It can be read with čl. 42 st. 1 as limited to the judge's own power to grant. BIH-3554 is another question (this panel or Section III of the Appellate Division). Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "O istoj žalbi po stavu 2. odlučuje Vijeće, a po stavu 3. sudija pojedinac je odbacuje, odbija ili prihvata."
+  },
+  {
+    "id": "BIH-3886",
+    "title": "Compensation of a disabled person for bodily impairment: exempt from enforcement (state Zakon o izvršnom postupku pred Sudom BiH čl. 134 st. 1 tač. 2) vs enforcement up to one half for maintenance and like claims (čl. 135 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 134 st. 1 tač. 2",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "primanja po osnovu naknade zbog tjelesnog oštećenja po propisima o invalidskom osiguranju"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 135 st. 5",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Izvršenje na primanju invalida po osnovu novčane naknade za tjelesno oštećenje i doplatu za tuđu pomoć i njegu može se provesti samo radi naplate potraživanja po osnovu zakonskog izdržavanja, naknade štete nastale zbog narušavanja zdravlja ili smanjenja, odnosno gubitka radne sposobnosti i naknade štete za izgubljeno izdržavanje zbog smrti davaoca izdržavanja, i to do iznosa od jedne polovine tog primanja."
+      }
+    ],
+    "explanation": "Who: the court enforcing a claim for statutory maintenance (or for damage to health or lost maintenance) on what a disabled person receives for bodily impairment. The list of exempt income takes the compensation for bodily impairment out of enforcement without exception; the article on limits allows enforcement on it, for those claims, up to one half. Either the income is exempt or half of it can be taken. The other points of the list write their exceptions where one is meant (work of convicts). Doubts: (1) read for the impairment compensation alone, čl. 135 st. 5 is the narrower rule (only some claims) and may prevail as lex specialis. Read whole, the two cross: čl. 135 st. 5 covers also the supplement for care and an impairment compensation under other laws (for example of war veterans), which the list does not name. (2) The list speaks of 'propisi o invalidskom osiguranju' only, so čl. 135 st. 5 may be meant for the other laws alone; then nothing collides, but the text does not say so. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3887",
+    "title": "Compensation of a disabled person for bodily impairment: exempt from enforcement (Brčko Zakon o izvršnom postupku čl. 155 tač. 2) vs enforcement up to one half for maintenance and like claims (čl. 157 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 155 tač. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "primanja po osnovu nadoknade zbog tjelesnog oštećenja prema propisima o invalidskom osiguranju"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 157 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Izvršenje na primanje invalida po osnovu novčane nadoknade za fizičko oštećenje i dodatak za tuđu pomoć i njegu može se sprovesti samo radi naplate potraživanja po osnovu zakonskog izdržavanja, nadoknade štete nastale zbog narušavanja zdravlja ili smanjenja odnosno gubitka radne sposobnosti i naknade štete za izgubljeno izdržavanje zbog smrti davaoca izdržavanja, i to do iznosa od jedne polovine tog primanja."
+      }
+    ],
+    "explanation": "Who: the court enforcing a claim for statutory maintenance (or for damage to health or lost maintenance) on what a disabled person receives for bodily impairment. The list of exempt income takes the compensation for bodily impairment out of enforcement without exception; the article on limits allows enforcement on it, for those claims, up to one half. Either the income is exempt or half of it can be taken. The other points of the list write their exceptions where one is meant (work of convicts). Doubts: (1) read for the impairment compensation alone, čl. 157 st. 4 is the narrower rule (only some claims) and may prevail as lex specialis. Read whole, the two cross: čl. 157 st. 4 covers also the supplement for care and an impairment compensation under other laws (for example of war veterans), which the list does not name. (2) The list speaks of 'propisi o invalidskom osiguranju' only, so čl. 157 st. 4 may be meant for the other laws alone; then nothing collides, but the text does not say so. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3888",
+    "title": "Guaranteed salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (state Zakon o izvršnom postupku pred Sudom BiH čl. 135 st. 2) vs at most a third or a fourth of the salary (čl. 135 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 135 st. 2",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Ograničenje izvršenja na novčanim potraživanjima dužnika iz stava 1. ovog člana primjenjuje se samo ako potraživanja ne prelaze 1.000 KM mjesečno. Ako su potraživanja veća od 1.000 KM mjesečno, ograničenja se primjenjuju od iznosa potraživanja od 1.000 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 135 st. 3",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1. ovog člana može se provesti do iznosa od jedne trećine, odnosno do iznosa od jedne četvrtine takve plaće."
+      }
+    ],
+    "explanation": "Who: the court enforcing on a guaranteed salary of more than 1.000 KM a month. St. 2 lets enforcement take the part above 1.000 KM 'bez ograničenja'; st. 3 lets it take at most a third of a guaranteed salary, or a fourth for other claims. Example: salary 1.200 KM, ordinary claim. St. 3 allows 300 KM in all; by st. 2 the 200 KM above 1.000 can go whole, with more from the first 1.000. The conditions cross: st. 2 covers every income of st. 1 above 1.000 KM, st. 3 every guaranteed salary, small or large. The discovery schedule state-zip-135 finds this collision and no other in st. 1 to 3. Doubts: (1) st. 2 speaks of the limit 'iz stava 1', so st. 3 may stand as a limit of its own that st. 2 does not lift; its last sentence, though, frees 'preostali dio potraživanja' of any income of st. 1. (2) When the amount of 1.000 KM was written a guaranteed salary was lower, so the case may not have been foreseen. Whether a guaranteed salary is now above 1.000 KM was not checked in a legal text; the pair needs such a salary. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3889",
+    "title": "Guaranteed salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (Brčko Zakon o izvršnom postupku čl. 157 st. 2) vs at most a third or a fourth of the salary (čl. 157 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 157 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ograničenje izvršenja na novčanim potraživanjima izvršenika iz stava 1 ovog člana primjenjuje se samo ako potraživanje ne prelazi 1.000,00 KM mjesečno. Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 157 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1 ovog člana može se provesti do iznosa od jedne trećine odnosno do iznosa jedne četvrtine takve plate."
+      }
+    ],
+    "explanation": "Who: the court enforcing on a guaranteed salary of more than 1.000 KM a month. St. 2 lets enforcement take the part above 1.000 KM 'bez ograničenja'; st. 3 lets it take at most a third of a guaranteed salary, or a fourth for other claims. Example: salary 1.200 KM, ordinary claim. St. 3 allows 300 KM in all; by st. 2 the 200 KM above 1.000 can go whole, with more from the first 1.000. The conditions cross: st. 2 covers every income of st. 1 above 1.000 KM, st. 3 every guaranteed salary, small or large. The discovery schedule brcko-zip-157 finds this collision and no other in st. 1 to 3. Doubts: (1) st. 2 speaks of the limit 'iz stava 1', so st. 3 may stand as a limit of its own that st. 2 does not lift; its last sentence, though, frees 'preostali dio potraživanja' of any income of st. 1. (2) When the amount of 1.000 KM was written a guaranteed salary was lower, so the case may not have been foreseen. Whether a guaranteed salary is now above 1.000 KM was not checked in a legal text; the pair needs such a salary. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3890",
+    "title": "Auction of movable things in Brčko, the highest bidder does not pay at once: the next bidder is declared the buyer (Zakon o izvršnom postupku čl. 150 st. 2) vs the auction is deemed to have failed (čl. 151 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 150 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ponuđač s najvećom ponudom će platiti cijenu za pokretnu stvar odmah nakon objavljivanja rezultata ako sud zaključkom ne odluči drukčije. Ukoliko ponuđač ne plati odmah po pozivu suda, drugi ponuđač će biti proglašen kupcem i platit će onu cijenu koju je on ponudio i tako redom."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 151 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ako kupac odmah ne položi cijenu, smatrat će se da nadmetanje nije uspjelo."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 150 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "U slučaju da ni jedan od ponuđača s odgovarajućom ponudom ne uplati cijenu odmah po pozivu suda, sud će na zahtjev jedne od stranaka oglasiti da prvo ročište nije uspjelo."
+      }
+    ],
+    "explanation": "Who: the bailiff and the court at an auction of seized movable things. The buyer with the highest bid does not pay at once. By čl. 150 st. 2 the second bidder becomes the buyer at that bidder's own price, and so on; the auction fails only if none of them pays (st. 3). By čl. 151 st. 2 it is deemed to have failed as soon as the buyer does not pay. The two results differ for the second bidder, who is bound and entitled by the first rule only, and for the parties, who by the second need a new auction. Same act and same event; neither names the other. Doubts: (1) čl. 151 st. 2 may mean the last buyer in the row, after čl. 150 has run; the word 'kupac' does not say so. (2) Čl. 151 st. 2 also covers sale by direct agreement, čl. 150 st. 2 does not, so čl. 150 st. 2 could be read as the special rule for auctions; 'nadmetanje nije uspjelo' speaks of auctions alone. The FBiH law has only the first rule and the state law only the second. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "Ako najbolji ponuđač ne plati odmah, po članu 150. kupac postaje drugi ponuđač, a po članu 151. smatra se da nadmetanje nije uspjelo."
+  },
+  {
+    "id": "BIH-3891",
+    "title": "Brčko enforcement order after the objection is dismissed, before it is final: the creditor's satisfaction is put off only until the decision on the objection (Zakon o izvršnom postupku čl. 15 st. 5) vs no forced performance before finality (čl. 50 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 15 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Prigovor i žalba ne zaustavljaju tok izvršnog postupka, ali se namirenje tražioca izvršenja odlaže do donošenja odluke Osnovnog suda po prigovoru. Izuzetno, kada je izvršnom ispravom određena obaveza izdržavanja ili kada se izvršenje provodi naplatom s transakcijskog računa pravnog lica ili samostalnog preduzetnika, ili fizičkog lica koje samostalno obavlja djelatnost, u korist tražioca izvršenja, kao imaoca istog takvog računa, kao i u drugim slučajevima određenim ovim zakonom, do namirenja će doći prije donošenja odluke po prigovoru."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 50 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Prije pravosnažnosti rješenja o izvršenju potraživanje ne može biti prinudno ispunjeno."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 16 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Rješenje protiv kojeg je prigovor odbijen, postaje izvršno"
+      }
+    ],
+    "explanation": "Who: the court and the bank carrying out an order based on an enforceable title. The objection is dismissed and an appeal is pending. By čl. 15 st. 5 objection and appeal do not stop the proceedings and satisfaction waits only for the first-instance decision on the objection; the order is then enforceable (čl. 16 st. 2). By čl. 50 st. 3 the claim cannot be forcibly performed before the order is final, which it is not while the appeal runs (čl. 16 st. 3). For maintenance and payments between business accounts čl. 15 st. 5 goes further and lets satisfaction come even before the decision on the objection; there it is the narrower rule and may prevail. The main case crosses. Doubts: (1) for the main case the permission is read out of 'odlaže se do donošenja odluke', an inference. (2) Čl. 50 st. 3 may be meant for the last act only, with seizure and sale allowed before (st. 1). (3) Čl. 181 st. 1 and čl. 188 st. 3 let payment from a salary and an account follow 'nakon izvršnosti', the same clash in narrower cases. The FBiH law has no rule like čl. 50 st. 3. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "Po članu 15. namirenje se odlaže samo do odluke po prigovoru, a po članu 50. potraživanje se ne može prinudno ispuniti prije pravosnažnosti rješenja o izvršenju, dakle ni dok teče žalba."
+  },
+  {
+    "id": "BIH-3892",
+    "title": "Brčko worker's salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (Zakon o izvršnom postupku čl. 157 st. 2) vs at most one half or one third of the salary (Zakon o radu čl. 97 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+        "article": "čl. 157 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ograničenje izvršenja na novčanim potraživanjima izvršenika iz stava 1 ovog člana primjenjuje se samo ako potraživanje ne prelazi 1.000,00 KM mjesečno. Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "article": "čl. 97 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Najviše jedna polovina plate ili naknade plate radnika može se prisilno obustaviti radi ispunjenja obaveze zakonskog izdržavanja, a za ostale obaveze može se prisilno obustaviti najviše jedna trećina plate radnika."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+        "article": "čl. 97 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Prinudno izvršenje na plati ili naknadi plate radnika provodi se u skladu s odredbama propisa o izvršnom postupku."
+      }
+    ],
+    "explanation": "Who: the court and the employer enforcing an ordinary claim on a worker's salary. Example: 2.000 KM. By the enforcement law a third of the first 1.000 KM and the whole of the rest can be taken, 1.333 KM; by the labour law at most a third of the salary, 666 KM. Priority: the enforcement law is of 2013 (39/13), the labour law of 2019 (34/19). The enforcement rule covers also pensions and other income, the labour rule also salaries up to 1.000 KM. Doubts: (1) čl. 97 st. 2 sends forced enforcement on a salary to the rules on enforcement, so st. 3 may be a summary that gives way. (2) In the other direction čl. 1 st. 1 of the enforcement law gives way where a special law says otherwise, and the labour law is the later one, so the pair may be settled for čl. 97 st. 3. The two references point at each other, which is why it is kept. (3) Which amendment wrote čl. 157 st. 2 as it stands (47/17, 2/21 or 19/26) was not read; a date after 2019 would turn the order of time. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "Od plate od 2.000 KM po Zakonu o izvršnom postupku može se uzeti trećina prvih 1.000 KM i cijeli ostatak, a po Zakonu o radu najviše trećina plate."
+  },
+  {
+    "id": "BIH-3893",
+    "title": "Objection against the payment part of an enforcement order on an authentic document before the Court of BiH: the case goes on 'as on an objection against a payment order', and the civil procedure law of that Court has no payment order (Zakon o izvršnom postupku pred Sudom BiH čl. 48 st. 3)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Ovim zakonom uređuje se postupak po kojem Sud Bosne i Hercegovine (u daljem tekstu: Sud) provodi prinudno izvršenje potraživanja na osnovu izvršnih i vjerodostojnih isprava (u daljem tekstu: izvršni postupak), te postupak obezbjeđenja potraživanja (u daljem tekstu: postupak obezbjeđenja), ako posebnim zakonom neko pitanje nije drugačije uređeno."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 48 st. 3",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "Ako se rješenje o izvršenju pobija u cijelosti ili samo u dijelu kojim je dužniku naloženo da namiri potraživanje, Sud će staviti van snage rješenje o izvršenju u dijelu kojim je određeno izvršenje i ukinut će provedene radnje, a postupak će nastaviti kao povodom prigovora protiv platnog naloga."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 17 st. 1",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "U izvršnom postupku i postupku obezbjeđenja shodno se primjenjuju odredbe Zakona o parničnom postupku, ako ovim ili drugim zakonom nije drugačije određeno."
+      }
+    ],
+    "explanation": "Who: the debtor who objects to the order to pay, and the Court. Čl. 48 st. 3 sets aside the enforcement and continues the case under the rules on an objection to a payment order ('platni nalog'). The state law on civil procedure, which applies otherwise (čl. 17 st. 1), has no provision on payment orders, so nothing says whether the enforcement proposal counts as a lawsuit, who decides or in what form. The Brčko law says it itself: the proposal is deemed a lawsuit (čl. 62 st. 4), a comparison only. Doubts: (1) the ordinary procedure of that law may be applied by analogy ('shodno'), with the proposal as the lawsuit; no text says so. (2) The enforcement law (2003) is older than the civil procedure law in the corpus (36/04) and may refer to rules that applied before it. A gap has no proof predicate and stays a candidate. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27",
+    "explanation_bs": "Postupak se nastavlja kao po prigovoru protiv platnog naloga, a Zakon o parničnom postupku pred Sudom BiH nema odredbi o platnom nalogu.",
+    "defect": {
+      "domain": "the procedure by which the Court of BiH enforces claims on the basis of enforceable and authentic documents (čl. 1 st. 1)",
+      "domain_norm": 1,
+      "situation": "A debtor objects in time, with reasons, to the part of the order that tells the debtor to pay a claim resting on an authentic document.",
+      "searched": [
+        "Zakon o izvršnom postupku pred Sudom BiH, read whole: čl. 34 st. 2 and čl. 48 are the only rules on the order to pay and on the objection to it",
+        "Zakon o parničnom postupku pred Sudom BiH, searched for 'platn' and 'vjerodostojn': no provision on a payment order; the proceedings there begin with a lawsuit",
+        "čl. 17 st. 1: sends to that same law"
+      ],
+      "not_discretion": "Čl. 48 st. 3 orders the case to go on under a named set of rules and leaves the Court no choice of procedure; the named rules do not exist in the law that applies subsidiarily."
+    }
+  },
+  {
+    "id": "BIH-3894",
+    "title": "Minimum or guaranteed pension above 1.000 KM a month: enforcement up to two thirds of the part above 1.000 KM (FBiH Zakon o izvršnom postupku čl. 138 st. 4) vs at most one third of the pension (čl. 138 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku",
+        "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+        "article": "čl. 138 st. 4",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf",
+        "quote": "Ograničenja izvršenja na novčanim potraživanjima izvršenika iz stava (1) ovog člana primjenjuju se samo ako potraživanja ne prelaze 1.000,00 KM mjesečno. Na dijelu potraživanja koji prelazi 1.000,00 KM mjesečno izvršenje se može provesti do iznosa od dvije trećine potraživanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršnom postupku",
+        "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+        "article": "čl. 138 st. 2",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf",
+        "quote": "Izuzetno od stava (1) ovog člana, izvršenje na minimalnoj i zagarantiranoj penziji može se provesti do iznosa od jedne trećine."
+      }
+    ],
+    "explanation": "Who: the court enforcing on a minimum or guaranteed pension of more than 1.000 KM a month. Of the part above 1.000 KM st. 4 lets enforcement take two thirds, st. 2 one third. The conditions cross: st. 4 covers every income of st. 1 above 1.000 KM, pensions included, st. 2 every such pension, small or large. St. 2 says 'izuzetno' of st. 1 only and does not name st. 4. The discovery schedule fbih-zip-138 finds this collision and no other in st. 1, 2 and 4. Doubts: (1) as the exception to st. 1, st. 2 may take these pensions out of the whole scheme, st. 4 included, which speaks of the limits 'iz stava (1)'. (2) The case needs a minimum or guaranteed pension above 1.000 KM; whether there is one was not checked, so severity is low. (3) St. 3 tells the court to weigh the debtor's means, which lets it stay at one third but does not order it. The same shape as BIH-3888 and BIH-3889. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+    "found_in": "MH-2584",
+    "found_at": "2026-12-27"
+  },
+  {
     "id": "BIH-3895",
     "title": "Commission's entry of a capital reduction of an FBiH joint-stock company: within 30 days of the request (Zakon o privrednim društvima čl. 163 st. 2) vs only after the creditors' 90 days and with proof about their claims (čl. 166)",
     "kind": "duty_conflict",

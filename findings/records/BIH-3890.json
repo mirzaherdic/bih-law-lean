@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3890",
+  "title": "Auction of movable things in Brčko, the highest bidder does not pay at once: the next bidder is declared the buyer (Zakon o izvršnom postupku čl. 150 st. 2) vs the auction is deemed to have failed (čl. 151 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 150 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ponuđač s najvećom ponudom će platiti cijenu za pokretnu stvar odmah nakon objavljivanja rezultata ako sud zaključkom ne odluči drukčije. Ukoliko ponuđač ne plati odmah po pozivu suda, drugi ponuđač će biti proglašen kupcem i platit će onu cijenu koju je on ponudio i tako redom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 151 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako kupac odmah ne položi cijenu, smatrat će se da nadmetanje nije uspjelo."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 150 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "U slučaju da ni jedan od ponuđača s odgovarajućom ponudom ne uplati cijenu odmah po pozivu suda, sud će na zahtjev jedne od stranaka oglasiti da prvo ročište nije uspjelo."
+    }
+  ],
+  "explanation": "Who: the bailiff and the court at an auction of seized movable things. The buyer with the highest bid does not pay at once. By čl. 150 st. 2 the second bidder becomes the buyer at that bidder's own price, and so on; the auction fails only if none of them pays (st. 3). By čl. 151 st. 2 it is deemed to have failed as soon as the buyer does not pay. The two results differ for the second bidder, who is bound and entitled by the first rule only, and for the parties, who by the second need a new auction. Same act and same event; neither names the other. Doubts: (1) čl. 151 st. 2 may mean the last buyer in the row, after čl. 150 has run; the word 'kupac' does not say so. (2) Čl. 151 st. 2 also covers sale by direct agreement, čl. 150 st. 2 does not, so čl. 150 st. 2 could be read as the special rule for auctions; 'nadmetanje nije uspjelo' speaks of auctions alone. The FBiH law has only the first rule and the state law only the second. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27",
+  "explanation_bs": "Ako najbolji ponuđač ne plati odmah, po članu 150. kupac postaje drugi ponuđač, a po članu 151. smatra se da nadmetanje nije uspjelo."
+}

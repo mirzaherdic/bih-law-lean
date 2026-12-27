@@ -1,0 +1,320 @@
+{
+ "issue": "MH-2584",
+ "kind": "sweep",
+ "title": "Enforcement procedure laws of the FBiH, the state and Brčko, each within itself and against the laws of its legal order that meet it",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-izvrsnom-postupku",
+   "fingerprint": "f9700289f0fcc4a6326c9bf8e0c506bb3ce1a23d7b22438330a1f2efa586fd79",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+   "fingerprint": "cf105edd4eedd3a0f681cbbdc0d4e4e3097aca9050fc7112244f692a14e639bf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "90dcfe94d7c4df646801a18364fedcba4b0075fe057528bd50f130725c6c3f70",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "F čl. 1–230 (all)",
+     "S čl. 1–257 (all)",
+     "B čl. 1–288 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read whole, each within itself (F = FBiH, S = state, B = Brčko); pairs dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3883",
+     "BIH-3884",
+     "BIH-3885",
+     "BIH-3886",
+     "BIH-3887",
+     "BIH-3890",
+     "BIH-3891"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "B čl. 157 st. 2 against Brčko Zakon o radu čl. 97; F, S and B against the civil procedure, bankruptcy, labour, family, property, obligations and land register provisions of their own order that meet them"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Those provisions were found by search and read; the other acts were not read whole.",
+    "findings": [
+     "BIH-3892"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "F čl. 138 st. 1, 2, 4",
+     "S čl. 135 st. 1 to 3",
+     "B čl. 157 st. 1 to 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zip-138.json",
+     "scripts/discovery/schedules/state-zip-135.json",
+     "scripts/discovery/schedules/brcko-zip-157.json",
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Largest share of a monthly income by the part above 1.000 KM and by a guaranteed income: one collision in each law. No gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zip-138",
+     "python3 scripts/discovery/run.py --search --only state-zip-135",
+     "python3 scripts/discovery/run.py --search --only brcko-zip-157"
+    ],
+    "findings": [
+     "BIH-3888",
+     "BIH-3889",
+     "BIH-3894"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of F, S and B"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No further list of cases with one outcome each that needs a grid; sale floors by auction round were read by hand and each round has one floor."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "F čl. 138 st. 1, 2, 4",
+     "S čl. 135 st. 1 to 3",
+     "B čl. 157 st. 1 to 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zip-138.json",
+     "scripts/discovery/schedules/state-zip-135.json",
+     "scripts/discovery/schedules/brcko-zip-157.json",
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The one threshold (1.000 KM) splits the income in two parts; it is entered as a yes/no feature of the part, so the search is the finite one above.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-zip-138",
+     "python3 scripts/discovery/run.py --search --only state-zip-135",
+     "python3 scripts/discovery/run.py --search --only brcko-zip-157"
+    ],
+    "findings": [
+     "BIH-3888",
+     "BIH-3889",
+     "BIH-3894"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of F, S and B"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No other amounts compared with each other: fines and the limits of B čl. 28 for appeals that do not delay enforcement are one amount for each kind of debtor, time limits stand alone."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 1–230 (all)",
+     "S čl. 1–257 (all)",
+     "B čl. 1–288 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read. Real burdens in B čl. 118 st. 1 and S čl. 83 st. 3 are idle parts of lists, not dead rules; S čl. 55 st. 1 is idle because another law no longer has its remedy, not by its own conditions; wrong references have one evident reading.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 1–230 (all)",
+     "S čl. 1–257 (all)",
+     "B čl. 1–288 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every duty with a time limit or a document read for whether it can be met; none that cannot.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 2",
+     "S: no list of definitions, terms given in brackets",
+     "B čl. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "The circles the tool lists (potraživanje, izvršenik, stranka, učesnik; banka, vrijednosni papir named in their own definition) come from words used in their ordinary sense; none leaves a term without a meaning or with two.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-izvrsnom-postupku",
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 48 st. 3 with čl. 1 st. 1, 17 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine"
+    ],
+    "note": "Reference to rules on a payment order that the subsidiary law does not have.",
+    "findings": [
+     "BIH-3893"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 1–230 (all)",
+     "S: the other articles",
+     "B čl. 1–288 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read for duties to decide without an outcome; the civil procedure law of each order fills what is left open. B čl. 65 st. 2 is answered by its own čl. 270 to 284."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "F čl. 227–230",
+     "S čl. 257",
+     "B čl. 285–288",
+     "the other articles for dates"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Final provisions read: B čl. 285 keeps the earlier law for old cases, 19/25 čl. 19 (F, per the corpus notes) too; S has no such rule. The earlier versions were not searched as laws of their own, and which Brčko amendment wrote čl. 157 st. 2 was not read (BIH-3892)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "F čl. 1–230 (all)",
+     "S čl. 1–257 (all)",
+     "B čl. 1–288 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2584-enforcement.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-izvrsnom-postupku",
+     "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole; shares of one income are limits for different claims, not floors.",
+    "whole_act": true
+   }
+  ]
+ }
+}

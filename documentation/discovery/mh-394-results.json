@@ -8472,6 +8472,254 @@
       "known": []
     },
     {
+      "id": "brcko-zip-157",
+      "title": "Brčko Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine čl. 157 st. 1 to 3: the largest share of a monthly salary that enforcement may take for an ordinary claim",
+      "module": "BihLaw.Discovery.BrckoZip157",
+      "rules": 3,
+      "features": [
+        {
+          "field": "above",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 157 st. 2"
+        },
+        {
+          "field": "guaranteed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 157 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 157 st. 1",
+          "exception": "čl. 157 st. 2",
+          "when": {
+            "above": true
+          },
+          "reading": "st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM"
+        },
+        {
+          "rule": "čl. 157 st. 1",
+          "exception": "čl. 157 st. 3",
+          "when": {
+            "guaranteed": true
+          },
+          "reading": "st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 157 st. 2",
+                "čl. 157 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3889",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 157 st. 1",
+                "čl. 157 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 157 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 157 st. 1",
+                "čl. 157 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 157 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 157 st. 2",
+                "čl. 157 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3889",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 157 st. 1",
+            "čl. 157 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "above": false,
+              "guaranteed": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 157 st. 1",
+            "čl. 157 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "above": true,
+              "guaranteed": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-3889",
+          "role": "found by this search (MH-2584)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
       "id": "brcko-zmo-12",
       "title": "Brčko Zakon o mirnom okupljanju čl. 11 st. 1 and čl. 12: whether the police are notified of a peaceful assembly",
       "module": "BihLaw.Discovery.BrckoZmo12",
@@ -19630,6 +19878,254 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "fbih-zip-138",
+      "title": "FBiH Zakon o izvršnom postupku čl. 138 st. 1, 2, 4: the largest share of a monthly income that enforcement may take",
+      "module": "BihLaw.Discovery.FbihZip138",
+      "rules": 3,
+      "features": [
+        {
+          "field": "above",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 138 st. 4"
+        },
+        {
+          "field": "minimum",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 138 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 138 st. 1",
+          "exception": "čl. 138 st. 4",
+          "when": {
+            "above": true
+          },
+          "reading": "st. 4 keeps the limit of st. 1 to incomes up to 1.000 KM and sets its own share for the part above"
+        },
+        {
+          "rule": "čl. 138 st. 1",
+          "exception": "čl. 138 st. 2",
+          "when": {
+            "minimum": true
+          },
+          "reading": "st. 2 is written as the exception to st. 1"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 138 st. 2",
+                "čl. 138 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "minimum": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "minimum": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "minimum": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3894",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 138 st. 1",
+                "čl. 138 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "minimum": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 138 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "minimum": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 138 st. 1",
+                "čl. 138 st. 4"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "minimum": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 138 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "minimum": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 138 st. 2",
+                "čl. 138 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "minimum": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "minimum": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "minimum": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3894",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 138 st. 1",
+            "čl. 138 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "above": false,
+              "minimum": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 138 st. 1",
+            "čl. 138 st. 4"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "above": true,
+              "minimum": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-3894",
+          "role": "found by this search (MH-2584)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
     },
     {
       "id": "fbih-zkp-151",
@@ -39072,6 +39568,254 @@
       ],
       "removed_by_exceptions": [],
       "known": []
+    },
+    {
+      "id": "state-zip-135",
+      "title": "State Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine čl. 135 st. 1 to 3: the largest share of a monthly salary that enforcement may take for an ordinary claim",
+      "module": "BihLaw.Discovery.StateZip135",
+      "rules": 3,
+      "features": [
+        {
+          "field": "above",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 135 st. 2"
+        },
+        {
+          "field": "guaranteed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 135 st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 135 st. 1",
+          "exception": "čl. 135 st. 2",
+          "when": {
+            "above": true
+          },
+          "reading": "st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM"
+        },
+        {
+          "rule": "čl. 135 st. 1",
+          "exception": "čl. 135 st. 3",
+          "when": {
+            "guaranteed": true
+          },
+          "reading": "st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 135 st. 2",
+                "čl. 135 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3888",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 135 st. 1",
+                "čl. 135 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 135 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 135 st. 1",
+                "čl. 135 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 135 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "above": false,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 135 st. 2",
+                "čl. 135 st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "above": true,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "above": true,
+                  "guaranteed": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "above": false,
+                  "guaranteed": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-3888",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 135 st. 1",
+            "čl. 135 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "above": false,
+              "guaranteed": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 135 st. 1",
+            "čl. 135 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "above": true,
+              "guaranteed": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-3888",
+          "role": "found by this search (MH-2584)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
     },
     {
       "id": "state-zkom-20",

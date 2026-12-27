@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3883",
+  "title": "Movable things in the home of a couple, debtor and silent spouse: the debtor is deemed the sole owner (FBiH Zakon o izvršnom postupku čl. 120 st. 3) vs both are deemed co-owners in equal shares (čl. 120 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 120 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+      "quote": "Ako treća lica ne obavijeste sud o svojim pravima na pokretnoj stvari u posjedu izvršenika koja je predmet izvršenja, niti dokažu svoja prava na njima, smatra se da takva prava trećih ne postoje i da je izvršenik vlasnik stvari koja se nalazi u njegovom posjedu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 120 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+      "quote": "Smatra se da su bračni ili vanbračni drugovi suvlasnici u jednakim dijelovima svih pokretnih stvari koje se zateknu u njihovoj kući, stanu, poslovnoj prostoriji ili drugoj nepokretnosti."
+    }
+  ],
+  "explanation": "Who: the bailiff and the court enforcing against one spouse or partner on movable things in the couple's home. The other says nothing to the court. By st. 3 the debtor is deemed the sole owner of a thing in the debtor's possession, and rights of third persons are deemed not to exist, so the whole price goes to the creditor. By st. 4 the same thing is deemed owned by both in equal shares, so half of it is not the debtor's. Both deem ('smatra se'), and neither names a proof to the contrary or the other paragraph. The conditions cross: st. 3 also covers things outside a home and other third persons, st. 4 also covers things not in the debtor's possession. Doubts: (1) the spouse may be no 'treće lice', or st. 4 may itself be the notice, because the bailiff sees that a couple lives there; then st. 4 prevails for the home. (2) st. 3 asks for notice of 'svoja prava' and st. 4 may be the right the spouse has to notify. (3) A co-owner has the third party's objection, which can repair the result later. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27",
+  "explanation_bs": "Ako se drug izvršenika ne javi sudu, po stavu 3. izvršenik je jedini vlasnik stvari u svom posjedu, a po stavu 4. drugovi su suvlasnici u jednakim dijelovima svih stvari u kući ili stanu."
+}

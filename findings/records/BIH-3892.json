@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3892",
+  "title": "Brčko worker's salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (Zakon o izvršnom postupku čl. 157 st. 2) vs at most one half or one third of the salary (Zakon o radu čl. 97 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 157 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ograničenje izvršenja na novčanim potraživanjima izvršenika iz stava 1 ovog člana primjenjuje se samo ako potraživanje ne prelazi 1.000,00 KM mjesečno. Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "article": "čl. 97 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Najviše jedna polovina plate ili naknade plate radnika može se prisilno obustaviti radi ispunjenja obaveze zakonskog izdržavanja, a za ostale obaveze može se prisilno obustaviti najviše jedna trećina plate radnika."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "article": "čl. 97 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Prinudno izvršenje na plati ili naknadi plate radnika provodi se u skladu s odredbama propisa o izvršnom postupku."
+    }
+  ],
+  "explanation": "Who: the court and the employer enforcing an ordinary claim on a worker's salary. Example: 2.000 KM. By the enforcement law a third of the first 1.000 KM and the whole of the rest can be taken, 1.333 KM; by the labour law at most a third of the salary, 666 KM. Priority: the enforcement law is of 2013 (39/13), the labour law of 2019 (34/19). The enforcement rule covers also pensions and other income, the labour rule also salaries up to 1.000 KM. Doubts: (1) čl. 97 st. 2 sends forced enforcement on a salary to the rules on enforcement, so st. 3 may be a summary that gives way. (2) In the other direction čl. 1 st. 1 of the enforcement law gives way where a special law says otherwise, and the labour law is the later one, so the pair may be settled for čl. 97 st. 3. The two references point at each other, which is why it is kept. (3) Which amendment wrote čl. 157 st. 2 as it stands (47/17, 2/21 or 19/26) was not read; a date after 2019 would turn the order of time. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27",
+  "explanation_bs": "Od plate od 2.000 KM po Zakonu o izvršnom postupku može se uzeti trećina prvih 1.000 KM i cijeli ostatak, a po Zakonu o radu najviše trećina plate."
+}

@@ -1,0 +1,127 @@
+{
+ "act_dir": "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine",
+ "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 18/03",
+ "version": "18/03, never amended in the corpus",
+ "id": "state-zip-135",
+ "module": "StateZip135",
+ "title": "State Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine čl. 135 st. 1 to 3: the largest share of a monthly salary that enforcement may take for an ordinary claim",
+ "situation": {
+  "name": "SalaryPart",
+  "doc": "A part of a debtor's monthly salary, up to 1.000 KM or above it, from which a claim on another ground than maintenance or the damage of st. 1 is enforced."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "above",
+   "kind": "bool",
+   "name": "dio plate preko 1.000 KM mjesečno",
+   "evidence": {
+    "article": "čl. 135 st. 2",
+    "quote": "Ako su potraživanja veća od 1.000 KM mjesečno, ograničenja se primjenjuju od iznosa potraživanja od 1.000 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+   }
+  },
+  {
+   "field": "guaranteed",
+   "kind": "bool",
+   "name": "zagarantovana plata",
+   "evidence": {
+    "article": "čl. 135 st. 3",
+    "quote": "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Share",
+  "doc": "the largest share enforcement may take of that part",
+  "values": [
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   },
+   {
+    "ctor": "quarter",
+    "label": "jedne četvrtine"
+   },
+   {
+    "ctor": "free",
+    "label": "bez ograničenja"
+   }
+  ]
+ },
+ "no_domain_why": "the paragraphs cover every salary by their own words; the search is for collisions, no article names a further domain to test for a gap",
+ "rules": [
+  {
+   "cite": "čl. 135 st. 1",
+   "norm": "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine#cl-135-1",
+   "given": [],
+   "when": [],
+   "out": "third",
+   "evidence": "Izvršenje na plaći, naknadi umjesto plaće, naknadi za skraćeno radno vrijeme i naknadi zbog umanjenja plaće i penziji, radi naplate potraživanja po osnovu zakonskog izdržavanja, naknade štete nastale zbog narušavanja zdravlja ili smanjenja, odnosno gubitka radne sposobnosti i naknade štete za izgubljeno izdržavanje zbog smrti davaoca izdržavanja može se provesti do iznosa od jedne polovine, a radi naplate po drugom osnovu do iznosa od jedne trećine plaće, naknade umjesto plaće ili penzije.",
+   "unless": [
+    {
+     "field": "above",
+     "is": true,
+     "cite": "čl. 135 st. 2",
+     "words": "na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja",
+     "reading": "st. 2 lifts the limit of st. 1 for the part of the income above 1.000 KM"
+    },
+    {
+     "field": "guaranteed",
+     "is": true,
+     "cite": "čl. 135 st. 3",
+     "words": "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom",
+     "reading": "st. 3 sets lower shares for a guaranteed salary, so it takes that salary out of st. 1"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 135 st. 2",
+   "norm": "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine#cl-135-2",
+   "given": [
+    [
+     "above",
+     true,
+     "Ako su potraživanja veća od 1.000 KM mjesečno"
+    ]
+   ],
+   "when": [],
+   "out": "free",
+   "evidence": "Ako su potraživanja veća od 1.000 KM mjesečno, ograničenja se primjenjuju od iznosa potraživanja od 1.000 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+  },
+  {
+   "cite": "čl. 135 st. 3",
+   "norm": "state/zakon-o-izvrsnom-postupku-pred-sudom-bosne-i-hercegovine#cl-135-3",
+   "given": [
+    [
+     "guaranteed",
+     true,
+     "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom"
+    ]
+   ],
+   "when": [],
+   "out": "quarter",
+   "evidence": "Ako dužnik prima zagarantiranu plaću u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1. ovog člana može se provesti do iznosa od jedne trećine, odnosno do iznosa od jedne četvrtine takve plaće."
+  }
+ ],
+ "readings": [
+  "Only claims 'po drugom osnovu' are entered (one third, one quarter); for maintenance and the damage of st. 1 the shares are one half and one third and the pattern is the same.",
+  "The share is read for each part of the salary, because st. 2 treats the first 1.000 KM and the rest differently.",
+  "Pensions, compensations and the incomes of the later paragraphs are left out."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": [
+  {
+   "finding": "BIH-3888",
+   "pair": [
+    "čl. 135 st. 2",
+    "čl. 135 st. 3"
+   ],
+   "role": "found by this search (MH-2584)"
+  }
+ ]
+}

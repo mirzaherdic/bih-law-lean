@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3889",
+  "title": "Guaranteed salary above 1.000 KM a month: enforcement without limit on the part above 1.000 KM (Brčko Zakon o izvršnom postupku čl. 157 st. 2) vs at most a third or a fourth of the salary (čl. 157 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 157 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ograničenje izvršenja na novčanim potraživanjima izvršenika iz stava 1 ovog člana primjenjuje se samo ako potraživanje ne prelazi 1.000,00 KM mjesečno. Ako su potraživanja veća od 1.000,00 KM mjesečno, ograničenje se primjenjuje do iznosa potraživanja od 1.000,00 KM mjesečno, a na preostalom dijelu potraživanja može se provesti izvršenje bez ograničenja."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 157 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ako izvršenik prima zagarantovanu platu u skladu s kolektivnim ugovorom ili zakonom, izvršenje radi naplate potraživanja iz stava 1 ovog člana može se provesti do iznosa od jedne trećine odnosno do iznosa jedne četvrtine takve plate."
+    }
+  ],
+  "explanation": "Who: the court enforcing on a guaranteed salary of more than 1.000 KM a month. St. 2 lets enforcement take the part above 1.000 KM 'bez ograničenja'; st. 3 lets it take at most a third of a guaranteed salary, or a fourth for other claims. Example: salary 1.200 KM, ordinary claim. St. 3 allows 300 KM in all; by st. 2 the 200 KM above 1.000 can go whole, with more from the first 1.000. The conditions cross: st. 2 covers every income of st. 1 above 1.000 KM, st. 3 every guaranteed salary, small or large. The discovery schedule brcko-zip-157 finds this collision and no other in st. 1 to 3. Doubts: (1) st. 2 speaks of the limit 'iz stava 1', so st. 3 may stand as a limit of its own that st. 2 does not lift; its last sentence, though, frees 'preostali dio potraživanja' of any income of st. 1. (2) When the amount of 1.000 KM was written a guaranteed salary was lower, so the case may not have been foreseen. Whether a guaranteed salary is now above 1.000 KM was not checked in a legal text; the pair needs such a salary. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27"
+}

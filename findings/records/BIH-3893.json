@@ -1,0 +1,52 @@
+{
+  "id": "BIH-3893",
+  "title": "Objection against the payment part of an enforcement order on an authentic document before the Court of BiH: the case goes on 'as on an objection against a payment order', and the civil procedure law of that Court has no payment order (Zakon o izvršnom postupku pred Sudom BiH čl. 48 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "Ovim zakonom uređuje se postupak po kojem Sud Bosne i Hercegovine (u daljem tekstu: Sud) provodi prinudno izvršenje potraživanja na osnovu izvršnih i vjerodostojnih isprava (u daljem tekstu: izvršni postupak), te postupak obezbjeđenja potraživanja (u daljem tekstu: postupak obezbjeđenja), ako posebnim zakonom neko pitanje nije drugačije uređeno."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 48 st. 3",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "Ako se rješenje o izvršenju pobija u cijelosti ili samo u dijelu kojim je dužniku naloženo da namiri potraživanje, Sud će staviti van snage rješenje o izvršenju u dijelu kojim je određeno izvršenje i ukinut će provedene radnje, a postupak će nastaviti kao povodom prigovora protiv platnog naloga."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 17 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "U izvršnom postupku i postupku obezbjeđenja shodno se primjenjuju odredbe Zakona o parničnom postupku, ako ovim ili drugim zakonom nije drugačije određeno."
+    }
+  ],
+  "explanation": "Who: the debtor who objects to the order to pay, and the Court. Čl. 48 st. 3 sets aside the enforcement and continues the case under the rules on an objection to a payment order ('platni nalog'). The state law on civil procedure, which applies otherwise (čl. 17 st. 1), has no provision on payment orders, so nothing says whether the enforcement proposal counts as a lawsuit, who decides or in what form. The Brčko law says it itself: the proposal is deemed a lawsuit (čl. 62 st. 4), a comparison only. Doubts: (1) the ordinary procedure of that law may be applied by analogy ('shodno'), with the proposal as the lawsuit; no text says so. (2) The enforcement law (2003) is older than the civil procedure law in the corpus (36/04) and may refer to rules that applied before it. A gap has no proof predicate and stays a candidate. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27",
+  "explanation_bs": "Postupak se nastavlja kao po prigovoru protiv platnog naloga, a Zakon o parničnom postupku pred Sudom BiH nema odredbi o platnom nalogu.",
+  "defect": {
+    "domain": "the procedure by which the Court of BiH enforces claims on the basis of enforceable and authentic documents (čl. 1 st. 1)",
+    "domain_norm": 1,
+    "situation": "A debtor objects in time, with reasons, to the part of the order that tells the debtor to pay a claim resting on an authentic document.",
+    "searched": [
+      "Zakon o izvršnom postupku pred Sudom BiH, read whole: čl. 34 st. 2 and čl. 48 are the only rules on the order to pay and on the objection to it",
+      "Zakon o parničnom postupku pred Sudom BiH, searched for 'platn' and 'vjerodostojn': no provision on a payment order; the proceedings there begin with a lawsuit",
+      "čl. 17 st. 1: sends to that same law"
+    ],
+    "not_discretion": "Čl. 48 st. 3 orders the case to go on under a named set of rules and leaves the Court no choice of procedure; the named rules do not exist in the law that applies subsidiarily."
+  }
+}

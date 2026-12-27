@@ -1,0 +1,31 @@
+{
+  "id": "BIH-3894",
+  "title": "Minimum or guaranteed pension above 1.000 KM a month: enforcement up to two thirds of the part above 1.000 KM (FBiH Zakon o izvršnom postupku čl. 138 st. 4) vs at most one third of the pension (čl. 138 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 138 st. 4",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf",
+      "quote": "Ograničenja izvršenja na novčanim potraživanjima izvršenika iz stava (1) ovog člana primjenjuju se samo ako potraživanja ne prelaze 1.000,00 KM mjesečno. Na dijelu potraživanja koji prelazi 1.000,00 KM mjesečno izvršenje se može provesti do iznosa od dvije trećine potraživanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 138 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2025/2223-24-B-Zakon_Izvrsnom_postupku.pdf",
+      "quote": "Izuzetno od stava (1) ovog člana, izvršenje na minimalnoj i zagarantiranoj penziji može se provesti do iznosa od jedne trećine."
+    }
+  ],
+  "explanation": "Who: the court enforcing on a minimum or guaranteed pension of more than 1.000 KM a month. Of the part above 1.000 KM st. 4 lets enforcement take two thirds, st. 2 one third. The conditions cross: st. 4 covers every income of st. 1 above 1.000 KM, pensions included, st. 2 every such pension, small or large. St. 2 says 'izuzetno' of st. 1 only and does not name st. 4. The discovery schedule fbih-zip-138 finds this collision and no other in st. 1, 2 and 4. Doubts: (1) as the exception to st. 1, st. 2 may take these pensions out of the whole scheme, st. 4 included, which speaks of the limits 'iz stava (1)'. (2) The case needs a minimum or guaranteed pension above 1.000 KM; whether there is one was not checked, so severity is low. (3) St. 3 tells the court to weigh the debtor's means, which lets it stay at one third but does not order it. The same shape as BIH-3888 and BIH-3889. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27"
+}

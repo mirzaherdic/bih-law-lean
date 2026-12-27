@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3891",
+  "title": "Brčko enforcement order after the objection is dismissed, before it is final: the creditor's satisfaction is put off only until the decision on the objection (Zakon o izvršnom postupku čl. 15 st. 5) vs no forced performance before finality (čl. 50 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 15 st. 5",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Prigovor i žalba ne zaustavljaju tok izvršnog postupka, ali se namirenje tražioca izvršenja odlaže do donošenja odluke Osnovnog suda po prigovoru. Izuzetno, kada je izvršnom ispravom određena obaveza izdržavanja ili kada se izvršenje provodi naplatom s transakcijskog računa pravnog lica ili samostalnog preduzetnika, ili fizičkog lica koje samostalno obavlja djelatnost, u korist tražioca izvršenja, kao imaoca istog takvog računa, kao i u drugim slučajevima određenim ovim zakonom, do namirenja će doći prije donošenja odluke po prigovoru."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 50 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Prije pravosnažnosti rješenja o izvršenju potraživanje ne može biti prinudno ispunjeno."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 29/26",
+      "article": "čl. 16 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20Distrikta%20BiH/004B29-26%20Zakon%20o%20izvrs--nom%20postupku%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Rješenje protiv kojeg je prigovor odbijen, postaje izvršno"
+    }
+  ],
+  "explanation": "Who: the court and the bank carrying out an order based on an enforceable title. The objection is dismissed and an appeal is pending. By čl. 15 st. 5 objection and appeal do not stop the proceedings and satisfaction waits only for the first-instance decision on the objection; the order is then enforceable (čl. 16 st. 2). By čl. 50 st. 3 the claim cannot be forcibly performed before the order is final, which it is not while the appeal runs (čl. 16 st. 3). For maintenance and payments between business accounts čl. 15 st. 5 goes further and lets satisfaction come even before the decision on the objection; there it is the narrower rule and may prevail. The main case crosses. Doubts: (1) for the main case the permission is read out of 'odlaže se do donošenja odluke', an inference. (2) Čl. 50 st. 3 may be meant for the last act only, with seizure and sale allowed before (st. 1). (3) Čl. 181 st. 1 and čl. 188 st. 3 let payment from a salary and an account follow 'nakon izvršnosti', the same clash in narrower cases. The FBiH law has no rule like čl. 50 st. 3. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "found_in": "MH-2584",
+  "found_at": "2026-12-27",
+  "explanation_bs": "Po članu 15. namirenje se odlaže samo do odluke po prigovoru, a po članu 50. potraživanje se ne može prinudno ispuniti prije pravosnažnosti rješenja o izvršenju, dakle ni dok teče žalba."
+}
