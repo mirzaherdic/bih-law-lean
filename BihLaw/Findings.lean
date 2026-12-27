@@ -3748,10 +3748,13 @@ import BihLaw.Findings.Bih3499
 import BihLaw.Findings.Bih3500
 import BihLaw.Findings.Bih3501
 import BihLaw.Findings.Bih3502
+import BihLaw.Findings.Bih3502CrossCheck
 import BihLaw.Findings.Bih3503
+import BihLaw.Findings.Bih3503CrossCheck
 import BihLaw.Findings.Bih3504
 import BihLaw.Findings.Bih3506
 import BihLaw.Findings.Bih3507
+import BihLaw.Findings.Bih3507CrossCheck
 import BihLaw.Findings.Bih3508
 import BihLaw.Findings.Bih3510
 import BihLaw.Findings.Bih3511
