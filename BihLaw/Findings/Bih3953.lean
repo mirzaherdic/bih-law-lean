@@ -3,7 +3,7 @@ import BihLaw.Findings.Bih3951
 /-!
 # BIH-3953: no enforcement of a final judgment on a public debtor's money needed for work of general interest (RS Zakon o izvršnom postupku čl. 166 st. 7, 8) vs the right to property and to have a judgment carried out (Protocol 1 to the European Convention čl. 1; Convention čl. 6)
 
-Formalized in MH-2642. The result rests on an open term (`publicInterest`). This module also holds the source of Protocol 1 that `Bih3954` uses.
+Formalized in MH-2642. The result rests on two open terms (`publicInterest`; `generalInterest`, a plain fact here until the cross-check, MH-2643). This module also holds the source of Protocol 1 that `Bih3954` uses.
 
 **The law** ("ZIP"), čl. 166 st. 7: 'Одредбе овог члана не примјењују се на новчана средства потребна за обављање послова од општег интереса Републике Српске, градова, општина и јавних предузећа која су неопходна за обављање послова од општег интереса, а која се налазе код банака у
 Републици Српској и на подручју Босне и Херцеговине.' St. 8 applies it to enforcement already begun and has it finished 'у складу са ставом 7'. Čl. 7 takes other property needed for such work out of enforcement as well. The law sets no time, no share and no other way to be paid. St. 7 and 8 are of
@@ -36,7 +36,7 @@ structure Debt where
   unpaid : Bool
   /-- the debtor is the Republic, a town, a municipality or a public company -/
   publicDebtor : Bool
-  /-- the accounts hold money needed for work of general interest -/
+  /-- the accounts hold money the debtor says is needed for work of general interest; whether it is, `generalInterest` says -/
   neededMoney : Bool
   /-- the accounts also hold other money that covers the debt -/
   otherMoney : Bool
@@ -56,11 +56,17 @@ def publicInterest : OpenTerm Debt :=
     decidedBy := "the court, in the end the Constitutional Courts and the European Court of Human Rights"
     why := "the article allows an interference in the public interest and leaves to the court whether this one strikes a fair balance" }
 
+/-- `Holds`: the money on the accounts is needed for work of general interest. The ZIP does not say which money is. -/
+def generalInterest : OpenTerm Debt :=
+  { term := "новчана средства потребна за обављање послова од општег интереса", source := zip "čl. 166 st. 7"
+    decidedBy := "the enforcement court (čl. 4, 166; on the bank's notice čl. 170)"
+    why := "the act does not say which money is needed, nor list the work of general interest" }
+
 /-- Čl. 166 st. 7 with st. 8 (quoted above): nothing is taken from the needed money, whenever the enforcement began. -/
 def exempt : Norm Debt Payment :=
   { source := zip "čl. 166 st. 7, 8"
     enacted := 20261212
-    scope := fun s => s.publicDebtor = true ∧ s.neededMoney = true
+    scope := fun s => s.publicDebtor = true ∧ s.neededMoney = true ∧ generalInterest.Holds s
     deontic := .duty fun _ c => c.fromNeeded = false }
 
 /-- Protocol 1 čl. 1 with Convention čl. 6 (quoted above): the final judgment is carried out, from money that is there, unless an exception holds. -/
@@ -79,10 +85,10 @@ theorem carriedOut_applies (hp : ¬ publicInterest.Holds witness) : (carriedOut 
   cases List.mem_singleton.1 he
   exact hp
 
-/-- The witness in words: a final judgment gives a person damages against a municipality. Enforcement was begun before 119/26 and nothing has been paid. All the money on the municipality's accounts is needed for work of general interest. St. 7 and 8 have the court and the bank take none of it;
+/-- The witness in words: a final judgment gives a person damages against a municipality. Enforcement was begun before 119/26 and nothing has been paid. All the money on the municipality's accounts is, as the court finds, needed for work of general interest. St. 7 and 8 have the court and the bank take none of it;
 if that is not in the public interest with a fair balance, Protocol 1 has the judgment carried out, and there is no other money. -/
-theorem conflict (hp : ¬ publicInterest.Holds witness) : GenuineConflict exempt (carriedOut []) := by
-  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, carriedOut_applies hp, ?_⟩,
+theorem conflict (hn : generalInterest.Holds witness) (hp : ¬ publicInterest.Holds witness) : GenuineConflict exempt (carriedOut []) := by
+  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, hn⟩, carriedOut_applies hp, ?_⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
   rintro c ⟨h, ⟨h', _⟩ | ⟨_, h'⟩⟩
   · exact Bool.noConfusion (h.symm.trans h')
@@ -107,7 +113,7 @@ theorem no_collision_if_paid (s : Debt) (h : s.unpaid = false) : ¬ Collide exem
 
 /-- Not taken: a clear line drawn by the legislator is enough by itself. -/
 def clearLine : Exception Debt :=
-  { source := protocol "čl. 1", holds := fun s => s.publicDebtor = true ∧ s.neededMoney = true }
+  { source := protocol "čl. 1", holds := fun s => s.publicDebtor = true ∧ s.neededMoney = true ∧ generalInterest.Holds s }
 
 theorem no_collision_if_clear_line_enough (s : Debt) : ¬ Collide exempt (carriedOut [clearLine]) s :=
   fun hc => hc.2.1.2 _ (List.mem_cons_of_mem _ (List.mem_singleton.2 rfl)) hc.1.1

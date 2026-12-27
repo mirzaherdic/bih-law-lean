@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2643 · Cross-check: BIH-3951, BIH-3953, BIH-3954, BIH-3955 certified (RS enforcement procedure); 'money needed for work of general interest' made an open term in BIH-3953
 - 2026-12-27 · MH-2642 · RS enforcement procedure: BIH-3951, 3953, 3954, 3955 proved once; BIH-3952 rejected (the labour law sends enforcement on a salary to the enforcement law)
 - 2026-12-27 · MH-2641 · Cross-check of BIH-3946 and BIH-3948 (RS Zakon o parničnom postupku): both proved a second time and certified
 - 2026-12-27 · MH-2631 · Find candidates: RS Zakon o izvršnom postupku: 5 candidates (BIH-3951 to 3955), schedule rs-zip-138 without a collision, record mh-2631.json

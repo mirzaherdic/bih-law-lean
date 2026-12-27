@@ -23,7 +23,7 @@ Decided in MH-2615 and MH-2633 (BIH-3886 to 3889, proved twice, stay candidates;
 - **'Bez ograničenja' above 1.000 KM against a lower limit for a guaranteed salary or pension**: whether the first lifts only the limit 'iz stava 1' decides whether anything collides. Leave out workers whose later labour law sets its own limit (institutions of BiH čl. 52, Brčko čl. 97 st. 3; the laws of the FBiH čl. 83 and RS čl. 136 set none).
 - **The Brčko labour law's limit on withholding from a salary** (čl. 97 st. 3, 2020) prevails over the enforcement law (čl. 157, unchanged since 39/13). A reference to the enforcement rules in the paragraph before (st. 2) is about how enforcement is carried out and does not take the limit away. An inference.
 
-Decided in MH-2642 on the RS law (BIH-3951, 3953 to 3955, proved once; BIH-3952, rejected). All are inferences: say so, and prove the other reading as a control.
+Decided in MH-2642 on the RS law (BIH-3951, 3953 to 3955, certified in MH-2643; BIH-3952, rejected). All are inferences: say so, and prove the other reading as a control.
 
 - **A ban on withholding from a salary 'bez pravosnažne odluke' followed by 'prinudno izvršenje … sprovodi se u skladu sa' the enforcement law** (RS Zakon o radu čl. 136 st. 1, 2): the reference takes enforcement out of the ban where the law it names answers the same question in the same words (RS čl. 41 st. 1: enforcement 'се спроводи и прије
   правоснажности') and the ban keeps withholding without an order. It does not take away a limit the reference does not name (Brčko čl. 97 st. 3, above).
