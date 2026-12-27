@@ -3,7 +3,7 @@
   "title": "Change of the main place of business: the RS taxpayer may report it until the end of the year (Zakon o poreskom postupku čl. 34 st. 5), and must report it within eight days (čl. 35 st. 3 and 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Situation: a trader with two registered shops moves the main place of business from one to the other on 1 March and reports it on 1 June. Čl. 34 st. 5: in time. Čl. 35 st. 3: late by almost three months. The conflict is one of permission against duty: reporting within eight days satisfies both. Same act and date. Doubts: (1) 'najkasnije do kraja godine' may be read as an outer limit only, not as leave to wait; (2) the taxpayers of čl. 34 st. 3 and 4 who choose their main place are a narrower group than 'obveznik iz člana 34', so čl. 34 st. 5 may be the special rule for them; on that reading čl. 35 does not reach the case; (3) čl. 34 st. 7 makes čl. 34 yield to 'posebni propisi', which would hardly mean čl. 35 of the same act. Found in MH-77 (documentation/leads/mh-77-tax.md).",
   "found_in": "MH-77",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3835",
+    "theorem": "BihLaw.Findings.Bih3835.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2580): BihLaw.Findings.Bih3835.not_genuine (čl. 35 st. 3) and not_genuine_unit (st. 4). A time for performing a duty is an outer limit, not leave to wait. Čl. 34 st. 5 commands ('dužan je da prijavi') and sets the latest day ('najkasnije'); it does not say that the taxpayer may wait or that čl. 35 does not apply. A written report within eight days and within the year honours all three paragraphs (same_day), as BIH-0133, 0845, 1633 and 3754 were decided. The objection: as an outer limit čl. 34 st. 5 adds little, only that a change of the last days of December is reported before the year ends (own_work); BIH-0632 read a limit as a permission where it would have added nothing at all. The reading not taken, st. 5 as leave to wait: against čl. 35 st. 3 as a whole it is the special rule and prevails (leave_prevails); against st. 4 the conflict is genuine if a representative office is an 'obveznik iz člana 34' (conflict_if_leave), and if it is not, the eight days prevail (eight_days_prevail). If the time were held to be leave to wait, the finding should be reopened."
 }

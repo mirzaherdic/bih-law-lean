@@ -204814,13 +204814,17 @@
         "quote": "Zakon o porezu na dobit je stupio na snagu 28. decembra 2010. godine, a njegove izmjene i dopune 31. decembra 2011. godine, 23. augusta 2012. godine i 25. augusta 2020 godine."
       }
     ],
-    "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+    "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3834.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0514, 0595 and 3833. The Assembly's print of 38/22 was read (skupstinabd.ba, a source of meta.json): čl. 3 inserts the paragraph ('U članu 43 iza stava 1 dodaje se novi stav 2 koji glasi'), adopted on 2 November 2022; čl. 4, its only final article, sets entry into force on the eighth day after publication and application from 1 January 2023, and no period of its own for bylaws. Čl. 43 st. 1 uses the same words for the entry into force of 2010. Complying means harmonising a bylaw that departs from what 38/22 wrote by 26 February 2011 and not before 2 November 2022. The publication day of 38/22 is not on record; the theorem holds for any. Counted from 38/22's entry into force the duty can be met (amendingLaw_meetable). Whether a bylaw did depart is not verified (no bylaw of this act is in corpus/).",
     "found_in": "MH-77",
     "found_at": "2026-12-27",
     "defect": {
       "duty_norm": 1,
       "situation": "The director on the day 38/22 enters into force, with bylaws not yet harmonised with the amended law.",
       "why_impossible": "60 days from 28 December 2010 (čl. 45) ended on 26 February 2011, more than eleven years before 38/22 wrote the duty; no conduct after the duty arose meets the time."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3834",
+      "theorem": "BihLaw.Findings.Bih3834.defect"
     }
   },
   {
@@ -204828,7 +204832,7 @@
     "title": "Change of the main place of business: the RS taxpayer may report it until the end of the year (Zakon o poreskom postupku čl. 34 st. 5), and must report it within eight days (čl. 35 st. 3 and 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -204861,7 +204865,12 @@
     ],
     "explanation": "Situation: a trader with two registered shops moves the main place of business from one to the other on 1 March and reports it on 1 June. Čl. 34 st. 5: in time. Čl. 35 st. 3: late by almost three months. The conflict is one of permission against duty: reporting within eight days satisfies both. Same act and date. Doubts: (1) 'najkasnije do kraja godine' may be read as an outer limit only, not as leave to wait; (2) the taxpayers of čl. 34 st. 3 and 4 who choose their main place are a narrower group than 'obveznik iz člana 34', so čl. 34 st. 5 may be the special rule for them; on that reading čl. 35 does not reach the case; (3) čl. 34 st. 7 makes čl. 34 yield to 'posebni propisi', which would hardly mean čl. 35 of the same act. Found in MH-77 (documentation/leads/mh-77-tax.md).",
     "found_in": "MH-77",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3835",
+      "theorem": "BihLaw.Findings.Bih3835.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2580): BihLaw.Findings.Bih3835.not_genuine (čl. 35 st. 3) and not_genuine_unit (st. 4). A time for performing a duty is an outer limit, not leave to wait. Čl. 34 st. 5 commands ('dužan je da prijavi') and sets the latest day ('najkasnije'); it does not say that the taxpayer may wait or that čl. 35 does not apply. A written report within eight days and within the year honours all three paragraphs (same_day), as BIH-0133, 0845, 1633 and 3754 were decided. The objection: as an outer limit čl. 34 st. 5 adds little, only that a change of the last days of December is reported before the year ends (own_work); BIH-0632 read a limit as a permission where it would have added nothing at all. The reading not taken, st. 5 as leave to wait: against čl. 35 st. 3 as a whole it is the special rule and prevails (leave_prevails); against st. 4 the conflict is genuine if a representative office is an 'obveznik iz člana 34' (conflict_if_leave), and if it is not, the eight days prevail (eight_days_prevail). If the time were held to be leave to wait, the finding should be reopened."
   },
   {
     "id": "BIH-3836",
@@ -204890,13 +204899,17 @@
         "quote": "može otvoriti račun za poreskog obveznika – pravno lice, dio pravnog lica ili za fizičko lice koje obavlja samostalnu djelatnost, samo ako poreski obveznik dostavi dokaz o registraciji u Poreskoj upravi."
       }
     ],
-    "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+    "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3836.defect (ImpossibleDuty) with 'registracije' read as the registration of the taxpayer: the title of Chapter V, čl. 19 t. 1, 28, 35 and 40 use the word so, and nowhere for an account. Complying means a notice by the fifth day and not before the account was opened or closed, since the notice is of an opening or closing that has happened (an inference). Every account opened or closed after the fifth day is caught (always_late). On the two other readings the duty can be met: five days from the opening or closing itself (account_meetable), which was probably meant, and only accounts of the first five days (firstDays_meetable), against 'bilo kojeg'.",
     "found_in": "MH-77",
     "found_at": "2026-12-27",
     "defect": {
       "duty_norm": 1,
       "situation": "A company registered with the Tax Administration in 2021 closes one of its bank accounts in 2026.",
       "why_impossible": "The five days ran from the registration in 2021 and ended that year; the closing to be notified happened five years later, so no notice of it can be given in time."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3836",
+      "theorem": "BihLaw.Findings.Bih3836.defect"
     }
   },
   {
@@ -204936,7 +204949,7 @@
     "title": "RS net gain on investment property of a self-employed taxpayer: added to the business base, taxed at 10% (Zakon o porezu na dohodak čl. 40 st. 3, čl. 4 st. 2), and a capital gain taxed at 13% (čl. 4 st. 3)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -204987,7 +205000,12 @@
     ],
     "explanation": "Situation: an entrepreneur sells shares held as an investment with a gain of 20.000 KM. Čl. 40 st. 3 adds the gain to the base of the business, taxed at 10% (2.000 KM); čl. 4 st. 3 taxes capital gains (čl. 3 st. 1 t. 5, čl. 36 st. 1 t. 4) at 13% (2.600 KM). Until 119/21 čl. 1 rewrote čl. 4 the rate was one, 10%, and the base did not matter. Doubts: (1) čl. 40 st. 3 is the narrower rule on the base and čl. 4 the later rule on rates; read together, the gain could be added to the business base and still be taxed at 13%, but čl. 4 st. 2 has one rate for the income of the business; (2) čl. 40 st. 3 says nothing of a rate, so the collision rests on reading 'dodaje se na poresku osnovicu iz poslovne djelatnosti' as leading to the rate of that base. Found in MH-77 (documentation/leads/mh-77-tax.md).",
     "found_in": "MH-77",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3838",
+      "theorem": "BihLaw.Findings.Bih3838.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2580): BihLaw.Findings.Bih3838.settled, not_genuine. Čl. 40 st. 3 speaks of one kind of capital gain (on investment property) of one kind of taxpayer (with a business base) and says where it is taxed: in that base, at the rate of čl. 4 st. 2 (10 %). Čl. 4 st. 3 has the rate for capital gains in general (13 %); every case of the first is a case of the second and not the other way round. If the gain were taxed at 13 % all the same, adding it to the business base would do nothing, while čl. 4 st. 3 keeps the gains on real property and those of everybody without a business. This is an inference from the act's structure, no clause. 119/21, which split the rate, left čl. 40 as it was; provisions of one act are not ordered by their dates. The readings not taken: with the two rates compared alone, without čl. 40 st. 3 as the rule that brings the gain in, the conditions cross and the conflict is genuine (conflict_if_rates_alone), but that leaves out the words that single the gain out; if čl. 40 st. 3 is a rule on the base only and says nothing of the rate, nothing collides."
   },
   {
     "id": "BIH-3839",
@@ -205034,7 +205052,7 @@
         "quote": "1) pravno lice, rezident Republike Srpske za dobit koju ostvari iz bilo kog izvora u Republici Srpskoj, Federaciji BiH, Brčko Distriktu BiH ili u inostranstvu, … 5) nerezident za prihod, odnosno dobit ostvarenu iz izvora u Republici Srpskoj."
       }
     ],
-    "explanation": "1/17 čl. 2 inserted čl. 3a and left čl. 2 t. 2 as it was. A company registered in Banja Luka and managed from Vienna is a resident (čl. 3a st. 1 t. 1: one condition is enough), not a non-resident by čl. 2 t. 2 (seat in the RS), and a non-resident by čl. 3a st. 2. The other way round, a Vienna company managed from Banja Luka is a resident under t. 2 and a non-resident under čl. 2 t. 2. On it depend taxation of world profit or of RS income only (čl. 3 st. 1 t. 1 and 5) and withholding tax on what it is paid (čl. 44, 47). Doubts: (1) 'odnosno' may mean 'and', so that a non-resident has both abroad; then čl. 3a is consistent in itself, but the Vienna company managed from the RS is still a non-resident under čl. 2 t. 2. (2) Čl. 3a may be the later rule that replaces čl. 2 t. 2; that settles the clash of the two definitions, not the overlap within čl. 3a. (3) A tax treaty may break the tie where there is one. Read to the letter, t. 1 (a legal person is one registered under RS laws) leaves no non-resident at all; the act plainly uses 'pravno lice' in the ordinary sense, and nothing rests on it. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+    "explanation": "1/17 čl. 2 inserted čl. 3a and left čl. 2 t. 2 as it was. A company registered in Banja Luka and managed from Vienna is a resident (čl. 3a st. 1 t. 1: one condition is enough), not a non-resident by čl. 2 t. 2 (seat in the RS), and a non-resident by čl. 3a st. 2. The other way round, a Vienna company managed from Banja Luka is a resident under t. 2 and a non-resident under čl. 2 t. 2. On it depend taxation of world profit or of RS income only (čl. 3 st. 1 t. 1 and 5) and withholding tax on what it is paid (čl. 44, 47). Doubts: (1) 'odnosno' may mean 'and', so that a non-resident has both abroad; then čl. 3a is consistent in itself, but the Vienna company managed from the RS is still a non-resident under čl. 2 t. 2. (2) Čl. 3a may be the later rule that replaces čl. 2 t. 2; that settles the clash of the two definitions, not the overlap within čl. 3a. (3) A tax treaty may break the tie where there is one. Read to the letter, t. 1 (a legal person is one registered under RS laws) leaves no non-resident at all; the act plainly uses 'pravno lice' in the ordinary sense, and nothing rests on it. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3839.defect (DefinitionUnsatisfiable) on every reading of 'odnosno' (one place abroad is enough, both must be, or only the management counts) and of 'pravno lice' in čl. 2 t. 2 (ordinary word or term of t. 1), so doubt (1) does not touch the failure, only the witness. That čl. 3a makes one company a resident and a non-resident at once holds only where one place abroad is enough (resident_and_nonresident; with 'and' the two exclude each other, both_disjoint). What is left is doubt (2): if čl. 3a st. 2 had replaced čl. 2 t. 2, the term would be determined (replaced_determined); 1/17 does not say so, and its čl. 12 even wrote the word 'nerezident' into čl. 2 t. 2.",
     "found_in": "MH-77",
     "found_at": "2026-12-27",
     "defect": {
@@ -205045,7 +205063,11 @@
       ],
       "failure": "unsatisfiable",
       "why": "For a company with its seat in the RS and its effective management abroad čl. 2 t. 2 says it is not a non-resident and čl. 3a st. 2 says it is; no meaning of the term satisfies both definitions.",
-      "reading": "'odnosno' in čl. 3a st. 2 read as 'or', and both definitions read as complete ('jeste', 'je')"
+      "reading": "'odnosno' in čl. 3a st. 2 read as 'or', and both definitions read as complete ('jeste', 'je') and both in force"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3839",
+      "theorem": "BihLaw.Findings.Bih3839.defect"
     }
   },
   {

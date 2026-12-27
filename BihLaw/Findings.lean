@@ -4230,6 +4230,11 @@ import BihLaw.Findings.Bih3832
 import BihLaw.Findings.Bih3832CrossCheck
 import BihLaw.Findings.Bih3833
 import BihLaw.Findings.Bih3833CrossCheck
+import BihLaw.Findings.Bih3834
+import BihLaw.Findings.Bih3835
+import BihLaw.Findings.Bih3836
+import BihLaw.Findings.Bih3838
+import BihLaw.Findings.Bih3839
 
 /-!
 # BihLaw.Findings

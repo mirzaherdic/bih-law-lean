@@ -25,12 +25,16 @@
       "quote": "Zakon o porezu na dobit je stupio na snagu 28. decembra 2010. godine, a njegove izmjene i dopune 31. decembra 2011. godine, 23. augusta 2012. godine i 25. augusta 2020 godine."
     }
   ],
-  "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "explanation": "38/22 čl. 3 added the paragraph. Severity low: a slip of drafting (model BIH-0595). Doubt: 'ovog zakona' may be read as the amending law of 2022, and then the duty could be met; in the act it means the profit tax act, which entered into force on 28 December 2010. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3834.defect (ImpossibleDuty) on the literal reading of BIH-0409, 0514, 0595 and 3833. The Assembly's print of 38/22 was read (skupstinabd.ba, a source of meta.json): čl. 3 inserts the paragraph ('U članu 43 iza stava 1 dodaje se novi stav 2 koji glasi'), adopted on 2 November 2022; čl. 4, its only final article, sets entry into force on the eighth day after publication and application from 1 January 2023, and no period of its own for bylaws. Čl. 43 st. 1 uses the same words for the entry into force of 2010. Complying means harmonising a bylaw that departs from what 38/22 wrote by 26 February 2011 and not before 2 November 2022. The publication day of 38/22 is not on record; the theorem holds for any. Counted from 38/22's entry into force the duty can be met (amendingLaw_meetable). Whether a bylaw did depart is not verified (no bylaw of this act is in corpus/).",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
     "duty_norm": 1,
     "situation": "The director on the day 38/22 enters into force, with bylaws not yet harmonised with the amended law.",
     "why_impossible": "60 days from 28 December 2010 (čl. 45) ended on 26 February 2011, more than eleven years before 38/22 wrote the duty; no conduct after the duty arose meets the time."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3834",
+    "theorem": "BihLaw.Findings.Bih3834.defect"
   }
 }

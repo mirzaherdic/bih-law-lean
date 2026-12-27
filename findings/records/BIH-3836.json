@@ -25,12 +25,16 @@
       "quote": "može otvoriti račun za poreskog obveznika – pravno lice, dio pravnog lica ili za fizičko lice koje obavlja samostalnu djelatnost, samo ako poreski obveznik dostavi dokaz o registraciji u Poreskoj upravi."
     }
   ],
-  "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md).",
+  "explanation": "The words 'bilo kojeg računa' and 'zatvaranju' cover accounts of the whole life of the taxpayer, but the time runs from registration. Čl. 40 lets a bank open an account only after registration with the Tax Administration, so even the first account meets the time only if opened within five days. Doubts: (1) 'registracije' may be read as the registration of the account; the act uses the word for the registration of the taxpayer (čl. 28, 35), and an account that is closed is not registered; (2) the duty may be read as limited to accounts opened in the first five days, against 'bilo kojeg'. No fine for t. 7 was found in the act, hence low. Found in MH-77 (documentation/leads/mh-77-tax.md). Certify (MH-2580): proved as BihLaw.Findings.Bih3836.defect (ImpossibleDuty) with 'registracije' read as the registration of the taxpayer: the title of Chapter V, čl. 19 t. 1, 28, 35 and 40 use the word so, and nowhere for an account. Complying means a notice by the fifth day and not before the account was opened or closed, since the notice is of an opening or closing that has happened (an inference). Every account opened or closed after the fifth day is caught (always_late). On the two other readings the duty can be met: five days from the opening or closing itself (account_meetable), which was probably meant, and only accounts of the first five days (firstDays_meetable), against 'bilo kojeg'.",
   "found_in": "MH-77",
   "found_at": "2026-12-27",
   "defect": {
     "duty_norm": 1,
     "situation": "A company registered with the Tax Administration in 2021 closes one of its bank accounts in 2026.",
     "why_impossible": "The five days ran from the registration in 2021 and ended that year; the closing to be notified happened five years later, so no notice of it can be given in time."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3836",
+    "theorem": "BihLaw.Findings.Bih3836.defect"
   }
 }

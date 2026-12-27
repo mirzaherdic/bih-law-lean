@@ -3,7 +3,7 @@
   "title": "RS net gain on investment property of a self-employed taxpayer: added to the business base, taxed at 10% (Zakon o porezu na dohodak čl. 40 st. 3, čl. 4 st. 2), and a capital gain taxed at 13% (čl. 4 st. 3)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Situation: an entrepreneur sells shares held as an investment with a gain of 20.000 KM. Čl. 40 st. 3 adds the gain to the base of the business, taxed at 10% (2.000 KM); čl. 4 st. 3 taxes capital gains (čl. 3 st. 1 t. 5, čl. 36 st. 1 t. 4) at 13% (2.600 KM). Until 119/21 čl. 1 rewrote čl. 4 the rate was one, 10%, and the base did not matter. Doubts: (1) čl. 40 st. 3 is the narrower rule on the base and čl. 4 the later rule on rates; read together, the gain could be added to the business base and still be taxed at 13%, but čl. 4 st. 2 has one rate for the income of the business; (2) čl. 40 st. 3 says nothing of a rate, so the collision rests on reading 'dodaje se na poresku osnovicu iz poslovne djelatnosti' as leading to the rate of that base. Found in MH-77 (documentation/leads/mh-77-tax.md).",
   "found_in": "MH-77",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3838",
+    "theorem": "BihLaw.Findings.Bih3838.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2580): BihLaw.Findings.Bih3838.settled, not_genuine. Čl. 40 st. 3 speaks of one kind of capital gain (on investment property) of one kind of taxpayer (with a business base) and says where it is taxed: in that base, at the rate of čl. 4 st. 2 (10 %). Čl. 4 st. 3 has the rate for capital gains in general (13 %); every case of the first is a case of the second and not the other way round. If the gain were taxed at 13 % all the same, adding it to the business base would do nothing, while čl. 4 st. 3 keeps the gains on real property and those of everybody without a business. This is an inference from the act's structure, no clause. 119/21, which split the rate, left čl. 40 as it was; provisions of one act are not ordered by their dates. The readings not taken: with the two rates compared alone, without čl. 40 st. 3 as the rule that brings the gain in, the conditions cross and the conflict is genuine (conflict_if_rates_alone), but that leaves out the words that single the gain out; if čl. 40 st. 3 is a rule on the base only and says nothing of the rate, nothing collides."
 }
