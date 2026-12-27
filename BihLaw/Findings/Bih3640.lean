@@ -177,6 +177,21 @@ theorem settled_if_only_from_fifteen :
     ⟨by intro x hx; revert hx; cases x <;> simp [onPart, may202, must207e, may207e, must202, scope202, scope207e, witness, fourteen, noAbuse, Teaching.case], false, by simp [onPart, may202, must207e, may207e, must202, scope202, scope207e, witness, fourteen, noAbuse, Teaching.case], by simp [onPart, may202, must207e, may207e, must202, scope202, scope207e, witness, fourteen, noAbuse, Teaching.case]⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
+/-- Čl. 207d st. 2 (three to 12 years): the act of st. 1 with a child under 15, by a teacher, parent or other person the child is entrusted
+to 'radi učenja, vaspitanja, čuvanja, staranja ili njege'. Added in the comparison of the two formalizations (MH-2529). -/
+def scope207d2 (s : Case) : Prop :=
+  s.years < 15 ∧ s.entrusted = true ∧ s.act ≠ .none
+
+/-- The main doubt in full: čl. 207d st. 2 and čl. 207e st. 1 share the juveniles out by age, and together they cover every case of čl. 202
+st. 2 and more. Against the two read as one rule čl. 202 st. 2 is strictly narrower, by the use of the position. -/
+theorem narrower_than_both_together :
+    (∀ s, scope202 s → scope207d2 s ∨ scope207e s) ∧ ∃ s, (scope207d2 s ∨ scope207e s) ∧ ¬ scope202 s := by
+  refine ⟨fun s ⟨_, h18, he, _, ha⟩ => ?_, noAbuse, Or.inr (by simp [scope207e, noAbuse, witness]),
+    by simp [scope202, noAbuse, witness]⟩
+  by_cases h : s.years < 15
+  · exact Or.inl ⟨h, he, by simp [ha]⟩
+  · exact Or.inr ⟨Nat.le_of_not_lt h, h18, he, by simp [ha]⟩
+
 /-- Reading not taken: intercourse with an entrusted child always uses the position (`Bool`: 16, not 14). Čl. 207e is then the narrower
 and prevails. -/
 theorem settled_if_position_always_used :

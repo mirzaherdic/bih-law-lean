@@ -159,3 +159,5 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   other laws and is no clause of priority.
 - **An act 'na osnovu spola' and hatred**: look for a graver paragraph 'iz mržnje' first. FBiH čl. 2 st. 11 counts every offence because of the victim's sex as one, so FBiH čl. 203a st. 3 applies and not st. 2. In RS (čl. 52 st. 3) and Brčko (čl. 49 st. 2)
   hatred only aggravates within the band where the article names no such form.
+- **Conditions that cross only through cases a third article takes** (MH-2529, BIH-3640, proved twice): Brčko čl. 202 st. 2 (the carer who uses the position, any 'maloljetnik') is narrower than čl. 207e st. 1 but for the pupils under 15, whom čl. 207d st. 2
+  punishes. Check the rule against the two later articles taken together: if it is strictly narrower than both, whether *specialis* decides is open and the finding stays a `candidate`, also after a cross-check.
