@@ -64,6 +64,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Evidence and detention (MH-1294, čl. 65–161) | `conventions/criminal-procedure.md` |
 | Investigation to reopening (MH-1295, čl. 228–349) | `conventions/criminal-procedure.md` |
 | Special proceedings and final provisions (MH-1296, čl. 350–459) | `conventions/criminal-procedure.md` |
+| State and Brčko laws (MH-94) | `conventions/criminal-procedure.md` |
 | Education laws (MH-144) | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state acts of the Agency for Development of Higher Education and Quality Assurance) | `conventions/education.md` |
 | The state framework law on scientific research (MH-730 …) | `conventions/education.md` |

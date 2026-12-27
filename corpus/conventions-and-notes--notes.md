@@ -31,6 +31,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | Ustav Bosne i Hercegovine (MH-2327) | `notes/state--constitution.md` |
 | Krivični zakon Bosne i Hercegovine (MH-2313) | `notes/state--criminal-law.md` |
+| Zakon o krivičnom postupku Bosne i Hercegovine (MH-94) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
 | Zakon o slobodnim zonama u BiH (MH-2242) | `notes/state--indirect-taxation.md` |
@@ -243,6 +244,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Strike and safety at work in Brčko District (MH-2325) | `notes/brcko.md` |
 | Zakon o slobodi pristupa informacijama u Brčko distriktu BiH (MH-2331) | `notes/brcko.md` |
 | Zakon o zaštiti lica s mentalnim poremećajima (MH-2456) | `notes/brcko.md` |
+| Zakon o krivičnom postupku Brčko distrikta BiH (MH-94) | `notes/brcko.md` |
 | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |

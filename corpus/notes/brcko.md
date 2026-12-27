@@ -176,6 +176,19 @@ Acts: `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` (12/06); 48 norms, o
   čl. 38 st. 2 has the commission sit 'jedanput mjesečno a najmanje jedanput u šest mjeseci'.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3827 (čl. 25 with čl. 24). Not searched: čl. 32 and 33 against the criminal laws; the articles outside placement.
 
+## Zakon o krivičnom postupku Brčko distrikta BiH (MH-94)
+
+Acts: `brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine`
+
+- **Norms.** 1,863, all 411 articles with text (čl. 340–374 are repealed); every paragraph and item is linked. The wording started from the norms of the parallel state act, some from the FBiH one; every provision whose text differs was
+  read against the Brčko text and rewritten. Conventions: `corpus/conventions/criminal-procedure.md`.
+- **Read as printed**: čl. 126b begins with paragraph (3); čl. 72 st. 3 says twice that the data stay sealed, once until the court's 'potvrda', once until its 'naredba' (one norm each).
+- **Leads** (seen at extraction, not judged; for MH-96):
+  - čl. 34 st. 1: the chief prosecutor decides on the exclusion of prosecutors; st. 2: 'O izuzeću tužioca odlučuje kolegij Tužilaštva'. Two bodies for the same person, unless 'tužilac' in st. 2 is only the chief prosecutor.
+  - čl. 72 st. 3: sealed until the court's confirmation or its order (above).
+  - čl. 226 st. 3: the chief prosecutor sets a new limit of at most 15 days, while the next sentence speaks of a 'obavezujuće uputstvo' that the paragraph does not provide for.
+  - čl. 157 st. 4 and 186 st. 3 name the 'vijeće apelacionog odjeljenja', which čl. 23 does not have (the Appellate Court decides on appeals).
+
 ## Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81)
 
 Act: `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine`

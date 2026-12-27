@@ -58,3 +58,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `objava` announcement, `ustupanje gonjenja` ceding the prosecution. 'Ročište' in juvenile cases is a hearing, not the main trial.
 - Transitional provisions (čl. 451–456) saying which law governs are `definition`s; only what a court or prosecutor must do is an `obligation`. Value keys: `limitation_years` with `period_from`, `period_years` with `period_from`
   (time after which a conviction is deleted or a petition may be repeated), `interval_days` / `interval_months` (periodic review or report), `age_years_below`, `amount_max_km` (a fine the prosecutor may request), `in_force_date`.
+- **State and Brčko laws (MH-94).** The same persons, modalities and value keys, so the norms of the four laws can be compared by their wording. Further persons, state law: `third-instance panel (trećestepeno vijeće)`
+  (čl. 317a). The state 'Tužitelj' is the Prosecutor's Office and its head: `prosecutor (tužitelj)`. Brčko law: `Basic Court (Osnovni sud)` and `Appellate Court (Apelacioni sud)` where the article names the court,
+  `court (sud)` where it does not; `president of the Basic Court` / `… of the Appellate Court`; `chief prosecutor (glavni tužilac)`; `Judicial Commission of the Brčko District (Pravosudna komisija)`, which has the tasks of the
+  FBiH ministry of justice. The Brčko text says 'vijeće apelacionog odjeljenja' in čl. 157 st. 4 and 186 st. 3 and the addressee keeps it; read it as the Appellate Court's panel. The third instance there is the Appellate Court (čl. 317b).

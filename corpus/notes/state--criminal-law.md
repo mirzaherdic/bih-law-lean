@@ -17,3 +17,14 @@ Acts: `state/krivicni-zakon-bosne-i-hercegovine`
   takes the military person from st. 9, which since 8/10 defines the lay judge (it is st. 11). čl. 193 st. 4 cites 'člana 1. ovog zakona' for st. 1. čl. 164 st. 6 tač. a) punishes the negligent form with a fine or at least three years, the
   intentional form of st. 1 with six months to five years. čl. 246p punishes čl. 246b in wartime twice, st. 1 (one to ten years) and st. 3 (at least five years or long-term imprisonment). čl. 109 st. 5 sends the revocation of parole to
   čl. 45 under the heading 'Opoziv uvjetne osude'. čl. 211 st. 2 prints '100.0000 KM'. čl. 219b st. 10 has five-year bans; the same consequences in čl. 156, 203a and 239 (47/23) have no length, so čl. 115 st. 2 (ten years) bounds them.
+
+## Zakon o krivičnom postupku Bosne i Hercegovine (MH-94)
+
+Acts: `state/zakon-o-krivicnom-postupku-bosne-i-hercegovine`
+
+- **Norms.** 1,947, the whole act; every paragraph and item is linked. The wording started from the norms of the parallel FBiH act (MH-1293 to 1296); every provision whose text differs was read against the state text and rewritten.
+  Conventions: `corpus/conventions/criminal-procedure.md`.
+- **Leads** (seen at extraction, not judged; for MH-96):
+  - čl. 174 st. 3 excepts 'postupak predviđen u čl. 408. i 409.', which 93/09 deleted.
+  - čl. 216 st. 1 orders an investigation on 'osnovi sumnje' (compare the entity laws and the grounds for detention, čl. 132: 'osnovana sumnja').
+  - čl. 226 st. 3: an investigation counts as discontinued when no indictment follows the chief prosecutor's binding instruction; the Brčko law's parallel (čl. 226 st. 3) says the prosecutor desisted from prosecution.
