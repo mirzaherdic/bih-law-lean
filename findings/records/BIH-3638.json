@@ -4,7 +4,7 @@
   "kind": "duty_conflict",
   "scope": "intra_act",
   "status": "candidate",
-  "severity": "high",
+  "severity": "medium",
   "norms": [
     {
       "jurisdiction": "brcko",
@@ -34,7 +34,11 @@
       "quote": "Ko silom ili prijetnjom upotrebe sile ili drugim oblicima prinude, otmicom, prevarom ili obmanom … preveze … drugo lice … u svrhu iskorištavanja … sklapanja prisilnog ili ugovorenog braka … kaznit će se kaznom zatvora od najmanje pet godina."
     }
   ],
-  "explanation": "Relatives tell a woman of 20 that she is going on holiday and drive her abroad, where she is to be forced to marry. Čl. 212a st. 2 (taking a person abroad to force a marriage) ends at three years; čl. 207a st. 1 (transport by deceit for a forced marriage) starts at five. No sentence meets both. For a child čl. 207b st. 1 starts at ten. The conditions cross: čl. 212a needs a journey abroad and neither force nor deceit in it; čl. 207a needs one of its means, but no border, and covers other purposes. Doubt: 'u svrhu iskorištavanja' may ask for exploitation beyond the marriage itself; the paragraph lists the forced marriage among the forms of exploitation. Not in the FBiH registry. Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "explanation": "Relatives tell a woman of 20 that they are driving her home and take her abroad, where she is to be forced to marry. Čl. 212a st. 2 (taking a person abroad to force a marriage) ends at three years; čl. 207a st. 1 (transport by deceit for a forced marriage) starts at five. No sentence meets both. For a child čl. 207b st. 1 starts at ten. Proved (MH-2445, `conflict`); children (čl. 207b), the graver forms (čl. 207a st. 2, 5, čl. 207c) and the completed forced marriage (čl. 212a st. 1) are exceptions. The conditions cross: čl. 212a needs a journey abroad and neither force nor deceit in it; čl. 207a needs one of its means, but no border, and covers other purposes. They cross also when only journeys to a forced marriage are compared (`conflict_same_alternative`). Doubts on specialty, each proved as a control: if only journeys abroad are compared, čl. 207a is the narrower and prevails (`settled_if_only_abroad`); if such a journey always uses one of the means, čl. 212a is (`settled_if_means_always`); with both the conflict is genuine (`conflict_if_both`). Two more doubts: (1) 'u svrhu iskorištavanja ili eksploatacije njegovog rada i usluga putem …' may ask for exploitation of work or services through the marriage; the witness, who is also to work in the husband's household, meets that reading too (`conflict_if_exploitation_through_marriage`); (2) the state offence of international trafficking (Krivični zakon Bosne i Hercegovine čl. 186 st. 1, at least five years) covers exploitation in a country where the person has no residence or whose citizen they are not, which is the usual journey abroad. No clause says that čl. 207a then gives way; it is written as an exception all the same, and the witness is a citizen and resident of the other country. If čl. 186 does displace čl. 207a, the clash inside the Brčko law is narrow (hence medium), but the state floor is above three years as well (`state_offence_is_apart_too`). Concurrence (čl. 54 st. 1): were they two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`); not taken (docs/method/conflicts.md, MH-1611), but the law does not say when one act is one offence. Mitigation (čl. 50, 51) needs a ground; the witness has none. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
   "found_in": "MH-2347",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3638",
+    "theorem": "BihLaw.Findings.Bih3638.conflict"
+  }
 }

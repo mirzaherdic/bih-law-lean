@@ -149,5 +149,6 @@ BIH-3625, 3626, 3628, 3644, 3647, 3650, 3668 and 3669, and pairs dropped above. 
 
 ## 6. Certification
 
-MH-2445: BIH-3635, 3636, 3637, 3638 and 3640 (offences against children and the forced marriage). The rest stay candidates. For most of them the module of the certified FBiH twin shows the
+MH-2445: BIH-3635, 3636, 3637, 3638 and 3640 (offences against children and the forced marriage). All five proved once; for a journey abroad, state KZ čl. 186 is read as
+displacing K čl. 207a where the person is a stranger there (BIH-3638). The rest stay candidates. For most of them the module of the certified FBiH twin shows the
 shape of a proof. Not for certification: BIH-3624 (gap), 3678 and 3679 (inverted rule). BIH-3633, 3658, 3676, 3677 and 3681 have twins that were proved and kept open on their readings.

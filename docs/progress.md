@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2445 · Brčko Krivični zakon, offences against children and forced marriage: BIH-3635, 3636, 3637, 3638, 3640 proved once
 - 2026-12-27 · MH-2447 · Bankruptcy and liquidation laws of FBiH and Brčko: BIH-3689, 3693 proved once (15 days to withdraw from a lease run from its conclusion); BIH-3690, 3694, 3699 rejected with theorems
 - 2026-12-27 · MH-2444 · FBiH law on obligations (licence, mandate, pledge) against the bankruptcy law and the law on real rights: no candidate; every pair dropped with its reason (Zakon o stvarnim pravima čl. 371 st. 3; later bankruptcy law)
 - 2026-12-27 · MH-2441 · RS law on contributions: BIH-3592, 3593, 3598 proved once; BIH-3591, 3594, 3595, 3596 rejected; BIH-3597 waits for the RS law on social protection
