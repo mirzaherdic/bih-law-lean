@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2607 · Cross-check: BIH-3906, 3911, 3912 certified; BIH-3910 proved twice, stays a candidate (whether čl. 12 st. 2 of the RS registration law speaks of companies only is open)
 - 2026-12-27 · MH-2608 · Cross-check: BIH-3915, BIH-3916, BIH-3917 certified; both formalizations agree on each, differences in the explanations; cross-border mergers named as outside the scope of BIH-3916.
 - 2026-12-27 · MH-2604 · Cross-check of BIH-3878 (unpaid state fine before an RS court: prison in its place against state čl. 43) and BIH-3880, BIH-3881, BIH-3882 (hearing day in the misdemeanour order already past at delivery; Brčko, FBiH, state): all four certified
 - 2026-12-27 · MH-2605 · Cross-check of five RS company law findings: BIH-3909 (registering a capital increase) and BIH-3913 (interest in a squeeze-out) certified; BIH-3907, 3908 and 3914 proved twice but left candidates, because the text leaves open which rule is the special one or how far it reaches
