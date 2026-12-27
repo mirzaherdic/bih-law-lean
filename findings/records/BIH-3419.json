@@ -3,7 +3,7 @@
   "title": "Handling goods in a duty-free shop contrary to 58/15 čl. 115 st. 3: fined (state Zakon o carinskim prekršajima čl. 18 st. 1 tač. d), but that paragraph has no rule on handling goods",
   "kind": "dead_rule",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
     "rule_norm": 1,
     "condition": "u suprotnosti s članom 115. stav (3) ZCPBiH",
     "why_unsatisfiable": "58/15 čl. 115 st. 3 regulates only the place and the approval of a duty-free shop; it lays down no way of handling goods, so no handling of goods can be contrary to it."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3419",
+    "theorem": "BihLaw.Findings.Bih3419.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2418): BihLaw.Findings.Bih3419.not_dead. 58/15 čl. 115 st. 3 sets two conditions for a duty-free shop: its place (the part of an international airport for transit or departure) and its approval as a customs warehouse, which st. 2 describes as a place 'gdje se roba može smjestiti'. Whoever places or sells goods in a duty-free shop that lacks one of them handles goods there contrary to that paragraph, in the words of čl. 18 st. 1 tač. d. Such a shop is no invented case: Zakon o porezu na dodatu vrijednost čl. 30 st. 4 speaks of duty-free shops in international ports. This is a reading of 'u suprotnosti s', not a clause. The other reading, that only a rule which itself orders or forbids a way of handling goods can be broken by handling them, makes the point dead (dead_if_only_handling_rules_count); it is not taken because the words do not ask for it and it leaves the point without use. What remains is loose drafting: the paragraph has no rule on how goods are sold in an approved shop, so the point does not reach that."
 }

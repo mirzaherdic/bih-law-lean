@@ -258,6 +258,8 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   only where they are named, so čl. 117 and 121 do not reach them. Not decided: VAT or excise lost through the same customs declaration.
 - **The same rule, in that law**: look at the article of the customs law each point cites. The same article and the same carrying or filing: one misdemeanour. Different articles: a doubt (BIH-3406), stated in `explanation`.
   Where one point is narrower than several others taken together, prove that comparison as a control: the text does not say whether they are one rule (BIH-3406, 3410).
+  Applied in MH-2418: the same article for a warehouse keeper's removal of goods (BIH-3411); different ones, so a doubt that keeps the finding a `candidate` also after a cross-check, in BIH-3412 to 3414.
+  'Ne ispunjava obaveze' is a class, compared whole; prove the duties one by one as a control.
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 

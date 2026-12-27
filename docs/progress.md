@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2418 · Customs misdemeanours law, batch 2: BIH-3411 to 3414 (two fine ranges for one act) proved once, BIH-3419 (duty-free shop) rejected as not a dead rule.
 - 2026-12-27 · MH-2438 · Law on the Court of BiH: its provisions dated from 29/00 to 61/04; BIH-3554 proved once; BIH-3555, 3556, 3557, 3558 rejected as settled (lex posterior)
 - 2026-12-27 · MH-2439 · Courts and review of acts in Brčko: BIH-3604, 3606 proved once; BIH-3601, 3603, 3605, 3607 rejected; BIH-3602 stays a candidate (open question named)
 - 2026-12-27 · MH-2430 · Cross-check: BIH-3306 to 3309 stay candidates (both modules prove the literal conflict, but 'pokrenut' names no day, so ZKP čl. 19 may set it, as in BIH-3311)
