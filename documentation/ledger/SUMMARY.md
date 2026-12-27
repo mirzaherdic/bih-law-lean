@@ -13,13 +13,13 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 20 | 32 | 126 | 324 | 0 | 0 | 0 | 426 | 502 |
-| finite_case | 13 | 32 | 173 | 236 | 12 | 118 | 312 | 32 | 454 |
-| threshold_grid | 26 | 32 | 188 | 240 | 43 | 175 | 214 | 10 | 486 |
-| dead_rule | 18 | 32 | 65 | 309 | 0 | 0 | 11 | 493 | 424 |
-| impossible_duty | 19 | 32 | 65 | 320 | 0 | 0 | 12 | 480 | 436 |
-| definition_defect | 17 | 0 | 99 | 90 | 0 | 0 | 122 | 600 | 206 |
-| gap | 19 | 32 | 68 | 412 | 0 | 0 | 17 | 380 | 531 |
-| temporal_scope | 20 | 32 | 63 | 459 | 3 | 0 | 34 | 317 | 574 |
+| finite_case | 13 | 32 | 173 | 236 | 12 | 119 | 311 | 32 | 454 |
+| threshold_grid | 26 | 32 | 188 | 240 | 42 | 174 | 216 | 10 | 486 |
+| dead_rule | 18 | 32 | 65 | 309 | 0 | 0 | 10 | 494 | 424 |
+| impossible_duty | 19 | 32 | 65 | 320 | 0 | 0 | 11 | 481 | 436 |
+| definition_defect | 17 | 0 | 99 | 90 | 0 | 0 | 121 | 601 | 206 |
+| gap | 19 | 32 | 68 | 412 | 0 | 0 | 16 | 381 | 531 |
+| temporal_scope | 20 | 32 | 63 | 459 | 3 | 0 | 33 | 318 | 574 |
 | joint_compliance | 11 | 32 | 188 | 128 | 0 | 40 | 528 | 1 | 359 |
 | amendment_regression | 4 | 0 | 322 | 3 | 0 | 124 | 443 | 32 | 329 |
 
@@ -36,10 +36,10 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 13 | 40 | 109 | 32 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
-| other | 76 | 160 | 711 | 1035 | 19 | 211 | 989 | 1669 | 1982 |
+| other | 76 | 160 | 711 | 1035 | 18 | 210 | 991 | 1669 | 1982 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
-| property | 15 | 0 | 87 | 137 | 0 | 22 | 62 | 67 | 239 |
+| property | 15 | 0 | 87 | 137 | 0 | 23 | 56 | 72 | 239 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 112 | 195 | 1 | 16 | 31 | 63 | 309 |
 
@@ -58,7 +58,7 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 | canton-unsko-sanski | 0 | 0 | 21 | 162 | 2 | 14 | 57 | 54 | 183 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
-| fbih | 61 | 72 | 385 | 601 | 13 | 109 | 400 | 689 | 1119 |
+| fbih | 61 | 72 | 385 | 601 | 12 | 109 | 396 | 694 | 1119 |
 | rs | 5 | 40 | 376 | 514 | 0 | 56 | 152 | 217 | 935 |
 | state | 44 | 56 | 257 | 559 | 2 | 95 | 444 | 683 | 916 |
 
@@ -529,7 +529,7 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 | `fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine` | stale | unsupported | unsupported | stale | stale | not_applicable | stale | stale | not_applicable | pending |
 | `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
 | `fbih/zakon-o-notarima` | partial | partial | partial | partial | partial | pending | partial | partial | not_applicable | pending |
-| `fbih/zakon-o-obligacionim-odnosima` | partial | partial | limited | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-obligacionim-odnosima` | partial | partial | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-osnovama-socijalne-zastite-zastite-civilnih-zrtava-rata-i-zastite-porodice-sa-djecom` | partial | unsupported | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
@@ -559,10 +559,10 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
 | `fbih/zakon-o-slatkovodnom-ribarstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-stecaju` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/zakon-o-stecaju` | searched | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-stomatoloskoj-djelatnosti` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-strajku` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `fbih/zakon-o-stvarnim-pravima` | partial | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable | searched |
+| `fbih/zakon-o-stvarnim-pravima` | partial | unsupported | not_applicable | searched | searched | searched | searched | searched | not_applicable | searched |
 | `fbih/zakon-o-sudovima-u-federaciji-bosne-i-hercegovine` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-trzistu-vrijednosnih-papira` | partial | partial | partial | partial | partial | pending | partial | partial | not_applicable | unsupported |
@@ -1188,6 +1188,7 @@ Acts: 928 (896 with extracted norms). Techniques: 10. Pairs: 9280.
 - `documentation/screening/mh-2360.json (MH-2360)`
 - `documentation/screening/mh-2361.json (MH-2361)`
 - `documentation/screening/mh-238.json (MH-238)`
+- `documentation/screening/mh-2444.json (MH-2444)`
 - `documentation/screening/mh-2456.json (MH-2456)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`

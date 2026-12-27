@@ -54,6 +54,8 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   and the missing laws on the same matter. Čl. 949 st. 1/2, 913/922, 1068 st. 3/4 and 1019 st. 1 to 3 do not collide.
 - **Certified from that search** (MH-2382): BIH-3391 is proved once. BIH-3392 and 3393 are rejected: the later bankruptcy law (53/21) prevails over čl. 1067 st. 2 during the preliminary proceedings and over čl. 923 st. 1 once the trustee
   lost the choice; the right of čl. 923 to rescind does not meet the trustee's choice (`docs/method/conflicts.md`, "The bankruptcy law against rights from another law").
+- **Licence, mandate and pledge against the later laws** (MH-2444, `documentation/leads/mh-2444-obligations-pledge-licence-mandate.md`): no candidate. Čl. 711 st. 3 does not meet the trustee's choice; čl. 770 gives way to the bankruptcy law
+  (čl. 134). For čl. 966-996 the Zakon o stvarnim pravima applies in a collision (its čl. 371 st. 3), so čl. 973 and 976 do not stand against its čl. 147 st. 4 and 153. The RS law on real rights has no such clause.
 
 ## Zakon o zaštiti od klevete Federacije BiH (MH-2030)
 

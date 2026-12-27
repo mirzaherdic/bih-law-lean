@@ -1,0 +1,169 @@
+{
+ "issue": "MH-2444",
+ "kind": "sweep",
+ "title": "Find candidates MH-2444: FBiH law on obligations, pledge, licence and mandate, against the bankruptcy law and the law on real rights",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-obligacionim-odnosima",
+   "fingerprint": "557965ef236e71c52319a327e7ba7ddd06ae3f595af5558fabe90d5d31ee6333",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-stecaju",
+   "fingerprint": "a30e2b5aeb1a862bc2e43181637a4b3cc13a12d4b3208e85134b4525d8f5e90f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-stvarnim-pravima",
+   "fingerprint": "d4a850faa504e33f916c547692d4531b5683cb65cfde2f9218ed0ecef3b649a6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "Each licence, mandate and pledge article read against the articles of the two later laws on the same relation, pair by pair. Some pairs collide (čl. 770 / Stečaj 134 st. 1; čl. 973 / 147 st. 4; čl. 976 st. 1 / 153 st. 1, and lesser ones); each is settled, by the later bankruptcy law where the conditions cross, or by čl. 371 st. 3 of the law on real rights. Čl. 711 st. 3 / Stečaj 124 st. 1 does not collide (two permissions, as BIH-3392). Settled by reading, not proved in Lean. The other articles of the three laws were not compared here.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "The cases turn on kinds (purpose of the mandate, assets, leave, appraised price), but whether a pair stands depends on the priority between two laws, which the search does not decide. No schedule was written; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "No two amounts or periods on one measure: the only period in both laws is the eight days before the sale of a pledge (čl. 981, 169 st. 2), which is the same.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "The conditions of each article read for parts that cannot hold together: none.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "The duties of the pledgee, mandatary, pledgor and trustee in these articles read: each can be met.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "The tool lists no definition of a licence, mandate or pledge term in these articles as a pair or circle. Its circles in the bankruptcy law are those read in MH-2351; the definitions outside these articles were not judged again.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-obligacionim-odnosima corpus/fbih/zakon-o-stecaju corpus/fbih/zakon-o-stvarnim-pravima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "No case that these articles promise to regulate is left without an outcome. Čl. 967 and 983 are missing in the corpus: a gap of the sources, not judged.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "The law on obligations is in force since 1. 10. 1978, the law on real rights applies since March 2014 (čl. 374) and leaves earlier effects to the earlier rules (čl. 359 st. 2), the bankruptcy law is in force since 15. 7. 2021 and leaves pending proceedings to the earlier law (čl. 296 st. 1). All govern today.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o obligacionim odnosima čl. 711 st. 3, 765-770, 966-996",
+     "Zakon o stečaju čl. 64, 89, 115-136, 166-170",
+     "Zakon o stvarnim pravima čl. 139-185, 359, 371"
+    ],
+    "note": "No quotas, shares or rules of composition on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-2444-obligations-pledge-licence-mandate.md"
+    ]
+   }
+  ]
+ }
+}
