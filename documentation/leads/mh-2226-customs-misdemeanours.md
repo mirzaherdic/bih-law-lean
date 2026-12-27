@@ -18,7 +18,7 @@ Read:
   without this obstacle: the Authority applies those laws itself.
   MH-2200 (BIH-3206, rejected) has since read čl. 103 st. 3 as meaning just this case, one misdemeanour that several rules describe; its reach to the courts in customs cases is the question left.
   **Decided in MH-2417**: it does not bind the courts for two ranges within ZCP (`docs/method/conflicts.md`, "Two fine ranges for one act"). For an act that ZPIO itself fines too, ZPIO gives way to ZCP by its čl. 108 st. 3 before the question arises (MH-2419, BIH-3415 to 3418, rejected).
-  **MH-2418** applied this to BIH-3411 to 3414 (proved once). BIH-3419 is rejected: goods placed or sold in a duty-free shop outside the airport part, or without approval, are handled contrary to ZCPBiH čl. 115 st. 3.
+  **MH-2418** applied this to BIH-3411 to 3414 (proved once; cross-checked in MH-2531: BIH-3411 certified, BIH-3412 to 3414 proved twice and still candidates). BIH-3419 is rejected: goods placed or sold in a duty-free shop outside the airport part, or without approval, are handled contrary to ZCPBiH čl. 115 st. 3.
 - Import and export duties are indirect taxes (Zakon o sistemu indirektnog oporezivanja čl. 1 st. 2).
   Added in MH-2419: that definition holds for that law. ZPIO čl. 6 has its own, which counts them only where they are named; čl. 117 and 121 do not name them.
 
