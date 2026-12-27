@@ -2,6 +2,31 @@
 
 Part of `corpus/notes/rs.md`. The rules for norms of this kind of act are in `corpus/conventions/civil-procedure.md`.
 
+## Zakon o parničnom postupku: norms of čl. 1 to 129a (MH-2624)
+
+Act: `rs/zakon-o-parnicnom-postupku`
+
+- **Norms**: 357, every paragraph and list item of the basic rules, jurisdiction, the claim, the disputed legal question, preparation, court settlement, main trial and evidence in general. With MH-2625 to MH-2627 the law is complete.
+  The wording started from the parallel FBiH law (MH-2019, MH-2021); every provision was read against the RS text and its numbers, bodies and references taken from it. RS words: `sudsko poravnanje` court settlement,
+  `preinačenje tužbe` amendment of the claim, `odgađanje` / `odlaganje` postpone / adjourn; `district court (okružni sud)`, `immediately higher court (neposredno viši sud)`; 'izuzeće sudija' in čl. 49 is recusal.
+- **Citing**: by position. Čl. 26 has two sentences in one paragraph, `#cl-26` and `#cl-26.2` (FBiH st. 1 and 2). Lettered articles follow the RS alphabet: FBiH čl. 61c, d, e, f are RS čl. 61v, g, d, đ.
+- **Differs from the Federation**:
+  - čl. 13: no judicial associate decides disputes of small value; čl. 21 has no paragraph on a second-instance decision about subject-matter jurisdiction; čl. 74 does not exclude a counterclaim for which a higher court has jurisdiction;
+  - čl. 15 st. 3: the jurisdiction once founded can change where this or a special law says so;
+  - čl. 16 st. 3: the claim is rejected when no court **in Republika Srpska** has jurisdiction (there: in Bosnia and Herzegovina);
+  - čl. 22 st. 1: the common immediately higher court, without naming the courts; čl. 1 also names the district commercial courts and the Higher Commercial Court;
+  - čl. 45: exclusive jurisdiction also for disputes on the occasion of liquidation proceedings;
+  - čl. 59 st. 5 is not limited to the withdrawal of st. 2; its st. 6 has the submission filed with, not through, the first-instance court;
+  - čl. 112 st. 4: the court cannot **adjourn a hearing that has begun** of its own motion (there: postpone a scheduled one);
+  - čl. 118 st. 1, 2: publicity and the exclusion of minors only 'осим ако овим законом није другачије прописано'.
+- **Leads, read but not searched or decided** (MH-2628 searched the law before these norms existed, from the text of čl. 1–461; it lists čl. 74 st. 2 as a slip of drafting):
+  - čl. 74 st. 2: a counterclaim after the preparatory hearing needs the consent of the 'тужени', who is the one filing it (as in the FBiH law);
+  - čl. 16 st. 3 rejects a claim for which a court of the Federation or the Brčko District has jurisdiction, while čl. 60 st. 4, 5 count proceedings before any court in Bosnia and Herzegovina;
+  - čl. 19 st. 2 (exclusive territorial jurisdiction of its own motion only until the reply is filed) beside čl. 67 st. 2 tač. 1 (no such limits named);
+  - čl. 22 st. 2 and 50 name basic and district courts only, though čl. 1 also has the commercial courts;
+  - čl. 57 st. 1 (amendment until the preparatory hearing is closed) beside čl. 58 st. 1 (another defendant until the main trial is closed, with consent);
+  - čl. 54 st. 1 lacks a comma or 'или' before 'повреду права личности': read as a third object of the claim for a declaration, which st. 4 confirms.
+
 ## Zakon o parničnom postupku: norms of čl. 130 to 267 (MH-2625)
 
 Act: `rs/zakon-o-parnicnom-postupku`
