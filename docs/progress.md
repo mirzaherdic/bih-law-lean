@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2485 · Cross-check: BIH-3351 certified (weapon at a peaceful assembly in Kanton 10, two fine ranges); readings of čl. 3 z and čl. 4 st. 2 of the weapons law recorded
 - 2026-12-27 · MH-2478 · BIH-3794 (reporting and examination hearings) and BIH-3795 (second international jurisdiction) of the RS bankruptcy law rejected with theorems, as their FBiH and Brčko twins; no cross-check needed
 - 2026-12-27 · MH-2475 · Constitutions, terms, pay and budget: BIH-3746, 3747, 3752 proved once; BIH-3745, 3751 rejected
 - 2026-12-27 · MH-2477 · State election law: BIH-3778, 3783, 3789, 3790, 3791 proved once; BIH-3779, 3781, 3782 rejected with theorems; BIH-3799, 3800 rejected as duplicates of 3790, 3791
