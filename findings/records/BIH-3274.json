@@ -3,7 +3,7 @@
   "title": "Decisions of the cantonal court of the Posavina canton on appeals against municipal courts: final and binding (Constitution of the canton čl. 50) vs open to appeal to the Supreme Court where the cantonal court convicts a person acquitted at first instance (FBiH Zakon o krivičnom postupku čl. 333 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Vrhovni sud najviši je žalbeni sud Federacije, uključujući i odlučivanje o žalbama na odluke kantonalnih sudova u vezi sa pitanjima koja se tiču Ustava, zakona i drugih propisa Federacije i drugim pitanjima utvrđenim zakonodavstvom Federacije, osim onih iz nadležnosti Ustavnog suda."
     }
   ],
-  "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263, for a conviction by altering the judgment (conflict) and after a hearing (conflict_after_hearing), and against čl. IV.C.15 st. 1 of the federal Constitution if that article itself opens the appeal (conflict_constitution). 'Konačne' is read as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies. That the second-instance court is the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 2).",
+  "explanation": "The twin of BIH-1563 (Zapadnohercegovački kanton, certified), with the same words; its model fits. Addressee: a person convicted for the first time on appeal by the cantonal court, and the courts. Witness: the municipal court acquits, the cantonal court on the prosecutor's appeal alters the judgment and convicts; čl. 50 makes that decision final, čl. 333 allows an appeal, decided by the Supreme Court of the Federation. Priority: different legal orders; cantonal constitutions must accord with the federal one (čl. V.4), which leaves court procedure to the Federation. Doubt: 'konačne' could mean no more than enforceable. Text: the official consolidated text of the canton's Constitution, 15/23. Lead: documentation/leads/mh-2254-k10-posavina-constitutions.md. Proved once in MH-2263, for a conviction by altering the judgment (conflict) and after a hearing (conflict_after_hearing), and against čl. IV.C.15 st. 1 of the federal Constitution if that article itself opens the appeal (conflict_constitution). 'Konačne' is read as closed to a further ordinary appeal; čl. 333 stands among the ordinary remedies. That the second-instance court is the cantonal one follows from the FBiH law on courts (čl. 27 tač. 1 a, 28 tač. 2 a, 25 tač. 2). Cross-check (MH-2409): a second formalization, written from the claim and corpus/ without the first or its sister modules, proves the same conflict on the same witness: a municipal court acquits, the cantonal court on appeal alters the judgment and convicts; also for a judgment after a hearing (conflict_at_hearing) and against čl. IV.C.15 st. 1 of the federal Constitution (conflict_federation). Conditions of čl. 333 st. 1 are the same in both. Differences, none of which removes the conflict: (1) the scope of čl. 50 is the same in both, a decision of the cantonal court on an appeal against a decision of a municipal court; (2) the second writes the canton and the kind of court into its situation, the first takes a decision of this canton's court as given; so čl. 333 reaches in the second every panel deciding on appeal, in the first only one deciding on an appeal against a municipal court, which is the witness of both; (3) the second proves as a control that nothing collides if 'konačne' said only that the courts of the canton have finished with the case (no_collision_if_final_within_canton). Both read it as closed to a further ordinary appeal, as in the certified twin BIH-1563: the article has no limiting words, and nothing in the text supports the narrower reading. The doubt is one for a lawyer's review.",
   "found_in": "MH-2254",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3274",
-    "theorem": "BihLaw.Findings.Bih3274.conflict"
+    "theorem": "BihLaw.Findings.Bih3274.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3274CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3274CrossCheck.conflict",
+      "issue": "MH-2409"
+    }
   }
 }
