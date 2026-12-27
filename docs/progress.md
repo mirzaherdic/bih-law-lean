@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2435 · BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444, 3454 proved once (police boards, commissioners and directors barred while criminal proceedings run vs FBiH ZKP čl. 19); dismissal of members in office added to seven of them
 - 2026-12-27 · MH-2431 · RS and Brčko laws on administrative disputes: BIH-3519, 3520, 3521 proved once; BIH-3522, 3523 rejected with theorems; BIH-0010 reopened as candidate (its rejection rested on a closed reading of čl. 4 of the Brčko disputes law)
 - 2026-12-27 · MH-2432 · Bars because of criminal proceedings against čl. 19 of the FBiH ZKP: BIH-3424, 3435, 3439, 3452, 3457 (civil service), 3451 (taking of weapons, SBK), 3460 (notaries) proved once; cross-checks filed
 - 2026-12-27 · MH-2419 · BIH-3415 to 3418 rejected with Settled theorems: čl. 108 st. 3 of the indirect tax procedure law gives customs breaches to the law on customs misdemeanours (28/22); čl. 6 keeps čl. 117 and 121 from import duties

@@ -1,6 +1,6 @@
 {
   "id": "BIH-3436",
-  "title": "Candidate for the independent board for selection and review or the public complaints office in Kanton 10 charged with an offence punishable by up to five years: not eligible once criminal proceedings run (Zakon o unutarnjim poslovima čl. 29 tač. h, čl. 59 tač. g) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "title": "Candidate for or member of the independent board for selection and review or the public complaints office in Kanton 10 charged with an offence punishable by up to five years: not eligible, and dismissed, while criminal proceedings run (Zakon o unutarnjim poslovima čl. 29 tač. h, čl. 33 st. 1 tač. a, g, čl. 59 tač. g, čl. 63 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -25,6 +25,33 @@
       "quote": "mora ispunjavati sljedeće uvjete: … da se protiv njega ne vodi kazneni postupak"
     },
     {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23, 10/26",
+      "article": "čl. 33 st. 1 tač. a",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "razriješiti člana Neovisnog odbora za izbor i reviziju prije isteka mandata u slučajevima ako: … prestane ispunjavati bilo koji od uvjeta na temelju kojih je imenovan za člana Neovisnog odbora za izbor i reviziju"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23, 10/26",
+      "article": "čl. 33 st. 1 tač. g",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "nastupe okolnosti suprotne članku 29. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23, 10/26",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "Ministar razrješuje predsjedavajućeg ili člana Ureda ako više ne ispunjavaju bilo koji od uvjeta predviđenih za imenovanje."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
@@ -43,7 +70,11 @@
       "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
     }
   ],
-  "explanation": "Candidate only, not formalized. Who: the bodies that appoint the independent board and the complaints office. Witness: the indictment of a person who applies for the independent board for selection and review or the public complaints office is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The cantonal law asks that no criminal proceedings are conducted, whatever the offence, so the person has to be left out. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits or a status among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post, permit or status; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law. The police commissioner is BIH-3302. Detention and a court's ban on duties are left to the ZKP's own rules. For offences punishable by more than five years the laws agree once the indictment is confirmed. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
+  "explanation": "Who: the Assembly of the canton (independent board, čl. 27, 33), the body that appoints the complaints office, and the minister, who dismisses its members (čl. 63). Proved in Lean in MH-2435 (Bih3436.conflict, GenuineConflict). First case: the indictment of a lawyer who applies for the independent board is confirmed for a grave bodily injury by negligence (KZ čl. 172 st. 5, up to three years); there is no detention, no ban by a court, no judgment and no other ground against the person. The cantonal law admits only a person against whom no criminal proceedings run, whatever the offence, so the person has to be left out. Second case, added in MH-2435 (Bih3436.conflict_dismissal): the same person is already a member and the proceedings came after the appointment; čl. 33 st. 1 tač. a and g orders the dismissal of a member who no longer meets a condition of the appointment. The same for the complaints office (conflict_office, conflict_dismissal_office). Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars (MH-1947, confirmed in MH-2333; module Bih3299): not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. Krivični zakon FBiH (KZ) čl. 121 st. 1 uses the word so: convicted persons 'mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude', so a right still to be acquired can be 'ograničeno'; KZ čl. 118 st. 2 lists bans on functions in public bodies under 'zabrana sticanja određenih prava'; čl. 19 names no kind of right and leaves the prescribing to other acts. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking only of rights a person already has; then nothing collides for a candidate (Bih3428.no_conflict_candidate_on_narrow_reading) and the dismissal stays (Bih3436.conflict_dismissal_on_narrow_reading); or the condition may be one of the post outside čl. 19, or čl. 19 may not reach cantonal laws on such matters; then nothing collides at all (Bih3299.no_conflict_if_outside) and the finding must be rejected. (2) only the ground 'because of the proceedings' is closed: a refusal or dismissal on another ground honours both laws (Bih3299.no_collision_with_other_ground), so the witness meets every other condition; (3) the setting up of the police is a cantonal matter (Ustav FBiH čl. III.4 tač. a), which may be raised against the reach of the federal law; (4) the condition names no day and no stage ('ne vodi kazneni postupak'). Čl. 19 is written for a rule that ties a limitation to the start of the proceedings and says from which day it begins. Read together, the canton orders the consequence, čl. 19 gives its first day, for the lesser offences the convicting judgment, and nothing collides (Bih3428.no_collision_if_zkp_sets_the_day; MH-2421 left BIH-3311 a candidate for this). For the conflict: the condition is a fact the body checks when it decides, and 'ne vodi' is untrue for the whole of the proceedings; once a ground for dismissal is found the act has the commission proceed 'odmah' (čl. 33 st. 5); and the same act names the confirmed indictment where it wants a later stage (čl. 37 tač. f, the head of the police). The words do not decide it. For offences punishable by more than five years the laws agree once the indictment is confirmed (Bih3299.no_collision_heavier_confirmed). The police commissioner is BIH-3302. Detention and a court's ban on duties are left to the ZKP's own rules (written as an exception of čl. 19). Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
   "found_in": "MH-2336",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3436",
+    "theorem": "BihLaw.Findings.Bih3436.conflict"
+  }
 }

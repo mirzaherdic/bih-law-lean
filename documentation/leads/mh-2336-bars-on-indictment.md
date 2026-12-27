@@ -56,6 +56,15 @@ has) and BIH-3460 (removal of a notary in office).
 
 \+ Not in the list of MH-1947; found when the word search was repeated over all cantonal and federal acts.
 
+**Batch 4 (MH-2435)**: BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444 and 3454 proved once; shared parts in `BihLaw/Findings/Bih3428.lean`.
+
+- **A member already on a board is dismissed on the same condition** ('prestane ispunjavati bilo koji od uslova na osnovu kojih je imenovan'): USK čl. 34, ZDK čl. 32 and 59, KS čl. 31, K10 čl. 33 and 63, Posavina
+  čl. 32 and 61, BPK čl. 30 and 58, TK čl. 29 and 60. Added to the findings: it takes away a post already held, so it does not depend on whether čl. 19 covers rights still to be acquired. Only the KS
+  complaints board and police board (BIH-3434) have no such rule. Look for it in the other bars, as in the police boards of USK (BIH-3427).
+- **The complaints boards of BPK (čl. 58 st. 2) and TK (čl. 59 st. 2)** take the condition over by reference: added.
+- **Only Posavina (BIH-3440) names a stage** (the confirmed indictment). The others say 'ne vodi' or 'nije pokrenut' and no day, so the reading that čl. 19 gives the day
+  (MH-2421, in `mh-1947-bars-on-indictment.md`) is open for them; it is proved as a control.
+
 Readings the certifying session has to take, said in each finding:
 
 - **'Ili' between two conditions.** Weapons laws of USK, K10, HNK, TK ('nije osuđivan … ili da se … ne vodi'): both are asked for, because the next article of each law
