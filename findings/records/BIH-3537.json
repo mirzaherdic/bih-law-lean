@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: responsible person who by false data keeps a tax of 20,000 KM from being paid, for the company's gain: six months to five years (čl. 248 st. 1 tač. 4) vs one to five years (čl. 264 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,7 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: the director of a company who files a false return, so that 20,000 KM of tax is not assessed, without mitigating circumstances. Eight months are allowed by čl. 248 st. 1 and below the minimum of čl. 264 st. 1. If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, and eight years are then allowed by it and above the maximum of čl. 264 st. 1; the theorem covers both answers. For 60,000 KM čl. 264 st. 3 gives two to ten years; that case is not claimed. The conditions cross: čl. 248 covers every public revenue and any way of withholding it, but only responsible persons with an aim of gain for a legal person; čl. 264 anyone, but only by false or missing data and above 10,000 KM. Doubts: (1) 'uskrati sredstva' is read as keeping them from the budget, whatever the means; if it meant only a tax already assessed, nothing would collide (no_collision_if_only_assessed_tax). (2) Čl. 264 may be read as the special offence for taxes, but it is not strictly narrower and no clause says so; čl. 249, beside čl. 248, has a clause that gives way to other offences and čl. 248 has none. The like pair of the FBiH code is certified (BIH-2240). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3537.conflict).",
+  "explanation": "Who: the director of a company who files a false return, so that 20,000 KM of tax is not assessed, without mitigating circumstances. Eight months are allowed by čl. 248 st. 1 and below the minimum of čl. 264 st. 1. If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, and eight years are then allowed by it and above the maximum of čl. 264 st. 1; the theorem covers both answers. For 60,000 KM čl. 264 st. 3 gives two to ten years; that case is not claimed. The conditions cross: čl. 248 covers every public revenue and any way of withholding it, but only responsible persons with an aim of gain for a legal person; čl. 264 anyone, but only by false or missing data and above 10,000 KM. Doubts: (1) 'uskrati sredstva' is read as keeping them from the budget, whatever the means; if it meant only a tax already assessed, nothing would collide (no_collision_if_only_assessed_tax). (2) Čl. 264 may be read as the special offence for taxes, but it is not strictly narrower and no clause says so; čl. 249, beside čl. 248, has a clause that gives way to other offences and čl. 248 has none. The like pair of the FBiH code is certified (BIH-2240). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3537.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3537CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions, the same exception over 50,000 KM, the same witness and the same two sentences in kind: below the floor of čl. 264 if the gain or damage is not considerable (eight months), above its ceiling if it is (seven years in the second module, eight in the first). Differences: (a) mitigation (čl. 53, 54) is an exception of both norms in the second module and a lower floor of čl. 264 in the first; the witness has none. (b) The second makes it a condition of its own that the tax is one of Republika Srpska or a health or pension contribution; the first has it in the aim. (c) Only the first weighs doubt (1), that only an assessed tax can be withheld; the second took the wide reading without seeing the question. The text ('pri izvršavanju poreskih ili drugih zakonskih obaveza uskrati sredstva koja predstavljaju javni prihod') names no assessment, and the same question was decided alike for BIH-2240. (d) Where only the floor is broken the finding needs an offender without mitigating circumstances.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "open_terms": [
@@ -62,6 +62,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih3537",
-    "theorem": "BihLaw.Findings.Bih3537.conflict"
+    "theorem": "BihLaw.Findings.Bih3537.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3537CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3537CrossCheck.conflict",
+      "issue": "MH-2551"
+    }
   }
 }

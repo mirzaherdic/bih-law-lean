@@ -3,7 +3,7 @@
   "title": "RS Krivični zakonik: representative of a company who deceives a bank and so obtains a loan of up to 10,000 KM for it: one to five years (čl. 272a st. 1) vs up to three years (čl. 274 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: the director of a company who shows a bank false accounts and so obtains a loan of 8,000 KM for the company, which it never repays. Four years are allowed by čl. 272a st. 1 and above the maximum of čl. 274 st. 1; six months, without mitigating circumstances, the other way round. If the court holds the gain great or the damage considerable, čl. 272a st. 2 gives two to ten years, which allows four years too, so the result does not rest on those open terms. Above 10,000 KM čl. 274 st. 3 gives one to five years and above 50,000 KM two to ten, so the pair concerns small loans. The conditions cross: čl. 272a needs damage and the gain of a legal person, čl. 274 neither, but only credits and other benefits. Doubt: čl. 274 st. 1 is complete with the false statement, and the loan obtained might be a further harm. Read: no, because st. 3 grades 'djelo iz stava 1' by the amount obtained and begins only above 10,000 KM, which leaves a smaller loan obtained to st. 1. The like pair of the FBiH code is certified (BIH-2239). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3536.conflict).",
+  "explanation": "Who: the director of a company who shows a bank false accounts and so obtains a loan of 8,000 KM for the company, which it never repays. Four years are allowed by čl. 272a st. 1 and above the maximum of čl. 274 st. 1; six months, without mitigating circumstances, the other way round. If the court holds the gain great or the damage considerable, čl. 272a st. 2 gives two to ten years, which allows four years too, so the result does not rest on those open terms. Above 10,000 KM čl. 274 st. 3 gives one to five years and above 50,000 KM two to ten, so the pair concerns small loans. The conditions cross: čl. 272a needs damage and the gain of a legal person, čl. 274 neither, but only credits and other benefits. Doubt: čl. 274 st. 1 is complete with the false statement, and the loan obtained might be a further harm. Read: no, because st. 3 grades 'djelo iz stava 1' by the amount obtained and begins only above 10,000 KM, which leaves a smaller loan obtained to st. 1. The like pair of the FBiH code is certified (BIH-2239). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3536.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3536CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions, the same exception over 10,000 KM, the same witness (8,000 KM, not repaid) and the same sentence, which holds in both ranges of čl. 272a. Differences: (a) the second module writes out business, the aim, the deception and the harm to property one by one, and the aim to obtain the loan apart from the false data; the first joins them. The scope is the same. (b) The second adds čl. 274 st. 4 (whoever freely prevents the decision on aid or a subsidy may be freed of the penalty) as an exception; it does not reach a loan that was granted. (c) The second uses one open term for the two results of čl. 272a st. 2, the first two; neither decides anything. (d) Only the first weighs whether the loan obtained is a further harm; its answer from čl. 274 st. 3 was reread and is right.",
   "found_in": "MH-2341",
   "found_at": "2026-12-26",
   "open_terms": [
@@ -53,6 +53,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih3536",
-    "theorem": "BihLaw.Findings.Bih3536.conflict"
+    "theorem": "BihLaw.Findings.Bih3536.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3536CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3536CrossCheck.conflict",
+      "issue": "MH-2551"
+    }
   }
 }

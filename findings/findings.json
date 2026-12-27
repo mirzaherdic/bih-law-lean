@@ -186189,7 +186189,7 @@
     "title": "RS Krivični zakonik: creditor considerably harmed by the preference of another, six months to three years (čl. 254 st. 1) vs two to ten years (čl. 254 st. 3)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -186220,7 +186220,7 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a director who, knowing that the company cannot pay, pays one creditor in full and so harms another considerably. Considerable harm ('znatno ošteti') is an element of the basic offence in st. 1; st. 3 makes the same harm ('znatna šteta') the ground for two to ten years. So every completed offence of st. 1 meets st. 3 as well. Five years are allowed by st. 3 and above the maximum of st. 1; one year, without mitigation, is allowed by st. 1 and below the minimum of st. 3. It holds if the court finds the harm considerable. Doubts, each proved as a control: (1) one may read a greater harm into st. 3, which would make it the special paragraph (settled_if_greater_harm); but the words have one stem, the article gives no amounts, and the code writes 'velika' where it means another word (čl. 272a st. 2). (2) One may read st. 3 to grade st. 1 only by the opening of proceedings and to leave the harm to st. 2, whose basic form asks for any harm; every word would then have a use and nothing would collide without proceedings (no_collision_if_harm_grades_only_second), but the text says 'djelom iz st. 1. i 2.' for both results. (3) If st. 3, as the graver form, always takes the case, st. 1 is left without any case (first_paragraph_idle_if_graver_takes). (4) Compared as whole paragraphs st. 1 is the narrower one and would always prevail (settled_whole_paragraphs); the two results are different facts and are compared one by one, as in BIH-2251, the same defect in the FBiH code. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3478.conflict).",
+    "explanation": "Who: a director who, knowing that the company cannot pay, pays one creditor in full and so harms another considerably. Considerable harm ('znatno ošteti') is an element of the basic offence in st. 1; st. 3 makes the same harm ('znatna šteta') the ground for two to ten years. So every completed offence of st. 1 meets st. 3 as well. Five years are allowed by st. 3 and above the maximum of st. 1; one year, without mitigation, is allowed by st. 1 and below the minimum of st. 3. It holds if the court finds the harm considerable. Doubts, each proved as a control: (1) one may read a greater harm into st. 3, which would make it the special paragraph (settled_if_greater_harm); but the words have one stem, the article gives no amounts, and the code writes 'velika' where it means another word (čl. 272a st. 2). (2) One may read st. 3 to grade st. 1 only by the opening of proceedings and to leave the harm to st. 2, whose basic form asks for any harm; every word would then have a use and nothing would collide without proceedings (no_collision_if_harm_grades_only_second), but the text says 'djelom iz st. 1. i 2.' for both results. (3) If st. 3, as the graver form, always takes the case, st. 1 is left without any case (first_paragraph_idle_if_graver_takes). (4) Compared as whole paragraphs st. 1 is the narrower one and would always prevail (settled_whole_paragraphs); the two results are different facts and are compared one by one, as in BIH-2251, the same defect in the FBiH code. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3478.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3478CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions: a person in a business entity who knows it cannot pay, prefers one creditor and considerably harms another; both read 'znatno ošteti' (st. 1) and 'znatna šteta' (st. 3) as one open term, compare the acts of st. 1 and st. 2 one by one, find the two paragraphs to cover the same cases, and use five years. Differences: (a) the second module keeps the opening of proceedings as the other ground of st. 3; because st. 1 itself asks for considerable harm this adds no case. (b) The first lets a fine replace prison in st. 1 by mitigation; the witness sentence is above the ceiling, so nothing turns on it. (c) The second proves for any higher measure of harm that nothing collides if st. 3 took its cases from st. 1 (no_conflict_if_graded), as the first does by lex specialis (settled_if_greater_harm). (d) Only the first weighs doubt (2), that the harm grades st. 2 alone. It is the best way to give every word a use, and a court may well take it or a higher measure of harm to rescue the paragraph; but st. 3 names both offences before both results, and no word marks a step between the two harms. What is certified is the defect of the words as they stand.",
     "found_in": "MH-2341",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -186233,7 +186233,12 @@
     ],
     "lean": {
       "module": "BihLaw.Findings.Bih3478",
-      "theorem": "BihLaw.Findings.Bih3478.conflict"
+      "theorem": "BihLaw.Findings.Bih3478.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3478CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3478CrossCheck.conflict",
+        "issue": "MH-2551"
+      }
     }
   },
   {
@@ -189553,7 +189558,7 @@
     "title": "RS Krivični zakonik: representative of a company who deceives a bank and so obtains a loan of up to 10,000 KM for it: one to five years (čl. 272a st. 1) vs up to three years (čl. 274 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -189584,7 +189589,7 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: the director of a company who shows a bank false accounts and so obtains a loan of 8,000 KM for the company, which it never repays. Four years are allowed by čl. 272a st. 1 and above the maximum of čl. 274 st. 1; six months, without mitigating circumstances, the other way round. If the court holds the gain great or the damage considerable, čl. 272a st. 2 gives two to ten years, which allows four years too, so the result does not rest on those open terms. Above 10,000 KM čl. 274 st. 3 gives one to five years and above 50,000 KM two to ten, so the pair concerns small loans. The conditions cross: čl. 272a needs damage and the gain of a legal person, čl. 274 neither, but only credits and other benefits. Doubt: čl. 274 st. 1 is complete with the false statement, and the loan obtained might be a further harm. Read: no, because st. 3 grades 'djelo iz stava 1' by the amount obtained and begins only above 10,000 KM, which leaves a smaller loan obtained to st. 1. The like pair of the FBiH code is certified (BIH-2239). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3536.conflict).",
+    "explanation": "Who: the director of a company who shows a bank false accounts and so obtains a loan of 8,000 KM for the company, which it never repays. Four years are allowed by čl. 272a st. 1 and above the maximum of čl. 274 st. 1; six months, without mitigating circumstances, the other way round. If the court holds the gain great or the damage considerable, čl. 272a st. 2 gives two to ten years, which allows four years too, so the result does not rest on those open terms. Above 10,000 KM čl. 274 st. 3 gives one to five years and above 50,000 KM two to ten, so the pair concerns small loans. The conditions cross: čl. 272a needs damage and the gain of a legal person, čl. 274 neither, but only credits and other benefits. Doubt: čl. 274 st. 1 is complete with the false statement, and the loan obtained might be a further harm. Read: no, because st. 3 grades 'djelo iz stava 1' by the amount obtained and begins only above 10,000 KM, which leaves a smaller loan obtained to st. 1. The like pair of the FBiH code is certified (BIH-2239). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3536.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3536CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions, the same exception over 10,000 KM, the same witness (8,000 KM, not repaid) and the same sentence, which holds in both ranges of čl. 272a. Differences: (a) the second module writes out business, the aim, the deception and the harm to property one by one, and the aim to obtain the loan apart from the false data; the first joins them. The scope is the same. (b) The second adds čl. 274 st. 4 (whoever freely prevents the decision on aid or a subsidy may be freed of the penalty) as an exception; it does not reach a loan that was granted. (c) The second uses one open term for the two results of čl. 272a st. 2, the first two; neither decides anything. (d) Only the first weighs whether the loan obtained is a further harm; its answer from čl. 274 st. 3 was reread and is right.",
     "found_in": "MH-2341",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -189603,7 +189608,12 @@
     ],
     "lean": {
       "module": "BihLaw.Findings.Bih3536",
-      "theorem": "BihLaw.Findings.Bih3536.conflict"
+      "theorem": "BihLaw.Findings.Bih3536.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3536CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3536CrossCheck.conflict",
+        "issue": "MH-2551"
+      }
     }
   },
   {
@@ -189611,7 +189621,7 @@
     "title": "RS Krivični zakonik: responsible person who by false data keeps a tax of 20,000 KM from being paid, for the company's gain: six months to five years (čl. 248 st. 1 tač. 4) vs one to five years (čl. 264 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -189651,7 +189661,7 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: the director of a company who files a false return, so that 20,000 KM of tax is not assessed, without mitigating circumstances. Eight months are allowed by čl. 248 st. 1 and below the minimum of čl. 264 st. 1. If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, and eight years are then allowed by it and above the maximum of čl. 264 st. 1; the theorem covers both answers. For 60,000 KM čl. 264 st. 3 gives two to ten years; that case is not claimed. The conditions cross: čl. 248 covers every public revenue and any way of withholding it, but only responsible persons with an aim of gain for a legal person; čl. 264 anyone, but only by false or missing data and above 10,000 KM. Doubts: (1) 'uskrati sredstva' is read as keeping them from the budget, whatever the means; if it meant only a tax already assessed, nothing would collide (no_collision_if_only_assessed_tax). (2) Čl. 264 may be read as the special offence for taxes, but it is not strictly narrower and no clause says so; čl. 249, beside čl. 248, has a clause that gives way to other offences and čl. 248 has none. The like pair of the FBiH code is certified (BIH-2240). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3537.conflict).",
+    "explanation": "Who: the director of a company who files a false return, so that 20,000 KM of tax is not assessed, without mitigating circumstances. Eight months are allowed by čl. 248 st. 1 and below the minimum of čl. 264 st. 1. If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, and eight years are then allowed by it and above the maximum of čl. 264 st. 1; the theorem covers both answers. For 60,000 KM čl. 264 st. 3 gives two to ten years; that case is not claimed. The conditions cross: čl. 248 covers every public revenue and any way of withholding it, but only responsible persons with an aim of gain for a legal person; čl. 264 anyone, but only by false or missing data and above 10,000 KM. Doubts: (1) 'uskrati sredstva' is read as keeping them from the budget, whatever the means; if it meant only a tax already assessed, nothing would collide (no_collision_if_only_assessed_tax). (2) Čl. 264 may be read as the special offence for taxes, but it is not strictly narrower and no clause says so; čl. 249, beside čl. 248, has a clause that gives way to other offences and čl. 248 has none. The like pair of the FBiH code is certified (BIH-2240). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3537.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3537CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions, the same exception over 50,000 KM, the same witness and the same two sentences in kind: below the floor of čl. 264 if the gain or damage is not considerable (eight months), above its ceiling if it is (seven years in the second module, eight in the first). Differences: (a) mitigation (čl. 53, 54) is an exception of both norms in the second module and a lower floor of čl. 264 in the first; the witness has none. (b) The second makes it a condition of its own that the tax is one of Republika Srpska or a health or pension contribution; the first has it in the aim. (c) Only the first weighs doubt (1), that only an assessed tax can be withheld; the second took the wide reading without seeing the question. The text ('pri izvršavanju poreskih ili drugih zakonskih obaveza uskrati sredstva koja predstavljaju javni prihod') names no assessment, and the same question was decided alike for BIH-2240. (d) Where only the floor is broken the finding needs an offender without mitigating circumstances.",
     "found_in": "MH-2341",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -189670,7 +189680,12 @@
     ],
     "lean": {
       "module": "BihLaw.Findings.Bih3537",
-      "theorem": "BihLaw.Findings.Bih3537.conflict"
+      "theorem": "BihLaw.Findings.Bih3537.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3537CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3537CrossCheck.conflict",
+        "issue": "MH-2551"
+      }
     }
   },
   {
@@ -189678,7 +189693,7 @@
     "title": "RS Krivični zakonik: responsible person who spends the company's money so that its tax cannot be paid: a fine or up to three years (čl. 267) vs six months to five years and a fine (čl. 248 st. 1 tač. 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -189718,7 +189733,7 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a director personally answerable for the company's taxes who, to keep the company trading, pays suppliers with the money for the tax, so that the tax cannot be paid in time. Four years with a fine are allowed by čl. 248 st. 1 and above the maximum of čl. 267; a fine alone, without mitigating circumstances, is allowed by čl. 267 and forbidden by čl. 248 (conflict_fine). If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, which allows four years too, so the result does not rest on those open terms. The conditions cross: čl. 267 needs no aim of gain, čl. 248 no inability to pay and no personal answerability. Who answers personally: Zakon o poreskom postupku Republike Srpske (78/20, 37/22) čl. 44 st. 2, among others whoever against the regulations puts another creditor before the tax duties (tač. 9). Doubts: (1) whether paying suppliers is done for an unlawful gain of the company; using what is owed to the budget is read as one. (2) 'Uskrati sredstva' is read as keeping them from the budget, whatever the means; if only one who can pay on the due day could withhold, nothing would collide (no_collision_if_able_when_due). Čl. 265 (tax by deduction and other charges not paid in) needs the aim of avoiding the payment, which this director has not. The like pair of the FBiH code is certified (BIH-2241). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3538.conflict).",
+    "explanation": "Who: a director personally answerable for the company's taxes who, to keep the company trading, pays suppliers with the money for the tax, so that the tax cannot be paid in time. Four years with a fine are allowed by čl. 248 st. 1 and above the maximum of čl. 267; a fine alone, without mitigating circumstances, is allowed by čl. 267 and forbidden by čl. 248 (conflict_fine). If the court holds the gain or damage considerable, čl. 248 st. 2 gives one to ten years, which allows four years too, so the result does not rest on those open terms. The conditions cross: čl. 267 needs no aim of gain, čl. 248 no inability to pay and no personal answerability. Who answers personally: Zakon o poreskom postupku Republike Srpske (78/20, 37/22) čl. 44 st. 2, among others whoever against the regulations puts another creditor before the tax duties (tač. 9). Doubts: (1) whether paying suppliers is done for an unlawful gain of the company; using what is owed to the budget is read as one. (2) 'Uskrati sredstva' is read as keeping them from the budget, whatever the means; if only one who can pay on the due day could withhold, nothing would collide (no_collision_if_able_when_due). Čl. 265 (tax by deduction and other charges not paid in) needs the aim of avoiding the payment, which this director has not. The like pair of the FBiH code is certified (BIH-2241). Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3538.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3538CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions: a responsible person, personally liable for the taxes, who approves another use of the money and so causes the inability to pay in time (čl. 267), and who with the aim of gain for a legal person withholds public revenue (čl. 248). Both prove both directions: four years, above the ceiling of čl. 267 whatever is considerable (conflict here, conflict_above_ceiling in the second), and a fine alone, which čl. 248 never allows without mitigation (conflict_fine here, conflict in the second). Differences: (a) the main theorem of each is the other's second one; the roles of permission and duty are exchanged. (b) The first splits the inability into 'not able when due' and 'caused by it'; the second has one condition; the cases are the same. (c) The witnesses: suppliers paid to go on trading, against the company's own expansion. In the second the director means to gain by not paying, so čl. 265 ('druge propisane dažbine') might apply beside the two articles; it would not remove their collision, and the first witness avoids it. (d) Only the first weighs doubt (2), that only one who can still pay withholds. The text asks for no ability to pay, and whoever sends the money elsewhere withholds it; decided alike for BIH-2241.",
     "found_in": "MH-2341",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -189737,7 +189752,12 @@
     ],
     "lean": {
       "module": "BihLaw.Findings.Bih3538",
-      "theorem": "BihLaw.Findings.Bih3538.conflict"
+      "theorem": "BihLaw.Findings.Bih3538.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3538CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3538CrossCheck.conflict",
+        "issue": "MH-2551"
+      }
     }
   },
   {
@@ -189745,7 +189765,7 @@
     "title": "RS Krivični zakonik: insolvent sole trader who by a false contract moves property away and harms a creditor: one to five years (čl. 254 st. 2) vs a fine or up to one year (čl. 242 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -189785,7 +189805,7 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a sole trader who knows that they cannot pay, and signs a false contract that moves the van of the business to a relative, so that a supplier is left unpaid. Three years are allowed by čl. 254 st. 2 and above the maximum of čl. 242 st. 2; a fine the other way round. If the damage is considerable, čl. 254 st. 3 gives two to ten years, which allows three years too, so the result does not rest on that open term. Both paragraphs name the acknowledged false claim and the false contract. The conditions cross: čl. 242 covers any debtor and needs no insolvency, but only the debtor's own property and a worsened position; čl. 254 covers all who act in a business entity, and also deceit that harms a creditor without making the debtor poorer. Doubts, each proved as a control: (1) a sole trader is taken to act in a 'subjekt privrednog poslovanja', a term the code does not define. Čl. 251 st. 1 and 252 st. 1 add 'koji ima svojstvo pravnog lica' and čl. 254 does not, so entities without legal personality are meant too; but čl. 250 and 265 name the 'preduzetnik' separately. If čl. 254 left traders out, nothing would collide (no_collision_if_traders_outside). (2) Čl. 254 st. 2 may be read as the special offence for insolvent businesses; it is strictly narrower only if compared for traders alone and only for harm by a worsened position (settled_if_only_traders_who_worsen). Compare BIH-2246 in the FBiH code. Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3539.conflict).",
+    "explanation": "Who: a sole trader who knows that they cannot pay, and signs a false contract that moves the van of the business to a relative, so that a supplier is left unpaid. Three years are allowed by čl. 254 st. 2 and above the maximum of čl. 242 st. 2; a fine the other way round. If the damage is considerable, čl. 254 st. 3 gives two to ten years, which allows three years too, so the result does not rest on that open term. Both paragraphs name the acknowledged false claim and the false contract. The conditions cross: čl. 242 covers any debtor and needs no insolvency, but only the debtor's own property and a worsened position; čl. 254 covers all who act in a business entity, and also deceit that harms a creditor without making the debtor poorer. Doubts, each proved as a control: (1) a sole trader is taken to act in a 'subjekt privrednog poslovanja', a term the code does not define. Čl. 251 st. 1 and 252 st. 1 add 'koji ima svojstvo pravnog lica' and čl. 254 does not, so entities without legal personality are meant too; but čl. 250 and 265 name the 'preduzetnik' separately. If čl. 254 left traders out, nothing would collide (no_collision_if_traders_outside). (2) Čl. 254 st. 2 may be read as the special offence for insolvent businesses; it is strictly narrower only if compared for traders alone and only for harm by a worsened position (settled_if_only_traders_who_worsen). Compare BIH-2246 in the FBiH code. Main objection: joinder. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides (no_collision_if_two); the reading taken is one offence described twice, because the person, the act and the harm are the same (docs/method/conflicts.md, 'Two penalty bands for one act'). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); a range is read as a permission to choose within it and a duty to stay within it. Čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalized in MH-2468 (BihLaw.Findings.Bih3539.conflict). Cross-checked in MH-2551 (BihLaw.Findings.Bih3539CrossCheck.conflict; second formalization written and committed without seeing the first; both prove the conflict). Same conditions, the same kind of witness (a sole trader who by a false contract with a relative moves business property away) and the same sentence of three years, which holds in both ranges of čl. 254. Differences: (a) the second module also writes the other ways of čl. 242 st. 2 (destroying, hiding or seemingly selling the property) and the opening of proceedings of čl. 254 st. 3; neither touches the witness. (b) The first ties the own property to the sole trader by a condition of consistency; the second has it in the worsened own position. (c) Both show that čl. 254 st. 2 is not narrower even for traders alone, by the creditor talked out of a security. (d) Only the first proves what follows if traders were outside čl. 254. On doubt (1) the whole code was searched: it names the 'preduzetnik' only in čl. 250 st. 1 and čl. 265 st. 1, each time beside words limited to legal persons ('koje ima svojstvo pravnog lica', 'u pravnom licu'). There the trader had to be added; čl. 254 has no such limit and needs no addition. This supports the reading taken; it stays an inference. That bankruptcy law (16/16 čl. 3) opens no bankruptcy over a sole trader as such does not matter: čl. 254 st. 2 asks for an inability to pay, not for proceedings.",
     "found_in": "MH-2341",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -189798,7 +189818,12 @@
     ],
     "lean": {
       "module": "BihLaw.Findings.Bih3539",
-      "theorem": "BihLaw.Findings.Bih3539.conflict"
+      "theorem": "BihLaw.Findings.Bih3539.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3539CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3539CrossCheck.conflict",
+        "issue": "MH-2551"
+      }
     }
   },
   {
