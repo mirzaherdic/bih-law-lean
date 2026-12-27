@@ -1,6 +1,6 @@
 {
   "id": "BIH-3432",
-  "title": "Person in Zeničko-dobojski kanton charged with an offence punishable by up to five years who applies for approval to acquire a weapon: refused once an investigation or criminal proceedings run (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 8 st. 2 tač. c) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "title": "Person in Zeničko-dobojski kanton charged with an offence punishable by up to five years: approval to acquire a weapon refused, and an approval or weapon already held taken away, once an investigation or criminal proceedings run (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 8 st. 2 tač. c, čl. 23 st. 1, čl. 37 st. 1) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -25,6 +25,24 @@
       "quote": "Nadležna policijska stanica izdat će fizičkom licu odobrenje za nabavljanje oružja ukoliko ispunjava opće i posebne uslove."
     },
     {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 23 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Odobrenje za nabavljanje oružja ili municije oduzet će se ako poslije izdavanja odobrenja nastupi neki od razloga iz člana 8. stav (2) tačke b), c), d) i e)"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o nabavljanju, držanju i nošenju oružja i municije",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18",
+      "article": "čl. 37 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7325",
+      "quote": "Oružje i municija, kao i oružni list, odnosno odobrenje za držanje oružja, oduzet će se uz rješenje ako nastupi neki od razloga iz člana 8. stav (2) tačke b), c), d) i e)"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
@@ -43,7 +61,11 @@
       "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
     }
   ],
-  "explanation": "Candidate only, not formalized. Who: the competent police body. Witness: the indictment of a person who applies for the approval is confirmed for a light bodily injury (Krivični zakon FBiH, KZ, čl. 173 st. 1, a fine or up to one year); there is no detention, no ban by a court and no judgment. The approval is given only to a person against whom no criminal proceedings are conducted; only traffic offences are left out, so the approval has to be refused. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars in MH-1947: not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. Čl. 19 names no kind of right and covers whatever another act prescribes; KZ čl. 118 st. 2 counts a ban on performing functions, on acquiring an occupation or promotion and on acquiring permits or a status among the consequences of a conviction, and the certified findings BIH-1796 and 1798 read bars on convicted persons so. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking of rights a person already has, or the bar as a condition of the post, permit or status; then nothing collides and the finding must be rejected; (2) the bar closes only the ground 'because of the proceedings': a refusal on another ground honours both laws, so the witness meets every other condition; (3) the bar on weapons may be seen as a measure of public safety and not as a consequence of the proceedings; the law has a separate ground for persons who may misuse a weapon, which weighs the circumstances and is not given in the witness. 'Odnosno' is read as asking for both conditions. An investigation alone already bars, for heavier offences too, which collides with the first sentence of čl. 19; not needed for the witness. Detention and a court's ban on duties are left to the ZKP's own rules. For offences punishable by more than five years the laws agree once the indictment is confirmed. Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
+  "explanation": "Who: the competent police body. Proved in Lean in MH-2436 (Bih3432.conflict, GenuineConflict). First case (conflict): the indictment of a person who applies for the approval is confirmed for a grave bodily injury by negligence (Krivični zakon FBiH, KZ, čl. 172 st. 5, up to three years), not in traffic; there is no detention, no ban by a court, no judgment and no other ground against the person. The approval is given only to a person against whom neither an investigation nor criminal proceedings are conducted; only traffic offences are left out, so it has to be refused. Second case, added in MH-2436: the same indictment of a person who already has the approval (čl. 23 st. 1, conflict_approval_withdrawn) or the weapon and its document (čl. 37 st. 1, conflict_weapon_taken); the act takes them away on the same condition. Under the federal law a limitation of rights prescribed as a consequence of the proceedings begins, for an offence punishable by up to five years or a fine, only on the day of the convicting judgment. Reading, decided once for all bars (MH-1947, confirmed in MH-2333; module Bih3299): not being eligible because of the proceedings is a 'ograničenje određenih prava' in the sense of čl. 19. KZ čl. 121 st. 1 uses the word so: convicted persons 'mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude', so a right still to be acquired can be 'ograničeno'; KZ čl. 118 st. 2 lists bans on permits under 'zabrana sticanja određenih prava'; čl. 19 names no kind of right and leaves the prescribing to other acts. ZKP čl. 2 st. 2 points the same way: before a final judgment the rights of the accused may be limited only under the conditions of that law. Doubts: (1) čl. 19 may be read as speaking only of rights a person already has; then the first case falls (Bih3429.no_conflict_applicant_on_narrow_reading) and the second stays (conflict_withdrawal_on_narrow_reading); or the bar as a condition of the permit outside čl. 19, or čl. 19 as not reaching cantonal laws on such matters; then nothing collides (Bih3299.no_conflict_if_outside) and both cases fall. (2) The bar closes only the ground 'because of the proceedings': a refusal on another ground, also a final judgment, honours both laws (Bih3299.no_collision_with_other_ground), so the witness meets every other condition; an offence of negligence does not itself point to misuse of a weapon. (3) The bar may be seen as a measure of public safety and not as a consequence of the proceedings; but the act has a separate ground for persons who may misuse a weapon, which weighs the circumstances, while this one weighs nothing. The act names the investigation itself, so čl. 19 cannot be read as supplying the first day of the bar (the reading that keeps BIH-3311 a candidate). An investigation alone bars, also for offences punishable by more than five years, which collides with the first sentence of čl. 19 (collision_heavier_under_investigation); the claim does not rest on it. 'Odnosno' is read as asking for both conditions. Persons and weapons of čl. 1 st. 2 are exceptions. Detention and a court's ban on duties are left to the ZKP's own rules (written as an exception of čl. 19). For offences punishable by more than five years the laws agree once the indictment is confirmed (Bih3299.no_collision_heavier_confirmed). Priority: two legal orders and no clause of either act on the other, so neither the later nor the more special law settles the pair. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. See documentation/leads/mh-2336-bars-on-indictment.md.",
   "found_in": "MH-2336",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3432",
+    "theorem": "BihLaw.Findings.Bih3432.conflict"
+  }
 }

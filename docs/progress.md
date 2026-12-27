@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2436 · BIH-3429, 3432, 3438, 3442, 3446, 3448, 3450, 3456 (weapon approvals in USK, ZDK, Kanton 10, Posavina, BPK, HNK, SBK, TK) proved once against čl. 19 of the FBiH ZKP; 'nije osuđivan … ili da se ne vodi' read once as asking for both; withdrawals of approvals and weapons already held added; other readings proved as controls; two cross-checks filed
 - 2026-12-27 · MH-2440 · BIH-3611 (bar examination passed abroad, judges in RS) and BIH-3612 (juvenile tried with an adult, RS) proved once; BIH-3608 rejected (čl. 68 of the Brčko courts law sends to the state law); BIH-3609, 3610 stay competence records
 - 2026-12-27 · MH-2418 · Customs misdemeanours law, batch 2: BIH-3411 to 3414 (two fine ranges for one act) proved once, BIH-3419 (duty-free shop) rejected as not a dead rule.
 - 2026-12-27 · MH-2438 · Law on the Court of BiH: its provisions dated from 29/00 to 61/04; BIH-3554 proved once; BIH-3555, 3556, 3557, 3558 rejected as settled (lex posterior)
