@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-100 · Misdemeanour laws: norms of Brčko (447) and Republika Srpska (986), every paragraph and list item linked; the state, FBiH, customs and cantonal laws had theirs already. Conventions and leads recorded; no findings.
 - 2026-12-27 · MH-2575 · RS Zakon o privrednim društvima, čl. 1 to 178 (general part, partnerships, d.o.o.): 791 norms, every paragraph and list item; čl. 179 on is MH-2576; leads for MH-83 in corpus/notes/rs--finance.md
 - 2026-12-27 · MH-2577 · Norms of the FBiH law on enforcement procedure: 950 norms, 238 articles, every paragraph and item read; words of enforcement in the civil procedure conventions; leads for MH-89
 - 2026-12-27 · MH-82 · Company bylaws, norms (Tier 1 dependencies only): 68 norms for the FBiH decree on companies with state capital (26 articles and its List, every paragraph linked), the one act MH-80 found; the core provisions it decides (Zakon o privrednim društvima čl. 247, 249, 263, 265, 238 to 240) are in corpus/notes/fbih--companies.md. Still the text until April 2025: 25/25 and 97/25 are missing. The RS company law and the state Okvirni zakon delegate to no bylaw. Nothing filed

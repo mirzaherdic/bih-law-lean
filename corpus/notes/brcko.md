@@ -40,6 +40,15 @@ Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
 - **Leads, not findings.** 29/16 lets half of the fine be paid within eight days of receipt (the instruction, čl. 35 st. 3), while čl. 37 st. 1
   speaks of half of the fine within the time the order sets, with no route to accept responsibility by paying the whole.
 
+## Zakon o prekršajima Brčko distrikta BiH: norms (MH-100)
+
+Acts: `brcko/zakon-o-prekrsajima-brcko-distrikta-bih`
+
+- **Norms**: 447, every paragraph and list item. Conventions: `corpus/conventions/misdemeanours.md` (MH-100). The second item f) of čl. 2 st. 1 (the second-instance court) is on `čl. 2 st. 1`.
+- **Čl. 95a** is from 29/16: 'this Law' in it is read as that amending law, and the norms say so.
+- **Leads, not searched** (seen at extraction, for MH-102): čl. 79 st. 3 'rejects' a proposal for restoration the court has already accepted; čl. 77 st. 3 allows the authorized body restoration only for čl. 47,
+  not where both sides fail to appear (čl. 48 st. 2); čl. 89 and 90 keep deprivation of liberty for an unpaid fine, which the RS Constitutional Court struck down in the RS law (čl. 232, U-14/14).
+
 ## Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321)
 
 Acts: `brcko/zakon-o-stecaju`, `brcko/zakon-o-likvidacionom-postupku`

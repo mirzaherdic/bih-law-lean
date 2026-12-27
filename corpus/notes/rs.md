@@ -194,6 +194,18 @@ Acts: `rs/zakon-o-prekrsajima-republike-srpske`
   becomes final) still names only t. 1) and 2). čl. 42 st. 4 forbids replacing a fine by prison for a pregnant woman or a mother, čl. 235
   says nothing of it. čl. 116 st. 1 cites čl. 104 (limitation) for the grounds of exclusion, which stand in čl. 114.
 
+## Zakon o prekršajima Republike Srpske: norms (MH-100)
+
+Acts: `rs/zakon-o-prekrsajima-republike-srpske`
+
+- **Norms**: 986, every paragraph and list item of the 245 articles with text (čl. 232 to 234 are deleted). Conventions: `corpus/conventions/misdemeanours.md` (MH-100).
+- **Stale or wrong references, as printed** (the norm's `action` or `conditions` says so): čl. 116 st. 1 (čl. 104 for čl. 114), čl. 162 st. 8 (st. 6 for the time limit of st. 7), čl. 188 st. 3 (st. 1 for the decision of st. 2).
+- **Leads, not searched** (seen at extraction, for MH-102):
+  - A defendant absent from a hearing set on a request for a court decision: čl. 187 st. 1 has the court decide on the evidence, čl. 188 st. 1 and 2 make the misdemeanour order final.
+  - A legal person that ceases to exist during the proceedings: čl. 32 st. 1 makes its successor liable, čl. 181 tač. 3 discontinues the proceedings with no exception for a successor.
+  - čl. 139: the notice gives five days to collect a document (st. 2), delivery is presumed after eight (st. 5).
+  - čl. 206 and 213 st. 1 reject an appeal that is late or inadmissible, čl. 212 st. 2 one that is late and inadmissible ('i').
+
 ## Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315)
 
 Acts: `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`
