@@ -15,6 +15,9 @@ Modelling choices.
   čl. 407 at every amount (`settled_if_virus_always_harms_data`, as in BIH-2255). It is not: a virus that chokes a network, uses up another's computing power or copies secrets out
   causes damage and leaves every data item and program as it was. And data are erased by hand without a virus. The conditions cross also when st. 1 is compared (`article407_not_wider`).
 * St. 3 of čl. 407 takes the damage over 50 000 KM out of st. 2: an exception.
+* Graver consequence (čl. 34; added in the cross-check, MH-2550): the penalty of st. 2 may be imposed 'ako je u odnosu na tu posljedicu učinilac postupao nehatno, a izuzetno i
+  umišljajno ako time nisu ostvarena obilježja nekog drugog krivičnog djela'. Damage by a virus is a feature of čl. 409 st. 2, so an intended damage of that amount may fall outside
+  st. 2: an exception. The witness was careless of the amount.
 * One offence: the same person and act, the same data, and one damage, which both articles name ('štetu', 'šteta'). Both stand in one chapter.
 * Computer sabotage (čl. 408) needs the aim to stop processing that matters to a public body or another subject: the witness has no such aim. Written as an exception of both.
 * Mitigation (čl. 53, 54) lowers floors only; the sentence of the witness is above a ceiling.
@@ -59,6 +62,8 @@ structure Case where
   damage : Nat
   /-- 'sa namjerom da onemogući ili znatno ometa postupak elektronske obrade i prenosa podataka koji su od značaja za …' (čl. 408). -/
   sabotageAim : Bool
+  /-- The damage over 10 000 KM was itself intended and has the features of another offence (čl. 34, last clause). -/
+  amountIntendedOtherOffence : Bool
   deriving DecidableEq, Repr
 
 /-- Čl. 408, computer sabotage: six months to five years. -/
@@ -66,6 +71,9 @@ def sabotage : Exception Case := { source := kzSource "čl. 408", holds := fun s
 
 /-- Čl. 407 st. 3: 'šteta u iznosu koji prelazi 50.000 KM'. -/
 def over50 : Exception Case := { source := kzSource "čl. 407 st. 3", holds := fun s => 50000 < s.damage }
+
+/-- Čl. 34: no graver penalty for an intended graver consequence that has the features of another offence. -/
+def intendedAmount : Exception Case := { source := kzSource "čl. 34", holds := fun s => s.amountIntendedOtherOffence = true }
 
 /-- The offence of čl. 407 st. 1. -/
 def DataHarm (s : Case) : Prop := s.unauthorised = true ∧ s.harmsDataOrProgram = true
@@ -77,7 +85,7 @@ def VirusDamage (s : Case) : Prop := s.putsVirusIn = true ∧ 0 < s.damage
 def data407 : Norm Case Punishment :=
   { source := kzSource "čl. 407 st. 2, st. 1"
     scope := fun s => DataHarm s ∧ 10000 < s.damage
-    exceptions := [over50, sabotage]
+    exceptions := [over50, sabotage, intendedAmount]
     deontic := .permission fun _ p => prisonFromTo 6 36 p }
 
 /-- Čl. 409 st. 2, quoted above. The court must stay with a fine or up to two years. -/
@@ -87,8 +95,11 @@ def virus409 : Norm Case Punishment :=
     exceptions := [sabotage]
     deontic := .duty fun _ p => fineOrPrisonTo 24 p }
 
-/-- Witness: a person sends a virus into a firm's computer; it erases the firm's data, a damage of 20 000 KM. No aim to stop the firm's processing. -/
-def witness : Case := { putsVirusIn := true, unauthorised := true, harmsDataOrProgram := true, damage := 20000, sabotageAim := false }
+/-- Witness: a person sends a virus into a firm's computer; it erases the firm's data, a damage of 20 000 KM, an amount he carelessly did
+not think of. No aim to stop the firm's processing. -/
+def witness : Case :=
+  { putsVirusIn := true, unauthorised := true, harmsDataOrProgram := true, damage := 20000,
+    sabotageAim := false, amountIntendedOtherOffence := false }
 
 /-- A virus chokes a network and leaves the data whole: čl. 409 only. -/
 def chokedNetwork : Case := { witness with harmsDataOrProgram := false }
@@ -98,7 +109,7 @@ def byHand : Case := { witness with putsVirusIn := false }
 
 theorem collide : Collide data407 virus409 witness := by
   refine ⟨⟨⟨⟨rfl, rfl⟩, by decide⟩, ?_⟩, ⟨⟨rfl, by decide⟩, ?_⟩, .prison 30, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩
-  · simp [data407, over50, sabotage, witness]
+  · simp [data407, over50, sabotage, intendedAmount, witness]
   · simp [virus409, sabotage, witness]
 
 /-- The witness in words: a person sends a virus into a firm's computer, and it erases data worth 20 000 KM. The virus is put into another's computer and causes damage (čl. 409 st. 2);
