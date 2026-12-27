@@ -22,7 +22,7 @@ Ustav Federacije Bosne i Hercegovine:
 
 **The reading that decides: does 'identična je listi sadržanoj u članu …' follow the list as amended?** (`Reading`)
 * `asItStands`, taken. Tač. 1 refers to an article 'ovog ustava' in the present tense and gives no date; the canton's list is to be identical to the
-  one that article holds. The same Constitution knew how to fix a text: čl. IV.A.18 tač. 1 speaks of the interests 'definisana u Amandmanu XXXVII'. A list
+  one that article holds. The same Constitution knew how to fix a text: čl. IV.A.18 tač. 1, until 2022, spoke of the interests 'definisana u Amandmanu XXXVII'. A list
   kept as it was in 2002 would not be identical to the one čl. IV.A.17a holds.
 * `asBefore2022`: the list as it stood when tač. 1 was adopted. Then the two lists agree: `no_conflict_if_fixed`.
 
