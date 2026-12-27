@@ -52,12 +52,16 @@
       "quote": "ako je za dva ili više krivičnih djela počinjenih u sticaju utvrdio kazne zatvora u trajanju dužem od deset godina, sud može izreći jedinstvenu kaznu dugotrajnog zatvora koja ne smije dostići zbir pojedinačnih kazni zatvora"
     }
   ],
-  "explanation": "Who: the Court of BiH when it sentences one person for several offences at once. Witness 1: 20 years for one offence and two years for another: the single sentence must be over 20 years and may not be over 20 years. Tač. c) (long-term imprisonment) needs two sentences of more than ten years. Witness 2: one year and one month: the sentence must lie between 12 and 13 months, but above six months prison is imposed only in full months. Same rule and same witnesses as in the FBiH code (BIH-2166, certified). Doubts: (1) a court will probably impose 20 years and absorb the smaller sentence, but the text says 'mora biti veća'; (2) in witness 2 it could determine the second sentence differently, but the item applies to the sentences once determined. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: the Court of BiH when it sentences one person for several offences at once (čl. 53 st. 1), or adds a new sentence to an earlier one (čl. 55 st. 1). Witness 1: 20 years for one offence and two years for another: the single sentence must be over 20 years and may not be over 20 years. Tač. c) (long-term imprisonment) needs two sentences of more than ten years. Witness 2: one year and one month: the sentence must lie between 12 and 13 months, but above six months prison is imposed only in full months (čl. 42 st. 2). Proved in MH-2449: `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 42 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty: a continued offence (čl. 54 st. 1), an independent sentence (čl. 55 st. 2) and the cases of tač. c). Tač. d) (at most eight years) is not modelled: it only narrows what complies. Same rule and same witnesses as in the FBiH code (BIH-2166, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will probably impose 20 years and absorb the smaller sentence (`absorption_possible`), but the text says 'mora biti veća'; (2) in witness 2 it could determine the second sentence differently, but the item applies to the sentences once determined. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "One person is tried for two offences; the court determines 20 years of prison for the first and two years for the second.",
     "why_impossible": "the single sentence must be longer than 20 years to exceed the first and may not be longer than 20 years; long-term imprisonment under item c) needs two sentences of more than ten years"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3560",
+    "theorem": "BihLaw.Findings.Bih3560.defect"
   }
 }

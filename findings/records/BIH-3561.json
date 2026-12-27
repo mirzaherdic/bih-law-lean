@@ -25,12 +25,16 @@
       "quote": "može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina"
     }
   ],
-  "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Same rule as in the FBiH code (BIH-2167, certified). Rare, because it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: the Court of BiH when it sentences one person for several offences, at least one with long-term imprisonment (genocide, crimes against humanity, war crimes). Since 8/10 the single sentence must exceed each one determined and may not exceed 45 years; before, the long-term sentence alone was imposed. With 45 years for one offence and any sentence for another nothing complies. Proved in MH-2449 (`defect`: 45 years and five years of prison). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so the case is rare. Left out of the duty: a continued offence (čl. 54 st. 1) and an independent sentence (čl. 55 st. 2). Same rule as in the FBiH code (BIH-2167, certified), whose module was adapted after both texts were compared. Doubts: (1) a court will impose 45 years (`absorption_possible`), but the text says 'mora biti veća'; (2) long-term imprisonment is never the only punishment laid down (čl. 42b st. 2) and is barred for an offender under 21 (st. 3), but nothing else stops a court from determining 45 years where it is laid down. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
     "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3561",
+    "theorem": "BihLaw.Findings.Bih3561.defect"
   }
 }

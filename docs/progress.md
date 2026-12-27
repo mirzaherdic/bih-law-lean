@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2449 · State Krivični zakon, mitigation, joinder and fines of legal persons: BIH-3559 to 3562 proved once
 - 2026-12-27 · MH-2455 · State against entity criminal codes: BIH-3587 to 3590 (terrorism, trafficking of foreign citizens, laundering after an offence in both entities) proved once; rule for one act under both codes in docs/method/formalizing.md
 - 2026-12-27 · MH-2452 · BIH-3571, 3573, 3574, 3577 proved once (state Krivični zakon: foreign minors and prostitution, smuggling in a group, organisers, drugs and weapons past customs); BIH-3572 rejected (čl. 186 st. 2 is the special rule for handing over a foreign minor)
 - 2026-12-27 · MH-2451 · State Krivični zakon, war crimes (batch 3): BIH-3568 (killing a wounded enemy; prisoners of war dropped) and BIH-3570 (protected heritage destroyed in an attack) proved once; BIH-3569 (čl. 183 special to čl. 179) and BIH-3575 (čl. 193a st. 4 special to st. 2) rejected with Settled theorems
