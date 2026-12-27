@@ -140,6 +140,27 @@ theorem conflict_by_limb (hw : Determined [greatPain, severeViolence] witness) (
       (not_moreSpecific_of (t := wreckedHome) ⟨rfl, rfl, hv _ (by simp)⟩ (fun h => Bool.noConfusion h.1.1))
       (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
 
+/-- Officers keep a suspect awake for days until they talk: suffering without violence. Čl. 149 only. -/
+def sleepless : Case := { witness with violence := false }
+
+/-- Čl. 149 st. 2 confined to its first aim, a confession, statement or information. -/
+def statementTorture : Norm Case Punishment :=
+  { torture149 with scope := fun s => (s.hurtsSomeone = true ∧ greatPain.Holds s) ∧ s.aimStatement = true }
+
+/-- Added in the cross-check (MH-2547): the conflict stays also when both articles are cut down to the alternative the witness
+meets, since great suffering can be caused without violence and severe violence can hurt nobody. -/
+theorem conflict_by_limb_both_sides (hw : Determined [greatPain, severeViolence] witness)
+    (hp : Determined [greatPain] sleepless) (hv : Determined [severeViolence] wreckedHome) :
+    GenuineConflict statementTorture violenceLimb :=
+  ⟨witness,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨⟨rfl, hw _ (by simp)⟩, rfl⟩,
+      Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, hw _ (by simp)⟩,
+      .prison 108, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩,
+    unsettled_within_act_of_incomparable rfl
+      (not_moreSpecific_of (t := sleepless) ⟨⟨rfl, hp _ (by simp)⟩, rfl⟩ (fun h => Bool.noConfusion h.2.1))
+      (not_moreSpecific_of (t := wreckedHome) ⟨rfl, rfl, hv _ (by simp)⟩ (fun h => Bool.noConfusion h.1.1))
+      (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun _ h => h)⟩
+
 /-- Not taken: if all severe violence caused someone great pain, that limb would be special to čl. 149 and its lower ceiling would prevail. -/
 theorem settled_if_violence_is_pain (hall : ∀ s, severeViolence.Holds s → s.hurtsSomeone = true ∧ greatPain.Holds s)
     (hp : greatPain.Holds punishment) : Settled violenceLimb torture149 :=

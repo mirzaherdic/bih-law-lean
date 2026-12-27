@@ -68,6 +68,9 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
   silent on pregnancy has the protection of the labour law it sends to: a full ban in the FBiH and cantons, the ban by reason in the state laws (BIH-3316 to 3320;
   `documentation/leads/mh-1995-civil-service-police-maternity.md`).
 
+- **A defence that names two offences against a rule of proof in one of them** (RS Krivični zakonik čl. 208g, 208b st. 4; MH-2547, BIH-3476, proved twice): whether the defence is compared whole or per offence, and whether the proof
+  is its condition or its conduct, decides *specialis*, in either direction. Prove both orders as controls; without words that decide, the finding stays a `candidate`.
+
 ## A treaty that binds only the state
 
 A treaty tells the state how its law should treat an act ('Zemlje potpisnice preuzimaju obavezu da: … smatra nezakonitim da …'); a law allows a private person or an employer that
