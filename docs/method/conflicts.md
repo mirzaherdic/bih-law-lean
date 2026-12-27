@@ -127,6 +127,10 @@ Decided in MH-2261 on the Constitution of Kanton 10:
   clubs' majorities, FBiH čl. V.7b) can be met together with it: reject, and prove the other reading as a control (BIH-3255). Where the lower text lays down the majorities of that same procedure, compare them (BIH-2999).
 - **'Propisima osigurat će se …'** gives a task to whoever writes those rules. It binds nobody who applies the rules in force, so it does not collide with them (BIH-3263). A right the text itself gives
   ('garantuje se jedno mjesto'), with the rules only for carrying it out, is not covered (BIH-3006).
+- **A sentence that only describes a body** ('Nacionalna struktura poslanika u Skupštini odražava …'), with no authority, means or measure, is such a task too, where the same text's election rules know only votes and lists
+  (MH-2426, BIH-3508, rejected). 'Mora odražavati' or a task given to a named body is not covered.
+- **Two paragraphs that name the same persons, one in the plural ('tvrde'), one in the singular ('tvrdi')**, and take over a model that divides 'više od jednog' from 'samo jedan': read them as that division, and prove the literal
+  'ili' as a control (MH-2426, BIH-3504, rejected; with other words BIH-3020).
 
 ## Čl. 113 of the FBiH misdemeanour law
 

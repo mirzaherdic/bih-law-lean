@@ -66,3 +66,6 @@ Outside these acts, parked in `out-of-scope/mh-2343.jsonl`: the bar on persons o
 ## Certify batches
 
 MH-2426: BIH-3502, 3503, 3504, 3507, 3508. MH-2427: BIH-3505, 3506, 3509 to 3512. MH-2428: BIH-3513 to 3518.
+
+Result of MH-2426: BIH-3502, 3503 and 3507 proved once; BIH-3504 and 3508 rejected. The Constitution of Unsko-sanski kanton (čl. V.A.2 st. 2) has the sentence of ZDK čl. 26
+without a finding: the same answer, nothing to record.

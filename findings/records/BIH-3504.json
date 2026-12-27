@@ -3,7 +3,7 @@
   "title": "One deputy chair alone claims a vital interest in the Assembly of Zeničko-dobojski kanton: a majority in every people's club is then needed (Constitution of the canton čl. 38a st. 2) vs only when more than one of the chair and deputies claim it, or two thirds of a club declare it (FBiH Constitution čl. V.7a tač. 2, 4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Compare BIH-3020 (Srednjobosanski kanton, rejected), whose words are others: there the chair 'i' a deputy, 'odnosno zamjenici'. Here st. 2 is met by the chair 'ili jedan od zamjenika'. Addressee: the Assembly, which counts the votes. Witness: one deputy chair, without the chair and the other deputy, claims that a law is on the list; the club concerned does not declare it by two thirds; the law has a majority of all deputies but not in one club. By čl. 38a st. 2 it is not adopted; by the federal text one claim only lets the club declare the question, and without that no majority in the clubs is asked. The same facts meet st. 4 of the canton's own article, which asks for the club's declaration: st. 2 leaves st. 4 without a use, so the clash also stands inside čl. 38a. Doubts: (1) the plural 'tvrde' and st. 4 may show that st. 2 means more than one claimant, as the federal model it was taken from does ('više od jednog'); then nothing collides, and a contradiction should not be found by choosing the reading that makes it (the reason BIH-3020 was rejected); (2) the federal text does not say in so many words that a single claim without a declaration leaves the ordinary majority; that is an inference from tač. 2 and 4. Priority: two legal orders; cantonal constitutions must conform to the federal one (čl. V.4), which names the norm to apply but does not remove the collision. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
   "found_in": "MH-2343",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3504",
+    "theorem": "BihLaw.Findings.Bih3504.no_conflict"
+  },
+  "rejected_reason": "No collision (theorem BihLaw.Findings.Bih3504.no_conflict, MH-2426): čl. 38a st. 2 is read as the claim of more than one of the chair and the deputies. St. 2 and st. 4 name the same persons ('predsjedavajući … ili jedan od zamjenika') and differ in the verb: 'tvrde' in st. 2, 'tvrdi' in st. 4. St. 4 is then the claim of one alone, which only lets the club declare the question by two thirds, and st. 2 the claim of more, exactly the division of čl. V.7a tač. 2 and 4 of the federal Constitution, whose sentences čl. 38a takes over. This is an inference, not a clause. Further grounds: if one claim were enough for st. 2, the declaration of st. 4 would never change anything (paragraph4_idle); čl. V.4 requires the canton's Constitution to conform to the federal one; and a contradiction should not be found by choosing the reading that makes it (as in BIH-3020). The words alone do not exclude the other reading ('ili' is not 'i', and a plural verb may follow it); on it the claim of one deputy does collide (conflict_if_one_is_enough)."
 }

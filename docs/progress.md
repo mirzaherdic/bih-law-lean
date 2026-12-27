@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2426 · Constitution of Zeničko-dobojski kanton, batch 1: BIH-3502 (seats of a list), BIH-3503 (list of vital interests) and BIH-3507 (accused of war crimes) proved once; BIH-3504 and BIH-3508 rejected with theorems
 - 2026-12-27 · MH-2424 · Cross-check of three findings on the labour law of Zapadnohercegovački kanton: BIH-3296 and BIH-3297 (rest of employment of a union officer) certified; BIH-3298 (who concludes the branch agreement for municipal institutions) stays a candidate on the open relation of čl. 137a st. 1 and st. 2
 - 2026-12-27 · MH-2425 · Federal labour law: BIH-3423 proved once (branch agreement for budget-funded municipal institutions: founders, čl. 138a st. 2, vs ministries or governments, čl. 138 st. 3); cross-check filed
 - 2026-12-27 · MH-2416 · Cross-check: BIH-2510, BIH-3252, BIH-3268, BIH-3269, BIH-3270 certified (Kanton 10: law in force before publication, election of the mayor, councillors' term)

@@ -3,7 +3,7 @@
   "title": "National structure of the deputies of the Assembly of Zeničko-dobojski kanton: reflects that of the canton's population (Constitution of the canton čl. 26) vs all seats allotted to the lists by proportional representation (Izborni zakon BiH čl. 13.1, 13.5 st. 1)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Compare BIH-3006 (a guaranteed seat, candidate) and BIH-3263 (Kanton 10, rejected: its text speaks to the election rules). Addressee: the authority that allots the 35 seats. Witness: an election in which the lists bring in no deputy of a people that is a sizeable part of the population. Čl. 26 states the result; the state law allots all seats by votes and knows no correction. The parallel articles of Hercegovačko-neretvanski kanton (čl. 23, 'u skladu sa izbornim zakonom') and Srednjobosanski kanton (čl. 26, 'na osnovu … izbornih rezultata') subject the composition to the elections; čl. 26 here does not. Doubts, serious ones: (1) čl. 26 names no addressee and may state an aim for whoever writes the election rules, the reason BIH-3263 was rejected; (2) čl. 28 has the deputies elected 'u skladu sa Ustavom Federacije i Zakonom', which could subject čl. 26 to the election law; (3) 'odražava' leaves room; (4) the federal Constitution (čl. V.5 st. 1) links only the number of deputies to the national structure. Both rules are met when the votes happen to give the structure. Priority: different legal orders. Text: no official consolidated text; the Constitution of 1995 was read in the Assembly's own copy on the web (not in Službene novine FBiH 7/96), the amendments on the gazette's pages, and they were applied in this project. Lead: documentation/leads/mh-2343-zdk-bpk-constitutions.md.",
   "found_in": "MH-2343",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3508",
+    "theorem": "BihLaw.Findings.Bih3508.not_genuine"
+  },
+  "rejected_reason": "No situation falls under both norms (theorem BihLaw.Findings.Bih3508.not_genuine, MH-2426). Čl. 26 describes the Assembly ('odražava') and orders nobody anything: it names no authority, no means and no measure, reserves no seat and does not say how one would be filled. Where the same Constitution wants a structure secured it gives somebody the task (čl. 50 tač. f, the police). Its rules on how deputies are elected (čl. 28, 29) know only votes and party lists and send to the law, and čl. 32b st. 3 provides for an Assembly in which a constituent people has no deputy. So čl. 26 states an aim for whoever writes the election rules, while Izborni zakon čl. 13.1 and 13.5 tell the authority that allots the seats how to do it; as BIH-3263 (Kanton 10). This is an inference from the words, not a clause; read as a duty of whoever allots the seats, it would collide where the lists bring in nobody of a people large enough for a whole seat (control genuine_if_direct). It is not cured, only no collision: the election rules of the State do not pursue the aim. BIH-3006 (Kanton Sarajevo) stays: its words 'garantuje se jedno poslaničko mjesto' give a seat that exists."
 }
