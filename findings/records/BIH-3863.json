@@ -3,7 +3,7 @@
   "title": "Review of whether confinement in a psychiatric institution is still needed: every nine months (RS Zakon o krivičnom postupku čl. 383e st. 1) vs every year (RS Krivični zakonik čl. 74 st. 2; Zakon o izvršenju krivičnih i prekršajnih sankcija čl. 224 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Sud svake godine ponovo odlučuje da li je liječenje i čuvanje u zdravstvenoj ustanovi i dalje potrebno."
     }
   ],
-  "explanation": "Who: the court that imposed the measure. Witness: ten months after the last decision the court has not examined the measure again: late under the procedural code, still in time under the criminal code and the law on the execution of sanctions. Čl. 383e came with 91/17 (October 2017), after the criminal code (64/17); the execution law is later still (63/18). Doubts: (1) a court that decides every nine months honours all three laws, so the duties can be met together; the laws set two different periods for the same act; (2) if the execution law (63/18) is taken as the later special law, the pair may be settled in its favour; it does not name čl. 383e among the provisions it ends; (3) \"испитати\" in the code and \"ponovo odlučuje\" in the other laws may be seen as two acts. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Found in MH-96 (documentation/screening/mh-96.json).",
+  "explanation": "Who: the court that imposed the measure. Witness: ten months after the last decision the court has not examined the measure again: late under the procedural code, still in time under the criminal code and the law on the execution of sanctions. Čl. 383e came with 91/17 (October 2017), after the criminal code (64/17); the execution law is later still (63/18). Doubts: (1) a court that decides every nine months honours all three laws, so the duties can be met together; the laws set two different periods for the same act; (2) if the execution law (63/18) is taken as the later special law, the pair may be settled in its favour; it does not name čl. 383e among the provisions it ends; (3) \"испитати\" in the code and \"ponovo odlučuje\" in the other laws may be seen as two acts. Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists. Rejected in MH-2588: a review every nine months meets all three laws (see the reason of rejection). Found in MH-96 (documentation/screening/mh-96.json).",
   "found_in": "MH-96",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3863",
+    "theorem": "BihLaw.Findings.Bih3863.not_genuine"
+  },
+  "rejected_reason": "All three duties can be met together, proved in Lean (MH-2588): BihLaw.Findings.Bih3863.not_genuine (no_collision), for the procedural code against the criminal code and against the law on the execution of sanctions. Each rule says how long the court may at most let pass before it looks at the confinement again. A court that reviews every nine months and decides each time whether the confinement is still needed honours ZKP čl. 383e st. 1, KZ čl. 74 st. 2 and the execution law čl. 224 st. 2; that also answers whether 'испитати' and 'ponovo odlučuje' are two acts. That the periods are longest intervals is an inference from their purpose and from KZ čl. 74 st. 2, which orders the measure ended 'kad utvrdi' that the need has ceased, so at any time; no clause says it. Control: read as fixed terms, no earlier and no later, the duties collide (collide_if_fixed), but the later act settles each pair: čl. 383e (91/17, in force 12 October 2017) over the criminal code (18 July 2017), the execution law (63/18, in force 19 July 2018) over čl. 383e (settled_zkp_over_code, settled_execution_over_zkp). What remains is a stricter rule beside a milder one: a court that waits a year obeys two laws and breaks the third."
 }

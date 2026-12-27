@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2588 · Criminal procedure, batch 3: BIH-3854, 3855, 3856 (holding people at the scene for six hours against the Convention čl. 5) proved once; BIH-3863 (review of psychiatric confinement) rejected, a review every nine months meets all three laws; BIH-3866 (independent social work while proceedings run) proved once on the literal reading; cross-check filed
 - 2026-12-27 · MH-2597 · Misdemeanour batch 3: BIH-3878 (unpaid state fine: RS prison in place of the fine vs state čl. 43) and BIH-3880 to 3882 (hearing day in the order past at delivery, impossible duty) proved once; cross-check filed
 - 2026-12-27 · MH-2596 · Cross-check of BIH-3848, BIH-3849, BIH-3850 (duty to give the code of a searched device against the suspect's right not to answer; state, RS, Brčko): all three certified
 - 2026-12-27 · MH-103 · Certify misdemeanour batch 1: BIH-3867 proved (RS čl. 187 vs 188, awaits its cross-check); BIH-3869 to 3872 rejected with theorems; rule on protective measures in a conditional sentence added to the method

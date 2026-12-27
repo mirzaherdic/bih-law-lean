@@ -32,6 +32,9 @@ krivičnom postupku.
 
 BIH-3861 should be compared with the gazette page of 53/12 before it is certified: the word "није" may be an error of the source file.
 
+**Batch 3 (MH-2588)**: BIH-3854, 3855 and 3856 proved once, on the two open terms of BIH-3369. BIH-3863 rejected: the periods are longest intervals, and a review every nine months meets all three laws. BIH-3866 proved
+once on the literal reading; the text allows readings on which nothing collides (as for the FBiH bars, `mh-2336-bars-on-indictment.md`).
+
 BIH-3857 to 3860 were proved once in MH-2589; the doubts that stay are in their explanations.
 
 ## Dropped, suspension and bars while proceedings run (ZKP čl. 18)
