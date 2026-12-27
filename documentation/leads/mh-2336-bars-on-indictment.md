@@ -87,6 +87,8 @@ indictment and is the strongest. The other four say only 'ne vodi se krivični p
 `mh-1947-bars-on-indictment.md`, "Cross-check of batch 1"). 'Ne vodi se' states a fact on the day of the decision, a little stronger than 'pokrenut'; the words do not decide. The later batches with these words need
 the same control.
 
+**Cross-check (MH-2513)**: BIH-3458 certified. BIH-3425, 3426, 3443 and 3453 proved twice, but they name only running proceedings and no stage, so čl. 19 may supply the first day: they stay candidates, as BIH-3306 does.
+
 **Batch 5 (MH-2436, weapon approvals)**: BIH-3429, 3432, 3438, 3442, 3446, 3448, 3450 and 3456 proved once on the reading of MH-2333; shared parts in `BihLaw/Findings/Bih3429.lean`.
 
 - **'Nije osuđivan … ili da se … ne vodi'** (USK, K10, HNK, TK) asks for both conditions: the article on proof has each established for every applicant, and as alternatives the point would admit
