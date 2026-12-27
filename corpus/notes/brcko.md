@@ -227,3 +227,28 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
     likvidacionom postupku; the eight days to report a change (čl. 19), the data and documents of čl. 157 and 346, and the liquidation entries with the law on registration; the fines of čl. 432 to 438 with the
     limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
   - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.
+
+## Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko distrikta BiH: norms (MH-2620)
+
+Act: `brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko-distriktu-bosne-i-hercegovine` (31/11, no amendment in the register)
+
+- **Norms**: 247, every paragraph and list item. Conventions: `corpus/conventions/criminal-law.md` (MH-1315, MH-2620). The items of čl. 28 st. 1 are printed '1.', so each ground is a further norm on the paragraph
+  (`#cl-28-1.2` to `.10`), with its longest period from st. 2; item lj of čl. 2 stands on the article.
+- **Reading.** 'Sud' is the Basic Court (čl. 2 tač. i), 'zavod' an institution of an entity (tač. d), 'ministarstva pravde' those of RS and FBiH (tač. l). The District has no prison of its own in this law: life in the
+  institution follows the entity's law (čl. 3 st. 5), and what this law leaves out follows the state law (čl. 78). Read both before calling a missing rule a gap. Where a paragraph in the passive names nobody, the norm says so.
+- **References that do not fit, as printed** (in the norms' conditions): čl. 43 st. 2 sends the content of the director's proposal to čl. 40 (it is in čl. 42); čl. 46 st. 1 speaks of the Commission's decision 'iz člana 43'
+  (čl. 44); čl. 55 st. 1 of documentation 'iz člana 52' (čl. 54).
+- **Leads for the candidate search (MH-2623)**, read in the text but not searched or decided. BIH-3523 (čl. 46 st. 1 against the administrative procedure law) is already rejected.
+  - Within the act: postponement for illness lasts as long as the illness, and for a pardon until the decision (čl. 28 st. 2), but all grounds together at most 12 months except item 7 (čl. 29 st. 9). A request on a ground that
+    arises after the three days is allowed only for illness (čl. 29 st. 2), not for a death in the family. Čl. 29 st. 4 names no body for the evidence of item 9. Čl. 3 st. 2 gives the convicted person the choice of entity;
+    čl. 37 lets a transfer be asked only after half of the sentence. Čl. 37 st. 5 sends the appeal from the president of the Judicial Commission to the Commission. Čl. 36 st. 3 names no appeal body. Čl. 40 st. 5 speaks of
+    substitutes no provision appoints. Čl. 39 and 42 st. 4 item 6 ('prijedlog za izmještanje') may be left over from another text. Čl. 1 st. 4 executes sanctions of the Court of BiH and the entity courts under this law, čl. 48 their
+    conditional release under the state law.
+  - With the Krivični zakon: conditional release after half, exceptionally a third, of the sentence, three fifths of long-term imprisonment (KZ čl. 45), while the director must propose it only near two thirds (čl. 43 st. 1);
+    čl. 49 (the director, after 4/5). Psychiatric treatment may go with a suspended sentence (KZ čl. 74 st. 2), but čl. 61 has a rule only for prison and community service. Community service: KZ čl. 44 st. 7 and čl. 60.
+  - With the Zakon o krivičnom postupku: čl. 4 st. 1 and 5 begin detention, too, when the decision is final, while an appeal against extending detention does not suspend it (ZKP čl. 135); st. 2 leaves out detention where it allows an
+    earlier start. Wanted notice (čl. 25 st. 10, 26 st. 3; ZKP čl. 425) and supervision of detention (čl. 19; ZKP čl. 146) agree.
+  - With the juvenile law of the District: čl. 73 lets educational measures begin before the decision is final; its čl. 133 st. 1 wants finality unless that law says otherwise. It is likely the special law; its čl. 134
+    (supervision by the judge) agrees with čl. 74, and its čl. 133 st. 2 names the guardianship body, which this law does not.
+  - With the state law: its čl. 1 st. 6 executes sanctions of the Court of BiH under itself also in an entity institution, čl. 1 st. 4 here under this law; its čl. 202 on who decides conditional release of prisoners of
+    other courts, beside čl. 48.
