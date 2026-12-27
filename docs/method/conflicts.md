@@ -349,3 +349,8 @@ Decided in MH-2583:
 - **A base that takes all revenue 'osim prihoda koji u skladu sa ovim zakonom imaju drugačiji tretman'** (RS Zakon o porezu na dobit čl. 6) leaves out income another article taxes finally (čl. 47 st. 2): write it as an `Exception` of the duty to
   include (BIH-3841, rejected). An inference: prove the conflict without it as a control.
 - **'Obveznik je i …'** adds a liability; it is no permission to leave out what another paragraph taxes. A company that is resident and non-resident by the act's words can honour both (BIH-3843, rejected). Prove the reading as a limit as a control.
+
+## Expert costs in the criminal procedure laws
+
+'Troškove vještaka … snosi onaj koji ga je angažovao' against the budget on acquittal (MH-2589, BIH-3857 to 3860, proved once): prove as controls that nothing collides if the words only say who pays first, and that
+they prevail if the two articles on costs are one rule for every outcome. No clause decides either.

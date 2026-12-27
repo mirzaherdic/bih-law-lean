@@ -32,6 +32,8 @@ krivičnom postupku.
 
 BIH-3861 should be compared with the gazette page of 53/12 before it is certified: the word "није" may be an error of the source file.
 
+BIH-3857 to 3860 were proved once in MH-2589; the doubts that stay are in their explanations.
+
 ## Dropped, suspension and bars while proceedings run (ZKP čl. 18)
 
 Same legal order and rank, special and later than čl. 18, so settled (the rule MH-1298 used, corrected in MH-1947):

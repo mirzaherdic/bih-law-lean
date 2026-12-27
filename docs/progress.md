@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2589 · Criminal procedure batch 4: BIH-3857 to 3860 (expert costs on acquittal, state, RS, Brčko, FBiH) proved once; cross-check filed
 - 2026-12-27 · MH-102 · RS and Brčko misdemeanour laws searched within themselves, against other laws and the state law: 16 candidates (BIH-3867 to 3882), two from the threshold search
 - 2026-12-27 · MH-2586 · Cross-check of the civil procedure findings: BIH-3844, 3845, 3846 certified (second formalizations written blind; differences in their explanations).
 - 2026-12-27 · MH-106 · Norms of the state Zakon o zaštiti ličnih podataka (12/25) complete: 709 norms on all 122 articles (618 new), every paragraph and item read; norms_partial removed; conventions in corpus/conventions/data-protection.md
