@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2453 · State Krivični zakon, batch 5: BIH-3576, 3578, 3579, 3581, 3582 proved once (penalty bands for import taxes, false statements, force against justice officials, go-betweens, bought breach of duty); the readings that would settle them, also by the punishable attempt (čl. 26), proved as controls; cross-check filed
 - 2026-12-27 · MH-2454 · BIH-3583 to 3586 proved once (state Krivični zakon: means for terrorism; bars on convicted persons in the laws on concessions and the Central Bank and the rulebook on diplomatic passports)
 - 2026-12-27 · MH-2448 · Brčko company law against the bankruptcy and liquidation laws of 2019: BIH-3696, 3697, 3698 rejected, settled for the later laws (Lean, with the readings not taken as controls)
 - 2026-12-27 · MH-2457 · Non-contentious procedure (FBiH, Brčko): BIH-3682, 3683, 3684 proved once; BIH-3685, 3686 rejected (the laws on mental disorders set their own time)
