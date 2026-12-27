@@ -199464,7 +199464,7 @@
     "title": "Foreigner naturalised without giving up the earlier citizenship because that is not allowed or cannot reasonably be asked: becomes a dual citizen without a bilateral treaty (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) vs dual citizenship only where a treaty approved by the Parliamentary Assembly exists (Ustav BiH čl. I st. 7 tač. d)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -199495,9 +199495,14 @@
         "quote": "Državljani Bosne i Hercegovine mogu imati državljanstvo druge države, pod uslovom da postoji bilateralni ugovor između Bosne i Hercegovine i te države kojim se to pitanje uređuje"
       }
     ],
-    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the authority that decides on naturalisation, and the new citizen. Witness: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution allows a citizen of BiH a second citizenship only under a treaty, and čl. 4 of the same law repeats that condition. Priority: the Constitution is the higher act, which does not settle the pair. Doubt: čl. I st. 7 says what citizens of BiH may do and leaves the regulation of citizenship to the Parliamentary Assembly; read as aimed only at those who take a second citizenship later, it would not reach this case.",
+    "explanation": "Addressee: the authority that decides on naturalisation, and the new citizen. Case: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution says that citizens of BiH may have a second citizenship under a treaty, and čl. 4 of the same law repeats it. Whether that is a ban where there is no treaty decided the case: the Constitutional Court's decision U 9/11 speaks against it (see the reason for the rejection). Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
     "found_in": "MH-2357",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3745",
+      "theorem": "BihLaw.Findings.Bih3745.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2475): BihLaw.Findings.Bih3745.not_genuine. The conflict needs čl. I st. 7 tač. d to forbid a second citizenship where no treaty exists. The Constitutional Court of BiH read it otherwise in U 9/11 of 23 September 2011 (https://www.ustavnisud.ba/uploads/odluke/_bs/U-9-11-457661.pdf, read for this issue, not in corpus/): tač. d 'nigdje ne propisuje' that citizens of BiH with another citizenship must give it up if there is no treaty (§ 35), and such conditions do not express the will of the framers (§ 37). So tač. d allows dual citizenship under a treaty and orders no renunciation without one, and the law only says when renunciation is not required. This is an inference: the Court decided on keeping the citizenship of BiH (old čl. 17 and 39 of the law), above all for people who had it from birth, not on naturalisation. Read literally as a ban without a treaty, tač. d would collide with the law (control conflict_if_ban)."
   },
   {
     "id": "BIH-3746",
@@ -199526,9 +199531,13 @@
         "quote": "Upravni odbor Centralne banke Bosne i Hercegovine će se sastojati od pet lica koja imenuje Predsjedništvo na period od 6 godina."
       }
     ],
-    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the Presidency appoint a successor for two years; the Constitution knows only appointments for six. One appointment has one length. The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act; that does not settle the pair. Doubt: the Constitution does not speak of vacancies, and 'na period od 6 godina' can be read as the regular term, with replacement left to the law under st. 1.",
+    "explanation": "Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the successor's term end with the predecessor's, after two years; the Constitution has the Presidency appoint the five members for six. One appointment has one length. Proved (MH-2475, `conflict`; `every_early_vacancy`: every seat that falls vacant during a term). The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act and the norm to apply (`constitution_prevails`); that does not settle the pair. Main doubt: the Constitution does not speak of replacements, and 'na period od 6 godina' can be read as the regular term only, which would keep the staggered terms; then nothing collides (`no_conflict_if_regular_term_only`). Against it: the sentence covers all five persons, čl. VII st. 1 leaves to the Parliamentary Assembly the bank's powers, not the terms, and where the Constitution leaves a vacancy to a law it says so (čl. V st. 1 tač. a, Presidency). The constitutional text is a translation of the English original. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
     "found_in": "MH-2357",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3746",
+      "theorem": "BihLaw.Findings.Bih3746.conflict"
+    }
   },
   {
     "id": "BIH-3747",
@@ -199557,9 +199566,13 @@
         "quote": "U Domu naroda ne može vršiti funkciju delegata ni jedan zastupnik u Zastupničkom domu niti vijećnik općinskog vijeća."
       }
     ],
-    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the elected person, and the election commission that ends incompatible mandates. Witness: a delegate elected from a cantonal assembly wins a seat in a municipal council at the next local elections, gives up the cantonal seat and keeps the other two. The council seat is won directly and the House of Peoples seat indirectly, so the state law allows the pair; the Constitution forbids it. The exception 'ako ovim zakonom nije drugačije regulirano' covers only the election law, whose special rule for delegates (čl. 1.8 st. 2, 3) concerns the House of Peoples of BiH. Čl. 1.10 st. 1 item 8 ends a mandate for incompatibility 'kao što je predviđeno zakonom'. Reading: 'može obavljati najviše' as a permission up to that number. Read only as an upper limit, it leaves room for the stricter federal rule and nothing collides. Amendment CXII changed st. 1 and 3 of čl. IV.A.8, not st. 5.",
+    "explanation": "Addressee: the elected person, and the election commission that ends incompatible mandates. Witness: a cantonal deputy elected delegate wins a seat in a municipal council at the next local elections, gives up the cantonal seat and keeps the other two. The council seat is won directly and the House of Peoples seat indirectly, so the state law allows the pair; the Constitution forbids it. Proved (MH-2475, `conflict`; for a deputy of the House of Representatives, `conflict_deputy`). No provision read ends the delegate's mandate with the cantonal seat (election law čl. 10.18: four years). The exception 'ako ovim zakonom nije drugačije regulirano' covers only the election law, whose special rule for delegates (čl. 1.8 st. 2, 3) concerns the House of Peoples of BiH. Main doubt: 'može obavljati najviše' can be only an upper limit that leaves room for the stricter federal rule; then nothing collides (`no_conflict_if_cap_only`). For the permission: the sentence names this pair as one that may be held, and its reservation is for this law alone; the rules this law then makes (st. 2, 3) take the second mandate away, so they are exceptions only to a permission. That is an inference. Priority: two legal orders, so nothing settles the pair. Amendment CXII (79/22) changed st. 1 and 3 of čl. IV.A.8, not st. 5. The usual pair, delegate and cantonal deputy, is allowed by both. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
     "found_in": "MH-2357",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3747",
+      "theorem": "BihLaw.Findings.Bih3747.conflict"
+    }
   },
   {
     "id": "BIH-3748",
@@ -199686,7 +199699,7 @@
     "title": "Parliament of the Federation that has not adopted the budget by 1 January: both houses are to be dissolved (Ustav Federacije BiH čl. IV.A.16 st. 2) vs the financial year goes on under temporary financing and the budget is to be adopted by 31 March (FBiH Zakon o budžetima čl. 35)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -199717,14 +199730,19 @@
         "quote": "Budžet se mora donijeti najkasnije do 31. marta tekuće godine."
       }
     ],
-    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the President of the Federation and the two houses. Witness: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law treats the same fact as ordinary and tells the same Parliament to adopt the budget within three months. Houses dissolved in January cannot adopt it: early elections take up to 90 days from the dissolution (Izborni zakon BiH čl. 14.3 st. 2) and the houses must then be constituted. Priority: the Constitution is the higher act, which does not settle the pair. Doubts: st. 2 sets no time for the dissolution, so a President who waits until April breaks neither text openly; and a new Parliament elected in time could still meet 31 March.",
+    "explanation": "Addressee: the President of the Federation, the Government and the two houses. Case: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law lets the year go on under temporary financing and wants the budget by 31 March. Early elections are held within 90 days of the dissolution and at least 30 days after they are called (Izborni zakon BiH čl. 14.3 st. 2, 3); the results are confirmed as a rule within 30 days (čl. 5.32 st. 1). The timetable at once is tight, but possible; see the reason for the rejection. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
     "found_in": "MH-2357",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3751",
+      "theorem": "BihLaw.Findings.Bih3751.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-2475): BihLaw.Findings.Bih3751.not_genuine. The duties bind different bodies and can all be met: the President dissolves the houses, the Government pays under temporary financing, and by 31 March the budget is adopted by the houses then in office; čl. 35 st. 10 names no particular ones and čl. 35 does not say that the old houses stay. The Constitution sets no time for the dissolution, so it may follow the adoption (later_dissolution). Even a dissolution on 1 January leaves time, though little: elections 30 days after they are called, 30 days for the results, adoption in March (dissolution_at_once). The rules would collide only if the houses that failed had to adopt the budget themselves after a dissolution at once (conflict_if_same_houses), which the law does not say, or if the election commission held the elections on the last of the 90 days (collide_if_elections_on_last_day), which no rule asks."
   },
   {
     "id": "BIH-3752",
     "title": "Pay of the members of the Federation's Parliament during their term: raised with the yearly base, from 480 KM in 2025 to 540 KM in 2026 (Zakon o plaćama i naknadama čl. 5 st. 1; budget execution laws 2025 čl. 18 st. 2, 2026 čl. 19 st. 2) vs not to be raised or lowered during the term except to follow the cost of living (Ustav Federacije BiH čl. IV.A.14)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_law",
     "status": "candidate",
     "severity": "medium",
@@ -199766,9 +199784,13 @@
         "quote": "Osnovica za obračun plaće u visini od 540 KM i bod za obračun plaće u iznosu od 1,0 primjenjivat će se od 1. januara 2026. godine."
       }
     ],
-    "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the body that pays the members of both houses. Witness: a member elected in October 2022 and paid under čl. 9 of the pay law; the base rises by 12.5 % on 1 January 2026, inside the same term, and the basic pay is the base times the coefficient (čl. 6 st. 1). The Constitution allows only an adjustment to the cost of living. The pay law sets the base by negotiation with the union (čl. 5 st. 3), taking into account budget projections, GDP and consumer prices (st. 4), with no separate rule for elected members. Doubt: whether the rise stays within the cost of living. No price index is in the corpus; if consumer prices rose by as much since the last change of the base, nothing collides in 2026, though the general rule of čl. 5 still allows a larger rise.",
+    "explanation": "Addressee: the body that pays the members of both houses. Witness: a member elected in October 2022 who holds the office professionally and is paid under čl. 9 of the pay law; basic pay is the base times the coefficient 7,80 (čl. 6 st. 1), so 3.744 KM in 2025 and 4.212 KM from 1 January 2026, inside the same term. The Constitution allows only an adjustment to the cost of living. Proved (MH-2475, `conflict`) for a rise of prices of 4,0 %: the limit is then 3.893,76 KM. `collides_iff_2025`: the two collide exactly when prices rose by less than the base, 12,5 %. The figure of 4,0 % is the average rise of consumer prices in Bosnia and Herzegovina in 2025 over 2024 in the yearly bulletin of the Agency for Statistics of BiH (https://bhas.gov.ba/data/Publikacije/Bilteni/2026/PRI_00_2025_TB_1_BS.pdf, read for this issue; not a legal text and not in corpus/); the Federation's own index, which čl. 5 st. 4 of the pay law names, was not read. The pay law sets the base by negotiation with the union (čl. 5 st. 3), taking into account budget projections, GDP and consumer prices (st. 4), with no separate rule for elected members. Doubts: (1) from when prices are compared: if from the start of the term, or to make up for earlier years, the result depends on the base and the prices of 2022, which are not in the corpus (`collides_iff` gives the condition for any base); (2) if the Constitution meant only a rise decided for the members as such, a base for everyone paid under the law would not be one and nothing would collide (`no_conflict_if_members_only`); its words make no such difference. Priority: the Constitution is the higher act, which does not settle the pair. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
     "found_in": "MH-2357",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3752",
+      "theorem": "BihLaw.Findings.Bih3752.conflict"
+    }
   },
   {
     "id": "BIH-3753",

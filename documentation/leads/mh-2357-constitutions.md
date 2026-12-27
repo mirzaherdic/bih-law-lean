@@ -33,6 +33,8 @@ Limits of the texts: UBiH is a translation of the English original. The decision
 | BIH-3754 | IZ čl. 10.13 st. 1 vs Amendment CXIII | duty_conflict | one month or thirty days |
 | BIH-3755 | Constitutional Court procedure law čl. 39 st. 2 vs UF čl. IX.11e | dead_rule | questions from the abolished Human Rights Court |
 
+Decided in MH-2475: BIH-3746, 3747 and 3752 proved once; BIH-3745 and 3751 rejected.
+
 ## Pairs read and dropped
 
 | Pair | Disposition | Reason |

@@ -3,7 +3,7 @@
   "title": "Foreigner naturalised without giving up the earlier citizenship because that is not allowed or cannot reasonably be asked: becomes a dual citizen without a bilateral treaty (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) vs dual citizenship only where a treaty approved by the Parliamentary Assembly exists (Ustav BiH čl. I st. 7 tač. d)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Državljani Bosne i Hercegovine mogu imati državljanstvo druge države, pod uslovom da postoji bilateralni ugovor između Bosne i Hercegovine i te države kojim se to pitanje uređuje"
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the authority that decides on naturalisation, and the new citizen. Witness: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution allows a citizen of BiH a second citizenship only under a treaty, and čl. 4 of the same law repeats that condition. Priority: the Constitution is the higher act, which does not settle the pair. Doubt: čl. I st. 7 says what citizens of BiH may do and leaves the regulation of citizenship to the Parliamentary Assembly; read as aimed only at those who take a second citizenship later, it would not reach this case.",
+  "explanation": "Addressee: the authority that decides on naturalisation, and the new citizen. Case: a foreigner whose state does not let its citizens renounce citizenship and has no treaty with Bosnia and Herzegovina. The law lets that person become a citizen of BiH and keep the other citizenship; the Constitution says that citizens of BiH may have a second citizenship under a treaty, and čl. 4 of the same law repeats it. Whether that is a ban where there is no treaty decided the case: the Constitutional Court's decision U 9/11 speaks against it (see the reason for the rejection). Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3745",
+    "theorem": "BihLaw.Findings.Bih3745.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2475): BihLaw.Findings.Bih3745.not_genuine. The conflict needs čl. I st. 7 tač. d to forbid a second citizenship where no treaty exists. The Constitutional Court of BiH read it otherwise in U 9/11 of 23 September 2011 (https://www.ustavnisud.ba/uploads/odluke/_bs/U-9-11-457661.pdf, read for this issue, not in corpus/): tač. d 'nigdje ne propisuje' that citizens of BiH with another citizenship must give it up if there is no treaty (§ 35), and such conditions do not express the will of the framers (§ 37). So tač. d allows dual citizenship under a treaty and orders no renunciation without one, and the law only says when renunciation is not required. This is an inference: the Court decided on keeping the citizenship of BiH (old čl. 17 and 39 of the law), above all for people who had it from birth, not on naturalisation. Read literally as a ban without a treaty, tač. d would collide with the law (control conflict_if_ban)."
 }

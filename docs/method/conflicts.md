@@ -130,6 +130,15 @@ Decided in MH-2367 (BIH-3337), MH-2375 (BIH-3371 to 3373) and MH-2377 (BIH-3331,
   of the agreements of Aneks I to all persons without discrimination; a finding on the Covenant against a state law needs that norm and its open term (`BihLaw/Findings/Bih3371.lean`, not to be opened in its cross-check).
 - **A duty of an authority to refuse** is met by the authority's duty under the treaty (Ustav BiH čl. II st. 6): a `duty_conflict`. A ban on the person's own act is a `permission_conflict`.
 
+## Constitutions against the laws that carry them out
+
+Decided in MH-2475:
+
+- **Look for the constitutional court's reading of the very clause first.** 'Mogu imati … pod uslovom da' (Constitution of BiH čl. I st. 7 tač. d, dual citizenship under a treaty) reads like a ban without the condition; the Court held in U 9/11,
+  §§ 35 and 37, that it orders nobody to give up the other citizenship (BIH-3745, rejected). Where the judgment decided another case, say so, and prove the literal reading as a control.
+- **A duty with no time and a duty with a date, on different bodies**: write the whole course of events with the times other laws set, and look for one that meets all of them, also if the first duty is due at once (BIH-3751, rejected).
+- **A limit that follows a figure outside the law** (the cost of living): put the figure into the situation and prove for which values the norms collide. A witness may use an official figure that was read; name it, its source, and that it is not in `corpus/` (BIH-3752).
+
 ## Seats and offices kept for the constituent peoples
 
 A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 (BIH-3742 to 3744, each proved once; the RS twin is BIH-3771):

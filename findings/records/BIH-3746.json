@@ -25,7 +25,11 @@
       "quote": "Upravni odbor Centralne banke Bosne i Hercegovine će se sastojati od pet lica koja imenuje Predsjedništvo na period od 6 godina."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the Presidency appoint a successor for two years; the Constitution knows only appointments for six. One appointment has one length. The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act; that does not settle the pair. Doubt: the Constitution does not speak of vacancies, and 'na period od 6 godina' can be read as the regular term, with replacement left to the law under st. 1.",
+  "explanation": "Addressee: the Presidency, which appoints the members. Witness: a member resigns after four years. The law has the successor's term end with the predecessor's, after two years; the Constitution has the Presidency appoint the five members for six. One appointment has one length. Proved (MH-2475, `conflict`; `every_early_vacancy`: every seat that falls vacant during a term). The Governor is chosen from the members, also for six years (Constitution, same paragraph; law čl. 8 st. 2 b), so a replacement member with two years left cannot serve a full term as Governor. Priority: the Constitution is the higher act and the norm to apply (`constitution_prevails`); that does not settle the pair. Main doubt: the Constitution does not speak of replacements, and 'na period od 6 godina' can be read as the regular term only, which would keep the staggered terms; then nothing collides (`no_conflict_if_regular_term_only`). Against it: the sentence covers all five persons, čl. VII st. 1 leaves to the Parliamentary Assembly the bank's powers, not the terms, and where the Constitution leaves a vacancy to a law it says so (čl. V st. 1 tač. a, Presidency). The constitutional text is a translation of the English original. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3746",
+    "theorem": "BihLaw.Findings.Bih3746.conflict"
+  }
 }

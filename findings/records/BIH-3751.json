@@ -3,7 +3,7 @@
   "title": "Parliament of the Federation that has not adopted the budget by 1 January: both houses are to be dissolved (Ustav Federacije BiH čl. IV.A.16 st. 2) vs the financial year goes on under temporary financing and the budget is to be adopted by 31 March (FBiH Zakon o budžetima čl. 35)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Budžet se mora donijeti najkasnije do 31. marta tekuće godine."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the President of the Federation and the two houses. Witness: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law treats the same fact as ordinary and tells the same Parliament to adopt the budget within three months. Houses dissolved in January cannot adopt it: early elections take up to 90 days from the dissolution (Izborni zakon BiH čl. 14.3 st. 2) and the houses must then be constituted. Priority: the Constitution is the higher act, which does not settle the pair. Doubts: st. 2 sets no time for the dissolution, so a President who waits until April breaks neither text openly; and a new Parliament elected in time could still meet 31 March.",
+  "explanation": "Addressee: the President of the Federation, the Government and the two houses. Case: on 1 January there is no budget. The Constitution has the President dissolve both houses because of that fact alone ('raspušta', not 'može raspustiti' as in st. 1). The law lets the year go on under temporary financing and wants the budget by 31 March. Early elections are held within 90 days of the dissolution and at least 30 days after they are called (Izborni zakon BiH čl. 14.3 st. 2, 3); the results are confirmed as a rule within 30 days (čl. 5.32 st. 1). The timetable at once is tight, but possible; see the reason for the rejection. Found in MH-2357 (documentation/leads/mh-2357-constitutions.md).",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3751",
+    "theorem": "BihLaw.Findings.Bih3751.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2475): BihLaw.Findings.Bih3751.not_genuine. The duties bind different bodies and can all be met: the President dissolves the houses, the Government pays under temporary financing, and by 31 March the budget is adopted by the houses then in office; čl. 35 st. 10 names no particular ones and čl. 35 does not say that the old houses stay. The Constitution sets no time for the dissolution, so it may follow the adoption (later_dissolution). Even a dissolution on 1 January leaves time, though little: elections 30 days after they are called, 30 days for the results, adoption in March (dissolution_at_once). The rules would collide only if the houses that failed had to adopt the budget themselves after a dissolution at once (conflict_if_same_houses), which the law does not say, or if the election commission held the elections on the last of the 90 days (collide_if_elections_on_last_day), which no rule asks."
 }
