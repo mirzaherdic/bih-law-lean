@@ -23,6 +23,12 @@ Acts, read in full: `rs/porodicni-zakon` (17/23 with 27/24, 59/24, 20/25, 61/25;
 | BIH-3708 | Brčko čl. 124 st. 3 vs 249 st. 2, 275 st. 1: who decides a dispute on parental care | duty_conflict | medium |
 | BIH-3709 | Brčko čl. 128 st. 1 vs 249 st. 2: who decides on contacts | duty_conflict | medium |
 
+Decided in MH-2458:
+
+- BIH-3700, BIH-3701 and BIH-3707: proved once. No article makes the ceiling of čl. 292 prevail: it limits the amount found after the payer's means were weighed (čl. 285 st. 3), and čl. 287 brings in other means.
+- BIH-3702: rejected. Čl. 94 st. 2 fixes the age (15) for čl. 334 st. 2; without it that age would decide no case.
+- BIH-3703: rejected. Čl. 127 st. 4 a contrario and st. 5 give a birth in the new marriage after the 270 days to the present husband.
+
 ## Leads of the ingest (MH-2319)
 
 | Lead | Outcome |

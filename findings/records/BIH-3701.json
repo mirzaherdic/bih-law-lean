@@ -34,12 +34,16 @@
       "quote": "Notari pred kojima su zaključeni bračni ugovori prije stupanja na snagu ovog zakona dužni su dostaviti te ugovore u elektronskom obliku radi njihovog pohranjivanja u Centralni registar bračnih ugovora."
     }
   ],
-  "explanation": "Two spouses conclude a marriage contract before a notary in 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, which was in 2023. The day had passed before the contract existed. The same holds for every contract concluded after those 60 days, that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force, but those have their own rule in čl. 327 st. 2, which sets no time limit, and st. 3 refers to all contracts of st. 1; (2) a reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant, but the text names the other day; (3) the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "Two spouses conclude a marriage contract before a notary in September 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, 1 September 2023 (čl. 349). The time had run out before the contract existed (defect). The same holds for exactly the contracts concluded after those 60 days (impossible_iff), that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force; then it can be kept (possible_if_only_existing). But those have their own rule in čl. 327 st. 2, which sets no time limit, st. 3 refers to all contracts of st. 1, and no article would then tell the notary to deliver a new contract. (2) A reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant and can be kept (possible_if_from_conclusion), but the text names the other day. (3) Not relied on: the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. The rulebook is not in the corpus. Found in MH-2352, formalized in MH-2458. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
   "found_in": "MH-2352",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "A marriage contract is concluded before a notary three years after the law entered into force.",
     "why_impossible": "The contract must reach the register within 60 days of the law's entry into force; that time had run out before the contract was concluded, and nothing the notary does can keep it."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3701",
+    "theorem": "BihLaw.Findings.Bih3701.defect"
   }
 }

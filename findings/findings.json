@@ -196717,9 +196717,13 @@
         "quote": "Prilikom utvrđivanja mogućnosti lica koje je dužno da daje izdržavanje, sud će uzeti u obzir sva njegova primanja i stvarne mogućnosti da stiče povećanu zaradu, kao i njegove vlastite potrebe i zakonske obaveze po osnovu izdržavanja."
       }
     ],
-    "explanation": "A father of three children earns 80 % of the average net wage. The court must set a fixed monthly amount (čl. 291 st. 1). The floor asks for 3 × 15 % = 45 % of the average wage; the ceiling allows half of his income, 40 % of it. No amount keeps both. In general the two collide whenever the payer's income is below 0,3 × the average wage × the number of persons: 30 % of the average wage for one child, 60 % for two, 90 % for three. Neither limit is made subject to the other, and both are in one sentence, so neither is the special or the later rule. Doubts: (1) the ceiling may be meant to prevail, because čl. 285 st. 3 has the court weigh the payer's means and own needs and čl. 287 sends a child whose parents cannot cover its needs to the guardianship authority; the text of čl. 292 does not say so; (2) the floor may be meant for one payer or for both parents together; the words 'iznos izdržavanja … za svako izdržavano lice' name no share. The figure of the average wage is not in the law; the collision depends only on the ratio. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+    "explanation": "A father of three children earns 80 % of the average net wage. The court must set a fixed monthly amount (čl. 291 st. 1). The floor asks for 3 × 15 % = 45 % of the average wage; the ceiling allows half of his income, 40 % of it. No amounts keep both (conflict). In general the two collide whenever the payer's income is below 0,3 × the average wage × the number of persons: 30 % of the average wage for one child, 60 % for two, 90 % for three (collide_of_low_income); at an income equal to the average wage three children can be provided for within both limits (no_collision_at_average_wage). Both limits stand in one sentence and bind every award, so neither is the special or the later rule. Doubts: (1) the ceiling may be meant to prevail, because the payer's means and own needs count (čl. 10 st. 2, 265 st. 1, 285 st. 3) and čl. 287 brings in the guardianship authority when both parents together cannot cover the child's needs. If the floor gave way there, nothing would collide (no_collision_if_floor_gives_way). The text does not say so: čl. 292 limits the amount 'određen u skladu sa odredbama ovog zakona', so after those means were weighed, and čl. 287 says nothing on the amount the payer owes. (2) The floor may be meant for what a person gets from all payers together. Then nothing collides while the other parent can add the rest (shared_met_if_other_can_pay), but the conflict stays where nobody else can pay, as when the other parent has died (conflict_if_shared). Whether maintenance is due at all is decided by other articles; where none is set, čl. 292 does not apply. The figure of the average wage is not in the law; the collision depends only on the ratio. How the courts apply čl. 292 was not checked. Found in MH-2352, formalized in MH-2458. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
     "found_in": "MH-2352",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3700",
+      "theorem": "BihLaw.Findings.Bih3700.conflict"
+    }
   },
   {
     "id": "BIH-3701",
@@ -196757,13 +196761,17 @@
         "quote": "Notari pred kojima su zaključeni bračni ugovori prije stupanja na snagu ovog zakona dužni su dostaviti te ugovore u elektronskom obliku radi njihovog pohranjivanja u Centralni registar bračnih ugovora."
       }
     ],
-    "explanation": "Two spouses conclude a marriage contract before a notary in 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, which was in 2023. The day had passed before the contract existed. The same holds for every contract concluded after those 60 days, that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force, but those have their own rule in čl. 327 st. 2, which sets no time limit, and st. 3 refers to all contracts of st. 1; (2) a reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant, but the text names the other day; (3) the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+    "explanation": "Two spouses conclude a marriage contract before a notary in September 2026. By čl. 316 st. 1 marriage contracts are kept in the Central Register, and st. 3 obliges the notary before whom 'the contract of st. 1' was concluded to deliver it within 60 days of the day the law entered into force, 1 September 2023 (čl. 349). The time had run out before the contract existed (defect). The same holds for exactly the contracts concluded after those 60 days (impossible_iff), that is for the normal case the article regulates. Doubts: (1) st. 3 may be meant only for contracts that existed when the law entered into force; then it can be kept (possible_if_only_existing). But those have their own rule in čl. 327 st. 2, which sets no time limit, st. 3 refers to all contracts of st. 1, and no article would then tell the notary to deliver a new contract. (2) A reader may correct the words to '60 days from the conclusion of the contract', which is probably what was meant and can be kept (possible_if_from_conclusion), but the text names the other day. (3) Not relied on: the minister had six months for the rulebook on the register (čl. 347 st. 2 tač. 2), so even for the first contracts the register could lack its rules during the 60 days. The rulebook is not in the corpus. Found in MH-2352, formalized in MH-2458. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
     "found_in": "MH-2352",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "A marriage contract is concluded before a notary three years after the law entered into force.",
       "why_impossible": "The contract must reach the register within 60 days of the law's entry into force; that time had run out before the contract was concluded, and nothing the notary does can keep it."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3701",
+      "theorem": "BihLaw.Findings.Bih3701.defect"
     }
   },
   {
@@ -196771,7 +196779,7 @@
     "title": "Child of 14 who disposes of property earned by own work: alone (RS Porodični zakon čl. 334 st. 2) vs only with the consent of the parents or guardian (čl. 94 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -196802,16 +196810,21 @@
         "quote": "Dijete koje je navršilo 15 godina života može preduzimati pravne poslove kojima upravlja i raspolaže svojom imovinom koju je steklo sopstvenim radom, pri čemu je dužno doprinositi za svoje izdržavanje, vaspitanje i obrazovanje."
       }
     ],
-    "explanation": "A girl of 14 has earned a fee for a role in a film and sells the camera she bought with it. Čl. 334 st. 2 lets a child manage and dispose of property earned by own work alone and names no age. Čl. 94 st. 1 gives a child of 14 only purely beneficial, neutral and minor transactions; all others need the consent of the parents. Čl. 94 st. 2 frees earned property from that consent, but only from the age of 15. Neither rule contains the other: čl. 334 covers one kind of property at any age, čl. 94 st. 1 every transaction from 14. Doubts: (1) čl. 94 st. 2 can be read as the rule that fixes the age for čl. 334 st. 2; then nothing collides, but čl. 334 does not refer to it; (2) čl. 334 may be held special by its subject; (3) the case is rare, because čl. 94 st. 2 and 267 st. 1 suppose work from 15. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+    "explanation": "A girl of 14 has earned a fee for a role in a film and sells the camera she bought with it. Čl. 334 st. 2 lets a child manage and dispose of property earned by own work alone and names no age. Čl. 94 st. 1 gives a child of 14 only purely beneficial, neutral and minor transactions; all others need the consent of the parents. Čl. 94 st. 2 frees earned property from that consent, but only from the age of 15. Rejected in MH-2458: čl. 94 st. 2 is the rule on the age for both (rejected_reason), so the girl needs the consent. Found in MH-2352. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
     "found_in": "MH-2352",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3702",
+      "theorem": "BihLaw.Findings.Bih3702.not_genuine"
+    },
+    "rejected_reason": "No conflict, proved in Lean (MH-2458): BihLaw.Findings.Bih3702.not_genuine (no_collision). Čl. 94 st. 2 fixes the age for čl. 334 st. 2: both speak of a child managing and disposing of what it earned by its own work, and čl. 94, the article on the child's legal capacity, lets it do so by legal transactions from 15. Čl. 334 says whose business that property is, the child's and not the parents' (st. 3 'osim one koju je maloljetnik stekao svojim radom'). If čl. 334 st. 2 freed such transactions at any age, the age in čl. 94 st. 2 would decide no case (age_idle_if_alone) and a child of six could sell its property alone. With the age, čl. 334 st. 2 keeps a use for younger children, keeping and using what they earned (keeps_use). Čl. 237 st. 2 and 267 st. 1 have the same age for earnings. This is an inference, not a clause: čl. 334 does not refer to čl. 94. Read alone it would collide with čl. 94 st. 1 at the age of 14 (conflict_if_alone)."
   },
   {
     "id": "BIH-3703",
     "title": "Child born in the mother's new marriage 270 to 300 days after her previous marriage ended: father is the present husband as well as the former one (RS Porodični zakon čl. 127 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -196842,9 +196855,14 @@
         "quote": "Ako je dijete rođeno u kasnijem braku majke, ali prije isteka roka od 270 dana po prestanku njenog prethodnog braka, ocem će se smatrati muž majke iz prethodnog braka, osim ako muž majke iz kasnijeg braka sa njenim pristankom prizna dijete za svoje."
       }
     ],
-    "explanation": "A woman is divorced, marries again at once and gives birth 285 days after the end of the first marriage. The child is born 'u braku', so čl. 127 st. 2 presumes the present husband to be the father; it is also born 'u periodu do 300 dana po prestanku braka', so the same paragraph presumes the husband of that marriage. St. 4 settles the overlap for the former husband, but only for births before 270 days. For days 270 to 300 no provision chooses, though the registrar must enter one father. Doubts: (1) st. 4 read a contrario gives the child to the present husband from day 270 on; this is a natural way out, but the text does not state it; (2) the 300 days may be read as meant only for a mother who has not married again. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+    "explanation": "A woman is divorced, marries again at once and gives birth 285 days after the end of the first marriage. The child is born 'u braku', so čl. 127 st. 2 presumes the present husband to be the father; it is also born 'u periodu do 300 dana po prestanku braka', so the same paragraph by its words presumes the husband of that marriage. St. 4 settles the overlap for the former husband, but only for births before the 270 days have run out. Rejected in MH-2458: from then on the present husband is the father, as st. 4 a contrario and st. 5 show (rejected_reason). Found in MH-2352. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
     "found_in": "MH-2352",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3703",
+      "theorem": "BihLaw.Findings.Bih3703.not_genuine"
+    },
+    "rejected_reason": "No conflict, proved in Lean (MH-2458): BihLaw.Findings.Bih3703.not_genuine (no_collision). Čl. 127 st. 4 and 5 divide the births in a later marriage between the two husbands. St. 4 gives those of the first 270 days to the former husband ('ali prije isteka roka od 270 dana') and so leaves the later ones to the present husband; if the former husband's presumption of st. 2 went on until day 300 beside a new marriage, the limit of 270 days would decide nothing. St. 5 confirms it: the present husband can contest 'svoje očinstvo' only where he counts as the father, and only then does the former husband take his place. So nobody has two fathers, and up to day 300 nobody is without one (one_father). This is an inference (st. 4 a contrario), not a clause. The two limbs of st. 2 read alone would collide (conflict_if_alone)."
   },
   {
     "id": "BIH-3704",
@@ -197020,7 +197038,7 @@
         "quote": "Imovina koju su vanbračni partneri stekli radom u vanbračnoj zajednici koja ispunjava uslove iz člana 5 ovog zakona smatra se njihovom vanbračnom tekovinom."
       }
     ],
-    "explanation": "The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one. Maintenance (čl. 209) and property (čl. 240) depend on it. Doubts: (1) if the inner words mean any factual union, neither qualifies and the definition is determined; (2) the union that met the conditions first may bar the later one, but čl. 5 does not say so; (3) a court may hold that two such relations at once are no 'zajednica života'. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+    "explanation": "The Brčko counterpart of BIH-2101. A man has for more than three years lived in a community of life with two unmarried women, in two households, without children. If his union with the first is a 'vanbračna zajednica' in the sense of the law, he is in one with another person, so the second is not; and the other way round. Both answers satisfy čl. 5 st. 1 and it does not pick one (defect), and there is no least meaning (no_least). Maintenance (čl. 209) and property (čl. 240) depend on it. The proof rests on the reading that the inner 'vanbračnoj zajednici' has the sense čl. 5 defines 'u smislu ovog zakona'. Other readings: (1) any factual union with another person bars the union: then neither qualifies and the definition is determined (factual_determined). (2) The union that met the conditions first bars the later one, as a marriage does by čl. 21. This is a natural way out and čl. 212 ('zasnuje novu vanbračnu zajednicu') may support it, but čl. 5 does not state it; it would decide every case except two unions that met the conditions on the same day (earlier_decides, earlier_tie). (3) A court may hold that two such relations at once are no 'zajednica života'; the text does not say so. The words 'ako nemaju djecu', which FBiH čl. 3 lacks, are read with 'zajedničko dijete': three years, or a common child; the witness has no children, so nothing rests on it. The module takes the situations and meanings of Bih2101 with this law's source and words. Text: 23/07, no amending act found. Found in MH-2352, formalized in MH-2458 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
     "found_in": "MH-2352",
     "found_at": "2026-12-26",
     "defect": {
@@ -197030,7 +197048,11 @@
       ],
       "failure": "indeterminate",
       "why": "With two unions that each last three years, 'the first is one and the second is not' and 'the second is one and the first is not' both satisfy čl. 5 st. 1; no rule of the act chooses between them.",
-      "reading": "'Vanbračnoj zajednici s drugim licima' inside čl. 5 st. 1 is taken in the sense čl. 5 itself defines ('u smislu ovog zakona')."
+      "reading": "'Vanbračnoj zajednici s drugim licima' inside čl. 5 st. 1 is taken in the sense čl. 5 itself defines ('u smislu ovog zakona'). The definition refers to itself through a negation, so there is no least meaning to fall back on: making neither union one fails, because each then meets every condition."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3707",
+      "theorem": "BihLaw.Findings.Bih3707.defect"
     }
   },
   {

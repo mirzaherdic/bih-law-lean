@@ -3,7 +3,7 @@
   "title": "Child born in the mother's new marriage 270 to 300 days after her previous marriage ended: father is the present husband as well as the former one (RS Porodični zakon čl. 127 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Ako je dijete rođeno u kasnijem braku majke, ali prije isteka roka od 270 dana po prestanku njenog prethodnog braka, ocem će se smatrati muž majke iz prethodnog braka, osim ako muž majke iz kasnijeg braka sa njenim pristankom prizna dijete za svoje."
     }
   ],
-  "explanation": "A woman is divorced, marries again at once and gives birth 285 days after the end of the first marriage. The child is born 'u braku', so čl. 127 st. 2 presumes the present husband to be the father; it is also born 'u periodu do 300 dana po prestanku braka', so the same paragraph presumes the husband of that marriage. St. 4 settles the overlap for the former husband, but only for births before 270 days. For days 270 to 300 no provision chooses, though the registrar must enter one father. Doubts: (1) st. 4 read a contrario gives the child to the present husband from day 270 on; this is a natural way out, but the text does not state it; (2) the 300 days may be read as meant only for a mother who has not married again. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "A woman is divorced, marries again at once and gives birth 285 days after the end of the first marriage. The child is born 'u braku', so čl. 127 st. 2 presumes the present husband to be the father; it is also born 'u periodu do 300 dana po prestanku braka', so the same paragraph by its words presumes the husband of that marriage. St. 4 settles the overlap for the former husband, but only for births before the 270 days have run out. Rejected in MH-2458: from then on the present husband is the father, as st. 4 a contrario and st. 5 show (rejected_reason). Found in MH-2352. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
   "found_in": "MH-2352",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3703",
+    "theorem": "BihLaw.Findings.Bih3703.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-2458): BihLaw.Findings.Bih3703.not_genuine (no_collision). Čl. 127 st. 4 and 5 divide the births in a later marriage between the two husbands. St. 4 gives those of the first 270 days to the former husband ('ali prije isteka roka od 270 dana') and so leaves the later ones to the present husband; if the former husband's presumption of st. 2 went on until day 300 beside a new marriage, the limit of 270 days would decide nothing. St. 5 confirms it: the present husband can contest 'svoje očinstvo' only where he counts as the father, and only then does the former husband take his place. So nobody has two fathers, and up to day 300 nobody is without one (one_father). This is an inference (st. 4 a contrario), not a clause. The two limbs of st. 2 read alone would collide (conflict_if_alone)."
 }

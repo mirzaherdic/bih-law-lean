@@ -3,7 +3,7 @@
   "title": "Child of 14 who disposes of property earned by own work: alone (RS Porodični zakon čl. 334 st. 2) vs only with the consent of the parents or guardian (čl. 94 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Dijete koje je navršilo 15 godina života može preduzimati pravne poslove kojima upravlja i raspolaže svojom imovinom koju je steklo sopstvenim radom, pri čemu je dužno doprinositi za svoje izdržavanje, vaspitanje i obrazovanje."
     }
   ],
-  "explanation": "A girl of 14 has earned a fee for a role in a film and sells the camera she bought with it. Čl. 334 st. 2 lets a child manage and dispose of property earned by own work alone and names no age. Čl. 94 st. 1 gives a child of 14 only purely beneficial, neutral and minor transactions; all others need the consent of the parents. Čl. 94 st. 2 frees earned property from that consent, but only from the age of 15. Neither rule contains the other: čl. 334 covers one kind of property at any age, čl. 94 st. 1 every transaction from 14. Doubts: (1) čl. 94 st. 2 can be read as the rule that fixes the age for čl. 334 st. 2; then nothing collides, but čl. 334 does not refer to it; (2) čl. 334 may be held special by its subject; (3) the case is rare, because čl. 94 st. 2 and 267 st. 1 suppose work from 15. Found in MH-2352 (documentation/leads/mh-2352-family-codes-rs-brcko.md).",
+  "explanation": "A girl of 14 has earned a fee for a role in a film and sells the camera she bought with it. Čl. 334 st. 2 lets a child manage and dispose of property earned by own work alone and names no age. Čl. 94 st. 1 gives a child of 14 only purely beneficial, neutral and minor transactions; all others need the consent of the parents. Čl. 94 st. 2 frees earned property from that consent, but only from the age of 15. Rejected in MH-2458: čl. 94 st. 2 is the rule on the age for both (rejected_reason), so the girl needs the consent. Found in MH-2352. Text: corpus/rs/porodicni-zakon (17/23 with 27/24 and 61/25 applied; no official consolidated text). Record: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
   "found_in": "MH-2352",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3702",
+    "theorem": "BihLaw.Findings.Bih3702.not_genuine"
+  },
+  "rejected_reason": "No conflict, proved in Lean (MH-2458): BihLaw.Findings.Bih3702.not_genuine (no_collision). Čl. 94 st. 2 fixes the age for čl. 334 st. 2: both speak of a child managing and disposing of what it earned by its own work, and čl. 94, the article on the child's legal capacity, lets it do so by legal transactions from 15. Čl. 334 says whose business that property is, the child's and not the parents' (st. 3 'osim one koju je maloljetnik stekao svojim radom'). If čl. 334 st. 2 freed such transactions at any age, the age in čl. 94 st. 2 would decide no case (age_idle_if_alone) and a child of six could sell its property alone. With the age, čl. 334 st. 2 keeps a use for younger children, keeping and using what they earned (keeps_use). Čl. 237 st. 2 and 267 st. 1 have the same age for earnings. This is an inference, not a clause: čl. 334 does not refer to čl. 94. Read alone it would collide with čl. 94 st. 1 at the age of 14 (conflict_if_alone)."
 }
