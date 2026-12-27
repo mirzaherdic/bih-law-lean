@@ -1,0 +1,274 @@
+# Norms of the Brčko District law on the registration of business entities (11/20), written by hand after reading each article (MH-81).
+# '= n m': čl. n takes over the lines of čl. m of fbih.txt; the lines after it replace those with the same cite, 'cite | !' removes them (registration_norms.py).
+1 | d | LAW | governs, in accordance with the state framework law (Okvirni zakon), terms, the principles, subjects and object of registration, the keeping and content of the Register, costs, the mandatory data on registered entities, the registration of parts of an entity and of subsidiaries, changes of data and status changes, registration documents, the application and its procedure, the reservation of a firm, electronic registration, the registration decision, the one-stop shop and mandatory notices, the time limit for the decision, the establishment of the Register and the application and entry into force of the Law | | | | Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini
+2..a | d | REG | is the database holding the data and documents on the entities obliged to register under this Law; it consists of the main book and the collection of documents
+2..b | d | C | is the court competent for registration and designated as such by the special Zakon o sudovima Brčko distrikta BiH | | | | Zakon o sudovima Brčko distrikta BiH
+2..c | d | RC | is the court competent for the entry of the entity, determined by the entity's seat
+2..d | d | one-stop shop (jednošalterski sistem) | is the system of services to applicants at a single physical or virtual place for registration with the competent registration court, assignment of the unique identification number and registration with the tax authority, classification by activity, and entry in the registers of customs payers and indirect taxpayers | the entry in the customs and indirect tax registers: if the technical and organisational possibilities exist
+2..e | d | BOOK | is the public part of the Register with the data on entities prescribed by this Law, kept in electronic and printed form | | | Glavna knjiga Registra - javni...štampanom obliku
+2..e | c | RC | keeps the main book | | | Glavnu knjigu Registra vodi
+2..f | d | DOCS | is the part of the Register with the documents on the basis of which data were entered in the main book, other evidence delivered or drawn up in the entry procedure, and the decisions made in it
+2..g | d | single database of the Register (jedinstvena baza registra) | is the part of the single information system that serves as the central place for storing register, record and statistical data and the documents and other acts stored electronically in the collection of documents
+2..h | d | E | is a business entity, that is an entity whose entry is mandatory under this Law; and entities whose entry is laid down by other, special laws of Brčko District
+2..i | d | entity's identification number (matični broj subjekta upisa, MBS) | is the record identification number the competent registration court assigns to each entity at entry; it is unique, unchangeable and unrepeatable
+2..j | d | unique identification number (jedinstveni identifikacioni broj, JIB) | is the unique numerical mark of a taxpayer, assigned by the Tax Administration of Brčko District
+2..k | d | entry in the Register (upis u Registar) | is registration: every entry or change of one or more data significant for legal transactions in the main book
+2..l | d | electronic registration (elektronska registracija) | is the provision of services at a single virtual place for registration with the competent registration court, by technical methods with qualified electronic certificates that identify the applicant and validly sign electronic documents
+2..m | d | electronic application form (elektronski obrazac prijave) | is a form created and shown by web technology with content identical to that prescribed for the printed form
+2..n | d | JIS | is the system for electronic communication and exchange of data between the participants of the registration procedure and the competent authorities within the one-stop shop; it holds the single database of the business entities registered under this Law
+2..o | d | deletion from the Register (brisanje iz Registra) | is every input that means the end of the entity or the end of validity of a single datum entered in the main book for it
+2..p | d | PART | is the person who initiated the registration procedure, the person whose rights and legal interests are decided in it, and the competent authority | | | Učesnik u postupku registracije...nadležni organ.
+2..p | d | proposer (predlagač) | is the entity or another person on whose proposal the procedure for entry in the court register is started; the opponent of the proposer is the entity against which the request in the proposal is pursued | | | Predlagač u smislu
+2..r | d | AP | is the participant who initiated the registration procedure: the founder submitting the application, or a person authorised to submit it by the founding act, a general or special power of attorney issued under the law or another legal basis
+2..s | d | applicant in the electronic registration procedure (podnosilac prijave u postupku elektronske registracije) | is an applicant registered in the electronic registration system who has a method of authentication and electronic signing and a user account
+2..t | d | user account (korisnički nalog) | is the set of data identifying each applicant in the electronic registration procedure, entered by the applicant on registering in the JIS, which enables the exchange of information with the system and the sending and receipt of electronic documents
+2..u | d | method of authentication (metod autentikacije) | is the method of establishing the identity of participants in electronic registration and of electronic signing: the user's qualified electronic certificate, used to log in and issued by a qualified certification body under the rules on electronic signatures and documents
+2..v | d | extract from the Register (izvod iz Registra) | is a public document in written or electronic form issued in the prescribed way with the current data (current extract), or the current and earlier data (historical extract), held in the main book for an entity | at the request of an interested person
+3..a | o | business entity (poslovni subjekt) | register with the competent registration court before starting the business activity it intends to carry out | defined as such by this Law and special laws of Brčko District
+3..b | d | LAW | the registration procedure is laid down by this Law
+3..c | d | LAW | the procedure of entry in the register of business entities in Brčko District is urgent
+3..d | x | RC | refuse an application that is duly submitted and documented | the application is duly submitted and documented | | nadležni registarski sud ne može...prijavu
+3..d | o | RC | proceed ex officio on the application once received | | | po prijemu prijave
+3..e | o | registration forms (registarski obrasci) | have the mandatory printed form or the form of an electronic document, whose content and appearance are laid down by čl. 49
+3..f | o | RC | deal with the applications received in the order of their receipt
+3..g | d | entry in the Register (upis u Registar) | makes the factual circumstances about the entity legal ones: with the entry certain rights are constituted, and the effect of registration towards third parties | from the moment of entry
+3..h | d | LAW | the registration of business entities is laid down uniformly
+3..i | p | ANY | inspect the data entered in the main book and the public data of the collection of documents, and request an extract or a transcript of public data from the main book | without proving a legal interest; except documents for which the law limits the principle of publicity; unless the law prescribes that a legal interest must be proved for an extract from the collection of documents
+4.1 | d | LAW | the entities whose entry is mandatory are all forms of companies and their affiliation, public enterprises, enterprises with public powers, institutions (ustanove), public corporations, entrepreneurs, business associations, cooperatives, cooperative unions and other entities set by special laws
+4.2 | d | LAW | its provisions apply accordingly to entities not founded as business entities, that is not founded to make a profit by a registered activity, and to legal persons, institutions and other forms of organisation whose entry in the court register is laid down by a special law
+= 5 7
+5.1 | o | C | enter in the Register the founding and deletion of an entity, the founding or deletion of a part of an entity (branch or business unit), all status changes including changes of form, the data on affiliated companies, the data on the entity significant for legal transactions and their change, data on its end, bankruptcy or liquidation, data on the start of a deletion procedure and other data laid down by this Law and special laws of {T} | the text names no actor (passive)
+5.2 | o | C | enter in the Register the ban on carrying out an activity, interim measures and notes on decisions made under special regulations | the ban: on the basis of a final decision of the competent authority; the text names no actor (passive)
+= 6 8
+6.1 | c | C | the court designated by the law governing the organisation and jurisdiction of courts in Brčko District keeps the Register
+6.6 | o | RC | keep and maintain the main book and the collection of documents orderly and up to date, and ensure adequate conditions for storing them
+6.8 | o | RC | notify the registration court and the authorities of čl. 79, in the area where the branch or business unit is located, of the entry of the branch or business unit of paragraph 7
+6.9 | o | JC; RC | carry out measures securing and protecting the storage of data, and measures of maintaining and checking the correct operation of the JIS
+6.10 | c | C | is competent for ensuring the staff, technical and organisational conditions for the JIS, the accurate and up-to-date storage of data in the single database and the orderly implementation of security measures
+= 7 9
+= 8 10
+8.6 | o | C | keep the main book so that the data entered in the registration court are processed and stored in the single database | the text names no actor (passive)
+8.8 | o | C | keep the collection of documents in printed form | the text names no actor (passive) | | Zbirka isprava registra...štampanom
+8.8 | p | C | keep the collection of documents in electronic form too | the text names no actor (passive) | | a može i u elektronskom obliku
+8.8 | o | C | link the electronic collection of documents into the single database | the text names no actor (passive) | | Zbirka isprava u elektronskom obliku
+8.10 | o | JC | prescribe by rulebook the keeping of the Register, securing, using and storing its data, keeping the collection of documents in electronic form and converting printed documents into electronic form
+= 9 10a
+9.1 | d | website of the Register (internetska stranica Registra) | is an integral part of the JIS through which the public data of the main book can be searched and inspected, and the content of entries made and the decisions that a law or decision of the registration court orders to be published in the way of entries are published
+9.3 | o | C | keep the data from public announcements published on the website available for searching for at least a year | the text names no actor (passive) | duration_years_min=1
+= 10 11
+= 11 12
+= 12 13
+12..h | o | RC | enter in the main book, as general data on the entity, the name, number and date of the founding act
+12..o | o | RC | enter in the main book, as general data on the entity, the entity's activity with the codes of the classification of activities in force
+= 13 14
+= 14 15
+14.1.a | o | RC | enter in the Register the firm and seat of the branch or business unit | a branch or business unit of the entity is registered; the text names no actor (passive)
+14.1.b | o | RC | enter in the Register the activity of the branch or business unit | a branch or business unit of the entity is registered; the text names no actor (passive)
+14.1.c | o | RC | enter in the Register the name, number and date of the act founding the branch or business unit | a branch or business unit of the entity is registered; the text names no actor (passive)
+14.1.d | o | RC | enter in the Register the name and surname of the person authorised to represent the branch or business unit | a branch or business unit of the entity is registered; the text names no actor (passive)
+14.2 | o | RC | enter the branch or business unit in the main book of the Register of the founder of the part or business unit | the text names no actor (passive)
+= 15 16
+15 | o | RC | enter the link between the companies in the main book, the extracts and the registration decision of the majority company, by entering the MBS of the subsidiary beside the data of the majority company, and the MBS of the majority company beside the data of the subsidiary | a subsidiary (supsidijarno društvo) is registered | | Prilikom registracije
+= 16 17
+= 17 18
+= 18 19
+= 19 20
+= 20 21
+21.1.@ | o | C | request, to establish and verify the general and special data entered when an entity is founded or data significant for legal transactions change, $ | depending on the object of entry
+- a the identity card, travel document or extract from the appropriate register establishing the identity of the founder, a foreign or domestic natural or legal person
+- b the identity card, travel document or appropriate report to the internal affairs authority establishing the identity of the applicant, a domestic or foreign natural person
+- c the identity card or travel document establishing the identity of the person authorised to represent the entity, and that person's certified signature
+- d the founding act or act changing the general data significant for legal transactions of an entity already founded or registered, with certified signatures of the authorised persons
+- e the statute of the business entity
+- f the decision appointing the person authorised to represent in domestic and foreign trade | the person is not appointed by the founding act
+- g the bank's confirmation that the deposited money contributions were paid to a temporary account, showing the capital paid in in money
+- h proof of the means of security for the unpaid amount of the money part of the founding contribution | a single-member capital company
+- i an extract from the appropriate public register establishing ownership of the contribution in things and rights, or the application to that register, and the finding of an authorised court expert establishing their value
+- j the appropriate approval of the Securities Commission and the Securities Register of Brčko District | a special law prescribes it
+- k proof of the means of security for the part of the non-money contribution not brought in | a single-member capital company
+- l the statement that the conditions for carrying out the activity are met in accordance with a special law
+21.1 | o | C | request the approval of the competent authority, as a condition for entry in the Register, provided for by čl. 46 (the second item printed 'i)') | depending on the object of entry | | odobrenje nadležnog organa kao uslov
+21.2 | d | LAW | paragraph 1 items a), b) and c) apply to the entry of the founding of all forms of companies and of changes of the data proved by those documents | unless this Law expressly excludes its application | | | čl. 21 st. 1 tač. a; čl. 21 st. 1 tač. b; čl. 21 st. 1 tač. c
+21.3 | o | AP | hand in the certified signature of the person authorised to represent the entity being entered on the application form intended for the court | the text names no actor (passive)
+= 22 23
+22.1.a | o | AP | attach to the application for entry of the founding of a joint-stock company, besides the others, the documents laid down by čl. 21 st. 1 items a), b) and c)
+22.1.b | o | AP | attach to the application for entry of the founding of a joint-stock company, besides the others, the founding act
+22.1.c | o | AP | attach to the application for entry of the founding of a joint-stock company, besides the others, the statute
+22.1.d | o | AP | attach to the application for entry of the founding of a joint-stock company, besides the others, the approval of the competent authority (Securities Commission, Securities Register) | a special regulation provides for it
+22.1.e | o | AP | attach to the application for entry of the founding of a joint-stock company, besides the others, the documents laid down by čl. 21 st. 1 item i)
+= 23 24
+23.1.@ | o | AP | attach to the application for entry of the founding of a bank, besides the others, $
+- a the documents laid down by čl. 21 st. 1 items a), b) and c)
+- b the act founding the bank
+- c the statute of the bank
+- d the decision of the Banking Agency of Republika Srpska or of the Federation issuing the operating licence and its consent to the founding act and statute, or the documents provided for by other laws of Brčko District
+- e proof that the money was paid to a temporary account at a bank
+- f the act appointing the director or acting director
+- g the certified signature of the person authorised to represent
+- h proof that the founders put the non-money means at the bank's disposal
+23.2 | d | LAW | čl. 14 applies accordingly to the entry of a branch or business unit of a bank
+= 24 25
+24.1.a | o | AP | attach to the application for entry of the founding of a joint-stock insurance company the documents laid down by čl. 21 st. 1 items a), b) and c)
+24.1.b | o | AP | attach to the application for entry of the founding of a joint-stock insurance company the founding act
+24.1.c | o | AP | attach to the application for entry of the founding of a joint-stock insurance company the statute of the company
+24.1.d | o | AP | attach to the application for entry of the founding of a joint-stock insurance company the competent authority's licence for the company's work, or other documents laid down by laws of Brčko District
+24.2 | d | LAW | čl. 14 applies accordingly to the entry of a branch or business unit of a joint-stock insurance company
+= 25 26
+25.1.a | o | AP | attach to the application for entry of the founding of a limited liability company the documents laid down by čl. 21 st. 1 items a), b) and c)
+25.1.b | o | AP | attach to the application for entry of the founding of a limited liability company the founding act
+25.1.c | o | AP | attach to the application for entry of the founding of a limited liability company the bank's confirmation that the capital in money was paid in, or proof of the money value of the things and rights brought into the company | the capital is paid in or brought in before the founding
+25.1.f | o | AP | attach to the application for entry of the founding of a limited liability company the statement that the conditions for carrying out the activity are met in accordance with a special law
+= 26 27
+26..a | o | AP | attach to the application for entry of the founding of a company with unlimited joint liability or a limited partnership the founding act
+27.@ | o | AP | attach to the application for entry in the register of entrepreneurs $
+- a the documents laid down by čl. 21 st. 1 items a), b) and c)
+- b the founding act
+- c the entrepreneur's certified signature
+- d the statement that the conditions for carrying out the activity are met in accordance with a special law
+= 28 28
+28.2 | d | LAW | čl. 21 st. 1 item a) does not apply to the entry of the founding of a public enterprise
+28.3 | o | E | apply for the entry of the change of ownership, within the time laid down by law, attaching, depending on the form of organisation, the competent authority's decision on the change of form, the decision of the Privatisation Office of Brčko District approving the entry of the completed privatisation of state capital, the sale contract and other documents in accordance with the law | a completed privatisation is applied for entry
+= 29 29
+29..a | o | AP | attach to the application for entry of the founding of an enterprise with public powers the documents laid down by čl. 21 st. 1 items a), b) and c)
+= 30 30
+30 | o | AP | attach to the application for entry of the founding of a business association the founding contract, proof of payment of the basic capital in money and proof that things and rights were put at the association's disposal under the contract, the decision appointing its representative and the representative's certified signature
+= 31 31
+= 32 32
+= 33 33
+33 | o | AP | deliver an act on the amendments of the data | a change of data significant for legal transactions is entered, such as the firm, seat, activity, authorised representative or founders; the text names no actor (passive)
+= 34 34
+34.1 | o | AP | attach the shareholders' assembly's decision on the increase, with the approval of the prospectus by the competent authority, the bank's confirmation of subscribed and paid shares or other proof of the increase, or the authorised appraiser's report on the value of contributions in things and rights | the application is for entry of an increase of the basic capital of a joint-stock company by new contributions
+= 35 35
+= 36 36
+= 37 37
+= 38 38
+38.1 | o | AP | attach the amendments of the founding act | the application is for entry of a new member's accession to a company with unlimited joint liability
+38.2 | o | AP | attach the document proving the ground on which the membership ended and the amendments of the founding act | the application is for entry of the end of membership in a company with unlimited joint liability
+38.3 | o | AP | attach the decision of the entity's management body or the contract transferring the share, and the amendments of the founding act or statute | the application is for entry of a new member's accession to a limited partnership or limited liability company
+38.4 | o | AP | attach the document proving the ground on which the membership ended and the amendments of the founding act or statute | the application is for entry of the end of membership in a limited partnership or limited liability company
+= 39 39
+39.3 | o | AP | attach the decision on the change of activity and the statement that the conditions for carrying out the activity are met in accordance with a special law, or the approval of the competent authority | the application is for entry of a change of activity; the approval: if a special law prescribes it
+39.7 | !
+= 40 40
+40.4 | d | LAW | the consent of the assembly of the successor company to the merger is not needed | the successor company owns at least nine tenths of the basic capital of the merged company; unless shareholders of the successor company whose shares amount to one twentieth of the basic capital demand that the assembly be convened to decide on the merger | ownership_share_percent_min=90; minority_share_percent=5
+= 41 41
+= 42 42
+42 | o | AP | attach the assembly's decision on the division and the division balance sheet approved by the assembly | the application is for entry of a new business entity created by division
+= 43 43
+= 44 44
+= 45 45
+45.1 | o | court conducting the liquidation or bankruptcy | deliver its decision to the registration court | it decided to conduct liquidation or open bankruptcy | | Ako nadležni sud...registarskom sudu.
+45.1 | o | C | enter the decision ex officio | after receiving it | | Registarski sud će...tog rješenja.
+45.1 | o | C | make a note in the main book with the name of the court that made the decision, its number and date and the kind of procedure | data from the decision are entered; the text names no actor (passive) | | O upisu podataka iz rješenja
+= 46 46
+46 | o | AP | attach to the application the consent, approval, certificate, authorisation, confirmation or other appropriate act | special laws make that act a condition for entry with the registration court
+= 47 47
+47 | d | LAW | entry in the Register does not depend on an act establishing the technical and other characteristics of the entity's business premises or on an approval for their use | unless a special law of Brčko District lays it down for certain activities
+= 48 48
+48.2 | o | F | submit the application for registration in person or through an authorised representative or proxy
+= 49 49
+49.3 | o | application for registration (prijava) | contain, besides the data of čl. 12, the entity's main activity and other data needed for classification by activity, for assigning the unique identification number and registration with the tax authority and, if needed, for entry in the registers of customs payers and indirect taxpayers
+49.4 | o | JC | prescribe by rulebook the content, form and way of filling in the application for registration
+49.5 | o | C | keep the application form available in the registration court and on appropriate websites | the text names no actor (passive) | | Obrazac prijave...internet stranicama
+49.5 | x | ANY | trade in the application form | | | ne može biti predmet
+49.6 | o | AP | hand in the needed documents of čl. 21 at the same time as the application, in the original or a certified photocopy
+49.7 | o | AP | deliver the documents attached to the electronic form electronically, with a qualified electronic signature and seal of the authority that issued the document as an electronic document | the application is on the electronic form; exception from paragraph 6
+49.8 | d | LAW | the applicant is not obliged to deliver the data of paragraphs 2 and 3 and the documents of paragraphs 6 and 7 | the competent registration court can use data from registers of other authorities, or data from the applicant's qualified electronic certificate or user account, to prove that the registration conditions are met
+= 50 50
+50.1 | o | C | verify the applicant's identity and the exclusivity of the entity's firm | after receipt of the application
+50.2 | o | C | deliver the application, immediately after its receipt, to the tax authority and, if needed, the customs authority of the entity's seat, to obtain the tax identification number and the customs number | the text names no actor (passive)
+= 51 52
+51.2 | o | C | warn the applicant that an identical firm exists, which is an obstacle to registration | the firm applied for fully matches a firm already registered or reserved | | U slučaju potpune...registraciju.
+51.2 | o | C | receive the application and decide on it | the firm applied for fully matches a firm already registered or reserved | | Prijava će biti
+51.3 | o | C | request by conclusion (zaključak) that the applicant change the firm applied for and align the documents already attached within 15 days | the firm is identical with an existing one or similar to one already registered | deadline_days=15 | Ako je prijavljena...uz prijavu.
+51.3 | o | C | refuse the application for entry in the Register | the applicant did not do so | | U protivnom
+51.4 | o | JIS | warn the applicant of the match with an earlier entry | in electronic registration; the automatic check finds that the name applied for is identical with a firm already reserved or registered
+51.5 | o | C | enable the entity to check the exclusivity of the firm it intends to register, or to reserve a firm under this Law | before the application for entry is submitted
+52.1 | p | interested person (zainteresovano lice) | submit an application to reserve a firm in the way of čl. 48 | before the application for registering the founding or a change of name of a registered entity is submitted
+52.2 | d | rulebook of čl. 49 st. 4 (pravilnik) | governs the content, form and way of filling in the application to reserve a firm
+53.1 | o | C | establish whether the firm meets the conditions under special regulations on the name of entities | an application to reserve the firm was submitted
+53.2 | o | C | decide and enter the reservation of the firm in the Register within two days | it finds that the firm meets the conditions for reservation | deadline_days=2; deadline_from=delivery of the application
+53.3 | o | C | call on the applicant by conclusion (zaključak) to submit a changed application within three days | it finds that the firm does not meet the conditions for reservation | deadline_days=3 | Ako registarski sud...prijavu
+53.3 | o | C | decide to refuse the application to reserve the firm | the applicant did not submit a changed application within that time | | a u suprotnom
+53.4 | p | AP | appeal to the second-instance court against the decisions of paragraphs 2 and 3
+54.1 | d | reservation of a firm (rezervacija firme) | is valid for 30 days from entry in the Register | | validity_days=30
+54.2 | o | C | decide ex officio and delete the reservation of the firm from the Register | the applicant for whom it was entered did not apply for the founding or for the change of name of a registered entity within the time of paragraph 1
+= 55 53
+55.2 | d | formal conditions (formalni uslovi) | are that an authorised person submitted the application, that it is on the prescribed form and signed by the applicant, that all prescribed documents are attached, that they were adopted in the prescribed procedure or have the prescribed content, and that the other formal conditions of this Law and other regulations are met
+55.3 | d | material conditions (materijalni uslovi) | are that the request for entry of certain data is in accordance with this Law and other regulations that lay down the duty to enter them, and with the general acts governing the data or changes entered
+= 56 54
+56.1 | o | RC | verify whether the needed registration documents were handed in with the application and whether they accord with other regulations of Brčko District on the founding, organisation and business of particular entities, without delay and at the latest within one day | | deadline_days=1; deadline_from=receipt of the application
+56.2 | o | C | call on the applicant and order by conclusion (zaključak) that the necessary corrections be made within 15 days | the request does not meet the statutory conditions, or a document attached lacks data to be entered, does not have the content prescribed by law or was not adopted in the procedure prescribed by law | deadline_days=15
+= 57 55
+= 58 56
+= 59 57
+59.1 | c | C | decides in the entry procedure by decision (rješenje) or conclusion (zaključak) | | | U postupku upisa...zaključkom.
+59.1 | d | decision (rješenje) | decides on the request for entry of the founding and of all changes of data significant for legal transactions entered in the Register | | | Rješenjem se odlučuje
+59.1 | d | conclusion (zaključak) | decides on questions concerning the conduct of the procedure | | | Zaključkom sud
+59.6 | d | law governing non-contentious procedure (vanparnični postupak) | its provisions apply accordingly to questions of the entry procedure not governed by this Law
+= 60 58
+= 61 59
+61.4 | o | decision on entry (rješenje o upisu) | contain the MB the software generates automatically when the entity's new file is opened, the JIB assigned by the competent tax authority and the customs number, or the tax identification number assigned by the Indirect Taxation Authority to entities registering for foreign trade | the last: if it was obtained
+= 62 60
+62 | o | RC | issue the conclusion (zaključak) in material and electronic form, with the data of čl. 61 st. 2 and 3, the entity's name, the object of the application, an order to the entity to remove the defects or correct or obtain documents within 15 days, and the legal consequences of not complying | the text names no actor (passive) | deadline_days=15
+= 63 61
+= 64 62
+= 65 49a
+65.6 | o | JC | prescribe by rulebook the conditions and procedure of electronic registration
+66.1 | p | interested person (zainteresovana osoba) | appeal against the decision on entry within eight days | | deadline_days=8; deadline_from=receipt of the decision
+66.2 | d | LAW | the time for appeal in the electronic registration procedure is counted from the delivery of the decision in printed form | | | U postupku...štampanom obliku
+66.2 | p | AP | appeal already from the delivery of the decision electronically | in the electronic registration procedure | | s tim da podnosilac
+66 | p | E; IP | appeal (the second paragraph printed '(2)') | | | Pravo na žalbu ima
+66.3 | p | person who considers that the decision on entry violated their rights and lawful interests | appeal within 15 days of learning of the entry and at the latest within 60 days of its publication | the copy of the decision was not delivered to them | deadline_days=15; deadline_from=learning of the entry; deadline_days_objective=60; deadline_from_objective=publication of the entry
+66.4 | d | LAW | no appeal is allowed against a conclusion (zaključak)
+= 67 64
+= 68 65
+= 69 66
+= 70 67
+= 71 68
+= 72 69
+= 73 70
+73.4 | o | RC | delete the unfounded entry once the decision on deletion is final, and notify the authorities laid down in čl. 76 (as printed; the authorities are in čl. 79) | the text names no actor (passive)
+= 74 71
+= 75 72
+75.5 | o | RC | schedule the hearing on the request for deletion within the time of paragraph 2 and at the latest 15 days after receiving the request | | deadline_days_max=15; deadline_from=receipt of the request for deletion
+= 76 73
+76.1 | o | C | publish the request and the summons on the court's notice board and the website of the Register within two days | the request and the summons to the hearing on deletion could not be duly served | deadline_days=2; deadline_from=notice of the failed service
+76.4 | o | C | publish the final decision on the entity's deletion on the court's notice board and the website of the Register | the text names no actor (passive)
+= 77 74
+77.6 | o | C | issue the registration decision after the tax number is delivered, without additional costs for the entity | | | Sud će izdati...upisa.
+77.6 | o | C | reject the application | the tax identification number is not delivered within 15 days of the application being submitted to the court | deadline_days=15; deadline_from=submission of the application to the court | U slučaju da se
+77.7 | x | C | register such an entity for two years after the deletion of the other entity | a tax debt exists in another business entity that has ceased to exist (was deleted) | period_years=2
+77.8 | d | tax identification number and sub-number (porezni identifikacijski broj i podbroj) | are unique on the territory of Bosnia and Herzegovina
+77.9 | o | TAX | make the tax registration of the entity ex officio within one working day | | deadline_working_days=1; deadline_from=publication of the registration decision
+77.10 | o | CLS | enter the entity in the statistical register ex officio under the classification of activities within one working day | | deadline_working_days=1; deadline_from=publication of the registration decision
+= 78 75
+78.1 | o | C | deliver the application for entry of the founding of an entity immediately to the competent customs administration to obtain the customs number | the entity registers foreign trade
+78.2 | o | C | call on the customs authority to deliver the customs number within one working day | together with the application of paragraph 1 | deadline_working_days=1; deadline_from=receipt of the application
+= 79 76
+79.1.b | o | RC | deliver the decision on the registration of the founding or of a status change, once made, to the competent authority of the Government of Brčko District
+79.1.c | o | RC | deliver the decision on the registration of the founding or of a status change, once made, to the statistical office and the chamber of commerce
+79.2 | o | RC | deliver also the statement of čl. 21 st. 1 item l) to the competent authority of the Government of Brčko District | together with the decision on the registration of the founding or status change
+79.3 | o | RC | make the electronic decision on the registration of the founding available electronically, within the JIS, to all entities of paragraph 1 | the text names no actor (passive)
+= 80 77
+81.1 | o | registration court in Brčko District (registarski sud u Brčko distriktu BiH) | enable every interested person to inspect the data of the main book, or issue an extract from it | regardless of the court's competence for registering the entity
+81.2 | o | C | enable the exercise of the right to inspect the data of the main book kept in electronic form and issue extracts from it | every registration court on the territory of Bosnia and Herzegovina; whether or not it conducted the registration procedure
+81.3 | d | certified extract from the Register (ovjeren izvod iz Registra) | is a public document on the territory of Bosnia and Herzegovina, whichever registration court issued it
+= 82 79
+= 83 80
+83.1.a | x | OFF | (misdemeanour) not keep and store the main book or the collection of documents in accordance with čl. 8 st. 6 (as printed; the duty to keep and store them is in čl. 6 st. 6) | | fine_min_km=200; fine_max_km=1000
+= 84 81
+84.1 | o | RC | issue the registration decision within two working days | the application was properly submitted | deadline_working_days=2; deadline_from=submission of a proper application
+84.2 | o | RC | call on the proposer to remove the defects within 15 days | it finds that not all formal and material conditions for entry are met | deadline_days=15 | Ukoliko nadležni...nedostatke
+84.2 | o | RC | decide to reject the application | the proposer did not act within that time | | a ukoliko predlagač
+= 85 82
+86.1 | o | C | establish the database, that is the Register, organise the registration court, and set up the one-stop shop and electronic registration in accordance with the framework law | the text names no actor (passive) | | | Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini
+86.2 | o | C | make electronic registration available for limited liability companies and entrepreneurs | from the day this Law begins to apply; the text names no actor (passive)
+86.3 | o | C | issue extracts, certificates and confirmations of facts entered in the Register in electronic form | after the conditions for electronic registration are created; the text names no actor (passive)
+= 87 84
+87.1 | o | JC | ensure technical correctness, maintenance and instant delivery of the electronic data of the main book and the functioning of the registration system
+87.2 | !
+88.1 | o | JC | adopt the rulebooks of čl. 8, 49 and 65 within 60 days | | deadline_days=60; deadline_from=entry into force of this Law
+89 | d | LAW | the Zakon o registraciji poslovnih subjekata Brčko distrikta BiH (15/05) ceases to be valid | on the day this Law begins to apply | | | Zakon o registraciji poslovnih subjekata Brčko distrikta BiH (15/05)
+90 | d | LAW | enters into force on the eighth day after publication in Službeni glasnik Brčko distrikta BiH | | | Ovaj zakon stupa...Brčko distrikta BiH
+90 | d | LAW | begins to apply on 1 January 2021 | | applies_from=2021-01-01 | a počet će

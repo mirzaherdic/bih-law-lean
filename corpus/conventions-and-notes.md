@@ -31,6 +31,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Communications laws (MH-1659, the state Zakon o komunikacijama 31/03 to 98/12) | `conventions/communications.md` |
 | Enforcement measures of the regulator (MH-1659) | `conventions/communications.md` |
 | Value keys of communications laws (MH-1659) | `conventions/communications.md` |
+| Laws on the registration of business entities (MH-81 …) | `conventions/company.md` |
 | Obligations law (MH-2010, the FBiH Zakon o obligacionim odnosima čl. 16-261) | `conventions/contracts.md` |
 | Bills of exchange and cheques (MH-2066, the FBiH Zakon o mjenici and Zakon o čeku) | `conventions/contracts.md` |
 | Legal effects (MH-2010) | `conventions/contracts.md` |

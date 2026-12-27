@@ -261,3 +261,15 @@ Acts: `state/ugovor-o-dvojnom-drzavljanstvu-izmedju-bosne-i-hercegovine-i-savezn
 - Paragraphs are not numbered: `st. N` is the N-th. Entry `odluka` is the Presidency's ratification decision.
 - None names the body that decides (BIH-2325). Only the treaty with Yugoslavia (čl. 4) has a rule on children (BIH-2331).
 - Searched in MH-1765 against the state law and the FBiH rulebook 85/16 čl. 31: BIH-3142, 3143 (children), 3144 (RS law čl. 3); dropped pairs in `documentation/leads/mh-1765-rs-citizenship-law.md`.
+
+## Okvirni zakon o registraciji poslovnih subjekata u BiH: norms (MH-81)
+
+Act: `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini`
+
+- Conventions: `corpus/conventions/company.md`. 116 norms. Duties of the legislators of the Entities and Brčko District are norms of `Entities and Brčko District (entiteti i Brčko Distrikt)`.
+- Leads for the candidate search (MH-83), read in the text but not searched or decided:
+  - čl. 17 st. 2: after receiving the application the court may check 'only' the applicant's identity, the exclusivity of the firm and the payment of the fee. The laws of both Entities and of Brčko have
+    it examine the documents and the formal and material conditions (FBiH čl. 54, 81; RS čl. 11, 13; Brčko čl. 84). čl. 20 st. 2 of the state law itself speaks of defects.
+  - čl. 13 and 14 require the entry of changes, status changes, deletion and the list of documents to be regulated 'in an identical way'; the three laws differ.
+  - čl. 7 st. 4: the application may be handed in at any registration court; RS čl. 6 st. 1 has it submitted to the Agency.
+  - čl. 22: regulations within 60 days of entry into force (st. 2), application at the latest after 180 days (st. 1), alignment within 30 days of the start of application (st. 3).

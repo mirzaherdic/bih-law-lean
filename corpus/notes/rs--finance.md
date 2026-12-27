@@ -125,3 +125,17 @@ Acts: `rs/zakon-o-doprinosima`
 - **References as published**: čl. 19 tač. 7 cites 'člana 6. stav 1.'; čl. 6 has one paragraph with nine items, and item 1 (youth cooperatives) is meant. Čl. 14 and 18 cite items of čl. 8 and 3 without the paragraph.
 - **One amount**: 'najniža plata' (čl. 16a) and 'najniža bruto plata' (čl. 10a) are both the lowest wage of ZOR čl. 127, which includes tax and contributions (čl. 121 st. 1).
 
+## Zakon o registraciji poslovnih subjekata u Republici Srpskoj: norms (MH-81)
+
+Act: `rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj`
+
+- Conventions: `corpus/conventions/company.md`. 593 norms. čl. 50 is deleted; čl. 39 and 41 have no item v). Many items (đ, ž, lj, nj, ć) have no `tač.` form.
+- References that do not fit: čl. 64 st. 1 cites čl. 30 st. 2 and 3, but čl. 30 has no paragraphs (the data meant seem to be those of čl. 63), and the two `refs` lead nowhere; čl. 77 st. 3 and 5 cite st. 1
+  for the notice and the time limit, which are in st. 2.
+- As printed: čl. 27 st. 1 v) and d) are the same item, čl. 39 g) and e) nearly so; čl. 22 k) and l) overlap.
+- Leads for the candidate search (MH-83), read in the text but not searched or decided:
+  - čl. 73 st. 3 gives 15 days from publication on the website and at most 60 days for a request to delete an unfounded entry; čl. 74 st. 2 lets the same person start that procedure within one year.
+  - čl. 77 st. 2 and 5: the hearing within eight days, 'and at the latest' 30 days after the request.
+  - čl. 32a st. 2 v) names only čl. 32 st. 1 b) for the proof of settled direct taxes, which čl. 32 st. 1 a) also requires.
+  - čl. 72 st. 1: a change occurs on the day the decision on it becomes final; FBiH čl. 67 st. 1 and Brčko čl. 70 st. 1 say the day the decision is made.
+  - The Agency's role and the court's full examination (čl. 6, 11, 13) against the state law čl. 7 st. 4 and čl. 17 st. 2: see `corpus/notes/state--registers-and-travel.md`.

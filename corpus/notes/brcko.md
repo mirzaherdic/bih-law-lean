@@ -166,3 +166,17 @@ Acts: `brcko/zakon-o-zastiti-lica-s-mentalnim-poremecajima` (12/06); 48 norms, o
 - **Printed as in the source:** čl. 34 st. 4 cites 'člana 48' (the act has 43 articles; LINT-00352); čl. 41 tač. g cites čl. 17 for čl. 16; čl. 20 st. 1 cites čl. 17 for čl. 18 and 19; čl. 3 has two items 'z)';
   čl. 38 st. 2 has the commission sit 'jedanput mjesečno a najmanje jedanput u šest mjeseci'.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3827 (čl. 25 with čl. 24). Not searched: čl. 32 and 33 against the criminal laws; the articles outside placement.
+
+## Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81)
+
+Act: `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine`
+
+- Conventions: `corpus/conventions/company.md`. 426 norms. The law follows the FBiH one closely: `scripts/corpus/registration_norms/brcko.txt` takes over its lines article by article (`= n m`)
+  and replaces those that differ; `registration_norms.py brcko --compare` prints the differences in wording.
+- As printed: čl. 21 st. 1 has two items 'i)' and čl. 66 two paragraphs '(2)'. Items the text prints twice keep their norm on the paragraph.
+- References that do not fit: čl. 73 st. 4 sends the notice to the authorities of čl. 76, but they are listed in čl. 79; čl. 83 st. 1 a) punishes breach of čl. 8 st. 6, but the duty to keep and
+  store the books is in čl. 6 st. 6. čl. 61 st. 4 calls the number the software generates 'MB'; čl. 2 i) calls it MBS.
+- Leads for the candidate search (MH-83), read in the text but not searched or decided:
+  - čl. 84 st. 1 gives two working days for the decision; čl. 77 st. 6 waits up to 15 days for the tax number.
+  - čl. 75 st. 2 and 5: the hearing within eight days, 'and at the latest' 15 days after the request (FBiH: 30).
+  - čl. 77 st. 7: no registration for two years because of a tax debt 'in another entity that was deleted'; the text says 'such an entity', so whom the ban meets is unclear.
