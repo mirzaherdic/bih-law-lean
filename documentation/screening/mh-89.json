@@ -1,0 +1,268 @@
+{
+ "issue": "MH-89",
+ "kind": "sweep",
+ "title": "State and Brčko laws on civil procedure, each within itself and against the laws of its legal order that lean on it",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+   "fingerprint": "52ceccb663e58a9deb8d910c755c58ab83f296b919e1a0d4dc23eb688fe6d635",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "fb0a70af47a25a639dcf9eb29289d8f3f73450f4af8ed281855e867f7bcaf0bb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read whole, each within itself (S = state law, B = Brčko law); pairs dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3844",
+     "BIH-3845",
+     "BIH-3846"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S against the state laws on discrimination, administrative disputes and the Court of BiH; B against the Brčko laws on enforcement, bankruptcy, liquidation, family, inheritance, courts, land register, property, obligations and defamation, in the provisions that lean on them"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Those provisions were found by search and read; the acts were not read whole. The enforcement laws within themselves are MH-2584. Not compared, because not in the corpus: the state law on the Pravobranilaštvo (S čl. 241b, 332) and the act of 43/82 (B čl. 461)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 170 st. 1, 355, 359 st. 2, 366 st. 3",
+     "B čl. 323 st. 1, 2, 415, 419 st. 2, 426 st. 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/state-zpp-170.json",
+     "scripts/discovery/schedules/brcko-zpp-323.json",
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Time limit for an appeal by kind of dispute: no collision with the priority clause of the general rule; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-zpp-170",
+     "python3 scripts/discovery/run.py --search --only brcko-zpp-323"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of S and B"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No further list of cases with one outcome each that needs a grid; the outcomes of an appeal were read by hand, see gap."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 362 st. 1, 363, 365",
+     "B čl. 422 st. 1, 423, 425"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/state-zpp-362.json",
+     "scripts/discovery/schedules/brcko-zpp-422.json",
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Small claims or ordinary procedure at 10.000 KM (S) and 5.000,00 KM (B): no collision once the excluded disputes are read as the exception they are; no gap search.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only state-zpp-362",
+     "python3 scripts/discovery/run.py --search --only brcko-zpp-422"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of S and B"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No amounts compared with each other. Read by hand: the revision limits (S čl. 204 st. 2: 30.000 KM; B čl. 359 st. 2: 50.000 KM, 100.000 KM in commercial disputes) are one for each kind; fines and time limits stand alone."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every condition read; the wrong references have one evident reading or no effect on another rule, and 'vijeće' in S čl. 137, 269 is a leftover of 84/07.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "S: 2 definitions, no circle or duplicate. B: 4 definitions, one circle (čl. 199, the heading repeated in its sentence), read by hand and not a defect.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 184 st. 3, 191 st. 2, 193, 194 st. 1, 196"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine"
+    ],
+    "note": "Outcome of an appeal when a breach is repeated after one annulment.",
+    "findings": [
+     "BIH-3847"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S: the other articles",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "Read for duties to decide without an outcome; none beyond the one above. B has no limit of one annulment."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "S čl. 368 to 369a with 58/13 čl. 90, B čl. 458 to 463 read: old cases go on under the earlier text, and S čl. 20a to 20c and 34 st. 1 tač. 9 are not yet applied. The earlier versions were not searched as laws of their own.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "S čl. 1–369a (all)",
+     "B čl. 1–463 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-89-civil-procedure.md"
+    ],
+    "acts": [
+     "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+     "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

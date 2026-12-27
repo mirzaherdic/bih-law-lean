@@ -1,0 +1,174 @@
+{
+ "act_dir": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+ "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+ "version": "36/04, 84/07, 58/13, 94/16, 34/21 applied by hand (not an official consolidation)",
+ "id": "state-zpp-170",
+ "module": "StateZpp170",
+ "title": "State Zakon o parničnom postupku pred Sudom BiH čl. 170, 355, 359, 366: the time limit for an appeal against a judgment of first instance",
+ "situation": {
+  "name": "Appeal",
+  "doc": "An appeal against a first-instance decision on the claim, by the kinds of dispute that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "bill",
+   "kind": "bool",
+   "name": "mjenični ili čekovni spor",
+   "evidence": {
+    "article": "čl. 170 st. 1",
+    "quote": "U mjeničnim i čekovnim sporovima taj rok je 15 dana."
+   }
+  },
+  {
+   "field": "labour",
+   "kind": "bool",
+   "name": "parnica iz radnih odnosa",
+   "evidence": {
+    "article": "čl. 355",
+    "quote": "Rok za podnošenje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana."
+   }
+  },
+  {
+   "field": "possession",
+   "kind": "bool",
+   "name": "parnica zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 359 st. 4",
+    "quote": "Protiv rješenja donesenih u parnicama zbog smetanja posjeda revizija nije dopuštena."
+   }
+  },
+  {
+   "field": "small",
+   "kind": "bool",
+   "name": "spor male vrijednosti",
+   "evidence": {
+    "article": "čl. 366 st. 1",
+    "quote": "Presuda ili rješenje kojim se završava spor male vrijednosti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealLimit",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "thirtyDays",
+    "label": "30 dana"
+   },
+   {
+    "ctor": "fifteenDays",
+    "label": "15 dana"
+   }
+  ]
+ },
+ "no_domain_why": "every first-instance judgment falls under čl. 170 st. 1 unless a shorter limit is set, so no kind of dispute can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 170 st. 1 sentence 1",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-170-1",
+   "given": [],
+   "when": [],
+   "out": "thirtyDays",
+   "evidence": "Protiv presude donesene u prvom stepenu stranke mogu podnijeti žalbu u roku od 30 dana od dana donošenja presude, odnosno ako se presuda dostavlja u skladu s odredbama ovog zakona o dostavi, 30 dana nakon dostave prijepisa presude, ako u ovom zakonu nije određen drugi rok",
+   "unless": [
+    {
+     "field": "bill",
+     "is": true,
+     "cite": "čl. 170 st. 1",
+     "words": "U mjeničnim i čekovnim sporovima taj rok je 15 dana.",
+     "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "labour",
+     "is": true,
+     "cite": "čl. 355",
+     "words": "Rok za podnošenje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana.",
+     "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "possession",
+     "is": true,
+     "cite": "čl. 359 st. 2",
+     "words": "Rok za podnošenje žalbe je 15 dana.",
+     "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "small",
+     "is": true,
+     "cite": "čl. 366 st. 3",
+     "words": "stranke mogu podnijeti žalbu u roku od 15 dana",
+     "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 170 st. 1 sentence 2",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-170-1.2",
+   "given": [
+    [
+     "bill",
+     true,
+     "U mjeničnim i čekovnim sporovima"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "U mjeničnim i čekovnim sporovima taj rok je 15 dana."
+  },
+  {
+   "cite": "čl. 355",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-355",
+   "given": [
+    [
+     "labour",
+     true,
+     "iz radnih odnosa"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za podnošenje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana."
+  },
+  {
+   "cite": "čl. 359 st. 2",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-359-2",
+   "given": [
+    [
+     "possession",
+     true,
+     "Rok za podnošenje žalbe"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za podnošenje žalbe je 15 dana."
+  },
+  {
+   "cite": "čl. 366 st. 3",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-366-3",
+   "given": [
+    [
+     "small",
+     true,
+     "Protiv prvostepene presude, odnosno rješenja iz stava 1. ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Protiv prvostepene presude, odnosno rješenja iz stava 1. ovog člana, stranke mogu podnijeti žalbu u roku od 15 dana."
+  }
+ ],
+ "readings": [
+  "Čl. 359 st. 2 stands in chapter XXVII, on suits for disturbance of possession, so its limit is for those suits.",
+  "The kinds may meet (a small claim on a bill of exchange); čl. 363 keeps labour and possession suits out of the small claims, which the grid does not assume.",
+  "The limits are compared as limits, whatever day starts them (čl. 170 st. 1)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

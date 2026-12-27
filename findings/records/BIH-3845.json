@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3845",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-89",
+  "found_at": "2026-12-27",
+  "scope": "intra_act",
+  "title": "Incomplete claim that the claimant does not send back in the time set by the court: deemed withdrawn (Brčko Zakon o parničnom postupku čl. 74 st. 3) vs rejected by a ruling (čl. 190 st. 1 tač. h with čl. 189)",
+  "kind": "duty_conflict",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+      "article": "čl. 74 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Smatra se da je podnesak povučen ako ne bude vraćen sudu u određenom roku, a ako bude vraćen bez ispravke, odnosno dopune, odbacuje se."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+      "article": "čl. 190 st. 1 tač. h",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "da tužilac u roku koji je sud odredio nije otklonio nedostatke iz člana 189 ovog zakona"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+      "article": "čl. 189",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Osnovni sud, radi otklanjanja tih nedostataka preduzima potrebne radnje propisane članovima 44 i 74 ovog zakona"
+    }
+  ],
+  "explanation": "Addressee: the Basic Court of Brčko District. Witness: a claim lacks an element of čl. 152; the judge returns it with a time limit of eight days (čl. 189, 74 st. 1); the claimant never sends it back. Čl. 74 st. 3 says it is deemed withdrawn and keeps rejection for one sent back uncorrected. Čl. 190 st. 1 tač. h orders a ruling rejecting the claim whenever the defects were not removed in time, which is so here too. The one claim cannot be both. It matters: a rejected claim filed again within three months keeps the interruption of limitation (Brčko Zakon o obligacionim odnosima čl. 390 st. 1), a withdrawn one does not (čl. 389 st. 1); and a claimant who withdraws pays the costs under a rule of its own (čl. 124 st. 1). Same shape as BIH-3333 (FBiH law, certified). Čl. 189 calls in the acts the court takes to have the defects removed, not what follows when they stay; this is an inference. Priority: one act of 28/18, no clause between them on the preliminary examination. At the preparatory and the main hearing the court acts under čl. 190 'ako odredbama ovog zakona nije drugačije propisano' (čl. 203 st. 2; čl. 221 st. 1, which cites čl. 193 by mistake), so there čl. 74 st. 3 goes first. The clause of čl. 1 is for special laws, not for articles of this one. Lex specialis: the conditions cross; čl. 190 covers only claims but every failure to remove a defect, the first limb of čl. 74 st. 3 every submission but only the one not sent back. Doubts, as in BIH-3333: (1) the reference in čl. 189 may be read as taking in čl. 74 st. 3; (2) if st. 3 is one rule with both limbs, tač. h is narrower. Čl. 196 st. 2 names both consequences for the reply to the claim, but there is no rule like tač. h for a reply. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+  "explanation_bs": "Za nepotpunu tužbu koja nije vraćena sudu u roku član 74. stav 3. kaže da se smatra povučenom, a član 190. stav 1. tačka h) da se odbacuje rješenjem. Posljedice za zastaru i troškove su različite."
+}

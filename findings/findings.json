@@ -205252,5 +205252,218 @@
     "explanation": "Situation: a company entered in the court register in Sarajevo is managed from Vienna and earns profit in Germany. Čl. 5 st. 1 t. 1: resident, taxed also on the German profit. Čl. 5 st. 2 ('i/ili'): the place of effective management alone makes it a non-resident, liable only for income from residents of the Federation, so it may leave the German profit out. The same company would also have withholding tax taken from what residents pay it (čl. 38). Same article and date. Doubts: (1) čl. 3 st. 4 adds a liability ('i') and may not limit that of čl. 3 st. 1; a company that is both would then owe both; (2) st. 1 may be meant to prevail because one condition is enough; the act does not say so, and st. 2 expressly says 'i/ili'; (3) a tax treaty may break the tie. The RS counterpart is recorded separately as a defect of definition because its act defines the non-resident twice. Found in MH-77 (documentation/leads/mh-77-tax.md).",
     "found_in": "MH-77",
     "found_at": "2026-12-27"
+  },
+  {
+    "id": "BIH-3844",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-89",
+    "found_at": "2026-12-27",
+    "scope": "intra_act",
+    "title": "Incomplete claim that the claimant does not send back in the time set by the Court: deemed withdrawn (state Zakon o parničnom postupku pred Sudom BiH čl. 276 st. 3) vs rejected by a ruling (čl. 34 st. 1 tač. 8 with čl. 33)",
+    "kind": "duty_conflict",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 276 st. 3",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "Smatrat će se da je podnesak povučen ako ne bude vraćen Sudu u određenom roku, a ako bude vraćen bez ispravke, odnosno dopune, odbacit će se."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 34 st. 1 tač. 8",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "da tužilac u roku koji je Sud odredio nije otklonio nedostatke iz člana 33. ovog zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 33",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "Sud će, radi otklanjanja tih nedostataka, preduzeti potrebne radnje predviđene odredbama čl. 239. i 276. ovog zakona"
+      }
+    ],
+    "explanation": "Addressee: the Court of BiH in the first instance. Witness: a claim lacks an element of čl. 20; the judge returns it with a time limit of eight days (čl. 33, 276 st. 1); the claimant never sends it back. Čl. 276 st. 3 says it is deemed withdrawn and keeps rejection for one sent back uncorrected. Čl. 34 st. 1 tač. 8 orders a ruling rejecting the claim whenever the defects were not removed in time, which is so here too. A withdrawn claim counts as never filed (čl. 26 st. 8), so nothing is left to reject; and a claimant who withdraws pays the costs under a rule of its own (čl. 327 st. 1). Same shape as BIH-3333 (FBiH law, certified), with the same wording. Čl. 33 calls in the acts the Court takes to have the defects removed, not what follows when they stay; this is an inference. Priority: one act, all three of 36/04 (94/16 only added tač. 9 to čl. 34), no clause between them on the preliminary examination. At the preparatory and the main hearing čl. 34 applies 'ako odredbama ovog zakona nije drugačije određeno' (čl. 46 st. 2; čl. 65 st. 1: 'predviđeno'), so there čl. 276 st. 3 goes first. Lex specialis: the conditions cross; čl. 34 covers only claims but every failure to remove a defect, the first limb of čl. 276 st. 3 every submission but only the one not sent back. Doubts, as in BIH-3333: (1) the reference in čl. 33 may be read as taking in čl. 276 st. 3; (2) if st. 3 is one rule with both limbs, tač. 8 is narrower. Čl. 40 st. 2 (58/13) names both consequences of čl. 276 for the reply to the claim, but there is no rule like tač. 8 for a reply. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+    "explanation_bs": "Za nepotpunu tužbu koja nije vraćena Sudu u roku član 276. stav 3. kaže da se smatra povučenom, a član 34. stav 1. tačka 8. da se odbacuje rješenjem. Ista tužba ne može biti i povučena i odbačena."
+  },
+  {
+    "id": "BIH-3845",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-89",
+    "found_at": "2026-12-27",
+    "scope": "intra_act",
+    "title": "Incomplete claim that the claimant does not send back in the time set by the court: deemed withdrawn (Brčko Zakon o parničnom postupku čl. 74 st. 3) vs rejected by a ruling (čl. 190 st. 1 tač. h with čl. 189)",
+    "kind": "duty_conflict",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 74 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Smatra se da je podnesak povučen ako ne bude vraćen sudu u određenom roku, a ako bude vraćen bez ispravke, odnosno dopune, odbacuje se."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 190 st. 1 tač. h",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "da tužilac u roku koji je sud odredio nije otklonio nedostatke iz člana 189 ovog zakona"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 189",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Osnovni sud, radi otklanjanja tih nedostataka preduzima potrebne radnje propisane članovima 44 i 74 ovog zakona"
+      }
+    ],
+    "explanation": "Addressee: the Basic Court of Brčko District. Witness: a claim lacks an element of čl. 152; the judge returns it with a time limit of eight days (čl. 189, 74 st. 1); the claimant never sends it back. Čl. 74 st. 3 says it is deemed withdrawn and keeps rejection for one sent back uncorrected. Čl. 190 st. 1 tač. h orders a ruling rejecting the claim whenever the defects were not removed in time, which is so here too. The one claim cannot be both. It matters: a rejected claim filed again within three months keeps the interruption of limitation (Brčko Zakon o obligacionim odnosima čl. 390 st. 1), a withdrawn one does not (čl. 389 st. 1); and a claimant who withdraws pays the costs under a rule of its own (čl. 124 st. 1). Same shape as BIH-3333 (FBiH law, certified). Čl. 189 calls in the acts the court takes to have the defects removed, not what follows when they stay; this is an inference. Priority: one act of 28/18, no clause between them on the preliminary examination. At the preparatory and the main hearing the court acts under čl. 190 'ako odredbama ovog zakona nije drugačije propisano' (čl. 203 st. 2; čl. 221 st. 1, which cites čl. 193 by mistake), so there čl. 74 st. 3 goes first. The clause of čl. 1 is for special laws, not for articles of this one. Lex specialis: the conditions cross; čl. 190 covers only claims but every failure to remove a defect, the first limb of čl. 74 st. 3 every submission but only the one not sent back. Doubts, as in BIH-3333: (1) the reference in čl. 189 may be read as taking in čl. 74 st. 3; (2) if st. 3 is one rule with both limbs, tač. h is narrower. Čl. 196 st. 2 names both consequences for the reply to the claim, but there is no rule like tač. h for a reply. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+    "explanation_bs": "Za nepotpunu tužbu koja nije vraćena sudu u roku član 74. stav 3. kaže da se smatra povučenom, a član 190. stav 1. tačka h) da se odbacuje rješenjem. Posljedice za zastaru i troškove su različite."
+  },
+  {
+    "id": "BIH-3846",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-89",
+    "found_at": "2026-12-27",
+    "scope": "intra_act",
+    "title": "Rent claim that arises on the occasion of enforcement: exclusively competent is the court where the premises lie (Brčko Zakon o parničnom postupku čl. 34 st. 1) vs the court in whose area the enforcing court lies (čl. 37)",
+    "kind": "duty_conflict",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 34 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "kao i u sporu iz zakupnog ili najamnog odnosa na nepokretnosti ili iz ugovora o korištenju stana ili poslovne prostorije, isključivo je nadležan sud na čijem se području nalazi nepokretnost"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 37",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Za suđenje u sporu koji nastane u toku i povodom sudskog ili administrativnog izvršnog postupka, odnosno u toku i povodom stečajnog postupka, mjesno je isključivo nadležan sud na čijem se području nalazi sud koji sprovodi izvršni, odnosno stečajni postupak"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 18 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Osnovni sud se može po službenoj dužnosti oglasiti mjesno nenadležnim samo kad postoji isključiva mjesna nadležnost nekog drugog suda"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+        "article": "čl. 190 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/000%2028-18%20Zakon%20o%20parnic--nom%20postupku%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine.pdf",
+        "quote": "Osnovni sud donosi rješenje kojim se oglašava nenadležnim i predmet ustupa drugom sudu, ako utvrdi da nije mjesno nadležan"
+      }
+    ],
+    "explanation": "Addressee: the Basic Court of Brčko District. Witness: a landlord who lives in the District owes a creditor money; the Basic Court enforces on his rent claim (Brčko Zakon o izvršnom postupku čl. 5 st. 1 tač. 2) for premises that lie in the area of an entity court, and transfers the claim to the creditor, who sues the tenant (čl. 173 st. 1, 176). The tenant may raise only the objections he had against the landlord (čl. 173 st. 3), so the dispute is one from a lease of real estate and only the court of the place may try it (čl. 34 st. 1): the Basic Court must decline and pass the case on (čl. 190 st. 2). The dispute arose during the enforcement and because of it, so only the Basic Court may try it (čl. 37). The suit would not exist without the enforcement, and what it brings in is deposited with the enforcing court (čl. 172 st. 2). Same shape as BIH-3332 (FBiH law, certified). Priority: one act of 28/18, no clause between the articles; čl. 1 is for special laws, and the enforcement law sets no venue for this suit. Lex specialis: the conditions cross; čl. 34 also covers leases without enforcement, čl. 37 also disputes not about real estate. Difference from the FBiH law: the District has one court of first instance, so the two venues part only when the other court is in an entity, which this law does not bind; the clash is in what the Basic Court itself must do, decline or try. The mirror case (premises in the District, enforcement by an entity court) gives the same clash the other way round. Doubts: (1) a court may read čl. 37 as meaning only suits on whether the enforcement is allowed; the article does not say so. (2) 'sud' in čl. 34 may be read as only the District's court, but čl. 18 st. 2 speaks of the exclusive venue of 'nekog drugog suda'. The bankruptcy arm of čl. 37 is left out: the bankruptcy law has its own rule (čl. 16 st. 4), a special law under čl. 1. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+    "explanation_bs": "Osnovni sud u izvršenju prenese na povjerioca potraživanje zakupnine za prostor izvan Distrikta, a povjerilac tuži zakupca. Po članu 34. isključivo je nadležan sud mjesta nekretnine, a po članu 37. isključivo sud izvršenja. Osnovni sud bi se morao oglasiti nenadležnim i istovremeno suditi."
+  },
+  {
+    "id": "BIH-3847",
+    "status": "candidate",
+    "severity": "medium",
+    "found_in": "MH-89",
+    "found_at": "2026-12-27",
+    "scope": "intra_act",
+    "title": "Second appeal, judgment given again by an excluded judge, without a main hearing or in breach of the right to one's language, but facts and law right: the appellate panel may not remit, alter or uphold (state Zakon o parničnom postupku pred Sudom BiH čl. 191 st. 2, 196 tač. 1, 193)",
+    "kind": "gap",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 191 st. 2",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_parnicnom_postupku_pred_Sudom_BiH-izmjene.bos.pdf",
+        "quote": "Prvostepena presuda se povodom žalbe može ukinuti i predmet vratiti na ponovno suđenje samo jedanput, osim ako se radi o presudi na osnovu priznanja, presudi na osnovu odricanja i presudi zbog propuštanja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 184 st. 3",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_parnicnom_postupku_pred_Sudom_BiH-izmjene.bos.pdf",
+        "quote": "drugostepeno vijeće zakazat će raspravu i kad je u istoj parnici prvostepena presuda već jedanput bila ukinuta"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 194 st. 1",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "rješenjem ukinuti prvostepenu presudu i predmet vratiti sudiji u prvostepenom postupku radi održavanja nove glavne rasprave, ako utvrdi da postoji jedan od sljedećih razloga iznesenih u žalbi"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 196 tač. 1",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "ako je utvrdilo da postoji povreda odredbi parničnog postupka, osim u slučajevima iz člana 194. ovog zakona"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 193",
+        "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+        "quote": "kad ustanovi da ne postoje razlozi zbog kojih se presuda pobija"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+        "article": "čl. 176 st. 2",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_parnicnom_postupku_pred_Sudom_BiH-izmjene.bos.pdf",
+        "quote": "Povreda odredbi parničnog postupka uvijek utiče na donošenje zakonite i pravilne presude u sljedećim slučajevima"
+      }
+    ],
+    "explanation": "Addressee: the appellate panel of the Court of BiH. A judgment set aside once on appeal is given again, and again with a breach of čl. 194 st. 1 tač. 3, 4 or 5. Remittal is barred (čl. 191 st. 2) and a hearing is ordered (čl. 184 st. 3), but no article says how the case ends when that hearing confirms the facts and the law of the judgment. Altering for a breach excludes the cases of čl. 194 (čl. 196 tač. 1), and tač. 2 to 5 need other facts, another conclusion from them or wrong law. Upholding needs that the grounds of the appeal do not exist (čl. 193), yet one does. The outcomes of čl. 194 st. 2 and 3 are for other breaches. The bar and čl. 194 st. 1 are not themselves a conflict: čl. 191 st. 2 limits the power to remit. Same shape as BIH-3334 (FBiH law, a candidate), and narrowed as that one was: tač. 1 (judgment on admission, waiver or default) is outside the bar, and tač. 2 (right to be heard) is a ground only if the breach bore on the judgment, so a hearing on appeal can cure it. For tač. 3 to 5 the breach always bears on the judgment (čl. 176 st. 2 tač. 5, 1, 6). Doubts: (1) 'slučajevi iz člana 194.' in čl. 196 tač. 1 may mean only cases in which čl. 194 can still be applied, which opens tač. 1; even then the panel would have to alter a judgment whose result it finds right. (2) The panel may say that its own hearing cured the breach and uphold. The Brčko law has no such bar and no such gap. 58/13 čl. 90 keeps the earlier rules for older cases. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+    "explanation_bs": "Kad je presuda već jednom ukinuta, a ponovo je donese isključeni sudija (ili se ponovi povreda iz člana 194. stav 1. tačka 3. ili 5.), predmet se ne može vratiti. Ako rasprava potvrdi činjenice i pravo, zakon ne kaže kako drugostepeno vijeće odlučuje.",
+    "defect": {
+      "domain": "every admissible appeal against a judgment of first instance of the Court of BiH, on which the appellate panel must decide (čl. 184 st. 1, 5 and 191 st. 1)",
+      "domain_norm": 1,
+      "situation": "A judgment was set aside once on appeal. The new judgment is given by a judge who had to be excluded (čl. 194 st. 1 tač. 4), and the appeal says so. The appellate panel holds its hearing and finds the same facts and the same law.",
+      "searched": [
+        "Zakon o parničnom postupku pred Sudom BiH čl. 170 to 203 whole: čl. 191 to 194 and 196 list the outcomes",
+        "čl. 184 st. 3: orders the hearing, not its outcome",
+        "čl. 204 to 234 (extraordinary remedies): other panels and other judgments",
+        "čl. 176 st. 2: the breaches of čl. 194 st. 1 tač. 3 to 5 always bear on the judgment, so a hearing on appeal does not make the ground disappear",
+        "čl. 185 st. 2 (the appellant stays away): how the hearing runs, not which outcome follows"
+      ],
+      "not_discretion": "Čl. 193, 194 and 196 each say 'će' and tie the outcome to a finding; čl. 191 st. 1 lists the kinds of decision but gives no choice between them."
+    }
   }
 ]

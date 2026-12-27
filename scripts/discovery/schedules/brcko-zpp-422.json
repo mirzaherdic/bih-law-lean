@@ -1,0 +1,140 @@
+{
+ "act_dir": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+ "version": "distrikta BiH 28/18, 6/21 applied by hand (not an official consolidation)",
+ "id": "brcko-zpp-422",
+ "module": "BrckoZpp422",
+ "title": "Brčko Zakon o parničnom postupku čl. 422, 423, 425: small claims procedure or the ordinary one, by the amount claimed",
+ "situation": {
+  "name": "MoneyClaim",
+  "doc": "A money claim as it stands in the first-instance proceedings, by its amount and by whether the dispute is one of those čl. 423 leaves out."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos tužbenog zahtjeva",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 422 st. 1",
+    "quote": "sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 5.000,00 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "excluded",
+   "kind": "bool",
+   "name": "spor o nekretnini, iz radnih odnosa ili zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 423",
+    "quote": "Ne smatraju se sporovima male vrijednosti, u smislu odredaba ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Procedure",
+  "doc": "the procedure that applies",
+  "values": [
+   {
+    "ctor": "small",
+    "label": "male vrijednosti"
+   },
+   {
+    "ctor": "ordinary",
+    "label": "redovnom postupku",
+    "spellings": [
+     "redovnom postupku",
+     "Ne smatraju se sporovima male vrijednosti"
+    ]
+   }
+  ]
+ },
+ "no_domain_why": "that a claim above 5.000,00 KM from the start follows the ordinary procedure is said by no article of the chapter and follows from čl. 421; a domain would assume it",
+ "rules": [
+  {
+   "cite": "čl. 422 st. 1",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-422-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "Sporovi male vrijednosti, u smislu odredaba ovog zakona, jesu sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 5.000,00 KM.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 423",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 423 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 423",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-423",
+   "given": [
+    [
+     "excluded",
+     true,
+     "sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda"
+    ]
+   ],
+   "when": [],
+   "out": "ordinary",
+   "evidence": "Ne smatraju se sporovima male vrijednosti, u smislu odredaba ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+  },
+  {
+   "cite": "čl. 425 st. 1",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-425-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "ordinary",
+   "evidence": "Ako tužilac preinači tužbeni zahtjev tako da vrijednost predmeta spora prelazi iznos od 5.000,00 KM, postupak će se dovršiti prema odredbama ovog zakona o redovnom postupku."
+  },
+  {
+   "cite": "čl. 425 st. 2",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-425-2",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     5000
+    ]
+   ],
+   "out": "small",
+   "evidence": "smanji tužbeni zahtjev tako da više ne prelazi iznos od 5.000,00 KM, dalji postupak sprovest će se prema odredbama ovog zakona o postupku u sporovima male vrijednosti.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 423",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 423 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Čl. 425 speaks of a change of the claim; the amount is the one after the change.",
+  "Čl. 423 has no words on the ordinary procedure; that it follows is the reading of \"ne smatraju se\"."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

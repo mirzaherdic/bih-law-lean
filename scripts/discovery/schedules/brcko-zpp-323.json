@@ -1,0 +1,174 @@
+{
+ "act_dir": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+ "act": "Zakon o parničnom postupku Brčko distrikta Bosne i Hercegovine",
+ "jurisdiction": "brcko",
+ "rank": "law",
+ "gazette": "Službeni glasnik Brčko distrikta BiH 28/18, 6/21",
+ "version": "distrikta BiH 28/18, 6/21 applied by hand (not an official consolidation)",
+ "id": "brcko-zpp-323",
+ "module": "BrckoZpp323",
+ "title": "Brčko Zakon o parničnom postupku čl. 323, 415, 419, 426: the time limit for an appeal against a judgment of first instance",
+ "situation": {
+  "name": "Appeal",
+  "doc": "An appeal against a first-instance decision on the claim, by the kinds of dispute that have their own time limit."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "bill",
+   "kind": "bool",
+   "name": "mjenični ili čekovni spor",
+   "evidence": {
+    "article": "čl. 323 st. 2",
+    "quote": "U mjeničnim i čekovnim sporovima rok za izjavljivanje žalbe je 15 dana."
+   }
+  },
+  {
+   "field": "labour",
+   "kind": "bool",
+   "name": "parnica iz radnih odnosa",
+   "evidence": {
+    "article": "čl. 415",
+    "quote": "Rok za izjavljivanje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana."
+   }
+  },
+  {
+   "field": "possession",
+   "kind": "bool",
+   "name": "parnica zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 419 st. 4",
+    "quote": "Protiv rješenja donesenih u parnicama zbog smetanja posjeda revizija nije dozvoljena."
+   }
+  },
+  {
+   "field": "small",
+   "kind": "bool",
+   "name": "spor male vrijednosti",
+   "evidence": {
+    "article": "čl. 426 st. 1",
+    "quote": "Presuda ili rješenje kojim se završava spor male vrijednosti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealLimit",
+  "doc": "the time limit for the appeal",
+  "values": [
+   {
+    "ctor": "thirtyDays",
+    "label": "30 dana"
+   },
+   {
+    "ctor": "fifteenDays",
+    "label": "15 dana"
+   }
+  ]
+ },
+ "no_domain_why": "every first-instance judgment falls under čl. 323 st. 1 unless a shorter limit is set, so no kind of dispute can be without one; read by hand",
+ "rules": [
+  {
+   "cite": "čl. 323 st. 1",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-323-1",
+   "given": [],
+   "when": [],
+   "out": "thirtyDays",
+   "evidence": "Protiv presude donesene u prvom stepenu stranke mogu izjaviti žalbu u roku od 30 dana od dana prijema prepisa presude, ako u ovom zakonu nije određen drugi rok",
+   "unless": [
+    {
+     "field": "bill",
+     "is": true,
+     "cite": "čl. 323 st. 2",
+     "words": "U mjeničnim i čekovnim sporovima rok za izjavljivanje žalbe je 15 dana.",
+     "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "labour",
+     "is": true,
+     "cite": "čl. 415",
+     "words": "Rok za izjavljivanje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana.",
+     "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "possession",
+     "is": true,
+     "cite": "čl. 419 st. 2",
+     "words": "Rok za izjavljivanje žalbe je 15 dana.",
+     "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+    },
+    {
+     "field": "small",
+     "is": true,
+     "cite": "čl. 426 st. 3",
+     "words": "stranke mogu izjaviti žalbu u roku od 15 dana",
+     "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 323 st. 2",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-323-2",
+   "given": [
+    [
+     "bill",
+     true,
+     "U mjeničnim i čekovnim sporovima"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "U mjeničnim i čekovnim sporovima rok za izjavljivanje žalbe je 15 dana."
+  },
+  {
+   "cite": "čl. 415",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-415",
+   "given": [
+    [
+     "labour",
+     true,
+     "iz radnih odnosa"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za izjavljivanje žalbe na presudu, odnosno rješenje iz radnih odnosa je 15 dana."
+  },
+  {
+   "cite": "čl. 419 st. 2",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-419-2",
+   "given": [
+    [
+     "possession",
+     true,
+     "Rok za izjavljivanje žalbe"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Rok za izjavljivanje žalbe je 15 dana."
+  },
+  {
+   "cite": "čl. 426 st. 3",
+   "norm": "brcko/zakon-o-parnicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-426-3",
+   "given": [
+    [
+     "small",
+     true,
+     "Protiv prvostepene presude, odnosno rješenja iz stava 1 ovog člana"
+    ]
+   ],
+   "when": [],
+   "out": "fifteenDays",
+   "evidence": "Protiv prvostepene presude, odnosno rješenja iz stava 1 ovog člana, stranke mogu izjaviti žalbu u roku od 15 dana."
+  }
+ ],
+ "readings": [
+  "Čl. 419 st. 2 stands in chapter XXVIII, on suits for disturbance of possession, so its limit is for those suits.",
+  "The kinds may meet (a small claim on a bill of exchange); čl. 423 keeps labour and possession suits out of the small claims, which the grid does not assume.",
+  "The limits are compared as limits, whatever day starts them (čl. 323 st. 1)."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

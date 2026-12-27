@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3844",
+  "status": "candidate",
+  "severity": "medium",
+  "found_in": "MH-89",
+  "found_at": "2026-12-27",
+  "scope": "intra_act",
+  "title": "Incomplete claim that the claimant does not send back in the time set by the Court: deemed withdrawn (state Zakon o parničnom postupku pred Sudom BiH čl. 276 st. 3) vs rejected by a ruling (čl. 34 st. 1 tač. 8 with čl. 33)",
+  "kind": "duty_conflict",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+      "article": "čl. 276 st. 3",
+      "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+      "quote": "Smatrat će se da je podnesak povučen ako ne bude vraćen Sudu u određenom roku, a ako bude vraćen bez ispravke, odnosno dopune, odbacit će se."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+      "article": "čl. 34 st. 1 tač. 8",
+      "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+      "quote": "da tužilac u roku koji je Sud odredio nije otklonio nedostatke iz člana 33. ovog zakona"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+      "article": "čl. 33",
+      "url": "https://web.archive.org/web/20140514065754id_/http://www.mpr.gov.ba:80/biblioteka/zakoni/bs/Zakon%20o%20parnicnom%20postupku%20pred%20Sudom%20BiH%20-%2036%20-%2004.pdf",
+      "quote": "Sud će, radi otklanjanja tih nedostataka, preduzeti potrebne radnje predviđene odredbama čl. 239. i 276. ovog zakona"
+    }
+  ],
+  "explanation": "Addressee: the Court of BiH in the first instance. Witness: a claim lacks an element of čl. 20; the judge returns it with a time limit of eight days (čl. 33, 276 st. 1); the claimant never sends it back. Čl. 276 st. 3 says it is deemed withdrawn and keeps rejection for one sent back uncorrected. Čl. 34 st. 1 tač. 8 orders a ruling rejecting the claim whenever the defects were not removed in time, which is so here too. A withdrawn claim counts as never filed (čl. 26 st. 8), so nothing is left to reject; and a claimant who withdraws pays the costs under a rule of its own (čl. 327 st. 1). Same shape as BIH-3333 (FBiH law, certified), with the same wording. Čl. 33 calls in the acts the Court takes to have the defects removed, not what follows when they stay; this is an inference. Priority: one act, all three of 36/04 (94/16 only added tač. 9 to čl. 34), no clause between them on the preliminary examination. At the preparatory and the main hearing čl. 34 applies 'ako odredbama ovog zakona nije drugačije određeno' (čl. 46 st. 2; čl. 65 st. 1: 'predviđeno'), so there čl. 276 st. 3 goes first. Lex specialis: the conditions cross; čl. 34 covers only claims but every failure to remove a defect, the first limb of čl. 276 st. 3 every submission but only the one not sent back. Doubts, as in BIH-3333: (1) the reference in čl. 33 may be read as taking in čl. 276 st. 3; (2) if st. 3 is one rule with both limbs, tač. 8 is narrower. Čl. 40 st. 2 (58/13) names both consequences of čl. 276 for the reply to the claim, but there is no rule like tač. 8 for a reply. Text: the corpus's consolidation, not an official one. Found in MH-89 (documentation/leads/mh-89-civil-procedure.md).",
+  "explanation_bs": "Za nepotpunu tužbu koja nije vraćena Sudu u roku član 276. stav 3. kaže da se smatra povučenom, a član 34. stav 1. tačka 8. da se odbacuje rješenjem. Ista tužba ne može biti i povučena i odbačena."
+}

@@ -1,0 +1,140 @@
+{
+ "act_dir": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine",
+ "act": "Zakon o parničnom postupku pred Sudom Bosne i Hercegovine",
+ "jurisdiction": "state",
+ "rank": "law",
+ "gazette": "Službeni glasnik BiH 36/04, 84/07, 58/13, 94/16, 34/21",
+ "version": "36/04, 84/07, 58/13, 94/16, 34/21 applied by hand (not an official consolidation)",
+ "id": "state-zpp-362",
+ "module": "StateZpp362",
+ "title": "State Zakon o parničnom postupku pred Sudom BiH čl. 362, 363, 365: small claims procedure or the ordinary one, by the amount claimed",
+ "situation": {
+  "name": "MoneyClaim",
+  "doc": "A money claim as it stands in the first-instance proceedings, by its amount and by whether the dispute is one of those čl. 363 leaves out."
+ },
+ "measures": [
+  {
+   "field": "amount",
+   "name": "iznos tužbenog zahtjeva",
+   "unit": "KM",
+   "evidence": {
+    "article": "čl. 362 st. 1",
+    "quote": "sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 10.000 KM"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "excluded",
+   "kind": "bool",
+   "name": "spor o nekretnini, iz radnih odnosa ili zbog smetanja posjeda",
+   "evidence": {
+    "article": "čl. 363",
+    "quote": "Ne smatraju se sporovima male vrijednosti, u smislu odredbi ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Procedure",
+  "doc": "the procedure that applies",
+  "values": [
+   {
+    "ctor": "small",
+    "label": "male vrijednosti"
+   },
+   {
+    "ctor": "ordinary",
+    "label": "redovnom postupku",
+    "spellings": [
+     "redovnom postupku",
+     "Ne smatraju se sporovima male vrijednosti"
+    ]
+   }
+  ]
+ },
+ "no_domain_why": "that a claim above 10.000 KM from the start follows the ordinary procedure is said by no article of the chapter and follows from čl. 361; a domain would assume it",
+ "rules": [
+  {
+   "cite": "čl. 362 st. 1",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-362-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     10000
+    ]
+   ],
+   "out": "small",
+   "evidence": "Sporovi male vrijednosti, u smislu odredbi ovog zakona, jesu sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 10.000 KM.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 363",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 363 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 363",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-363",
+   "given": [
+    [
+     "excluded",
+     true,
+     "sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda"
+    ]
+   ],
+   "when": [],
+   "out": "ordinary",
+   "evidence": "Ne smatraju se sporovima male vrijednosti, u smislu odredbi ovog zakona, sporovi o nekretninama, sporovi iz radnih odnosa i sporovi zbog smetanja posjeda."
+  },
+  {
+   "cite": "čl. 365 st. 1",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-365-1",
+   "given": [],
+   "when": [
+    [
+     "gt",
+     "amount",
+     10000
+    ]
+   ],
+   "out": "ordinary",
+   "evidence": "Ako tužilac preinači tužbeni zahtjev tako da vrijednost predmeta spora prelazi iznos od 10.000 KM, postupak će se dovršiti prema odredbama ovog zakona o redovnom postupku."
+  },
+  {
+   "cite": "čl. 365 st. 2",
+   "norm": "state/zakon-o-parnicnom-postupku-pred-sudom-bosne-i-hercegovine#cl-365-2",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "amount",
+     10000
+    ]
+   ],
+   "out": "small",
+   "evidence": "smanji tužbeni zahtjev tako da više ne prelazi iznos od 10.000 KM, dalji postupak provest će se prema odredbama ovog zakona o postupku u sporovima male vrijednosti.",
+   "unless": [
+    {
+     "field": "excluded",
+     "is": true,
+     "cite": "čl. 363",
+     "words": "Ne smatraju se sporovima male vrijednosti",
+     "reading": "čl. 363 takes these disputes out of the small claims whatever their value"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Čl. 365 speaks of a change of the claim; the amount is the one after the change.",
+  "Čl. 363 has no words on the ordinary procedure; that it follows is the reading of \"ne smatraju se\"."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

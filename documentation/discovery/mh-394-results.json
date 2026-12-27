@@ -8783,6 +8783,475 @@
       "known": []
     },
     {
+      "id": "brcko-zpp-323",
+      "title": "Brčko Zakon o parničnom postupku čl. 323, 415, 419, 426: the time limit for an appeal against a judgment of first instance",
+      "module": "BihLaw.Discovery.BrckoZpp323",
+      "rules": 5,
+      "features": [
+        {
+          "field": "bill",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 323 st. 2"
+        },
+        {
+          "field": "labour",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 415"
+        },
+        {
+          "field": "possession",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 419 st. 4"
+        },
+        {
+          "field": "small",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 426 st. 1"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [
+        {
+          "rule": "čl. 323 st. 1",
+          "exception": "čl. 323 st. 2",
+          "when": {
+            "bill": true
+          },
+          "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 323 st. 1",
+          "exception": "čl. 415",
+          "when": {
+            "labour": true
+          },
+          "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 323 st. 1",
+          "exception": "čl. 419 st. 2",
+          "when": {
+            "possession": true
+          },
+          "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 323 st. 1",
+          "exception": "čl. 426 st. 3",
+          "when": {
+            "small": true
+          },
+          "reading": "čl. 323 st. 1 gives way to another time limit of this law"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 323 st. 1",
+                "čl. 426 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 426 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 323 st. 1",
+                "čl. 419 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": true,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 419 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 323 st. 1",
+                "čl. 415"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "bill": false,
+                  "labour": true,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 415",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 323 st. 1",
+                "čl. 323 st. 2"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "bill": true,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 323 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 323 st. 1",
+            "čl. 426 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": false,
+              "small": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 323 st. 1",
+            "čl. 419 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": true,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 323 st. 1",
+            "čl. 415"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "bill": false,
+              "labour": true,
+              "possession": false,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 323 st. 1",
+            "čl. 323 st. 2"
+          ],
+          "witness": {
+            "assignment": 8,
+            "features": {
+              "bill": true,
+              "labour": false,
+              "possession": false,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "brcko-zpp-422",
+      "title": "Brčko Zakon o parničnom postupku čl. 422, 423, 425: small claims procedure or the ordinary one, by the amount claimed",
+      "module": "BihLaw.Discovery.BrckoZpp422",
+      "rules": 4,
+      "features": [
+        {
+          "field": "excluded",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 423"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 422 st. 1",
+          "exception": "čl. 423",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 423 takes these disputes out of the small claims whatever their value"
+        },
+        {
+          "rule": "čl. 425 st. 2",
+          "exception": "čl. 423",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 423 takes these disputes out of the small claims whatever their value"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 422 st. 1",
+                "čl. 423"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 423",
+                "čl. 425 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  5001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 422 st. 1",
+            "čl. 423"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 423",
+            "čl. 425 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "brcko-zus-17",
       "title": "Brčko Zakon o upravnim sporovima čl. 17 st. 2–3: the time limit for the claim that starts an administrative dispute",
       "module": "BihLaw.Discovery.BrckoZus17",
@@ -38238,6 +38707,475 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "state-zpp-170",
+      "title": "State Zakon o parničnom postupku pred Sudom BiH čl. 170, 355, 359, 366: the time limit for an appeal against a judgment of first instance",
+      "module": "BihLaw.Discovery.StateZpp170",
+      "rules": 5,
+      "features": [
+        {
+          "field": "bill",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 170 st. 1"
+        },
+        {
+          "field": "labour",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 355"
+        },
+        {
+          "field": "possession",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 359 st. 4"
+        },
+        {
+          "field": "small",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 366 st. 1"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [
+        {
+          "rule": "čl. 170 st. 1 sentence 1",
+          "exception": "čl. 170 st. 1",
+          "when": {
+            "bill": true
+          },
+          "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 170 st. 1 sentence 1",
+          "exception": "čl. 355",
+          "when": {
+            "labour": true
+          },
+          "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 170 st. 1 sentence 1",
+          "exception": "čl. 359 st. 2",
+          "when": {
+            "possession": true
+          },
+          "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+        },
+        {
+          "rule": "čl. 170 st. 1 sentence 1",
+          "exception": "čl. 366 st. 3",
+          "when": {
+            "small": true
+          },
+          "reading": "čl. 170 st. 1 gives way to another time limit of this law"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 170 st. 1 sentence 1",
+                "čl. 366 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 366 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 170 st. 1 sentence 1",
+                "čl. 359 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": true,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 359 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 170 st. 1 sentence 1",
+                "čl. 355"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "bill": false,
+                  "labour": true,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 355",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 170 st. 1 sentence 1",
+                "čl. 170 st. 1 sentence 2"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "bill": true,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 170 st. 1 sentence 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "bill": false,
+                  "labour": false,
+                  "possession": false,
+                  "small": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 170 st. 1 sentence 1",
+            "čl. 366 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": false,
+              "small": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 170 st. 1 sentence 1",
+            "čl. 359 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "bill": false,
+              "labour": false,
+              "possession": true,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 170 st. 1 sentence 1",
+            "čl. 355"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "bill": false,
+              "labour": true,
+              "possession": false,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 170 st. 1 sentence 1",
+            "čl. 170 st. 1 sentence 2"
+          ],
+          "witness": {
+            "assignment": 8,
+            "features": {
+              "bill": true,
+              "labour": false,
+              "possession": false,
+              "small": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "state-zpp-362",
+      "title": "State Zakon o parničnom postupku pred Sudom BiH čl. 362, 363, 365: small claims procedure or the ordinary one, by the amount claimed",
+      "module": "BihLaw.Discovery.StateZpp362",
+      "rules": 4,
+      "features": [
+        {
+          "field": "excluded",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 363"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 362 st. 1",
+          "exception": "čl. 363",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 363 takes these disputes out of the small claims whatever their value"
+        },
+        {
+          "rule": "čl. 365 st. 2",
+          "exception": "čl. 363",
+          "when": {
+            "excluded": true
+          },
+          "reading": "čl. 363 takes these disputes out of the small claims whatever their value"
+        }
+      ],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 362 st. 1",
+                "čl. 363"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 363",
+                "čl. 365 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "excluded": true
+                },
+                "point": [
+                  10001
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "excluded": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 362 st. 1",
+            "čl. 363"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 363",
+            "čl. 365 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "excluded": true
+            },
+            "point": [
+              0
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
       "known": []
     },
     {

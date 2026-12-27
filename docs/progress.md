@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-89 · Searched the state and Brčko laws on civil procedure, each whole within itself and against the laws that lean on it: 4 candidates (BIH-3844 to 3847, one a gap), twins of the FBiH findings BIH-3332 to 3334; four schedules (small claims, appeal periods) with no collision; certify batch MH-90; search of the enforcement laws filed as MH-2584
 - 2026-12-27 · MH-101 · Misdemeanour bylaws, Tier 1 dependencies only: nothing to extract. MH-99 found no indispensable bylaw and ingested none; checked again against the norms of MH-100 and the findings changed since, with the same result (corpus/sources/fbih--criminal-law-and-registers.md).
 - 2026-12-27 · MH-2581 · Norms of the RS criminal procedure law: 2,044, every paragraph read; leads for MH-96 in corpus/notes/rs.md
 - 2026-12-27 · MH-2574 · Norms of the Brčko Zakon o preduzećima (49/11, 11/20): 1,304 norms on all 437 articles in force, every paragraph and list item linked or reviewed; company-law conventions and leads for MH-83
