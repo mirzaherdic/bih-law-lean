@@ -106,6 +106,11 @@ RS Zakon o stvarnim pravima (124/08) against čl. 966 to 996 of the Zakon o obli
   genuine through *specialis* against *posterior*. An inference: write the clause as an `Exception` and prove the reading without it as a control.
 - **Compare all the older rule covers**: čl. 996 extends the rules on pledged things to claims and other rights; čl. 153 st. 1 also covers a pledge given by law.
 
+## A ban and a permission for one of its cases, in one article
+
+'Ne može se održati prije …, niti 15 dana od …', and further on 'mogu se održati istovremeno' (Zakon o stečaju čl. 106 st. 2, 5; MH-2446, BIH-3687, 3691, rejected): if every case of the permission is a case of the ban, the permission would
+never apply unless it is the exception. It is the narrower rule and prevails (`Settled`), provided the ban keeps other cases. An inference: say so, and prove the side-by-side reading as a control.
+
 ## A fixed ban against a treaty freedom with limits
 
 A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.

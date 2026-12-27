@@ -3,7 +3,7 @@
   "title": "FBiH bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the FBiH courts). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
   "found_in": "MH-2351",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3687",
+    "theorem": "BihLaw.Findings.Bih3687.not_genuine"
+  },
+  "rejected_reason": "Settled within the article, proved in Lean (MH-2446): BihLaw.Findings.Bih3687.not_genuine (settled). St. 2 is taken in the sense that favours the finding: no reporting hearing before the examination hearing or in the 15 days after it. A joint hearing (st. 5) is one case of that closed time, so st. 5 is the narrower rule and prevails. If st. 2 held there too, st. 5 would never apply to anything (st5_never_usable_otherwise); read as its exception, both keep a use, since a separate reporting hearing within 15 days after the examination hearing stays forbidden (st2_keeps_a_use). So the doubt noted at the search, that an exception would leave st. 2 without force, does not hold. The law builds the same pair again in čl. 226: the hearing on the plan 'ne smije se održati prije ispitnog ročišta' (st. 1), and the two 'mogu se spojiti' (st. 2). That st. 5 is an exception is an inference, not a clause; read side by side the two would collide (conflict_if_side_by_side). If 'niti 15 dana od' is a time limit instead, a joint hearing meets st. 2 and nothing collides (no_collision_if_time_limit). The FBiH and Brčko laws have the same text and are decided alike (BIH-3687, 3691)."
 }

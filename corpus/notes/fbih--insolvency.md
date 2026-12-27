@@ -38,6 +38,8 @@ Acts: `fbih/zakon-o-stecaju`, `fbih/zakon-o-likvidacionom-postupku`
   order's bankruptcy law, and both with the liquidation and bankruptcy articles of the company laws and the registration laws. FBiH and Brčko were not compared as a conflict.
 - **Recorded.** In both laws (FBiH, Brčko): čl. 106 st. 2 and 5 (BIH-3687, 3691); čl. 42 and 103 st. 4 against čl. 6 and 102 (BIH-3688, 3692); čl. 131 st. 5 (BIH-3689, 3693);
   čl. 261 st. 1 (BIH-3690, 3694). Brčko only: čl. 58 and 295 (BIH-3695); against the company law, čl. 366 (BIH-3696), 332 (BIH-3697), 328 (BIH-3698); liquidation law čl. 14 (BIH-3699).
+- **Decided in MH-2446**: čl. 106 st. 2 and 5 rejected (BIH-3687, 3691: st. 5 is the narrower rule; čl. 226 has the same pair). Čl. 42 with 103 st. 4 against čl. 6 (BIH-3688, 3692) proved under the open term
+  'bez uspjeha', but kept as candidates: the texts leave the reading open. Brčko čl. 58 against 295 (BIH-3695) proved; the original 16/19 has the same 60 and 30 days.
 - **Dropped within the bankruptcy laws**, with the reason:
   - Čl. 58 st. 5 and 6: 'without delay' within an outer limit. Čl. 6 st. 5 defines when insolvency begins, so the 60 days run after it.
   - Čl. 124 st. 2 and 3: a call on the trustee after the 15 days finds the right already lost, an outcome st. 3 gives.

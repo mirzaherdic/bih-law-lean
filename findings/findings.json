@@ -196126,7 +196126,7 @@
     "title": "FBiH bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -196150,7 +196150,12 @@
     ],
     "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the FBiH courts). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
     "found_in": "MH-2351",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3687",
+      "theorem": "BihLaw.Findings.Bih3687.not_genuine"
+    },
+    "rejected_reason": "Settled within the article, proved in Lean (MH-2446): BihLaw.Findings.Bih3687.not_genuine (settled). St. 2 is taken in the sense that favours the finding: no reporting hearing before the examination hearing or in the 15 days after it. A joint hearing (st. 5) is one case of that closed time, so st. 5 is the narrower rule and prevails. If st. 2 held there too, st. 5 would never apply to anything (st5_never_usable_otherwise); read as its exception, both keep a use, since a separate reporting hearing within 15 days after the examination hearing stays forbidden (st2_keeps_a_use). So the doubt noted at the search, that an exception would leave st. 2 without force, does not hold. The law builds the same pair again in čl. 226: the hearing on the plan 'ne smije se održati prije ispitnog ročišta' (st. 1), and the two 'mogu se spojiti' (st. 2). That st. 5 is an exception is an inference, not a clause; read side by side the two would collide (conflict_if_side_by_side). If 'niti 15 dana od' is a time limit instead, a joint hearing meets st. 2 and nothing collides (no_collision_if_time_limit). The FBiH and Brčko laws have the same text and are decided alike (BIH-3687, 3691)."
   },
   {
     "id": "BIH-3688",
@@ -196206,9 +196211,21 @@
         "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
       }
     ],
-    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 4 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 4 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 4 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 4 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md). Formalized in MH-2446 (BihLaw.Findings.Bih3688.conflict): the conflict is proved if a stop because the reason is gone is an end \"bez uspjeha\" (open term). The texts do not decide between the readings, so all are proved. For the conflict: čl. 42 st. 4 sends every case of st. 1 to čl. 103 st. 4, that paragraph orders the opening and names full payment as the only exception, which would be almost superfluous if a reason for bankruptcy were always needed. Against it: (a) a stop because the reason is gone may be no failure (no_collision_if_no_failure); (b) čl. 103 st. 4 leaves out only the \"prethodni postupak\", while st. 1 of the same article writes \"bez istraživanja razloga\" and st. 3 presumes insolvency where the law means more, so the reason would still be needed (no_collision_if_reason_needed); the reference in čl. 42 st. 4 then keeps a use for tač. a too, where threatened insolvency has become actual; (c) if čl. 6 is a general limit on every opening and not a rule for debtors without a reason, čl. 103 st. 4 is the special rule and prevails (settled_if_general_limit). The finding stays a candidate on this point, also after a cross-check that proves the conflict (docs/method/formalizing.md, \"Priority data\"). BIH-3688 and 3692 are decided alike.",
     "found_in": "MH-2351",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3688",
+      "theorem": "BihLaw.Findings.Bih3688.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "završen bez uspjeha",
+        "article": "čl. 103 st. 4",
+        "decided_by": "the bankruptcy court, under review on appeal",
+        "why": "the law does not say when a pre-bankruptcy procedure ends without success; čl. 42 st. 4 sends every stop there, also one because the reason is gone"
+      }
+    ]
   },
   {
     "id": "BIH-3689",
@@ -196305,7 +196322,7 @@
     "title": "Brčko bankruptcy: the reporting hearing may not be held before the examination hearing nor within 15 days of it (Zakon o stečaju čl. 106 st. 2) vs the two hearings may be held at the same time (čl. 106 st. 5)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -196329,7 +196346,12 @@
     ],
     "explanation": "Who: the bankruptcy judge, who sets both hearings in the decision opening the procedure, and the creditors (the Basic Court of Brčko). Witness: the judge sets the examination hearing and the reporting hearing for the same hour of 10 March. Čl. 106 st. 5 allows it; under st. 2 the reporting hearing may not be held before the examination hearing nor 15 days from it, so the earliest day is 25 March. Priority: one article, one date, neither names the other. Doubts: (1) st. 5 may be read as an exception to st. 2 for simple cases, but it states no condition, so read that way it would leave st. 2 without force; (2) \"niti 15 dana od\" is badly worded and may be read as a time limit within which the reporting hearing must be held, and then a joint hearing satisfies that half and also is not \"before\" the examination hearing, which removes the conflict. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
     "found_in": "MH-2351",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3691",
+      "theorem": "BihLaw.Findings.Bih3691.not_genuine"
+    },
+    "rejected_reason": "Settled within the article, proved in Lean (MH-2446): BihLaw.Findings.Bih3691.not_genuine (settled). St. 2 is taken in the sense that favours the finding: no reporting hearing before the examination hearing or in the 15 days after it. A joint hearing (st. 5) is one case of that closed time, so st. 5 is the narrower rule and prevails. If st. 2 held there too, st. 5 would never apply to anything (st5_never_usable_otherwise); read as its exception, both keep a use, since a separate reporting hearing within 15 days after the examination hearing stays forbidden (st2_keeps_a_use). So the doubt noted at the search, that an exception would leave st. 2 without force, does not hold. The law builds the same pair again in čl. 226: the hearing on the plan 'ne smije se održati prije ispitnog ročišta' (st. 1), and the two 'mogu se spojiti' (st. 2). That st. 5 is an exception is an inference, not a clause; read side by side the two would collide (conflict_if_side_by_side). If 'niti 15 dana od' is a time limit instead, a joint hearing meets st. 2 and nothing collides (no_collision_if_time_limit). The FBiH and Brčko laws have the same text and are decided alike (BIH-3687, 3691)."
   },
   {
     "id": "BIH-3692",
@@ -196385,9 +196407,21 @@
         "quote": "Stečajni sudija otvara stečajni postupak nad imovinom stečajnog dužnika ako je prijedlog dopušten, ako postoji stečajni razlog i ako će imovina stečajnog dužnika prema predviđanju biti dovoljna da namiri troškove postupka."
       }
     ],
-    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 3 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 3 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "explanation": "Who: a debtor that recovers during pre-bankruptcy proceedings, and the court. Witness: a company in pre-bankruptcy for threatened insolvency receives a large payment, is no longer threatened and pays its due debts in time; it has not paid every creditor, since some claims are not yet due. The court must stop the proceedings (čl. 42 st. 1 a). Čl. 42 st. 3 says that in the cases of st. 1, without distinction, it proceeds under čl. 103 st. 4, which has it open bankruptcy with the same decision, except where the debtor has met all obligations. Čl. 6 st. 1 and čl. 102 st. 6 allow opening only where a reason for bankruptcy exists, and here none does. The court cannot both open and not open. Priority: same law and date; the rules cross (čl. 103 st. 4 covers only failed pre-bankruptcy, čl. 6 only debtors without a reason), so speciality does not order them. Doubts: (1) čl. 103 st. 4 speaks of proceedings ended \"bez uspjeha\", and a court may hold that a case of čl. 42 st. 1 a is no failure; against this, čl. 42 st. 3 sends all the cases there and the only exception named is full payment; (2) čl. 103 st. 4 may be read as dispensing only with the preliminary procedure, not with the reason; (3) čl. 103 may be held the special rule as a whole. The parallel law of the other territory (FBiH, Brčko) has the same text and its own finding; they are not compared with each other. Found in MH-2351 (corpus/notes/fbih--insolvency.md). Formalized in MH-2446 (BihLaw.Findings.Bih3692.conflict): the conflict is proved if a stop because the reason is gone is an end \"bez uspjeha\" (open term). The texts do not decide between the readings, so all are proved. For the conflict: čl. 42 st. 3 sends every case of st. 1 to čl. 103 st. 4, that paragraph orders the opening and names full payment as the only exception, which would be almost superfluous if a reason for bankruptcy were always needed. Against it: (a) a stop because the reason is gone may be no failure (no_collision_if_no_failure); (b) čl. 103 st. 4 leaves out only the \"prethodni postupak\", while st. 1 of the same article writes \"bez istraživanja razloga\" and st. 3 presumes insolvency where the law means more, so the reason would still be needed (no_collision_if_reason_needed); the reference in čl. 42 st. 3 then keeps a use for tač. a too, where threatened insolvency has become actual; (c) if čl. 6 is a general limit on every opening and not a rule for debtors without a reason, čl. 103 st. 4 is the special rule and prevails (settled_if_general_limit). The finding stays a candidate on this point, also after a cross-check that proves the conflict (docs/method/formalizing.md, \"Priority data\"). BIH-3688 and 3692 are decided alike.",
     "found_in": "MH-2351",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3692",
+      "theorem": "BihLaw.Findings.Bih3692.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "završen bez uspjeha",
+        "article": "čl. 103 st. 4",
+        "decided_by": "the bankruptcy court, under review on appeal",
+        "why": "the law does not say when a pre-bankruptcy procedure ends without success; čl. 42 st. 3 sends every stop there, also one because the reason is gone"
+      }
+    ]
   },
   {
     "id": "BIH-3693",
@@ -196492,6 +196526,15 @@
         "rank": "law",
         "act": "Zakon o stečaju",
         "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 58 st. 5",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Ukoliko je stečajni dužnik pravno lice, organ ovlašten za zastupanje dužan je da u slučaju nastupanja platežne nesposobnosti bez odgađanja podnese prijedlog za otvaranje stečajnog postupka."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
         "article": "čl. 58 st. 6",
         "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
         "quote": "Prijedlog za otvaranje stečajnog postupka mora se podnijeti u roku od 60 dana od dana nastupanja platežne nesposobnosti."
@@ -196515,9 +196558,21 @@
         "quote": "Novčanom kaznom od 10.000 KM do 20.000 KM kaznit će se za prekršaj organ ovlašten za zastupanje stečajnog dužnika ako ne podnese prijedlog za otvaranje stečajnog postupka u roku od 30 dana od dana nastupanja platežne nesposobnosti u skladu s članom 58 stavovima 2, 6, 15, 16 i 17 ovog zakona."
       }
     ],
-    "explanation": "Who: directors of companies in Brčko. Witness: a company becomes insolvent on 1 March and its director files on 15 April, the 45th day. Čl. 58 st. 6 is met, and st. 15 makes it a misdemeanour only not to file within 60 days. Čl. 295 fines the director for not filing within 30 days, \"u skladu s\" the same paragraphs 6 and 15. The same filing is in time and a misdemeanour. Priority: one law and one consolidated text; čl. 295 is no special case, since both rules cover every filing by the representative body, and neither names an exception. The FBiH law has 60 days in both places, which suggests an oversight here. Doubts: (1) filing within 30 days satisfies both, so the conflict rests on reading the 60 days as time the law leaves to the director and not only as an outer limit; st. 15, which defines the misdemeanour by 60 days, supports that; (2) čl. 58 st. 5 asks for filing \"bez odgađanja\", so a filing on day 45 may be late for another reason; the fine of čl. 295 does not turn on that; (3) a court would probably apply the rule milder to the accused. Text: the consolidated text 18/25 was read; the amending acts were not checked for čl. 295 one by one. Found in MH-2351 (corpus/notes/fbih--insolvency.md).",
+    "explanation": "Who: directors of companies in Brčko. Witness: a company becomes insolvent on 1 March and its director files on 15 April, the 45th day. Čl. 58 st. 6 is met, and st. 15 makes it a misdemeanour only not to file within 60 days. Čl. 295 fines the director for not filing within 30 days, \"u skladu s\" the same paragraphs 6 and 15. The same filing is in time and a misdemeanour. Priority: one law and one consolidated text; čl. 295 is no special case, since both rules cover every filing by the representative body, and neither names an exception. The FBiH law has 60 days in both places, which suggests an oversight here. Doubts: (1) filing within 30 days satisfies both, so the conflict rests on reading the 60 days as time the law leaves to the director and not only as an outer limit; st. 15, which defines the misdemeanour by 60 days, supports that; (2) čl. 58 st. 5 asks for filing \"bez odgađanja\", so a filing on day 45 may be late for another reason; the fine of čl. 295 does not turn on that; (3) a court would probably apply the rule milder to the accused. Text: the consolidated text 18/25 and the original law 16/19 (the Assembly's register, read in MH-2446) have the same 60 days in čl. 58 and 30 days in čl. 295, so no amendment caused the difference. Found in MH-2351 (corpus/notes/fbih--insolvency.md). Formalized in MH-2446. conflict: the 45th day is in time under čl. 58 and too late under čl. 295, if the filing was without delay in the sense of čl. 58 st. 5 (open term). conflict_offence, from the side of whoever decides on the misdemeanour, does not need that term: čl. 295 demands the fine, and st. 15, read conversely, excludes it within 60 days (an inference). Čl. 61 st. 2 and 63 st. 7 have it checked whether the filing came within 60 days. Readings not taken, proved as controls: the 60 days as an outer limit only, which can be met together with the 30 (no_collision_if_outer_limit_only); čl. 58 compared whole, for the body and the individual debtor alike, which would make čl. 295 the narrower rule (settled_if_compared_whole); not taken because st. 15 names the body on its own beside the debtor and čl. 295 refers to the same st. 6 and 15.",
     "found_in": "MH-2351",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3695",
+      "theorem": "BihLaw.Findings.Bih3695.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "bez odgađanja",
+        "article": "čl. 58 st. 5",
+        "decided_by": "the court that decides on the misdemeanour or on the liability of the body",
+        "why": "the law does not say how much time the preparation of the proposal and its documents (čl. 58 st. 4) may take"
+      }
+    ]
   },
   {
     "id": "BIH-3696",
