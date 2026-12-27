@@ -37,7 +37,7 @@ form and joinder (čl. 56) were asked first; a remaining doubt is written in the
 | BIH-3524 | low | Single prison sentence for joined offences: heavier than each sentence determined but at most thirty years (RS Krivični zakonik čl. 56 st. 2 tač. 3): impossible where thirty years, the longest sentence, is determined for one of them (čl. 46 st. 1) |
 | BIH-3525 | high | knowingly buying and hiding a thing that comes from an offence: money laundering, one to five years and a fine (čl. 263 st. 1) vs concealment, a fine or up to three years (čl. 236 st. 1) |
 | BIH-3526 | medium | buying a thing without knowing, by negligence, that it comes from an offence: money laundering, a fine or up to three years (čl. 263 st. 5) vs concealment, a fine or up to two years (čl. 236 st. 3) |
-| BIH-3527 | high | parent who has intercourse with their own child: incest, one to five years (čl. 193) vs two to eight years where the child is over fifteen, five to fifteen where younger (čl. 173 st. 1, čl. 172 st. 2) |
+| BIH-3527 | high | parent who has intercourse with their own child: incest, one to five years (čl. 193) vs two to eight years where the child is over fifteen (čl. 173 st. 1), at least five where younger (čl. 172 st. 2, 3) |
 | BIH-3528 | high | grievous bodily injury of one's own child: one to five years (čl. 132 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3) |
 | BIH-3529 | high | light bodily injury of one's own child: a fine or up to one year (čl. 131 st. 1) vs two to ten years as domestic violence (čl. 190 st. 3) |
 | BIH-3530 | high | ill-treatment of a child by a parent: six months to five years (čl. 187 st. 2) vs two to ten years as domestic violence (čl. 190 st. 3) |
