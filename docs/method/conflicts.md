@@ -141,6 +141,8 @@ Decided in MH-2475:
   §§ 35 and 37, that it orders nobody to give up the other citizenship (BIH-3745, rejected). Where the judgment decided another case, say so, and prove the literal reading as a control.
 - **A duty with no time and a duty with a date, on different bodies**: write the whole course of events with the times other laws set, and look for one that meets all of them, also if the first duty is due at once (BIH-3751, rejected).
 - **A limit that follows a figure outside the law** (the cost of living): put the figure into the situation and prove for which values the norms collide. A witness may use an official figure that was read; name it, its source, and that it is not in `corpus/` (BIH-3752).
+- **'Može obavljati najviše jednu …'** (election law čl. 1.8 st. 4, offices held together; MH-2558, BIH-3747, proved twice): a permission or only a limit. Čl. 1.10 st. 1 tač. 8 of that law ends a mandate for offices incompatible
+  'kao što je predviđeno zakonom', not 'ovim zakonom', which speaks for a limit. The text leaves it open: the finding stays a `candidate`. Prove both readings.
 
 ## The quorum of the Constitutional Court of BiH
 
