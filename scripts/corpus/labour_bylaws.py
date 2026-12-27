@@ -29,6 +29,7 @@ already downloaded to corpus/<jurisdiction>/<slug>/raw/.
 import argparse
 import contextlib
 import datetime as dt
+import functools
 import io
 import json
 import re
@@ -316,6 +317,7 @@ def folder(act: dict) -> Path:
     return ROOT / "corpus" / act["jurisdiction"] / act["slug"]
 
 
+@functools.lru_cache(maxsize=2)   # one PDF may hold an act and all its amending laws (MH-2616)
 def fetch(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=180) as response:

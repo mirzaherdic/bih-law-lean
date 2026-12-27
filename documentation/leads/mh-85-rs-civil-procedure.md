@@ -4,6 +4,8 @@ Both are Tier 1 (core gap `civil-procedure`). `queue.py add` refused them on 26 
 
 ## Ingest civil procedure laws, part 2: RS Zakon o parničnom postupku
 
+Done in MH-2616 (`corpus/sources/rs--civil-procedure.md`).
+
 Part of MH-85 (civil procedure sweep, stage 1), split off because the act needs hand consolidation. Ingest the RS Zakon o parničnom postupku, "Službeni glasnik RS" 58/03, 85/03, 74/05, 63/07, 49/09, 61/13, 27/24, 29/26, as in force now. Recipe to extend: `scripts/corpus/civil_procedure.py`; sources go in `corpus/sources/rs.md`.
 
 Findings of a helper of MH-85, to be checked: 

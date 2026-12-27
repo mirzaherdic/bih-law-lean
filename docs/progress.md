@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2616 · RS Zakon o parničnom postupku ingested (58/03 with seven amending laws to 29/26; 514 articles). Čl. 247 st. 6 struck by U-101/20; Constitutional Court decisions in 105/08 and 45/09 not found
 - 2026-12-27 · MH-2618 · State law on the execution of criminal sanctions (22/16): norms of čl. 1–129 (478 norms), `norms_partial` for čl. 130–260 (MH-2621); conventions, notes and leads for the candidate search (MH-2623)
 - 2026-12-27 · MH-2590 · Certify enforcement procedure, batch 1: BIH-3885 and 3891 proved once; BIH-3883, 3884 and 3890 rejected with theorems; six findings left for batch 2
 - 2026-12-27 · MH-2620 · Brčko law on the execution of criminal sanctions (31/11): 247 norms on all 80 articles, every paragraph and list item read; leads for MH-2623 in `corpus/notes/brcko.md`

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the laws on civil procedure and on enforcement of the state, FBiH and Brčko (roadmap phase 4, civil procedure
-sweep, stage 1; MH-85). The FBiH Zakon o parničnom postupku is built by fbih_civil_procedure_notaries.py (MH-1981).
+"""Ingests the laws on civil procedure and on enforcement (roadmap phase 4, civil procedure
+sweep, stage 1; MH-85, MH-2616). The FBiH Zakon o parničnom postupku is built by fbih_civil_procedure_notaries.py (MH-1981).
 
   python3 scripts/corpus/civil_procedure.py [--only KEY] [--offline] [--titles]
 
@@ -12,6 +12,7 @@ sweep, stage 1; MH-85). The FBiH Zakon o parničnom postupku is built by fbih_ci
   brcko-civil         Zakon o parničnom postupku Brčko distrikta BiH (28/18) with 6/21 applied: the Assembly's register.
   brcko-enforcement   Zakon o izvršnom postupku Brčko distrikta BiH, the consolidated text 29/26 of the Assembly's Legislative
                       Commission: the Assembly's register.
+  rs-civil            Zakon o parničnom postupku of RS (58/03) with its amending laws to 29/26 applied: rs_civil_procedure.py.
 
 The build is procurement.py's (build_act). The titles printed around the articles are taken out of the lines before the split
 (take_titles) and set afterwards: the splitter knows neither "Odjeljak A." nor "Poddio prvi" nor titles above an article that
@@ -27,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fbih_register  # noqa: E402
 import labour_bylaws  # noqa: E402
 import procurement  # noqa: E402
+import rs_civil_procedure  # noqa: E402
 from civil_procedure_notes import NOTES  # noqa: E402
 
 labour_bylaws.USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64)"
@@ -246,6 +248,7 @@ ACTS = {
                         "Brčko District on 8. 9. 2026"},
         "amendments": [],
     },
+    "rs-civil": rs_civil_procedure.ACT,
 }
 
 
@@ -257,15 +260,17 @@ def main() -> int:
     parser.add_argument("--titles", action="store_true", help="print the titles read, one article per line, and stop")
     args = parser.parse_args()
     for key in [args.only] if args.only else ACTS:
-        act = {**ACTS[key], "read": read, "fix": set_titles, "notes": NOTES[key]}
+        act = {"read": read, "fix": set_titles, **ACTS[key], "notes": NOTES[key]}
         if args.base:
             act["amendments"] = []
         if args.titles:
-            read(act, args.offline)
+            act["read"](act, args.offline)
             for article, titles in act["titles"].items():
                 print(article, "|", " | ".join(f"{k}: {v}" for k, v in titles.items()))
             continue
         procurement.build_act(act, args.offline)
+        if act.get("finish"):
+            act["finish"](act)
         if act.get("consolidation"):   # build_act does not write it
             path = procurement.folder(act) / "meta.json"
             meta = {}

@@ -375,3 +375,4 @@ Every section of the source records in this directory and the files that hold it
 | Earlier acts of the law on the Court of BiH and the election appeal (MH-2438) | `state--courts-and-officials` |
 | Law on persons with mental disorders (MH-2456) | `fbih--health-records`, `brcko` |
 | Law on social protection (MH-2526) | `rs--health-and-pensions` |
+| RS law on civil procedure (MH-2616) | `rs--civil-procedure` |
