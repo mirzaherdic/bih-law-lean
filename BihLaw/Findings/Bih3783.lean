@@ -23,7 +23,9 @@ by the municipal council for seven years with a monthly payment (čl. 2.4, 2.12 
 and nothing collides (`no_collision_if_any_law_may_allow`).
 
 **Priority: the result depends on how čl. 2.12 st. 4 is read.** Čl. 82 was rewritten by 63/23, in force 23. 9. 2023 (applied from the end of the 90th day after). The
-words on judges in čl. 2.12 st. 4 are older: 24/24 čl. 18 only put 'pravobranilac,' after them (act page on sluzbenilist.ba, read in MH-2477). So the ban is the later rule.
+words on judges in čl. 2.12 st. 4 are older: 23/01 named only the 'predsjednik redovnog suda', 24/06 čl. 25 put in 'ili sudija' (published 3. 4. 2006, in force on the eighth day;
+Central Election Commission's copy, read in MH-2561), and 24/24 čl. 18 only put 'pravobranilac,' after them (act page on sluzbenilist.ba, read in MH-2477). So the ban is the
+later rule.
 * The paragraph names judges by their office. As a rule for them it is strictly narrower than the ban, which covers every judge and prosecutor: the earlier special
   rule meets the later general one, and nothing settles the pair (`conflict`). Taken so here, since the ban meets only this limb.
 * As one rule on everybody who may be a member, 'i druge osobe' included, its conditions cross with the ban's, and the later ban prevails
@@ -84,10 +86,11 @@ def barredException : Exception Person :=
 /-- čl. 2.2 and 2.3. -/
 def Fit (p : Person) : Prop := p.rightToVote = true ∧ p.qualified = true ∧ p.obstacle = false
 
-/-- čl. 2.12 st. 4 for the judges it names. Allowed: to serve, or not to. `enacted`: the law of 23/01. -/
+/-- čl. 2.12 st. 4 for the judges it names. Allowed: to serve, or not to. `enacted`: 24/06, whose čl. 25 put in
+'ili sudija' (corrected in MH-2561 from the date of 23/01, which named the president only). -/
 def judgeMayServe : Norm Person Conduct :=
   { source := electionSource "čl. 2.12 st. 4"
-    enacted := 20010927
+    enacted := 20060411
     scope := fun p => p.post = .regularJudge ∧ Fit p
     exceptions := [barredException]
     deontic := .permission fun _ _ => True }

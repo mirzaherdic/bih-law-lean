@@ -71,6 +71,9 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 - **A defence that names two offences against a rule of proof in one of them** (RS Krivični zakonik čl. 208g, 208b st. 4; MH-2547, BIH-3476, proved twice): whether the defence is compared whole or per offence, and whether the proof
   is its condition or its conduct, decides *specialis*, in either direction. Prove both orders as controls; without words that decide, the finding stays a `candidate`.
 
+- **A list of persons that ends in 'i druge osobe' against a later ban on one of them** (judges on election commissions, Izborni zakon čl. 2.12 st. 4 against Zakon o VSTV-u čl. 82 st. 5; MH-2561, BIH-3783, proved twice): the rule on the named person
+  alone is special and earlier, so the conflict is genuine; the list compared whole crosses with the ban, and the later ban prevails. Prove both; without words that decide, the finding stays a `candidate`. Date the words on that person, not the paragraph.
+
 ## A treaty that binds only the state
 
 A treaty tells the state how its law should treat an act ('Zemlje potpisnice preuzimaju obavezu da: … smatra nezakonitim da …'); a law allows a private person or an employer that
