@@ -23,9 +23,19 @@ word. Not compared: criminal procedure code, law on administrative disputes, pay
 | BIH-3557 | Law čl. 6 st. 1, 2 / ZPP čl. 241 st. 1: representatives who are not attorneys |
 | BIH-3558 | Law čl. 23 st. 3 / Izborni zakon čl. 6.9 st. 1: time for the election appeal |
 
-**Dates of the law on the Court.** BIH-3554 to 3558 turn on which act wrote čl. 6, 8, 9, 13, 16 and 23. The corpus has only the consolidated
-text 49/09, a compilation of 29/00, 16/02, 24/02, 3/03, 37/03, 42/03, 4/04, 9/04, 35/04, 61/04 and 32/07, none of them read. A pair whose other side
-is special and later is settled; one whose special side is older is not.
+**Dates of the law on the Court (MH-2438).** Today's numbers, with the earlier ones in brackets:
+
+| Provision | Written by | In force |
+|---|---|---|
+| čl. 6 st. 1, 2 (12) | 29/00, 16/02 | 19. 7. 2002 (16/02) |
+| čl. 8 st. 2 d (14) | 29/00, 16/02 | 19. 7. 2002 |
+| čl. 9 st. 1 b, c (15) | 3/03 čl. 4 | 1. 2. 2003 |
+| čl. 13 st. 4 (23) | 3/03 čl. 6 | 1. 2. 2003 |
+| čl. 16 (26) | 61/04 čl. 10 | 6. 1. 2005 |
+| čl. 23 st. 3 (62) | 29/00, 16/02 | 19. 7. 2002 |
+
+42/03 adopts 3/03 and keeps its day. Izborni zakon čl. 6.9 st. 1: 24/06, in force 11. 4. 2006. So BIH-3555 to 3558 are settled (rejected), and
+BIH-3554 is not: its special rule (enforcement law, 9. 7. 2003) is older than the general one.
 
 ## Leads dropped
 

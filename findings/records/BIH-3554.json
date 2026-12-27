@@ -18,6 +18,15 @@
     {
       "jurisdiction": "state",
       "rank": "law",
+      "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 42 st. 1",
+      "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+      "quote": "O žalbi protiv rješenja o izvršenju odlučuje Vijeće."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
       "act": "Zakon o Sudu Bosne i Hercegovine",
       "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
       "article": "čl. 16 st. 1 tač. c",
@@ -34,7 +43,11 @@
       "quote": "žalbama protiv presuda ili odluka koje donese Upravno odjeljenje ovog Suda;"
     }
   ],
-  "explanation": "Addressee: the Court of BiH. Witness: a debtor appeals against an enforcement order that a single judge of the Administrative Division made. The enforcement law gives the appeal to a panel of three judges of the same division (čl. 10 st. 1, čl. 42 st. 1). The order is a decision of the Administrative Division, and the law on the Court gives appeals against its decisions, without exception, to the Appellate Division, Section III. One appeal cannot be decided by both. Priority: the enforcement law is the special one. It is of 2003 (18/03). The law on the Court is of 2000 and was amended until 32/07 before the consolidated text 49/09; the corpus does not hold the amending laws, so it is open which of them wrote čl. 9 and 16. If čl. 16 with its three sections was written after July 2003, the later general and the earlier special law point opposite ways and the pair stays unsettled; if it is older, the enforcement law is special and later and the pair is settled. The certify session must date čl. 9 and 16 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "explanation": "Addressee: the Court of BiH. Witness: a debtor appeals against an enforcement order that a single judge of the Administrative Division made. The enforcement law gives the appeal to a panel of three judges of the same division (čl. 10 st. 1, čl. 42 st. 1). The order is a decision of the Administrative Division, and the law on the Court gives appeals against its decisions, without exception, to the Appellate Division, Section III. One appeal cannot be decided by both. The enforcement law says it again for appeals alone (čl. 42 st. 1). Priority: the enforcement law is the special one, in force since 9. 7. 2003 (18/03). Čl. 16 (then čl. 26) was rewritten by 61/04 čl. 10, in force since 6. 1. 2005, which put appeals against 'odluke Upravnog odjeljenja' under Section III. The special rule is the earlier and the general rule the later, so the principles point opposite ways and no clause orders the two laws. Doubts: (1) 61/04 restates in part what the law on the Court said before (čl. 61 st. 1 of 29/00; čl. 15 st. 1 tač. b as written by 3/03, in force 1. 2. 2003, today čl. 9 st. 1 tač. b). Dated by that older rule, the pair would be settled for the enforcement law (settled_if_restatement). 61/04 repealed the old čl. 61 and wrote the rule anew with its own day, so it is read as the later law. (2) Čl. 1 st. 1 of the enforcement law gives way where 'posebnim zakonom' a matter is regulated otherwise; the law on the Court is read as the general law on its organisation, not such a special law. (3) Čl. 10 st. 1 also gives the panel the objection ('prigovor'), which čl. 16 does not name; the finding is about appeals only. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Proved in MH-2438.",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3554",
+    "theorem": "BihLaw.Findings.Bih3554.conflict"
+  }
 }

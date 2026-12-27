@@ -335,3 +335,15 @@ Built by `scripts/corpus/state_courts.py`, 2026-12-26; what was applied and left
   Issues without a readable list: 2000: 25; 2007: 17, 25; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71;
   2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 - **Not searched**: decisions of the Constitutional Court on the law on the Court of BiH.
+
+## Earlier acts of the law on the Court of BiH and the election appeal (MH-2438)
+
+Read 2026-12-27 to date the provisions of BIH-3554 to BIH-3558; not ingested. Dates found: `documentation/leads/mh-2346-courts-of-bih.md`.
+
+- **Court of BiH**, page of regulations, retyped copies of the Bosnian edition, each headed with its gazette number: `https://www.sudbih.gov.ba/Content/Open/<n>` with `90` = 29/00, `92` = 16/02, `93` = 24/02,
+  `94` = 3/03, `95` = 37/03, `96` = 42/03, `97` = 4/04, `98` = 9/04, `99` = 35/04, `100` = 61/04, `101` = 32/07. 16/02, 42/03 and 9/04 are in an old YU font. SHA-256: 29/00 `29e7dffd388449a6d80ecb96f69edac7e67bfaa7682a8aea3a153e60852faaa2`,
+  16/02 `2ff9143d081d5a663acc1184c0d1aacb8ddaf4b4a529ea7d7846491ef270dc87`, 3/03 `6eb00000159757b50bfac6f0cf2d84f8542a49e235edac27020d6bb07549e82e`,
+  42/03 `d38209d68d86815484e6fc13edac26eb62b60a202927bd91bbc97e63d67964b6`, 61/04 `813e72345edca369b3db5a199c31eda4cfa0f3b13f7b7c2383ed8d28d0b346bd`.
+- **Central Election Commission**, `https://www.izbori.ba/Documents/documents/ZAKONI/Sl_gl_BiH_<NN>_<YY>/IZ-Sl_gl_<NN>-<YY>-bos.pdf`: 23/01 (čl. 6.12, five days), 24/06 (čl. 6.9, two days; čl. 106), 33/08 (čl. 50). Of the acts
+  between them only 20/04 (`IZ-Sl_gl_20-04-bos.pdf`, čl. 25: ten days from receipt) changes the appeal to the Court (word search); 31/16 to 24/24 were not read for it. 33/08 čl. 50 adds ', kojom je odlučeno o primjeni ovog Zakona' to čl. 6.9 st. 1, second sentence; the consolidated text of May 2024 has no such words there.
+- **Publication days** from the act lists of Službeni glasnik BiH (`gazette_toc.py --gazette bih`): 16/02 11. 7. 2002, 3/03 10. 2. 2003, 18/03 1. 7. 2003, 42/03 27. 12. 2003, 36/04 3. 8. 2004, 61/04 29. 12. 2004; 24/06 3. 4. 2006 from the head of the Commission's copy.

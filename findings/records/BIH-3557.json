@@ -3,7 +3,7 @@
   "title": "Representative of a party in civil proceedings before the Court of BiH who is not an attorney (a spouse, a relative, an employee): allowed (Zakon o parničnom postupku pred Sudom BiH čl. 241 st. 1) vs must be entered in the register of attorneys unless the Court gives leave in the single case (Zakon o Sudu BiH čl. 6 st. 1, 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Sud može u svakom pojedinačnom slučaju posebno dozvoliti postupanje pred Sudom opunomoćeniku koji ne ispunjava uslove iz prethodnog stava."
     }
   ],
-  "explanation": "Addressee: the representative and the Court. Witness: a claimant in a claim for damages against an institution of BiH is represented at first instance by the claimant's spouse, who is not an attorney, and the Court has given no special leave. The civil procedure law lets a spouse act; the law on the Court lets nobody act who is not in a register of attorneys unless the Court gives leave in the case. Priority: the civil procedure law is the special one (civil cases only). Its rule is of 36/04 (August 2004), with the degrees of kinship changed by 58/13. The law on the Court is of 2000, amended until 32/07; the amending laws are not in the corpus, so the date of čl. 6 st. 1 and 2 is open. If they are older than August 2004, or if čl. 241 counts as written by 58/13, the civil procedure law is special and later and the pair is settled; if not, the two rules point opposite ways. The certify session must date čl. 6 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "explanation": "Addressee: the representative and the Court. Witness: a claimant in a claim for damages against an institution of BiH is represented at first instance by the claimant's spouse, who is not an attorney, and the Court has given no special leave. The civil procedure law lets a spouse act; the law on the Court lets nobody act who is not in a register of attorneys unless the Court gives leave in the case. Priority: the civil procedure law is special (civil cases only) and later (36/04, in force 11. 8. 2004). Čl. 6 st. 1 and 2 (then čl. 12) are of 29/00 and 16/02 (in force 19. 7. 2002); no amending law changed them. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled for the civil procedure law, proved in Lean (MH-2438): BihLaw.Findings.Bih3557.settled, not_genuine. Čl. 241 st. 1 (36/04, in force 11. 8. 2004) is special (property disputes only) and later than čl. 6 st. 1 and 2 of the law on the Court, which stand since 29/00 and 16/02 (in force 19. 7. 2002).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3557",
+    "theorem": "BihLaw.Findings.Bih3557.not_genuine"
+  }
 }

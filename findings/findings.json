@@ -189225,6 +189225,15 @@
       {
         "jurisdiction": "state",
         "rank": "law",
+        "act": "Zakon o izvršnom postupku pred Sudom Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 42 st. 1",
+        "url": "https://www.tuzilastvobih.gov.ba/files/docs/zakon_o_izrsnom_postupku_18_03_-_bos.pdf",
+        "quote": "O žalbi protiv rješenja o izvršenju odlučuje Vijeće."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
         "act": "Zakon o Sudu Bosne i Hercegovine",
         "gazette": "Službeni glasnik BiH 49/09 (prečišćeni tekst), 74/09 (ispravka), 97/09",
         "article": "čl. 16 st. 1 tač. c",
@@ -189241,16 +189250,20 @@
         "quote": "žalbama protiv presuda ili odluka koje donese Upravno odjeljenje ovog Suda;"
       }
     ],
-    "explanation": "Addressee: the Court of BiH. Witness: a debtor appeals against an enforcement order that a single judge of the Administrative Division made. The enforcement law gives the appeal to a panel of three judges of the same division (čl. 10 st. 1, čl. 42 st. 1). The order is a decision of the Administrative Division, and the law on the Court gives appeals against its decisions, without exception, to the Appellate Division, Section III. One appeal cannot be decided by both. Priority: the enforcement law is the special one. It is of 2003 (18/03). The law on the Court is of 2000 and was amended until 32/07 before the consolidated text 49/09; the corpus does not hold the amending laws, so it is open which of them wrote čl. 9 and 16. If čl. 16 with its three sections was written after July 2003, the later general and the earlier special law point opposite ways and the pair stays unsettled; if it is older, the enforcement law is special and later and the pair is settled. The certify session must date čl. 9 and 16 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the Court of BiH. Witness: a debtor appeals against an enforcement order that a single judge of the Administrative Division made. The enforcement law gives the appeal to a panel of three judges of the same division (čl. 10 st. 1, čl. 42 st. 1). The order is a decision of the Administrative Division, and the law on the Court gives appeals against its decisions, without exception, to the Appellate Division, Section III. One appeal cannot be decided by both. The enforcement law says it again for appeals alone (čl. 42 st. 1). Priority: the enforcement law is the special one, in force since 9. 7. 2003 (18/03). Čl. 16 (then čl. 26) was rewritten by 61/04 čl. 10, in force since 6. 1. 2005, which put appeals against 'odluke Upravnog odjeljenja' under Section III. The special rule is the earlier and the general rule the later, so the principles point opposite ways and no clause orders the two laws. Doubts: (1) 61/04 restates in part what the law on the Court said before (čl. 61 st. 1 of 29/00; čl. 15 st. 1 tač. b as written by 3/03, in force 1. 2. 2003, today čl. 9 st. 1 tač. b). Dated by that older rule, the pair would be settled for the enforcement law (settled_if_restatement). 61/04 repealed the old čl. 61 and wrote the rule anew with its own day, so it is read as the later law. (2) Čl. 1 st. 1 of the enforcement law gives way where 'posebnim zakonom' a matter is regulated otherwise; the law on the Court is read as the general law on its organisation, not such a special law. (3) Čl. 10 st. 1 also gives the panel the objection ('prigovor'), which čl. 16 does not name; the finding is about appeals only. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Proved in MH-2438.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3554",
+      "theorem": "BihLaw.Findings.Bih3554.conflict"
+    }
   },
   {
     "id": "BIH-3555",
     "title": "First-instance enforcement decisions of the Court of BiH: made by a single judge of the Administrative Division (Zakon o izvršnom postupku pred Sudom BiH čl. 10 st. 1) vs the divisions of the Court decide in panels of three judges (Zakon o Sudu BiH čl. 13 st. 4)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -189272,16 +189285,21 @@
         "quote": "Odjeljenja sude u vijećima sastavljenim od po trojice sudija."
       }
     ],
-    "explanation": "Addressee: the Court of BiH. Witness: a creditor asks for enforcement of a final judgment of the Court; the enforcement law has a single judge of the Administrative Division decide, the law on the Court has its divisions sit in panels of three and names no single judge but those for preliminary proceedings in criminal cases (čl. 14 st. 2). Priority: the enforcement law (18/03, July 2003) is the special one. It is open which act wrote čl. 13 st. 4 (the law is of 2000, amended until 32/07; the amending laws are not in the corpus): if it is later than July 2003, the special and the later rule point opposite ways; if it is older, the pair is settled for the enforcement law. Doubt: 'sude' may mean trying a case and leave enforcement out. The same question for civil cases is settled: čl. 18 st. 1 of the civil procedure law (single judge) was written by 84/07 (November 2007), after the last amendment of the law on the Court before its consolidation, and is special. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the Court of BiH. Witness: a creditor asks for enforcement of a final judgment of the Court; the enforcement law has a single judge of the Administrative Division decide, the law on the Court has its divisions sit in panels of three and names no single judge but those for preliminary proceedings in criminal cases (čl. 14 st. 2). Priority: the enforcement law is special and later. It entered into force on 9. 7. 2003 (18/03); čl. 13 st. 4 (then čl. 23 st. 4) is of 3/03 čl. 6, in force 1. 2. 2003, and the panels of three of the Administrative Division go back to 29/00. Doubt: 'sude' may mean trying a case and leave enforcement out. The same question for civil cases is settled: čl. 18 st. 1 of the civil procedure law (single judge) was written by 84/07 (November 2007), after the last amendment of the law on the Court before its consolidation, and is special. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled for the enforcement law, proved in Lean (MH-2438): BihLaw.Findings.Bih3555.settled, not_genuine. Čl. 10 st. 1 of the enforcement law (in force 9. 7. 2003) is special and later than čl. 13 st. 4 of the law on the Court, written by 3/03 čl. 6 and in force since 1. 2. 2003. Parliament adopted 3/03 by 42/03 (published 27. 12. 2003), which says itself that it entered into force on 1. 2. 2003; only if dated by its publication would the rules point opposite ways (unsettled_if_dated_by_publication). If 'sude' does not cover enforcement, nothing collides at all.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3555",
+      "theorem": "BihLaw.Findings.Bih3555.not_genuine"
+    }
   },
   {
     "id": "BIH-3556",
     "title": "Request to reopen a property dispute finally decided by the Court of BiH: decided by a single judge of the Appellate Division (Zakon o parničnom postupku pred Sudom BiH čl. 18 st. 4) vs within the administrative jurisdiction of the Court and left out of the appellate one (Zakon o Sudu BiH čl. 8 st. 2 tač. d, čl. 9 st. 1 tač. c)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -189312,16 +189330,21 @@
         "quote": "odlučuje o ponavljanju postupka u sporovima iz stava (1) i stava (2) tač. a) i b)."
       }
     ],
-    "explanation": "Addressee: the Court of BiH. Witness: an entity that lost a property dispute with the state (law on the Court čl. 8 st. 2 tač. b; civil procedure law čl. 1 st. 1) asks for the proceedings to be reopened because of new evidence. The civil procedure law gives the request to a judge of the Appellate Division sitting alone (čl. 18 st. 4, repeated in čl. 225). The law on the Court puts reopening in these very disputes under 'Upravna nadležnost' and takes requests for reopening out of the 'Apelaciona nadležnost'. Priority: the scopes cross (the civil procedure law covers other property disputes too, čl. 8 st. 2 tač. d also administrative disputes), so only the date can decide. Čl. 18 st. 4 is of 36/04 (August 2004); which act wrote čl. 8 and 9 of the law on the Court (2000, amended until 32/07) is not known, because the amending laws are not in the corpus. If they are older, the civil procedure law is later and settles the pair; if they are later, the law on the Court does. Doubt: čl. 7 to 9 may give jurisdiction to the Court as a whole and not to its divisions; but čl. 9 speaks of one division reviewing the others, and čl. 10 st. 2 names the divisions after the three jurisdictions. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the Court of BiH. Witness: an entity that lost a property dispute with the state (law on the Court čl. 8 st. 2 tač. b; civil procedure law čl. 1 st. 1) asks for the proceedings to be reopened because of new evidence. The civil procedure law gives the request to a judge of the Appellate Division sitting alone (čl. 18 st. 4, repeated in čl. 225). The law on the Court puts reopening in these very disputes under 'Upravna nadležnost' and takes requests for reopening out of the 'Apelaciona nadležnost'. Priority: the scopes of čl. 18 st. 4 and čl. 8 st. 2 tač. d cross, and the civil procedure law is later (36/04, in force 11. 8. 2004). Čl. 8 st. 2 tač. d (then čl. 14) is of 29/00 and 16/02 (in force 19. 7. 2002), čl. 9 st. 1 tač. c (then čl. 15) of 3/03 čl. 4 (in force 1. 2. 2003). Doubt: čl. 7 to 9 may give jurisdiction to the Court as a whole and not to its divisions; but čl. 9 speaks of one division reviewing the others, and čl. 10 st. 2 names the divisions after the three jurisdictions. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled for the civil procedure law, proved in Lean (MH-2438): BihLaw.Findings.Bih3556.settled, settled_appellate, not_genuine, not_genuine_appellate. Čl. 18 st. 4 (36/04, in force 11. 8. 2004) is later than čl. 8 st. 2 tač. d (16/02, in force 19. 7. 2002) and than čl. 9 st. 1 tač. c (3/03 čl. 4, in force 1. 2. 2003), and neither of these is narrower. If čl. 7 to 9 give jurisdiction to the Court as a whole and not to its divisions, nothing collides at all.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3556",
+      "theorem": "BihLaw.Findings.Bih3556.not_genuine"
+    }
   },
   {
     "id": "BIH-3557",
     "title": "Representative of a party in civil proceedings before the Court of BiH who is not an attorney (a spouse, a relative, an employee): allowed (Zakon o parničnom postupku pred Sudom BiH čl. 241 st. 1) vs must be entered in the register of attorneys unless the Court gives leave in the single case (Zakon o Sudu BiH čl. 6 st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -189352,16 +189375,21 @@
         "quote": "Sud može u svakom pojedinačnom slučaju posebno dozvoliti postupanje pred Sudom opunomoćeniku koji ne ispunjava uslove iz prethodnog stava."
       }
     ],
-    "explanation": "Addressee: the representative and the Court. Witness: a claimant in a claim for damages against an institution of BiH is represented at first instance by the claimant's spouse, who is not an attorney, and the Court has given no special leave. The civil procedure law lets a spouse act; the law on the Court lets nobody act who is not in a register of attorneys unless the Court gives leave in the case. Priority: the civil procedure law is the special one (civil cases only). Its rule is of 36/04 (August 2004), with the degrees of kinship changed by 58/13. The law on the Court is of 2000, amended until 32/07; the amending laws are not in the corpus, so the date of čl. 6 st. 1 and 2 is open. If they are older than August 2004, or if čl. 241 counts as written by 58/13, the civil procedure law is special and later and the pair is settled; if not, the two rules point opposite ways. The certify session must date čl. 6 first. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: the representative and the Court. Witness: a claimant in a claim for damages against an institution of BiH is represented at first instance by the claimant's spouse, who is not an attorney, and the Court has given no special leave. The civil procedure law lets a spouse act; the law on the Court lets nobody act who is not in a register of attorneys unless the Court gives leave in the case. Priority: the civil procedure law is special (civil cases only) and later (36/04, in force 11. 8. 2004). Čl. 6 st. 1 and 2 (then čl. 12) are of 29/00 and 16/02 (in force 19. 7. 2002); no amending law changed them. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled for the civil procedure law, proved in Lean (MH-2438): BihLaw.Findings.Bih3557.settled, not_genuine. Čl. 241 st. 1 (36/04, in force 11. 8. 2004) is special (property disputes only) and later than čl. 6 st. 1 and 2 of the law on the Court, which stand since 29/00 and 16/02 (in force 19. 7. 2002).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3557",
+      "theorem": "BihLaw.Findings.Bih3557.not_genuine"
+    }
   },
   {
     "id": "BIH-3558",
     "title": "Appeal to the Court of BiH against a decision of the Central Election Commission: within 15 days of its adoption (Zakon o Sudu BiH čl. 23 st. 3) vs within two days of its receipt (Izborni zakon BiH čl. 6.9 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -189392,9 +189420,14 @@
         "quote": "Žalba se podnosi Apelacionom odjelu Suda Bosne i Hercegovine u roku od dva dana od dana prijema odluke Centralne izborne komisije BiH."
       }
     ],
-    "explanation": "Addressee: a party or candidate who appeals against a decision of the Central Election Commission, and the Court. Witness: the decision is adopted and received on the same day and the appeal is lodged on the tenth day. The law on the Court gives 15 days, so the appeal is in time; the Izborni zakon gives two, so it is out of time. (The times for deciding, 10 days in čl. 23 st. 4 and three in čl. 6.9 st. 3, can be met together.) Priority: the Izborni zakon is the special law, since čl. 23 covers decisions of any body in an election matter and čl. 6.9 those of the Commission. It is of 2001 (23/01) and its čl. 6.9 was changed since (33/08 for st. 3, 24/24 for st. 4). The law on the Court is of 2000, amended until 32/07; the corpus does not hold its amending laws, so it is open which act wrote čl. 23, and the act that wrote the two days of čl. 6.9 st. 1 was not traced here. If čl. 6.9 st. 1 is the later one, it is special and later and the pair is settled, which is the likelier result; the certify session must date both first and reject with that proof if so. Second doubt: 'ako to nije predmet druge redovne žalbe' may take decisions with an appeal of their own, such as this one, out of čl. 23 altogether. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The Izborni zakon from the Parliamentary Assembly's unofficial consolidated text (May 2024). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+    "explanation": "Addressee: a party or candidate who appeals against a decision of the Central Election Commission, and the Court. Witness: the decision is adopted and received on the same day and the appeal is lodged on the tenth day. The law on the Court gives 15 days, so the appeal is in time; the Izborni zakon gives two, so it is out of time. (The times for deciding, 10 days in čl. 23 st. 4 and three in čl. 6.9 st. 3, can be met together.) Priority: čl. 6.9 st. 1 is the later rule. The two days from receipt were written by 24/06 (in force 11. 4. 2006); 23/01 čl. 6.12 had five days from adoption, after 20/04 ten from receipt. The 15 days of čl. 23 st. 3 (then čl. 62) stand since 29/00 and 16/02 (in force 19. 7. 2002). 33/08 čl. 50 added to the second sentence of čl. 6.9 st. 1 the words ', kojom je odlučeno o primjeni ovog Zakona'; the consolidated text of May 2024 lacks them in st. 1, and why was not traced. Second doubt: 'ako to nije predmet druge redovne žalbe' may take decisions with an appeal of their own, such as this one, out of čl. 23 altogether. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The Izborni zakon from the Parliamentary Assembly's unofficial consolidated text (May 2024). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
     "found_in": "MH-2346",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled for the Izborni zakon, proved in Lean (MH-2438): BihLaw.Findings.Bih3558.settled, not_genuine. The two days of čl. 6.9 st. 1 were written by 24/06 (in force 11. 4. 2006), later than čl. 23 st. 3 of the law on the Court (16/02, in force 19. 7. 2002; also later than 61/04, the last law that changed čl. 23: settled_if_dated_2005), which is not the narrower rule. If the appeal of čl. 6.9 is a 'druga redovna žalba' in the sense of čl. 23 st. 1, nothing collides at all (no_collision_if_other_appeal).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3558",
+      "theorem": "BihLaw.Findings.Bih3558.not_genuine"
+    }
   },
   {
     "id": "BIH-3559",

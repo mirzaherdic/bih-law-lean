@@ -3,7 +3,7 @@
   "title": "First-instance enforcement decisions of the Court of BiH: made by a single judge of the Administrative Division (Zakon o izvršnom postupku pred Sudom BiH čl. 10 st. 1) vs the divisions of the Court decide in panels of three judges (Zakon o Sudu BiH čl. 13 st. 4)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Odjeljenja sude u vijećima sastavljenim od po trojice sudija."
     }
   ],
-  "explanation": "Addressee: the Court of BiH. Witness: a creditor asks for enforcement of a final judgment of the Court; the enforcement law has a single judge of the Administrative Division decide, the law on the Court has its divisions sit in panels of three and names no single judge but those for preliminary proceedings in criminal cases (čl. 14 st. 2). Priority: the enforcement law (18/03, July 2003) is the special one. It is open which act wrote čl. 13 st. 4 (the law is of 2000, amended until 32/07; the amending laws are not in the corpus): if it is later than July 2003, the special and the later rule point opposite ways; if it is older, the pair is settled for the enforcement law. Doubt: 'sude' may mean trying a case and leave enforcement out. The same question for civil cases is settled: čl. 18 st. 1 of the civil procedure law (single judge) was written by 84/07 (November 2007), after the last amendment of the law on the Court before its consolidation, and is special. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "explanation": "Addressee: the Court of BiH. Witness: a creditor asks for enforcement of a final judgment of the Court; the enforcement law has a single judge of the Administrative Division decide, the law on the Court has its divisions sit in panels of three and names no single judge but those for preliminary proceedings in criminal cases (čl. 14 st. 2). Priority: the enforcement law is special and later. It entered into force on 9. 7. 2003 (18/03); čl. 13 st. 4 (then čl. 23 st. 4) is of 3/03 čl. 6, in force 1. 2. 2003, and the panels of three of the Administrative Division go back to 29/00. Doubt: 'sude' may mean trying a case and leave enforcement out. The same question for civil cases is settled: čl. 18 st. 1 of the civil procedure law (single judge) was written by 84/07 (November 2007), after the last amendment of the law on the Court before its consolidation, and is special. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The enforcement law from a retyped copy of 18/03. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled for the enforcement law, proved in Lean (MH-2438): BihLaw.Findings.Bih3555.settled, not_genuine. Čl. 10 st. 1 of the enforcement law (in force 9. 7. 2003) is special and later than čl. 13 st. 4 of the law on the Court, written by 3/03 čl. 6 and in force since 1. 2. 2003. Parliament adopted 3/03 by 42/03 (published 27. 12. 2003), which says itself that it entered into force on 1. 2. 2003; only if dated by its publication would the rules point opposite ways (unsettled_if_dated_by_publication). If 'sude' does not cover enforcement, nothing collides at all.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3555",
+    "theorem": "BihLaw.Findings.Bih3555.not_genuine"
+  }
 }

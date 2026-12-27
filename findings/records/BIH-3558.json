@@ -3,7 +3,7 @@
   "title": "Appeal to the Court of BiH against a decision of the Central Election Commission: within 15 days of its adoption (Zakon o Sudu BiH čl. 23 st. 3) vs within two days of its receipt (Izborni zakon BiH čl. 6.9 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Žalba se podnosi Apelacionom odjelu Suda Bosne i Hercegovine u roku od dva dana od dana prijema odluke Centralne izborne komisije BiH."
     }
   ],
-  "explanation": "Addressee: a party or candidate who appeals against a decision of the Central Election Commission, and the Court. Witness: the decision is adopted and received on the same day and the appeal is lodged on the tenth day. The law on the Court gives 15 days, so the appeal is in time; the Izborni zakon gives two, so it is out of time. (The times for deciding, 10 days in čl. 23 st. 4 and three in čl. 6.9 st. 3, can be met together.) Priority: the Izborni zakon is the special law, since čl. 23 covers decisions of any body in an election matter and čl. 6.9 those of the Commission. It is of 2001 (23/01) and its čl. 6.9 was changed since (33/08 for st. 3, 24/24 for st. 4). The law on the Court is of 2000, amended until 32/07; the corpus does not hold its amending laws, so it is open which act wrote čl. 23, and the act that wrote the two days of čl. 6.9 st. 1 was not traced here. If čl. 6.9 st. 1 is the later one, it is special and later and the pair is settled, which is the likelier result; the certify session must date both first and reject with that proof if so. Second doubt: 'ako to nije predmet druge redovne žalbe' may take decisions with an appeal of their own, such as this one, out of čl. 23 altogether. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The Izborni zakon from the Parliamentary Assembly's unofficial consolidated text (May 2024). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "explanation": "Addressee: a party or candidate who appeals against a decision of the Central Election Commission, and the Court. Witness: the decision is adopted and received on the same day and the appeal is lodged on the tenth day. The law on the Court gives 15 days, so the appeal is in time; the Izborni zakon gives two, so it is out of time. (The times for deciding, 10 days in čl. 23 st. 4 and three in čl. 6.9 st. 3, can be met together.) Priority: čl. 6.9 st. 1 is the later rule. The two days from receipt were written by 24/06 (in force 11. 4. 2006); 23/01 čl. 6.12 had five days from adoption, after 20/04 ten from receipt. The 15 days of čl. 23 st. 3 (then čl. 62) stand since 29/00 and 16/02 (in force 19. 7. 2002). 33/08 čl. 50 added to the second sentence of čl. 6.9 st. 1 the words ', kojom je odlučeno o primjeni ovog Zakona'; the consolidated text of May 2024 lacks them in st. 1, and why was not traced. Second doubt: 'ako to nije predmet druge redovne žalbe' may take decisions with an appeal of their own, such as this one, out of čl. 23 altogether. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The Izborni zakon from the Parliamentary Assembly's unofficial consolidated text (May 2024). Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled for the Izborni zakon, proved in Lean (MH-2438): BihLaw.Findings.Bih3558.settled, not_genuine. The two days of čl. 6.9 st. 1 were written by 24/06 (in force 11. 4. 2006), later than čl. 23 st. 3 of the law on the Court (16/02, in force 19. 7. 2002; also later than 61/04, the last law that changed čl. 23: settled_if_dated_2005), which is not the narrower rule. If the appeal of čl. 6.9 is a 'druga redovna žalba' in the sense of čl. 23 st. 1, nothing collides at all (no_collision_if_other_appeal).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3558",
+    "theorem": "BihLaw.Findings.Bih3558.not_genuine"
+  }
 }

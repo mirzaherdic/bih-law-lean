@@ -3,7 +3,7 @@
   "title": "Request to reopen a property dispute finally decided by the Court of BiH: decided by a single judge of the Appellate Division (Zakon o parničnom postupku pred Sudom BiH čl. 18 st. 4) vs within the administrative jurisdiction of the Court and left out of the appellate one (Zakon o Sudu BiH čl. 8 st. 2 tač. d, čl. 9 st. 1 tač. c)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "odlučuje o ponavljanju postupka u sporovima iz stava (1) i stava (2) tač. a) i b)."
     }
   ],
-  "explanation": "Addressee: the Court of BiH. Witness: an entity that lost a property dispute with the state (law on the Court čl. 8 st. 2 tač. b; civil procedure law čl. 1 st. 1) asks for the proceedings to be reopened because of new evidence. The civil procedure law gives the request to a judge of the Appellate Division sitting alone (čl. 18 st. 4, repeated in čl. 225). The law on the Court puts reopening in these very disputes under 'Upravna nadležnost' and takes requests for reopening out of the 'Apelaciona nadležnost'. Priority: the scopes cross (the civil procedure law covers other property disputes too, čl. 8 st. 2 tač. d also administrative disputes), so only the date can decide. Čl. 18 st. 4 is of 36/04 (August 2004); which act wrote čl. 8 and 9 of the law on the Court (2000, amended until 32/07) is not known, because the amending laws are not in the corpus. If they are older, the civil procedure law is later and settles the pair; if they are later, the law on the Court does. Doubt: čl. 7 to 9 may give jurisdiction to the Court as a whole and not to its divisions; but čl. 9 speaks of one division reviewing the others, and čl. 10 st. 2 names the divisions after the three jurisdictions. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "explanation": "Addressee: the Court of BiH. Witness: an entity that lost a property dispute with the state (law on the Court čl. 8 st. 2 tač. b; civil procedure law čl. 1 st. 1) asks for the proceedings to be reopened because of new evidence. The civil procedure law gives the request to a judge of the Appellate Division sitting alone (čl. 18 st. 4, repeated in čl. 225). The law on the Court puts reopening in these very disputes under 'Upravna nadležnost' and takes requests for reopening out of the 'Apelaciona nadležnost'. Priority: the scopes of čl. 18 st. 4 and čl. 8 st. 2 tač. d cross, and the civil procedure law is later (36/04, in force 11. 8. 2004). Čl. 8 st. 2 tač. d (then čl. 14) is of 29/00 and 16/02 (in force 19. 7. 2002), čl. 9 st. 1 tač. c (then čl. 15) of 3/03 čl. 4 (in force 1. 2. 2003). Doubt: čl. 7 to 9 may give jurisdiction to the Court as a whole and not to its divisions; but čl. 9 speaks of one division reviewing the others, and čl. 10 st. 2 names the divisions after the three jurisdictions. Text: the law on the Court from the Court's retyped copy of the consolidated text 49/09 with 74/09 and 97/09 applied by the project. The civil procedure law is the project's text of 36/04 with four amending laws, not an official consolidation. Found in MH-2346 (documentation/leads/mh-2346-courts-of-bih.md). The acts that date the provisions were read on the sites of the Court of BiH (29/00 to 61/04) and of the Central Election Commission in retyped copies (corpus/sources/state--courts-and-officials.md, MH-2438); publication days from the gazette's act lists. Rejected in MH-2438.",
   "found_in": "MH-2346",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled for the civil procedure law, proved in Lean (MH-2438): BihLaw.Findings.Bih3556.settled, settled_appellate, not_genuine, not_genuine_appellate. Čl. 18 st. 4 (36/04, in force 11. 8. 2004) is later than čl. 8 st. 2 tač. d (16/02, in force 19. 7. 2002) and than čl. 9 st. 1 tač. c (3/03 čl. 4, in force 1. 2. 2003), and neither of these is narrower. If čl. 7 to 9 give jurisdiction to the Court as a whole and not to its divisions, nothing collides at all.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3556",
+    "theorem": "BihLaw.Findings.Bih3556.not_genuine"
+  }
 }
