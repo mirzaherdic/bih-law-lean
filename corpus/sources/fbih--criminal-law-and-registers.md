@@ -209,7 +209,7 @@ is taken in only where a core provision or a live finding cannot be decided with
 | Core provision | Left to a bylaw | Decision |
 |---|---|---|
 | Juveniles: Brčko čl. 153 st. 1 (discipline) | Judicial Commission's Pravilnik of 29. 10. 2012, two articles, read at `https://pravosudje.ba/vstvfo-api/vijest/download/79518` | Not needed: čl. 1 repeats the law's two measures (čl. 155 st. 1) and sends juveniles held in an entity to that entity's rulebook. No live finding |
-| Juveniles: RS čl. 153 st. 1 (discipline) | Minister's rulebook; the title is in the Ombudsmen's report | Not needed now: no live finding. If the search of MH-2347 finds the pair of BIH-2161 here too, the same question arises |
+| Juveniles: RS čl. 153 st. 1 (discipline) | Minister's rulebook, Službeni glasnik RS 101/2010 | **Qualifies since MH-2347 found BIH-3677**, the RS twin of BIH-2161; no free text (MH-95, below) |
 | Juveniles: FBiH čl. 26 st. 6, 125; RS and Brčko čl. 124 st. 2 (educational recommendations) | FBiH Uredba 11/15 (the law still cites 6/09); Brčko rulebook on the same portal page | Not needed: kinds, conditions, consent, length and choice are in the laws (FBiH čl. 24, 26, 27) |
 | Juveniles: special obligations, police warning, records, stay in juvenile prison, house rules (FBiH čl. 35 st. 9, 49, 124, 158, 179; RS čl. 35 st. 9, 49, 55a, 124, 157; Brčko čl. 35 st. 9, 49, 124, 157) | FBiH 10/15 (obligations); others not looked for | Not needed: manner of execution and registers |
 | Procedure: flat-rate amount and costs (state čl. 192, FBiH čl. 206, RS čl. 102, Brčko čl. 192) | cost rulebooks | Not needed: who pays and by what measure stands in the laws (FBiH čl. 199 st. 3); the bylaw gives only the bounds of the amount |
@@ -221,6 +221,20 @@ is taken in only where a core provision or a live finding cannot be decided with
 | Execution of sanctions: staff, uniforms, weapons, examinations, inspection, information systems | ministers' rulebooks | Not Tier 1: narrow institutional rules |
 
 - **Live findings** that cite these laws (211: 171 candidates, 40 certified), by their explanations: only BIH-2161 waits for a bylaw outside `corpus/`. BIH-2152 rests on the citizenship rulebook and BIH-2264 on the building site decree, whose texts were already read.
+
+### Norms of these bylaws (MH-95)
+
+2026-12-27: **no norms to extract**; two bylaws qualify and neither has a free official text.
+
+- **FBiH rulebook 10/15** (law čl. 154 st. 1; BIH-2161): one more web search, no text.
+- **RS rulebook** (law čl. 153 st. 1; BIH-3677, found after MH-93): Правилник о дисциплинској одговорности малољетника који се налазе на извршењу заводских васпитних мјера и издржавању казне малољетничког затвора, Ministry of Justice, Službeni glasnik RS 101/2010 (12. 10. 2010).
+  - **Decision it changes**: as for BIH-2161, whether the withdrawal of extended visits (čl. 152 st. 1 tač. a, čl. 155 st. 1) is a restriction of contact with the family that čl. 154 forbids. It is evidence for a reading and cannot bind the law.
+  - **Amendments**: none by title in the gazette's act lists 2010–2026 (`gazette_toc.py --gazette rs --match MALOLJETN`); not conclusive: 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104.
+  - **Looked for, not found**: three web searches; the Ministry's pages on vladars.net and vladars.rs (time out from the runner) in the Internet Archive's lists (3,248 addresses under `/mpr/`). The Ministry's page on juveniles (`https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpr/maloletnici/Pages/default.aspx`, capture 21. 3. 2025) fills its list of documents by script, and the capture holds none of them. The gazette's text needs a login.
+  - Seen in the same lists, not needed: 52/15 (organisation of life in juvenile prison), 101/2010 and 52/15 (educational recommendations), 101/2010 (special obligations), 88/23 (records).
+- **What would settle both**: the gazette pages from a subscriber or a library. No issue was filed: no session can get them.
+- **Already in `corpus/`**: the six state, FBiH and RS bylaws that live findings set against a criminal law (BIH-0318, 2152, 2218, 2717, 3499, 3500, 3586) have norms, every paragraph and item read (`coverage.py --summary`).
+- **Findings added since MH-93**: of the 401 findings not rejected that cite these laws, only BIH-2161 and BIH-3677 wait for a bylaw (explanations searched for bylaws and missing texts, not each read whole).
 
 ## Criminal code (MH-1292)
 
