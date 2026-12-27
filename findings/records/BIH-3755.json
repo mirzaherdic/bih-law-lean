@@ -3,7 +3,7 @@
   "title": "Constitutional question put to the Constitutional Court of the Federation by the Human Rights Court (Zakon o postupku pred Ustavnim sudom FBiH čl. 36, 39 st. 2): the provisions on that court ceased to apply (Ustav Federacije BiH čl. IX.11e), and only the Supreme Court and the cantonal courts may ask (čl. IV.C.10 st. 4)",
   "kind": "dead_rule",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Ustavni sud odlučuje i o ustavnim pitanjima koja mu predoči Vrhovni sud ili neki kantonalni sud a koja se pojave u toku postupka pred tim sudom."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Only the branch 'Суд за људска права' is claimed to be dead; the rule goes on for the other two courts. The law still names a court whose constitutional basis ended three months after the amendments were adopted, and čl. 36 of the law repeats it for the content of a request. The Constitution no longer lets such a court put a question. Practical effect: none beyond a stale word. Doubt: the condition fails because of the Constitution, not because the words of the rule contradict each other; the proof session is to decide whether that meets the narrow meaning of a dead rule.",
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Only the branch 'Суд за људска права' is claimed to be dead; the rule goes on for the other two courts. The law still names a court whose constitutional basis ended three months after the amendments were adopted, and čl. 36 of the law repeats it for the content of a request. The Constitution no longer lets such a court put a question. Practical effect: none beyond a stale word. Doubt: the condition fails because of the Constitution, not because the words of the rule contradict each other; the proof session is to decide whether that meets the narrow meaning of a dead rule. Certify session (MH-2476): rejected.",
   "found_in": "MH-2357",
   "found_at": "2026-12-26",
   "defect": {
     "rule_norm": 1,
     "condition": "Суд за људска права",
     "why_unsatisfiable": "The branch needs a question put by the Human Rights Court of the Federation. The constitutional provisions on that court ceased to apply (čl. IX.11e) and čl. IV.C.10 st. 4 lets only the Supreme Court and a cantonal court put a question, so no question can come from it."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3755",
+    "theorem": "BihLaw.Findings.Bih3755.not_dead"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2476): BihLaw.Findings.Bih3755.not_dead. Čl. 39 st. 2 is one rule with one consequence, and its three courts are joined by 'или', so a question of the Supreme Court or of a cantonal court meets its conditions. Only the item 'Суд за људска права' has no case today (item_alone_empty), and striking it out changes nothing (item_adds_nothing): an obsolete word, also in čl. 36, not a defect of the rule. That the item fails because of another act is not the reason: a condition that takes its content from another act can make a rule dead (the certified BIH-0578 and BIH-0881)."
 }

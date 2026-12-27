@@ -34,7 +34,19 @@
       "quote": "Svi sudski postupci javni su, ukoliko, za određene izuzetne situacije, zakonom nije drugačije utvrđeno."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the court that hears an administrative dispute. Witness: an ordinary case in which neither party asked for a hearing in the claim or the answer. The law has the court decide it without the public; the Constitution makes proceedings public and lets a law close them only 'za određene izuzetne situacije'. The law makes the closed way the rule for a whole branch of proceedings and names no situation. Priority: the Constitution is the higher act; its reservation for laws would settle the pair only if every administrative dispute were an exceptional situation. Doubt: a party can always obtain a hearing by asking in time, and 'javni' may be met by that right. The Constitution also has all judgments published publicly ('Sve presude javno se objavljuju'), while čl. 37 and 38 of the law speak only of delivery to the parties. That is silence and is not relied on. Related: BIH-3551, BIH-2308.",
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the court that hears an administrative dispute. Witness: an ordinary case in which neither party asked for a hearing in the claim or the answer. The law has the court decide it without the public; the Constitution makes proceedings public and lets a law close them only 'za određene izuzetne situacije'. The law makes the closed way the rule for a whole branch of proceedings and names no situation. Priority: the Constitution is the higher act; its reservation for laws would settle the pair only if every administrative dispute were an exceptional situation. Doubt: a party can always obtain a hearing by asking in time, and 'javni' may be met by that right. The Constitution also has all judgments published publicly ('Sve presude javno se objavljuju'), while čl. 37 and 38 of the law speak only of delivery to the parties. That is silence and is not relied on. Related: BIH-3551, BIH-2308. Proved in MH-2476 (BihLaw.Findings.Bih3753.conflict), for a dispute in which nobody asked for a hearing and the court does not establish the facts itself (čl. 33 st. 3), on the condition that such an ordinary dispute is not one of the 'određene izuzetne situacije': an open term, which the Constitution does not define and for which the law names no situation. Reading taken: 'javni' means open to the public. The sentence takes in every proceeding, the law calls its own way of deciding 'nejavno' even where the parties attend, and publicity is there for everyone while only a party can ask for a hearing. If a party's right to ask were enough, nothing would collide (no_conflict_if_request_is_enough). BIH-3551 was rejected because its sentence names no proceeding that needs a hearing; this one names all. The reservation for laws is read as an exception for those situations, not as giving way to any law; read so, it would settle the pair (settled_if_any_law_suffices). The Constitution is the norm to apply (constitution_prevails), which does not settle a conflict between ranks. Left out: extraordinary review (čl. 45, 'po pravilu, u nejavnoj sjednici') and reopening (čl. 51). Text: the law from the register of the Government of the Federation, the Constitution from the unofficial consolidation of the House of Representatives; no gazette page was read.",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3753",
+    "theorem": "BihLaw.Findings.Bih3753.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "za određene izuzetne situacije",
+      "article": "Ustav Federacije BiH čl. IV.C.4 tač. 5",
+      "decided_by": "the Constitutional Court of the Federation, on a review of the law or a question of the court hearing the dispute (čl. IV.C.10)",
+      "why": "the Constitution does not say what makes a situation exceptional, and the law names none; the theorem assumes that an ordinary dispute is not one"
+    }
+  ]
 }

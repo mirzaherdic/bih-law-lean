@@ -3,7 +3,7 @@
   "title": "Last day for a cantonal assembly to elect its delegates to the Federation's House of Peoples when the results are certified in a month of 31 days: the 31st day after certification, one month (Izborni zakon BiH čl. 10.13 st. 1) vs the 30th day (Ustav Federacije BiH čl. IV.A.10 as set by Amendment CXIII)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,12 @@
       "quote": "Skupštine kantona biraju svoje delegate u Dom naroda u roku od trideset (30) dana od dana ovjere rezultata izbora."
     }
   ],
-  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the cantonal assembly, and the Central Election Commission that reallots the seats of an assembly which is late (čl. 10.13 st. 2, 10.16). Witness: results certified on 30 October. One month ends on 30 November, the 31st day; thirty days end on 29 November. An assembly that elects on 30 November is in time under the law and late under the Constitution, and its seats are to be reallotted under the one and not under the other.  Electing by the 30th day satisfies both, so the clash lies in the consequence of the 31st day. Doubt: 'mjesec dana' may be used loosely for thirty days; čl. 9.12b of the same law says 30 days for the House of Peoples of BiH. A cantonal assembly not yet convened by then has to be convened first.",
+  "explanation": "Found in MH-2357 (documentation/leads/mh-2357-constitutions.md). Addressee: the cantonal assembly, and the Central Election Commission that reallots the seats of an assembly which is late (čl. 10.13 st. 2, 10.16). Witness: results certified on 30 October. One month ends on 30 November, the 31st day; thirty days end on 29 November. An assembly that elects on 30 November is in time under the law and late under the Constitution, and its seats are to be reallotted under the one and not under the other.  Electing by the 30th day satisfies both, so the clash lies in the consequence of the 31st day. Doubt: 'mjesec dana' may be used loosely for thirty days; čl. 9.12b of the same law says 30 days for the House of Peoples of BiH. A cantonal assembly not yet convened by then has to be convened first. Certify session (MH-2476): rejected.",
   "found_in": "MH-2357",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3754",
+    "theorem": "BihLaw.Findings.Bih3754.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2476): BihLaw.Findings.Bih3754.not_genuine. Both provisions are duties to elect by a last day, and electing by the earlier day honours both; a time for performing a duty is no permission to use all of it against a shorter one (as in BIH-0845 and BIH-2554). This holds whatever 'mjesec dana' means. It is read as a calendar month: the election law writes '30 dana' in the neighbouring terms (čl. 5.32, 9.12b, 9.13) and 'mjesec dana' only in čl. 10.13 and 11.15, so for results certified on 30 October the last days are 30 and 29 November (last_days). The consequence of an election on the 31st day does not collide either: Amendment CXIII does not reallot seats itself but has a law lay down how ('Zakonom će se precizirati način preraspodjele'). Read as an order to reallot, it would collide with čl. 10.13 st. 2 a contrario (conflict_if_constitution_reallots), and only with a calendar month (no_conflict_if_month_is_thirty_days). What is left is that the law does not lay down the consequence for the 31st day: incomplete execution of the amendment."
 }
