@@ -120,6 +120,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   two chapters and can be one harm.
 - **An express clause** ('a time nije učinjeno drugo krivično djelo za koje je propisana teža kazna', čl. 216 st. 2, 227, 270, 315) settles its own article only. Its absence
   elsewhere proves neither one offence nor two; the doubt stays in `explanation`, with the control `no_collision_if_two`.
+- **A paragraph for the offence done in a group, beside a reference to the article on organised crime** (state čl. 189 st. 3, 189a st. 3, 250 st. 2; MH-2535, BIH-3573, proved twice, a candidate): whether 'primjenjuju se odredbe iz člana 250.' reaches
+  the offence itself, and with priority, is open, and each answer settles the pair for another range. Prove both. A pair without such a reference (čl. 195 st. 2 and 215 st. 1 beside čl. 250 st. 3, BIH-3574) stays a conflict.
 - **Then specialis**, as under "Two fine ranges": a class ('novac ili drugu imovinu') is compared whole. Within one article the paragraph for the graver form takes the case
   from the lighter one: write it as an exception, or leave those cases out of the situation.
 - **A graver and a milder paragraph of one article** (MH-1613): read the reference. Where the KZ gives the small case its own paragraph, 'krivično djelo iz stava 1' does not mean that case

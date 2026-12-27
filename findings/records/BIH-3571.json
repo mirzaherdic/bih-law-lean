@@ -3,7 +3,7 @@
   "title": "State Krivični zakon: inducing a foreign minor to prostitution for gain: at least ten years as international trafficking (čl. 186 st. 2) vs six months to five years (čl. 187 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -34,11 +34,16 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a person who in BiH induces a 16-year-old foreign citizen, whose age they know, to sexual services to earn from them. Čl. 186 st. 2 punishes who 'navodi' a person under 18 for exploitation by prostitution with at least ten years; čl. 187 st. 1 who 'navodi' another to sexual services for gain with six months to five years. No sentence meets both. St. 2 asks for no force or deceit, and consent does not matter (st. 9). Proved (MH-2452, `conflict`); the graver forms (čl. 186 st. 3, 6) and čl. 250 st. 2 for members of an organised crime group are exceptions. The conditions cross: čl. 187 needs gain and has no limit of age; čl. 186 st. 2 needs a minor and no gain, and covers other acts and purposes. They cross also on the shared act and purpose alone (`conflict_same_alternative`). Doubts, each proved as a control: (1) if exploitation by prostitution is always for gain, čl. 186 st. 2 is the narrower rule by the age and prevails (`settled_if_exploitation_for_gain`); not taken, since čl. 186 st. 7 has no word on gain; (2) concurrence: were they two offences, čl. 53 st. 1 would have a sentence fixed for each and nothing would collide (`no_collision_if_two`); not taken, since both describe the same act against the same minor. With mitigation (čl. 49, 50 st. 1 tač. a) the floor of ten years falls to five and meets the ceiling of čl. 187 at that one point; it needs a ground, and the witness has none. Both articles were replaced by 40/15 and stand in one act, so lex posterior is not used. Analogue of BIH-2228 (FBiH, certified). Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md.",
+  "explanation": "Who: a person who in BiH induces a 16-year-old foreign citizen, whose age they know, to sexual services to earn from them. Čl. 186 st. 2 punishes who 'navodi' a person under 18 for exploitation by prostitution with at least ten years; čl. 187 st. 1 who 'navodi' another to sexual services for gain with six months to five years. No sentence meets both. St. 2 asks for no force or deceit, and consent does not matter (st. 9). Proved (MH-2452, `conflict`); the graver forms (čl. 186 st. 3, 6) and čl. 250 st. 2 for members of an organised crime group are exceptions. The conditions cross: čl. 187 needs gain and has no limit of age; čl. 186 st. 2 needs a minor and no gain, and covers other acts and purposes. They cross also on the shared act and purpose alone (`conflict_same_alternative`). Doubts, each proved as a control: (1) if exploitation by prostitution is always for gain, čl. 186 st. 2 is the narrower rule by the age and prevails (`settled_if_exploitation_for_gain`); not taken, since čl. 186 st. 7 has no word on gain; (2) concurrence: were they two offences, čl. 53 st. 1 would have a sentence fixed for each and nothing would collide (`no_collision_if_two`); not taken, since both describe the same act against the same minor. With mitigation (čl. 49, 50 st. 1 tač. a) the floor of ten years falls to five and meets the ceiling of čl. 187 at that one point; it needs a ground, and the witness has none. Both articles were replaced by 40/15 and stand in one act, so lex posterior is not used. Analogue of BIH-2228 (FBiH, certified). Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Cross-checked in MH-2535 (Bih3571CrossCheck.conflict, written, built and committed before the first module was opened); both prove the conflict. Same conditions: a victim under 18, exploitation of any kind for čl. 186 st. 2; gain, sexual services and one of the listed acts for čl. 187 st. 1; the foreign state in the same words; ranges that do not meet. The case of each witness is a case of the other module. Differences, none of which removes the conflict: (a) the first asks that the offender knew or accepted the age and writes čl. 186 st. 3 and čl. 250 st. 2 as exceptions; the second leaves these out. The first is more complete, and its witness meets all three points. (b) The second counts 'vrbuje' as an act of čl. 187 too ('namamljuje') and other sexual exploitation as sexual services; the first does not. The witness ('navodi', prostitution) does not depend on it. (c) Both proved, independently, the same controls: čl. 186 st. 2 prevails if exploitation by prostitution always meant gain, five years honour both with mitigation, and nothing collides if they were two offences. Both read the text the same way: only čl. 187 asks for gain.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3571",
-    "theorem": "BihLaw.Findings.Bih3571.conflict"
+    "theorem": "BihLaw.Findings.Bih3571.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3571CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3571CrossCheck.conflict",
+      "issue": "MH-2535"
+    }
   }
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2535 · Cross-check of the state Krivični zakon: BIH-3571, 3574, 3577 certified; BIH-3573 proved twice but stays a candidate (what čl. 189a st. 3 refers to čl. 250 is open)
 - 2026-12-27 · MH-2544 · Cross-check: BIH-3682, BIH-3683 and BIH-3684 certified; new doubt recorded on 3683 and 3684 (who counts as 'susjed' in čl. 189)
 - 2026-12-27 · MH-2538 · Cross-check: BIH-3586 certified (diplomatic passport rulebook against the state criminal code); BIH-3583, 3584, 3585 stay candidates: both formalizations prove the conflict, but the order of priority turns on a comparison the texts leave open.
 - 2026-12-27 · MH-2542 · Cross-check of the labour law of Kanton Sarajevo against the federal one: BIH-3717 (annual leave for harmful work) and BIH-3719 (second trainee contract) certified; BIH-3718 (three-month trainee contract) stays a candidate, since the canton's own clause 'ako Zakonom nije drugačije određeno' may settle it
