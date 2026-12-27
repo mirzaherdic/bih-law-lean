@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2606 · Cross-check: BIH-3901 (dead rule), BIH-3902 (on an open term) and BIH-3903 certified
 - 2026-12-27 · MH-84 · Company batch 1 (FBiH Zakon o privrednim društvima): BIH-3895, BIH-3898, BIH-3899 proved once; BIH-3896, BIH-3897 rejected as settled by lex specialis
 - 2026-12-27 · MH-2609 · Company batch 7: BIH-3925 (Brčko interest at the rate of Central Bank loans to banks, which it may not give) proved once as an impossible duty; the state law on the Central Bank read whole for exceptions, none for domestic banks; cross-check filed
 - 2026-12-27 · MH-2603 · Certify company batch 6 (Brčko): BIH-3920, 3921, 3922, 3923 proved once; BIH-3924 rejected (settled); BIH-3925 left for the next batch

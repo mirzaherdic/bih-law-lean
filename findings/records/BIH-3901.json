@@ -3,7 +3,7 @@
   "title": "Fine for a director of an FBiH company who does not act 'in time' on aligning the company with the law (Zakon o privrednim društvima čl. 370 tač. c), though čl. 372 sets no time",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "Sva privredna društva, uključujući i ona sa učešćem državnog kapitala u vlasničkoj strukturi, dužna su oblik, firmu, osnovni kapital i statut društva uskladiti sa ovim zakonom."
     }
   ],
-  "explanation": "Formalized and proved in MH-2599 (BihLaw.Findings.Bih3901.defect : DeadRule). Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372. Checked in MH-2599: every time limit of čl. 372 to 374 (only čl. 374 has any: entry into force the next day, application after 60 days), a word search of the act for aligning, and the amending law 75/21 as adopted, which gives companies no time either. Where the act fines lateness elsewhere, the article it names has a limit (čl. 367 tač. o with čl. 170, tač. bb with čl. 217 st. 1). Controls: with a limit in čl. 372 the rule lives (repaired_live); also if the 60 days of čl. 374 were the time for aligning (live_if_art374_is_the_limit) or if the court might take a reasonable time (live_if_reasonable_time). Neither is what the words say.",
+  "explanation": "Formalized and proved in MH-2599 (BihLaw.Findings.Bih3901.defect : DeadRule). Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372. Checked in MH-2599: every time limit of čl. 372 to 374 (only čl. 374 has any: entry into force the next day, application after 60 days), a word search of the act for aligning, and the amending law 75/21 as adopted, which gives companies no time either. Where the act fines lateness elsewhere, the article it names has a limit (čl. 367 tač. o with čl. 170, tač. bb with čl. 217 st. 1). Controls: with a limit in čl. 372 the rule lives (repaired_live); also if the 60 days of čl. 374 were the time for aligning (live_if_art374_is_the_limit) or if the court might take a reasonable time (live_if_reasonable_time). Neither is what the words say. Cross-check (MH-2606, BihLaw.Findings.Bih3901CrossCheck.defect, DeadRule): certified. A second formalization, committed before the first module or this explanation was opened, proves the same defect. Same conditions: the director or any member of the management ('i' read as each of them), the company not aligned as čl. 372 asks, a time limit set for that and passed. Both read 'u roku' as a condition of its own and find no time in čl. 372, 372a, 373 and 374. Each witness of the controls is a case of the other module's rule once a limit is given. Differences, none of which touches the defect: the first lists the time limits of the final articles with what each is for, the second writes the missing limit directly and proves that any limit at all would give the rule cases (live_with_limit), so nothing but the missing limit kills it; the first also counts a company aligned too late, the second only one not aligned on the day judged; the reading as a reasonable time is a control of the first only, the reading that drops the words 'u roku' of the second only (live_without_words). Both reject the readings that supply a time: a misdemeanour must be laid down before the act (Zakon o prekršajima čl. 4). Also read in the cross-check: the law on registration of business entities (čl. 69 st. 1 tač. 2 speaks of a 'propisani rok' and sets none) and the rulebook on identification numbers (čl. 44 st. 2 cites čl. 372 and names no time). No error was found in the first module.",
   "explanation_bs": "Čl. 370 tač. c kažnjava direktora koji 'u roku' ne postupi po čl. 372, a čl. 372 nalaže usklađivanje društva sa zakonom bez ikakvog roka; rok ne daju ni ostale prijelazne odredbe (čl. 372a, 373, 374). Direktor zato nikad ne može zakasniti i odredba nema slučaja na koji bi se primijenila. Sumnja: sud bi mogao kao rok uzeti dan početka primjene zakona ili primjeren rok.",
   "found_in": "MH-83",
   "found_at": "2026-12-27",
@@ -36,6 +36,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3901",
-    "theorem": "BihLaw.Findings.Bih3901.defect"
+    "theorem": "BihLaw.Findings.Bih3901.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3901CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3901CrossCheck.defect",
+      "issue": "MH-2606"
+    }
   }
 }
