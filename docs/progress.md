@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2504 · Constitutions of Unsko-sanski and Tuzlanski kanton, batch 3: BIH-3470 to 3473 proved once (bar on indicted candidates; terms extended in war). BIH-3470 got a new witness and title: čl. 1.7b of the Izborni zakon already bars convicted persons.
 - 2026-12-27 · MH-2496 · Cross-check: BIH-3331, 3377, 3378, 3380 certified, each if stopping the assembly is not necessary in a democratic society in the case (open term)
 - 2026-12-27 · MH-2500 · Cross-check: BIH-3371, 3372, 3373 certified (second blind formalizations; each rests on its open terms)
 - 2026-12-27 · MH-2498 · Cross-check of BIH-3321, 3322, 3324 and 3325: all four certified (election rally notice in USK and ZDK, weapon fine at an assembly in TK, time to sue against a ban in USK); exception of čl. 4 st. 3 added to Bih3324

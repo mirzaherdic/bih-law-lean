@@ -89,3 +89,10 @@ Each explanation names its twin on a parallel constitution, where there is one.
 ## Certify batch
 
 MH-2422: BIH-3461 to 3474.
+
+MH-2504 (batch 3): BIH-3470 to 3473 each proved once.
+
+- BIH-3470, 3471: decided as BIH-3507. Čl. 1.4 st. 1 of the Izborni zakon gives a right with the election law's own limits only. The case first noted for BIH-3470 (a sentence for a war crime, served) does not collide: čl. 1.7b, overlooked
+  in the search, bars the convicted for ever. The case is now the person indicted who obeys the Tribunal; the title was changed.
+- BIH-3472, 3473: decided as BIH-3769. Čl. 17 st. 2 and 75 st. 3 are exceptions of their own first paragraphs; neither the federal Constitution nor the election law has them. No other cantonal constitution in `corpus/` has the extension
+  (search for 'ratnog stanja', 'neposredne ratne').

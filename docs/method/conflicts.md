@@ -139,6 +139,16 @@ Decided in MH-2475:
 - **A duty with no time and a duty with a date, on different bodies**: write the whole course of events with the times other laws set, and look for one that meets all of them, also if the first duty is due at once (BIH-3751, rejected).
 - **A limit that follows a figure outside the law** (the cost of living): put the figure into the situation and prove for which values the norms collide. A witness may use an official figure that was read; name it, its source, and that it is not in `corpus/` (BIH-3752).
 
+## Cantonal constitutions against the election law
+
+Decided in MH-2426 and MH-2504 (BIH-3507, 3470, 3471) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, 3472, 3473), each proved once:
+
+- **A bar on candidates that the election law does not have**: čl. 1.4 st. 1 gives the right to be elected 'u skladu s odredbama ovog zakona', so with that law's own limits only. An inference: prove as a control that nothing collides if cantons
+  might add bars. For appointed offices it grants nothing.
+- **Read čl. 1.6 to 1.7b together**: čl. 1.7b bars for ever whoever was convicted of war crimes, so only a person indicted who obeys the court, or convicted of something else, is a witness.
+- **A term extended in war or an emergency**: the four-year rules of the federal Constitution (čl. V.5 st. 2, VI.3 st. 2) and of the election law have no such exception, and čl. 14.2 has its own answer for an election that cannot be held. An
+  inference: prove as a control that nothing collides if those rules only secure the seat for four years. A paragraph beside the extension with the same four years is the rule it excepts, no conflict.
+
 ## Seats and offices kept for the constituent peoples
 
 A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 (BIH-3742 to 3744, each proved once; the RS twin is BIH-3771):

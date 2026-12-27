@@ -1,6 +1,6 @@
 {
   "id": "BIH-3470",
-  "title": "Candidacy in Unsko-sanski kanton of a person who has served a sentence of the International Tribunal for the former Yugoslavia: allowed (Izborni zakon BiH čl. 1.4 st. 1, 1.6 st. 1) vs forbidden to anyone convicted or indicted by it (Constitution of the canton čl. X.8)",
+  "title": "Candidacy in Unsko-sanski kanton of a person indicted by the International Tribunal for the former Yugoslavia who obeys its summons and is not convicted of a war crime: allowed (Izborni zakon BiH čl. 1.4 st. 1, 1.6 st. 1, 1.7b; FBiH Constitution čl. V.5 st. 5) vs forbidden (Constitution of the canton čl. X.8)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
   "status": "candidate",
@@ -25,6 +25,24 @@
       "quote": "Nijedna osoba koja je na izdržavanju kazne izrečene od Međunarodnog suda za ratne zločine u bivšu Jugoslaviji, i nijedna osoba koja je pod optužnicom Suda, a koja se nije povinovala naredbi da se pojavi pred Sudom, ne može biti upisana u Centralni birački spisak, niti može biti kandidat"
     },
     {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.7b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je osuđena od strane bilo kojeg međunarodnog ili domaćeg suda za zločin genocida, zločine protiv čovječnosti ili ratne zločine ne može se kandidirati na izborima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.5 st. 5",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Svaki birač može biti biran za kantonalnog poslanika."
+    },
+    {
       "jurisdiction": "canton:Unsko-sanski",
       "rank": "constitution",
       "act": "Ustav Unsko-sanskog kantona",
@@ -34,7 +52,11 @@
       "quote": "Ni jedna osoba osuđena ili optužena od strane Međunarodnog suda za bivšu Jugoslaviju ne može biti kandidirana, izabrana ili imenovana na bilo koju izbornu ili neku drugu javnu funkciju u kantonu."
     }
   ],
-  "explanation": "Addressee: the election authority that certifies the lists for the Assembly of the canton and for its municipal councils. Witness: a person convicted by the Tribunal has served the sentence and stands for the Assembly. The state law gives every adult citizen the right to be elected in accordance with its own provisions, and its bar covers only those serving a sentence and those indicted who did not obey the order to appear; the canton's Constitution bars everyone convicted or indicted, for ever. Doubts: (1) čl. 1.6 is a prohibition; that whoever is outside it may stand follows from čl. 1.4 st. 1 ('u skladu s odredbama ovog zakona'), not from its own words; a further condition set by a canton could be read as an addition, but čl. 1.4 st. 1 refers only to conditions of the election law; (2) for appointed offices čl. 1.4 grants nothing, so the finding is limited to elected ones; (3) čl. X.8 stands among the transitional provisions, without a time limit. Priority: different legal orders. The Constitution of Zapadnohercegovački kanton (čl. 84) has the narrower bar of the state law. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md. Compare BIH-3507 (Zeničko-dobojski kanton čl. 99), proved once in MH-2426: there the bar was read as a standing rule and čl. 1.4 st. 1 as a right with the election law's own limits only; decide alike or say why not.",
+  "explanation": "Addressee: the election authority that certifies the lists, and the person who stands. Witness: a voter indicted by the Tribunal came to it when called, is on trial and not convicted, and stands for the Assembly of the canton. The election law gives every adult citizen on the register the right to be elected in accordance with its own provisions, and for the Tribunal's cases bars only persons serving a sentence, those indicted who did not obey the order to appear (čl. 1.6 st. 1) and those convicted of war crimes (čl. 1.7b). The federal Constitution lets every voter be elected as a cantonal deputy, with the same bar for non-appearance (čl. IX.4 st. 3); the Constitution of BiH draws the line there too (čl. IX st. 1). Čl. X.8 bars everyone convicted or indicted, without that condition and without a time limit. Changed in MH-2504: the first witness, a person who had served a sentence for a war crime, is barred for ever by čl. 1.7b of the election law as well, so nothing collides there (no_collision_if_convicted_of_war_crime). Two more classes collide: a person acquitted by the Tribunal, if 'optužena' takes in whoever was ever indicted (conflict_acquitted), and a person whom the Tribunal convicted of something that is no war crime, such as contempt, and who serves no sentence (conflict_other_offence): čl. X.8 asks only who convicted. Points decided as in BIH-3507 (Zeničko-dobojski kanton čl. 99, MH-2426): (1) the right of čl. 1.4 st. 1 has the limits of the election law only ('u skladu s odredbama ovog zakona'), so a bar of a canton is no permitted addition; that čl. 1.1 speaks of 'principi' for elections below the State does not take the right away. An inference: if cantons might add bars, nothing would collide (no_conflict_if_cantons_may_add). (2) Čl. X.8 is read as a standing rule, not a transitional one: it names no period and no body in the transitional period, unlike čl. X.1 to X.6 and X.9; otherwise nothing collides today (no_conflict_if_transitional). (3) For appointed offices čl. 1.4 grants nothing, so the finding is limited to elected ones. (4) Čl. V.A.4 st. 3 of the canton's Constitution ('Svaki birač može biti biran') gives way to čl. X.8 as the narrower rule. (5) The bars of čl. 1.6 to 1.7a and IX.4 st. 3 are written in Lean wider than their words; that can only remove cases. Weak point: cases before the Tribunal have become rare, so today the conflict lives mainly in the two further classes, of which the first rests on the wide reading of 'optužena'; that the Tribunal also convicted for contempt is not shown by a text in the corpus. Priority: two or three legal orders, no text yields; the canton's Constitution must conform to the federal one (čl. V.4). The Constitution of Zapadnohercegovački kanton (čl. 84) has the narrower bar of the state law. Text: the official consolidated text of the canton's Constitution (1/04) with the amendments of 11/04 applied in this project. Lead: documentation/leads/mh-2338-usk-tk-constitutions.md. Proved once in MH-2504, against the election law (conflict) and against čl. V.5 st. 5 of the federal Constitution (conflict_federal).",
   "found_in": "MH-2338",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3470",
+    "theorem": "BihLaw.Findings.Bih3470.conflict"
+  }
 }
