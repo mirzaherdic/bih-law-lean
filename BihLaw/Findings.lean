@@ -3883,6 +3883,13 @@ import BihLaw.Findings.Bih3752
 import BihLaw.Findings.Bih3753
 import BihLaw.Findings.Bih3754
 import BihLaw.Findings.Bih3755
+import BihLaw.Findings.Bih3764
+import BihLaw.Findings.Bih3765
+import BihLaw.Findings.Bih3766
+import BihLaw.Findings.Bih3767
+import BihLaw.Findings.Bih3768
+import BihLaw.Findings.Bih3769
+import BihLaw.Findings.Bih3770
 import BihLaw.Findings.Bih3778
 import BihLaw.Findings.Bih3779
 import BihLaw.Findings.Bih3781

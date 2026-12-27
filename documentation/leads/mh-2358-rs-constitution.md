@@ -97,5 +97,5 @@ Limits of the texts: the National Assembly's text drops the footnotes that name 
 The queue was at its limit of open issues when the search ended (150, `queue.py add` refused), so whether these are filed shows only in Linear (search for "MH-2358 batch"). A Tier 1 session that finds room files a missing one:
 
 1. RS criminal procedure and strike law against the Constitution: BIH-3756 to 3763, BIH-3777.
-2. Constitution against the state election law: BIH-3764 to 3770. BIH-3767 and 3768 rest on one reading of IZ čl. 14.3 st. 4.
+2. Constitution against the state election law: BIH-3764 to 3770. BIH-3767 and 3768 rest on one reading of IZ čl. 14.3 st. 4. Done in MH-2480: BIH-3765 rejected (two last days for one duty), the other six proved once.
 3. Constitution against the Convention, and within itself: BIH-3771 to 3776.

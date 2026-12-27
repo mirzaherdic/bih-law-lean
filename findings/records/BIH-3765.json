@@ -3,7 +3,7 @@
   "title": "Early election of the National Assembly after it is dissolved or shortens its term: may be held up to 90 days later (Izborni zakon BiH čl. 14.3 st. 2) vs must be held within 60 days of the decision (Ustav Republike Srpske čl. 72 st. 5)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Od dana raspisivanja prijevremenih izbora do dana održavanja izbora ne može proći manje od 30 ni više od 90 dana."
     }
   ],
-  "explanation": "Addressee: the body that sets the date, by the state law the Central Election Commission. Witness: the Assembly shortens its term with effect at once and the Commission sets the election for the 80th day. The state law allows it, the Constitution does not. An election between the 30th and the 60th day meets both, so this is a permission against a limit, not two duties that cannot both be met. Doubts: (1) the state limit may be read as an outer limit that leaves shorter ones standing, but the Commission sets the date by its own law (st. 1, 6); (2) 'u skladu s ustavom i zakonom' in st. 2 refers to how the mandate ended, not to the time limit; (3) for an Assembly dissolved by the President (čl. 72 st. 7) the Constitution counts from 'the decision on shortening the term', which is not taken in that case; the witness is therefore a shortened term. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "explanation": "Rejected in MH-2480 (see rejected_reason). The case considered: the Assembly shortens its term with effect at once and the Commission sets the election for the 80th day. An election held between the 30th and the 60th day keeps both texts. Priority: two legal orders and no clause by which either text gives way. The Constitution of BiH čl. III st. 3 tač. b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Text: technical consolidated text of the election law of May 2024 and the National Assembly's consolidated text of the Constitution. Found in MH-2358 (documentation/leads/mh-2358-rs-constitution.md).",
   "found_in": "MH-2358",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3765",
+    "theorem": "BihLaw.Findings.Bih3765.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2480): BihLaw.Findings.Bih3765.not_genuine (no_collision). Both texts order that the election be held by a last day; when the term ends with the decision, an election called in the first 30 days and held between the 30th and the 60th day keeps both, the state law's 30 to 90 days after the call included. 'Bit će održani u roku od 90 dana' is a period for performing a duty and no permission to use all of it against a shorter one (as BIH-1700, and BIH-2295 for this same paragraph). That is an inference: čl. 14.3 st. 1 and 6 let the Commission fix the day and the periods, but do not say that a shorter last day does not bind it. Read as a freedom of the Commission, the two would collide (conflict_if_permission). One case is left open: if the Assembly could decide that its term ends more than 30 days later, and the Commission could call the election only once the term has ended, no day would meet both (conflict_if_end_deferred). The texts state neither premise; čl. 72 st. 6 and 9 of the Constitution tie the end of the other mandates to the shortening itself."
 }

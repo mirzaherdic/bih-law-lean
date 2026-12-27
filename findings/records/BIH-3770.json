@@ -25,7 +25,11 @@
       "quote": "Mandat predsjednika i potpredsjednika Republike Srpske traje četiri (4) godine."
     }
   ],
-  "explanation": "The twin of the finding on the National Assembly. Addressee: the President (by čl. 85 st. 2 also the Vice-President) and the Central Election Commission. Witness: an immediate danger of war is declared in the last month of the fourth year and lasts eight months. The Constitution extends the mandate, the state law ends it after four years; it has no exception for war (keyword search) and postpones an election by at most thirty days (čl. 14.2 st. 4). Doubt: an exceptional rule may be thought to fill a gap that the state rule does not address. Priority: two legal orders. The Constitution of BiH čl. III st. 3 b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "explanation": "Proved once in MH-2480 (BihLaw.Findings.Bih3770.conflict). The twin of BIH-3769. Addressee: the President (by čl. 85 st. 2 also a Vice-President) and the Central Election Commission. Witness: an immediate danger of war is declared in the last month of the fourth year and lasts for half a year; in the 53rd month the Constitution keeps the mandate running, and by the state law it ended five months ago. Within the four years nothing collides (apart_within_four_years). The state law has no exception for war (search of its text) and postpones an election by at most thirty days (čl. 14.2 st. 4). Reading: 'odnosno dok se ne stvore uslovi za izbor' carries the extension on after the danger; only the first half of čl. 85 st. 1 is encoded. If those words could also end the extension earlier, the witness is one in which no election can be held yet. Doubt: the exceptional rule may be thought to fill a gap that the state rule does not address (apart_if_state_law_silent_afterwards); not taken, by inference, for the reason given in BIH-3769. Priority: two legal orders and no clause by which either text gives way. The Constitution of BiH čl. III st. 3 tač. b has the entities comply with it and with decisions of the institutions of BiH, which at most names the norm to apply. Text: technical consolidated text of the election law of May 2024 and the National Assembly's consolidated text of the Constitution. Found in MH-2358 (documentation/leads/mh-2358-rs-constitution.md).",
   "found_in": "MH-2358",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3770",
+    "theorem": "BihLaw.Findings.Bih3770.conflict"
+  }
 }
