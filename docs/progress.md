@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-26 · MH-2406 · Cross-check: BIH-3225, 3229, 3232 and 3235 certified (VAT law against its Pravilnik); the auction rule of čl. 51 st. 9 added to the first module of BIH-3235
 - 2026-12-26 · MH-2407 · Cross-check: BIH-3224 certified (third party's claim to seized property: the rulebook's last day against the law's right without a time limit)
 - 2026-12-26 · MH-2405 · Cross-check of the VAT findings: BIH-3213, BIH-3226, BIH-3227 and BIH-3228 certified; BIH-3212 stays a candidate (whether čl. 9 is the special rule for private use is open), its first module corrected.
 - 2026-12-26 · MH-2402 · BIH-3200 (excise return fine of 300 KM against the 500 KM of the state Zakon o prekršajima) proved once; the reading on which the gravest rule of the procedure law removes the conflict is proved too, so it stays a candidate.

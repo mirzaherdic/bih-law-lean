@@ -3,7 +3,7 @@
   "title": "Goods handed to a commission agent for sale: the owner's VAT liability arises on dispatch to the agent (Zakon o PDV čl. 4 st. 3 tač. 2, čl. 18 st. 1 tač. 1) vs in the period in which the owner receives the agent's account of the sale (Pravilnik o primjeni Zakona o PDV čl. 6 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -61,12 +61,17 @@
       "quote": "Obaveza obračunavanja i plaćanja PDV-a za komitenta nastaje istekom obračunskog perioda u kojem je primio obračun komisionara o prodaji dobra."
     }
   ],
-  "explanation": "Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March, at a price agreed for the owner and invoiced that day, is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises at the earliest of supply, invoice and payment, so the VAT belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 38 st. 2 of the law calculates VAT from the supplies shown in the invoices of the period; the owner of the witness has invoiced in March, so this leads to March too (theorem conflict_by_invoice); only if the invoice alone decided the period, and the owner issued it with the account, would nothing collide; (2) with no agreed price the base is unknown until the sale, which may explain the rulebook's rule, but the law makes no exception for it and the witness has an agreed price; (3) the rulebook speaks of the obligation to calculate and pay, the law of the liability, but by čl. 39 st. 1 and 2 of the law what arises in a month belongs in that month's return. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+  "explanation": "Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March, at a price agreed for the owner and invoiced that day, is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises at the earliest of supply, invoice and payment, so the VAT belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 38 st. 2 of the law calculates VAT from the supplies shown in the invoices of the period; the owner of the witness has invoiced in March, so this leads to March too (theorem conflict_by_invoice); only if the invoice alone decided the period, and the owner issued it with the account, would nothing collide; (2) with no agreed price the base is unknown until the sale, which may explain the rulebook's rule, but the law makes no exception for it and the witness has an agreed price; (3) the rulebook speaks of the obligation to calculate and pay, the law of the liability, but by čl. 39 st. 1 and 2 of the law what arises in a month belongs in that month's return. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213. Cross-checked in MH-2406: the second formalization, made without the first, proves the same conflict on the same conditions (a taxable owner, a commission contract, a taxed supply, the earliest of supply, invoice and payment), also on the reading of čl. 38 st. 2 by the invoice alone. Differences: the first left out čl. 51 st. 9 of the law, which puts the owner's supply of used goods, art and antiques sold at a public auction at the auction sale; it is now an exception in both modules, and neither witness is such a sale. The second covers only goods dispatched to the agent (čl. 18 st. 1 tač. 1), the first also a handover without transport (tač. 3), which leads to the same result.",
   "explanation_bs": "Po zakonu obaveza komitenta nastaje otpremom dobra komisionaru, a po pravilniku tek kada primi obračun o prodaji.",
   "found_in": "MH-1813",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3235",
-    "theorem": "BihLaw.Findings.Bih3235.conflict"
+    "theorem": "BihLaw.Findings.Bih3235.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3235CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3235CrossCheck.conflict",
+      "issue": "MH-2406"
+    }
   }
 }

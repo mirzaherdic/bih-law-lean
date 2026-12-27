@@ -41,6 +41,8 @@ structure Consignment where
   commissionSale : Bool
   /-- A supply exempt from VAT. -/
   exempt : Bool
+  /-- Used goods, works of art, collectors' items or antiques sold by the agent at a public auction (law čl. 50 and 51). -/
+  publicAuction : Bool
   /-- Month of dispatch to the agent or, without transport, of the handover. -/
   dispatch : Nat
   /-- Month in which the owner invoices the agent, if it has done so. -/
@@ -70,17 +72,24 @@ def rulebookSrc (article : String) : Source :=
     gazette := "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
     article }
 
+/-- Law čl. 51 st. 9: "Smatra se da je nalogodavac izvršio promet dobara kada aukcionar ta dobra proda na javnoj aukciji."
+The law's own later moment for auction goods; added after the cross-check (MH-2406). -/
+def auctionRule : Exception Consignment :=
+  { source := lawSrc "čl. 51 st. 9", holds := fun c => c.publicAuction = true }
+
 /-- Law čl. 4 st. 3 tač. 2: "Prometom dobara, u smislu ovog zakona, smatra se i: … isporuka dobara po ugovoru na osnovu kojeg
 se plaća provizija pri prodaji ili kupovini dobara;" Čl. 17 st. 1: "Poreska obaveza nastaje u momentu kada se izvrši jedna od
 sljedećih radnji, koja god bude najranija: 1. isporuka dobara ili vršenje usluga; 2. izdavanje fakture u skladu s ovim
 zakonom; 3. plaćanje ili djelimično plaćanje izvršeno prije izdavanja fakture; …" Čl. 18 st. 1 tač. 1: "Poreska obaveza na
 promet dobara nastaje u momentu: 1. otpreme ili početka prijevoza dobara primaocu …"
 
-Conditions encoded: a taxpayer's taxed handover under a commission contract. Compliant: the VAT is calculated for the month
+Conditions encoded: a taxpayer's taxed handover under a commission contract. Exception: goods sold at a public
+auction (čl. 51 st. 9). Compliant: the VAT is calculated for the month
 of the earliest event (čl. 38 st. 1, 39 st. 1). -/
 def liabilityAtDispatch : Norm Consignment Returns :=
   { source := lawSrc "čl. 4 st. 3 tač. 2, čl. 17 st. 1, čl. 18 st. 1 tač. 1"
     scope := fun c => c.taxpayer = true ∧ c.commissionSale = true ∧ c.exempt = false
+    exceptions := [auctionRule]
     deontic := .duty fun c r => r.period = c.earliest }
 
 /-- Rulebook čl. 6 st. 3: "Obaveza obračunavanja i plaćanja PDV-a za komitenta nastaje istekom obračunskog perioda u kojem je
@@ -95,17 +104,18 @@ def liabilityAtAccount : Norm Consignment Returns :=
 
 /-- Witness: dispatch and invoice in March, no payment before the account, account in July. -/
 def witness : Consignment :=
-  { taxpayer := true, commissionSale := true, exempt := false, dispatch := 3, invoice := some 3, payment := none,
+  { taxpayer := true, commissionSale := true, exempt := false, publicAuction := false, dispatch := 3, invoice := some 3, payment := none,
     account := 7 }
 
-/-- Every taxed handover collides when the account does not come in the month of the earliest event. -/
+/-- Every taxed handover, public auctions aside, collides when the account does not come in the month of the earliest event. -/
 theorem collide_of_other_month (c : Consignment) (ht : c.taxpayer = true) (hk : c.commissionSale = true)
-    (he : c.exempt = false) (h : c.earliest ≠ c.account) : Collide liabilityAtDispatch liabilityAtAccount c :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨ht, hk, he⟩, Norm.applies_of_no_exceptions rfl ⟨ht, hk, he⟩,
+    (he : c.exempt = false) (hp : c.publicAuction = false) (h : c.earliest ≠ c.account) :
+    Collide liabilityAtDispatch liabilityAtAccount c :=
+  ⟨⟨⟨ht, hk, he⟩, by simp [liabilityAtDispatch, auctionRule, hp]⟩, Norm.applies_of_no_exceptions rfl ⟨ht, hk, he⟩,
     fun _ ⟨h₁, h₂⟩ => h (Eq.trans (Eq.symm h₁) h₂)⟩
 
 theorem collide : Collide liabilityAtDispatch liabilityAtAccount witness :=
-  collide_of_other_month witness rfl rfl rfl (by decide)
+  collide_of_other_month witness rfl rfl rfl rfl (by decide)
 
 /-- The witness in words: on 10 March 2026 a furniture maker registered for VAT sends a cupboard to a shop in BiH that will
 sell it in its own name for the maker's account against commission. The contract fixes 1.000,00 KM without VAT as the

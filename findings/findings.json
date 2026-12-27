@@ -170545,7 +170545,7 @@
     "title": "Purchase used up to 5 % for taxable supplies: proportional deduction of input tax (Zakon o PDV čl. 33 st. 1 and 2) vs treated as wholly for untaxed purposes, so nothing is deducted (Pravilnik o primjeni Zakona o PDV čl. 63 st. 4)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -170585,13 +170585,18 @@
         "quote": "Lica koja nisu obveznici poreza na dodanu vrijednost, nemaju pravo na odbitak ulaznog poreza. Isto se odnosi i na lica koja obavljaju isporuke dobara i usluga oslobođenih poreza na dodatu vrijednost."
       }
     ],
-    "explanation": "Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxed turnover has its whole business audited for 100.000 KM plus 17.000 KM of VAT, and 4 % of the service serves the taxed business. The law lets it deduct 4 % (680 KM); the rulebook treats the purchase as made wholly for untaxed purposes, for which there is no deduction. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 33 st. 6 lets the Authority determine the share where data are missing or the amount is negligible, in one taxpayer's case and on that taxpayer's statement; it does not take the right away, and the witness is not such a case; (2) čl. 35 lets the Authority prescribe how the deductible part is calculated for kinds of goods that often have a double use, but čl. 63 st. 4 names no kind of goods and calculates no part, and the witness is a service; (3) čl. 33 st. 4 tač. 1 could be read as barring equipment, so the witness is no equipment; (4) čl. 36 st. 5 (corrections under five per cent) concerns corrections only. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+    "explanation": "Who: taxable persons with mostly exempt business (banks, insurers, clinics). Witness: a bank with 4 % of taxed turnover has its whole business audited for 100.000 KM plus 17.000 KM of VAT, and 4 % of the service serves the taxed business. The law lets it deduct 4 % (680 KM); the rulebook treats the purchase as made wholly for untaxed purposes, for which there is no deduction. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 33 st. 6 lets the Authority determine the share where data are missing or the amount is negligible, in one taxpayer's case and on that taxpayer's statement; it does not take the right away, and the witness is not such a case; (2) čl. 35 lets the Authority prescribe how the deductible part is calculated for kinds of goods that often have a double use, but čl. 63 st. 4 names no kind of goods and calculates no part, and the witness is a service; (3) čl. 33 st. 4 tač. 1 could be read as barring equipment, so the witness is no equipment; (4) čl. 36 st. 5 (corrections under five per cent) concerns corrections only. The second sentence of st. 4 (over 95 %: full deduction) is the mirror image in the taxpayer's favour. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213. Cross-checked in MH-2406: the second formalization, made without the first, proves the same conflict on the same conditions (use for supplies with and without the right to deduct, an invoice, no bar of čl. 32 st. 6; a taxable use of at most 5 %). Differences, none of which removes it: the second writes čl. 33 st. 6 (share set by the Authority) and st. 7 (a share per activity, with leave) and čl. 34 (buildings) as exceptions of the law's norm, where the first takes the percentage however determined; it asks for some taxable use, which 'u beznačajnom dijelu' and the first's mixed use imply; it computes the percentage from the turnover; and it counts zero-rated use with the taxable use. Its witness has 40 % of taxed turnover and 4 % taxable use of an audit: the turnover share and the use of the purchase are separate measures, so the loss can be far above 5 % of the tax. Each witness falls under the other module's norms.",
     "explanation_bs": "Zakon daje srazmjeran odbitak i za mali udio oporezive upotrebe, a pravilnik ga za udio do 5% ukida.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3225",
-      "theorem": "BihLaw.Findings.Bih3225.conflict"
+      "theorem": "BihLaw.Findings.Bih3225.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3225CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3225CrossCheck.conflict",
+        "issue": "MH-2406"
+      }
     }
   },
   {
@@ -170767,7 +170772,7 @@
     "title": "Hotel accommodation on a business trip: input tax may not be deducted (Zakon o PDV čl. 32 st. 6 tač. 2) vs the ban covers only accommodation for business entertainment (Pravilnik o primjeni Zakona o PDV čl. 63 st. 9)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -170807,13 +170812,18 @@
         "quote": "Porezni obveznici koji obavljaju oporezive isporuke dobara i usluga imaju pravo na odbitak ulaznog poreza ako su ispunjeni sljedeći uvjeti:"
       }
     ],
-    "explanation": "Who: every firm that sends staff on business trips. Witness: a firm with only taxed supplies pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). The result rests on one reading of 'za poslovne zabave i smještaj': two kinds of expense, entertainment and accommodation. For it: 'smještaj' stands as a second object with nothing that ties it to the first, representation has its own point (tač. 4), and tač. 1 says expressly where business use is spared. Against it: one point joins the two, and the Authority reads them as entertainment with the accommodation that goes with it; on that reading the rulebook only explains the law and there is no conflict (theorem no_conflict_if_one_expense). The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+    "explanation": "Who: every firm that sends staff on business trips. Witness: a firm with only taxed supplies pays 234 KM for an engineer's two nights in a hotel at a building site; the VAT in it is 34 KM. The law bars deduction on expenses 'for business entertainment and accommodation'; the rulebook says accommodation here means only accommodation for business entertainment, so the 34 KM may be deducted. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). The result rests on one reading of 'za poslovne zabave i smještaj': two kinds of expense, entertainment and accommodation. For it: 'smještaj' stands as a second object with nothing that ties it to the first, representation has its own point (tač. 4), and tač. 1 says expressly where business use is spared. Against it: one point joins the two, and the Authority reads them as entertainment with the accommodation that goes with it; on that reading the rulebook only explains the law and there is no conflict (theorem no_conflict_if_one_expense). The rulebook favours the taxpayer, so disputes are rare, but a claim rests on it alone. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213. Cross-checked in MH-2406: the second formalization, made without the first, chose the same reading on the same grounds (two objects of 'za'; 'poslovne' agrees only with 'zabave'; tač. 1 spares business use expressly) and proves the same conflict on the same conditions (Pravilnik čl. 63 st. 1 tač. a to d, no other bar of čl. 32). It also notes that the rulebook needs the word 'samo' to narrow the law's word, and it proves too that nothing collides on the other reading (disjoint_if_narrow). The differences are of form only: an amount deducted instead of yes or no, and the rulebook's permission written for every purchase that is not for an entertainment. The finding still rests on that reading of the law.",
     "explanation_bs": "Zakon ne dopušta odbitak na izdatke za poslovne zabave i smještaj, a pravilnik zabranu smještaja svodi na smještaj za poslovne zabave. Zaključak počiva na čitanju po kojem zakon navodi dvije vrste izdataka: zabave i smještaj.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3229",
-      "theorem": "BihLaw.Findings.Bih3229.conflict"
+      "theorem": "BihLaw.Findings.Bih3229.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3229CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3229CrossCheck.conflict",
+        "issue": "MH-2406"
+      }
     }
   },
   {
@@ -170938,7 +170948,7 @@
     "title": "Dealer in second-hand goods who sells under the margin scheme: may not show VAT on the invoice (Zakon o PDV čl. 47 st. 9) vs issues a tax invoice (Pravilnik o primjeni Zakona o PDV čl. 85 st. 4, čl. 106), which must state the VAT rate and amount (čl. 107 st. 1 tač. i)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -170987,13 +170997,18 @@
         "quote": "PDV stopu i ukupan iznos PDV-a"
       }
     ],
-    "explanation": "Who: used-car dealers, art and antique dealers. Witness: a dealer sells for 12.000 KM a used car bought from a private person for 10.000 KM and calculates VAT on the margin. The law forbids showing VAT on the invoice, or data from which it can be calculated; the rulebook orders a tax invoice for every supply not exempt under čl. 24 and 25 of the law, and it must state the rate and the total VAT. No invoice satisfies both, and issuing none breaks the rulebook. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 85 st. 4 may be meant for the dealer's sales under the general rules, but the conflict does not need it, since čl. 106 st. 1 by itself covers every taxed supply; (2) čl. 107 st. 1 asks for the rate and amount without a condition ('mora sadržavati najmanje'), and its only softer rule (st. 2) is for untaxed supplies; if it were read as asking for them only where VAT is charged separately, there would be no conflict (theorem no_conflict_if_vat_line_optional); (3) čl. 47 st. 10 of the law lets the Authority regulate these dealers' invoicing in order to apply the scheme, not against st. 9. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+    "explanation": "Who: used-car dealers, art and antique dealers. Witness: a dealer sells for 12.000 KM a used car bought from a private person for 10.000 KM and calculates VAT on the margin. The law forbids showing VAT on the invoice, or data from which it can be calculated; the rulebook orders a tax invoice for every supply not exempt under čl. 24 and 25 of the law, and it must state the rate and the total VAT. No invoice satisfies both, and issuing none breaks the rulebook. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 85 st. 4 may be meant for the dealer's sales under the general rules, but the conflict does not need it, since čl. 106 st. 1 by itself covers every taxed supply; (2) čl. 107 st. 1 asks for the rate and amount without a condition ('mora sadržavati najmanje'), and its only softer rule (st. 2) is for untaxed supplies; if it were read as asking for them only where VAT is charged separately, there would be no conflict (theorem no_conflict_if_vat_line_optional); (3) čl. 47 st. 10 of the law lets the Authority regulate these dealers' invoicing in order to apply the scheme, not against st. 9. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213. Cross-checked in MH-2406: the second formalization, made without the first, proves the same conflict on the same conditions (a dealer's sale taxed on the margin; not exempt under čl. 24 or 25; untaxed sales, as exports, excepted by čl. 107 st. 2 of the rulebook). Differences of form only: it names the taxable person and the origin of the goods (čl. 47 st. 7) separately, and takes rate and amount as one entry on the invoice. It adds that čl. 51 st. 6 of the law has the same ban for auctions, and that till receipts for cash sales (rulebook čl. 114 and 115) must state the VAT amount as well, so a cash sale is no way out. The penal clause čl. 67 st. 1 tač. 12 of the law, which names čl. 47 and is garbled in the text, lays down no duty to show the VAT.",
     "explanation_bs": "Zakon preprodavcu zabranjuje da na fakturi iskaže PDV, a pravilnik ga upućuje na poresku fakturu koja mora sadržavati stopu i iznos PDV-a.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3232",
-      "theorem": "BihLaw.Findings.Bih3232.conflict"
+      "theorem": "BihLaw.Findings.Bih3232.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3232CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3232CrossCheck.conflict",
+        "issue": "MH-2406"
+      }
     }
   },
   {
@@ -171087,7 +171102,7 @@
     "title": "Goods handed to a commission agent for sale: the owner's VAT liability arises on dispatch to the agent (Zakon o PDV čl. 4 st. 3 tač. 2, čl. 18 st. 1 tač. 1) vs in the period in which the owner receives the agent's account of the sale (Pravilnik o primjeni Zakona o PDV čl. 6 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -171145,13 +171160,18 @@
         "quote": "Obaveza obračunavanja i plaćanja PDV-a za komitenta nastaje istekom obračunskog perioda u kojem je primio obračun komisionara o prodaji dobra."
       }
     ],
-    "explanation": "Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March, at a price agreed for the owner and invoiced that day, is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises at the earliest of supply, invoice and payment, so the VAT belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 38 st. 2 of the law calculates VAT from the supplies shown in the invoices of the period; the owner of the witness has invoiced in March, so this leads to March too (theorem conflict_by_invoice); only if the invoice alone decided the period, and the owner issued it with the account, would nothing collide; (2) with no agreed price the base is unknown until the sale, which may explain the rulebook's rule, but the law makes no exception for it and the witness has an agreed price; (3) the rulebook speaks of the obligation to calculate and pay, the law of the liability, but by čl. 39 st. 1 and 2 of the law what arises in a month belongs in that month's return. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213.",
+    "explanation": "Who: owners who sell through commission agents. Witness: furniture sent to an agent on 10 March, at a price agreed for the owner and invoiced that day, is sold in June, and the agent's account arrives on 5 July. Both acts call the handover to the agent a supply. By the law the liability arises at the earliest of supply, invoice and payment, so the VAT belongs in the March return; by the rulebook in the July one. Priority: a rulebook against its law; neither yields and rank does not settle it (docs/method/conflicts.md). Doubts settled in MH-2213: (1) čl. 38 st. 2 of the law calculates VAT from the supplies shown in the invoices of the period; the owner of the witness has invoiced in March, so this leads to March too (theorem conflict_by_invoice); only if the invoice alone decided the period, and the owner issued it with the account, would nothing collide; (2) with no agreed price the base is unknown until the sale, which may explain the rulebook's rule, but the law makes no exception for it and the witness has an agreed price; (3) the rulebook speaks of the obligation to calculate and pay, the law of the liability, but by čl. 39 st. 1 and 2 of the law what arises in a month belongs in that month's return. The rulebook's text is the project's consolidation of the Authority's copies; the law's is the Assembly's unofficial consolidated text. Found in MH-1813; formalized in MH-2213. Cross-checked in MH-2406: the second formalization, made without the first, proves the same conflict on the same conditions (a taxable owner, a commission contract, a taxed supply, the earliest of supply, invoice and payment), also on the reading of čl. 38 st. 2 by the invoice alone. Differences: the first left out čl. 51 st. 9 of the law, which puts the owner's supply of used goods, art and antiques sold at a public auction at the auction sale; it is now an exception in both modules, and neither witness is such a sale. The second covers only goods dispatched to the agent (čl. 18 st. 1 tač. 1), the first also a handover without transport (tač. 3), which leads to the same result.",
     "explanation_bs": "Po zakonu obaveza komitenta nastaje otpremom dobra komisionaru, a po pravilniku tek kada primi obračun o prodaji.",
     "found_in": "MH-1813",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3235",
-      "theorem": "BihLaw.Findings.Bih3235.conflict"
+      "theorem": "BihLaw.Findings.Bih3235.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3235CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3235CrossCheck.conflict",
+        "issue": "MH-2406"
+      }
     }
   },
   {
