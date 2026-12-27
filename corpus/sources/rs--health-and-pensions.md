@@ -139,3 +139,19 @@ The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and
 | rs | Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању (Government; čl. 124 st. 2) | 71/23 (10. 8. 2023; it repealed 2/13, its čl. 45) | **The Pension Fund's live copy, complete**: `http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf` (10 380 214 bytes, SHA-256 7f6f832f…cd214; listed on the Fund's page of regulations, `?page_id=91`; only over http, and the host answered intermittently on 2026-12-16). Like the earlier copies (the Ministry's `Uredba o medicinskom vjestacenju u PiO osiguranju.pdf`, snapshot 2024-04-24; the Fund's `wp/wp-content/uploads/2023/08/Uredba.pdf`; all held by the Wayback Machine cut at 1 MiB or 5 MiB, the 2025 upload too, capture of 2026-01-19), a 'Print to PDF' file of the gazette pages 1–15 of issue 71 whose Cyrillic is drawn as vector outlines, one filled path per glyph. Read by `scripts/corpus/outline_text.py` (MH-414): glyph shapes keyed by their path operators and size, labelled once (`scripts/corpus/outline_glyphs/rs-uredba-o-medicinskom-vjestacenju-71-23.json`), letter case from height. 2/13: Ministry's folder `PAO/Documents/Uredba-Medicinska-vjestacenja-PIO.pdf` (read in MH-130, 46 articles) | **Ingested** (MH-414): 71/23, 46 articles; Прилог 1 (forms) and Прилог 2 (list of medical documentation) not ingested; act lists 2023–2026 show no amending act. 2/13 not ingested (repealed) |
 | rs | Pravilnik of the Minister of Finance (čl. 158 st. 3, čl. 181 st. 2) | — | čl. 157–159 were deleted (MH-393) | Not applicable |
 | rs | Одлука о одређивању износа најниже пензије, Одлука о (ванредном) усклађивању пензија и општег бода (Government; čl. 84a, 85) | yearly (e.g. 4/25, 64/26) | — | Not ingested: yearly amounts, not rules |
+
+## Law on social protection (MH-2526)
+
+`corpus/rs/zakon-o-socijalnoj-zastiti`, 37/12 with four amending acts and a decree with force of law, built by `scripts/corpus/rs_social_protection.py` (`rs_education.build`). Read on 2026-12-27.
+
+| Act | Adopted text (narodnaskupstinars.net) | Gazette page (Institute for Social Protection of RS, zszrs.org, `wp-content/uploads/`) |
+|---|---|---|
+| 37/12 | `usvojeni_zakoni/Zakon_o_socijalnoj zastiti_0.zip` | `2024/04/1.-ZAKON-…-37-2012.pdf`: text layer spaced into syllables ("spaced") |
+| 90/16 | not found: the law page has no attachment | `2.-ZAKON-…-90-2016.pdf`: scan, transcribed |
+| 94/19 | `usvojeni_zakoni/Zak izm dop Zak soc zastiti_la.zip` | `3.-ZAKON-…-94-2019.pdf`: scan, read by eye against the adopted text |
+| 42/20 (decree) | none | `4.-UREDBA-…-42-2020.pdf`: scan, transcribed |
+| 36/22 | `usvojeni_zakoni/Zakon. o izmjenama i dopuni Zakon o socijalnoj zastiti_la.zip` | `5.-ZAKON-…-36-2022.pdf`: text layer |
+| 59/26 | `javna_rasprava/Zak o dop Zak o soc zastiti.zip` | `2026/07/Zakon-o-dopunama-…-broj-5926.pdf`: text layer |
+
+- **The Institute's page** (`/dokumenti/социјална-заштита/`) also posts gazette pages of the bylaws of this law. The instruction on paying funds to local self-government units (59/12, čl. 135 st. 2) is there as a scan; not ingested.
+- **Norms** only for čl. 29, 35, 41, 45 and 132 to 135 (BIH-3597). The rest was not searched. Items đ) and ž) of čl. 133 stand on the paragraph.

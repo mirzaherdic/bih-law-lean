@@ -6,7 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/rs--criminal-law.md`: juvenile justice (the Criminal Code is below).
 `corpus/sources/rs--finance.md`: taxes, banking, companies, procurement and concessions.
 `corpus/sources/rs--insolvency.md`: bankruptcy and liquidation.
-`corpus/sources/rs--health-and-pensions.md`: health insurance and pensions.
+`corpus/sources/rs--health-and-pensions.md`: health insurance, pensions and social protection.
 `corpus/sources/rs--obligations.md`: law on obligations.
 `corpus/sources/rs--property-and-planning.md`: property, inheritance, agricultural land, spatial planning.
 `corpus/sources/rs--administration.md`: administrative procedure and disputes, access to information.

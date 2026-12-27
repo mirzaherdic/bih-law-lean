@@ -3,7 +3,7 @@
   "title": "Health contribution of social protection beneficiaries: paid from the budget of the local self-government unit (RS Zakon o doprinosima čl. 20 st. 2) vs secured from the budget of the Republic (Zakon o obaveznom zdravstvenom osiguranju čl. 103 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,37 @@
       "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20doprinosima_la.zip",
       "article": "čl. 8 st. 1 tač. 4",
       "quote": "lice koje je korisnik prava u skladu sa zakonom kojim se uređuje prava iz oblasti socijalne zaštite"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 90/16, 94/19, 42/20, 36/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_socijalnoj%20zastiti_0.zip",
+      "article": "čl. 133 st. 2",
+      "quote": "budžet Republike obezbjeđuje sredstva za zdravstveno osiguranje u visini od 50% od potrebnog iznosa za zdravstveno osiguranje"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 90/16, 94/19, 42/20, 36/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_socijalnoj%20zastiti_0.zip",
+      "article": "čl. 134 st. 2",
+      "quote": "jedinica lokalne samouprave obezbjeđuje sredstva za zdravstveno osiguranje u visini od 50% od potrebnog iznosa za zdravstveno osiguranje"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti",
+      "gazette": "Službeni glasnik Republike Srpske 37/12, 90/16, 94/19, 42/20, 36/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_socijalnoj%20zastiti_0.zip",
+      "article": "čl. 135 st. 3",
+      "quote": "propisuje se način isplate sredstava koja se prema članu 133. ovog zakona obezbjeđuju u budžetu Republike"
     }
   ],
-  "explanation": "Who: the municipality and the Republic, for one contribution. Witness: a person insured only because they receive a right under the social protection law. The law on contributions has their health contribution paid from the municipal budget. The health insurance law has the money for the contributions of persons whose insured status rests on special regulations come from the budget of the Republic; its čl. 15 tač. 17 names rights in social protection among those grounds, and čl. 50 tač. 9 speaks of social protection beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike'. Čl. 20 st. 2 is narrower and earlier (114/17); čl. 103 st. 3 is broader and later (93/22), so the two rules of priority point opposite ways. Doubt, examined in MH-2441 and left open: čl. 103 st. 2 sends the payment to the regulations on contributions, st. 3 speaks of where the money comes from, so the Republic could provide the money and the municipality transfer it; but čl. 20 st. 2 names the municipal budget as the source of the transfer, not only as its channel. Čl. 50 tač. 9 speaks of beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike', which can be a description of all of them or a selection of some. Čl. 103 st. 3 itself depends on 'posebni propisi', here the RS law on social protection, which may divide the costs and is not in corpus/. Not formalized until that law is read. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "explanation": "Who: the municipality and the Republic, for one contribution. Witness: a person insured only because they receive a right under the social protection law. The law on contributions has their health contribution paid from the municipal budget. The health insurance law has the money for the contributions of persons whose insured status rests on special regulations come from the budget of the Republic; its čl. 15 tač. 17 names rights in social protection among those grounds, and čl. 50 tač. 9 speaks of social protection beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike'. Čl. 20 st. 2 is narrower and earlier (114/17); čl. 103 st. 3 is broader and later (93/22), so the two rules of priority point opposite ways. Doubt, examined in MH-2441 and decided in MH-2526 (see the reason for rejection): čl. 103 st. 2 sends the payment to the regulations on contributions, st. 3 speaks of where the money comes from, so the Republic could provide the money and the municipality transfer it; but čl. 20 st. 2 names the municipal budget as the source of the transfer, not only as its channel. Čl. 50 tač. 9 speaks of beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike', which can be a description of all of them or a selection of some. Čl. 103 st. 3 itself depends on 'posebni propisi', here the RS law on social protection, read in MH-2526: it divides the cost of financial assistance and the care supplement in halves between the two budgets (čl. 133 st. 2, 134 st. 2) and has the Republic's money paid to the municipalities (čl. 135 st. 2 and 3). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
   "found_in": "MH-2349",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Payment and money are two steps, and both articles can be followed. Čl. 20 st. 2 of the law on contributions says who pays the contribution ('uplata doprinosa vrši se transferom sredstava iz budžeta jedinice lokalne samouprave'), and čl. 8 st. 1 says of the same persons that 'Republika, odnosno jedinica lokalne samouprave' secures their insurance. Čl. 103 st. 3 of the health insurance law says that the Republic provides money for it, not that it provides all of it, and refers to the special regulations; its st. 2 leaves payment to the rules on contributions. The special regulation is the law on social protection. For financial assistance and the supplement for assistance and care the Republic provides 50% of the amount needed and the municipality 50% (čl. 133 st. 2, čl. 134 st. 2), and an instruction of the minister lays down how the Republic's money is paid to the municipalities (čl. 135 st. 2 and 3). So the Republic gives its half to the municipality, whose budget pays the whole contribution. For placement in an institution or a foster family that law names no share of the Republic (čl. 134 st. 3); the two steps fit there too, even if the Republic owed the whole. This is an inference from čl. 133 to 135: no clause says that čl. 20 st. 2 speaks of payment alone. Theorem: BihLaw.Findings.Bih3597.no_conflict, with halves_add_up; the reading not taken (each article names the budget that finally bears the cost): conflict_if_sole_source. Decided in MH-2526."
 }

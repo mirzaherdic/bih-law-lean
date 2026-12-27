@@ -4667,5 +4667,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.BrckoZakonOZastitiLicaSMentalnimPoremecajima.lint_00352",
   "found_in": "MH-2456"
+ },
+ {
+  "id": "LINT-00353",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-socijalnoj-zastiti",
+  "article": "čl. 145",
+  "quote": "(član 84. st. 4. i 5)",
+  "target": "čl. 84 st. 5",
+  "target_act": "rs/zakon-o-socijalnoj-zastiti",
+  "target_article": "čl. 84",
+  "target_paragraph": 5,
+  "evidence": "rs/zakon-o-socijalnoj-zastiti čl. 84 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOSocijalnojZastiti.lint_00353",
+  "found_in": "MH-2526"
  }
 ]

@@ -374,3 +374,4 @@ Every section of the source records in this directory and the files that hold it
 | Public assembly and defamation in RS and Brčko, entity citizenship in Brčko (MH-2332) | `several--public-order` |
 | Earlier acts of the law on the Court of BiH and the election appeal (MH-2438) | `state--courts-and-officials` |
 | Law on persons with mental disorders (MH-2456) | `fbih--health-records`, `brcko` |
+| Law on social protection (MH-2526) | `rs--health-and-pensions` |

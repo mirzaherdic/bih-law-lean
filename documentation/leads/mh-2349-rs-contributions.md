@@ -28,7 +28,7 @@ Zakon o radu (ZOR) čl. 2, 5, 111, 112, 120–128, 204–207. Articles without a
 | BIH-3594 | rejected: čl. 11 tač. 3 is the special rule |
 | BIH-3595 | rejected: čl. 21 st. 1 is an exception of the duty to pay |
 | BIH-3596 | rejected: two contributions, both can be paid |
-| BIH-3597 | candidate: waits for the RS law on social protection |
+| BIH-3597 | rejected (MH-2526): the law on social protection has the Republic give half to the municipality, which pays the whole contribution |
 
 ## The leads of MH-2323
 
@@ -72,5 +72,5 @@ Zakon o radu (ZOR) čl. 2, 5, 111, 112, 120–128, 204–207. Articles without a
 
 ## Not in corpus/
 
-The laws on employment and unemployment rights, social protection, seasonal work and parents of four children; the rulebook on contributions (čl. 27); the decisions on the lowest and the average wage; the treaties on
+The laws on employment and unemployment rights, seasonal work and parents of four children; the rulebook on contributions (čl. 27); the decisions on the lowest and the average wage; the treaties on
 social insurance and on the privileges of the United Nations.

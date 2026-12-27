@@ -137,6 +137,7 @@ import BihLaw.Lint.Generated.RsZakonOPoljoprivrednomZemljistu
 import BihLaw.Lint.Generated.RsZakonORadu
 import BihLaw.Lint.Generated.RsZakonORegistracijiPoslovnihSubjekataURepubliciSrpskoj
 import BihLaw.Lint.Generated.RsZakonOSlobodiPristupaInformacijama
+import BihLaw.Lint.Generated.RsZakonOSocijalnojZastiti
 import BihLaw.Lint.Generated.RsZakonOStrajku
 import BihLaw.Lint.Generated.RsZakonOStvarnimPravima
 import BihLaw.Lint.Generated.RsZakonOSudovimaRepublikeSrpske

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2526 · RS law on social protection ingested (165 articles, norms partial); BIH-3597 rejected: the Republic gives its half to the municipality, which pays the whole contribution
 - 2026-12-27 · MH-2453 · State Krivični zakon, batch 5: BIH-3576, 3578, 3579, 3581, 3582 proved once (penalty bands for import taxes, false statements, force against justice officials, go-betweens, bought breach of duty); the readings that would settle them, also by the punishable attempt (čl. 26), proved as controls; cross-check filed
 - 2026-12-27 · MH-2454 · BIH-3583 to 3586 proved once (state Krivični zakon: means for terrorism; bars on convicted persons in the laws on concessions and the Central Bank and the rulebook on diplomatic passports)
 - 2026-12-27 · MH-2448 · Brčko company law against the bankruptcy and liquidation laws of 2019: BIH-3696, 3697, 3698 rejected, settled for the later laws (Lean, with the readings not taken as controls)
