@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2486 · Cross-check of BIH-3362 and BIH-3363 (FBiH Zakon o obligacionim odnosima, contract for work): both proved a second time (Bih3362CrossCheck, Bih3363CrossCheck), **none certified**. Both stay candidates on a reading the text leaves open: whether čl. 620 st. 4 limits the rescission of čl. 618 st. 3, and whether 'dao materijal' in čl. 625 and 626 means the whole material. No follow-up filed.
 - 2026-12-27 · MH-2484 · Cross-check: BIH-3332 (rent claim from enforcement: two exclusive courts) and BIH-3333 (incomplete claim not sent back: withdrawn or rejected) certified; the hearing proviso of čl. 79 and 98 added to the first module of BIH-3333
 - 2026-12-27 · MH-2483 · Cross-check: BIH-3337 (on open terms), BIH-3344 and BIH-3345 certified; second modules prove the same conflict and impossible duties, a control added to the first module of BIH-3337
 - 2026-12-27 · MH-2481 · BIH-3805 to 3809 proved once (Brčko law on entity citizenship 32/09 against the state citizenship law)

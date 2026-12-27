@@ -32,6 +32,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts.
   comparing the two. The deletion of 'društvenih' in čl. 374 st. 1 (42/11) does not make čl. 374 a later act.
 - **Pairs of čl. 456-685 decided** (MH-2372): čl. 466 only refers to čl. 462, whose heading it repeats (BIH-3359); čl. 538 st. 1 is special to čl. 479 tač. 4 (BIH-3360); čl. 642 limits the customer's right that passes, čl. 644 st. 4 and 645 give the
   acquirer of a structure a right of its own (BIH-3365). All three rejected. Čl. 677 st. 3 against 678 is proved once (BIH-3366).
+- **Contract for work, cross-checked** (MH-2486): BIH-3362 (čl. 618 st. 3 against 620 st. 4) and BIH-3363 (čl. 625 against 626) are proved twice and stay candidates: how far čl. 620 st. 4 reaches, and whether 'dao materijal' means the whole material, is open.
 - **Special law first**: čl. 568 leaves leases regulated by special regulations out of the whole chapter, čl. 652 lets a law on a kind of carriage derogate from čl. 648-685, čl. 458 st. 2 refers restricted commerce to special regulations.
 - **Superseded setting**: čl. 643 speaks of the occupancy right on a flat in social ownership; the norm is kept as printed. 'Ugovori u privredi' (čl. 462, 481, 482, 493, 538, 558) are defined in čl. 25.
 - **Two periods for hidden defects**: sale six months from the handover (čl. 482 st. 2), work two years from the receipt (čl. 615 st. 2), solidity of a structure ten years (čl. 644). Different contracts, not a conflict; čl. 601 draws the line between sale and work.
