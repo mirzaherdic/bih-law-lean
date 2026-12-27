@@ -33,7 +33,7 @@ Compared whole, čl. 41 a) reaches cases ZOM does not (a bottle, a person still 
 Modelling choices.
 * Conduct: the fine in KM for the one act. The ranges are read as in BIH-0096: a permission to fine within one, a duty to stay within the other.
 * Mitigation (Zakon o prekršajima čl. 19) lowers a floor and never lifts a ceiling; the collision is a fine above the ceiling of ZJO.
-* The shooting competition is an exception of ZOM. The witness has a licence, so tač. i) does not apply; a weapon carried without one is another act.
+* The shooting competition and weapons of the army, the police and other state bodies (čl. 4 st. 3) are exceptions of ZOM. The witness has a licence, so tač. i) does not apply; a weapon carried without one is another act.
 -/
 
 namespace BihLaw.Findings.Bih3324
@@ -64,6 +64,8 @@ structure Carrying where
   inSchool : Bool
   /-- The weapon is carried for a sports shooting competition. -/
   shootingCompetition : Bool
+  /-- The weapon is for the needs of the army, the police or another state body (ZOM čl. 4 st. 3). -/
+  officialWeapon : Bool
   deriving DecidableEq, Repr
 
 /-- The fine imposed, in KM. -/
@@ -87,33 +89,39 @@ def assemblyRange : Norm Carrying FineKM :=
 /-- ZOM čl. 36 st. 5: 'osim u svrhu sportskog streljačkog natjecanja'. -/
 def competition : Exception Carrying := { source := zom "čl. 36 st. 5", holds := fun s => s.shootingCompetition = true }
 
+/-- ZOM čl. 4 st. 3: 'Odredbe ovog zakona ne odnose se na oružje i municiju za potrebe Oružanih snaga Bosne i Hercegovine, policijskih organa, … kada nabavljaju, drže
+i nose oružje i municiju po posebnim propisima.' Added in the cross-check (MH-2498). -/
+def official : Exception Carrying := { source := zom "čl. 4 st. 3", holds := fun s => s.officialWeapon = true }
+
 /-- ZOM čl. 74 st. 1 tač. j with čl. 36 st. 5 (quoted above): a person who carries a weapon at a public gathering of any kind. Allowed: a fine from 1.000 to
 1.500 KM. -/
 def weaponsRange : Norm Carrying FineKM :=
   { source := zom "čl. 74 st. 1 tač. j"
     enacted := 20250319
     scope := fun s => s.atGathering = true ∧ s.carried = .weapon
-    exceptions := [competition]
+    exceptions := [competition, official]
     deontic := .permission fun _ c => 1000 ≤ c ∧ c ≤ 1500 }
 
 /-- A man with a valid licence carries his pistol at a protest on the square in Tuzla and threatens nobody. -/
-def witness : Carrying := ⟨.peacefulAssembly, true, true, .weapon, false, false⟩
+def witness : Carrying := ⟨.peacefulAssembly, true, true, .weapon, false, false, false⟩
 
-theorem weapons_applies (s : Carrying) (h1 : s.atGathering = true) (h2 : s.carried = .weapon) (h3 : s.shootingCompetition = false) :
-    weaponsRange.applies s := by
+theorem weapons_applies (s : Carrying) (h1 : s.atGathering = true) (h2 : s.carried = .weapon) (h3 : s.shootingCompetition = false)
+    (h4 : s.officialWeapon = false) : weaponsRange.applies s := by
   refine ⟨⟨h1, h2⟩, fun e he => ?_⟩
   cases he with
   | head => exact fun h => Bool.false_ne_true (h3.symm.trans h)
-  | tail _ h => cases h
+  | tail _ h => cases h with
+    | head => exact fun h => Bool.false_ne_true (h4.symm.trans h)
+    | tail _ h => cases h
 
 theorem collide : Collide assemblyRange weaponsRange witness :=
-  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩, weapons_applies _ rfl rfl rfl,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl, rfl⟩, weapons_applies _ rfl rfl rfl rfl,
     1200, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩
 
 /-- Every participant with a weapon at a peaceful assembly carries it at a public gathering; the spectator with a weapon at a match shows the converse fails. -/
 theorem specialis_assembly : PrevailsBy .specialis assemblyRange weaponsRange :=
   ⟨rfl, rfl, fun _ h => ⟨h.2.1, h.2.2.2⟩,
-    ⟨.publicEvent, true, true, .weapon, false, false⟩, ⟨rfl, rfl⟩, fun h => Kind.noConfusion h.1⟩
+    ⟨.publicEvent, true, true, .weapon, false, false, false⟩, ⟨rfl, rfl⟩, fun h => Kind.noConfusion h.1⟩
 
 theorem posterior_weapons : PrevailsBy .posterior weaponsRange assemblyRange := ⟨rfl, rfl, by decide, by decide, by decide⟩
 
@@ -151,7 +159,7 @@ theorem later_settles {a b : Norm Carrying FineKM} (hp : PrevailsBy .posterior a
 /-- Compared whole, čl. 41 tač. a is not narrower, and the later weapons law prevails. -/
 theorem settled_if_compared_whole : Settled weaponsRange assemblyWhole :=
   later_settles ⟨rfl, rfl, by decide, by decide, by decide⟩
-    (not_moreSpecific_of (t := ⟨.peacefulAssembly, true, true, .alcohol, false, false⟩) ⟨rfl, Or.inl rfl⟩ (fun h => Carried.noConfusion h.2))
+    (not_moreSpecific_of (t := ⟨.peacefulAssembly, true, true, .alcohol, false, false, false⟩) ⟨rfl, Or.inl rfl⟩ (fun h => Carried.noConfusion h.2))
     (fun _ h => h) (fun _ h => h) (fun _ h => h) (fun h => Jurisdiction.noConfusion h)
 
 /-- ZOM tač. j read without the comma: only gatherings in schools and school yards. -/
