@@ -3,7 +3,7 @@
   "title": "Lowest fine for a natural person at a public gathering: 20 KM (HNK Zakon o javnom okupljanju čl. 18 st. 1) vs no fine for a natural person may be prescribed below 30 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the court or the police fining a natural person under čl. 18, for example a person who was removed from a gathering and does not leave the place (item 2). Witness: a fine of 20 KM. The cantonal law allows it; under the federal law a fine for a natural person cannot be prescribed below 30 KM, and not even mitigation goes under that (čl. 19). The two laws share the amounts from 30 to 100 KM. Shape of BIH-1776. Priority: canton against Federation; the federal law says itself that it applies where another law in the Federation is contrary to it (čl. 113 st. 2), a rule of priority, which confirms that the texts collide. Doubt: the cantonal law is of 2000, older than the federal one, and may be read as adapted by čl. 113 st. 2; the text was left at 20 KM when it was amended in 13/08. Record: documentation/leads/mh-2036-public-gatherings.md. Formalized and proved in MH-2366 (BihLaw.Findings.Bih3338.conflict). The doubt on čl. 113 st. 2 is decided as in docs/method/conflicts.md: the clause names the rule to apply and leaves the cantonal text as an unlawful lower rule. Čl. 22 st. 4 is worded for whoever prescribes fines; read so alone, čl. 19 still binds the court where it mitigates, and the ranges collide there (conflict_with_mitigation_floor); only if neither bound whoever fines would nothing collide (no_conflict_if_no_floor). From 30 to 100 KM both laws agree (shared_amounts).",
+  "explanation": "Who: the court or the police fining a natural person under čl. 18, for example a person who was removed from a gathering and does not leave the place (item 2). Witness: a fine of 20 KM. The cantonal law allows it; under the federal law a fine for a natural person cannot be prescribed below 30 KM, and not even mitigation goes under that (čl. 19). The two laws share the amounts from 30 to 100 KM. Shape of BIH-1776. Priority: canton against Federation; the federal law says itself that it applies where another law in the Federation is contrary to it (čl. 113 st. 2), a rule of priority, which confirms that the texts collide. Doubt: the cantonal law is of 2000, older than the federal one, and may be read as adapted by čl. 113 st. 2; the text was left at 20 KM when it was amended in 13/08. Record: documentation/leads/mh-2036-public-gatherings.md. Formalized and proved in MH-2366 (BihLaw.Findings.Bih3338.conflict). The doubt on čl. 113 st. 2 is decided as in docs/method/conflicts.md: the clause names the rule to apply and leaves the cantonal text as an unlawful lower rule. Čl. 22 st. 4 is worded for whoever prescribes fines; read so alone, čl. 19 still binds the court where it mitigates, and the ranges collide there (conflict_with_mitigation_floor); only if neither bound whoever fines would nothing collide (no_conflict_if_no_floor). From 30 to 100 KM both laws agree (shared_amounts). Cross-checked in MH-2495 (BihLaw.Findings.Bih3338CrossCheck.conflict): a second module written from the claim and the articles alone proves the same conflict, with another witness (item 4, inciting symbols, fined 20 KM by a court). Compared, the legal conditions are the same: a natural person, one of the four items of čl. 18, a fine from 20 to 100 KM against the least fine of 30 KM. Differences, none of which removes the conflict: (a) the second writes the floors of all four classes of čl. 22 st. 4 and lets čl. 18 reach a person with an independent business (floor 100 KM); the first keeps to natural persons, which is the claim; (b) the second states the place (a gathering in the canton) and the time (from 14. 8. 2014, when the federal law came into force), which the first takes for granted; (c) the second adds that a misdemeanour order may impose only the least fine laid down (čl. 54 st. 2), so an order under čl. 18 must be for 20 KM and no amount honours both laws (duty_conflict_for_order); (d) if čl. 22 st. 4 spoke to lawmakers only, the second finds no collision when a fine is imposed (no_collision_if_lawmaker_only), while the first shows that čl. 19 alone would still collide where the court mitigates: both are right, since the second control leaves čl. 19 out with čl. 22.",
   "found_in": "MH-2036",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3338",
-    "theorem": "BihLaw.Findings.Bih3338.conflict"
+    "theorem": "BihLaw.Findings.Bih3338.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3338CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3338CrossCheck.conflict",
+      "issue": "MH-2495"
+    }
   }
 }
