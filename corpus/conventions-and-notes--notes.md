@@ -18,13 +18,11 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o slobodi pristupa informacijama na nivou institucija BiH (MH-1278) | `notes/state.md` |
 | Zakon o sprečavanju sukoba interesa u institucijama na nivou BiH (MH-1779) | `notes/state.md` |
 | Zakon o zaštiti ličnih podataka (MH-1424) | `notes/state.md` |
+| Decisions under the Zakon o zaštiti ličnih podataka: states with adequate protection, compulsory impact assessments (MH-107) | `notes/state.md` |
 | Zakon o upravnim sporovima BiH (MH-1778) | `notes/state.md` |
 | State indirect tax laws: VAT, excise, procedure, enforced collection, system (MH-1808) | `notes/state.md` |
 | Zakon o Vijeću ministara BiH and the decision on its Appeals Council (MH-2116) | `notes/state.md` |
 | Norms of the law on the Council of Ministers, its authentic interpretation and the decision on the Appeals Council (MH-2128) | `notes/state.md` |
-| Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state.md` |
-| State bylaws on state aid (MH-2206) | `notes/state.md` |
-| State decision on de minimis aid (MH-2223) | `notes/state.md` |
 | Zakon o ravnopravnosti spolova u BiH (MH-2331) | `notes/state.md` |
 | Zakon o veterinarstvu u Bosni i Hercegovini (MH-1663) | `notes/state--agriculture.md` |
 | Zakon o zaštiti i dobrobiti životinja, Zakon o fitofarmaceutskim sredstvima BiH (MH-1661) | `notes/state--agriculture.md` |
@@ -68,6 +66,9 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Access to the Agency's systems, its fee, technical protection of personal data (MH-1733) | `notes/state--registers-and-travel.md` |
 | Dual citizenship treaties (MH-1761) | `notes/state--registers-and-travel.md` |
 | Okvirni zakon o registraciji poslovnih subjekata u BiH: norms (MH-81) | `notes/state--registers-and-travel.md` |
+| Zakon o sistemu državne pomoći u BiH (MH-2196) | `notes/state--state-aid.md` |
+| State bylaws on state aid (MH-2206) | `notes/state--state-aid.md` |
+| State decision on de minimis aid (MH-2223) | `notes/state--state-aid.md` |
 | Zakon o organizaciji organa uprave u FBiH (MH-513) | `notes/fbih.md` |
 | Zakon o federalnim ministarstvima i drugim tijelima federalne uprave (MH-2184) | `notes/fbih.md` |
 | Zakon o inspekcijama FBiH (MH-530) | `notes/fbih.md` |

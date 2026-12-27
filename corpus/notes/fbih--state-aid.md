@@ -1,6 +1,6 @@
 # Notes on single acts: Federation of BiH: state aid
 
-Part of `corpus/notes/fbih.md`: the decrees of the Government of FBiH under the state Zakon o sistemu državne pomoći u BiH. The law's own notes: `corpus/notes/state.md`,
+Part of `corpus/notes/fbih.md`: the decrees of the Government of FBiH under the state Zakon o sistemu državne pomoći u BiH. The law's own notes: `corpus/notes/state--state-aid.md`,
 "Zakon o sistemu državne pomoći u BiH (MH-2196)". General rules: `corpus/README.md`.
 
 ## FBiH decrees on state aid (MH-2206)
