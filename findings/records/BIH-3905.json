@@ -3,7 +3,7 @@
   "title": "Founding contract of an FBiH limited company in writing with certified signatures or as an electronic document: enough to found it (Zakon o privrednim društvima čl. 304) vs the register requires a founding act made by a notary (Zakon o registraciji poslovnih subjekata čl. 26 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -46,5 +46,10 @@
   "explanation": "Addressee: the founders, and the registration court. Witness: two founders sign a written contract, have their signatures certified, and apply for entry. By čl. 304 st. 1 the company is founded by such a contract; since 75/21 st. 3 also lets the act be an electronic document with electronic signatures. By čl. 26 st. 1 tač. 2 of the registration law the application needs a 'notarski obrađen' founding act, a deed drawn up whole by a notary (Zakon o notarima čl. 70), which a contract with certified signatures is not. The general duty of notarial form for such contracts (čl. 73 of the Zakon o notarima) no longer applies after judgment U-15/10 (30/16), so it rests on the registration law alone. Priority: the company law's text is later (81/15, st. 3 of 75/21) than that of čl. 26 and 22 (63/14); the registration law can be called special for the documents filed. Doubts: (1) if both are taken to fix the form of the same act, the later company law prevails and nothing is left; (2) 'ovjeravaju u skladu sa zakonom' may be read as leaving room for a law that asks for more; (3) judgment U-22/16 (32/19) struck the notarial form in other articles (čl. 29, 36) and did not name čl. 22 and 26, which therefore still apply.",
   "explanation_bs": "Po čl. 304 Zakona o privrednim društvima d.o.o. se osniva pisanim ugovorom s ovjerenim potpisima, a od 75/21 i elektronskim dokumentom; po čl. 26 st. 1 tač. 2 (i čl. 22) Zakona o registraciji uz prijavu se mora priložiti notarski obrađen akt. Ugovor s ovjerenim potpisima dovoljan je po jednom, a nedovoljan po drugom zakonu. Opća obaveza notarske obrade (čl. 73 Zakona o notarima) više se ne primjenjuje nakon presude U-15/10. Sumnja: Zakon o privrednim društvima je kasniji i možda jednostavno preteže.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3905",
+    "theorem": "BihLaw.Findings.Bih3905.not_genuine"
+  },
+  "rejected_reason": "Settled by the later law, proved in Lean (MH-2600): BihLaw.Findings.Bih3905.not_genuine (settled_st1, settled_st3, settled_st1_general, settled_st3_general). If čl. 304 of the company law says only what form the act must have at least, a notarial deed meets both laws and nothing collides (no_collision_if_minimum_form). If it says which form is enough, the laws collide and čl. 304 prevails: st. 1 is of 81/15 (in force 22. 10. 2015), st. 3 of 75/21 (23. 9. 2021), while čl. 22 and 26 of the registration law have their text from 63/14 (14. 8. 2014). The registration law is not the narrower rule: st. 1 covers contracts of two or more founders, filed or not, st. 3 electronic acts; čl. 26 covers filed acts of any number of founders in any form, čl. 22 those of every subject. 85/21, later than both, changed neither provision on the deed; its čl. 49 st. 5 ('potrebne isprave utvrđene u članu 22. ovog zakona') refers to the list and lays down no form, which is a reading. Reading not taken: all of čl. 304 as one rule against čl. 26 as the special rule for filed acts, where an earlier special and a later general law leave the conflict genuine (conflict_if_filing_is_special); but no company exists without the entry (čl. 4 st. 1 of the company law), so filing is no separate class of cases. How the registration courts apply the two laws was not looked up."
 }

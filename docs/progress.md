@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2600 · Certify, company batch 3: BIH-3906, BIH-3910, BIH-3911, BIH-3912 proved as genuine conflicts (candidates until cross-checked); BIH-3905 rejected, the later company law prevails (Settled)
 - 2026-12-27 · MH-2593 · Cross-check: BIH-3854, 3855, 3856 (holding people at a crime scene, state, RS and Brčko criminal procedure against čl. 5 of the Convention) certified on two open terms; BIH-3866 (independent social work in RS while proceedings run) proved twice on the literal reading and left a candidate: the first day of the bar and the comparison for lex specialis are open readings
 - 2026-12-27 · MH-2602 · Certify RS company law (batch 5): BIH-3915 (representation by the other executive directors), BIH-3916 (draft merger contract of limited liability companies) and BIH-3917 (internal auditor without an audit committee) proved once; BIH-3918 rejected with a theorem; BIH-3919 (gap) stays a candidate; cross-check filed
 - 2026-12-27 · MH-2595 · Cross-check: BIH-3867 certified (RS misdemeanour law, čl. 187 st. 1 against čl. 188 st. 1, 2: defendant absent from the hearing on a misdemeanour order)
