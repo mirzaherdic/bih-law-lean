@@ -186427,9 +186427,13 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a member who has committed no other offence, reveals the group to the police and so prevents the attack it planned. Both paragraphs name the member; two and a half years is allowed by st. 4 and forbidden by st. 5. The conditions cross: st. 4 also covers a member who has already committed offences or prevents the acts in another way, st. 5 also a member whose disclosure prevents nothing. The better result (the attack prevented) brings the higher maximum. Doubt: both paragraphs are privileges, and the court may simply give the milder; the code states no such rule for two paragraphs in force together. The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a member who has committed no other offence, reveals the group to the police and so prevents the attack it planned. Both paragraphs name the member; two and a half years is allowed by st. 4 (up to three years) and forbidden by st. 5 (up to two). The conditions cross: st. 4 also covers a member who has already committed offences or prevents the acts in another way, st. 5 also a member whose disclosure prevents nothing. The better result (the attack prevented) brings the higher maximum. Main doubt: both paragraphs soften st. 2, and a court may simply give the milder (no_collision_if_milder_prevails) or read st. 4 as meant only for a member who has already committed an offence (no_collision_if_st4_after_offence); the code states neither, and its rule of the mildest law (čl. 9 st. 2) is about laws that follow one another. If prevention were the special rule nothing would collide either (no_collision_if_prevention_prevails). The court can satisfy both by a sentence of up to two years or a release (both_met), so the practical effect is small. The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1). Mitigation, unlimited here (čl. 53 st. 2, 54 st. 4), lowers only a minimum. One membership is one offence, so čl. 56 st. 1 has nothing to join (no_collision_if_two shows the other case). Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3489.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3489",
+      "theorem": "BihLaw.Findings.Bih3489.conflict"
+    }
   },
   {
     "id": "BIH-3490",
@@ -187090,6 +187094,24 @@
       {
         "jurisdiction": "rs",
         "rank": "law",
+        "act": "Krivični zakonik Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+        "article": "čl. 89 st. 4",
+        "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+        "quote": "Poslije izdržane, oproštene ili zastarjele kazne zatvora ili maloljetničkog zatvora, osuđena lica i prije rehabilitacije uživaju sva prava utvrđena ustavom, zakonima ili drugim propisima, osim onih koja su im ograničena usljed izrečene mjere bezbjednosti ili usljed nastupanja pravne posljedice osude."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o srednjem obrazovanju i vaspitanju",
+        "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+        "article": "čl. 45 st. 12",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+        "quote": "Učenik koji obavlja praktičnu nastavu kod poslodavca ili dio praktične nastave kod poslodavca ima mentora, kojeg je poslodavac odredio da realizuje praktičnu nastavu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
         "act": "Zakon o srednjem obrazovanju i vaspitanju",
         "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
         "article": "čl. 45 st. 13",
@@ -187097,15 +187119,19 @@
         "quote": "Mentor je lice koje je u radnom odnosu kod poslodavca i ima položen ispit za mentora, koji se polaže u Privrednoj komori."
       }
     ],
-    "explanation": "Who: an employer choosing a mentor for pupils in practical training, and a skilled worker who passed the mentor's exam and was once convicted of forging a public document. The rulebook of 2024 forbids the employer to assign a person convicted of the offences it lists (čl. 15 st. 4, 5), without a limit of time. The school law defines the mentor by employment and the exam (čl. 45 st. 13) and lets the employer determine one (st. 12). The code lets a ban on doing certain work in a company be a legal consequence of a conviction only if a law lays it down. So the bylaw forbids what the laws leave open. Doubts: (1) čl. 102 st. 4 of the school law bars such persons from 'rad u školi'; a mentor works at the employer and not in the school, but the rulebook evidently carries that bar over, and a court might read 'rad u školi' as covering the training that the school organises; then the bar has a basis in the law; (2) čl. 46 st. 5 of the school law lets the minister regulate the training at the employer, which does not make the rulebook a law; (3) the bar for persons in the register of offenders against children may rest on the special law on that register, which is not in corpus/; the witness is not one of them. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: an employer choosing a mentor for pupils in practical training, and a skilled worker who passed the mentor's exam and a year ago finished a prison sentence of eight months for forging a public document (the conviction is deleted only after three years, code čl. 90 st. 2 tač. 3). The rulebook of 2024 forbids the employer to assign a person convicted of the offences it lists (čl. 15 st. 4, 5). The school law lets the employer determine the mentor (čl. 45 st. 12) and asks only employment and the exam (st. 13). The criminal code lets a ban on certain work in a company follow from a conviction only if a law lays it down (čl. 86 st. 3, 87 st. 2 tač. 1), and after a served sentence leaves the person every right not limited by a security measure or such a consequence (čl. 89 st. 4). So a bylaw forbids what two laws allow: conflict (school law) and conflict_code (criminal code). Main doubt: čl. 102 st. 4 of the school law bars the same persons from 'rad u školi', and the rulebook evidently carries that bar over. If a mentor's work were work in a school, the bar would have a basis in the law and nothing would collide (no_collision_if_work_in_school). Read as no: the training in dual education is wholly at the employer (čl. 45 st. 2), educational work in a school is done by teachers and associates (čl. 102 st. 1), the article stands in the chapter on the school's workers, and the law repeats the list where it wants it for someone else (the director, čl. 129 st. 2 tač. 3). Second doubt: čl. 45 st. 13 may give only a minimum that the rulebook adds to (no_collision_if_minimum); but čl. 46 st. 5 gives the minister the manner of education, čl. 45 st. 9 gives the conditions for training at an employer to the Chamber of Commerce, and the code would still ask for a law. Third: if the code did not address conditions for a post, conflict_code would fall (no_collision_if_code_not_addressed); BIH-1792 decides the like question of the FBiH code the other way. A person in the register of offenders against children is not the witness: the special law on that register is not in corpus/. Pending proceedings are not claimed. The higher rank of the laws names the norm to apply and does not cure the rulebook. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3500.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3500",
+      "theorem": "BihLaw.Findings.Bih3500.conflict"
+    }
   },
   {
     "id": "BIH-3501",
-    "title": "RS Krivični zakonik: an offence under a law with a set duration is always punished under that law (čl. 9 st. 3) vs the benefit of a lighter penalty enacted later (Covenant on Civil and Political Rights čl. 15 st. 1)",
+    "title": "RS Krivični zakonik: an offence under a law with a set duration is always punished under that law (čl. 9 st. 3) vs the milder new law (Constitution of Republika Srpska čl. 110 st. 3; Covenant on Civil and Political Rights čl. 15 st. 1)",
     "kind": "duty_conflict",
-    "scope": "entity_vs_state",
+    "scope": "law_vs_law",
     "status": "candidate",
     "severity": "medium",
     "norms": [
@@ -187117,6 +187143,15 @@
         "article": "čl. 9 st. 3",
         "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
         "quote": "Na učinioca krivičnog djela koje je propisano zakonom sa određenim vremenskim trajanjem, primijeniće se taj zakon bez obzira na to kada mu se sudi, osim ako tim zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "constitution",
+        "act": "Ustav Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+        "article": "čl. 110 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+        "quote": "Kažnjiva djela utvrđuju se i kazne za njih izriču prema zakonu, odnosno prema drugom propisu, koji je važio u vrijeme izvršenja dela, osim ako je novi zakon, odnosno propis, blaži za učinioca."
       },
       {
         "jurisdiction": "rs",
@@ -187137,9 +187172,13 @@
         "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
       }
     ],
-    "explanation": "Who: a court trying an offence laid down by a law passed for a set time. Witness: such a law punishes an act with at least five years; after it a new law punishes the same act with a fine only; the offender, without mitigating circumstances, is tried then. Čl. 9 st. 3 orders the court to apply the first law whenever the trial is held; the Covenant orders that the offender benefit from the lighter penalty, without an exception for temporary laws. No sentence meets both. The Covenant is among the agreements that apply in BiH under Aneks I of the Constitution. Doubts: (1) where the temporary law merely expires and no later law provides a lighter penalty, the words 'zakon predviđa lakšu kaznu' are not met and nothing collides: only a later law on the same act makes the case; (2) the classic justification is that such a law would lose its force near its end; the Covenant does not state the exception, and no decision of the Human Rights Committee was read; (3) no RS law of this kind with penal provisions is in corpus/, so the clash is between rules and has no known case; (4) the European Convention prints no such rule, though the Court reads one into čl. 7 (Scoppola v. Italy (No. 2)), without deciding on temporary laws in the texts read. See BIH-2989 for the like rule in a cantonal law. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a court trying an offence laid down by a law passed for a set time. Witness: such a law punishes an act with five to fifteen years; after it has run out a new law punishes the same act with a fine only; the offender is tried then. Čl. 9 st. 3 of the code orders the court to apply the first law whenever the trial is held, unless that law says otherwise. The Constitution of Republika Srpska has penalties imposed under the law in force at the time of the act, except where the new law is milder, and makes no exception for laws with a set duration. No penalty meets both (conflict). The search named only the Covenant; the Constitution was found in MH-2473 and is the stronger ground: it binds the RS courts directly (čl. 121 st. 2) and stands above the code. Against the Covenant, which lets the offender benefit from the lighter penalty, the same case collides (conflict_covenant). Mitigation is no way out: five years can go down to three, not to a fine (no_way_out_by_mitigation). Doubts: (1) where the law with a set duration merely expires, no new law is milder and both rules order the old one (no_collision_if_only_expired); that is the usual reason for čl. 9 st. 3, and if its words meant only that, nothing would collide (no_collision_if_expiry_only), but they say 'bez obzira na to kada mu se sudi'; (2) the Constitution's exception is read as ordering the milder new law; if it only lifted the order to apply the old law, čl. 9 st. 3 could fill the room (no_collision_if_only_lifted); (3) the Covenant is read as speaking to the court; if it bound only the state, it would ask nothing of the sentence (no_collision_if_covenant_binds_only_state); the result on the Constitution does not depend on that; no decision of the Human Rights Committee was read; (4) no RS law of this kind with penal provisions is in corpus/, so the clash is between rules and has no known case; (5) the European Convention prints no such rule and is not used. The Constitution's higher rank names the norm to apply and does not cure the code. See BIH-2989 for the like rule in a cantonal law. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). The Covenant: an unofficial Bosnian translation. Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3501.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3501",
+      "theorem": "BihLaw.Findings.Bih3501.conflict"
+    }
   },
   {
     "id": "BIH-3502",
@@ -188321,9 +188360,13 @@
       "situation": "One person is tried for two offences; the court determines thirty years of prison for the first and five years for the second.",
       "why_impossible": "the single sentence must be more than thirty years to exceed the first and may not be more than thirty years"
     },
-    "explanation": "Who: a court that sentences one person for several offences with prison. The single sentence must be heavier than each sentence determined and may not exceed thirty years. Where thirty years, the longest prison sentence, is determined for one offence and any prison sentence for another, nothing is both above thirty and at most thirty. Tač. 1 (life imprisonment determined for one of them) does not apply, and tač. 2 only lets the court impose life imprisonment where thirty years was determined for each of two or more offences that carry life. The same shape is certified for the FBiH code (BIH-2166, BIH-2167). Doubts: (1) a court will impose thirty years, but the text says 'mora biti veća'; (2) the case is rare. Čl. 58 st. 2 lets the court sentence independently only for an offence committed while serving a sentence. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a court that sentences one person for several offences with prison. The single sentence must be heavier than each sentence determined and may not exceed thirty years. Where thirty years, the longest prison sentence (čl. 46 st. 1), is determined for one offence and any prison sentence for another, nothing is both above thirty and at most thirty. Proved whatever the rule on the form of a sentence (impossible_whatever_form). Tač. 1 (life imprisonment determined for one of them) does not apply, and tač. 2 only lets the court impose life imprisonment where thirty years was determined for two or more offences that carry life (life_route). An earlier sentence not yet served counts as determined (čl. 58 st. 1), so the case also arises for a prisoner serving thirty years who is tried for an older offence. Left out of the duty: a continuing offence (čl. 57) and the cases of čl. 58 st. 2 to 4. It happens only at the maximum: for two shorter sentences in whole months one month more than the longer always complies (below_max_possible), so the second case of the like FBiH pair (BIH-2166) does not exist here. Doubts: (1) a court will impose thirty years, that is, absorb the smaller sentence (absorption_possible), but the text says 'mora biti veća'; (2) the case is rare. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3524.defect).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3524",
+      "theorem": "BihLaw.Findings.Bih3524.defect"
+    }
   },
   {
     "id": "BIH-3525",
@@ -188786,9 +188829,13 @@
         "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: a man whose pregnant neighbour attacks him with a knife without any fault of his and who, in the rage this causes, kills her, knowing that she is pregnant. Five years is allowed by čl. 126 and forbidden by čl. 125 st. 1 tač. 7; fifteen years the other way round. The conditions cross: a provoked killing of anyone, an unprovoked one of a pregnant woman or a child. Tač. 6 excepts the provoked killing by name and tač. 7 does not, which speaks for reading tač. 7 without the exception. Doubt: the exception in tač. 6 may show the opposite, that the privileged killings always stand outside aggravated murder. The like pair of the FBiH code is certified (BIH-2233). The court must keep the sentence within the limits of the offence (čl. 52 st. 1); čl. 53 and 54 lower only a minimum and only in the cases they name. If the two descriptions are several offences, čl. 56 st. 1 has a sentence determined for each and nothing collides; the reading taken is one offence described twice, because the person, the act and the harm are the same. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+    "explanation": "Who: a man whose pregnant neighbour attacks him with a knife without any fault of his and who, in the rage this causes, kills her, knowing that she is pregnant. Fifteen years is allowed by čl. 125 st. 1 tač. 7 and forbidden by čl. 126 (two to twelve); five years the other way round (five_years_only_provoked). Ten to twelve years fit both (overlap). The conditions cross: a provoked killing of anyone, an unprovoked one of a pregnant woman or a child; neither article names the other. Main doubt: does the privileged form prevail over the aggravated one? The code does not say. Tač. 6 of the same list (two or more victims) excepts the provoked killing by name and tač. 7 does not; taken here as a reason not to supply the exception. A court may conclude the opposite, that tač. 6 only shows how the privileged killings always stand; then nothing collides (no_collision_if_privileged_prevails), nor with the reverse exception (no_collision_if_aggravated_prevails). A mother who kills her child at birth (čl. 127) is wholly inside tač. 7 and is written as its exception. One killing is one offence, so čl. 56 st. 1 has nothing to join (no_collision_if_two shows the other case). The bands are read as in BIH-0096: a permission for the court to choose within the band and a duty to stay within it (čl. 52 st. 1); as two duties only, overlapping bands would not collide. Mitigation (čl. 53, 54) lowers only a minimum and does not touch the witness, which is above a maximum. The like pair of the FBiH code is certified (BIH-2233); every condition here was read from the RS text, whose list, unlike the FBiH one, has the exception in tač. 6. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3533.conflict).",
     "found_in": "MH-2341",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3533",
+      "theorem": "BihLaw.Findings.Bih3533.conflict"
+    }
   },
   {
     "id": "BIH-3534",

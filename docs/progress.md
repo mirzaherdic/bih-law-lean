@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2473 · Certify batch 10 of the RS Krivični zakonik: BIH-3500, 3501, 3524, 3533, 3489 proved once; BIH-3501 now rests on the RS Constitution čl. 110 st. 3, which the search had missed, and also on the Covenant
 - 2026-12-27 · MH-2474 · BIH-3740, 3741, 3742, 3743, 3744 proved once (lists for the federal House and cantonal assemblies; seats kept for the constituent peoples against Protocol 12); cross-check filed
 - 2026-12-27 · MH-2471 · Strike, safety and labour disputes laws of RS and Brčko, batch 1: BIH-3728, 3729, 3730, 3733, 3737 proved once; BIH-3727, 3731, 3732, 3734, 3735, 3736, 3738 rejected with theorems; the labour laws' čl. 1 leaves room for older special laws; cross-check filed
 - 2026-12-27 · MH-2467 · RS Krivični zakonik, computers, safety at work and building: BIH-3475, 3477, 3542, 3544 proved once; BIH-3491 rejected (čl. 295 is special to čl. 333)

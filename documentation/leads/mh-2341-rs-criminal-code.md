@@ -101,7 +101,7 @@ No common case, or no difference:
 
 ## 4. Other acts read, no collision
 
-- Constitution of Republika Srpska čl. 20, 25, 26, 32; ECHR and ICCPR provisions on penalties, except BIH-3501.
+- Constitution of Republika Srpska čl. 20, 25, 26, 32 (čl. 110 st. 3, the milder new law, was missed here: MH-2473 added it to BIH-3501); ECHR and ICCPR provisions on penalties, except BIH-3501.
 - Zakon o izvršenju krivičnih i prekršajnih sankcija RS čl. 184–191, 217–230 / KZ čl. 46–48, 74–77, 80: each defers to the other (KZ čl. 48 st. 6, ZIKS čl. 229 st. 1).
 - Zakon o krivičnom postupku RS čl. 383e (review every nine months) / KZ čl. 74 st. 2 and ZIKS čl. 224 (yearly): the shorter interval meets both. čl. 90, 358, 384, 394, 395, 397: agree or are narrower.
 - Lifetime bars in the education laws (osnovno 81/22, srednje 41/18, predškolsko 100/25): later and special, so settled. KZ čl. 93 st. 5 / the admission rulebook čl. 5: st. 2 has the school obtain the proof officially.

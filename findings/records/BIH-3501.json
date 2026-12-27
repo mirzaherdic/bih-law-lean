@@ -1,8 +1,8 @@
 {
   "id": "BIH-3501",
-  "title": "RS Krivični zakonik: an offence under a law with a set duration is always punished under that law (čl. 9 st. 3) vs the benefit of a lighter penalty enacted later (Covenant on Civil and Political Rights čl. 15 st. 1)",
+  "title": "RS Krivični zakonik: an offence under a law with a set duration is always punished under that law (čl. 9 st. 3) vs the milder new law (Constitution of Republika Srpska čl. 110 st. 3; Covenant on Civil and Political Rights čl. 15 st. 1)",
   "kind": "duty_conflict",
-  "scope": "entity_vs_state",
+  "scope": "law_vs_law",
   "status": "candidate",
   "severity": "medium",
   "norms": [
@@ -14,6 +14,15 @@
       "article": "čl. 9 st. 3",
       "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
       "quote": "Na učinioca krivičnog djela koje je propisano zakonom sa određenim vremenskim trajanjem, primijeniće se taj zakon bez obzira na to kada mu se sudi, osim ako tim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "article": "čl. 110 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "quote": "Kažnjiva djela utvrđuju se i kazne za njih izriču prema zakonu, odnosno prema drugom propisu, koji je važio u vrijeme izvršenja dela, osim ako je novi zakon, odnosno propis, blaži za učinioca."
     },
     {
       "jurisdiction": "rs",
@@ -34,7 +43,11 @@
       "url": "https://unmik.unmissions.org/sites/default/files/regulations/05bosniak/BIntCovCivilPoliticalRights.pdf"
     }
   ],
-  "explanation": "Who: a court trying an offence laid down by a law passed for a set time. Witness: such a law punishes an act with at least five years; after it a new law punishes the same act with a fine only; the offender, without mitigating circumstances, is tried then. Čl. 9 st. 3 orders the court to apply the first law whenever the trial is held; the Covenant orders that the offender benefit from the lighter penalty, without an exception for temporary laws. No sentence meets both. The Covenant is among the agreements that apply in BiH under Aneks I of the Constitution. Doubts: (1) where the temporary law merely expires and no later law provides a lighter penalty, the words 'zakon predviđa lakšu kaznu' are not met and nothing collides: only a later law on the same act makes the case; (2) the classic justification is that such a law would lose its force near its end; the Covenant does not state the exception, and no decision of the Human Rights Committee was read; (3) no RS law of this kind with penal provisions is in corpus/, so the clash is between rules and has no known case; (4) the European Convention prints no such rule, though the Court reads one into čl. 7 (Scoppola v. Italy (No. 2)), without deciding on temporary laws in the texts read. See BIH-2989 for the like rule in a cantonal law. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: a court trying an offence laid down by a law passed for a set time. Witness: such a law punishes an act with five to fifteen years; after it has run out a new law punishes the same act with a fine only; the offender is tried then. Čl. 9 st. 3 of the code orders the court to apply the first law whenever the trial is held, unless that law says otherwise. The Constitution of Republika Srpska has penalties imposed under the law in force at the time of the act, except where the new law is milder, and makes no exception for laws with a set duration. No penalty meets both (conflict). The search named only the Covenant; the Constitution was found in MH-2473 and is the stronger ground: it binds the RS courts directly (čl. 121 st. 2) and stands above the code. Against the Covenant, which lets the offender benefit from the lighter penalty, the same case collides (conflict_covenant). Mitigation is no way out: five years can go down to three, not to a fine (no_way_out_by_mitigation). Doubts: (1) where the law with a set duration merely expires, no new law is milder and both rules order the old one (no_collision_if_only_expired); that is the usual reason for čl. 9 st. 3, and if its words meant only that, nothing would collide (no_collision_if_expiry_only), but they say 'bez obzira na to kada mu se sudi'; (2) the Constitution's exception is read as ordering the milder new law; if it only lifted the order to apply the old law, čl. 9 st. 3 could fill the room (no_collision_if_only_lifted); (3) the Covenant is read as speaking to the court; if it bound only the state, it would ask nothing of the sentence (no_collision_if_covenant_binds_only_state); the result on the Constitution does not depend on that; no decision of the Human Rights Committee was read; (4) no RS law of this kind with penal provisions is in corpus/, so the clash is between rules and has no known case; (5) the European Convention prints no such rule and is not used. The Constitution's higher rank names the norm to apply and does not cure the code. See BIH-2989 for the like rule in a cantonal law. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). The Covenant: an unofficial Bosnian translation. Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3501.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3501",
+    "theorem": "BihLaw.Findings.Bih3501.conflict"
+  }
 }

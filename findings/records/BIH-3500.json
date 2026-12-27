@@ -45,6 +45,24 @@
     {
       "jurisdiction": "rs",
       "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26; Službeni glasnik BiH 9/24, 36/25 (Odluke Ustavnog suda BiH); www.ohr.int – Odluka visokog predstavnika 12/23",
+      "article": "čl. 89 st. 4",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/krivicni-zakonik-republike-srpske",
+      "quote": "Poslije izdržane, oproštene ili zastarjele kazne zatvora ili maloljetničkog zatvora, osuđena lica i prije rehabilitacije uživaju sva prava utvrđena ustavom, zakonima ili drugim propisima, osim onih koja su im ograničena usljed izrečene mjere bezbjednosti ili usljed nastupanja pravne posljedice osude."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 45 st. 12",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učenik koji obavlja praktičnu nastavu kod poslodavca ili dio praktične nastave kod poslodavca ima mentora, kojeg je poslodavac odredio da realizuje praktičnu nastavu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
       "act": "Zakon o srednjem obrazovanju i vaspitanju",
       "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
       "article": "čl. 45 st. 13",
@@ -52,7 +70,11 @@
       "quote": "Mentor je lice koje je u radnom odnosu kod poslodavca i ima položen ispit za mentora, koji se polaže u Privrednoj komori."
     }
   ],
-  "explanation": "Who: an employer choosing a mentor for pupils in practical training, and a skilled worker who passed the mentor's exam and was once convicted of forging a public document. The rulebook of 2024 forbids the employer to assign a person convicted of the offences it lists (čl. 15 st. 4, 5), without a limit of time. The school law defines the mentor by employment and the exam (čl. 45 st. 13) and lets the employer determine one (st. 12). The code lets a ban on doing certain work in a company be a legal consequence of a conviction only if a law lays it down. So the bylaw forbids what the laws leave open. Doubts: (1) čl. 102 st. 4 of the school law bars such persons from 'rad u školi'; a mentor works at the employer and not in the school, but the rulebook evidently carries that bar over, and a court might read 'rad u školi' as covering the training that the school organises; then the bar has a basis in the law; (2) čl. 46 st. 5 of the school law lets the minister regulate the training at the employer, which does not make the rulebook a law; (3) the bar for persons in the register of offenders against children may rest on the special law on that register, which is not in corpus/; the witness is not one of them. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Found in MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "explanation": "Who: an employer choosing a mentor for pupils in practical training, and a skilled worker who passed the mentor's exam and a year ago finished a prison sentence of eight months for forging a public document (the conviction is deleted only after three years, code čl. 90 st. 2 tač. 3). The rulebook of 2024 forbids the employer to assign a person convicted of the offences it lists (čl. 15 st. 4, 5). The school law lets the employer determine the mentor (čl. 45 st. 12) and asks only employment and the exam (st. 13). The criminal code lets a ban on certain work in a company follow from a conviction only if a law lays it down (čl. 86 st. 3, 87 st. 2 tač. 1), and after a served sentence leaves the person every right not limited by a security measure or such a consequence (čl. 89 st. 4). So a bylaw forbids what two laws allow: conflict (school law) and conflict_code (criminal code). Main doubt: čl. 102 st. 4 of the school law bars the same persons from 'rad u školi', and the rulebook evidently carries that bar over. If a mentor's work were work in a school, the bar would have a basis in the law and nothing would collide (no_collision_if_work_in_school). Read as no: the training in dual education is wholly at the employer (čl. 45 st. 2), educational work in a school is done by teachers and associates (čl. 102 st. 1), the article stands in the chapter on the school's workers, and the law repeats the list where it wants it for someone else (the director, čl. 129 st. 2 tač. 3). Second doubt: čl. 45 st. 13 may give only a minimum that the rulebook adds to (no_collision_if_minimum); but čl. 46 st. 5 gives the minister the manner of education, čl. 45 st. 9 gives the conditions for training at an employer to the Chamber of Commerce, and the code would still ask for a law. Third: if the code did not address conditions for a post, conflict_code would fall (no_collision_if_code_not_addressed); BIH-1792 decides the like question of the FBiH code the other way. A person in the register of offenders against children is not the witness: the special law on that register is not in corpus/. Pending proceedings are not claimed. The higher rank of the laws names the norm to apply and does not cure the rulebook. Text: corpus/rs/krivicni-zakonik-republike-srpske (64/17 to 78/26; no official consolidated text). Record: documentation/leads/mh-2341-rs-criminal-code.md. Found in MH-2341, formalized in MH-2473 (BihLaw.Findings.Bih3500.conflict).",
   "found_in": "MH-2341",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3500",
+    "theorem": "BihLaw.Findings.Bih3500.conflict"
+  }
 }

@@ -57,6 +57,8 @@ A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaj
 - **The rules**: Covenant on Civil and Political Rights čl. 15 st. 1, third sentence (printed); European Convention čl. 7 st. 1 (the Court's reading: Scoppola v. Italy (No. 2), §§ 103–109). The FBiH and state misdemeanour laws have none,
   and FBiH čl. 18 does not take over KZ čl. 5.
 - **They reach misdemeanours** on the Court's case law: what is 'criminal' follows the nature of the offence, not its name (Muslija v. BiH, §§ 25–31). For the Covenant that is open.
+- **Look first in the legal order's own constitution** (MH-2473, BIH-3501): RS Ustav čl. 110 st. 3 has penalties imposed under the new law where it is milder, binds the RS courts directly and stands above the laws. It covers every
+  'kažnjivo djelo'. Prove the readings that only lift the old law, or limit the ordinary rule to expiry, as controls.
 - **Witness**: an offence whose old and new ranges do not meet, by one person under both laws, without mitigating circumstances, not yet barred by limitation (FBiH čl. 50, 52 st. 3).
 - Silence of the new law is no conflict: only an express rule that keeps the old fines is.
 
@@ -140,6 +142,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,
   176 st. 2, 337 st. 2) and adds 's umišljajem' for an intended one (čl. 288, 289 st. 2). Whether it also covers the intended injury is open. A pair with čl. 172 st. 1, 2 or 4 that rests on it alone
   stays a `candidate` (BIH-2227); look for another ground of the paragraph, as a child victim in čl. 222 st. 3 (BIH-2224).
+- **An exception written in one item of a list and not in the next** (MH-2473, BIH-3533): RS čl. 125 st. 1 tač. 6 excepts the provoked killing by name, tač. 7 does not. That is a reason not to supply it for tač. 7; the opposite
+  inference is open to a court, so prove it as a control.
 - **'Ili na drugi način'** closing a list makes the acts before it ways of the last one (čl. 179, 251, 272, 300). Where that reading is disputed, look for a witness that
   meets both readings before resting the finding on one.
 - **A graver consequence that was intended, in the RS code** (MH-2464, BIH-3534, rejected): RS Krivični zakonik čl. 34 allows the graver sentence for a graver consequence brought about by negligence, and for an intended one only
