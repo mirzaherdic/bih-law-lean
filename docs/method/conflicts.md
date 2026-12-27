@@ -265,6 +265,15 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
 - The FBiH law covers misdemeanours of federal, cantonal and municipal regulations tried in the Federation. For fines of an RS or Brčko act
   read that order's own misdemeanour law; until it is in `corpus/`, the doubt stays in `explanation`.
 
+## Special bases, floors and exemptions in the RS law on contributions
+
+RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). All are inferences from the act's structure: say so, and prove the other reading as a control.
+
+- **A floor under a base another article gives** ('ne može biti niža od', čl. 10a) goes where that base goes: a special base that displaces the general one displaces its floor. Look for a list of all bases (čl. 24) that leaves the floor out.
+- **'Ne plaćaju se' under a heading on exemption** (čl. 21) is an exception of every duty to pay, not a permission beside it, above all where the general rule already leaves the exempt case out.
+- **One item names a class, a later item of the same list groups inside it** (čl. 11 tač. 1 and 3): the later item is the special rule for all its groups.
+- **'Uvećava se' without a figure** (pension law čl. 155) adds to the rate another law sets; see whether the act speaks of a second payment 'pored' the first.
+
 ## Two penalty bands for one act
 
 FBiH Krivični zakon (KZ) čl. 54 st. 1: where one act is several offences ('više krivičnih djela'), a sentence is determined for each, within its own

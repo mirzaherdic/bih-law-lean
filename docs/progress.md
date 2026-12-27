@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2441 · RS law on contributions: BIH-3592, 3593, 3598 proved once; BIH-3591, 3594, 3595, 3596 rejected; BIH-3597 waits for the RS law on social protection
 - 2026-12-27 · MH-2442 · Certify: law on obligations of RS and Brčko against the bankruptcy laws: BIH-3613 to 3618 rejected (two permissions, or the later bankruptcy law prevails)
 - 2026-12-27 · MH-2434 · Bars because of criminal proceedings at police entry and promotion against čl. 19 of the FBiH ZKP: BIH-3427, 3430, 3437, 3441, 3445, 3447, 3449, 3455, 3459 proved once; 'vodi računa … sve' read as binding, 'ili' as cumulative; cross-checks filed
 - 2026-12-27 · MH-2436 · BIH-3429, 3432, 3438, 3442, 3446, 3448, 3450, 3456 (weapon approvals in USK, ZDK, Kanton 10, Posavina, BPK, HNK, SBK, TK) proved once against čl. 19 of the FBiH ZKP; 'nije osuđivan … ili da se ne vodi' read once as asking for both; withdrawals of approvals and weapons already held added; other readings proved as controls; two cross-checks filed

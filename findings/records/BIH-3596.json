@@ -3,7 +3,7 @@
   "title": "Pension contribution rate for a worker whose insurance period counts with increased duration: 18.5% (RS Zakon o doprinosima čl. 22 st. 1 tač. 1) vs a rate increased in proportion to the degree of increase (Zakon o penzijskom i invalidskom osiguranju čl. 155)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the employer. Witness: a miner whose twelve months of work count as fifteen (a degree of increase of 25%). The pension law increases the rate in proportion, so above 18.5% (to 23.125% on that degree). The law on contributions sets the rate at 18.5%; its exceptions in čl. 22 st. 2 name other persons only, and no article mentions increased duration. Čl. 155 is the narrower rule and is from 134/11; čl. 22 st. 1 tač. 1 is the general one and is later (114/17, in force 1. 1. 2018): lex specialis and lex posterior point opposite ways. Čl. 154 of the pension law leaves the rates of contributions to a special law, which is the law on contributions; that may speak for 18.5%, or čl. 155 may be read as the pension law's own exception to čl. 154. Doubt: čl. 30 st. 1 and 32 st. 2 of the pension law speak of a second contribution paid 'pored doprinosa za staž osiguranja sa efektivnim trajanjem'; if čl. 155 only describes that additional contribution, čl. 22 may be read as setting the ordinary one, and both can be paid. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
   "found_in": "MH-2349",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Two contributions, which can both be paid. The pension law asks for increased duration, 'pored doprinosa za staž osiguranja sa efektivnim trajanjem', a contribution in proportion to the degree of increase (čl. 30 st. 1; čl. 32 st. 2 the same). Čl. 22 of the law on contributions gives the rate of the first and nowhere mentions increased duration. Čl. 155 names no rate: it takes the one laid down by the special law of čl. 154 and says how much is added. An employer who pays 18.5% and beside it 18.5% times the degree meets both, and the sum is the increased rate. This is an inference from čl. 30 and 32. Theorem: BihLaw.Findings.Bih3596.no_conflict; the reading not taken (one single rate; the special rule is then the earlier one): conflict_if_single_rate. Decided in MH-2441."
 }

@@ -3,7 +3,7 @@
   "title": "Resident employed by a United Nations agency or the OHR in Republika Srpska: no contributions on income exempt from income tax (RS Zakon o doprinosima čl. 21 st. 1 with Zakon o porezu na dohodak čl. 9 st. 2) vs contributions on at least the average gross wage (čl. 13 st. 2 with čl. 3 st. 1 tač. 4)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the employee, who pays personally when the employer does not (čl. 18 tač. 2). Witness: a resident of Republika Srpska working in the Banja Luka office of a UN agency, with no other income and no treaty that rules on their social insurance. The income tax law frees them from income tax, so under čl. 21 st. 1 no contributions are paid on that income. Čl. 3 st. 1 tač. 4 names employees of international organizations as obligors of all four contributions, and čl. 13 st. 2 sets their base at no less than the average gross wage. The conditions cross: tač. 4 also takes in employees of foreign companies, whose income is taxed, čl. 21 st. 1 many other exempt incomes; all three paragraphs are from 114/17. Doubt: čl. 21 stands under 'Oslobađanje od plaćanja' and may be read as an exception to every duty of the law, which would settle the pair. Against that, the law itself charges contributions on other exempt income (pensions, čl. 16 st. 2). The proviso on treaties in tač. 4 may also apply (the privileges of UN staff); those treaties are not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
   "found_in": "MH-2349",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Čl. 21 st. 1 is an exception to the duty to pay contributions, on whatever base. It stands under 'Oslobađanje od plaćanja', and an exemption supposes the duty it lifts. It must reach the special bases to have any use, since the general base of čl. 10 st. 1 is only income on which income tax is paid. Čl. 3 st. 1 tač. 4 and čl. 13 st. 2 keep their use for employees of foreign companies, missions and other international organizations, whom the income tax law does not free when they are residents (čl. 9 st. 1 tač. 4). The contributions on pensions (čl. 16 st. 2, 22 st. 2 tač. 2) are rules for that one exempt income. This is an inference from the structure of the act, not a clause. Theorem: BihLaw.Findings.Bih3595.no_conflict; the reading not taken: conflict_if_no_exception. Decided in MH-2441."
 }

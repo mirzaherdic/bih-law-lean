@@ -3,7 +3,7 @@
   "title": "Contribution base of a textile, clothing or leather worker employed by a resident employer: 25% of the average gross wage (RS Zakon o doprinosima čl. 16 st. 1) vs not lower than the lowest gross wage (čl. 10a st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the employer that calculates and pays contributions. Witness: a seamstress employed by a clothing company of Republika Srpska whose wage is below the average gross wage, in a month in which the lowest gross wage is more than a quarter of last year's average gross wage. She is an obligor under čl. 3 st. 1 tač. 12 and also under tač. 1 (employed by a resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage; čl. 10a st. 1 says the base of a person of tač. 1 may not be lower than the lowest gross wage. One base cannot be both. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross: tač. 12 also takes in a textile worker employed by a non-resident (tač. 4), tač. 1 all other employees. Čl. 10a is later (49/21, in force 1. 7. 2021) and more general, čl. 16 st. 1 earlier (114/17) and more special. Doubt: tač. 12 may be read as taking the textile worker out of tač. 1 altogether, so that čl. 10a never reaches them; 132/22 čl. 3 still names čl. 16 st. 1 in čl. 24, so the legislator treats the 25% base as living. The amounts of the lowest and the average wage are set by acts not in corpus/, so that the lowest wage exceeds a quarter of the average is an assumption of the witness. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
   "found_in": "MH-2349",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "The floor of čl. 10a belongs to the general base and goes where that base goes. Čl. 10a fixes no base of its own; it limits one that another article gives. Čl. 24, which says for each base when the duty to pay arises, names čl. 10 st. 1, 11 to 15, 16, 16a and 16b and never čl. 10a (132/22 čl. 3 amended that list after 49/21 had added čl. 10a), and čl. 10a st. 2 measures the floor against the sum of personal income, the base of čl. 10 st. 1. For the textile worker čl. 10 st. 2 puts the special base of čl. 16 st. 1 in the place of the general one, and with it of its floor. This is an inference from the structure of the act, not a clause. Whether čl. 3 st. 1 tač. 12 takes the worker out of tač. 1 need not be decided. Theorem: BihLaw.Findings.Bih3591.no_conflict; the reading not taken (a floor for every base of a person of tač. 1): conflict_if_floor_is_general. Decided in MH-2441."
 }

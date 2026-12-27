@@ -3,7 +3,7 @@
   "title": "Health contribution base of a person who rents rooms or an apartment as their main occupation: 30% of the average gross wage (RS Zakon o doprinosima čl. 11 tač. 3) vs at least 70% of it (čl. 11 tač. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: the person who pays their own contributions. Witness: a host who rents a registered apartment to tourists, has no employment and no pension, and lives from it. Under čl. 5 tač. 5 they are an obligor of the health contribution, on a base of 30% of the average gross wage (čl. 11 tač. 3). Čl. 3 st. 2 takes the notion of entrepreneurial activity from čl. 14 st. 2 of the income tax law: every economic activity of the classification that a natural person carries on by providing services on the market for profit. So as their main occupation it is also čl. 3 st. 1 tač. 6, again with a health contribution, on a base of at least 70%. One base for one health contribution cannot be both. The conditions cross: tač. 5 of čl. 5 also takes in a host for whom letting is not the main occupation, tač. 6 of čl. 3 every other entrepreneur. The entrepreneurs' item was rewritten by 110/24 (in force 1. 1. 2025), čl. 5 tač. 5 is from 114/17; 110/24 čl. 3 kept the 30% base for čl. 5 tač. 5. Doubt: čl. 5 tač. 5 may be meant as the whole regime for hosts, with čl. 3 left to other entrepreneurs; and čl. 16 st. 2 of the Zakon o obaveznom zdravstvenom osiguranju makes the earlier ground (čl. 15 tač. 3, main occupation) exclude the later one (tač. 10, hosts), which would point to 70%, but it orders grounds of insurance, not bases. The words of čl. 14 st. 2 'za čije obavljanje nije potrebna druga forma organizovanja' also have to be read for hosts. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
   "found_in": "MH-2349",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Lex specialis within čl. 11. Tač. 1 names everybody who carries on an entrepreneurial activity in the sense of čl. 3 st. 2 and, unlike čl. 3 st. 1 tač. 6, does not say 'kao osnovno zanimanje'. Tač. 3 lists three narrower groups; two of them (čl. 6 tač. 7 and 8) are entrepreneurs by their own words, so tač. 3 must be an exception of tač. 1 or it would never apply to them, and the registered host of čl. 5 tač. 5 stands in the same list. Accommodation, food and drink offered to guests is such an activity, so the rule for hosts is strictly narrower and prevails: 30%. Čl. 16 st. 2 of the Zakon o obaveznom zdravstvenom osiguranju orders grounds of insurance, not bases. That tač. 1 is meant this widely is an inference from its words and from tač. 3. Theorem: BihLaw.Findings.Bih3594.settled; the reading not taken (tač. 1 only for the main occupation): conflict_if_main_occupation_only. Decided in MH-2441."
 }

@@ -191291,7 +191291,7 @@
     "title": "Contribution base of a textile, clothing or leather worker employed by a resident employer: 25% of the average gross wage (RS Zakon o doprinosima čl. 16 st. 1) vs not lower than the lowest gross wage (čl. 10a st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -191333,7 +191333,8 @@
     ],
     "explanation": "Who: the employer that calculates and pays contributions. Witness: a seamstress employed by a clothing company of Republika Srpska whose wage is below the average gross wage, in a month in which the lowest gross wage is more than a quarter of last year's average gross wage. She is an obligor under čl. 3 st. 1 tač. 12 and also under tač. 1 (employed by a resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage; čl. 10a st. 1 says the base of a person of tač. 1 may not be lower than the lowest gross wage. One base cannot be both. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross: tač. 12 also takes in a textile worker employed by a non-resident (tač. 4), tač. 1 all other employees. Čl. 10a is later (49/21, in force 1. 7. 2021) and more general, čl. 16 st. 1 earlier (114/17) and more special. Doubt: tač. 12 may be read as taking the textile worker out of tač. 1 altogether, so that čl. 10a never reaches them; 132/22 čl. 3 still names čl. 16 st. 1 in čl. 24, so the legislator treats the 25% base as living. The amounts of the lowest and the average wage are set by acts not in corpus/, so that the lowest wage exceeds a quarter of the average is an assumption of the witness. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "The floor of čl. 10a belongs to the general base and goes where that base goes. Čl. 10a fixes no base of its own; it limits one that another article gives. Čl. 24, which says for each base when the duty to pay arises, names čl. 10 st. 1, 11 to 15, 16, 16a and 16b and never čl. 10a (132/22 čl. 3 amended that list after 49/21 had added čl. 10a), and čl. 10a st. 2 measures the floor against the sum of personal income, the base of čl. 10 st. 1. For the textile worker čl. 10 st. 2 puts the special base of čl. 16 st. 1 in the place of the general one, and with it of its floor. This is an inference from the structure of the act, not a clause. Whether čl. 3 st. 1 tač. 12 takes the worker out of tač. 1 need not be decided. Theorem: BihLaw.Findings.Bih3591.no_conflict; the reading not taken (a floor for every base of a person of tač. 1): conflict_if_floor_is_general. Decided in MH-2441."
   },
   {
     "id": "BIH-3592",
@@ -191380,9 +191381,13 @@
         "quote": "koje je na teritoriji Republike zaposleno kod pravnog ili fizičkog lica – nerezidenta Republike"
       }
     ],
-    "explanation": "Who: the payer of contributions. Witness: a worker sewing clothes in Republika Srpska for a foreign company without a seat there, with a wage below the average gross wage. The person fits čl. 3 st. 1 tač. 12 (textile work, wage below the average) and tač. 4 (employed in the Republic by a non-resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage, čl. 13 st. 2 at no less than the whole of it, for every value of that wage. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers of residents; other workers of non-residents), and both paragraphs are from 114/17, so neither lex specialis nor lex posterior decides. Doubt: tač. 12 may be meant only for employees of resident companies, or tač. 12 as the group with its own base may be meant to prevail; the text says neither. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+    "explanation": "Who: the payer of contributions. Witness: a worker sewing clothes in Republika Srpska for a foreign company without a seat there, with a wage below the average gross wage. The person fits čl. 3 st. 1 tač. 12 (textile work, wage below the average) and tač. 4 (employed in the Republic by a non-resident). Čl. 16 st. 1 fixes the base at 25% of the average gross wage, čl. 13 st. 2 at no less than the whole of it, for every value of that wage. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers of residents; other workers of non-residents), and both paragraphs are from 114/17, so neither lex specialis nor lex posterior decides. Settled in MH-2441: the act does not say that tač. 12 takes a person out of tač. 4. Tač. 1 and 4 divide employees by the employer, tač. 12 by trade and wage, and it names no employer; it has its use through čl. 10 st. 2 without excluding anybody. The ground on which BIH-3591 was rejected (a floor of the general base only) does not reach čl. 13 st. 2, which is a base of its own with its own day of payment (čl. 24 st. 1 and 4). Two readings remain possible and would leave no conflict: tač. 12 excludes tač. 4 (no_conflict_if_item12_exclusive), or it means employees of residents only (no_conflict_if_item12_residents_only). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3592",
+      "theorem": "BihLaw.Findings.Bih3592.conflict"
+    }
   },
   {
     "id": "BIH-3593",
@@ -191429,16 +191434,20 @@
         "quote": "lica koja su zaposlena kod poslodavca sa sjedištem u Republici Srpskoj, prijavljena u Jedinstveni sistem registracije, kontrole i naplate doprinosa i od strane tog poslodavca upućena na rad u inostranstvo"
       }
     ],
-    "explanation": "Who: the employer. Witness: a leather worker of a Republika Srpska company, paid less than the average gross wage and sent to work at a plant abroad, in a month in which the lowest wage is not exactly a quarter of last year's average gross wage. The person fits čl. 3 st. 1 tač. 12 and tač. 13. Čl. 16 st. 1 and čl. 16a each fix one base, and the two amounts differ. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers at home; posted workers of other trades). Čl. 16a is later (56/22); it is not narrower. Doubt: lex posterior would point to čl. 16a if posting is taken as the more special fact; the text does not say so. The wage amounts are set by acts not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+    "explanation": "Who: the employer. Witness: a leather worker of a Republika Srpska company, paid less than the average gross wage and sent to work at a plant abroad, in a month in which the lowest wage is not exactly a quarter of last year's average gross wage. The person fits čl. 3 st. 1 tač. 12 and tač. 13. Čl. 16 st. 1 and čl. 16a each fix one base, and the two amounts differ. Čl. 10 st. 2 lets the special bases displace only the general base of st. 1; it does not order two special bases. The conditions cross (textile workers at home; posted workers of other trades). Čl. 16a is later (56/22); it is not narrower. Settled in MH-2441: the act does not say that tač. 12 or tač. 13 takes a person out of the other. Each names employees by a mark the other does not mention, with one fixed base each, and čl. 24 st. 1 and 2 name both bases side by side. That čl. 16a is later does not decide, since both stand in one act; 'dok traje upućivanje' limits tač. 13 in time and does not suspend tač. 12. Either exclusive reading would leave no conflict (no_conflict_if_item13_exclusive, no_conflict_if_item12_exclusive), and so would a month in which the two amounts are equal (no_collision_if_equal). The wage amounts are set by acts not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3593",
+      "theorem": "BihLaw.Findings.Bih3593.conflict"
+    }
   },
   {
     "id": "BIH-3594",
     "title": "Health contribution base of a person who rents rooms or an apartment as their main occupation: 30% of the average gross wage (RS Zakon o doprinosima čl. 11 tač. 3) vs at least 70% of it (čl. 11 tač. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -191489,14 +191498,15 @@
     ],
     "explanation": "Who: the person who pays their own contributions. Witness: a host who rents a registered apartment to tourists, has no employment and no pension, and lives from it. Under čl. 5 tač. 5 they are an obligor of the health contribution, on a base of 30% of the average gross wage (čl. 11 tač. 3). Čl. 3 st. 2 takes the notion of entrepreneurial activity from čl. 14 st. 2 of the income tax law: every economic activity of the classification that a natural person carries on by providing services on the market for profit. So as their main occupation it is also čl. 3 st. 1 tač. 6, again with a health contribution, on a base of at least 70%. One base for one health contribution cannot be both. The conditions cross: tač. 5 of čl. 5 also takes in a host for whom letting is not the main occupation, tač. 6 of čl. 3 every other entrepreneur. The entrepreneurs' item was rewritten by 110/24 (in force 1. 1. 2025), čl. 5 tač. 5 is from 114/17; 110/24 čl. 3 kept the 30% base for čl. 5 tač. 5. Doubt: čl. 5 tač. 5 may be meant as the whole regime for hosts, with čl. 3 left to other entrepreneurs; and čl. 16 st. 2 of the Zakon o obaveznom zdravstvenom osiguranju makes the earlier ground (čl. 15 tač. 3, main occupation) exclude the later one (tač. 10, hosts), which would point to 70%, but it orders grounds of insurance, not bases. The words of čl. 14 st. 2 'za čije obavljanje nije potrebna druga forma organizovanja' also have to be read for hosts. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Lex specialis within čl. 11. Tač. 1 names everybody who carries on an entrepreneurial activity in the sense of čl. 3 st. 2 and, unlike čl. 3 st. 1 tač. 6, does not say 'kao osnovno zanimanje'. Tač. 3 lists three narrower groups; two of them (čl. 6 tač. 7 and 8) are entrepreneurs by their own words, so tač. 3 must be an exception of tač. 1 or it would never apply to them, and the registered host of čl. 5 tač. 5 stands in the same list. Accommodation, food and drink offered to guests is such an activity, so the rule for hosts is strictly narrower and prevails: 30%. Čl. 16 st. 2 of the Zakon o obaveznom zdravstvenom osiguranju orders grounds of insurance, not bases. That tač. 1 is meant this widely is an inference from its words and from tač. 3. Theorem: BihLaw.Findings.Bih3594.settled; the reading not taken (tač. 1 only for the main occupation): conflict_if_main_occupation_only. Decided in MH-2441."
   },
   {
     "id": "BIH-3595",
     "title": "Resident employed by a United Nations agency or the OHR in Republika Srpska: no contributions on income exempt from income tax (RS Zakon o doprinosima čl. 21 st. 1 with Zakon o porezu na dohodak čl. 9 st. 2) vs contributions on at least the average gross wage (čl. 13 st. 2 with čl. 3 st. 1 tač. 4)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -191538,14 +191548,15 @@
     ],
     "explanation": "Who: the employee, who pays personally when the employer does not (čl. 18 tač. 2). Witness: a resident of Republika Srpska working in the Banja Luka office of a UN agency, with no other income and no treaty that rules on their social insurance. The income tax law frees them from income tax, so under čl. 21 st. 1 no contributions are paid on that income. Čl. 3 st. 1 tač. 4 names employees of international organizations as obligors of all four contributions, and čl. 13 st. 2 sets their base at no less than the average gross wage. The conditions cross: tač. 4 also takes in employees of foreign companies, whose income is taxed, čl. 21 st. 1 many other exempt incomes; all three paragraphs are from 114/17. Doubt: čl. 21 stands under 'Oslobađanje od plaćanja' and may be read as an exception to every duty of the law, which would settle the pair. Against that, the law itself charges contributions on other exempt income (pensions, čl. 16 st. 2). The proviso on treaties in tač. 4 may also apply (the privileges of UN staff); those treaties are not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Čl. 21 st. 1 is an exception to the duty to pay contributions, on whatever base. It stands under 'Oslobađanje od plaćanja', and an exemption supposes the duty it lifts. It must reach the special bases to have any use, since the general base of čl. 10 st. 1 is only income on which income tax is paid. Čl. 3 st. 1 tač. 4 and čl. 13 st. 2 keep their use for employees of foreign companies, missions and other international organizations, whom the income tax law does not free when they are residents (čl. 9 st. 1 tač. 4). The contributions on pensions (čl. 16 st. 2, 22 st. 2 tač. 2) are rules for that one exempt income. This is an inference from the structure of the act, not a clause. Theorem: BihLaw.Findings.Bih3595.no_conflict; the reading not taken: conflict_if_no_exception. Decided in MH-2441."
   },
   {
     "id": "BIH-3596",
     "title": "Pension contribution rate for a worker whose insurance period counts with increased duration: 18.5% (RS Zakon o doprinosima čl. 22 st. 1 tač. 1) vs a rate increased in proportion to the degree of increase (Zakon o penzijskom i invalidskom osiguranju čl. 155)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -191569,7 +191580,8 @@
     ],
     "explanation": "Who: the employer. Witness: a miner whose twelve months of work count as fifteen (a degree of increase of 25%). The pension law increases the rate in proportion, so above 18.5% (to 23.125% on that degree). The law on contributions sets the rate at 18.5%; its exceptions in čl. 22 st. 2 name other persons only, and no article mentions increased duration. Čl. 155 is the narrower rule and is from 134/11; čl. 22 st. 1 tač. 1 is the general one and is later (114/17, in force 1. 1. 2018): lex specialis and lex posterior point opposite ways. Čl. 154 of the pension law leaves the rates of contributions to a special law, which is the law on contributions; that may speak for 18.5%, or čl. 155 may be read as the pension law's own exception to čl. 154. Doubt: čl. 30 st. 1 and 32 st. 2 of the pension law speak of a second contribution paid 'pored doprinosa za staž osiguranja sa efektivnim trajanjem'; if čl. 155 only describes that additional contribution, čl. 22 may be read as setting the ordinary one, and both can be paid. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Two contributions, which can both be paid. The pension law asks for increased duration, 'pored doprinosa za staž osiguranja sa efektivnim trajanjem', a contribution in proportion to the degree of increase (čl. 30 st. 1; čl. 32 st. 2 the same). Čl. 22 of the law on contributions gives the rate of the first and nowhere mentions increased duration. Čl. 155 names no rate: it takes the one laid down by the special law of čl. 154 and says how much is added. An employer who pays 18.5% and beside it 18.5% times the degree meets both, and the sum is the increased rate. This is an inference from čl. 30 and 32. Theorem: BihLaw.Findings.Bih3596.no_conflict; the reading not taken (one single rate; the special rule is then the earlier one): conflict_if_single_rate. Decided in MH-2441."
   },
   {
     "id": "BIH-3597",
@@ -191607,7 +191619,7 @@
         "quote": "lice koje je korisnik prava u skladu sa zakonom kojim se uređuje prava iz oblasti socijalne zaštite"
       }
     ],
-    "explanation": "Who: the municipality and the Republic, for one contribution. Witness: a person insured only because they receive a right under the social protection law. The law on contributions has their health contribution paid from the municipal budget. The health insurance law has the money for the contributions of persons whose insured status rests on special regulations come from the budget of the Republic; its čl. 15 tač. 17 names rights in social protection among those grounds, and čl. 50 tač. 9 speaks of social protection beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike'. Čl. 20 st. 2 is narrower and earlier (114/17); čl. 103 st. 3 is broader and later (93/22), so the two rules of priority point opposite ways. Doubt: čl. 103 st. 2 says contributions are paid as the regulations on contributions lay down, which may leave čl. 20 st. 2 in place; and the Republic could provide the money and the municipality transfer it. The RS law on social protection, which may divide the costs, is not in corpus/. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+    "explanation": "Who: the municipality and the Republic, for one contribution. Witness: a person insured only because they receive a right under the social protection law. The law on contributions has their health contribution paid from the municipal budget. The health insurance law has the money for the contributions of persons whose insured status rests on special regulations come from the budget of the Republic; its čl. 15 tač. 17 names rights in social protection among those grounds, and čl. 50 tač. 9 speaks of social protection beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike'. Čl. 20 st. 2 is narrower and earlier (114/17); čl. 103 st. 3 is broader and later (93/22), so the two rules of priority point opposite ways. Doubt, examined in MH-2441 and left open: čl. 103 st. 2 sends the payment to the regulations on contributions, st. 3 speaks of where the money comes from, so the Republic could provide the money and the municipality transfer it; but čl. 20 st. 2 names the municipal budget as the source of the transfer, not only as its channel. Čl. 50 tač. 9 speaks of beneficiaries 'za koje se doprinos … obezbjeđuje iz budžeta Republike', which can be a description of all of them or a selection of some. Čl. 103 st. 3 itself depends on 'posebni propisi', here the RS law on social protection, which may divide the costs and is not in corpus/. Not formalized until that law is read. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
     "found_in": "MH-2349",
     "found_at": "2026-12-26"
   },
@@ -191638,9 +191650,13 @@
         "quote": "Fizička lica koja su u smislu ovog zakona uplatioci doprinosa, uplatu doprinosa vrše prema mjestu prebivališta."
       }
     ],
-    "explanation": "Who: a natural person who employs workers. Witness: a baker with a registered shop in Prijedor who lives in Banja Luka and pays the contributions of two employees. St. 1 has them paid by the seat of the payer; st. 4 by the place where the payer lives. An entrepreneur has a registered seat: čl. 34 st. 1 and 3 of the tax procedure law register natural persons with an independent activity by their main place of business, 'mjesto poslovanja u registrovanom sjedištu poreskog obveznika'. St. 5 is worded as an exception to st. 1, 2 and 3; st. 4 is not worded as an exception to anything. The conditions cross (companies; natural persons without a seat, such as farmers), and both paragraphs are from 114/17. Doubt: st. 4 may be read as the special rule for all natural persons, or as the rule only for those who pay for themselves and have no seat; the text does not say. The practical effect is the municipality code of the payment. Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+    "explanation": "Who: a natural person who employs workers. Witness: a baker with a registered shop in Prijedor who lives in Banja Luka and pays the contributions of two employees. St. 1 has them paid by the seat of the payer; st. 4 by the place where the payer lives. An entrepreneur has a registered seat: čl. 34 st. 1 and 3 of the tax procedure law register natural persons with an independent activity by their main place of business, 'mjesto poslovanja u registrovanom sjedištu poreskog obveznika'. St. 5 is worded as an exception to st. 1, 2 and 3; st. 4 is not worded as an exception to anything. The conditions cross (companies; natural persons without a seat, such as farmers), and both paragraphs are from 114/17. Settled in MH-2441: a natural person can have a seat in the words of this law ('fizičkog lica sa sjedištem', čl. 3 st. 1 tač. 1), and the natural person who employs is a payer (čl. 17), so both paragraphs reach the baker. Two readings would order them and the text decides for neither: st. 1 as the rule for all payers, with st. 4 as the special one (settled_if_seat_rule_covers_all), or st. 4 for natural persons without a seat only (no_conflict_if_residence_only_without_seat). Text: the amended text in corpus/, not an official consolidation. Found in MH-2349 (documentation/leads/mh-2349-rs-contributions.md). Proved once in MH-2441.",
     "found_in": "MH-2349",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3598",
+      "theorem": "BihLaw.Findings.Bih3598.conflict"
+    }
   },
   {
     "id": "BIH-3599",

@@ -19,6 +19,17 @@ Zakon o radu (ZOR) čl. 2, 5, 111, 112, 120–128, 204–207. Articles without a
 | BIH-3599 | gap: no base for a person on unemployment benefit |
 | BIH-3600 | gap: no payer named for the self-employed |
 
+## Results (MH-2441)
+
+| Id | Result |
+|---|---|
+| BIH-3591 | rejected: čl. 10a is the floor of the general base, which čl. 10 st. 2 replaces |
+| BIH-3592, 3593, 3598 | proved once; the readings that would remove the case are controls |
+| BIH-3594 | rejected: čl. 11 tač. 3 is the special rule |
+| BIH-3595 | rejected: čl. 21 st. 1 is an exception of the duty to pay |
+| BIH-3596 | rejected: two contributions, both can be paid |
+| BIH-3597 | candidate: waits for the RS law on social protection |
+
 ## The leads of MH-2323
 
 | Lead | Result |
