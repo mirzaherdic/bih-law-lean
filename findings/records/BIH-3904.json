@@ -3,7 +3,7 @@
   "title": "FBiH registration court whose request to correct an application is not met: up to 30 days, then it refuses (Zakon o registraciji poslovnih subjekata čl. 54 st. 2, 3) vs three days, then it dismisses (čl. 81 st. 2)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -53,7 +53,12 @@
     }
   ],
   "explanation": "Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires. The court orders its correction within 10 days; nothing is done. By čl. 54 st. 2 and 3 the ten days are lawful and the court must refuse the application; by čl. 81 st. 2 the time is three days and the court must dismiss it. The content of documents is a formal condition (čl. 53 st. 2), so both rules meet the case. Čl. 60 gives a third range, 3 to 15 days. Čl. 54 is of 27/05; čl. 60 and čl. 81 st. 2 have their words from 85/21, which left čl. 54 as it was. Priority: čl. 81 st. 2 is later and covers every condition, čl. 54 is earlier and lists certain defects, so posterior and specialis point opposite ways. Doubts: (1) the list in čl. 54 begins with 'a request that does not meet the conditions set by law', which reaches nearly as far as čl. 81; if the scopes are equal, the later rule prevails and only čl. 60 against čl. 81 st. 2, of the same date, is left: 15 days or three; (2) 'odbiti' and 'odbaciti' may be used loosely. The Brčko law has the same pair with equal times.",
-  "explanation_bs": "Kad prijava ima nedostatke, registarski sud po čl. 54 daje rok do 30 dana i zatim prijavu odbija, a po čl. 81 st. 2 (tekst iz 85/21) daje tri dana i zatim je odbacuje; čl. 60 dopušta rok od 3 do 15 dana. Primjer: osnivački akt bez propisanog sadržaja, nalog na 10 dana, ispravka ne stigne. Kasnije pravilo je opće, ranije nabraja nedostatke, pa pravila o prednosti vode na suprotne strane. Sumnja: ako čl. 54 obuhvata isto što i čl. 81, vrijedi kasniji čl. 81 i ostaje samo razlika prema čl. 60.",
+  "explanation_bs": "Odbijeno: rok od tri dana iz čl. 81 st. 2 poštuje i čl. 54 st. 2 (najviše 30 dana) i čl. 60 (3 do 15 dana). Razlika je samo u ishodu: odbiti ili odbaciti. Čl. 54 nabraja četiri nedostatka, a čl. 81 st. 2 obuhvata sve uslove, pa je čl. 54 posebno pravilo istog zakona i ima prednost za te nedostatke. Tekst čl. 81 st. 2 je iz 85/21, ali se odredbe jednog zakona ne porede po datumu.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3904",
+    "theorem": "BihLaw.Findings.Bih3904.settled"
+  },
+  "rejected_reason": "Settled by lex specialis within the act (MH-2599, BihLaw.Findings.Bih3904.settled : Settled). The times do not collide: čl. 54 st. 2 sets a longest time (30 days) and čl. 60 a range (3 to 15), and the three days of čl. 81 st. 2 honour both. What differs is the end, refusal ('odbiti') or dismissal ('odbacivanje'), which čl. 59 st. 5 keeps apart. Čl. 54 st. 2 lists four defects, of the request and of the content or making of the documents; each is also a want of a formal or material condition (čl. 53 st. 2, 3) and so a case of čl. 81 st. 2, which reaches further (no authority, wrong or unsigned form, missing document). Čl. 54 therefore prevails for its four defects and čl. 81 st. 2 keeps the rest. Čl. 81 st. 2 has these words only since 85/21 (in 27/05 it left the time to the court and named no consequence), but provisions of one act, amendments included, are not ordered by date (docs/method/formalizing.md, 'Priority data'). Readings not taken, on which the conflict would be genuine: čl. 81 st. 2 dated by 85/21 as another act (conflict_if_amendment_dated), and the first defect of čl. 54 st. 2 taken to cover every condition (conflict_if_same_cases). If both words only mean that no entry is made, nothing collides (no_collision_if_one_outcome)."
 }

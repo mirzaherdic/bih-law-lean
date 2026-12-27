@@ -207949,7 +207949,7 @@
     "title": "Own shares acquired by an FBiH joint-stock company: application to cancel them at once after entry (Zakon o privrednim društvima čl. 217 st. 2) vs twelve months in which it may decide to sell them (čl. 219)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -207990,9 +207990,14 @@
       }
     ],
     "explanation": "Addressee: the company. Witness: it buys 5 % of its own shares; the purchase is entered in the Register of Issuers on 1 March; the company wants to sell them in October. Čl. 219 lets it decide within 12 months to sell them instead of reducing the capital. Čl. 217 st. 2 obliges it to apply at once for the 'opoziv' (cancellation) of the acquired shares; cancelled shares cannot be sold. Čl. 218 tač. a and d give a delay of 12 months for a sale before čl. 217 applies, but only to a legal successor and to shares of a subscriber who does not pay, which shows that in the ordinary case there is no delay. Čl. 216 st. 2 (sharing out employees' shares within 12 months) meets the same bar. Same act and date. Doubt: the act does not say what 'opoziv' of own shares is; if it means only that the shares are taken off trading or their rights suspended and not that they cease to exist, both can be done.",
-    "explanation_bs": "Društvo mora odmah nakon upisa sticanja vlastitih dionica podnijeti prijavu za njihov opoziv (čl. 217 st. 2), a čl. 219 mu daje 12 mjeseci u kojima umjesto smanjenja kapitala može odlučiti da ih proda. Opozvane dionice ne mogu se prodati. Čl. 218 odgađa opoziv za 12 mjeseci samo pravnom sljedniku i kod neplaćenog upisa. Sumnja: zakon ne određuje šta je 'opoziv'; ako dionice njime ne prestaju, obje odredbe mogu se poštovati.",
+    "explanation_bs": "Odbijeno: čl. 219 govori o svim stečenim vlastitim dionicama, a čl. 217 st. 2 ne obuhvata dionice pravnog sljednika i neplaćenog upisa dok teče rok od 12 mjeseci za prodaju (čl. 218 tač. a, d). Čl. 217 st. 2 je zato posebno pravilo i ima prednost, a izbor prodaje iz čl. 219 ostaje za slučajeve u kojima i čl. 218 govori o prodaji. To je zaključak iz strukture zakona, a ne izričita odredba.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3900",
+      "theorem": "BihLaw.Findings.Bih3900.settled"
+    },
+    "rejected_reason": "Settled by lex specialis within the act (MH-2599, BihLaw.Findings.Bih3900.settled : Settled). Čl. 219 speaks of all acquired own shares. Čl. 217 st. 2 does not reach the shares of a legal successor and of a subscriber who does not pay while the twelve months for their sale run (čl. 218 tač. a, d), so every case of it is a case of čl. 219 and not the reverse. It prevails, and the choice of a sale in čl. 219 keeps its use where čl. 218 itself speaks of a sale within twelve months; reducing the capital within twelve months goes together with an application at once. This is an inference from the act's structure, not a clause. 'Opoziv' is read as the end of the shares, as the act uses it for withdrawn shares (čl. 172 st. 1, 176 st. 2) and those of a merged company (čl. 283 st. 3); if the shares survived it, nothing would collide (no_collision_if_shares_survive). Employees' shares (čl. 216 st. 2) are again the narrower case and are shared out (settled_employees). Readings not taken, on which the conflict would be genuine: the twelve months of čl. 219 as a condition of the rule (conflict_if_period_is_condition), and čl. 219 for the acquisitions of čl. 217 alone (conflict_if_same_cases)."
   },
   {
     "id": "BIH-3901",
@@ -208021,7 +208026,7 @@
         "quote": "Sva privredna društva, uključujući i ona sa učešćem državnog kapitala u vlasničkoj strukturi, dužna su oblik, firmu, osnovni kapital i statut društva uskladiti sa ovim zakonom."
       }
     ],
-    "explanation": "Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372.",
+    "explanation": "Formalized and proved in MH-2599 (BihLaw.Findings.Bih3901.defect : DeadRule). Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372. Checked in MH-2599: every time limit of čl. 372 to 374 (only čl. 374 has any: entry into force the next day, application after 60 days), a word search of the act for aligning, and the amending law 75/21 as adopted, which gives companies no time either. Where the act fines lateness elsewhere, the article it names has a limit (čl. 367 tač. o with čl. 170, tač. bb with čl. 217 st. 1). Controls: with a limit in čl. 372 the rule lives (repaired_live); also if the 60 days of čl. 374 were the time for aligning (live_if_art374_is_the_limit) or if the court might take a reasonable time (live_if_reasonable_time). Neither is what the words say.",
     "explanation_bs": "Čl. 370 tač. c kažnjava direktora koji 'u roku' ne postupi po čl. 372, a čl. 372 nalaže usklađivanje društva sa zakonom bez ikakvog roka; rok ne daju ni ostale prijelazne odredbe (čl. 372a, 373, 374). Direktor zato nikad ne može zakasniti i odredba nema slučaja na koji bi se primijenila. Sumnja: sud bi mogao kao rok uzeti dan početka primjene zakona ili primjeren rok.",
     "found_in": "MH-83",
     "found_at": "2026-12-27",
@@ -208029,6 +208034,10 @@
       "rule_norm": 1,
       "condition": "u roku ne postupi po odredbama člana 372. ovog zakona",
       "why_unsatisfiable": "Čl. 372 sets no time limit and no other provision of the law sets one for it, so no act or omission is out of time."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3901",
+      "theorem": "BihLaw.Findings.Bih3901.defect"
     }
   },
   {
@@ -208085,10 +208094,22 @@
         "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
       }
     ],
-    "explanation": "Addressee: a person who works in a company. Witness: with the employer's consent ten employees found a hiking club of the company's staff and meet in the canteen after work. Čl. 43 forbids founding in a company any organisation that is not a union or a works council, with no exception, not even for the employer's consent, and čl. 371 tač. a fines the founder. Čl. 11 of the Convention lets everyone associate and allows only limits necessary in a democratic society for the aims it lists; the Convention has priority over all laws (Ustav BiH čl. II st. 2). Whether the ban is necessary is an open term: this stays a hypothesis; the witness touches none of the listed aims. The Constitution of the Federation (čl. II.A.2) also names the freedom of association. Doubts: (1) 'u društvu' may mean only on the premises and in working time, where the employer's rights (rights of others) can justify limits; the text has no such words and does not turn on the employer's will; (2) a fixed line may be allowed in itself, as the European Court accepts general measures; (3) the title 'Zabrana nesindikalnih aktivnosti' suggests an aim (keeping parties out of companies) that a court could use to read the ban narrowly.",
+    "explanation": "Formalized and proved in MH-2599 (BihLaw.Findings.Bih3902.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term). Addressee: a person who works in a company. Witness: with the employer's consent ten employees found a hiking club of the company's staff and meet in the canteen after work. Čl. 43 forbids founding in a company any organisation that is not a union or a works council, with no exception, not even for the employer's consent, and čl. 371 tač. a fines the founder. Čl. 11 of the Convention lets everyone associate and allows only limits necessary in a democratic society for the aims it lists; the Convention has priority over all laws (Ustav BiH čl. II st. 2). Whether the ban is necessary is an open term: this stays a hypothesis; the witness touches none of the listed aims. The Constitution of the Federation (čl. II.A.2) also names the freedom of association. Doubts: (1) 'u društvu' may mean only on the premises and in working time, where the employer's rights (rights of others) can justify limits; the text has no such words and does not turn on the employer's will; (2) a fixed line may be allowed in itself, as the European Court accepts general measures; (3) the title 'Zabrana nesindikalnih aktivnosti' suggests an aim (keeping parties out of companies) that a court could use to read the ban narrowly. Controls: nothing collides if the ban is necessary (no_collision_if_necessary), if a clear line drawn by a law is enough by itself (no_collision_if_line_suffices), if 'u društvu' means working time only (no_collision_if_working_time_only) or if the ban aims at political organisations only (no_collision_if_only_political). The witness is founded among the staff, on the company's premises, after work and with the employer's consent, so it is a case of the ban whether 'u društvu' means the staff or the premises. Priority: the Convention stands above all other law (freedom_superior); that names the norm to apply and does not cure the ban. No judgment on such a ban was read.",
     "explanation_bs": "Čl. 43 zabranjuje da se u društvu osnuje ijedna organizacija koja nije sindikat ili vijeće zaposlenika, bez izuzetka i bez obzira na volju poslodavca, a čl. 371 tač. a za to propisuje kaznu. Čl. 11 Evropske konvencije, koja ima prioritet nad zakonima, svakome daje slobodu udruživanja i dopušta samo ograničenja neophodna u demokratskom društvu. Primjer: planinarski klub zaposlenih, uz saglasnost poslodavca. Da li je zabrana neophodna, otvoreno je pitanje i ostaje pretpostavka. Sumnja: 'u društvu' može značiti samo u prostorijama i radnom vremenu.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3902",
+      "theorem": "BihLaw.Findings.Bih3902.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "Konvencija čl. 11 st. 2",
+        "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the ban against them to the court"
+      }
+    ]
   },
   {
     "id": "BIH-3903",
@@ -208144,17 +208165,21 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Addressee: the court fining a natural person. Witness: a worker with no function in the company founds a staff club against čl. 43, or a shareholder chosen to certify the minutes refuses without reason to sign them (čl. 241 st. 4, 5), and is fined 15.000 KM. Čl. 371 allows it: the fine of 'lice koje' goes to 20.000 KM. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person; 20.000 KM is the limit for a responsible person in a legal person, and čl. 371, unlike čl. 369 and 370, does not name persons with a function. A fine up to 10.000 KM honours both; the clash lies above. Priority: same rank. The company law (81/15) is later than čl. 22 (63/14; 19/25 did not change it), but čl. 113 st. 2 gives the Zakon o prekršajima precedence over other laws and čl. 12 st. 2 binds whoever prescribes offences, so the rules point opposite ways, as in BIH-1600 and BIH-1995. Doubts: (1) the persons who sign the minutes may be called responsible persons, which leaves only item a and shareholders who certify; (2) čl. 22 st. 5 speaks to the legislator; (3) if čl. 113 st. 2 does not bind a later legislator, the company law prevails.",
+    "explanation": "Formalized and proved in MH-2599 (BihLaw.Findings.Bih3903.conflict : GenuineConflict). Addressee: the court fining a natural person. Witness: a worker with no function in the company founds a staff club against čl. 43, or a shareholder chosen to certify the minutes refuses without reason to sign them (čl. 241 st. 4, 5), and is fined 15.000 KM. Čl. 371 allows it: the fine of 'lice koje' goes to 20.000 KM. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person; 20.000 KM is the limit for a responsible person in a legal person, and čl. 371, unlike čl. 369 and 370, does not name persons with a function. A fine up to 10.000 KM honours both; the clash lies above. Priority: same rank. The company law (81/15) is later than čl. 22 (63/14; 19/25 did not change it), but čl. 113 st. 2 gives the Zakon o prekršajima precedence over other laws and čl. 12 st. 2 binds whoever prescribes offences, so the rules point opposite ways, as in BIH-1600 and BIH-1995. Doubts: (1) the persons who sign the minutes may be called responsible persons, which leaves only item a and shareholders who certify; (2) čl. 22 st. 5 speaks to the legislator; (3) if čl. 113 st. 2 does not bind a later legislator, the company law prevails. The proof uses the worker without any function, so doubt (1) does not touch it; item b is shown separately (collision_minutes). A further doubt: the range of čl. 371 (50 to 20.000 KM) is the one čl. 22 st. 4 and 5 give for responsible persons, which may suggest that only they were meant; the words 'lice koje' do not say so, and čl. 368 to 370 name such persons where they mean them. Controls: no conflict if čl. 371 reaches responsible persons only (no_conflict_if_responsible_persons_only) or if čl. 22 st. 5 does not reach the power to fine (no_conflict_if_ceiling_does_not_reach); the company law prevails if čl. 113 st. 2 does not bind a later legislator (settled_if_clause_not_prospective).",
     "explanation_bs": "Čl. 371 za 'lice koje' osnuje nesindikalnu organizaciju ili neosnovano odbije potpisati zapisnik propisuje kaznu do 20.000 KM, a po čl. 22 st. 5 Zakona o prekršajima fizičko lice može se kazniti najviše sa 10.000 KM; 20.000 KM je granica za odgovornu osobu u pravnom licu. Radnik bez funkcije kažnjen sa 15.000 KM pokazuje sukob. Zakon o privrednim društvima je kasniji, ali čl. 113 st. 2 Zakona o prekršajima sebi daje prednost. Sumnja: potpisnici zapisnika možda su odgovorne osobe.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3903",
+      "theorem": "BihLaw.Findings.Bih3903.conflict"
+    }
   },
   {
     "id": "BIH-3904",
     "title": "FBiH registration court whose request to correct an application is not met: up to 30 days, then it refuses (Zakon o registraciji poslovnih subjekata čl. 54 st. 2, 3) vs three days, then it dismisses (čl. 81 st. 2)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -208204,9 +208229,14 @@
       }
     ],
     "explanation": "Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires. The court orders its correction within 10 days; nothing is done. By čl. 54 st. 2 and 3 the ten days are lawful and the court must refuse the application; by čl. 81 st. 2 the time is three days and the court must dismiss it. The content of documents is a formal condition (čl. 53 st. 2), so both rules meet the case. Čl. 60 gives a third range, 3 to 15 days. Čl. 54 is of 27/05; čl. 60 and čl. 81 st. 2 have their words from 85/21, which left čl. 54 as it was. Priority: čl. 81 st. 2 is later and covers every condition, čl. 54 is earlier and lists certain defects, so posterior and specialis point opposite ways. Doubts: (1) the list in čl. 54 begins with 'a request that does not meet the conditions set by law', which reaches nearly as far as čl. 81; if the scopes are equal, the later rule prevails and only čl. 60 against čl. 81 st. 2, of the same date, is left: 15 days or three; (2) 'odbiti' and 'odbaciti' may be used loosely. The Brčko law has the same pair with equal times.",
-    "explanation_bs": "Kad prijava ima nedostatke, registarski sud po čl. 54 daje rok do 30 dana i zatim prijavu odbija, a po čl. 81 st. 2 (tekst iz 85/21) daje tri dana i zatim je odbacuje; čl. 60 dopušta rok od 3 do 15 dana. Primjer: osnivački akt bez propisanog sadržaja, nalog na 10 dana, ispravka ne stigne. Kasnije pravilo je opće, ranije nabraja nedostatke, pa pravila o prednosti vode na suprotne strane. Sumnja: ako čl. 54 obuhvata isto što i čl. 81, vrijedi kasniji čl. 81 i ostaje samo razlika prema čl. 60.",
+    "explanation_bs": "Odbijeno: rok od tri dana iz čl. 81 st. 2 poštuje i čl. 54 st. 2 (najviše 30 dana) i čl. 60 (3 do 15 dana). Razlika je samo u ishodu: odbiti ili odbaciti. Čl. 54 nabraja četiri nedostatka, a čl. 81 st. 2 obuhvata sve uslove, pa je čl. 54 posebno pravilo istog zakona i ima prednost za te nedostatke. Tekst čl. 81 st. 2 je iz 85/21, ali se odredbe jednog zakona ne porede po datumu.",
     "found_in": "MH-83",
-    "found_at": "2026-12-27"
+    "found_at": "2026-12-27",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3904",
+      "theorem": "BihLaw.Findings.Bih3904.settled"
+    },
+    "rejected_reason": "Settled by lex specialis within the act (MH-2599, BihLaw.Findings.Bih3904.settled : Settled). The times do not collide: čl. 54 st. 2 sets a longest time (30 days) and čl. 60 a range (3 to 15), and the three days of čl. 81 st. 2 honour both. What differs is the end, refusal ('odbiti') or dismissal ('odbacivanje'), which čl. 59 st. 5 keeps apart. Čl. 54 st. 2 lists four defects, of the request and of the content or making of the documents; each is also a want of a formal or material condition (čl. 53 st. 2, 3) and so a case of čl. 81 st. 2, which reaches further (no authority, wrong or unsigned form, missing document). Čl. 54 therefore prevails for its four defects and čl. 81 st. 2 keeps the rest. Čl. 81 st. 2 has these words only since 85/21 (in 27/05 it left the time to the court and named no consequence), but provisions of one act, amendments included, are not ordered by date (docs/method/formalizing.md, 'Priority data'). Readings not taken, on which the conflict would be genuine: čl. 81 st. 2 dated by 85/21 as another act (conflict_if_amendment_dated), and the first defect of čl. 54 st. 2 taken to cover every condition (conflict_if_same_cases). If both words only mean that no entry is made, nothing collides (no_collision_if_one_outcome)."
   },
   {
     "id": "BIH-3905",

@@ -3,7 +3,7 @@
   "title": "Own shares acquired by an FBiH joint-stock company: application to cancel them at once after entry (Zakon o privrednim društvima čl. 217 st. 2) vs twelve months in which it may decide to sell them (čl. 219)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -44,7 +44,12 @@
     }
   ],
   "explanation": "Addressee: the company. Witness: it buys 5 % of its own shares; the purchase is entered in the Register of Issuers on 1 March; the company wants to sell them in October. Čl. 219 lets it decide within 12 months to sell them instead of reducing the capital. Čl. 217 st. 2 obliges it to apply at once for the 'opoziv' (cancellation) of the acquired shares; cancelled shares cannot be sold. Čl. 218 tač. a and d give a delay of 12 months for a sale before čl. 217 applies, but only to a legal successor and to shares of a subscriber who does not pay, which shows that in the ordinary case there is no delay. Čl. 216 st. 2 (sharing out employees' shares within 12 months) meets the same bar. Same act and date. Doubt: the act does not say what 'opoziv' of own shares is; if it means only that the shares are taken off trading or their rights suspended and not that they cease to exist, both can be done.",
-  "explanation_bs": "Društvo mora odmah nakon upisa sticanja vlastitih dionica podnijeti prijavu za njihov opoziv (čl. 217 st. 2), a čl. 219 mu daje 12 mjeseci u kojima umjesto smanjenja kapitala može odlučiti da ih proda. Opozvane dionice ne mogu se prodati. Čl. 218 odgađa opoziv za 12 mjeseci samo pravnom sljedniku i kod neplaćenog upisa. Sumnja: zakon ne određuje šta je 'opoziv'; ako dionice njime ne prestaju, obje odredbe mogu se poštovati.",
+  "explanation_bs": "Odbijeno: čl. 219 govori o svim stečenim vlastitim dionicama, a čl. 217 st. 2 ne obuhvata dionice pravnog sljednika i neplaćenog upisa dok teče rok od 12 mjeseci za prodaju (čl. 218 tač. a, d). Čl. 217 st. 2 je zato posebno pravilo i ima prednost, a izbor prodaje iz čl. 219 ostaje za slučajeve u kojima i čl. 218 govori o prodaji. To je zaključak iz strukture zakona, a ne izričita odredba.",
   "found_in": "MH-83",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3900",
+    "theorem": "BihLaw.Findings.Bih3900.settled"
+  },
+  "rejected_reason": "Settled by lex specialis within the act (MH-2599, BihLaw.Findings.Bih3900.settled : Settled). Čl. 219 speaks of all acquired own shares. Čl. 217 st. 2 does not reach the shares of a legal successor and of a subscriber who does not pay while the twelve months for their sale run (čl. 218 tač. a, d), so every case of it is a case of čl. 219 and not the reverse. It prevails, and the choice of a sale in čl. 219 keeps its use where čl. 218 itself speaks of a sale within twelve months; reducing the capital within twelve months goes together with an application at once. This is an inference from the act's structure, not a clause. 'Opoziv' is read as the end of the shares, as the act uses it for withdrawn shares (čl. 172 st. 1, 176 st. 2) and those of a merged company (čl. 283 st. 3); if the shares survived it, nothing would collide (no_collision_if_shares_survive). Employees' shares (čl. 216 st. 2) are again the narrower case and are shared out (settled_employees). Readings not taken, on which the conflict would be genuine: the twelve months of čl. 219 as a condition of the rule (conflict_if_period_is_condition), and čl. 219 for the acquisitions of čl. 217 alone (conflict_if_same_cases)."
 }

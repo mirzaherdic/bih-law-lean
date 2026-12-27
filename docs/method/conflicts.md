@@ -4,6 +4,7 @@ Part of the method (`docs/method.md`). Read for every issue that searches, certi
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `docs/method/conflicts--fines-and-penalties.md`: fines, misdemeanour laws and penalties: čl. 113 of the FBiH misdemeanour law, the limits of the state one, the milder later law, two fine ranges or two penalty bands for one act.
+`docs/method/conflicts--companies-and-registration.md`: company laws and the registration of businesses.
 
 ## What counts as a conflict
 

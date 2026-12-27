@@ -97,6 +97,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/corpus-work.md` | Procedures for ingest and norm extraction (rules for texts: `corpus/README.md`; conventions per kind of act: `corpus/conventions/`; notes on single acts: `corpus/notes/`) |
 | `docs/method/conflicts.md` | What counts as a conflict (scopes, non-conflicts, `competence`) |
 | `docs/method/conflicts--fines-and-penalties.md` | Its part on fines, misdemeanour laws and penalties: read it too when a norm sets or limits a fine or a penalty |
+| `docs/method/conflicts--companies-and-registration.md` | Its part on company laws and the registration of businesses |
 | `docs/method/candidates.md` | Applicable analysis in every candidate search; the coverage ledger; bulk runs; the retrospective sweep |
 | `docs/method/search-tools.md` | Finite-case search; joint compliance; threshold-grid search |
 | `docs/method/discovery.md` | Deterministic discovery schedules (`scripts/discovery/`) |
