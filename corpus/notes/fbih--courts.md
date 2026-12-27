@@ -74,4 +74,4 @@ Acts: `fbih/zakon-o-vanparnicnom-postupku` (2/98, 39/04, 73/05, 11/21); 444 norm
 - **Searched in MH-2353** (`documentation/leads/mh-2353-non-contentious-procedure.md`): BIH-3682 (čl. 16 st. 3 vs Porodični zakon čl. 313) and BIH-3685 (čl. 55). The leads of MH-2324 (čl. 26, 29, 37, 39, 73d, 73j, 177, 187, 209, 215)
   were read and dropped there with reasons. Boundary disputes (čl. 172, 173): the Zakon o stvarnim pravima goes first by its čl. 371 st. 3. Detention (čl. 45–59) was compared with the Zakon o zaštiti osoba sa duševnim smetnjama in MH-2456
   (`corpus/notes/fbih--health.md`): that law goes first. Not compared: the law on expropriation, not in `corpus/`.
-- **Decided in MH-2457**: BIH-3682 proved once (Porodični zakon čl. 312 against the later 73/05); BIH-3685 rejected (the 15 days of the special law replace the 30 of čl. 55).
+- **Decided in MH-2457**: BIH-3682 certified in MH-2544 (Porodični zakon čl. 312 against the later 73/05); BIH-3685 rejected (the 15 days of the special law replace the 30 of čl. 55).

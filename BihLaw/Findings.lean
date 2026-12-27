@@ -3973,8 +3973,11 @@ import BihLaw.Findings.Bih3638CrossCheck
 import BihLaw.Findings.Bih3640
 import BihLaw.Findings.Bih3640CrossCheck
 import BihLaw.Findings.Bih3682
+import BihLaw.Findings.Bih3682CrossCheck
 import BihLaw.Findings.Bih3683
+import BihLaw.Findings.Bih3683CrossCheck
 import BihLaw.Findings.Bih3684
+import BihLaw.Findings.Bih3684CrossCheck
 import BihLaw.Findings.Bih3685
 import BihLaw.Findings.Bih3686
 import BihLaw.Findings.Bih3687
