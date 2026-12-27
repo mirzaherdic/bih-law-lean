@@ -20,9 +20,9 @@ the state's rule on several offences (FBiH čl. 54 st. 1). Provisions of one act
 | BIH-3565 | čl. 246d st. 5 / 6: negligent breach of guard duty with a grave result | |
 | BIH-3566 | čl. 163 st. 1 / 164 st. 4: an authorised official and a foreign state | |
 | BIH-3567 | čl. 170 / 161 st. 2, 162 st. 3, 162a st. 4, 163 st. 5: procuring means, after 8/10 raised čl. 170 only | |
-| BIH-3568 | čl. 177 st. 1 / 174: killing a wounded enemy (proved once, MH-2451; čl. 175, prisoners of war, left out as the special rule) | |
+| BIH-3568 | čl. 177 st. 1 / 174: killing a wounded enemy (certified, MH-2536; čl. 175, prisoners of war, left out as the special rule) | |
 | BIH-3569 | čl. 183 st. 1 / 179: destroying institutions and monuments in war (rejected, MH-2451: čl. 183 is special) | |
-| BIH-3570 | čl. 183 st. 2 / 173 st. 2: specially protected cultural objects (proved once, MH-2451; depends on what 'napad' means) | |
+| BIH-3570 | čl. 183 st. 2 / 173 st. 2: specially protected cultural objects (proved twice, MH-2451, MH-2536; stays a candidate: depends on what 'napad' means) | |
 | BIH-3571 | čl. 187 st. 1 / 186 st. 2: a foreign minor induced to prostitution for gain | BIH-2228 |
 | BIH-3572 | čl. 185 st. 2 / 186 st. 2: a foreign minor handed over for exploitation | |
 | BIH-3573 | čl. 189 st. 3 / 189a st. 3, 250 st. 2: smuggling by a member of an organised crime group | |

@@ -124,6 +124,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   the offence itself, and with priority, is open, and each answer settles the pair for another range. Prove both. A pair without such a reference (čl. 195 st. 2 and 215 st. 1 beside čl. 250 st. 3, BIH-3574) stays a conflict.
 - **Then specialis**, as under "Two fine ranges": a class ('novac ili drugu imovinu') is compared whole. Within one article the paragraph for the graver form takes the case
   from the lighter one: write it as an exception, or leave those cases out of the situation.
+- **'Napad' and 'uništavanje' in the state code's war crimes** (čl. 173, 179, 183; MH-2536, BIH-3570, proved twice, candidate): no article defines 'napad'. If every destruction is an attack, the rule on destroying a protected object is the
+  special one and prevails; if not, the conditions cross. The code uses the words side by side, but the meaning for cultural property is disputed in international law. Prove both; the pair stays a `candidate`.
 - **A graver and a milder paragraph of one article** (MH-1613): read the reference. Where the KZ gives the small case its own paragraph, 'krivično djelo iz stava 1' does not mean that case
   (čl. 287 st. 1 and 3, čl. 290 st. 6), so a graver paragraph written for 'stav 1' leaves it to the milder one: reject (BIH-2249).
 - **A graver paragraph for 'znatna šteta' or 'velika imovinska korist'** (RS Krivični zakonik čl. 248, 254, 272a; MH-2468): the code gives no amounts, so whether the graver range applies is an `OpenTerm`. Look for a sentence that lies in
