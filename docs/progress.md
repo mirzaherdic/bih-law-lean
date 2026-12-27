@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2425 · Federal labour law: BIH-3423 proved once (branch agreement for budget-funded municipal institutions: founders, čl. 138a st. 2, vs ministries or governments, čl. 138 st. 3); cross-check filed
 - 2026-12-27 · MH-2416 · Cross-check: BIH-2510, BIH-3252, BIH-3268, BIH-3269, BIH-3270 certified (Kanton 10: law in force before publication, election of the mayor, councillors' term)
 - 2026-12-27 · MH-2414 · Cross-check: BIH-3271 (arrest of a deputy of the Posavina Assembly) certified; BIH-3264, BIH-3265 and BIH-3275 proved twice, stay candidates on readings the text leaves open, as their twins BIH-3022 and BIH-2374
 - 2026-12-27 · MH-2423 · Cross-check: BIH-3291 to BIH-3295 (labour law of Zapadnohercegovački kanton against the federal one) certified; BIH-3294 on the stated reading of 'može', BIH-3292 and 3293 conditional on open terms
