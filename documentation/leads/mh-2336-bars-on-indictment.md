@@ -56,6 +56,14 @@ has) and BIH-3460 (removal of a notary in office).
 
 \+ Not in the list of MH-1947; found when the word search was repeated over all cantonal and federal acts.
 
+**Police entry and promotion (MH-2434)**: BIH-3427, 3430, 3437, 3441, 3445, 3447, 3449, 3455 and 3459 proved once, on the reading of MH-2333. Shared parts in `BihLaw/Findings/Bih3427.lean`, with these decisions:
+
+- **'Vodi računa da … ispunjava sve sljedeće kriterije' is binding**: no promotion without the recommendation (st. 1), 'uzima u obzir' for what is only weighed, and the acts call the criteria 'uvjete'. BIH-3459 rests on it alone.
+- **'Ili' between the criteria asks for all of them** (USK, ZDK, BPK). As alternatives: in USK and BPK (BIH-3445 rests on it alone) the conflict stays, because the act orders the suspension once the indictment is
+  confirmed, unless čl. 19 holds that back too (BIH-2146, 2147); in ZDK the promotion rule drops out.
+- **No day named**: all but the entry rule of Posavina (BIH-3441, 'ili potvrđena optužnica') say only 'pokrenut' or 'ne vodi', so the reading that čl. 19 gives the first day stays open (`no_collision_if_zkp_sets_the_day`).
+- **Police board of USK**: čl. 125b st. 4 tač. a orders the dismissal of a member who no longer meets a condition of čl. 125. Added to BIH-3427; it does not depend on whether čl. 19 covers rights still to be acquired.
+
 **Batch 4 (MH-2435)**: BIH-3428, 3431, 3433, 3434, 3436, 3440, 3444 and 3454 proved once; shared parts in `BihLaw/Findings/Bih3428.lean`.
 
 - **A member already on a board is dismissed on the same condition** ('prestane ispunjavati bilo koji od uslova na osnovu kojih je imenovan'): USK čl. 34, ZDK čl. 32 and 59, KS čl. 31, K10 čl. 33 and 63, Posavina
