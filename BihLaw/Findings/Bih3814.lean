@@ -29,7 +29,7 @@ kaznom zatvora od 6 mjeseci do 5 godina.'
 **How a band is read** (as in BIH-0096 and BIH-3587): a power of the court to choose any sentence within it, and a duty to stay within it (state čl. 48 st. 1, the entity code čl. 49 st. 1: 'odmjeriti kaznu u granicama koje su zakonom propisane za to
 krivično djelo'). As two duties only, the bands overlap and a sentence in the common part meets both: `common_sentence`.
 
-**Priority.** Two legal orders, one rank: neither *lex specialis* nor *lex posterior* applies. The conditions cross anyway (`conditions_cross`): the code does not ask for the ground or the danger, čl. 29 does not ask for a hostile environment.
+**Priority.** Two legal orders, one rank: neither *lex specialis* nor *lex posterior* applies. The conditions cross anyway (`conditions_cross`): the code does not ask for the danger, čl. 29 does not ask for a hostile environment.
 
 **Units.** Prison in months; where a band has no lower limit the code's general minimum fills it (čl. 43 st. 1, thirty days), thirty days counted as one month. The amount of a fine is not modelled.
 -/
@@ -87,6 +87,10 @@ def stateScope (s : Case) : Prop :=
 def codeScope (s : Case) : Prop :=
   s.unwantedSexual = true ∧ (s.dignityAim = true ∨ s.dignityHurt = true) ∧ s.hostileSetting = true
 
+/-- St. 3 for an act 'iz mržnje', which čl. 2 st. 11 defines to include one done because of the victim's sex. Without a ground of st. 3 the band of st. 2 applies. The other grounds of st. 3 (a dependent or vulnerable
+victim, a family member or close person, technology) are left out of the situation. The condition was added in the cross-check (MH-2567). -/
+def gradedScope (s : Case) : Prop := codeScope s ∧ s.groundOfSex = true
+
 /-- The band of čl. 29: prison from six months to five years; no fine. With particularly mitigating circumstances the floor falls to thirty days (state Krivični zakon čl. 49, 50 st. 1 tač. e, read for floors under a year). -/
 def inStateBand (s : Case) : Sentence → Prop
   | .fine => False
@@ -108,7 +112,7 @@ def inCodeBand : Sentence → Prop
 /-- čl. 203a st. 2, 3 as a limit. -/
 def codeBand : Norm Case Sentence :=
   { source := codeSource "čl. 203a st. 2, 3"
-    scope := codeScope
+    scope := gradedScope
     deontic := .duty fun _ => inCodeBand }
 
 /-- čl. 203a st. 2, 3 as a power. -/
@@ -123,7 +127,7 @@ theorem state_applies : statePower.applies witness :=
   ⟨by simp [statePower, stateScope, witness], fun _ he => nomatch he⟩
 
 theorem code_applies : codeBand.applies witness :=
-  ⟨by simp [codeBand, codeScope, witness], fun _ he => nomatch he⟩
+  ⟨by simp [codeBand, gradedScope, codeScope, witness], fun _ he => nomatch he⟩
 
 /-- The witness in words: a man follows, insults and touches a woman he does not know for months because she is a woman; she lives in fear, her health and her bodily safety are in danger; she is neither dependent on him nor especially vulnerable, and he acts in person, not through a network. Both articles describe the act. Four years in prison are within the band of čl. 29 and above the ceiling of the code (36 months), which no mitigation lifts. -/
 theorem conflict : GenuineConflict statePower codeBand :=
@@ -137,13 +141,14 @@ theorem conflict_floor : GenuineConflict codePower stateLimit :=
 def basicForm : Norm Case Sentence :=
   { codeBand with
     source := codeSource "čl. 203a st. 2"
+    scope := codeScope
     deontic := .duty fun _ c => match c with
       | .fine => False
       | .prison m => 1 ≤ m ∧ m ≤ 12 }
 
 /-- The conflict does not depend on which paragraph of čl. 203a applies: four years are above the ceiling of st. 2 too. -/
 theorem conflict_if_basic_form : GenuineConflict statePower basicForm :=
-  ⟨witness, ⟨state_applies, code_applies, .prison 48, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩, unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
+  ⟨witness, ⟨state_applies, ⟨code_applies.1.1, fun _ he => nomatch he⟩, .prison 48, ⟨by decide, by decide⟩, fun h => absurd h.2 (by decide)⟩, unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 
 /-! ## Controls -/
 
@@ -171,14 +176,14 @@ theorem no_collision_if_two (s : Case) :
 /-- Ten months stay within both bands. -/
 theorem common_sentence : inStateBand witness (.prison 10) ∧ inCodeBand (.prison 10) := ⟨⟨by decide, by decide⟩, ⟨by decide, by decide⟩⟩
 
-/-- Neither norm's conditions are narrower than the other's: the code does not ask for the ground or the danger, čl. 29 does not ask for a hostile environment. -/
+/-- Neither norm's conditions are narrower than the other's: the code does not ask for the danger, čl. 29 does not ask for a hostile environment. -/
 theorem conditions_cross : ¬ MoreSpecific statePower codeBand ∧ ¬ MoreSpecific codeBand statePower := by
   constructor
   · intro h
     have := h.1 { witness with hostileSetting := false } (by simp [statePower, stateScope, witness])
-    simp [codeBand, codeScope, witness] at this
+    simp [codeBand, gradedScope, codeScope, witness] at this
   · intro h
-    have := h.1 { witness with groundOfSex := false } (by simp [codeBand, codeScope, witness])
+    have := h.1 { witness with peace := false } (by simp [codeBand, gradedScope, codeScope, witness])
     simp [statePower, stateScope, witness] at this
 
 end BihLaw.Findings.Bih3814

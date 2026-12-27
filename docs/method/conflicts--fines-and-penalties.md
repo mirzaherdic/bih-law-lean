@@ -162,7 +162,7 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **The RS Krivični zakonik** (MH-2463): the same tests, with čl. 52 st. 1 (range) and čl. 56 st. 1 (several offences). Prison lasts from three months to thirty years (čl. 46 st. 1), which fills in a
   missing limit. Čl. 54 st. 3 excludes mitigation for čl. 165, 167, 172, 299 and 300: their minimum is firm. Čl. 172 st. 3 (at least eight years) also covers a 'velika nesrazmjera u zrelosti i uzrastu', a question for
   the court: with an adult and a child under fifteen, prove a pair with čl. 172 st. 2 for both answers.
-- **Čl. 29 of the state Zakon o ravnopravnosti spolova against the offences of the entity and Brčko codes** (MH-2487, BIH-3814 to 3820, each proved once): one offence described twice. The ground of sex, the family tie or the place of work is
+- **Čl. 29 of the state Zakon o ravnopravnosti spolova against the offences of the entity and Brčko codes** (MH-2487, BIH-3814 to 3820; 3814 to 3818 certified in MH-2567): one offence described twice. The ground of sex, the family tie or the place of work is
   only something one description adds; the harms (peace, health, bodily integrity, dignity) are the same. An inference: prove two offences and the choice of court as controls. Its čl. 32 st. 2 orders lawmakers to align
   other laws and is no clause of priority.
 - **An act 'na osnovu spola' and hatred**: look for a graver paragraph 'iz mržnje' first. FBiH čl. 2 st. 11 counts every offence because of the victim's sex as one, so FBiH čl. 203a st. 3 applies and not st. 2. In RS (čl. 52 st. 3) and Brčko (čl. 49 st. 2)
