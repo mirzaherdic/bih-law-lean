@@ -28,6 +28,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State and Brčko enforcement laws (MH-2578) | `conventions/civil-procedure.md` |
 | State bullets and items without a tač. form: one norm for each, on the paragraph. Values beside those of MH-2577 | `conventions/civil-procedure.md` |
 | RS law on civil procedure: costs to final provisions (MH-2627, čl. 383–461) | `conventions/civil-procedure.md` |
+| RS law on enforcement (MH-2629, čl. 1–115) | `conventions/civil-procedure.md` |
 | Fire protection laws (MH-1716, the FBiH Zakon o zaštiti od požara i vatrogastvu 64/09, 77/25) | `conventions/civil-protection.md` |
 | Inspectors (MH-1716) | `conventions/civil-protection.md` |
 | Lists (MH-1716) | `conventions/civil-protection.md` |

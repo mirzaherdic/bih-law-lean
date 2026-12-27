@@ -288,7 +288,9 @@ The text is 59/03 with nine amending laws applied by hand; sources: `corpus/sour
 - **čl. 166 st. 7 and 8** (119/26, December 2026) take money needed for work of general interest out of enforcement, also in cases already begun. The limits by budget line that 98/14 had put in st. 8 and 9 were struck down in 2016 (U-65/15).
 - **čl. 50** prints two paragraphs "(6)": the first is from 67/13, the second from 59/03.
 - **'Ovog zakona' in inserted text** can mean the amending law (čl. 31 st. 4, 166 st. 8, 203 st. 4, 229a st. 1); `meta.json` lists the cases.
+- **Norms** (MH-2629): 607 for čl. 1 to 115, all read; conventions: `civil-procedure.md`, "RS law on enforcement". Norms on the second čl. 50 "(6)" are `#cl-50`; on "(2a)", "(3a)" (čl. 21, 60, 69) `#cl-21` etc.
 - **Leads, read but not searched or decided**:
+  - čl. 69 st. 3a cites st. 1 for the consent of st. 3;
   - čl. 89 st. 6 gives a right of pre-emption at the price reached at the *third* hearing. 57/12 deleted the third hearing (st. 5), and 67/13 has the court discontinue after the second (čl. 95 st. 1);
   - čl. 90 st. 3 sends to the conditions of čl. 69 st. 4, rewritten by 57/12;
   - čl. 43 st. 6 cites 'st. 32. do 54. ovog člana' in an article of six paragraphs (LINT-00354, LINT-00355; the FBiH law has 3 to 5);
