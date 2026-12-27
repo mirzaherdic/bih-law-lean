@@ -47,8 +47,11 @@ def bpk (article : String) : Source :=
   { jurisdiction := .canton "Bosansko-podrinjski", rank := .law, act := "Закон о набављању, држању и ношењу оружја и муниције",
     gazette := "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23", article }
 
-/-- The norm of čl. 10 st. 4 tač. d. Conditions: an applicant; the case the point excludes; no exception. -/
-def refusal : Norm Person Decision := bar (bpk "čl. 10 st. 4 tač. d") (Applicant IndictedNotTraffic) [service (bpk "čl. 2 st. 3")]
+/-- The norm of čl. 10 st. 4 tač. d. Conditions: an applicant; the case the point excludes; no exception. The second exception (added in MH-2520): who
+has a valid certificate for a weapon acquired under an approval and applies for one of the same kind; 'неће се проводити поступак за утврђивање општих
+и посебних услова из члана 10'. -/
+def refusal : Norm Person Decision := bar (bpk "čl. 10 st. 4 tač. d") (Applicant IndictedNotTraffic)
+  [service (bpk "čl. 2 st. 3"), unchecked (bpk "čl. 19 st. 3")]
 
 /-- čl. 25 st. 1. Conditions: a person to whom the approval was issued; the case the point excludes has come about. -/
 def approvalWithdrawn : Norm Person Decision := bar (bpk "čl. 25 st. 1") (Holder IndictedNotTraffic) [service (bpk "čl. 2 st. 3")]
@@ -59,7 +62,7 @@ def weaponTaken : Norm Person Decision := bar (bpk "čl. 50 st. 1") (Holder Indi
 /-- The witness in words: the indictment of a person who applies for the approval is confirmed for a grave bodily injury by negligence, punishable by up to three years, not in traffic. There is no detention, no ban by the
 court, no judgment, and every other condition is met. The point closes the approval; under ZKP čl. 19 such a consequence begins only on the day of the convicting judgment. -/
 theorem conflict : GenuineConflict refusal (notBefore .anyRight) :=
-  ⟨negligent, collision ⟨rfl, rfl, rfl⟩ trivial rfl rfl rfl rfl rfl (no_service _ rfl), unsettled rfl _ _⟩
+  ⟨negligent, collision ⟨rfl, rfl, rfl⟩ trivial rfl rfl rfl rfl rfl (no_exception _ _ rfl rfl), unsettled rfl _ _⟩
 
 /-- The same indictment of a person to whom the approval was issued before: it is taken away. -/
 theorem conflict_approval_withdrawn : GenuineConflict approvalWithdrawn (notBefore .anyRight) :=

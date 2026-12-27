@@ -47,8 +47,10 @@ def zdk (article : String) : Source :=
   { jurisdiction := .canton "Zeničko-dobojski", rank := .law, act := "Zakon o nabavljanju, držanju i nošenju oružja i municije",
     gazette := "Službene novine Zeničko-dobojskog kantona 9/13 – prečišćeni tekst, 1/14, 13/18", article }
 
-/-- The norm of čl. 8 st. 2 tač. c. Conditions: an applicant; the case the point excludes; no exception. -/
-def refusal : Norm Person Decision := bar (zdk "čl. 8 st. 2 tač. c") (Applicant InvestigatedNotTraffic) [service (zdk "čl. 1 st. 2")]
+/-- The norm of čl. 8 st. 2 tač. c. Conditions: an applicant; the case the point excludes; no exception. The second exception (added in MH-2520): a
+request for parts of a weapon that has its papers, for which 'nije potrebno utvrđivati uslove za nabavljanje oružja iz člana 8. stav (2) i (3)'. -/
+def refusal : Norm Person Decision := bar (zdk "čl. 8 st. 2 tač. c") (Applicant InvestigatedNotTraffic)
+  [service (zdk "čl. 1 st. 2"), unchecked (zdk "čl. 10 st. 7")]
 
 /-- čl. 23 st. 1. Conditions: a person to whom the approval was issued; the case the point excludes has come about. -/
 def approvalWithdrawn : Norm Person Decision := bar (zdk "čl. 23 st. 1") (Holder InvestigatedNotTraffic) [service (zdk "čl. 1 st. 2")]
@@ -59,7 +61,7 @@ def weaponTaken : Norm Person Decision := bar (zdk "čl. 37 st. 1") (Holder Inve
 /-- The witness in words: the indictment of a person who applies for the approval is confirmed for a grave bodily injury by negligence, punishable by up to three years, not in traffic. There is no detention, no ban by the
 court, no judgment, and every other condition is met. The point closes the approval; under ZKP čl. 19 such a consequence begins only on the day of the convicting judgment. -/
 theorem conflict : GenuineConflict refusal (notBefore .anyRight) :=
-  ⟨negligent, collision ⟨rfl, Or.inr (Or.inl rfl), rfl⟩ trivial rfl rfl rfl rfl rfl (no_service _ rfl), unsettled rfl _ _⟩
+  ⟨negligent, collision ⟨rfl, Or.inr (Or.inl rfl), rfl⟩ trivial rfl rfl rfl rfl rfl (no_exception _ _ rfl rfl), unsettled rfl _ _⟩
 
 /-- The same indictment of a person to whom the approval was issued before: it is taken away. -/
 theorem conflict_approval_withdrawn : GenuineConflict approvalWithdrawn (notBefore .anyRight) :=
@@ -77,8 +79,9 @@ theorem conflict_withdrawal_on_narrow_reading :
 
 /-- An investigation alone already bars: also for an offence punishable by more than five years, before the indictment is confirmed. -/
 theorem collision_heavier_under_investigation (s : Person) (hs : Applicant InvestigatedNotTraffic s) (hy : 60 < s.maxPrisonMonths) (hi : s.indictmentConfirmed = false)
-    (hd : s.detained = false) (hr : s.restrictedByCourt = false) (hj : s.finalJudgment = false) (ho : s.otherGround = false) (he : s.exempt = false) :
+    (hd : s.detained = false) (hr : s.restrictedByCourt = false) (hj : s.finalJudgment = false) (ho : s.otherGround = false) (he : s.exempt = false)
+    (hn : s.notChecked = false) :
     Collide refusal (notBefore .anyRight) s :=
-  collision hs trivial (by simp [begun, Nat.not_le.2 hy, hi]) hd hr hj ho (no_service _ he)
+  collision hs trivial (by simp [begun, Nat.not_le.2 hy, hi]) hd hr hj ho (no_exception _ _ he hn)
 
 end BihLaw.Findings.Bih3432
