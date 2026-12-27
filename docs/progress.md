@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2562 · Cross-check certifies BIH-3756, 3757, 3758, 3759 (RS criminal procedure against the RS Constitution: post seized by the prosecutor, search without witnesses, entry to fetch a witness, 96 hours for terrorism suspects); open terms recorded for 3756 and 3759
 - 2026-12-27 · MH-2567 · Cross-check of BIH-3814 to 3818 (MH-2487's proofs, state Zakon o ravnopravnosti spolova čl. 29 against the FBiH, RS and Brčko criminal codes on sexual harassment and domestic violence): all five certified. The second modules were committed before the first were opened. One error corrected in Bih3814.lean: the range of FBiH čl. 203a st. 3 lacked the ground of sex that brings the act under it. No follow-up filed.
 - 2026-12-27 · MH-2568 · Cross-check certifies BIH-3819 and BIH-3820 (state Zakon o ravnopravnosti spolova čl. 29 against Brčko čl. 218 st. 1, 2 and RS čl. 210 st. 1); second formalizations written blind
 - 2026-12-27 · MH-2564 · Cross-check: BIH-3764, BIH-3766, BIH-3767 certified (second formalizations; Constitutional Court decisions U-29/25, U-28/25, AP-3722/25, U-12/24 read)

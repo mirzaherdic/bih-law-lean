@@ -3,7 +3,7 @@
   "title": "Letters of a suspect held by the post office, urgent case: the prosecutor may order their seizure (RS Zakon o krivičnom postupku čl. 131 st. 4) vs the secrecy of correspondence may be departed from only on a court decision (Ustav Republike Srpske čl. 22 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,11 +34,30 @@
       "quote": "Sloboda i tajnost dopisivanja i drugih oblika opštenja su nepovredivi."
     }
   ],
-  "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3756.conflict : GenuineConflict). Who: the prosecutor. Witness: a letter to a suspect lies at the post office and will be handed over within the hour; no judge has decided; the prosecutor orders its seizure. The code allows it, with confirmation by a judge within 48 hours; the Constitution allows a departure from the freedom and secrecy of letters only on the basis of a court decision and makes no exception for urgency, though it does so elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3). Doubts and how they were decided. (1) A seizure without opening may be thought not to touch secrecy: čl. 22 protects the freedom of correspondence too, and čl. 131 st. 9 has the prosecutor open the items without saying that confirmation must come first. (2) The later confirmation may be thought to be the 'decision of a court': then a confirmed seizure collides with nothing (no_collision_if_confirmed), but one the judge refuses to confirm still does (conflict_if_refused). (3) Čl. 22 st. 2 speaks of what a law may lay down; st. 1 with čl. 48 st. 1 and 49 st. 1 binds everyone directly. (4) Čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 of the European Convention, which asks for no court; if that replaced the court decision nothing would collide (no_collision_if_convention_standard). Not taken: the Convention does not limit wider rights (its čl. 53), and čl. 49 st. 3 prefers the rule more favourable to the individual. Items exchanged with counsel are excepted (čl. 131 st. 6). Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+  "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3756.conflict : GenuineConflict). Who: the prosecutor. Witness: a letter to a suspect lies at the post office and will be handed over within the hour; no judge has decided; the prosecutor orders its seizure. The code allows it, with confirmation by a judge within 48 hours; the Constitution allows a departure from the freedom and secrecy of letters only on the basis of a court decision and makes no exception for urgency, though it does so elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3). Doubts and how they were decided. (1) A seizure without opening may be thought not to touch secrecy: čl. 22 protects the freedom of correspondence too, and čl. 131 st. 9 has the prosecutor open the items without saying that confirmation must come first. (2) The later confirmation may be thought to be the 'decision of a court': then a confirmed seizure collides with nothing (no_collision_if_confirmed), but one the judge refuses to confirm still does (conflict_if_refused). (3) Čl. 22 st. 2 speaks of what a law may lay down; st. 1 with čl. 48 st. 1 and 49 st. 1 binds everyone directly. (4) Čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 of the European Convention, which asks for no court; if that replaced the court decision nothing would collide (no_collision_if_convention_standard). Not taken: the Convention does not limit wider rights (its čl. 53), and čl. 49 st. 3 prefers the rule more favourable to the individual. Items exchanged with counsel are excepted (čl. 131 st. 6). Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2562, BihLaw.Findings.Bih3756CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: post to or from the suspect, held by the post, expected to serve as evidence, danger in delay, not exchanged with counsel; each witness is a case of both modules. Both read 'na osnovu odluke suda' as a decision that exists when the letters are taken, and both prove that the conflict stays where the judge refuses the confirmation. Differences, none of which removes the conflict: (1) the first writes the danger in delay and the expected evidence as plain facts, the second as open terms that the prosecutor and then the judge determine; the second is right (docs/method/formalizing.md), so they are now in open_terms: this is a conflict wherever both are found to be met; (2) the first makes the necessity of čl. 22 st. 2 a condition of compliance and supposes it met, the second leaves it out and says so; the missing court decision is enough for the breach; (3) the second leaves the opening of the letters out of what is allowed and proves that nothing would collide if only opening departed from čl. 22 (no_collision_if_only_opening_counts); the first answers that objection here in words. The second session was not fully independent on one point: before writing its module it had read the section of docs/method/conflicts.md on this Constitution, which records in general terms the decisions of MH-2479 that rank does not settle, that an exception for urgency in one article is not read into another, and that čl. 49 st. 5 and 6 take nothing away. The conditions, exceptions, witness, readings and proofs are its own.",
   "found_in": "MH-2358",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3756",
-    "theorem": "BihLaw.Findings.Bih3756.conflict"
-  }
+    "theorem": "BihLaw.Findings.Bih3756.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3756CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3756CrossCheck.conflict",
+      "issue": "MH-2562"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "опасност од одгађања",
+      "article": "čl. 131 st. 4",
+      "decided_by": "the prosecutor, then the preliminary procedure judge who decides on confirming the order",
+      "why": "the law gives no measure of the danger; it depends on the circumstances of the case"
+    },
+    {
+      "term": "постоје околности због којих се са основом може очекивати да ће ове пошиљке послужити као доказ у поступку",
+      "article": "čl. 131 st. 2",
+      "decided_by": "the prosecutor, then the preliminary procedure judge who decides on confirming the order",
+      "why": "whether an expectation is well founded is a judgment on the circumstances of the case"
+    }
+  ]
 }

@@ -200964,7 +200964,7 @@
     "title": "Letters of a suspect held by the post office, urgent case: the prosecutor may order their seizure (RS Zakon o krivičnom postupku čl. 131 st. 4) vs the secrecy of correspondence may be departed from only on a court decision (Ustav Republike Srpske čl. 22 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -200995,20 +200995,39 @@
         "quote": "Sloboda i tajnost dopisivanja i drugih oblika opštenja su nepovredivi."
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3756.conflict : GenuineConflict). Who: the prosecutor. Witness: a letter to a suspect lies at the post office and will be handed over within the hour; no judge has decided; the prosecutor orders its seizure. The code allows it, with confirmation by a judge within 48 hours; the Constitution allows a departure from the freedom and secrecy of letters only on the basis of a court decision and makes no exception for urgency, though it does so elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3). Doubts and how they were decided. (1) A seizure without opening may be thought not to touch secrecy: čl. 22 protects the freedom of correspondence too, and čl. 131 st. 9 has the prosecutor open the items without saying that confirmation must come first. (2) The later confirmation may be thought to be the 'decision of a court': then a confirmed seizure collides with nothing (no_collision_if_confirmed), but one the judge refuses to confirm still does (conflict_if_refused). (3) Čl. 22 st. 2 speaks of what a law may lay down; st. 1 with čl. 48 st. 1 and 49 st. 1 binds everyone directly. (4) Čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 of the European Convention, which asks for no court; if that replaced the court decision nothing would collide (no_collision_if_convention_standard). Not taken: the Convention does not limit wider rights (its čl. 53), and čl. 49 st. 3 prefers the rule more favourable to the individual. Items exchanged with counsel are excepted (čl. 131 st. 6). Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3756.conflict : GenuineConflict). Who: the prosecutor. Witness: a letter to a suspect lies at the post office and will be handed over within the hour; no judge has decided; the prosecutor orders its seizure. The code allows it, with confirmation by a judge within 48 hours; the Constitution allows a departure from the freedom and secrecy of letters only on the basis of a court decision and makes no exception for urgency, though it does so elsewhere (detention, čl. 15 st. 4; search, čl. 24 st. 3). Doubts and how they were decided. (1) A seizure without opening may be thought not to touch secrecy: čl. 22 protects the freedom of correspondence too, and čl. 131 st. 9 has the prosecutor open the items without saying that confirmation must come first. (2) The later confirmation may be thought to be the 'decision of a court': then a confirmed seizure collides with nothing (no_collision_if_confirmed), but one the judge refuses to confirm still does (conflict_if_refused). (3) Čl. 22 st. 2 speaks of what a law may lay down; st. 1 with čl. 48 st. 1 and 49 st. 1 binds everyone directly. (4) Čl. 49 st. 5 has čl. 22 exercised in line with čl. 8 of the European Convention, which asks for no court; if that replaced the court decision nothing would collide (no_collision_if_convention_standard). Not taken: the Convention does not limit wider rights (its čl. 53), and čl. 49 st. 3 prefers the rule more favourable to the individual. Items exchanged with counsel are excepted (čl. 131 st. 6). Čl. 137 st. 2 (telecommunications data) is different: the data stay sealed until the court's order. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2562, BihLaw.Findings.Bih3756CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: post to or from the suspect, held by the post, expected to serve as evidence, danger in delay, not exchanged with counsel; each witness is a case of both modules. Both read 'na osnovu odluke suda' as a decision that exists when the letters are taken, and both prove that the conflict stays where the judge refuses the confirmation. Differences, none of which removes the conflict: (1) the first writes the danger in delay and the expected evidence as plain facts, the second as open terms that the prosecutor and then the judge determine; the second is right (docs/method/formalizing.md), so they are now in open_terms: this is a conflict wherever both are found to be met; (2) the first makes the necessity of čl. 22 st. 2 a condition of compliance and supposes it met, the second leaves it out and says so; the missing court decision is enough for the breach; (3) the second leaves the opening of the letters out of what is allowed and proves that nothing would collide if only opening departed from čl. 22 (no_collision_if_only_opening_counts); the first answers that objection here in words. The second session was not fully independent on one point: before writing its module it had read the section of docs/method/conflicts.md on this Constitution, which records in general terms the decisions of MH-2479 that rank does not settle, that an exception for urgency in one article is not read into another, and that čl. 49 st. 5 and 6 take nothing away. The conditions, exceptions, witness, readings and proofs are its own.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3756",
-      "theorem": "BihLaw.Findings.Bih3756.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3756.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3756CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3756CrossCheck.conflict",
+        "issue": "MH-2562"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "опасност од одгађања",
+        "article": "čl. 131 st. 4",
+        "decided_by": "the prosecutor, then the preliminary procedure judge who decides on confirming the order",
+        "why": "the law gives no measure of the danger; it depends on the circumstances of the case"
+      },
+      {
+        "term": "постоје околности због којих се са основом може очекивати да ће ове пошиљке послужити као доказ у поступку",
+        "article": "čl. 131 st. 2",
+        "decided_by": "the prosecutor, then the preliminary procedure judge who decides on confirming the order",
+        "why": "whether an expectation is well founded is a judgment on the circumstances of the case"
+      }
+    ]
   },
   {
     "id": "BIH-3757",
     "title": "Search of a home without a warrant in Republika Srpska: may be made without witnesses (Zakon o krivičnom postupku čl. 128 st. 1) vs a search is made in the presence of two witnesses (Ustav Republike Srpske čl. 24 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -201039,12 +201058,17 @@
         "quote": "ući u tuđi stan ili druge prostorije i bez odluke suda izvršiti pretres ako je to neophodno radi hvatanja učinioca krivičnog djela ili radi spasavanja ljudi i imovine"
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3757.conflict : GenuineConflict). Who: the police officer. Witness: a burglar caught in the act runs into a flat; the officer follows, searches it and calls nobody, although two neighbours are at hand. The code allows the search 'без налога и без свједока'. The Constitution has a search made in the presence of two witnesses (čl. 24 st. 2, second sentence), and st. 3 lifts one requirement by name, the court's decision ('i bez odluke suda'). Doubts and how they were decided. (1) The main one: the sentence on witnesses stands in the paragraph on searches under a warrant and may belong to it alone; then st. 3 is silent, leaves the matter to the law, and nothing collides (no_collision_if_under_warrant). Not taken, because the sentence has no limit, but the text does not exclude it. (2) In a true emergency witnesses cannot be found; the code does not limit the permission to that case, hence the witness chosen. (3) A search the occupant wishes is not against the holder's will and is left out (no_collision_if_occupant_wishes). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3757.conflict : GenuineConflict). Who: the police officer. Witness: a burglar caught in the act runs into a flat; the officer follows, searches it and calls nobody, although two neighbours are at hand. The code allows the search 'без налога и без свједока'. The Constitution has a search made in the presence of two witnesses (čl. 24 st. 2, second sentence), and st. 3 lifts one requirement by name, the court's decision ('i bez odluke suda'). Doubts and how they were decided. (1) The main one: the sentence on witnesses stands in the paragraph on searches under a warrant and may belong to it alone; then st. 3 is silent, leaves the matter to the law, and nothing collides (no_collision_if_under_warrant). Not taken, because the sentence has no limit, but the text does not exclude it. (2) In a true emergency witnesses cannot be found; the code does not limit the permission to that case, hence the witness chosen. (3) A search the occupant wishes is not against the holder's will and is left out (no_collision_if_occupant_wishes). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2562, BihLaw.Findings.Bih3757CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: no court order, one of the grounds of čl. 128 st. 1, a search is needed, the holder does not agree; each witness is a case of both modules. Both read the sentence on two witnesses as a rule for every search of a home, because it has no limit and st. 3 lifts only the court's decision, and both prove that nothing collides if it belongs to searches under a court's order alone. The certification rests on that reading: both sessions chose it, and both say that the text does not exclude the other. Differences, none of which removes the conflict: (1) the first takes out the ground that the occupant wishes the search, the second every search the holder agrees to; the second is closer to 'protiv volje njihovog držaoca', and the two part only where the occupant and the holder are different persons or the holder agrees on another ground; (2) the first has two neighbours at hand in its witness, which answers the objection of a true emergency; the second does not record whether witnesses can be found, and neither norm asks; (3) the second proves the collision for every ground of čl. 128 st. 1 (collide_in_every_case). The second session was not fully independent on one point: before writing its module it had read the section of docs/method/conflicts.md on this Constitution, which records in general terms the decisions of MH-2479 that rank does not settle, that an exception for urgency in one article is not read into another, and that čl. 49 st. 5 and 6 take nothing away. The conditions, exceptions, witness, readings and proofs are its own.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3757",
-      "theorem": "BihLaw.Findings.Bih3757.conflict"
+      "theorem": "BihLaw.Findings.Bih3757.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3757CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3757CrossCheck.conflict",
+        "issue": "MH-2562"
+      }
     }
   },
   {
@@ -201052,7 +201076,7 @@
     "title": "Entering a home to fetch a witness who is to be brought to court by force: allowed without a warrant for the home (RS Zakon o krivičnom postupku čl. 128 st. 1) vs entry without one only to catch an offender or to save people and property (Ustav Republike Srpske čl. 24)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -201101,12 +201125,17 @@
         "quote": "Уколико се свједок не одазове позиву, нити свој изостанак оправда, суд може изрећи новчану казну до 5.000 КМ или наредити принудно довођење."
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3758.conflict : GenuineConflict). Who: the judicial police. Witness: a court orders that a person who ignored a summons as a witness be brought by force (čl. 146 st. 5); the person is in a friend's flat and the friend refuses entry. The code lets the police go in without a warrant and, as needed, search. The Constitution makes the home inviolable and names two ways in against the holder's will: a court's warrant (čl. 24 st. 2) and, without a court decision, catching an offender or saving people and property (st. 3). A witness is no offender. Doubts and how they were decided. (1) The main one: the court's order to bring the person may be thought to be the 'nalog suda' of st. 2, with čl. 128 as the law that attaches the entry to it; then nothing collides (no_collision_if_any_order). Not taken, because that order names a person and no home, here a third person's, and the code itself calls the entry one 'без налога'; but the Constitution does not say what the order must name. (2) St. 3 may be read as listing grounds for a search only: then a mere entry is free, but the search the code also allows still collides (conflict_if_list_for_search). An order of the prosecutor (čl. 146 st. 6) is no order of a court and is left out. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3758.conflict : GenuineConflict). Who: the judicial police. Witness: a court orders that a person who ignored a summons as a witness be brought by force (čl. 146 st. 5); the person is in a friend's flat and the friend refuses entry. The code lets the police go in without a warrant and, as needed, search. The Constitution makes the home inviolable and names two ways in against the holder's will: a court's warrant (čl. 24 st. 2) and, without a court decision, catching an offender or saving people and property (st. 3). A witness is no offender. Doubts and how they were decided. (1) The main one: the court's order to bring the person may be thought to be the 'nalog suda' of st. 2, with čl. 128 as the law that attaches the entry to it; then nothing collides (no_collision_if_any_order). Not taken, because that order names a person and no home, here a third person's, and the code itself calls the entry one 'без налога'; but the Constitution does not say what the order must name. (2) St. 3 may be read as listing grounds for a search only: then a mere entry is free, but the search the code also allows still collides (conflict_if_list_for_search). An order of the prosecutor (čl. 146 st. 6) is no order of a court and is left out. Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2562, BihLaw.Findings.Bih3758CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: a witness whom a court has ordered to be brought by force is in the home, the holder refuses entry, there is no order for the home, nobody is being caught or saved; each witness is a case of both modules, and both chose a third person's flat. Both read the 'nalog suda' of čl. 24 st. 2 as an order to enter the home, and both prove that nothing collides if the order to bring the witness is enough. The certification rests on that reading: both sessions chose it, and the Constitution does not say what the order must name. The second adds that the code's own warrant must describe the premises (čl. 122 tač. đ). Both prove that the search still collides if st. 3 limits only searches. Differences, none of which removes the conflict: (1) the second writes out the conditions of čl. 146 st. 5 (summoned, absent, not excused), the first has them in one field; (2) the first makes the absence of an order for the home a condition of the permission, the second does not; with such an order nothing collides in either; (3) čl. 24 st. 3 is part of what complies in the first and an exception in the second, with the same result. The second session was not fully independent on one point: before writing its module it had read the section of docs/method/conflicts.md on this Constitution, which records in general terms the decisions of MH-2479 that rank does not settle, that an exception for urgency in one article is not read into another, and that čl. 49 st. 5 and 6 take nothing away. The conditions, exceptions, witness, readings and proofs are its own.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3758",
-      "theorem": "BihLaw.Findings.Bih3758.conflict"
+      "theorem": "BihLaw.Findings.Bih3758.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3758CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3758CrossCheck.conflict",
+        "issue": "MH-2562"
+      }
     }
   },
   {
@@ -201114,7 +201143,7 @@
     "title": "Terrorism suspect held by the police and the prosecutor in Republika Srpska: up to 96 hours before a request to a judge (Zakon o krivičnom postupku čl. 204 st. 2, 5) vs at most three days without a court decision (Ustav Republike Srpske čl. 15 st. 4)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "certified",
     "severity": "high",
     "norms": [
       {
@@ -201154,13 +201183,26 @@
         "quote": "Судија за претходни поступак ће одмах, а најкасније у року од 24 часа донијети одлуку о приједлогу за одређивање притвора."
       }
     ],
-    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3759.conflict : GenuineConflict). Who: the police and the prosecutor. Witness: a person suspected of terrorism is arrested on Monday at 10, brought to the prosecutor on Thursday at 10 (the 72nd hour) and still held on Friday at 4 (the 90th), when the prosecutor asks a judge for detention. The code allows each step, up to 96 hours, and gives the judge another 24 (st. 6); the Constitution lets a body other than a court detain for at most three days. Doubts and how they were decided. (1) The main one: the code calls this 'лишење слободе и задржавање' and keeps 'притвор' for the court's measure; if the Constitution's 'pritvor' meant only that, nothing would collide (no_collision_if_court_measure). Not taken: čl. 15 st. 4 speaks precisely of detention by a body that is no court, and the code gives such a body no 'притвор', so the words would have no object. (2) Counting: the case passes the limit in hours and also when the day of the arrest is not counted (conflict_calendar_days). If the days ran from the bringing to the prosecutor nothing would collide (no_collision_if_from_prosecutor); the text names no such start. For other offences, also those with life imprisonment (48 + 24 hours), the periods stay within three days (others_within_limit). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md.",
+    "explanation": "Formalized and proved in MH-2479 (BihLaw.Findings.Bih3759.conflict : GenuineConflict). Who: the police and the prosecutor. Witness: a person suspected of terrorism is arrested on Monday at 10, brought to the prosecutor on Thursday at 10 (the 72nd hour) and still held on Friday at 4 (the 90th), when the prosecutor asks a judge for detention. The code allows each step, up to 96 hours, and gives the judge another 24 (st. 6); the Constitution lets a body other than a court detain for at most three days. Doubts and how they were decided. (1) The main one: the code calls this 'лишење слободе и задржавање' and keeps 'притвор' for the court's measure; if the Constitution's 'pritvor' meant only that, nothing would collide (no_collision_if_court_measure). Not taken: čl. 15 st. 4 speaks precisely of detention by a body that is no court, and the code gives such a body no 'притвор', so the words would have no object. (2) Counting: the case passes the limit in hours and also when the day of the arrest is not counted (conflict_calendar_days). If the days ran from the bringing to the prosecutor nothing would collide (no_collision_if_from_prosecutor); the text names no such start. For other offences, also those with life imprisonment (48 + 24 hours), the periods stay within three days (others_within_limit). Priority: one legal order; the Constitution stands above the law (čl. 108 st. 1) and is the norm to apply (constitution_prevails), which does not cure the law. Text of the code: the adopted laws with the amendments applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2358-rs-constitution.md. Cross-check (MH-2562, BihLaw.Findings.Bih3759CrossCheck.conflict, built and committed before the first module and this explanation were opened): certified. The second formalization proves the same conflict on the same conditions: suspicion of terrorism, a ground of čl. 197, 72 hours with the police and up to 24 with the prosecutor against three days in all; each witness is a case of both modules. Both read 'pritvor' in čl. 15 st. 4 as covering a holding by a body that is no court and both prove that nothing collides if it does not; both prove the conflict also when the day of the arrest is not counted, and that the other offences stay within three days. Differences, none of which removes the conflict: (1) the first does not write 'без одгађања' (čl. 204 st. 1, 5), the second has it as an open term: the full time is allowed only where no delay was avoidable. The second is the more careful, so the term is now in open_terms: this is a conflict where the time beyond 72 hours was needed; (2) the first holds the person for 90 hours, the second for the full 96; (3) the first proves that nothing collides if the days run from the bringing to the prosecutor, the second if each body has three days of its own; both readings are refused on the same ground, that the text has one period for all holding without a court. The second session was not fully independent on one point: before writing its module it had read the section of docs/method/conflicts.md on this Constitution, which records in general terms the decisions of MH-2479 that rank does not settle, that an exception for urgency in one article is not read into another, and that čl. 49 st. 5 and 6 take nothing away. The conditions, exceptions, witness, readings and proofs are its own.",
     "found_in": "MH-2358",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3759",
-      "theorem": "BihLaw.Findings.Bih3759.conflict"
-    }
+      "theorem": "BihLaw.Findings.Bih3759.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3759CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3759CrossCheck.conflict",
+        "issue": "MH-2562"
+      }
+    },
+    "open_terms": [
+      {
+        "term": "без одгађања",
+        "article": "čl. 204 st. 1, 5",
+        "decided_by": "the prosecutor, then the court that reviews the deprivation of liberty",
+        "why": "whether the time was needed depends on the work the case required"
+      }
+    ]
   },
   {
     "id": "BIH-3760",
