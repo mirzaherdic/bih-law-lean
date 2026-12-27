@@ -71,6 +71,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Special proceedings and final provisions (MH-1296, čl. 350–459) | `conventions/criminal-procedure.md` |
 | State and Brčko laws (MH-94) | `conventions/criminal-procedure.md` |
 | RS law (MH-2581) | `conventions/criminal-procedure.md` |
+| Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
 | Education laws (MH-144) | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state acts of the Agency for Development of Higher Education and Quality Assurance) | `conventions/education.md` |
 | The state framework law on scientific research (MH-730 …) | `conventions/education.md` |

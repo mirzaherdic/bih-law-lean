@@ -12,15 +12,15 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 20 | 12 | 137 | 325 | 0 | 0 | 0 | 435 | 494 |
-| finite_case | 13 | 12 | 186 | 242 | 12 | 119 | 311 | 34 | 453 |
-| threshold_grid | 26 | 12 | 197 | 249 | 45 | 171 | 217 | 12 | 484 |
-| dead_rule | 18 | 12 | 74 | 312 | 0 | 0 | 10 | 503 | 416 |
-| impossible_duty | 19 | 12 | 74 | 323 | 0 | 0 | 11 | 490 | 428 |
-| definition_defect | 17 | 0 | 88 | 92 | 0 | 0 | 120 | 612 | 197 |
-| gap | 19 | 12 | 77 | 416 | 0 | 0 | 17 | 388 | 524 |
-| temporal_scope | 20 | 12 | 72 | 461 | 3 | 0 | 34 | 327 | 565 |
-| joint_compliance | 11 | 12 | 197 | 128 | 0 | 40 | 540 | 1 | 348 |
+| semantic | 21 | 12 | 137 | 324 | 0 | 0 | 0 | 435 | 494 |
+| finite_case | 14 | 12 | 186 | 242 | 12 | 119 | 310 | 34 | 454 |
+| threshold_grid | 27 | 12 | 197 | 249 | 45 | 170 | 217 | 12 | 485 |
+| dead_rule | 19 | 12 | 74 | 311 | 0 | 0 | 10 | 503 | 416 |
+| impossible_duty | 20 | 12 | 74 | 322 | 0 | 0 | 11 | 490 | 428 |
+| definition_defect | 18 | 0 | 88 | 91 | 0 | 0 | 120 | 612 | 197 |
+| gap | 20 | 12 | 77 | 415 | 0 | 0 | 17 | 388 | 524 |
+| temporal_scope | 21 | 12 | 72 | 460 | 3 | 0 | 34 | 327 | 565 |
+| joint_compliance | 12 | 12 | 197 | 128 | 0 | 40 | 539 | 1 | 349 |
 | amendment_regression | 4 | 0 | 323 | 3 | 0 | 124 | 443 | 32 | 330 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
-| other | 76 | 64 | 772 | 1057 | 19 | 209 | 1000 | 1683 | 1969 |
+| other | 85 | 64 | 772 | 1051 | 19 | 208 | 998 | 1683 | 1972 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 87 | 137 | 0 | 23 | 56 | 72 | 239 |
@@ -60,7 +60,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 40 | 408 | 603 | 13 | 108 | 397 | 700 | 1112 |
 | rs | 5 | 8 | 386 | 520 | 0 | 56 | 160 | 235 | 919 |
-| state | 44 | 8 | 287 | 568 | 2 | 95 | 446 | 690 | 907 |
+| state | 53 | 8 | 287 | 562 | 2 | 94 | 444 | 690 | 910 |
 
 ## Acts with recorded analysis
 
@@ -912,7 +912,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `state/zakon-o-visokom-sudskom-i-tuzilackom-vijecu-bosne-i-hercegovine` | partial | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-zabrani-diskriminacije` | searched | not_applicable | not_applicable | searched | searched | partial | searched | partial | not_applicable | pending |
 | `state/zakon-o-zastiti-i-dobrobiti-zivotinja` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `state/zakon-o-zastiti-licnih-podataka` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `state/zakon-o-zastiti-licnih-podataka` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `state/zakon-o-zastiti-tajnih-podataka` | searched | searched | not_applicable | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `state/zakon-o-zastiti-zdravlja-bilja` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 

@@ -221,12 +221,15 @@ Act: `state/zakon-o-zastiti-licnih-podataka` (12/25)
 
 - **Dates.** In force 8. 3. 2025, applied after 210 days, since the beginning of October 2025 (čl. 120); other laws and processing already begun are to be aligned by 8. 3. 2027 (čl. 116
   st. 1, 2). A finding against another law says so.
-- **Partial norms.** 91 norms on the provisions compared with the FBiH register acts (`norms_partial`); MH-106 extracts the rest and then removes that note. `čl. 4 tač. dd` and the other
-  two-letter points have no citable form: their norms are on `čl. 4`.
+- **Norms**: all 122 articles, 709 norms, every paragraph and item (91 by MH-1424, the rest MH-106); conventions: `corpus/conventions/data-protection.md`. `čl. 4 tač. aa` to `dd` have no
+  citable form: their norms are on `čl. 4`. Item a) of čl. 93 st. 1 is printed with a Cyrillic letter, so both its items are norms on the paragraph.
 - **Parts.** Part Two (čl. 7–59) binds every controller, public bodies included; Part Three (čl. 60–95) only a 'nadležni organ' (čl. 4 tač. j: crime, criminal sanctions, public security), to
   whom Part Two does not apply for those purposes (čl. 5 st. 3). In čl. 8 st. 2, 3, 11 st. 2 tač. g and 57a the basis must be a 'zakon', not a bylaw.
-- **Addressees**: `controller (kontrolor podataka)`, `controller (kontrolor podataka) or processor (obrađivač)`, `data subject (nosilac podataka)`, `legislators`. A ground of processing is a
-  `permission`, the rule that there must be one a `prohibition`.
+- **Fines (čl. 113).** Public bodies and competent authorities are never fined, only their responsible person and employee (st. 8, 10). Čl. 12, 26 and 42 stand in no list of fined articles.
+- **Leads for MH-108** from the extraction, not searched: čl. 107 st. 6 allows an appeal to the director against the decision of a regular inspection, čl. 103 st. 4 excludes any appeal against a decision of the
+  Agency; čl. 113 st. 5 tač. e and st. 6 fine the same failure twice over; čl. 102 st. 3 and 4 repeat each other for officers of Part Three. Wrong or doubtful references: čl. 19 st. 3 tač. c ('ovog člana' for čl. 11),
+  čl. 30 st. 7 (clauses 'iz st. (8) i (9)', st. 9 is on written form), čl. 73 st. 2 (čl. 72 st. 1 tač. d, the notice before a restriction is lifted; the refusal is tač. e), čl. 86 st. 7 (documentation 'iz stava (4)', it is in st. 6).
+  Part Three has shorter times for the same prior consultation (42 + 30 days, čl. 84; 56 + 42 in čl. 38).
 
 ## Decisions under the Zakon o zaštiti ličnih podataka: states with adequate protection, compulsory impact assessments (MH-107)
 
