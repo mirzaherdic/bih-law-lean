@@ -34,7 +34,11 @@
       "quote": "aktom ne odredi lice za zaštitu i zdravlje na radu (član 15. stav 1. tačka a)"
     }
   ],
-  "explanation": "Who: every employer. Witness: a firm contracts all its safety work to a licensed organisation and appoints no worker of its own. Čl. 37 st. 2 allows that choice; čl. 15 st. 1 tač. a orders every employer to appoint a worker, and čl. 64 st. 1 tač. d fines the one that does not, 2.500 to 15.000 KM. Priority: one act and one time; both rules speak to every employer about the same work, so neither is special or later. Doubts: (1) systematic reading: čl. 15 may state only how a worker is appointed when the employer chooses to use its own; čl. 37 st. 4 and 5 regulate the choice in detail; (2) the fine speaks of 'lice', which may include a person of the organisation. The same pair in Brčko is a separate finding. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "explanation": "Who: every employer. Witness: a firm contracts all its safety work to a licensed organisation and appoints no worker of its own. Čl. 37 st. 2 allows that choice; čl. 15 st. 1 tač. a orders every employer to appoint a worker, and čl. 64 st. 1 tač. d fines the one that does not, 2.500 to 15.000 KM. Priority: one act and one time; both rules speak to every employer about the same work, so neither is special or later. Doubts: (1) systematic reading: čl. 15 may state only how a worker is appointed when the employer chooses to use its own; čl. 37 st. 4 and 5 regulate the choice in detail; (2) the fine speaks of 'lice', which may include a person of the organisation. The same pair in Brčko is a separate finding. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3729, conflict). Doubt (1) is not taken: no words of čl. 15 or čl. 64 limit the duty to an employer that uses its own workers; čl. 37 st. 4, 5, 39 and 40 do suggest it, so it stays the main doubt (control: no_collision_if_form_only). Doubt (2) is answered by čl. 40 st. 3, which sets 'lice za zaštitu i zdravlje na radu' beside 'ovlašćena organizacija'. Text: hand consolidation of 1/08 with 13/10, not official.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3729",
+    "theorem": "BihLaw.Findings.Bih3729.conflict"
+  }
 }

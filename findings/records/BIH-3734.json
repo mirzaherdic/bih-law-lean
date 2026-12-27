@@ -3,7 +3,7 @@
   "title": "RS worker who fails the special health conditions of a post of increased risk: no ground for dismissal (Zakon o zaštiti na radu čl. 43 st. 4) vs dismissal for lacking the abilities needed for the job (Zakon o radu čl. 179 st. 1 tač. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds that a crane operator no longer meets the special health conditions, a written warning and a period for improvement have passed, and the employer has no other suitable job. The labour law then allows dismissal for lack of the abilities needed; the safety law says this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (1/08), the labour rule general and later (1/16), so the two principles point opposite ways. Doubts: (1) 'sposobnosti' in čl. 179 may mean skill, not health, and the warning of čl. 181 fits skill better; then nothing collides; (2) reduced working capacity established by the competent body has its own rule, čl. 117 st. 3, which also ends in dismissal, but that is another finding of fact; (3) if the safety rule is only one of several crossing scopes, the later law prevails. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict, proved in Lean (MH-2471): BihLaw.Findings.Bih3734.not_genuine. Čl. 1 st. 1 of the labour law governs employment 'ako posebnim zakonima nije drugačije određeno'. The safety law is such a law and its čl. 43 st. 4 is strictly narrower, so the ban on dismissal stands as an exception of čl. 179. That the clause makes room for this older rule is an inference, as for čl. 344 st. 1 of the RS law on real rights (BIH-3619, 3620). Without the clause the conflict would be genuine (genuine_without_clause). If 'sposobnosti' means skill and not health, as the warning and time to improve of čl. 181 suggest, nothing collides either (no_collision_if_not_health)."
 }

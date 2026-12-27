@@ -3,7 +3,7 @@
   "title": "Brčko legal person that prevents its workers from striking: fine of 500 to 5.000 KM (Zakon o štrajku čl. 14 st. 1 tač. a) vs 1.000 to 3.000 KM (Zakon o radu čl. 173 st. 1 tač. ssss)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the employer and the court that sets the fine. Witness: a company locks its workers in to stop them joining a lawful strike. A fine of 700 KM, or of 4.000 KM, is within the strike law's range and outside the labour law's. For the responsible person the ranges share only 500 KM (100 to 500 against 500 to 1.000); for an entrepreneur 200 to 1.000 KM (strike law čl. 14 st. 3) against 1.000 to 1.500 KM (labour law čl. 173 st. 5). The labour law also has a range for a repeated misdemeanour (st. 2, 4, 6), the strike law none. Priority: same order and rank; the strike law is of 3/06, the labour law of 34/19. Doubts: (1) if both items have the same scope the later labour law settles the pair; only if the labour item is wider (it speaks of the right to strike as a whole) is the strike item an earlier special rule against a later general one; (2) the labour item cites čl. 163, which forbids putting strikers at a disadvantage and forcing workers to strike, so it may not cover preventing; (3) two misdemeanours with a fine for each (sticaj, misdemeanour law čl. 14) are possible. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict on any reading the texts support, proved in Lean (MH-2471): BihLaw.Findings.Bih3736. If the labour item is wider, the strike law is the special law that čl. 1 of the labour law makes room for ('ako posebnim zakonom nije drugačije određeno'; čl. 162 st. 2 also refers to the rules on strikes) and 500 to 5.000 KM applies (not_genuine). If both items have the same cases, the later labour law prevails and 1.000 to 3.000 KM applies (settled_if_same_cases). If they punish breaches of two rules (čl. 2 of the strike law, čl. 163 of the labour law), each misdemeanour has its fine (no_collision_if_two). That čl. 1 also reaches the penal articles is an inference; without it and with the wide item the conflict would be genuine (genuine_if_clause_leaves_out_fines). Which range applies stays a question of interpretation."
 }

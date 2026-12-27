@@ -34,7 +34,11 @@
       "quote": "aktom u pisanoj formi ne imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja (član 13 stav 1 tačka a))"
     }
   ],
-  "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3730, conflict). The 'ili' of čl. 37 st. 2 is read as giving the employer the choice: the act names nobody else who chooses, and čl. 68 st. 1 tač. g fines only the employer that did neither. This is weaker than the RS text ('može'); if čl. 37 is only a duty, naming a worker keeps both (control: no_collision_if_two_duties). The form-only reading of čl. 13 is the second control (no_collision_if_form_only). The small employer of čl. 37 st. 3 is an exception to both rules alike. Text: hand consolidation of 20/13 with 7/21, not official.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3730",
+    "theorem": "BihLaw.Findings.Bih3730.conflict"
+  }
 }

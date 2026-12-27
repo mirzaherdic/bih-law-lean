@@ -198534,7 +198534,7 @@
     "title": "RS strike in an activity of general interest: the parties must bring the dispute to the Agency within five days (Zakon o mirnom rješavanju radnih sporova čl. 32, 33 st. 1) vs they may bring it to a conciliation body once the strike has lasted eight days (Zakon o štrajku čl. 7 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198567,7 +198567,8 @@
     ],
     "explanation": "Who: the union and the employer in a collective dispute in an activity of general interest. Witness: hospital workers strike over the renewal of the collective agreement and the strike has lasted nine days; nobody has gone to the Agency. The disputes law obliges both parties to propose conciliation within five days of the dispute arising. The strike law leaves it to them ('mogu') whether to call in representatives or go to conciliation. Priority: same order and rank. The strike law's čl. 7 is later (23/20 against 91/16), and 23/20 also deleted its čl. 14. But neither rule is narrower: čl. 32 covers disputes with no strike, čl. 7 covers strikes in every activity, so lex specialis does not help and lex posterior would favour the strike law. Doubts: (1) 'mogu' may only open the way and not give leave to stay out of conciliation where another law orders it; (2) čl. 7 st. 2 itself sends to the disputes law ('u skladu sa zakonom …'), which may bring čl. 32 in; (3) the five days usually pass before the strike begins; (4) if the later law prevails the pair is settled. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict on either reading, proved in Lean (MH-2471): BihLaw.Findings.Bih3727.not_genuine and settled_if_literal. Čl. 7 st. 2 of the strike law gives its power 'u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova', so the duty of čl. 32 stays where that law sets it (activities of general interest) and nothing collides. This is an inference from the reference; 23/20 also deleted the strike law's own five-day duty to conciliate (čl. 14 of 111/08), after the disputes law had laid one down. Read literally the two rules collide (collide_if_literal), but čl. 32 is not narrower, since it covers disputes without a strike, and čl. 7 st. 2 is later (23/20 against 91/16), so the strike law prevails."
   },
   {
     "id": "BIH-3728",
@@ -198605,9 +198606,13 @@
         "quote": "ne pristupi postupku mirenja u roku utvrđenim ovim zakonom, odnosno postupku posredovanja (član 7. stav 1.)"
       }
     ],
-    "explanation": "Who: the employer (fine 1.000 to 5.000 KM) and the union that organises the strike (500 to 3.000 KM). Witness: after the decision to strike is delivered the employer negotiates in good faith, no agreement is reached, and it does not go to a conciliation body. Čl. 7 st. 1 obliges the parties to try to settle and says they 'may' bring the dispute before a conciliation body that they set up by agreement. Čl. 23 and 24 punish failing to enter conciliation, and cite čl. 7 st. 1. After 23/20 the law sets no time limit for conciliation. Priority: one act; both texts are in their 23/20 wording, neither is narrower in its words. Doubts: (1) the penal items cite čl. 7 st. 1 and may punish only what it orders, the failure to try to settle; read so nothing collides; (2) a court may hold that a fine whose time limit does not exist cannot be imposed. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+    "explanation": "Who: the employer (fine 1.000 to 5.000 KM) and the union that organises the strike (500 to 3.000 KM). Witness: after the decision to strike is delivered the employer negotiates in good faith, no agreement is reached, and it does not go to a conciliation body. Čl. 7 st. 1 obliges the parties to try to settle and says they 'may' bring the dispute before a conciliation body that they set up by agreement. Čl. 23 and 24 punish failing to enter conciliation, and cite čl. 7 st. 1. After 23/20 the law sets no time limit for conciliation. Priority: one act; both texts are in their 23/20 wording, neither is narrower in its words. Doubts: (1) the penal items cite čl. 7 st. 1 and may punish only what it orders, the failure to try to settle; read so nothing collides; (2) a court may hold that a fine whose time limit does not exist cannot be imposed. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3728, conflict; the union: conflict_union). The items state the offence themselves, 'ne pristupi postupku mirenja', and a fine for an omission is read as a duty to do the thing, as in BIH-0060. In 111/08 they also cited čl. 14 st. 1 and 2, with a five-day duty to conciliate in activities of general interest; 23/20 deleted that article and its citation and left čl. 7 st. 1 alone, which leaves the step to the parties. The time limit is read as the period čl. 7 st. 1 names, from the delivery of the decision to the end of the strike. Doubt (1) is not taken, since the item does not speak of trying to settle (control: no_collision_if_only_cited_duty). Doubt (2) would make the item dead (control: no_collision_if_no_time_limit). Both stay for the cross-check. Text: hand consolidation of 111/08 with 23/20, not official.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3728",
+      "theorem": "BihLaw.Findings.Bih3728.conflict"
+    }
   },
   {
     "id": "BIH-3729",
@@ -198645,9 +198650,13 @@
         "quote": "aktom ne odredi lice za zaštitu i zdravlje na radu (član 15. stav 1. tačka a)"
       }
     ],
-    "explanation": "Who: every employer. Witness: a firm contracts all its safety work to a licensed organisation and appoints no worker of its own. Čl. 37 st. 2 allows that choice; čl. 15 st. 1 tač. a orders every employer to appoint a worker, and čl. 64 st. 1 tač. d fines the one that does not, 2.500 to 15.000 KM. Priority: one act and one time; both rules speak to every employer about the same work, so neither is special or later. Doubts: (1) systematic reading: čl. 15 may state only how a worker is appointed when the employer chooses to use its own; čl. 37 st. 4 and 5 regulate the choice in detail; (2) the fine speaks of 'lice', which may include a person of the organisation. The same pair in Brčko is a separate finding. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+    "explanation": "Who: every employer. Witness: a firm contracts all its safety work to a licensed organisation and appoints no worker of its own. Čl. 37 st. 2 allows that choice; čl. 15 st. 1 tač. a orders every employer to appoint a worker, and čl. 64 st. 1 tač. d fines the one that does not, 2.500 to 15.000 KM. Priority: one act and one time; both rules speak to every employer about the same work, so neither is special or later. Doubts: (1) systematic reading: čl. 15 may state only how a worker is appointed when the employer chooses to use its own; čl. 37 st. 4 and 5 regulate the choice in detail; (2) the fine speaks of 'lice', which may include a person of the organisation. The same pair in Brčko is a separate finding. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3729, conflict). Doubt (1) is not taken: no words of čl. 15 or čl. 64 limit the duty to an employer that uses its own workers; čl. 37 st. 4, 5, 39 and 40 do suggest it, so it stays the main doubt (control: no_collision_if_form_only). Doubt (2) is answered by čl. 40 st. 3, which sets 'lice za zaštitu i zdravlje na radu' beside 'ovlašćena organizacija'. Text: hand consolidation of 1/08 with 13/10, not official.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3729",
+      "theorem": "BihLaw.Findings.Bih3729.conflict"
+    }
   },
   {
     "id": "BIH-3730",
@@ -198685,16 +198694,20 @@
         "quote": "aktom u pisanoj formi ne imenuje radnika za obavljanje poslova za sigurnost i zaštitu zdravlja (član 13 stav 1 tačka a))"
       }
     ],
-    "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+    "explanation": "Who: every employer in the District. Witness: a firm with 60 workers engages an authorised organisation and names no worker. It has done what čl. 37 st. 2 asks, which leaves it the choice; under čl. 13 st. 1 tač. a it has failed a duty, fined with 1.000 to 7.000 KM (čl. 67 st. 1 tač. d). Priority: one act, both rules for every employer, neither special nor later. Čl. 37 st. 3 (an employer with up to twenty workers in listed activities may do the work itself) is narrower than both and is not part of the pair. Doubts: (1) čl. 37 st. 2 is worded as a duty with two ways to comply; an employer that names a worker follows both rules, so the conflict exists only if the 'ili' gives a right to choose; (2) čl. 13 may state only the form of the appointment when a worker is chosen. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3730, conflict). The 'ili' of čl. 37 st. 2 is read as giving the employer the choice: the act names nobody else who chooses, and čl. 68 st. 1 tač. g fines only the employer that did neither. This is weaker than the RS text ('može'); if čl. 37 is only a duty, naming a worker keeps both (control: no_collision_if_two_duties). The form-only reading of čl. 13 is the second control (no_collision_if_form_only). The small employer of čl. 37 st. 3 is an exception to both rules alike. Text: hand consolidation of 20/13 with 7/21, not official.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3730",
+      "theorem": "BihLaw.Findings.Bih3730.conflict"
+    }
   },
   {
     "id": "BIH-3731",
     "title": "Brčko employer with neither a worker nor an organisation for safety at work: fine of 1.000 to 7.000 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 67 st. 1 tač. d) vs 500 to 5.000 KM (čl. 68 st. 1 tač. g)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198718,14 +198731,15 @@
     ],
     "explanation": "Who: the employer and the court or inspector that sets the fine. Witness: an employer names no worker and engages no organisation. That one omission falls under both items. A fine of 700 KM is allowed by čl. 68 and too low under čl. 67; one of 6.000 KM is allowed by čl. 67 and too high under čl. 68. The responsible person: 300 to 1.500 KM against 200 to 900 KM (st. 2 of each). Priority: one act and one time. Čl. 68 tač. g is narrower on its words (both omissions), so lex specialis may point to the lower range. Doubts: (1) if čl. 68 is the special rule, the pair is settled; (2) if the two items punish different duties (čl. 13 and čl. 37) they are two misdemeanours, for which čl. 14 of the misdemeanour law (sticaj) sets a fine for each, and both ranges are used side by side. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2471): BihLaw.Findings.Bih3731.settled. The items collide (collide), but čl. 68 st. 1 tač. g needs two omissions, no worker and no organisation, while čl. 67 st. 1 tač. d covers every employer that named no worker in writing. Item g is strictly narrower in the same act, so 500 to 5.000 KM applies. That the graver omission has the lower fine is a matter of policy. If the items are two misdemeanours, each has its own fine (no_collision_if_two); if item d punishes only the missing written form, nothing overlaps (no_collision_if_form_only)."
   },
   {
     "id": "BIH-3732",
     "title": "Brčko injury at work: data on it may go to others only with the worker's written consent (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 42 st. 3) vs the employer must report it to the inspection and the police and send the form to the health institution and the family doctor (čl. 21 st. 1, 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198767,7 +198781,8 @@
     ],
     "explanation": "Who: the employer. Witness: a worker is badly hurt and unconscious, or refuses consent. Within 24 hours the employer must report the injury to the labour inspection and the police and must send the form to the health institution and the family doctor. Čl. 42 st. 2 names only the pension and disability insurance funds; st. 3 allows the data to reach anyone else 'only' with the worker's written consent, and makes no exception for čl. 21. Priority: one act. Čl. 21 is narrower in recipients and čl. 42 st. 3 in consent being absent, so the scopes cross. Doubts: (1) čl. 21 may be read as a special duty that čl. 42 does not touch; (2) 'druga lica' may mean outsiders, not the authorities the law itself names; (3) čl. 42 deals mainly with data from medical examinations, and st. 2 may mean the funds' data only. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2471): BihLaw.Findings.Bih3732.settled_report and settled_form. Čl. 42 st. 3 limits the passing on of injury data by whoever holds them, for every injury and illness; consent is part of what it asks. Čl. 21 st. 1 and 2 order one holder, the employer, to send named data to named bodies in listed cases, and are strictly narrower. This is an inference from the wording; čl. 21 st. 1 also covers fatal injuries, where no worker can consent, and čl. 67 st. 1 tač. p fines a missing report with no word on consent. If missing consent were a condition of the ban, the scopes would cross and the conflict be genuine (genuine_if_consent_is_condition)."
   },
   {
     "id": "BIH-3733",
@@ -198796,16 +198811,20 @@
         "quote": "tokom obavljanja dužnosti ne može rasporediti na drugo radno mjesto ili drugom poslodavcu, otkazati mu ugovor o radu, smanjiti mu platu ili ga na drugi način dovesti u nepovoljniji položaj, ukoliko je povjerenik postupao u skladu sa svojim ovlašćenjima"
       }
     ],
-    "explanation": "Who: the employer of an elected workers' representative for safety (povjerenik) who works on a post of increased risk. Witness: the periodic examination finds that the representative no longer meets the special health conditions; they have acted within their powers throughout. Čl. 43 st. 3 obliges the employer to transfer them (fine 2.500 to 15.000 KM, čl. 64 st. 1 tač. u); čl. 47 st. 1 says the employer may not assign them to another post during the office. The law does not make consent of the representative or of the union an exception. Priority: one act, and the scopes cross (all unfit workers; all representatives), so neither is special or later. Doubts: (1) the ban ends '… ili ga na drugi način dovesti u nepovoljniji položaj': it may forbid only a transfer that is a disadvantage or a reprisal, and one ordered for health is neither; (2) the protection of life may be held to prevail. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+    "explanation": "Who: the employer of an elected workers' representative for safety (povjerenik) who works on a post of increased risk. Witness: the periodic examination finds that the representative no longer meets the special health conditions; they have acted within their powers throughout. Čl. 43 st. 3 obliges the employer to transfer them (fine 2.500 to 15.000 KM, čl. 64 st. 1 tač. u); čl. 47 st. 1 says the employer may not assign them to another post during the office. The law does not make consent of the representative or of the union an exception. Priority: one act, and the scopes cross (all unfit workers; all representatives), so neither is special or later. Doubts: (1) the ban ends '… ili ga na drugi način dovesti u nepovoljniji položaj': it may forbid only a transfer that is a disadvantage or a reprisal, and one ordered for health is neither; (2) the protection of life may be held to prevail. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3733, conflict). The ban names the transfer and makes one condition, that the representative acted within their powers. The witness also meets the reading that only a transfer for the worse is forbidden: the only post that suits the representative's health is a worse one (conflict_if_only_detriment); with an equal or better post nothing collides on that reading. If čl. 47 forbids only a reprisal for the office, nothing collides (no_collision_if_reprisal); that is the main doubt for the cross-check. Text: hand consolidation of 1/08 with 13/10, not official.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3733",
+      "theorem": "BihLaw.Findings.Bih3733.conflict"
+    }
   },
   {
     "id": "BIH-3734",
     "title": "RS worker who fails the special health conditions of a post of increased risk: no ground for dismissal (Zakon o zaštiti na radu čl. 43 st. 4) vs dismissal for lacking the abilities needed for the job (Zakon o radu čl. 179 st. 1 tač. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198838,14 +198857,15 @@
     ],
     "explanation": "Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds that a crane operator no longer meets the special health conditions, a written warning and a period for improvement have passed, and the employer has no other suitable job. The labour law then allows dismissal for lack of the abilities needed; the safety law says this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (1/08), the labour rule general and later (1/16), so the two principles point opposite ways. Doubts: (1) 'sposobnosti' in čl. 179 may mean skill, not health, and the warning of čl. 181 fits skill better; then nothing collides; (2) reduced working capacity established by the competent body has its own rule, čl. 117 st. 3, which also ends in dismissal, but that is another finding of fact; (3) if the safety rule is only one of several crossing scopes, the later law prevails. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2471): BihLaw.Findings.Bih3734.not_genuine. Čl. 1 st. 1 of the labour law governs employment 'ako posebnim zakonima nije drugačije određeno'. The safety law is such a law and its čl. 43 st. 4 is strictly narrower, so the ban on dismissal stands as an exception of čl. 179. That the clause makes room for this older rule is an inference, as for čl. 344 st. 1 of the RS law on real rights (BIH-3619, 3620). Without the clause the conflict would be genuine (genuine_without_clause). If 'sposobnosti' means skill and not health, as the warning and time to improve of čl. 181 suggest, nothing collides either (no_collision_if_not_health)."
   },
   {
     "id": "BIH-3735",
     "title": "Brčko worker who fails the health conditions of a post of increased risk: no ground for dismissal (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 43 st. 4) vs dismissal of a worker unable to perform the duties of employment (Zakon o radu čl. 112 st. 1 tač. b)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198878,14 +198898,15 @@
     ],
     "explanation": "Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds a welder unfit for the post; the employer has told them fifteen days ahead and cannot reasonably be expected to give other work or retraining. Under the labour law it may dismiss, since the worker cannot perform the duties of the employment. The safety law says that this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (20/13), the labour rule general and later (34/19), so the two principles point opposite ways. Doubts: (1) the reason may be described as the lack of other work, not the unfitness; (2) the inability of čl. 112 may be read as subject to the ban; (3) čl. 87 st. 3 has its own dismissal for changed working capacity established by the medical assessment body, another fact. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict, proved in Lean (MH-2471): BihLaw.Findings.Bih3735.not_genuine. Čl. 1 of the District's labour law governs employment 'ako posebnim zakonom nije drugačije određeno'. The safety law is such a law and its čl. 43 st. 4 is strictly narrower, so the ban on dismissal stands as an exception of čl. 112 st. 1 tač. b. That the clause makes room for this older rule is an inference, and here the result rests on it, since 'nije u mogućnosti' covers ill health more easily than the RS wording. Without the clause the conflict would be genuine (genuine_without_clause)."
   },
   {
     "id": "BIH-3736",
     "title": "Brčko legal person that prevents its workers from striking: fine of 500 to 5.000 KM (Zakon o štrajku čl. 14 st. 1 tač. a) vs 1.000 to 3.000 KM (Zakon o radu čl. 173 st. 1 tač. ssss)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -198927,7 +198948,8 @@
     ],
     "explanation": "Who: the employer and the court that sets the fine. Witness: a company locks its workers in to stop them joining a lawful strike. A fine of 700 KM, or of 4.000 KM, is within the strike law's range and outside the labour law's. For the responsible person the ranges share only 500 KM (100 to 500 against 500 to 1.000); for an entrepreneur 200 to 1.000 KM (strike law čl. 14 st. 3) against 1.000 to 1.500 KM (labour law čl. 173 st. 5). The labour law also has a range for a repeated misdemeanour (st. 2, 4, 6), the strike law none. Priority: same order and rank; the strike law is of 3/06, the labour law of 34/19. Doubts: (1) if both items have the same scope the later labour law settles the pair; only if the labour item is wider (it speaks of the right to strike as a whole) is the strike item an earlier special rule against a later general one; (2) the labour item cites čl. 163, which forbids putting strikers at a disadvantage and forcing workers to strike, so it may not cover preventing; (3) two misdemeanours with a fine for each (sticaj, misdemeanour law čl. 14) are possible. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "No genuine conflict on any reading the texts support, proved in Lean (MH-2471): BihLaw.Findings.Bih3736. If the labour item is wider, the strike law is the special law that čl. 1 of the labour law makes room for ('ako posebnim zakonom nije drugačije određeno'; čl. 162 st. 2 also refers to the rules on strikes) and 500 to 5.000 KM applies (not_genuine). If both items have the same cases, the later labour law prevails and 1.000 to 3.000 KM applies (settled_if_same_cases). If they punish breaches of two rules (čl. 2 of the strike law, čl. 163 of the labour law), each misdemeanour has its fine (no_collision_if_two). That čl. 1 also reaches the penal articles is an inference; without it and with the wide item the conflict would be genuine (genuine_if_clause_leaves_out_fines). Which range applies stays a question of interpretation."
   },
   {
     "id": "BIH-3737",
@@ -198965,16 +198987,20 @@
         "quote": "Za prekršaj propisan zakonom novčana kazna ne može se propisati za fizičko lice u iznosu većem od 10.000 KM"
       }
     ],
-    "explanation": "Who: a natural person who employs someone without being an entrepreneur, and the court. Witness: a person employs household help (labour law čl. 46), does not report a fatal injury (čl. 64 st. 1 tač. f) and is fined 12.000 KM. The safety law makes every natural person with a worker an employer and sets one range for all employers; the misdemeanour law allows no fine over 10.000 KM for a natural person. For an entrepreneur the limit is 20.000 KM and nothing collides. Priority: same order and rank; the safety law is special and earlier (1/08), the misdemeanour law general and later (63/14), so the principles point opposite ways. Doubts: (1) čl. 43 st. 3 and čl. 4 st. 2 speak to whoever prescribes fines ('ne može se propisati'), not to the court that applies an existing one; (2) čl. 43 could be read as cutting the range for natural persons down to 10.000 KM, which leaves the fines up to that amount in common. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
+    "explanation": "Who: a natural person who employs someone without being an entrepreneur, and the court. Witness: a person employs household help (labour law čl. 46), does not report a fatal injury (čl. 64 st. 1 tač. f) and is fined 12.000 KM. The safety law makes every natural person with a worker an employer and sets one range for all employers; the misdemeanour law allows no fine over 10.000 KM for a natural person. For an entrepreneur the limit is 20.000 KM and nothing collides. Priority: same order and rank; the safety law is special and earlier (1/08), the misdemeanour law general and later (63/14), so the principles point opposite ways. Doubts: (1) čl. 43 st. 3 and čl. 4 st. 2 speak to whoever prescribes fines ('ne može se propisati'), not to the court that applies an existing one; (2) čl. 43 could be read as cutting the range for natural persons down to 10.000 KM, which leaves the fines up to that amount in common. Record: documentation/leads/mh-2356-strike-safety-disputes.md. Formalized in MH-2471 (BihLaw.Findings.Bih3737, conflict). The limit is read as reaching the court, as in BIH-2396 to 2400: čl. 46 st. 1 tač. 1, čl. 48 st. 2 tač. 2 and čl. 49 st. 6 of the misdemeanour law take the limits of the kind of penalty as bounds of the fine imposed. This is an inference; the law has no clause on contrary laws or on aligning them, and čl. 4 st. 2 and čl. 45 st. 1 speak against it. On the other reading nothing collides (no_conflict_if_legislator_only). Fines up to 10.000 KM keep both laws; tax, customs and financial misdemeanours (čl. 43 st. 5) are an exception. Dates: 1/08 in force 12 January 2008 (13/10 only renumbered the article); 63/14 in force 26 July 2014, čl. 43 never amended. Text: hand consolidations, not official.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3737",
+      "theorem": "BihLaw.Findings.Bih3737.conflict"
+    }
   },
   {
     "id": "BIH-3738",
     "title": "Brčko legal person as employer: fine for a safety breach from 300 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 69 st. 1) vs no fine under 500 KM for a legal person (Zakon o prekršajima čl. 12 st. 4)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -199007,7 +199033,8 @@
     ],
     "explanation": "Who: a company that breaks one of the duties of čl. 69 st. 1, and the court. Witness: a company does not mark danger spots (tač. e) and is fined 400 KM. That is within the safety law's range, which is one for all employers; the misdemeanour law says no fine under 500 KM may be prescribed for a legal person, and even a mitigated one may not go below that (st. 3). Priority: same order and rank; the safety rule is special (20/13). The limit was in the first text of the misdemeanour law too (24/07 čl. 12 st. 3, 500 KM for a legal person); 6/22 replaced the paragraphs and printed it again as st. 4. Doubts: (1) if the 500 KM keep their date of 2007, the safety law is both special and later and settles the pair; only if 6/22 enacted the limit anew is it a later general rule against an earlier special one; (2) 'ne može se propisati' speaks to the legislator, not to the court; (3) every fine from 500 to 3.000 KM follows both laws. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
     "found_in": "MH-2356",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "rejected_reason": "Settled for the safety law, which is both special and later, proved in Lean (MH-2471): BihLaw.Findings.Bih3738.settled. The limit of 500 KM for a legal person dates from 2007 (24/07 čl. 12 st. 3; 29/16 only renumbered it). 6/22 čl. 1 replaced the paragraph, but changed only the figure for a natural person (20 to 30 KM) and added the entrepreneur; an amendment that leaves an amount alone does not date it anew. That this also holds for a paragraph printed again in full is an inference; if 6/22 enacted the limit anew, the conflict would be genuine (genuine_if_enacted_anew)."
   },
   {
     "id": "BIH-3739",

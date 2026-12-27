@@ -104,6 +104,8 @@ RS Zakon o stvarnim pravima (124/08) against čl. 966 to 996 of the Zakon o obli
 
 - **Čl. 344 st. 1 ('ako posebnim zakonom nije drukčije određeno')**: an older rule that is strictly narrower is the special law it makes room for; one that is not gives way to the later law. So a pair does not become
   genuine through *specialis* against *posterior*. An inference: write the clause as an `Exception` and prove the reading without it as a control.
+- **The same clause in the labour laws** (RS Zakon o radu čl. 1 st. 1, Brčko čl. 1: 'ako posebnim zakonom nije drugačije određeno'; MH-2471): an older, strictly narrower rule of the safety or strike law is an `Exception` of
+  the labour law's general rule (BIH-3734, 3735, 3736, rejected), with the reading without the clause as a control. Look for such a clause in čl. 1 before filing an older special law against a labour law.
 - **Compare all the older rule covers**: čl. 996 extends the rules on pledged things to claims and other rights; čl. 153 st. 1 also covers a pledge given by law.
 
 ## A ban and a permission for one of its cases, in one article

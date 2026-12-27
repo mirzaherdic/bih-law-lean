@@ -3,7 +3,7 @@
   "title": "Brčko injury at work: data on it may go to others only with the worker's written consent (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 42 st. 3) vs the employer must report it to the inspection and the police and send the form to the health institution and the family doctor (čl. 21 st. 1, 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the employer. Witness: a worker is badly hurt and unconscious, or refuses consent. Within 24 hours the employer must report the injury to the labour inspection and the police and must send the form to the health institution and the family doctor. Čl. 42 st. 2 names only the pension and disability insurance funds; st. 3 allows the data to reach anyone else 'only' with the worker's written consent, and makes no exception for čl. 21. Priority: one act. Čl. 21 is narrower in recipients and čl. 42 st. 3 in consent being absent, so the scopes cross. Doubts: (1) čl. 21 may be read as a special duty that čl. 42 does not touch; (2) 'druga lica' may mean outsiders, not the authorities the law itself names; (3) čl. 42 deals mainly with data from medical examinations, and st. 2 may mean the funds' data only. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2471): BihLaw.Findings.Bih3732.settled_report and settled_form. Čl. 42 st. 3 limits the passing on of injury data by whoever holds them, for every injury and illness; consent is part of what it asks. Čl. 21 st. 1 and 2 order one holder, the employer, to send named data to named bodies in listed cases, and are strictly narrower. This is an inference from the wording; čl. 21 st. 1 also covers fatal injuries, where no worker can consent, and čl. 67 st. 1 tač. p fines a missing report with no word on consent. If missing consent were a condition of the ban, the scopes would cross and the conflict be genuine (genuine_if_consent_is_condition)."
 }

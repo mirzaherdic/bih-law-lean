@@ -3,7 +3,7 @@
   "title": "Brčko worker who fails the health conditions of a post of increased risk: no ground for dismissal (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 43 st. 4) vs dismissal of a worker unable to perform the duties of employment (Zakon o radu čl. 112 st. 1 tač. b)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the employer and the worker on a post of increased risk. Witness: a periodic examination finds a welder unfit for the post; the employer has told them fifteen days ahead and cannot reasonably be expected to give other work or retraining. Under the labour law it may dismiss, since the worker cannot perform the duties of the employment. The safety law says that this unfitness may not be a reason for dismissal. Priority: same order and rank; the safety rule is special and earlier (20/13), the labour rule general and later (34/19), so the two principles point opposite ways. Doubts: (1) the reason may be described as the lack of other work, not the unfitness; (2) the inability of čl. 112 may be read as subject to the ban; (3) čl. 87 st. 3 has its own dismissal for changed working capacity established by the medical assessment body, another fact. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict, proved in Lean (MH-2471): BihLaw.Findings.Bih3735.not_genuine. Čl. 1 of the District's labour law governs employment 'ako posebnim zakonom nije drugačije određeno'. The safety law is such a law and its čl. 43 st. 4 is strictly narrower, so the ban on dismissal stands as an exception of čl. 112 st. 1 tač. b. That the clause makes room for this older rule is an inference, and here the result rests on it, since 'nije u mogućnosti' covers ill health more easily than the RS wording. Without the clause the conflict would be genuine (genuine_without_clause)."
 }

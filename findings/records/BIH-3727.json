@@ -3,7 +3,7 @@
   "title": "RS strike in an activity of general interest: the parties must bring the dispute to the Agency within five days (Zakon o mirnom rješavanju radnih sporova čl. 32, 33 st. 1) vs they may bring it to a conciliation body once the strike has lasted eight days (Zakon o štrajku čl. 7 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the union and the employer in a collective dispute in an activity of general interest. Witness: hospital workers strike over the renewal of the collective agreement and the strike has lasted nine days; nobody has gone to the Agency. The disputes law obliges both parties to propose conciliation within five days of the dispute arising. The strike law leaves it to them ('mogu') whether to call in representatives or go to conciliation. Priority: same order and rank. The strike law's čl. 7 is later (23/20 against 91/16), and 23/20 also deleted its čl. 14. But neither rule is narrower: čl. 32 covers disputes with no strike, čl. 7 covers strikes in every activity, so lex specialis does not help and lex posterior would favour the strike law. Doubts: (1) 'mogu' may only open the way and not give leave to stay out of conciliation where another law orders it; (2) čl. 7 st. 2 itself sends to the disputes law ('u skladu sa zakonom …'), which may bring čl. 32 in; (3) the five days usually pass before the strike begins; (4) if the later law prevails the pair is settled. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "No genuine conflict on either reading, proved in Lean (MH-2471): BihLaw.Findings.Bih3727.not_genuine and settled_if_literal. Čl. 7 st. 2 of the strike law gives its power 'u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova', so the duty of čl. 32 stays where that law sets it (activities of general interest) and nothing collides. This is an inference from the reference; 23/20 also deleted the strike law's own five-day duty to conciliate (čl. 14 of 111/08), after the disputes law had laid one down. Read literally the two rules collide (collide_if_literal), but čl. 32 is not narrower, since it covers disputes without a strike, and čl. 7 st. 2 is later (23/20 against 91/16), so the strike law prevails."
 }

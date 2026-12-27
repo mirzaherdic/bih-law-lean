@@ -3,7 +3,7 @@
   "title": "Brčko employer with neither a worker nor an organisation for safety at work: fine of 1.000 to 7.000 KM (Zakon o sigurnosti i zaštiti zdravlja radnika na radu čl. 67 st. 1 tač. d) vs 500 to 5.000 KM (čl. 68 st. 1 tač. g)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the employer and the court or inspector that sets the fine. Witness: an employer names no worker and engages no organisation. That one omission falls under both items. A fine of 700 KM is allowed by čl. 68 and too low under čl. 67; one of 6.000 KM is allowed by čl. 67 and too high under čl. 68. The responsible person: 300 to 1.500 KM against 200 to 900 KM (st. 2 of each). Priority: one act and one time. Čl. 68 tač. g is narrower on its words (both omissions), so lex specialis may point to the lower range. Doubts: (1) if čl. 68 is the special rule, the pair is settled; (2) if the two items punish different duties (čl. 13 and čl. 37) they are two misdemeanours, for which čl. 14 of the misdemeanour law (sticaj) sets a fine for each, and both ranges are used side by side. Record: documentation/leads/mh-2356-strike-safety-disputes.md.",
   "found_in": "MH-2356",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2471): BihLaw.Findings.Bih3731.settled. The items collide (collide), but čl. 68 st. 1 tač. g needs two omissions, no worker and no organisation, while čl. 67 st. 1 tač. d covers every employer that named no worker in writing. Item g is strictly narrower in the same act, so 500 to 5.000 KM applies. That the graver omission has the lower fine is a matter of policy. If the items are two misdemeanours, each has its own fine (no_collision_if_two); if item d punishes only the missing written form, nothing overlaps (no_collision_if_form_only)."
 }
