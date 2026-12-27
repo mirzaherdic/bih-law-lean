@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2454 · BIH-3583 to 3586 proved once (state Krivični zakon: means for terrorism; bars on convicted persons in the laws on concessions and the Central Bank and the rulebook on diplomatic passports)
 - 2026-12-27 · MH-2448 · Brčko company law against the bankruptcy and liquidation laws of 2019: BIH-3696, 3697, 3698 rejected, settled for the later laws (Lean, with the readings not taken as controls)
 - 2026-12-27 · MH-2457 · Non-contentious procedure (FBiH, Brčko): BIH-3682, 3683, 3684 proved once; BIH-3685, 3686 rejected (the laws on mental disorders set their own time)
 - 2026-12-27 · MH-2443 · RS pledge of movables, law on obligations against law on real rights: BIH-3619 (expert's price) and BIH-3620 (sub-pledge without leave) rejected with Lean proofs; rule on čl. 344 st. 1 added to docs/method/conflicts.md

@@ -35,10 +35,10 @@ the state's rule on several offences (FBiH čl. 54 st. 1). Provisions of one act
 | BIH-3580 | čl. 246q st. 1 / 246s, 246t: flight in combat | |
 | BIH-3581 | čl. 217 / 218: the go-between in bribery | BIH-2258 |
 | BIH-3582 | čl. 219b st. 5 / 220 st. 3: duty broken for a bribe over 50,000 KM | BIH-2260 |
-| BIH-3583 | čl. 201 st. 4 / 202 st. 1: means supplied for a terrorist act | |
-| BIH-3584 | Zakon o koncesijama čl. 8 st. 2 / KZ čl. 113, 115, 117: a bar without limit | BIH-2217 |
-| BIH-3585 | Zakon o Centralnoj banci čl. 11 st. 1 tač. c / KZ čl. 113 st. 2: removal after a suspended sentence | |
-| BIH-3586 | Pravilnik o izdavanju diplomatskih pasoša čl. 4 st. 2 / KZ čl. 113, 115, 117 | |
+| BIH-3583 | čl. 201 st. 4 / 202 st. 1: means supplied for a terrorist act (proved once, MH-2454, with a van: supplying explosives is itself a terrorist act, čl. 201 st. 5 tač. f; rests on comparing the two rules whole) | |
+| BIH-3584 | Zakon o koncesijama čl. 8 st. 2 / KZ čl. 113, 115, 117: a bar without limit (proved once, MH-2454) | BIH-2217 |
+| BIH-3585 | Zakon o Centralnoj banci čl. 11 st. 1 tač. c / KZ čl. 113 st. 2: removal after a suspended sentence (proved once, MH-2454) | |
+| BIH-3586 | Pravilnik o izdavanju diplomatskih pasoša čl. 4 st. 2 / KZ čl. 113, 115, 117 (proved once, MH-2454) | |
 | BIH-3587 | state čl. 201 / FBiH čl. 201: terrorism | |
 | BIH-3588 | state čl. 201 / RS čl. 299: terrorism | |
 | BIH-3589 | state čl. 186 / RS čl. 145, 146: trafficking of a foreign citizen | |
