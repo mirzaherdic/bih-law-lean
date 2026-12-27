@@ -42,6 +42,9 @@ structure Act where
   excludedByLaw : Bool
   /-- Item 3, for the Assembly only: 'u stvarima o kojima neposredno na osnovu statutarnih ovlaštenja odlučuje Skupština Distrikta'. -/
   statutoryPowers : Bool
+  /-- ZUS čl. 9 st. 2: 'U stvarima iz tačke 2 stava 1 ovog člana, može se voditi upravni spor kad je nadležni organ pri donošenju upravnog akta prekoračio granice svoje nadležnosti.' (Added in
+  the cross-check, MH-2572.) -/
+  beyondCompetence : Bool
   deriving Repr, DecidableEq
 
 /-- ZUS čl. 4 as a closed list: only the departments and the legal persons of čl. 1. -/
@@ -50,9 +53,10 @@ def closed (b : Body) : Prop := b = .department ∨ b = .publicPowers
 /-- ZUS čl. 4 read by function (BIH-3522): whoever rules in an administrative matter in the exercise of public powers. **Adopted.** -/
 def byFunction (_ : Body) : Prop := True
 
-/-- A law excludes the administrative dispute: ZUS čl. 6 with čl. 4 (`covers`) does not reach the body, or čl. 9 st. 1 takes the matter out. -/
+/-- A law excludes the administrative dispute: ZUS čl. 6 with čl. 4 (`covers`) does not reach the body, or čl. 9 st. 1 takes the matter out
+(item 2 only within the limits of the body's competence, st. 2). -/
 def disputeExcluded (covers : Body → Prop) (s : Act) : Prop :=
-  ¬ covers s.body ∨ s.otherCourtProtection = true ∨ s.excludedByLaw = true ∨ (s.body = .assembly ∧ s.statutoryPowers = true)
+  ¬ covers s.body ∨ s.otherCourtProtection = true ∨ (s.excludedByLaw = true ∧ s.beyondCompetence = false) ∨ (s.body = .assembly ∧ s.statutoryPowers = true)
 
 /-- The three bodies of st. 3. -/
 def topBody (b : Body) : Prop := b = .assembly ∨ b = .government ∨ b = .mayor
@@ -91,15 +95,15 @@ theorem unsettled (p : Norm Act Bool) (hs : p.scope = disputeExcluded byFunction
     ¬ Settled p noAppealTopBodies ∧ ¬ Settled noAppealTopBodies p := by
   refine unsettled_within_act_of_incomparable ha ?_ ?_ hy (fun _ h => h) ho (fun _ h => h)
   · intro ⟨h, _⟩
-    have := h ⟨.department, true, false, false⟩ (by rw [hs]; exact .inr (.inl rfl))
+    have := h ⟨.department, true, false, false, false⟩ (by rw [hs]; exact .inr (.inl rfl))
     rcases this with e | e | e <;> cases e
   · intro ⟨h, _⟩
-    have := h ⟨.mayor, false, false, false⟩ (.inr (.inr rfl))
+    have := h ⟨.mayor, false, false, false, false⟩ (.inr (.inr rfl))
     rw [hs] at this
     rcases this with e | e | e | e
     · exact e trivial
     · cases e
-    · cases e
+    · cases e.1
     · cases e.1
 
 /-- Every first-instance ruling of the three bodies for which a law excludes the dispute is a genuine conflict, whichever item of ZUS čl. 9 st. 1 excludes it. -/
@@ -111,16 +115,21 @@ theorem genuine_at (s : Act) (h₂ : disputeExcluded byFunction s) (h₃ : topBo
 /-- **BIH-0010.** Witness: the Mayor rules at first instance in an administrative matter for which another court protection is secured, so ZUS čl. 9 st. 1 item 1 excludes the
 dispute. St. 2 allows the party an appeal ('protiv svake prvostepene odluke'); st. 3 forbids it because the Mayor ruled. -/
 theorem conflict : GenuineConflict (appealWhereNoDispute byFunction) noAppealTopBodies :=
-  ⟨⟨.mayor, true, false, false⟩, genuine_at _ (.inr (.inl rfl)) (.inr (.inr rfl))⟩
+  ⟨⟨.mayor, true, false, false, false⟩, genuine_at _ (.inr (.inl rfl)) (.inr (.inr rfl))⟩
 
 /-- The same where a law excludes the dispute and gives no other protection (item 2), here for the Government. -/
 theorem conflict_without_other_protection :
-    GenuineConflictAt (appealWhereNoDispute byFunction) noAppealTopBodies ⟨.government, false, true, false⟩ :=
-  genuine_at _ (.inr (.inr (.inl rfl))) (.inr (.inl rfl))
+    GenuineConflictAt (appealWhereNoDispute byFunction) noAppealTopBodies ⟨.government, false, true, false, false⟩ :=
+  genuine_at _ (.inr (.inr (.inl ⟨rfl, rfl⟩))) (.inr (.inl rfl))
+
+/-- The witness of the cross-check (MH-2572): the Assembly rules directly on its powers in the Statute, the one case in which ZUS čl. 9 st. 1 (item 3) itself names a body of st. 3. -/
+theorem conflict_assembly_statutory :
+    GenuineConflictAt (appealWhereNoDispute byFunction) noAppealTopBodies ⟨.assembly, false, false, true, false⟩ :=
+  genuine_at _ (.inr (.inr (.inr ⟨rfl, rfl⟩))) (.inl rfl)
 
 /-- The conflict stays for the Mayor if čl. 210 st. 1 takes the Assembly, which čl. 17 st. 1 names apart from the bodies of public administration, out of st. 2. -/
 theorem conflict_without_assembly : GenuineConflict (appealWithForum byFunction (· = .assembly)) noAppealTopBodies := by
-  refine ⟨⟨.mayor, true, false, false⟩, ⟨⟨.inr (.inl rfl), ?_⟩, Norm.applies_of_no_exceptions rfl (.inr (.inr rfl)), true, rfl, fun h => Bool.noConfusion h⟩,
+  refine ⟨⟨.mayor, true, false, false, false⟩, ⟨⟨.inr (.inl rfl), ?_⟩, Norm.applies_of_no_exceptions rfl (.inr (.inr rfl)), true, rfl, fun h => Bool.noConfusion h⟩,
     unsettled _ rfl rfl (fun _ h => h) (fun _ h => h)⟩
   intro e he
   cases he with
@@ -136,7 +145,7 @@ theorem not_genuine_if_exception (covers : Body → Prop) : ¬ GenuineConflict (
 theorem settled_if_left_out (covers : Body → Prop) (h : ∀ b, topBody b → ¬ covers b) :
     Settled noAppealTopBodies (appealWhereNoDispute covers) :=
   settled_specialis_within_act rfl rfl rfl
-    ⟨fun _ ht => .inl (h _ ht), ⟨.department, true, false, false⟩, .inr (.inl rfl), fun ht => by rcases ht with e | e | e <;> cases e⟩
+    ⟨fun _ ht => .inl (h _ ht), ⟨.department, true, false, false, false⟩, .inr (.inl rfl), fun ht => by rcases ht with e | e | e <;> cases e⟩
     (fun _ h => h) (fun _ h => h) (fun _ h => h)
 
 /-- The closed list, on which BIH-0010 was rejected until MH-2431. -/
