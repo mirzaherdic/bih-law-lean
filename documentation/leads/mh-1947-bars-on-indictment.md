@@ -34,6 +34,9 @@ head of the police in office on the same ground: K10 čl. 46 st. 1 tač. g (with
 - **It names only 'pokrenut … postupak' and no day**: čl. 19 can be read as giving the first day, and then nothing collides (`no_collision_if_zkp_sets_the_day` in `Bih3311CrossCheck.lean`). BIH-3311 stays a
   candidate; tač. c (čl. 98) and d (čl. 141) of the ZDK school laws are taken out of BIH-3300. Weigh this for every other bar in these words.
 
+**Cross-check of the heads of the police (MH-2429)**: BIH-3302 to 3305 certified. Tač. f names the confirmed indictment. Its words 'sukladno zakonima o kaznenom postupku' say how the indictment is confirmed and
+are not read as taking over the moment of čl. 19 (control `no_conflict_if_timing_imported` in each cross-check module).
+
 ## Candidates
 
 | Id | Order | Provision | Who |
