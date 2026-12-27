@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-101 · Misdemeanour bylaws, Tier 1 dependencies only: nothing to extract. MH-99 found no indispensable bylaw and ingested none; checked again against the norms of MH-100 and the findings changed since, with the same result (corpus/sources/fbih--criminal-law-and-registers.md).
 - 2026-12-27 · MH-2581 · Norms of the RS criminal procedure law: 2,044, every paragraph read; leads for MH-96 in corpus/notes/rs.md
 - 2026-12-27 · MH-2574 · Norms of the Brčko Zakon o preduzećima (49/11, 11/20): 1,304 norms on all 437 articles in force, every paragraph and list item linked or reviewed; company-law conventions and leads for MH-83
 - 2026-12-27 · MH-2580 · Certify tax batch 2: BIH-3834, 3836 (impossible duties) and 3839 ('nerezident' defined twice, on every reading) proved once; BIH-3835 (two latest-day limits on one report) and 3838 (special rule on the tax base) rejected with theorems

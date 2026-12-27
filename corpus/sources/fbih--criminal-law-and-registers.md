@@ -117,6 +117,9 @@ Službene novine FBiH 2006–2026 (from 2014 also every act of the Federal Minis
   'tehnički vodi i održava', so the Minister regulated the Agency's own record. Čl. 1 to 5 were read on `https://www.sluzbenilist.ba/page/akt/L5Hz07OxZQ0=` (free); the site stopped answering before the rest was read. Not in `corpus/`: a finding may not cite it before it is ingested.
 - **Seen, not implementing these laws**: FBiH 90/15 (police warning, issued by the Federal Ministry of the Interior; the FBiH misdemeanour law calls for no such act), the Indirect Taxation Authority's instructions on *ne bis in idem* 64/16 and 66/21, FBiH 80/07 (entering data in the register of fines). Texts not read.
 - **Issues whose act list was not conclusive**: FBiH 2012/072, 2018/090, 2019/059, 061, 2022/004, 005; RS 2014/039, 105, 2016/075, 099, 2018/055, 110, 2020/113, 2021/003, 2022/116, 2024/074, 104; for the state 66 issues of 2007 to 2026 (rerun the command to list them).
+- **Norm extraction (MH-101), 2026-12-27: nothing to extract.** The check was repeated in `corpus/`, without a new gazette search: a text search of the four laws for delegations gives the provisions of the table and no other; none of the leads
+  that MH-100 noted (`corpus/notes/brcko.md`, `corpus/notes/rs.md`) turns on a bylaw; of the 50 findings changed since MH-99 that name one of these laws, none says in its explanation that it waits for a misdemeanour bylaw. The four laws have their
+  norms, every paragraph and list item linked (state 245, FBiH 469, RS 986, Brčko 447).
 
 ## FBiH family law (MH-1251)
 
