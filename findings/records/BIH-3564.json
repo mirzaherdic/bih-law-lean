@@ -3,7 +3,7 @@
   "title": "State Krivični zakon čl. 246p: refusing to take or use a weapon (čl. 246b) in wartime: one to ten years (st. 1) vs at least five years or long-term imprisonment (st. 3)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "Sud će učiniocu krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
     }
   ],
-  "explanation": "Who: a soldier who during a state of war refuses to take a weapon as ordered. Čl. 246b has one paragraph and one offence. Čl. 246p st. 1 names 'člana 246 b.' and gives one to ten years; st. 3 names 'člana 246 b. stava (1)' and gives at least five years or long-term imprisonment. The conditions are the same, both from 53/06. Two years are allowed by st. 1 and forbidden by st. 3; twelve the other way round. Doubts: (1) čl. 246b may have had two paragraphs in the draft; as published it has one, so 'stava (1)' can mean only that offence; (2) a court could apply the milder paragraph, a rule the act does not state for two provisions in force together. No question of concurrence: it is one offence of one article. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Formalized in MH-2450 (BihLaw.Findings.Bih3564.conflict). Witness: in a state of war a soldier refuses the rifle they are ordered to take, and the court finds no justified reason ('bez opravdanog razloga' is an open term and a hypothesis of the theorem). Twelve years are within the band of st. 3 and above the ceiling of st. 1, so mitigation (čl. 49, 50) does not touch the result. The two paragraphs have the same conditions, so lex specialis does not order them. Every other offence that čl. 246p lists stands in one of its paragraphs only. If 'stava (1)' were read as a paragraph that does not exist, st. 3 would not reach čl. 246b and nothing would collide (no_collision_if_no_first_paragraph); that reading empties words of the law and is not taken.",
+  "explanation": "Who: a soldier who during a state of war refuses to take a weapon as ordered. Čl. 246b has one paragraph and one offence. Čl. 246p st. 1 names 'člana 246 b.' and gives one to ten years; st. 3 names 'člana 246 b. stava (1)' and gives at least five years or long-term imprisonment. The conditions are the same, both from 53/06. Two years are allowed by st. 1 and forbidden by st. 3; twelve the other way round. Doubts: (1) čl. 246b may have had two paragraphs in the draft; as published it has one, so 'stava (1)' can mean only that offence; (2) a court could apply the milder paragraph, a rule the act does not state for two provisions in force together. No question of concurrence: it is one offence of one article. Text: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 with the amending acts to 47/23 applied; no official consolidated text). Record: documentation/leads/mh-2345-state-criminal-code.md. Formalized in MH-2450 (BihLaw.Findings.Bih3564.conflict). Witness: in a state of war a soldier refuses the rifle they are ordered to take, and the court finds no justified reason ('bez opravdanog razloga' is an open term and a hypothesis of the theorem). Twelve years are within the band of st. 3 and above the ceiling of st. 1, so mitigation (čl. 49, 50) does not touch the result. The two paragraphs have the same conditions, so lex specialis does not order them. Every other offence that čl. 246p lists stands in one of its paragraphs only. If 'stava (1)' were read as a paragraph that does not exist, st. 3 would not reach čl. 246b and nothing would collide (no_collision_if_no_first_paragraph); that reading empties words of the law and is not taken. CROSS-CHECK (MH-2534, BihLaw.Findings.Bih3564CrossCheck.conflict, written before the first module was opened): certified. The second formalization proves the same conflict in the same direction (st. 3 as the court's choice, st. 1 as its limit), on the same conditions, with the same open term and the same priority result (equal conditions, one act). Differences, none of which removes the conflict: (1) the second writes out that the refusal must be intentional (čl. 33) and not excused by a superior's order (čl. 246ww); both conditions belong to the offence and so bind st. 1 and st. 3 alike. (2) It allows long-term imprisonment only for an offender of 21 or more (čl. 42b st. 3), which the first leaves out; the witness sentence is ordinary prison, so nothing depends on it. (3) The witness sentence is fifteen years, not twelve. (4) The first alone names the reading on which 'stava (1)' reaches nobody (no_collision_if_no_first_paragraph). The second takes 'stava (1)' as the only paragraph of čl. 246b without a control; the comparison finds that right, since the other reading empties the words. (5) The second notes that five to ten years honour both ranges (ranges_overlap): the finding is about the choice the court has, not about a case with no lawful sentence.",
   "found_in": "MH-2345",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3564",
-    "theorem": "BihLaw.Findings.Bih3564.conflict"
+    "theorem": "BihLaw.Findings.Bih3564.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3564CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3564CrossCheck.conflict",
+      "issue": "MH-2534"
+    }
   },
   "open_terms": [
     {
