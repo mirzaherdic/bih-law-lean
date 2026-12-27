@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2570 · Cross-check certifies BIH-3470 to 3473 (constitutions of Unsko-sanski and Tuzlanski kanton against the election law and the federal Constitution: bars on indicted candidates, terms extended in war)
 - 2026-12-27 · MH-77 · Tax sweep, stage 3: seven Brčko, RS and FBiH tax laws read whole; 15 candidates (BIH-3829 to 3843: 9 conflicts, 4 impossible duties, a definition defect, a gap); discovery schedules rs-zpd-44 and rs-zpd-27b; next MH-78.
 - 2026-12-27 · MH-88 · Civil procedure bylaws, Tier 1 dependencies only: no norms to extract. MH-86 found no bylaw that qualifies; the FBiH and Brčko laws on non-contentious procedure, checked now, leave nothing to a bylaw; the RS register of wills rulebook already has its 55 norms. Closed
 - 2026-12-27 · MH-2571 · Cross-check: BIH-3466, 3468, 3469, 3474 certified; BIH-3465 proved twice but left a candidate (whether the canton's list follows the federal list of today is open)

@@ -3782,9 +3782,13 @@ import BihLaw.Findings.Bih3468CrossCheck
 import BihLaw.Findings.Bih3469
 import BihLaw.Findings.Bih3469CrossCheck
 import BihLaw.Findings.Bih3470
+import BihLaw.Findings.Bih3470CrossCheck
 import BihLaw.Findings.Bih3471
+import BihLaw.Findings.Bih3471CrossCheck
 import BihLaw.Findings.Bih3472
+import BihLaw.Findings.Bih3472CrossCheck
 import BihLaw.Findings.Bih3473
+import BihLaw.Findings.Bih3473CrossCheck
 import BihLaw.Findings.Bih3474
 import BihLaw.Findings.Bih3474CrossCheck
 import BihLaw.Findings.Bih3475
