@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3856",
+  "title": "Holding people found at a crime scene for up to six hours so that they give statements (Brčko Zakon o krivičnom postupku čl. 220 st. 1) vs the closed list of grounds for depriving a person of liberty (European Convention čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+      "article": "čl. 220 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B34-13%20Zakon%20o%20krivic--nom%20postupku%2C%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Ovlašteno službeno lice ima pravo da lica zatečena na mjestu učinjenja krivičnog djela zadrži radi prikupljanja izjava ako ta lica mogu dati obavještenja važna za krivični postupak i o tome je dužno da obavijesti tužioca. Zadržavanje tih lica na mjestu učinjenja krivičnog djela ne može trajati duže od šest sati."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+      "article": "čl. 219 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B34-13%20Zakon%20o%20krivic--nom%20postupku%2C%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Lice ne mora dati nikakvu izjavu ni odgovarati na pitanja koja mu ovlašteno službeno lice postavlja, osim davanja ličnih podataka"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima i u skladu sa zakonom propisanim postupkom:"
+    }
+  ],
+  "explanation": "Who: police officers at the scene of a crime. Witness: a passer-by who is suspected of nothing and has given their name is kept at the scene for five hours, not free to leave, until statements can be taken. čl. 220 st. 1 gives the officer the right to hold them; the Convention forbids any deprivation of liberty outside its closed list. The same pair of the FBiH law is BIH-3369 (certified). Doubts: (1) whether the holding is a deprivation of liberty or only a restriction of movement (open term); (2) point b of čl. 5 st. 1 allows detention to secure a duty prescribed by law, but čl. 219 st. 2 frees the person from giving any statement, and čl. 220 st. 1 states a right of the officer, not a duty of the person (open term); (3) the officer may hold only suspects or those who refuse their personal data and break neither rule: a permission against a prohibition. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2). Text: the consolidated text 33/13 with the amendments to 16/20 applied in this project; the Convention is an unofficial translation. Found in MH-96 (documentation/screening/mh-96.json).",
+  "found_in": "MH-96",
+  "found_at": "2026-12-27",
+  "open_terms": [
+    {
+      "term": "lišen slobode",
+      "article": "čl. 5 st. 1",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "it depends on the type, duration, effects and manner of the holding; the text gives no measure"
+    },
+    {
+      "term": "obaveze propisane zakonom",
+      "article": "čl. 5 st. 1 tač. b",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "ZKP čl. 220 st. 1 gives the officer a right and names no duty of the person; the Convention does not say whether such a right is enough; the conflict holds only if it is not"
+    }
+  ]
+}

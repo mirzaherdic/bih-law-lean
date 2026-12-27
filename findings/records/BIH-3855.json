@@ -1,0 +1,54 @@
+{
+  "id": "BIH-3855",
+  "title": "Holding people found at a crime scene for up to six hours so that they give statements (RS Zakon o krivičnom postupku čl. 228 st. 1) vs the closed list of grounds for depriving a person of liberty (European Convention čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 228 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "Овлашћено службено лице има право да лица затечена на мјесту извршења кривичног дјела задржи ради прикупљања обавјештења ако та лица могу дати обавјештења важна за кривични поступак и о томе је дужно да обавијести тужиоца. Задржавање тих лица на мјесту извршења кривичног дјела не може трајати дуже од шест часова."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о кривичном поступку Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+      "article": "čl. 227 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+      "quote": "Лице не мора дати никакву изјаву или одговарати на питања која му овлашћено службено лице поставља, осим давања личних података"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Konvencija za zaštitu ljudskih prava i osnovnih sloboda",
+      "gazette": "Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.echr.coe.int/documents/d/echr/Convention_BOS",
+      "quote": "Niko ne smije biti lišen slobode izuzev u niže navedenim slučajevima i u skladu sa zakonom propisanim postupkom:"
+    }
+  ],
+  "explanation": "Who: police officers at the scene of a crime. Witness: a passer-by who is suspected of nothing and has given their name is kept at the scene for five hours, not free to leave, until statements can be taken. čl. 228 st. 1 gives the officer the right to hold them; the Convention forbids any deprivation of liberty outside its closed list. The same pair of the FBiH law is BIH-3369 (certified). Doubts: (1) whether the holding is a deprivation of liberty or only a restriction of movement (open term); (2) point b of čl. 5 st. 1 allows detention to secure a duty prescribed by law, but čl. 227 st. 2 frees the person from giving any statement, and čl. 228 st. 1 states a right of the officer, not a duty of the person (open term); (3) the officer may hold only suspects or those who refuse their personal data and break neither rule: a permission against a prohibition. Priority: the Constitution of BiH applies the Convention directly, above all other law (čl. II st. 2). Text: the code is read as adopted, with the amendments to 15/21 applied in this project; no official consolidated text exists; the Convention is an unofficial translation. Found in MH-96 (documentation/screening/mh-96.json).",
+  "found_in": "MH-96",
+  "found_at": "2026-12-27",
+  "open_terms": [
+    {
+      "term": "lišen slobode",
+      "article": "čl. 5 st. 1",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "it depends on the type, duration, effects and manner of the holding; the text gives no measure"
+    },
+    {
+      "term": "obaveze propisane zakonom",
+      "article": "čl. 5 st. 1 tač. b",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "ZKP čl. 228 st. 1 gives the officer a right and names no duty of the person; the Convention does not say whether such a right is enough; the conflict holds only if it is not"
+    }
+  ]
+}

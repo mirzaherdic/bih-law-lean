@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-96 · Criminal procedure laws of the state, RS and Brčko searched, FBiH law against the HNK and SBK internal affairs laws; 19 candidates (BIH-3848 to 3866)
 - 2026-12-27 · MH-90 · Certify civil procedure, batch 1: BIH-3844 and 3845 (incomplete claim not sent back: withdrawn or rejected, state and Brčko laws) and BIH-3846 (two exclusive venues for a rent suit born of an enforcement, Brčko law) proved once; gap BIH-3847 read again and kept as a candidate
 - 2026-12-27 · MH-2582 · Cross-check: BIH-3834, BIH-3836 (impossible duties) and BIH-3839 ('nerezident' defined twice) certified; on BIH-3839 a further reading of 'odnosno' is recorded that would remove it for companies
 - 2026-12-27 · MH-2573 · FBiH Zakon o privrednim društvima (81/15, 75/21): 1279 norms on all 375 articles, every paragraph and item linked; leads for MH-83 in corpus/notes/fbih--companies.md

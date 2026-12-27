@@ -382660,5 +382660,362 @@
         ]
       }
     }
+  },
+  "bd-zkp-137": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 137 st. 2 tač. a",
+              "čl. 137 st. 2 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 137 st. 2 tač. b",
+              "čl. 137 st. 2 tač. a"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c137_2_a c137_2_b": [
+          {
+            "result": "none"
+          }
+        ],
+        "c137_2_a c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_b c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c137_2_b c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_c c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c137_2_c c137_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "bih-zkp-137": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 137 st. 2 tač. a",
+              "čl. 137 st. 2 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 137 st. 2 tač. b",
+              "čl. 137 st. 2 tač. a"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c137_2_a c137_2_b": [
+          {
+            "result": "none"
+          }
+        ],
+        "c137_2_a c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_b c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c137_2_b c137_2_c": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c137_2_c c137_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c137_2_c c137_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "rs-zkp-202": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 202 st. 2 tač. a",
+              "čl. 202 st. 2 tač. b"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 202 st. 2 tač. b",
+              "čl. 202 st. 2 tač. a"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c202_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c202_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c202_2_v": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c202_2_a c202_2_b": [
+          {
+            "result": "none"
+          }
+        ],
+        "c202_2_a c202_2_v": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c202_2_b c202_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                6
+              ]
+            ]
+          }
+        ],
+        "c202_2_b c202_2_v": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c202_2_v c202_2_a": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ],
+        "c202_2_v c202_2_b": [
+          {
+            "result": "found",
+            "points": [
+              [
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

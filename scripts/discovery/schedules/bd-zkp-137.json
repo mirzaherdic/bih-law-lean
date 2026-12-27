@@ -1,0 +1,108 @@
+{
+  "act_dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+  "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+  "version": "33/13 (consolidated text) with the amendments to 16/20 applied",
+  "id": "bd-zkp-137",
+  "module": "BdZkp137",
+  "title": "Brčko Zakon o krivičnom postupku čl. 137 st. 2: longest detention between the confirmed indictment and the first-instance judgment, by the prescribed sentence",
+  "situation": {
+    "name": "DetentionAfterIndictment",
+    "doc": "The detention of one accused after the indictment is confirmed and before the first-instance judgment, by the longest imprisonment prescribed for the offence; offences punishable by long-term imprisonment are left out (tač. d)."
+  },
+  "measures": [
+    {
+      "field": "sentence",
+      "name": "propisana kazna zatvora",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 137 st. 2 tač. a",
+        "quote": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LongestDetention",
+    "doc": "how long the detention may last at the longest",
+    "values": [
+      {
+        "ctor": "y1",
+        "label": "jednu godinu"
+      },
+      {
+        "ctor": "y1m6",
+        "label": "jednu godinu i šest mjeseci"
+      },
+      {
+        "ctor": "y2",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every detention after the confirmation of the indictment and before the first-instance judgment for an offence punishable by imprisonment, long-term imprisonment left out",
+    "evidence": {
+      "article": "čl. 137 st. 2",
+      "quote": "Nakon potvrđivanja optužnice i prije izricanja prvostepene presude, pritvor može trajati najduže:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 137 st. 2 tač. a",
+      "norm": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-137-2-ta",
+      "when": [
+        [
+          "le",
+          "sentence",
+          5
+        ]
+      ],
+      "out": "y1",
+      "evidence": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+    },
+    {
+      "cite": "čl. 137 st. 2 tač. b",
+      "norm": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-137-2-tb",
+      "when": [
+        [
+          "le",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y1m6",
+      "evidence": "jednu godinu i šest mjeseci u slučaju krivičnog djela za koje je propisana kazna zatvora do deset godina"
+    },
+    {
+      "cite": "čl. 137 st. 2 tač. c",
+      "norm": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine#cl-137-2-tc",
+      "when": [
+        [
+          "gt",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y2",
+      "evidence": "dvije godine u slučaju krivičnog djela za koje je propisana kazna zatvora preko deset godina, ali ne i kazna dugotrajnog zatvora"
+    }
+  ],
+  "readings": [
+    "'do pet godina' and 'do deset godina' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule.",
+    "'preko deset godina' is above 10."
+  ],
+  "outside": [
+    {
+      "article": "čl. 137 st. 2 tač. d",
+      "quote": "tri godine u slučaju krivičnog djela za koje je propisana kazna dugotrajnog zatvora",
+      "status": "unsupported",
+      "why": "long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: the item before it excludes it in words, so the two do not meet"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

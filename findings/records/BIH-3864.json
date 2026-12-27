@@ -1,0 +1,58 @@
+{
+  "id": "BIH-3864",
+  "title": "Person arrested by the police and not brought before a judge within 24 hours: must be released (HNK Zakon o unutrašnjim poslovima čl. 32 st. 2) vs is brought to the prosecutor, who has another 24 hours to examine them and propose detention (FBiH Zakon o krivičnom postupku čl. 153 st. 1, 5)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "article": "čl. 32 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "quote": "Policija će sva lica pritvorena prema članovima 31. i 32. stav 1. odmah izvesti pred suca koji će odrediti da li trebaju biti zadržana u pritvoru."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "article": "čl. 32 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "quote": "Ukoliko je neko lice u pritvoru 24 sata, a nije izvedeno pred suca, policija će ga osloboditi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "policijski organ dužan takvu osobu bez odlaganja, a najkasnije u roku od 24 sata sprovesti tužitelju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Tužitelj je dužan osobu kojoj je oduzeta sloboda ispitati bez odlaganja, a najkasnije u roku od 24 sata i u tom roku odlučiti da li će se osoba kojoj je oduzeta sloboda pustiti na slobodu ili će dostaviti obrazloženi prijedlog za određivanje pritvora osiguravajući izvođenje osobe pred sudiju za prethodni postupak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 153 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Izuzetno od stava (1) ovog člana, kada se radi o krivičnim djelima terorizma osoba se mora sprovesti tužitelju najkasnije u roku od 72 sata."
+    }
+  ],
+  "explanation": "Who: the police that hold a person on suspicion of an offence. Witness: the police arrest a suspect, bring them to the prosecutor after 20 hours, and the prosecutor needs until the 30th hour to examine them; no judge has seen the person at the 24th hour. The cantonal law orders the police to bring the person before a judge and to release them after 24 hours without one; the federal law sends the person to the prosecutor, gives the prosecutor 24 hours more and the judge a further 24 (st. 6), and in terrorism cases allows the first step to take 72 hours (st. 2). Čl. 33 tač. 1 of the cantonal law repeats the limit: the form names a period 'ne duži od 24 sata'. The cantonal provision comes from before the present ZKP (2003), under which the judge decides only on the prosecutor's proposal. Doubts: (1) čl. 32 st. 1 of the cantonal law refers to detention under the criminal procedure law, so st. 2 may be read as giving way to it; (2) once the prosecutor has the person, they may no longer be 'u pritvoru' of the police, and then nothing collides outside terrorism cases; (3) a prosecutor who acts at once can bring the person before a judge within 24 hours, and then both laws are honoured; the federal law permits the longer time and does not order it. Criminal procedure is regulated by the federal law; the internal affairs law is the canton's. The federal text is an unofficial consolidation (35/03 to 74/20). Found in MH-96 (documentation/screening/mh-96.json).",
+  "found_in": "MH-96",
+  "found_at": "2026-12-27"
+}

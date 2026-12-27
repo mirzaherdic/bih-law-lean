@@ -1,0 +1,309 @@
+{
+ "issue": "MH-96",
+ "kind": "sweep",
+ "title": "Criminal procedure laws of the state, RS and Brčko within themselves and against the Convention, the criminal codes, the courts laws and rules on running proceedings; FBiH law against two cantonal internal affairs laws",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+   "fingerprint": "d412f38e29b6c417711a137d81cb59b6a4427228984c7ded9fc6182096c29a0c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+   "fingerprint": "65cf423dcfc6f1b6bb68ca6b06d26bcf8b51f24e2da48ece0836e0c23be9e148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2fec164e6635ffe182e24a0038b22fcde8463a9f7a310e4661b6226b711f969d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+   "fingerprint": "f31bbd10884237551d04df4e8a00254879f31a26569d60914406ddeb5893253a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "e2d23abb2b7c15cd53802f283751d3b47b47471f3f6bcf0022decdd972b97cc3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "state ZKP čl. 1–451 (whole law)",
+     "RS ZKP čl. 1–430 (whole law)",
+     "Brčko ZKP čl. 1–433 (whole law)",
+     "the three ZKPs against the European Convention čl. 5 st. 1, 5",
+     "RS ZKP čl. 383e against Krivični zakonik čl. 74 and the execution law čl. 224",
+     "state, RS and Brčko ZKP čl. 18, state and Brčko čl. 212 against the provisions of all state, RS and Brčko acts on running proceedings and proof of no convictions (word search)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "The state law read whole; the RS and Brčko laws through a full comparison with it, every differing article read. The other acts only where they meet the ZKPs; the word searches were read at their hits.",
+    "findings": [
+     "BIH-3848",
+     "BIH-3849",
+     "BIH-3850",
+     "BIH-3851",
+     "BIH-3852",
+     "BIH-3853",
+     "BIH-3854",
+     "BIH-3855",
+     "BIH-3856",
+     "BIH-3857",
+     "BIH-3858",
+     "BIH-3859",
+     "BIH-3861",
+     "BIH-3862",
+     "BIH-3863",
+     "BIH-3866"
+    ],
+    "acts": [
+     "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "FBiH ZKP čl. 199, 202, 203, 284"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "The expert costs, a pair MH-1298 did not record; the rest of the law was searched there.",
+    "findings": [
+     "BIH-3860"
+    ],
+    "acts": [
+     "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "HNK Zakon o unutrašnjim poslovima čl. 31–35 against FBiH ZKP čl. 5, 146, 153, 432–443",
+     "SBK Zakon o unutarnjim poslovima čl. 31–35 against the same"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "The detention articles, as MH-207 and MH-791 asked. Čl. 31, 34 and 35 dropped with reasons in the leads file.",
+    "findings": [
+     "BIH-3864",
+     "BIH-3865"
+    ],
+    "acts": [
+     "fbih/zakon-o-krivicnom-postupku-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "replaces": [
+     "MH-207",
+     "MH-791"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state Krivični zakon čl. 8, 9, 14–19, 45, 56, 61–64, 69–73, 110–112, 115, 121, 121a against the state ZKP"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "What MH-2345 left to this issue, for the ZKP: the articles of the code that name proceedings, detention, limitation, confiscation, security measures, records or offences abroad, found by word search and read.",
+    "acts": [
+     "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the state, RS and Brčko laws on the execution of sanctions as a whole"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "Read only on detention: their norms are not extracted and they are not core acts, so no issue is filed; the final audit reports them as not searched.",
+    "issue": "MH-239",
+    "acts": [
+     "state/zakon-o-krivicnom-postupku-bosne-i-hercegovine",
+     "rs/zakon-o-krivicnom-postupku-republike-srpske",
+     "brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "state and Brčko ZKP čl. 116–118, 132, 135",
+     "RS ZKP čl. 197, 200, 234–236"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "Combinations of the ground of detention, the stage, the kind of action and open terms: read by hand, no overlap found; not run through the tool."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state ZKP čl. 137 st. 2 tač. a–c",
+     "RS ZKP čl. 202 st. 2 tač. a–v",
+     "Brčko ZKP čl. 137 st. 2 tač. a–c"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zkp-137.json",
+     "scripts/discovery/schedules/rs-zkp-202.json",
+     "scripts/discovery/schedules/bd-zkp-137.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bih-zkp-137 bd-zkp-137 rs-zkp-202"
+    ],
+    "note": "The longest detention by the prescribed sentence: no gap; the first two items meet up to five years and the first is the narrower rule (settled in the generated modules)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "state and Brčko ZKP čl. 24, 45, 118",
+     "RS ZKP čl. 24, 53, 236"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "One threshold each on the prescribed sentence, mixed with the kind of offence or action; read by hand, each splits its cases without overlap."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state ZKP čl. 1–451 (whole law)",
+     "RS ZKP čl. 1–430 (whole law)",
+     "Brčko ZKP čl. 1–433 (whole law)",
+     "HNK Zakon o unutrašnjim poslovima čl. 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "Read for conditions that cannot hold and references to nothing. The RS panel of čl. 24 st. 5 exists, so BIH-2145 has no twin; Brčko's 'apelaciono odjeljenje' and HNK's 'istražni sudija' are outdated names of a body that has a successor."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state ZKP čl. 1–451 (whole law)",
+     "RS ZKP čl. 1–430 (whole law)",
+     "Brčko ZKP čl. 1–433 (whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "No duty found in the reading that a situation in its scope makes impossible."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state, RS and Brčko ZKP čl. 20"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-krivicnom-postupku-bosne-i-hercegovine corpus/rs/zakon-o-krivicnom-postupku-republike-srpske corpus/brcko/zakon-o-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine"
+    ],
+    "note": "70 definitions, three circles: each is original / kopija, a mention and not a condition. No term is defined twice in one legal order."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "state ZKP čl. 1–451 (whole law)",
+     "RS ZKP čl. 1–430 (whole law)",
+     "Brčko ZKP čl. 1–433 (whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "Read where a case the law itself opens has no outcome: none found."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "transitional and final provisions of the three ZKPs",
+     "RS ZKP čl. 46a, 46b, 224, 383e (91/17, 15/21) against the other acts by date"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "All compared provisions are in force together; dates decide priority only (leads file, the bars while proceedings run)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "state ZKP čl. 1–451 (whole law)",
+     "RS ZKP čl. 1–430 (whole law)",
+     "Brčko ZKP čl. 1–433 (whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-96-criminal-procedure.md"
+    ],
+    "note": "No set of numeric limits that one body must meet together."
+   }
+  ]
+ }
+}

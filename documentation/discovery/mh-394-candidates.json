@@ -2,6 +2,58 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "bd-zkp-137",
+      "pair": [
+        "čl. 137 st. 2 tač. a",
+        "čl. 137 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BdZkp137",
+        "theorem": "BihLaw.Discovery.BdZkp137.settled_c137_2_a_c137_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Brčko Zakon o krivičnom postupku čl. 137 st. 2: čl. 137 st. 2 tač. a and čl. 137 st. 2 tač. b both apply at propisana kazna zatvora = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+            "article": "čl. 137 st. 2 tač. a",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B34-13%20Zakon%20o%20krivic--nom%20postupku%2C%20prec--is--c-eni%20tekst.pdf",
+            "quote": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+          },
+          {
+            "jurisdiction": "brcko",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Brčko distrikta Bosne i Hercegovine",
+            "gazette": "Službeni glasnik Brčko distrikta BiH 33/13 (prečišćeni tekst), 27/14, 3/19, 16/20",
+            "article": "čl. 137 st. 2 tač. b",
+            "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20krivic--nom%20postupku%20Brc--ko%20Distrikta%20BiH/01B34-13%20Zakon%20o%20krivic--nom%20postupku%2C%20prec--is--c-eni%20tekst.pdf",
+            "quote": "jednu godinu i šest mjeseci u slučaju krivičnog djela za koje je propisana kazna zatvora do deset godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bd-zkp-137: at propisana kazna zatvora = 0 godina both čl. 137 st. 2 tač. a and čl. 137 st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 137 st. 2 tač. a is strictly narrower): not a candidate. Readings taken as input: 'do pet godina' and 'do deset godina' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule. 'preko deset godina' is above 10. Not modelled: čl. 137 st. 2 tač. d (long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: the item before it excludes it in words, so the two do not meet).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bd-zospi-27",
       "pair": [
         "čl. 26 st. 3",
@@ -1644,6 +1696,58 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-pvstv-72a: at radno iskustvo na pravnim poslovima nakon diplomiranja (godina) = 0 godina both čl. 72a st. 3 tač. c and čl. 72a st. 3 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 72a st. 3 tač. c is strictly narrower): not a candidate. Readings taken as input: The items are encoded as written, 'do' as up to with no lower end, so tač. a to d are nested and collide below their upper ends. Read as a ladder (each step begins above the one before) nothing collides: on the literal reading tač. b, c and d would each give a second, higher number of points to a candidate with one year, which no scale of 1 to 5 points can mean. The raw collisions are therefore dropped in the reread (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Not modelled: čl. 72a st. 1 tač. b (averages with decimals: not a whole measure; read by hand, neighbouring bands share their ends); čl. 72a st. 2 tač. c (activities that can stand side by side, without a rule for several; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bih-zkp-137",
+      "pair": [
+        "čl. 137 st. 2 tač. a",
+        "čl. 137 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BihZkp137",
+        "theorem": "BihLaw.Discovery.BihZkp137.settled_c137_2_a_c137_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "State Zakon o krivičnom postupku čl. 137 st. 2: čl. 137 st. 2 tač. a and čl. 137 st. 2 tač. b both apply at propisana kazna zatvora = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
+            "article": "čl. 137 st. 2 tač. a",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
+            "quote": "jednu godinu u slučaju krivičnog djela za koje je propisana kazna zatvora do pet godina"
+          },
+          {
+            "jurisdiction": "state",
+            "rank": "law",
+            "act": "Zakon o krivičnom postupku Bosne i Hercegovine",
+            "gazette": "Službeni glasnik BiH 3/03, 32/03 (ispr.), 36/03, 26/04, 63/04, 13/05, 48/05, 46/06, 76/06, 29/07, 32/07, 53/07, 76/07, 15/08, 58/08, 12/09, 16/09, 93/09, 72/13, 65/18",
+            "article": "čl. 137 st. 2 tač. b",
+            "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fa3bb346-6741-4125-9f72-934360658e00&langTag=bs",
+            "quote": "jednu godinu i šest mjeseci u slučaju krivičnog djela za koje je propisana kazna zatvora do deset godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bih-zkp-137: at propisana kazna zatvora = 0 godina both čl. 137 st. 2 tač. a and čl. 137 st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 137 st. 2 tač. a is strictly narrower): not a candidate. Readings taken as input: 'do pet godina' and 'do deset godina' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule. 'preko deset godina' is above 10. Not modelled: čl. 137 st. 2 tač. d (long-term imprisonment is another kind of sentence, not a number of years on this measure; read by hand: the item before it excludes it in words, so the two do not meet).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
@@ -27461,6 +27565,58 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zjo-30: at  (expresses = true, interests = true, security = false) both čl. 9 st. 1 and čl. 30 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: A gathering can be both kinds: čl. 8 looks at what the participants do (express convictions in public), čl. 30 at the purpose. Neither excludes the other. 'Kada je to ovim zakonom određeno' in čl. 9 st. 1 is read as pointing to the exceptions of the act (čl. 11), which names čl. 9 as the rule it departs from. Gatherings of čl. 11 (closed rooms) and events for income (čl. 23) are left out of the situation type for every rule alike. Exceptions read: čl. 30 st. 1 unless čl. 30 st. 2 (St. 2 names st. 1 as the rule it is an exception to.). Not modelled: čl. 9 st. 2 (the time limit is a value of the duty to report, not a condition; read by hand); čl. 25 st. 2 (the time limit is a value of the duty to report, not a condition; read by hand); čl. 30 st. 3 (the time limit is a value of the duty to report, not a condition; read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "rs-zkp-202",
+      "pair": [
+        "čl. 202 st. 2 tač. a",
+        "čl. 202 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.RsZkp202",
+        "theorem": "BihLaw.Discovery.RsZkp202.settled_c202_2_a_c202_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "RS Zakon o krivičnom postupku čl. 202 st. 2: čl. 202 st. 2 tač. a and čl. 202 st. 2 tač. b both apply at propisana kazna zatvora = 0 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Закон о кривичном поступку Републике Српске",
+            "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+            "article": "čl. 202 st. 2 tač. a",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+            "quote": "годину дана у случају кривичног дјела за које је прописана казна затвора до пет година"
+          },
+          {
+            "jurisdiction": "rs",
+            "rank": "law",
+            "act": "Закон о кривичном поступку Републике Српске",
+            "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+            "article": "čl. 202 st. 2 tač. b",
+            "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+            "quote": "годину дана и шест мјесеци у случају кривичног дјела за које је прописана казна затвора до десет година"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on rs-zkp-202: at propisana kazna zatvora = 0 godina both čl. 202 st. 2 tač. a and čl. 202 st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 202 st. 2 tač. a is strictly narrower): not a candidate. Readings taken as input: 'до пет година' and 'до десет година' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule. 'преко десет година' is above 10. Not modelled: čl. 202 st. 2 tač. g (imprisonment for life is another kind of sentence, not a number of years on this measure; read by hand: the item before it excludes it in words, so the two do not meet).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

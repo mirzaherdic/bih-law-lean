@@ -1,0 +1,108 @@
+{
+  "act_dir": "rs/zakon-o-krivicnom-postupku-republike-srpske",
+  "act": "Закон о кривичном поступку Републике Српске",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+  "version": "53/12 with the amendments to 15/21 applied (not an official consolidated text)",
+  "id": "rs-zkp-202",
+  "module": "RsZkp202",
+  "title": "RS Zakon o krivičnom postupku čl. 202 st. 2: longest detention between the confirmed indictment and the first-instance judgment, by the prescribed sentence",
+  "situation": {
+    "name": "DetentionAfterIndictment",
+    "doc": "The detention of one accused after the indictment is confirmed and before the first-instance judgment, by the longest imprisonment prescribed for the offence; offences punishable by imprisonment for life are left out (tač. g)."
+  },
+  "measures": [
+    {
+      "field": "sentence",
+      "name": "propisana kazna zatvora",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 202 st. 2 tač. a",
+        "quote": "годину дана у случају кривичног дјела за које је прописана казна затвора до пет година"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LongestDetention",
+    "doc": "how long the detention may last at the longest",
+    "values": [
+      {
+        "ctor": "y1",
+        "label": "годину дана"
+      },
+      {
+        "ctor": "y1m6",
+        "label": "годину дана и шест мјесеци"
+      },
+      {
+        "ctor": "y2",
+        "label": "двије године"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every detention after the confirmation of the indictment and before the first-instance judgment for an offence punishable by imprisonment, imprisonment for life left out",
+    "evidence": {
+      "article": "čl. 202 st. 2",
+      "quote": "Након потврђивања оптужнице и прије изрицања првостепене пресуде, притвор може трајати најдуже:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 202 st. 2 tač. a",
+      "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-202-2",
+      "when": [
+        [
+          "le",
+          "sentence",
+          5
+        ]
+      ],
+      "out": "y1",
+      "evidence": "годину дана у случају кривичног дјела за које је прописана казна затвора до пет година"
+    },
+    {
+      "cite": "čl. 202 st. 2 tač. b",
+      "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-202-2.2",
+      "when": [
+        [
+          "le",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y1m6",
+      "evidence": "годину дана и шест мјесеци у случају кривичног дјела за које је прописана казна затвора до десет година"
+    },
+    {
+      "cite": "čl. 202 st. 2 tač. v",
+      "norm": "rs/zakon-o-krivicnom-postupku-republike-srpske#cl-202-2.3",
+      "when": [
+        [
+          "gt",
+          "sentence",
+          10
+        ]
+      ],
+      "out": "y2",
+      "evidence": "двије године у случају кривичног дјела за које је прописана казна затвора преко десет година, али не и казна доживотног затвора"
+    }
+  ],
+  "readings": [
+    "'до пет година' and 'до десет година' are read as printed, at most 5 and at most 10, with no lower limit for tač. b: an offence punishable by up to five years meets both, and tač. a is the narrower rule.",
+    "'преко десет година' is above 10."
+  ],
+  "outside": [
+    {
+      "article": "čl. 202 st. 2 tač. g",
+      "quote": "три године у случају кривичног дјела за које је прописана казна доживотног затвора",
+      "status": "unsupported",
+      "why": "imprisonment for life is another kind of sentence, not a number of years on this measure; read by hand: the item before it excludes it in words, so the two do not meet"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
