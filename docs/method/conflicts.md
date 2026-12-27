@@ -163,7 +163,7 @@ Decided in MH-2528 on čl. VI st. 2 tač. a of the Constitution ('Većina svih �
 
 ## Cantonal constitutions against the election law
 
-Decided in MH-2426 and MH-2504 (BIH-3507, 3470, 3471) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, 3472, 3473), each proved once:
+Decided in MH-2426 and MH-2504 (BIH-3507, 3470, 3471) and, for the terms, in MH-2480 and MH-2504 (BIH-3769, 3770, certified in MH-2565; 3472, 3473), the others each proved once:
 
 - **A bar on candidates that the election law does not have**: čl. 1.4 st. 1 gives the right to be elected 'u skladu s odredbama ovog zakona', so with that law's own limits only. An inference: prove as a control that nothing collides if cantons
   might add bars. For appointed offices it grants nothing.
