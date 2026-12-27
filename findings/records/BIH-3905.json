@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3905",
+  "title": "Founding contract of an FBiH limited company in writing with certified signatures or as an electronic document: enough to found it (Zakon o privrednim društvima čl. 304) vs the register requires a founding act made by a notary (Zakon o registraciji poslovnih subjekata čl. 26 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 304 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Društvo sa ograničenom odgovornošću osniva se ugovorom u pisanoj formi koji zaključuju osnivači, čiji potpisi se ovjeravaju u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 304 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Osnivački akt u formi elektronskog dokumenta sadrži potpise osnivača u skladu sa propisima kojim se u Federaciji uređuje elektronski potpis i elektronski dokument."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 26 st. 1 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "Uz prijavu za upis u registar osnivanja društva sa ograničenom odgovornošću prilažu se sljedeće isprave: … notarski obrađen akt o osnivanju;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 22 st. 1 tač. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "notarski obrađeni akt o osnivanju ili akt o izmjenama općih podataka od značaja za pravni promet već osnovanog, odnosno registriranog subjekta upisa kojim se utvrđuje osnivanje"
+    }
+  ],
+  "explanation": "Addressee: the founders, and the registration court. Witness: two founders sign a written contract, have their signatures certified, and apply for entry. By čl. 304 st. 1 the company is founded by such a contract; since 75/21 st. 3 also lets the act be an electronic document with electronic signatures. By čl. 26 st. 1 tač. 2 of the registration law the application needs a 'notarski obrađen' founding act, a deed drawn up whole by a notary (Zakon o notarima čl. 70), which a contract with certified signatures is not. The general duty of notarial form for such contracts (čl. 73 of the Zakon o notarima) no longer applies after judgment U-15/10 (30/16), so it rests on the registration law alone. Priority: the company law's text is later (81/15, st. 3 of 75/21) than that of čl. 26 and 22 (63/14); the registration law can be called special for the documents filed. Doubts: (1) if both are taken to fix the form of the same act, the later company law prevails and nothing is left; (2) 'ovjeravaju u skladu sa zakonom' may be read as leaving room for a law that asks for more; (3) judgment U-22/16 (32/19) struck the notarial form in other articles (čl. 29, 36) and did not name čl. 22 and 26, which therefore still apply.",
+  "explanation_bs": "Po čl. 304 Zakona o privrednim društvima d.o.o. se osniva pisanim ugovorom s ovjerenim potpisima, a od 75/21 i elektronskim dokumentom; po čl. 26 st. 1 tač. 2 (i čl. 22) Zakona o registraciji uz prijavu se mora priložiti notarski obrađen akt. Ugovor s ovjerenim potpisima dovoljan je po jednom, a nedovoljan po drugom zakonu. Opća obaveza notarske obrade (čl. 73 Zakona o notarima) više se ne primjenjuje nakon presude U-15/10. Sumnja: Zakon o privrednim društvima je kasniji i možda jednostavno preteže.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

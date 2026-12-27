@@ -1,0 +1,42 @@
+{
+  "id": "BIH-3919",
+  "title": "RS company that buys its own shares from all shareholders and has exactly 200 of them: how long the offer lasts and how it is made known is set only for fewer than 200 and for more than 200 (Закон о привредним друштвима čl. 218 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 218 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "Ако друштво има мање од 200 акционара, посљедњи дан мора бити најмање 30 дана од дана достављања посљедње писане понуде. … Ако друштво има више од 200 акционара понуда важи 30 дана од дана објављивања у најмање једном дневном листу"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 218 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "дужно је да понуду достави свим акционарима"
+    }
+  ],
+  "explanation": "Addressee: a joint-stock company with exactly 200 shareholders. Below 200 the last day is at least 30 days after the last written offer is delivered; above 200 the offer lasts 30 days from publication in a daily newspaper. For 200 neither sentence speaks, so neither the least period nor the way of publication is set. Doubts: (1) st. 1 still obliges the company to deliver the offer to all shareholders, and st. 2 to name a last day, so the offer can be made and only its length is open; (2) a slip for '200 i više'; a company can stay safe by doing both; (3) the RS law on the securities market, to which st. 1 refers, is not in the corpus. The duty itself does not lapse; severity is low for that reason.",
+  "explanation_bs": "Adresat: akcionarsko društvo sa tačno 200 akcionara. Ispod 200 posljednji dan je najmanje 30 dana od dostavljanja posljednje pisane ponude; iznad 200 ponuda važi 30 dana od objavljivanja u dnevnom listu. O broju 200 ne govori nijedna rečenica, pa nisu određeni ni najkraći rok ni način objavljivanja. Sumnje: (1) st. 1 i dalje obavezuje društvo da ponudu dostavi svim akcionarima, a st. 2 da navede krajnji rok, pa se ponuda može dati, a otvorena je samo njena dužina; (2) omaška umjesto '200 i više'; društvo je sigurno ako uradi oboje; (3) zakon RS o tržištu hartija od vrijednosti, na koji st. 1 upućuje, nije u korpusu. Sama dužnost ne otpada, zato je težina niska.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27",
+  "defect": {
+    "domain": "The offer to all shareholders of a joint-stock company that acquires its own shares, for every number of shareholders.",
+    "domain_norm": 2,
+    "situation": "The company has exactly 200 shareholders.",
+    "searched": [
+      "Закон о привредним друштвима čl. 215 to 226",
+      "Закон о привредним друштвима čl. 272 (the general meeting's own notice rules, with no link to čl. 218)"
+    ],
+    "not_discretion": "The law sets the period and the form of notice for every other number of shareholders and leaves the company no choice between them; it does not say that at 200 the company may choose."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3896",
+  "title": "FBiH joint-stock company that uses part of the year's profit to increase its capital: allowed (Zakon o privrednim društvima čl. 152) vs increase from own funds only from the reserve fund (čl. 154 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 152",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Nakon usvajanja godišnjeg finansijskog izvještaja potvrđenim sa izvještajem revizije i izvršenog obaveznog izdvajanja u fond rezervi, skupština može donijeti odluku da dio dobiti koristi za povećanje osnovnog kapitala."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 154 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Povećanje osnovnog kapitala iz vlastitih sredstava može se vršiti samo iz fonda rezervi, za iznos iznad obavezne visine fonda rezervi utvrđene odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 153",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Odluka iz člana 152. ovog zakona obavezno sadrži iznos povećanja osnovnog kapitala i određenje da li se povećanje vrši povećanjem nominalne vrijednosti dionica ili emisijom novih dionica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 144 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Povećanje osnovnog kapitala povećanjem nominalne vrijednosti emitovanih dionica može se vršiti samo na teret fonda rezervi i to za iznos iznad obavezne visine fonda rezervi utvrđene odredbama ovog zakona."
+    }
+  ],
+  "explanation": "Addressee: the general meeting. Witness: a company with a profit of 500.000 KM and a reserve fund at exactly the obligatory 25 % of capital. After the compulsory allocation the meeting decides to use 200.000 KM of the profit to raise the capital by raising the nominal value of the shares. Čl. 152 and 153 allow it. Čl. 154 st. 1 allows an increase from own funds 'samo iz fonda rezervi', and only above the obligatory level, and čl. 144 st. 1 says the same for the nominal value; there is nothing above that level. Čl. 152 itself is headed 'Povećanje iz vlastitih sredstava', so profit is one of the own funds čl. 154 speaks of. Same act and date. Doubts: (1) čl. 152 may be read as the special rule for profit, which leaves 'samo' in čl. 154 without its meaning; (2) the profit may be thought to pass through the reserve fund first (čl. 180 st. 2: the fund is formed from profit), but čl. 152 puts the allocation to the fund before the decision and speaks of using the profit. The registration law čl. 34 st. 4 also expects increases from 'neraspoređena dobit'.",
+  "explanation_bs": "Skupština dioničkog društva može dio dobiti upotrijebiti za povećanje osnovnog kapitala (čl. 152 i 153), a čl. 154 st. 1 dopušta povećanje iz vlastitih sredstava samo iz fonda rezervi iznad obavezne visine; isto čl. 144 st. 1 kaže za povećanje nominalne vrijednosti. Društvo čiji je fond tačno na obaveznih 25 % po prvom pravilu smije, po drugom ne smije povećati kapital iz dobiti. Sumnja: čl. 152 može biti posebno pravilo za dobit, ili dobit prvo prolazi kroz fond rezervi.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

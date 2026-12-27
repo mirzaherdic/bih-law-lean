@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3906",
+  "title": "Orderly application to register an FBiH company for which the tax authority sends no tax number within seven days: the court must dismiss it (FBiH Zakon o registraciji poslovnih subjekata čl. 74 st. 6) vs it may not refuse an orderly application (state Okvirni zakon čl. 4 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 74 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "U slučaju da se porezni identifikacioni broj ne dostavi u roku od sedam dana od dana podnošenja prijave sudu, sud će odbaciti prijavu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 74 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "Nadležni porezni organ dužan je putem jedinstvenog informacionog sistema dostaviti porezni identifikacioni broj odnosno podbroj u roku od jednog radnog dana od dana prijema prijave za registraciju ili obavijestiti sud o razlozima nedostavljanja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 4 st. 1 tač. c",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "oficijelnosti - nadležni registarski sud ne može odbiti uredno podnesenu i dokumentiranu prijavu podnosioca prijave, i po prijemu prijave, po istoj postupa po službenoj dužnosti;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 20 st. 1",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "Nadležni registarski sud izdat će rješenje o registraciji u roku od pet radnih dana od dana predaje uredno podnesene prijave."
+    }
+  ],
+  "explanation": "Addressee: the registration court in the Federation. Witness: the application is complete; the tax authority, which should send the number within one working day, sends neither the number nor a reason within seven days, because its system is down. By čl. 74 st. 6 the court must dismiss the application. The state law forbids it to refuse an orderly, documented application, tells it to go on with it of its own motion, and orders a decision within five working days. The applicant has done everything asked of them. Priority: the two laws are of different legal orders, so neither time nor speciality settles it. Doubts: (1) the state law says 'odbiti' (refuse) and čl. 74 'odbaciti' (dismiss); a dismissal without a ruling on the request can be repeated, but its effect for the applicant is that an orderly application is turned away; (2) the decision must carry the tax number (state čl. 18 st. 3), so without it the court cannot register; that explains waiting, not dismissing; (3) an application may be called orderly only once the number is there. The registration law čl. 4 st. 1 tač. 3 repeats the state principle.",
+  "explanation_bs": "Ako porezni organ u sedam dana ne dostavi porezni broj, sud u Federaciji mora odbaciti prijavu (čl. 74 st. 6), iako je podnosilac sve uredno predao. Okvirni zakon BiH ne dopušta sudu da odbije urednu prijavu, nalaže mu da po njoj postupa po službenoj dužnosti i da odluči u pet radnih dana. Sumnja: državni zakon kaže 'odbiti', a federalni 'odbaciti'; bez poreznog broja rješenje se ne može izdati, ali to objašnjava čekanje, a ne odbacivanje.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

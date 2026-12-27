@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-83 · Searched the company and registration laws of the state, FBiH, RS and Brčko and the FBiH decree on state capital: 31 candidates BIH-3895 to BIH-3925 (FBiH 12, RS 13, Brčko 6); leads in documentation/leads/mh-83-company*.md
 - 2026-12-27 · MH-2587 · Criminal procedure, batch 2: BIH-3851, 3852, 3853 (no compensation after own improper conduct / Convention čl. 5 st. 5) and BIH-3864, 3865 (release after 24 hours without a judge / FBiH ZKP čl. 153) proved once; the state Covenant pair is settled for the later law and was dropped from BIH-3851
 - 2026-12-27 · MH-97 · Criminal procedure, certify batch 1: BIH-3848, 3849, 3850 (suspect asked for the code of a searched device; state, RS, Brčko) proved once; BIH-3861 rejected (čl. 409 st. 3 is the narrower rule, 'није' confirmed in the second copy of 53/12), BIH-3862 rejected (two maximum times, the shorter meets both)
 - 2026-12-27 · MH-2589 · Criminal procedure batch 4: BIH-3857 to 3860 (expert costs on acquittal, state, RS, Brčko, FBiH) proved once; cross-check filed

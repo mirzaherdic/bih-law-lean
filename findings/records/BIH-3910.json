@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3910",
+  "title": "RS: a foreign-language business name made of a member's trademark: allowed (Закон о привредним друштвима čl. 23 st. 2) vs not among the conditions (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 12 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 23 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "Пословно име привредног друштва може бити и на страном језику, односно може да садржи и поједине стране ријечи, ако оне чине име, односно пословно име ортака, члана или акционара или њихов робни или услужни жиг"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 12 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Poslovno ime može biti i na stranom jeziku, odnosno može sadržati strane riječi ako su ispunjeni jedan ili više sljedećih uslova:\na) ako strane riječi čine ime ili poslovno ime ortaka, člana ili akcionara;\nb) ako su uobičajene u jeziku koji je u službenoj upotrebi;\nv) ako su riječi sa takozvanog mrtvog jezika."
+    }
+  ],
+  "explanation": "Who: the company that chooses a name, and the registration court. Witness: a member owns a registered trademark made of invented English words; the words are not the member's name, are not usual in the official languages and are not Latin or another dead language. The company law allows them in the business name; the registration law allows foreign words only if at least one of its three conditions is met, and none is. Priority: the company law's text is earlier (127/08) and its permission narrower (companies, trademark); the registration law's is later (1/26 čl. 4) and covers every business entity, so the rules of priority point opposite ways. Doubt: the ban is read a contrario from a closed list of conditions, not from an express prohibition; the omission of the trademark may be an oversight in copying čl. 23; and a court may apply the company law as the law that governs the name, or the later law if it takes the two scopes as equal.",
+  "explanation_bs": "Ko: društvo koje bira poslovno ime i registarski sud. Primjer: član društva ima zaštićen žig od izmišljenih engleskih riječi, koje nisu njegovo ime, nisu uobičajene u službenim jezicima i nisu iz mrtvog jezika. Zakon o privrednim društvima dozvoljava takvo ime, a Zakon o registraciji strane riječi dozvoljava samo ako je ispunjen jedan od tri uslova, među kojima nema žiga. Ranija norma je uža, a kasnija (1/26) šira. Sumnja: zabrana se izvodi samo iz zatvorenog spiska uslova, a izostavljanje žiga može biti propust.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

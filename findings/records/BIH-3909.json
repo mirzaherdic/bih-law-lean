@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3909",
+  "title": "RS: capital increase of a limited company from its own funds decided outside the annual meeting: registration only within 30 days of the annual meeting (Закон о привредним друштвима čl. 108 st. 6) vs reporting within 30 days of the change (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 72 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 108 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "Регистрација повећања из средстава друштва и смањења основног капитала друштва са ограниченом одговорношћу врши се једном годишње и то у року од 30 дана од дана одржавања годишње скупштине чланова друштва."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 72 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Registrovani poslovni subjekt putem Agencije prijavljuje nadležnom registarskom sudu sve izmjene podataka od značaja za pravni promet u roku od 30 dana od dana nastanka tih promjena. Smatra se da je izmjena nastala danom pravosnažnosti odluke o izmjeni."
+    }
+  ],
+  "explanation": "Who: a limited company. Witness: an extraordinary assembly held 40 days after the annual one decides to increase the capital from reserves. Under čl. 72 st. 1 of the registration law the company must report the change within 30 days. Under čl. 108 st. 6 of the company law the registration is done once a year, within 30 days of the annual assembly, so this year's window is over and the next one opens in about eleven months. Priority: same rank; the company law is earlier (127/08) and narrower, the registration law later (67/13) and wider, so the rules of priority point opposite ways; neither excepts the other. The same tension exists inside the company law: čl. 109 applies the rules of the open joint-stock company on capital increase correspondingly, and čl. 247 st. 3 makes the decision void if it is not entered within three months. Doubts: čl. 108 st. 6 speaks of registration and čl. 72 st. 1 of reporting, so a company might report now and be entered later, though the court decides on an application at once and not after a year; čl. 9 of the company law sends registration to the registration law; one can also read čl. 108 st. 6 as forbidding the decision itself outside the annual meeting, which it does not say; and 'finality' (pravosnažnost) of an assembly's decision is unclear.",
+  "explanation_bs": "Ko: društvo sa ograničenom odgovornošću. Primjer: vanredna skupština 40 dana nakon godišnje odluči da poveća osnovni kapital iz rezervi. Zakon o registraciji (čl. 72. st. 1) traži prijavu promjene u roku od 30 dana, a Zakon o privrednim društvima (čl. 108. st. 6) registraciju dopušta samo jednom godišnje, u roku od 30 dana od godišnje skupštine; taj rok je već istekao. Ranija norma je posebna, a kasnija opšta, pa prednost nije riješena. Čl. 247. st. 3, koji se shodno primjenjuje preko čl. 109, uz to odluku čini ništavom ako upis nije izvršen u tri mjeseca. Sumnja: prijava i registracija nisu isto, čl. 9. upućuje na zakon o registraciji, a nije jasno ni kada je odluka skupštine „pravosnažna“.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

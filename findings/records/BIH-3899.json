@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3899",
+  "title": "Supervisory board of an FBiH joint-stock company issues new shares up to a third of the capital: its own power (Zakon o privrednim društvima čl. 257 tač. m) vs only if the statute or the general meeting authorised it (čl. 130)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 257 tač. m",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Nadzorni odbor dioničkog društva nadležan je da: … odobrava emisiju novih dionica postojeće klase u iznosu do trećine zbira nominalne vrijednosti postojećih dionica i određuje iznos, vrijeme prodaje i cijenu ovih dionica"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 130 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Nadzorni odbor dioničkog društva može statutom ili odlukom skupštine biti ovlašten za donošenje odluke o povećanju osnovnog kapitala i to:\na) emisijom novih dionica;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 130 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Ovlaštenje iz statuta ili odluka skupštine iz stava (1) ovog člana važi najduže pet godina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 129 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Povećanje osnovnog kapitala vrši se na osnovu odluke koju, na prijedlog nadzornog odbora, donosi skupština dioničkog društva dvotrećinskom većinom zastupljenih dionica sa pravom glasa po svakoj klasi dionica."
+    }
+  ],
+  "explanation": "Addressee: the supervisory board. Witness: neither the statute nor a decision of the general meeting authorises the board; it approves an issue of new shares of the existing class worth a fifth of the capital. Čl. 257 tač. m lists this among its powers, up to one third, with a rule on the price and no word on an authorisation. By čl. 130 the board may decide on such an increase only when authorised, for at most five years; otherwise čl. 129 leaves the decision to the general meeting. Same act and date, and the same third (čl. 130 st. 2). Doubts: (1) čl. 257 tač. m may only describe the power that čl. 130 lets the company give; this is the likelier reading of the act as a whole, and the reason for the low severity; (2) 'odobrava' may mean consent to an issue others decide, but the item also lets the board fix the amount, time and price.",
+  "explanation_bs": "Po čl. 257 tač. m nadzorni odbor odobrava emisiju novih dionica postojeće klase do trećine kapitala, bez pomena ovlaštenja; po čl. 130 to može samo ako ga ovlasti statut ili skupština, najduže pet godina, a inače odlučuje skupština (čl. 129). Bez ovlaštenja odbor po jednoj odredbi smije, a po drugoj ne smije odlučiti. Sumnja: tač. m možda samo opisuje nadležnost koju čl. 130 dopušta da se odboru da.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

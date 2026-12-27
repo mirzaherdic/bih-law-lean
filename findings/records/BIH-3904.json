@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3904",
+  "title": "FBiH registration court whose request to correct an application is not met: up to 30 days, then it refuses (Zakon o registraciji poslovnih subjekata čl. 54 st. 2, 3) vs three days, then it dismisses (čl. 81 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "ili ako u pogledu sadržaja ne odgovara sadržaju propisanom zakonom, ili ako nije donesen u postupku propisanom zakonom, sud će pozvati podnosioca prijave i zaključkom naložiti da izvrši neophodne ispravke u roku koji ne može biti duži od 30 dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 54 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "Ako podnosilac prijave ne postupi na način i u roku predviđenom odredbom stava (2) ovog člana, sud će odbiti prijavu za upis u registar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 81 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "Ukoliko nadležni registarski sud utvrdi da nisu ispunjeni svi formalni i materijalni uslovi za upis u sudski registar, pozvat će predlagača da u roku od tri dana otkloni uočene nedostatke, a ukoliko predlagač ne postupi u navedenom roku, donijet će rješenje o odbacivanju prijave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 60",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "nalog subjektu upisa da u određenom roku, koji ne može biti kraći od tri niti duži od 15 dana, otkloni utvrđene nedostatke prijave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
+      "article": "čl. 53 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+      "quote": "Formalni uvjeti su: … da su isprave donesene u propisanom postupku odnosno da imaju propisani sadržaj"
+    }
+  ],
+  "explanation": "Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires. The court orders its correction within 10 days; nothing is done. By čl. 54 st. 2 and 3 the ten days are lawful and the court must refuse the application; by čl. 81 st. 2 the time is three days and the court must dismiss it. The content of documents is a formal condition (čl. 53 st. 2), so both rules meet the case. Čl. 60 gives a third range, 3 to 15 days. Čl. 54 is of 27/05; čl. 60 and čl. 81 st. 2 have their words from 85/21, which left čl. 54 as it was. Priority: čl. 81 st. 2 is later and covers every condition, čl. 54 is earlier and lists certain defects, so posterior and specialis point opposite ways. Doubts: (1) the list in čl. 54 begins with 'a request that does not meet the conditions set by law', which reaches nearly as far as čl. 81; if the scopes are equal, the later rule prevails and only čl. 60 against čl. 81 st. 2, of the same date, is left: 15 days or three; (2) 'odbiti' and 'odbaciti' may be used loosely. The Brčko law has the same pair with equal times.",
+  "explanation_bs": "Kad prijava ima nedostatke, registarski sud po čl. 54 daje rok do 30 dana i zatim prijavu odbija, a po čl. 81 st. 2 (tekst iz 85/21) daje tri dana i zatim je odbacuje; čl. 60 dopušta rok od 3 do 15 dana. Primjer: osnivački akt bez propisanog sadržaja, nalog na 10 dana, ispravka ne stigne. Kasnije pravilo je opće, ranije nabraja nedostatke, pa pravila o prednosti vode na suprotne strane. Sumnja: ako čl. 54 obuhvata isto što i čl. 81, vrijedi kasniji čl. 81 i ostaje samo razlika prema čl. 60.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

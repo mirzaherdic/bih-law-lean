@@ -1,0 +1,37 @@
+{
+  "id": "BIH-3901",
+  "title": "Fine for a director of an FBiH company who does not act 'in time' on aligning the company with the law (Zakon o privrednim društvima čl. 370 tač. c), though čl. 372 sets no time",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 370 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Za prekršaj bit će kažnjen novčanom kaznom u iznosu od 50,00 KM do 20.000,00 KM direktor i član uprave društva koji: … u roku ne postupi po odredbama člana 372. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 372",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Sva privredna društva, uključujući i ona sa učešćem državnog kapitala u vlasničkoj strukturi, dužna su oblik, firmu, osnovni kapital i statut društva uskladiti sa ovim zakonom."
+    }
+  ],
+  "explanation": "Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372.",
+  "explanation_bs": "Čl. 370 tač. c kažnjava direktora koji 'u roku' ne postupi po čl. 372, a čl. 372 nalaže usklađivanje društva sa zakonom bez ikakvog roka; rok ne daju ni ostale prijelazne odredbe (čl. 372a, 373, 374). Direktor zato nikad ne može zakasniti i odredba nema slučaja na koji bi se primijenila. Sumnja: sud bi mogao kao rok uzeti dan početka primjene zakona ili primjeren rok.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "u roku ne postupi po odredbama člana 372. ovog zakona",
+    "why_unsatisfiable": "Čl. 372 sets no time limit and no other provision of the law sets one for it, so no act or omission is out of time."
+  }
+}

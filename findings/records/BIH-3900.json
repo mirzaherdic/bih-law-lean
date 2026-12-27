@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3900",
+  "title": "Own shares acquired by an FBiH joint-stock company: application to cancel them at once after entry (Zakon o privrednim društvima čl. 217 st. 2) vs twelve months in which it may decide to sell them (čl. 219)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 217 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Dioničko društvo je dužno, odmah nakon upisa sticanja vlastitih dionica u Registar emitenata, podnijeti prijavu Registru za opoziv stečenih vlastitih dionica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 219",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Dioničko društvo je dužno za iznos nominalne vrijednosti stečenih vlastitih dionica smanjiti osnovni kapital i fond rezervi, ali ne ispod visine iz člana 180. stav (3) ovog zakona u roku 12 mjeseci ili u istom roku donijeti odluku o prodaji vlastitih dionica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 216 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Stečene dionice zaposlenih kojima je to svojstvo prestalo društvo je dužno podijeliti ostalim zaposlenim najkasnije u roku 12 mjeseci nakon sticanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 218 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Dioničko društvo dužno je postupiti u skladu sa odredbama člana 217. ovog zakona i kada je vlastite dionice steklo: a) kao pravni sljednik, ako ih nije prodalo u roku 12 mjeseci od dana sticanja;"
+    }
+  ],
+  "explanation": "Addressee: the company. Witness: it buys 5 % of its own shares; the purchase is entered in the Register of Issuers on 1 March; the company wants to sell them in October. Čl. 219 lets it decide within 12 months to sell them instead of reducing the capital. Čl. 217 st. 2 obliges it to apply at once for the 'opoziv' (cancellation) of the acquired shares; cancelled shares cannot be sold. Čl. 218 tač. a and d give a delay of 12 months for a sale before čl. 217 applies, but only to a legal successor and to shares of a subscriber who does not pay, which shows that in the ordinary case there is no delay. Čl. 216 st. 2 (sharing out employees' shares within 12 months) meets the same bar. Same act and date. Doubt: the act does not say what 'opoziv' of own shares is; if it means only that the shares are taken off trading or their rights suspended and not that they cease to exist, both can be done.",
+  "explanation_bs": "Društvo mora odmah nakon upisa sticanja vlastitih dionica podnijeti prijavu za njihov opoziv (čl. 217 st. 2), a čl. 219 mu daje 12 mjeseci u kojima umjesto smanjenja kapitala može odlučiti da ih proda. Opozvane dionice ne mogu se prodati. Čl. 218 odgađa opoziv za 12 mjeseci samo pravnom sljedniku i kod neplaćenog upisa. Sumnja: zakon ne određuje šta je 'opoziv'; ako dionice njime ne prestaju, obje odredbe mogu se poštovati.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

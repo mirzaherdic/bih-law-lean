@@ -1,0 +1,297 @@
+{
+ "issue": "MH-83",
+ "kind": "sweep",
+ "title": "Company laws and registration laws of the state, FBiH, RS and Brčko, each within itself, against each other in one legal order, against the state framework law and the misdemeanour, bankruptcy and notary laws they meet",
+ "date": "2026-12-27",
+ "acts": [
+  {
+   "dir": "state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini",
+   "fingerprint": "e056f83dbd964872a8f6ac8271b0f89eefc3fcf0ae39e8ea652a2204ce33433b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-privrednim-drustvima",
+   "fingerprint": "9f5a5297c105da08d4030d7aba1c47d50a225c3ac0bf12e414b9f8caf2cc2e06",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "92fbe6b3798811d89c941c52ff7c6893da695f1b79eda17412ea033af82f3674",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine",
+   "fingerprint": "71f2bf7cc33b3ef6e89d3b4407c6da379ec0cf30ee3a3180fb4c4f7b9be22b56",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-privrednim-drustvima",
+   "fingerprint": "eb4f75e8629f7d1b50691eef1c0b9cc265f24ac5eae1f8f5301bdc88c54c201e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+   "fingerprint": "6115d6827e866f48938d5bf394122029404ef815e889fb4606b567b04133624e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "2cb13ceaf115ff39c0585671e7d9227ffc98c9e3cb6b816a9e1c3ac318773775",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine",
+   "fingerprint": "2b3ecfd712bb3cd3c6178bb29a69c585f69073b7238243fcaa5b9eb82d276e44",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "Read whole within each act, against the other acts of the same legal order and against the state framework law; the articles that meet other laws were read, not those laws whole. Dropped pairs with reasons in the leads files.",
+    "findings": [
+     "BIH-3895",
+     "BIH-3896",
+     "BIH-3897",
+     "BIH-3898",
+     "BIH-3899",
+     "BIH-3900",
+     "BIH-3902",
+     "BIH-3903",
+     "BIH-3904",
+     "BIH-3905",
+     "BIH-3906",
+     "BIH-3907",
+     "BIH-3908",
+     "BIH-3909",
+     "BIH-3910",
+     "BIH-3911",
+     "BIH-3912",
+     "BIH-3913",
+     "BIH-3914",
+     "BIH-3915",
+     "BIH-3916",
+     "BIH-3920",
+     "BIH-3922",
+     "BIH-3923",
+     "BIH-3924"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "No provision gives different outcomes for combinations of listed features: the lists are contents of documents, competences and conditions of one outcome. Pairs met by reading are under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "FBiH ZPD čl. 32, 125, 181, 182, 233, 307",
+     "RS ZPD čl. 99, 107, 210, 301, 358, 372–374, 392, 416l, 436",
+     "Brčko company law čl. 32"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "The groups triage.py marks eligible, read one by one: each threshold has a consequence of its own (different steps, minimums of different things, one definition), so no two rules answer differently at one value.",
+    "acts": [
+     "fbih/zakon-o-privrednim-drustvima",
+     "rs/zakon-o-privrednim-drustvima",
+     "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "RS ZPD čl. 128, 131, 175b–175d (computed amounts)",
+     "time limits that run from different events: RS ZPD čl. 108, 259, 265; RS registration law čl. 73, 74; FBiH ZPD čl. 163, 164, 166; Brčko company law čl. 253",
+     "RS ZPD čl. 218 (200 shareholders: no counted unit of run.py)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "The tool takes one measure with one start; these were compared by reading (see semantic, impossible_duty, gap).",
+    "acts": [
+     "rs/zakon-o-privrednim-drustvima",
+     "rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj",
+     "fbih/zakon-o-privrednim-drustvima",
+     "brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "Every condition read; one offence has a condition no case can meet.",
+    "findings": [
+     "BIH-3901"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "Every duty read for a situation in which it cannot be met.",
+    "findings": [
+     "BIH-3917",
+     "BIH-3918",
+     "BIH-3921",
+     "BIH-3925"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "definitions.py on the eight acts: no term defined twice in one legal order; the circles (register and one-stop system, predlagač, the words of RS čl. 433 and Brčko čl. 2) are wording. The two rules on open companies (FBiH čl. 105) are filed as a conflict, BIH-3898, and the rate behind the Brčko definition of interest as an impossible duty, BIH-3925.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini corpus/fbih/zakon-o-privrednim-drustvima corpus/fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine corpus/fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine corpus/rs/zakon-o-privrednim-drustvima corpus/rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj corpus/brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine corpus/brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "Read for a declared domain with a case left out. Silences with no declared domain (RS čl. 99 st. 5 over 100 members, Brčko čl. 32 st. 2–4 at one exact amount) are noted in the leads files only.",
+    "findings": [
+     "BIH-3919"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "transitional and final articles of the eight acts",
+     "FBiH registration law čl. 54, 60, 81 (85/21)",
+     "RS ZPD čl. 132, 141, 168, 313, 314, 320, 323, 438a, 438v (17/23, 100/11)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "Old text beside amended text, and later general against earlier special laws. The transitional terms are spent. The FBiH decree is read as until April 2025 (25/25, 97/25 missing).",
+    "findings": [
+     "BIH-3904",
+     "BIH-3907",
+     "BIH-3915"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Every article of the eight acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-83-company.md",
+     "documentation/leads/mh-83-company--rs.md",
+     "documentation/leads/mh-83-company--brcko.md"
+    ],
+    "note": "No group of three or more rules on one quantity that is compatible in pairs and not together was met; no schedule or module exists to search one."
+   }
+  ]
+ }
+}

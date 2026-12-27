@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3895",
+  "title": "Commission's entry of a capital reduction of an FBiH joint-stock company: within 30 days of the request (Zakon o privrednim društvima čl. 163 st. 2) vs only after the creditors' 90 days and with proof about their claims (čl. 166)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 163 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Komisija je dužna donijeti odluku o zahtjevu i upisati smanjenje osnovnog kapitala u Registar emitenata u roku 30 dana od dana podnošenja zahtjeva iz stava (1) ovog člana, osim u slučaju iz člana 170. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 166 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Dioničko društvo je dužno, nakon isteka roka iz člana 164. stav (2) ovog zakona, podnijeti Komisiji zahtjev za upis u Registar emitenata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 166 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Komisija će upisati smanjenje osnovnog kapitala u Registar emitenata samo ako je odluka skupštine o smanjenju osnovnog kapitala objavljena u skladu sa članom 161. stav (2) ovog zakona i ako društvo podnese izvještaj revizora iz člana 165. ovog zakona ili dokaz o sporazumu sa povjeriocima o osiguranju njihovih potraživanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 164 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Povjerioci mogu zahtijevati osiguranje potraživanja u roku 90 dana od dana prijema obaviještenja iz stava (1) ovog člana ili 90 dana od dana drugog objavljivanja odluke iz člana 161. stav (1) ovog zakona."
+    }
+  ],
+  "explanation": "Addressee: the Securities Commission. Witness: the general meeting decides a reduction on 1 March and the company asks for approval on 10 March. By čl. 163 st. 2 the Commission must decide AND enter the reduction by 9 April. By čl. 166 the request for entry comes only after the creditors' 90 days have run, and the Commission enters the reduction only with the auditor's report or proof of an agreement with the creditors; on 9 April neither the time has passed nor is the proof there. It cannot enter and not enter. Same act and date (81/15); čl. 163 excepts only čl. 170, not čl. 166. Doubts: (1) čl. 166 can be read as the special rule on the entry, with čl. 163 st. 2 left for the approval, but čl. 163 st. 2 names the entry itself; (2) čl. 164 st. 1 speaks of the entry of the decision, so two entries (decision, reduction) may be meant; čl. 163 st. 2 names 'smanjenje osnovnog kapitala' in the same words as čl. 166 st. 2; (3) if the notices and the agreement with creditors are all ready within the 30 days, only čl. 166 st. 1 stands in the way.",
+  "explanation_bs": "Komisija za vrijednosne papire mora u roku od 30 dana od zahtjeva i odlučiti i upisati smanjenje osnovnog kapitala (čl. 163 st. 2), a po čl. 166 upisuje ga tek na zahtjev podnesen nakon isteka 90 dana za povjerioce i samo uz izvještaj revizora ili dokaz o sporazumu s njima. Primjer: odluka 1. marta, zahtjev 10. marta; do 9. aprila upis je obavezan po jednoj, a nedopušten po drugoj odredbi. Sumnja: čl. 166 se može čitati kao posebno pravilo o upisu, ili zakon misli na dva različita upisa (odluke i smanjenja).",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

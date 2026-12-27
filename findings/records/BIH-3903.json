@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3903",
+  "title": "Natural person who founds a non-union organisation in an FBiH company or refuses to sign the minutes: fined up to 20.000 KM (Zakon o privrednim društvima čl. 371) vs at most 10.000 KM for a natural person (Zakon o prekršajima čl. 22 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 371",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Za prekršaj bit će kažnjeno novčanom kaznom u iznosu od 50,00 KM do 20.000,00 KM lice koje:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 371 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "ne obrazloži nepotpisivanje zapisnika ili neosnovano odbije potpisati zapisnik suprotno odredbama člana 241. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM, za odgovornu osobu u pravnom licu do 20.000,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Addressee: the court fining a natural person. Witness: a worker with no function in the company founds a staff club against čl. 43, or a shareholder chosen to certify the minutes refuses without reason to sign them (čl. 241 st. 4, 5), and is fined 15.000 KM. Čl. 371 allows it: the fine of 'lice koje' goes to 20.000 KM. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person; 20.000 KM is the limit for a responsible person in a legal person, and čl. 371, unlike čl. 369 and 370, does not name persons with a function. A fine up to 10.000 KM honours both; the clash lies above. Priority: same rank. The company law (81/15) is later than čl. 22 (63/14; 19/25 did not change it), but čl. 113 st. 2 gives the Zakon o prekršajima precedence over other laws and čl. 12 st. 2 binds whoever prescribes offences, so the rules point opposite ways, as in BIH-1600 and BIH-1995. Doubts: (1) the persons who sign the minutes may be called responsible persons, which leaves only item a and shareholders who certify; (2) čl. 22 st. 5 speaks to the legislator; (3) if čl. 113 st. 2 does not bind a later legislator, the company law prevails.",
+  "explanation_bs": "Čl. 371 za 'lice koje' osnuje nesindikalnu organizaciju ili neosnovano odbije potpisati zapisnik propisuje kaznu do 20.000 KM, a po čl. 22 st. 5 Zakona o prekršajima fizičko lice može se kazniti najviše sa 10.000 KM; 20.000 KM je granica za odgovornu osobu u pravnom licu. Radnik bez funkcije kažnjen sa 15.000 KM pokazuje sukob. Zakon o privrednim društvima je kasniji, ali čl. 113 st. 2 Zakona o prekršajima sebi daje prednost. Sumnja: potpisnici zapisnika možda su odgovorne osobe.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

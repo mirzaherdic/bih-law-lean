@@ -1,0 +1,55 @@
+{
+  "id": "BIH-3918",
+  "title": "RS open joint-stock company that reduces its capital below the minimum and raises it at the same time: the decisions are void unless entered within 120 days (Закон о привредним друштвима čl. 265 st. 3), but two notices 30 days apart and 90 days for creditors must pass first (čl. 259 st. 1, 2, 261 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 265 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "ништаве су ако се повећање, односно смањење основног капитала не региструје најкасније у року од 120 дана од дана доношења."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 259 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "објављује се два пута у најмање једном дневном листу који је доступан на цијелој територији Републике Српске у размаку од 30 дана"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 259 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "у року од 90 дана од дана друге објаве те одлуке."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 261 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip",
+      "quote": "не може се регистровати прије испуњења захтјева повјерилаца из члана 259. овог закона."
+    }
+  ],
+  "explanation": "Addressee: the company (its board). A decision taken on day 0 can be printed in a daily newspaper on day 1 at the earliest; the second notice follows 30 days later (day 31); creditors may demand security for 90 days after it (day 121). Entry is barred until their demands are met, and is due by day 120. Every other step (security, the Securities Commission's decision that čl. 48 st. 1 v of the registration law asks for, the court) comes on top. All texts are of 127/08. This is filed as a period that cannot be kept, not as a conflict of two norms, because čl. 265 st. 3 is narrower than čl. 259 and 261. Doubts: (1) čl. 261 st. 2 does not say that the 90 days must run out; if it bars entry only while a demand already made is unmet, a company with no such demand can be entered in time; čl. 259 st. 3 says it expressly, but only for payments to shareholders. The other reading leaves creditors who come within their 90 days with a demand that can no longer hold up the entry; (2) a notice on the very day of the decision gives exactly 120 days, still with no day left; (3) čl. 262 st. 3 frees the simplified procedure from these steps, but čl. 265 speaks of the regular one; (4) the 120 days do not run while an action against the decision is pending.",
+  "explanation_bs": "Adresat: društvo (upravni odbor). Odluka donesena nultog dana može u dnevnom listu izaći najranije prvog dana; druga objava slijedi 30 dana kasnije (31. dan); povjerioci mogu tražiti obezbjeđenje još 90 dana (121. dan). Upis nije dopušten dok njihovi zahtjevi nisu ispunjeni, a mora biti izvršen do 120. dana. Svaki drugi korak (obezbjeđenje, rješenje Komisije za hartije od vrijednosti koje traži čl. 48 st. 1 v zakona o registraciji, sud) dolazi povrh toga. Svi tekstovi su iz 127/08. Nalaz je upisan kao rok koji se ne može održati, a ne kao sukob dvije norme, jer je čl. 265 st. 3 uži od čl. 259 i 261. Sumnje: (1) čl. 261 st. 2 ne kaže da 90 dana mora isteći; ako sprečava upis samo dok podneseni zahtjev nije ispunjen, društvo bez takvog zahtjeva može se upisati na vrijeme; čl. 259 st. 3 to kaže izričito, ali samo za isplate akcionarima. Takvo čitanje ostavlja povjerioce koji se jave u svojih 90 dana sa zahtjevom koji više ne može zadržati upis; (2) objava na sam dan odluke daje tačno 120 dana, opet bez ijednog preostalog dana; (3) čl. 262 st. 3 oslobađa pojednostavljeni postupak ovih koraka, ali čl. 265 govori o redovnom; (4) rok od 120 dana ne teče dok traje spor o pobijanju odluke.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "An open joint-stock company decides in the regular procedure to reduce its share capital below the legal minimum and to raise it at the same time (čl. 265 st. 2); no action against the decisions is pending.",
+    "why_impossible": "First notice on day 1 at the earliest, second on day 31, creditors' 90 days until day 121; entry may not precede their satisfaction (čl. 261 st. 2) and must be made by day 120."
+  }
+}

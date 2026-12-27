@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3908",
+  "title": "RS: request to delete an unfounded entry in the register: 15, at most 60 days from publication (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 73 st. 3) vs one year from the decision (čl. 74 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 73 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Lice koje ima pravni interes može nadležnom registarskom sudu podnijeti zahtjev za brisanje neosnovanog konačnog upisa."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 73 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Zahtjev iz stava 2. ovog člana podnosi se u roku od 15 dana od dana objave rješenja o upisu na internet stranici Agencije, a najkasnije u roku od 60 dana od dana objavljivanja upisa u „Službenom glasniku Republike Srpske“."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 74 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Registarski sud i lice koje ima pravni interes mogu pokrenuti postupak za brisanje neosnovanog izvršenog upisa najkasnije u roku od jedne godine od dana donošenja rješenja kojim je izvršen neosnovani upis u sudski registar."
+    }
+  ],
+  "explanation": "Who: a person with a legal interest, and the registration court. Witness: an unfounded entry is decided and published on the Agency's site and in the gazette within a few days; the person files the request on day 100 after the later publication, within one year of the decision. Čl. 73 st. 3 no longer allows the request; čl. 74 st. 2 allows it. Neither paragraph refers to the other. Čl. 74 st. 2 names 'the person who has a legal interest' since 84/19 čl. 20 (before: the interested person), so both now name the same person in the same words. Doubt: čl. 73 st. 3 speaks only of the person and čl. 74 st. 2 of the court and the person, so čl. 73 can be read as the special rule; but then the year would have almost no effect for the person whom čl. 74 names. Čl. 73 speaks of a 'final' (konačan) and čl. 74 of a 'carried out' (izvršen) entry; the act defines no difference. If each addressee is compared separately, the scopes are equal and the 84/19 wording of čl. 74 st. 2 could be held later, although it changed only the name of the person.",
+  "explanation_bs": "Ko: lice koje ima pravni interes i registarski sud. Primjer: neosnovan upis je objavljen na stranici Agencije i u službenom glasniku nekoliko dana nakon rješenja; zahtjev za brisanje podnosi se stotog dana od objave. Po čl. 73. st. 3. rok je istekao, a po čl. 74. st. 2. zahtjev je dozvoljen jer nije prošla godina od rješenja. Sumnja: čl. 73. se može čitati kao posebno pravilo za to lice, ali tada godina iz čl. 74. za njega gotovo nikad ne bi važila. Zakon ne objašnjava razliku između „konačnog“ i „izvršenog“ upisa. Ako se izmjena 84/19 uzme kao kasnija norma o istom licu, prednost bi mogao imati čl. 74.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

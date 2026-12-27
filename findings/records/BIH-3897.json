@@ -1,0 +1,32 @@
+{
+  "id": "BIH-3897",
+  "title": "Transfer of a share in an FBiH limited company before it is entered in the share book: no effect towards the company until entry (Zakon o privrednim društvima čl. 327 st. 1) vs effect towards the company from the contract (čl. 327 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 327 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Prijenos i prijelaz udjela proizvodi pravni učinak prema društvu i trećim licima od trenutka upisa u knjigu udjela."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o privrednim društvima",
+      "gazette": "Službene novine Federacije BiH 81/15, 75/21",
+      "article": "čl. 327 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html",
+      "quote": "Ako nije upisan u knjigu udjela, prijenos i prijelaz udjela proizvodi pravni učinak prema društvu od dana zaključivanja pravnog posla ili pravomoćnosti odluke o nasljeđivanju."
+    }
+  ],
+  "explanation": "Addressee: the company, asked whom it must treat as its member. Witness: A sells a share to B on 1 May; the management enters it on 1 June; a members' meeting is held on 15 May. By st. 1 the transfer works towards the company only from the entry, so A votes; by st. 2, as the transfer is not entered, it works towards the company from the day of the contract, so B votes. Same article and date. St. 2 cannot be a plain exception of st. 1: every transfer is unentered before its entry, so for the company st. 1 would never decide anything. Doubts: (1) st. 2 may mean only transfers that are never entered, or not entered through the management's fault; the text has no such limit; (2) st. 2 may be read as the rule for the company and st. 1 as the rule for third persons, but st. 1 names the company expressly.",
+  "explanation_bs": "Prijenos udjela u d.o.o. djeluje prema društvu od upisa u knjigu udjela (čl. 327 st. 1), a ako nije upisan, djeluje prema društvu već od dana ugovora (st. 2). Između ugovora i upisa društvo po st. 1 mora članom smatrati prodavca, a po st. 2 kupca, npr. na skupštini održanoj u tom periodu. Kako je svaki prijenos prije upisa neupisan, st. 2 kao izuzetak ne bi ostavio ništa od st. 1 prema društvu. Sumnja: st. 2 možda misli samo na prijenose koji se uopće ne upišu.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

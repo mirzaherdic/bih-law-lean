@@ -12,15 +12,15 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 12 | 135 | 324 | 0 | 0 | 0 | 437 | 492 |
-| finite_case | 14 | 12 | 184 | 242 | 12 | 119 | 310 | 36 | 452 |
-| threshold_grid | 27 | 12 | 195 | 251 | 45 | 170 | 217 | 12 | 485 |
-| dead_rule | 19 | 12 | 72 | 311 | 0 | 0 | 10 | 505 | 414 |
-| impossible_duty | 20 | 12 | 72 | 322 | 0 | 0 | 11 | 492 | 426 |
-| definition_defect | 18 | 0 | 86 | 91 | 0 | 0 | 120 | 614 | 195 |
-| gap | 20 | 12 | 75 | 415 | 0 | 0 | 17 | 390 | 522 |
-| temporal_scope | 21 | 12 | 70 | 462 | 3 | 0 | 34 | 327 | 565 |
-| joint_compliance | 12 | 12 | 195 | 128 | 0 | 40 | 541 | 1 | 347 |
+| semantic | 21 | 12 | 127 | 324 | 0 | 0 | 0 | 445 | 484 |
+| finite_case | 14 | 12 | 176 | 242 | 12 | 119 | 318 | 36 | 444 |
+| threshold_grid | 27 | 12 | 191 | 252 | 45 | 173 | 217 | 12 | 482 |
+| dead_rule | 19 | 12 | 64 | 311 | 0 | 0 | 10 | 513 | 406 |
+| impossible_duty | 20 | 12 | 64 | 322 | 0 | 0 | 11 | 500 | 418 |
+| definition_defect | 18 | 0 | 78 | 91 | 0 | 0 | 120 | 622 | 187 |
+| gap | 20 | 12 | 67 | 415 | 0 | 0 | 17 | 398 | 514 |
+| temporal_scope | 21 | 12 | 62 | 470 | 3 | 0 | 34 | 327 | 565 |
+| joint_compliance | 12 | 12 | 187 | 128 | 0 | 40 | 549 | 1 | 339 |
 | amendment_regression | 4 | 0 | 323 | 3 | 0 | 124 | 443 | 32 | 330 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -29,7 +29,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | administrative-procedure | 9 | 0 | 10 | 27 | 0 | 4 | 16 | 24 | 46 |
 | banking | 0 | 0 | 37 | 128 | 0 | 5 | 25 | 25 | 165 |
-| company | 0 | 0 | 77 | 0 | 1 | 2 | 3 | 7 | 77 |
+| company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 0 | 6 | 33 | 0 | 39 | 43 | 126 | 52 |
 | education | 10 | 0 | 121 | 290 | 20 | 62 | 165 | 402 | 421 |
 | elections | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 5 | 5 |
@@ -47,7 +47,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 13 | 8 | 72 | 143 | 0 | 24 | 49 | 141 | 236 |
+| brcko | 13 | 8 | 55 | 145 | 0 | 25 | 53 | 151 | 221 |
 | canton-10 | 7 | 0 | 26 | 57 | 7 | 14 | 66 | 113 | 90 |
 | canton-bosansko-podrinjski | 3 | 0 | 22 | 58 | 7 | 11 | 51 | 78 | 83 |
 | canton-hercegovacko-neretvanski | 9 | 0 | 20 | 39 | 1 | 17 | 51 | 63 | 68 |
@@ -58,9 +58,9 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | canton-unsko-sanski | 0 | 0 | 21 | 162 | 2 | 14 | 57 | 54 | 183 |
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
-| fbih | 61 | 40 | 408 | 603 | 13 | 108 | 397 | 700 | 1112 |
-| rs | 5 | 8 | 377 | 522 | 0 | 56 | 161 | 241 | 912 |
-| state | 53 | 8 | 287 | 562 | 2 | 94 | 444 | 690 | 910 |
+| fbih | 61 | 40 | 383 | 606 | 13 | 109 | 403 | 715 | 1090 |
+| rs | 5 | 8 | 359 | 525 | 0 | 57 | 165 | 251 | 897 |
+| state | 53 | 8 | 279 | 563 | 2 | 94 | 446 | 695 | 903 |
 
 ## Acts with recorded analysis
 
@@ -88,8 +88,10 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `brcko/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-postupku-ocjene-uskladjenosti-pravnih-akata-brcko-distrikta-bih` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
+| `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `brcko/zakon-o-prekrsajima-brcko-distrikta-bih` | searched | searched | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | partial | not_applicable | partial | stale | stale | searched | partial | partial | not_applicable | unsupported |
+| `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -492,6 +494,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `fbih/uredba-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina` | searched | not_applicable | not_applicable | searched | searched | partial | searched | searched | not_applicable | pending |
 | `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju` | searched | partial | partial | searched | searched | partial | searched | searched | not_applicable | pending |
+| `fbih/uredba-o-vrsenju-ovlastenja-u-privrednim-drustvima-sa-ucescem-drzavnog-kapitala-iz-nadleznosti-federacije-bosne-i-hercegovine` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `fbih/uredba-sa-zakonskom-snagom-o-ustanovama` | searched | unsupported | not_applicable | searched | searched | searched | partial | searched | not_applicable | unsupported |
 | `fbih/ustav-federacije-bosne-i-hercegovine` | stale | unsupported | unsupported | searched | searched | stale | not_applicable | stale | unsupported | unsupported |
 | `fbih/zakon-o-advokaturi-federacije-bosne-i-hercegovine` | partial | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
@@ -558,11 +561,13 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `fbih/zakon-o-prikupljanju-proizvodnji-i-prometu-sekundarnih-sirovina-i-otpadnih-materijala` | searched | unsupported | not_applicable | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-principima-lokalne-samouprave-u-federaciji-bosne-i-hercegovine` | searched | searched | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | searched | searched | not_applicable | searched | partial | not_applicable | pending |
+| `fbih/zakon-o-privrednim-drustvima` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | not_applicable | searched | searched | not_applicable | unsupported |
 | `fbih/zakon-o-provedbi-odluka-komisije-za-zastitu-nacionalnih-spomenika` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-provodjenju-kontrole-zakonitosti-koristenja-prava-iz-oblasti-branilacko-invalidske-zastite` | searched | pending | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-radu` | partial | unsupported | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | unsupported |
+| `fbih/zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | searched | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
 | `fbih/zakon-o-slatkovodnom-ribarstvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-slobodi-pristupa-informacijama-u-federaciji-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -701,7 +706,9 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `rs/zakon-o-prekrsajima-republike-srpske` | searched | searched | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `rs/zakon-o-premjeru-i-katastru-nepokretnosti` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | unsupported |
 | `rs/zakon-o-premjeru-i-katastru-republike-srpske` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `rs/zakon-o-privrednim-drustvima` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | not_applicable | pending |
 | `rs/zakon-o-radu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
+| `rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj` | searched | not_applicable | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `rs/zakon-o-slobodi-pristupa-informacijama` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/zakon-o-sportu-republike-srpske` | partial | pending | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `rs/zakon-o-srednjem-obrazovanju-i-vaspitanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -769,6 +776,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 | `state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini` | pending | partial | pending | partial | partial | searched | partial | partial | partial | not_applicable |
+| `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovini` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `state/okvirni-zakon-o-visokom-obrazovanju-u-bosni-i-hercegovini` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | searched |
 | `state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
@@ -1252,6 +1260,7 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 - `documentation/screening/mh-804.json (MH-804)`
 - `documentation/screening/mh-811.json (MH-811)`
 - `documentation/screening/mh-823.json (MH-823)`
+- `documentation/screening/mh-83.json (MH-83)`
 - `documentation/screening/mh-832.json (MH-832)`
 - `documentation/screening/mh-835.json (MH-835)`
 - `documentation/screening/mh-836.json (MH-836)`
@@ -1312,4 +1321,4 @@ Acts: 929 (917 with extracted norms). Techniques: 10. Pairs: 9290.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3210.
+Findings named by `searched` entries (new or related): 3241.

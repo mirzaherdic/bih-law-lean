@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1512** (cross-checked: **1512**) · Candidates: **1279** · Rejected: **818**
+Certified: **1512** (cross-checked: **1512**) · Candidates: **1310** · Rejected: **818**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -39233,6 +39233,387 @@ Who: the defendant who gets the order by post. Witness: an order issued on 1 Mar
 - **Federation of BiH**, Zakon o prekršajima, čl. 66 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
   > prekršajni nalog postat će konačan i izvršan s danom kada je usmeni pretres trebao biti održan
 
+### BIH-3895 · Commission's entry of a capital reduction of an FBiH joint-stock company: within 30 days of the request (Zakon o privrednim društvima čl. 163 st. 2) vs only after the creditors' 90 days and with proof about their claims (čl. 166)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the Securities Commission. Witness: the general meeting decides a reduction on 1 March and the company asks for approval on 10 March. By čl. 163 st. 2 the Commission must decide AND enter the reduction by 9 April. By čl. 166 the request for entry comes only after the creditors' 90 days have run, and the Commission enters the reduction only with the auditor's report or proof of an agreement with the creditors; on 9 April neither the time has passed nor is the proof there. It cannot enter and not enter. Same act and date (81/15); čl. 163 excepts only čl. 170, not čl. 166. Doubts: (1) čl. 166 can be read as the special rule on the entry, with čl. 163 st. 2 left for the approval, but čl. 163 st. 2 names the entry itself; (2) čl. 164 st. 1 speaks of the entry of the decision, so two entries (decision, reduction) may be meant; čl. 163 st. 2 names 'smanjenje osnovnog kapitala' in the same words as čl. 166 st. 2; (3) if the notices and the agreement with creditors are all ready within the 30 days, only čl. 166 st. 1 stands in the way.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 163 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Komisija je dužna donijeti odluku o zahtjevu i upisati smanjenje osnovnog kapitala u Registar emitenata u roku 30 dana od dana podnošenja zahtjeva iz stava (1) ovog člana, osim u slučaju iz člana 170. ovog zakona.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 166 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Dioničko društvo je dužno, nakon isteka roka iz člana 164. stav (2) ovog zakona, podnijeti Komisiji zahtjev za upis u Registar emitenata.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 166 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Komisija će upisati smanjenje osnovnog kapitala u Registar emitenata samo ako je odluka skupštine o smanjenju osnovnog kapitala objavljena u skladu sa članom 161. stav (2) ovog zakona i ako društvo podnese izvještaj revizora iz člana 165. ovog zakona ili dokaz o sporazumu sa povjeriocima o osiguranju njihovih potraživanja.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 164 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Povjerioci mogu zahtijevati osiguranje potraživanja u roku 90 dana od dana prijema obaviještenja iz stava (1) ovog člana ili 90 dana od dana drugog objavljivanja odluke iz člana 161. stav (1) ovog zakona.
+
+### BIH-3896 · FBiH joint-stock company that uses part of the year's profit to increase its capital: allowed (Zakon o privrednim društvima čl. 152) vs increase from own funds only from the reserve fund (čl. 154 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the general meeting. Witness: a company with a profit of 500.000 KM and a reserve fund at exactly the obligatory 25 % of capital. After the compulsory allocation the meeting decides to use 200.000 KM of the profit to raise the capital by raising the nominal value of the shares. Čl. 152 and 153 allow it. Čl. 154 st. 1 allows an increase from own funds 'samo iz fonda rezervi', and only above the obligatory level, and čl. 144 st. 1 says the same for the nominal value; there is nothing above that level. Čl. 152 itself is headed 'Povećanje iz vlastitih sredstava', so profit is one of the own funds čl. 154 speaks of. Same act and date. Doubts: (1) čl. 152 may be read as the special rule for profit, which leaves 'samo' in čl. 154 without its meaning; (2) the profit may be thought to pass through the reserve fund first (čl. 180 st. 2: the fund is formed from profit), but čl. 152 puts the allocation to the fund before the decision and speaks of using the profit. The registration law čl. 34 st. 4 also expects increases from 'neraspoređena dobit'.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 152 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Nakon usvajanja godišnjeg finansijskog izvještaja potvrđenim sa izvještajem revizije i izvršenog obaveznog izdvajanja u fond rezervi, skupština može donijeti odluku da dio dobiti koristi za povećanje osnovnog kapitala.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 154 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Povećanje osnovnog kapitala iz vlastitih sredstava može se vršiti samo iz fonda rezervi, za iznos iznad obavezne visine fonda rezervi utvrđene odredbama ovog zakona.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 153 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Odluka iz člana 152. ovog zakona obavezno sadrži iznos povećanja osnovnog kapitala i određenje da li se povećanje vrši povećanjem nominalne vrijednosti dionica ili emisijom novih dionica.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 144 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Povećanje osnovnog kapitala povećanjem nominalne vrijednosti emitovanih dionica može se vršiti samo na teret fonda rezervi i to za iznos iznad obavezne visine fonda rezervi utvrđene odredbama ovog zakona.
+
+### BIH-3897 · Transfer of a share in an FBiH limited company before it is entered in the share book: no effect towards the company until entry (Zakon o privrednim društvima čl. 327 st. 1) vs effect towards the company from the contract (čl. 327 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the company, asked whom it must treat as its member. Witness: A sells a share to B on 1 May; the management enters it on 1 June; a members' meeting is held on 15 May. By st. 1 the transfer works towards the company only from the entry, so A votes; by st. 2, as the transfer is not entered, it works towards the company from the day of the contract, so B votes. Same article and date. St. 2 cannot be a plain exception of st. 1: every transfer is unentered before its entry, so for the company st. 1 would never decide anything. Doubts: (1) st. 2 may mean only transfers that are never entered, or not entered through the management's fault; the text has no such limit; (2) st. 2 may be read as the rule for the company and st. 1 as the rule for third persons, but st. 1 names the company expressly.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 327 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Prijenos i prijelaz udjela proizvodi pravni učinak prema društvu i trećim licima od trenutka upisa u knjigu udjela.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 327 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Ako nije upisan u knjigu udjela, prijenos i prijelaz udjela proizvodi pravni učinak prema društvu od dana zaključivanja pravnog posla ili pravomoćnosti odluke o nasljeđivanju.
+
+### BIH-3898 · FBiH joint-stock company with capital of 4.000.000 KM and 40 shareholders that never made a public offer: not open (Zakon o privrednim društvima čl. 105 st. 3) vs open (čl. 105 st. 6)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: a joint-stock company. Witness: a closed company with capital of 4.200.000 KM issued all its shares to its founders; by inheritance the number of shareholders rises from 39 to 40. By st. 6 it becomes open, because it meets one of the criteria of st. 3 (item b), and may no longer restrict the transfer of shares to third persons (st. 5). By st. 3 a company is open only if its shares were issued by public offer AND it meets a criterion; this one made none, so it stays closed and the bar of st. 5 does not reach its statute. Same article and date. Doubts: (1) 'kriterij' in st. 6 may be meant to take in the public offer; the word is used in st. 3 only for items a and b; (2) st. 6 may be read as the narrower rule on becoming open, with st. 3 for companies founded as open; then st. 3 is no definition. The securities law (Zakon o tržištu vrijednosnih papira čl. 179 st. 2) has a list of its own in which public offer, bank and capital with 40 shareholders are alternatives, which speaks for st. 6.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 105 st. 3 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Otvorena dionička društva su društva čije su dionice emitovane putem javne ponude i koja ispunjavaju jedan od sljedećih kriterija:
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 105 st. 3 tač. b (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > da imaju osnovni kapital najmanje u iznosu od 4.000.000,00 KM i najmanje 40 dioničara.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 105 st. 6 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Zatvoreno dioničko društvo postaje otvoreno kada ispuni jedan od kriterija iz stava (3) ovog člana.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 105 st. 5 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Otvoreno dioničko društvo ne može ograničiti prijenos dionica trećim licima.
+
+### BIH-3900 · Own shares acquired by an FBiH joint-stock company: application to cancel them at once after entry (Zakon o privrednim društvima čl. 217 st. 2) vs twelve months in which it may decide to sell them (čl. 219)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the company. Witness: it buys 5 % of its own shares; the purchase is entered in the Register of Issuers on 1 March; the company wants to sell them in October. Čl. 219 lets it decide within 12 months to sell them instead of reducing the capital. Čl. 217 st. 2 obliges it to apply at once for the 'opoziv' (cancellation) of the acquired shares; cancelled shares cannot be sold. Čl. 218 tač. a and d give a delay of 12 months for a sale before čl. 217 applies, but only to a legal successor and to shares of a subscriber who does not pay, which shows that in the ordinary case there is no delay. Čl. 216 st. 2 (sharing out employees' shares within 12 months) meets the same bar. Same act and date. Doubt: the act does not say what 'opoziv' of own shares is; if it means only that the shares are taken off trading or their rights suspended and not that they cease to exist, both can be done.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 217 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Dioničko društvo je dužno, odmah nakon upisa sticanja vlastitih dionica u Registar emitenata, podnijeti prijavu Registru za opoziv stečenih vlastitih dionica.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 219 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Dioničko društvo je dužno za iznos nominalne vrijednosti stečenih vlastitih dionica smanjiti osnovni kapital i fond rezervi, ali ne ispod visine iz člana 180. stav (3) ovog zakona u roku 12 mjeseci ili u istom roku donijeti odluku o prodaji vlastitih dionica.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 216 st. 2 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Stečene dionice zaposlenih kojima je to svojstvo prestalo društvo je dužno podijeliti ostalim zaposlenim najkasnije u roku 12 mjeseci nakon sticanja.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 218 tač. a (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Dioničko društvo dužno je postupiti u skladu sa odredbama člana 217. ovog zakona i kada je vlastite dionice steklo: a) kao pravni sljednik, ako ih nije prodalo u roku 12 mjeseci od dana sticanja;
+
+### BIH-3902 · Employees' association that is no union in an FBiH company, such as a hiking or debating club: forbidden and fined (Zakon o privrednim društvima čl. 43, 371) vs freedom of association (European Convention čl. 11)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Addressee: a person who works in a company. Witness: with the employer's consent ten employees found a hiking club of the company's staff and meet in the canteen after work. Čl. 43 forbids founding in a company any organisation that is not a union or a works council, with no exception, not even for the employer's consent, and čl. 371 tač. a fines the founder. Čl. 11 of the Convention lets everyone associate and allows only limits necessary in a democratic society for the aims it lists; the Convention has priority over all laws (Ustav BiH čl. II st. 2). Whether the ban is necessary is an open term: this stays a hypothesis; the witness touches none of the listed aims. The Constitution of the Federation (čl. II.A.2) also names the freedom of association. Doubts: (1) 'u društvu' may mean only on the premises and in working time, where the employer's rights (rights of others) can justify limits; the text has no such words and does not turn on the employer's will; (2) a fixed line may be allowed in itself, as the European Court accepts general measures; (3) the title 'Zabrana nesindikalnih aktivnosti' suggests an aim (keeping parties out of companies) that a court could use to read the ban narrowly.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 43 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > U društvu se ne mogu osnivati organizacije i provoditi aktivnosti koje nemaju karakter sindikata i sindikalnih aktivnosti, te vijeća zaposlenika u skladu sa Zakonom o radu i Zakonom o vijeću zaposlenika.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 371 tač. a (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Za prekršaj bit će kažnjeno novčanom kaznom u iznosu od 50,00 KM do 20.000,00 KM lice koje:
+a) u društvu osnuje ili organizira osnivanje organizacija, ili provodi aktivnosti protivno odredbama člana 43. ovog zakona;
+- **BiH (state)**, Konvencija za zaštitu ljudskih prava i osnovnih sloboda, čl. 11 st. 1 (Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation) [source](https://www.echr.coe.int/documents/d/echr/Convention_BOS)
+  > Svako ima pravo na slobodu mirnog okupljanja i udruživanja s drugima, uključujući i pravo osnivanja sindikata i pridruživanja sindikatima zbog zaštite svojih interesa.
+- **BiH (state)**, Konvencija za zaštitu ljudskih prava i osnovnih sloboda, čl. 11 st. 2 (Službeni glasnik BiH 6/99 (publication of the Convention with its protocols; text not read, see notes); text read: Council of Europe / European Court of Human Rights, Bosnian translation) [source](https://www.echr.coe.int/documents/d/echr/Convention_BOS)
+  > Ova prava neće biti ograničena izuzev na način propisan zakonom i koji je neohodan u demokratskom društvu u interesu nacionalne sigurnosti ili javne sigurnosti, u cilju sprječavanja nereda ili zločina, zaštite zdravlja ili morala ili zaštite prava sloboda drugih.
+- **BiH (state)**, Ustav Bosne i Hercegovine, čl. II st. 2 (Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09) [source](https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf)
+  > Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima.
+
+### BIH-3903 · Natural person who founds a non-union organisation in an FBiH company or refuses to sign the minutes: fined up to 20.000 KM (Zakon o privrednim društvima čl. 371) vs at most 10.000 KM for a natural person (Zakon o prekršajima čl. 22 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the court fining a natural person. Witness: a worker with no function in the company founds a staff club against čl. 43, or a shareholder chosen to certify the minutes refuses without reason to sign them (čl. 241 st. 4, 5), and is fined 15.000 KM. Čl. 371 allows it: the fine of 'lice koje' goes to 20.000 KM. Čl. 22 st. 5 of the Zakon o prekršajima allows at most 10.000 KM for a natural person; 20.000 KM is the limit for a responsible person in a legal person, and čl. 371, unlike čl. 369 and 370, does not name persons with a function. A fine up to 10.000 KM honours both; the clash lies above. Priority: same rank. The company law (81/15) is later than čl. 22 (63/14; 19/25 did not change it), but čl. 113 st. 2 gives the Zakon o prekršajima precedence over other laws and čl. 12 st. 2 binds whoever prescribes offences, so the rules point opposite ways, as in BIH-1600 and BIH-1995. Doubts: (1) the persons who sign the minutes may be called responsible persons, which leaves only item a and shareholders who certify; (2) čl. 22 st. 5 speaks to the legislator; (3) if čl. 113 st. 2 does not bind a later legislator, the company law prevails.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 371 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Za prekršaj bit će kažnjeno novčanom kaznom u iznosu od 50,00 KM do 20.000,00 KM lice koje:
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 371 tač. b (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > ne obrazloži nepotpisivanje zapisnika ili neosnovano odbije potpisati zapisnik suprotno odredbama člana 241. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 5 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj propisan zakonom novčana kazna može se propisati za fizičko lice do 10.000,00 KM, za odgovornu osobu u pravnom licu do 20.000,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-3904 · FBiH registration court whose request to correct an application is not met: up to 30 days, then it refuses (Zakon o registraciji poslovnih subjekata čl. 54 st. 2, 3) vs three days, then it dismisses (čl. 81 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires. The court orders its correction within 10 days; nothing is done. By čl. 54 st. 2 and 3 the ten days are lawful and the court must refuse the application; by čl. 81 st. 2 the time is three days and the court must dismiss it. The content of documents is a formal condition (čl. 53 st. 2), so both rules meet the case. Čl. 60 gives a third range, 3 to 15 days. Čl. 54 is of 27/05; čl. 60 and čl. 81 st. 2 have their words from 85/21, which left čl. 54 as it was. Priority: čl. 81 st. 2 is later and covers every condition, čl. 54 is earlier and lists certain defects, so posterior and specialis point opposite ways. Doubts: (1) the list in čl. 54 begins with 'a request that does not meet the conditions set by law', which reaches nearly as far as čl. 81; if the scopes are equal, the later rule prevails and only čl. 60 against čl. 81 st. 2, of the same date, is left: 15 days or three; (2) 'odbiti' and 'odbaciti' may be used loosely. The Brčko law has the same pair with equal times.
+
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 54 st. 2 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > ili ako u pogledu sadržaja ne odgovara sadržaju propisanom zakonom, ili ako nije donesen u postupku propisanom zakonom, sud će pozvati podnosioca prijave i zaključkom naložiti da izvrši neophodne ispravke u roku koji ne može biti duži od 30 dana.
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 54 st. 3 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > Ako podnosilac prijave ne postupi na način i u roku predviđenom odredbom stava (2) ovog člana, sud će odbiti prijavu za upis u registar.
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 81 st. 2 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > Ukoliko nadležni registarski sud utvrdi da nisu ispunjeni svi formalni i materijalni uslovi za upis u sudski registar, pozvat će predlagača da u roku od tri dana otkloni uočene nedostatke, a ukoliko predlagač ne postupi u navedenom roku, donijet će rješenje o odbacivanju prijave.
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 60 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > nalog subjektu upisa da u određenom roku, koji ne može biti kraći od tri niti duži od 15 dana, otkloni utvrđene nedostatke prijave
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 53 st. 2 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > Formalni uvjeti su: … da su isprave donesene u propisanom postupku odnosno da imaju propisani sadržaj
+
+### BIH-3905 · Founding contract of an FBiH limited company in writing with certified signatures or as an electronic document: enough to found it (Zakon o privrednim društvima čl. 304) vs the register requires a founding act made by a notary (Zakon o registraciji poslovnih subjekata čl. 26 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the founders, and the registration court. Witness: two founders sign a written contract, have their signatures certified, and apply for entry. By čl. 304 st. 1 the company is founded by such a contract; since 75/21 st. 3 also lets the act be an electronic document with electronic signatures. By čl. 26 st. 1 tač. 2 of the registration law the application needs a 'notarski obrađen' founding act, a deed drawn up whole by a notary (Zakon o notarima čl. 70), which a contract with certified signatures is not. The general duty of notarial form for such contracts (čl. 73 of the Zakon o notarima) no longer applies after judgment U-15/10 (30/16), so it rests on the registration law alone. Priority: the company law's text is later (81/15, st. 3 of 75/21) than that of čl. 26 and 22 (63/14); the registration law can be called special for the documents filed. Doubts: (1) if both are taken to fix the form of the same act, the later company law prevails and nothing is left; (2) 'ovjeravaju u skladu sa zakonom' may be read as leaving room for a law that asks for more; (3) judgment U-22/16 (32/19) struck the notarial form in other articles (čl. 29, 36) and did not name čl. 22 and 26, which therefore still apply.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 304 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Društvo sa ograničenom odgovornošću osniva se ugovorom u pisanoj formi koji zaključuju osnivači, čiji potpisi se ovjeravaju u skladu sa zakonom.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 304 st. 3 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Osnivački akt u formi elektronskog dokumenta sadrži potpise osnivača u skladu sa propisima kojim se u Federaciji uređuje elektronski potpis i elektronski dokument.
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 26 st. 1 tač. 2 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > Uz prijavu za upis u registar osnivanja društva sa ograničenom odgovornošću prilažu se sljedeće isprave: … notarski obrađen akt o osnivanju;
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 22 st. 1 tač. 2 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > notarski obrađeni akt o osnivanju ili akt o izmjenama općih podataka od značaja za pravni promet već osnovanog, odnosno registriranog subjekta upisa kojim se utvrđuje osnivanje
+
+### BIH-3906 · Orderly application to register an FBiH company for which the tax authority sends no tax number within seven days: the court must dismiss it (FBiH Zakon o registraciji poslovnih subjekata čl. 74 st. 6) vs it may not refuse an orderly application (state Okvirni zakon čl. 4 st. 1 tač. c)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Addressee: the registration court in the Federation. Witness: the application is complete; the tax authority, which should send the number within one working day, sends neither the number nor a reason within seven days, because its system is down. By čl. 74 st. 6 the court must dismiss the application. The state law forbids it to refuse an orderly, documented application, tells it to go on with it of its own motion, and orders a decision within five working days. The applicant has done everything asked of them. Priority: the two laws are of different legal orders, so neither time nor speciality settles it. Doubts: (1) the state law says 'odbiti' (refuse) and čl. 74 'odbaciti' (dismiss); a dismissal without a ruling on the request can be repeated, but its effect for the applicant is that an orderly application is turned away; (2) the decision must carry the tax number (state čl. 18 st. 3), so without it the court cannot register; that explains waiting, not dismissing; (3) an application may be called orderly only once the number is there. The registration law čl. 4 st. 1 tač. 3 repeats the state principle.
+
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 74 st. 6 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > U slučaju da se porezni identifikacioni broj ne dostavi u roku od sedam dana od dana podnošenja prijave sudu, sud će odbaciti prijavu.
+- **Federation of BiH**, Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine, čl. 74 st. 3 (Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf)
+  > Nadležni porezni organ dužan je putem jedinstvenog informacionog sistema dostaviti porezni identifikacioni broj odnosno podbroj u roku od jednog radnog dana od dana prijema prijave za registraciju ili obavijestiti sud o razlozima nedostavljanja
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 4 st. 1 tač. c (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > oficijelnosti - nadležni registarski sud ne može odbiti uredno podnesenu i dokumentiranu prijavu podnosioca prijave, i po prijemu prijave, po istoj postupa po službenoj dužnosti;
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 20 st. 1 (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > Nadležni registarski sud izdat će rješenje o registraciji u roku od pet radnih dana od dana predaje uredno podnesene prijave.
+
+### BIH-3907 · RS: changing the members' agreement of a limited company: two thirds of the votes (Закон о привредним друштвима čl. 141 st. 2) vs only a unanimous decision of all members (čl. 168 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Who: the assembly of a limited company. Witness: the founding act and the members' agreement say nothing on the majority; members with 70 % of the votes vote for a change of the agreement, the others against. Under čl. 141 st. 2 the change is adopted; under čl. 168 st. 3 it is not. The optional-rule clauses of both paragraphs do not apply, because the company's acts are silent. Origin: 17/23 čl. 18 replaced the consent of all members in čl. 141 st. 2 by two thirds, and 17/23 čl. 20 changed čl. 168 st. 1 and 2 but left st. 3 of 127/08. Priority: same act and rank. Čl. 141 st. 2 is later and lists many decisions; čl. 168 st. 3 is earlier and about the members' agreement only, so specialis and posterior point opposite ways. Doubt: if the one item of čl. 141 st. 2 on the members' agreement is compared alone, the scopes are equal and the later two-thirds rule prevails; the result depends on comparing the paragraph whole.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 141 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > скупштина чланова друштва са ограниченом одговорношћу одлучује двотрећинском већином гласова чланова друштва … измјенама и допунама оснивачког акта и уговора чланова друштва
+- **Republika Srpska**, Закон о привредним друштвима, čl. 168 st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Уговор чланова друштва са ограниченом одговорношћу може се мијењати само једногласном одлуком свих чланова друштва, ако тим актом није другачије одређено.
+
+### BIH-3908 · RS: request to delete an unfounded entry in the register: 15, at most 60 days from publication (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 73 st. 3) vs one year from the decision (čl. 74 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a person with a legal interest, and the registration court. Witness: an unfounded entry is decided and published on the Agency's site and in the gazette within a few days; the person files the request on day 100 after the later publication, within one year of the decision. Čl. 73 st. 3 no longer allows the request; čl. 74 st. 2 allows it. Neither paragraph refers to the other. Čl. 74 st. 2 names 'the person who has a legal interest' since 84/19 čl. 20 (before: the interested person), so both now name the same person in the same words. Doubt: čl. 73 st. 3 speaks only of the person and čl. 74 st. 2 of the court and the person, so čl. 73 can be read as the special rule; but then the year would have almost no effect for the person whom čl. 74 names. Čl. 73 speaks of a 'final' (konačan) and čl. 74 of a 'carried out' (izvršen) entry; the act defines no difference. If each addressee is compared separately, the scopes are equal and the 84/19 wording of čl. 74 st. 2 could be held later, although it changed only the name of the person.
+
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 73 st. 2 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Lice koje ima pravni interes može nadležnom registarskom sudu podnijeti zahtjev za brisanje neosnovanog konačnog upisa.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 73 st. 3 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Zahtjev iz stava 2. ovog člana podnosi se u roku od 15 dana od dana objave rješenja o upisu na internet stranici Agencije, a najkasnije u roku od 60 dana od dana objavljivanja upisa u „Službenom glasniku Republike Srpske“.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 74 st. 2 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Registarski sud i lice koje ima pravni interes mogu pokrenuti postupak za brisanje neosnovanog izvršenog upisa najkasnije u roku od jedne godine od dana donošenja rješenja kojim je izvršen neosnovani upis u sudski registar.
+
+### BIH-3909 · RS: capital increase of a limited company from its own funds decided outside the annual meeting: registration only within 30 days of the annual meeting (Закон о привредним друштвима čl. 108 st. 6) vs reporting within 30 days of the change (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 72 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: a limited company. Witness: an extraordinary assembly held 40 days after the annual one decides to increase the capital from reserves. Under čl. 72 st. 1 of the registration law the company must report the change within 30 days. Under čl. 108 st. 6 of the company law the registration is done once a year, within 30 days of the annual assembly, so this year's window is over and the next one opens in about eleven months. Priority: same rank; the company law is earlier (127/08) and narrower, the registration law later (67/13) and wider, so the rules of priority point opposite ways; neither excepts the other. The same tension exists inside the company law: čl. 109 applies the rules of the open joint-stock company on capital increase correspondingly, and čl. 247 st. 3 makes the decision void if it is not entered within three months. Doubts: čl. 108 st. 6 speaks of registration and čl. 72 st. 1 of reporting, so a company might report now and be entered later, though the court decides on an application at once and not after a year; čl. 9 of the company law sends registration to the registration law; one can also read čl. 108 st. 6 as forbidding the decision itself outside the annual meeting, which it does not say; and 'finality' (pravosnažnost) of an assembly's decision is unclear.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 108 st. 6 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Регистрација повећања из средстава друштва и смањења основног капитала друштва са ограниченом одговорношћу врши се једном годишње и то у року од 30 дана од дана одржавања годишње скупштине чланова друштва.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 72 st. 1 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Registrovani poslovni subjekt putem Agencije prijavljuje nadležnom registarskom sudu sve izmjene podataka od značaja za pravni promet u roku od 30 dana od dana nastanka tih promjena. Smatra se da je izmjena nastala danom pravosnažnosti odluke o izmjeni.
+
+### BIH-3911 · Where an application for registration is filed: with any registration court (state Okvirni zakon čl. 7 st. 4) vs with the Agency (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 6 st. 1, čl. 7 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: a founder of a company with its seat in the RS. Witness: the founder hands the application to the registration court. The state law allows it and binds that court to forward the application to the competent one; čl. 17 st. 1 tells the entities to respect this when they regulate the procedure. Under the RS law the procedure starts only by an application filed with the Agency, so the same application starts nothing. The RS text leaves no way to file with a court. Priority: the two laws are of different legal orders, so neither rank nor time settles it. Doubt: the RS law has no words 'only' or 'may not'; the Agency can be seen as the receiving office of all RS registration courts, which reaches the aim of the state rule (filing anywhere, regardless of the seat), and a court that receives an application could forward it to the Agency.
+
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 7 st. 4 (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > Prijava za registraciju subjekta upisa može se predati bilo kojem registarskom sudu, nezavisno od sjedišta subjekta upisa.
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 17 st. 1 (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > Postupak po prijemu prijave za registraciju bit će uređen propisima entiteta i Brčko Distrikta, poštujući odredbe iz člana 7. stava 4. ovog zakona.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 6 st. 1 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Postupak registracije pokreće se podnošenjem prijave Agenciji ili njenim organizacionim jedinicama, nezavisno od sjedišta subjekta upisa.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 7 st. 1 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Prijava se podnosi Agenciji neposredno, poštom ili elektronskim putem.
+
+### BIH-3912 · Who may get an extract from the main book of the register: everyone, without proving an interest (state Okvirni zakon čl. 4) vs the company's representative, a member of its governing body or an authority (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 2, čl. 86 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: a third person, for example a future creditor, and an RS registration court. Witness: the creditor asks the court for an extract with the current data of a company and shows no legal interest. The state law gives the extract to everyone and binds every registration court to provide it. The RS law gives the extract to three groups only; an interested person gets a certificate or a confirmation, and čl. 2 tač. s defines that person by a legal interest. Priority: different legal orders, so it is not settled. Doubt: the RS limit is read a contrario from the list of applicants, not from an express ban; the RS main book stays public (čl. 2 tač. đ), so the data can be seen; a confirmation of single current data may be seen as the extract of the state law under another name (state čl. 3 item l), but that too asks for an interested person, as do the words 'zainteresirano lice' in the state definition, which stand beside 'everyone, without proving a legal interest'.
+
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 4 st. 1 (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > h) javnosti - svako može, bez dokazivanja pravnog interesa, razgledati podatke upisane u Glavnoj knjizi Registra i javne podatke iz Zbirke isprava Registra, te zahtijevati da mu se izda izvod
+- **BiH (state)**, Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini, čl. 4 st. 2 (Službeni glasnik BiH 42/04) [source](https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf)
+  > Ostvarenje prava uvida u podatke Glavne knjige Registra, koja se vodi u elektronskom obliku, te davanje izvoda iz nje, dužan je omogućiti svaki registarski sud, bez obzira da li je proveo registraciju subjekta upisa.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 2 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > t) izvod iz Registra je javna isprava u pisanom obliku ili u formi elektronskog dokumenta, koja se izdaje na zahtjev lica ovlašćenog za zastupanje subjekta upisa, odnosno člana organa upravljanja subjekta upisa, odnosno nadležnog organa na propisan način
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 86 st. 1 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Nadležni registarski sud koji vodi glavnu knjigu Registra, na zahtjev lica ovlašćenog za zastupanje subjekta upisa odnosno člana organa upravljanja poslovnog subjekta odnosno nadležnog državnog organa, dužan je izdati izvod iz Registra. Uvjerenje, odnosno potvrdu o činjenicama upisanim u Registar sud izdaje na pismeni zahtjev zainteresovanog lica .
+
+### BIH-3913 · RS squeeze-out: default interest on the minority shareholders' compensation runs from the day the court's decision on entry is delivered to the company (Закон о привредним друштвима čl. 438a st. 3) vs from the entry in the register (čl. 438v st. 7)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the buyer who takes over the minority's shares (čl. 438). Witness: the transfer is entered in the register on day 1, the court's decision reaches the company on day 8, the buyer pays on day 20. For days 1 to 8 čl. 438v st. 7 gives interest and čl. 438a st. 3 does not: one debt, one buyer, two amounts. Both texts were written by the same law, 17/23 (čl. 45 changed the start in čl. 438a st. 3, which until then was the entry; čl. 46 rewrote čl. 438v), so neither is later, and both cover the same compensation, so neither is narrower. Čl. 438d st. 9 uses the entry too, but only for the difference a court awards. Doubts: (1) 'upis' in čl. 438v st. 7 may be read as entry made known by delivery, which gives the word a meaning it does not have in čl. 438v st. 5 or 438d st. 1; (2) paying from the earlier day also covers the later start, so the duties can be met together if čl. 438a st. 3 is only a minimum; it is worded as the start of the interest, not as a minimum; (3) nothing collides if the decision is delivered on the day of entry.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 438a st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip)
+  > На висину накнаде обрачунава се затезна камата која тече од дана када се друштву достави рјешење надлежног суда о упису одлуке о преносу акција на откупиоца до исплате мањинским акционарима.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 438v st. 7 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip)
+  > На висину накнаде обрачунава се затезна камата која тече од уписа одлуке о преносу акција на откупиоца у регистар пословних субјеката до исплате мањинским акционарима.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 438d st. 9 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip)
+  > мањинском акционару обрачунава се затезна камата која тече од дана уписа одлуке о преносу акција на откупиоца у регистар пословних субјеката
+
+### BIH-3914 · RS extraordinary general meeting called by holders of 10%: it may decide only on the questions in their request (Закон о привредним друштвима čl. 268 st. 7) vs other holders of 10% may demand up to two new questions on its agenda (čl. 275 st. 2, 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Addressee: the general meeting (and the board that sets its agenda). Witness: shareholder A with 12% requests an extraordinary meeting on question X; the notice is published; within five days shareholder B with 11% demands that question Y be added, with a proposed decision. Čl. 275 st. 2 to 4 give B that right, st. 6 lets a court order it within 48 hours, and st. 1 lets the meeting decide on what is on the agenda. Čl. 268 st. 7 lets it decide only on X. Both rules are of 127/08. Neither is strictly narrower: čl. 268 st. 7 bars questions from anyone but reaches only the extraordinary meeting, čl. 275 st. 2 covers every meeting but only questions of holders of 10%. Doubts: (1) čl. 275 st. 3 can be confined to extraordinary meetings the board calls on another ground (čl. 268 st. 1 a, b), and čl. 268 st. 7 then governs as the special rule; the text of st. 3 has no such limit, čl. 272 st. 2 đ (17/23) has every notice, that of an extraordinary meeting too, state the right to propose changes of the agenda and its time limits, and st. 7 itself literally speaks of every extraordinary meeting; (2) B's question could be put on the agenda and only discussed (čl. 275 st. 1, end), but st. 4 requires a proposed decision, so the right aims at deciding.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 268 st. 7 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Ванредна скупштина може одлучивати једино о питањима наведеним у захтјеву поднесеним у складу са ставом 1. тачка в)
+- **Republika Srpska**, Закон о привредним друштвима, čl. 275 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > могу предложити и захтијевати да се највише два нова питања укључе у дневни ред скупштине.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 275 st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > односно у року од пет дана од дана објаве сазива сједнице ванредне скупштине.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 275 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > може се одлучивати само о тачкама дневног реда које су ваљано објављене и уврштене у дневни ред
+
+### BIH-3915 · RS joint-stock company with several executive directors and a founding act that is silent: every executive director represents it by law (Закон о привредним друштвима čl. 313 st. 2) vs besides the general director the others only if the founding act so provides (čl. 314 st. 5)
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+Addressee: an executive director who is not the general director. Witness: a company with three executive directors, so with an executive board (čl. 313 st. 5); neither founding act nor statute says who represents it; director B, a member of that board, signs a contract. By čl. 313 st. 2 B is a legal representative, because nothing limits it to some of the directors. By čl. 314 st. 5 members of the executive board other than the general director represent the company 'ako je tako određeno osnivačkim aktom', and it does not so provide. The defaults are opposite. Čl. 313 st. 2 is the later text (100/11 čl. 34); čl. 314 st. 5 is of 127/08, and 100/11 čl. 35 changed st. 2 of that article and left st. 5. The later rule covers all executive directors, the older one, for them, only the members of an executive board, so 'later' and 'narrower' point opposite ways. Doubts: (1) čl. 314 st. 5 says when others may represent, and that they otherwise may not is an inference from its condition, which would have no effect if they could anyway; (2) čl. 313 st. 2 may be taken to have replaced it for executive directors, leaving st. 5 for the other members of the board of directors; st. 5 still names the executive board. In practice the entry in the register names the representatives.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 313 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip)
+  > Извршни директори воде послове друштва и законски су заступници друштва, осим ако је оснивачким актом или статутом одређено да само поједини извршни директори заступају друштво.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 314 st. 5 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Акционарско друштво поред генералног директора могу заступати и други чланови управног одбора, односно извршног одбора ако је тако одређено оснивачким актом друштва.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 313 st. 5 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip)
+  > У акционарском друштву које има више од два извршна директора формира се извршни одбор.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 314 st. 4 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Генерални директор заступа акционарско друштво након уписа у регистар пословних субјеката, без посебне пуномоћи.
+
+### BIH-3916 · RS merger by acquisition of limited liability companies: the draft contract is not published (Закон о привредним друштвима čl. 395 st. 1) vs the application for entry must carry proof that the draft was published (Zakon o registraciji poslovnih subjekata čl. 53 st. 1 tač. g)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Addressee: the director of a d.o.o. that merges into another d.o.o. The company law frees it from filing the draft and says it does not publish it; the registration law requires proof of publication with every application to enter a merger by acquisition of a 'poslovni subjekt', without an exception for the d.o.o. A director who relies on čl. 395 st. 1 cannot file a complete application. Čl. 395 st. 1 is narrower (only d.o.o.) and of 127/08; čl. 53 st. 1 g has its present words from 15/16 čl. 25, so it is later and general: the two priority rules point opposite ways, and neither law reserves the other here. The same clash decides whether creditors of a d.o.o. get the first 30-day period of čl. 386 st. 1 (applied through čl. 394 st. 1), which runs from publication of the draft: without it that period never starts. Doubts: (1) point g may be read as asking for the proof only where publication is due; its text has no such words, while other articles of that law do ('u skladu sa zakonom', čl. 48 st. 1 a); (2) if čl. 395 st. 1 only lifts a duty, the company may publish of its own accord and meet both, but it is then no longer free not to; (3) the registration law governs procedure and may be thought not to touch duties of company law. Čl. 396 to 398 (d.o.o. with a joint-stock company) are not covered.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 395 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > није дужан да достави регистру пословних субјеката нацрт уговора о спајању уз припајање и не објављује га у складу са законом којим се уређује регистрација пословних субјеката.
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 53 st. 1 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20registraciji%20poslovnih%20subjekata_la.zip)
+  > Uz prijavu za upis u registar spajanja uz pripajanje poslovnog subjekta podnose se sljedeće isprave: … dokaz o objavljivanju nacrta ugovora o spajanju uz pripajanje.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 394 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > ако овим законом није другачије уређено
+- **Republika Srpska**, Закон о привредним друштвима, čl. 386 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > имају право да у року од 30 од дана те објаве писаним путем захтијевају обезбјеђење или намирење
+
+### BIH-3917 · RS open joint-stock company with internal audit but no audit committee, which is optional: the internal auditor must still report to the audit committee (Закон о привредним друштвима čl. 323 st. 2, 320 st. 1), and the substitute exists only for closed companies (čl. 323 st. 8, 9)
+
+Severity: medium · Kind: impossible duty · Scope: amendment
+
+Addressee: the internal auditor of a listed company whose statute sets up internal audit, as čl. 320 st. 1 requires, and no audit committee, as it allows. Čl. 323 st. 2 a, b and v oblige the auditor to report to the audit committee. There is none. St. 8 and 9 deal with exactly this lack, but only for a closed company (the auditor takes over the committee's tasks and reports to the general meeting), so nobody in the open company receives the reports or performs the tasks of st. 1. Čl. 320 st. 1 has its present words from 100/11 čl. 37; čl. 323 is of 127/08 and was not adapted. Doubts: (1) st. 9 can be applied by analogy; the express limit to closed companies speaks against it, and a court would decide it; (2) reporting to a body may be read as due only where the body exists; then the duty is empty and what remains is a gap; (3) the RS laws on the securities market and on accounting and audit, and the stock exchange's rules, are not in the corpus and may require an audit committee of listed companies.
+
+- Duty: Закон о привредним друштвима, čl. 323 st. 2
+- Situation in its scope: An open joint-stock company listed on the official stock exchange market, whose statute provides for internal audit and for no audit committee (both as čl. 320 st. 1 allows).
+- Why it cannot be met: The reports are due to the audit committee, which does not exist; the substitute addressee of čl. 323 st. 9 is given only to closed companies.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 323 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > У извршењу својих дужности интерни ревизор акционарског друштва: … контролише и извјештава одбор за ревизију о вјеродостојности и комплетности финансијских извјештаја друштва
+- **Republika Srpska**, Закон о привредним друштвима, čl. 320 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_izmjenama_i_dopunama_zakona_oprivrednim_drustvima.zip)
+  > а код отвореног акционарског друштва чије су акције уврштене на службено берзанско тржиште мора се одредити да друштво има интерну ревизију, а може се одредити да друштво има одбор за ревизију.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 323 st. 9 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Ако затворено акционарско друштво има интерну ревизију, а нема одбор за ревизију, интерни ревизор извјештаје из става 2. овог члана доставља скупштини акционара друштва.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 323 st. 8 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Ако затворено акционарско друштво има интерну ревизију, а нема одбор за ревизију, послове из става 1. овог члана обавља интерни ревизор.
+
+### BIH-3920 · Pre-emptive right to new shares in a Brčko joint-stock company: exercised within 15 days of the notice (Zakon o preduzećima čl. 253 st. 1) vs the notice must be published at least 30 days before the time for exercising it ends (čl. 253 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Addressee: the management of a joint-stock company that issues new shares for cash. Witness: the notice appears in the newspapers on 1 March. By st. 1 the right is exercised within 15 days of the notice, so the time ends on 16 March. By st. 2 the notice must be out at the latest 30 days before that time ends, so it may not end before 31 March. A management that announces 15 days breaks st. 2 on the day of publication; one that announces 30 days gives a time st. 1 does not. For a shareholder who subscribes on the 20th day, the right is spent by st. 1 and open by st. 2. Same article, same date and the same right, so neither rule is later or more special. Doubts: (1) 'obavještenje' in st. 1 may be a separate notice to each shareholder, sent at least 15 days after the publication; the article mentions only the published one, and st. 2 puts the time for the right into it; (2) st. 2 may be read as only a minimum that lengthens the 15 days, but st. 1 fixes the time and says nothing of a longer one.
+
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 253 st. 1 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Ovo pravo se ostvaruje u roku od petnaest (15) dana od obavještenja o tom pravu.
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 253 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Uprava će objaviti obavještenje o vrijednosti dionica nove emisije i rok za ostvarivanje prava preče kupovine u najmanje dva dnevna lista dostupna na području Brčko distrikta BiH najkasnije trideset (30) dana prije isteka roka za korištenje tog prava.
+
+### BIH-3921 · Brčko general partnership whose members are all legal persons: its name must contain the surname of at least one member (Zakon o preduzećima čl. 13 st. 2), though the law allows such partnerships (čl. 3 st. 2, čl. 87 st. 1)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Witness: two limited liability companies found a general partnership. The law allows it (čl. 3 st. 2) and has rules for a partnership in which no member is a natural person (čl. 85, čl. 87 st. 1). Its name must contain the surname of at least one member. A company has a name and a seat, not a surname, and čl. 61 st. 1 keeps the two apart. No name satisfies čl. 13 st. 2, and the court must refuse the entry (čl. 17 st. 2), without which the partnership does not come into being (čl. 4 st. 1). A limited partnership whose general partners are all legal persons (čl. 128 st. 6 deals with one) has the same problem under item 2. Doubt: a court may read 'prezime' as the name of the member that is a legal person; the purpose allows it, the word does not.
+
+- Duty: Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 13 st. 2
+- Situation in its scope: A general partnership founded by two companies, with no natural person among its members (or a limited partnership whose general partners are all legal persons), applies for entry in the Register.
+- Why it cannot be met: The name must contain a member's surname, and no member has one: a legal person has only a name and a seat (čl. 61 st. 1).
+
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 13 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Naziv društva sa neograničenom odgovornošću sadrži prezime najmanje jednog člana, sa oznakom da postoje i drugi članovi i sa oznakom «d.n.o.» (društvo sa neograničenom odgovornošću), … Naziv komanditnog društva sadrži prezime najmanje jednog komplementara sa oznakom «k.d.» (komanditno društvo)
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 3 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Društvo može osnovati domaće i strano, fizičko i pravno lice, osim ako zakonom nije drugačije određeno.
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 87 st. 1 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Ukoliko društvo u kojem niko od članova nije fizičko lice, postane insolventno ili prezaduženo
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 17 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Sud će odbiti prijavu za upis u Registar, ako naziv preduzeća nije u saglasnosti sa ovim zakonom
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 61 st. 1 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > prijava za upis u Registar sadrži ime, prezime i adresu prebivališta ili naziv i sjedište članova društva
+
+### BIH-3922 · Board member of a Brčko joint-stock company who breaches the standard of conduct by ordinary negligence: not liable (Zakon o preduzećima čl. 53 st. 4) vs liable for every breach of that standard (čl. 221 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Witness: a member of the management of a joint-stock company causes damage by a careless decision, without intent or gross negligence, and so breaches the care of a good businessman (čl. 53 st. 1). By čl. 53 st. 4 a responsible person is not liable unless there is a breach and ('i') it was intentional or grossly negligent: the member need not pay. By čl. 221 st. 2 the members are liable to the company and the shareholders for every breach ('za svako kršenje') of the same standards, and by čl. 199 st. 2 jointly for the damage: they must pay. The member is a responsible person (čl. 2 item 8). The conditions cross: čl. 53 st. 4 covers responsible persons in every company but only below gross negligence, čl. 221 st. 2 covers only board members but every degree of fault. Same act and date. Doubts: (1) 'standardi ponašanja iz člana 53' may import the whole article with the threshold of st. 4, but then 'svako' says nothing; (2) čl. 221 and 199 may be meant as the special rule for joint-stock companies; the act does not say so.
+
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 53 st. 4 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Odgovorno lice nije odgovorno za aktivnosti koje preduzima ili propušta da preduzme u svom svojstvu, osim:
+1. ukoliko prekrši ili ne vrši svoje dužnosti u saglasnosti sa ovim članom i
+2. ukoliko je kršenje ili nevršenje dužnosti učinjeno namjerno ili s grubom nepažnjom.
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 221 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > članovi uprave i nadzornog odbora odgovaraju društvu i dioničarima za svako kršenje standarda ponašanja iz člana 53 ovog zakona.
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 199 st. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Članovi uprave su solidarno odgovorni za štetu koju društvo pretrpi, postupanjem suprotno obavezama iz prethodnog stava.
+
+### BIH-3923 · Request to delete a later company's confusable name from the Brčko register: within three months of learning of it and three years of its publication (Zakon o preduzećima čl. 17 st. 3) vs within 15 days and at the latest 90 days (Zakon o registraciji poslovnih subjekata čl. 71 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Witness: a company learns that a later company in the same trade was registered under a name that can be confused with its own, and asks the court for deletion two months after learning of it, one year after publication. By čl. 17 st. 3 of the company law it is in time (three months, three years). By čl. 71 st. 3 of the registration law it is late on both counts (15 days, 90 days): the entry of a similar name in the same trade was not permitted (čl. 51 st. 1), so it is an unfounded entry (čl. 72 tač. c), and the older company has a legal interest. Same rank and order. The registration law is later (11/20, against 11/01) but general, for every unfounded entry; čl. 17 st. 3 is earlier and special, for names: posterior and specialis point opposite ways. The company law was amended in the same gazette 11/20 and čl. 17 was left as it is. Doubts: (1) čl. 18 st. 1 of the company law sends registration to the procedure of the registration law, but čl. 17 st. 3 has its own time; (2) deleting a name may be a change of an entry and not a deletion under čl. 71; (3) the court may still delete of its own motion (čl. 72), which does not save the request.
+
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 17 st. 3 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > može podnijeti zahtjev za brisanje naziva kasnijeg registrovanog preduzeća iz Registra … u roku od tri (3) mjeseca od saznanja spornog naziva, a najkasnije u roku od tri (3) godine od objavljivanja spornog naziva u Službenom glasniku.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 71 st. 2 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Osoba koja ima pravni interes može nadležnom registarskom sudu podnijeti zahtjev za brisanje neosnovanog konačnog upisa.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 71 st. 3 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Zahtjev iz stava 2 ovog člana može se podnijeti u roku od 15 dana od dana saznanja za upis, a najkasnije u roku od 90 dana od dana objavljivanja na oglasnoj tabli suda i internetskoj stranici Registra.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 72 tač. c (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > u drugim slučajevima u kojima je po zakonu, upis bio nedopustiv ili je naknadno postao nedopustiv.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 51 st. 1 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Pod istom ili sličnom firmom ne mogu biti upisana dva ili više poslovnih subjekata koji obavljaju istu ili sličnu djelatnost.
+
+### BIH-3925 · Interest under the Brčko company law runs at the rate the Central Bank of BiH sets for its loans to domestic banks (Zakon o preduzećima čl. 2, čl. 353), but the Central Bank may give no credit under any circumstances (Zakon o Centralnoj banci čl. 67)
+
+Severity: medium · Kind: impossible duty · Scope: entity vs state
+
+Witness: a member of a limited liability company pays the contribution three months late and owes interest (čl. 353); in a general partnership čl. 66 says the same, and in a joint-stock company čl. 164 falls back on the rate of this law when the statute sets none. 'Kamata' is interest at the yearly rate the Central Bank of BiH sets for its loans to domestic banks (čl. 2, item 13). The Central Bank is a currency board and may give no credit under any circumstances (čl. 67 st. 1 a), and credit covers every loan (čl. 74 a). It has no loans to banks and so no rate for them. Neither the member nor a court can compute the interest as the law orders. The payment for reserves the banks hold (čl. 36 st. 3) is a rate on deposits, not on loans. The duty to pay is the addressee's; the state law removes what it depends on. Doubts: (1) čl. 67 st. 1 reserves exceptions 'in this law'; none for loans to banks was found; (2) a court may fill the gap with the default interest of other rules, but čl. 2 defines the term for this law; (3) a defect of definition may be the better label.
+
+- Duty: Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 353
+- Situation in its scope: A member of a Brčko limited liability company pays the due contribution late and must pay interest for the delay.
+- Why it cannot be met: The interest is to be computed at the rate the Central Bank sets for its loans to domestic banks; the Central Bank may not lend, so it has no such loans and no such rate.
+
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 353 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > Član koji ne uplati ili ne uplati u roku određenom u osnivačkom aktu, zahtijevani iznos na ime osnovnog uloga, u obavezi je da plati kamatu na iznos sa zakašnjenjem.
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 2 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > «Kamata» označava kamatu po godišnjoj kamatnoj stopi koju određuje Centralna banka Bosne i Hercegovine za svoje zajmove bankama u zemlji, od dana prispijeća obaveze do dana plaćanja.
+- **BiH (state)**, Zakon o Centralnoj banci Bosne i Hercegovine, čl. 67 st. 1 (Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07) [source](https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs)
+  > Osim ako nije drugačije propisano ovim zakonom, Centralna banka neće:
+a. davati nikakav kredit pod bilo kakvim okolnostima;
+- **BiH (state)**, Zakon o Centralnoj banci Bosne i Hercegovine, čl. 74 (Službeni glasnik BiH 1/97, 29/02, 8/03, 13/03, 14/03, 9/05, 76/06, 32/07) [source](https://www.cbbh.ba/content/DownloadAttachment/?id=6fd90820-4d04-4f05-8fd4-c547b4c6e739&langTag=bs)
+  > “kredit” je svaka direktna ili indirektna obaveza da se isplati suma novca u zamjenu za pravo otplate isplaćene, a nevraćene sume … To znači da Centrana banka ne može davati kredit;
+- **Brčko District**, Zakon o preduzećima Brčko distrikta Bosne i Hercegovine, čl. 66 (Službeni glasnik Brčko distrikta BiH 49/11, 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preduzec-ima%20Brc--ko%20Distrikta%20BiH/000%2049-11%20Zakon%20o%20preduzec-ima%20Brc--ko%20distrikta%20BiH%2C%20prec--is--c-en%20tekst.pdf)
+  > dužan je da plati društvu kamatu na takve sume.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -45464,6 +45845,102 @@ Who: the defendant who gets the order by post. Witness: an order issued on 1 Mar
   > okrivljeni mora zatražiti sudsko odlučivanje o prekršajnom nalogu u roku od osam dana od dana uručenja
 - **BiH (state)**, Zakon o prekršajima, čl. 29 st. 3 (Službeni glasnik BiH 41/07, 18/12, 36/14, 81/15, 65/20) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afda65a7-0b63-42e5-a1c1-f37289d2c568&langTag=bs)
   > smatrat će se da je dostavljanje izvršeno po proteku pet radnih dana ako se uručenje vrši u Bosni i Hercegovini i 10 radnih dana ako se uručenje vrši van teritorije Bosne i Hercegovine
+
+### BIH-3899 · Supervisory board of an FBiH joint-stock company issues new shares up to a third of the capital: its own power (Zakon o privrednim društvima čl. 257 tač. m) vs only if the statute or the general meeting authorised it (čl. 130)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Addressee: the supervisory board. Witness: neither the statute nor a decision of the general meeting authorises the board; it approves an issue of new shares of the existing class worth a fifth of the capital. Čl. 257 tač. m lists this among its powers, up to one third, with a rule on the price and no word on an authorisation. By čl. 130 the board may decide on such an increase only when authorised, for at most five years; otherwise čl. 129 leaves the decision to the general meeting. Same act and date, and the same third (čl. 130 st. 2). Doubts: (1) čl. 257 tač. m may only describe the power that čl. 130 lets the company give; this is the likelier reading of the act as a whole, and the reason for the low severity; (2) 'odobrava' may mean consent to an issue others decide, but the item also lets the board fix the amount, time and price.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 257 tač. m (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Nadzorni odbor dioničkog društva nadležan je da: … odobrava emisiju novih dionica postojeće klase u iznosu do trećine zbira nominalne vrijednosti postojećih dionica i određuje iznos, vrijeme prodaje i cijenu ovih dionica
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 130 st. 1 tač. a (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Nadzorni odbor dioničkog društva može statutom ili odlukom skupštine biti ovlašten za donošenje odluke o povećanju osnovnog kapitala i to:
+a) emisijom novih dionica;
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 130 st. 3 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Ovlaštenje iz statuta ili odluka skupštine iz stava (1) ovog člana važi najduže pet godina
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 129 st. 1 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Povećanje osnovnog kapitala vrši se na osnovu odluke koju, na prijedlog nadzornog odbora, donosi skupština dioničkog društva dvotrećinskom većinom zastupljenih dionica sa pravom glasa po svakoj klasi dionica.
+
+### BIH-3901 · Fine for a director of an FBiH company who does not act 'in time' on aligning the company with the law (Zakon o privrednim društvima čl. 370 tač. c), though čl. 372 sets no time
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Addressee: the court that would fine a director. The offence is not acting under čl. 372 'u roku', within the time limit. Čl. 372 orders every company to align its form, name, capital and statute with the law and names no time limit; nor do čl. 372a, 373 and 374, the other transitional articles (čl. 374 only delays the application of the whole law by 60 days). So no director can ever be out of time and the rule has no case. Doubts: (1) a court may take the day the law began to apply, or a reasonable time, as the limit; an offence is not normally filled in this way; (2) an authority could set a time in a single decision, but the item speaks of the time of čl. 372.
+
+- Condition no situation meets: u roku ne postupi po odredbama člana 372. ovog zakona
+- in: Zakon o privrednim društvima, čl. 370 tač. c
+- Why: Čl. 372 sets no time limit and no other provision of the law sets one for it, so no act or omission is out of time.
+
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 370 tač. c (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Za prekršaj bit će kažnjen novčanom kaznom u iznosu od 50,00 KM do 20.000,00 KM direktor i član uprave društva koji: … u roku ne postupi po odredbama člana 372. ovog zakona.
+- **Federation of BiH**, Zakon o privrednim društvima, čl. 372 (Službene novine Federacije BiH 81/15, 75/21) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/12.html)
+  > Sva privredna društva, uključujući i ona sa učešćem državnog kapitala u vlasničkoj strukturi, dužna su oblik, firmu, osnovni kapital i statut društva uskladiti sa ovim zakonom.
+
+### BIH-3910 · RS: a foreign-language business name made of a member's trademark: allowed (Закон о привредним друштвима čl. 23 st. 2) vs not among the conditions (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 12 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+Who: the company that chooses a name, and the registration court. Witness: a member owns a registered trademark made of invented English words; the words are not the member's name, are not usual in the official languages and are not Latin or another dead language. The company law allows them in the business name; the registration law allows foreign words only if at least one of its three conditions is met, and none is. Priority: the company law's text is earlier (127/08) and its permission narrower (companies, trademark); the registration law's is later (1/26 čl. 4) and covers every business entity, so the rules of priority point opposite ways. Doubt: the ban is read a contrario from a closed list of conditions, not from an express prohibition; the omission of the trademark may be an oversight in copying čl. 23; and a court may apply the company law as the law that governs the name, or the later law if it takes the two scopes as equal.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 23 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Пословно име привредног друштва може бити и на страном језику, односно може да садржи и поједине стране ријечи, ако оне чине име, односно пословно име ортака, члана или акционара или њихов робни или услужни жиг
+- **Republika Srpska**, Zakon o registraciji poslovnih subjekata u Republici Srpskoj, čl. 12 st. 2 (Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip)
+  > Poslovno ime može biti i na stranom jeziku, odnosno može sadržati strane riječi ako su ispunjeni jedan ili više sljedećih uslova:
+a) ako strane riječi čine ime ili poslovno ime ortaka, člana ili akcionara;
+b) ako su uobičajene u jeziku koji je u službenoj upotrebi;
+v) ako su riječi sa takozvanog mrtvog jezika.
+
+### BIH-3918 · RS open joint-stock company that reduces its capital below the minimum and raises it at the same time: the decisions are void unless entered within 120 days (Закон о привредним друштвима čl. 265 st. 3), but two notices 30 days apart and 90 days for creditors must pass first (čl. 259 st. 1, 2, 261 st. 2)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Addressee: the company (its board). A decision taken on day 0 can be printed in a daily newspaper on day 1 at the earliest; the second notice follows 30 days later (day 31); creditors may demand security for 90 days after it (day 121). Entry is barred until their demands are met, and is due by day 120. Every other step (security, the Securities Commission's decision that čl. 48 st. 1 v of the registration law asks for, the court) comes on top. All texts are of 127/08. This is filed as a period that cannot be kept, not as a conflict of two norms, because čl. 265 st. 3 is narrower than čl. 259 and 261. Doubts: (1) čl. 261 st. 2 does not say that the 90 days must run out; if it bars entry only while a demand already made is unmet, a company with no such demand can be entered in time; čl. 259 st. 3 says it expressly, but only for payments to shareholders. The other reading leaves creditors who come within their 90 days with a demand that can no longer hold up the entry; (2) a notice on the very day of the decision gives exactly 120 days, still with no day left; (3) čl. 262 st. 3 frees the simplified procedure from these steps, but čl. 265 speaks of the regular one; (4) the 120 days do not run while an action against the decision is pending.
+
+- Duty: Закон о привредним друштвима, čl. 265 st. 3
+- Situation in its scope: An open joint-stock company decides in the regular procedure to reduce its share capital below the legal minimum and to raise it at the same time (čl. 265 st. 2); no action against the decisions is pending.
+- Why it cannot be met: First notice on day 1 at the earliest, second on day 31, creditors' 90 days until day 121; entry may not precede their satisfaction (čl. 261 st. 2) and must be made by day 120.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 265 st. 3 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > ништаве су ако се повећање, односно смањење основног капитала не региструје најкасније у року од 120 дана од дана доношења.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 259 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > објављује се два пута у најмање једном дневном листу који је доступан на цијелој територији Републике Српске у размаку од 30 дана
+- **Republika Srpska**, Закон о привредним друштвима, čl. 259 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > у року од 90 дана од дана друге објаве те одлуке.
+- **Republika Srpska**, Закон о привредним друштвима, čl. 261 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > не може се регистровати прије испуњења захтјева повјерилаца из члана 259. овог закона.
+
+### BIH-3919 · RS company that buys its own shares from all shareholders and has exactly 200 of them: how long the offer lasts and how it is made known is set only for fewer than 200 and for more than 200 (Закон о привредним друштвима čl. 218 st. 2)
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Addressee: a joint-stock company with exactly 200 shareholders. Below 200 the last day is at least 30 days after the last written offer is delivered; above 200 the offer lasts 30 days from publication in a daily newspaper. For 200 neither sentence speaks, so neither the least period nor the way of publication is set. Doubts: (1) st. 1 still obliges the company to deliver the offer to all shareholders, and st. 2 to name a last day, so the offer can be made and only its length is open; (2) a slip for '200 i više'; a company can stay safe by doing both; (3) the RS law on the securities market, to which st. 1 refers, is not in the corpus. The duty itself does not lapse; severity is low for that reason.
+
+- Intended domain: The offer to all shareholders of a joint-stock company that acquires its own shares, for every number of shareholders.
+- declared in: Закон о привредним друштвима, čl. 218 st. 1
+- Situation with no applicable outcome: The company has exactly 200 shareholders.
+- Provisions read: Закон о привредним друштвима čl. 215 to 226; Закон о привредним друштвима čl. 272 (the general meeting's own notice rules, with no link to čl. 218)
+- Why not silence or a discretion: The law sets the period and the form of notice for every other number of shareholders and leaves the company no choice between them; it does not say that at 200 the company may choose.
+
+- **Republika Srpska**, Закон о привредним друштвима, čl. 218 st. 2 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > Ако друштво има мање од 200 акционара, посљедњи дан мора бити најмање 30 дана од дана достављања посљедње писане понуде. … Ако друштво има више од 200 акционара понуда важи 30 дана од дана објављивања у најмање једном дневном листу
+- **Republika Srpska**, Закон о привредним друштвима, čl. 218 st. 1 (Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_privrednim_drustvima_0.zip)
+  > дужно је да понуду достави свим акционарима
+
+### BIH-3924 · Brčko registration court whose order to correct an application is not followed within 15 days: it refuses the application (Zakon o registraciji poslovnih subjekata čl. 56 st. 3, 'odbiti') vs dismisses it (čl. 84 st. 2, 'odbacivanje')
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Addressee: the registration court. Witness: the founding act filed with an application lacks content the law requires; the court orders its correction in 15 days and nothing is done. By čl. 56 st. 3 it must refuse the application, by čl. 84 st. 2 it must dismiss it. The content of the documents is a formal condition (čl. 55 st. 2), so both rules meet the case. The law keeps the two decisions apart (čl. 61 st. 5, also čl. 68): refusal decides on the request, dismissal leaves it undecided. One court cannot make both rulings on one application. Same act and date. Severity low: either way there is no entry, and a new application stays possible. Doubts: (1) čl. 56 lists defects and čl. 84 all conditions, so čl. 56 might be the narrower rule and settle it; but its first case, a request that does not meet the conditions set by law, reaches as far as the material conditions of čl. 55 st. 3; (2) the words may be used loosely.
+
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 56 st. 2 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > ili ako u pogledu sadržaja ne odgovara sadržaju propisanom zakonom ili ako nije donesena u postupku propisanom zakonom, sud će pozvati podnosioca prijave i zaključkom naložiti da izvrši neophodne ispravke u roku od 15 dana.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 56 st. 3 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Ako podnosilac prijave ne postupi na način i u roku predviđenom odredbom stava 2 ovog člana, sud će odbiti prijavu za upis u Registar.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 84 st. 2 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Ukoliko nadležni registarski sud utvrdi da nisu ispunjeni svi formalni i materijalni uslovi za upis u sudski registar, pozvat će predlagača da u roku od 15 dana, otkloni uočene nedostatke, a ukoliko predlagač ne postupi u navedenom roku donijet će rješenje o odbacivanju prijave.
+- **Brčko District**, Zakon o registraciji poslovnih subjekata u Brčko distriktu Bosne i Hercegovine, čl. 61 st. 5 (Službeni glasnik Brčko distrikta BiH 11/20) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registraciji%20poslovnih%20subjekata/02B11-20%20Zakon%20o%20registraciji%20poslovnih%20subjekata%20Brcko%20distrikta%20BiH.pdf)
+  > Rješenje kojim se odbija zahtjev ili odbacuje prijava podnosioca prijave
 
 ## Rejected candidates
 

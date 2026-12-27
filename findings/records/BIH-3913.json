@@ -1,0 +1,41 @@
+{
+  "id": "BIH-3913",
+  "title": "RS squeeze-out: default interest on the minority shareholders' compensation runs from the day the court's decision on entry is delivered to the company (Закон о привредним друштвима čl. 438a st. 3) vs from the entry in the register (čl. 438v st. 7)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 438a st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip",
+      "quote": "На висину накнаде обрачунава се затезна камата која тече од дана када се друштву достави рјешење надлежног суда о упису одлуке о преносу акција на откупиоца до исплате мањинским акционарима."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 438v st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip",
+      "quote": "На висину накнаде обрачунава се затезна камата која тече од уписа одлуке о преносу акција на откупиоца у регистар пословних субјеката до исплате мањинским акционарима."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о привредним друштвима",
+      "gazette": "Službeni glasnik Republike Srpske 127/08, 58/09, 100/11, 67/13, 100/17, 82/19, 17/23, 45/25",
+      "article": "čl. 438d st. 9",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izmj%20i%20dop%20Zakona%20o%20privrednim%20drustvima_la.zip",
+      "quote": "мањинском акционару обрачунава се затезна камата која тече од дана уписа одлуке о преносу акција на откупиоца у регистар пословних субјеката"
+    }
+  ],
+  "explanation": "Addressee: the buyer who takes over the minority's shares (čl. 438). Witness: the transfer is entered in the register on day 1, the court's decision reaches the company on day 8, the buyer pays on day 20. For days 1 to 8 čl. 438v st. 7 gives interest and čl. 438a st. 3 does not: one debt, one buyer, two amounts. Both texts were written by the same law, 17/23 (čl. 45 changed the start in čl. 438a st. 3, which until then was the entry; čl. 46 rewrote čl. 438v), so neither is later, and both cover the same compensation, so neither is narrower. Čl. 438d st. 9 uses the entry too, but only for the difference a court awards. Doubts: (1) 'upis' in čl. 438v st. 7 may be read as entry made known by delivery, which gives the word a meaning it does not have in čl. 438v st. 5 or 438d st. 1; (2) paying from the earlier day also covers the later start, so the duties can be met together if čl. 438a st. 3 is only a minimum; it is worded as the start of the interest, not as a minimum; (3) nothing collides if the decision is delivered on the day of entry.",
+  "explanation_bs": "Obveznik: otkupilac akcija manjinskih akcionara (čl. 438). Primjer: prenos je upisan u registar prvog dana, rješenje suda je društvu dostavljeno osmog dana, a otkupilac plaća dvadesetog dana. Za dane od prvog do osmog čl. 438v st. 7 daje kamatu, a čl. 438a st. 3 ne daje: jedan dug, jedan otkupilac, dva iznosa. Oba teksta potiču iz istog zakona, 17/23 (čl. 45 je promijenio početak u čl. 438a st. 3, koji je do tada bio upis; čl. 46 je iznova napisao čl. 438v), pa nijedan nije kasniji, a oba se odnose na istu naknadu, pa nijedan nije uži. I čl. 438d st. 9 računa od upisa, ali samo za razliku koju dosudi sud. Sumnje: (1) 'upis' u čl. 438v st. 7 mogao bi se čitati kao upis saopšten dostavljanjem, što ta riječ ne znači u čl. 438v st. 5 ni u čl. 438d st. 1; (2) plaćanje od ranijeg dana pokriva i kasniji početak, pa se obje dužnosti mogu ispuniti ako je čl. 438a st. 3 samo minimum; on je napisan kao početak kamate, ne kao minimum; (3) sukoba nema ako je rješenje dostavljeno na dan upisa.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

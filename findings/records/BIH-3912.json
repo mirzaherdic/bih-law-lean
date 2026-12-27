@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3912",
+  "title": "Who may get an extract from the main book of the register: everyone, without proving an interest (state Okvirni zakon čl. 4) vs the company's representative, a member of its governing body or an authority (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 2, čl. 86 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 4 st. 1",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "h) javnosti - svako može, bez dokazivanja pravnog interesa, razgledati podatke upisane u Glavnoj knjizi Registra i javne podatke iz Zbirke isprava Registra, te zahtijevati da mu se izda izvod"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 4 st. 2",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "Ostvarenje prava uvida u podatke Glavne knjige Registra, koja se vodi u elektronskom obliku, te davanje izvoda iz nje, dužan je omogućiti svaki registarski sud, bez obzira da li je proveo registraciju subjekta upisa."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "t) izvod iz Registra je javna isprava u pisanom obliku ili u formi elektronskog dokumenta, koja se izdaje na zahtjev lica ovlašćenog za zastupanje subjekta upisa, odnosno člana organa upravljanja subjekta upisa, odnosno nadležnog organa na propisan način"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 86 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Nadležni registarski sud koji vodi glavnu knjigu Registra, na zahtjev lica ovlašćenog za zastupanje subjekta upisa odnosno člana organa upravljanja poslovnog subjekta odnosno nadležnog državnog organa, dužan je izdati izvod iz Registra. Uvjerenje, odnosno potvrdu o činjenicama upisanim u Registar sud izdaje na pismeni zahtjev zainteresovanog lica ."
+    }
+  ],
+  "explanation": "Who: a third person, for example a future creditor, and an RS registration court. Witness: the creditor asks the court for an extract with the current data of a company and shows no legal interest. The state law gives the extract to everyone and binds every registration court to provide it. The RS law gives the extract to three groups only; an interested person gets a certificate or a confirmation, and čl. 2 tač. s defines that person by a legal interest. Priority: different legal orders, so it is not settled. Doubt: the RS limit is read a contrario from the list of applicants, not from an express ban; the RS main book stays public (čl. 2 tač. đ), so the data can be seen; a confirmation of single current data may be seen as the extract of the state law under another name (state čl. 3 item l), but that too asks for an interested person, as do the words 'zainteresirano lice' in the state definition, which stand beside 'everyone, without proving a legal interest'.",
+  "explanation_bs": "Ko: treće lice, npr. budući povjerilac, i registarski sud u Republici Srpskoj. Primjer: povjerilac traži izvod sa aktuelnim podacima o društvu i ne dokazuje pravni interes. Državni zakon izvod daje svakome i obavezuje svaki registarski sud da ga omogući. Zakon Republike Srpske izvod daje zastupniku, članu organa upravljanja i nadležnom organu, a zainteresovanom licu samo uvjerenje ili potvrdu. Norme su iz različitih pravnih poredaka. Sumnja: ograničenje se izvodi iz spiska podnosilaca, nije izričita zabrana; podaci glavne knjige su i dalje javni, a potvrda se može shvatiti kao izvod pod drugim imenom.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}

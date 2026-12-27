@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3911",
+  "title": "Where an application for registration is filed: with any registration court (state Okvirni zakon čl. 7 st. 4) vs with the Agency (Zakon o registraciji poslovnih subjekata u Republici Srpskoj čl. 6 st. 1, čl. 7 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 7 st. 4",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "Prijava za registraciju subjekta upisa može se predati bilo kojem registarskom sudu, nezavisno od sjedišta subjekta upisa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o registraciji poslovnih subjekata u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 42/04",
+      "article": "čl. 17 st. 1",
+      "url": "https://bizreg.pravosudje.ba/i/htmldb/dokumenti/bosanski/zakoni/1.Okvirni%20zakon%20o%20registraciji%20poslovnih%20subjekata%20u%20BiH,%2042_04,%20BOS.pdf",
+      "quote": "Postupak po prijemu prijave za registraciju bit će uređen propisima entiteta i Brčko Distrikta, poštujući odredbe iz člana 7. stava 4. ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Postupak registracije pokreće se podnošenjem prijave Agenciji ili njenim organizacionim jedinicama, nezavisno od sjedišta subjekta upisa."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o registraciji poslovnih subjekata u Republici Srpskoj",
+      "gazette": "Službeni glasnik Republike Srpske 67/13, 15/16, 84/19, 1/26",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_regist_poslovnih_subjekata_0.zip",
+      "quote": "Prijava se podnosi Agenciji neposredno, poštom ili elektronskim putem."
+    }
+  ],
+  "explanation": "Who: a founder of a company with its seat in the RS. Witness: the founder hands the application to the registration court. The state law allows it and binds that court to forward the application to the competent one; čl. 17 st. 1 tells the entities to respect this when they regulate the procedure. Under the RS law the procedure starts only by an application filed with the Agency, so the same application starts nothing. The RS text leaves no way to file with a court. Priority: the two laws are of different legal orders, so neither rank nor time settles it. Doubt: the RS law has no words 'only' or 'may not'; the Agency can be seen as the receiving office of all RS registration courts, which reaches the aim of the state rule (filing anywhere, regardless of the seat), and a court that receives an application could forward it to the Agency.",
+  "explanation_bs": "Ko: osnivač društva sa sjedištem u Republici Srpskoj. Primjer: osnivač prijavu preda registarskom sudu. Državni zakon to dozvoljava, a čl. 17. st. 1. nalaže entitetima da to poštuju. Po zakonu Republike Srpske postupak se pokreće podnošenjem prijave Agenciji, pa predaja sudu ne pokreće postupak. Norme su iz različitih pravnih poredaka, pa prednost nije riješena. Sumnja: zakon Republike Srpske izričito ne zabranjuje predaju sudu, a Agencija se može posmatrati kao prijemna služba svih registarskih sudova.",
+  "found_in": "MH-83",
+  "found_at": "2026-12-27"
+}
