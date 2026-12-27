@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2639 · Cross-check: BIH-3933, BIH-3943, BIH-3944, BIH-3945 proved a second time and certified (3943 and 3944 on open terms)
 - 2026-12-27 · MH-2637 · Cross-check: BIH-3940 and BIH-3941 certified (second formalizations written blind)
 - 2026-12-27 · MH-2630 · Norms of the RS Zakon o izvršnom postupku, čl. 116 to 233: 374, every paragraph and list item linked (part 1, čl. 1 to 115: MH-2629)
 - 2026-12-27 · MH-2636 · Execution of sanctions, batch 3: BIH-3933, 3943, 3944, 3945 proved once; BIH-3935 rejected (the later execution law prevails). State čl. 201 and 234 dated to 100/13; 3943 and 3944 narrowed to transfers, 3945 to the proceeds of forfeited objects
