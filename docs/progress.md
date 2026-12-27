@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2415 · Cross-check certified BIH-3253 (who forms the Government of Kanton 10) and BIH-3254 (president of its Assembly), Constitution of the canton against the FBiH Constitution
 - 2026-12-26 · MH-2408 · Cross-check of BIH-3256 to BIH-3259 (Constitution of Kanton 10 on the selection, dismissal, court presidents and pay of judges, against the FBiH Constitution): all four certified
 - 2026-12-26 · MH-2410 · BIH-3215, 3216, 3230, 3231, 3233 certified after a second, blind formalization (VAT law vs its rulebook)
 - 2026-12-26 · MH-2411 · Customs policy law (58/15): BIH-3420, 3421, 3422 rejected, each with a Lean theorem and the reading not taken as a control
