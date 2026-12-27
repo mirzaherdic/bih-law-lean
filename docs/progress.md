@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2524 · Cross-check: BIH-3519 and BIH-3520 certified (time for the claim after a wrong instruction to appeal, RS and Brčko); BIH-3521 stays a candidate (seat of the unit or of the body: the readings of čl. 5 are open)
 - 2026-12-27 · MH-2520 · Cross-check: BIH-3432, BIH-3442 and BIH-3446 certified (weapons laws of three cantons against FBiH ZKP čl. 19); an exception each added to the first modules of BIH-3432 and BIH-3446
 - 2026-12-27 · MH-2523 · Cross-check certifies BIH-3554: the appeal in enforcement proceedings before the Court of BiH goes to a panel of the Administrative Division (18/03 čl. 10, 42) or to Section III of the Appellate Division (Zakon o Sudu BiH čl. 16)
 - 2026-12-27 · MH-2517 · Cross-check of BIH-3447, 3449, 3455, 3459 (police laws of HNK, SBK, TK, ŽZH against ZKP FBiH čl. 19): second formalizations prove all four on the literal reading, but the bars name no stage, so čl. 19 may give their first day; all four stay candidates
