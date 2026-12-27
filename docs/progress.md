@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-27 · MH-2590 · Certify enforcement procedure, batch 1: BIH-3885 and 3891 proved once; BIH-3883, 3884 and 3890 rejected with theorems; six findings left for batch 2
 - 2026-12-27 · MH-2620 · Brčko law on the execution of criminal sanctions (31/11): 247 norms on all 80 articles, every paragraph and list item read; leads for MH-2623 in `corpus/notes/brcko.md`
 - 2026-12-27 · MH-2342 · Closed by the owner's decision: the Bosnian text of Amendments XLVI-XLVIII (8/04) is unavailable and recorded as a limit of v1.0 (text_limit in the Tier 1 register); the untracked RS and execution-of-sanctions work filed as MH-2616 to MH-2623
 - 2026-12-27 · MH-2598 · Cross-check: BIH-3876 (proof of misdemeanour penalties asked of citizens by the RS Banking Agency) and BIH-3877 (fine for employing foreigners over the RS misdemeanour law's ceiling) certified; BIH-3868 and BIH-3874 proved twice, stay candidates on readings the text leaves open

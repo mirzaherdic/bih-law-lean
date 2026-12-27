@@ -3,7 +3,7 @@
   "title": "Movable things in the home of a couple, debtor and silent spouse: the debtor is deemed the sole owner (FBiH Zakon o izvršnom postupku čl. 120 st. 3) vs both are deemed co-owners in equal shares (čl. 120 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -28,5 +28,10 @@
   "explanation": "Who: the bailiff and the court enforcing against one spouse or partner on movable things in the couple's home. The other says nothing to the court. By st. 3 the debtor is deemed the sole owner of a thing in the debtor's possession, and rights of third persons are deemed not to exist, so the whole price goes to the creditor. By st. 4 the same thing is deemed owned by both in equal shares, so half of it is not the debtor's. Both deem ('smatra se'), and neither names a proof to the contrary or the other paragraph. The conditions cross: st. 3 also covers things outside a home and other third persons, st. 4 also covers things not in the debtor's possession. Doubts: (1) the spouse may be no 'treće lice', or st. 4 may itself be the notice, because the bailiff sees that a couple lives there; then st. 4 prevails for the home. (2) st. 3 asks for notice of 'svoja prava' and st. 4 may be the right the spouse has to notify. (3) A co-owner has the third party's objection, which can repair the result later. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
   "found_in": "MH-2584",
   "found_at": "2026-12-27",
-  "explanation_bs": "Ako se drug izvršenika ne javi sudu, po stavu 3. izvršenik je jedini vlasnik stvari u svom posjedu, a po stavu 4. drugovi su suvlasnici u jednakim dijelovima svih stvari u kući ili stanu."
+  "explanation_bs": "Ako se drug izvršenika ne javi sudu, po stavu 3. izvršenik je jedini vlasnik stvari u svom posjedu, a po stavu 4. drugovi su suvlasnici u jednakim dijelovima svih stvari u kući ili stanu.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3883",
+    "theorem": "BihLaw.Findings.Bih3883.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2590): BihLaw.Findings.Bih3883.not_genuine (no_collision: in no situation). Čl. 120 st. 3 deems the debtor the sole owner only where the third person's right was neither notified nor proved ('niti dokažu svoja prava'). St. 4 presumes that the partner owns half of what is found in the couple's home, and FBiH Zakon o parničnom postupku čl. 125 st. 3, which čl. 21 st. 1 applies in enforcement, says: 'Činjenice čije postojanje zakon pretpostavlja ne treba dokazivati, ali se može dokazivati da te činjenice ne postoje, ako zakonom nije što drugo određeno.' So the partner's half needs no proof, and the condition of st. 3 is not met while the presumption stands. If it is disproved, st. 4 falls away and st. 3 may apply (sole_owner_once_rebutted). St. 3 keeps other third persons and things found elsewhere (st3_keeps_a_use). This is an inference, not a clause: neither paragraph names the other, and no court decision was read. On the reading not taken, that st. 3 demands notice or proof from the partner too, the two would collide and nothing would order them (conflict_if_partner_must_prove). The Brčko twin is BIH-3884, decided alike."
 }

@@ -3,7 +3,7 @@
   "title": "Auction of movable things in Brčko, the highest bidder does not pay at once: the next bidder is declared the buyer (Zakon o izvršnom postupku čl. 150 st. 2) vs the auction is deemed to have failed (čl. 151 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -37,5 +37,10 @@
   "explanation": "Who: the bailiff and the court at an auction of seized movable things. The buyer with the highest bid does not pay at once. By čl. 150 st. 2 the second bidder becomes the buyer at that bidder's own price, and so on; the auction fails only if none of them pays (st. 3). By čl. 151 st. 2 it is deemed to have failed as soon as the buyer does not pay. The two results differ for the second bidder, who is bound and entitled by the first rule only, and for the parties, who by the second need a new auction. Same act and same event; neither names the other. Doubts: (1) čl. 151 st. 2 may mean the last buyer in the row, after čl. 150 has run; the word 'kupac' does not say so. (2) Čl. 151 st. 2 also covers sale by direct agreement, čl. 150 st. 2 does not, so čl. 150 st. 2 could be read as the special rule for auctions; 'nadmetanje nije uspjelo' speaks of auctions alone. The FBiH law has only the first rule and the state law only the second. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
   "found_in": "MH-2584",
   "found_at": "2026-12-27",
-  "explanation_bs": "Ako najbolji ponuđač ne plati odmah, po članu 150. kupac postaje drugi ponuđač, a po članu 151. smatra se da nadmetanje nije uspjelo."
+  "explanation_bs": "Ako najbolji ponuđač ne plati odmah, po članu 150. kupac postaje drugi ponuđač, a po članu 151. smatra se da nadmetanje nije uspjelo.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3890",
+    "theorem": "BihLaw.Findings.Bih3890.not_genuine"
+  },
+  "rejected_reason": "Settled within the act by lex specialis, proved in Lean (MH-2590): BihLaw.Findings.Bih3890.not_genuine (settled). Čl. 150 st. 2 needs an auction, a bidder who did not pay and another bidder in line ('drugi ponuđač … i tako redom'). Čl. 151 st. 2 needs only that the buyer did not pay, so it also covers the only bidder and the last in line, where it says what čl. 150 st. 3 says (last_in_line_agrees). The highest bidder is a buyer too (čl. 111 st. 5 through čl. 150 st. 1), so the words do meet (collision), but čl. 150 st. 2 is the narrower rule and prevails. The buyer who withdraws still owes damages (čl. 151 st. 2, second sentence). This is an inference, not a clause: neither article names the other. If the next bidder were part of what čl. 150 orders and not a condition, the auction rule would still be narrower, because čl. 151 also regulates sale by direct agreement (settled_with_next_bidder_in_conduct); only if čl. 151 st. 2 is in addition limited to auctions would the two have the same conditions and collide (conflict_if_same_conditions)."
 }

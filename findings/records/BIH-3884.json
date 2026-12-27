@@ -3,7 +3,7 @@
   "title": "Movable things in the home of a couple, debtor and silent spouse: the debtor is deemed the sole owner (Brčko Zakon o izvršnom postupku čl. 138 st. 3) vs both are deemed co-owners in equal shares (čl. 138 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the bailiff and the court enforcing against one spouse or partner on movable things in the couple's home. The other says nothing to the court. By st. 3 the debtor is deemed the sole owner of a thing in the debtor's possession, and rights of third persons are deemed not to exist, so the whole price goes to the creditor. By st. 5 the same thing is deemed owned by both in equal shares, so half of it is not the debtor's. Both deem ('smatra se'), and neither names a proof to the contrary or the other paragraph. The conditions cross: st. 3 also covers things outside a home and other third persons, st. 5 also covers things not in the debtor's possession. Doubts: (1) the spouse may be no 'treće lice', or st. 5 may itself be the notice, because the bailiff sees that a couple lives there; then st. 5 prevails for the home. (2) st. 3 asks for notice of 'svoja prava' and st. 5 may be the right the spouse has to notify. (3) A co-owner has the third party's objection, which can repair the result later. St. 4 (things in the debtor's home belong to the debtor) is not cited: st. 5 is the narrower rule against it. Found in MH-2584 (documentation/leads/mh-2584-enforcement.md).",
   "found_in": "MH-2584",
-  "found_at": "2026-12-27"
+  "found_at": "2026-12-27",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3884",
+    "theorem": "BihLaw.Findings.Bih3884.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-2590): BihLaw.Findings.Bih3884.not_genuine (no_collision: in no situation). Čl. 138 st. 3 deems the debtor the sole owner only where the third person's right was neither notified nor proved ('niti dokažu svoja prava'). St. 5 presumes that the partner owns half of what is found in the couple's home, and Brčko Zakon o parničnom postupku čl. 248 st. 3, which čl. 23 st. 1 applies in enforcement, says: 'Činjenice čije postojanje zakon pretpostavlja ne treba dokazivati, ali se može dokazivati da te činjenice ne postoje, ako zakonom nije šta drugo propisano.' So the partner's half needs no proof, and the condition of st. 3 is not met while the presumption stands. If it is disproved, st. 5 falls away and st. 3 may apply (sole_owner_once_rebutted). St. 3 keeps other third persons and things found elsewhere (st3_keeps_a_use). This is an inference, not a clause: neither paragraph names the other, and no court decision was read. On the reading not taken, that st. 3 demands notice or proof from the partner too, the two would collide and nothing would order them (conflict_if_partner_must_prove). The FBiH twin is BIH-3883, decided alike."
 }
