@@ -3,7 +3,7 @@
   "title": "Juvenile who committed several offences in concurrence and is sent to an educational centre: a measure of intensified supervision may be added (Brčko law on children and juveniles in criminal proceedings čl. 36 st. 5) vs only one educational measure (čl. 48 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Vaspitne mjere su: a) mjere upozorenja i usmjeravanja: sudski ukor, posebne obaveze i upućivanje u vaspitni centar, b) mjere pojačanog nadzora: pojačani nadzor od strane roditelja, usvojioca ili staraoca; pojačani nadzor u drugoj porodici i pojačani nadzor nadležnog organa socijalnog staranja i c) zavodske mjere: upućivanje u vaspitnu ustanovu, upućivanje u vaspitno-popravni dom i upućivanje u posebnu ustanovu za liječenje i osposobljavanje."
     }
   ],
-  "explanation": "Addressee: the court. Witness: a juvenile is tried for two thefts in concurrence, and the court finds the educational centre with supervision by the parents right. Čl. 36 st. 5 allows both; čl. 48 st. 1 allows one measure only. The centre and the supervision are two educational measures of two groups (čl. 32 st. 1). Čl. 48 st. 1 has an exception and names one combination, supervision with special obligations (čl. 40 st. 1), not čl. 36 st. 5. Čl. 48 is special by the concurrence, čl. 36 st. 5 by the measure; neither is narrower. The FBiH twin is BIH-2158 (certified; there the paragraph is čl. 36 st. 6). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2656 (Bih3672.conflict), counting the measures by the list of čl. 32 st. 1. Čl. 69 st. 1, whose list of measures for an adult tried for an offence committed as a juvenile leaves out the centre, is an exception of čl. 36 st. 5; the witness is still under 18 at the trial. Doubt: čl. 48 st. 1 may only forbid a separate measure for each offence and count in what the law lets the court add; then nothing collides (no_conflict_if_additions_counted_in). Against it, čl. 48 st. 1 found it necessary to except čl. 40 st. 1, a combination of the same kind.",
+  "explanation": "Addressee: the court. Witness: a juvenile is tried for two thefts in concurrence, and the court finds the educational centre with supervision by the parents right. Čl. 36 st. 5 allows both; čl. 48 st. 1 allows one measure only. The centre and the supervision are two educational measures of two groups (čl. 32 st. 1). Čl. 48 st. 1 has an exception and names one combination, supervision with special obligations (čl. 40 st. 1), not čl. 36 st. 5. Čl. 48 is special by the concurrence, čl. 36 st. 5 by the measure; neither is narrower. The FBiH twin is BIH-2158 (certified; there the paragraph is čl. 36 st. 6). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2656 (Bih3672.conflict), counting the measures by the list of čl. 32 st. 1. Čl. 69 st. 1, whose list of measures for an adult tried for an offence committed as a juvenile leaves out the centre, is an exception of čl. 36 st. 5; the witness is still under 18 at the trial. Doubt: čl. 48 st. 1 may only forbid a separate measure for each offence and count in what the law lets the court add; then nothing collides (no_conflict_if_additions_counted_in). Against it, čl. 48 st. 1 found it necessary to except čl. 40 st. 1, a combination of the same kind. Cross-check (MH-2728, BihLaw.Findings.Bih3672CrossCheck.conflict, GenuineConflict): a second module, written, built and committed from the claim and corpus/ before the first module and this explanation were opened, has the same conditions (referral to the centre for one offence or more; several offences in concurrence and an educational measure), counts the measures by the list of čl. 32 st. 1, reads the exception for čl. 40 st. 1 as part of what čl. 48 st. 1 allows, and proves the same conflict for two offences. Differences, none of which removes the witness: (1) the first has čl. 69 st. 1 as an exception of čl. 36 st. 5; the second leaves it out. The first is right, so the witness has to be under 18 at the trial, as the first says. (2) The second also asks for the ground of a supervision measure (čl. 37 st. 1, 38 st. 1, 39 st. 1); the first does not mention it, but supervision by parents who neglected it and can give it meets it. (3) The doubt is put in two ways: the first counts the added supervision in the one measure, the second reads the closed exception of čl. 48 st. 1 as a limit on čl. 36 st. 5 (no_conflict_if_limit); on either reading nothing collides. Against the second: čl. 48 st. 1 keeps its own content without that limit, one measure for all the offences and not one for each. Both stay readings; no clause of the law states them. No error was found in the first module.",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3672",
-    "theorem": "BihLaw.Findings.Bih3672.conflict"
+    "theorem": "BihLaw.Findings.Bih3672.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3672CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3672CrossCheck.conflict",
+      "issue": "MH-2728"
+    }
   }
 }

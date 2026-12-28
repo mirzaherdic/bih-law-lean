@@ -4318,10 +4318,13 @@ import BihLaw.Findings.Bih3670CrossCheck
 import BihLaw.Findings.Bih3671
 import BihLaw.Findings.Bih3671CrossCheck
 import BihLaw.Findings.Bih3672
+import BihLaw.Findings.Bih3672CrossCheck
 import BihLaw.Findings.Bih3673
 import BihLaw.Findings.Bih3673CrossCheck
 import BihLaw.Findings.Bih3674
+import BihLaw.Findings.Bih3674CrossCheck
 import BihLaw.Findings.Bih3675
+import BihLaw.Findings.Bih3675CrossCheck
 import BihLaw.Findings.Bih3680
 import BihLaw.Findings.Bih3680CrossCheck
 import BihLaw.Findings.Bih3681

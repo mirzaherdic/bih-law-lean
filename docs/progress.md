@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2728 · Cross-check: BIH-3672, BIH-3674 and BIH-3675 certified (the last two on the open term of čl. 45 st. 1)
 - 2026-12-28 · MH-2732 · Cross-check: BIH-0800 certified (appeal against the cantonal health inspector, ŽZH)
 - 2026-12-28 · MH-2731 · Cross-check: BIH-3804 certified (Brčko peaceful assembly law, fines for natural persons from 20 KM, against the 30 KM minimum of the misdemeanour law); the second formalization covers organiser, leader and steward.
 - 2026-12-28 · MH-2729 · Cross-check: BIH-3796, BIH-3797 and BIH-3798 certified (BIH-3798 on the theorem about čl. 14 of the Convention, which both modules prove); BIH-3801 proved twice, left a candidate on the reading of čl. 13 st. 2 of the RS law on public assembly
