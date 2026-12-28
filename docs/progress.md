@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2738 · Cross-check: BIH-2935, 2936, 2937 (cantonal bars on criminal proceedings for weapons handed in or reported) and BIH-2944 (service by the notice board after a refusal) certified
 - 2026-12-28 · MH-2736 · Cross-check: BIH-2891, BIH-2892 (parent of a child under 14, fines of Posavina and West Herzegovina against FBiH Zakon o prekršajima čl. 40 st. 7) and BIH-2893 (mandatory ban on the activity against čl. 32 st. 3-4) certified.
 - 2026-12-28 · MH-2735 · Cross-check: BIH-2776, 2777, 2778, 2782 and 2790 proved a second time (blind modules) and certified; the differences between the formalizations are in each explanation
 - 2026-12-28 · MH-2734 · Cross-check: BIH-2779, BIH-2780 and BIH-2781 (cantonal weapons laws against KZ FBiH čl. 371) proved a second time and certified; the reading of 'neovlašćeno' for a seller recorded as the narrower one.
