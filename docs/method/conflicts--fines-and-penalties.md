@@ -210,6 +210,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   'ako time nisu ostvarena obilježja nekog drugog krivičnog djela'. So 'ako je usljed djela … nastupila teška tjelesna povreda' does not reach an intended injury that čl. 132 punishes, and that injury is a harm the other description leaves out:
   two offences. An inference: say so and prove one offence as a control. Read čl. 34 for every RS pair with čl. 131 to 133, also where another ground (a child victim) is met: BIH-3528 was
   rejected for this in MH-2549. A light injury (čl. 131) is no graver consequence čl. 190 names, so čl. 34 leaves that pair alone (BIH-3529, certified).
+- **Domestic violence against an intended grievous injury in the Brčko code** (čl. 218 st. 4, 169; MH-2724, BIH-3629, proved twice, candidate): the ground of a child victim makes the conditions cross, but does not show one offence. Brčko has no rule like RS
+  čl. 34, so whether st. 4 names an intended injury is open, and with it whether each article leaves out a harm. Ask this apart from *specialis* for every pair that rests on the child victim.
 - **RS rules that move a band**: čl. 54 st. 1 (eight years go down to five, five to three), čl. 57 st. 5 (a continued offence, half above the ceiling, not for the offences of st. 2), čl. 44 st. 5 (a fine beside prison for any offence for gain).
 - **A pair taken over from another code**: look first through the headings (`show.py toc`) for a special offence of this code (RS čl. 180 beside čl. 169: BIH-3532, rejected).
 - **The RS Krivični zakonik** (MH-2463): the same tests, with čl. 52 st. 1 (range) and čl. 56 st. 1 (several offences). Prison lasts from three months to thirty years (čl. 46 st. 1), which fills in a

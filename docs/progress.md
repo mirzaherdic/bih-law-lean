@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2724 · Cross-check: BIH-3625, BIH-3626, BIH-3628 and BIH-3632 certified (blind second formalizations; BIH-3628 now rests on the pair with čl. 200 st. 3); BIH-3629 proved again and kept a candidate (one offence or two is open)
 - 2026-12-28 · MH-2727 · Cross-check: BIH-3662, BIH-3663, BIH-3665, BIH-3666 (Brčko criminal code) and BIH-3667 (Brčko law on children in criminal proceedings) certified
 - 2026-12-28 · MH-2730 · Cross-check: BIH-3330 (no peaceful assembly at night in Tuzlanski kanton against the European Convention čl. 11) certified, on the open term of necessity
 - 2026-12-28 · MH-2726 · Cross-check: BIH-3660, BIH-3661, BIH-3664 certified; BIH-3650, BIH-3656 proved twice, stay candidates (the text leaves open whether čl. 377 reaches a company's responsible person, and whether čl. 239 is the special rule)
