@@ -69,6 +69,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.
+  - **A last hour for a ban that a late report itself brings about** ('mora se donijeti najkasnije 24 sata prije', RS law on public assembly čl. 13; MH-2658, MH-2729, BIH-3801, proved twice): a duty that remains, or the limit of the
+    power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.

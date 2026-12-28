@@ -30,6 +30,8 @@ Of the acts they were compared with, only the articles named here were read. "Ab
 | BIH-3809 | Brčko čl. 6 st. 4: change only from 18; state law čl. 30 st. 1 |
 | BIH-3810 | Brčko čl. 5 st. 4: entry without a decision; FBiH law čl. 33, 37 |
 
+Cross-check MH-2729: BIH-3796, 3797 and 3798 certified (3796 and 3798 on their open terms); BIH-3801 proved twice, left a candidate on the reading of čl. 13 st. 2.
+
 ## RS assembly law: pairs dropped
 
 | Pair | Why no candidate |
