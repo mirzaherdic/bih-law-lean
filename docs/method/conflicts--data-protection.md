@@ -28,3 +28,5 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **Central registers kept by the state Agency for identification documents** (MH-2690, BIH-3031 to 3033, proved once, left candidates): two readings recur and no clause decides them, so prove both. (1) Whether a law that lets the Council of Ministers define the
   'sadržaj evidencije' (law on the Agency čl. 21 tač. b, g) is itself the law that čl. 8 st. 2 and čl. 11 st. 2 tač. g ask for, or lengthens a list another law gives. (2) Whether the Agency is a controller or only processes 'u ime izvornih organa' (čl. 4 tač. h, k): the rights
   of čl. 14 to 24 are held against the controller.
+- **A law that only lets a minister prescribe a procedure and a form** (FBiH law on registers čl. 79 st. 2, birth report; MH-2742, BIH-2347, certified) is no ground laid down by a law for a disclosure it does not name: čl. 8 st. 3 has that law name the
+  recipients and the purposes. St. 3 is used only to read st. 2. An inference: prove the other reading as a control. A law that lets a body define the content of a register it creates is the open question of BIH-3031 to 3033.
