@@ -155,6 +155,14 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
 - **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
 
+### A cantonal law that bars criminal proceedings
+
+Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
+
+- **'Osim ako zakonom nije drugačije propisano' (FBiH ZKP čl. 18) does not take in a cantonal law for an offence of the Krivični zakon**: KZ čl. 122 st. 2 leaves freeing from prosecution for those to the Parliament of the Federation, and gives
+  a canton only the offences of its own laws. So first ask whose offence it is: for the canton's own, nothing collides. An inference (a standing rule may be no 'amnestija'): prove the pair as settled if any law counts, as a control.
+- **ZKP čl. 228 st. 1 does not meet a bar on proceedings**: a report starts none. It meets only a rule that tells the police not to act on the offence.
+
 ### Another appeal period in a cantonal law
 
 FBiH Zakon o upravnom postupku čl. 227 st. 1: 15 days 'ako zakonom nije drugačije određeno'. Looked at in MH-2662 (BIH-0381, 0382, 0383, 0396, 0606, all left open):

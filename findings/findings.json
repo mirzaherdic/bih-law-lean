@@ -149626,7 +149626,7 @@
     }
   },
   {
-    "title": "Voluntary hand-in of a prohibited (category A) weapon in Tuzlanski kanton: no criminal proceedings may be started (Zakon o oružju i municiji čl. 80 st. 4) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 371 st. 1 and 3)",
+    "title": "Voluntary hand-in of a prohibited (category A) weapon in Tuzlanski kanton: no criminal proceedings may be started (Zakon o oružju i municiji čl. 80 st. 4) vs the prosecutor must prosecute, and only the Federation's Parliament may free from prosecution (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 122 st. 2, čl. 371 st. 1 and 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -149662,11 +149662,11 @@
       {
         "jurisdiction": "fbih",
         "rank": "law",
-        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
-        "article": "čl. 228 st. 1",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
-        "quote": "Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način."
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 122 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Amnestiju za krivična djela propisana ovim i drugim zakonom Federacije može dati Parlament Federacije, a za krivična djela propisana zakonom kantona skupština kantona."
       },
       {
         "jurisdiction": "fbih",
@@ -149687,13 +149687,25 @@
         "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
       }
     ],
-    "explanation": "Who: a person who holds a category A weapon, the police station that takes it over, and the prosecutor. Witness: a man who has kept an automatic rifle at home without authority hands it in, after announcing it, before the police have done anything; he admits he held it for years. Citizens may not acquire such a weapon at all (čl. 8 st. 1), so holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; it names the FBiH Krivični zakon itself for those who do not hand in (st. 5). The federal law answers the same case otherwise: handing in lets the court punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings and a judgment, and the prosecutor must prosecute an offence for which there is evidence (ZKP čl. 18). Priority: a cantonal and a federal law are different legal orders, so neither the later nor the special rule decides. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but not the officials' duty to report (čl. 228 st. 1), which has no such exception, nor čl. 371 st. 3, which gives handing in another effect; (2) KZ čl. 2 st. 1 counts the cantonal laws' criminal provisions as part of the criminal legislation in the Federation, so a cantonal ground against prosecution might be read as a supplement; (3) whether a canton may regulate criminal procedure at all is a question of competence, not claimed here. Prove the reading of doubt (1) as a control. Čl. 81 st. 2 extends the rule to weapons of categories B and C held on 19. 3. 2025; there it meets KZ čl. 371 only if the person also acquired the weapon without authority, since the KZ does not punish holding what citizens may acquire; for the canton's own offence (čl. 73) the canton may make its own exception.",
+    "explanation": "Formalized and proved in MH-1985 (BihLaw.Findings.Bih2776.conflict). Who: a person who holds a category A firearm, and the prosecutor. Witness: a man who has kept an automatic rifle at home for years without authority announces it and hands it in before the police have done anything. Citizens may not acquire such a weapon at all (čl. 8 st. 1), so holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; ZKP čl. 18 orders the prosecutor to prosecute an offence for which there is evidence. WHAT THE RESULT RESTS ON. ZKP čl. 18 yields where 'zakonom' something else is laid down. The word alone does not say whether a cantonal law is meant. KZ čl. 122 does, for an offence of the KZ: freeing persons from prosecution is an amnesty (st. 1), given by law (st. 3), for offences of the KZ by the Parliament of the Federation and only for offences of cantonal laws by the assembly of a canton (st. 2). So the duty does not yield to this cantonal law. KZ čl. 371 st. 3 agrees: for the same act it lets the court punish more mildly, which presupposes proceedings. This is an inference: a standing rule for whoever hands a weapon in may be thought no 'amnestija', and then čl. 122 does not speak of it. If čl. 18 yielded to cantonal laws too, the pair would be settled for the canton (settled_if_any_law); if the cantonal rule were one of the 'druge okolnosti koje isključuju krivično gonjenje' of ZKP čl. 231 st. 3, nothing would collide (no_conflict_if_excluding_circumstance). Open term: whether there is evidence of an offence is for the prosecutor and the court. Dropped from the claim: ZKP čl. 228 st. 1 (officials report offences), because a report starts no proceedings and can be made although the cantonal law bars them. KZ čl. 2 st. 1 counts the cantonal laws' criminal provisions as part of the criminal legislation, but čl. 122 st. 2 keeps the two kinds of offences apart. Whether a canton may regulate criminal procedure at all is a question of competence, not claimed. Priority: two legal orders, so neither the later nor the special rule decides. Limits: čl. 8 st. 2 lets sports shooters have one kind of semi-automatic weapon, so the witness has an automatic one. Čl. 81 st. 2 extends the rule to weapons of categories B and C held on 19. 3. 2025; that is no part of the claim: the KZ does not punish merely holding what citizens may acquire, and for the canton's own offence (čl. 73) KZ čl. 122 st. 2 lets the canton make the exception.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2776"
+    "id": "BIH-2776",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2776",
+      "theorem": "BihLaw.Findings.Bih2776.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "postoje dokazi da je učinjeno krivično djelo",
+        "article": "čl. 18",
+        "decided_by": "the prosecutor, then the court that confirms or rejects the indictment",
+        "why": "whether the facts and evidence gathered show an offence is weighed in each case"
+      }
+    ]
   },
   {
-    "title": "Voluntary hand-in of an illegally held weapon in Zeničko-dobojski kanton: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 57 st. 6) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 371 st. 1 and 3)",
+    "title": "Voluntary report of an illegally held weapon in Zeničko-dobojski kanton: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 57 st. 6) vs the prosecutor must prosecute, and only the Federation's Parliament may free from prosecution (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 122 st. 2, čl. 371 st. 1 and 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -149729,11 +149741,11 @@
       {
         "jurisdiction": "fbih",
         "rank": "law",
-        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
-        "article": "čl. 228 st. 1",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
-        "quote": "Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način."
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 122 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Amnestiju za krivična djela propisana ovim i drugim zakonom Federacije može dati Parlament Federacije, a za krivična djela propisana zakonom kantona skupština kantona."
       },
       {
         "jurisdiction": "fbih",
@@ -149754,10 +149766,22 @@
         "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
       }
     ],
-    "explanation": "Who: a person who holds a weapon illegally, the police station and the prosecutor. Witness: a woman reports to the nearest police station an automatic rifle she keeps at home without authority, before the police have acted. Automatic weapons are category A and prohibited (čl. 6a, 6b st. 1 tač. a and st. 2), so holding one is the offence of KZ čl. 371 st. 1; the same holds for someone who bought a pistol without authority and reports it ('neovlašćeno … nabavi'). The cantonal law says no criminal proceedings are started. The federal law answers the same case otherwise: handing in lets the court punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings and a judgment, and the prosecutor must prosecute an offence for which there is evidence (ZKP čl. 18). Priority: a cantonal and a federal law are different legal orders, so neither the later nor the special rule decides. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but not the officials' duty to report (čl. 228 st. 1), which has no such exception, nor čl. 371 st. 3, which gives handing in another effect; (2) KZ čl. 2 st. 1 counts the cantonal laws' criminal provisions as part of the criminal legislation in the Federation, so a cantonal ground against prosecution might be read as a supplement; (3) whether a canton may regulate criminal procedure at all is a question of competence, not claimed here. Prove the reading of doubt (1) as a control. For weapons of category B that were only held, not acquired, without a document, the KZ has no offence and the canton makes an exception to its own (čl. 52): no conflict there. The provision has no end date.",
+    "explanation": "Formalized and proved in MH-1985 (BihLaw.Findings.Bih2777.conflict). Who: a person who holds a weapon illegally, and the prosecutor. Witness: a woman reports to the nearest police station an automatic rifle she has kept at home for years without authority, before the police have acted. Automatic weapons are category A and prohibited (čl. 6a, 6b st. 1 tač. a and st. 2), so holding one is the offence of KZ čl. 371 st. 1; the same holds for someone who bought a pistol without authority and reports it ('neovlašćeno … nabavi'). The cantonal law says no criminal proceedings are started; ZKP čl. 18 orders the prosecutor to prosecute an offence for which there is evidence. WHAT THE RESULT RESTS ON. ZKP čl. 18 yields where 'zakonom' something else is laid down. The word alone does not say whether a cantonal law is meant. KZ čl. 122 does, for an offence of the KZ: freeing persons from prosecution is an amnesty (st. 1), given by law (st. 3), for offences of the KZ by the Parliament of the Federation and only for offences of cantonal laws by the assembly of a canton (st. 2). So the duty does not yield to this cantonal law. KZ čl. 371 st. 3 agrees: for the same act it lets the court punish more mildly, which presupposes proceedings. This is an inference: a standing rule for whoever hands a weapon in may be thought no 'amnestija', and then čl. 122 does not speak of it. If čl. 18 yielded to cantonal laws too, the pair would be settled for the canton (settled_if_any_law); if the cantonal rule were one of the 'druge okolnosti koje isključuju krivično gonjenje' of ZKP čl. 231 st. 3, nothing would collide (no_conflict_if_excluding_circumstance). Open term: whether there is evidence of an offence is for the prosecutor and the court. Dropped from the claim: ZKP čl. 228 st. 1 (officials report offences), because a report starts no proceedings and can be made although the cantonal law bars them. KZ čl. 2 st. 1 counts the cantonal laws' criminal provisions as part of the criminal legislation, but čl. 122 st. 2 keeps the two kinds of offences apart. Whether a canton may regulate criminal procedure at all is a question of competence, not claimed. Priority: two legal orders, so neither the later nor the special rule decides. Limits: for a category B weapon that was only held, not acquired, without the approval, the KZ has no offence; the offence is the canton's own (čl. 52), KZ čl. 122 st. 2 lets the canton free from prosecution for it, and nothing collides (no_collision_for_own_offence). The provision has no end date.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2777"
+    "id": "BIH-2777",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2777",
+      "theorem": "BihLaw.Findings.Bih2777.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "postoje dokazi da je učinjeno krivično djelo",
+        "article": "čl. 18",
+        "decided_by": "the prosecutor, then the court that confirms or rejects the indictment",
+        "why": "whether the facts and evidence gathered show an offence is weighed in each case"
+      }
+    ]
   },
   {
     "title": "Voluntary hand-in of a prohibited (category A) weapon in Unsko-sanski kanton: the police station 'neće postupati u skladu sa odredbama Krivičnog zakona' (Zakon o oružju i municiji čl. 80 st. 4) vs its duty to report the offence and inform the prosecutor (FBiH Zakon o krivičnom postupku čl. 228 st. 1 and čl. 233 st. 3)",
@@ -149812,10 +149836,22 @@
         "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
       }
     ],
-    "explanation": "Who: the police station that takes over the weapon. Witness: a man against whom no report was received hands in an automatic rifle he has held for years without authority and says so. The officer thereby learns of the offence of KZ čl. 371 st. 1 (prison up to three years). The federal law obliges officials of every authority to report it, and an authorised officer to inform the prosecutor within seven days at the latest; the cantonal law tells the station not to act under the KZ in this case (st. 5 orders the opposite where the weapon is not handed in). KZ čl. 371 st. 3 leaves it to the court to punish more mildly. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) the words speak of the Krivični zakon, not of the Zakon o krivičnom postupku: read narrowly, the station may still report, and nothing collides; but a police station applies the KZ only by reporting and investigating its offences, so on that reading st. 4 would forbid nothing; (2) the prosecutor is not bound by st. 4. Čl. 81 st. 2 and 10 (categories B and C, 'neće odgovarati za nelegalno posjedovanje') is no part of the claim: it lifts only the canton's own offence, since the KZ does not punish holding weapons that citizens may acquire.",
+    "explanation": "Formalized and proved in MH-1985 (BihLaw.Findings.Bih2778.conflict for ZKP čl. 228 st. 1, without an open term; conflict_prosecutor for čl. 233 st. 3, where there are 'osnovi sumnje'). Who: the police station that takes over the weapon. Witness: a man against whom no report was received announces and hands in an automatic rifle he has held for years without authority and says so. The officer thereby learns of the offence of KZ čl. 371 st. 1 (prison up to three years). The federal law obliges officials of every authority to report it, and an authorised officer to inform the prosecutor within seven days at the latest; the cantonal law tells the station not to act under the KZ in this case. THE READING IT RESTS ON: 'neće postupati u skladu sa odredbama Krivičnog zakona' keeps the station from dealing with the offence at all, the report included. A police station applies the KZ only by receiving, investigating and passing on its offences, and st. 5 orders exactly that ('će postupiti u skladu sa odredbama' of the same law) where the weapon is not handed in. This is an inference: st. 4 names the KZ and not the ZKP. If it left the report alone, nothing would collide (no_conflict_if_report_untouched), but then st. 4 would forbid the station nothing. Unlike BIH-2776 and BIH-2777 the pair does not turn on whether a cantonal law is a 'zakon' in ZKP čl. 18: čl. 228 st. 1 and 233 st. 3 have no reservation. The prosecutor is not bound by st. 4. KZ čl. 371 st. 3 leaves it to the court to punish a hand-in more mildly. Priority: two legal orders, so neither the later nor the special rule decides. Limits: a larger quantity (KZ čl. 371 st. 2) falls under ZKP čl. 233 st. 1 and 2 and is left out of the second theorem. Čl. 81 st. 2 and 10 (categories B and C, 'neće odgovarati za nelegalno posjedovanje') is no part of the claim: it lifts only the canton's own offence.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2778"
+    "id": "BIH-2778",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2778",
+      "theorem": "BihLaw.Findings.Bih2778.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "postoje osnovi sumnje",
+        "article": "čl. 233 st. 3",
+        "decided_by": "the authorised officer, under the prosecutor's supervision",
+        "why": "how much must be known for grounds for suspicion is weighed in each case"
+      }
+    ]
   },
   {
     "title": "Acquiring a category B firearm without a document in Tuzlanski kanton: prison of at least three months (Zakon o oružju i municiji čl. 73 st. 1 tač. c) vs prison up to three years with the general minimum of 30 days (FBiH Krivični zakon čl. 371 st. 1, čl. 43 st. 1)",
@@ -149965,7 +150001,7 @@
     "id": "BIH-2781"
   },
   {
-    "title": "Ban on the activity for misdemeanours of dealers, repairers and craftsmen under the Zeničko-dobojski weapons law: 'izreći će se' in every case, up to six months (čl. 56 st. 5) vs the court may impose it, on a natural person only if it finds a danger of new offences and for at least three months (FBiH Zakon o prekršajima čl. 32 st. 3 and 4)",
+    "title": "Ban on the activity for misdemeanours of dealers, repairers and craftsmen under the Zeničko-dobojski weapons law: 'izreći će se' in every case (čl. 56 st. 5) vs the court may impose it, on a natural person only if it finds a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3 and 4)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -150017,10 +150053,28 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court, a company or a craftsman (a natural person, čl. 6 st. 1 tač. g) that trades in or repairs weapons. Witness 1: a gunsmith keeps no record of repaired weapons on the prescribed form (čl. 56 st. 1 tač. t for a company); the court finds no danger of new offences. The cantonal law orders a ban, the federal law lets the court leave it out. For a craftsman (st. 2 tač. a to c) the ban is then not even allowed. Witness 2: the court bans a craftsman for one month, which the cantonal law allows ('do šest mjeseci') and the federal law does not (at least three months). The same question as BIH-1779 (a mandatory ban), and BIH-1765 to BIH-1773 for the duration. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: 'izreći će se' may be read as naming the measure and leaving the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The USK (čl. 77 st. 4) and TK (čl. 77 st. 4) laws say 'može se izreći' and are not part of the claim.",
+    "explanation": "Formalized and proved in MH-1985 (BihLaw.Findings.Bih2782.conflict for a craftsman, conflict_legal for a company, both GenuineConflict). Neither rests on an open term: the court may always leave the ban out, and the cantonal law orders it. Where the court finds no danger of new offences, the ban on a craftsman is even forbidden (conflict_without_forecast). Who: the misdemeanour court, and a company or a craftsman that trades in or repairs weapons. Witness: a gunsmith, a craftsman, is fined for taking in for repair a weapon without papers (čl. 56 st. 2 tač. c); the court finds no danger of new offences. Shape of BIH-1600, BIH-1779 and BIH-2795. A craftsman is a 'fizičko lice' of čl. 32 st. 3: ZP čl. 2 st. 6 knows only natural and legal persons as offenders, and čl. 6 st. 1 tač. g of the cantonal law calls the craftsman a natural person; ZP čl. 22 st. 4 and 6 name craftsmen apart only for the amount of the fine. Dropped from the claim: the length. A ban of three to six months honours both laws (shared_ban), as in BIH-2795. The responsible person (čl. 56 st. 4) is not named in st. 5. Doubt: 'izreći će se' may be read as naming the measure and leaving the conditions to the federal law, and ZP čl. 28 st. 1 and čl. 30 ('za koje je propisano da će se izreći') may show that the federal law reckons with mandatory measures. If the court's power gave way wherever a law orders the measure, nothing would collide (no_conflict_if_law_may_order). Not taken, because čl. 32 st. 2 reserves other rules of the special law for the responsible person and st. 3 and 4 do not. Priority: two legal orders, so neither the later nor the special rule decides; ZP čl. 113 st. 2 names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md). The USK (čl. 77 st. 4) and TK (čl. 77 st. 4) laws say 'može se izreći' and are not part of the claim.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2782"
+    "id": "BIH-2782",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2782",
+      "theorem": "BihLaw.Findings.Bih2782.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+        "article": "čl. 32 st. 3",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the forecast to the court in each case"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case"
+      }
+    ]
   },
   {
     "title": "Semi-automatic firearms for civilian use that resemble automatic weapons in Tuzlanski kanton: category A, prohibited (Zakon o oružju i municiji čl. 7 tač. a item 13, čl. 8 st. 1) vs category B, approval to be issued (čl. 7 tač. b item 9, čl. 10 st. 1)",
@@ -150405,10 +150459,14 @@
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
       }
     ],
-    "explanation": "Who: the police station and an owner who, without a lawful reason, refuses the decision taking the weapon away. The federal law has the server leave it at the home or workplace or fix it to the door, and service is then done; the cantonal law serves it through the notice board, and service is done 15 days later. The 15 days for an appeal (čl. 5 st. 5) therefore begin on different days, and the owner is told in one case and not in the other. The federal law binds cantonal administrative bodies (čl. 1 st. 1); only a special federal law may regulate the procedure otherwise (čl. 2), and cantonal additional rules must agree with it (čl. 1 st. 2). Priority: different legal orders, so čl. 5 st. 1 of the cantonal law, which applies the federal law only to what it does not regulate itself, settles nothing. Doubt: a server could do both, but 'dostavljanje pismena vrši se putem oglasne ploče' names the way of service, and the two provisions give two dates for the one service; take the date service takes effect as the conduct. The unknown address of the same paragraph is left out: ZUP čl. 92 and 94 also use the notice board, with the same 15 days.",
+    "explanation": "Formalized and proved in MH-1985 (BihLaw.Findings.Bih2790.conflict; no open term). Who: the police station and a weapon owner who, without a lawful reason, refuses a document, such as the decision taking the weapon away. The federal law has the server leave it at the home or workplace or fix it to the door, and by that it is served, the same day; the cantonal law serves it through the notice board, and it counts as served when 15 days have passed. A server could do both acts (both_ways_possible), so the collision lies in the day: the one document cannot be served both on the day of the refusal and more than 15 days later. The 15 days for an appeal (čl. 5 st. 5) begin on different days. Why the federal law does not give way: it binds cantonal administrative bodies (ZUP čl. 1 st. 1); only a special federal law may regulate the procedure otherwise (čl. 2, 3), and cantonal additional rules must agree with it (čl. 1 st. 2). If a cantonal law counted there, the pair would be settled for it (settled_if_cantonal_law_counts), but the text says 'federalnim zakonom'. This is not the open question of ZUP čl. 227 ('ako zakonom nije drugačije određeno'), which čl. 93 does not have. The reading not taken: 'i u svim drugim slučajevima u kojima nije moguće uručenje' could limit the board to a refusal where the document cannot be left either; then nothing collides (no_conflict_if_only_when_leaving_fails). Against it: 'drugim' counts every refusal among the cases in which handing over is not possible, and čl. 5 st. 1 applies the federal law only to what the cantonal law does not regulate. Priority: two legal orders, so neither the later nor the special rule decides. Left out: the unknown or changed address of the same paragraph (ZUP čl. 92 and 94 also use the notice board, with the same 15 days), and a refusal by a member of the household.",
     "found_in": "MH-1650",
     "found_at": "2026-12-25",
-    "id": "BIH-2790"
+    "id": "BIH-2790",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2790",
+      "theorem": "BihLaw.Findings.Bih2790.conflict"
+    }
   },
   {
     "id": "BIH-2791",
