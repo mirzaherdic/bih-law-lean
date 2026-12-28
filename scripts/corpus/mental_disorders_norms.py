@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the partial norms.jsonl of the FBiH and Brčko laws on persons with mental disorders (mental_disorders.py; MH-2456).
+"""Writes the partial norms.jsonl of the FBiH, Brčko and RS laws on persons with mental disorders (mental_disorders.py, MH-2456; rs_mental_health.py, MH-2783).
 
   python3 scripts/corpus/mental_disorders_norms.py
 

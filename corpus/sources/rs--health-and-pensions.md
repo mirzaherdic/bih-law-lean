@@ -155,3 +155,14 @@ The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and
 
 - **The Institute's page** (`/dokumenti/социјална-заштита/`) also posts gazette pages of the bylaws of this law. The instruction on paying funds to local self-government units (59/12, čl. 135 st. 2) is there as a scan; not ingested.
 - **Norms** only for čl. 29, 35, 41, 45 and 132 to 135 (BIH-3597). The rest was not searched. Items đ) and ž) of čl. 133 stand on the paragraph.
+
+## Law on the protection of mental health (MH-2783)
+
+`corpus/rs/zakon-o-zastiti-mentalnog-zdravlja`, 67/20 (10. 7. 2020), built by `scripts/corpus/rs_mental_health.py`. Read on 2026-12-28.
+
+- **Text**: the National Assembly's adopted Latin text, `https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20zastiti%20mentalnog%20zdravlja...lat__la.zip`
+  (SHA-256 `4f254b890fb6…`), a DOCX whose list numbers are Word numbering. Law page: `/la/akti/usvojeni-zakoni/zakon-o-zastiti-mentalnog-zdravlja`.
+- **Not found**: a gazette page of 67/20 with this law (web search; the archived files of the Ministry of Health on vladars.net hold only the older law, `Zakon o zastiti lica sa mentalnim poremecajima.pdf`, 46/04, repealed, not
+  ingested).
+- **Act lists** 2020–2026: no amending act; not conclusive 2020/113, 2021/003, 2022/116, 2024/074, 2024/104.
+- **Bylaws, not ingested**: rulebook on joint planning of release, 120/20; rulebook on the general risk assessment, 55/21; programmes of promotion, 13/21 and 49/25; decision on records, 32/23.

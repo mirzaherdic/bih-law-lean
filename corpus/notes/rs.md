@@ -8,6 +8,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/rs--finance.md`: taxes, contributions, companies, insolvency, state aid and free zones.
 `corpus/notes/rs--administration.md`: administrative disputes, courts and constitutional review, access to information.
 `corpus/notes/rs--civil-procedure.md`: the law on civil procedure.
+`corpus/notes/rs--criminal-law.md`: criminal code, criminal procedure, juveniles, misdemeanours, execution of sanctions.
+`corpus/notes/rs--health.md`: persons with mental disorders.
 
 ## Правилник о условима за избор у научно-наставна … звања (MH-484)
 
@@ -185,48 +187,6 @@ Acts: `rs/porodicni-zakon`
     (čl. 94 st. 2, čl. 237 st. 2, čl. 267 st. 1).
   - čl. 316 st. 3 gives notaries 60 days from the entry into force to deliver contracts, čl. 327 st. 2 sets no time.
 
-## Zakon o prekršajima Republike Srpske (MH-98)
-
-Acts: `rs/zakon-o-prekrsajima-republike-srpske`
-
-- **Which text applied when.** čl. 232 (deprivation of liberty for an unpaid fine) was held unconstitutional in 2015 (36/15) and deleted by 110/16;
-  čl. 191 st. 5 (appeal only against the sanction) in 2021 (19/21), the article replaced by 90/23.
-- **Leads, not findings.** čl. 156 st. 1 has had a third ground for rejecting a request for a court decision since 100/17, but st. 4 (the order
-  becomes final) still names only t. 1) and 2). čl. 42 st. 4 forbids replacing a fine by prison for a pregnant woman or a mother, čl. 235
-  says nothing of it. čl. 116 st. 1 cites čl. 104 (limitation) for the grounds of exclusion, which stand in čl. 114.
-
-## Zakon o prekršajima Republike Srpske: norms (MH-100)
-
-Acts: `rs/zakon-o-prekrsajima-republike-srpske`
-
-- **Norms**: 986, every paragraph and list item of the 245 articles with text (čl. 232 to 234 are deleted). Conventions: `corpus/conventions/misdemeanours.md` (MH-100).
-- **Stale or wrong references, as printed** (the norm's `action` or `conditions` says so): čl. 116 st. 1 (čl. 104 for čl. 114), čl. 162 st. 8 (st. 6 for the time limit of st. 7), čl. 188 st. 3 (st. 1 for the decision of st. 2).
-- **Leads** (seen at extraction; searched in MH-102, `documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md`: the first is BIH-3867, the others were dropped):
-  - A defendant absent from a hearing set on a request for a court decision: čl. 187 st. 1 has the court decide on the evidence, čl. 188 st. 1 and 2 make the misdemeanour order final.
-  - A legal person that ceases to exist during the proceedings: čl. 32 st. 1 makes its successor liable, čl. 181 tač. 3 discontinues the proceedings with no exception for a successor.
-  - čl. 139: the notice gives five days to collect a document (st. 2), delivery is presumed after eight (st. 5).
-  - čl. 206 and 213 st. 1 reject an appeal that is late or inadmissible, čl. 212 st. 2 one that is late and inadmissible ('i').
-
-## Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315)
-
-Acts: `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`
-
-- **Norms**: 887, every paragraph read. The wording started from the parallel FBiH and Brčko acts; every provision whose text differs was read against the RS text and rewritten.
-  List labels are Cyrillic, so an item's norm sits on its paragraph and its action begins '(tač. …)' in Latin letters.
-- **Leads** (searched in MH-2347: wrong references only): čl. 77 st. 2 and 87 st. 2 cite čl. 23 for the police warning, which is in čl. 22 (61/13 and 68/20 changed both). čl. 162 st. 4 cites čl. 163
-  st. 4 for an age limit that stands in st. 6.
-
-## Krivični zakonik Republike Srpske (MH-2314)
-
-Acts: `rs/krivicni-zakonik-republike-srpske`
-
-- **Norms**: 1,605, every paragraph and list item of the 435 articles, written by hand in `scripts/corpus/rs_criminal_code_norms/`; change them there and run
-  `rs_criminal_code_norms.py`. Text: `rs_criminal_code.py`. Conventions: `corpus/conventions/criminal-law.md`.
-- **In doubt**: čl. 321a (entry into force) and čl. 359b (U-20/26); each norm says so in `conditions`. Rely on neither without reading the notes of meta.json.
-- **Stale references, as printed**: čl. 46 st. 4 and 6 (st. 5 for st. 3); čl. 64 st. 5 (čl. 63 st. 1 for čl. 62 st. 1); čl. 147 st. 1 (čl. 144, now stalking, 145 for čl. 145, 146); čl. 297 st. 1
-  (names čl. 291 twice); čl. 321a st. 10 (čl. 113, 114); čl. 414 tač. 1 (čl. 70 st. 7 for st. 8).
-- **Leads, not searched** (seen at extraction): `documentation/leads/mh-2314-rs-criminal-code.md`.
-
 ## Ustav Republike Srpske (MH-63, MH-2328)
 
 Act: `rs/ustav-republike-srpske` (465 norms: 63 of MH-63, the rest of MH-2328)
@@ -295,65 +255,3 @@ The text is 59/03 with nine amending laws applied by hand; sources: `corpus/sour
   - čl. 90 st. 3 sends to the conditions of čl. 69 st. 4, rewritten by 57/12;
   - čl. 43 st. 6 cites 'st. 32. do 54. ovog člana' in an article of six paragraphs (LINT-00354, LINT-00355; the FBiH law has 3 to 5);
   - čl. 231a postpones the application of čl. 231 until special laws are passed, čl. 229a the enforcement of claims on budgets from 1992 to 1996.
-
-## Zakon o krivičnom postupku Republike Srpske (MH-2581)
-
-Acts: `rs/zakon-o-krivicnom-postupku-republike-srpske`
-
-- **Norms**: 2,044, every paragraph of the 448 articles with text (čl. 377 to 381 are repealed). The wording started from the parallel FBiH, state and Brčko laws; every provision was read against the RS text and its
-  numbers, bodies and references taken from it. Conventions: `corpus/conventions/criminal-procedure.md`, "RS law (MH-2581)".
-- **Only in this law, or different from the parallel laws**: the rights and complaint of the injured party and the injured party as prosecutor (čl. 46a to 46k), the request for the protection of legality (čl. 350 to 357), the third instance (čl. 333), compulsory psychiatric treatment (čl. 383 to 383ž).
-- **Leads for MH-96, read but not searched or decided**:
-  - čl. 46b st. 1 (8 days to inform the injured party that no investigation is conducted) beside čl. 224 st. 5 (3 days);
-  - čl. 25 st. 2 (the court that first confirmed the indictment) beside čl. 30 st. 1 and 3 (the court that first began the proceedings);
-  - čl. 120 st. 2 and st. 3 regulate the record of an oral request for a search warrant twice; only st. 3 has the 24 hours run from the issue of the warrant;
-  - čl. 203 st. 3 (detention until the judgment is final) beside st. 6 (after it is final, until the penalty begins);
-  - čl. 204 st. 1 (24 hours) and čl. 15 st. 4 of the RS Constitution (three days);
-  - čl. 408 st. 1 b) excludes compensation where the prosecutor did *not* prosecute before the competent court (the FBiH, state and Brčko laws: where the prosecutor did), and čl. 409 st. 3 decides the claim in that case only if the prosecutor did not;
-  - čl. 413 st. 5 gives six months "iz člana 409. stav 1", which sets three years.
-- **References that seem wrong, as printed**: čl. 119 st. 1 b) cites čl. 114 st. 1 for persons and traces named in čl. 115; čl. 232 st. 1 b) cites čl. 214 (offences abroad), while insanity stands in čl. 216; čl. 249a cites
-  čl. 46b st. 1 for the injured party's time limit, which is in st. 2.
-- **Slips in the text, as printed**: čl. 191 st. 2 'donošenje' (for 'dovođenje'), čl. 88 st. 2 'opozivanju', čl. 388 'službenoj ocjeni' (the parallel laws: 'slobodnoj ocjeni').
-
-## Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622)
-
-Acts: `rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske`
-
-- **Norms**: 1353 (610 for čl. 1 to 106, MH-2619; 743 for čl. 107 to the end, MH-2622), every paragraph and list item read. Written by hand in `scripts/corpus/rs_execution_of_sanctions_norms.txt`; change them there
-  and run `rs_execution_of_sanctions_norms.py`. Conventions: `corpus/conventions/criminal-law.md`, "The RS law (MH-2619)".
-- **Reading**: 'Ustanova' is the prison, 'ministar' the minister of justice (čl. 7, 12). 'Osuđeni' is convicted of an offence, 'kažnjeni' punished for a misdemeanour, 'zatvorenik' anyone serving prison, for a misdemeanour too (čl. 11).
-  čl. 42 st. 3 and 55 st. 5 allow 'spor pred nadležnim sudom' without saying an administrative dispute; čl. 30v st. 3 and 30đ st. 4 and 9 say so.
-- **Leads for the candidate search (MH-2623), read but not searched or decided**:
-  - čl. 96 st. 2 and 4: the director may have letters and calls controlled, or deny them, for reasons of security, without a court decision; čl. 22 of the RS Constitution lets a law depart from the secrecy of letters only on a court decision;
-  - čl. 6 st. 3 and 81 st. 4 exclude an administrative dispute over the prisoner's rights: compare čl. 16 of the RS Constitution (equal protection, right to a remedy) and the law on administrative disputes;
-  - čl. 95 st. 1 makes contact with the family depend on the proposal of the treatment service and the director's approval; čl. 96 st. 1 gives letters 'bez ograničenja' and čl. 97 st. 1 two visits a month, approval being named only for other persons;
-  - čl. 81 st. 1 gives an appeal against the ruling that dismisses ('odbija') a request for postponement; for one that rejects it ('odbacuje', čl. 80 st. 3) no appeal is named;
-  - čl. 30g st. 5 and 7 and čl. 30đ st. 3: the appeal goes to the body that made the decision (minister or director), while čl. 30đ st. 8 sends the appeal against the director's rulings to the minister;
-  - čl. 37 st. 3: an objection against the minister's ruling, no body named;
-  - čl. 26 st. 7 (added by 29/26): prison doctors may work until 68; čl. 44 st. 1 tač. 4 ends employment when the conditions for an old-age pension are met, with no exception;
-  - čl. 29 st. 2 (fixed-term work up to 24 months), čl. 48 and 49 (fines of up to 20 and 30% of the salary) and čl. 55 st. 2 (half salary while suspended): compare the Zakon o radu, which applies only to what this law leaves open (čl. 46);
-  - čl. 74 st. 3: the president of the court may ask for the travel document to be taken away: compare the state law on travel documents;
-  - postponement of the sentence (čl. 78 to 81): for illness as long as it lasts, for an exam two months; the FBiH law sets at most one year for illness (its čl. 27 st. 2).
-- **Reading, čl. 107 to the end**: most provisions are passive and name no actor; the norm then names the one another paragraph gives (čl. 140 st. 4 the director for privileges, čl. 169 for special measures, čl. 159 st. 3 the commission for punishments)
-  and says "(the text names no actor)". 'Samica' is solitary confinement, a disciplinary punishment (čl. 158); 'usamljenje' is isolation, a special measure (čl. 168, 173). 'Zatvorenik' on conditional release stays the prisoner.
-- **Leads from čl. 107 to the end (MH-2622), read but not searched or decided**:
-  - čl. 243 st. 2 to 4: the Court of BiH, the Brčko courts, the Ministry of Justice of BiH and the Judicial Commission must have the RS minister's consent before sending a person to prison, ordering detention or transferring a prisoner: compare the state and Brčko laws
-    on the execution of sanctions and on criminal procedure (competence of an entity law over state bodies);
-  - čl. 184 st. 3 counts every late return from a privilege as an escape, čl. 142 st. 8 only an unjustified delay of more than 24 hours; čl. 157 st. 1 tač. 12 makes an unjustified delay a breach of its own beside escape (tač. 3), and čl. 158 st. 8 ends privileges for three to six months, for escape at least a year;
-  - čl. 227 st. 2 applies čl. 226 st. 2 to the costs of treating addiction, but that paragraph is on the order of execution; the costs are in čl. 225;
-  - čl. 234 tač. 2 fines the responsible person of the specialised health institution without saying for what conduct; čl. 233 tač. 2 names a measure ('obaveznog psihijatrijskog liječenja od zavisnosti') that neither this law (čl. 226) nor the Criminal Code (čl. 72) has;
-  - čl. 229 st. 3 forbids leaving the dwelling without exception, while čl. 46 st. 4 of the Criminal Code excepts the cases this law provides; čl. 229 st. 2 leaves out the offender's consent, which čl. 46 st. 3 of the Criminal Code requires. čl. 230 st. 2 takes all of čl. 72 to 196 away from
-    house imprisonment, postponement and conditional release with them (čl. 47 of the Criminal Code allows conditional release to every convicted person);
-  - čl. 226 st. 1 executes compulsory treatment of addiction in the institution in Sokolac; čl. 76 st. 2 of the Criminal Code also allows the prison or another institution;
-  - čl. 201 st. 2 postpones a misdemeanour sentence from three months of pregnancy, čl. 78 st. 1 tač. 8 a criminal one only after six;
-  - čl. 201 st. 1 allows the same reasons for postponement as for criminal sentences, for up to 60 days (st. 3), while čl. 78 allows illness as long as it lasts;
-  - čl. 183 st. 2 lets a member of the security service enter and search a dwelling without a court order to catch an escaped prisoner; čl. 24 of the RS Constitution allows it to catch 'učinioca krivičnog djela' (misdemeanants serve prison too) under conditions set by law;
-  - čl. 198 st. 2 controls the letters and calls of prisoners for life without a reason or a decision: with čl. 96 (above), compare čl. 22 of the RS Constitution;
-  - čl. 152 st. 1 and 4, 189 st. 8 and 190 st. 4: the appeal goes to the minister who decided or appointed the Commission; čl. 148 st. 2, 149 st. 2, 150 st. 4, 151 st. 4, 188 st. 1 and 191 st. 7 allow none; čl. 152 st. 5, 159 st. 6, 173 st. 3 and 209 st. 6 exclude an administrative dispute;
-  - čl. 209 st. 3 and 4: the court orders the transfer of a detainee with the minister's consent, and the appeal goes to the president of that court: compare the RS law on criminal procedure (supervision of detention, čl. 214);
-  - čl. 173 and 174: isolation up to 60 days, 120 in all; the FBiH law sets at most three months without interruption (its čl. 99 st. 1). čl. 191 (early release after 4/5 of the sentence by the director, no appeal);
-  - čl. 126 st. 3: restraint for at most 12 hours without interruption, čl. 171 st. 5 reviews it every six hours, with no limit of its own;
-  - čl. 121 st. 1 treats only with consent, čl. 133 st. 1 lets the doctor act without it on a hunger strike (or an expert team, where a special law or other regulation so provides): compare the law on health care;
-  - čl. 137 st. 5 gives two hours outdoors as a minimum, čl. 164 st. 2 in solitary confinement 'najmanje do dva sata' (no clear minimum).
-- **References as printed**: čl. 196 applies čl. 72 to 196, itself included (its `refs` leave itself out); čl. 190 st. 6 and 7 cite st. 3 for the ruling revoking conditional release, which st. 2 and 5 give; čl. 165 (stopping solitary confinement) stands under the title on material liability.
-- **As printed**: čl. 3 st. 2 'obez6jeđuje' (a digit for 'b'; not compared again with the Assembly's file); čl. 73 st. 4 cites the Law on Criminal Procedure as '53/12 i 91/17', though it was amended later; čl. 92 st. 2 gives food in 'džula' (12.500 and 14.500), as the FBiH law does.

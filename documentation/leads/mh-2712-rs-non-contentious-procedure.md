@@ -17,7 +17,7 @@ All 270 entries (čl. 1 to 242 with 73a to 73k, 89a, 90a to 90k, 151a, 185a, 185
 
 | Provisions | Verdict | Reason |
 |---|---|---|
-| Čl. 55 with 54 st. 1 (longer detention to be proposed 30 days before the end of a time that may be shorter) | **candidate BIH-3963** | `impossible_duty`. Doubts in the finding, above all the RS law on mental health, which was not read |
+| Čl. 55 with 54 st. 1 (longer detention to be proposed 30 days before the end of a time that may be shorter) | **candidate BIH-3963** | `impossible_duty`. Doubts in the finding. MH-2783 read the RS law on mental health (67/20): its čl. 33 leaves detention to this law, so čl. 55 governs; proved once |
 | Čl. 61 st. 1 tač. v, g (periods from the end of the danger or of the hostilities) vs st. 2 (all periods of st. 1 from the last day the person was surely alive) | dropped | The two starting days differ, and with them the day of death of čl. 67 st. 2. But tač. v and g are the narrower rules of the same article and keep st. 2 for tač. a and b: *specialis*. An inference: st. 2 says 'Rokovi iz stava 1.' without limit. (The FBiH law, čl. 61, limits the same sentence to items 1 and 2.) |
 | Čl. 153 st. 1 (notary: 90 days at most) vs 144 st. 1, 4 (six months for heirs abroad to object) | dropped | Until the six months pass the domestic court has no jurisdiction over that estate, so there is nothing yet to entrust under čl. 94 st. 3. An inference. Čl. 151a tač. g sends the similar case of čl. 124 (one year) back to the court; it does not name čl. 144. Čl. 153 st. 3 also allows a further time |
 | Čl. 28 st. 2 (30 days) vs 36 st. 1 (three months in an institution), 38 st. 3 (six to twelve months); 81 st. 2 (15 days) vs 84 st. 3 with 36 | dropped | The longer times are for narrower cases of the same act |
@@ -63,15 +63,16 @@ The articles that meet the ZVP were found by a word search and read. Except for 
 
 ## 4. Limits
 
-- **Not in `corpus/`, so not compared:** the RS law on mental health (ZVP čl. 44 to 58; section 5), expropriation (čl. 157 to 164), notaries, civil registers (čl. 73a to 73k, 99 to 102), court fees and spatial planning as cited in čl. 185;
+- **Not in `corpus/`, so not compared:** the RS law on mental health (67/20, in `corpus/` since MH-2783 and read there only for BIH-3963; section 5), expropriation (čl. 157 to 164), notaries, civil registers (čl. 73a to 73k, 99 to 102), court fees and spatial planning as cited in čl. 185;
   the law on conflict of laws (čl. 96, 142 to 144); laws on bills of exchange and securities (čl. 226 to 239). The amending laws are known only as applied in the text.
 - **Not done here:** the tools for finite cases and thresholds. The issue asked for the reading; the record leaves them to MH-239.
 - Dead rules, impossible duties, gaps and dates were looked for in the same reading.
 - "Dropped" means that this reading found no collision that the priority rules leave open, not that none exists.
 
-## 5. BIH-3963 and the RS law on mental health (MH-2778)
+## 5. BIH-3963 and the RS law on mental health (MH-2778, MH-2783)
 
 - **The law exists:** Zakon o zaštiti mentalnog zdravlja, 67/20 (10 July 2020). The act lists of the gazette for 2020 to 2026 (`gazette_toc.py --gazette rs --match MENTALN`, read 28 December 2026) name no amendment;
   issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 could not be checked.
 - **Its text can be read:** the National Assembly's adopted Latin text, https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-zastiti-mentalnog-zdravlja (a DOCX in a zip).
-- **Not decided:** the act is not in `corpus/`, so it is not cited, and BIH-3963 stays a candidate without a proof. MH-2783 ingests it and decides the finding.
+- **MH-2778 did not decide**, as the act was not in `corpus/`.
+- **Decided in MH-2783**, which ingested it: the law sets no time of its own; čl. 33 applies this procedure law to detention without consent (also čl. 8, 30 st. 1, 43 st. 2). So čl. 55 governs, and BIH-3963 is proved once.

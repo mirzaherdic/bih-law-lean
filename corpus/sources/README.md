@@ -379,3 +379,4 @@ Every section of the source records in this directory and the files that hold it
 | Enforcement procedure law (MH-2617) | `rs` |
 | Law on administrative procedure: 2/98 and 48/99 (MH-2662) | `fbih--administration` |
 | ŽZH: 2026 amendment of the interior ministry's collective agreement, not readable (MH-2669) | `canton-zapadnohercegovacki` |
+| Law on the protection of mental health (MH-2783) | `rs--health-and-pensions` |

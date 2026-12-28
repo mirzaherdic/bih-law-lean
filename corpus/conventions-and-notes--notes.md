@@ -214,16 +214,10 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o državljanstvu Republike Srpske (MH-1761) | `notes/rs.md` |
 | RS rulebooks on evidence for naturalisation and on citizenship records (MH-1767) | `notes/rs.md` |
 | Porodični zakon (MH-2319) | `notes/rs.md` |
-| Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs.md` |
-| Zakon o prekršajima Republike Srpske: norms (MH-100) | `notes/rs.md` |
-| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs.md` |
-| Krivični zakonik Republike Srpske (MH-2314) | `notes/rs.md` |
 | Ustav Republike Srpske (MH-63, MH-2328) | `notes/rs.md` |
 | Zakon o zaštiti od klevete and Zakon o javnom okupljanju (MH-2332) | `notes/rs.md` |
 | Strike, safety at work and labour disputes (MH-2325) | `notes/rs.md` |
 | Zakon o izvršnom postupku (MH-2617) | `notes/rs.md` |
-| Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs.md` |
-| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs.md` |
 | Zakon o upravnim sporovima (MH-2316) | `notes/rs--administration.md` |
 | Zakon o sudovima and Zakon o Ustavnom sudu Republike Srpske (MH-2318) | `notes/rs--administration.md` |
 | Zakon o slobodi pristupa informacijama RS (MH-2331) | `notes/rs--administration.md` |
@@ -232,6 +226,12 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o parničnom postupku: norms of čl. 268 to 382b (MH-2626) | `notes/rs--civil-procedure.md` |
 | Zakon o parničnom postupku: norms of čl. 383 to 461 (MH-2627) | `notes/rs--civil-procedure.md` |
 | Zakon o izvršnom postupku: norms of čl. 116 to 233 (MH-2630) | `notes/rs--civil-procedure.md` |
+| Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs--criminal-law.md` |
+| Zakon o prekršajima Republike Srpske: norms (MH-100) | `notes/rs--criminal-law.md` |
+| Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs--criminal-law.md` |
+| Krivični zakonik Republike Srpske (MH-2314) | `notes/rs--criminal-law.md` |
+| Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs--criminal-law.md` |
+| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--criminal-law.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
 | Decrees on state aid (MH-2207) | `notes/rs--finance.md` |
@@ -241,6 +241,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o poreskom postupku, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/rs--finance.md` |
 | Zakon o doprinosima (MH-2323) | `notes/rs--finance.md` |
 | Zakon o registraciji poslovnih subjekata u Republici Srpskoj: norms (MH-81) | `notes/rs--finance.md` |
+| Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
