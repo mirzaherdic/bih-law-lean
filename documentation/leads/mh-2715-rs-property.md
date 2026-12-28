@@ -1,7 +1,7 @@
 # MH-2715: RS property law, reading for conflicts
 
 Zakon o stvarnim pravima ("ZSP", 124/08 to 21/26), `corpus/rs/zakon-o-stvarnim-pravima/`.
-Read on 28 December 2026, one round. Result: one new candidate, BIH-3966.
+Read on 28 December 2026, one round. Result: one new candidate, BIH-3966 (rejected in MH-2779).
 
 ## 1. Earlier work found
 
@@ -17,7 +17,7 @@ All 362 entries (čl. 1 to 357 with 325a, 330a, 348a, 349a, 355a; čl. 327, 328,
 
 | Pair | Verdict | Reason |
 |---|---|---|
-| Čl. 338 st. 2 tač. d, st. 3 (contract by more than half binds all, also on the reserve) vs čl. 101 st. 2, st. 3 tač. b (contributions by shares; another key only if all agree) | **candidate BIH-3966** | No clause orders them, the conditions cross, both are text of 124/08. Doubts in the finding |
+| Čl. 338 st. 2 tač. d, st. 3 (contract by more than half binds all, also on the reserve) vs čl. 101 st. 2, st. 3 tač. b (contributions by shares; another key only if all agree) | **BIH-3966**, rejected in MH-2779 | No clause orders them, the conditions cross, both are text of 124/08. But čl. 338 is on collecting the reserve ('način prikupljanja'), čl. 101 on sharing it out ('način raspodjele'): both can be honoured |
 | Čl. 338 st. 3 vs čl. 93 st. 1 (contract changed only with the consent of those whose rights change) | dropped | One is on making the contract, the other on changing it |
 | Čl. 294 st. 2 (building right entered only on the owner's declaration) vs čl. 295 with čl. 192 st. 4 (who has it by a court decision may have it entered) | dropped | Čl. 295 is the narrower rule and čl. 294 st. 2 keeps all contracts: *specialis* |
 | Čl. 294 st. 1 (acquired by entry) vs čl. 295 st. 2 with čl. 192 st. 3 (arises when the decision is final) | dropped | Čl. 192 st. 3 yields ('ako nije drugačije određeno zakonom'); if not, *specialis* |
