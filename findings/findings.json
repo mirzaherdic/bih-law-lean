@@ -140837,7 +140837,7 @@
     "title": "Records of the disability benefits kept by the Federal Ministry, with names, personal numbers and health data: available to the public (FBiH law 13/25 čl. 46 st. 5 with st. 3) vs processing of health data is forbidden and statistics must do without identification where they can (state Zakon o zaštiti ličnih podataka čl. 11 st. 1, čl. 56 st. 3)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -140875,11 +140875,42 @@
         "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
         "article": "čl. 56 st. 3",
         "quote": "Ako se svrhe iz stava (1) ovog člana mogu postići daljnjom obradom koja ne omogućava ili više ne omogućava identifikaciju nosioca podataka, te svrhe se ostvaruju na taj način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf",
+        "article": "čl. 49 st. 1 tač. e",
+        "quote": "ne razvrstava po spolu statističke podatke i informacije koji se prikupljaju, evidentiraju i obrađuju i ne učini ih dostupnim javnosti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+        "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+        "article": "čl. 22 st. 2",
+        "quote": "Statistički podaci i informacije, koji se prikupljaju, evidentiraju i obrađuju, u skladu sa stavom (1) ovog člana, moraju biti sastavni dio statističke evidencije i dostupni javnosti."
       }
     ],
     "explanation": "Who: the Federal Ministry of Labour and Social Policy, asked for the data in its records of applicants and beneficiaries. The records of st. 3 are records of personal data, with the personal number; that a named person has a benefit of this law tells that the person has 90 or 100 % damage to the organism, which is a datum on health (state law čl. 4 s). St. 5, added by 36/26, makes 'podaci u evidencijama iz stava (3)' available to the public as part of the statistical records. Making data available is processing (state law čl. 4 c). The state law forbids processing health data (čl. 11 st. 1) outside its exceptions, and where the statistical purpose can be reached without identifying anyone it must be reached so (čl. 56 st. 3); numbers by sex can. Priority: a state law on a matter it governs for the bodies of the entities ('javni organ' on all levels, čl. 4 i), against a later entity law; that shows which norm to apply and settles nothing between the orders. The state law applies since October 2025, 36/26 since 23. 5. 2026; the two years for aligning other laws (čl. 116 st. 1) run to 8. 3. 2027. Main doubt: 'razvrstavaju se po spolu i kao dio statističke evidencije' very probably means aggregate figures; read so, no personal datum is published and nothing collides. The literal subject of the sentence is, however, the data in the records of st. 3. Second doubt: čl. 11 st. 2 j) allows processing for statistics on the basis of a special law with suitable safeguards; čl. 46 names none. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2587",
+      "theorem": "BihLaw.Findings.Bih2587.compatible"
+    },
+    "open_terms": [
+      {
+        "term": "na osnovu posebnog zakona, koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka",
+        "article": "čl. 11 st. 2 tač. j",
+        "decided_by": "the Agency for the protection of personal data and the courts",
+        "why": "whether the law is proportionate and its safeguards suitable is a judgment; used only in the control literal_conflict_health, not in the rejection"
+      }
+    ],
+    "rejected_reason": "Proved in Lean (MH-2665): BihLaw.Findings.Bih2587.compatible. Read as a rule on statistics, čl. 46 st. 5 is met by figures sorted by sex, which identify nobody; the Ministry that publishes these and no entries on persons honours it and both state norms in every situation. The reading is an inference from the words, no clause: (1) st. 5 opens the data only 'kao dio statističke evidencije' and after sorting by sex; (2) its words follow the state gender equality law (32/10) čl. 22 st. 1 and 2, where what is shown by sex, is part of the statistical records and is available to the public are 'statistički podaci i informacije'; (3) the same amending law (36/26 čl. 12) added the fine of čl. 49 st. 1 tač. e for whoever does not sort 'statističke podatke i informacije' by sex and make them available to the public; (4) st. 4 says 'Lični podaci iz stava (3)', st. 5 does not. The reading not taken: grammatically the subject of st. 5 is the data in the records of st. 3; if these had to be public themselves, the state law would forbid it, by čl. 56 st. 3 (literal_conflict_statistics) and, if no exception of čl. 11 st. 2 is met, by čl. 11 st. 1 (literal_conflict_health). A Ministry that published entries on identifiable beneficiaries would act against the state law; st. 5 does not order it."
   },
   {
     "id": "BIH-2588",
@@ -140933,11 +140964,51 @@
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "article": "čl. 113 st. 2",
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prekršajima",
+        "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+        "article": "čl. 2 st. 6",
+        "quote": "Prekršaj mogu počiniti fizička i pravna lica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "article": "čl. 3 st. 1",
+        "quote": "obavljaju ustanove socijalne zaštite ili općinska služba za upravu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "article": "čl. 3 st. 2",
+        "quote": "Ustanove socijalne zaštite imaju svojstvo pravnog lica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+        "article": "čl. 6",
+        "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
       }
     ],
-    "explanation": "Who: the court deciding on a fine where a municipality has no centre for social work and its own service for social protection decides at first instance. Čl. 27 gives the short name 'centri za socijalni rad' to both the centres and the municipal services, so čl. 49 st. 1 fines the municipal service that denies a beneficiary's rights. Such a service is a part of the municipal administration without legal personality; a misdemeanour can be committed only by natural and legal persons (Zakon o prekršajima čl. 2 st. 6), so the legal person fined would be the municipality, which čl. 10 frees of any liability. Priority: 13/25 is later than 63/14 and special; čl. 113 st. 2 says the Zakon o prekršajima applies where other laws contradict it: unsettled as in BIH-1600 (docs/method/conflicts.md, 'Čl. 113'). A twin of BIH-1512 and BIH-2138, here inside one legal order and with a definition in the law instead of the undefined 'subjekt'. Doubts: (1) in čl. 49 the short name may mean only the centres that are institutions, since only they can be fined; (2) that the service has no legal personality comes from the rules on local self-government, not quoted here. The fine for the responsible person (čl. 49 st. 2) and the amounts (Zakon o prekršajima čl. 22 st. 4 and 5) are not affected. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
+    "explanation": "Formalized and proved in MH-2665 (BihLaw.Findings.Bih2588.conflict : GenuineConflict); a cross-check is still needed. Who: the court or body deciding on a fine where a municipality has no centre for social work and its own service for social protection decides at first instance. Witness: such a service refuses a benefit to a person who has the right to it. Čl. 27 gives the short name 'centri za socijalni rad' to both the centres and the municipal services, so čl. 49 st. 1 tač. a has the service fined 2.000 to 10.000 KM. The service has no legal personality: the law on the basics of social protection (36/99 čl. 3) has the activity carried out by institutions, which are legal persons, or by the municipal administrative service, and the legal person is the municipality (Zakon o principima lokalne samouprave čl. 6). A misdemeanour can be committed only by natural and legal persons (Zakon o prekršajima čl. 2 st. 6), so the fine would fall on the municipality, which čl. 10 frees of any liability. A mitigated fine is no way out, since čl. 10 allows none. Priority: 13/25 (in force 1. 3. 2025) is later than 63/14 (14. 8. 2014); čl. 113 st. 2 says the Zakon o prekršajima applies where other laws contradict it. The rules point opposite ways, as in BIH-1600 (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Neither norm is strictly narrower (not_special); if the fine for municipal services is compared alone it is narrower, and the conflict still stands because of the clause (conflict_service_alone). A twin of BIH-1512 and BIH-2138, here inside one legal order and with a definition in the law instead of the undefined 'subjekt'. Doubts: (1) a penal provision is read strictly, and in čl. 49 the short name may mean only the centres that are institutions, since only they can be fined; then nothing collides (no_collision_if_institutions_only). Against it: čl. 27 gives the name for the whole text that follows, and čl. 31, 39, 41 and 45 use it for whoever decides at first instance. (2) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator; then 13/25 prevails and the collision is no defect (settled_if_clause_not_prospective). The fine for the responsible person (čl. 49 st. 2) and the amounts (Zakon o prekršajima čl. 22 st. 4 and 5) are not affected. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project. The fine and tač. a are of 13/25; 36/26 added only tač. d and e.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2588",
+      "theorem": "BihLaw.Findings.Bih2588.conflict"
+    }
   },
   {
     "id": "BIH-2589",

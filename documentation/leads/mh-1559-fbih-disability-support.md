@@ -13,8 +13,8 @@ the state law on personal data čl. 1, 4, 5, 7, 8, 11, 53, 56, 116. Leads: `mh-1
 | BIH-2584 | čl. 22 st. 4 vs 23 st. 2 | duty_conflict | nothing paid, or half to the family; 60/23 čl. 13 st. 4 and 14 st. 2 have the same words |
 | BIH-2585 | 36/99 čl. 26 st. 4 vs čl. 43 st. 2 | duty_conflict | who holds the money after 65; turns on 'prava iz ovog člana' |
 | BIH-2586 | čl. 20 st. 2 vs 23 st. 2 | duty_conflict | detention at the canton's cost; the prison-type institution came with 36/26 čl. 5 |
-| BIH-2587 | čl. 46 st. 5 vs state personal data law čl. 11, 56 | duty_conflict | literal reading; aggregate figures would clear it |
-| BIH-2588 | čl. 49 st. 1 with 27 vs ZP čl. 10 | duty_conflict | the short name 'centri' takes in municipal services; twin of BIH-1512, 2138 |
+| BIH-2587 | čl. 46 st. 5 vs state personal data law čl. 11, 56 | duty_conflict | literal reading; aggregate figures would clear it. Rejected in MH-2665: a rule on statistics |
+| BIH-2588 | čl. 49 st. 1 with 27 vs ZP čl. 10 | duty_conflict | the short name 'centri' takes in municipal services; twin of BIH-1512, 2138. Proved once in MH-2665 |
 | BIH-2589 | veterans' law čl. 33 st. 2 vs čl. 19 st. 2 | permission_conflict | choice of the allowance |
 | BIH-2590 | čl. 7, 16–18 with List čl. 6 | gap | a total between 90 and 100 %; candidate only |
 

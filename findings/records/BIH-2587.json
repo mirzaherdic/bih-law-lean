@@ -3,7 +3,7 @@
   "title": "Records of the disability benefits kept by the Federal Ministry, with names, personal numbers and health data: available to the public (FBiH law 13/25 čl. 46 st. 5 with st. 3) vs processing of health data is forbidden and statistics must do without identification where they can (state Zakon o zaštiti ličnih podataka čl. 11 st. 1, čl. 56 st. 3)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,9 +41,40 @@
       "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
       "article": "čl. 56 st. 3",
       "quote": "Ako se svrhe iz stava (1) ovog člana mogu postići daljnjom obradom koja ne omogućava ili više ne omogućava identifikaciju nosioca podataka, te svrhe se ostvaruju na taj način."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/25, 36/26",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2026/Prijedlog%20zakona%20jedinstvena%20nacela_invalidi-%20bos.pdf",
+      "article": "čl. 49 st. 1 tač. e",
+      "quote": "ne razvrstava po spolu statističke podatke i informacije koji se prikupljaju, evidentiraju i obrađuju i ne učini ih dostupnim javnosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o ravnopravnosti spolova u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 32/10 (consolidated text of 16/03 and 102/09)",
+      "url": "https://www.sluzbenilist.ba/page/akt/Ogl6BLfO0gztz5k76kjn45hI=",
+      "article": "čl. 22 st. 2",
+      "quote": "Statistički podaci i informacije, koji se prikupljaju, evidentiraju i obrađuju, u skladu sa stavom (1) ovog člana, moraju biti sastavni dio statističke evidencije i dostupni javnosti."
     }
   ],
   "explanation": "Who: the Federal Ministry of Labour and Social Policy, asked for the data in its records of applicants and beneficiaries. The records of st. 3 are records of personal data, with the personal number; that a named person has a benefit of this law tells that the person has 90 or 100 % damage to the organism, which is a datum on health (state law čl. 4 s). St. 5, added by 36/26, makes 'podaci u evidencijama iz stava (3)' available to the public as part of the statistical records. Making data available is processing (state law čl. 4 c). The state law forbids processing health data (čl. 11 st. 1) outside its exceptions, and where the statistical purpose can be reached without identifying anyone it must be reached so (čl. 56 st. 3); numbers by sex can. Priority: a state law on a matter it governs for the bodies of the entities ('javni organ' on all levels, čl. 4 i), against a later entity law; that shows which norm to apply and settles nothing between the orders. The state law applies since October 2025, 36/26 since 23. 5. 2026; the two years for aligning other laws (čl. 116 st. 1) run to 8. 3. 2027. Main doubt: 'razvrstavaju se po spolu i kao dio statističke evidencije' very probably means aggregate figures; read so, no personal datum is published and nothing collides. The literal subject of the sentence is, however, the data in the records of st. 3. Second doubt: čl. 11 st. 2 j) allows processing for statistics on the basis of a special law with suitable safeguards; čl. 46 names none. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
   "found_in": "MH-1559",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2587",
+    "theorem": "BihLaw.Findings.Bih2587.compatible"
+  },
+  "open_terms": [
+    {
+      "term": "na osnovu posebnog zakona, koji je proporcionalan legitimnom cilju i kojim se poštuje suština prava na zaštitu podataka i osiguravaju primjerene i posebne mjere za zaštitu osnovnih prava i interesa nosioca podataka",
+      "article": "čl. 11 st. 2 tač. j",
+      "decided_by": "the Agency for the protection of personal data and the courts",
+      "why": "whether the law is proportionate and its safeguards suitable is a judgment; used only in the control literal_conflict_health, not in the rejection"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-2665): BihLaw.Findings.Bih2587.compatible. Read as a rule on statistics, čl. 46 st. 5 is met by figures sorted by sex, which identify nobody; the Ministry that publishes these and no entries on persons honours it and both state norms in every situation. The reading is an inference from the words, no clause: (1) st. 5 opens the data only 'kao dio statističke evidencije' and after sorting by sex; (2) its words follow the state gender equality law (32/10) čl. 22 st. 1 and 2, where what is shown by sex, is part of the statistical records and is available to the public are 'statistički podaci i informacije'; (3) the same amending law (36/26 čl. 12) added the fine of čl. 49 st. 1 tač. e for whoever does not sort 'statističke podatke i informacije' by sex and make them available to the public; (4) st. 4 says 'Lični podaci iz stava (3)', st. 5 does not. The reading not taken: grammatically the subject of st. 5 is the data in the records of st. 3; if these had to be public themselves, the state law would forbid it, by čl. 56 st. 3 (literal_conflict_statistics) and, if no exception of čl. 11 st. 2 is met, by čl. 11 st. 1 (literal_conflict_health). A Ministry that published entries on identifiable beneficiaries would act against the state law; st. 5 does not order it."
 }

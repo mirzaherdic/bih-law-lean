@@ -21,3 +21,5 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **The property laws on cameras in a residential building** (čl. 57 st. 7, 2/3 of the shares, against a majority that pays; MH-109, MH-2612, BIH-3928 to 3930, proved twice, left candidates): each property law applies to the 'sticanje, promjenu, pravne
   učinke i prestanak stvarnih prava' only 'ako posebnim zakonom nije drukčije određeno' (FBiH čl. 359 st. 1, RS čl. 344 st. 1, Brčko čl. 207 st. 1). Whether that reaches the way co-owners decide, and a state law, is open: prove both. FBiH čl. 371 st. 3 points
   the other way. Read these closing articles before writing that no clause orders a pair with a property law.
+- **Records 'dostupni javnosti' as part of the statistics** (FBiH law 13/25 čl. 46 st. 5; MH-2665, BIH-2587, rejected): the words follow čl. 22 of the state gender equality law, which speaks of 'statistički podaci', so figures by sex honour them and nothing collides.
+  An inference: prove as a control that the entries themselves would collide. Look for a fine of the same act that names what must be public (čl. 49 st. 1 tač. e).
