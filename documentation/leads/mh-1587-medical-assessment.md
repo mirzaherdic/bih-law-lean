@@ -12,7 +12,7 @@ the veterans' law čl. 3, 11–15, 33, 37, 42–50, 55, 69. The leads came from 
 | BIH-2640 | 63/21 čl. 41 st. 2 vs List čl. 1 st. 1 | duty_conflict | earlier beneficiary, new request: which list |
 | BIH-2641 | 13/25 čl. 32 vs List čl. 1 st. 1 | duty_conflict | unified rules for all; read 41/25 and 78/21 first |
 | BIH-2642 | military rulebook čl. 2 vs List čl. 1 st. 3 | duty_conflict | first applicant veteran; blocked by 17/13 and 34/18 |
-| BIH-2643 | ZUP čl. 244 vs 63/21 čl. 27 st. 2 with 13/25 čl. 30 | duty_conflict | 30 days for the appeal, 60 for the finding; shape of BIH-2627 |
+| BIH-2643 | ZUP čl. 244 vs 63/21 čl. 27 st. 2 with 13/25 čl. 30 | permission_conflict | 30 days for the appeal, 60 for the finding; shape of BIH-2627; proved once in MH-2678 |
 | BIH-2644 | 13/25 čl. 33 st. 1 vs List point 81 | duty_conflict | review of adults with epilepsy; a contrario; read 41/25 first |
 | BIH-2645 | List points 89 vs 90 (table) | duty_conflict | one blind eye, the other 0,6 |
 | BIH-2646 | List point 49 c) | duty_conflict | 'više od 50%' beside 30–50 % |
