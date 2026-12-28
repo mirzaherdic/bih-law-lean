@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2780 · BIH-3957 and BIH-3958 (Brčko inheritance law) rejected with proofs: author's economic rights have their own circle of heirs (čl. 8 st. 1 with čl. 29 to 31); the notice of čl. 196 is owed only where a court of the testator's residence exists
 - 2026-12-28 · MH-2779 · BIH-3966 (RS property law, contributions to the building reserve) rejected with `not_genuine`: čl. 338 is on collecting the reserve, čl. 101 on sharing it out; the other readings are proved as controls.
 - 2026-12-28 · MH-2777 · Certify, Brčko land register law: BIH-3959 proved once (stays candidate); BIH-3960, 3961 and 3962 rejected with theorems
 - 2026-12-28 · MH-2772 · Cross-check: BIH-3250 certified (Srednjobosanski kanton decree on police allowances in force before its publication, against the canton's Constitution čl. 34 st. 1)

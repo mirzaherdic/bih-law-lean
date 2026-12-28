@@ -71,6 +71,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.
   - **A last hour for a ban that a late report itself brings about** ('mora se donijeti najkasnije 24 sata prije', RS law on public assembly čl. 13; MH-2658, MH-2729, BIH-3801, proved twice): a duty that remains, or the limit of the
     power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
+  - **A duty to send something to a recipient described by a relation** (the court 'na čijem području zavještalac ima prebivalište', the institution that holds the information) is owed where there is such a recipient: no impossible duty
+    where there is none (BIH-2023, 2111, 3958, rejected). An inference: prove the duty without the relation as a control. It does not reach a duty owed in every case, such as a tax, that only lacks a way to perform it (BIH-0608, 0612, 0613, certified).
   - `BihLaw/DefectsDemo.lean` proves the fixtures BIH-9002 (under 18 and at least 65) and BIH-9003 (a certificate issued
     only after the entry it must be enclosed for) and their repaired versions not defective;
     `scripts/audit/test_audit.py` shows the defect proofs fail on the repaired norms.
