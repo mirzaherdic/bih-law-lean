@@ -31,6 +31,13 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **'Vratit će se vlasniku' against confiscation without a finding of liability** (čl. 31 st. 4; criminal procedure law čl. 412; MH-2684, BIH-2927, rejected): where the same cantonal law has weapons taken in final proceedings dealt with as the court decides, the return is for
   the cases without such a ruling. An inference: prove the return article alone as a control. Look for that second article before filing.
 
+## A fine for a body of a municipality
+
+FBiH Zakon o prekršajima čl. 10 ('ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice') against a law that fines whoever denies a right. Applied in MH-2771:
+
+- **The fining rule names the municipal body**, by a word or a definition, punishes its responsible person for the same misdemeanour, or binds no other legal person: a conflict (BIH-1512, 2138, 2507, 2588, 2595, certified).
+- **It says only 'pravno lice' and has other addressees**: read with čl. 10 the word may leave the municipality out, and no words decide. Prove that reading as a control; the finding stays a `candidate`, also after a cross-check (BIH-2823, proved twice).
+
 ## An attempt named in a misdemeanour item
 
 Decided in MH-2460 on the labour laws of two cantons:
