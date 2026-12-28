@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2760 · Cross-check: BIH-2627 (the Commission's extended time for its opinion against the 60 days of the FBiH administrative procedure law) and BIH-2629 (ending an association's accreditation under Uputstvo 6/24 against čl. 12 of that law) certified.
 - 2026-12-28 · MH-2755 · Cross-check: BIH-2717 certified (police certificate of no convictions asked of candidates for federal institutions of social protection, decree 95/22, against ZKP FBiH čl. 227 st. 4)
 - 2026-12-28 · MH-2757 · Cross-check: BIH-2707 certified (family benefit of a killed veteran's spouse, widow at 45 and widower at 60: FBiH veterans' law čl. 20 against the state discrimination law čl. 2, 6; rests on the open terms of čl. 5)
 - 2026-12-28 · MH-2756 · Cross-check of BIH-2735 (ban on the activity for an air protection misdemeanour): proved a second time, stays a candidate, because whether čl. 1 st. 2 of the air law is a priority clause that reaches its penal provisions is open and settles the pair if it does
