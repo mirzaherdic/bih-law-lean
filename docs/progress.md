@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2043 · BIH-2914 to 2918 proved once (weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton: punishment bands against KZ čl. 371, amnesty for a reported weapon, mandatory bans on the activity); none rejected; claims of BIH-2916 and 2917 narrowed
 - 2026-12-28 · MH-1941 · Cross-check: BIH-2179, 2188, 2191, 2195 and 2209 certified (prison sentence as a bar without limit of time to entering the police of five cantons vs the ten years of the FBiH Krivični zakon); second modules corrected after the comparison for the security obstacle
 - 2026-12-28 · MH-2048 · Weapons laws of SBK, HNK and Kanton 10: BIH-2935, 2936, 2937 (no criminal proceedings for weapons handed in, against ZKP čl. 18; KZ čl. 122 keeps the exemption for the Federation's Parliament) and BIH-2944 (service of a refused document, against ZUP čl. 93) proved once, alike with MH-1985 and MH-2037; cross-check filed.
 - 2026-12-28 · MH-1986 · BIH-2779, 2780, 2781 (weapons offences of Tuzlanski, Zeničko-dobojski and Unsko-sanski kanton against KZ čl. 371) proved once, none rejected; BIH-2781 rests on the open term 'veća količina'. Cross-check: MH-2734. Rule on a cantonal offence beside the KZ added to the method.

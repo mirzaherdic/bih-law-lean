@@ -155832,9 +155832,13 @@
         "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
       }
     ],
-    "explanation": "Who: the criminal court and a person who buys a category B pistol without the approval of čl. 11, or a private owner who sells one to a buyer without an approval. Both are 'neovlašćeno' under the KZ. Witness 1: the court imposes a fine, which the cantonal law allows and the KZ does not prescribe. Witness 2: two months in prison, which the KZ allows and the cantonal law does not (a fine or at least six months). Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Doubt: a court may replace prison by a fine or go below a minimum when mitigating (KZ čl. 50, 51), so the witness has no mitigating circumstances. Decided alike with BIH-2779 and BIH-2780. Overlap: acquiring and selling any firearm, and holding category A; the KZ does not punish merely holding what citizens may acquire (A1 and B), nor lending (tač. c). For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years, above the cantonal ceiling of three (the question of BIH-2781).",
+    "explanation": "Formalized and proved in MH-2043 (BihLaw.Findings.Bih2914.conflict : GenuineConflict). Who: the criminal court and a person in Sarajevo who buys a pistol (category B) without the approval of čl. 11. Two collisions. (1) The court imposes a fine, as the cantonal law allows; the KZ prescribes prison and no fine (conflict; conflict_sale for a private seller without any document who sells to a buyer without an approval). (2) The court imposes two months in prison, which the KZ allows; the cantonal law allows a fine or at least six months (conflict_two_months). One offence or two: the same person, act and weapon, and the same harm (weapons in hands the authorities have not checked), are described twice, so both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). KZ čl. 2 st. 1 makes the criminal provisions of the KZ and of cantonal laws one 'krivično zakonodavstvo u Federaciji', and the KZ has no rule like čl. 12 st. 3 of the Zakon o prekršajima, which keeps the misdemeanours of two bodies apart. This is an inference and the main objection: if they are two offences, KZ čl. 54 st. 1 gives each its own sentence and nothing collides (no_collision_if_two). Priority: two legal orders, so neither the later nor the special rule decides, and neither act has a clause on priority. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation: with particularly mitigating circumstances KZ čl. 51 st. 1 tač. e and f let the court go below the cantonal floor, or give a fine instead of the federal prison, and nothing collides (no_collision_if_mitigated); the witness has none. Prison from six months to three years honours both laws (shared_sentences). 'Neovlašćeno' of the seller: whether an owner with a valid document or a licensed dealer who sells to such a buyer sells 'neovlašćeno' is left open; the seller of the witness has neither. The conditions cross (conditions_cross): merely holding a weapon of category A1 or B is punished by the canton only (holding_a1_b_is_cantonal_only), and the KZ does not name lending (tač. c). KZ text: 36/03 with every amending act applied in the corpus (no official consolidated text). For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years (the question of BIH-2781). Decided alike with BIH-2779 and BIH-2780. Found in MH-1673. Awaits the cross-check.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2914",
+      "theorem": "BihLaw.Findings.Bih2914.conflict"
+    }
   },
   {
     "id": "BIH-2915",
@@ -155881,13 +155885,17 @@
         "quote": "Kazna zatvora ne može biti kraća od 30 dana ni duža od 20 godina."
       }
     ],
-    "explanation": "Who: the criminal court and a person who keeps an automatic rifle at home. Čl. 7 st. 2 of the cantonal law prohibits category A, so citizens may not acquire it and holding it falls under the KZ too. Witness 1: a fine, allowed by the cantonal law and not prescribed by the KZ. Witness 2: two months in prison, allowed by the KZ and below the cantonal minimum. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Doubt: a court may replace prison by a fine or go below a minimum when mitigating (KZ čl. 50, 51), so the witness has no mitigating circumstances. Decided alike with BIH-2779 and BIH-2780. Item b (selling category A) has the same band. The exceptional approval for makers of ammunition (čl. 21 st. 3) is authority and outside the case. For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years (the question of BIH-2781).",
+    "explanation": "Formalized and proved in MH-2043 (BihLaw.Findings.Bih2915.conflict : GenuineConflict). Who: the criminal court and a person in Goražde who keeps an automatic rifle at home without authority. Čl. 7 st. 2 of the cantonal law prohibits category A, so citizens may not acquire it and holding it falls under the KZ too. Two collisions. (1) The court imposes a fine, as the cantonal law allows; the KZ prescribes prison and no fine (conflict). (2) The court imposes two months in prison, which the KZ allows; the cantonal law allows a fine or at least six months (conflict_two_months). One offence or two: the same person, act and weapon, and the same harm (weapons in hands the authorities have not checked), are described twice, so both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). KZ čl. 2 st. 1 makes the criminal provisions of the KZ and of cantonal laws one 'krivično zakonodavstvo u Federaciji', and the KZ has no rule like čl. 12 st. 3 of the Zakon o prekršajima, which keeps the misdemeanours of two bodies apart. This is an inference and the main objection: if they are two offences, KZ čl. 54 st. 1 gives each its own sentence and nothing collides (no_collision_if_two). Priority: two legal orders, so neither the later nor the special rule decides, and neither act has a clause on priority. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation: with particularly mitigating circumstances KZ čl. 51 st. 1 tač. e and f let the court go below the cantonal floor, or give a fine instead of the federal prison, and nothing collides (no_collision_if_mitigated); the witness has none. Prison from six months to three years honours both laws (shared_sentences). A second objection: apart from carrying, every cantonal case without authority is a case of the KZ (narrower_but_for_carrying), so in one legal order the special rule might point to the cantonal law; it does not reach across the two orders. Outside the case: the exceptional approval for makers of ammunition (čl. 21 st. 3), and weapon parts, which the KZ does not name. KZ text: 36/03 with every amending act applied in the corpus (no official consolidated text). For a larger quantity KZ čl. 371 st. 2 prescribes one to ten years (the question of BIH-2781). Decided alike with BIH-2779 and BIH-2780. Found in MH-1673. Awaits the cross-check.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2915",
+      "theorem": "BihLaw.Findings.Bih2915.conflict"
+    }
   },
   {
     "id": "BIH-2916",
-    "title": "Voluntary hand-in of an illegal weapon in Bosansko-podrinjski kanton by 1 January 2025: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 84 st. 2) vs the prosecutor's duty to prosecute and only a milder sentence (FBiH Zakon o krivičnom postupku čl. 18, 228, Krivični zakon čl. 371 st. 1 and 3)",
+    "title": "Voluntary hand-in of an illegal weapon in Bosansko-podrinjski kanton by 1 January 2025: no criminal proceedings may be started (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 84 st. 2) vs the prosecutor must prosecute, and only the Federation's Parliament may free from prosecution (FBiH Zakon o krivičnom postupku čl. 18, Krivični zakon čl. 122 st. 2, čl. 371 st. 1 and 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -155923,11 +155931,11 @@
       {
         "jurisdiction": "fbih",
         "rank": "law",
-        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
-        "article": "čl. 228 st. 1",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
-        "quote": "Službene i odgovorne osobe u svim organima vlasti u Federaciji, javnim preduzećima i ustanovama i drugim pravnim licima dužne su da prijave krivična djela o kojima su obaviještene ili za koja saznaju na koji drugi način."
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 122 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Amnestiju za krivična djela propisana ovim i drugim zakonom Federacije može dati Parlament Federacije, a za krivična djela propisana zakonom kantona skupština kantona."
       },
       {
         "jurisdiction": "fbih",
@@ -155948,13 +155956,25 @@
         "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
       }
     ],
-    "explanation": "Who: a person who held a prohibited weapon, the police station and the prosecutor. Witness: a man reported his automatic rifle and handed it in in December 2024, before any police action, and said he had held it for years. The cantonal law says no criminal proceedings are started against him. Under the federal law handing in lets the court punish more mildly (KZ čl. 371 st. 3), which presupposes proceedings, and the prosecutor must prosecute (ZKP čl. 18). Time: the term of st. 2 ended on 1. 1. 2025, but it limits the hand-in, not the protection, so the clash stays for those who met it while prosecution is not time-barred: five years (KZ čl. 15 st. 1 tač. e), counted from the end of the unlawful holding (čl. 16 st. 1). Who hands in later is outside st. 2. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) 'osim ako zakonom nije drugačije propisano' in ZKP čl. 18 may include a cantonal law; the officials' duty to report (čl. 228 st. 1) and čl. 371 st. 3 have no such words; (2) KZ čl. 2 st. 1 counts cantonal criminal provisions as criminal legislation in the Federation; (3) whether a canton may regulate prosecution is a question of competence, not claimed. For category B the KZ is met only if the weapon was also acquired without authority. Decided alike with BIH-2776 and BIH-2777.",
+    "explanation": "Formalized and proved in MH-2043 (BihLaw.Findings.Bih2916.conflict). Who: a person who holds a prohibited weapon, and the prosecutor. Witness: in December 2024 a man buys an automatic rifle without authority and reports it to the nearest police station the next day, before the police have acted. That is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; ZKP čl. 18 orders the prosecutor to prosecute an offence for which there is evidence. WHAT THE RESULT RESTS ON. ZKP čl. 18 yields where 'zakonom' something else is laid down. The word alone does not say whether a cantonal law is meant. KZ čl. 122 does, for an offence of the KZ: an amnesty frees from prosecution (st. 1), for offences of the KZ it is for the Parliament of the Federation, and the assembly of a canton may give it only for offences of cantonal laws (st. 2). So the duty does not yield to this cantonal law. KZ čl. 371 st. 3 agrees: for the same act it lets the court punish more mildly, which presupposes proceedings. This is an inference, but stronger than in BIH-2776 and BIH-2777: this cantonal law itself heads čl. 84 'Amnestija', defines the word (čl. 5) and sets a last day. If čl. 18 yielded to cantonal laws too, the pair would be settled for the canton (settled_if_any_law); if the cantonal rule were one of the 'druge okolnosti koje isključuju krivično gonjenje' of ZKP čl. 231 st. 3, nothing would collide (no_conflict_if_excluding_circumstance). Open term: whether there is evidence of an offence is for the prosecutor and the court. For an automatic rifle the cantonal offence of čl. 73 is met as well; the assembly may free from prosecution for that one, but the duty to prosecute the offence of the KZ stays. Where only the cantonal offence is met (parts of a category A weapon) nothing collides (no_collision_for_own_offence), nor for a category B weapon merely held, a misdemeanour (no_collision_for_misdemeanour). 'Bez odgađanja' (st. 1): whether someone who kept a weapon for years could still report it without delay is doubtful, so the witness reports at once. Time: the term of st. 2 ended on 1. 1. 2025, but it limits the report, not the protection, so the clash stays for those who met it while prosecution is not time-barred: five years (KZ čl. 15 st. 1 tač. e), counted from the end of the unlawful holding (čl. 16 st. 1). Who reports later is outside st. 2 (no_collision_outside_the_amnesty). Dropped from the claim: ZKP čl. 228 st. 1 (officials report offences), because a report starts no proceedings. Priority: two legal orders, so neither the later nor the special rule decides. Whether a canton may regulate criminal procedure at all is a question of competence, not claimed. Found in MH-1673. Awaits the cross-check.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "open_terms": [
+      {
+        "term": "postoje dokazi da je učinjeno krivično djelo",
+        "article": "čl. 18",
+        "decided_by": "the prosecutor, then the court that confirms or rejects the indictment",
+        "why": "whether the facts and evidence gathered show an offence is weighed in each case"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih2916",
+      "theorem": "BihLaw.Findings.Bih2916.conflict"
+    }
   },
   {
     "id": "BIH-2917",
-    "title": "Repeated weapons misdemeanour in Kanton Sarajevo: the ban on the activity is obligatory, up to six months (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 4) vs the court may impose it, on a natural person only on finding a danger and for at least three months (FBiH Zakon o prekršajima čl. 32 st. 3, 4)",
+    "title": "Repeated weapons misdemeanour in Kanton Sarajevo: the ban on the activity is obligatory (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 79 st. 4) vs the court may impose it, on a natural person only on finding a danger of new offences (FBiH Zakon o prekršajima čl. 32 st. 3, 4)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -156006,9 +156026,27 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a company or craftsman ('obrtnik', a natural person, čl. 5 st. 1 tač. d item 5) that trades in or repairs weapons. Witness 1: a company that repairs weapons breaks čl. 59 for the second time and the court finds no danger of new offences. The cantonal law orders a ban; the federal law lets the court leave it out, and for a craftsman does not allow it without that danger. Witness 2: a ban of one month on a craftsman, which the cantonal law allows and čl. 32 st. 3 does not. For a first offence st. 3 says 'može se izreći', so only witness 2 applies there. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.",
+    "explanation": "Formalized and proved in MH-2043 (BihLaw.Findings.Bih2917.conflict for a craftsman, conflict_legal for a company, both GenuineConflict). Neither rests on an open term: the court may always leave the ban out, and the cantonal law orders it. Where the court finds no danger of new offences, the ban on a craftsman is even forbidden (conflict_without_forecast). Who: the misdemeanour court, and a company or craftsman that trades in or repairs weapons. Witness: a gunsmith, a craftsman, takes in for repair a weapon without a document (čl. 79 st. 1 tač. u, čl. 59 st. 1) for the second time. For a first misdemeanour st. 3 says 'može se izreći' and st. 4 orders nothing (first_offence_free); the contrast with 'obavezno se izriče' in st. 4 speaks against reading st. 4 as only naming the measure. The law does not define 'ponovljeni'; the witness was finally fined for the same misdemeanour before. A craftsman is a 'fizičko lice' of čl. 32 st. 3: ZP čl. 2 st. 6 knows only natural and legal persons as offenders, and čl. 5 st. 1 tač. d item 5 of the cantonal law calls the craftsman a natural person; ZP čl. 22 st. 4 and 6 name craftsmen apart only for the amount of the fine. Dropped from the claim: the length. A ban of three to six months honours both laws (shared_ban), as in BIH-2782. The responsible person (čl. 79 st. 2) is not named in st. 4. Doubt: ZP čl. 28 st. 1 and čl. 30 ('za koje je propisano da će se izreći u određenom trajanju') may show that the federal law reckons with mandatory measures. If the court's power gave way wherever a law orders the measure, nothing would collide (no_conflict_if_law_may_order). Not taken, because čl. 32 st. 2 reserves other rules of the special law for the responsible person and st. 3 and 4 do not, and čl. 12 st. 2 keeps lawmakers within the limits of the ZP. Priority: two legal orders, so neither the later nor the special rule decides; ZP čl. 113 st. 2 names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md). Decided alike with BIH-2782. Found in MH-1673. Awaits the cross-check.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "open_terms": [
+      {
+        "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+        "article": "čl. 32 st. 3",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the forecast to the court in each case"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih2917",
+      "theorem": "BihLaw.Findings.Bih2917.conflict"
+    }
   },
   {
     "id": "BIH-2918",
@@ -156082,9 +156120,33 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a company or entrepreneur ('poduzetnik', a natural person, čl. 5 tač. b item 13). Witness 1: a dealer sells ammunition once to a buyer without a document (čl. 77 st. 1 tač. j) and the court sees no danger of a new offence. The cantonal law orders the ban; the federal law lets the court leave it out, and for a natural person does not allow it without that danger. Witness 2: the court finds two months enough for a company. The federal law then fixes two months; the cantonal law knows only six. The ban follows a first offence, unlike the Sarajevo law (čl. 79 st. 3 and 4). Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the words may only name the measure and leave the conditions to the federal law; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart. The same question as BIH-1779 and BIH-2782.",
+    "explanation": "Formalized and proved in MH-2043 (BihLaw.Findings.Bih2918.conflict for an entrepreneur, conflict_legal for a company, both GenuineConflict). Neither rests on an open term: the court may always leave the ban out, and the cantonal law orders it, already for a first misdemeanour. Where the court finds no danger of new offences, the ban on an entrepreneur is even forbidden (conflict_without_forecast). Who: the misdemeanour court, and a dealer that is a company or an entrepreneur. Witness: an authorised dealer sells ammunition once to a buyer without a weapon document (čl. 77 st. 1 item ј). The length collides too, unlike in BIH-2782 and BIH-2917: the cantonal law fixes six months, and ZP čl. 29 st. 2 has the court fix the shortest period needed; if two months are enough, no ban honours both (conflict_length, which takes that as a hypothesis). If six months are needed and the danger is found, a ban of six months honours both (shared_ban). An entrepreneur is a 'fizičko lice' of čl. 32 st. 3: ZP čl. 2 st. 6 knows only natural and legal persons as offenders, and čl. 5 of the cantonal law (item 13 of its second part) calls the entrepreneur a natural person; ZP čl. 22 st. 4 and 6 name craftsmen apart only for the amount of the fine. The responsible person (čl. 76 and 77 st. 2) is not named in st. 3. Doubt: 'изрећи ће се' may be read as naming the measure and leaving the conditions to the federal law, and ZP čl. 28 st. 1 and čl. 30 ('za koje je propisano da će se izreći u određenom trajanju') may show that the federal law reckons with mandatory measures. If the court's power gave way wherever a law orders the measure, nothing would collide (no_conflict_if_law_may_order). Not taken, because čl. 32 st. 2 reserves other rules of the special law for the responsible person and st. 3 and 4 do not, and čl. 12 st. 2 keeps lawmakers within the limits of the ZP. Priority: two legal orders, so neither the later nor the special rule decides; ZP čl. 113 st. 2 names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md). Decided alike with BIH-2782. Found in MH-1673. Awaits the cross-check.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "open_terms": [
+      {
+        "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+        "article": "čl. 32 st. 3",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the forecast to the court in each case"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case"
+      },
+      {
+        "term": "najkraći period potreban da se okrivljeni spriječi da počini sličan prekršaj",
+        "article": "čl. 29 st. 2",
+        "decided_by": "the misdemeanour court",
+        "why": "the law has the court fix the period, weighing the mitigating and aggravating circumstances"
+      }
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih2918",
+      "theorem": "BihLaw.Findings.Bih2918.conflict"
+    }
   },
   {
     "id": "BIH-2919",
