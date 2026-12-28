@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2740 · Cross-check: BIH-2994 (conditional on the open term 'Kantonalni propisi') and BIH-2995 certified
 - 2026-12-28 · MH-2737 · Cross-check: BIH-2914, BIH-2915, BIH-2916, BIH-2917, BIH-2918 certified (weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton against the FBiH criminal code, criminal procedure law and misdemeanour law)
 - 2026-12-28 · MH-2739 · Cross-check: BIH-2957, BIH-2958, BIH-2959 (fine of the parent of a child under 14: SBK, HNK, Kanton 10) and BIH-2960 (mandatory ban on the activity, HNK) certified
 - 2026-12-28 · MH-2738 · Cross-check: BIH-2935, 2936, 2937 (cantonal bars on criminal proceedings for weapons handed in or reported) and BIH-2944 (service by the notice board after a refusal) certified
