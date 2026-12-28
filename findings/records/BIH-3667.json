@@ -34,7 +34,7 @@
       "quote": "Maloljetnik je dijete koje je u vrijeme izvršenja krivičnog djela navršilo 14 godina, a nije navršilo 18 godina života (u daljnjem tekstu: maloljetnik) i prema kome se mogu izreći krivične sankcije i druge mjere predviđene ovim zakonom."
     }
   ],
-  "explanation": "Who is affected: whoever applies a later rule on the 'dijete', most of all in proceedings on offences against children. St. 1 gives the term for the law, st. 2 introduces the same word for the text that follows with another content. A person of 15 is a child by st. 1 and not by st. 2. Doubts: (1) st. 2 may be a short name for a subclass whose sense the context shows, st. 1 the general definition; then there is no defect, but the law never says so; (2) čl. 2 st. 3 calls the juvenile a 'dijete' who had turned 14, which only the sense of st. 1 allows. The RS law deleted the words 'u daljem tekstu' in its čl. 2 st. 2, so it has no such defect. The FBiH twin is BIH-2155 (certified). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "explanation": "Who is affected: whoever applies a later rule on the 'dijete', most of all in proceedings on offences against children. St. 1 gives the term for the law, st. 2 introduces the same word for the text that follows with another content. A person of 15 is a child by st. 1 and not by st. 2. The law uses both senses without saying which: čl. 1 speaks of 'djeca koja se nalaze u sukobu sa zakonom', and čl. 2 st. 3 calls the juvenile a 'dijete' who had turned 14 (the wide sense; in the narrow one no juvenile would be left, `juvenile_empty_if_narrow`), while čl. 184 st. 1 sets 'dijete i maloljetno lice' and čl. 186 st. 2 'dijete ili mlađi maloljetnik' side by side (the narrow one; in the wide sense a victim of 17 would be within the limit of two hearings as a child and 'mlađi' would leave no one out, `wide_covers_older_juvenile`). The proof rests on a reading: st. 2's 'u daljnjem tekstu: dijete' defines the term for the rest of the law, of equal rank with st. 1. Doubts: (1) st. 2 may be a short name for a subclass whose sense the context shows, st. 1 the general definition; then st. 1 alone fixes the term and there is no defect (`localName_determined`), but the law never says so; (2) for a victim there is no offence committed by the child, so the narrow sense fits čl. 184 to 186 only by analogy. The RS law deleted the words 'u daljem tekstu' in its čl. 2 st. 2, so it has no such defect. The FBiH twin is BIH-2155 (certified on the same reading). Formalized in MH-2655 (BihLaw.Findings.Bih3667.defect). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "defect": {
@@ -46,5 +46,9 @@
     "failure": "unsatisfiable",
     "why": "A person aged 15 who committed an offence at 15 is a 'dijete' by st. 1 (under 18) and not by st. 2, which keeps the word in the rest of the law for a person who had not turned 14 at the time of the offence. No meaning of the term agrees with both on that person.",
     "reading": "St. 2's 'u daljnjem tekstu: dijete' is read as fixing the term for the rest of the law, of equal rank with st. 1. Read the other way, as an abbreviation used only where the context is criminal responsibility, st. 1 alone defines the term and nothing fails."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3667",
+    "theorem": "BihLaw.Findings.Bih3667.defect"
   }
 }
