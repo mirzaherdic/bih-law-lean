@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2680 · BIH-2761 proved once (FBiH: defence counsel's file during the investigation, ZKP čl. 61 st. 1 against Zakon o advokaturi čl. 38), if disclosure could endanger the investigation (open term); compared whole the later law on lawyers prevails, so the priority stays in doubt
 - 2026-12-28 · MH-2687 · BIH-2943 proved (Hercegovačko-neretvanski weapons law čl. 69 st. 4: a six-month ban on the activity ordered with every fine, against the court's power in FBiH Zakon o prekršajima čl. 32); stays a candidate until its cross-check.
 - 2026-12-28 · MH-2682 · BIH-2797 and BIH-2798 proved once (parent of a child under 14: the ZDK and USK fine for the neglect vs FBiH Zakon o prekršajima čl. 40 st. 7); read as one misdemeanour, with the control for two. Cross-check filed after the merge.
 - 2026-12-28 · MH-2681 · BIH-2811, BIH-2812, BIH-2813 rejected with Lean theorems: the Constitutional Court (AP 4275/11) applies the communications law as lex specialis to the Agency's fines
