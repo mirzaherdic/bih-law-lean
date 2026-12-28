@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2208 · Cross-check: BIH-2405, BIH-2406, BIH-2407, BIH-2408 certified (state on-the-spot fines, veterinary proceedings at the court and the Concessions Commission's own fines against the state misdemeanour law)
 - 2026-12-28 · MH-2664 · Certify: BIH-2616 (probation prolonged by absence) and BIH-2620 (no hiring after surplus against placement) proved once; BIH-2618 (30 days to sue) and BIH-2619 (posts with increased insurance period) rejected with proofs; reading of čl. 5 st. 1 of the collective agreement 14/25 recorded in docs/method/conflicts.md
 - 2026-12-28 · MH-2284 · Cross-check: BIH-2460, BIH-2461, BIH-2463 and BIH-2468 certified (disciplinary rulebook of the Indirect Taxation Authority against its law and the state labour law)
 - 2026-12-28 · MH-2096 · Cross-check: BIH-2271 certified (profit of a prison's economic unit: no profit tax under the 1998 law on sanctions, profit tax under the 2016 law); second module Bih2271CrossCheck agrees with the first
