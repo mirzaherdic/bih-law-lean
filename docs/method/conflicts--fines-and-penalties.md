@@ -51,7 +51,10 @@ The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (
 - **The indirect tax procedure law** (89/05) has a clause on contrary laws (čl. 2 st. 2) but is earlier than this law, which has none: a candidate, as under `conflicts.md`, "Two laws that each claim priority" (BIH-3194 to 3198).
 - **The Authority's own procedure for indirect tax fines has ended** (MH-2202, BIH-3202 to 3205, rejected): čl. 68 of the law on the Authority (89/05) kept it only until the entity misdemeanour laws were aligned, and this law applies
   only since those laws do (čl. 49). Write čl. 68 as an exception of the special norm. It reaches how a fine is imposed and contested (procedure law čl. 123–128, VAT law čl. 68 as to fines), not amounts, limitation or concurrence.
-  An inference: say so, and prove the other reading as a control. A special law without such an end stays a finding (BIH-2408, 2813).
+  An inference: say so, and prove the other reading as a control. A special law without such an end stays a finding (BIH-2408); the fines of the communications regulator are another matter (next item).
+- **Fines of the Regulatory Agency for Communications** (Zakon o komunikacijama čl. 46; MH-2681, BIH-2811 to 2813, rejected): the Constitutional Court (AP 4275/11, §§ 38, 39, 53) applied that law as *lex specialis* against the
+  objection that the matter was one of misdemeanours with lower fines. Write the regime of čl. 46 and 47 as an exception of this law, and prove the other reading as a control. Before certifying a fine a regulator sets in administrative
+  procedure against this law, search the case law of that court. Whether the decision bears on other special laws (BIH-2396 to 2400, 2408) is not decided: their fines are called misdemeanours and go to a court or have proceedings of their own.
 - **Limitation** (MH-2200, BIH-3194, 3195): čl. 22 st. 1 speaks to whoever prosecutes, and st. 2 is its only exception, so an older law's period over three years collides; prove it for every period of at most three years. An inference: prove the
   reading that leaves older periods standing as a control.
 - **Deletion from the register of fines after five years** (čl. 40 st. 2) is no limitation of the debt: čl. 43 st. 6 says 'brisat će se … i neće biti naplaćena' where both are meant. A longer time to collect is no conflict (BIH-3207, rejected).

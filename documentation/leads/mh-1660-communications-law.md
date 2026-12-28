@@ -20,6 +20,8 @@ The amending laws 75/06, 32/10 and 98/12 were read at their sources, final artic
 Against: the same item says 'povrede'; the fine stands among regulatory measures; the appeal goes to the Council under the ZUP and then to the Court of BiH (čl. 47). MH-1478 left out the fines of the Central Election Commission and of the
 Commission on conflicts of interest as not misdemeanours. If the answer is no, all three fall.
 
+**Answer (MH-2681): all three rejected.** The Constitutional Court of BiH (AP 4275/11, 26 February 2015) dismissed this very objection of a fined broadcaster and applied the ZKom as *lex specialis* (§§ 38, 39, 53). `BihLaw/Findings/Bih2811.lean` has the reading, its limits and the control.
+
 ## Points the issue named
 
 - **Čl. 39 st. 2 and čl. 42** (Council): appointed and removed by the Parliamentary Assembly. No clash.

@@ -193,6 +193,9 @@ FBiH Krivični zakon čl. 363 st. 1 is the provision that led to it. Read on 202
 - **Announced**: the Ministry opened a consultation on a draft of further amendments on 8. 3. 2024; none was published by the check above.
 - **mkt.gov.ba** (list `Content/Read/zakoni-i-podzaknosti-akti`), rak.ba and docs.rak.ba do not answer from the runner; the Internet Archive has the first.
 - **Not ingested**: the bylaws under the law (rules of the Agency; the Council of Ministers' decision on lawful interception, 104/06).
+- **Case law on čl. 46** (MH-2681, 2026-12-28): Constitutional Court of BiH, AP 4275/11 (26 February 2015), `https://www.ustavnisud.ba/uploads/odluke/_bs/AP-4275-11-726370.pdf`, read whole; found by a web search. Used for BIH-2811 to 2813, not ingested.
+  It quotes parts of the Agency's rulebook on breaches of licences (18/05).
+- **Not found** (one web search, MH-2681): the overview of breaches and fines adopted by the Council of Ministers (čl. 46 st. 3 tač. d).
 
 ## Personal data protection law (MH-1424)
 
