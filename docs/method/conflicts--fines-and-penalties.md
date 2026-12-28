@@ -74,6 +74,13 @@ RS Zakon o prekršajima (63/14 to 90/23). Decided in MH-2594 and MH-2598 (BIH-38
 - **'Niko nema pravo da traži od građana'** (čl. 228 st. 5): read as the same sentence of the FBiH criminal procedure law (BIH-2149 to 2151). It protects the citizen asked, not a bank or another legal person asked about them. Look for a law that lets the
   body prescribe the documents, and prove it as an exception as a control.
 
+## The limits of the Brčko misdemeanour law
+
+Brčko Zakon o prekršajima (24/07 to 6/22) čl. 12 st. 4 to 7; no clause like the FBiH čl. 113 st. 2:
+
+- **Date each figure**: 30 KM for a natural person is from 6/22 (20 KM before), 500 KM for a legal person from 2007 (BIH-3738, rejected).
+- **An earlier special law below the 30 KM**: a candidate (MH-2660, BIH-3804, proved once). That st. 4 reaches the court rests on st. 3, which bounds a mitigated fine by it. An inference: prove the limit for the legislator only as a control.
+
 ## The milder later law and misdemeanours
 
 A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):

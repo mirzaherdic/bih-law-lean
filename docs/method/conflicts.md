@@ -164,6 +164,13 @@ One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', th
 - **It does not reach** a law that excludes the proof ('ne može se dokazivati suprotno', FBiH Zakon o bankama čl. 210 st. 3), or a 'smatra se' that classes or defines something (night work, a type of contract).
 - In another legal order read that order's own procedure law first.
 
+## 'Drugi' as the last kind in an act's list; a body that confirms what another law does
+
+Decided in MH-2379 and MH-2660. Both are inferences: say so, and prove the other reading as a control.
+
+- **'Mirna okupljanja …, javne priredbe i drugi javni skupovi'** (RS law on public assembly čl. 1, 30; BIH-3803, and BIH-3323 for Tuzlanski kanton, rejected): the last kind leaves out the kinds named before it, where each has its own chapter and duty.
+- **'Potvrđuje da je državljanstvo upisano'** (Brčko law on entity citizenship čl. 5 st. 4; BIH-3810, rejected) confirms an entry the entity's law makes and orders none, where the next paragraph says what is done when nothing was entered.
+
 ## Two laws that each claim priority
 
 Two laws of one legal order and rank, each with a clause that it applies where other laws are contrary to it. Decided in MH-1711 (BIH-2284):

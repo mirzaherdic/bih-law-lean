@@ -3,7 +3,7 @@
   "title": "Organised gathering in Republika Srpska that expresses convictions in public and pursues religious, humanitarian or similar interests without income: must be reported as a peaceful assembly (RS Zakon o javnom okupljanju čl. 9 st. 1) vs is not reported as another public gathering (čl. 30 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the organiser of a gathering in the open. Witness: a small association of believers holds a prayer walk through the town to profess its faith in public; no income, nothing that calls for extraordinary security. It is a peaceful assembly (public expression of 'drugih uvjerenja', čl. 8 st. 1) and must be reported five days before; its purpose is a religious interest, so by čl. 30 st. 1 it is not reported. The fine for an association is 3.000 to 9.000 KM. Neither definition is the narrower: one looks at what the participants do, the other at the purpose; both stand in one act. The finite search of the schedule rs-zjo-30 lists the collision. Twin of BIH-3323 (Tuzlanski kanton). Doubts: (1) čl. 1 names the kinds side by side and 'drugi' may mean whatever is no peaceful assembly; the act does not say so; (2) čl. 9 st. 1 asks for a report 'kada je to ovim zakonom određeno', which may be read as leaving out every case another article exempts, čl. 30 st. 1 too, and then nothing collides; but čl. 11 names čl. 9 as the rule it departs from, and čl. 30 does not. Gatherings that need extraordinary security are reported under both (čl. 30 st. 2). Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3803",
+    "theorem": "BihLaw.Findings.Bih3803.no_conflict"
+  },
+  "rejected_reason": "Proved in Lean (MH-2660): BihLaw.Findings.Bih3803.no_conflict, as for the twin BIH-3323. A peaceful assembly is no 'other public gathering', so no gathering falls under both rules. Čl. 1 lists the kinds ('mirnih okupljanja i javnih protesta, javne priredbe i drugi javni skupovi'), and 'drugi' points back to the kinds named before it. The act bears this out: each kind has its own chapter with its own rule on reporting (čl. 9, 25, 30); the exemption from reporting a peaceful assembly stands in čl. 11, as an exception to čl. 9, and does not mention čl. 30; čl. 31 st. 1 tač. a names three duties. So a prayer walk that professes a faith in public is a peaceful assembly and must be reported; a gathering for a religious or humanitarian interest that expresses no conviction in public is another gathering and is not (both_rules_have_cases). This is an inference from the act's words, not a clause. On the reading not taken, čl. 30 st. 1 as a full definition by purpose alone, the walk would be both and the rules would collide (conflict_if_purpose_alone), unless the words 'kada je to ovim zakonom određeno' in čl. 9 st. 1 also make room for čl. 30 st. 1 (no_conflict_if_clause_reaches_30); that reading leaves 'drugi' without meaning."
 }

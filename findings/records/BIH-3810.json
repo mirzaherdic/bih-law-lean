@@ -3,7 +3,7 @@
   "title": "Request for citizenship of the Federation filed through Brčko and not answered in time: the head of the Brčko department issues a decision that the citizenship is entered without a separate decision (Brčko law on choice and change of entity citizenship čl. 5 st. 4) vs the Federal Ministry decides on it by a decision (FBiH Zakon o državljanstvu čl. 33 tač. b, čl. 37 st. 2)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Witness: a resident of Brčko, a citizen of Republika Srpska, asks for the citizenship of the Federation; the Federal Ministry does not answer within 60 days, nor within the 15 days for delivery. Seven days later the head of the Brčko department has to issue a decision confirming that the citizenship is entered without a separate decision. The RS law has a rule that fits (čl. 32 st. 5: after 60 days the person is taken to meet the conditions and is entered without a decision). The FBiH law of 2016 has none: the Federal Ministry decides on every such request, and its čl. 35 refers to the Zakon o upravnom postupku, under which silence counts as a refusal that may be appealed (čl. 216 st. 3). So the person is a citizen of the Federation in the Brčko register and not by the Federation's law. Priority: two legal orders; the Brčko law must agree with the entity laws (its čl. 1 st. 3), which speaks for the FBiH law and does not settle the pair. Doubts: (1) čl. 5 st. 5 has the department tell the applicant if it finds that the citizenship was not entered, so st. 4 may only confirm an entry an entity law already allows, 'u skladu sa zakonima entiteta', and then nothing collides for the Federation; (2) the FBiH law speaks to its own ministry and does not name the Brčko register. Text: the FBiH law is 34/16, later than the Brčko law 32/09. Text: the Brčko law is 32/09 from the Assembly's register, the state law the official consolidated text 22/16. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3810",
+    "theorem": "BihLaw.Findings.Bih3810.no_conflict"
+  },
+  "rejected_reason": "Proved in Lean (MH-2660): BihLaw.Findings.Bih3810.no_conflict. Čl. 5 st. 4 of the Brčko law confirms an entry; it does not make one. What the head of the department confirms is 'da je državljanstvo upisano u matične knjige', the words of st. 3, and st. 5 says what is done when nothing was entered: the applicant is told. Whether a citizenship is entered without a decision is for the entity's law, with which this law has to agree (čl. 1 st. 3). The RS law has it entered after 60 days of silence (čl. 32 st. 5), and there st. 4 has its use (st4_has_a_case). The FBiH law of 2016 enters it without a decision only for čl. 5, 6 and 7 (čl. 39 st. 1), not for čl. 28; so the department informs the applicant and the Federal Ministry still owes its decision. All these duties can be met together (both_can_be_met), even if the FBiH law is read as forbidding every entry without a decision. This is an inference from st. 3 to 5 read together, not a clause. On the reading not taken, st. 4 as an order to enter and confirm the citizenship whatever the entity's law says, the laws of the two legal orders would collide (conflict_if_entry_ordered); it leaves st. 5 without a case after a late decision. Not decided, because nothing turns on it: which remedy the silence of the Federal Ministry opens."
 }
