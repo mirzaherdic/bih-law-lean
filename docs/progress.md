@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2653 · Brčko Krivični zakon, untracked batch 8: BIH-3653, 3654, 3655 and 3657 proved once (penalty bands that cross; BIH-3657 rests on čl. 267a st. 3 against čl. 269), cross-check filed as MH-2718; BIH-3658 (čl. 339 st. 3, 4) read and left open without a proof, since the text of st. 4 allows two readings that each remove the conflict, as for its FBiH twin BIH-2252.
 - 2026-12-28 · MH-2003 · BIH-2793, 2794, 2795, 2796 (public order laws of ZDK, TK, USK vs the FBiH misdemeanour law) proved once; BIH-2796 rests on open terms and on reading the police power as written; rule in conflicts--fines-and-penalties.md
 - 2026-12-28 · MH-2652 · Certify batch 10: BIH-3668, 3669 (over 21 and tried with an adult), 3670, 3671 (length of community work) and 3673 (two measures in concurrence) of the Brčko and RS juvenile laws proved once; cross-check MH-2717
 - 2026-12-28 · MH-2647 · BIH-3771 (Vice-Presidents of RS only from the constituent peoples vs Protocol 12 čl. 1) proved once on the open term 'diskriminirati'; Constitutional Court U 14/12 read, which decided these provisions; cross-check filed
