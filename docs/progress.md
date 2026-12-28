@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2730 · Cross-check: BIH-3330 (no peaceful assembly at night in Tuzlanski kanton against the European Convention čl. 11) certified, on the open term of necessity
 - 2026-12-28 · MH-2726 · Cross-check: BIH-3660, BIH-3661, BIH-3664 certified; BIH-3650, BIH-3656 proved twice, stay candidates (the text leaves open whether čl. 377 reaches a company's responsible person, and whether čl. 239 is the special rule)
 - 2026-12-28 · MH-2725 · Cross-check: BIH-3659 and BIH-3680 certified; BIH-3681 stays a candidate (whether čl. 11 of the RS law on juveniles reaches the courts law is open, as in BIH-2285)
 - 2026-12-28 · MH-2723 · Cross-check: BIH-3642, BIH-3644 and BIH-3648 certified; BIH-3633 and BIH-3645 proved twice, left candidates (the reach of čl. 216 st. 3 and of the acts of čl. 265 st. 1 is open)
