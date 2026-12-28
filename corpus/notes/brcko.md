@@ -80,6 +80,9 @@ Acts: `brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine` (K), `brcko/zak
 - **Leads** (seen at extraction; searched in MH-2347, `documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md`):
   - K čl. 14 st. 2 applies the general part to juveniles unless a law says otherwise, čl. 10 sends them to M; after 14/24 'child' is everyone under 18 while
     čl. 10, 14, 167 and 202 keep 'maloljetnik', which čl. 2 no longer defines. čl. 167 st. 2 (juvenile: 1 to 10 years) and st. 3 (child: at least 5 years) then cover the same persons.
+    The definitions 14/24 čl. 1 replaced, as printed in 19/20 (the register's PDF, read again in MH-2645): čl. 2 st. 13 'Dijete je, u smislu ovog zakona, lice koje nije
+    navršilo 14 godina života.', st. 14 'Maloljetnik je, u smislu ovog zakona, lice koje nije navršilo 18 godina života.' (no lower age, unlike M čl. 2 st. 3). 14/24 struck
+    'maloljetnik' from čl. 177, 216, 233 and 339 and others and left it in čl. 167 and 202 (BIH-3639).
   - K čl. 207a (trafficking in persons, at least 5 years) and 207b (children, at least 10 years); čl. 207a st. 4 (use of a victim's services, 6 months to
     5 years) and 207b st. 3 (10 to 20 years); čl. 207b st. 3 next to 207h st. 2 (sexual services of a child from 15, 6 months to 5 years).
   - K čl. 218 st. 1 and st. 2 (domestic violence; the same penalty with and without a common household), st. 6 next to čl. 163 st. 2.
