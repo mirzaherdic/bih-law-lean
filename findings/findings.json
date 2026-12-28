@@ -165312,9 +165312,13 @@
         "quote": "Kantonalni propisi stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni u službenim novinama Kantona."
       }
     ],
-    "explanation": "Witness: on 22 January 2026 a civil servant files a request for an allowance and the body asks which decree governs it. The Government adopted the new decree on 19 January 2026; čl. 18 puts it into force that day and čl. 17 ends the earlier decree (3/12 to 9/25) with it. The issue that publishes it, 2/26, is of 29 January 2026. Under čl. 34 st. 1 of the Constitution a cantonal regulation is not in force before it is published in the canton's gazette. The clash is about 19 to 28 January 2026. A decree with general rules made on the basis of a law (pay law čl. 39 calls it 'propis' in its heading and in čl. 40 st. 1) is a regulation. The Government's decree on official travel in the same issue waits for publication (čl. 23). Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. Related: BIH-2994, BIH-2995. Doubts: (1) the days are over, so the finding matters only for requests and decisions of that time; (2) no earlier publication in the canton's gazette was found; one elsewhere was not looked for. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+    "explanation": "Proved in MH-2693 (BihLaw.Findings.Bih3088.conflict, GenuineConflict); the Constitution is the norm to apply (constitution_prevails). Witness: on 22 January 2026 a civil servant files a request for an allowance and the body asks which decree governs it. The Government adopted the new decree on 19 January 2026; čl. 18 puts it into force that day and čl. 17 ends the earlier decree (3/12 to 9/25) with it. The issue that publishes it, 2/26, is of 29 January 2026. Under čl. 34 st. 1 of the Constitution a cantonal regulation is not in force before it is published in the canton's gazette. The clash is about 19 to 28 January 2026. A decree with general rules made on the basis of a law (pay law čl. 39 calls it 'propis' in its heading and in čl. 40 st. 1) is a regulation, so no open term is needed. Čl. 34 st. 2 lets regulations be published in the Federation's gazette too; it does not replace the publication st. 1 names. The Government's decree on official travel in the same issue waits for publication (čl. 23). Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. Related: BIH-2994, BIH-2995. Doubts: (1) the days are over, so the finding matters only for requests and decisions of that time; (2) no earlier publication in the canton's gazette was found; one elsewhere was not looked for. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
     "found_in": "MH-2091",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3088",
+      "theorem": "BihLaw.Findings.Bih3088.conflict"
+    }
   },
   {
     "id": "BIH-3089",
@@ -165343,9 +165347,21 @@
         "quote": "Kantonalni propisi stupaju na snagu kao što je u njima utvrđeno, ali ne prije nego što budu objavljeni u službenim novinama Kantona."
       }
     ],
-    "explanation": "Witness: a member of the Assembly who is no professional attends a sitting on 26 January 2026 and the Assembly's service asks whether the fee is that of the new decision or of the earlier acts, which čl. 3 ends when the decision enters into force. The Administrative Commission adopted the decision on 21 January 2026 and čl. 4 puts it into force that day ('slupa' is printed for 'stupa'); the issue that publishes it, 2/26, is of 29 January 2026. The clash is about 21 to 28 January 2026. Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. Related: BIH-2994, BIH-2995. Doubts: (1) the main one: whether a decision of a commission of the Assembly is a 'propis'. For it: it is general and ends earlier acts. Against: it concerns only the Assembly's members and commissions, and the Constitution names 'zakon, drugi propis ili akt' side by side (čl. 38 st. 2, 39 st. 1); 'propis' is not defined there. (2) Whether a sitting was held in those days is not known. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
+    "explanation": "Proved in MH-2693 (BihLaw.Findings.Bih3089.conflict, GenuineConflict), if the decision is a 'propis' of čl. 34 st. 1; if it is not, nothing collides (no_collision_if_not_regulation). Witness: a member of the Assembly who is no professional attends a sitting on 26 January 2026 and the Assembly's service asks whether the fee is that of the new decision or of the earlier acts, which čl. 3 ends when the decision enters into force. The Administrative Commission adopted the decision on 21 January 2026 and čl. 4 puts it into force that day ('slupa' is printed for 'stupa'); the issue that publishes it, 2/26, is of 29 January 2026. The clash is about 21 to 28 January 2026. Text: čl. 34 was read in the Assembly's own edition of the Constitution (2014), which does not say who made the consolidation; the article reads the same in the text of 1996 printed in that file, and no amendment touches it. Priority: the Constitution of the canton is above the bylaw, so it names the norm to apply; that makes the final article unlawful for those days without removing the clash. Related: BIH-2994, BIH-2995. Doubts: (1) the main one: whether a decision of a commission of the Assembly is a 'propis': an open term, on which the theorem rests. For it: the pay law 12/25 orders it (čl. 8 st. 2, 17 st. 2), it is general, sets amounts for an indefinite time and ends earlier acts, and that law calls what the Commission decides on one person's request a 'pojedinačna odluka' (čl. 13 st. 5). Against: a working body made it, while čl. 41 tač. c) of the Constitution has the Assembly itself adopt 'zakon i ostale propise'; it concerns only the Assembly's members and the outside members of its commissions; and the Constitution names 'zakon, drugi propis ili akt' side by side (čl. 38 st. 2, 39 st. 1); 'propis' is not defined there. (2) Whether a sitting was held in those days is not known. Record: documentation/leads/mh-2091-sbk-pay-bylaws.md.",
     "found_in": "MH-2091",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3089",
+      "theorem": "BihLaw.Findings.Bih3089.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "Kantonalni propisi",
+        "article": "Ustav Srednjobosanskog kantona čl. 34 st. 1",
+        "decided_by": "the body or court that has to say whether the decision was in force before its publication, in the end the Constitutional Court of the Federation",
+        "why": "the Constitution does not define 'propis' and names 'zakon, drugi propis ili akt' side by side (čl. 38, 39), so a decision of a commission of the Assembly that sets its members' fees may be a regulation or another act"
+      }
+    ]
   },
   {
     "id": "BIH-3090",
