@@ -213936,5 +213936,54 @@
       "theorem": "BihLaw.Findings.Bih3965.not_genuine"
     },
     "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2713): BihLaw.Findings.Bih3965.not_genuine. The two rules collide on a minor's share transferred by a contract certified by the court (collide), but their conditions cross (conditions_cross): čl. 167 st. 2 covers the transfer of any heir's share, čl. 336 covers any transaction on the property of a minor or a person without legal capacity. So lex specialis does not order them, and the family law (in force 1. 9. 2023) prevails over čl. 167 st. 2 as written by 91/16 (5. 11. 2016): such a contract must be notarially processed. This is an inference; neither law has a clause on the other."
+  },
+  {
+    "id": "BIH-3966",
+    "title": "Contributions to a building's common reserve by a key other than the co-ownership shares: a contract made by the owners of more than half binds all co-owners (RS Zakon o stvarnim pravima čl. 338 st. 2 tač. d, st. 3) vs in proportion to the shares unless all co-owners agree in writing (čl. 101 st. 2, st. 3 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "article": "čl. 338 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+        "quote": "Одлуке које произлазе из међусувласничког уговора обавезују све сувласнике ако су уговор склопили сувласници чији сувласнички дијелови чине више од половине вриједности свих посебних дијелова непокретности."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "article": "čl. 338 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+        "quote": "Уговор из става 1. овог члана садржи податке о: … условима и начину прикупљања и располагања средствима заједничке резерве"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "article": "čl. 101 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+        "quote": "Доприносе за заједничку резерву ради покрића трошкова одржавања и побољшања непокретности, те за отплаћивање зајма за покриће тих трошкова сносе сви сувласници сразмјерно својим сувласничким дијеловима, ако није другачије одређено."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о стварним правима",
+        "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+        "article": "čl. 101 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+        "quote": "Сувласници могу одредити другачији начин расподјеле трошкова и доприноса заједничке резерве него што је то одређено ст. 1. и 2. овог члана, и то: … сагласном одлуком свих сувласника, у писаном облику, у погледу свих осталих трошкова за одржавање и побољшање непокретности или доприноса заједничкој резерви"
+      }
+    ],
+    "explanation": "Found in MH-2715 (documentation/leads/mh-2715-rs-property.md); not proved. Who: the co-owners of a building in Republika Srpska with unit ownership. Witness: owners of 60 % of the shares (and of the value of the separate parts) make a written co-owners' contract under which every flat pays the same monthly amount into the reserve; the owner of a small flat did not sign and does not agree. No court has decided. Čl. 338 st. 3 makes what follows from that contract binding on the owner of the small flat, and čl. 338 st. 2 tač. d names the conditions and manner of collecting the reserve among the contents of the contract: the equal amount is owed. Čl. 101 st. 2 has contributions borne in proportion to the shares, and čl. 101 st. 3 tač. b lets another key for the reserve be set only by a written decision of all: the smaller, proportional amount is owed. One contribution cannot follow both keys. Priority: (1) no clause orders the two. 'Ako nije drugačije određeno' in čl. 101 st. 2 is filled by st. 3 ('i to:'), which asks for unanimity here; tač. a (majority) is only for devices of unequal use, such as a lift. (2) Specialis: the conditions cross. Čl. 338 st. 3 covers all matters of the contract, čl. 101 st. 3 tač. b every way of setting another key, also outside a contract. (3) Posterior: both articles are text of 124/08, untouched by the amending laws (scripts/corpus/amendments/rs-zakon-o-stvarnim-pravima.json). Doubts: (a) the main one: 'način prikupljanja' may mean only how the money is collected (when, to which account), not how it is shared out; then nothing collides. (b) Čl. 337 st. 1 applies 'the provisions of this law on unit ownership' to relations between co-owners; if that puts čl. 80 to 107 before čl. 338, čl. 101 prevails. (c) Čl. 338 stands in a section headed 'in the transitional period', but unlike the FBiH law (čl. 352 st. 1) the RS law sets no end to that period. (d) 'Odluke koje proizlaze' from the contract may mean later decisions, not the terms of the contract. (e) Čl. 101 st. 3 may be read as the special rule on keys, whatever the instrument, and čl. 101 st. 4 lets a co-owner have a court test the decision. The related FBiH pair (its čl. 92, 93 against čl. 353) was dropped in MH-139 on the FBiH law's own čl. 352; that says nothing on RS law. BIH-0238 (FBiH, rejected) is on improvements, not on the key.",
+    "found_in": "MH-2715",
+    "found_at": "2026-12-28"
   }
 ]

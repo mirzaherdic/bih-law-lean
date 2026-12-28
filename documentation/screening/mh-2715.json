@@ -1,0 +1,182 @@
+{
+ "issue": "MH-2715",
+ "kind": "sweep",
+ "title": "RS property law: reading for conflicts within itself and against the related laws in the corpus",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-stvarnim-pravima",
+   "fingerprint": "a692eb8ca086184e3aa7b79779c89639c897feb69271640c77795721b0075768",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Every article read whole and compared within the act. Earlier reading: MH-139 (cluster E), without a record. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3966"
+    ],
+    "related": [
+     "BIH-0223",
+     "BIH-0224",
+     "BIH-0246"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-543"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "the provisions that meet the RS rulebook 20/12, the RS laws on the cadastre, civil procedure, enforcement, obligations, family, legalisation, spatial planning, agricultural land and concessions, the RS Constitution and the state data protection law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Those laws' articles were found by word search and read; the laws were not read whole. No new pair; the related findings are of MH-139, MH-2443 and MH-109.",
+    "related": [
+     "BIH-0222",
+     "BIH-0244",
+     "BIH-0245",
+     "BIH-3619",
+     "BIH-3620",
+     "BIH-3929"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 20, 53 st. 2, 84 st. 2, 144, 192 st. 2, 293 st. 2, 324–326, 337, 348–349a, against acts not in corpus/"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "No text to compare with: the bans on disposal of state property, the RS laws on notaries, expropriation, building land, upkeep of buildings, land consolidation and restitution, and the law on registered pledges. Not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Conditions of every article read in the same reading; none excludes itself. Wrong references are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Every duty and time limit read in the same reading. Nothing beyond the three findings of MH-533 and MH-543; the periods of čl. 338 to 342 and 346 were read there.",
+    "related": [
+     "BIH-0446",
+     "BIH-0528",
+     "BIH-0529"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Eleven definitions. The pair and one circle are čl. 5 st. 1 and 2 (things; rights equated with things), where the second adds to the first; the other circle is čl. 221, which names the necessary way in its own condition.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-stvarnim-pravima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the act beyond čl. 1 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Not searched beyond the domain clause (čl. 1 st. 1), which MH-533 read. Left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 324–357"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "Transitional and closing articles read again with the dates in meta.json; čl. 344, 345, 355a and 356 weighed in the leads files."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–357 (all, with 325a, 330a, 348a, 349a, 355a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2715-rs-property.md"
+    ],
+    "note": "No several duties on parts of one whole: shares follow the co-ownership shares (čl. 29, 82, 101), without floors or quotas."
+   }
+  ]
+ }
+}

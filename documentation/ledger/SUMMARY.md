@@ -12,15 +12,15 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 9 | 116 | 326 | 3 | 0 | 0 | 456 | 472 |
+| semantic | 21 | 9 | 115 | 326 | 4 | 0 | 0 | 456 | 471 |
 | finite_case | 14 | 9 | 171 | 245 | 12 | 119 | 321 | 40 | 439 |
 | threshold_grid | 28 | 9 | 186 | 255 | 45 | 173 | 219 | 16 | 478 |
-| dead_rule | 19 | 9 | 59 | 305 | 0 | 0 | 10 | 529 | 392 |
-| impossible_duty | 20 | 9 | 59 | 316 | 0 | 0 | 11 | 516 | 404 |
+| dead_rule | 19 | 9 | 59 | 304 | 0 | 0 | 10 | 530 | 391 |
+| impossible_duty | 20 | 9 | 59 | 315 | 0 | 0 | 11 | 517 | 403 |
 | definition_defect | 18 | 0 | 70 | 95 | 0 | 0 | 120 | 628 | 183 |
 | gap | 20 | 9 | 62 | 414 | 0 | 0 | 17 | 409 | 505 |
 | temporal_scope | 21 | 9 | 57 | 471 | 3 | 0 | 34 | 336 | 558 |
-| joint_compliance | 12 | 9 | 179 | 128 | 0 | 40 | 562 | 1 | 328 |
+| joint_compliance | 12 | 9 | 178 | 128 | 0 | 40 | 563 | 1 | 327 |
 | amendment_regression | 4 | 0 | 325 | 3 | 0 | 124 | 443 | 32 | 332 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,7 +39,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | other | 86 | 40 | 708 | 1071 | 19 | 208 | 1015 | 1753 | 1905 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
-| property | 15 | 0 | 78 | 121 | 3 | 23 | 59 | 91 | 214 |
+| property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 55 | 203 | 1 | 16 | 38 | 105 | 260 |
 
@@ -59,7 +59,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 40 | 374 | 609 | 13 | 109 | 404 | 720 | 1084 |
-| rs | 14 | 0 | 356 | 520 | 1 | 57 | 168 | 274 | 890 |
+| rs | 14 | 0 | 354 | 518 | 2 | 57 | 169 | 276 | 886 |
 | state | 45 | 0 | 251 | 568 | 2 | 94 | 456 | 724 | 864 |
 
 ## Acts with recorded analysis
@@ -720,7 +720,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | `rs/zakon-o-srednjem-obrazovanju-i-vaspitanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-stecaju` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/zakon-o-strajku` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
-| `rs/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-stvarnim-pravima` | limited | pending | pending | searched | searched | searched | partial | partial | not_applicable | unsupported |
 | `rs/zakon-o-sudovima-republike-srpske` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
 | `rs/zakon-o-upravnim-sporovima` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
@@ -1233,6 +1233,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-2712.json (MH-2712)`
 - `documentation/screening/mh-2713.json (MH-2713)`
 - `documentation/screening/mh-2714.json (MH-2714)`
+- `documentation/screening/mh-2715.json (MH-2715)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -1342,4 +1343,4 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3306.
+Findings named by `searched` entries (new or related): 3313.
