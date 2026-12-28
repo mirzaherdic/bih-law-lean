@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2733 · Cross-check: BIH-0570 certified (FBiH profit tax rulebook čl. 6 st. 2 against the law's čl. 3 st. 3 and 7 st. 3; both modules read 'poslovanjem na teritoriju Federacije' territorially, as in BIH-0480).
 - 2026-12-28 · MH-2728 · Cross-check: BIH-3672, BIH-3674 and BIH-3675 certified (the last two on the open term of čl. 45 st. 1)
 - 2026-12-28 · MH-2732 · Cross-check: BIH-0800 certified (appeal against the cantonal health inspector, ŽZH)
 - 2026-12-28 · MH-2731 · Cross-check: BIH-3804 certified (Brčko peaceful assembly law, fines for natural persons from 20 KM, against the 30 KM minimum of the misdemeanour law); the second formalization covers organiser, leader and steward.
