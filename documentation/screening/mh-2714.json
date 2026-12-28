@@ -1,0 +1,155 @@
+{
+ "issue": "MH-2714",
+ "kind": "sweep",
+ "title": "RS Zakon o zemljišnim knjigama: one semantic reading of the whole act, within itself and against the RS laws it meets",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-zemljisnim-knjigama-republike-srpske",
+   "fingerprint": "180d5b2009034398cc65109b12a2a01eff7c1e05cc9c72ffcfe35d485f76ad27",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95"
+    ],
+    "note": "Every article read and compared within the act and with the articles of the RS laws listed in the leads file (real rights, cadastre, enforcement, non-contentious and administrative procedure, bankruptcy, obligations; others by search). No new candidate: each collision is settled by a later, narrower or express rule; the pairs and reasons are in the leads file. MH-139 had read the act with its rulebook (Cluster C notes; BIH-0240, rejected), without a screening record; its results are kept.",
+    "evidence": [
+     "documentation/leads/mh-2714-rs-land-register.md",
+     "documentation/leads/mh-139-property-candidates.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-533",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the act against the laws on notaries, court and administrative fees, expropriation and land consolidation, the Zakon o katastru 60/11 and the rulebook on electronic registers",
+     "the act against the constitutions, treaties and the state data protection law"
+    ],
+    "note": "The first group is not in corpus/, so it could not be compared (source limit); the second was outside this bounded reading. MH-239 reports both as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-543.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-543.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95"
+    ],
+    "note": "Each rule's own conditions read during the whole-act reading. Nearest: čl. 67 st. 4 (a stale reference to st. 3 tač. 4, no condition that fails) and čl. 9 st. 2 (badly joined conditions that can still hold).",
+    "evidence": [
+     "documentation/leads/mh-2714-rs-land-register.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-533",
+     "MH-543"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–95"
+    ],
+    "note": "Each duty read for a case that cannot meet it, during the whole-act reading. Čl. 30 st. 6 is the only lead; MH-543 dropped it and nothing new was read on it (the 67/03 wording of čl. 30 is not in corpus/).",
+    "evidence": [
+     "documentation/leads/mh-2714-rs-land-register.md",
+     "documentation/bulk/mh-509/steps/reading-mh543.jsonl"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-533",
+     "MH-543"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2"
+    ],
+    "note": "Fresh run: two definitions (zemljišna knjiga, nekretnine), no circle, no pair. The three kinds of entry in čl. 2 st. 3–5 were read too.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-zemljisnim-knjigama-republike-srpske"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "MH-533 searched the domain clause (čl. 1). The rest was not searched for gaps here; MH-239 reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 11",
+     "čl. 84–95"
+    ],
+    "note": "Transitional articles read with the dates of the real rights law (čl. 344–347, 355–357) and the cadastre law (čl. 185–201). The cadastre law ended the act on 3 February 2012 except for use and maintenance of the registers; which later rule prevails is weighed pair by pair in the leads file.",
+    "evidence": [
+     "documentation/leads/mh-2714-rs-land-register.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-543.",
+    "issue": "MH-239"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-543.",
+    "issue": "MH-239"
+   }
+  ]
+ }
+}
