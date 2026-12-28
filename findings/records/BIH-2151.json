@@ -3,7 +3,7 @@
   "title": "Natural person founding a private college in Kanton Sarajevo: must enclose, where needed, proof of no convictions (KS Zakon o visokom obrazovanju čl. 41 st. 1) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,7 @@
       "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
     }
   ],
-  "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies without the proof and the ministry finds it needed. Čl. 41 st. 1 lists it among what the founder 'obavezno prilaže', 'po potrebi', with a reference to čl. 40 st. 6 (a rule on natural persons). The federal law gives nobody the right to demand it. Under čl. 67 of the FBiH Zakon o upravnom postupku a body that receives an incomplete application must have the gap filled, so the Ministry does demand what is missing. Proved in Lean in MH-1591 (Bih2151.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. 'Po potrebi' is an open term: the conflict stands where the ministry finds the proof needed. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) founders are mostly legal persons, to whom 'građani' does not apply; foreigners are left out as well. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json).",
+  "explanation": "Who: the ministry and a citizen who applies to found a college. Witness: a domestic natural person applies without the proof and the ministry finds it needed. Čl. 41 st. 1 lists it among what the founder 'obavezno prilaže', 'po potrebi', with a reference to čl. 40 st. 6 (a rule on natural persons). The federal law gives nobody the right to demand it. Under čl. 67 of the FBiH Zakon o upravnom postupku a body that receives an incomplete application must have the gap filled, so the Ministry does demand what is missing. Proved in Lean in MH-1591 (Bih2151.conflict), as a permission to demand against a prohibition, on one reading for BIH-2149 to 2152: 'niko' binds everybody, public bodies and private persons, also outside criminal proceedings. St. 1 to 3 of čl. 227 govern the use of the criminal record outside the proceedings, and st. 5 makes the article a special rule also against the law on access to information. What is forbidden is to demand that a citizen submit the proof; the condition of no conviction itself and a proof handed in unasked are not touched. 'Po potrebi' is an open term: the conflict stands where the ministry finds the proof needed. Doubts: (1) st. 4 may be read as a rule only for those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings); (2) čl. 227 st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will use them somewhere; (3) founders are mostly legal persons, to whom 'građani' does not apply; foreigners are left out as well. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) in corpus/. Found in MH-1298 (documentation/screening/mh-1298.json). Cross-check (MH-1927, BihLaw.Findings.Bih2151CrossCheck.conflict, GenuineConflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same conflict on the same case, a citizen who applies to found a college, where the Ministry finds the proof needed. Same shape (the Ministry's permission to demand what the founder must enclose, against the ban), same reading of 'niko' (everybody, also outside criminal proceedings) and of 'građani' (natural persons who are citizens; foreigners and legal persons left out). Differences, none of which removes the conflict: (1) the second also has the conditions of čl. 40 st. 2 to 5 for founders (ten years of experience and an orderly history for a college); the first had left them out of its scope and named the ten years only in the witness, so they were added to the first module (field qualified); (2) the first has as a condition that the proof is missing from the application, the second lets the Ministry demand it in any application; the first is the narrower and its witness falls under both; (3) both write 'po potrebi' as an open term decided by the Ministry; the second also proves that no determination is needed if the words mean only 'when the founder is a natural person', as the reference to čl. 40 st. 6 suggests (conflict_if_needed_means_natural_person). Both prove as a control that nothing collides if čl. 227 st. 4 binds only in criminal proceedings (doubt 1): 'niko' and st. 2 and 3 speak against that reading. Doubts (2) and (3) do not touch the witness.",
   "found_in": "MH-1298",
   "found_at": "2026-12-24",
   "open_terms": [
@@ -47,6 +47,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih2151",
-    "theorem": "BihLaw.Findings.Bih2151.conflict"
+    "theorem": "BihLaw.Findings.Bih2151.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2151CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2151CrossCheck.conflict",
+      "issue": "MH-1927"
+    }
   }
 }

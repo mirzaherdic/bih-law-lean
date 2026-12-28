@@ -50,6 +50,9 @@ structure Application where
   founder : Founder
   /-- a college ('visoka škola'), not a university -/
   college : Bool
+  /-- meets the act's other conditions for its founder: for a college ten years of experience in education or research and an orderly history
+  (ZVO čl. 40 st. 5), for others those of st. 2 to 4 -/
+  qualified : Bool
   /-- the proof of no convictions is not enclosed -/
   proofMissing : Bool
   deriving Repr
@@ -74,12 +77,13 @@ def whereNeeded : OpenTerm Application :=
     decidedBy := "the Ministry that receives the application, under court review"
     why := "the act does not say when the proof is needed; it only refers to čl. 40 st. 6, on convicted natural persons" }
 
-/-- ZVO čl. 41 st. 1 (quoted above). Conditions: a founder the act admits (natural persons for a college only); the proof is missing and is
+/-- ZVO čl. 41 st. 1 (quoted above). Conditions: a founder the act admits (natural persons for a college only) who
+meets its conditions for founders (added in MH-1927); the proof is missing and is
 needed (open term).
 Allowed: demanding it. -/
 def mayDemand : Norm Application Handling :=
   { source := zvoSource
-    scope := fun s => (s.founder = .legalPerson ∨ s.college = true) ∧ s.proofMissing = true ∧ whereNeeded.Holds s
+    scope := fun s => (s.founder = .legalPerson ∨ s.college = true) ∧ s.qualified = true ∧ s.proofMissing = true ∧ whereNeeded.Holds s
     deontic := .permission fun _ h => h = .demandsProof }
 
 /-- ZKP čl. 227 st. 4 (quoted above). Conditions: a citizen; `bindsAll` is the reading of 'niko'. Compliant: the proof is not demanded. -/
@@ -88,13 +92,13 @@ def noDemand (bindsAll : Prop) : Norm Application Handling :=
     scope := fun s => bindsAll ∧ s.founder = .citizen
     deontic := .duty fun _ h => h ≠ .demandsProof }
 
-def witness : Application := { founder := .citizen, college := true, proofMissing := true }
+def witness : Application := { founder := .citizen, college := true, qualified := true, proofMissing := true }
 
 /-- The witness in words: a citizen with ten years of experience in education applies to found a college and encloses everything but the proof of no
 convictions. The Ministry finds it needed to check čl. 40 st. 6 and may demand it. The federal law gives nobody the right to do so. -/
 theorem conflict (h : Determined [whereNeeded] witness) : GenuineConflict mayDemand (noDemand True) :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inr rfl, rfl, h _ (List.mem_singleton.2 rfl)⟩, Norm.applies_of_no_exceptions rfl ⟨trivial, rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inr rfl, rfl, rfl, h _ (List.mem_singleton.2 rfl)⟩, Norm.applies_of_no_exceptions rfl ⟨trivial, rfl⟩,
       .demandsProof, rfl, fun h => h rfl⟩,
     unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)⟩
 

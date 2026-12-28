@@ -40,6 +40,8 @@ namespace BihLaw.Findings.Bih2152
 structure Application where
   /-- 18 or older (ZD čl. 20 tač. a); children are released under čl. 21, with other enclosures -/
   adult : Bool
+  /-- lives on the territory of the Federation (ZD čl. 20) -/
+  livesInFederation : Bool
   /-- the extract from the criminal record is not enclosed -/
   extractMissing : Bool
   deriving Repr
@@ -58,10 +60,11 @@ def zkpSource : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
     gazette := "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20", article := "čl. 227 st. 4" }
 
-/-- Rulebook čl. 35 tač. e (quoted above). Conditions: an application for release under ZD čl. 20; the extract is missing. Allowed: demanding it. -/
+/-- Rulebook čl. 35 tač. e (quoted above). Conditions: an application for release under ZD čl. 20 (18 or older, living in the Federation; the
+second condition added in MH-1927); the extract is missing. Allowed: demanding it. -/
 def mayDemand : Norm Application Handling :=
   { source := rulebookSource
-    scope := fun s => s.adult = true ∧ s.extractMissing = true
+    scope := fun s => s.adult = true ∧ s.livesInFederation = true ∧ s.extractMissing = true
     deontic := .permission fun _ h => h = .demandsExtract }
 
 /-- ZKP čl. 227 st. 4 (quoted above). Conditions: a citizen, as every applicant here is; `bindsAll` is the reading of 'niko'. Compliant: the extract is
@@ -71,19 +74,19 @@ def noDemand (bindsAll : Prop) : Norm Application Handling :=
     scope := fun _ => bindsAll
     deontic := .duty fun _ h => h ≠ .demandsExtract }
 
-def witness : Application := { adult := true, extractMissing := true }
+def witness : Application := { adult := true, livesInFederation := true, extractMissing := true }
 
 /-- The witness in words: an adult citizen of the Federation asks for release and encloses everything but the extract. The rulebook makes it an obligatory
 enclosure, so the ministry may demand it; the law gives nobody the right to. -/
 theorem conflict : GenuineConflict mayDemand (noDemand True) :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩, Norm.applies_of_no_exceptions rfl trivial, .demandsExtract, rfl, fun h => h rfl⟩,
+    ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩, Norm.applies_of_no_exceptions rfl trivial, .demandsExtract, rfl, fun h => h rfl⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
 /-- *Lex superior*: the law is the norm to apply. -/
 theorem law_prevails : Prevails (noDemand True) mayDemand witness :=
   (superior_beats_posterior (a := noDemand True) (b := mayDemand) rfl (by decide) (fun h => h) (fun h => h)
-    (Norm.applies_of_no_exceptions rfl trivial) (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl⟩)).2
+    (Norm.applies_of_no_exceptions rfl trivial) (Norm.applies_of_no_exceptions rfl ⟨rfl, rfl, rfl⟩)).2
 
 /-! ## Controls -/
 

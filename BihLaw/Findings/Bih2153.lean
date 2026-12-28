@@ -33,6 +33,7 @@ namespace BihLaw.Findings.Bih2153
 
 /-- The grounds of ZKP čl. 78 st. 1. -/
 inductive Ground where
+  /-- the occupant of a dwelling ('stanar tog stana') wishes it: no ground for a university building -/
   | occupantWishes
   | callForHelp
   | catchOffenderInTheAct
@@ -68,10 +69,11 @@ def ozvo (article : String) : Source :=
   { jurisdiction := .state, rank := .law, act := "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
     gazette := "Službeni glasnik BiH 59/07, 59/09", article }
 
-/-- ZKP čl. 78 st. 1 (quoted above). Condition: one of its grounds; any dwelling or other premises. Allowed: entering without an order. -/
+/-- ZKP čl. 78 st. 1 (quoted above). Condition: one of its grounds, the occupant's wish only for a dwelling (added in MH-1927);
+any dwelling or other premises. Allowed: entering without an order. -/
 def mayEnter : Norm Entry Conduct :=
   { source := zkpSource
-    scope := fun s => s.ground ≠ none
+    scope := fun s => s.ground ≠ none ∧ (s.ground = some .occupantWishes → s.university = false)
     deontic := .permission fun _ c => c = .enters }
 
 /-- OZVO čl. 23 st. 3 (quoted above). -/
@@ -91,10 +93,11 @@ def witness : Entry :=
 theorem unsettled : ¬ Settled mayEnter noAccess ∧ ¬ Settled noAccess mayEnter :=
   unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)
 
-/-- Every entry on a ground of čl. 78 st. 1, without approval, that neither prevents nor stops an offence. -/
-theorem collide_of (s : Entry) (hu : s.university = true) (hg : s.ground ≠ none) (ha : s.approved = false)
+/-- Every entry on a ground of čl. 78 st. 1 other than the wish of a dwelling's occupant, without approval, that neither prevents nor stops an offence. -/
+theorem collide_of (s : Entry) (hu : s.university = true) (hg : s.ground ≠ none)
+    (ho : s.ground ≠ some .occupantWishes) (ha : s.approved = false)
     (hp : s.preventsOrStopsOffence = false) : Collide mayEnter noAccess s :=
-  ⟨Norm.applies_of_no_exceptions rfl hg,
+  ⟨Norm.applies_of_no_exceptions rfl ⟨hg, fun h => absurd h ho⟩,
     ⟨⟨hu, ha⟩, fun e he => by
       cases List.mem_singleton.1 he
       exact fun hx => Bool.false_ne_true (hp.symm.trans hx)⟩,
@@ -103,7 +106,7 @@ theorem collide_of (s : Entry) (hu : s.university = true) (hg : s.ground ≠ non
 /-- The witness in words: a court has ordered the detention of a person for a finished offence. The police learn that the person is in a faculty building; the
 rector does not approve their entry, and no new offence threatens. The ZKP lets them go in, the state law gives them no access. -/
 theorem conflict : GenuineConflict mayEnter noAccess :=
-  ⟨witness, collide_of witness rfl (fun h => Option.noConfusion h) rfl rfl, unsettled⟩
+  ⟨witness, collide_of witness rfl (by decide) (by decide) rfl rfl, unsettled⟩
 
 /-- The police can honour both: they ask for approval and stay out without it. -/
 theorem both_can_be_met : ∃ c : Conduct, c = .staysOut := ⟨.staysOut, rfl⟩
