@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2774 · BIH-3164 (state law on administrative disputes: action against a general act ruled on vs rejected) proved a second time, blind; stays a candidate, since no words of the law decide between the readings; comparison in its explanation
 - 2026-12-28 · MH-2771 · Cross-check: BIH-2817 certified (widower of a demobilised woman veteran, no subsistence allowance); BIH-2823 proved twice, stays a candidate: whether 'pravno lice' takes in a municipality is open. Method: fines for a municipal body.
 - 2026-12-28 · MH-2770 · Cross-check: BIH-3085 certified (Srednjobosanski kanton, fire service trainees not older than 25, against the state ban on discrimination by age); second formalization agrees, open terms of čl. 5 remain
 - 2026-12-28 · MH-2762 · Cross-check: BIH-2928 (minor of 14 or 15 with a category D weapon, Kanton Sarajevo weapons law čl. 76 st. 1 tač. o against FBiH Zakon o prekršajima čl. 41 st. 1) certified.
