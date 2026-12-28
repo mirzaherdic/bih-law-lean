@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-239 · Tier 1 closure audit repeated after the remediation: of the 267 findings 202 certified, 21 rejected, 44 open on a recorded doubt; register remainder 0; 292 open candidates and 122 late blind commits listed for the owner's decision; v1.0 not declared closed (docs/releases/v1.0-readiness.md)
 - 2026-12-28 · MH-2784 · Cross-check: BIH-3963 certified (impossible duty, RS Zakon o vanparničnom postupku čl. 55: extension of a detention set for fewer than 30 days)
 - 2026-12-28 · MH-2783 · RS Zakon o zaštiti mentalnog zdravlja (67/20) ingested (68 articles, 39 norms on detention and release); it leaves detention without consent to the non-contentious procedure law (čl. 33), so BIH-3963 is proved once
 - 2026-12-28 · MH-2782 · Cross-check: BIH-3959 certified (Brčko land register law čl. 73 st. 3 against the bankruptcy law čl. 119 st. 1): two formalizations prove the conflict; it rests on reading the second sentence of čl. 73 st. 3 as a clause against the bankruptcy rules.
