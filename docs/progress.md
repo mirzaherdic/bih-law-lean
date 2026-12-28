@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-1930 · Cross-check: BIH-2187, 2194, 2206, 2207 and 2208 certified (lifetime bars on convicted persons in preschools and schools of Posavina, SBK and ŽZH against the FBiH criminal code)
 - 2026-12-28 · MH-2708 · Final audit gate: `queue.py check` and `audit` no longer count issues MH-239 itself blocks; `queue.py handoff` moves MH-239 to Todo once the authorized work is finished (deliver skill, step 5)
 - 2026-12-28 · MH-2663 · Certify, Tier 1 closure batch 19: BIH-0570 (FBiH profit tax rulebook čl. 6 st. 2 against law čl. 7 st. 3) proved once on the territorial reading; BIH-0146 (Brčko leave before a fixed term ends) left open: the act does not settle whether 'osigurati korištenje' asks for a result or for the opportunity; cross-check MH-2733
 - 2026-12-28 · MH-2655 · Certify batch 9: BIH-3662 (false certificate by an official), 3663 (bribe over 50,000 KM), 3665 (building site), 3666 (unpaid maintenance; open terms) of the Brčko criminal code and 3667 ('dijete' defined twice, Brčko juvenile law) proved once; cross-check MH-2727
