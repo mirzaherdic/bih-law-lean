@@ -155,6 +155,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
 - **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
 
+- **A cantonal law on the execution of the budget against the FBiH Zakon o radu** (MH-2704, BIH-2495, proved twice, left a `candidate`): čl. 1 gives way to a 'drugi zakon'. BIH-1320 keeps a cantonal *general labour law* out of it, not
+  a cantonal special law. Whether a budget law that withholds the calculation of a salary 'drugačije određuje' its payment is open: prove the pair as settled if it does, as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

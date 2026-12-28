@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2704 · Cross-check of BIH-2495: proved a second time (Bih2495CrossCheck), stays a candidate: whether the cantonal budget law is a 'drugi zakon' under FBiH Zakon o radu čl. 1 is open; director exception added to the first module
 - 2026-12-28 · MH-2709 · Tier 1 closure: Brčko property law (8/24) read whole for conflicts, within itself and against the related Brčko and state laws in corpus/. One new candidate, BIH-3956 (alterations of a building by agreement of all, čl. 100 st. 1, vs improvements by the majority that pays, čl. 107 st. 2). The reading of MH-139 had no ledger record; now recorded (documentation/screening/mh-2709.json, documentation/leads/mh-2709-brcko-property.md). Finite-case and threshold tools not run
 - 2026-12-28 · MH-2706 · Cross-check: BIH-2506, BIH-2507 and BIH-2509 certified (FBiH law on support to families with children: request or misdemeanour order; fine for the municipal service; fine for an amount no decision sets). The second modules were built blind but committed only after the first were opened (a failed command); unchanged since the build.
 - 2026-12-28 · MH-2705 · Cross-check: BIH-2414 certified (USK police collective agreement: rules applied three months after the term vs at most 90 days)

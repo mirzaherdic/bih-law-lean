@@ -38,6 +38,8 @@ structure Salary where
   workDone : Bool
   /-- Another law of the Federation or a treaty regulates the payment otherwise (ZR čl. 1). -/
   otherFederalLaw : Bool
+  /-- The employee is a director (ZR čl. 27 st. 4; added in the cross-check, MH-2704). -/
+  director : Bool
   deriving Repr
 
 /-- What is done with the salary; days are counted from the end of the month worked. -/
@@ -67,7 +69,8 @@ def noCalculation : Norm Salary Handling :=
     scope := fun s => s.decisionInTime = false
     deontic := .duty fun s c => c.budgetOnly ∧ ∀ d, c.calculated = some d → s.decisionDay ≤ d }
 
-/-- ZR čl. 79 st. 1 (quoted above). Condition: the work is done. Exception: čl. 1. Compliant: paid within 30 days. -/
+/-- ZR čl. 79 st. 1 (quoted above). Condition: the work is done. Exceptions: čl. 1 and čl. 27 st. 4 ('Na direktora se ne primjenjuju odredbe
+Glave IV-VII i XI ovog zakona', čl. 79 is in Glava VII). Compliant: paid within 30 days. -/
 def paidWithin30Days : Norm Salary Handling :=
   { source :=
       { jurisdiction := .fbih, rank := .law, act := "Zakon o radu",
@@ -76,17 +79,24 @@ def paidWithin30Days : Norm Salary Handling :=
     exceptions := [
       { source :=
           { jurisdiction := .fbih, rank := .law, act := "Zakon o radu", gazette := "Službene novine Federacije BiH 26/16", article := "čl. 1" }
-        holds := fun s => s.otherFederalLaw = true }]
+        holds := fun s => s.otherFederalLaw = true },
+      { source :=
+          { jurisdiction := .fbih, rank := .law, act := "Zakon o radu", gazette := "Službene novine Federacije BiH 26/16", article := "čl. 27 st. 4" }
+        holds := fun s => s.director = true }]
     deontic := .duty fun _ c => c.paidBy 30 }
 
 /-- October 2026 worked in full; the decision reaches the Ministry on 15 December, 45 days after the end of October. -/
-def witness : Salary := { decisionInTime := false, decisionDay := 45, workDone := true, otherFederalLaw := false }
+def witness : Salary := { decisionInTime := false, decisionDay := 45, workDone := true, otherFederalLaw := false, director := false }
 
-theorem federal_applies {s : Salary} (hw : s.workDone = true) (ho : s.otherFederalLaw = false) : paidWithin30Days.applies s := by
+theorem federal_applies {s : Salary} (hw : s.workDone = true) (ho : s.otherFederalLaw = false)
+    (hd : s.director = false) : paidWithin30Days.applies s := by
   refine ⟨hw, fun e he => ?_⟩
   cases he with
   | head => exact fun h => Bool.false_ne_true (ho.symm.trans h)
-  | tail _ h => cases h
+  | tail _ h =>
+    cases h with
+    | head => exact fun h => Bool.false_ne_true (hd.symm.trans h)
+    | tail _ h => cases h
 
 theorem unsettled : ¬ Settled noCalculation paidWithin30Days ∧ ¬ Settled paidWithin30Days noCalculation :=
   unsettled_of_order_ne (by simp [noCalculation, paidWithin30Days]) (fun h => h) (fun h => h)
@@ -95,7 +105,7 @@ theorem unsettled : ¬ Settled noCalculation paidWithin30Days ∧ ¬ Settled pai
 the Ministry of Finance only on 15 December. ZIB forbids the calculation at least until then; ZR requires the October salary by 30 November at
 the latest. -/
 theorem conflict : GenuineConflict noCalculation paidWithin30Days := by
-  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, federal_applies rfl rfl, ?_⟩, unsettled⟩
+  refine ⟨witness, ⟨Norm.applies_of_no_exceptions rfl rfl, federal_applies rfl rfl rfl, ?_⟩, unsettled⟩
   intro c ⟨⟨hb, hn⟩, hp⟩
   rcases hp with ⟨d, hd, hle⟩ | ⟨d, hd, _⟩
   · have h : 45 ≤ d := hn d hd
@@ -112,7 +122,7 @@ def neverCalculated : Norm Salary Handling :=
 
 /-- On the strict reading every late decision gives the conflict, also one late by a day. -/
 theorem conflict_if_never : GenuineConflictAt neverCalculated paidWithin30Days { witness with decisionDay := 1 } := by
-  refine ⟨⟨Norm.applies_of_no_exceptions rfl rfl, federal_applies rfl rfl, ?_⟩,
+  refine ⟨⟨Norm.applies_of_no_exceptions rfl rfl, federal_applies rfl rfl rfl, ?_⟩,
     unsettled_of_order_ne (by simp [neverCalculated, noCalculation, paidWithin30Days]) (fun h => h) (fun h => h)⟩
   intro c ⟨⟨hb, hn⟩, hp⟩
   rcases hp with ⟨d, hd, _⟩ | ⟨d, hd, _⟩
