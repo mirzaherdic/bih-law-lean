@@ -80,7 +80,10 @@ act lists do not show the Court's judgments under the law's title.
 - **Amendment check**: act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --match "PRINCIPIMA LOKALNE"`): only 49/06; the list of 51/09 prints two decisions of the
   High Representative without their subject. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Bill, not adopted as far as found**: a draft amending law of 2020 (čl. 20a–20c, local communities), parlamentfbih.gov.ba.
-- **Not read**: the gazette pages; the judgments of the Constitutional Court of FBiH on the law. **Norms**: extracted in MH-1354 (`corpus/notes/fbih.md`).
+- **Judgment U-14/09** of the Constitutional Court of FBiH (12. 10. 2010; 77/10), with the decision of 24. 5. 2011 that it was not carried out: ustavnisudfbih.ba, `pid=143` (no answer; read in the
+  Internet Archive's copy, MH-2689). Kanton Sarajevo violated Općina Centar's right by not acting under čl. 58, 59 and 60; no change to the text. U-21/09 (27. 9. 2010, 21. 10. 2015): text not found (Archive copies
+  of part of `pid=80` to `164`, web search); operative parts quoted in the canton's presentation on mpu.ks.gov.ba, `/sites/mpu.ks.gov.ba/files/2023-10/lokalna_samouprava_u_kantonu_sarajevo-prezentacija_prosirena_pdf.pdf`.
+- **Not read**: the gazette pages; other judgments of the Constitutional Court of FBiH on the law, except those in the act's `meta.json`. **Norms**: extracted in MH-1354 (`corpus/notes/fbih.md`).
 - **Office work rulebooks** (for BIH-1455), not found by MH-1043: ingested by MH-1355 (`fbih.md`).
 
 ## Office work rulebook (MH-1355)

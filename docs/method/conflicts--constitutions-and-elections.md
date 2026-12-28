@@ -96,3 +96,10 @@ Decided in MH-2092 on the civil service law of Kanton Sarajevo (BIH-3015, reject
 
 - **'Rukovodilac organa državne službe' in a city or municipality is the mayor**, also for an independent organisation with a director: 35/05 čl. 62 st. 1 has the mayor lead them all, and čl. 60 st. 3 gives the minister's powers over staff to the directors
   of federal and cantonal bodies only. So a rule on that head does not collide with the mayor's constitutional competence for civil servants. An inference: prove the director as the head as a control, and read the canton's own law first.
+
+## Powers the federal law on local self-government gives to municipalities
+
+Decided in MH-2689 on 49/06 čl. 58 st. 2 against čl. V.2 of the FBiH Constitution (BIH-2281, certified):
+
+- **'Može prenijeti …, a dužan je to učiniti ako …'** leaves the canton free to keep the power outside the case named. An inference: prove as a control that nothing collides if 'može' only empowers.
+- **The Constitutional Court of FBiH applies čl. 58 to 60 against a canton** (U-14/09, 12. 10. 2010) without discussing čl. III.4 or V.2. That names a norm to apply and does not settle the pair.

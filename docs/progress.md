@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2689 · Cross-check: BIH-2281 certified (transfer of cantonal powers over primary schools to the municipalities, FBiH 49/06 čl. 58 st. 2 against Constitution čl. V.2); Constitutional Court judgment U-14/09 read and recorded
 - 2026-12-28 · MH-2691 · BIH-3048 proved once (fire service trainees not older than 25, FBiH fire law čl. 108, vs the state discrimination law), if čl. 5 of the state law does not except the limit; cross-check filed.
 - 2026-12-28 · MH-2684 · Certify: BIH-2927 rejected (the cantonal čl. 54 follows the court's ruling; čl. 52 st. 5 alone as a control), BIH-2928 proved once (a minor of 14 or 15 fined in Kanton Sarajevo vs educational measures only); cross-check filed.
 - 2026-12-28 · MH-2686 · Cross-check: BIH-2272 (mayor elected by the council) and BIH-2275 (councillors' term of two years) in Kanton 10 certified against the FBiH Constitution čl. VI.3
