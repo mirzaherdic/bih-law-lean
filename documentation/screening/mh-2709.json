@@ -1,0 +1,172 @@
+{
+ "issue": "MH-2709",
+ "kind": "sweep",
+ "title": "Brčko property law: reading for conflicts within itself and against the related laws in the corpus",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima",
+   "fingerprint": "a3669d7258aae17b3633b09a61725e4828a76915a0e5718e767e94d35652d145",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Every article read whole and compared within the act. Earlier reading: MH-139 (cluster H), without a record. Dropped pairs with reasons in the leads file.",
+    "findings": [
+     "BIH-3956"
+    ],
+    "related": [
+     "BIH-0232",
+     "BIH-0255"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "the provisions that meet the Brčko laws on the land register, entries of District property, non-contentious and civil procedure, enforcement, inheritance, family, obligations, bankruptcy, tax administration and concessions, the Statute, and the state Constitution, Protocols 1 and 12 and data protection law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Those laws' articles were found by word search and read, the laws were not read whole. No new pair; the related findings are of MH-139, MH-2353 and MH-109.",
+    "related": [
+     "BIH-0253",
+     "BIH-0254",
+     "BIH-3683",
+     "BIH-3684",
+     "BIH-3930"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 21 st. 2, 126, 166 st. 6, 193 st. 3, 194 and 207 st. 3–4, against acts not in corpus/"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "No text to compare with: the laws on expropriation, notaries, the cadastre (2/12), the sale of flats and registered pledges, and the amending acts of this law. Not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Outside a follow-up of its own, so left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Outside a follow-up of its own, so left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Conditions of every article read in the same reading. Wrong references (čl. 122 st. 2, 169 st. 2, 172 st. 3, 183 st. 3) are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Every duty and time limit read (čl. 110 st. 5, 112 st. 4, 189 and the transitional part included); each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Five definitions. The one circle and the one pair are čl. 6 st. 1 and 2 (things; rights equated with things): two parts of one definition, the second adds to the first.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-vlasnistvu-i-drugim-stvarnim-pravima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Read against the domain of čl. 1; čl. 4, 73, 91 st. 4 and 105 st. 1 bring in the general rules where a chapter is silent.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 204–211"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "Read again with the dates of čl. 211. Which amendment wrote which article cannot be told: the amending acts are not in corpus/. BIH-0255 (rejected) is of this part."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–211 (all, with 29a, 142a, 210a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2709-brcko-property.md"
+    ],
+    "note": "No several duties on parts of one whole: shares follow the co-ownership shares (čl. 53, 56, 109), without floors or quotas."
+   }
+  ]
+ }
+}
