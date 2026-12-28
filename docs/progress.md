@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2699 · Cross-check: BIH-1973 certified (election of the municipal mayor in Kanton Sarajevo by the council, against the Constitution of the FBiH čl. VI.3 st. 3)
 - 2026-12-28 · MH-2693 · BIH-3088 and BIH-3089 proved once (Srednjobosanski kanton decree on allowances and decision on the Assembly members' fees in force before publication); BIH-3089 rests on the open term 'propis'; cross-check filed
 - 2026-12-28 · MH-2697 · Certify, Srednjobosanski kanton: BIH-3250 proved once (police allowances decree 13/26 in force on 30. 10. 2026, before its publication on 13. 11. 2026, against čl. 34 st. 1 of the canton's Constitution); no open term, as the police pay law čl. 29 and 31 call the decree a 'propis'
 - 2026-12-28 · MH-2695 · BIH-3085 proved once (fire service trainees over 25, Srednjobosanski kanton, against the state discrimination law), on open terms of čl. 5; cross-check filed.
