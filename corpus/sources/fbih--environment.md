@@ -19,7 +19,7 @@ few seconds).
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | fbih | Zakon o zaštiti okoliša | 15/21 (24. 2. 2021) | P `Usvojeni materijali_2020/` | **Ingested**; ends 33/03, 38/09 |
-| fbih | Zakon o zaštiti zraka | 72/24 (13. 9. 2024) | P `Materijali u proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf` (named a draft, carries the chairs' names) | **Ingested**; ends 33/03, 4/10 |
+| fbih | Zakon o zaštiti zraka | 72/24 (13. 9. 2024) | P `Materijali u proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf` (named a draft, carries the chairs' names) | **Ingested**; ends 33/03, 4/10. No gazette page found (two web searches, MH-2674, 2026-12-28); the municipality of Ilijaš posts it as 72/24 (`https://ilijas.ba/SlDoc/sluzba05/NOVIZakon_zastiti_zraka7224FBIH.pdf`, sha256 `874b13cc…41f9d2`): the same words in all 83 articles, also with the chairs' names |
 | fbih | Zakon o vodama | 70/06 (20. 11. 2006) | M `2020/11/zakon-o-vodama-fbih_sn.pdf` (gazette pages); titles checked in `2017/Vodoprivreda/Vode-zakoni/zakon-vode-7006.pdf` | **Ingested** |
 | fbih | Zakon o upravljanju otpadom | 33/03 (19. 7. 2003), 72/09 (18. 11. 2009), 92/17 (29. 11. 2017), 72/24 (13. 9. 2024) | R 2003 and 2009; P (Dom naroda folder 2017; `Materijali u proceduri_2024`) | **Ingested**, amendments applied |
 | fbih | Zakon o zaštiti od buke | 110/12 (21. 12. 2012) | R 2012 | **Ingested**; its tables are pictures, transcribed in `meta.json` |

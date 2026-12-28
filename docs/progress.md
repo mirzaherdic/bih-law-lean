@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2674 · Certify, Tier 1 closure: BIH-2735 proved once (ban for an air protection misdemeanour from 30 days, Zakon o prekršajima from three months), on a craftsman (čl. 78 st. 2) instead of the responsible person. New doubt: čl. 1 st. 2 of the air law may be a priority clause; the finding stays a candidate also after the cross-check (rule in docs/method/conflicts--fines-and-penalties.md). Air law compared with a second public copy: same words; no gazette page found. Cross-check MH-2756
 - 2026-12-28 · MH-2675 · Certify BIH-2707 (widow's family benefit at 45, widower's at 60): proved once as a duty conflict, resting on the open terms of čl. 5 of the state discrimination law; cross-check filed
 - 2026-12-28 · MH-2672 · Certify (Tier 1 closure): BIH-2627 (rulebook's time for the Commission's opinion against the 60 days of the ZUP) and BIH-2629 (end of an accreditation by a bylaw against ZUP čl. 12) proved once; cross-check filed
 - 2026-12-28 · MH-2673 · Certify (Tier 1 closure): BIH-2717 (police certificate of no convictions demanded by decree 95/22, against ZKP FBiH čl. 227 st. 4) proved once, now as a duty conflict; cross-check MH-2755

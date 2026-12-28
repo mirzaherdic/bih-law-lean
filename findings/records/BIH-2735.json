@@ -1,11 +1,20 @@
 {
   "id": "BIH-2735",
-  "title": "Ban on duties for the responsible person: 30 days to six months (FBiH Zakon o zaštiti zraka čl. 75, 76 st. 3) vs three months to one year (FBiH Zakon o prekršajima čl. 32 st. 3)",
+  "title": "Ban on the activity of a craftsman for an air protection misdemeanour: 30 days to six months (FBiH Zakon o zaštiti zraka čl. 78 st. 2; the same for responsible persons, čl. 75, 76 st. 3) vs three months to one year (FBiH Zakon o prekršajima čl. 32 st. 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
   "status": "candidate",
   "severity": "medium",
   "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti zraka",
+      "gazette": "Službene novine Federacije BiH 72/24",
+      "article": "čl. 78 st. 2",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2024/Prijedlog_Zakona_zastiti_zraka(1).pdf",
+      "quote": "Za prekršaj iz stava (1) ovog člana obrtniku se može izreći i zaštitna mjera zabrane vršenja određene djelatnosti, a odgovornom licu da vrši određene poslove, za period koji nije kraći od 30 dana niti duži od šest mjeseci."
+    },
     {
       "jurisdiction": "fbih",
       "rank": "law",
@@ -43,7 +52,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the misdemeanour court. Witness: a plant manager is fined for exceeding the emission limits, and the court bans them from managing the plant for 45 days. The air law allows it (from 30 days); the Zakon o prekršajima allows no such ban under three months. The other way round, a ban of nine months is allowed by the latter and forbidden by the former. Čl. 78 st. 2 of the air law repeats the band for craftsmen. For the company itself the laws agree (up to six months, čl. 32 st. 4). Priority: the air law (72/24) is later than čl. 32, but čl. 113 st. 2 gives the Zakon o prekršajima precedence over contrary laws; the rules point opposite ways, as in BIH-1600 and BIH-1779, which docs/method/conflicts.md keeps as a finding. Doubts: (1) čl. 32 st. 3 sentence 2 stands in the paragraph on natural persons; it speaks of 'obavlja određene poslove', the words of st. 1 and 2 on the responsible person, so it is read as covering them; if not, no period is set for them and nothing collides; (2) čl. 28 lets laws prescribe protective measures, and may leave their length to them; (3) čl. 113 st. 2 may not bind a later legislator. The corpus text of the air law is the bill as passed on to the Parliament, not the gazette page.",
+  "explanation": "Formalized and proved in MH-2674 (BihLaw.Findings.Bih2735.conflict : GenuineConflict), on the shape of BIH-1600. Who: the misdemeanour court and the person banned. Witness (changed in MH-2674 from a plant manager to a craftsman): a craftsman services cooling equipment without the permit of čl. 47 (čl. 78 st. 1 tač. b), and the court bans them from the activity for 45 days. The air law allows it (from 30 days); the Zakon o prekršajima allows no ban under three months. A ban within both ranges, or none, honours both laws (shared_lengths). The other way round, a ban of nine months is within čl. 32 st. 3 and above the six months of the air law; that side is not proved, since čl. 32 st. 3 then also needs the court's finding of a danger of new offences. For the company itself the laws do not clash over the upper limit (six months, čl. 32 st. 4). Why the craftsman: a craftsman is a natural person (Zakon o obrtu 75/21 čl. 2 tač. b), so čl. 32 st. 3 covers them by its first sentence. The responsible person has st. 1 and 2 of čl. 32, which give no length. The second sentence of st. 3 speaks of 'obavlja određene poslove', the words of st. 1 and 2, and may cover them; then the same conflict exists for them (conflict_responsible), otherwise nothing collides for them (no_conflict_if_no_length). Priority: the air law (in force 21. 9. 2024) is later than čl. 32 (14. 8. 2014; 19/25 left čl. 32 and 113 as they were), but čl. 113 st. 2 says that the Zakon o prekršajima applies where other laws of the Federation are contrary to it. The rules point opposite ways, which docs/method/conflicts--fines-and-penalties.md keeps as a finding. Doubts: (1) čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, and then the air law prevails (settled_if_clause_not_prospective), as in BIH-1600; (2) new in MH-2674: čl. 1 st. 2 of the air law has other regulations apply 'u zaštiti i poboljšanju kvaliteta zraka … osim ako ovim Zakonom nije drugačije propisano'. If that is a priority clause that reaches the penal provisions, it is the later of two clauses and the pair is settled for the air law (settled_if_air_clause_reaches_penalties). Taken here as not reaching them, because čl. 1 st. 1 names the protection of air quality and the 'kaznene odredbe' apart; but the same st. 1 makes both the subject of the law, and the words do not decide. For this doubt the finding stays a candidate, also after a cross-check that proves the conflict; (3) čl. 28 lets laws prescribe protective measures; against its leaving their length to them, čl. 12 st. 2 allows measures only 'u granicama koje određuje ovaj zakon'. Text: the air law is the Parliament's PDF of the adopted law, with the names of the chairs of both houses. MH-2674 looked for a gazette page and found none; a copy published by the municipality of Ilijaš as the law 72/24 has the same words in all 83 articles, but is no gazette page either.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2735",
+    "theorem": "BihLaw.Findings.Bih2735.conflict"
+  }
 }
