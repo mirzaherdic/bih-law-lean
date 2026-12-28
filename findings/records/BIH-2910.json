@@ -61,7 +61,25 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the misdemeanour court and a café owner ('imalac radnje') or a catering company. Witness: a café owner is fined for serving alcohol to a minor (čl. 8 st. 4 tač. a), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600, BIH-1779 and BIH-2795. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 18/07 with 7/08 and 34/20 applied in corpus/; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages; no official consolidated text. Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md).",
+  "explanation": "Formalized and proved in MH-2683 (BihLaw.Findings.Bih2910.conflict for natural persons, conflict_legal for companies, both GenuineConflict). Neither rests on an open term: the court may always leave the ban out, and the cantonal law orders it. Where the court finds no danger of new offences, the ban on a natural person is even forbidden (conflict_without_forecast). Who: the misdemeanour court and a café owner ('imalac radnje') or a catering company. Witness: a café owner is fined for serving alcohol to a minor (čl. 8 st. 4 tač. a), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600, BIH-1779 and BIH-2795. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 18/07 with 7/08 and 34/20 applied in corpus/; 18/07 and 7/08 are the Ministry's typed copies, not gazette pages; no official consolidated text. Found in MH-1674 (documentation/leads/mh-1674-public-order-ks-bpk.md). On that doubt: if the court's power gave way wherever a law orders the measure, nothing would collide (no_conflict_if_law_may_order). Not taken, as in BIH-1600, BIH-1779, BIH-2795 and BIH-2893, because čl. 32 st. 2 reserves other rules of the special law and st. 3 and 4 do not. Adults only: čl. 40 st. 1 does not list čl. 32 among the articles applied to minors.",
   "found_in": "MH-1674",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2910",
+    "theorem": "BihLaw.Findings.Bih2910.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+      "article": "čl. 32 st. 3",
+      "decided_by": "the misdemeanour court",
+      "why": "the law leaves the forecast to the court in each case"
+    },
+    {
+      "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+      "article": "čl. 32 st. 4",
+      "decided_by": "the misdemeanour court",
+      "why": "the law leaves the choice of a suitable measure to the court in each case"
+    }
+  ]
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2683 · Public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton: BIH-2908 to 2911 proved once (a parent's fine against ZP čl. 40 st. 7; a mandatory catering ban against ZP čl. 32 st. 3, 4).
 - 2026-12-28 · MH-2690 · Agency for identification documents: BIH-3031 (fee for one's own data), BIH-3032 (full adoption in the register of personal numbers) and BIH-3033 (fingerprints in the register of driving licences) proved once, each with the reading that removes it as a control; čl. 116 of the data protection law settled as for BIH-2342 to 2348; left candidates, cross-check filed
 - 2026-12-28 · MH-2689 · Cross-check: BIH-2281 certified (transfer of cantonal powers over primary schools to the municipalities, FBiH 49/06 čl. 58 st. 2 against Constitution čl. V.2); Constitutional Court judgment U-14/09 read and recorded
 - 2026-12-28 · MH-2691 · BIH-3048 proved once (fire service trainees not older than 25, FBiH fire law čl. 108, vs the state discrimination law), if čl. 5 of the state law does not except the limit; cross-check filed.
