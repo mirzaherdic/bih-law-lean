@@ -12,11 +12,11 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 9 | 120 | 324 | 2 | 0 | 0 | 455 | 474 |
+| semantic | 21 | 9 | 119 | 325 | 2 | 0 | 0 | 455 | 474 |
 | finite_case | 14 | 9 | 171 | 245 | 12 | 119 | 321 | 40 | 439 |
 | threshold_grid | 28 | 9 | 186 | 255 | 45 | 173 | 219 | 16 | 478 |
-| dead_rule | 19 | 9 | 59 | 309 | 0 | 0 | 10 | 525 | 396 |
-| impossible_duty | 20 | 9 | 59 | 320 | 0 | 0 | 11 | 512 | 408 |
+| dead_rule | 19 | 9 | 59 | 308 | 0 | 0 | 10 | 526 | 395 |
+| impossible_duty | 20 | 9 | 59 | 319 | 0 | 0 | 11 | 513 | 407 |
 | definition_defect | 18 | 0 | 70 | 95 | 0 | 0 | 120 | 628 | 183 |
 | gap | 20 | 9 | 62 | 416 | 0 | 0 | 17 | 407 | 507 |
 | temporal_scope | 21 | 9 | 57 | 472 | 3 | 0 | 34 | 335 | 559 |
@@ -39,7 +39,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | other | 86 | 40 | 708 | 1071 | 19 | 208 | 1015 | 1753 | 1905 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
-| property | 15 | 0 | 83 | 130 | 2 | 23 | 58 | 79 | 228 |
+| property | 15 | 0 | 82 | 129 | 2 | 23 | 58 | 81 | 226 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 55 | 203 | 1 | 16 | 38 | 105 | 260 |
 
@@ -47,7 +47,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| brcko | 13 | 0 | 41 | 143 | 2 | 25 | 57 | 169 | 197 |
+| brcko | 13 | 0 | 40 | 142 | 2 | 25 | 57 | 171 | 195 |
 | canton-10 | 7 | 0 | 26 | 57 | 7 | 14 | 66 | 113 | 90 |
 | canton-bosansko-podrinjski | 3 | 0 | 22 | 58 | 7 | 11 | 51 | 78 | 83 |
 | canton-hercegovacko-neretvanski | 9 | 0 | 20 | 39 | 1 | 17 | 51 | 63 | 68 |
@@ -94,7 +94,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | `brcko/zakon-o-prekrsajima-brcko-distrikta-bih` | searched | searched | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine` | partial | not_applicable | partial | stale | stale | searched | partial | partial | not_applicable | unsupported |
 | `brcko/zakon-o-registraciji-poslovnih-subjekata-u-brcko-distriktu-bosne-i-hercegovine` | searched | not_applicable | pending | searched | searched | searched | searched | partial | not_applicable | not_applicable |
-| `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu` | partial | partial | pending | searched | searched | searched | partial | partial | pending | unsupported |
 | `brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu` | searched | not_applicable | searched | searched | searched | searched | searched | searched | not_applicable | pending |
 | `brcko/zakon-o-slobodi-pristupa-informacijama-u-brcko-distriktu-bosne-i-hercegovine` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `brcko/zakon-o-stecaju` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | unsupported |
@@ -1229,6 +1229,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-2631.json (MH-2631)`
 - `documentation/screening/mh-2709.json (MH-2709)`
 - `documentation/screening/mh-2710.json (MH-2710)`
+- `documentation/screening/mh-2711.json (MH-2711)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -1338,4 +1339,4 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3297.
+Findings named by `searched` entries (new or related): 3301.

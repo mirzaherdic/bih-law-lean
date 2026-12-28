@@ -1,0 +1,165 @@
+{
+ "issue": "MH-2711",
+ "kind": "sweep",
+ "title": "Brčko Zakon o registru zemljišta i prava na zemljištu: one semantic reading of the whole act, within itself and against the Brčko laws it meets",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu",
+   "fingerprint": "2189dd9301fe059adbb2bbff89783947939e68380858cd3f3ea7ca624b0fcc4a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–160",
+     "čl. 225–274"
+    ],
+    "note": "Every article with text read (čl. 161–224 are repealed and empty), compared within the act and with the articles of the Brčko laws listed in the leads file (real rights, 26/04, enforcement, bankruptcy, non-contentious and civil procedure, inheritance, family, tax administration, obligations, courts, criminal procedure). Pairs dropped, with the reason, are there too. MH-139 had read the act too (Cluster H notes), without a screening record; its notes were found after this reading and agree with it on every pair both weighed.",
+    "evidence": [
+     "documentation/leads/mh-2711-brcko-land-register.md",
+     "documentation/leads/mh-139-property-candidates.md"
+    ],
+    "findings": [
+     "BIH-3959",
+     "BIH-3960",
+     "BIH-3961"
+    ],
+    "related": [
+     "BIH-0253",
+     "BIH-0254"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-538"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the act against the laws on the cadastre (2/12), notaries, expropriation and land consolidation and the Judicial Commission's bylaws",
+     "the act against the Statut, the Constitution of BiH and treaties"
+    ],
+    "note": "The first group is not in corpus/, so it could not be compared (source limit); the second was outside this bounded reading. MH-239 reports both as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-538.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-538.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–160",
+     "čl. 225–274"
+    ],
+    "note": "Each rule's own conditions read during the whole-act reading. Nearest: čl. 139 (three joined conditions that can all hold) and čl. 227 st. 1 items 1, 2 (references to repealed articles, no condition that fails).",
+    "evidence": [
+     "documentation/leads/mh-2711-brcko-land-register.md"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-538"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–160",
+     "čl. 225–274"
+    ],
+    "note": "Each duty read for a case that cannot meet it, during the whole-act reading: čl. 72 with čl. 119 st. 2, 3.",
+    "evidence": [
+     "documentation/leads/mh-2711-brcko-land-register.md"
+    ],
+    "findings": [
+     "BIH-3962"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-538"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 3 st. 1"
+    ],
+    "note": "One definition (zemljište). The tool's circle is only the word 'zemljišta' in 'katastru zemljišta', the name of a record; the parcel is fixed by its number and cadastral municipality.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-registru-zemljista-i-prava-na-zemljistu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "MH-533 searched the domain clause. The rest needs the cadastre law 2/12, which is not in corpus/. MH-239 reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 260–274"
+    ],
+    "note": "Transitional articles read with the dates of 26/04, the bankruptcy law (čl. 299) and the law on real rights (čl. 211). No pair is separated in time; which rule is later is weighed in BIH-3959 and BIH-3960.",
+    "evidence": [
+     "documentation/leads/mh-2711-brcko-land-register.md"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-538.",
+    "issue": "MH-239"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Not done in this issue, which is one semantic reading; no open issue covers it, so MH-239 reports it as not searched. Earlier entries: MH-509, MH-533, MH-538.",
+    "issue": "MH-239"
+   }
+  ]
+ }
+}

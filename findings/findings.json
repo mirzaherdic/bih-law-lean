@@ -213600,5 +213600,206 @@
     "explanation": "Čl. 196 obliges the Osnovni sud to inform another court at once when it draws up, takes into safekeeping or records the revocation of a will of a testator without a residence in the District. The condition covers whoever lives elsewhere in Bosnia and Herzegovina and whoever lives abroad; the addressee exists only for the first. The act has testators and heirs abroad in mind elsewhere (čl. 75 st. 2, čl. 78, čl. 206 st. 3 and 4, čl. 241 st. 6), and nothing in čl. 185 to 196 limits who may make a will before the court. Doubts: (1) the words 'sud … na čijem području zavještalac ima prebivalište' can be read as assuming that there is such a court, so that the duty does not arise without one; nothing is then impossible, and this is how a court would probably act; (2) for custody the older law says 'nadležni sud Entiteta na čijem području zavještatelj ima prebivalište' (Zakon o vanparničnom postupku čl. 191 st. 2) and for court wills 'sud na čijem području zavještatelj ima prebivalište' (čl. 183), which does not help either: it names no other addressee; (3) little is lost, since the will is also entered in the Register (čl. 128 st. 1, 3). BIH-0608, 0612 and 0613 are the same shape in tax rules: a duty tied to the place of residence with no body or code for a person who lives outside. The corpus text prints 'prebavalište' in the condition, a slip of the published text. Text: 36/17 as adopted, not amended. Found in MH-2710 (documentation/leads/mh-2710-brcko-inheritance-law.md).",
     "found_in": "MH-2710",
     "found_at": "2026-12-28"
+  },
+  {
+    "id": "BIH-3959",
+    "title": "Brčko: right entered with a reserved priority after the owner's bankruptcy opened: the entry is allowed if the deed is older and certified (Zakon o registru zemljišta čl. 73 st. 3) vs no right in the estate can be validly acquired after the opening (Zakon o stečaju čl. 119 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 73 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "upis za koji je bio zabilježen prvenstveni red dopustiće se samo ako je isprava o poslu bila već sastavljena prije dana otvaranja stečaja, a dan sastavljanja isprave dokazan javnom ovjerom. Ako isprava ne ispunjava te pretpostavke, prosuđivaće se prema propisima o stečaju da li je takav upis dopušten ili nije."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 119 st. 1",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Nakon otvaranja stečajnog postupka ne mogu se valjano sticati prava na dijelovima imovine koja ulazi u stečajnu masu i u slučaju da se sticanje zasniva na raspolaganju stečajnog dužnika"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 119 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Odredbe stava 1 ovog člana ne odnose se na slučajeve sticanja povjerenjem u javne evidencije u kojima se vode podaci o nepokretnostima i pravima na nepokretnostima."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 30 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Uknjižba je upis kojim se konačno stiču, prenose, ograničavaju ili prestaju knjižna prava."
+      }
+    ],
+    "explanation": "Witness: a company owns a parcel in Brčko and has the land register note that it intends to sell it, which reserves the priority (Zakon o registru zemljišta čl. 70 st. 1). It signs the sale, with the date publicly certified. Then bankruptcy opens over it, the buyer learns of this, and only afterwards, within the time limit of čl. 72, files for entry. Čl. 73 st. 3 lets the Basic Court allow the entry, by which the buyer conclusively acquires the ownership (čl. 30 st. 2); the bankruptcy rules are consulted only where the deed does not meet its two conditions (second sentence). Zakon o stečaju čl. 119 st. 1 says that after the opening no right in the estate can be validly acquired, also where the acquisition rests on the debtor's disposition. Its exception for trust in the land records (st. 2) does not cover a buyer who knows of the bankruptcy, and čl. 73 st. 3 does not ask for good faith. Zakon o stečaju čl. 127, on a pre-registration (predbilježba), was read: it is another kind of entry. Priority: the register law (2001) is older and covers only entries with a reserved priority; the bankruptcy law (in force 29 June 2019) is later and covers every acquisition, so specialis and posterior point opposite ways and no clause orders the two laws. Doubts for the certify session: (1) whether 'sticanje povjerenjem u javne evidencije' takes in every entry whose priority the register had already shown, which would remove the collision; (2) whether čl. 73 st. 3 only sets a necessary condition ('samo ako') and leaves the rest to the bankruptcy law; its second sentence speaks against that; (3) whether the parcel still belongs to the estate.",
+    "status": "candidate",
+    "found_in": "MH-2711",
+    "found_at": "2026-12-28"
+  },
+  {
+    "id": "BIH-3960",
+    "title": "Brčko: registered right of use of urban building land when the Register is founded: carried over as a right to build (Zakon o registru zemljišta čl. 266 st. 2, 3; Zakon o vlasništvu čl. 205 st. 2, čl. 206) vs deleted ex officio (Zakon o upisu stvarnih prava … 26/04 čl. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 266 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Prilikom osnivanja Registra upisi prava korištenja izgrađenog gradskog građevinskog zemljišta dok na njemu postoji zgrada (trajno pravo korištenja zemljišta) po službenoj dužnosti će se provesti kao upisi prava građenja lica koja su bila upisana kao nosioci tog prava"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 26/04",
+        "article": "čl. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upisu%20stvarnih%20prava/000%2026-04%20Zakon%20o%20upisu%20stvarnih%20prava%20na%20nekretninama%20u%20vlasnis--tvu%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "Upisi prava upravljanja, korišćenja i raspolaganja na nekretninama iz člana 2 ovog zakona, bez obzira na vrstu i oblik organizovanja titulara tih prava, brišu se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o upisu stvarnih prava na nekretninama u vlasništvu Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 26/04",
+        "article": "čl. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upisu%20stvarnih%20prava/000%2026-04%20Zakon%20o%20upisu%20stvarnih%20prava%20na%20nekretninama%20u%20vlasnis--tvu%20Brc--ko%20distrikta%20BiH.pdf",
+        "quote": "na kojima je do stupanja na snagu ovog zakona kao vlasništvo bila upisana općenarodna imovina, društveno vlasništvo, državno vlasništvo"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 266 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "a kao nosilac prava građenja upisaće se lice u čiju korist je u zemljišnoj knjizi koja se zatvara, odnosno u knjizi položenih ugovora, bilo upisano privremeno pravo korištenja zemljišta, odnosno prvenstveno pravo korištenja zemljišta radi građenja"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+        "article": "čl. 205 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+        "quote": "pravo korištenja izgrađenog gradskog građevinskog zemljišta dok na njemu postoji građevina (trajno pravo korišćenja zemljišta) postaje stupanjem na snagu ovog zakona pravo građenja dotadašnjeg nosioca tog prava ili njegovog pravnog sljedbenika."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o vlasništvu i drugim stvarnim pravima",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)",
+        "article": "čl. 206 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf",
+        "quote": "Za upise prava iz stava 1 i 2 ovog člana u zemljišnim knjigama i drugim javnim registrima koji su provedeni do dana stupanja na snagu ovog zakona, smatraće se da su upisi prava građenja."
+      }
+    ],
+    "explanation": "Witness: a building stands on urban building land entered as social property, and a person is entered as holder of the permanent right of use; the entry is still there when the Basic Court founds the electronic Register. Zakon o registru zemljišta čl. 266 st. 2 orders the court to enter that person ex officio as holder of a right to build (st. 3 says the same for the temporary and the priority right of use of unbuilt land), in line with Zakon o vlasništvu čl. 205 st. 2 and čl. 206, which turned these rights into rights to build in 2001. The law 26/04 čl. 3 orders the same court to delete ex officio every entry of a right of use on property entered as social, state or other non-private ownership (čl. 2), whoever holds it. One entry cannot be both carried over and deleted. That the District becomes owner of the land is common to both laws and is not the point. Difference from BIH-0254 (rejected): that finding concerns čl. 205 st. 1 and 5 and ownership of the holder; it was settled by the words 'osim ako posebnim zakonom nije drugačije određeno' and 'u skladu sa zakonom', which stand in čl. 205 st. 1 and čl. 266 st. 1 only, not in the paragraphs cited here. Priority: 26/04 is later (2004); čl. 266 st. 2 is older and narrower (one right, one kind of land), so specialis and posterior point opposite ways. Doubts for the certify session: (1) 26/04 čl. 1 speaks of property 'koje su vlasništvo Brčko distrikta' and čl. 3 of the 'oblik organizovanja titulara', so čl. 3 may mean only bodies and organisations, or only rights that had not become rights to build in 2001; (2) if čl. 3 was carried out at once, no such entry was left for čl. 266 (MH-139 assumed so for čl. 266 st. 1); the collision needs one that was; (3) 40/04, later than 26/04, amended the Zakon o vlasništvu and is not in corpus/ as an act of its own; whether it wrote čl. 205 or 206 is not known. That does not touch čl. 266, which no amendment changed.",
+    "status": "candidate",
+    "found_in": "MH-2711",
+    "found_at": "2026-12-28"
+  },
+  {
+    "id": "BIH-3961",
+    "title": "Brčko: mortgage entered more than 30 years ago when the Register is founded: not entered (Zakon o registru zemljišta čl. 237 st. 2) vs all other real rights entered with their old priority (čl. 266 st. 4, čl. 267 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 237 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Smatra se da ne odgovara stvarnom stanju i neće se upisati u zemljišnu knjigu hipoteka čiji je upis stariji od 30 godina računajući unazad od dana izlaganja podataka."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 266 st. 4",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Ostala stvarna prava koja su postojala na nekretnini u društvenom vlasništvu kao i provedene zabilješke upisaće se s onim prvenstvenim redom kako su bila upisana u zemljišnoj knjizi koja se zatvara odnosno knjizi položenih ugovora."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 267 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Ostala stvarna prava koja su postojala na određenom zemljišnoknjižnom tijelu, kao i zabilješke koje se odnose na to zemljišnoknjižno tijelo, upisaće se s onim prvenstvenim redom kako su bili upisani u zemljišnoj knjizi koja se zatvara"
+      }
+    ],
+    "explanation": "Witness: a mortgage was entered 31 years before the data are put on public display; the loan runs for 35 years and is still being repaid. The property was social property (čl. 266) or consists of several land-register bodies in one folio that are being merged (čl. 267). Čl. 237 st. 2 deems the mortgage not to match the real state and forbids its entry, without a proviso for proof of the debt. Čl. 266 st. 4 and čl. 267 st. 3 order that the other real rights that existed on the property be entered with the priority they had in the book being closed; a mortgage is a real right (Zakon o vlasništvu čl. 1 st. 2, čl. 127). The same mortgage cannot be both left out and entered. Priority: one act, one date (11/01, no amendment touches these articles); the conditions cross (one speaks of old mortgages on any property, the others of all real rights on certain property), so no rule of priority decides. The procedure for deleting old mortgages in the land register (čl. 139 to 142) asks for more than age: no creditor to be found and no payment asked for or received; čl. 237 st. 2 does not take that over. MH-139 compared čl. 237 st. 2 with čl. 139 to 142 only and dropped that pair: different procedures, and the creditor may sue (čl. 240, 242). It did not weigh čl. 266 and 267. The lawsuit comes after the entry was refused and does not say which of the two orders the court follows when it founds the Register. Doubts for the certify session: (1) čl. 266 and 267 may presuppose the rights that the display procedure has confirmed (čl. 239, 243), so that 'prava koja su postojala' leaves out a mortgage čl. 237 st. 2 has already excluded; no words say so; (2) the two articles may speak only of the order of priority, not of what is entered.",
+    "status": "candidate",
+    "found_in": "MH-2711",
+    "found_at": "2026-12-28"
+  },
+  {
+    "id": "BIH-3962",
+    "title": "Brčko: the ruling allowing a note of reserved priority must name the day the time limit ends (Zakon o registru zemljišta čl. 72), but the limit runs from the delivery of that ruling, which comes only after it is made and carried out (čl. 72, čl. 119 st. 2)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 72",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Zabilježba prvenstvenog reda gubi važnost protekom roka od 1 (jedne) godine od dana dostavljanja rješenja o upisu ako se radi o založnom pravu koje se osniva, a u ostalim slučajevima navedenim u članu 70 ovog Zakona protekom roka od 60 (šezdeset) dana od dana dostavljanja rješenja o upisu. U odluci kojom se udovoljava prijedlogu naznačiće se dan u kojem rok ističe."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 119 st. 2",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Rješenje o upisu dostavlja se nakon njegovog provođenja u zemljišnoj knjizi."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o registru zemljišta i prava na zemljištu",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+        "article": "čl. 119 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+        "quote": "Rješenja u zemljišnoknjižnom postupku dostavljaju se lično."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The Basic Court allows an owner's note of reserved priority for a planned sale; the ruling is carried out in the register and then served on the owner in person, on a day nobody knows when the ruling is made.",
+      "why_impossible": "The 60 days (one year for a pledge) run from the delivery of the ruling. The ruling must already name the last day, but it is made and carried out before it is delivered (čl. 119 st. 2) and delivered in person (čl. 119 st. 3), so the day it depends on is still in the future and unknown."
+    },
+    "explanation": "Witness: an owner asks for the note of reserved priority for a planned sale (čl. 70 st. 1). The Basic Court allows it. By čl. 72 the note lapses 60 days after the ruling is delivered, and the ruling must name the day on which the time limit ends. The ruling is delivered only after it has been carried out in the land register (čl. 119 st. 2), and in person (čl. 119 st. 3). When the court writes the ruling it does not know the day of delivery, so it cannot name the last day; a guessed date is right only by chance and otherwise names another day than the law fixes. What hangs on it: the application for entry must be filed within this limit (čl. 73 st. 1), and the note is deleted when it passes (čl. 75 st. 1). Doubts for the certify session: (1) the ruling is issued in one copy, on which the carrying out is confirmed (čl. 71 st. 2), so the day may be added when it is handed over at the court; then the duty can be met; (2) the court may fix the day of delivery with a party who is present; (3) a proof must say what the court can know, not only what turns out to be true.",
+    "status": "candidate",
+    "found_in": "MH-2711",
+    "found_at": "2026-12-28"
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-3962",
+  "title": "Brčko: the ruling allowing a note of reserved priority must name the day the time limit ends (Zakon o registru zemljišta čl. 72), but the limit runs from the delivery of that ruling, which comes only after it is made and carried out (čl. 72, čl. 119 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o registru zemljišta i prava na zemljištu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+      "article": "čl. 72",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+      "quote": "Zabilježba prvenstvenog reda gubi važnost protekom roka od 1 (jedne) godine od dana dostavljanja rješenja o upisu ako se radi o založnom pravu koje se osniva, a u ostalim slučajevima navedenim u članu 70 ovog Zakona protekom roka od 60 (šezdeset) dana od dana dostavljanja rješenja o upisu. U odluci kojom se udovoljava prijedlogu naznačiće se dan u kojem rok ističe."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o registru zemljišta i prava na zemljištu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+      "article": "čl. 119 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+      "quote": "Rješenje o upisu dostavlja se nakon njegovog provođenja u zemljišnoj knjizi."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o registru zemljišta i prava na zemljištu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+      "article": "čl. 119 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+      "quote": "Rješenja u zemljišnoknjižnom postupku dostavljaju se lično."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The Basic Court allows an owner's note of reserved priority for a planned sale; the ruling is carried out in the register and then served on the owner in person, on a day nobody knows when the ruling is made.",
+    "why_impossible": "The 60 days (one year for a pledge) run from the delivery of the ruling. The ruling must already name the last day, but it is made and carried out before it is delivered (čl. 119 st. 2) and delivered in person (čl. 119 st. 3), so the day it depends on is still in the future and unknown."
+  },
+  "explanation": "Witness: an owner asks for the note of reserved priority for a planned sale (čl. 70 st. 1). The Basic Court allows it. By čl. 72 the note lapses 60 days after the ruling is delivered, and the ruling must name the day on which the time limit ends. The ruling is delivered only after it has been carried out in the land register (čl. 119 st. 2), and in person (čl. 119 st. 3). When the court writes the ruling it does not know the day of delivery, so it cannot name the last day; a guessed date is right only by chance and otherwise names another day than the law fixes. What hangs on it: the application for entry must be filed within this limit (čl. 73 st. 1), and the note is deleted when it passes (čl. 75 st. 1). Doubts for the certify session: (1) the ruling is issued in one copy, on which the carrying out is confirmed (čl. 71 st. 2), so the day may be added when it is handed over at the court; then the duty can be met; (2) the court may fix the day of delivery with a party who is present; (3) a proof must say what the court can know, not only what turns out to be true.",
+  "status": "candidate",
+  "found_in": "MH-2711",
+  "found_at": "2026-12-28"
+}

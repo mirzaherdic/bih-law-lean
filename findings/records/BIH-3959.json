@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3959",
+  "title": "Brčko: right entered with a reserved priority after the owner's bankruptcy opened: the entry is allowed if the deed is older and certified (Zakon o registru zemljišta čl. 73 st. 3) vs no right in the estate can be validly acquired after the opening (Zakon o stečaju čl. 119 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o registru zemljišta i prava na zemljištu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+      "article": "čl. 73 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+      "quote": "upis za koji je bio zabilježen prvenstveni red dopustiće se samo ako je isprava o poslu bila već sastavljena prije dana otvaranja stečaja, a dan sastavljanja isprave dokazan javnom ovjerom. Ako isprava ne ispunjava te pretpostavke, prosuđivaće se prema propisima o stečaju da li je takav upis dopušten ili nije."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 119 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Nakon otvaranja stečajnog postupka ne mogu se valjano sticati prava na dijelovima imovine koja ulazi u stečajnu masu i u slučaju da se sticanje zasniva na raspolaganju stečajnog dužnika"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o stečaju",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+      "article": "čl. 119 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Odredbe stava 1 ovog člana ne odnose se na slučajeve sticanja povjerenjem u javne evidencije u kojima se vode podaci o nepokretnostima i pravima na nepokretnostima."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o registru zemljišta i prava na zemljištu",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)",
+      "article": "čl. 30 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf",
+      "quote": "Uknjižba je upis kojim se konačno stiču, prenose, ograničavaju ili prestaju knjižna prava."
+    }
+  ],
+  "explanation": "Witness: a company owns a parcel in Brčko and has the land register note that it intends to sell it, which reserves the priority (Zakon o registru zemljišta čl. 70 st. 1). It signs the sale, with the date publicly certified. Then bankruptcy opens over it, the buyer learns of this, and only afterwards, within the time limit of čl. 72, files for entry. Čl. 73 st. 3 lets the Basic Court allow the entry, by which the buyer conclusively acquires the ownership (čl. 30 st. 2); the bankruptcy rules are consulted only where the deed does not meet its two conditions (second sentence). Zakon o stečaju čl. 119 st. 1 says that after the opening no right in the estate can be validly acquired, also where the acquisition rests on the debtor's disposition. Its exception for trust in the land records (st. 2) does not cover a buyer who knows of the bankruptcy, and čl. 73 st. 3 does not ask for good faith. Zakon o stečaju čl. 127, on a pre-registration (predbilježba), was read: it is another kind of entry. Priority: the register law (2001) is older and covers only entries with a reserved priority; the bankruptcy law (in force 29 June 2019) is later and covers every acquisition, so specialis and posterior point opposite ways and no clause orders the two laws. Doubts for the certify session: (1) whether 'sticanje povjerenjem u javne evidencije' takes in every entry whose priority the register had already shown, which would remove the collision; (2) whether čl. 73 st. 3 only sets a necessary condition ('samo ako') and leaves the rest to the bankruptcy law; its second sentence speaks against that; (3) whether the parcel still belongs to the estate.",
+  "status": "candidate",
+  "found_in": "MH-2711",
+  "found_at": "2026-12-28"
+}
