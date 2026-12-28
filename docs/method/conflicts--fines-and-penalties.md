@@ -223,6 +223,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   A graver KZ paragraph for a 'veća količina' is an `OpenTerm` against a cantonal rule without a limit of quantity.
 - **An act 'na osnovu spola' and hatred**: look for a graver paragraph 'iz mržnje' first. FBiH čl. 2 st. 11 counts every offence because of the victim's sex as one, so FBiH čl. 203a st. 3 applies and not st. 2. In RS (čl. 52 st. 3) and Brčko (čl. 49 st. 2)
   hatred only aggravates within the band where the article names no such form.
+- **Money laundering beside concealment in the Brčko code** (čl. 265 st. 1, 294 st. 1; MH-2723, BIH-3645, proved twice): unlike FBiH čl. 272, čl. 265 has no further condition. If each act listed (receipt, holding) is enough, čl. 294 is the narrower
+  rule and prevails; if the acts are ways of hiding, the conditions cross. No words decide: the finding stays a `candidate`.
 - **Conditions that cross only through cases a third article takes** (MH-2529, BIH-3640, proved twice): Brčko čl. 202 st. 2 (the carer who uses the position, any 'maloljetnik') is narrower than čl. 207e st. 1 but for the pupils under 15, whom čl. 207d st. 2
   punishes. Check the rule against the two later articles taken together: if it is strictly narrower than both, whether *specialis* decides is open and the finding stays a `candidate`, also after a cross-check.
 - **A word whose definition an amendment removed** (MH-2645, MH-2722, BIH-3639, proved twice): Brčko čl. 167 st. 2 and 202 st. 2 keep 'maloljetnik', which 14/24 no longer defines. Read the replaced definition in the text before the amendment (19/20 čl. 2 st. 14: everyone under 18)
