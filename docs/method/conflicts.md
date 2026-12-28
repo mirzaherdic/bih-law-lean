@@ -250,6 +250,11 @@ RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code
 - **A bylaw with such a bar** collides (BIH-3499, certified), unless a law lays the same bar down. Read that law's list with its earlier text: in the school law čl. 102 st. 4 'za krivična djela …' belongs to the convictions too (41/18, before 55/23).
 - **The witness**: čl. 9 st. 4 applies the law in force at the time of the offence to its consequences too, so take an offence after 18 July 2017 and a sentence that can have been served since.
 
+## The FBiH criminal code's limits on what follows from a conviction
+
+FBiH Krivični zakon (in force 1 August 2003) čl. 117 to 121: as in the state code, ten years at most. An older federal law with such a bar (BIH-2217, candidate, proved twice in MH-1942) raises the question of BIH-3584 and is treated
+alike; a bylaw (BIH-2218) and a cantonal law (another legal order: BIH-2184, 2196, 2210) do not raise it.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).
