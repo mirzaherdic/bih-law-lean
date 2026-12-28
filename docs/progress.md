@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2055 · BIH-2957, 2958, 2959, 2960 (public order laws of SBK, HNK and Kanton 10 vs the FBiH misdemeanour law: fine of the parent of a child under 14, mandatory ban on the activity) proved once; the parent pairs rest on reading one misdemeanour, as in MH-2033; cross-check filed
 - 2026-12-28 · MH-2037 · Weapons laws of ŽP and ŽZH: BIH-2879, 2880, 2885, 2886 proved once (reading of BIH-2776 to 2782: a cantonal law does not free from prosecution for an offence of the Krivični zakon); no new ŽZH weapons law found on 28. 12. 2026
 - 2026-12-28 · MH-2033 · BIH-2891, 2892 (fine for the parent of a child under 14, ŽP and ŽZH) and BIH-2893 (mandatory ban on the activity, ŽZH) proved against the FBiH Zakon o prekršajima
 - 2026-12-28 · MH-2043 · BIH-2914 to 2918 proved once (weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton: punishment bands against KZ čl. 371, amnesty for a reported weapon, mandatory bans on the activity); none rejected; claims of BIH-2916 and 2917 narrowed

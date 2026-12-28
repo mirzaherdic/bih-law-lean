@@ -25,6 +25,15 @@
       "quote": "kaznit će se novčanom kaznom u iznosu od 100,00 KM do 300,00 KM"
     },
     {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o javnom redu i miru",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23, 7/23",
+      "url": "https://web.archive.org/web/20250403184654id_/https://www.mupk10.gov.ba/public/zakonski_propisi/Zakon%20o%20javnom%20redu%20i%20miru%20HB%206_2023.pdf%20OVAJ.pdf",
+      "article": "čl. 33 st. 5",
+      "quote": "Tko prekršaj iz stavka (2) ovog članka počini u sastavu grupe ili se počinitelj uporabom maske ili drugog predmeta maskirao radi prikrivanja identiteta, kaznit će se novčanom kaznom u iznosu od 800,00 do 1.200,00 KM."
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o prekršajima",
@@ -43,7 +52,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park; the parent is fined 500 KM. The cantonal law allows that; under the federal law the parent's range is that of the quarrel, at most 300 KM. The ranges meet at 300 KM only. It also turns the other way: where the child plays far too loud music in public (čl. 8 st. 3, 500 to 1.000 KM), the canton caps the parent at 600 KM. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798, BIH-2891, BIH-2892. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
+  "explanation": "Formalized and proved in MH-2055 (BihLaw.Findings.Bih2959.conflict, and conflict_group for the child's offence of čl. 33 st. 5, both GenuineConflict). Who: the parent of a child under 14. Witness: a boy of 13, left without supervision by a parent who could have watched him, shouts and quarrels in a park; the parent is fined 500 KM. The cantonal law allows that; under the federal law the parent's range is that of the quarrel, at most 300 KM. The ranges meet at 300 KM only. It also turns the other way: where the child plays far too loud music in public (čl. 8 st. 3, 500 to 1.000 KM), the canton caps the parent at 600 KM. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798, BIH-2891, BIH-2892. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 6/23 with the correction 7/23 applied in corpus/; no official consolidated text; the issues of 2026 were not searched for amendments. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md). On that objection: the two are read as one misdemeanour, as in BIH-2891 and BIH-2892 (MH-2033), because the articles name the same person, omission and consequence, neither describes a harm the other leaves out, and čl. 40 st. 7 has no fine of its own but sends to the canton's fine for the child's offence. This is an inference: the canton lists the neglect as a misdemeanour of its own, and if they are two, nothing collides (no_collision_if_two). Second doubt: 'maloljetnik' is read as everyone under 18, as čl. 40 of the federal law uses it; čl. 31 st. 1 of the cantonal law (a 'maloljetnik' found at night in a bar) would hardly leave out the youngest, while čl. 4 st. 2 says 'djetetu', which speaks for the other reading. If the item meant only minors from 14 to 18, whom čl. 40 st. 8 leaves to such laws, it would not collide (no_collision_if_older_minors_only). Where a child of 13 stays with a group the police told to disperse (čl. 33 st. 5, 800 to 1.200 KM), no fine is within both ranges (conflict_group).",
   "found_in": "MH-1681",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2959",
+    "theorem": "BihLaw.Findings.Bih2959.conflict"
+  }
 }

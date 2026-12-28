@@ -30,6 +30,24 @@
       "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
       "gazette": "Službene novine Srednjobosanskog kantona 3/10",
       "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 8 tač. p",
+      "quote": "roditelji, usvojitelj i skrbnik maloljetnika mlađeg od 16 godina, koji je u vremenu od 23,00 do 06,00 sati počinio prekršaj protiv javnog reda i mira propisan ovim zakonom, ako je činjenje prekršaja posljedica njihova propuštanja dužne skrbi o maloljetniku, a u mogućnosti su da takav nadzor obavljaju"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
+      "article": "čl. 9 tač. b",
+      "quote": "od 200,00 KM do 1.000,00 KM kaznit će se počinitelj prekršaja za učinjeni prekršaj iz članka 8. točka c), ć), č), d), dž), e), g), h), n), p), š), u) i ž)"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prekršajima protiv javnog reda i mira Kantona Središnja Bosna",
+      "gazette": "Službene novine Srednjobosanskog kantona 3/10",
+      "url": "https://web.archive.org/web/20180909000734id_/http://mupsbk-ksb.gov.ba/images/zakoni/jrm.pdf",
       "article": "čl. 8 tač. b",
       "quote": "tko na javnom mjestu narušava javni red i mir sudjelovanjem u tuči"
     },
@@ -61,7 +79,11 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Who: the parent of a child under 14. Witness: a girl of 13, left without supervision in the afternoon by a parent who could have watched her, joins a fight in the street; the parent is fined 1.000 KM. For the fight the canton sets 300 to 1.500 KM, and that is the parent's range under the federal law; the cantonal law keeps the parent's fine at 100 to 500 KM. The ranges meet from 300 to 500 KM only. Between 23 and 6 o'clock čl. 8 tač. p gives the parent of a child under 16 a range of 200 to 1.000 KM, which is still not that of the fight; a quarrel (tač. a) has the same range as tač. o, and nothing collides there. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798, BIH-2891, BIH-2892. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 3/10, one version from the Ministry's file; no amendment found, the issues of 2010 to 2012 were not searched. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md).",
+  "explanation": "Formalized and proved in MH-2055 (BihLaw.Findings.Bih2957.conflict; conflict_floor for the lower limits, 100 against 300 KM; conflict_night for čl. 8 tač. p, 1.200 KM against at most 1.000 KM; all GenuineConflict). Who: the parent of a child under 14. Witness: a girl of 13, left without supervision in the afternoon by a parent who could have watched her, joins a fight in the street; the parent is fined 1.000 KM. For the fight the canton sets 300 to 1.500 KM, and that is the parent's range under the federal law; the cantonal law keeps the parent's fine at 100 to 500 KM. The ranges meet from 300 to 500 KM only. Between 23 and 6 o'clock čl. 8 tač. p gives the parent of a child under 16 a range of 200 to 1.000 KM, which is still not that of the fight; a quarrel (tač. a) has the same range as tač. o, and nothing collides there. The federal law has the parent punished for the child's offence as if it were their own. For minors from 14 to 18 čl. 40 st. 8 lets a law fine the parent, and nothing collides. Main objection: two misdemeanours, each with its own fine (čl. 24): the neglect and the child's act. The conflict rests on reading them as one: the same person, the same omission and the same consequence, described by both articles. Same question for other cantons: BIH-2797, BIH-2798, BIH-2891, BIH-2892. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 3/10, one version from the Ministry's file; no amendment found, the issues of 2010 to 2012 were not searched. Found in MH-1681 (documentation/leads/mh-1681-public-order-sbk-hnk-k10.md). On that objection: the two are read as one misdemeanour, as in BIH-2891 and BIH-2892 (MH-2033), because the articles name the same person, omission and consequence, neither describes a harm the other leaves out, and čl. 40 st. 7 has no fine of its own but sends to the canton's fine for the child's offence. This is an inference: the canton lists the neglect as a misdemeanour of its own, and if they are two, nothing collides (no_collision_if_two). Second doubt: 'maloljetnik' is read as everyone under 18, as čl. 40 of the federal law uses it; čl. 8 tač. p of the cantonal law ('maloljetnika mlađeg od 16 godina') names no lower age either. If the item meant only minors from 14 to 18, whom čl. 40 st. 8 leaves to such laws, it would not collide (no_collision_if_older_minors_only). A fine from 300 to 500 KM honours both (shared_fine), so what collides is the court's power to go higher or lower. Mitigation lifts no ceiling, so it does not matter to the 1.000 KM. The day the cantonal law entered into force is not known; between two legal orders no date matters.",
   "found_in": "MH-1681",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2957",
+    "theorem": "BihLaw.Findings.Bih2957.conflict"
+  }
 }
