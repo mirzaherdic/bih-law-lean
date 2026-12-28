@@ -75,4 +75,4 @@ The articles that meet the ZVP were found by a word search and read. Except for 
   issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 could not be checked.
 - **Its text can be read:** the National Assembly's adopted Latin text, https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-zastiti-mentalnog-zdravlja (a DOCX in a zip).
 - **MH-2778 did not decide**, as the act was not in `corpus/`.
-- **Decided in MH-2783**, which ingested it: the law sets no time of its own; čl. 33 applies this procedure law to detention without consent (also čl. 8, 30 st. 1, 43 st. 2). So čl. 55 governs, and BIH-3963 is proved once.
+- **Decided in MH-2783**, which ingested it: the law sets no time of its own; čl. 33 applies this procedure law to detention without consent (also čl. 8, 30 st. 1, 43 st. 2). So čl. 55 governs, and BIH-3963 is proved once; certified in MH-2784.
