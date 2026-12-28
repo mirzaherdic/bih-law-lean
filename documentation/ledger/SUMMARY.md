@@ -12,15 +12,15 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 9 | 119 | 325 | 2 | 0 | 0 | 455 | 474 |
+| semantic | 21 | 9 | 118 | 325 | 3 | 0 | 0 | 455 | 473 |
 | finite_case | 14 | 9 | 171 | 245 | 12 | 119 | 321 | 40 | 439 |
 | threshold_grid | 28 | 9 | 186 | 255 | 45 | 173 | 219 | 16 | 478 |
-| dead_rule | 19 | 9 | 59 | 308 | 0 | 0 | 10 | 526 | 395 |
-| impossible_duty | 20 | 9 | 59 | 319 | 0 | 0 | 11 | 513 | 407 |
+| dead_rule | 19 | 9 | 59 | 307 | 0 | 0 | 10 | 527 | 394 |
+| impossible_duty | 20 | 9 | 59 | 318 | 0 | 0 | 11 | 514 | 406 |
 | definition_defect | 18 | 0 | 70 | 95 | 0 | 0 | 120 | 628 | 183 |
-| gap | 20 | 9 | 62 | 416 | 0 | 0 | 17 | 407 | 507 |
+| gap | 20 | 9 | 62 | 415 | 0 | 0 | 17 | 408 | 506 |
 | temporal_scope | 21 | 9 | 57 | 472 | 3 | 0 | 34 | 335 | 559 |
-| joint_compliance | 12 | 9 | 180 | 128 | 0 | 40 | 561 | 1 | 329 |
+| joint_compliance | 12 | 9 | 179 | 128 | 0 | 40 | 562 | 1 | 328 |
 | amendment_regression | 4 | 0 | 325 | 3 | 0 | 124 | 443 | 32 | 332 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -39,7 +39,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | other | 86 | 40 | 708 | 1071 | 19 | 208 | 1015 | 1753 | 1905 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
-| property | 15 | 0 | 82 | 129 | 2 | 23 | 58 | 81 | 226 |
+| property | 15 | 0 | 80 | 126 | 3 | 23 | 59 | 84 | 221 |
 | spatial-planning | 0 | 0 | 10 | 25 | 0 | 5 | 77 | 43 | 35 |
 | taxes | 2 | 0 | 55 | 203 | 1 | 16 | 38 | 105 | 260 |
 
@@ -59,7 +59,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | canton-zapadnohercegovacki | 19 | 0 | 34 | 98 | 2 | 33 | 106 | 158 | 151 |
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 40 | 374 | 609 | 13 | 109 | 404 | 720 | 1084 |
-| rs | 14 | 0 | 360 | 528 | 0 | 57 | 167 | 264 | 902 |
+| rs | 14 | 0 | 358 | 525 | 1 | 57 | 168 | 267 | 897 |
 | state | 45 | 0 | 251 | 568 | 2 | 94 | 456 | 724 | 864 |
 
 ## Acts with recorded analysis
@@ -725,7 +725,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 | `rs/zakon-o-upravnim-sporovima` | searched | searched | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-uredjenju-prostora-i-gradjenju` | partial | partial | partial | partial | partial | not_applicable | partial | not_applicable | unsupported | unsupported |
 | `rs/zakon-o-ustavnom-sudu-republike-srpske` | partial | unsupported | unsupported | searched | searched | partial | partial | partial | not_applicable | pending |
-| `rs/zakon-o-vanparnicnom-postupku` | pending | partial | pending | partial | partial | searched | partial | partial | pending | unsupported |
+| `rs/zakon-o-vanparnicnom-postupku` | limited | partial | pending | searched | searched | searched | searched | partial | not_applicable | unsupported |
 | `rs/zakon-o-visokom-obrazovanju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku` | partial | searched | searched | searched | searched | searched | searched | searched | not_applicable | pending |
 | `rs/zakon-o-zastiti-na-radu` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -1230,6 +1230,7 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-2709.json (MH-2709)`
 - `documentation/screening/mh-2710.json (MH-2710)`
 - `documentation/screening/mh-2711.json (MH-2711)`
+- `documentation/screening/mh-2712.json (MH-2712)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -1339,4 +1340,4 @@ Acts: 931 (922 with extracted norms). Techniques: 10. Pairs: 9310.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3301.
+Findings named by `searched` entries (new or related): 3302.

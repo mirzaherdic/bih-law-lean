@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1644** (cross-checked: **1644**) · Candidates: **1178** · Rejected: **867**
+Certified: **1644** (cross-checked: **1644**) · Candidates: **1179** · Rejected: **867**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -46266,6 +46266,21 @@ Witness: an owner asks for the note of reserved priority for a planned sale (čl
   > Rješenje o upisu dostavlja se nakon njegovog provođenja u zemljišnoj knjizi.
 - **Brčko District**, Zakon o registru zemljišta i prava na zemljištu, čl. 119 st. 3 (Službeni glasnik Brčko distrikta BiH 11/01, 1/03, 14/03, 19/07, 2/08 (čl. 161–224 repealed by 2/12)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu/000%2011-01%20Zakon%20o%20registru%20zemljis--ta%20i%20prava%20na%20zemljis--tu.pdf)
   > Rješenja u zemljišnoknjižnom postupku dostavljaju se lično.
+
+### BIH-3963 · Institution to propose a longer detention of a mentally ill person 30 days before the time set by the court ends (RS Zakon o vanparničnom postupku čl. 55), also where the court set fewer than 30 days (čl. 54 st. 1 sets only a longest time, one year)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-2712 (documentation/leads/mh-2712-rs-non-contentious-procedure.md); not proved. Who: the health institution that holds a person under a court ruling (čl. 44 to 58). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. No article of the act gives another time: čl. 56 is on release before the end, čl. 57 on how the new ruling is made. Both articles are text of 36/09; no amending law touched them. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left. (2) Times under 30 days may be rare. (3) The main one: BIH-3685 (FBiH) and BIH-3686 (Brčko), the same rule in the procedure laws of those legal orders, were rejected because a later and narrower law on persons with mental disorders sets its own time for the proposal. Whether Republika Srpska has such a law with such a time was not read: none is in corpus/ (the RS Zakon o zdravstvenoj zaštiti čl. 15 only refers to the regulations on the protection of mental health). If one sets its own time, this finding falls as those did; those two rejections say nothing about RS law themselves.
+
+- Duty: Zakon o vanparničnom postupku, čl. 55
+- Situation in its scope: a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer
+- Why it cannot be met: the 30th day before the end of a detention of 21 days lies nine days before the detention began, so no proposal can be made on it
+
+- **Republika Srpska**, Zakon o vanparničnom postupku, čl. 55 (Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip)
+  > Ako zdravstvena ustanova ocijeni da zadržano lice treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja.
+- **Republika Srpska**, Zakon o vanparničnom postupku, čl. 54 st. 1 (Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip)
+  > Kad sud odluči da se primljeno duševno bolesno lice zadrži u zdravstvenoj ustanovi odrediće i vrijeme zadržavanja koje ne može biti duže od godinu dana.
 
 ## Rejected candidates
 

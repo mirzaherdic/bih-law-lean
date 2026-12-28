@@ -1,0 +1,180 @@
+{
+ "issue": "MH-2712",
+ "kind": "sweep",
+ "title": "RS non-contentious procedure law: reading for conflicts within itself and against the related laws in the corpus",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-vanparnicnom-postupku",
+   "fingerprint": "cc778bf672d2f1a12c1f0337efe14adb15cbab14eb6b444c9373a766928ff81a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Every article read whole and compared within the act. Pairs dropped with reasons in the leads file. The one candidate of the reading, BIH-3963, is an impossible duty.",
+    "whole_act": true,
+    "replaces": [
+     "MH-538",
+     "MH-543"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the provisions that meet the RS laws on family, real rights, inheritance, obligations, courts, civil procedure, enforcement, cadastre and land registers, registration, companies, social protection, agricultural land and health care, the wills register rulebook, the RS Constitution and the European Convention"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Those laws' articles were found by word search and read; the laws were not read whole. No new pair; BIH-0221, 0242 and 0243 (rejected) are of MH-139."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 44–58, 73a–73k, 96, 99–102, 142–144, 156–164, 185, 226–239, against acts not in corpus/"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "No text to compare with: the RS laws on mental health, expropriation, notaries, civil registers, court fees, spatial planning as cited, bills of exchange, and the law on conflict of laws. Not searched."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Outside a follow-up of its own, so left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Not searched: the issue is the reading for conflicts. Outside a follow-up of its own, so left to the final audit, which reports it as not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Conditions of every article read in the same reading. Wrong references (čl. 121 st. 3, 155 st. 5, 193 st. 1) have one evident reading.",
+    "whole_act": true,
+    "replaces": [
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Every duty and time limit read. New: čl. 55 with 54 st. 1. Čl. 155 st. 1 is BIH-0447.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3963"
+    ],
+    "related": [
+     "BIH-0447"
+    ],
+    "replaces": [
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "One definition (čl. 4 st. 3, predlagač). Its circle is the word used again in the second half of the same sentence, on the opposing party.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-vanparnicnom-postupku"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Read against the domain of čl. 1; čl. 1 st. 2 and čl. 2 bring in the general part and the civil procedure law where a chapter is silent.",
+    "whole_act": true,
+    "replaces": [
+     "MH-538",
+     "MH-543"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 155, 240–242"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "Read again with the dates of meta.json, and with the dates of the real rights, family and courts laws for the pairs decided by the later law. The amending laws' own transitional provisions are not in corpus/."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–242 (all, with 73a–73k, 89a, 90a–90k, 151a, 185a, 185b)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2712-rs-non-contentious-procedure.md"
+    ],
+    "note": "No several duties on parts of one whole: costs and divisions follow the shares (čl. 27, 178), without floors or quotas."
+   }
+  ]
+ }
+}

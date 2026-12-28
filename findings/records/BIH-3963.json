@@ -1,0 +1,36 @@
+{
+  "id": "BIH-3963",
+  "title": "Institution to propose a longer detention of a mentally ill person 30 days before the time set by the court ends (RS Zakon o vanparničnom postupku čl. 55), also where the court set fewer than 30 days (čl. 54 st. 1 sets only a longest time, one year)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+      "article": "čl. 55",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip",
+      "quote": "Ako zdravstvena ustanova ocijeni da zadržano lice treba da ostane na liječenju i po isteku vremena određenog rješenjem suda, dužna je da 30 dana prije isteka tog vremena predloži sudu produženje zadržavanja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+      "article": "čl. 54 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip",
+      "quote": "Kad sud odluči da se primljeno duševno bolesno lice zadrži u zdravstvenoj ustanovi odrediće i vrijeme zadržavanja koje ne može biti duže od godinu dana."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a court orders detention for 21 days and the institution finds, after ten of them, that the person must stay longer",
+    "why_impossible": "the 30th day before the end of a detention of 21 days lies nine days before the detention began, so no proposal can be made on it"
+  },
+  "explanation": "Found in MH-2712 (documentation/leads/mh-2712-rs-non-contentious-procedure.md); not proved. Who: the health institution that holds a person under a court ruling (čl. 44 to 58). The law sets a longest time (one year) and no shortest one, so a ruling for three weeks is lawful. If the institution then finds that the person must stay longer, čl. 55 asks for a proposal on a day before the detention was ordered. No article of the act gives another time: čl. 56 is on release before the end, čl. 57 on how the new ruling is made. Both articles are text of 36/09; no amending law touched them. Doubts: (1) 'dužna je da 30 dana prije isteka' can be read as 'as soon as it finds so' where 30 days are not left. (2) Times under 30 days may be rare. (3) The main one: BIH-3685 (FBiH) and BIH-3686 (Brčko), the same rule in the procedure laws of those legal orders, were rejected because a later and narrower law on persons with mental disorders sets its own time for the proposal. Whether Republika Srpska has such a law with such a time was not read: none is in corpus/ (the RS Zakon o zdravstvenoj zaštiti čl. 15 only refers to the regulations on the protection of mental health). If one sets its own time, this finding falls as those did; those two rejections say nothing about RS law themselves.",
+  "found_in": "MH-2712",
+  "found_at": "2026-12-28"
+}

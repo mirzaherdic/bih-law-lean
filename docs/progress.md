@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2712 · Tier 1 closure: RS non-contentious procedure law (36/09 to 27/24) read whole for conflicts, within itself and against the related RS laws in corpus/. One new candidate, BIH-3963 (impossible duty: longer detention to be proposed 30 days before the end of a time that may be shorter, čl. 55 with 54 st. 1). No earlier whole reading was recorded; now recorded (documentation/screening/mh-2712.json, documentation/leads/mh-2712-rs-non-contentious-procedure.md). Finite-case and threshold tools not run
 - 2026-12-28 · MH-2711 · Brčko land register law (čl. 1–160, 225–274) read whole for conflicts, within itself and against the Brčko laws it meets: 4 candidates (BIH-3959 to 3962), 14 groups of pairs dropped with reasons; MH-139 had read the act before, which the ledger did not show; the cadastre law 2/12 and the notary law are not in the corpus and were not compared
 - 2026-12-28 · MH-2707 · Cross-check: BIH-2504 certified (reallocation inside the budget of a court of the Bosansko-podrinjski kanton: federal courts law čl. 71 against the canton's 2026 budget execution law čl. 25)
 - 2026-12-28 · MH-2710 · Brčko inheritance law (36/17) read whole for conflicts and defects, and against the other Brčko laws that meet it: BIH-3957 (author's rights, grandchild or District), BIH-3958 (notice to a court that does not exist for a testator abroad); schedules not searched
