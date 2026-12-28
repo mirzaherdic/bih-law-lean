@@ -52,7 +52,19 @@
       "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
     }
   ],
-  "explanation": "Who: the police station that takes over the weapon. Witness: a man against whom no report was received hands in an automatic rifle he has held for years without authority, and says so. The station thereby learns of the offence of KZ čl. 371 st. 1 (prison up to three years). The federal law obliges officials of every authority to report it and an authorised officer to inform the prosecutor within seven days at the latest; the cantonal law tells the station not to act under the KZ in this case, and st. 5 orders the opposite where the weapon is not handed in. KZ čl. 371 st. 3 leaves it to the court to punish more mildly. The same rule, nearly word for word, as in BIH-2778 (Unsko-sanski kanton): keep the readings together. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) the words speak of the Kazneni zakon, not of the law on criminal procedure: read narrowly, the station may still report and nothing collides; but a police station applies the KZ only by reporting and investigating its offences, so on that reading st. 4 would forbid nothing; (2) the prosecutor is not bound by st. 4. The rule has no time limit. Čl. 64 st. 2 (category B, 'neće odgovarati za nelegalno posjedovanje') is no part of the claim: the KZ does not punish holding weapons that citizens may acquire, so it lifts only the canton's own misdemeanour.",
+  "explanation": "Formalized and proved in MH-2037 (BihLaw.Findings.Bih2879.conflict for ZKP čl. 228 st. 1, without an open term; conflict_prosecutor for čl. 233 st. 3, where there are 'osnovi sumnje'). Who: the police station that takes over the weapon. Witness: a man against whom no report was received announces and hands in an automatic rifle he has held for years without authority, and says so. The station thereby learns of the offence of KZ čl. 371 st. 1 (prison up to three years). The federal law obliges officials of every authority to report it and an authorised officer to inform the prosecutor within seven days at the latest; the cantonal law tells the station not to act under the KZ in this case. THE READING IT RESTS ON: 'neće postupati u skladu sa odredbama Kaznenog zakona' keeps the station from dealing with the offence at all, the report included. A police station applies the KZ only by receiving, investigating and passing on its offences, and st. 5 orders exactly that where the weapon is not handed in. This is an inference: st. 4 names the KZ and not the ZKP. If it left the report alone, nothing would collide (no_conflict_if_report_untouched), but then st. 4 would forbid the station nothing. The same rule, nearly word for word, as BIH-2778 (Unsko-sanski kanton), with the same reading. The pair does not turn on whether a cantonal law is a 'zakon' in ZKP čl. 18: čl. 228 st. 1 and 233 st. 3 have no reservation. The prosecutor is not bound by st. 4. KZ čl. 371 st. 3 leaves it to the court to punish a hand-in more mildly. Priority: two legal orders, so neither the later nor the special rule decides. Limits: čl. 6 st. 2 and 10 let some semi-automatic weapons of category A be approved, so the witness has an automatic one; čl. 3 takes out weapons of state bodies; a larger quantity (KZ čl. 371 st. 2) falls under ZKP čl. 233 st. 1 and 2 and is left out of the second theorem. Čl. 64 st. 2 (category B, 'neće odgovarati za nelegalno posjedovanje') is no part of the claim: the KZ does not punish merely holding weapons that citizens may acquire.",
   "found_in": "MH-1668",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2879",
+    "theorem": "BihLaw.Findings.Bih2879.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "postoje osnovi sumnje",
+      "article": "čl. 233 st. 3",
+      "decided_by": "the authorised officer, under the prosecutor's supervision",
+      "why": "how much must be known for grounds for suspicion is weighed in each case"
+    }
+  ]
 }
