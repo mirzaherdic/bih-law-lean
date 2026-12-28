@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2647 · BIH-3771 (Vice-Presidents of RS only from the constituent peoples vs Protocol 12 čl. 1) proved once on the open term 'diskriminirati'; Constitutional Court U 14/12 read, which decided these provisions; cross-check filed
 - 2026-12-28 · MH-239 · Tier 1 closure audit: register complete (170 acts, remainder 0), v1.0 not declared closed: 80 provable candidates on core acts are in no issue and 187 in parked ones; report docs/releases/v1.0-readiness.md, counts by scripts/backlog/closure.py, ten missing texts added to the recorded limits
 - 2026-12-27 · MH-2624 · Norms of the RS Zakon o parničnom postupku, čl. 1 to 129a: 357, every paragraph and list item linked; the law is complete (1627 norms, `norms_partial` removed).
 - 2026-12-27 · MH-2643 · Cross-check: BIH-3951, BIH-3953, BIH-3954, BIH-3955 certified (RS enforcement procedure); 'money needed for work of general interest' made an open term in BIH-3953

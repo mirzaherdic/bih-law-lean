@@ -39,7 +39,7 @@ Decided in MH-2426 and MH-2504 (BIH-3507, proved once; 3470, 3471, certified in 
 
 ## Seats and offices kept for the constituent peoples
 
-A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified; the RS twin is BIH-3771):
+A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified) and in MH-2647 (the RS twin, BIH-3771, proved once):
 
 - **Against Protocol 12 čl. 1**, not only against čl. II st. 4 of the same Constitution: the Protocol is another act of another rank and applies directly (Ustav BiH čl. II st. 2), so the question whether the seat rule is the special rule of its act does not
   reach it. Prove the pair within the Constitution on both readings.
@@ -47,6 +47,8 @@ A constitution gives an office only to members of certain peoples, or of a peopl
 - **'Diskriminacija' is an `OpenTerm`** that courts have decided: Presidency and House of Peoples of BiH, Sejdić and Finci (27996/06), Zornić (3681/06), Pilav (41939/07, a people in the other entity, Presidency only); presidents and vice-presidents of both
   entities, Constitutional Court U 14/12 (26. 3. 2015; ustavnisud.ba, `uploads/odluke/_bs/U-14-12-734865.pdf`). Read them for the office at hand, and keep the hypothesis.
 - **'Pravo utvrđeno zakonom'** is not only the right as the election law bounds it: the right to be elected (Izborni zakon čl. 1.4) is one although the same law keeps the person out (Sejdić and Finci, § 54). Prove the other reading as a control.
+- **Čl. 49 st. 3 of the Constitution of RS** (the provision 'o pravima i slobodama' more favourable to the person applies, its own or the BiH Constitution's) is not read as reaching a rule on who is elected (čl. 83), which stands outside the part on rights. An
+  inference: prove as a control that the clause would settle the pair. U 14/12 decided čl. 80 and 83 of that Constitution by name.
 
 ## A canton's list that calls itself identical to a federal one
 

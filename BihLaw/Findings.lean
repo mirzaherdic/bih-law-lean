@@ -4170,6 +4170,7 @@ import BihLaw.Findings.Bih3769
 import BihLaw.Findings.Bih3769CrossCheck
 import BihLaw.Findings.Bih3770
 import BihLaw.Findings.Bih3770CrossCheck
+import BihLaw.Findings.Bih3771
 import BihLaw.Findings.Bih3777
 import BihLaw.Findings.Bih3778
 import BihLaw.Findings.Bih3778CrossCheck
