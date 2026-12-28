@@ -6,7 +6,7 @@ The rule is in `docs/roadmap.md`, "The bounded queue". This is how to use the gu
 |---|---|
 | `scripts/backlog/tier1.json` | the owner's frozen lists (core acts, issues approved before the cutover, owner's issues, gap audits), the core gaps, the limits |
 | `scripts/backlog/tier1.py` | the checks; no network |
-| `scripts/queue.py` | `add`, `check`, `audit`, `park`, `list` |
+| `scripts/queue.py` | `add`, `check`, `audit`, `handoff`, `park`, `list` |
 | `scripts/backlog/tier1-register.json` | the finite register: every core act, missing act and absence in the 14 legal orders, with its issues (MH-2299) |
 | `scripts/backlog/coverage.py` | what of the register is covered now, and the remainder; `test_coverage.py` |
 | `scripts/backlog/closure.py` | the open candidates and searches of the core acts, for the closure audit; `test_closure.py` |
@@ -102,9 +102,31 @@ queue: only the owner moves them.
 
 `python3 scripts/queue.py check MH-123` (deliver skill, step 1) admits an issue approved before the cutover, an issue of
 the owner's list, or one whose block still holds. Everything else is handed back to the Backlog. This also stops issues
-filed by an old copy of `queue.py` in a worktree from before MH-2298, or by hand. MH-239 is admitted only when nothing else is open.
+filed by an old copy of `queue.py` in a worktree from before MH-2298, or by hand. MH-239 is admitted only when nothing else is open,
+leaving out issues that MH-239 directly blocks (they wait for it; an issue that also blocks MH-239 counts). `check` and `audit`
+use the same rule. An issue left out is not admitted by that: it still needs its own reference or authorization.
 
 To add work of their own, the owner files it with `queue.py add`, or adds its number to `owner_issues` with the hash.
+
+## Handing off to the final audit (MH-2708)
+
+```bash
+python3 scripts/queue.py handoff --finished MH-123   # deliver skill, step 5: MH-123 is this session's merged issue
+python3 scripts/queue.py handoff --dry-run           # what it would do now; writes nothing
+python3 scripts/queue.py handoff                     # by hand, when no session is running
+```
+
+It moves MH-239 from Backlog to Todo when no open issue is left that MH-239 waits for and every issue that blocks MH-239 is
+finished. Otherwise it changes nothing and names what is left (exit 0). It files nothing and may be repeated: an MH-239 in
+any state but Backlog (also Done) is left alone. The calling session's issue is still In Progress then, so it is made a
+blocker of MH-239: the runner starts the audit only when that issue is closed.
+
+Two cases need the owner:
+
+- An issue that blocks MH-239 was handed back to the Backlog. The runner would not start the audit either. Finish or cancel
+  the issue, or remove the relation, then run the command by hand.
+- The last sessions ended at almost the same moment, each while the other's issue was still In Progress. Then none moved
+  MH-239. Run the command by hand once `queue.py list` shows nothing open.
 
 ## Leads outside the scope
 

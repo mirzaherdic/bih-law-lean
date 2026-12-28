@@ -122,7 +122,9 @@ may not read the certifying session's line). Do this every time, also when the i
    It takes the PRs in order, puts yours on the latest `main` and the PRs ahead of it, waits for CI on that exact commit and merges it. Do
    not watch CI, update the branch or run `gh pr merge` yourself: a merge outside the queue makes the PRs in it start again.
    Add `--after <m>` when PR `<m>` must be merged first. By exit status:
-   - **0**: merged. `git worktree remove .worktrees/<issue-id-lower>`.
+   - **0**: merged. In the worktree run `python3 scripts/queue.py handoff --finished <ISSUE-ID>`: it starts the final audit when this
+     was the last open issue, else it changes nothing (`documentation/tier1-queue.md`; not when you hand back). Then
+     `git worktree remove .worktrees/<issue-id-lower>`.
    - **75**: still in the queue. Run the same command again, nothing else in between; it keeps its place.
    - **1**: not merged; it prints why and what to do. Settle a conflict or fix the failure as printed, run the checks of
      step 3, push (the same push command) and land again.

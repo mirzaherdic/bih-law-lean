@@ -11,6 +11,8 @@
         --dependency FILE.json              an act outside the core that a core provision cannot be decided without
   queue.py check MH-123               may this issue run? (step 1 of the deliver skill; reads only)
   queue.py audit                      the same for every open issue (reads only)
+  queue.py handoff [--finished MH-123] [--dry-run]
+                                      moves the parked final audit to Todo once nothing it waits for is left; else does nothing
   queue.py park --issue MH-123 --title T --reason R [--act A]
                                       keeps a lead outside the scope in documentation/leads/out-of-scope/; files nothing
 
@@ -37,6 +39,8 @@ TEAM = CONTRACT["linear"]["teamKey"]
 LABEL = CONTRACT["linear"]["queueLabel"]
 READY = CONTRACT["linear"]["readyState"]
 RUNNING = CONTRACT["linear"]["runningState"]
+PARKED = CONTRACT["linear"]["handBackState"]
+FINISHED = CONTRACT["linear"]["unblockingStates"]
 PROJECT = "BiH law contradictions (Lean)"
 LEADS = Path(__file__).resolve().parent.parent / "documentation/leads/out-of-scope"
 REFUSED = 2
@@ -166,11 +170,56 @@ def add_issue(args) -> int:
     return 0
 
 
-def admission(issue: dict, guard: tier1.Guard, others_open: int) -> list[str]:
-    """Why an existing issue may not run; empty when it may."""
+def final_audit(guard: tier1.Guard) -> str:
+    return f"{TEAM}-{guard.registry['final_audit']}"
+
+
+def linked(identifier: str, field: str, end: str) -> dict[str, str]:
+    """Identifier and state of every issue at the `end` of a "blocks" relation of `identifier`, page by page."""
+    found, after = {}, None
+    while True:
+        page = gql("""query($id: String!, $after: String) { issue(id: $id) { %s(first: 100, after: $after) {
+          nodes { type %s { identifier state { name } } } pageInfo { hasNextPage endCursor } } } }""" % (field, end),
+                   {"id": identifier, "after": after})["issue"][field]
+        found |= {n[end]["identifier"]: n[end]["state"]["name"] for n in page["nodes"] if n["type"] == "blocks"}
+        if not page["pageInfo"]["hasNextPage"]:
+            return found
+        after = page["pageInfo"]["endCursor"]
+
+
+def blocks(identifier: str) -> dict[str, str]:
+    return linked(identifier, "relations", "relatedIssue")
+
+
+def blocked_by(identifier: str) -> dict[str, str]:
+    return linked(identifier, "inverseRelations", "issue")
+
+
+def audit_waits_for(audit_id: str, known: list[dict]) -> list[str]:
+    """The open issues the final audit waits for: all others, except those that wait for the audit itself (MH-2708).
+
+    Only a direct relation exempts an issue, and not one that blocks the audit too. Being exempt here admits nothing:
+    such an issue still needs its own authorization.
+    """
+    others = [i["identifier"] for i in known if is_open(i) and i["identifier"] != audit_id]
+    if not others:
+        return []
+    behind = set(blocks(audit_id))
+    if behind & set(others):
+        behind -= set(blocked_by(audit_id))
+    return [i for i in others if i not in behind]
+
+
+def some(identifiers: list[str]) -> str:
+    return ", ".join(identifiers[:10]) + (", …" if len(identifiers) > 10 else "")
+
+
+def admission(issue: dict, guard: tier1.Guard, known: list[dict]) -> list[str]:
+    """Why an existing issue may not run; empty when it may. `known` holds at least every open issue."""
     number = int(issue["identifier"].split("-")[1])
     if number == guard.registry["final_audit"]:
-        return [f"the final audit waits for the queue to drain ({others_open} other open issues)"] if others_open else []
+        waits = audit_waits_for(issue["identifier"], known)
+        return [f"the final audit waits for the queue to drain ({len(waits)} other open issues: {some(waits)})"] if waits else []
     if number in guard.registry["owner_issues"] or number in guard.registry["migration_issues"]:
         return []
     ref = tier1.parse(issue["description"])
@@ -180,8 +229,7 @@ def admission(issue: dict, guard: tier1.Guard, others_open: int) -> list[str]:
 def check_issue(identifier: str) -> int:
     issue = gql("query($id: String!) { issue(id: $id) { identifier title description state { name } } }",
                 {"id": identifier})["issue"]
-    others = [i for i in unfinished() if is_open(i) and i["identifier"] != issue["identifier"]]
-    problems = admission(issue, tier1.Guard(), len(others))
+    problems = admission(issue, tier1.Guard(), unfinished())
     if problems:
         print(f"{identifier} may not run:", *problems, sep="\n- ")
         return REFUSED
@@ -194,11 +242,55 @@ def audit() -> int:
     current = issues({"state": {"name": {"in": [READY, RUNNING]}}}, "description")
     bad = 0
     for issue in current:
-        if problems := admission(issue, guard, len(current) - 1):
+        if problems := admission(issue, guard, current):
             bad += 1
             print(f"{issue['identifier']}\t{issue['state']['name']}\t{issue['title']}\n  - " + "\n  - ".join(problems))
     print(f"{len(current)} open, {bad} may not run (max open {guard.registry['limits']['max_open']})")
     return REFUSED if bad else 0
+
+
+def handoff(finished: str | None, dry_run: bool) -> int:
+    """Move the parked final audit to Todo when nothing it waits for is left (MH-2708). Files nothing; safe to repeat.
+
+    `finished` is the issue of the calling session: its work is merged, but the runner closes it only after the session.
+    It is made a blocker of the audit, so that the runner starts the audit only then.
+    """
+    guard = tier1.Guard()
+    if problems := guard.registry_problems():
+        print("No handoff:", *problems, sep="\n- ")
+        return REFUSED
+    audit_id = final_audit(guard)
+    if finished == audit_id:
+        print(f"{audit_id} is the final audit: nothing follows it")
+        return 0
+    query = "query($id: String!) { issue(id: $id) { id identifier state { name } } }"
+    issue = gql(query, {"id": audit_id})["issue"]
+    if issue["state"]["name"] != PARKED:
+        print(f"{audit_id} is in {issue['state']['name']}: nothing to hand off")
+        return 0
+    own = gql(query, {"id": finished})["issue"] if finished else None
+    running = own is not None and own["state"]["name"] == RUNNING
+    blockers = blocked_by(audit_id)
+    # An unfinished blocker outside the open queue (handed back to the Backlog) holds the audit too, as in the runner.
+    waits = dict.fromkeys(audit_waits_for(audit_id, unfinished()) + [i for i, s in blockers.items() if s not in FINISHED])
+    if running:
+        waits.pop(own["identifier"], None)
+    if waits:
+        parked = [i for i in waits if blockers.get(i, READY) not in (READY, RUNNING)]
+        print(f"{audit_id} stays in {PARKED}: it waits for {len(waits)} issues ({some(list(waits))})")
+        if parked:
+            print(f"Of these, no longer in the queue and for the owner to settle: {some(parked)}")
+        return 0
+    if dry_run:
+        print(f"Would move {audit_id} to {READY}" + (f", blocked by {finished} until it is closed" if running else ""))
+        return 0
+    if running and own["identifier"] not in blockers:
+        gql("""mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }""",
+            {"input": {"issueId": own["id"], "relatedIssueId": issue["id"], "type": "blocks"}})
+    gql("""mutation($id: String!, $input: IssueUpdateInput!) { issueUpdate(id: $id, input: $input) { success } }""",
+        {"id": issue["id"], "input": {"stateId": ids()["state"]}})
+    print(f"Moved {audit_id} to {READY}")
+    return 0
 
 
 def park(args) -> int:
@@ -225,6 +317,9 @@ def main() -> int:
     sub.add_parser("list")
     sub.add_parser("audit")
     sub.add_parser("check").add_argument("issue")
+    hand = sub.add_parser("handoff")
+    hand.add_argument("--finished", metavar="MH-123")
+    hand.add_argument("--dry-run", action="store_true")
     add = sub.add_parser("add")
     add.add_argument("--title", required=True)
     add.add_argument("--body-file", required=True)
@@ -243,6 +338,8 @@ def main() -> int:
         return check_issue(args.issue)
     if args.command == "audit":
         return audit()
+    if args.command == "handoff":
+        return handoff(args.finished, args.dry_run)
     if args.command == "park":
         return park(args)
     current = issues({"state": {"name": {"in": [READY, RUNNING]}}})

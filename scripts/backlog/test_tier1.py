@@ -150,10 +150,14 @@ class FakeLinear:
 
     def __init__(self, queue):
         self.queue, self.issues, self.created, self.relations, self.pages = queue, [], [], [], 0
+        self.blocking, self.moved = [], []      # (blocker, blocked) pairs; issues moved to Todo
 
     def put(self, identifier, title, state="Todo", description="", kind="unstarted"):
         self.issues.append({"identifier": identifier, "title": title, "description": description,
                             "state": {"name": state}, "type": kind})
+
+    def get(self, identifier):
+        return next(i for i in self.issues if i["identifier"] == identifier)
 
     def __call__(self, query, variables):
         if "issueCreate" in query:
@@ -162,6 +166,11 @@ class FakeLinear:
         if "issueRelationCreate" in query:
             self.relations.append(variables["input"])
             return {"issueRelationCreate": {"success": True}}
+        if "issueUpdate" in query:
+            assert variables["input"] == {"stateId": "todo"}, variables
+            self.moved.append(variables["id"])
+            self.get(variables["id"]).update(state={"name": "Todo"}, type="unstarted")
+            return {"issueUpdate": {"success": True}}
         if "mutation" in query:
             raise AssertionError(query)
         if "issues(" in query:
@@ -176,6 +185,18 @@ class FakeLinear:
             start = int(variables["after"] or 0)
             return {"issues": {"nodes": found[start:start + 2],
                                "pageInfo": {"hasNextPage": start + 2 < len(found), "endCursor": str(start + 2)}}}
+        if "elations(" in query:
+            inverse = "inverseRelations(" in query
+            field, end = ("inverseRelations", "issue") if inverse else ("relations", "relatedIssue")
+            me = variables["id"]
+            ends = [a if inverse else b for a, b in self.blocking if me == (b if inverse else a)]
+            nodes = [{"type": "related", end: self.get(i["identifier"])} for i in self.issues if i["identifier"] != me]
+            nodes += [{"type": "blocks", end: self.get(i)} for i in ends]
+            start = int(variables["after"] or 0)
+            return {"issue": {field: {"nodes": nodes[start:start + 2], "pageInfo": {
+                "hasNextPage": start + 2 < len(nodes), "endCursor": str(start + 2)}}}}
+        if "id identifier state" in query:
+            return {"issue": {**self.get(variables["id"]), "id": variables["id"]}}
         if "issue(id" in query:
             known = [i for i in self.issues if i["identifier"] == variables["id"]]
             return {"issue": {**known[0], "id": "blocker"} if known else None}
@@ -305,6 +326,75 @@ class QueueTest(unittest.TestCase):
         for command in (("list",), ("audit",), ("check", "MH-239")):
             self.assertEqual(self.run_cli(*command)[0], 0)
         self.assertEqual((self.linear.created, self.linear.relations), ([], []))
+
+    def gate(self) -> tuple[int, bool]:
+        """`check MH-239`, and whether `audit` lists MH-239 as one that may not run."""
+        return self.run_cli("check", "MH-239")[0], "MH-239\t" in self.run_cli("audit")[1]
+
+    def test_the_final_audit_does_not_wait_for_what_waits_for_it(self):
+        self.linear.put("MH-239", "Final audit")
+        self.linear.put("MH-2644", "Website: bilingual")
+        self.assertEqual(self.gate(), (2, True))                  # without a relation it counts like any open issue
+        self.linear.blocking = [("MH-239", "MH-2644")]
+        self.assertEqual(self.gate(), (0, False))
+        self.assertEqual(self.run_cli("check", "MH-2644")[0], 2)  # exempt from the wait, still not authorized
+        self.assertIn("2 open, 1 may not run", self.run_cli("audit")[1])
+
+    def test_the_final_audit_waits_for_pending_work(self):
+        self.linear.put("MH-239", "Final audit")
+        self.linear.put("MH-2644", "Website: bilingual")
+        self.linear.blocking = [("MH-239", "MH-2644")]
+        for state in ("Todo", "In Progress"):
+            self.linear.put("MH-77", "Find candidates: tax", state)
+            self.assertEqual(self.gate(), (2, True))
+            self.assertIn("(1 other open issues: MH-77)", self.run_cli("check", "MH-239")[1])
+            self.linear.issues.pop()
+
+    def test_only_a_direct_one_way_relation_exempts_from_the_wait(self):
+        for title, blocking in (("blocked by another issue", [("MH-500", "MH-77")]),
+                                ("behind an issue the audit blocks", [("MH-239", "MH-500"), ("MH-500", "MH-77")]),
+                                ("blocks the audit too", [("MH-239", "MH-77"), ("MH-77", "MH-239")])):
+            with self.subTest(title):
+                self.linear.issues.clear()
+                self.linear.put("MH-239", "Final audit")
+                self.linear.put("MH-500", "x", "Backlog", kind="backlog")
+                self.linear.put("MH-77", "Find candidates: tax")
+                self.linear.blocking = blocking
+                self.assertEqual(self.gate(), (2, True))
+
+    def test_handoff_waits_then_moves_the_audit_once(self):
+        self.linear.put("MH-239", "Final audit", "Backlog", kind="backlog")
+        self.linear.put("MH-2644", "Website: bilingual", "Backlog", kind="backlog")
+        self.linear.put("MH-77", "Find candidates: tax", "In Progress", kind="started")
+        self.linear.put("MH-78", "Cross-check: BIH-0001")
+        self.linear.blocking = [("MH-239", "MH-2644")]
+        self.assertIn("MH-78", self.run_cli("handoff", "--finished", "MH-77")[1])
+        self.linear.get("MH-78").update(state={"name": "Done"}, type="completed")
+        self.assertIn("MH-77", self.run_cli("handoff")[1])        # a caller that does not name itself still waits for it
+        self.assertIn("Would move", self.run_cli("handoff", "--finished", "MH-77", "--dry-run")[1])
+        self.assertEqual((self.linear.moved, self.linear.relations), ([], []))
+        self.assertEqual(self.run_cli("handoff", "--finished", "MH-77")[0], 0)
+        self.assertEqual(self.linear.relations, [{"issueId": "MH-77", "relatedIssueId": "MH-239", "type": "blocks"}])
+        for state, kind in (("Todo", "unstarted"), ("In Progress", "started"), ("Done", "completed")):
+            self.linear.get("MH-239").update(state={"name": state}, type=kind)
+            self.assertIn("nothing to hand off", self.run_cli("handoff", "--finished", "MH-77")[1])
+        self.assertEqual((self.linear.moved, len(self.linear.relations), self.linear.created), (["MH-239"], 1, []))
+        self.assertEqual(self.linear.get("MH-2644")["state"]["name"], "Backlog")
+
+    def test_handoff_on_an_empty_queue_and_after_the_audit_itself(self):
+        self.linear.put("MH-239", "Final audit", "Backlog", kind="backlog")
+        self.assertEqual(self.run_cli("handoff", "--finished", "MH-239")[0], 0)
+        self.assertEqual(self.linear.moved, [])                   # a handed-back audit does not restart itself
+        self.assertEqual(self.run_cli("handoff")[0], 0)
+        self.assertEqual((self.linear.moved, self.linear.relations), (["MH-239"], []))
+
+    def test_handoff_waits_for_a_blocker_handed_back_to_the_backlog(self):
+        self.linear.put("MH-239", "Final audit", "Backlog", kind="backlog")
+        self.linear.put("MH-77", "Find candidates: tax", "Backlog", kind="backlog")
+        self.linear.blocking = [("MH-77", "MH-239")]
+        for options in ((), ("--finished", "MH-77")):
+            self.assertIn("for the owner to settle: MH-77", self.run_cli("handoff", *options)[1])
+        self.assertEqual(self.linear.moved, [])
 
     def test_park_writes_a_file_and_no_ticket(self):
         lead = ("park", "--issue", "MH-12", "--title", "Forest law fines", "--reason", "sector law")

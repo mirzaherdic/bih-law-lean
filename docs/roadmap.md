@@ -90,14 +90,16 @@ Rules:
 - Nothing to file is the normal case. A refusal by `queue.py add` is final: never reword a title, stretch a reference or
   write to Linear another way to get past it.
 - A lead outside the scope is kept with `python3 scripts/queue.py park`, which files no issue.
-- `add` finds duplicates among open and deferred (Backlog) issues. Never move a Backlog issue to Todo: the owner parked it.
+- `add` finds duplicates among open and deferred (Backlog) issues. Never move a Backlog issue to Todo: the owner parked it
+  (`queue.py handoff` moves MH-239, and only that).
 - Order follow-ups with `--blocked-by` when one needs another's output.
 - Each issue is small enough for one session (about 2 hours). Write its body for a session with no other context: what to
   do, which files change, when it is done.
 - Record each finished issue in `docs/progress.md` (`python3 scripts/progress.py add`).
 - Priorities come from the title (`scripts/backlog/queue_policy.py`, MH-727): ingestion, source acquisition, norm
   extraction and a canton's candidate search P2 (High), every other follow-up P3 (Medium).
-- MH-239 is the only final audit. It runs when nothing else is open, and files nothing after it. It starts with
+- MH-239 is the only final audit. It runs when nothing else is open except what it blocks itself, and files nothing after it.
+  `queue.py handoff` starts it (`documentation/tier1-queue.md`). It starts with
   `python3 scripts/backlog/coverage.py --linear`.
 
 The old plan is closed. `python3 scripts/plan_backlog.py --dry-run` prints
