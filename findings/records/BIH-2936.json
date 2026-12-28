@@ -38,6 +38,15 @@
       "rank": "law",
       "act": "Krivični zakon Federacije Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 122 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Amnestiju za krivična djela propisana ovim i drugim zakonom Federacije može dati Parlament Federacije, a za krivična djela propisana zakonom kantona skupština kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
       "article": "čl. 371 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
       "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
@@ -52,7 +61,19 @@
       "quote": "Ko dobrovoljno preda sredstva iz stava 1. ovog člana nadležnom organu, može se blaže kazniti."
     }
   ],
-  "explanation": "Who: a person who bought an automatic rifle and kept it for some months, and the prosecutor. Witness: he announces it and hands it in before any investigation. Acquiring and holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; the federal law has the prosecutor prosecute an offence for which there is evidence (ZKP čl. 18) and lets the court punish more mildly who hands the weapon in (KZ čl. 371 st. 3), which presupposes proceedings. Take a person who acquired and held the weapon, not one who found it and brought it in at once: the finder may have committed no offence. The law is new (in force 19. 5. 2026) and the rule has no time limit. Compare BIH-2776, BIH-2777 and BIH-2880. Priority: different legal orders, so neither the later nor the special rule decides. Doubts: (1) ZKP čl. 18 ends with 'osim ako zakonom nije drugačije propisano'; if 'zakon' includes a cantonal law, the prosecutor's duty yields, but čl. 371 st. 3 still gives handing in another effect: prove this reading as a control; (2) KZ čl. 2 st. 1 counts criminal provisions of cantonal laws as part of the criminal legislation in the Federation.",
+  "explanation": "Formalized and proved in MH-2048 (BihLaw.Findings.Bih2936.conflict). Who: a person who acquired and kept a category A weapon, and the prosecutor. Witness: a woman bought an automatic rifle and kept it for some months; in the autumn of 2026 she announces it and hands it in before any investigation. Buying and holding it is the offence of KZ čl. 371 st. 1. The cantonal law says no criminal proceedings are started; ZKP čl. 18 orders the prosecutor to prosecute an offence for which there is evidence. WHAT THE RESULT RESTS ON. ZKP čl. 18 yields where 'zakonom' something else is laid down. The word alone does not say whether a cantonal law is meant. KZ čl. 122 does, for an offence of the KZ: freeing persons from prosecution is an amnesty (st. 1), given by law (st. 3), for offences of the KZ by the Parliament of the Federation and only for offences of cantonal laws by the assembly of a canton (st. 2). KZ čl. 371 st. 3 agrees: for the same act it lets the court punish more mildly, which presupposes proceedings. This is an inference, the same as in BIH-2776, BIH-2777 and BIH-2880: a standing rule for whoever hands in or reports a weapon may be thought no 'amnestija', and then čl. 122 does not speak of it. If čl. 18 yielded to cantonal laws too, the pair would be settled for the canton (settled_if_any_law); if the cantonal rule were one of the 'druge okolnosti koje isključuju krivično gonjenje' of ZKP čl. 231 st. 3, nothing would collide (no_conflict_if_excluding_circumstance). Open term: whether there is evidence of an offence is for the prosecutor and the court. KZ čl. 2 st. 1 counts criminal provisions of cantonal laws as part of the criminal legislation, but čl. 122 st. 2 keeps the two kinds of offences apart. Whether a canton may regulate criminal procedure at all is a question of competence, not claimed. Priority: two legal orders, so neither the later nor the special rule decides. The person: 'osoba koja dođe u posjed' is read as everyone who came to have the weapon, also by buying it; the article sets no way of acquiring and no time between getting and handing in, and a bar on prosecution would have no use for someone who committed no offence. If it meant only a finder who brings the weapon in at once, nothing would collide (no_conflict_if_finders_only). Limits: where the police acted first, the cantonal law bars nothing (no_collision_after_police). The canton's own penal provisions are misdemeanours, so its 'kazneni postupak' is the one for the KZ. A museum may be allowed category A (čl. 18 st. 3); the witness bought without authority, so nothing turns on it. The law is in force since 19. 5. 2026 and the rule has no time limit.",
   "found_in": "MH-1680",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2936",
+    "theorem": "BihLaw.Findings.Bih2936.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "postoje dokazi da je učinjeno krivično djelo",
+      "article": "čl. 18",
+      "decided_by": "the prosecutor, then the court that confirms or rejects the indictment",
+      "why": "whether the facts and evidence gathered show an offence is weighed in each case"
+    }
+  ]
 }
