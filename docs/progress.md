@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2782 · Cross-check: BIH-3959 certified (Brčko land register law čl. 73 st. 3 against the bankruptcy law čl. 119 st. 1): two formalizations prove the conflict; it rests on reading the second sentence of čl. 73 st. 3 as a clause against the bankruptcy rules.
 - 2026-12-28 · MH-2781 · Cross-check: BIH-3956 proved a second time (Brčko property law, čl. 100 st. 1 vs čl. 107 st. 2); it stays a candidate, because no words decide whether čl. 107 st. 2 is the special rule for improvements
 - 2026-12-28 · MH-2778 · BIH-3963 weighed and left a candidate without a proof: it turns on the RS Zakon o zaštiti mentalnog zdravlja (67/20), found on the National Assembly's site but not in corpus/; MH-2783 ingests it and decides the finding
 - 2026-12-28 · MH-2773 · Cross-check: BIH-3175 (nationality in the records of discrimination cases, state rulebook 51/23 čl. 7, against data protection law čl. 11) proved a second time and certified, on two open terms; the first module's transition date corrected by a day
