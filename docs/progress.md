@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2756 · Cross-check of BIH-2735 (ban on the activity for an air protection misdemeanour): proved a second time, stays a candidate, because whether čl. 1 st. 2 of the air law is a priority clause that reaches its penal provisions is open and settles the pair if it does
 - 2026-12-28 · MH-2748 · Cross-check: BIH-2611 certified (false or outdated data for the travel allowance as a serious breach, by a decision of the Council of Ministers against the state labour law), on one open term
 - 2026-12-28 · MH-2747 · Cross-check: BIH-3109 and BIH-3110 certified (two amending rulebooks of the Srednjobosanski kanton in force from adoption, before publication, against čl. 34 st. 1 of the canton's Constitution); both readings of 'kantonalni propisi' proved
 - 2026-12-28 · MH-2753 · Cross-check: BIH-2595 certified (municipal service fined under the FBiH law on civilian victims of war čl. 53 st. 1 vs no liability of a municipality, Zakon o prekršajima čl. 10)

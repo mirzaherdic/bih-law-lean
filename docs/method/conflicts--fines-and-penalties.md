@@ -12,7 +12,7 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A federal decree or rulebook outside the limits**: a candidate (`law_vs_bylaw`); a higher rank never settles.
 - **A federal law earlier than 63/14**: settled. The clause is later, of the same order and rank, and aimed at exactly this case.
 - **A federal law later than 63/14**: a candidate (`law_vs_law`). The later and special law and the clause point opposite ways (BIH-1600).
-- **A later federal law whose čl. 1 has other regulations apply 'osim ako ovim Zakonom nije drugačije propisano'** (air law 72/24 čl. 1 st. 2; MH-2674, BIH-2735, proved once): if that clause reaches the penal provisions, it is the later of two clauses and
+- **A later federal law whose čl. 1 has other regulations apply 'osim ako ovim Zakonom nije drugačije propisano'** (air law 72/24 čl. 1 st. 2; MH-2674, MH-2756, BIH-2735, proved twice): if that clause reaches the penal provisions, it is the later of two clauses and
   settles the pair; if it speaks only of the law's subject, the conflict is genuine. Where the words do not decide, prove both; the finding stays a `candidate`, also after a cross-check. Read čl. 1 of every later law before certifying against čl. 113.
 - **The length of a ban on a responsible person** (same finding): čl. 32 st. 1 and 2 give none, and whether st. 3, second sentence, covers them is open. Rest the proof on a craftsman or another natural person where the special law names one.
 - **A federal law earlier than 63/14 whose fine a later amendment set** (MH-1894): date the fine by the amendment that replaced the amount, so it counts as later (BIH-2545, 2546). An amendment that
