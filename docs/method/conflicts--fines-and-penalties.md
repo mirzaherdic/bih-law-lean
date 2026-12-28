@@ -197,6 +197,9 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **Čl. 29 of the state Zakon o ravnopravnosti spolova against the offences of the entity and Brčko codes** (MH-2487, BIH-3814 to 3820; 3814 to 3818 certified in MH-2567): one offence described twice. The ground of sex, the family tie or the place of work is
   only something one description adds; the harms (peace, health, bodily integrity, dignity) are the same. An inference: prove two offences and the choice of court as controls. Its čl. 32 st. 2 orders lawmakers to align
   other laws and is no clause of priority.
+- **A cantonal offence beside the same offence of the FBiH Krivični zakon** (MH-1986, weapons laws: BIH-2779 to 2781, proved): apply the test above, not the rule for misdemeanours of two bodies: KZ čl. 2 st. 1 makes both one 'krivično zakonodavstvo u Federaciji',
+  and the KZ has no rule like čl. 12 st. 3 of the Zakon o prekršajima. An inference: prove two offences as a control. *Specialis* does not reach across the two orders. KZ čl. 50 and 51 also lower the cantonal floor: write mitigation as an `Exception`.
+  A graver KZ paragraph for a 'veća količina' is an `OpenTerm` against a cantonal rule without a limit of quantity.
 - **An act 'na osnovu spola' and hatred**: look for a graver paragraph 'iz mržnje' first. FBiH čl. 2 st. 11 counts every offence because of the victim's sex as one, so FBiH čl. 203a st. 3 applies and not st. 2. In RS (čl. 52 st. 3) and Brčko (čl. 49 st. 2)
   hatred only aggravates within the band where the article names no such form.
 - **Conditions that cross only through cases a third article takes** (MH-2529, BIH-3640, proved twice): Brčko čl. 202 st. 2 (the carer who uses the position, any 'maloljetnik') is narrower than čl. 207e st. 1 but for the pupils under 15, whom čl. 207d st. 2

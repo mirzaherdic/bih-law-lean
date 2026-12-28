@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-1986 · BIH-2779, 2780, 2781 (weapons offences of Tuzlanski, Zeničko-dobojski and Unsko-sanski kanton against KZ čl. 371) proved once, none rejected; BIH-2781 rests on the open term 'veća količina'. Cross-check: MH-2734. Rule on a cantonal offence beside the KZ added to the method.
 - 2026-12-28 · MH-1985 · Certify, Tier 1 closure: BIH-2776, 2777, 2778 (weapons handed in voluntarily in TK, ZDK and USK against the FBiH criminal procedure law), 2782 (mandatory ban on the activity, ZDK) and 2790 (service of a refused document, USK) proved once, none rejected. The shared question is answered from KZ čl. 122 st. 2: a canton may free from prosecution only for its own offences (rule in docs/method/conflicts.md). Cross-check MH-2735
 - 2026-12-28 · MH-1942 · Cross-check: BIH-2184, BIH-2196, BIH-2210, BIH-2218 certified (bars after a conviction against the FBiH criminal code); BIH-2217 proved twice, stays a candidate (older federal law, as BIH-3584)
 - 2026-12-28 · MH-1938 · Cross-check: BIH-2190, BIH-2202, BIH-2204, BIH-2211, BIH-2212 certified (bars without a limit of time on convicted heads of schools in three cantons against the FBiH criminal code)
