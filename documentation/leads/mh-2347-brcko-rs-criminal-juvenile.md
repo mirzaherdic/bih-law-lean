@@ -156,6 +156,8 @@ MH-2445: BIH-3635, 3636, 3637, 3638 and 3640 (offences against children and the 
 displacing K čl. 207a where the person is a stranger there (BIH-3638). The rest stay candidates. For most of them the module of the certified FBiH twin shows the
 shape of a proof. Not for certification: BIH-3624 (gap), 3678 and 3679 (inverted rule). BIH-3633, 3658, 3676, 3677 and 3681 have twins that were proved and kept open on their readings.
 
+MH-2649: BIH-3625, 3626, 3628, 3629 and 3632 proved once; the doubts are in each finding's `explanation`.
+
 MH-2653: BIH-3653, 3654, 3655 and 3657 proved once, on the shape of BIH-2246, 2247, 2248 and 2241 (the last for čl. 269). BIH-3657 rests on čl. 267a st. 3; st. 2 collides with any threshold below 200.000 KM.
 BIH-3658 read and left open without a proof: 'kaznit će se i' in čl. 339 st. 4 can add persons or take them out of the exemption, and nothing in the law decides (as BIH-2252).
 
