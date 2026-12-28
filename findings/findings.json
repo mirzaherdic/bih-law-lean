@@ -150374,9 +150374,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2793.conflict for čl. 8 st. 2, conflict_9 for čl. 9, both GenuineConflict). Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide (no_conflict_if_no_floor_for_court in BihLaw.Findings.Bih2793). A misdemeanour order may impose only the minimum of a range (čl. 54 st. 2), so for these offences it is 100 KM.",
     "found_in": "MH-1651",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2793",
+      "theorem": "BihLaw.Findings.Bih2793.conflict"
+    }
   },
   {
     "id": "BIH-2794",
@@ -150441,9 +150445,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the police or the court fining a legal person. Witness: a company makes needless noise with unloading in a public place (čl. 3 st. 1 tač. 20, with čl. 10) and is fined 200 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 8, 8a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2794.conflict for čl. 10, conflict_9 for čl. 9 st. 2, both GenuineConflict). Who: the police or the court fining a legal person. Witness: a company makes needless noise with unloading in a public place (čl. 3 st. 1 tač. 20, with čl. 10) and is fined 200 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 8, 8a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide (no_conflict_if_no_floor_for_court in BihLaw.Findings.Bih2793). A misdemeanour order may impose only the minimum of a range (čl. 54 st. 2), so for these offences it is 200 KM.",
     "found_in": "MH-1651",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2794",
+      "theorem": "BihLaw.Findings.Bih2794.conflict"
+    }
   },
   {
     "id": "BIH-2795",
@@ -150499,9 +150507,27 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a shop owner ('lice koje samostalno obavlja djelatnost') or a company. Witness: a café owner is fined for serving alcohol to a minor (čl. 7 st. 1 tač. 12), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600 and BIH-1779. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 15/10, no amendment found. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2795.conflict for natural persons, conflict_legal for companies, both GenuineConflict). Neither rests on an open term: the court may always leave the ban out, and the cantonal law orders it. Where the court finds no danger of new offences, the ban on a natural person is even forbidden (conflict_without_forecast). Who: the misdemeanour court and a shop owner ('lice koje samostalno obavlja djelatnost') or a company. Witness: a café owner is fined for serving alcohol to a minor (čl. 7 st. 1 tač. 12), was finally punished for the same a year before, and has since changed the staff and the rules, so that the court finds no danger of new offences. The cantonal law orders the ban; the federal law does not allow it without that finding, and always leaves it to the court. Shape of BIH-1600 and BIH-1779. Left out: the responsible person, for whom čl. 32 st. 2 yields to the special law. The length 'do šest mjeseci' is no part of the conflict: the shortest ban of three months (čl. 32 st. 3) fills it in for natural persons. Doubt: čl. 28 st. 1 lets laws prescribe protective measures and čl. 30 speaks of measures 'za koje je propisano da će se izreći', which may show that the federal law reckons with mandatory ones. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 15/10, no amendment found. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). On that doubt: if the court's power gave way wherever a law orders the measure, nothing would collide (no_conflict_if_law_may_order). Not taken, as in BIH-1600 and BIH-1779, because čl. 32 st. 2 reserves other rules of the special law and st. 3 and 4 do not. Adults only: čl. 40 st. 1 does not list čl. 32 among the articles applied to minors.",
     "found_in": "MH-1651",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2795",
+      "theorem": "BihLaw.Findings.Bih2795.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+        "article": "čl. 32 st. 3",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the forecast to the court in each case"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case"
+      }
+    ]
   },
   {
     "id": "BIH-2796",
@@ -150548,9 +150574,33 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: police officers in Tuzlanski kanton and a person who disturbed the peace. Witness: a resident with an identity card took part in a shouting match; the police find them at home two days later, there is no sign of flight or of a new offence. The cantonal law lets the police bring them before the duty judge; the federal law allows taking a suspect to court only where the person refuses or cannot show their identity, does not live in BiH (or lives abroad for now) and may flee, or may go on or repeat the offence, and only if nothing milder serves. Being brought ('privesti') is read as deprivation of liberty, since the person cannot leave. Doubt: the cantonal article names no such condition; it can be read as a bare power that čl. 17 limits, and then nothing collides. Against that, it gives its own conditions (three offences, caught or later found) and reaches exactly the person who is no longer at the scene. The cantonal police law (čl. 16) lets the police bring a person to police premises without an order in other cases and does not settle the point. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Čl. 3 st. 2 stood in the law of 2001; 5/21 only took out 'za prekršaje'. Found in MH-1651 (documentation/leads/mh-1651-public-order.md).",
+    "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2796.conflict : GenuineConflict), on the reading of the cantonal article as written and if, for the person of the witness, there is no danger of a new offence or a milder measure (a summons) would do: one of the two is enough. Who: police officers in Tuzlanski kanton and a person who disturbed the peace. Witness: a resident with an identity card took part in a shouting match; the police find them at home two days later, there is no sign of flight or of a new offence. The cantonal law lets the police bring them before the duty judge; the federal law allows taking a suspect to court only where the person refuses or cannot show their identity, does not live in BiH (or lives abroad for now) and may flee, or may go on or repeat the offence, and only if nothing milder serves. Being brought ('privesti') is read as deprivation of liberty, since the person cannot leave. Doubt: the cantonal article names no such condition; it can be read as a bare power that čl. 17 limits, and then nothing collides. Against that, it gives its own conditions (three offences, caught or later found) and reaches exactly the person who is no longer at the scene. The cantonal police law (čl. 16) lets the police bring a person to police premises without an order in other cases and does not settle the point. Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 9/01 with the correction 11/01 and 11/07, 14/11 and 5/21 applied in corpus/; no official consolidated text. Čl. 3 st. 2 stood in the law of 2001; 5/21 only took out 'za prekršaje'. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). Decided in MH-2003: the doubt stays open. For the limited reading (no_conflict_if_limited: the power may be used only within čl. 17, and nothing collides): 'mogu' only gives a power, a power silent on further conditions can be used within them, and čl. 17 st. 3 speaks of every deprivation of liberty. For the reading as written: the article gives its own conditions, was written in 2001 and so not with čl. 17 of the law of 2014 in view, was left standing in 5/21 when that very sentence was amended, and names neither the federal law nor a further condition; an officer who follows it alone acts unlawfully. No words of either law decide, so the finding should stay a candidate also after a cross-check that proves the conflict, unless that session finds words that do. The cantonal police law does not displace the article: its powers stand beside those other laws give (čl. 10 st. 1).",
     "found_in": "MH-1651",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2796",
+      "theorem": "BihLaw.Findings.Bih2796.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "postoji opasnost da će osoba nastaviti sa vršenjem prekršaja, ili ponovo počiniti istovrsni prekršaj",
+        "article": "čl. 17 st. 1",
+        "decided_by": "the police officer, then the court",
+        "why": "a forecast about the person, for which the law gives no criteria"
+      },
+      {
+        "term": "ako se ista svrha ne može ostvariti drugom mjerom",
+        "article": "čl. 17 st. 3",
+        "decided_by": "the police officer, then the court",
+        "why": "whether another measure is enough depends on the case; the law lists none"
+      },
+      {
+        "term": "postoji sumnja da može pobjeći kako bi izbjegla odgovornost za prekršaj",
+        "article": "čl. 17 st. 1",
+        "decided_by": "the police officer, then the court",
+        "why": "the law gives no criteria for the suspicion; plays no part for the witness, who lives in BiH"
+      }
+    ]
   },
   {
     "id": "BIH-2797",
