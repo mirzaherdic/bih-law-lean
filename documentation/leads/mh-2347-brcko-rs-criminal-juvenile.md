@@ -149,6 +149,9 @@ BIH-3625, 3626, 3628, 3644, 3647, 3650, 3668 and 3669, and pairs dropped above. 
 
 ## 6. Certification
 
+MH-2650: BIH-3621, 3622, 3623 and 3627 proved once. BIH-3631 rejected: čl. 218 st. 3 grades the offence of its st. 1 and 2, of which the light injury of a spouse (čl. 170 st. 2) is
+the narrower case. BIH-3627 rests on the child of 16; under 15 it needs a child that can agree in fact.
+
 MH-2445: BIH-3635, 3636, 3637, 3638 and 3640 (offences against children and the forced marriage). All five proved once; for a journey abroad, state KZ čl. 186 is read as
 displacing K čl. 207a where the person is a stranger there (BIH-3638). The rest stay candidates. For most of them the module of the certified FBiH twin shows the
 shape of a proof. Not for certification: BIH-3624 (gap), 3678 and 3679 (inverted rule). BIH-3633, 3658, 3676, 3677 and 3681 have twins that were proved and kept open on their readings.

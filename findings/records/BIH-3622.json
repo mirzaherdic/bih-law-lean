@@ -25,12 +25,16 @@
       "quote": "1) Za najteže oblike teških krivičnih djela izvršenih s umišljajem može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
     }
   ],
-  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650, `defect`). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so 45 years is the only such sentence. Left out as exceptions: a continued offence (čl. 55 st. 1) and an independent sentence (čl. 56 st. 2). Čl. 43b tač. 2 (never the only penalty laid down) does not stop a court from choosing the longest sentence where the law offers it. Absorption would allow 45 years (`absorption_possible`); the text does not.",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "defect": {
     "duty_norm": 1,
     "situation": "One person is tried for two offences; the court determines 45 years of long-term imprisonment for the first and five years of prison for the second.",
     "why_impossible": "the single sentence must be more than 45 years to exceed the first and may not be more than 45 years"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3622",
+    "theorem": "BihLaw.Findings.Bih3622.defect"
   }
 }
