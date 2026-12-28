@@ -158,3 +158,6 @@ shape of a proof. Not for certification: BIH-3624 (gap), 3678 and 3679 (inverted
 
 MH-2653: BIH-3653, 3654, 3655 and 3657 proved once, on the shape of BIH-2246, 2247, 2248 and 2241 (the last for čl. 269). BIH-3657 rests on čl. 267a st. 3; st. 2 collides with any threshold below 200.000 KM.
 BIH-3658 read and left open without a proof: 'kaznit će se i' in čl. 339 st. 4 can add persons or take them out of the exemption, and nothing in the law decides (as BIH-2252).
+
+MH-2656: BIH-3672, 3674 and 3675 proved once, on the shape of BIH-3673 and BIH-2159; 3674 and 3675 hold if the 23rd birthday is no ground of čl. 45 st. 1 (open term).
+BIH-3676 and 3677 read and left open without a proof: whether čl. 154 limits every disciplinary decision, and whether visits given as a benefit are 'komunikacija', no words decide (as BIH-2161).

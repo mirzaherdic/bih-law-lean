@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2656 · RS and Brčko juvenile laws: BIH-3672, 3674, 3675 proved once; BIH-3676, 3677 left open on the readings of čl. 154
 - 2026-12-28 · MH-2654 · BIH-3659, 3680 and 3681 proved once (Brčko computer access penalties; Brčko special guardian; RS court for a juvenile tried with an adult), with the readings not taken as controls; all stay candidates
 - 2026-12-28 · MH-2650 · Brčko criminal code: BIH-3621, 3622 (impossible duties), 3623 and 3627 (conflicts) proved once; BIH-3631 rejected (čl. 170 st. 2 is special to čl. 218)
 - 2026-12-28 · MH-2651 · Brčko criminal code: BIH-3646, 3647, 3649, 3651, 3652 proved once; BIH-3646 turns on whether every act of money laundering must hide the property (the other reading settles it); cross-check filed

@@ -4070,7 +4070,10 @@ import BihLaw.Findings.Bih3668
 import BihLaw.Findings.Bih3669
 import BihLaw.Findings.Bih3670
 import BihLaw.Findings.Bih3671
+import BihLaw.Findings.Bih3672
 import BihLaw.Findings.Bih3673
+import BihLaw.Findings.Bih3674
+import BihLaw.Findings.Bih3675
 import BihLaw.Findings.Bih3680
 import BihLaw.Findings.Bih3681
 import BihLaw.Findings.Bih3682
