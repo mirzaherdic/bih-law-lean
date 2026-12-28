@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2763 · Cross-check: BIH-2943 (HNK weapons law orders a six-month ban on the activity vs the court may impose it) proved twice and certified.
 - 2026-12-28 · MH-2754 · Cross-check: BIH-2615 proved a second time and left a candidate: the agreement's čl. 5 st. 1 may give way to the pay law, a special one, and no words decide.
 - 2026-12-28 · MH-2758 · Cross-check: BIH-2643 certified (second-instance medical finding within 60 days against a decision on the appeal within 30, FBiH ZUP čl. 244 st. 1 with law 13/25 čl. 30 st. 1); differences recorded in its explanation
 - 2026-12-28 · MH-2759 · BIH-2761 cross-checked (FBiH: defence counsel's file during the investigation): the second module proves the conflict too, for counsel who are lawyers; compared for every counsel the later law on lawyers prevails and no words decide, so it stays a candidate
