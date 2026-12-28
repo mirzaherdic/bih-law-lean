@@ -157322,9 +157322,13 @@
         "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
       }
     ],
-    "explanation": "Who: the criminal court and a person who buys a pistol without an approval. The purchase is also 'neovlašćeno … nabavi' under the KZ. Witness: a sentence of two years, allowed by the KZ and above the cantonal ceiling of one year; or a fine, allowed by the canton and not by the KZ. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Take the witness above the ceiling: mitigation (KZ čl. 50 and 51) lets a court replace prison by a fine but never exceed the cantonal maximum. Carrying ('nosi') is not in KZ čl. 371 st. 1 and is no part of the claim. For a larger quantity the KZ prescribes one to ten years (čl. 371 st. 2), and čl. 69 makes no difference by quantity: the same question as BIH-2781.",
+    "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2938.conflict, GenuineConflict). Who: the criminal court and a person who buys one pistol without an approval. That is 'bez odobrenja nabavi' a category B weapon under the cantonal law and 'neovlašćeno … nabavi vatreno oružje' under the KZ. Witness: two years of prison, allowed by the KZ and above the cantonal ceiling of one year. Second end (conflict_fine): the canton allows a fine, the KZ lays down prison only; this one needs a case without particularly mitigating circumstances, since KZ čl. 51 st. 1 tač. f lets a court replace prison by a fine. Mitigation never lifts a ceiling, so it does not touch the first witness. Is it one offence? The same person, act, weapon and harm (weapons outside control) are described twice, so it is read as one offence and both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). Doubts: (1) KZ čl. 54 st. 1 does not say when one act is several offences; if these were two, each band would bound its own sentence and nothing would collide (no_collision_if_two). For misdemeanours the FBiH law separates the fines of canton and Federation (Zakon o prekršajima čl. 12 st. 3); the KZ has no such rule, and its čl. 2 st. 1 counts cantonal provisions as part of one criminal legislation. (2) KZ čl. 1 speaks of offences 'iz nadležnosti Federacije': whether a canton may punish what the KZ already punishes is a question of competence, not claimed here. Priority: two legal orders and no clause in either law, so neither the later nor the special rule decides; if both provisions stood in one order, the later cantonal one would prevail (settled_if_one_order). Scope: the cantonal article punishes acquiring and carrying of category B weapons (it cites čl. 8 st. 1 tač. b); carrying is not in KZ čl. 371 st. 1 and is no part of the claim. A larger quantity (KZ čl. 371 st. 2) is left out. Text: 12/14 with 9/15 and 10/22, which leave čl. 69 alone; the exact day of 12/14 is not known and does not matter between two legal orders. The same shape as BIH-2939.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2938",
+      "theorem": "BihLaw.Findings.Bih2938.conflict"
+    }
   },
   {
     "id": "BIH-2939",
@@ -157362,9 +157366,13 @@
         "quote": "Ko neovlašćeno izradi, prepravi, proda, nabavi ili razmijeni vatreno oružje, municiju ili eksplozivne materije, ili ko neovlašćeno drži vatreno oružje, municiju ili eksplozivne materije čija nabavka građanima uopće nije dozvoljena, kaznit će se kaznom zatvora do tri godine"
       }
     ],
-    "explanation": "Who: the criminal court and a person who buys a pistol without a document. The purchase is also 'neovlašćeno … nabavi' under the KZ. Witness: a sentence of two years, allowed by the KZ and above the cantonal ceiling of one year; or a fine, allowed by the canton and not by the KZ. Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Take the witness above the ceiling: mitigation (KZ čl. 50 and 51) lets a court replace prison by a fine but never exceed the cantonal maximum. Holding and carrying a category B weapon are not in KZ čl. 371 st. 1 (citizens may acquire it with an approval) and are no part of the claim.",
+    "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2939.conflict for buying, conflict_sale for selling, both GenuineConflict). Who: the criminal court and a natural person who buys, or sells, a pistol without a valid document. That is 'bez važeće isprave o oružju nabavlja … ili proda' under the cantonal law and 'neovlašćeno … proda, nabavi' under the KZ. Witness: two years of prison, allowed by the KZ and above the cantonal ceiling of one year. Second end (conflict_fine): the canton allows a fine, the KZ lays down prison only, in a case without particularly mitigating circumstances (KZ čl. 50, 51 st. 1 tač. f). Is it one offence? The same person, act, weapon and harm (weapons outside control) are described twice, so it is read as one offence and both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). Doubts: (1) KZ čl. 54 st. 1 does not say when one act is several offences; if these were two, each band would bound its own sentence and nothing would collide (no_collision_if_two). For misdemeanours the FBiH law separates the fines of canton and Federation (Zakon o prekršajima čl. 12 st. 3); the KZ has no such rule, and its čl. 2 st. 1 counts cantonal provisions as part of one criminal legislation. (2) KZ čl. 1 speaks of offences 'iz nadležnosti Federacije': whether a canton may punish what the KZ already punishes is a question of competence, not claimed here. Priority: two legal orders and no clause in either law, so neither the later nor the special rule decides; if both provisions stood in one order, the later cantonal one would prevail (settled_if_one_order). Scope: holding and carrying a category B weapon and dealing in essential parts are under the cantonal article only and are no part of the claim. A larger quantity is BIH-2940. Text: 5/17 with 5/20, which leaves čl. 65 alone; later issues of the gazette are not free online and were not checked.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2939",
+      "theorem": "BihLaw.Findings.Bih2939.conflict"
+    }
   },
   {
     "id": "BIH-2940",
@@ -157411,9 +157419,27 @@
         "quote": "Ko učini krivično djelo iz stava 1. ovog člana u odnosu na veću količinu vatrenog oružja, municije ili eksplozivnih materija, kaznit će se kaznom zatvora od jedne do deset godina."
       }
     ],
-    "explanation": "Who: the criminal court and a person who buys forty pistols without a document. Both provisions have the graver form 'veća količina'. Witness: a sentence of seven years, allowed by the KZ and above the cantonal ceiling (or eight months, allowed by the canton and below the KZ minimum). Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation (KZ čl. 50 and 51) is left out by the witness above the ceiling. Doubt: 'veća količina' is an open term for the court in both laws; the proof needs it as a hypothesis or a quantity no court could doubt. Unlike BIH-2781 the canton does set a graver band, and it is another one.",
+    "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2940.conflict, GenuineConflict). Who: the criminal court and a person who buys forty pistols without a document. Witness: seven years of prison, allowed by the KZ (one to ten years) and above the cantonal ceiling of five. 'Veća količina' is defined in neither law and is left to the court, so the theorem takes it, for each law, as a hypothesis. The clash of the two articles does not depend on the answers: whichever paragraph of each article applies, the KZ allows a sentence the canton does not (conflict_whatever_the_quantity: seven years, two years or three months; the last, below a cantonal floor, in a case without particularly mitigating circumstances). A sentence of one to five years honours both paragraphs. Is it one offence? The same person, act, weapon and harm (weapons outside control) are described twice, so it is read as one offence and both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). Doubts: (1) KZ čl. 54 st. 1 does not say when one act is several offences; if these were two, each band would bound its own sentence and nothing would collide (no_collision_if_two). For misdemeanours the FBiH law separates the fines of canton and Federation (Zakon o prekršajima čl. 12 st. 3); the KZ has no such rule, and its čl. 2 st. 1 counts cantonal provisions as part of one criminal legislation. (2) KZ čl. 1 speaks of offences 'iz nadležnosti Federacije': whether a canton may punish what the KZ already punishes is a question of competence, not claimed here. Priority: two legal orders and no clause in either law, so neither the later nor the special rule decides; if both provisions stood in one order, the later cantonal one would prevail (settled_if_one_order). Text: 5/17 with 5/20, which leaves čl. 65 alone; later issues of the gazette are not free online and were not checked. Unlike BIH-2781 the canton has a graver band of its own.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2940",
+      "theorem": "BihLaw.Findings.Bih2940.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "veća količina oružja ili bitnih dijelova za oružje kategorije B",
+        "article": "čl. 65 st. 2",
+        "decided_by": "the criminal court",
+        "why": "the law gives no number"
+      },
+      {
+        "term": "veću količinu vatrenog oružja, municije ili eksplozivnih materija",
+        "article": "čl. 371 st. 2",
+        "decided_by": "the criminal court",
+        "why": "the code gives no number"
+      }
+    ]
   },
   {
     "id": "BIH-2941",
@@ -157487,9 +157513,27 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court, a craftsman or a company that deals in weapons. Witness: a craftsman once sells ammunition to a buyer without a document (čl. 71 st. 1 tač. d); the court finds no danger of new offences. The cantonal law orders the ban ('obavezno se izriče'); the federal law lets the court leave it out and, for a natural person, does not even allow it without that danger. For a legal person (čl. 72 st. 2, 'izriče se') the federal law leaves the ban to the court. The cantonal law gives no duration. The same question as BIH-2782, BIH-2885, BIH-2886 and BIH-1779, which is certified. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubts: the measure is called 'sigurnosna mjera', the federal law's is 'zaštitna mjera' – the content is the same; čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart (the claim for legal persons does not need it); 'izriče se' in čl. 72 may be read as naming the measure only, 'obavezno' in čl. 70 and 71 may not.",
+    "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2941.conflict for legal persons, conflict_craftsman for craftsmen, both GenuineConflict). Neither rests on an open term: the federal law always lets the court leave the ban out, the cantonal law orders it. Who: the misdemeanour court and a weapons dealer. Witness 1: an approved dealer, a company, sells a rifle that was not tested and marked (čl. 72 st. 1 with čl. 54 st. 5). Witness 2: a craftsman once sells a barrel of a category B weapon to a buyer without a document (čl. 71 st. 1 tač. c). Where the court finds no danger of new offences, the ban on the craftsman is even forbidden (conflict_without_forecast). The cantonal law gives no length, which čl. 32 can supply; that is no part of the claim. Same question as BIH-1779 (certified) and BIH-2795. Priority: two legal orders; čl. 113 st. 2 names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113 of the FBiH misdemeanour law'). Doubts: (1) čl. 28 st. 1 lets laws prescribe protective measures; if the court's power gave way wherever a law orders one, nothing would collide (no_conflict_if_law_may_order). Not taken, as in BIH-1779, because čl. 32 st. 2 reserves other rules of the special law and st. 3 and 4 do not. (2) 'Izriče se' in čl. 72 st. 2 has no 'obavezno'; it is read as mandatory because čl. 75 st. 4 of the same law writes 'može se izreći' where the court has a choice. If it only named the measure, nothing would collide for a legal person (no_conflict_if_only_named); čl. 70 and 71 have 'obavezno'. (3) čl. 32 st. 3 may not mean craftsmen, whom čl. 22 st. 4 and 6 name apart; the claim for legal persons does not need it. (4) The canton says 'sigurnosna mjera', the federal law 'zaštitna mjera': the content, a ban on the activity, is the same. Adults only: čl. 40 st. 1 does not list čl. 32 among the articles applied to minors. Text: 12/14 with 9/15 and 10/22, which leave čl. 70 to 72 alone.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2941",
+      "theorem": "BihLaw.Findings.Bih2941.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti",
+        "article": "čl. 32 st. 3",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the forecast to the court in each case; only conflict_without_forecast rests on it"
+      },
+      {
+        "term": "koja se ukažu odgovarajućim u sprečavanju budućeg činjenja prekršaja",
+        "article": "čl. 32 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "the law leaves the choice of a suitable measure to the court in each case; the conflict does not rest on it"
+      }
+    ]
   },
   {
     "id": "BIH-2942",
@@ -157545,9 +157589,21 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Who: the misdemeanour court and a company that trades in weapons against čl. 53 (čl. 75 st. 1 tač. s). Witness: a ban of ten months, which the cantonal law allows and the federal law does not (up to six months for a legal person). For a company fined several times the cantonal law allows a permanent ban; the federal law knows none, for a legal or a natural person. For a legal person the two ranges meet only at six months. The cantonal law leaves the ban itself to the court ('može se izreći'), so only its length is claimed; the mandatory bans of čl. 70 to 72 are another finding of the same issue. Priority: different legal orders; čl. 113 st. 2 names the law to apply, which docs/method/conflicts.md ('Čl. 113 of the FBiH misdemeanour law') keeps as a finding. Doubt: a court can stay inside both ranges by choosing exactly six months or no ban, so the clash is between what the two laws allow, not between two duties (čl. 12 st. 2 forbids the canton to prescribe outside the federal limits).",
+    "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2942.conflict, GenuineConflict, no open term). Who: the misdemeanour court and a company that trades in weapons. Witness: the company does not report a change that matters for its approval in time (čl. 75 st. 1 tač. t, čl. 56); the court bans it from trading for ten months, which the cantonal law allows and the federal law does not (up to six months for a legal person). For a 'višestruki povratnik', a term neither law defines, the canton also allows a permanent ban, which the federal law knows neither for a company nor for a craftsman (conflict_permanent_legal, conflict_permanent_craftsman, each if the court holds the offender to be one). For a craftsman who is no repeat offender the cantonal range of six to twelve months is within the federal one, so nothing collides. The cantonal law leaves the ban itself to the court ('može se izreći'), so only its length is claimed: no ban, or six months exactly, honours both, and the clash is between what one law allows and the other forbids. The mandatory bans of čl. 70 to 72 are BIH-2941. Readings as decided for BIH-1765 (certified): the ban on trading is the listed measure of čl. 28 st. 2 tač. 2, not an additional kind (st. 3), and 'u periodu do šest mjeseci' covers it, not only the 'druga ograničenja'; on either other reading nothing would collide for a legal person (no_conflict_on_other_readings). Priority: two legal orders; čl. 12 st. 2 forbids the canton to prescribe outside the federal limits and čl. 113 st. 2 names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: 12/14 with 9/15 and 10/22, which leave čl. 75 alone.",
     "found_in": "MH-1680",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2942",
+      "theorem": "BihLaw.Findings.Bih2942.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "višestrukom povratniku",
+        "article": "čl. 75 st. 4",
+        "decided_by": "the misdemeanour court",
+        "why": "neither law says how many earlier punishments, or within what time, are needed; only the theorems on the permanent ban rest on it"
+      }
+    ]
   },
   {
     "id": "BIH-2943",

@@ -43,7 +43,25 @@
       "quote": "Ko učini krivično djelo iz stava 1. ovog člana u odnosu na veću količinu vatrenog oružja, municije ili eksplozivnih materija, kaznit će se kaznom zatvora od jedne do deset godina."
     }
   ],
-  "explanation": "Who: the criminal court and a person who buys forty pistols without a document. Both provisions have the graver form 'veća količina'. Witness: a sentence of seven years, allowed by the KZ and above the cantonal ceiling (or eight months, allowed by the canton and below the KZ minimum). Is it one offence? The same person, act, weapon and protected interest are described twice, so the two bands bound one sentence (docs/method/conflicts.md, 'Two penalty bands for one act'); if they are two offences, each band has its own sentence and nothing collides (control `no_collision_if_two`). KZ čl. 2 st. 1 counts cantonal criminal provisions as part of the criminal legislation in the Federation, so the canton's offence is not void on that ground, and no clause in either law says which applies. Priority: different legal orders, so neither the later nor the special rule decides. Whether a canton may prescribe an offence the federal code already has is a question of competence, not claimed here. Mitigation (KZ čl. 50 and 51) is left out by the witness above the ceiling. Doubt: 'veća količina' is an open term for the court in both laws; the proof needs it as a hypothesis or a quantity no court could doubt. Unlike BIH-2781 the canton does set a graver band, and it is another one.",
+  "explanation": "Formalized and proved in MH-2049 (BihLaw.Findings.Bih2940.conflict, GenuineConflict). Who: the criminal court and a person who buys forty pistols without a document. Witness: seven years of prison, allowed by the KZ (one to ten years) and above the cantonal ceiling of five. 'Veća količina' is defined in neither law and is left to the court, so the theorem takes it, for each law, as a hypothesis. The clash of the two articles does not depend on the answers: whichever paragraph of each article applies, the KZ allows a sentence the canton does not (conflict_whatever_the_quantity: seven years, two years or three months; the last, below a cantonal floor, in a case without particularly mitigating circumstances). A sentence of one to five years honours both paragraphs. Is it one offence? The same person, act, weapon and harm (weapons outside control) are described twice, so it is read as one offence and both bands bound one sentence (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act'). Doubts: (1) KZ čl. 54 st. 1 does not say when one act is several offences; if these were two, each band would bound its own sentence and nothing would collide (no_collision_if_two). For misdemeanours the FBiH law separates the fines of canton and Federation (Zakon o prekršajima čl. 12 st. 3); the KZ has no such rule, and its čl. 2 st. 1 counts cantonal provisions as part of one criminal legislation. (2) KZ čl. 1 speaks of offences 'iz nadležnosti Federacije': whether a canton may punish what the KZ already punishes is a question of competence, not claimed here. Priority: two legal orders and no clause in either law, so neither the later nor the special rule decides; if both provisions stood in one order, the later cantonal one would prevail (settled_if_one_order). Text: 5/17 with 5/20, which leaves čl. 65 alone; later issues of the gazette are not free online and were not checked. Unlike BIH-2781 the canton has a graver band of its own.",
   "found_in": "MH-1680",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2940",
+    "theorem": "BihLaw.Findings.Bih2940.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "veća količina oružja ili bitnih dijelova za oružje kategorije B",
+      "article": "čl. 65 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the law gives no number"
+    },
+    {
+      "term": "veću količinu vatrenog oružja, municije ili eksplozivnih materija",
+      "article": "čl. 371 st. 2",
+      "decided_by": "the criminal court",
+      "why": "the code gives no number"
+    }
+  ]
 }
