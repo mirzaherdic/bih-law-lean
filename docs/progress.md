@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2696 · BIH-3175 (nationality in the records of discrimination cases, state rulebook 51/23, against čl. 11 of the data protection law) proved once, on two open terms; cross-check filed
 - 2026-12-28 · MH-2700 · Cross-check: BIH-2364 and BIH-2365 certified (a judge's pay stopped after a first-instance conviction, state law on the Judicial Council against the constitutions of FBiH and RS)
 - 2026-12-28 · MH-2701 · BIH-3249 proved once (Srednjobosanski kanton police agreement extended after its term vs FBiH Zakon o radu čl. 140 st. 3, 4), if the extension is not a new agreement (open term)
 - 2026-12-28 · MH-2699 · Cross-check: BIH-1973 certified (election of the municipal mayor in Kanton Sarajevo by the council, against the Constitution of the FBiH čl. VI.3 st. 3)
