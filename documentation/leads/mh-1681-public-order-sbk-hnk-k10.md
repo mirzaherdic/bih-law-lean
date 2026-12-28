@@ -110,7 +110,7 @@ alone (its gazette was not searched for the title). Both laws read whole, compar
 
 ## Not decided
 
-- **K10 čl. 47**: decided in MH-2059, candidate BIH-2989. The law of 2007 (4/07) applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5
+- **K10 čl. 47**: decided in MH-2059, BIH-2989 (certified in MH-2741). The law of 2007 (4/07) applies to every earlier misdemeanour, also where the new law is milder. ZP has no rule on the milder law, and its čl. 18 does not take over čl. 5
   of the KZ, which has one. The International Covenant on Civil and Political Rights čl. 15 st. 1 gives the offender the lighter later penalty in terms; the European Convention čl. 7 st. 1 does so as the Court reads it (Scoppola v. Italy
   (No. 2), 10249/03, §§ 103–109). **Do they reach misdemeanours?** The Convention's rule does: the Court treats a public order misdemeanour of a canton as 'criminal' by its nature (Muslija v. Bosnia and Herzegovina, 32042/11, §§ 25–31;
   Maresti v. Croatia, 55759/07, §§ 55–61). For the Covenant ('krivično djelo') no decision was read, so that stays a doubt of the candidate. The fines of the two laws were compared; those that the new law lowers:

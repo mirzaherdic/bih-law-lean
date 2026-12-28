@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2741 · Cross-check: BIH-2989 certified (Kanton 10 public order law čl. 47 against the milder later law, Convention čl. 7 and Covenant čl. 15)
 - 2026-12-28 · MH-2745 · Cross-check: BIH-2616 certified; BIH-2620 proved twice but left a candidate (čl. 8 of the collective agreement 14/25 may take placements under the laws out of its hiring ban); note in docs/method/conflicts.md on clauses that only ask for conformity.
 - 2026-12-28 · MH-2743 · Cross-check: BIH-3013 (procedure of an investigation of the police, Kanton Sarajevo) and BIH-3014 (cantonal civil service agency founded by the Government) certified
 - 2026-12-28 · MH-2740 · Cross-check: BIH-2994 (conditional on the open term 'Kantonalni propisi') and BIH-2995 certified
