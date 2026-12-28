@@ -225,5 +225,5 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   hatred only aggravates within the band where the article names no such form.
 - **Conditions that cross only through cases a third article takes** (MH-2529, BIH-3640, proved twice): Brčko čl. 202 st. 2 (the carer who uses the position, any 'maloljetnik') is narrower than čl. 207e st. 1 but for the pupils under 15, whom čl. 207d st. 2
   punishes. Check the rule against the two later articles taken together: if it is strictly narrower than both, whether *specialis* decides is open and the finding stays a `candidate`, also after a cross-check.
-- **A word whose definition an amendment removed** (MH-2645, BIH-3639, proved once): Brčko čl. 167 st. 2 and 202 st. 2 keep 'maloljetnik', which 14/24 no longer defines. Read the replaced definition in the text before the amendment (19/20 čl. 2 st. 14: everyone under 18)
+- **A word whose definition an amendment removed** (MH-2645, MH-2722, BIH-3639, proved twice): Brčko čl. 167 st. 2 and 202 st. 2 keep 'maloljetnik', which 14/24 no longer defines. Read the replaced definition in the text before the amendment (19/20 čl. 2 st. 14: everyone under 18)
   beside the related law's (14 to 17). Where one makes the pair genuine and the other settles it, prove both and leave the finding a `candidate`.
