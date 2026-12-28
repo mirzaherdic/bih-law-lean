@@ -121,12 +121,22 @@ def orphaned(left: list[dict], alive: set[str]) -> list[dict]:
     return [r for r in left if not alive & {*r["issues"], r["unfiled"]}]
 
 
-def open_issues() -> set[str]:
-    """Numbers and titles of the open issues."""
+def linear_queue():
     spec = importlib.util.spec_from_file_location("tier1_queue", ROOT / "scripts/queue.py")
     queue = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(queue)
+    return queue
+
+
+def open_issues() -> set[str]:
+    """Numbers and titles of the open issues."""
+    queue = linear_queue()
     return {i[field] for i in queue.unfinished() if queue.is_open(i) for field in ("identifier", "title")}
+
+
+def unfinished_titles() -> list[str]:
+    """Titles of the open and the deferred (Backlog) issues."""
+    return [i["title"] for i in linear_queue().unfinished()]
 
 
 def main() -> int:

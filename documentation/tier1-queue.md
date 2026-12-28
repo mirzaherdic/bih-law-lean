@@ -9,6 +9,7 @@ The rule is in `docs/roadmap.md`, "The bounded queue". This is how to use the gu
 | `scripts/queue.py` | `add`, `check`, `audit`, `park`, `list` |
 | `scripts/backlog/tier1-register.json` | the finite register: every core act, missing act and absence in the 14 legal orders, with its issues (MH-2299) |
 | `scripts/backlog/coverage.py` | what of the register is covered now, and the remainder; `test_coverage.py` |
+| `scripts/backlog/closure.py` | the open candidates and searches of the core acts, for the closure audit; `test_closure.py` |
 | `scripts/backlog/test_tier1.py` | tests on a fake Linear; they write no real issue |
 | `documentation/leads/out-of-scope/mh-123.jsonl` | leads parked by an issue |
 
@@ -69,6 +70,9 @@ gap's. New gaps came only from the audit in `gap_audits` (MH-2299: ten gaps). Th
 python3 scripts/backlog/coverage.py            # table by legal order and the remainder; exit 1 while there is one
 python3 scripts/backlog/coverage.py --linear   # exit 1 when a remainder has no open issue: the command for MH-239
 ```
+
+`coverage.py` does not look at what became of the findings or at how much of an act each technique covered:
+`python3 scripts/backlog/closure.py --linear --ids` does (MH-239; result: `docs/releases/v1.0-readiness.md`).
 
 The register was closed on 26 December 2026. Nothing is added to it by discovery; a new core gap is the owner's decision.
 Whether an act is in `corpus/`, has all its norms and was searched is read live, so finished work needs no edit. States:
