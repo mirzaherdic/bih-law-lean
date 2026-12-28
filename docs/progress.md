@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2160 · Certify (Srednjobosanski kanton, amending rulebooks 7/20 and 7/16 in force before publication): BIH-3109 and BIH-3110 proved once against čl. 34 st. 1 of the canton's Constitution, on the reading of BIH-2995; for BIH-3110 the later day of application does not remove the clash (the other reading is a control). Cross-check: MH-2747.
 - 2026-12-28 · MH-2665 · Certify, FBiH disability support law 13/25: BIH-2588 proved once (GenuineConflict, waits for its cross-check); BIH-2587 rejected (čl. 46 st. 5 is a rule on statistics, compatible).
 - 2026-12-28 · MH-2208 · Cross-check: BIH-2405, BIH-2406, BIH-2407, BIH-2408 certified (state on-the-spot fines, veterinary proceedings at the court and the Concessions Commission's own fines against the state misdemeanour law)
 - 2026-12-28 · MH-2664 · Certify: BIH-2616 (probation prolonged by absence) and BIH-2620 (no hiring after surplus against placement) proved once; BIH-2618 (30 days to sue) and BIH-2619 (posts with increased insurance period) rejected with proofs; reading of čl. 5 st. 1 of the collective agreement 14/25 recorded in docs/method/conflicts.md
