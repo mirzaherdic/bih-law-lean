@@ -142204,9 +142204,21 @@
         "quote": "utvrđuju se lakše povrede službene dužnosti."
       }
     ],
-    "explanation": "Found in MH-1891. Addressee: the employer that runs the disciplinary procedure. Witness: a driver of a ministry, not a civil servant, moves closer to work and forgets to report it for two months. By the decision this must be treated as a serious breach. The law lists the serious breaches, lets only a 'poseban zakon' add to them and leaves the minor ones to the rulebook (čl. 60 st. 3 l, st. 4), so a decision cannot make it one. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Doubts: (1) the strongest: many such cases fall under the law's own items, above all a) (a false statement as an offence), c), i) and j); the clash is left only for a careless omission to update data that is none of them; (2) for civil servants čl. 54 st. 4 of the state Zakon o državnoj službi lets the Council of Ministers regulate the breaches in more detail, so they are outside. Text: the labour law is Parliament's unofficial consolidation (June 2025); the decision is 72/17 with 61/22 and 41/26 applied by the project.",
+    "explanation": "Found in MH-1891. Addressee: the employer and the disciplinary commission, which must class the breach; the class decides the period for starting the procedure (čl. 61 st. 3 of the law) and the penalties, up to the end of employment (čl. 62 st. 1). Witness: a driver of a ministry, not a civil servant, moves farther from work, registers the new residence in time and carelessly does not report the new distance. The allowance paid is lower than the one due, so there is no damage and no offence. By the decision this must be treated as a serious breach. The law lists the serious breaches, lets only a 'poseban zakon' add to them and leaves the minor ones to the rulebook (čl. 60 st. 3 l, st. 4), so a decision cannot make it one. Neither čl. 50 of that law nor čl. 41 of the pay law, on which the decision rests, speaks of breaches of duty. Priority: the law is the higher act; by the project's method a bylaw against its law stays a conflict while both are in force. Formalized in MH-2666 (BihLaw.Findings.Bih2611.conflict), as a conflict if the commission finds that the omission does not break the rules of work discipline. On the doubts: (1) the strongest: many such cases fall under the law's own items, above all a) (a false statement as an offence), g) and i), and there nothing collides (no_collision_if_listed); the witness meets none of the items except possibly i) 'kršenje pravila radne discipline', which the law does not define. If the commission counts the omission there, the law itself makes it serious and nothing collides (no_collision_if_discipline). Items d) and j) speak of entrusted work; reporting data for one's own allowance is read as none, an inference; (2) for civil servants čl. 54 st. 4 of the state Zakon o državnoj službi lets the Council of Ministers regulate the breaches in more detail, so they are outside; (3) 'posebnim zakonom' is read as a law, not a decision (the other reading: no_collision_if_decision_counts). The rulebook on disciplinary responsibility of čl. 60 st. 4 is not in the corpus; by that paragraph it lays down the minor breaches. Text: the labour law is Parliament's unofficial consolidation (June 2025); the decision is 72/17 with 61/22 and 41/26 applied by the project, which left čl. 6 unchanged.",
     "found_in": "MH-1891",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2611",
+      "theorem": "BihLaw.Findings.Bih2611.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "kršenje pravila radne discipline",
+        "article": "čl. 60 st. 3 tač. i",
+        "decided_by": "the first-instance disciplinary commission, on appeal the second-instance one",
+        "why": "the law does not say which rules are those of work discipline, or whether they include reporting data for an allowance"
+      }
+    ]
   },
   {
     "id": "BIH-2612",

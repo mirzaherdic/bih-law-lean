@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2666 · BIH-2611 proved once (a decision of the Council of Ministers makes a serious breach of duty the state labour law does not list), resting on one open term; cross-check filed
 - 2026-12-28 · MH-2669 · BIH-2530 proved once (daily rest in the ŽZH interior ministry below 12 hours, on one open term); 2026 extension of the agreement to 11. 9. 2028 known from the press only (16/26 not readable)
 - 2026-12-28 · MH-2668 · BIH-2573 proved once (ŽZH interior ministry's agreement: seven days of paid leave in all vs a day for every blood donation, Zakon o radu čl. 53 st. 4); the four other readings are controls; the agreement ran to about 10. 12. 2026
 - 2026-12-28 · MH-2667 · BIH-2600 and BIH-2602 proved once (both stay candidate: each rests on a reading no clause decides); BIH-2601 rejected (čl. 86 st. 2 of 64/22 sends the court measure to the juvenile law; on the other reading the later law prevails)
