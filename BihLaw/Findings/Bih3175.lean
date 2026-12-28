@@ -98,7 +98,7 @@ def record : Norm Case Records :=
 
 /-- Data law čl. 116 st. 2 (quoted above). -/
 def alignment : Exception Case :=
-  { source := dataLaw "čl. 116 st. 2", holds := fun s => s.begunBefore = true ∧ s.day < 20270308 }
+  { source := dataLaw "čl. 116 st. 2", holds := fun s => s.begunBefore = true ∧ s.day ≤ 20270308 }
 
 /-- The exceptions of čl. 11 st. 2, tač. a to j, and čl. 116 st. 2. -/
 def exceptions : List (Exception Case) :=
