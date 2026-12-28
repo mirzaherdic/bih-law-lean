@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-1941 · Cross-check: BIH-2179, 2188, 2191, 2195 and 2209 certified (prison sentence as a bar without limit of time to entering the police of five cantons vs the ten years of the FBiH Krivični zakon); second modules corrected after the comparison for the security obstacle
 - 2026-12-28 · MH-2048 · Weapons laws of SBK, HNK and Kanton 10: BIH-2935, 2936, 2937 (no criminal proceedings for weapons handed in, against ZKP čl. 18; KZ čl. 122 keeps the exemption for the Federation's Parliament) and BIH-2944 (service of a refused document, against ZUP čl. 93) proved once, alike with MH-1985 and MH-2037; cross-check filed.
 - 2026-12-28 · MH-1986 · BIH-2779, 2780, 2781 (weapons offences of Tuzlanski, Zeničko-dobojski and Unsko-sanski kanton against KZ čl. 371) proved once, none rejected; BIH-2781 rests on the open term 'veća količina'. Cross-check: MH-2734. Rule on a cantonal offence beside the KZ added to the method.
 - 2026-12-28 · MH-1985 · Certify, Tier 1 closure: BIH-2776, 2777, 2778 (weapons handed in voluntarily in TK, ZDK and USK against the FBiH criminal procedure law), 2782 (mandatory ban on the activity, ZDK) and 2790 (service of a refused document, USK) proved once, none rejected. The shared question is answered from KZ čl. 122 st. 2: a canton may free from prosecution only for its own offences (rule in docs/method/conflicts.md). Cross-check MH-2735
