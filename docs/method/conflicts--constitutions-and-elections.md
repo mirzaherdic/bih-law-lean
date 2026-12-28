@@ -103,3 +103,11 @@ Decided in MH-2689 on 49/06 čl. 58 st. 2 against čl. V.2 of the FBiH Constitut
 
 - **'Može prenijeti …, a dužan je to učiniti ako …'** leaves the canton free to keep the power outside the case named. An inference: prove as a control that nothing collides if 'može' only empowers.
 - **The Constitutional Court of FBiH applies čl. 58 to 60 against a canton** (U-14/09, 12. 10. 2010) without discussing čl. III.4 or V.2. That names a norm to apply and does not settle the pair.
+
+## A judge's pay stopped after a conviction at first instance
+
+Decided in MH-2700 on the state law on the High Judicial and Prosecutorial Council čl. 81 st. 1 against the entities' constitutions (BIH-2364, 2365, certified):
+
+- **An order of a disciplinary commission is not for that reason a 'posljedica disciplinskog postupka'**: see what the order rests on (here a criminal judgment, no disciplinary offence). An inference: prove the other reading as a control.
+- **A stop is a reduction** in the month it is withheld. If only the loss of the claim counts, look at when the law gives the pay back.
+- **A one-off exception for a law passed by a given date** (FBiH čl. IX.11f, RS čl. 138a) covers a reduction that law itself makes, not every order under a law of that age. An inference too: the same control.
