@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2698 · Cross-check: BIH-2395 certified (SBK communal inspector's duty to file a request with the court against FBiH Zakon o prekršajima čl. 53 st. 2); second formalization made blind, same conditions. Controls: no collision if the decision on the minimum fine is the inspector's free conduct and the fine has a range; a fixed fine still collides.
 - 2026-12-28 · MH-2702 · BIH-3164 (state law on administrative disputes: action against a general act ruled on vs rejected) proved once; stays a candidate, since the Court of BiH's own panels read the articles in opposite ways; three other readings proved as controls; cross-check filed
 - 2026-12-28 · MH-2696 · BIH-3175 (nationality in the records of discrimination cases, state rulebook 51/23, against čl. 11 of the data protection law) proved once, on two open terms; cross-check filed
 - 2026-12-28 · MH-2700 · Cross-check: BIH-2364 and BIH-2365 certified (a judge's pay stopped after a first-instance conviction, state law on the Judicial Council against the constitutions of FBiH and RS)
