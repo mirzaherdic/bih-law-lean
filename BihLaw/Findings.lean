@@ -3511,8 +3511,11 @@ import BihLaw.Findings.Bih3024CrossCheck
 import BihLaw.Findings.Bih3026
 import BihLaw.Findings.Bih3026CrossCheck
 import BihLaw.Findings.Bih3031
+import BihLaw.Findings.Bih3031CrossCheck
 import BihLaw.Findings.Bih3032
+import BihLaw.Findings.Bih3032CrossCheck
 import BihLaw.Findings.Bih3033
+import BihLaw.Findings.Bih3033CrossCheck
 import BihLaw.Findings.Bih3035
 import BihLaw.Findings.Bih3035CrossCheck
 import BihLaw.Findings.Bih3048
