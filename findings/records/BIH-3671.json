@@ -3,7 +3,7 @@
   "title": "Community or humanitarian work imposed on a juvenile beside intensified supervision: at most six months (RS law on children and juveniles in criminal proceedings čl. 35 st. 5) vs as long as the supervision, which may last two years (čl. 40 st. 2, čl. 39 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -52,11 +52,16 @@
       "quote": "Ова мјера може да траје најмање шест мјесеци, а највише двије године, с тим да суд накнадно одлучује о њеном престанку."
     }
   ],
-  "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. g) (Cyrillic г) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3671.conflict) for the seventh month of a year's supervision, the court not having stopped the work: by čl. 35 st. 5 it has run out, by čl. 40 st. 2 it goes on. The power to change or stop it is written as an exception; once used, nothing collides (no_collision_once_stopped). Read as only allowing the work to run on, čl. 40 st. 2 still collides (conflict_as_permission). A further doubt: if čl. 40 st. 2 takes the six months over with the obligation, nothing collides (no_conflict_if_limit_taken_over); against it, its range of items takes this one in and leaves out only the first two.",
+  "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. g) (Cyrillic г) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3671.conflict) for the seventh month of a year's supervision, the court not having stopped the work: by čl. 35 st. 5 it has run out, by čl. 40 st. 2 it goes on. The power to change or stop it is written as an exception; once used, nothing collides (no_collision_once_stopped). Read as only allowing the work to run on, čl. 40 st. 2 still collides (conflict_as_permission). A further doubt: if čl. 40 st. 2 takes the six months over with the obligation, nothing collides (no_conflict_if_limit_taken_over); against it, its range of items takes this one in and leaves out only the first two. Cross-check (MH-2717, `BihLaw.Findings.Bih3671CrossCheck.conflict`): a second module, written before the first was read, has the same conditions (the work of item г); the items of čl. 40 st. 2 beside a supervision of six months to two years) and the same exception, the court having changed or stopped the obligation, and proves the same conflict for a supervision of two years. It measures the whole length of the obligation (at most six months against as long as the supervision), the first whether it runs in a given month; the two say the same: each witness has a supervision longer than six months and an obligation the court has not touched. Its controls add that nothing collides when the supervision lasts only six months (no_collision_if_six_months), and that nothing collides if čl. 35 st. 5 spoke only of the work imposed alone (no_collision_if_only_alone). That reading and the one on which čl. 35 st. 5 keeps its six months beside supervision point opposite ways, and no clause chooses.",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3671",
-    "theorem": "BihLaw.Findings.Bih3671.conflict"
+    "theorem": "BihLaw.Findings.Bih3671.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3671CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3671CrossCheck.conflict",
+      "issue": "MH-2717"
+    }
   }
 }

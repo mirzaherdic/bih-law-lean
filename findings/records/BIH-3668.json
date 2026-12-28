@@ -3,7 +3,7 @@
   "title": "Protective provisions for juveniles where the person has turned 21 and is tried together with an adult: not applied (Brčko law on children and juveniles in criminal proceedings čl. 72 st. 2) vs always applied (čl. 79 st. 6)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -43,11 +43,16 @@
       "quote": "Kada se sudi maloljetniku, javnost je uvijek isključena."
     }
   ],
-  "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule brcko-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3668.conflict) for a person of 17 at the time of the offence and 21 both at the start and at the trial, so the result does not depend on how 'pokretanja postupka, odnosno suđenja' is read; čl. 68 (whoever is 21 is not tried for an offence committed under 16) is a condition. The other readings are proved as controls: nothing collides if 'maloljetnik' in čl. 79 st. 6 means only a person still under 21 (no_collision_if_under_21) or if čl. 72 st. 2 limits čl. 79 st. 6 too (no_conflict_if_within_limits); čl. 79 st. 6 prevails if 'uvijek' is a clause of priority (settled_if_always_overrides). The last two point opposite ways and the text states neither.",
+  "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule brcko-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3668.conflict) for a person of 17 at the time of the offence and 21 both at the start and at the trial, so the result does not depend on how 'pokretanja postupka, odnosno suđenja' is read; čl. 68 (whoever is 21 is not tried for an offence committed under 16) is a condition. The other readings are proved as controls: nothing collides if 'maloljetnik' in čl. 79 st. 6 means only a person still under 21 (no_collision_if_under_21) or if čl. 72 st. 2 limits čl. 79 st. 6 too (no_conflict_if_within_limits); čl. 79 st. 6 prevails if 'uvijek' is a clause of priority (settled_if_always_overrides). The last two point opposite ways and the text states neither. Cross-check (MH-2717, `BihLaw.Findings.Bih3668CrossCheck.conflict`): a second module, written before the first was read, has the same conditions (14 to 17 at the time of the offence, not before 16 once the person is 21, under 23 at the start and at the trial; turned 21 at the start or at the trial; one procedure with an adult), reads 'maloljetnik' in čl. 79 st. 6 by the time of the offence too, and proves the same conflict for a person of 17 at the offence, 21 at the start and 22 at the trial; each witness falls under the other's norms. Differences: the first also states that the proceedings start before the trial, which every real case meets. The second did not try the reading of 'maloljetnik' as a person still under 21 (the first does). Both prove the same two controls, 'uvijek' as a clause of priority and čl. 72 st. 2 as a limit inside the joined procedure. For the second reading it notes that čl. 79 st. 6 applies the law's other provisions where they are compatible with a joined procedure, and čl. 72 st. 2 could be one of them; against it, čl. 79 st. 6 names the same articles one by one and has them applied 'always', without a word on age. It stays a reading the text does not state.",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "lean": {
     "module": "BihLaw.Findings.Bih3668",
-    "theorem": "BihLaw.Findings.Bih3668.conflict"
+    "theorem": "BihLaw.Findings.Bih3668.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3668CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3668CrossCheck.conflict",
+      "issue": "MH-2717"
+    }
   }
 }
