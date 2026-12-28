@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2775 · Cross-check of BIH-3249 (SBK police agreement extended after its term): both formalizations prove the conflict only if the late extension is no new agreement; Zakon o obligacionim odnosima čl. 106 speaks for one, the text leaves it open, so it stays a candidate
 - 2026-12-28 · MH-2776 · BIH-3956 (Brčko property law čl. 100 st. 1 vs čl. 107 st. 2) proved once, with the readings that remove it as controls; stays a candidate on the doubt whether čl. 107 st. 2 is the special rule. Cross-check: MH-2781
 - 2026-12-28 · MH-2767 · Cross-check: BIH-2797 and BIH-2798 certified (the parent of a child under 14: the cantonal fine for neglect in Zeničko-dobojski and Unsko-sanski kanton against ZP čl. 40 st. 7)
 - 2026-12-28 · MH-2774 · BIH-3164 (state law on administrative disputes: action against a general act ruled on vs rejected) proved a second time, blind; stays a candidate, since no words of the law decide between the readings; comparison in its explanation

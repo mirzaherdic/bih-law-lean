@@ -281,6 +281,8 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
 - **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
   very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
+- **An extension agreed too late** (FBiH Zakon o radu čl. 140 st. 3, 4; MH-2775, BIH-3249, proved twice): whether it holds as a new agreement with the old text decides the result. For that: Zakon o obligacionim odnosima čl. 106 (conversion);
+  against: 'produžava se važenje' and the time limit of st. 4. Make it an `OpenTerm`; without words that decide, the finding stays a `candidate`.
 - **An agreement that gives less than the labour law, for staff with a law of their own** (ŽZH, seven days of paid leave in all against a donor's day; MH-2751, BIH-2573, proved twice): the labour law reaches them only where the staff law does not say otherwise.
   Whether a yearly maximum there ('do sedam radnih dana', no ground named) covers the day too decides the result. Prove both; without words that decide, the finding stays a `candidate`.
 
