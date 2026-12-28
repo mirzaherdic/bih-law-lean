@@ -68,5 +68,5 @@ The DP law within itself and against other acts (MH-108), its remaining norms (M
 
 ## Certification (MH-1769)
 
-BIH-2342 (now against čl. 32 st. 1), 2343, 2344, 2345 (open term) and 2348 (now against the state number law čl. 18 st. 1) are proved once. BIH-2346 is rejected. BIH-2347 waits for
-the FBiH law on records in health care (37/12), not in the corpus. The common decisions are in `docs/method/conflicts.md`, "The state data protection law of 2025 against older acts".
+BIH-2342 (now against čl. 32 st. 1), 2343, 2344, 2345 (open term) and 2348 (now against the state number law čl. 18 st. 1) are proved once. BIH-2346 is rejected. BIH-2347 waited for
+the FBiH law on records in health care (37/12, since ingested) and was formalized in MH-2169, now against čl. 8 st. 1 and 2. The common decisions are in `docs/method/conflicts.md`, "The state data protection law of 2025 against older acts".

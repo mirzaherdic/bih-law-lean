@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2169 · BIH-2347 proved once (BihLaw/Findings/Bih2347.lean): the copy of the birth report with the parents' data returned to the hospital against the state data protection law čl. 8 st. 1, 2; stays a candidate, cross-check filed.
 - 2026-12-28 · MH-2092 · BIH-3013 (procedure of an Assembly investigation of the police, Kanton Sarajevo) and BIH-3014 (cantonal civil service agency founded by the Government) proved once; BIH-3015 (dismissal in independent bodies of the City) rejected with a theorem
 - 2026-12-28 · MH-2072 · BIH-2989 proved once (Kanton 10 public order law čl. 47 keeps the older, heavier fines against the milder-law rule of the European Convention čl. 7 and the Covenant čl. 15), with controls for each doubt; cross-check filed
 - 2026-12-28 · MH-2081 · Certify, Srednjobosanski kanton: BIH-2994 (on the open term 'propis') and BIH-2995 proved once; BIH-2996 rejected (the date of čl. 97 st. 1 is the last day of the federal nine months of čl. IX.11d)
