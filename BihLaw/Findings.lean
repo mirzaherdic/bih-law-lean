@@ -3215,6 +3215,7 @@ import BihLaw.Findings.Bih2501
 import BihLaw.Findings.Bih2502
 import BihLaw.Findings.Bih2503
 import BihLaw.Findings.Bih2504
+import BihLaw.Findings.Bih2504CrossCheck
 import BihLaw.Findings.Bih2505
 import BihLaw.Findings.Bih2506
 import BihLaw.Findings.Bih2506CrossCheck

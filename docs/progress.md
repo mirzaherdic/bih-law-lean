@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2707 · Cross-check: BIH-2504 certified (reallocation inside the budget of a court of the Bosansko-podrinjski kanton: federal courts law čl. 71 against the canton's 2026 budget execution law čl. 25)
 - 2026-12-28 · MH-2710 · Brčko inheritance law (36/17) read whole for conflicts and defects, and against the other Brčko laws that meet it: BIH-3957 (author's rights, grandchild or District), BIH-3958 (notice to a court that does not exist for a testator abroad); schedules not searched
 - 2026-12-28 · MH-2704 · Cross-check of BIH-2495: proved a second time (Bih2495CrossCheck), stays a candidate: whether the cantonal budget law is a 'drugi zakon' under FBiH Zakon o radu čl. 1 is open; director exception added to the first module
 - 2026-12-28 · MH-2709 · Tier 1 closure: Brčko property law (8/24) read whole for conflicts, within itself and against the related Brčko and state laws in corpus/. One new candidate, BIH-3956 (alterations of a building by agreement of all, čl. 100 st. 1, vs improvements by the majority that pays, čl. 107 st. 2). The reading of MH-139 had no ledger record; now recorded (documentation/screening/mh-2709.json, documentation/leads/mh-2709-brcko-property.md). Finite-case and threshold tools not run
