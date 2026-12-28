@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2673 · Certify (Tier 1 closure): BIH-2717 (police certificate of no convictions demanded by decree 95/22, against ZKP FBiH čl. 227 st. 4) proved once, now as a duty conflict; cross-check MH-2755
 - 2026-12-28 · MH-2670 · BIH-2595 proved once (municipal service fined under the law on civilian victims of war vs a municipality cannot be liable for a misdemeanour), on the reading of BIH-2507; cross-check filed
 - 2026-12-28 · MH-2666 · BIH-2611 proved once (a decision of the Council of Ministers makes a serious breach of duty the state labour law does not list), resting on one open term; cross-check filed
 - 2026-12-28 · MH-2669 · BIH-2530 proved once (daily rest in the ŽZH interior ministry below 12 hours, on one open term); 2026 extension of the agreement to 11. 9. 2028 known from the press only (16/26 not readable)

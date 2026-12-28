@@ -147325,7 +147325,7 @@
   {
     "id": "BIH-2717",
     "title": "Candidate selected for the boards or as director of a federal institution of social protection: asked for a police certificate of no convictions (FBiH Uredba o postupku dokazivanja uslova za imenovanje u ustanovama socijalne zaštite čl. 28 st. 1, čl. 29 st. 2) vs nobody may demand such proof from citizens (FBiH Zakon o krivičnom postupku čl. 227 st. 4)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
     "severity": "medium",
     "norms": [
@@ -147357,10 +147357,14 @@
         "quote": "Niko nema pravo tražiti od građana da podnose dokaze o svojoj osuđivanosti, odnosno neosuđivanosti."
       }
     ],
-    "explanation": "Addressee: the Ministry and the governing board, which send the notice of selection and with it ask for the proof (čl. 27, 28). The decree says that the proof 'se traži' and which document it is: a certificate of the police of no conviction. A candidate who does not deliver it within 15 days cannot be appointed (čl. 28 st. 2, 3). The federal law on criminal procedure gives nobody the right to ask citizens for proof that they have or have not been convicted. Čl. 48, 56 and 63 of 64/22 bar a convicted person but do not say how the bar is checked, so the demand rests on the decree alone. Read as in MH-1591 for BIH-2150 to 2152: st. 4 forbids demanding the document, not the condition of no conviction. Here, unlike BIH-2149, the text orders the demand itself. Doubts: (1) st. 4 may be read as binding only those who act in or around criminal proceedings, though its word is 'niko'; (2) st. 3 lets citizens obtain the data for exercising their rights, which suggests that they will show them somewhere; (3) 64/22 is a later law with a bar on conviction and leaves 'potrebna dokumentacija' to the Government (čl. 47 st. 3); it does not itself name this document. The ZKP is read as amended up to 74/20. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "explanation": "Who: the Ministry (boards) or the governing board (director), which sends the selected candidate the notice of the selection and with it asks for the proof (čl. 27, 28). Witness: a citizen of BiH is selected for director. The decree says that the proof 'se traži' from every selected candidate and that the document is a certificate of the police of no conviction; who does not deliver it within 15 days cannot be appointed (čl. 28 st. 2, 3). The federal law on criminal procedure gives nobody the right to ask citizens for proof that they have or have not been convicted. Proved in Lean in MH-2673 (Bih2717.conflict) for each of the three offices, as a duty to demand against a duty not to demand: unlike in BIH-2150 to 2152, the text orders the demand itself. The kind was therefore changed from permission_conflict; read as a mere power to demand, the pair still collides (conflict_if_only_allowed). The law prevails over the decree (law_prevails), which does not settle the pair but makes the demand unlawful. Čl. 227 st. 4 is read as in BIH-2149 to 2152: 'niko' binds everybody, also outside criminal proceedings; what is forbidden is to demand that a citizen submit the proof, not the bar on convicted persons (64/22 čl. 48, 56, 63) nor a certificate handed in unasked. Doubts: (1) st. 4 may be read as binding only those who act in criminal proceedings; then nothing collides (no_conflict_if_only_proceedings), but 'niko' and st. 2, 3 and 5 speak against it; (2) st. 3 and Krivični zakon FBiH čl. 125a st. 2 let citizens obtain the data for exercising their rights, which suggests that they will show them somewhere; it gives nobody a right to demand them; (3) 64/22 is a later law and leaves the procedure of proof and the 'potrebna dokumentacija' to the Government (čl. 47 st. 3, 55 st. 3, 62 st. 4, 89 st. 12). If that lifted the ban, nothing would collide (no_conflict_if_delegated). This reading is not taken: the clauses speak of the 'opšti i posebni uslovi', not of the 'zapreke' of čl. 48, 56 and 63, and name neither a certificate of convictions nor the ZKP. Text: the ZKP is an unofficial consolidation (35/03 to 74/20) and the decree is the Government's web page, not the gazette page, in corpus/. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
     "status": "candidate",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2717",
+      "theorem": "BihLaw.Findings.Bih2717.conflict"
+    }
   },
   {
     "id": "BIH-2718",
