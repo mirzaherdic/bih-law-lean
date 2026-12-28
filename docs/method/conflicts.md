@@ -336,3 +336,11 @@ Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939
 - **Two bans 'ne može … prije isteka' with different times** are two floors: waiting the longer time keeps both. They collide only with a rule that allows the act earlier ('može se … nakon'), not with one implied from the shorter ban.
 - **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
 - **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.
+
+## Founding a new register from old books
+
+Decided in MH-2777 on the Brčko land register law (BIH-3960 to 3962, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **A transitional article that carries old entries over** (čl. 266, 267) reaches what the founding procedure has established (čl. 243), not what another article has already left out (čl. 237 st. 2).
+- **Count the books each law names**: a law on entries 'u zemljišnim knjigama' does not reach the book of deposited contracts, so the older rule on both books is not the narrower one.
+- **A day a ruling must name although it runs from delivery** can be written on the copy at delivery, where the law has the court write on that copy later. No `impossible_duty`.

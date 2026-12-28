@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2777 · Certify, Brčko land register law: BIH-3959 proved once (stays candidate); BIH-3960, 3961 and 3962 rejected with theorems
 - 2026-12-28 · MH-2772 · Cross-check: BIH-3250 certified (Srednjobosanski kanton decree on police allowances in force before its publication, against the canton's Constitution čl. 34 st. 1)
 - 2026-12-28 · MH-2775 · Cross-check of BIH-3249 (SBK police agreement extended after its term): both formalizations prove the conflict only if the late extension is no new agreement; Zakon o obligacionim odnosima čl. 106 speaks for one, the text leaves it open, so it stays a candidate
 - 2026-12-28 · MH-2776 · BIH-3956 (Brčko property law čl. 100 st. 1 vs čl. 107 st. 2) proved once, with the readings that remove it as controls; stays a candidate on the doubt whether čl. 107 st. 2 is the special rule. Cross-check: MH-2781
