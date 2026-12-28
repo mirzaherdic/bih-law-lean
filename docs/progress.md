@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2648 · Brčko Krivični zakon: BIH-3633, 3642, 3644, 3645 and 3648 proved once with the readings not taken as controls; BIH-3633 rests on an open reading (čl. 216 st. 3); cross-check filed
 - 2026-12-28 · MH-2659 · Certify: BIH-3330 (Tuzlanski kanton, no peaceful assembly between 22.00 and 8.00, against the Convention čl. 11) proved once on the open term 'neohodan u demokratskom društvu'; cross-check filed
 - 2026-12-28 · MH-2660 · Public assembly and entity citizenship: BIH-3804 proved once (cross-check filed); BIH-3803 and BIH-3810 rejected with Lean theorems.
 - 2026-12-28 · MH-2657 · Constitution of RS: BIH-3772 (rights suspended for a flood vs the Convention) and BIH-3776 (Government within 50 days, election within 60) rejected with theorems; BIH-3773, 3774, 3775 (foreign investor's guarantees vs clauses that allow limits) read and left open without a proof, the order of the amendments now recorded. Nothing proved, so no cross-check filed.
