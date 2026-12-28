@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-1931 · Cross-check: BIH-2174, BIH-2175, BIH-2176, BIH-2185, BIH-2186 certified (bars on convicted teachers in Kanton 10 and Županija Posavska without a limit of time against the FBiH Krivični zakon)
 - 2026-12-28 · MH-1932 · Cross-check: BIH-2177, 2180, 2181, 2182 and 2203 certified (convicted persons barred from schools and preschools in three cantons without a limit of time against the FBiH Criminal Code).
 - 2026-12-28 · MH-1930 · Cross-check: BIH-2187, 2194, 2206, 2207 and 2208 certified (lifetime bars on convicted persons in preschools and schools of Posavina, SBK and ŽZH against the FBiH criminal code)
 - 2026-12-28 · MH-2708 · Final audit gate: `queue.py check` and `audit` no longer count issues MH-239 itself blocks; `queue.py handoff` moves MH-239 to Todo once the authorized work is finished (deliver skill, step 5)
