@@ -22,7 +22,7 @@ Compared within itself and with these provisions, read in `corpus/`:
 | BIH-3047 | Who inspects fire protection in protected areas of natural and cultural heritage (FBiH Zakon o zaštiti od požara i vatrogastvu): the inspectors of that field (čl. 157 st. 1) or the ministries of the interior (čl. 151 st. 1 tač. 10, st. 2 tač. 7) | duty_conflict | low |
 | BIH-3048 | Fire service trainees: a person older than 25 may not be taken on (FBiH Zakon o zaštiti od požara i vatrogastvu čl. 108 st. 2) vs no different treatment by age in access to employment (state Zakon o zabrani diskriminacije čl. 2, 3, 6) | duty_conflict | medium |
 
-BIH-3041 and BIH-3042 turn on one reading of 'naknade za učešće'; BIH-3046 and BIH-3047 on whether two inspectorates may both be competent. Certify batches: MH-2117 and MH-2118.
+BIH-3041 and BIH-3042 turn on one reading of 'naknade za učešće'; BIH-3046 and BIH-3047 on whether two inspectorates may both be competent. Certify batches: MH-2117 and MH-2118. BIH-3048 is proved once (MH-2691).
 
 ## The leads of the issue
 

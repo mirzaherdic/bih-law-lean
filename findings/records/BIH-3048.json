@@ -11,6 +11,15 @@
       "rank": "law",
       "act": "Zakon o zaštiti od požara i vatrogastvu",
       "gazette": "Službene novine Federacije BiH 64/09, 77/25",
+      "article": "čl. 108 st. 1",
+      "url": "https://fucz.gov.ba/download/42100/",
+      "quote": "Organi uprave civilne zaštite kantona, općine i grada dužni su primati vatrogasce pripravnike na pripravnički staž, na period od šest mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti od požara i vatrogastvu",
+      "gazette": "Službene novine Federacije BiH 64/09, 77/25",
       "article": "čl. 108 st. 2",
       "url": "https://fucz.gov.ba/download/42100/",
       "quote": "Za vatrogasca pripravnika može se primiti lice koje ispunjava uslove iz člana 105. stav 2. ovog zakona i koje nije starije od 25 godina života."
@@ -56,12 +65,45 @@
       "rank": "law",
       "act": "Zakon o zabrani diskriminacije",
       "gazette": "Službeni glasnik BiH 59/09, 66/16",
+      "article": "čl. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
+      "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zabrani diskriminacije",
+      "gazette": "Službeni glasnik BiH 59/09, 66/16",
       "article": "čl. 24 st. 1",
       "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=cbaa795e-85cf-42ca-8982-cec19b7134ab&langTag=bs",
       "quote": "U slučaju neusaglašenosti drugih zakona s ovim zakonom u postupcima po ovom zakonu, primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md). A healthy person of 27 who meets every condition of čl. 105 st. 2 applies for a trainee post. The municipal body must refuse (čl. 108 st. 2; čl. 168 st. 1 tač. 16 fines the head who takes the person on), while the state law forbids treating the applicant worse because of age in access to employment and binds cantonal and municipal bodies (čl. 6 st. 1). Doubts: (1) čl. 5 of the state law excepts measures with an objective and reasonable justification, and under tač. b an age that by the nature of the work is a real and determining requirement; the fire law gives no reason for the limit, and whether physical demands justify 25 is for a court; (2) čl. 24 st. 1 of the state law then decides which law applies in proceedings under it, so if the exception fails the conflict is settled for the courts but not for the body that hires. Same shape as BIH-2380.",
+  "explanation": "Proved once in MH-2691 (BihLaw.Findings.Bih3048.conflict), only if a court finds that čl. 5 of the state law does not except the age limit (three open terms). Who: a civil protection body of a canton, municipality or city that fills a trainee's place in its fire unit. Witness: two candidates meet every condition of čl. 105 st. 2 (technical school, fitness certified by the health institution, no criminal proceedings or conviction named there); the better one is 27, the other 22. The fire law obliges the body to take trainees (čl. 108 st. 1) and bars the person of 27 (st. 2; čl. 168 st. 1 tač. 16 fines the head who takes that person on), so the place goes to the younger one. The state law forbids to prefer someone because of age in access to employment, and binds cantonal and municipal bodies (čl. 2 st. 1 and 2, čl. 3 st. 1, čl. 6 tač. a). A body that takes nobody would keep čl. 108 st. 2 and the state law (nobody_keeps_the_limit); the duty of st. 1 closes that way out, read as a duty to take a trainee where a place is being filled and a candidate meets st. 2. Up to 25 nothing collides (no_collision_up_to_25). MAIN DOUBT: čl. 5. If the limit is objectively and reasonably justified, is a temporary special measure for young people (tač. a) or a determining requirement of the occupation (tač. b), nothing collides (no_collision_if_excepted). For the exception: the work is physically heavy. The Court of Justice of the European Union accepted a maximum age of 30 for entry to the intermediate career of a professional fire service (C-229/08, Wolf, 12 January 2010, points 40 to 46), under words close to čl. 5 tač. b, because the hardest tasks need people under 45 or 50 and a later entry leaves too few years for them. The judgment does not bind here, but a court may follow it. Against the exception: the fire law gives no reason for the limit; it lets a person of any age be taken on directly as a professional firefighter, with a year to pass the examination (čl. 105 st. 2 and 3, čl. 106 st. 2), so the limit does not keep the units young, and it tests fitness separately (čl. 105 st. 2 tač. 2, čl. 109). In Wolf the limit applied to entry to the career itself. As a measure for young people the rule has no end date and names no such aim. The same direct way in also makes the harm smaller: the person of 27 loses the trainee's place, not the occupation. Tač. d speaks of an age for ending employment and for retirement and is read as not covering entry. PRIORITY: two legal orders, and the fire law has no clause that gives way, so nothing settles the pair for the body that chooses. Čl. 24 st. 1 puts the state law before other laws only in proceedings under it; there it decides for the court (settled_in_proceedings). Čl. 24 st. 2 orders all laws to be aligned within a year; the fire law, in force two and a half months later, has the limit to this day. Text: the fire law is the project's consolidation of 64/09 with 77/25, which did not touch čl. 105, 106, 108 or 168; the state law is the Parliament's unofficial consolidated text. The corpus holds acts, not judgments: whether a court in Bosnia and Herzegovina has ruled on an age limit for entry was not searched. Same state-law side as BIH-3403; cantonal twin: BIH-3085. Found in MH-1727 (documentation/leads/mh-1727-fbih-fire-protection.md).",
   "found_in": "MH-1727",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3048",
+    "theorem": "BihLaw.Findings.Bih3048.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable, and the fire law states no reason for the limit; the conflict holds only if the exception does not"
+    },
+    {
+      "term": "privremenih posebnih mjera",
+      "article": "Zakon o zabrani diskriminacije čl. 5 tač. a",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "whether the limit is meant to help young people ('omladina') into work, and whether a rule without an end date is temporary, is a judgment; the conflict holds only if the exception does not"
+    },
+    {
+      "term": "takvo obilježje predstavlja stvarni i određujući uslov u pogledu izbora zvanja",
+      "article": "Zakon o zabrani diskriminacije čl. 5 tač. b",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "whether the physical demands of the work make an age of at most 25 decisive, for a legitimate aim and in proportion to it, is a judgment; the conflict holds only if the exception does not"
+    }
+  ]
 }

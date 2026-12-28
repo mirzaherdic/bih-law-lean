@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2691 · BIH-3048 proved once (fire service trainees not older than 25, FBiH fire law čl. 108, vs the state discrimination law), if čl. 5 of the state law does not except the limit; cross-check filed.
 - 2026-12-28 · MH-2684 · Certify: BIH-2927 rejected (the cantonal čl. 54 follows the court's ruling; čl. 52 st. 5 alone as a control), BIH-2928 proved once (a minor of 14 or 15 fined in Kanton Sarajevo vs educational measures only); cross-check filed.
 - 2026-12-28 · MH-2686 · Cross-check: BIH-2272 (mayor elected by the council) and BIH-2275 (councillors' term of two years) in Kanton 10 certified against the FBiH Constitution čl. VI.3
 - 2026-12-28 · MH-2685 · BIH-2817 (subsistence allowance for a veteran's widow, none for a widower, against the state discrimination law; open terms) and BIH-2823 (fine on a municipality, against čl. 10 of the FBiH misdemeanour law) proved once; cross-check to be filed
