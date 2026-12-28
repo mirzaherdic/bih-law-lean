@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2671 · BIH-2615 proved once (overtime in the institutions of BiH: free hours in the collective agreement 14/25 čl. 28 vs money in the state pay law čl. 36), with the open readings as controls; čl. 5 st. 1 of the agreement does not give way to the pay law on matters it regulates itself (docs/method/conflicts.md); cross-check MH-2754
 - 2026-12-28 · MH-2679 · BIH-2740 (waste law čl. 52 against Krivični zakon čl. 305) rejected: the bands collide, the conditions cross and the later code prevails, proved in Lean; no cross-check needed.
 - 2026-12-28 · MH-2678 · BIH-2643 (30 days for the appeal vs 60 for the Institute's finding) proved once, now permission_conflict; cross-check MH-2758
 - 2026-12-28 · MH-2676 · Cross-check: BIH-2137 and BIH-2138 certified (Kanton Sarajevo social protection law čl. 173 against the FBiH Zakon o prekršajima čl. 22 st. 5 and čl. 10); both sessions read 'subjekt' alike.

@@ -75,3 +75,5 @@ The state Zakon o policijskim službenicima BiH and Zakon o štrajku 41/16 were 
 Certify: MH-1913 (BIH-2612 to 2615), MH-1914 (BIH-2616 to 2620).
 
 Decided in MH-2664: BIH-2616 and 2620 proved once, BIH-2618 and 2619 rejected; the reading of KU čl. 5 st. 1 towards ZoR is in `docs/method/conflicts.md`, "The agreement for the institutions of BiH (14/25)".
+
+Decided in MH-2671: BIH-2615 proved once; the reading of KU čl. 5 st. 1 towards the pay law is in the same section.
