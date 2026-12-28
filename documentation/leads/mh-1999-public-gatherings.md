@@ -14,7 +14,7 @@ the state traffic law čl. 162–169, the Izborni zakon čl. 7.1b, the constitut
 | BIH-3324 | TK čl. 41 a) vs TK weapons law čl. 74 st. 1 j) | weapon at a peaceful assembly: 150–450 KM, or 1.000–1.500 KM (shape of BIH-2799) |
 | BIH-3325 | USK assembly čl. 18 st. 5 vs ZUS čl. 18 | court action within 3 days, or 30 |
 | BIH-3326 | ZDK assembly čl. 16 st. 1 with čl. 15 st. 4 vs ZUP čl. 227 st. 2 | appeal period that may end when the ban is served (shape of BIH-0934) |
-| BIH-3327, 3328, 3329 | USK assembly čl. 18 st. 1; ZDK events čl. 9 st. 1; TK čl. 19 st. 1 vs ZUP čl. 227 st. 1 | shorter appeal periods (the open question of BIH-0381, BIH-0396) |
+| BIH-3327, 3328, 3329 | USK assembly čl. 18 st. 1; ZDK events čl. 9 st. 1; TK čl. 19 st. 1 vs ZUP čl. 227 st. 1 | shorter appeal periods (the open question of BIH-0381, BIH-0396); MH-2661: left open, exact doubt in each record. |
 | BIH-3330 | TK čl. 13a vs Convention čl. 11 | no assembly between 22.00 and 8.00 (open term) |
 | BIH-3331 | TK čl. 17 d) vs Convention čl. 11 | mandatory ban for a late report alone (open term) |
 
