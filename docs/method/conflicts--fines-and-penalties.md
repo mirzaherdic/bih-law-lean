@@ -134,7 +134,7 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   where the weapons law bans only some kinds at gatherings ('vatrenog, vazdušnog i hladnog'), a gas pistol falls under the gathering law alone, the conditions cross and the later weapons law prevails (BIH-3353 to 3355, rejected).
   Where it bans every weapon, the gathering law is strictly narrower and earlier, and the finding stays (BIH-3351). Prove the other division as a control. An earlier law's 'samo ovim zakonom mogu se propisati …' speaks to
   lawmakers and is no clause of priority: an inference, so prove the other reading too.
-- **The parent of a child under 14: a cantonal fine for the neglect against ZP čl. 40 st. 7** ('kao da ga je sam učinio'; MH-2033, MH-2682, MH-2683, MH-2736, MH-2761, BIH-2891, 2892, 2908, 2909, certified; 2797, 2798): read as one misdemeanour. The person, omission and consequence are the same, and
+- **The parent of a child under 14: a cantonal fine for the neglect against ZP čl. 40 st. 7** ('kao da ga je sam učinio'; MH-2033, MH-2682, MH-2683, MH-2736, MH-2761, MH-2767, BIH-2797, 2798, 2891, 2892, 2908, 2909, certified): read as one misdemeanour. The person, omission and consequence are the same, and
   st. 7 has no fine of its own but sends to the canton's fine for the child's offence, so čl. 12 st. 3 does not make two. An inference: prove two misdemeanours as a control, and 'maloljetnik' kept to 14 to 18 (čl. 40 st. 8) as another. Where the ranges overlap, no two duties
   collide: write one range as a permission and the other as a duty (BIH-2798).
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
