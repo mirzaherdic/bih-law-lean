@@ -196499,9 +196499,13 @@
         "quote": "Kada se sudi maloljetniku, javnost je uvijek isključena."
       }
     ],
-    "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule brcko-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule brcko-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3668.conflict) for a person of 17 at the time of the offence and 21 both at the start and at the trial, so the result does not depend on how 'pokretanja postupka, odnosno suđenja' is read; čl. 68 (whoever is 21 is not tried for an offence committed under 16) is a condition. The other readings are proved as controls: nothing collides if 'maloljetnik' in čl. 79 st. 6 means only a person still under 21 (no_collision_if_under_21) or if čl. 72 st. 2 limits čl. 79 st. 6 too (no_conflict_if_within_limits); čl. 79 st. 6 prevails if 'uvijek' is a clause of priority (settled_if_always_overrides). The last two point opposite ways and the text states neither.",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3668",
+      "theorem": "BihLaw.Findings.Bih3668.conflict"
+    }
   },
   {
     "id": "BIH-3669",
@@ -196548,9 +196552,13 @@
         "quote": "Када се суди малољетнику, јавност је увијек искључена."
       }
     ],
-    "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule rs-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "Addressee: the court. Witness: a person who committed an offence at 17 is 21 when the proceedings start and is tried together with an adult accomplice under čl. 79 st. 2. Čl. 79 st. 6 has the court 'always' apply čl. 76, 82, 94, 111 and 112 as regards the juvenile, so the public is excluded; čl. 72 st. 2 says that those very articles are not applied to a perpetrator who has turned 21. The conditions cross: čl. 72 st. 2 names the age, with or without joinder, čl. 79 st. 6 the joinder, whatever the age. No clause orders them. Found also by the schedule rs-zdm-72. Doubt: 'maloljetnik' in čl. 79 st. 6 may mean only a person still under 21; the law uses the word for whoever was a juvenile at the time of the offence (čl. 72 st. 1). The FBiH twin is BIH-2156 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3669.conflict) for a person of 17 at the time of the offence and 21 both at the start and at the trial, so the result does not depend on how 'pokretanja postupka, odnosno suđenja' is read; čl. 68 (whoever is 21 is not tried for an offence committed under 16) is a condition, and čl. 72 st. 1 asks for an age under 23 only at the trial since 68/20. The other readings are proved as controls: nothing collides if 'maloljetnik' in čl. 79 st. 6 means only a person still under 21 (no_collision_if_under_21) or if čl. 72 st. 2 limits čl. 79 st. 6 too (no_conflict_if_within_limits); čl. 79 st. 6 prevails if 'uvijek' is a clause of priority (settled_if_always_overrides). The last two point opposite ways and the text states neither.",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3669",
+      "theorem": "BihLaw.Findings.Bih3669.conflict"
+    }
   },
   {
     "id": "BIH-3670",
@@ -196606,9 +196614,13 @@
         "quote": "Ova mjera može da traje najmanje šest mjeseci, a najviše dvije godine, s tim da sud naknadno odlučuje o njenom prestanku."
       }
     ],
-    "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. d) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. d) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/brcko/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku-brcko-distrikta-bosne-i-hercegovine (44/11). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3670.conflict) for the seventh month of a year's supervision, the court not having stopped the work: by čl. 35 st. 5 it has run out, by čl. 40 st. 2 it goes on. The power to change or stop it is written as an exception; once used, nothing collides (no_collision_once_stopped). Read as only allowing the work to run on, čl. 40 st. 2 still collides (conflict_as_permission). A further doubt: if čl. 40 st. 2 takes the six months over with the obligation, nothing collides (no_conflict_if_limit_taken_over); against it, its range of items takes this one in and leaves out only the first two.",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3670",
+      "theorem": "BihLaw.Findings.Bih3670.conflict"
+    }
   },
   {
     "id": "BIH-3671",
@@ -196664,9 +196676,13 @@
         "quote": "Ова мјера може да траје најмање шест мјесеци, а највише двије године, с тим да суд накнадно одлучује о њеном престанку."
       }
     ],
-    "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. g) (Cyrillic г) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "Addressee: the court that imposes the obligation. Witness: supervision by the guardianship authority for one year with the obligation of čl. 35 st. 2 tač. g) (Cyrillic г) (work in humanitarian organisations or on social, local or ecological tasks). Čl. 40 st. 2 names a range of items that includes it and has them last as long as the supervision, one year; čl. 35 st. 5 says that this obligation can last six months. Čl. 35 st. 5 is special by the kind of obligation, čl. 40 st. 2 by the combination with supervision; neither is narrower. Doubt: čl. 40 st. 2 lets the court lift an obligation earlier, so a court that ends it after six months keeps to both in effect. The FBiH twin is BIH-2157 (certified, the same words). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3671.conflict) for the seventh month of a year's supervision, the court not having stopped the work: by čl. 35 st. 5 it has run out, by čl. 40 st. 2 it goes on. The power to change or stop it is written as an exception; once used, nothing collides (no_collision_once_stopped). Read as only allowing the work to run on, čl. 40 st. 2 still collides (conflict_as_permission). A further doubt: if čl. 40 st. 2 takes the six months over with the obligation, nothing collides (no_conflict_if_limit_taken_over); against it, its range of items takes this one in and leaves out only the first two.",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3671",
+      "theorem": "BihLaw.Findings.Bih3671.conflict"
+    }
   },
   {
     "id": "BIH-3672",
@@ -196762,9 +196778,13 @@
         "quote": "Васпитне мјере су: а) мјере упозорења и усмјеравања: судски укор, посебне обавезе и упућивање у васпитни центар, б) мјере појачаног надзора: појачани надзор од стране родитеља, усвојиоца или стараоца; појачани надзор у другој породици и појачани надзор надлежног органа старатељства и в) заводске мјере: упућивање у васпитну установу, упућивање у васпитно-поправни дом и упућивање у посебну установу за лијечење и оспособљавање."
       }
     ],
-    "explanation": "Addressee: the court. Witness: a juvenile is tried for two thefts in concurrence, and the court finds the educational centre with supervision by the parents right. Čl. 36 st. 5 allows both; čl. 48 st. 1 allows one measure only. The centre and the supervision are two educational measures of two groups (čl. 32 st. 1). Čl. 48 st. 1 has an exception and names one combination, supervision with special obligations (čl. 40 st. 1), not čl. 36 st. 5. Čl. 48 is special by the concurrence, čl. 36 st. 5 by the measure; neither is narrower. The FBiH twin is BIH-2158 (certified; there the paragraph is čl. 36 st. 6). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "Addressee: the court. Witness: a juvenile is tried for two thefts in concurrence, and the court finds the educational centre with supervision by the parents right. Čl. 36 st. 5 allows both; čl. 48 st. 1 allows one measure only. The centre and the supervision are two educational measures of two groups (čl. 32 st. 1). Čl. 48 st. 1 has an exception and names one combination, supervision with special obligations (čl. 40 st. 1), not čl. 36 st. 5. Čl. 48 is special by the concurrence, čl. 36 st. 5 by the measure; neither is narrower. The FBiH twin is BIH-2158 (certified; there the paragraph is čl. 36 st. 6). Text: corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku (13/10, 61/13, 68/20). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once in Lean in MH-2652 (Bih3673.conflict), counting the measures by the list of čl. 32 st. 1. Čl. 69 st. 1, whose list of measures for an adult tried for an offence committed as an older juvenile leaves out the centre, is an exception of čl. 36 st. 5; the witness is still under 18 at the trial. Doubt: čl. 48 st. 1 may only forbid a separate measure for each offence and count in what the law lets the court add; then nothing collides (no_conflict_if_additions_counted_in). Against it, čl. 48 st. 1 found it necessary to except čl. 40 st. 1, a combination of the same kind.",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3673",
+      "theorem": "BihLaw.Findings.Bih3673.conflict"
+    }
   },
   {
     "id": "BIH-3674",
