@@ -11,7 +11,7 @@ Formalized in MH-1598, with the shared model of BIH-1792 (federal norms, common 
 * čl. 95 st. 1: 'Za nastavnika i stručnog saradnika ne može biti izabrana osoba koja je pravosnažno osuđena za krivično djelo koje ga čini nedostojnim za
   obavljanje toga poziva.'
 * čl. 95 st. 2: 'Nedostojnost za obavljanje poziva iz prethodnoga stava ovoga člana u svakom pojedinačnom slučaju procjenjuje upravni odbor škole.'
-An amending act of 2012 (15/12) is not in the corpus; by an unofficial copy it changes only čl. 64.
+The amending act of 2012 (15/12, applied in the corpus since MH-1737) changes only čl. 64.
 The law names no offence, no sentence, no time and no rehabilitation.
 
 **Is the bar a legal consequence that follows 'po sili zakona' (KZ čl. 117 st. 3), or the decision of the school's own body?** The question of BIH-2180,
@@ -38,7 +38,7 @@ open BihLaw Bih1792 Bih2177
 
 def cantonalSource (article : String) : Source :=
   { jurisdiction := .canton "Srednjobosanski", rank := .law, act := "Zakon o srednjoj školi",
-    gazette := "Službene novine Srednjobosanskog kantona 11/01, 17/04", article := article }
+    gazette := "Službene novine Srednjobosanskog kantona 11/01, 17/04, 15/12", article := article }
 
 /-- Unworthiness (čl. 95 st. 1, 2). -/
 def unworthy : OpenTerm Applicant :=
