@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2651 · Brčko criminal code: BIH-3646, 3647, 3649, 3651, 3652 proved once; BIH-3646 turns on whether every act of money laundering must hide the property (the other reading settles it); cross-check filed
 - 2026-12-28 · MH-2645 · Certify: Tier 1 closure batch 6 (Brčko Krivični zakon): BIH-3630, 3634, 3641, 3643 proved once; BIH-3639 proved on one reading of 'maloljetnik' and settled on the other, stays a candidate
 - 2026-12-28 · MH-2283 · Cross-check: BIH-2458 and BIH-2466 certified; BIH-2457 proved twice but kept a candidate (whether civil servants of the Indirect Taxation Authority have the labour lawsuit, which shuts the administrative dispute, is open)
 - 2026-12-28 · MH-1940 · Cross-check of BIH-2178, 2189, 2201, 2205 and 2216 (bars and loss of a licence after a conviction in cantonal education laws against the FBiH criminal code): all five certified.
