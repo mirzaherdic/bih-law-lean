@@ -548,7 +548,10 @@ NOTES = [
     "decision 67/22 wrote čl. 9.13, 9.14 and 9.16 anew; the overview names no act that wrote čl. 12.3 "
     "(election of the President and Vice-Presidents of Republika Srpska) anew, yet the technical consolidated"
     " text prints it unmarked. It is kept as that text prints it, with no norm extracted: a reader must not "
-    "take čl. 12.3 as law in force without checking this.",
+    "take čl. 12.3 as law in force without checking this. The decision itself (read in MH-2716, ustavnisud.ba, "
+    "U-14-12-734865.pdf) finds these articles contrary to the Constitution of BiH and Protocol 12 but says in § 74 "
+    "that the Court will not annul them ('neće ukinuti'): the overview and the decision disagree, and the decision's "
+    "own words count. So čl. 12.3 was found unconstitutional and not annulled by it.",
     "Amendment check (2026-12-14, gazette_toc.py --gazette bih 2024-2026, patterns 'IZBORN', 'VISOK'): the HR's "
     "decision enacting the 2024 amendments and its correction are both in Službeni glasnik BiH 24/24 (5. 4. 2024; the "
     "correction's title cites the decision's own number 17/24); no later act amending the law appears in the act "

@@ -31,7 +31,7 @@ titles (`POGLAVLJE 9 - … / Potpoglavlje A - …`), and `scripts/corpus/electio
   `coverage.jsonl`. Items nested in a lettered item (čl. 10.8a, 11.8a) are further norms on that item.
 - **Values**: `threshold_percent`, `share_min_percent`, `count_*` (mandates), `voters_min`/`voters_max` (size classes),
   `deadline_days_before`/`deadline_hours_before` (counted back from `deadline_from`), `amount_per_voter_km`, `fine_min_km`/`fine_max_km`.
-- **Annulled text**: čl. 12.3 is printed, but the Constitutional Court annulled it (U-14/12); its norms' conditions say so.
+- **Text found unconstitutional**: čl. 12.3 (U-14/12). The Court's overview calls it annulled, and so do its norms' conditions; the decision, § 74, says that the Court does not annul it (MH-2716, `meta.json`).
 - **Cross-references that miss their target**, kept as printed: čl. 7.2a st. 1 (čl. 1.8 st. 6 does not exist); čl. 3.8 st. 4
   (items of "stav (2)" are in st. 3); čl. 11.8a st. 2 (cites čl. 10.1 and 10.8, not 11.1 and 11.8); čl. 19.9 item 1 (čl. 1.8 st. 4;
   the rule is in st. 1) and item 9 ("član 3 stav (1)"). `refs` keeps the printed target too, except for

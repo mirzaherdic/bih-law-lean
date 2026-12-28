@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2716 · BIH-3771 certified: second formalization (Vice-Presidents of RS only from the constituent peoples vs Protocol 12 čl. 1) on the open term 'diskriminacija'; corpus note on election law čl. 12.3 corrected (U 14/12 § 74: found unconstitutional, not annulled)
 - 2026-12-28 · MH-2715 · RS property law (Zakon o stvarnim pravima) read whole for conflicts: one new candidate, BIH-3966 (key for reserve contributions, čl. 338 vs 101); dropped pairs and limits in documentation/leads/mh-2715-rs-property.md; finite cases, thresholds and gaps left to MH-239
 - 2026-12-28 · MH-2714 · RS Zakon o zemljišnim knjigama read whole for conflicts (čl. 1–95, within the act and against the RS laws it meets): no new candidate; record documentation/screening/mh-2714.json, dropped pairs in documentation/leads/mh-2714-rs-land-register.md
 - 2026-12-28 · MH-2713 · RS inheritance law: earlier reading (MH-139) verified and the whole act read once for conflicts and defects, against the RS laws on non-contentious procedure, family, real rights and obligations. BIH-3964 (stepparent adoption) and BIH-3965 (form of a minor's transfer of a share) added and rejected with Lean proofs: the later family law prevails. No open candidate; finite-case, threshold and joint-compliance searches not done

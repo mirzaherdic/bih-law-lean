@@ -39,7 +39,7 @@ Decided in MH-2426 and MH-2504 (BIH-3507, proved once; 3470, 3471, certified in 
 
 ## Seats and offices kept for the constituent peoples
 
-A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified) and in MH-2647 (the RS twin, BIH-3771, proved once):
+A constitution gives an office only to members of certain peoples, or of a people in one entity. Decided in MH-2474 and MH-2557 (BIH-3742 to 3744, certified) and in MH-2647 and MH-2716 (the RS twin, BIH-3771, certified):
 
 - **Against Protocol 12 čl. 1**, not only against čl. II st. 4 of the same Constitution: the Protocol is another act of another rank and applies directly (Ustav BiH čl. II st. 2), so the question whether the seat rule is the special rule of its act does not
   reach it. Prove the pair within the Constitution on both readings.
