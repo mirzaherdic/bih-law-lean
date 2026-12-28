@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2705 · Cross-check: BIH-2414 certified (USK police collective agreement: rules applied three months after the term vs at most 90 days)
 - 2026-12-28 · MH-2703 · Cross-check: BIH-2358 certified (citizenship records rulebook 7/14 čl. 8 against Zakon o državljanstvu BiH čl. 19 st. 3, day citizenship ended)
 - 2026-12-28 · MH-2698 · Cross-check: BIH-2395 certified (SBK communal inspector's duty to file a request with the court against FBiH Zakon o prekršajima čl. 53 st. 2); second formalization made blind, same conditions. Controls: no collision if the decision on the minimum fine is the inspector's free conduct and the fine has a range; a fixed fine still collides.
 - 2026-12-28 · MH-2702 · BIH-3164 (state law on administrative disputes: action against a general act ruled on vs rejected) proved once; stays a candidate, since the Court of BiH's own panels read the articles in opposite ways; three other readings proved as controls; cross-check filed
