@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -2416,30 +2416,36 @@
    "czech-taxes-darwin": {
     "h": {
      "approach": "30ac12dcf843",
-     "corpus": "967ea77d5416",
+     "audit": "068cea964fd7",
+     "corpus": "9a2ae820f0f0",
      "derived_projects": "97d170e1550e",
      "id": "c61d15947e67",
      "jurisdiction": "38b958b06fd4",
      "kind": "835df9df5902",
-     "legal_domain": "a9733543b03e",
+     "legal_domain": "30b4546b094f",
      "posts": "97d170e1550e",
      "replication": "ba9715046c67",
      "repo": "01b435e67b45",
-     "sources": "bb6dd99cc56c",
-     "techniques": "b60fc7d4c991",
-     "title": "803ef66dcaec",
+     "sources": "0dfe1734eec5",
+     "techniques": "d58338c1fb39",
+     "title": "f16afae49e09",
      "who": "ca967fea23c5"
     },
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "B",
-     "corpus.size": "57 .lean files; 222 commits",
+     "audit.units": 834,
+     "corpus.size": "191 .lean files; 879 public theorems by the project’s count (406 with parameters, 473 about concrete cases); 834 rules with a quotation; 664 outside cases",
      "replication.ci": "green"
     },
     "t": [
      "calc-properties",
      "differential",
-     "source-fidelity"
+     "open-texture",
+     "procedure",
+     "ref-resolve",
+     "source-fidelity",
+     "three-valued"
     ]
    },
    "delaware-dgcl-govlean": {
@@ -3919,25 +3925,25 @@
     "h": {
      "approach": "a2fce1549d16",
      "audit": "7ade30dd4ac9",
-     "corpus": "c19c6e34f5e3",
+     "corpus": "7e71184cd5a2",
      "derived_projects": "97d170e1550e",
      "id": "cad366d3fdd8",
      "jurisdiction": "bc2d024d93a6",
      "kind": "835df9df5902",
-     "legal_domain": "6e21bff58969",
+     "legal_domain": "47e1eb4c49f6",
      "posts": "97d170e1550e",
      "replication": "ba9715046c67",
      "repo": "cc30edcc65b8",
-     "sources": "97d170e1550e",
+     "sources": "5d7c5cf6b391",
      "techniques": "c7790e79c914",
-     "title": "d1f10bfd467e",
+     "title": "4561e5024e2e",
      "who": "5dea10b16c46"
     },
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "A+B",
      "audit.units": 10,
-     "corpus.size": "9 chapters (phase 1); 7 .lean files",
+     "corpus.size": "10 chapters (phase 1); 7 .lean files; 88 theorems",
      "replication.ci": "green"
     },
     "t": [
@@ -7057,10 +7063,11 @@
      "jurisdiction": "92e5d0266856",
      "kind": "835df9df5902",
      "legal_domain": "4de1cb0ab82c",
+     "outside_recheck": "6197b89cd7fd",
      "posts": "0f411e7a2c20",
      "replication": "ba9715046c67",
      "repo": "1754fee1f4b8",
-     "sources": "640e4dbc4a9b",
+     "sources": "4bbe355db64d",
      "techniques": "f2e10e511b10",
      "title": "d374fcb898ac",
      "who": "6704dc5fb88a"
@@ -9456,24 +9463,24 @@
    "turkey-pcworm": {
     "h": {
      "approach": "30ac12dcf843",
-     "corpus": "5662805dd0de",
+     "corpus": "d016ba0a3a02",
      "derived_projects": "97d170e1550e",
      "id": "1adcbff0ac03",
      "jurisdiction": "3e875e5d294f",
      "kind": "835df9df5902",
      "legal_domain": "d6b3673045b5",
-     "posts": "51359b735122",
+     "posts": "94cbff07e807",
      "replication": "ba9715046c67",
      "repo": "87205976c05e",
-     "sources": "a52a17380394",
-     "techniques": "45dd91fd7184",
+     "sources": "e68737a88497",
+     "techniques": "ef28c4a536cb",
      "title": "4ed09f788adf",
      "who": "11c10d6bb924"
     },
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "B",
-     "corpus.size": "40 Lean files in TrLaw (v0.5.0); docs/verified_metrics.json: 516 theorems (441 original, 75 adapted from CC0 code), 28 negative controls, 387 golden vectors against Python, 42 pinned sources",
+     "corpus.size": "41 Lean files in TrLaw (v0.6.0); docs/verified_metrics.json: 527 theorems (452 original, 75 adapted from CC0 code), 30 negative controls, 387 golden vectors against Python, 42 pinned sources",
      "replication.ci": "green"
     },
     "t": [
@@ -10640,7 +10647,7 @@
      "posts": "97d170e1550e",
      "replication": "9b49453cff2f",
      "repo": "59d4898ec04d",
-     "sources": "ca26d45e09d3",
+     "sources": "9e5d76059849",
      "title": "3cc67d491e16",
      "who": "cb5fe9157c17"
     },
@@ -10791,10 +10798,12 @@
   "spotted": [
    "ad-he-nx/mgk-stationary-law-lean",
    "aturio/indonesia-law-lean",
+   "danome/us-constitution-lean",
    "domgag96/dvns-law",
    "emberian/deodeflog",
    "fierthraix/rectangular-rook-mobility",
    "goodvernance/govlean",
+   "hasanimer/mevzuatlean",
    "j0ss3/lean-honduran-law",
    "jacoposchenetti/osservatorio-spesa-pubblica",
    "kaloorfali/lean-ihl",
@@ -10811,7 +10820,7 @@
    "xunhaoz/taiwan-traffic-law-lean",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -12194,8 +12203,10 @@
   "cyrusnuevodia/lean-san-francisco-law": "2026-12-19",
   "cyrusnuevodia/lean-toronto-law": "2026-12-19",
   "dakotatexas/code-du-travail-renvois": "2026-12-19",
+  "danome/us-constitution-lean": "2026-12-28",
   "darthdanamesh/cok2010inlean4": "2026-12-19",
   "darwin/lean-cz-taxes": "2026-12-19",
+  "david44hello/paper_3d_pipe_poiseuille_stability": "2026-12-28",
   "david44hello/paper_planar-ising-particle-counting-mass-law": "2026-12-27",
   "degrootruben/lean-dutch-law": "2026-12-19",
   "derekblair/canadian-law-lean": "2026-12-19",
@@ -12209,6 +12220,7 @@
   "domgag96/dvns-law": "2026-12-23",
   "doomdagadiggiedahdah/lean-california-law": "2026-12-19",
   "doriansternvukotic/hr-tax-formal": "2026-12-19",
+  "dotaziz/lean-ghana-constitution": "2026-12-28",
   "dsanchezp18/montecristi-lean": "2026-12-19",
   "dtsbourg/fr-law-formal": "2026-12-19",
   "edu-ap/legal-lean": "2026-12-19",
@@ -12263,6 +12275,7 @@
   "hamiltoneyeinc/p07-thermal-mgd-dose-law": "2026-12-19",
   "hamley241/we-the-provers": "2026-12-19",
   "haraldschilly/austrian-law-lean": "2026-12-19",
+  "hasanimer/mevzuatlean": "2026-12-28",
   "hediwg13/krlaw-verify": "2026-12-19",
   "hermesheekon-ctrl/formalizelaw-kr": "2026-12-19",
   "hhr2449/lawdiff": "2026-12-19",
@@ -13624,6 +13637,8 @@
   "mathdiscoveries/cheese-cut-4d-law": "2026-12-19",
   "mathdiscoveries/displacement-law-for-lattice-tetrahedra-in-the-c": "2026-12-21",
   "mathdiscoveries/doubling-anagram-count-law-a-k-1-39551-10-k-k-9": "2026-12-21",
+  "mathdiscoveries/horizon-law-for-undefeated-horse-race-bets": "2026-12-28",
+  "mathdiscoveries/sharp-s-2-3-law-for-decision-graphs": "2026-12-28",
   "mati46p/pl-law-verify": "2026-12-19",
   "matteomekhail/australia-lean": "2026-12-21",
   "meetr1912/lean-halifax-law": "2026-12-19",
@@ -13638,6 +13653,7 @@
   "miopiodio/irish-law": "2026-12-19",
   "mirzaherdic/bih-law-lean": "2026-12-19",
   "mischasigtermans/welsh-law-lean": "2026-12-19",
+  "misterastrocyte/the-law-of-the-walls-in-a-long-ising-magnet-below-the-critical-temperature": "2026-12-28",
   "miyosep/korean-law-lean": "2026-12-19",
   "mjbommar/axeyum": "2026-12-19",
   "mkwatson/coincidence-law": "2026-12-24",
@@ -13739,6 +13755,7 @@
   "seryn33/cgi-lean": "2026-12-19",
   "seungmiyoon/lean-law-ext": "2026-12-19",
   "shinnc/malaysia-law-lean": "2026-12-19",
+  "shivanshupurohit/fourier-law-hamiltonian-crystal": "2026-12-28",
   "sibrahimpa1/ossagent": "2026-12-19",
   "sigmadeltasoftware/belgian-law-lean": "2026-12-19",
   "sime443/lean-croatian-law": "2026-12-19",
