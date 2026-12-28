@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2679 · BIH-2740 (waste law čl. 52 against Krivični zakon čl. 305) rejected: the bands collide, the conditions cross and the later code prevails, proved in Lean; no cross-check needed.
 - 2026-12-28 · MH-2678 · BIH-2643 (30 days for the appeal vs 60 for the Institute's finding) proved once, now permission_conflict; cross-check MH-2758
 - 2026-12-28 · MH-2676 · Cross-check: BIH-2137 and BIH-2138 certified (Kanton Sarajevo social protection law čl. 173 against the FBiH Zakon o prekršajima čl. 22 st. 5 and čl. 10); both sessions read 'subjekt' alike.
 - 2026-12-28 · MH-2677 · BIH-2749 and BIH-2750 rejected (¬ DeadRule): entry as a legal associate or trainee lawyer (FBiH Zakon o advokaturi čl. 68, 77) has cases; no cross-check needed

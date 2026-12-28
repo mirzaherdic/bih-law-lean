@@ -148444,7 +148444,7 @@
     "title": "Handling waste without a permit so that life or health is endangered: prison of three months to three years (FBiH Zakon o upravljanju otpadom čl. 52 st. 1), for toxic waste one to five years (st. 2), vs a fine or prison up to three years (FBiH Krivični zakon čl. 305 st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -148493,9 +148493,14 @@
         "quote": "Sud će učinitelju krivičnog djela odmjeriti kaznu u granicama koje su zakonom propisane za to krivično djelo"
       }
     ],
-    "explanation": "Who: the criminal court. Witness: a haulier without a permit dumps toxic sludge by a well field, so that the drinking water is polluted and people's health is endangered. One act, one protected interest, two federal offences. The KZ allows a fine; čl. 52 of the waste law does not (at least three months, for toxic waste at least one year), and for toxic waste it allows a sentence of four years, which the KZ does not. Both are criminal offences, so the rules on a crime and a misdemeanour (KZ čl. 57 st. 2, Zakon o prekršajima čl. 76 tač. 5) do not help; KZ čl. 2 st. 1 counts the penal provisions of other federal laws as criminal law. The conditions cross: čl. 52 asks for the missing permit, čl. 305 st. 2 for a threat to the quality of air, soil or water, with or without a permit. Priority: published within the same summer of 2003 (33/03, 36/03); neither law orders which prevails. Čl. 52 has not been changed by 72/09, 92/17 or 72/24. The negligent forms agree (a fine or up to one year). Doubts: (1) *lex specialis*: čl. 52 names the missing permit and, in st. 2, the kind of waste, and may displace čl. 305 (main objection); (2) concurrence under KZ čl. 54, each sentence set by itself; hard to accept where act, consequence and interest are the same; (3) the KZ as the later and complete code could be held to have replaced čl. 52; it says nothing of it; (4) the more lenient law rule concerns changes of law in time, not two laws in force. Compare BIH-2256 (čl. 305 against čl. 303).",
+    "explanation": "Who: the criminal court. A haulier without a permit dumps toxic sludge by a well field, so that the drinking water is polluted and people's health is endangered. One act, one harm, two federal offences. The KZ allows a fine; čl. 52 of the waste law does not (at least three months, for toxic waste at least one year). The bands collide, but the later law decides, so this is no defect (rejected_reason). Dates: the waste law was published on 19 July 2003 and entered into force on the eighth day (čl. 60), 27 July; the KZ entered into force on 1 August 2003 (čl. 421). No amendment touched čl. 52 or čl. 305. Čl. 52 keeps the cases čl. 305 does not reach: a danger to people without any to air, soil or water, and small pollution that endangers no people, animals or plants. The result is odd there: the smaller pollution without a permit brings at least three months, the graver one may bring a fine. That is for the legislator. The negligent forms agree (a fine or up to one year). The milder law rule (KZ čl. 5 st. 2) concerns a law changed after the offence; both laws have been in force since 1 August 2003, so it decides nothing for later acts. KZ čl. 57 st. 2 concerns a punishment for a misdemeanour. Texts: both laws with every amending act applied in corpus/; no official consolidated text. Compare BIH-2256 (čl. 305 against čl. 303).",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2740",
+      "theorem": "BihLaw.Findings.Bih2740.no_conflict"
+    },
+    "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2679): BihLaw.Findings.Bih2740.settled_st1, settled_st2, no_conflict. The bands collide (collide_st1, collide_st2), but the conditions cross, so lex specialis orders neither law: čl. 52 asks for the missing permit, which čl. 305 st. 2 does not; čl. 305 asks for a danger to the quality of air, soil or water, which čl. 52 does not where people are endangered (infectious or flammable waste left where children play). This holds also when the consequences in čl. 52 are compared one by one (people_limb_crosses, pollution_limb_crosses). Both are federal laws and the KZ is the later one (1 August against 27 July 2003), so čl. 305 prevails where both apply. No clause says otherwise; that KZ čl. 2 st. 1, which counts the penal provisions of other federal laws as criminal legislation, is no such clause is an inference. Readings not taken: if waste could endanger people only through air, soil or water, čl. 52 would be the narrower and earlier rule and the conflict genuine (conflict_if_only_through_medium); so too if čl. 2 st. 1 made the code give way (conflict_if_code_yields). If the two were separate offences (čl. 54), nothing would collide either (no_collision_if_two)."
   },
   {
     "id": "BIH-2741",
