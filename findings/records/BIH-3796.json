@@ -61,7 +61,31 @@
       "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu"
     }
   ],
-  "explanation": "Who: the police unit that receives a report. Witness: thirty people report, four days before and for no special reason, a silent protest on a square; the police have time to prepare and nobody is in danger. The report was due five days before (čl. 9 st. 2; 48 hours only for specially justified reasons, st. 4), so the law orders the ban ('će rješenjem zabraniti') for lateness alone, beside separate grounds for danger. The treaties allow a ban only where it is necessary. The law has no rule on proportion and none on spontaneous assemblies: a protest called on the day of the event that caused it cannot be reported in time at all. Shape of BIH-3331 and BIH-3378. Not part of the finding: the duty to report, the fine (čl. 31 st. 1 tač. a) and the power, not duty, to stop an unreported assembly (čl. 21 tač. d). Doubts: čl. 5 lets the law limit assemblies only for listed aims, which may guide a court but gives the police no choice; and a legislator may draw a clear line. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "explanation": "Formalized and proved in MH-2658 (BihLaw.Findings.Bih3796.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). Who: the police unit that receives a report, and the organiser. Witness: thirty people report, four days before, in due form and without reasons for the delay, a silent protest on a square; the police have three days to decide and prepare, and nobody is in danger. The report was due five days before (čl. 9 st. 2; 48 hours only for specially justified reasons, st. 4), so čl. 13 st. 1 tač. b orders the ban ('će rješenjem zabraniti') for lateness alone, beside separate grounds for danger (ban_whatever_the_danger). The treaties allow a ban only where it is necessary. The conflict holds for every unexplained report between 24 hours and five days before (conflict_any); a report that comes later is left out, since the ban must be made 24 hours before (čl. 13 st. 2; BIH-3801). Twin of BIH-3378 (Kanton Sarajevo) and BIH-3331 (Tuzlanski kanton). Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law; that names the norm to apply and does not cure the order (convention_superior). The Covenant is listed in Aneks I and has no such clause. Doubts: (1) a legislator may draw a clear line; necessity is judged in the case and is a hypothesis of the theorem. If it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). This witness is weak, since the organiser could have been in time; a protest that answers an event, for which the law has no rule, is a stronger case (conflict_immediate). (2) Čl. 5 lets only this law limit assemblies, for listed aims. It does not speak of necessity and gives the police no test; read as a condition of every ban it would remove the collision (no_collision_if_art5_is_a_condition). Not part of the finding: the duty to report, the fine for an assembly without a report (čl. 31 st. 1 tač. a), and the power, not duty, to stop one (čl. 21 tač. d). The case law was not searched for this finding; what BIH-3377 and BIH-3378 record of the European Court's Guide on Article 11 applies to the same question. Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read); both treaties in unofficial Bosnian translations. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3796",
+    "theorem": "BihLaw.Findings.Bih3796.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2 (European Convention)",
+      "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+    },
+    {
+      "term": "potrebna u jednom demokratskom društvu",
+      "article": "čl. 21 (Covenant)",
+      "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+      "why": "the same test; only the theorem conflict_covenant rests on it"
+    },
+    {
+      "term": "naročito opravdanih razloga",
+      "article": "čl. 9 st. 4",
+      "decided_by": "the police, under appeal and court review",
+      "why": "the law gives no criteria; part of the model of a late report, but no theorem supposes anything about it: the witnesses give no reasons"
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "title": "Other public gatherings in Republika Srpska whose aim is financial gain: the rules on public events apply to them (RS Zakon o javnom okupljanju čl. 30 st. 6), although these gatherings are by definition ones without the aim of income (čl. 30 st. 1)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -41,5 +41,10 @@
     "rule_norm": 1,
     "condition": "ako im je cilj ostvarivanje finansijske koristi",
     "why_unsatisfiable": "the rule reaches only the gatherings of st. 2, which are 'drugi javni skupovi', and st. 1 defines those as gatherings that do not have income as their aim"
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3802",
+    "theorem": "BihLaw.Findings.Bih3802.live"
+  },
+  "rejected_reason": "Not a dead rule, proved in Lean (MH-2658): BihLaw.Findings.Bih3802.live (¬ DeadRule). Čl. 30 uses two words: st. 1 defines the other public gatherings as ones without the aim of 'ostvarivanje prihoda', the word čl. 23 st. 1 has for what a registered business takes in, and st. 6 asks for the aim of 'ostvarivanje finansijske koristi', which is wider and does not say whose. A humanitarian gathering that calls for extraordinary security, at which the organiser earns nothing and gifts are collected for a sick child, has no aim of income and does aim at a financial benefit: it meets every condition of st. 6. The act defines neither word; that they differ within one article, and that st. 6 would otherwise say nothing, are the grounds, so this is an inference. A second reading leads to the same: 'izuzetno od stava 1' in st. 2 may depart from the words on income too (live_if_whole_exception). Only if every financial benefit were income and st. 2 kept the whole definition would the rule be dead (dead_if_same_meaning). What remains is poor drafting."
 }

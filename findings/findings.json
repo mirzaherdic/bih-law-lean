@@ -203116,9 +203116,33 @@
         "quote": "Priznaje se pravo mirnog okupljanja. Vršenje ovog prava može samo da bude predmet ograničenja nametnutih u skladu sa zakonom, a koja su potrebna u jednom demokratskom društvu"
       }
     ],
-    "explanation": "Who: the police unit that receives a report. Witness: thirty people report, four days before and for no special reason, a silent protest on a square; the police have time to prepare and nobody is in danger. The report was due five days before (čl. 9 st. 2; 48 hours only for specially justified reasons, st. 4), so the law orders the ban ('će rješenjem zabraniti') for lateness alone, beside separate grounds for danger. The treaties allow a ban only where it is necessary. The law has no rule on proportion and none on spontaneous assemblies: a protest called on the day of the event that caused it cannot be reported in time at all. Shape of BIH-3331 and BIH-3378. Not part of the finding: the duty to report, the fine (čl. 31 st. 1 tač. a) and the power, not duty, to stop an unreported assembly (čl. 21 tač. d). Doubts: čl. 5 lets the law limit assemblies only for listed aims, which may guide a court but gives the police no choice; and a legislator may draw a clear line. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "explanation": "Formalized and proved in MH-2658 (BihLaw.Findings.Bih3796.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); the same against the Covenant, separately and with its own open term (conflict_covenant). Who: the police unit that receives a report, and the organiser. Witness: thirty people report, four days before, in due form and without reasons for the delay, a silent protest on a square; the police have three days to decide and prepare, and nobody is in danger. The report was due five days before (čl. 9 st. 2; 48 hours only for specially justified reasons, st. 4), so čl. 13 st. 1 tač. b orders the ban ('će rješenjem zabraniti') for lateness alone, beside separate grounds for danger (ban_whatever_the_danger). The treaties allow a ban only where it is necessary. The conflict holds for every unexplained report between 24 hours and five days before (conflict_any); a report that comes later is left out, since the ban must be made 24 hours before (čl. 13 st. 2; BIH-3801). Twin of BIH-3378 (Kanton Sarajevo) and BIH-3331 (Tuzlanski kanton). Priority: Ustav BiH čl. II st. 2 puts the Convention above all other law; that names the norm to apply and does not cure the order (convention_superior). The Covenant is listed in Aneks I and has no such clause. Doubts: (1) a legislator may draw a clear line; necessity is judged in the case and is a hypothesis of the theorem. If it holds, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices). This witness is weak, since the organiser could have been in time; a protest that answers an event, for which the law has no rule, is a stronger case (conflict_immediate). (2) Čl. 5 lets only this law limit assemblies, for listed aims. It does not speak of necessity and gives the police no test; read as a condition of every ban it would remove the collision (no_collision_if_art5_is_a_condition). Not part of the finding: the duty to report, the fine for an assembly without a report (čl. 31 st. 1 tač. a), and the power, not duty, to stop one (čl. 21 tač. d). The case law was not searched for this finding; what BIH-3377 and BIH-3378 record of the European Court's Guide on Article 11 applies to the same question. Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read); both treaties in unofficial Bosnian translations. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
     "found_in": "MH-2360",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3796",
+      "theorem": "BihLaw.Findings.Bih3796.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      },
+      {
+        "term": "naročito opravdanih razloga",
+        "article": "čl. 9 st. 4",
+        "decided_by": "the police, under appeal and court review",
+        "why": "the law gives no criteria; part of the model of a late report, but no theorem supposes anything about it: the witnesses give no reasons"
+      }
+    ]
   },
   {
     "id": "BIH-3797",
@@ -203174,9 +203198,13 @@
         "quote": "Sloboda okupljanja može se zakonom ograničiti samo radi zaštite bezbjednosti ljudi i imovine."
       }
     ],
-    "explanation": "Who: the police unit deciding on a reported assembly. Witness: twenty people report in time that they will stand for an hour on the car park of a national park to ask for better pay for its rangers; nobody and nothing is in danger. The law forbids the assembly there and orders the ban; the Constitution allows a law to limit assembly 'samo radi zaštite bezbjednosti ljudi i imovine'. The ban does not depend on any danger, and a gathering of the same size for another purpose is allowed at the same place, so safety is not what it protects. Priority: the Constitution is the higher act of the same legal order; that names the norm to apply and leaves a finding of subordinate illegality. Doubts: (1) čl. 30 st. 2 speaks to the legislator, so whether the police may set the statute aside is another question; the right of st. 1 is exercised directly on the basis of the Constitution (čl. 49 st. 1); (2) čl. 49 of the Constitution has čl. 30 applied in accordance with čl. 8 to 11 of the European Convention, whose list of aims is longer; but nature is not on that list either, and čl. 49 st. 3 prefers the more favourable rule; (3) a park may be called 'imovina' that the ban protects, though the exceptions do not fit that; (4) čl. 12 begins with an exception for places a municipal act names. Other grounds of the law outside the constitutional list (public morals, the constitutional order in čl. 5; a late report in čl. 13 st. 1 tač. b) raise the same question and are noted in the leads file, not in this pair. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "explanation": "Formalized and proved in MH-2658 (BihLaw.Findings.Bih3797.conflict : GenuineConflict), with no open term. Who: the organiser of an assembly and the police unit deciding on the report. Witness: twenty residents of a village inside a national park report in time that they will stand for an hour by day on the village car park, to ask for a bus line; nobody and nothing is in danger. The law forbids the assembly there and orders the ban; the Constitution gives the right to hold it and allows a law to limit assembly 'samo radi zaštite bezbjednosti ljudi i imovine'. The ban does not depend on any danger (ban_whatever_the_danger), and a gathering of the same size, place and hour for one of two other purposes is allowed (other_purposes_may), so safety is not what it protects. The witness replaces the one of the candidate (better pay for the park's rangers), whose aim may itself count as promoting nature protection. Priority: the Constitution is the higher act of the same legal order (čl. 108 st. 1); that names the norm to apply (constitution_prevails) and leaves a finding of subordinate illegality. Doubts, each with its result in Lean: (1) čl. 49 st. 5 and 6 of the Constitution have čl. 30 exercised in line with čl. 8 to 11 of the European Convention, whose list of aims is longer, and čl. 35 and 64 speak of protecting the environment. If such aims were enough, nothing would collide (no_collision_if_wider_aims). Not taken: st. 2 says 'samo', the Convention does not take away wider rights (Convention čl. 53, Constitution čl. 49 st. 3; so decided in MH-2479), and čl. 35 and 64 name no limit on assembly. (2) A park may be called 'imovina' that the ban protects (no_collision_if_park_is_property); the exceptions by purpose do not fit that. (3) Čl. 30 st. 2 speaks to the legislator. The right of st. 1 is exercised directly on the basis of the Constitution (čl. 49 st. 1), but the law stays in force until the Constitutional Court decides (čl. 120 st. 5), so whether the police may set it aside is another question. (4) Čl. 12 excepts places an act of the town or municipality has set aside (no_collision_on_municipal_place). These readings are inferences. Other grounds of the law outside the constitutional list (public morals, the constitutional order in čl. 5; a late report in čl. 13 st. 1 tač. b) raise a like question and are noted in the leads file, not in this pair. Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
     "found_in": "MH-2360",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3797",
+      "theorem": "BihLaw.Findings.Bih3797.conflict"
+    }
   },
   {
     "id": "BIH-3798",
@@ -203259,9 +203287,33 @@
         "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi"
       }
     ],
-    "explanation": "Who: the police and twenty people who want to stand for an hour on a car park inside a national park to ask for better pay for its rangers. A group of the same size, place and hour that promotes nature protection or marks an important historic date may meet; this one must be banned. The only difference is what the assembly says. Twin of BIH-3381 and BIH-3382 (Kanton Sarajevo, Tuzlanski kanton). The pair with the Constitution of Republika Srpska is a separate finding, because it needs no open term. Doubts: protection of nature is not among the aims the treaties list but may be drawn from public order, health or the rights of others; whether the aim of an assembly is an 'opinion'; the ban concerns a place, and the assembly may be held elsewhere. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "explanation": "Formalized and proved in MH-2658 (BihLaw.Findings.Bih3798.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant čl. 21 on the like term 'potrebna' (conflict_covenant) and against čl. 14 of the Convention, if the difference by purpose is discrimination (conflict_discrimination). Who: the police and twenty residents of a village inside a national park who report, in time, an assembly of one hour by day on the village car park, to ask for a bus line. A group of the same size, place and hour that promotes nature protection or marks an important historic date may meet; this one must be banned. The witness replaces the one of the candidate (better pay for the park's rangers), whose aim may itself count as promoting nature protection. Twin of BIH-3381 and BIH-3382 (Kanton Sarajevo, Tuzlanski kanton). The pair with the Constitution of Republika Srpska is BIH-3797 and needs no open term. Priority: the Convention stands above all other law (Ustav BiH čl. II st. 2); that names the norm to apply and does not cure the ban (freedom_superior). Doubts: (1) necessity is for the courts; that the ban is fixed proves nothing by itself, and if it is necessary, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices); (2) protection of nature is not among the aims the treaties list and would have to be drawn from public order, health or the rights of others; this is part of the open term; (3) whether the purpose of an assembly is an opinion, and whether the difference has a sufficient reason, is the open term of čl. 14; the main theorem does not need it; (4) the assembly may be held outside the park; the freedom is read as including the choice of the place, and if it did not, nothing would collide (no_collision_if_place_not_protected); (5) čl. 12 excepts places an act of the town or municipality has set aside: the witness is on none; (6) the political activity of foreigners is left out (Convention čl. 16). The case law was not searched for this finding; what BIH-3381 records of it applies to the same question. That the village and the park exist was not checked; the law presupposes such parks. Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read); both treaties in unofficial Bosnian translations. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
     "found_in": "MH-2360",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3798",
+      "theorem": "BihLaw.Findings.Bih3798.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neohodan u demokratskom društvu",
+        "article": "čl. 11 st. 2 (European Convention)",
+        "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      },
+      {
+        "term": "potrebna u jednom demokratskom društvu",
+        "article": "čl. 21 (Covenant)",
+        "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+        "why": "the same test; only the theorem conflict_covenant rests on it"
+      },
+      {
+        "term": "bez diskriminacije",
+        "article": "čl. 14 (European Convention)",
+        "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the text names grounds and does not say when a difference has a sufficient reason; only the theorem conflict_discrimination rests on it"
+      }
+    ]
   },
   {
     "id": "BIH-3799",
@@ -203444,13 +203496,17 @@
         "quote": "najkasnije 48 sati prije početka održavanja mirnog okupljanja"
       }
     ],
-    "explanation": "Who: the police unit that receives the report. Witness: on Friday morning an organiser reports a protest for the same afternoon. The report is not timely (five days, or 48 hours for special reasons), so st. 1 orders the ban; st. 2 says the ban 'mora' be made at least 24 hours before the reported beginning, a moment that passed before the report arrived. Public events are treated alike: čl. 27 st. 1 tač. a with st. 2 (report due seven days before). Čl. 21 tač. d does not close the hole by its words: it lets officers stop an assembly that is not reported or is banned, and this one is reported and not banned. Doubt, and the weakest point: st. 2 may be read as a limit of the power to ban, so that after that moment there is no duty at all; earlier searches read the cantonal time limits so where the ground of the ban was a danger (documentation/leads/mh-1999-public-gatherings.md). Here the ground itself is lateness, and st. 1 then never applies to the latest reports, those it is most plainly meant for. If a late report counts as none, čl. 21 tač. d applies, but the duty of st. 1 remains impossible. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+    "explanation": "Formalized and proved in MH-2658 on the words of čl. 13 st. 1 and 2 read side by side (BihLaw.Findings.Bih3801.defect : ImpossibleDuty). Another reading of st. 2 removes the defect and the text does not decide between them, so the finding stays a candidate, also if a cross-check proves the same. Who: the police unit that receives the report. Witness: on Friday morning an organiser reports a protest for the same afternoon, six hours later; the police had not heard of it. The report is late whatever its reasons (five days, or 48 hours for special reasons), so st. 1 orders the ban; st. 2 says the ban 'mora' be made at least 24 hours before the reported beginning, a moment that passed before the report arrived. In general the duty cannot be met exactly when the police learn of the assembly less than 24 hours before it (impossible_iff); if they learn of it earlier by other means, they can ban it in time (met_if_known_24_hours_before). The exact doubt: is st. 2 a last hour for a duty that remains, or the limit of the power to ban, after which st. 1 asks nothing? On the second reading the duty can always be met (not_defect_if_limit_of_power). For the first: both sentences are orders, st. 2 does not say what follows once the hour has passed, and the ground is lateness itself, so st. 1 would never reach the latest reports, those it is most plainly meant for; the time for deciding an appeal was read so in BIH-3344 and BIH-3345. For the second: the hour protects the organiser, who must be able to appeal and call the assembly off (čl. 14 st. 4, 6); officers may still stop a dangerous assembly (čl. 21); and the searches of the cantonal laws read time limits for bans so (documentation/leads/mh-1651-public-order.md, mh-1999-public-gatherings.md), as do the models of BIH-3378 and BIH-3796, which leave such reports out of the ban. Čl. 21 tač. d does not close the hole by its words: it lets officers stop an assembly that is not reported or is banned, and this one is reported and not banned. Public events are treated alike (čl. 27 st. 1 tač. a with st. 2; report due seven days before). Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read). Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
     "found_in": "MH-2360",
     "found_at": "2026-12-26",
     "defect": {
       "duty_norm": 1,
       "situation": "an assembly is reported six hours before its beginning, so it is not reported in time",
       "why_impossible": "the decision that bans it must be made at least 24 hours before the reported beginning, and that moment had passed when the report arrived"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3801",
+      "theorem": "BihLaw.Findings.Bih3801.defect"
     }
   },
   {
@@ -203458,7 +203514,7 @@
     "title": "Other public gatherings in Republika Srpska whose aim is financial gain: the rules on public events apply to them (RS Zakon o javnom okupljanju čl. 30 st. 6), although these gatherings are by definition ones without the aim of income (čl. 30 st. 1)",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -203496,7 +203552,12 @@
       "rule_norm": 1,
       "condition": "ako im je cilj ostvarivanje finansijske koristi",
       "why_unsatisfiable": "the rule reaches only the gatherings of st. 2, which are 'drugi javni skupovi', and st. 1 defines those as gatherings that do not have income as their aim"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih3802",
+      "theorem": "BihLaw.Findings.Bih3802.live"
+    },
+    "rejected_reason": "Not a dead rule, proved in Lean (MH-2658): BihLaw.Findings.Bih3802.live (¬ DeadRule). Čl. 30 uses two words: st. 1 defines the other public gatherings as ones without the aim of 'ostvarivanje prihoda', the word čl. 23 st. 1 has for what a registered business takes in, and st. 6 asks for the aim of 'ostvarivanje finansijske koristi', which is wider and does not say whose. A humanitarian gathering that calls for extraordinary security, at which the organiser earns nothing and gifts are collected for a sick child, has no aim of income and does aim at a financial benefit: it meets every condition of st. 6. The act defines neither word; that they differ within one article, and that st. 6 would otherwise say nothing, are the grounds, so this is an inference. A second reading leads to the same: 'izuzetno od stava 1' in st. 2 may depart from the words on income too (live_if_whole_exception). Only if every financial benefit were income and st. 2 kept the whole definition would the rule be dead (dead_if_same_meaning). What remains is poor drafting."
   },
   {
     "id": "BIH-3803",

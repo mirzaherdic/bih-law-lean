@@ -79,7 +79,31 @@
       "quote": "Uživanje prava i sloboda predviđenih ovom konvencijom osigurava se bez diskriminacije po bilo kojoj osnovi"
     }
   ],
-  "explanation": "Who: the police and twenty people who want to stand for an hour on a car park inside a national park to ask for better pay for its rangers. A group of the same size, place and hour that promotes nature protection or marks an important historic date may meet; this one must be banned. The only difference is what the assembly says. Twin of BIH-3381 and BIH-3382 (Kanton Sarajevo, Tuzlanski kanton). The pair with the Constitution of Republika Srpska is a separate finding, because it needs no open term. Doubts: protection of nature is not among the aims the treaties list but may be drawn from public order, health or the rights of others; whether the aim of an assembly is an 'opinion'; the ban concerns a place, and the assembly may be held elsewhere. Open terms: 'potrebna' and 'neophodan u demokratskom društvu' are decided by the police, the courts and in the end the European Court; the pair stands only where a fixed rule without a test in the single case is no necessary limit, and a certify session must take that as a hypothesis. The Constitution of BiH gives the Convention priority and lists the Covenant in Aneks I; across legal orders that names the norm to apply and leaves a finding. Both treaties are read in unofficial translations. Case law not searched. Text: the National Assembly's adopted text of 118/08; the gazette page was not read. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "explanation": "Formalized and proved in MH-2658 (BihLaw.Findings.Bih3798.conflict : GenuineConflict), if the ban is not 'neohodan u demokratskom društvu' in the case (open term); separately against the Covenant čl. 21 on the like term 'potrebna' (conflict_covenant) and against čl. 14 of the Convention, if the difference by purpose is discrimination (conflict_discrimination). Who: the police and twenty residents of a village inside a national park who report, in time, an assembly of one hour by day on the village car park, to ask for a bus line. A group of the same size, place and hour that promotes nature protection or marks an important historic date may meet; this one must be banned. The witness replaces the one of the candidate (better pay for the park's rangers), whose aim may itself count as promoting nature protection. Twin of BIH-3381 and BIH-3382 (Kanton Sarajevo, Tuzlanski kanton). The pair with the Constitution of Republika Srpska is BIH-3797 and needs no open term. Priority: the Convention stands above all other law (Ustav BiH čl. II st. 2); that names the norm to apply and does not cure the ban (freedom_superior). Doubts: (1) necessity is for the courts; that the ban is fixed proves nothing by itself, and if it is necessary, or if a clear line were enough by itself, nothing collides (no_collision_if_necessary, no_collision_if_line_suffices); (2) protection of nature is not among the aims the treaties list and would have to be drawn from public order, health or the rights of others; this is part of the open term; (3) whether the purpose of an assembly is an opinion, and whether the difference has a sufficient reason, is the open term of čl. 14; the main theorem does not need it; (4) the assembly may be held outside the park; the freedom is read as including the choice of the place, and if it did not, nothing would collide (no_collision_if_place_not_protected); (5) čl. 12 excepts places an act of the town or municipality has set aside: the witness is on none; (6) the political activity of foreigners is left out (Convention čl. 16). The case law was not searched for this finding; what BIH-3381 records of it applies to the same question. That the village and the park exist was not checked; the law presupposes such parks. Texts: the National Assembly's adopted text of 118/08 (the gazette page was not read); both treaties in unofficial Bosnian translations. Found in MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
   "found_in": "MH-2360",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3798",
+    "theorem": "BihLaw.Findings.Bih3798.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neohodan u demokratskom društvu",
+      "article": "čl. 11 st. 2 (European Convention)",
+      "decided_by": "the police and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+    },
+    {
+      "term": "potrebna u jednom demokratskom društvu",
+      "article": "čl. 21 (Covenant)",
+      "decided_by": "the police and the courts of BiH; the Human Rights Committee gives its views",
+      "why": "the same test; only the theorem conflict_covenant rests on it"
+    },
+    {
+      "term": "bez diskriminacije",
+      "article": "čl. 14 (European Convention)",
+      "decided_by": "the court, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+      "why": "the text names grounds and does not say when a difference has a sufficient reason; only the theorem conflict_discrimination rests on it"
+    }
+  ]
 }
