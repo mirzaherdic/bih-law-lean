@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2694 · Cross-check: BIH-2295, BIH-2297, BIH-3087 certified (early election of a mayor known late; mayor and council of a city of several municipalities in Unsko-sanski kanton)
 - 2026-12-28 · MH-2692 · Certify, Tier 1 closure (MH-2121 scope): BIH-3068 proved once (joining of procedures, ZUP čl. 118 vs the rulebook on foreigners čl. 4), cross-check filed; BIH-3059 and BIH-3061 rejected with proofs that both norms can be honoured.
 - 2026-12-28 · MH-2688 · Certify: BIH-3035 (who adopts the rulebook on the misdemeanour record: Minister of Justice or Council of Ministers) proved once in Lean, with the readings not taken as controls; cross-check filed.
 - 2026-12-28 · MH-2683 · Public order laws of Kanton Sarajevo and Bosansko-podrinjski kanton: BIH-2908 to 2911 proved once (a parent's fine against ZP čl. 40 st. 7; a mandatory catering ban against ZP čl. 32 st. 3, 4).
