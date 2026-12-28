@@ -163,7 +163,7 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **A graver paragraph against another article's offence** (MH-1621, MH-1622): where that offence is narrower than the basic form and the graver paragraph grades 'krivično
   djelo iz stava 1', the special offence displaces the whole article: reject (BIH-2253, BIH-2255, BIH-2261). Where the paragraph names the fact instead, the reading is weaker: prove both.
   A light injury of a spouse (Brčko čl. 170 st. 2) so displaces domestic violence with a weapon or before a child (čl. 218 st. 3): BIH-3631, rejected in MH-2650. The persons listed are compared one by one; prove the whole list as a control.
-- **A cantonal offence beside the KZ** (weapons laws and čl. 371; MH-2049, BIH-2938 to 2940, proved once): the same test. The KZ has no rule like čl. 12 st. 3 of the misdemeanour law, which separates the fines of two bodies, and its čl. 2 st. 1
+- **A cantonal offence beside the KZ** (weapons laws and čl. 371; MH-2049, MH-2746, BIH-2938 to 2940, certified): the same test. The KZ has no rule like čl. 12 st. 3 of the misdemeanour law, which separates the fines of two bodies, and its čl. 2 st. 1
   counts cantonal provisions as part of one criminal legislation. An inference: prove two offences, and both provisions in one legal order, as controls. Whether the canton may punish the act is a question of competence.
 - **The chapter** of an offence hints at the protected interest and decides nothing alone: money laundering and concealment, or abuse of powers and tax evasion, stand in
   two chapters and can be one harm.
