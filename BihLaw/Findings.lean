@@ -3243,6 +3243,8 @@ import BihLaw.Findings.Bih2616
 import BihLaw.Findings.Bih2618
 import BihLaw.Findings.Bih2619
 import BihLaw.Findings.Bih2620
+import BihLaw.Findings.Bih2627
+import BihLaw.Findings.Bih2629
 import BihLaw.Findings.Bih2654
 import BihLaw.Findings.Bih2655
 import BihLaw.Findings.Bih2655CrossCheck
