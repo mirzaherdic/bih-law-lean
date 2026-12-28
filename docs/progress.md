@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2747 · Cross-check: BIH-3109 and BIH-3110 certified (two amending rulebooks of the Srednjobosanski kanton in force from adoption, before publication, against čl. 34 st. 1 of the canton's Constitution); both readings of 'kantonalni propisi' proved
 - 2026-12-28 · MH-2753 · Cross-check: BIH-2595 certified (municipal service fined under the FBiH law on civilian victims of war čl. 53 st. 1 vs no liability of a municipality, Zakon o prekršajima čl. 10)
 - 2026-12-28 · MH-2752 · Cross-check: BIH-2530 certified (ŽZH interior ministry collective agreement čl. 13 st. 3 against the 12 hours of daily rest in the ŽZH and FBiH labour laws)
 - 2026-12-28 · MH-2751 · Cross-check of BIH-2573 (ŽZH interior ministry's agreement: seven days of paid leave in all vs a day for every blood donation): proved twice, stays a candidate, since it turns on whether the staff laws' own yearly paid leave covers the donor's day
