@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2750 · Cross-check of BIH-2600 and BIH-2602: both proved a second time, blind, on the same conditions; both stay candidates, since each rests on a reading no clause decides (whether 'poreza' in čl. 18 st. 4 reaches VAT; whether a parent may sign for a small child without a court)
 - 2026-12-28 · MH-2746 · Cross-check: BIH-2938, 2939, 2940, 2941 and 2942 certified (weapons laws of Srednjobosanski and Hercegovačko-neretvanski kanton against KZ čl. 371 and Zakon o prekršajima čl. 32); the adults-only condition of čl. 32 st. 3 added to two second modules after the comparison
 - 2026-12-28 · MH-2749 · Cross-check: BIH-2588 certified (a municipal social protection service fined as a 'centre for social work' against FBiH Zakon o prekršajima čl. 10); differences recorded in its explanation
 - 2026-12-28 · MH-2744 · Cross-check: BIH-2879 (station keeps out vs must report), BIH-2880 (no court proceedings vs duty to prosecute), BIH-2885 and BIH-2886 (mandatory ban on the activity vs the court may) proved twice and certified.
