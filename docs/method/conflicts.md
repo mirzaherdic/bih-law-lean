@@ -288,7 +288,8 @@ Decided in MH-2664 (BIH-2616, 2620, proved once; BIH-2618, 2619, rejected). All 
 
 - **Čl. 5 st. 1 ('koja nisu uređena posebnim propisima') does not give way to the Zakon o radu u institucijama BiH**, the general law on these employment relations: the agreement writes 'zakon' where it means the laws, and a proviso of its own where one
   rule gives way (čl. 11 st. 4). Whether a law on one matter or one service (pay, civil service, police) is such a 'poseban propis' is not decided by this: look at the agreement's own rule on that matter.
-- **Nor to the state pay law on a matter the agreement regulates itself** (MH-2671, BIH-2615, proved once): its articles on pay would never apply, and its čl. 30 sends to that law only the other allowances. Prove the clause as `yields` as a control.
+- **Whether it gives way to the state pay law is open** (MH-2754, BIH-2615, proved twice; MH-2671 had read it as not giving way). For that: čl. 27, 28 and 33 regulate what the law regulates too, and čl. 30 sends to the law only the other allowances. Against: this law is a
+  special one on these very allowances, and the agreement's pay chapter keeps work where the law leaves an amount open or sets only a limit (čl. 24 with law čl. 7 st. 4; čl. 25, 26, 29). Prove the clause as `yields` as a control; without words that decide, the finding stays a `candidate`.
 - **'U skladu sa zakonima' (čl. 8)** orders conformity and is no priority clause.
 - **Ask whom the agreement's rule reaches**: it binds its parties (law čl. 91 st. 3, agreement čl. 52), not an entity's pension fund (BIH-2619); 'dogovorom ili medijacijom' (čl. 55) speaks of the parties' disputes (čl. 40), not of an employee's suit (BIH-2618).
 
