@@ -152241,9 +152241,27 @@
         "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
       }
     ],
-    "explanation": "Who: the municipal service that decides on the allowance (čl. 23). Witness: two surviving spouses of demobilised veterans, both 60, without income, the deceased with 24 months of service each; they differ only by sex. The entity law names the 'supruga' and nobody else: the widow has the right, the widower none at any age. Čl. 20 leaves to the cantons only the veterans themselves, čl. 19 st. 6 only the wives under 57. The state law binds every public body, covers social benefits (čl. 6) and treats each difference based on sex as discrimination. Priority: two legal orders, so no rule of one order settles the pair. Twin of BIH-2707; decide them alike. Doubts: (1) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term on which any certified conflict would rest, and temporary special measures for women; (2) 'supruga' may be read as covering a husband; this law has no clause that its nouns stand for both sexes, while the law on the control of legality (82/09 čl. 19) has one, and čl. 19 uses the masculine 'branilac' for the veteran; (3) the state law on gender equality, the closer act, is not in the corpus. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+    "explanation": "Formalized and proved in MH-2685 (BihLaw.Findings.Bih2817.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). Who: the municipal service that decides on the allowance (čl. 23). Witness: a widow and a widower of demobilised veterans, both 60, without income, the deceased with 24 months of service each; they differ only by sex. Čl. 19 st. 5 names the 'supruga' and nobody else: the widow has the right, the widower none at any age; st. 4 does the same for the wife of a returnee without an age. The law has no other way for him: čl. 19 st. 1 to 3 and čl. 20 are for the veterans themselves, čl. 19 st. 6 leaves to the cantons only the wives under 57. Where the widow does not meet the conditions either, nothing collides (no_collision_without_conditions). The state law binds municipal bodies, names 'socijalne naknade' (čl. 6) and treats different treatment based on sex as discrimination (čl. 2). Priority: two legal orders, and the entity law has no clause giving way to another law, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law, and the decision on the allowance is none. Decided like its twin BIH-2707, but weaker on one point: there the law gives the widower an age of his own, here it is silent on him. Two inferences follow. (1) 'Supruga' is the wife only: the law writes 'bračni partner' where it means both (čl. 3) and has no clause that its nouns stand for both sexes, while the law on the control of legality (82/09 čl. 19) has one. If the word covered a husband, nothing would collide (no_collision_if_husbands_covered). (2) The silence orders a refusal: family members have the rights 'pod uslovima utvrđenim ovim zakonom' (čl. 4), and the service decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 53). If the law only gave the wife a right, granting both would honour both laws (no_collision_if_only_a_right). Doubts on čl. 5 of the state law: the difference may have an objective and reasonable justification, of which the entity law says nothing; item a) allows temporary special measures for women, item g) differences in rights from family relations, but the allowance is not called temporary; the theorem supposes that the list can apply and that proportion is missing. The state law on gender equality (32/10), in the corpus since this candidate was written, adds no separate pair: its čl. 16 forbids the same difference in social rights, with a justification clause of its own (čl. 2 st. 5). Text: čl. 19 st. 4 and 5 are from 29/22; 59/26 changes only how the income limit is measured, from 1. 1. 2027, which does not matter here. 54/19 is consolidated by the project with every change to 59/26, not an official consolidated text; the state law is the Parliament's unofficial consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2817",
+      "theorem": "BihLaw.Findings.Bih2817.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list"
+      }
+    ]
   },
   {
     "id": "BIH-2818",
@@ -152537,9 +152555,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "The first-instance body is the municipal service (čl. 23, 50d), a part of the municipality, which is the legal person. Witness: the service refuses the allowance to a veteran who meets the conditions: this law says that the legal person shall be fined, the misdemeanour law that a municipality cannot be. Priority: 54/19 is later than 63/14, while čl. 113 st. 2 of the misdemeanour law says that it applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts.md, 'Čl. 113'). Twin of BIH-2507 and BIH-2595; decide them alike. Doubt, stronger here than there: 'pravno lice' is a general word and may mean only legal persons that can be liable, such as institutions and companies; for the conflict: the same sentence names the 'organ uprave' first, and only the services decide on the rights item a) protects. The fine of the responsible person is not affected. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+    "explanation": "Formalized and proved in MH-2685 (BihLaw.Findings.Bih2823.conflict : GenuineConflict), on the reading of its twins BIH-2507 and BIH-2595. The first-instance body is the municipal service (čl. 23), a part of the municipality, which is the legal person (Zakon o principima lokalne samouprave čl. 6). Witness: the service culpably refuses the allowance to a veteran who meets the conditions: this law says that the legal person shall be fined, the misdemeanour law that a municipality cannot be liable. This law fines the 'pravno lice' itself, not a body as in the twins, so their second reading (the fine falls on the service without personality) does not arise. The fine names no lowest amount; any fine collides with čl. 10, and a reprimand (čl. 27) is excluded, as the fine goes above 3.000 KM. Another legal person, such as a public institution or company that owes veterans priority (čl. 11, 14, 43), can be fined, so nothing collides there (no_collision_other); the fine of the responsible person is not affected. Priority: 54/19 is later than 63/14, neither norm is strictly narrower (not_special), and čl. 113 st. 2 of the misdemeanour law says that it applies where other laws in the Federation contradict it; date and clause point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Main doubt, stronger here than in the twins: 'pravno lice' is a general word and may mean only legal persons that can be liable; then nothing collides (no_collision_if_only_liable), and the rule still has its other addressees. For the conflict: the same sentence counts the 'organ uprave' with the legal persons ('u organu uprave, ustanovi … ili drugom pravnom licu'), and it is the municipal service that decides on the allowance. No words decide. Text: 54/19 consolidated by the project with every change to 59/26 (none touches čl. 52, which prints '50.000.00 KM'), not an official consolidated text; the misdemeanour law with 19/25 applied by the project. Record: documentation/leads/mh-1656-veterans-laws.md.",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2823",
+      "theorem": "BihLaw.Findings.Bih2823.conflict"
+    }
   },
   {
     "id": "BIH-2824",

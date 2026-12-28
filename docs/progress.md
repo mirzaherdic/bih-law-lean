@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2685 · BIH-2817 (subsistence allowance for a veteran's widow, none for a widower, against the state discrimination law; open terms) and BIH-2823 (fine on a municipality, against čl. 10 of the FBiH misdemeanour law) proved once; cross-check to be filed
 - 2026-12-28 · MH-2680 · BIH-2761 proved once (FBiH: defence counsel's file during the investigation, ZKP čl. 61 st. 1 against Zakon o advokaturi čl. 38), if disclosure could endanger the investigation (open term); compared whole the later law on lawyers prevails, so the priority stays in doubt
 - 2026-12-28 · MH-2687 · BIH-2943 proved (Hercegovačko-neretvanski weapons law čl. 69 st. 4: a six-month ban on the activity ordered with every fine, against the court's power in FBiH Zakon o prekršajima čl. 32); stays a candidate until its cross-check.
 - 2026-12-28 · MH-2682 · BIH-2797 and BIH-2798 proved once (parent of a child under 14: the ZDK and USK fine for the neglect vs FBiH Zakon o prekršajima čl. 40 st. 7); read as one misdemeanour, with the control for two. Cross-check filed after the merge.

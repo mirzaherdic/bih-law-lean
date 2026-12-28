@@ -52,7 +52,25 @@
       "quote": "socijalne zaštite, uključujući socijalno osiguranje, socijalne naknade, socijalnu pomoć"
     }
   ],
-  "explanation": "Who: the municipal service that decides on the allowance (čl. 23). Witness: two surviving spouses of demobilised veterans, both 60, without income, the deceased with 24 months of service each; they differ only by sex. The entity law names the 'supruga' and nobody else: the widow has the right, the widower none at any age. Čl. 20 leaves to the cantons only the veterans themselves, čl. 19 st. 6 only the wives under 57. The state law binds every public body, covers social benefits (čl. 6) and treats each difference based on sex as discrimination. Priority: two legal orders, so no rule of one order settles the pair. Twin of BIH-2707; decide them alike. Doubts: (1) čl. 5 of the state law excepts a difference with an objective and reasonable justification, an open term on which any certified conflict would rest, and temporary special measures for women; (2) 'supruga' may be read as covering a husband; this law has no clause that its nouns stand for both sexes, while the law on the control of legality (82/09 čl. 19) has one, and čl. 19 uses the masculine 'branilac' for the veteran; (3) the state law on gender equality, the closer act, is not in the corpus. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+  "explanation": "Formalized and proved in MH-2685 (BihLaw.Findings.Bih2817.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). Who: the municipal service that decides on the allowance (čl. 23). Witness: a widow and a widower of demobilised veterans, both 60, without income, the deceased with 24 months of service each; they differ only by sex. Čl. 19 st. 5 names the 'supruga' and nobody else: the widow has the right, the widower none at any age; st. 4 does the same for the wife of a returnee without an age. The law has no other way for him: čl. 19 st. 1 to 3 and čl. 20 are for the veterans themselves, čl. 19 st. 6 leaves to the cantons only the wives under 57. Where the widow does not meet the conditions either, nothing collides (no_collision_without_conditions). The state law binds municipal bodies, names 'socijalne naknade' (čl. 6) and treats different treatment based on sex as discrimination (čl. 2). Priority: two legal orders, and the entity law has no clause giving way to another law, so no rule settles the pair; čl. 24 st. 1 of the state law puts it first only in proceedings under that law, and the decision on the allowance is none. Decided like its twin BIH-2707, but weaker on one point: there the law gives the widower an age of his own, here it is silent on him. Two inferences follow. (1) 'Supruga' is the wife only: the law writes 'bračni partner' where it means both (čl. 3) and has no clause that its nouns stand for both sexes, while the law on the control of legality (82/09 čl. 19) has one. If the word covered a husband, nothing would collide (no_collision_if_husbands_covered). (2) The silence orders a refusal: family members have the rights 'pod uslovima utvrđenim ovim zakonom' (čl. 4), and the service decides 'na osnovu zakona i drugih propisa' (Zakon o upravnom postupku čl. 4 st. 1, applied by čl. 53). If the law only gave the wife a right, granting both would honour both laws (no_collision_if_only_a_right). Doubts on čl. 5 of the state law: the difference may have an objective and reasonable justification, of which the entity law says nothing; item a) allows temporary special measures for women, item g) differences in rights from family relations, but the allowance is not called temporary; the theorem supposes that the list can apply and that proportion is missing. The state law on gender equality (32/10), in the corpus since this candidate was written, adds no separate pair: its čl. 16 forbids the same difference in social rights, with a justification clause of its own (čl. 2 st. 5). Text: čl. 19 st. 4 and 5 are from 29/22; 59/26 changes only how the income limit is measured, from 1. 1. 2027, which does not matter here. 54/19 is consolidated by the project with every change to 59/26, not an official consolidated text; the state law is the Parliament's unofficial consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
   "found_in": "MH-1656",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2817",
+    "theorem": "BihLaw.Findings.Bih2817.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list"
+    }
+  ]
 }
