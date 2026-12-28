@@ -148828,7 +148828,7 @@
     "title": "Status of legal associate (FBiH Zakon o advokaturi čl. 68 st. 1): needs an employment contract with a lawyer and also the condition of not being employed at the moment of entry (čl. 6 st. 1 tač. i), which is not among the exceptions",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -148875,14 +148875,33 @@
       "rule_norm": 1,
       "condition": "a koji je zaključio ugovor o radu na poslovima advokatski stručni saradnik",
       "why_unsatisfiable": "The contract makes the person employed with the lawyer, while čl. 6 st. 1 tač. i, which čl. 68 does not except, asks that the person is not employed at the moment of entry."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2749",
+      "theorem": "BihLaw.Findings.Bih2749.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-2677): BihLaw.Findings.Bih2749.live (¬ DeadRule): the rule has cases. Čl. 68 st. 1 asks in one sentence for the conditions of čl. 6 and for a contract with a lawyer, so item i, carried over to this register, is read as employment other than that contract. Čl. 2 st. 1 tač. m defines the associate as one who has founded employment with the lawyer, and čl. 73 st. 1 tač. a deletes the associate when the contract ends. Which employment is incompatible is shown by čl. 42 st. 1 tač. m, applied 'shodno' to associates and trainees by st. 6: that 'izvan advokatske djelatnosti'. This is an inference: no clause says it, and the list of exceptions leaves item i out, which is poor drafting. By the words alone the rule is not shown dead either: čl. 68 asks that the contract is concluded, and by Zakon o radu čl. 4 st. 1 employment is founded only by starting work, so a person who has signed and starts after the entry meets both (live_if_founded_by_work). Only if item i means any employment and the contract alone founds it (Zakon o radu čl. 20a st. 1, which the act leaves beside čl. 4) does nobody qualify (dead_if_any_and_founded_by_contract). The first two theorems take as given that the bar association finds the person fit and worthy (open terms). Not checked: the Statute of the Bar Association (čl. 6 st. 1 tač. m), which is not in the corpus, and its practice.",
+    "open_terms": [
+      {
+        "term": "da ima zdravstvenu i poslovnu sposobnost za obavljanje poslova advokature",
+        "article": "čl. 6 st. 1 tač. f",
+        "decided_by": "the bar association deciding on the entry, under court review",
+        "why": "the law does not say what health the work requires"
+      },
+      {
+        "term": "čija ranija djelatnost … ne garantira da će ona savjesno obavljati advokatsku djelatnost",
+        "article": "čl. 7 st. 3",
+        "decided_by": "the bar association deciding on the entry, under court review",
+        "why": "all facts and circumstances are weighed"
+      }
+    ]
   },
   {
     "id": "BIH-2750",
     "title": "Status of trainee lawyer (FBiH Zakon o advokaturi čl. 77 st. 1): needs an employment contract with a lawyer and also the condition of not being employed at the moment of entry (čl. 6 st. 1 tač. i), which is not among the exceptions",
     "kind": "dead_rule",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -148929,7 +148948,26 @@
       "rule_norm": 1,
       "condition": "a koji je zaključio ugovor o radu na poslovima advokatski pripravnik",
       "why_unsatisfiable": "The contract makes the person employed with the lawyer, while čl. 6 st. 1 tač. i, which čl. 77 does not except, asks that the person is not employed at the moment of entry."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2750",
+      "theorem": "BihLaw.Findings.Bih2750.live"
+    },
+    "rejected_reason": "Proved in Lean (MH-2677): BihLaw.Findings.Bih2750.live (¬ DeadRule): the rule has cases. Čl. 77 st. 1 asks in one sentence for the conditions of čl. 6 and for a contract with a lawyer, so item i, carried over to this register, is read as employment other than that contract. Čl. 76 st. 4 says the lawyer takes the trainee 'u radni odnos', čl. 83 st. 2 gives the trainee pay and the other rights from employment, and čl. 79 tač. a deletes the trainee when the contract ends. Which employment is incompatible is shown by čl. 42 st. 1 tač. m, applied 'shodno' to associates and trainees by st. 6: that 'izvan advokatske djelatnosti'. This is an inference: no clause says it, and the list of exceptions leaves item i out, which is poor drafting. By the words alone the rule is not shown dead either: čl. 77 asks that the contract is concluded, and by Zakon o radu čl. 4 st. 1 employment is founded only by starting work, so a person who has signed and starts after the entry meets both (live_if_founded_by_work). Only if item i means any employment and the contract alone founds it (Zakon o radu čl. 20a st. 1, which the act leaves beside čl. 4) does nobody qualify (dead_if_any_and_founded_by_contract). The first two theorems take as given that the bar association finds the person fit and worthy (open terms). Not checked: the Statute of the Bar Association (čl. 6 st. 1 tač. m), which is not in the corpus, and its practice.",
+    "open_terms": [
+      {
+        "term": "da ima zdravstvenu i poslovnu sposobnost za obavljanje poslova advokature",
+        "article": "čl. 6 st. 1 tač. f",
+        "decided_by": "the bar association deciding on the entry, under court review",
+        "why": "the law does not say what health the work requires"
+      },
+      {
+        "term": "čija ranija djelatnost … ne garantira da će ona savjesno obavljati advokatsku djelatnost",
+        "article": "čl. 7 st. 3",
+        "decided_by": "the bar association deciding on the entry, under court review",
+        "why": "all facts and circumstances are weighed"
+      }
+    ]
   },
   {
     "id": "BIH-2751",
