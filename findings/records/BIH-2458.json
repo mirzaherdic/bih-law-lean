@@ -1,7 +1,7 @@
 {
   "id": "BIH-2458",
   "kind": "permission_conflict",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "title": "Staff of the Indirect Taxation Authority: 30 days to sue against a final disciplinary or damages decision (rulebook čl. 75, 103) vs one year (Zakon o radu u institucijama BiH čl. 83 st. 4, 5)",
   "scope": "law_vs_bylaw",
@@ -43,11 +43,16 @@
       "quote": "Zastarjelost nastupa u roku od jedne godine od dana dostave odluke kojom je povrijeđeno njegovo pravo"
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: an employee (zaposlenik) of the Authority, to whom the labour law applies unless the law on the Authority or on the indirect taxation system says otherwise (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4); neither has a rule on the lawsuit. Witness: an employee dismissed by a final disciplinary decision sues six months after it was served: allowed by the law, late under the rulebook. Same shape as BIH-0045. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'rokovi', but in the disciplinary procedure; (2) st. 5 speaks of 'zastarjelost', a limitation of the claim, and the rulebook of a time limit for the lawsuit: both decide until when the employee can still sue; (3) for civil servants the labour law applies only as far as the civil service law has no other rule. Proved in Lean (MH-1850, BihLaw.Findings.Bih2458.conflict): every lawsuit later than 30 days after the final decision and within a year of the first one collides (collide_of_day; the year is counted from the first decision, the count least favourable to the conflict); law_prevails names the law. Delegation: čl. 34 st. 4 lets the labour law give way only to a rule of the law on the Authority or of the system law, and neither has one on the lawsuit; čl. 57 st. 4 and 64 st. 2 reach the procedure, which ends with the final decision. In the model the labour law yields to those two laws and not to the rulebook.",
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: an employee (zaposlenik) of the Authority, to whom the labour law applies unless the law on the Authority or on the indirect taxation system says otherwise (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4); neither has a rule on the lawsuit. Witness: an employee dismissed by a final disciplinary decision sues six months after it was served: allowed by the law, late under the rulebook. Same shape as BIH-0045. Doubts: (1) čl. 57 st. 4 of the law on the Authority lets the rulebook regulate 'rokovi', but in the disciplinary procedure; (2) st. 5 speaks of 'zastarjelost', a limitation of the claim, and the rulebook of a time limit for the lawsuit: both decide until when the employee can still sue; (3) for civil servants the labour law applies only as far as the civil service law has no other rule. Proved in Lean (MH-1850, BihLaw.Findings.Bih2458.conflict): every lawsuit later than 30 days after the final decision and within a year of the first one collides (collide_of_day; the year is counted from the first decision, the count least favourable to the conflict); law_prevails names the law. Delegation: čl. 34 st. 4 lets the labour law give way only to a rule of the law on the Authority or of the system law, and neither has one on the lawsuit; čl. 57 st. 4 and 64 st. 2 reach the procedure, which ends with the final decision. In the model the labour law yields to those two laws and not to the rulebook. Cross-checked in MH-2283 (BihLaw.Findings.Bih2458CrossCheck.conflict, GenuineConflict, built and committed before the first module and this explanation were opened): certified. The same conditions: an employee (not a civil servant), a final second-instance decision served, a claimed breach of a right from employment, a lawsuit after 30 days and within the year. Each witness is a case of the other module. Differences, none of which removes the conflict: (1) the first counts the year from the service of the first-instance decision, the count least favourable to the conflict, the second from the service of the final decision ('odluke kojom je povrijeđeno njegovo pravo' does not say which); the first is the stronger result, and a lawsuit soon after the 30 days is in time on both counts. (2) The first writes čl. 34 st. 4 of the law on the Authority as a clause by which the labour law yields to two laws, the second leaves it in the text, since neither law has a rule on the lawsuit; both find that the 'rokovi' of čl. 57 st. 4 are those of the procedure, and the second proves that nothing would collide if the delegation reached the lawsuit (no_conflict_if_delegated). (3) The second also asks that the procedure began under the rulebook (čl. 108); the first leaves it out, and its witness can be such a case. (4) The first has the day of the lawsuit in the situation, the second in the conduct. The second proves too that nothing collides if the rulebook only grants a lawsuit without limiting it (no_conflict_if_only_a_grant).",
   "found_in": "MH-1848",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2458",
-    "theorem": "BihLaw.Findings.Bih2458.conflict"
+    "theorem": "BihLaw.Findings.Bih2458.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2458CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2458CrossCheck.conflict",
+      "issue": "MH-2283"
+    }
   }
 }

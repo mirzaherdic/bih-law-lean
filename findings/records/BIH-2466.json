@@ -1,7 +1,7 @@
 {
   "id": "BIH-2466",
   "kind": "duty_conflict",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "title": "Staff of the Indirect Taxation Authority: compensation for damage withheld from the salary by the director's decision (rulebook čl. 91 st. 1, 2) vs no withholding without the employee's consent or a court's final decision (Zakon o radu u institucijama BiH čl. 51)",
   "scope": "law_vs_bylaw",
@@ -34,11 +34,16 @@
       "quote": "Poslodavac ne može, bez saglasnosti zaposlenika ili konačne odluke nadležnog suda, svoje potraživanje prema njemu naplatiti uskraćivanjem isplate plate ili nekog njenog dijela"
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the business services of the Authority, which must withhold the sum. Witness: an employee admits having damaged a vehicle and does not dispute the amount, but does not agree to deductions from the salary, wanting to pay otherwise. The rulebook orders the withholding; the labour law forbids it without consent or a court decision. The labour law applies to employees (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4) and to civil servants where their law has no other rule (Zakon o državnoj službi čl. 45); the law on the Authority has no rule on withholding. The rulebook's own čl. 101 st. 1 tač. b asks for a signed consent where liability was disputed, and sends the rest to the court. Doubt: admitting the liability and the amount may be read as consent; but consent to the debt is not consent to the way it is collected. Proved in Lean (MH-1850, BihLaw.Findings.Bih2466.conflict; collide for employees and civil servants alike; law_prevails). Delegation: čl. 64 st. 2 of the law on the Authority leaves the rulebook the procedure for establishing liability, čl. 57 st. 4 the other questions of liability, and čl. 70 st. 5 of the labour law the execution of the commissions' decisions; none says that the salary may be withheld without consent, and čl. 91 is a case without a commission. The doubt on consent is answered by the rulebook itself: its čl. 101 st. 1 tač. b asks for a separate signed consent to withholding after liability is established, so admitting liability is not that consent. If it were, nothing would collide (compatible_with_consent).",
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the business services of the Authority, which must withhold the sum. Witness: an employee admits having damaged a vehicle and does not dispute the amount, but does not agree to deductions from the salary, wanting to pay otherwise. The rulebook orders the withholding; the labour law forbids it without consent or a court decision. The labour law applies to employees (Zakon o Upravi za indirektno oporezivanje čl. 34 st. 4) and to civil servants where their law has no other rule (Zakon o državnoj službi čl. 45); the law on the Authority has no rule on withholding. The rulebook's own čl. 101 st. 1 tač. b asks for a signed consent where liability was disputed, and sends the rest to the court. Doubt: admitting the liability and the amount may be read as consent; but consent to the debt is not consent to the way it is collected. Proved in Lean (MH-1850, BihLaw.Findings.Bih2466.conflict; collide for employees and civil servants alike; law_prevails). Delegation: čl. 64 st. 2 of the law on the Authority leaves the rulebook the procedure for establishing liability, čl. 57 st. 4 the other questions of liability, and čl. 70 st. 5 of the labour law the execution of the commissions' decisions; none says that the salary may be withheld without consent, and čl. 91 is a case without a commission. The doubt on consent is answered by the rulebook itself: its čl. 101 st. 1 tač. b asks for a separate signed consent to withholding after liability is established, so admitting liability is not that consent. If it were, nothing would collide (compatible_with_consent). Cross-checked in MH-2283 (BihLaw.Findings.Bih2466CrossCheck.conflict, GenuineConflict, built and committed before the first module and this explanation were opened): certified. The same conditions (damage and amount undisputed, liability admitted, the director's decision made; no consent to withholding, no final court decision) and the same witness. Differences, none of which removes the conflict: (1) the second proves it for employees only; the first also for civil servants, rightly, since Zakon o državnoj službi čl. 45 applies the labour law to them where it has no other rule. (2) The first writes consent and court decision as what the ban asks, the second as conditions of the ban; the same cases remain forbidden. (3) The first writes čl. 34 st. 4 of the law on the Authority as a clause by which the labour law yields to two laws; the second leaves it in the text, since neither has a rule on withholding. Both read the admission of liability as no consent to withholding, on the same ground (čl. 101 st. 1 tač. b), and prove that nothing collides if it were (second module: no_conflict_if_admission_is_consent).",
   "found_in": "MH-1848",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2466",
-    "theorem": "BihLaw.Findings.Bih2466.conflict"
+    "theorem": "BihLaw.Findings.Bih2466.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2466CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2466CrossCheck.conflict",
+      "issue": "MH-2283"
+    }
   }
 }

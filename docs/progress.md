@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2283 · Cross-check: BIH-2458 and BIH-2466 certified; BIH-2457 proved twice but kept a candidate (whether civil servants of the Indirect Taxation Authority have the labour lawsuit, which shuts the administrative dispute, is open)
 - 2026-12-28 · MH-1940 · Cross-check of BIH-2178, 2189, 2201, 2205 and 2216 (bars and loss of a licence after a conviction in cantonal education laws against the FBiH criminal code): all five certified.
 - 2026-12-28 · MH-2653 · Brčko Krivični zakon, untracked batch 8: BIH-3653, 3654, 3655 and 3657 proved once (penalty bands that cross; BIH-3657 rests on čl. 267a st. 3 against čl. 269), cross-check filed as MH-2718; BIH-3658 (čl. 339 st. 3, 4) read and left open without a proof, since the text of st. 4 allows two readings that each remove the conflict, as for its FBiH twin BIH-2252.
 - 2026-12-28 · MH-2003 · BIH-2793, 2794, 2795, 2796 (public order laws of ZDK, TK, USK vs the FBiH misdemeanour law) proved once; BIH-2796 rests on open terms and on reading the police power as written; rule in conflicts--fines-and-penalties.md
