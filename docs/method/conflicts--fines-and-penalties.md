@@ -195,6 +195,8 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
 - **The attempt and specialis** (state code čl. 26; MH-2537, BIH-3576, 3578, 3579, certified): where one article punishes the aim and the other the result, compare the articles by their own conditions; the
   attempt is a rule of its own. Then prove as a control what follows if it counts: if the conditions still cross by another condition (a person, a charge, a body only one article reaches), certify; if they cross by the result alone, the
   doubt keeps the finding a `candidate`.
+- **Money laundering against concealment in the Brčko code** (čl. 265, 294; MH-2720, BIH-3646, proved twice, a candidate): čl. 265 has no condition on whose law lays down the first offence, which keeps the FBiH and RS pairs crossing on either
+  reading (BIH-2238, 3526). So the result turns on whether each dealing listed in čl. 265 st. 1 is enough by itself or must hide the origin. If it is enough, čl. 294 is the narrower rule and prevails. Prove both.
 - **Mitigation** (čl. 50, 51) lowers floors, never lifts a ceiling: prefer a sentence above a ceiling, or a fine where only prison is laid down with a
   minimum. Otherwise say that the witness has no mitigating circumstances.
 - **'Ako je krivičnim djelom … teško tjelesno ozlijeđen…' against an offence of intended injury** (MH-1955): the KZ uses this formula where only an unintended injury can be meant (čl. 175 st. 3,
