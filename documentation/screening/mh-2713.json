@@ -1,0 +1,140 @@
+{
+ "issue": "MH-2713",
+ "kind": "sweep",
+ "title": "RS inheritance law: one bounded reading for conflicts and defects (Tier 1 closure)",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "rs/zakon-o-nasljedjivanju",
+   "fingerprint": "25b6a58014409436491e89af540d182b66cab5ead6b0665e8ea47b80f81232cb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "findings": [
+     "BIH-3964",
+     "BIH-3965"
+    ],
+    "related": [
+     "BIH-0221",
+     "BIH-0242"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md",
+     "documentation/leads/mh-139-property-candidates.md"
+    ],
+    "note": "Every article read against the others and against the RS laws that touch it: non-contentious procedure (čl. 91 to 150, 186 to 210), family (17/23), real rights, obligations, the register of wills, the Constitution (articles compared: the note). Two pairs with the family law, both settled by the later law and rejected with a Lean proof. The other pairs weighed and dropped, with reasons, are in the note. Limits: the correction in 55/09 was not found (čl. 12 st. 3); the laws on notaries and copyright, the inheritance law of 1980 and the family law of 2002 are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "issue": "MH-239",
+    "note": "No schedule was written. Not done here: the issue asks for one reading, no new tool search. MH-239, the final audit, reports it as not searched."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "issue": "MH-239",
+    "note": "No schedule was written. Not done here: the issue asks for one reading, no new tool search. MH-239, the final audit, reports it as not searched."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md"
+    ],
+    "note": "Read in the same reading for conditions that can never hold together. Čl. 24 st. 2 tač. a and b need a finding made after the death, which the heirs can still obtain (Porodični zakon čl. 65 st. 2). Čl. 38 may have no item left beside čl. 2 st. 3, but its own conditions can hold (BIH-0242). No dead rule."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md"
+    ],
+    "note": "Read in the same reading for duties that some case in their scope cannot meet: the witnesses' duty to write down an oral will (čl. 81) can be met orally before the court, which matters because čl. 80 lets a witness be illiterate; a testator who cannot sign has another way (čl. 71, 87 st. 2). No impossible duty."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/zakon-o-nasljedjivanju"
+    ],
+    "note": "Three definitions (gift, čl. 34; international will, čl. 83; person authorised to draw it up, čl. 96 st. 1), no circle and no second definition of a term."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md"
+    ],
+    "note": "Read in the same reading for a case of the domain in čl. 1 without an outcome. The orders of heirs were followed case by case (one or both parents dead, with or without descendants, with or without a spouse: čl. 11 to 14; the grandparents' lines: čl. 15 to 17; further ancestors: čl. 18, 19) and end with Republika Srpska (čl. 20). A share that falls free is covered by čl. 49, 113, 150, 154, 160 and 161. No gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "čl. 1 to 173 (the whole act)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2713-rs-inheritance.md"
+    ],
+    "note": "Čl. 171 to 173 and the amended articles (91/16: čl. 72 to 75, 96, 145, 149, 150, 154, 158, 167; 82/19: čl. 30) read with the dates in meta.json; the family law applies from 1 September 2023, also to older adoptions (its čl. 342). BIH-3964 and BIH-3965 are pairs of rules in force together. The earlier laws that čl. 171 keeps for old cases are not in the corpus and were not read."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "issue": "MH-239",
+    "note": "No collective model was written. Not done here: the issue asks for one reading, no new tool search. MH-239, the final audit, reports it as not searched."
+   }
+  ]
+ }
+}

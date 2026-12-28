@@ -1,0 +1,54 @@
+{
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "found_in": "MH-2713",
+  "found_at": "2026-12-28",
+  "id": "BIH-3965",
+  "kind": "permission_conflict",
+  "severity": "low",
+  "title": "Contract by which a minor's share in an estate goes to a co-heir: certification by the court is enough (RS Zakon o nasljeđivanju čl. 167 st. 2) vs void unless notarially processed (RS Porodični zakon čl. 336)",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju",
+      "gazette": "Službeni glasnik Republike Srpske 1/09, 55/09 (Ispravka), 91/16, 28/19 (odluka Ustavnog suda), 82/19",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20nasljedjivanju_la.zip",
+      "article": "čl. 167 st. 2",
+      "quote": "Ugovor o prenosu nasljednog dijela se sudski ovjerava ili notarski obrađuje, a ako je predmet tog nasljednog dijela nepokretnost, notarski se obrađuje."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Porodični zakon",
+      "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+      "article": "čl. 336 st. 1",
+      "quote": "pravni poslovi o raspolaganju imovinom maloljetnih i poslovno nesposobnih lica moraju biti notarski obrađeni"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Porodični zakon",
+      "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+      "article": "čl. 336 st. 2",
+      "quote": "Pravni poslovi koji su zaključeni suprotno stavu 1. ovog člana su ništavi."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Porodični zakon",
+      "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+      "article": "čl. 334 st. 1",
+      "quote": "Maloljetna djeca mogu imati svoju imovinu koju steknu radom, ili je dobiju nasljedstvom"
+    }
+  ],
+  "explanation": "Who: a minor heir (or one without legal capacity), the guardian or parent who acts for the heir, and the co-heir who takes the share. Witness: an estate of movables and savings; the guardian transfers the minor's share to the minor's sister by a contract certified by the court. Under the Zakon o nasljeđivanju čl. 167 st. 2 that form is enough, since no immovable is part of the share. Under the Porodični zakon čl. 336 a transaction that disposes of a minor's property must be notarially processed and is otherwise void; property received by inheritance is the minor's property (čl. 334 st. 1). The parties can always go to a notary and meet both laws; the clash is about a contract that was only certified by the court. The consent of the guardianship authority (čl. 226, 335) is a separate condition. Text: čl. 167 st. 2 as written by 91/16 čl. 11, čl. 334 and 336 as in 17/23. Neither is an official consolidated text. Found by the reading of MH-2713 (documentation/leads/mh-2713-rs-inheritance.md).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3965",
+    "theorem": "BihLaw.Findings.Bih3965.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2713): BihLaw.Findings.Bih3965.not_genuine. The two rules collide on a minor's share transferred by a contract certified by the court (collide), but their conditions cross (conditions_cross): čl. 167 st. 2 covers the transfer of any heir's share, čl. 336 covers any transaction on the property of a minor or a person without legal capacity. So lex specialis does not order them, and the family law (in force 1. 9. 2023) prevails over čl. 167 st. 2 as written by 91/16 (5. 11. 2016): such a contract must be notarially processed. This is an inference; neither law has a clause on the other."
+}

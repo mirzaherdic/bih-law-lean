@@ -1,0 +1,45 @@
+{
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "found_in": "MH-2713",
+  "found_at": "2026-12-28",
+  "id": "BIH-3964",
+  "kind": "duty_conflict",
+  "severity": "medium",
+  "title": "Child fully adopted by a stepparent: inheritance rights with the blood relatives end (RS Zakon o nasljeđivanju čl. 4 st. 2) vs all mutual rights with them stay (RS Porodični zakon čl. 185 st. 2)",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju",
+      "gazette": "Službeni glasnik Republike Srpske 1/09, 55/09 (Ispravka), 91/16, 28/19 (odluka Ustavnog suda), 82/19",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_nasljedjivanju_0.zip",
+      "article": "čl. 4 st. 2",
+      "quote": "U slučaju potpunog usvojenja prestaju međusobna nasljedna prava usvojenika i njegovih potomaka sa njegovim srodnicima po krvi."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Porodični zakon",
+      "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+      "article": "čl. 185 st. 2",
+      "quote": "Potpunim usvojenjem prestaju sva međusobna prava i dužnosti između usvojenika i njegovih krvnih srodnika, osim kada dijete usvoji maćeha ili očuh, odnosno vanbračni partner roditelja djeteta koje se usvaja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Porodični zakon",
+      "gazette": "Službeni glasnik Republike Srpske 17/23, 27/24, 59/24, 20/25, 61/25",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Porodicni%20zakon_la.zip",
+      "article": "čl. 349",
+      "quote": "stupa na snagu 1. septembra 2023. godine"
+    }
+  ],
+  "explanation": "Who: a child whom the spouse or partner of a parent has fully adopted, the child's blood relatives, and the court that decides who inherits. Witness: a stepfather fully adopts his wife's child (Porodični zakon čl. 181 allows it); the mother dies after 1 September 2023. Under the Zakon o nasljeđivanju čl. 4 st. 2 full adoption ends the inheritance rights between the child and the blood relatives, with no exception, and the mother is one of them: the child does not inherit from her by law. Under the Porodični zakon čl. 185 st. 2 the mutual rights and duties do not end when a stepparent adopts: the child inherits. Čl. 342 of the Porodični zakon applies it to adoptions made earlier too. Text: čl. 4 as in 1/09, čl. 185 as in 17/23; no amendment changed either. Neither is an official consolidated text. The correction of the inheritance law in 55/09 was not found, so whether it touched čl. 4 is unknown. The earlier family law (54/02), in force when the inheritance law was made, is not in the corpus and was not read. Found by the reading of MH-2713 (documentation/leads/mh-2713-rs-inheritance.md).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3964",
+    "theorem": "BihLaw.Findings.Bih3964.not_genuine"
+  },
+  "rejected_reason": "Settled by lex posterior, proved in Lean (MH-2713): BihLaw.Findings.Bih3964.not_genuine. The two rules collide on the mother's estate (collide), but their conditions cross (conditions_cross): čl. 4 st. 2 covers every full adoption but only inheritance rights, the exception in čl. 185 st. 2 covers only a stepparent's adoption but all mutual rights. So lex specialis does not order them, and the family law (in force 1. 9. 2023) prevails over the inheritance law (13. 1. 2009): the child keeps the inheritance rights. This is an inference; neither law has a clause on the other. If 'osim kada' only exempts the stepparent's case and orders nothing, nothing collides (no_collision_if_only_exempt); čl. 4 st. 2 would then apply. The reading not taken, proved as a control: čl. 185 st. 2 as one rule for every full adoption; then čl. 4 st. 2 is special and earlier and the conflict is genuine (genuine_if_one_rule). The stepparent's case is written as a condition ('osim kada'), so it is compared as one."
+}
