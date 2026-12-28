@@ -274,6 +274,15 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
 
+### The agreement for the institutions of BiH (14/25)
+
+Decided in MH-2664 (BIH-2616, 2620, proved once; BIH-2618, 2619, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **Čl. 5 st. 1 ('koja nisu uređena posebnim propisima') does not give way to the Zakon o radu u institucijama BiH**, the general law on these employment relations: the agreement writes 'zakon' where it means the laws, and a proviso of its own where one
+  rule gives way (čl. 11 st. 4). Whether a law on one matter or one service (pay, civil service, police) is such a 'poseban propis' is not decided by this: look at the agreement's own rule on that matter.
+- **'U skladu sa zakonima' (čl. 8)** orders conformity and is no priority clause.
+- **Ask whom the agreement's rule reaches**: it binds its parties (law čl. 91 st. 3, agreement čl. 52), not an entity's pension fund (BIH-2619); 'dogovorom ili medijacijom' (čl. 55) speaks of the parties' disputes (čl. 40), not of an employee's suit (BIH-2618).
+
 ### A collective agreement against a decree
 
 Decided in MH-1834 on the Županija Posavska police agreement, signed by the Government whose decree gives less (BIH-2425 to 2429):

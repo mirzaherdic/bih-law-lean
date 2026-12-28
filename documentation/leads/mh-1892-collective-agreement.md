@@ -73,3 +73,5 @@ The pay law fines a head of an institution who approves an allowance contrary to
 The state Zakon o policijskim službenicima BiH and Zakon o štrajku 41/16 were read later: `documentation/leads/mh-1906-state-police-law-strike.md`. The bylaw on overtime pay is MH-1891's.
 
 Certify: MH-1913 (BIH-2612 to 2615), MH-1914 (BIH-2616 to 2620).
+
+Decided in MH-2664: BIH-2616 and 2620 proved once, BIH-2618 and 2619 rejected; the reading of KU čl. 5 st. 1 towards ZoR is in `docs/method/conflicts.md`, "The agreement for the institutions of BiH (14/25)".

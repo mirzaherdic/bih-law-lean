@@ -3,7 +3,7 @@
   "title": "Lawsuit of an employee of the institutions of BiH over a right from the collective agreement: 30 days from the day no agreement was reached (collective agreement 14/25 čl. 55 st. 2) vs one year (Zakon o radu u institucijama BiH čl. 83 st. 4, 5)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -43,7 +43,12 @@
       "quote": "Zastarjelost nastupa u roku od jedne godine od dana dostave odluke kojom je povrijeđeno njegovo pravo, odnosno od dana saznanja za povredu prava iz radnog odnosa."
     }
   ],
-  "explanation": "Found in MH-1892. Addressee: the employee. Witness: an employee is refused a payment due under the agreement, talks about it fail, and the employee sues 60 days later, within a year of the refusal. The law allows the suit; under the agreement the time to start it is over. Zakon o radu čl. 7 also forbids lesser rights than that law gives, though it names the acts of the Council of Ministers, the employer's acts and the employment contract, not collective agreements. BIH-0045 is the same clash with a rulebook. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) čl. 55 may concern only disputes between the contracting parties, as čl. 40 st. 2 does; then the employee's suit under čl. 51 st. 4 has no limit in the agreement and nothing collides. The text of čl. 55 speaks of 'sporovi u vezi primjene ovog ugovora' without naming who; (2) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law wherever the law has a rule; against that, it regulates these very matters itself and sends only the other allowances to the pay law (čl. 30). Text of the agreement: act page of the gazette's site.",
+  "explanation": "Found in MH-1892. Addressee: the employee. Witness: an employee is refused a payment due under the agreement, talks about it fail, and the employee sues 60 days later, within a year of the refusal. The law allows the suit; under the agreement the time to start it is over. Zakon o radu čl. 7 also forbids lesser rights than that law gives, though it names the acts of the Council of Ministers, the employer's acts and the employment contract, not collective agreements. BIH-0045 is the same clash with a rulebook. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) čl. 55 may concern only disputes between the contracting parties, as čl. 40 st. 2 does; then the employee's suit under čl. 51 st. 4 has no limit in the agreement and nothing collides. The text of čl. 55 speaks of 'sporovi u vezi primjene ovog ugovora' without naming who; (2) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law wherever the law has a rule; against that, it regulates these very matters itself and sends only the other allowances to the pay law (čl. 30). Text of the agreement: act page of the gazette's site. Decided in MH-2664 on doubt (1): see rejected_reason.",
   "found_in": "MH-1892",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2618",
+    "theorem": "BihLaw.Findings.Bih2618.not_genuine"
+  },
+  "rejected_reason": "The disputes of čl. 55 are those of the contracting parties, so the 30 days do not reach the employee's suit; proved in Lean (MH-2664): BihLaw.Findings.Bih2618.not_genuine. 'Dogovorom ili medijacijom' are the words of čl. 40 st. 1, which binds the contracting parties alone; nothing sends an employee to an agreement or a mediation before a suit, so the day from which čl. 55 st. 2 counts does not exist for one; and the employee's suit has its own provision, čl. 51 st. 4, without a time limit. This is an inference: čl. 55 does not name who disputes. Read for every dispute, the conflict with the law would be genuine (conflict_if_every_dispute)."
 }
