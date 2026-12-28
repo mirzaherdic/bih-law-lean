@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2663 · Certify, Tier 1 closure batch 19: BIH-0570 (FBiH profit tax rulebook čl. 6 st. 2 against law čl. 7 st. 3) proved once on the territorial reading; BIH-0146 (Brčko leave before a fixed term ends) left open: the act does not settle whether 'osigurati korištenje' asks for a result or for the opportunity; cross-check MH-2733
 - 2026-12-28 · MH-2655 · Certify batch 9: BIH-3662 (false certificate by an official), 3663 (bribe over 50,000 KM), 3665 (building site), 3666 (unpaid maintenance; open terms) of the Brčko criminal code and 3667 ('dijete' defined twice, Brčko juvenile law) proved once; cross-check MH-2727
 - 2026-12-28 · MH-1926 · Cross-check: BIH-2146, BIH-2147 and BIH-2148 certified (mandatory suspension of police officers in USK, BPK Goražde and TK against ZKP FBiH čl. 19); the 24-hour period added to the first module of BIH-2146
 - 2026-12-28 · MH-2662 · Certify, Tier 1 closure batch 16: BIH-0381, 0382, 0383, 0396, 0606 **left open** (none proved, none rejected). All turn on whether a cantonal law is a 'zakon' that may set another appeal period (FBiH ZUP čl. 227 st. 1). New evidence: the texts of 2/98 and 48/99 show that 'federalnim' was added to čl. 2 and 3 in 1999 and not to čl. 227, which speaks for both readings; no judgment found. Exact doubt in each explanation, rule in docs/method/conflicts.md, source in corpus/sources/fbih--administration.md. No cross-check to file.
