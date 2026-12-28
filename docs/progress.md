@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2697 · Certify, Srednjobosanski kanton: BIH-3250 proved once (police allowances decree 13/26 in force on 30. 10. 2026, before its publication on 13. 11. 2026, against čl. 34 st. 1 of the canton's Constitution); no open term, as the police pay law čl. 29 and 31 call the decree a 'propis'
 - 2026-12-28 · MH-2695 · BIH-3085 proved once (fire service trainees over 25, Srednjobosanski kanton, against the state discrimination law), on open terms of čl. 5; cross-check filed.
 - 2026-12-28 · MH-2694 · Cross-check: BIH-2295, BIH-2297, BIH-3087 certified (early election of a mayor known late; mayor and council of a city of several municipalities in Unsko-sanski kanton)
 - 2026-12-28 · MH-2692 · Certify, Tier 1 closure (MH-2121 scope): BIH-3068 proved once (joining of procedures, ZUP čl. 118 vs the rulebook on foreigners čl. 4), cross-check filed; BIH-3059 and BIH-3061 rejected with proofs that both norms can be honoured.
