@@ -63,8 +63,15 @@ The articles that meet the ZVP were found by a word search and read. Except for 
 
 ## 4. Limits
 
-- **Not in `corpus/`, so not compared:** the RS laws on persons with mental disorders (if any; ZVP čl. 44 to 58), expropriation (čl. 157 to 164), notaries, civil registers (čl. 73a to 73k, 99 to 102), court fees and spatial planning as cited in čl. 185;
+- **Not in `corpus/`, so not compared:** the RS law on mental health (ZVP čl. 44 to 58; section 5), expropriation (čl. 157 to 164), notaries, civil registers (čl. 73a to 73k, 99 to 102), court fees and spatial planning as cited in čl. 185;
   the law on conflict of laws (čl. 96, 142 to 144); laws on bills of exchange and securities (čl. 226 to 239). The amending laws are known only as applied in the text.
 - **Not done here:** the tools for finite cases and thresholds. The issue asked for the reading; the record leaves them to MH-239.
 - Dead rules, impossible duties, gaps and dates were looked for in the same reading.
 - "Dropped" means that this reading found no collision that the priority rules leave open, not that none exists.
+
+## 5. BIH-3963 and the RS law on mental health (MH-2778)
+
+- **The law exists:** Zakon o zaštiti mentalnog zdravlja, 67/20 (10 July 2020). The act lists of the gazette for 2020 to 2026 (`gazette_toc.py --gazette rs --match MENTALN`, read 28 December 2026) name no amendment;
+  issues 2020/113, 2021/003, 2022/116, 2024/074 and 2024/104 could not be checked.
+- **Its text can be read:** the National Assembly's adopted Latin text, https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-zastiti-mentalnog-zdravlja (a DOCX in a zip).
+- **Not decided:** the act is not in `corpus/`, so it is not cited, and BIH-3963 stays a candidate without a proof. MH-2783 ingests it and decides the finding.
