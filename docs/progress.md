@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2751 · Cross-check of BIH-2573 (ŽZH interior ministry's agreement: seven days of paid leave in all vs a day for every blood donation): proved twice, stays a candidate, since it turns on whether the staff laws' own yearly paid leave covers the donor's day
 - 2026-12-28 · MH-2750 · Cross-check of BIH-2600 and BIH-2602: both proved a second time, blind, on the same conditions; both stay candidates, since each rests on a reading no clause decides (whether 'poreza' in čl. 18 st. 4 reaches VAT; whether a parent may sign for a small child without a court)
 - 2026-12-28 · MH-2746 · Cross-check: BIH-2938, 2939, 2940, 2941 and 2942 certified (weapons laws of Srednjobosanski and Hercegovačko-neretvanski kanton against KZ čl. 371 and Zakon o prekršajima čl. 32); the adults-only condition of čl. 32 st. 3 added to two second modules after the comparison
 - 2026-12-28 · MH-2749 · Cross-check: BIH-2588 certified (a municipal social protection service fined as a 'centre for social work' against FBiH Zakon o prekršajima čl. 10); differences recorded in its explanation
