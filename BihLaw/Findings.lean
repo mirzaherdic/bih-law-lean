@@ -3216,9 +3216,12 @@ import BihLaw.Findings.Bih2503
 import BihLaw.Findings.Bih2504
 import BihLaw.Findings.Bih2505
 import BihLaw.Findings.Bih2506
+import BihLaw.Findings.Bih2506CrossCheck
 import BihLaw.Findings.Bih2507
+import BihLaw.Findings.Bih2507CrossCheck
 import BihLaw.Findings.Bih2508
 import BihLaw.Findings.Bih2509
+import BihLaw.Findings.Bih2509CrossCheck
 import BihLaw.Findings.Bih2510
 import BihLaw.Findings.Bih2510CrossCheck
 import BihLaw.Findings.Bih2530
