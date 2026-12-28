@@ -65,4 +65,4 @@ the state traffic law čl. 162–169, the Izborni zakon čl. 7.1b, the constitut
 ## Not searched
 
 - The earlier gatherings laws that ZDK čl. 32 / events čl. 21 and USK events čl. 25 keep for proceedings begun before (10/16, 8/10): not in `corpus/`. The laws on security agencies and on catering: not in `corpus/`.
-- The case law of the European Court and the Constitutional Court on BIH-3330 and BIH-3331. MH-2085 looks at the Covenant and the Convention for the gatherings laws.
+- The case law of the Constitutional Court on BIH-3330 and BIH-3331. For BIH-3330, MH-2659 read Lashmankin and Others v. Russia (57818/09) §§ 316, 317, 431 to 442 and the Court's Guide on Article 11 (31 August 2026) §§ 22, 79; neither decides on a ban by hours. MH-2085 looks at the Covenant and the Convention for the gatherings laws.
