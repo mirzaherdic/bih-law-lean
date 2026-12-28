@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2199 · Cross-check: BIH-2396, BIH-2397, BIH-2398, BIH-2399 and BIH-2400 certified (fines of five older state laws outside the limits of the state Zakon o prekršajima čl. 19)
 - 2026-12-28 · MH-2186 · Cross-check: BIH-2377, BIH-2378 and BIH-2380 certified (FBiH rulebooks on authorised safety-at-work organisations: seat, insurance in RS, pension age); BIH-2381 proved twice, stays a candidate (reading of 'odnosno', as BIH-3404)
 - 2026-12-28 · MH-2169 · BIH-2347 proved once (BihLaw/Findings/Bih2347.lean): the copy of the birth report with the parents' data returned to the hospital against the state data protection law čl. 8 st. 1, 2; stays a candidate, cross-check filed.
 - 2026-12-28 · MH-2092 · BIH-3013 (procedure of an Assembly investigation of the police, Kanton Sarajevo) and BIH-3014 (cantonal civil service agency founded by the Government) proved once; BIH-3015 (dismissal in independent bodies of the City) rejected with a theorem

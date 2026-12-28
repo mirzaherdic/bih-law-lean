@@ -13,7 +13,8 @@ eighth day, čl. 36; 56/04 changed čl. 31 only).
   radnje iz stava 2.' St. 4: 'Novčanom kaznom u iznosu od 400 KM do 4.000 KM kaznit će se koncesionar, koji: a) prekrši neku odredbu ovog zakona, …'
   St. 6 calls the acts of st. 1 to 4 'prekršaj'.
 * čl. 1 st. 2 and čl. 2: concessions are granted to 'domaćim i stranim pravnim licima'; čl. 3: the concessionaire is a 'poslovni subjekt osnovan u
-  skladu sa zakonima Bosne i Hercegovine u vlasništvu domaćeg i/ili stranog pravnog lica'.
+  skladu sa zakonima Bosne i Hercegovine u vlasništvu domaćeg i/ili stranog pravnog lica'; čl. 28 (added in the cross-check, MH-2199):
+  'Koncesionar je pravno lice osnovano u skladu sa zakonima Bosne i Hercegovine'.
 
 Modelling choice. The two norms take every concessionaire, whatever its class; the witness is one that is a legal person, as čl. 1 st. 2 and čl. 2
 suppose. So the proof does not need every 'poslovni subjekt' to be a legal person.
