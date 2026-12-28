@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2646 · Tier 1 closure, batch 3 (Brčko criminal code): BIH-3650, 3656, 3660, 3661, 3664 proved once and left candidates with a cross-check issue; BIH-3650 (reach of čl. 377 beside čl. 235a) and BIH-3656 (harm to a creditor throughout the list or not) rest on a reading the text leaves open; BIH-3661 narrowed to an arbitrator because of čl. 376b
 - 2026-12-28 · MH-2656 · RS and Brčko juvenile laws: BIH-3672, 3674, 3675 proved once; BIH-3676, 3677 left open on the readings of čl. 154
 - 2026-12-28 · MH-2654 · BIH-3659, 3680 and 3681 proved once (Brčko computer access penalties; Brčko special guardian; RS court for a juvenile tried with an adult), with the readings not taken as controls; all stay candidates
 - 2026-12-28 · MH-2650 · Brčko criminal code: BIH-3621, 3622 (impossible duties), 3623 and 3627 (conflicts) proved once; BIH-3631 rejected (čl. 170 st. 2 is special to čl. 218)

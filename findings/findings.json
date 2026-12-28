@@ -195861,9 +195861,18 @@
         "article": "čl. 2 st. 5",
         "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
         "quote": "Odgovorno lice je lice u privrednom društvu ili u drugom pravnom licu"
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+        "article": "čl. 235a st. 1",
+        "quote": "Odgovorno lice koje iskorištavanjem svog položaja ili ovlaštenja, prekoračenjem granica svog ovlaštenja ili nevršenjem svoje dužnosti pribavi sebi ili drugom fizičkom ili pravnom licu protivpravnu korist ili drugom nanese imovinsku štetu, ukoliko time nisu ostvarena obilježja nekog drugog krivičnog djela, kaznit će se kaznom zatvora od šest mjeseci do tri godine."
       }
     ],
-    "explanation": "A director grossly exceeds the powers over the company's property and so obtains an unlawful gain of 100,000 KM for the company. Eight years is allowed by čl. 377 st. 3 and above the maximum of čl. 241 st. 1; two years the other way round. Over 200,000 KM čl. 241 st. 2 gives one to eight years; between 10,000 and 50,000 KM čl. 377 st. 2 one to ten. The conditions cross: čl. 241 needs the aim of a gain for the company, but no gain obtained; čl. 377 needs a gain or harm, for anyone, and also reaches officials. Found also by the schedule brcko-kz-377. Doubt: 'službena ovlast' in čl. 377 may leave out a company's director; st. 1 names the 'odgovorno lice' beside the official. The finding rests on the court finding the breach gross. The FBiH twin is BIH-2242 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "A director grossly exceeds the powers over the company's property and so obtains an unlawful gain of 100,000 KM for the company. Eight years is allowed by čl. 377 st. 3 and above the maximum of čl. 241 st. 1. Over 200,000 KM čl. 241 st. 2 gives one to eight years; between 10,000 and 50,000 KM čl. 377 st. 2 one to ten. The conditions cross: čl. 241 needs the aim of a gain for the company, but no gain obtained; čl. 377 needs a gain or harm, for anyone, and also reaches officials. Found also by the schedule brcko-kz-377. DOUBT THAT DECIDES: whether čl. 377 reaches a company's responsible person without public powers. It speaks of 'službeni položaj', 'službena ovlast' and 'službene dužnosti'. For: st. 1 names the 'odgovorno lice' beside the official, and since čl. 2 st. 3 already makes an official of nearly everyone with a service duty, the narrow reading leaves those words hardly any use. Against: čl. 235a ('Zloupotreba položaja odgovornog lica'), which has no counterpart in the FBiH code, describes the same act of a responsible person with 'svog položaja ili ovlaštenja', without 'službeni', and applies only 'ukoliko time nisu ostvarena obilježja nekog drugog krivičnog djela'; if čl. 377 st. 1 reached every responsible person, čl. 235a would never apply in the District (`wide_reading_empties_235a`). On the narrow reading nothing collides (`no_collision_if_public_powers_only`). Each reading leaves words of the code without use and no provision decides, so `conflict` holds on the wide reading only and the finding should stay a candidate, also after a cross-check, unless a decisive text is found. The FBiH twin BIH-2242 (certified) has no čl. 235a to meet. Čl. 235a itself gives way to čl. 241. The result also rests on the court finding the breach gross. Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3650.conflict).",
     "found_in": "MH-2347",
     "found_at": "2026-12-26",
     "open_terms": [
@@ -195873,7 +195882,11 @@
         "decided_by": "the court that tries the offence",
         "why": "the law gives no measure of a gross breach"
       }
-    ]
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih3650",
+      "theorem": "BihLaw.Findings.Bih3650.conflict"
+    }
   },
   {
     "id": "BIH-3651",
@@ -196167,9 +196180,13 @@
         "quote": "Ko povjeriocu, članu odbora povjerilaca ili stečajnom upravniku ponudi, obeća ili da mito radi učinjenja krivičnog djela iz stava 1 ili 2 ovog člana, kaznit će se kaznom zatvora do tri godine."
       }
     ],
-    "explanation": "A creditor takes money for voting for a decision that harms another creditor in the bankruptcy. Čl. 239 st. 2 allows a fine and ends at one year; čl. 237a st. 1 starts at six months and allows five years. For the bankruptcy trustee čl. 237a st. 2 starts at one year and allows eight: with čl. 239 st. 2 only exactly one year fits both. The giver of the bribe: two years is allowed by čl. 237a st. 3 and forbidden by čl. 239 st. 3. The conditions cross: čl. 239 st. 2 also covers a benefit for a decision that harms nobody, čl. 237a also a demand for a bribe and a member who only stays away from the vote. Doubt: čl. 237a, by its number a later insertion, may have been meant to replace čl. 239 st. 2 and 3; both stand in the consolidated text and neither names the other. Specific to Brčko: no such pair is in the registry for FBiH. Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "A creditor takes money for a vote that brings about a decision harming another creditor in the bankruptcy. Čl. 239 st. 2 allows a fine and ends at one year; čl. 237a st. 1 starts at six months and allows five years: four years is allowed by one and forbidden by the other. For the trustee čl. 237a st. 2 gives one to eight years (`conflict_trustee`). The giver: two years is allowed by čl. 237a st. 3 and forbidden by čl. 239 st. 3 (`conflict_giver`). DOUBT THAT DECIDES: do the words on harm to a creditor ('na drugi način oštetio', 'na drugi način postupio radi oštećenja') govern the whole list or its last limb only? Paragraph against paragraph the receiver's conflict holds on every reading (`conflict_every_reading`): čl. 239 st. 2 also reaches the trustee, čl. 237a st. 1 also a demand that is refused. But if harm is needed throughout in both articles and čl. 237a st. 1 and 2 are compared together, čl. 239 st. 2 is strictly narrower and, as the special rule, prevails (`settled_if_paragraphs_joined`); for the giver the same reading settles the pair at once (`settled_giver_if_harm_throughout`). With the lists read word by word the conditions cross even against both paragraphs together, by a creditor paid to bring about a decision by other means than a vote, with harm to nobody (`conflict_joined`). The text decides neither question; on the rule of MH-2529 for a norm narrower only than two paragraphs together, the finding should stay a candidate, also after a cross-check, unless a decisive text is found. Second doubt: čl. 237a, by its number a later insertion, may have been meant to replace čl. 239 st. 2 and 3 (`not_genuine_if_replaced`); the consolidated text prints both, neither names the other, and which amendment inserted čl. 237a was not established. No such pair is in the registry for FBiH. Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3656.conflict).",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3656",
+      "theorem": "BihLaw.Findings.Bih3656.conflict"
+    }
   },
   {
     "id": "BIH-3657",
@@ -196360,15 +196377,28 @@
         "article": "čl. 327 st. 1",
         "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
         "quote": "Ko pod uticajem alkohola ili drugih omamljujućih sredstava upravlja motornim vozilom, iako je zbog toga očito nesposoban za sigurnu vožnju i time tako ugrozi javni saobraćaj na putevima da dovede u opasnost život ili tijelo ljudi ili imovinu većeg obima, kaznit će se kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+        "article": "čl. 330 st. 3",
+        "quote": "Ako je krivičnim djelom iz člana 326 stava 3 u vezi sa stavom 2, člana 327 stava 2, člana 328 stava 2 i člana 329 stava 3 ovog zakona prouzrokovana teška tjelesna ozljeda nekog lica ili imovinska šteta velikih razmjera"
       }
     ],
-    "explanation": "A driver plainly unfit through alcohol carelessly runs a red light, endangers people's lives and damages another's car by 6,000 KM; nobody is hurt. As endangering traffic by negligence (čl. 326 st. 3) prison up to three years; as endangering it while intoxicated (čl. 327 st. 2) a fine or up to one year. Two years is allowed by one and forbidden by the other. With intent four years is allowed by čl. 326 st. 1 and forbidden by čl. 327 st. 1. The conditions cross: čl. 326 needs damage over 5,000 KM or a grievous injury, čl. 327 the plain unfitness. Doubts: čl. 327 as the special rule for every drunk driver, or čl. 326 as taking in the danger; no words say either. The FBiH twin is BIH-2257 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "A driver plainly unfit through alcohol carelessly runs a red light, endangers people's lives and damages another's car by 6,000 KM; nobody is hurt. As endangering traffic by negligence (čl. 326 st. 3) prison up to three years; as endangering it while intoxicated (čl. 327 st. 2) a fine or up to one year. Two years is allowed by one and forbidden by the other. With intent four years is allowed by čl. 326 st. 1 and forbidden by čl. 327 st. 1 (`conflict_intent`). The conditions cross: čl. 326 needs a grievous injury or damage over 5,000 KM, čl. 327 the plain unfitness. Left out: death and 'imovinska šteta velikih razmjera', where čl. 330 gives one range for both (the law gives no figure; 6,000 KM, just over the threshold of čl. 326, is read as below it). A grievous injury, which unlike in the FBiH code belongs to the basic form of čl. 326, moves čl. 327 to čl. 330 st. 1 and 3 and is written as an exception; the witness hurts nobody. Doubts, each proved to remove the conflict and not taken, since no words say so: čl. 327 as the special rule for every drunk driver (`not_genuine_if_drunk_special`), which would make drunkenness lower the maximum; čl. 326 as taking in the danger of čl. 327 (`not_genuine_if_damage_consumes`). The FBiH twin is BIH-2257 (certified). Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3660.conflict).",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3660",
+      "theorem": "BihLaw.Findings.Bih3660.conflict"
+    }
   },
   {
     "id": "BIH-3661",
-    "title": "Brčko Krivični zakon: a go-between in the bribery of an official, one to ten years (čl. 374 st. 1) vs six months to five (čl. 375 st. 1); for a due act six months to five (čl. 374 st. 2) vs a fine or up to three years (čl. 375 st. 2)",
+    "title": "Brčko Krivični zakon: a go-between in the bribery of an arbitrator, or of an official outside the bodies of čl. 376b, one to ten years (čl. 374 st. 1) vs six months to five (čl. 375 st. 1); for a due act six months to five (čl. 374 st. 2) vs a fine or up to three years (čl. 375 st. 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -196409,11 +196439,33 @@
         "article": "čl. 375 st. 2",
         "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
         "quote": "ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe, međunarodnog službenika ili arbitra ili sudije porotnika, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+        "article": "čl. 376b st. 1",
+        "quote": "ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+        "article": "čl. 376b st. 3",
+        "quote": "ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom."
       }
     ],
-    "explanation": "A person carries a bribe from a citizen to an official and arranges the unlawful act bought with it. Both articles end with nearly the same words, 'ko posreduje pri ovakvom podmićivanju'. Čl. 374 st. 1 gives the go-between one to ten years, čl. 375 st. 1 six months to five: eight months, or eight years, is allowed by one and forbidden by the other. For an act the official had to do anyway the ranges are six months to five years (čl. 374 st. 2) and a fine or up to three years (čl. 375 st. 2). One bribery has one giver and one taker, so the go-between stands on both sides at once. Doubt: 'ovakvom' may split go-betweens by the side they act for; who acts for both sides stays under both. The FBiH twin is BIH-2258 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "A person carries a party's money to an arbitrator and arranges the unlawful award bought with it. Both articles end with nearly the same words, 'ko posreduje pri ovakvom podmićivanju'. Čl. 374 st. 1 gives the go-between one to ten years, čl. 375 st. 1 six months to five: eight years is allowed by one and forbidden by the other. For a due act the ranges are six months to five years (čl. 374 st. 2) and a fine or up to three years (čl. 375 st. 2), `conflict_due_act`. Narrower than first recorded: čl. 376b (inserted by 3/24) has its own go-betweens for service in any body financed wholly or partly from public funds at the level of the District, so for nearly every official of the District; it is written as an exception of both articles, by inference, since it has no clause. The witness is therefore an arbitrator, whom čl. 374 and 375 name and čl. 2 st. 10 defines. Where čl. 376b takes over, its st. 1 ('pasivnom podmićivanju', one to ten years and a fine) and st. 3 ('aktivnom', six months to five years and a fine) stand in the same place (`conflict_376b`), so the exception does not cure the defect. The conditions cross: a demand that is refused is only in čl. 374, an offer that is refused only in čl. 375. Doubt: 'ovakvom' may split go-betweens by the side they act for; who acts for both sides stays under both (`conflict_if_by_side`), and only if each had to be put on one side would nothing collide (`no_collision_if_one_side`). A go-between who uses a position or influence of their own is under čl. 376 and is not meant. The FBiH twin is BIH-2258 (certified). Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3661.conflict).",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3661",
+      "theorem": "BihLaw.Findings.Bih3661.conflict"
+    }
   },
   {
     "id": "BIH-3662",
@@ -196511,11 +196563,24 @@
         "article": "čl. 255 st. 1",
         "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
         "quote": "Ko u poslovne ili trgovačke knjige, isprave ili spise koje je dužan voditi na osnovu zakona ili drugog propisa, unese neistinite podatke ili ne unese neki važan podatak, ili svojim potpisom ili pečatom ovjeri poslovnu ili trgovačku knjigu, ispravu ili spis s neistinitim sadržajem, ili svojim potpisom ili pečatom omogući izradbu poslovne ili trgovačke knjige, isprave ili spisa s neistinitim sadržajem, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+      },
+      {
+        "jurisdiction": "brcko",
+        "rank": "law",
+        "act": "Zakon o stečaju",
+        "gazette": "Službeni glasnik Brčko distrikta BiH 18/25 (prečišćeni tekst: 16/19, 29/20, 16/22, 13/25)",
+        "article": "čl. 78 st. 3",
+        "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20stec--aju/05B18-25%20Zakon%20o%20stec--aju%20%20-%20prec--is--c-eni%20tekst.pdf",
+        "quote": "Stečajni upravnik je dužan da: a) vodi poslovne knjige ili odredi lice koje će to činiti"
       }
     ],
-    "explanation": "The director of a small company, who keeps its books, enters invented sales in the general ledger. Čl. 255 st. 1 punishes untrue entries in business books one must keep with a fine or up to three years; čl. 383 st. 1 punishes the same entry by a responsible person, in almost the same words, with six months to five years. A fine is allowed by the one and forbidden by the other; four years the reverse. The conditions cross: čl. 255 reaches any person with the duty to keep the books, čl. 383 only an official or responsible person but also documents nobody must keep. Doubt: čl. 255 may be the special rule for business books; čl. 383 names 'poslovnu ispravu, knjigu ili spis' itself. The FBiH twin is BIH-2263 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+    "explanation": "The bankruptcy trustee of a company, who keeps its books, enters invented sales. Čl. 255 st. 1 punishes untrue entries in business books one must keep with a fine or up to three years; čl. 383 st. 1 punishes the same entry by a responsible person, in almost the same words, with six months to five years. A fine is allowed by the one and forbidden by the other; four years the reverse. Whose duty: the Zakon o stečaju čl. 78 st. 3 tač. a binds the trustee in person ('dužan je da: a) vodi poslovne knjige ili odredi lice koje će to činiti'), and the trustee manages the company's property, so is its responsible person (čl. 2 st. 5); were the trustee an official, čl. 383 would apply too. For a director the Brčko law on companies binds the company, not the person (Zakon o preduzećima, 49/11, 11/20, čl. 36 st. 1; čl. 33 st. 1 makes the management answer for the accounts), and the law on accounting it refers to is not in the corpus. If the company's duty counts for whoever keeps its books, the director is in the same position (`conflict_director`); if not, the director's entry is under čl. 383 only (`no_collision_director_if_own_duty_needed`). The conditions cross: čl. 255 reaches any person who must keep books, also a sole trader; čl. 383 only an official or responsible person, but also papers nobody must keep. They cross also when only entries in business papers are compared (`conflict_entry`). Doubts: for certifying by signature, so divided, čl. 383 would be the special rule (`settled_signature_if_divided`), so the witness is an entry; if whoever must keep books were always a responsible person, čl. 255 would prevail (`settled_entry_if_keeper_responsible`), not taken, since čl. 255 says 'ko' and čl. 2 st. 5 asks for entrusted tasks. Mitigation never turns the prison of čl. 383 into a fine (`collide_mitigated`). The FBiH twin is BIH-2263 (certified). Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3664.conflict).",
     "found_in": "MH-2347",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3664",
+      "theorem": "BihLaw.Findings.Bih3664.conflict"
+    }
   },
   {
     "id": "BIH-3665",

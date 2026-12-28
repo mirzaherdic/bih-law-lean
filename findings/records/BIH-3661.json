@@ -1,6 +1,6 @@
 {
   "id": "BIH-3661",
-  "title": "Brčko Krivični zakon: a go-between in the bribery of an official, one to ten years (čl. 374 st. 1) vs six months to five (čl. 375 st. 1); for a due act six months to five (čl. 374 st. 2) vs a fine or up to three years (čl. 375 st. 2)",
+  "title": "Brčko Krivični zakon: a go-between in the bribery of an arbitrator, or of an official outside the bodies of čl. 376b, one to ten years (čl. 374 st. 1) vs six months to five (čl. 375 st. 1); for a due act six months to five (čl. 374 st. 2) vs a fine or up to three years (čl. 375 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -41,9 +41,31 @@
       "article": "čl. 375 st. 2",
       "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
       "quote": "ko posreduje pri ovakvom podmićivanju službene ili odgovorne osobe, međunarodnog službenika ili arbitra ili sudije porotnika, kaznit će se novčanom kaznom ili kaznom zatvora do tri godine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "article": "čl. 376b st. 1",
+      "quote": "ko posreduje u takvom pasivnom podmićivanju, kaznit će se kaznom zatvora od jedne do deset godina i novčanom kaznom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Krivični zakon Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf",
+      "article": "čl. 376b st. 3",
+      "quote": "ko posreduje u takvom aktivnom podmićivanju, kaznit će se kaznom zatvora od šest mjeseci do pet godina i novčanom kaznom."
     }
   ],
-  "explanation": "A person carries a bribe from a citizen to an official and arranges the unlawful act bought with it. Both articles end with nearly the same words, 'ko posreduje pri ovakvom podmićivanju'. Čl. 374 st. 1 gives the go-between one to ten years, čl. 375 st. 1 six months to five: eight months, or eight years, is allowed by one and forbidden by the other. For an act the official had to do anyway the ranges are six months to five years (čl. 374 st. 2) and a fine or up to three years (čl. 375 st. 2). One bribery has one giver and one taker, so the go-between stands on both sides at once. Doubt: 'ovakvom' may split go-betweens by the side they act for; who acts for both sides stays under both. The FBiH twin is BIH-2258 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md).",
+  "explanation": "A person carries a party's money to an arbitrator and arranges the unlawful award bought with it. Both articles end with nearly the same words, 'ko posreduje pri ovakvom podmićivanju'. Čl. 374 st. 1 gives the go-between one to ten years, čl. 375 st. 1 six months to five: eight years is allowed by one and forbidden by the other. For a due act the ranges are six months to five years (čl. 374 st. 2) and a fine or up to three years (čl. 375 st. 2), `conflict_due_act`. Narrower than first recorded: čl. 376b (inserted by 3/24) has its own go-betweens for service in any body financed wholly or partly from public funds at the level of the District, so for nearly every official of the District; it is written as an exception of both articles, by inference, since it has no clause. The witness is therefore an arbitrator, whom čl. 374 and 375 name and čl. 2 st. 10 defines. Where čl. 376b takes over, its st. 1 ('pasivnom podmićivanju', one to ten years and a fine) and st. 3 ('aktivnom', six months to five years and a fine) stand in the same place (`conflict_376b`), so the exception does not cure the defect. The conditions cross: a demand that is refused is only in čl. 374, an offer that is refused only in čl. 375. Doubt: 'ovakvom' may split go-betweens by the side they act for; who acts for both sides stays under both (`conflict_if_by_side`), and only if each had to be put on one side would nothing collide (`no_collision_if_one_side`). A go-between who uses a position or influence of their own is under čl. 376 and is not meant. The FBiH twin is BIH-2258 (certified). Main objection, concurrence (čl. 54 st. 1): were the act two offences, each range would bound its own sentence and nothing would collide (`no_collision_if_two`). Read here as one offence described twice (docs/method/conflicts--fines-and-penalties.md, 'Two penalty bands for one act', MH-1611); the law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1). Mitigation (čl. 50, 51) does not touch the witness. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md); first proved in MH-2646 (BihLaw.Findings.Bih3661.conflict).",
   "found_in": "MH-2347",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3661",
+    "theorem": "BihLaw.Findings.Bih3661.conflict"
+  }
 }
