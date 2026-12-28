@@ -3,7 +3,7 @@
   "title": "Certificate of registration of work refused: a separate written ruling (state Zakon o upravnom postupku čl. 163 st. 3, 197 st. 2) vs the reason told orally and an official note (rulebook on foreigners čl. 50 st. 9)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "An employer asks for a certificate of registration of work and the Service's unit finds that the work is not of the kind in čl. 77 of the aliens law. The law on administrative procedure, which applies unless the aliens law provides otherwise (it does not: čl. 77 st. 6 only says who issues the certificate), requires a ruling on the refusal, in writing and served on the party; the rulebook has the reason told orally and noted in the file. Without a ruling the applicant has nothing to appeal, although silence would count as a refusal (čl. 163 st. 3). Doubts: (1) whether the certificate is a certificate of facts (čl. 162 st. 6, čl. 163) or a permission; in the second case the refusal is a decision on a right and čl. 197 st. 2 applies directly; (2) the rulebook does not say that no ruling is made, only how the reason is told, so an authority could do both.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Decided in MH-2692 (BihLaw.Findings.Bih3059.not_genuine : ¬ GenuineConflict). Doubt 2 holds: the rulebook's čl. 50 st. 9 says how the reason is told ('usmeno saopštava razlog', with a note in the file). It does not say that no ruling is made or that the oral notice stands in for one. What it leaves out the Zakon o upravnom postupku governs (Zakon o strancima čl. 4 st. 1), so the unit tells and notes the reason and also serves a written ruling: both are honoured (both_honoured). Doubt 1 changes nothing: a refusal is a ruling for a certificate of facts (čl. 162 st. 6, 163 st. 3) and for a permission (čl. 193 st. 1). The reading not taken, as a control: if the oral notice were the whole form of the refusal, the conflict would be genuine (conflict_if_exclusive). For it speaks that the rulebook names a ruling or a conclusion where it means one (čl. 78 to 80), and that an oral notice with a note is the form čl. 204 of the ZUP keeps for granted requests; but a bylaw's silence is no rule against its law."
 }

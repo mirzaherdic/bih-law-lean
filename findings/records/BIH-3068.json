@@ -43,7 +43,11 @@
       "quote": "vodi bez spajanja stvari u jedan postupak i u svakom postupku donosi pojedinačnu odluku"
     }
   ],
-  "explanation": "Two parents and a child apply for residence on the same facts and the same legal basis and ask for one procedure. The law on administrative procedure lets the authority conduct one procedure and lets parties pursue several requests in it; it applies because the aliens law provides nothing else. The rulebook has the Service conduct every procedure without joining. Doubts: st. 1 gives the authority a choice ('može'), and a rulebook that tells the authority always to choose separate procedures may be read as using it; st. 2 speaks of what the parties may do, which is the stronger ground.",
+  "explanation": "Who: foreigners with matters before the Service for Foreigners' Affairs. Witness: two children of one citizen of BiH apply to the same unit for residence to live with that parent: the same facts, the same legal basis, one competent body. The law on administrative procedure lets one procedure be conducted for several parties (čl. 118 st. 1) and lets the parties pursue several requests in it (st. 2). It applies because the aliens law provides nothing else for residence (čl. 4 st. 1; for expulsion it does, čl. 105 st. 12: only 'u pojedinačnom slučaju', so that case is not claimed); filing in person and an own permit for each say nothing on how the procedure is conducted. The rulebook has the Service conduct every procedure without joining, with no exception. Priority: a bylaw against a law, so nothing settles the pair and the law is the norm to apply (law_prevails). PROVED in MH-2692 for st. 1 (conflict) and for st. 2 (conflict_requests). Main doubt: st. 1 gives the body a choice ('može'), and the rulebook may be read as making it for all cases; then st. 1 does not collide (no_collision_if_left_to_bylaw). Not taken: the choice belongs to the body that conducts the procedure, case by case, by a special conclusion open to appeal (st. 3), and čl. 2 lets questions of procedure be regulated differently only by a special law; čl. 104 st. 1 of the aliens law, on the rulebook's content, does not mention leaving čl. 118. St. 2 speaks of what the parties may do. Low severity: each person still gets a decision, at the cost of parallel procedures. Found in MH-1729.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3068",
+    "theorem": "BihLaw.Findings.Bih3068.conflict"
+  }
 }

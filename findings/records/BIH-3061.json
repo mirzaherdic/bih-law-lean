@@ -3,7 +3,7 @@
   "title": "Residence application with a formal defect: not rejected for that alone, a period to correct it first (state Zakon o upravnom postupku čl. 60 st. 1) vs rejected by conclusion (rulebook on foreigners čl. 79 st. 1 tač. e, 80 st. 1 tač. f)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "An application for residence is unsigned. The law on administrative procedure forbids rejecting it for that alone and has the authority set a period to correct it; the rulebook orders the application rejected if it contains a formal defect of čl. 60. The aliens law does not list formal defects among the grounds of rejection (čl. 85). Doubt: the reference to čl. 60 may take in its whole procedure, so that rejection follows only when the defect was not corrected in the period set; the rulebook's words make the defect itself the ground.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Decided in MH-2692 (BihLaw.Findings.Bih3061.not_genuine : ¬ GenuineConflict, for čl. 79 and čl. 80). The doubt holds: the rulebook rejects an application that contains a formal defect 'iz člana 60. Zakona o upravnom postupku' and does not say when, nor that no period is set. Under čl. 60 st. 2 an application corrected in the period 'smatrat će se … od početka uredan', so it no longer contains the defect; one not corrected ends by a conclusion, the form the rulebook names. A unit that sets the period and rejects only what stays uncorrected honours both (both_honoured). An inference from čl. 60 st. 2 and the reference to it; BIH-1728 (travel documents) was decided the same way. The reading not taken, as a control: if the defect at filing were enough, corrected or not, the conflict would be genuine (conflict_if_at_once)."
 }
