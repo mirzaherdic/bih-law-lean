@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2719 · Cross-check of four findings on the Brčko Krivični zakon: BIH-3621, BIH-3622 (impossible single sentences), BIH-3623 (fine of a legal person) and BIH-3627 (lewd act on a child) certified. The second formalizations agree with the first; BIH-3627 rests on the child of 15 or more, not on the one under 15.
 - 2026-12-28 · MH-2720 · Cross-check of five Brčko criminal code findings: BIH-3647, 3649, 3651, 3652 certified; BIH-3646 proved twice, stays a candidate (its result turns on whether each dealing listed in čl. 265 st. 1 is enough by itself).
 - 2026-12-28 · MH-2718 · Cross-check: BIH-3653, BIH-3654, BIH-3655 and BIH-3657 certified (Brčko Krivični zakon, two penalty bands for one act)
 - 2026-12-28 · MH-2717 · Cross-check: BIH-3668, BIH-3669, BIH-3670, BIH-3671 and BIH-3673 certified (juvenile criminal procedure laws of Brčko and RS): each proved by a second module; differences in the explanations

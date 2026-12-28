@@ -3,7 +3,7 @@
   "title": "Brčko Krivični zakon čl. 54 st. 2 tač. a with čl. 43b: a single long-term sentence for joined offences must exceed each sentence determined and may not exceed 45 years: impossible where 45 years is determined for one of them",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,7 +25,7 @@
       "quote": "1) Za najteže oblike teških krivičnih djela izvršenih s umišljajem može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
     }
   ],
-  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650, `defect`). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so 45 years is the only such sentence. Left out as exceptions: a continued offence (čl. 55 st. 1) and an independent sentence (čl. 56 st. 2). Čl. 43b tač. 2 (never the only penalty laid down) does not stop a court from choosing the longest sentence where the law offers it. Absorption would allow 45 years (`absorption_possible`); the text does not.",
+  "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved first (MH-2650, `defect`). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so 45 years is the only such sentence. Left out as exceptions: a continued offence (čl. 55 st. 1) and an independent sentence (čl. 56 st. 2). Čl. 43b tač. 2 (never the only penalty laid down) does not stop a court from choosing the longest sentence where the law offers it. Absorption would allow 45 years (`absorption_possible`); the text does not. Cross-check (MH-2719, BihLaw.Findings.Bih3622CrossCheck.defect): both prove the duty impossible on the same witness, 45 years and five years of prison, with the same scope (two or more sentences, at least one long-term, each within its limits) and the same compliance condition (longer than each, 21 to 45 full years). Differences: (1) the first excepts an independent sentence (čl. 56 st. 2), the second left it out; the witness is no such case; (2) the second writes the offender's age of 21 (čl. 43b tač. 3) and the joint trial into the conditions, the first keeps the age in its note; the witness meets both; (3) the second proves it for every case with a sentence of 45 years (`impossible_whenever_45`). No difference gives a complying sentence.",
   "found_in": "MH-2347",
   "found_at": "2026-12-26",
   "defect": {
@@ -35,6 +35,11 @@
   },
   "lean": {
     "module": "BihLaw.Findings.Bih3622",
-    "theorem": "BihLaw.Findings.Bih3622.defect"
+    "theorem": "BihLaw.Findings.Bih3622.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih3622CrossCheck",
+      "theorem": "BihLaw.Findings.Bih3622CrossCheck.defect",
+      "issue": "MH-2719"
+    }
   }
 }

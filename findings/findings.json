@@ -195904,7 +195904,7 @@
     "title": "Brčko Krivični zakon čl. 54 st. 2 tač. b with čl. 43 st. 1, 2: a single prison sentence for joined offences must exceed each sentence determined, stay below their sum and at most 20 years, in full years and months: no such sentence for 20 years and two years, nor for one year and one month",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -195953,7 +195953,7 @@
         "quote": "Kazna zatvora izriče se na pune godine i mjesece, a do šest mjeseci i na pune dane."
       }
     ],
-    "explanation": "Who: a court that sentences one person for several offences. Witness 1: 20 years for one offence and two years for another. The single sentence must exceed 20 years and may not exceed 20 years. Long-term imprisonment (item c) needs two sentences of more than ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but above six months prison is imposed only in full years and months (čl. 43 st. 2). Doubts: (1) a court will probably absorb the smaller sentence, but the text says 'mora biti veća'; (2) a continued offence is left out. The FBiH twin is BIH-2166 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650): `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 43 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty as exceptions: a continued offence (čl. 55 st. 1), an independent sentence for an offence committed while serving one (čl. 56 st. 2) and the cases of item c). Absorption would allow 20 years (`absorption_possible`); no words of item b) allow it. Item d) (at most eight years) only narrows what complies.",
+    "explanation": "Who: a court that sentences one person for several offences. Witness 1: 20 years for one offence and two years for another. The single sentence must exceed 20 years and may not exceed 20 years. Long-term imprisonment (item c) needs two sentences of more than ten years, so it does not help. Witness 2, more common: one year and one month. The single sentence must lie between 12 and 13 months, but above six months prison is imposed only in full years and months (čl. 43 st. 2). Doubts: (1) a court will probably absorb the smaller sentence, but the text says 'mora biti veća'; (2) a continued offence is left out. The FBiH twin is BIH-2166 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved first (MH-2650): `defect` rests on witness 1 and holds whatever the rule on the form of a sentence (`impossible_whatever_form`); witness 2 is `impossible_year_month`, and without čl. 43 st. 2 a year and 15 days would do (`year_month_without_form`). Left out of the duty as exceptions: a continued offence (čl. 55 st. 1), an independent sentence for an offence committed while serving one (čl. 56 st. 2) and the cases of item c). Absorption would allow 20 years (`absorption_possible`); no words of item b) allow it. Item d) (at most eight years) only narrows what complies. Cross-check (MH-2719, BihLaw.Findings.Bih3621CrossCheck.defect): both prove the duty impossible, with the same scope (two or more prison sentences determined, each within čl. 43), the same compliance condition (longer than each, below the sum, at most 20 years, in the form of čl. 43 st. 2) and the same two witnesses, 20 years and two years, and one year and one month. Differences: (1) long-term imprisonment under item c) is an exception of the duty in the first and a way of complying in the second, which so shows that it does not help in either witness; (2) the first also excepts an independent sentence for an offence committed while serving one (čl. 56 st. 2), which the second left out: neither witness is such a case; (3) the second writes item d) (at most eight years) into what complies, the first only names it. Both show that 20 years would do if the ceiling prevailed over 'mora biti veća', which the text does not say. No difference gives a complying sentence.",
     "found_in": "MH-2347",
     "found_at": "2026-12-26",
     "defect": {
@@ -195963,7 +195963,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3621",
-      "theorem": "BihLaw.Findings.Bih3621.defect"
+      "theorem": "BihLaw.Findings.Bih3621.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3621CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3621CrossCheck.defect",
+        "issue": "MH-2719"
+      }
     }
   },
   {
@@ -195971,7 +195976,7 @@
     "title": "Brčko Krivični zakon čl. 54 st. 2 tač. a with čl. 43b: a single long-term sentence for joined offences must exceed each sentence determined and may not exceed 45 years: impossible where 45 years is determined for one of them",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "low",
     "norms": [
       {
@@ -195993,7 +195998,7 @@
         "quote": "1) Za najteže oblike teških krivičnih djela izvršenih s umišljajem može se propisati kazna dugotrajnog zatvora u trajanju od 21 do 45 godina."
       }
     ],
-    "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650, `defect`). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so 45 years is the only such sentence. Left out as exceptions: a continued offence (čl. 55 st. 1) and an independent sentence (čl. 56 st. 2). Čl. 43b tač. 2 (never the only penalty laid down) does not stop a court from choosing the longest sentence where the law offers it. Absorption would allow 45 years (`absorption_possible`); the text does not.",
+    "explanation": "Who: a court that sentences one person for several offences, at least one with long-term imprisonment. Where it determines 45 years, the longest sentence, for one offence and any sentence for another, nothing is both above 45 and at most 45. Rare: it needs the longest sentence of all. Doubt: a court will impose 45 years, but the text says 'mora biti veća'. The FBiH twin is BIH-2167 (certified, the same words). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved first (MH-2650, `defect`). Below 45 years one year more always does beside five years of prison (`below_max_possible`), so 45 years is the only such sentence. Left out as exceptions: a continued offence (čl. 55 st. 1) and an independent sentence (čl. 56 st. 2). Čl. 43b tač. 2 (never the only penalty laid down) does not stop a court from choosing the longest sentence where the law offers it. Absorption would allow 45 years (`absorption_possible`); the text does not. Cross-check (MH-2719, BihLaw.Findings.Bih3622CrossCheck.defect): both prove the duty impossible on the same witness, 45 years and five years of prison, with the same scope (two or more sentences, at least one long-term, each within its limits) and the same compliance condition (longer than each, 21 to 45 full years). Differences: (1) the first excepts an independent sentence (čl. 56 st. 2), the second left it out; the witness is no such case; (2) the second writes the offender's age of 21 (čl. 43b tač. 3) and the joint trial into the conditions, the first keeps the age in its note; the witness meets both; (3) the second proves it for every case with a sentence of 45 years (`impossible_whenever_45`). No difference gives a complying sentence.",
     "found_in": "MH-2347",
     "found_at": "2026-12-26",
     "defect": {
@@ -196003,7 +196008,12 @@
     },
     "lean": {
       "module": "BihLaw.Findings.Bih3622",
-      "theorem": "BihLaw.Findings.Bih3622.defect"
+      "theorem": "BihLaw.Findings.Bih3622.defect",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3622CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3622CrossCheck.defect",
+        "issue": "MH-2719"
+      }
     }
   },
   {
@@ -196011,7 +196021,7 @@
     "title": "Fine of a legal person for an offence that caused damage or brought a gain: up to ten or twenty times that amount (Brčko Krivični zakon čl. 148 st. 1, 2) vs at most 5,000,000 KM or twice the amount (čl. 136 st. 1, 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -196051,12 +196061,17 @@
         "quote": "Ako je krivičnim djelom pravnog lica drugome prouzrokovana imovinska šteta ili je pribavljena protivpravna imovinska korist, najveća mjera izrečene novčane kazne može iznositi dvostruki iznos te štete, odnosno koristi."
       }
     ],
-    "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine of up to ten times the gain; 8,000,000 KM is within it. Čl. 136 forbids it on either paragraph: it is above 5,000,000 KM (st. 1) and above twice the gain (st. 2). For offences with more than three years čl. 148 st. 2 goes up to twenty times. Every offence falls under st. 1 or st. 2 of čl. 148, so compared whole the two articles govern the same fines and neither is the narrower. Doubt: one paragraph of čl. 148 alone is narrower than čl. 136 and would prevail; then the limit of čl. 136 st. 2 would never matter. Čl. 148 st. 2 prints '2500.000 KM'; the amount is not relied on. The FBiH twin is BIH-2168 (certified). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650, `conflict`), whether čl. 136 st. 2 raises, replaces or adds to the ceiling of st. 1. Compared whole, the two articles govern the same fines (`same_scope`); compared paragraph by paragraph, the conditions of čl. 148 st. 1 (also offences without damage or gain) and čl. 136 st. 2 (also offences over three years) cross and the conflict stays (`conflict_paragraphs`). Only one paragraph of čl. 148 against the whole of čl. 136 is narrower (`settled_if_paragraph_alone`); then the limit of čl. 136 st. 2 never matters (`twofold_limit_idle`), as the multiples of čl. 148 would not above twice the gain if čl. 136 were the outer limit (`multiples_idle`). Left out: a fine beside confiscation (čl. 139 st. 2), one in a suspended sentence (čl. 140 st. 2) and a bankrupt legal person (čl. 130 st. 1).",
+    "explanation": "Who: a company convicted of an offence, and the court that fines it. Witness: an offence punishable by up to three years that brought the company 1,000,000 KM. Čl. 148 st. 1 allows a fine of up to ten times the gain; 8,000,000 KM is within it. Čl. 136 forbids it on either paragraph: it is above 5,000,000 KM (st. 1) and above twice the gain (st. 2). For offences with more than three years čl. 148 st. 2 goes up to twenty times. Every offence falls under st. 1 or st. 2 of čl. 148, so compared whole the two articles govern the same fines and neither is the narrower. Doubt: one paragraph of čl. 148 alone is narrower than čl. 136 and would prevail; then the limit of čl. 136 st. 2 would never matter. Čl. 148 st. 2 prints '2500.000 KM'; the amount is not relied on. The FBiH twin is BIH-2168 (certified). Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved first (MH-2650, `conflict`), whether čl. 136 st. 2 raises, replaces or adds to the ceiling of st. 1. Compared whole, the two articles govern the same fines (`same_scope`); compared paragraph by paragraph, the conditions of čl. 148 st. 1 (also offences without damage or gain) and čl. 136 st. 2 (also offences over three years) cross and the conflict stays (`conflict_paragraphs`). Only one paragraph of čl. 148 against the whole of čl. 136 is narrower (`settled_if_paragraph_alone`); then the limit of čl. 136 st. 2 never matters (`twofold_limit_idle`), as the multiples of čl. 148 would not above twice the gain if čl. 136 were the outer limit (`multiples_idle`). Left out: a fine beside confiscation (čl. 139 st. 2), one in a suspended sentence (čl. 140 st. 2) and a bankrupt legal person (čl. 130 st. 1). Cross-check (MH-2719, BihLaw.Findings.Bih3623CrossCheck.conflict): both prove the conflict with čl. 148 st. 1 and 2 taken as one scale over the same fines as čl. 136, on the same facts (a gain of 1,000,000 KM); the fine is 8,000,000 KM in the first and 6,000,000 KM in the second, and each is above 5,000,000 KM and twice the gain. Differences: (1) the first leaves out a fine beside confiscation, one in a suspended sentence and a bankrupt legal person as exceptions, and names the public bodies čl. 126 st. 1 exempts; the second has a responsible legal person and a fine imposed outside čl. 137, 138 and 140 as conditions, and did not name bankruptcy (čl. 130) or čl. 139 st. 2: the witness is none of these; (2) the second fills the missing floor of čl. 148 and the missing ceiling of 'najmanje 2500.000 KM' from čl. 136, so its conflict rests on the multiples alone; (3) the first has a third reading of čl. 136 st. 2 (both limits at once), under which the second's fine is forbidden too; (4) the second proves the conflict for offences of čl. 148 st. 2 as well (`conflict_in`), the first the crossing of single paragraphs (`conflict_paragraphs`). Both prove that one paragraph of čl. 148 alone would prevail over čl. 136 as a whole; since the two paragraphs divide all offences, čl. 136 would then keep no case (`no_case_left`), so both compare the articles whole. Nothing would collide if the multiples ran only up to the ceiling of čl. 136 (`no_collision_if_capped`); no words of čl. 148 say so. No difference removes the conflict.",
     "found_in": "MH-2347",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3623",
-      "theorem": "BihLaw.Findings.Bih3623.conflict"
+      "theorem": "BihLaw.Findings.Bih3623.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3623CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3623CrossCheck.conflict",
+        "issue": "MH-2719"
+      }
     }
   },
   {
@@ -196239,7 +196254,7 @@
     "title": "Brčko Krivični zakon: lewd act without consent on a child, three months to three years (čl. 205 st. 1) vs six months to five years where the child is in the perpetrator's care or its weakness is used (čl. 207e st. 3) or is under 15 (čl. 207d st. 6)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "certified",
     "severity": "medium",
     "norms": [
       {
@@ -196297,12 +196312,17 @@
         "quote": "Ko nad djetetom mlađim od 15 godina učini bludnu radnju ili ga navede da učini bludnu radnju s drugim licem, kaznit će se kaznom zatvora od šest mjeseci do pet godina."
       }
     ],
-    "explanation": "A teacher touches a pupil of 16 who refuses. Čl. 205 st. 1 (the cases of čl. 200, only a lewd act) sets three months to three years, whatever the victim's age; čl. 207e st. 3 six months to five years. Four months is allowed by the first and forbidden by the second, four years the reverse. For a child under 15 čl. 207d st. 6 also has six months to five years, and st. 7 one to eight where the perpetrator is a relative or uses force. The conditions cross: čl. 205 needs a case of čl. 200 to 203, čl. 207e and 207d the child's age (and care or weakness). Unlike the FBiH code čl. 205 has no graver form for a child, so the Brčko gap between the ranges is wider. Doubt: čl. 207d and 207e may be meant as the only rules for children; čl. 200 st. 3 itself names children. The FBiH twin is BIH-2222 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved once (MH-2650). `conflict` rests on the pupil of 16: four years, allowed by čl. 207e st. 3, is above the ceiling of čl. 205, so mitigation does not touch it; `conflict_reverse` has the four months. The conditions cross compared whole, alternative by alternative (`conflict_alternatives`: no consent against entrusted) and also if čl. 207e st. 3 asked for the conditions of st. 1 and 2 together (`conflict_if_cumulative`). The teacher of the witness does not use the position, so čl. 202 st. 2 and the doubt of BIH-3640 are not involved. Under 15 the clash with čl. 207d st. 6 (`conflict_under_fifteen`) needs a child of that age to be able to agree in fact; if none can (čl. 200 st. 5), čl. 207d st. 6 is the narrower and prevails (`settled_if_no_consent_under_fifteen`). The finding does not rest on it. On whether čl. 205 still reaches children: 14/24 čl. 22 deleted its st. 2 (the lewd act in the case of the repealed čl. 204, intercourse with a child) and left st. 1, whose words have no age. If chapter XIXa were the only rule for children, nothing would collide (`not_genuine_if_chapter_governs`); no provision says so. Two offences: `no_collision_if_two`.",
+    "explanation": "A teacher touches a pupil of 16 who refuses. Čl. 205 st. 1 (the cases of čl. 200, only a lewd act) sets three months to three years, whatever the victim's age; čl. 207e st. 3 six months to five years. Four months is allowed by the first and forbidden by the second, four years the reverse. For a child under 15 čl. 207d st. 6 also has six months to five years, and st. 7 one to eight where the perpetrator is a relative or uses force. The conditions cross: čl. 205 needs a case of čl. 200 to 203, čl. 207e and 207d the child's age (and care or weakness). Unlike the FBiH code čl. 205 has no graver form for a child, so the Brčko gap between the ranges is wider. Doubt: čl. 207d and 207e may be meant as the only rules for children; čl. 200 st. 3 itself names children. The FBiH twin is BIH-2222 (certified). Main objection, concurrence (čl. 54 st. 1): if a court saw two offences, each range would bound its own sentence and nothing would collide. Read here as one offence described twice (docs/method/conflicts.md, MH-1611): the same person, act and harm. The law does not say when one act is one offence. A range is read as a permission to choose within it and a duty to stay within it (čl. 49 st. 1); mitigation (čl. 50, 51) is left out. Text: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (consolidated 19/20 with 3/24 and 14/24 applied). Found in MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Proved first (MH-2650). `conflict` rests on the pupil of 16: four years, allowed by čl. 207e st. 3, is above the ceiling of čl. 205, so mitigation does not touch it; `conflict_reverse` has the four months. The conditions cross compared whole, alternative by alternative (`conflict_alternatives`: no consent against entrusted) and also if čl. 207e st. 3 asked for the conditions of st. 1 and 2 together (`conflict_if_cumulative`). The teacher of the witness does not use the position, so čl. 202 st. 2 and the doubt of BIH-3640 are not involved. Under 15 the clash with čl. 207d st. 6 (`conflict_under_fifteen`) needs a child of that age to be able to agree in fact; if none can (čl. 200 st. 5), čl. 207d st. 6 is the narrower and prevails (`settled_if_no_consent_under_fifteen`). The finding does not rest on it. On whether čl. 205 still reaches children: 14/24 čl. 22 deleted its st. 2 (the lewd act in the case of the repealed čl. 204, intercourse with a child) and left st. 1, whose words have no age. If chapter XIXa were the only rule for children, nothing would collide (`not_genuine_if_chapter_governs`); no provision says so. Two offences: `no_collision_if_two`. Cross-check (MH-2719, BihLaw.Findings.Bih3627CrossCheck.conflict): both prove the conflict on the same witness (a teacher, a pupil of 16 who refuses, four years of prison) and the same conditions of čl. 205 st. 1 and čl. 207e st. 3. Differences: (1) the second gathers force, helplessness, abuse of position and coercion into one field, the first has one for each; (2) the attempt of intercourse is a condition that excludes čl. 205 in the second and outside the situation in the first; (3) the age is in years in the second, which counts a child of exactly 15 under čl. 207e st. 2 too, the first only under st. 1; (4) under 15 the second (`conflict_younger`, a child of 12) also needs a child of that age to be able to agree in fact, and did not say so: the first's control `settled_if_no_consent_under_fifteen` stands, and the finding rests on the pupil of 16 alone; (5) the second lists an avoidable mistake about the age (čl. 207d st. 8) as an exception, the first leaves it outside the situation. Both prove that nothing collides if čl. 205 left children to chapter XIXa or if the act were two offences; no words of the law state either. No difference removes the conflict.",
     "found_in": "MH-2347",
     "found_at": "2026-12-26",
     "lean": {
       "module": "BihLaw.Findings.Bih3627",
-      "theorem": "BihLaw.Findings.Bih3627.conflict"
+      "theorem": "BihLaw.Findings.Bih3627.conflict",
+      "cross_check": {
+        "module": "BihLaw.Findings.Bih3627CrossCheck",
+        "theorem": "BihLaw.Findings.Bih3627CrossCheck.conflict",
+        "issue": "MH-2719"
+      }
     }
   },
   {
