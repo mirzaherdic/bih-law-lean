@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2675 · Certify BIH-2707 (widow's family benefit at 45, widower's at 60): proved once as a duty conflict, resting on the open terms of čl. 5 of the state discrimination law; cross-check filed
 - 2026-12-28 · MH-2672 · Certify (Tier 1 closure): BIH-2627 (rulebook's time for the Commission's opinion against the 60 days of the ZUP) and BIH-2629 (end of an accreditation by a bylaw against ZUP čl. 12) proved once; cross-check filed
 - 2026-12-28 · MH-2673 · Certify (Tier 1 closure): BIH-2717 (police certificate of no convictions demanded by decree 95/22, against ZKP FBiH čl. 227 st. 4) proved once, now as a duty conflict; cross-check MH-2755
 - 2026-12-28 · MH-2670 · BIH-2595 proved once (municipal service fined under the law on civilian victims of war vs a municipality cannot be liable for a misdemeanour), on the reading of BIH-2507; cross-check filed
