@@ -1,7 +1,7 @@
 {
   "id": "BIH-2460",
   "kind": "duty_conflict",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "title": "Staff of the Indirect Taxation Authority: light breach of the head of a basic organisational unit decided by the first-instance disciplinary commission (rulebook čl. 37 st. 4, čl. 42 st. 1) vs by the competent head (Zakon o Upravi za indirektno oporezivanje čl. 61 st. 1)",
   "scope": "law_vs_bylaw",
@@ -34,11 +34,16 @@
       "quote": "Disciplinske mjere za lakše povrede službene dužnosti izriče nadležni rukovodilac."
     }
   ],
-  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that decide on the light breach of a head of a basic organisational unit. The law splits the work by class of breach: light breaches to the competent head (st. 1), serious ones to the commission (st. 2). The rulebook takes the light breaches of one group of staff to the commission. Witness: a head of a sector is found to have committed a light breach: under the law the director, the superior head, imposes the measure; under the rulebook the commission. Doubts: (1) the rulebook says 'provodi' (conducts the procedure), the law 'izriče' (imposes the measure), and the commission could conduct it and leave the measure to the director, though the rulebook does not say so; (2) čl. 57 st. 4 of the law lets the rulebook regulate 'organi za vođenje postupka'; (3) čl. 37 st. 2 lets the director himself conduct the procedure against every member of staff, so the law can be followed by choice. Formalized in MH-1851 (BihLaw.Findings.Bih2460.conflict). On the doubts: (1) in the rulebook whoever conducts the procedure for a light breach also decides it (čl. 38 st. 2), and the decision contains the measure imposed (čl. 40), so the commission imposes it; (2) čl. 57 st. 4 of the law leaves the bodies that conduct the procedure to the rulebook, but čl. 61 itself says who imposes the measure, by class of breach, and does not give way to the rulebook; (3) čl. 37 st. 3 and 4 are the special rule for heads of basic units, and the theorem takes a procedure the director opened under st. 3. For serious breaches the two acts agree (no_collision_serious).",
+  "explanation": "Found in MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Addressee: the bodies that decide on the light breach of a head of a basic organisational unit. The law splits the work by class of breach: light breaches to the competent head (st. 1), serious ones to the commission (st. 2). The rulebook takes the light breaches of one group of staff to the commission. Witness: a head of a sector is found to have committed a light breach: under the law the director, the superior head, imposes the measure; under the rulebook the commission. Doubts: (1) the rulebook says 'provodi' (conducts the procedure), the law 'izriče' (imposes the measure), and the commission could conduct it and leave the measure to the director, though the rulebook does not say so; (2) čl. 57 st. 4 of the law lets the rulebook regulate 'organi za vođenje postupka'; (3) čl. 37 st. 2 lets the director himself conduct the procedure against every member of staff, so the law can be followed by choice. Formalized in MH-1851 (BihLaw.Findings.Bih2460.conflict). On the doubts: (1) in the rulebook whoever conducts the procedure for a light breach also decides it (čl. 38 st. 2), and the decision contains the measure imposed (čl. 40), so the commission imposes it; (2) čl. 57 st. 4 of the law leaves the bodies that conduct the procedure to the rulebook, but čl. 61 itself says who imposes the measure, by class of breach, and does not give way to the rulebook; (3) čl. 37 st. 3 and 4 are the special rule for heads of basic units, and the theorem takes a procedure the director opened under st. 3. For serious breaches the two acts agree (no_collision_serious). Cross-check (MH-2284, BihLaw.Findings.Bih2460CrossCheck.conflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same. Same conditions on both sides (a light breach, for the rulebook also by a head of a basic organisational unit in a procedure the director opened), same reading that in the rulebook the commission that conducts the procedure also imposes the measure, same witness. The second also rests that on čl. 64 tač. c (the commission declares the worker liable 'uz izricanje jedne od propisanih disciplinskih mjera'), applied to light breaches by čl. 41. Differences, none of which changes the result: the second writes out that the person works for the Authority and was at fault, which the first leaves to the case type; it proves as controls that nothing collides if the commission only conducts the procedure (no_conflict_if_only_conducts), and that the rulebook would prevail if čl. 57 st. 4 made čl. 61 st. 1 give way (settled_if_law_gives_way). Neither reading is taken, for the reasons above. No error was found in the first module.",
   "found_in": "MH-1848",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2460",
-    "theorem": "BihLaw.Findings.Bih2460.conflict"
+    "theorem": "BihLaw.Findings.Bih2460.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2460CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2460CrossCheck.conflict",
+      "issue": "MH-2284"
+    }
   }
 }
