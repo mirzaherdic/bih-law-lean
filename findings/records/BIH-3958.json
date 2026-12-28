@@ -1,0 +1,27 @@
+{
+  "id": "BIH-3958",
+  "title": "Will of a testator who lives abroad, made, deposited or revoked in the Osnovni sud of Brčko District: the court must at once inform the court in Bosnia and Herzegovina in whose area the testator has his residence (Zakon o nasljeđivanju čl. 196), and there is none",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 36/17",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf",
+      "article": "čl. 196",
+      "quote": "Osnovni sud je dužan da o tome odmah izvijesti sud u Bosni i Hercegovini na čijem području zavještalac ima prebivalište"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a testator whose residence (prebivalište) is in Vienna and who has none in Bosnia and Herzegovina has a will drawn up by a judge of the Osnovni sud Brčko distrikta BiH; he has no residence in the District, so čl. 196 applies to his will",
+    "why_impossible": "čl. 196 applies to every testator 'koji nema prebivalište u Brčko distriktu' and names one addressee of the notice: 'sud u Bosni i Hercegovini na čijem području zavještalac ima prebivalište'. A testator who resides abroad has no residence in the area of any court in Bosnia and Herzegovina, so no notice reaches the court the article names; it gives no other addressee for him"
+  },
+  "explanation": "Čl. 196 obliges the Osnovni sud to inform another court at once when it draws up, takes into safekeeping or records the revocation of a will of a testator without a residence in the District. The condition covers whoever lives elsewhere in Bosnia and Herzegovina and whoever lives abroad; the addressee exists only for the first. The act has testators and heirs abroad in mind elsewhere (čl. 75 st. 2, čl. 78, čl. 206 st. 3 and 4, čl. 241 st. 6), and nothing in čl. 185 to 196 limits who may make a will before the court. Doubts: (1) the words 'sud … na čijem području zavještalac ima prebivalište' can be read as assuming that there is such a court, so that the duty does not arise without one; nothing is then impossible, and this is how a court would probably act; (2) for custody the older law says 'nadležni sud Entiteta na čijem području zavještatelj ima prebivalište' (Zakon o vanparničnom postupku čl. 191 st. 2) and for court wills 'sud na čijem području zavještatelj ima prebivalište' (čl. 183), which does not help either: it names no other addressee; (3) little is lost, since the will is also entered in the Register (čl. 128 st. 1, 3). BIH-0608, 0612 and 0613 are the same shape in tax rules: a duty tied to the place of residence with no body or code for a person who lives outside. The corpus text prints 'prebavalište' in the condition, a slip of the published text. Text: 36/17 as adopted, not amended. Found in MH-2710 (documentation/leads/mh-2710-brcko-inheritance-law.md).",
+  "found_in": "MH-2710",
+  "found_at": "2026-12-28"
+}

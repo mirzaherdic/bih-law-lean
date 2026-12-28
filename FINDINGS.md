@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1643** (cross-checked: **1643**) · Candidates: **1173** · Rejected: **867**
+Certified: **1643** (cross-checked: **1643**) · Candidates: **1175** · Rejected: **867**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -40221,6 +40221,19 @@ Found in MH-2709 (documentation/leads/mh-2709-brcko-property.md); not proved. Wh
 - **Brčko District**, Zakon o vlasništvu i drugim stvarnim pravima, čl. 107 st. 2 (Službeni glasnik Brčko distrikta BiH 8/24 (prečišćeni tekst; 11/01, 8/03, 40/04, 19/07, 26/21, 44/22)) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20vlasnis--tvu%20i%20dr.stvarnim%20pravima/003%208-24%20Zakon%20o%20vlasnis--tvu%20i%20drugim%20stvarnim%20pravima%20-%20prec--is--c-eni%20tekst%20B.pdf)
   > pristanak svih suvlasnika nije potereban ako suvlasnici koji zajedno imaju većinu suvlasničkih dijelova odluče da se izvrši poboljšanje, i da će oni sami snositi troškove
 
+### BIH-3957 · Author's economic rights when only grandchildren survive: the share of a child who died earlier goes to that child's children (Brčko Zakon o nasljeđivanju čl. 11) vs without a child, spouse or parent the rights become the property of Brčko District (čl. 31 with čl. 29)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A writer dies without a will. His only child died before him and left a daughter; there is no spouse and no living parent. Under čl. 11 the share of the estate that would have gone to the child had he survived goes to the child's children. The child would have inherited the author's economic rights (čl. 29), so that share includes them, and the granddaughter takes them. Čl. 29 names only children, spouse and parents, and čl. 31 says that without an heir from čl. 29 the author's economic rights become the property of the District. The court that settles the estate cannot give the same rights to both. The conditions cross: čl. 11 covers the whole estate but needs a child who died earlier; čl. 31 covers only author's rights but also a deceased without any descendants. Both stand in one act of one date, and neither says that it goes first: 'Ako ovim zakonom nije drukčije određeno' stands in čl. 8 st. 1 on the circle of heirs, not in čl. 11. Doubts: (1) čl. 29 to 31 can be read as one special order of succession for author's rights, closed to all others; compared as a whole with the general order it is narrower and prevails, and the grandchild is shut out as siblings are; (2) or čl. 11 can be read into čl. 29, so that whoever steps into a child's place is an heir 'iz člana 29'; then the grandchild inherits and čl. 31 does not apply. Each reading removes the collision, with opposite results, and the text does not choose. (3) The state law on copyright is not in corpus/ and was not read; it may bear on who inherits these rights. A will is outside the finding: čl. 29 to 31 stand in the chapter on inheritance by law. Text: 36/17 as adopted, not amended. Found in MH-2710 (documentation/leads/mh-2710-brcko-inheritance-law.md).
+
+- **Brčko District**, Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine, čl. 11 (Službeni glasnik Brčko distrikta BiH 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf)
+  > Dio zaostavštine koji bi pripao ranije umrlom djetetu da je nadživjelo ostavioca nasljeđuju njegova djeca, unučad ostaviočeva, na jednake dijelove
+- **Brčko District**, Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine, čl. 31 (Službeni glasnik Brčko distrikta BiH 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf)
+  > Ukoliko nema nasljednika iz člana 29 ovog zakona, autorska imovinska prava postaju vlasništvo Brčko distrikta.
+- **Brčko District**, Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine, čl. 29 (Službeni glasnik Brčko distrikta BiH 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf)
+  > Autorska imovinska prava umrlog nasljeđuju njegova djeca, njegov bračni partner i njegovi roditelji.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -46176,6 +46189,19 @@ Who is affected: bodies of the Brčko District and the persons in their records.
   > "javni organ" je svaki zakonodavni, izvršni i sudski organ na svim nivoima vlasti u Bosni i Hercegovini.
 - **BiH (state)**, Zakon o zaštiti ličnih podataka, čl. 8 st. 5 (Službeni glasnik BiH 12/25) [source](https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=)
   > Javni i nadležni organi entiteta i Brčko Distrikta BiH dužni su, uz poštivanje odredbi ovog zakona, ustupiti lične podatke iz svojih evidencija ovlaštenom kontroloru podataka
+
+### BIH-3958 · Will of a testator who lives abroad, made, deposited or revoked in the Osnovni sud of Brčko District: the court must at once inform the court in Bosnia and Herzegovina in whose area the testator has his residence (Zakon o nasljeđivanju čl. 196), and there is none
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Čl. 196 obliges the Osnovni sud to inform another court at once when it draws up, takes into safekeeping or records the revocation of a will of a testator without a residence in the District. The condition covers whoever lives elsewhere in Bosnia and Herzegovina and whoever lives abroad; the addressee exists only for the first. The act has testators and heirs abroad in mind elsewhere (čl. 75 st. 2, čl. 78, čl. 206 st. 3 and 4, čl. 241 st. 6), and nothing in čl. 185 to 196 limits who may make a will before the court. Doubts: (1) the words 'sud … na čijem području zavještalac ima prebivalište' can be read as assuming that there is such a court, so that the duty does not arise without one; nothing is then impossible, and this is how a court would probably act; (2) for custody the older law says 'nadležni sud Entiteta na čijem području zavještatelj ima prebivalište' (Zakon o vanparničnom postupku čl. 191 st. 2) and for court wills 'sud na čijem području zavještatelj ima prebivalište' (čl. 183), which does not help either: it names no other addressee; (3) little is lost, since the will is also entered in the Register (čl. 128 st. 1, 3). BIH-0608, 0612 and 0613 are the same shape in tax rules: a duty tied to the place of residence with no body or code for a person who lives outside. The corpus text prints 'prebavalište' in the condition, a slip of the published text. Text: 36/17 as adopted, not amended. Found in MH-2710 (documentation/leads/mh-2710-brcko-inheritance-law.md).
+
+- Duty: Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine, čl. 196
+- Situation in its scope: a testator whose residence (prebivalište) is in Vienna and who has none in Bosnia and Herzegovina has a will drawn up by a judge of the Osnovni sud Brčko distrikta BiH; he has no residence in the District, so čl. 196 applies to his will
+- Why it cannot be met: čl. 196 applies to every testator 'koji nema prebivalište u Brčko distriktu' and names one addressee of the notice: 'sud u Bosni i Hercegovini na čijem području zavještalac ima prebivalište'. A testator who resides abroad has no residence in the area of any court in Bosnia and Herzegovina, so no notice reaches the court the article names; it gives no other addressee for him
+
+- **Brčko District**, Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine, čl. 196 (Službeni glasnik Brčko distrikta BiH 36/17) [source](https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf)
+  > Osnovni sud je dužan da o tome odmah izvijesti sud u Bosni i Hercegovini na čijem području zavještalac ima prebivalište
 
 ## Rejected candidates
 

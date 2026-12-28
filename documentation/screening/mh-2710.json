@@ -1,0 +1,193 @@
+{
+ "issue": "MH-2710",
+ "kind": "sweep",
+ "title": "Brčko inheritance law (36/17): one bounded semantic reading of the whole act, within itself and against the laws of the District that meet it",
+ "date": "2026-12-28",
+ "acts": [
+  {
+   "dir": "brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine",
+   "fingerprint": "1bf2701b3c813aa82c87b0299227111b3846a52c88fe885a78b3fc1d004eb3e1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "Every article read once and compared within the act; the decisions of MH-139 (which read the act against its three bylaws) were taken over, not reopened. Dropped pairs with reasons in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3957"
+    ],
+    "related": [
+     "BIH-0230",
+     "BIH-0231",
+     "BIH-0250",
+     "BIH-0251",
+     "BIH-0252"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZN against ZVP čl. 1–27, 173–192",
+     "PZ čl. 5, 58 st. 1, 65, 96–102, 160, 178 st. 1",
+     "ZV čl. 30, 35, 40, 41, 54–73, 201",
+     "Zakon o Poreznoj upravi čl. 14, 35",
+     "Constitution of BiH čl. II st. 4, Convention čl. 14, Protocol 12 čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "Provisions found by a word search over the Brčko laws in corpus/ and read; those laws were not read whole. Of nine more laws and the Statut only the search hits were read. PZ čl. 97 is the pair of BIH-2093 (FBiH, rejected). The pairs with ZV čl. 41, 55 and 63 rest on these articles being older than 2017; what 26/21 and 44/22 changed could not be read (leads file)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 29–31, 86–102, 206, 220, 258–260, 269, 270, 274 against laws not in corpus/"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "The state law on copyright, the law on conflict of laws, the 1980 inheritance law, the Brčko laws on notaries and civil registers and the Convention on the international will are not in corpus/. No text to compare with; within the act these articles were read."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "note": "No schedule written: this issue is one semantic reading. Not searched.",
+    "issue": "MH-239"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "note": "No schedule written: this issue is one semantic reading. The time limits and shares were compared by reading only. Not searched by the tool.",
+    "issue": "MH-239"
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "Conditions of every article read with čl. 9, 36, 100 and 207. Čl. 26 st. 3 and čl. 134 st. 2 with čl. 9 st. 2 weighed and dropped (leads file; BIH-0251).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "Every duty read with its addressee, time limit and what starts it.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3958"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "definitions.py: 5 definitions, no circle, no term defined twice. Two of the five (čl. 92, 171 st. 2) are no definitions of a term; čl. 9 st. 2 refers to the family law for the rest.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/brcko/zakon-o-nasljedjivanju-brcko-distrikta-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "Domain: čl. 1 st. 2 and čl. 203. The order of heirs (čl. 8–22) was followed case by case to a taker; procedure falls back on the laws named in čl. 204 st. 2. A case decided in first instance before the law applied: MH-533.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–280 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "One version, not amended. Čl. 273–280 read with čl. 48, 79–81, 161, 176; the entry into force (čl. 276) and the application six months later (čl. 280) compared. What the 1980 law says for the cases of čl. 274 could not be read.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "evidence": [
+     "documentation/leads/mh-2710-brcko-inheritance-law.md"
+    ],
+    "note": "No quotas or composition rules: the shares of heirs (čl. 10–20, 33) divide one estate and are no separate duties on parts of a whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
