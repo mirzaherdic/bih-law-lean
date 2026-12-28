@@ -3,7 +3,7 @@
   "title": "Renunciation by a citizen living abroad: the record gives as the day citizenship ended the day the ruling was served or published (state records rulebook 7/14 čl. 8) vs it ends when the mission posts the ruling (Zakon o državljanstvu BiH čl. 19 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "certified",
   "severity": "low",
   "norms": [
     {
@@ -25,11 +25,16 @@
       "quote": "ili kad joj ga nadležno diplomatsko-konzularno predstavništvo Bosne i Hercegovine u inostranstvu uputi poštom."
     }
   ],
-  "explanation": "A citizen living in Vienna renounces citizenship. The embassy posts the ruling on 3 March and it is served on 10 March. By the law citizenship ends on 3 March. The rulebook has the Ministry record the day of the end and says in brackets which day that is: the day the ruling was served, or published. The two bracketed days follow čl. 24 of the law, the general rule; čl. 19 st. 3 is the special rule for renunciation and is missing. A record of 10 March is false under the law, one of 3 March is not what the rulebook names. The FBiH pair on the same day is BIH-2324. Proved in MH-1772. Doubts: (1) the bracket may be read as examples, and then the day of posting may be entered (apart_if_examples); not taken, as the bracket closes with two days; (2) 'datum dostave' may be read as the day of dispatch (apart_if_dispatch); not taken, as serving means handing over (ZUP čl. 73 st. 1); (3) čl. 24 st. 1 also names renunciation and the day of service, so the law itself needs the special rule to be read first. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "explanation": "A citizen living in Vienna renounces citizenship. The embassy posts the ruling on 3 March and it is served on 10 March. By the law citizenship ends on 3 March. The rulebook has the Ministry record the day of the end and says in brackets which day that is: the day the ruling was served, or published. The two bracketed days follow čl. 24 of the law, the general rule; čl. 19 st. 3 is the special rule for renunciation and is missing. A record of 10 March is false under the law, one of 3 March is not what the rulebook names. The FBiH pair on the same day is BIH-2324. Proved in MH-1772. Doubts: (1) the bracket may be read as examples, and then the day of posting may be entered (apart_if_examples); not taken, as the bracket closes with two days; (2) 'datum dostave' may be read as the day of dispatch (apart_if_dispatch); not taken, as serving means handing over (ZUP čl. 73 st. 1); (3) čl. 24 st. 1 also names renunciation and the day of service, so the law itself needs the special rule to be read first. The state law is the official consolidated text 22/16; the rulebook cites it by the numbers before that text. Found in MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md). Cross-check (MH-2703, BihLaw.Findings.Bih2358CrossCheck.conflict): a second formalization, written, built and committed from the claim and corpus/ before the first module or this explanation was opened, proves the same conflict on the same reading: by čl. 19 st. 3 citizenship ends on the day of posting or of handing over, whichever comes first, 'dostava' is handing over (ZUP čl. 73 st. 1), and the bracket of čl. 8 names the only days that may be entered. On doubt (3) it proves that čl. 19 st. 3 is the narrower rule and prevails over čl. 24 st. 1 within the law (posting_rule_prevails_in_the_law), and that the rulebook would collide with nothing if čl. 24 st. 1 governed (no_collision_with_general_rule). On doubt (2) both modules show that nothing collides if posting counts as 'dostava' (apart_if_dispatch, no_collision_if_posting_is_service); neither takes that reading. Differences, none of which changes the result: (a) the second writes out the conditions of čl. 19 st. 1 and 2 (age, other citizenship, request and consent for a child), which the first holds in one field, 'the other conditions are found to be met'; (b) the second adds the ban on statelessness (čl. 17) as an exception of the law's rule; the citizen of the example has another citizenship; (c) the first limits the rulebook's rule to a known residence and the day of service; the second leaves the residence out of it, covers withdrawal too, and accepts the day of service or of publication, a weaker demand that still excludes the day of posting; (d) the first assumes that the ruling is received at some time; the second also covers one posted and not yet received. No error was found in the first module.",
   "found_in": "MH-1427",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2358",
-    "theorem": "BihLaw.Findings.Bih2358.conflict"
+    "theorem": "BihLaw.Findings.Bih2358.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2358CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2358CrossCheck.conflict",
+      "issue": "MH-2703"
+    }
   }
 }
