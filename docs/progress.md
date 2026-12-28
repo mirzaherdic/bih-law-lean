@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2744 · Cross-check: BIH-2879 (station keeps out vs must report), BIH-2880 (no court proceedings vs duty to prosecute), BIH-2885 and BIH-2886 (mandatory ban on the activity vs the court may) proved twice and certified.
 - 2026-12-28 · MH-2742 · Cross-check: BIH-2347 certified (birth report with the parents' data returned to the health institution, against the state data protection law čl. 8 st. 1, 2); the second module proves the same conflict on the same reading of čl. 79 st. 2 of the FBiH law on registers.
 - 2026-12-28 · MH-2741 · Cross-check: BIH-2989 certified (Kanton 10 public order law čl. 47 against the milder later law, Convention čl. 7 and Covenant čl. 15)
 - 2026-12-28 · MH-2745 · Cross-check: BIH-2616 certified; BIH-2620 proved twice but left a candidate (čl. 8 of the collective agreement 14/25 may take placements under the laws out of its hiring ban); note in docs/method/conflicts.md on clauses that only ask for conformity.
