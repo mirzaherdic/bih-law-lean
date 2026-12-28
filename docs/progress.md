@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2668 · BIH-2573 proved once (ŽZH interior ministry's agreement: seven days of paid leave in all vs a day for every blood donation, Zakon o radu čl. 53 st. 4); the four other readings are controls; the agreement ran to about 10. 12. 2026
 - 2026-12-28 · MH-2667 · BIH-2600 and BIH-2602 proved once (both stay candidate: each rests on a reading no clause decides); BIH-2601 rejected (čl. 86 st. 2 of 64/22 sends the court measure to the juvenile law; on the other reading the later law prevails)
 - 2026-12-28 · MH-2160 · Certify (Srednjobosanski kanton, amending rulebooks 7/20 and 7/16 in force before publication): BIH-3109 and BIH-3110 proved once against čl. 34 st. 1 of the canton's Constitution, on the reading of BIH-2995; for BIH-3110 the later day of application does not remove the clash (the other reading is a control). Cross-check: MH-2747.
 - 2026-12-28 · MH-2665 · Certify, FBiH disability support law 13/25: BIH-2588 proved once (GenuineConflict, waits for its cross-check); BIH-2587 rejected (čl. 46 st. 5 is a rule on statistics, compatible).
