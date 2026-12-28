@@ -98,4 +98,5 @@ The queue was at its limit of open issues when the search ended (150, `queue.py 
 
 1. RS criminal procedure and strike law against the Constitution: BIH-3756 to 3763, BIH-3777.
 2. Constitution against the state election law: BIH-3764 to 3770. BIH-3767 and 3768 rest on one reading of IZ čl. 14.3 st. 4. Done in MH-2480: BIH-3765 rejected (two last days for one duty), the other six proved once.
-3. Constitution against the Convention, and within itself: BIH-3771 to 3776.
+3. Constitution against the Convention, and within itself: BIH-3771 to 3776. BIH-3771 proved once in MH-2647. MH-2657: BIH-3772 (the suspension reaches provisions of the Constitution, not the Convention) and BIH-3776 (60 days is a last day; an earlier election
+   lets the Government be elected in time) rejected; BIH-3773, 3774 and 3775 left open without a proof, on how čl. 57 st. 2 and 3 stand to the clauses that allow limits. Amendment XLVIII, which replaced čl. 57, is later than those clauses.

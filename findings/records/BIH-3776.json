@@ -3,7 +3,7 @@
   "title": "New Government after the National Assembly of Republika Srpska is dissolved: must be elected within at most 50 days (Ustav Republike Srpske čl. 94 st. 10), though the Assembly that elects it may lawfully be chosen only on the 60th day (čl. 72 st. 5, 93 st. 2)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -50,5 +50,10 @@
     "duty_norm": 1,
     "situation": "The Assembly has shortened its term, which ended the Government's mandate that day, and the election of the new Assembly is lawfully held on the 60th day after the decision.",
     "why_impossible": "The Government must be elected by the 50th day at the latest (10 days for the proposal and 40 for the election), by a majority of all deputies; from the end of the old Assembly until the election on the 60th day there are no deputies who could vote."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3776",
+    "theorem": "BihLaw.Findings.Bih3776.not_impossible"
+  },
+  "rejected_reason": "No impossible duty, proved in Lean (MH-2657): BihLaw.Findings.Bih3776.not_impossible (¬ ImpossibleDuty). The 60 days of čl. 72 st. 5 are a last day for the election, not a right to wait until then against a shorter time limit of the same Constitution (as BIH-3765, BIH-1700, BIH-2295). Called on day 1 and held on day 31 (Izborni zakon čl. 14.3 st. 3), with the results confirmed and the new Assembly sitting on day 45, the election lets the Government be elected on day 50. The 30 days for the results (čl. 5.32 st. 1) are a last day as well, and the times for objections and appeals (čl. 6.2, 6.3, 6.6, 6.9) can run within two weeks, a recount apart. That is tight. An election on or after day 50 makes the duty fail (impossible_if_held_on_last_day, impossible_from_day_fifty), but its date is chosen, and any duty with a time limit fails when what must come first is done too late. This is an inference: čl. 72 and 94 do not refer to each other. Two other readings would make the duty impossible: results that always take 30 days (impossible_if_results_take_thirty), and a proposal that can be made only to an Assembly in session (čl. 80 st. 1 tač. 2; impossible_if_proposal_needs_assembly). The first is not in the law; against the second, čl. 94 st. 10 itself starts the ten days when a mandate ends 'zbog raspuštanja', so it reckons with a proposal while there is no Assembly."
 }

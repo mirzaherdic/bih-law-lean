@@ -3,7 +3,7 @@
   "title": "Suspending human rights during a state of emergency declared in Republika Srpska for a flood: allowed (Ustav Republike Srpske čl. 81 st. 3, 70 st. 4) vs derogation only when a public danger threatens the life of the nation (European Convention čl. 15 st. 1)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,18 @@
   ],
   "explanation": "Addressee: the National Assembly, or the President when it cannot meet. Witness: a flood in one part of the Republic; the Assembly declares an emergency there and suspends čl. 12 (liberty) or čl. 30 (assembly), rights that čl. 81 st. 3 does not list among the untouchable ones. The entity's Constitution asks only for an emergency, 'exceptionally' and for as long as it lasts. The Convention lets a party depart from its obligations only in war or in a danger that threatens the life of the nation, only as far as strictly required, and gives that power to the 'high contracting party', the state, which must notify the Council of Europe (st. 3). Doubts: (1) suspending an article of the entity's Constitution does not by itself suspend the Convention, which goes on applying directly; the pair is a conflict only for measures that the ordinary limits of the Convention (čl. 5 st. 1, 11 st. 2) would not allow; (2) whether a danger threatens the life of the nation is a judgment, an open term; the witness is a local flood, which does not; (3) čl. 49 st. 5 has čl. 13, 22 to 26, 28 and 30 exercised in line with the Convention, but that provision can itself be suspended. Priority: the BiH Constitution puts the Convention first. Lead: documentation/leads/mh-2358-rs-constitution.md.",
   "found_in": "MH-2358",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3772",
+    "theorem": "BihLaw.Findings.Bih3772.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "javne opasnosti koja prijeti opstanku nacije",
+      "article": "čl. 15 st. 1",
+      "decided_by": "the state that departs from the Convention, under review by the European Court of Human Rights",
+      "why": "the Convention gives no measure of the danger; only the control theorem rests on the term, not the rejection"
+    }
+  ],
+  "rejected_reason": "No collision, proved in Lean (MH-2657): BihLaw.Findings.Bih3772.not_genuine. The two texts speak of different acts. Čl. 81 st. 3 lets the Assembly suspend 'pojedine odredbe Ustava', provisions of the Constitution of Republika Srpska; it does not name the Convention or allow what the Convention forbids. The Convention, čl. 15 st. 1, speaks of measures that depart from its obligations; it does not ask that a right also stand in an entity's constitution. While čl. 12 or 30 is suspended, čl. 5 and 11 of the Convention go on applying directly (Ustav BiH čl. II st. 2, 6), and an act that only suspends keeps both texts. This is an inference from the words 'odredbe Ustava'. On the reading not taken, where the suspension also covers departures from the Convention, the two would collide if the flood is no danger to the life of the nation, an open term (conflict_if_departure_covered). A measure taken under a suspension may still breach the Convention; that is a question about the measure, not about čl. 81 st. 3."
 }

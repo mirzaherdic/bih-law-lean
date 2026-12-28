@@ -79,6 +79,12 @@ Decided in MH-2479 on criminal procedure and strikes (BIH-3756 to 3759, certifie
 - **A right 'pod uslovima utvrđenim zakonom'** (strike, čl. 42): a rule on how it is used, whose breach costs only the protection of that right, is such a condition and no limit on another freedom (assembly, čl. 30). An inference too. Look first for a fine: a rule with a fine forbids the act itself.
 - **Before testing a law against čl. 30**, read the law on public assembly (118/08): it is later than the strike law, and covers every organised gathering in a suitable place.
 
+Decided in MH-2657 (BIH-3772, 3776, rejected; BIH-3773 to 3775 left open without a proof):
+
+- **Suspending 'odredbe Ustava'** (čl. 81 st. 3) is not a departure from the Convention, which goes on applying directly. An inference: prove as a control that the two collide if the suspension covers such measures.
+- **A last day for one step and a shorter last day for the step after it** (election in 60 days, Government in 50): no impossible duty while an earlier first step lets both be met. Prove the late first step as a control.
+- **The foreign investor's guarantee** (čl. 57 st. 2, 3) against a clause that allows limits (čl. 52, 56 st. 2, 59): the text does not say which limits the other, nor what 'uslovi' are. The source's footnotes give the order of the amendments.
+
 Decided in MH-2635 on the transfer of prisoners (BIH-3942, rejected):
 
 - **'Nije dozvoljena žalba' with no administrative dispute, against čl. 16 st. 2 and 113 st. 2**: look for the remedies left before claiming there is none. Zakon o upravnim sporovima (109/05) čl. 53 and 54 give a request to the district court against a
