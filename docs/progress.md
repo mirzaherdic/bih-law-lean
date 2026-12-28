@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-1938 · Cross-check: BIH-2190, BIH-2202, BIH-2204, BIH-2211, BIH-2212 certified (bars without a limit of time on convicted heads of schools in three cantons against the FBiH criminal code)
 - 2026-12-28 · MH-1939 · Cross-check: BIH-2192, 2193, 2197, 2198 and 2199 certified (bars on convicted teachers and school heads, Srednjobosanski and Tuzlanski kanton, against KZ FBiH čl. 121, 119, 117); gazette of BIH-2193 completed with 15/12
 - 2026-12-28 · MH-1927 · Cross-check: BIH-2150, BIH-2151, BIH-2152, BIH-2153 certified (second formalizations; conditions the first modules left out added there)
 - 2026-12-28 · MH-1931 · Cross-check: BIH-2174, BIH-2175, BIH-2176, BIH-2185, BIH-2186 certified (bars on convicted teachers in Kanton 10 and Županija Posavska without a limit of time against the FBiH Krivični zakon)
