@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2769 · Cross-check: BIH-3068 certified (one procedure for several foreigners or requests, state Zakon o upravnom postupku čl. 118, against the rulebook on foreigners čl. 4); second module `BihLaw/Findings/Bih3068CrossCheck.lean`. It was built before the first was opened but committed after, unchanged: the commit command had failed.
 - 2026-12-28 · MH-2766 · Cross-check: BIH-3031, BIH-3032, BIH-3033 proved twice, stay candidates (whether the Agency for identification documents is a controller, and whether čl. 21 of its law is the law the number law and the data protection law ask for, no words decide)
 - 2026-12-28 · MH-2764 · Cross-check: BIH-3035 (who adopts the rulebook on the misdemeanour record) proved twice, stays a candidate: whether the later law on the Agency is compared for all its records or for the misdemeanour record it names decides the priority.
 - 2026-12-28 · MH-2765 · Cross-check: BIH-3048 certified (trainee firefighters not older than 25 against the state ban on different treatment by age; rests on the open terms of čl. 5 of the state law)
