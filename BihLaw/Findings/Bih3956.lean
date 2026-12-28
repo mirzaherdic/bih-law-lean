@@ -18,6 +18,8 @@ The conflict is proved on the two provisions read side by side. Čl. 107 st. 2 m
 **Modelling choices**
 * Unit ownership exists on every share, so 'svi etažni vlasnici' (čl. 100) and 'svi suvlasnici' (čl. 107) are the same persons, and all agree exactly when every share is in favour. This restricts the situation type, for both norms alike.
 * No clause orders the two. Čl. 107 st. 2 names only st. 1 of its own article. Čl. 91 st. 4 and čl. 105 st. 1 put the chapter's rules before the general rules on co-ownership; both provisions are in the chapter. One consolidated act, so no *posterior*.
+* Not encoded: the clause of čl. 107 st. 1 on 'vanredni poslovi'. If it also limits st. 2, a lift not needed for maintenance (čl. 60 st. 1) is outside čl. 107; the cross-check (MH-2781, `Bih3956CrossCheck`)
+  proves the conflict on that reading too, on a work needed for maintenance.
 * That a new lift is a 'poboljšanje' is taken as a fact of the case. Whether it goes 'suviše na štetu' of the outvoted is an open term.
 -/
 

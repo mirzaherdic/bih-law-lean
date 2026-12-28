@@ -17,7 +17,7 @@ All 214 entries (čl. 1 to 211 with 29a, 142a, 210a) were read whole in this iss
 
 | Pair | Verdict | Reason |
 |---|---|---|
-| Čl. 100 st. 1 (alterations of the building only by agreement of all) vs čl. 107 st. 2 (improvement by the majority that pays) | **candidate BIH-3956** | No clause orders them and the conditions cross. Doubts in the finding |
+| Čl. 100 st. 1 (alterations of the building only by agreement of all) vs čl. 107 st. 2 (improvement by the majority that pays) | **candidate BIH-3956** | No clause orders them and the conditions cross. Doubts in the finding. Proved twice (MH-2776, MH-2781), stays a candidate |
 | Čl. 107 st. 2 vs čl. 112 st. 4 (manager: extraordinary work only with the consent of all) | dropped | The majority can carry the work out itself; reasoning of BIH-0238 (FBiH) |
 | Čl. 107 st. 1 (consent of all, 'osim' for extraordinary work) vs čl. 60 st. 1, 112 st. 4 | dropped | The exception is oddly worded, but it only leaves such work to the general rules, which ask for the consent of all |
 | Čl. 25 st. 2 (owner in good faith may demand the whole thing) vs st. 3 and 4 (the owner of the far more valuable thing acquires it; the other gets money) | dropped | If st. 2 belongs to the co-ownership of st. 1, the cases differ. If it also reaches st. 3, it is a claim that changes the first acquisition later. Neither reading has two orders for one moment |
