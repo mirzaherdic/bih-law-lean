@@ -138,7 +138,7 @@ def parentFine : Norm Situation Nat :=
     enacted := 20140809
     scope := fun s => s.age < 16 ∧ s.failure ≠ .none ∧ s.couldSupervise = true ∧ s.atFault = true
     exceptions := [{ source := cantonalSource "čl. 7 st. 5 tač. k", holds := parentFineNight.scope }]
-    deontic := .duty fun s fine => Within 250 750 s.mitigated fine }
+    deontic := .duty fun s fine => Within 250 1000 s.mitigated fine }
 
 /-- ZP čl. 113 st. 2: the ZP applies where other laws in the Federation are contrary to it. -/
 def clause (src : Source) : Prop :=
