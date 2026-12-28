@@ -207,3 +207,13 @@ Recipe: `scripts/corpus/fbih_archives.py`.
 - Copies of 32/01 with the gazette's heading (mrsri.ks.gov.ba, mz.ks.gov.ba) lose the letters č, ć and đ; not used.
 - **Amendment check**: act lists of Službene novine FBiH 2001–2026 (`gazette_toc.py --match "PRISTUPA INFORMACIJAMA"`): 48/11 only; inconclusive issues in `meta.json`. 57/01 is an instruction, not ingested.
 - **Not read**: the gazette pages; decisions of the Constitutional Court of FBiH on this law.
+
+## Law on administrative procedure: 2/98 and 48/99 (MH-2662)
+
+- **2/98**: https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-12/ZUP_2_98.pdf, and **48/99**: `ZUP_izmjene%20i%20dopune_48_99.pdf` in the same
+  folder (without `www.`, whose certificate does not match). Both are prints of the gazette publisher's portal ('Pregled Dokumenata', JP NIO
+  Službeni list BiH) with a text layer. MH-53 had not found the 2/98 text.
+- Read in 2/98: čl. 1, 2, 3, 222, 224, 227. Čl. 2 had 'posebnim zakonom' and čl. 3 'zakonom'; 48/99 čl. 1 and 2 added 'federalnim' to each. Čl. 222 and
+  227 have not changed. The act was not ingested again, and its other articles were not compared.
+- **Not found** (web search, 2026-12-28): a judgment, or an explanation of the Federal Ministry of Justice (čl. 296), on whether a cantonal law may set
+  another appeal period under čl. 227 st. 1.

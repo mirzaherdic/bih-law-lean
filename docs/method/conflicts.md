@@ -155,6 +155,14 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Na osnovu njega donesenih propisa' in a federal law** does not take in a cantonal law where the federal law calls that 'propis kantona' (BIH-3725, 3726, rejected). An inference: prove the other reading as a control.
 - **'Do donošenja propisa' of a canton** fills a gap: it does not reach a matter an older cantonal law still regulates (BIH-3720, rejected). An inference too: the same control.
 
+### Another appeal period in a cantonal law
+
+FBiH Zakon o upravnom postupku čl. 227 st. 1: 15 days 'ako zakonom nije drugačije određeno'. Looked at in MH-2662 (BIH-0381, 0382, 0383, 0396, 0606, all left open):
+
+- **Whether a cantonal law is such a 'zakon' is open**, and it is the whole question of these pairs. Čl. 2 and 3 said 'zakonom' in 2/98; 48/99 made it 'federalnim zakonom' there and left čl. 227 and 222 st. 2 alone. That speaks for both readings.
+- **Leave such a pair a `candidate` without `lean`** until a judgment or a lawyer's reading decides it. If yes, reject by the express clause; if no, the conflict is genuine. It is no `OpenTerm`.
+- **It does not reach** the day the period starts (čl. 227 st. 2: BIH-0934) or a conclusion (čl. 220 st. 2: BIH-0933), which have no such reservation, nor a 'prigovor' (BIH-1190).
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):

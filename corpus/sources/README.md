@@ -377,3 +377,4 @@ Every section of the source records in this directory and the files that hold it
 | Law on social protection (MH-2526) | `rs--health-and-pensions` |
 | RS law on civil procedure (MH-2616) | `rs--civil-procedure` |
 | Enforcement procedure law (MH-2617) | `rs` |
+| Law on administrative procedure: 2/98 and 48/99 (MH-2662) | `fbih--administration` |
