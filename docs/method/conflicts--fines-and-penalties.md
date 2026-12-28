@@ -83,11 +83,13 @@ Brčko Zakon o prekršajima (24/07 to 6/22) čl. 12 st. 4 to 7; no clause like t
 
 ## The milder later law and misdemeanours
 
-A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, BIH-2989, candidate):
+A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaje počinjene prije … primijenit će se'), without an exception for a milder new law (MH-2059, MH-2072, BIH-2989, proved once):
 
 - **The rules**: Covenant on Civil and Political Rights čl. 15 st. 1, third sentence (printed); European Convention čl. 7 st. 1 (the Court's reading: Scoppola v. Italy (No. 2), §§ 103–109). The FBiH and state misdemeanour laws have none,
   and FBiH čl. 18 does not take over KZ čl. 5.
-- **They reach misdemeanours** on the Court's case law: what is 'criminal' follows the nature of the offence, not its name (Muslija v. BiH, §§ 25–31). For the Covenant that is open.
+- **They reach misdemeanours** on the Court's case law: what is 'criminal' follows the nature of the offence, not its name (Muslija v. BiH, §§ 25–31; the Court's Guide on Article 7, § 6). For the Covenant it is an inference from
+  General Comment 32, § 15 (on čl. 14). Encode the nature of the offence as a condition, and prove as controls that nothing collides if the treaties reached only crimes, or on the Convention's printed words alone.
+- **Ways below the old minimum**: mitigation (FBiH čl. 19) and a reprimand (čl. 27) meet both laws; put them in the model and choose a witness without them.
 - **Look first in the legal order's own constitution** (MH-2473, BIH-3501): RS Ustav čl. 110 st. 3 has penalties imposed under the new law where it is milder, binds the RS courts directly and stands above the laws. It covers every
   'kažnjivo djelo'. Prove the readings that only lift the old law, or limit the ordinary rule to expiry, as controls.
 - **Witness**: an offence whose old and new ranges do not meet, by one person under both laws, without mitigating circumstances, not yet barred by limitation (FBiH čl. 50, 52 st. 3).
