@@ -3,7 +3,7 @@
   "title": "Duty to align the Constitution of Srednjobosanski kanton with that of the Federation by 19 January 2003, set by an amendment adopted on 26 June 2003 (Constitution of the canton čl. 97 st. 1)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -21,7 +21,12 @@
     "situation": "any day on which čl. 97 is in force, that is from the publication of Amendments XI to LXIII in 8/03, after their adoption on 26 June 2003; the Assembly, which adopts amendments (čl. 41 tač. a), is bound to align the Constitution",
     "why_impossible": "the last day for the alignment, 19 January 2003, had passed more than five months before the amendment that sets it was adopted, and the amendments enter into force on publication, so nothing done while the duty is in force can meet it"
   },
-  "explanation": "Čl. 97 was added by Amendment LXII. The Assembly adopted Amendments XI to LXIII on 26 June 2003, and by their closing sentence they enter into force on the day they are published in the canton's gazette (8/03). Doubts: (1) the sentence can be read as a statement of the date by which the alignment was due, carried over from an earlier draft, with the amendments themselves as the alignment; then it sets no duty for later; (2) st. 2 gives one year from the adoption of the amendments for laws and other acts, which could be met, and is not part of the finding; (3) where the date comes from was not looked for. The date of issue 8/03 was not read; it cannot be before the adoption. Text: the Assembly's own edition (2014), where Amendment LXII and the consolidated text give the same date, as does the Croatian edition.",
+  "explanation": "Čl. 97 was added by Amendment LXII. The Assembly adopted Amendments XI to LXIII on 26 June 2003, and by their closing sentence they enter into force on the day they are published in the canton's gazette (8/03). Doubts: (1) the sentence can be read as a statement of the date by which the alignment was due, carried over from an earlier draft, with the amendments themselves as the alignment; then it sets no duty for later; (2) st. 2 gives one year from the adoption of the amendments for laws and other acts, which could be met, and is not part of the finding; (3) where the date comes from: found in MH-2081, see the reason for the rejection. The date of issue 8/03 was not read; it cannot be before the adoption. Text: the Assembly's own edition (2014), where Amendment LXII and the consolidated text give the same date, as does the Croatian edition. Certify session (MH-2081): rejected.",
   "found_in": "MH-2074",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2996",
+    "theorem": "BihLaw.Findings.Bih2996.not_impossible"
+  },
+  "rejected_reason": "No impossible duty, proved in Lean (MH-2081): BihLaw.Findings.Bih2996.not_impossible (¬ ImpossibleDuty). The date is that of a duty the canton already had. The Constitution of the Federation čl. IX.11d orders: 'U roku od devet mjeseci od dana usvajanja ovih amandmana, ustavi kantona, zakoni, drugi propisi i akti i sudska pravila bit će usklađeni sa Ustavom Federacije Bosne i Hercegovine.' Nine months from 19 April 2002, the day of the High Representative's Decision 149/02 (16/02), end on 19 January 2003, the day čl. 97 st. 1 names. Čl. 97 st. 1 is read as repeating that duty with its last day; it could be met from April 2002 to January 2003. The canton missed it by aligning its Constitution only on 26 June 2003, which is a breach and no impossible duty. This is an inference, as čl. 97 does not cite čl. IX.11d; for it: the same object, the same measure and the same last day, and st. 2, which does give a new time limit counted from the canton's own amendments. Read as a new duty beginning in June 2003 it would be impossible (impossible_if_new_duty). It differs from findings such as BIH-0597, where the amending law wrote a duty nobody had before. The day of the Decision was read in the Internet Archive's copy of the OHR page (ohr.int/decision-on-constitutional-amendments-in-the-federation, 25 October 2021); the number of the amendment that wrote čl. IX.11d was not read."
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2081 · Certify, Srednjobosanski kanton: BIH-2994 (on the open term 'propis') and BIH-2995 proved once; BIH-2996 rejected (the date of čl. 97 st. 1 is the last day of the federal nine months of čl. IX.11d)
 - 2026-12-28 · MH-2049 · Certify, weapons laws of SBK and HNK: BIH-2938 to BIH-2942 proved (first formalization), cross-check filed
 - 2026-12-28 · MH-2055 · BIH-2957, 2958, 2959, 2960 (public order laws of SBK, HNK and Kanton 10 vs the FBiH misdemeanour law: fine of the parent of a child under 14, mandatory ban on the activity) proved once; the parent pairs rest on reading one misdemeanour, as in MH-2033; cross-check filed
 - 2026-12-28 · MH-2037 · Weapons laws of ŽP and ŽZH: BIH-2879, 2880, 2885, 2886 proved once (reading of BIH-2776 to 2782: a cantonal law does not free from prosecution for an offence of the Krivični zakon); no new ŽZH weapons law found on 28. 12. 2026
