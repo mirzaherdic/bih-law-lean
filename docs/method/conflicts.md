@@ -77,6 +77,8 @@ in MH-1626 for dismissal during pregnancy and maternity leave (BIH-0054, 0066, 1
 
 - **A list of persons that ends in 'i druge osobe' against a later ban on one of them** (judges on election commissions, Izborni zakon čl. 2.12 st. 4 against Zakon o VSTV-u čl. 82 st. 5; MH-2561, BIH-3783, proved twice): the rule on the named person
   alone is special and earlier, so the conflict is genuine; the list compared whole crosses with the ban, and the later ban prevails. Prove both; without words that decide, the finding stays a `candidate`. Date the words on that person, not the paragraph.
+- **A later rule on all things of a list that names this one in an item of its own** (who adopts the rulebook on the misdemeanour record, state law on the Agency čl. 20, 23 against Zakon o prekršajima čl. 37 st. 6; MH-2764, BIH-3035, proved twice): the
+  same question. Against the whole list the earlier rule is special and the conflict genuine; against the item alone the scopes are equal and the later law prevails. Prove both; without words that decide, the finding stays a `candidate`.
 
 ## A treaty that binds only the state
 
