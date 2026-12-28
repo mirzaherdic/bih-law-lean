@@ -141645,12 +141645,25 @@
         "article": "čl. 13 st. 1 tač. 1",
         "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
         "quote": "obveznici koji vrše promet dobrima ili uslugama na koje se obračunava PDV"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o porezu na dodatu vrijednost",
+        "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+        "article": "čl. 57 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+        "quote": "Svako lice čiji oporezivi promet dobrima ili uslugama i promet dobrima oslobođenim uz kredit u prethodnoj godini prelazi ili je vjerovatno da će preći prag od 100.000 KM"
       }
     ],
-    "explanation": "Addressee: a federal institution of social protection that carries on the supplementary economic activity of čl. 18 st. 2 (food from its own farms, products of its own workshops). Čl. 18 st. 4 takes the income of that activity out of the duty to pay tax, without naming a tax, and out of every other obligation arising from the activity. Witness: an institution sells farm food for 150.000 KM a year; that is above the 100.000 KM threshold of the VAT law (čl. 44 st. 1, čl. 57 st. 1). The VAT law makes everyone who independently carries on an economic activity, agriculture included (čl. 12 st. 2), a taxable person who pays VAT on supplies for consideration. None of its exemptions fits: čl. 24 lists services of public interest and the supplies closely linked to some of them, čl. 25 financial services and real property, and čl. 12 st. 6 leaves out only authorities, and legal persons founded for administrative tasks, when they act as authorities. VAT is regulated by a law of the state, and a federal law cannot release anyone from it: subordinate illegality, not a settled pair. Profit tax is another matter: there 64/22 is the later and special law of the same order, so that pair is settled. Doubts: (1) 'prihodi … izuzimaju se od obaveze plaćanja poreza' may be read of taxes on income only, or of taxes the Federation may levy; against that stand the general word 'poreza' and 'drugih obaveza koje nastanu obavljanjem ove djelatnosti'; (2) below the threshold, and for an institution not registered before, no VAT is owed and there is no conflict. The VAT law is read in the unofficial consolidated text of the Parliamentary Assembly (April 2025). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "explanation": "Formalized and proved in MH-2667 (BihLaw.Findings.Bih2600.conflict : GenuineConflict) on the wide reading of čl. 18 st. 4. Who: a federal institution of social protection that sells food from its own farm or products of its own workshops (čl. 18 st. 2). Čl. 18 st. 4 takes the income of that activity out of the duty to pay 'poreza kao i drugih obaveza koje nastanu obavljanjem ove djelatnosti'. The state VAT law taxes supplies for consideration by anyone who independently carries on an economic activity, agriculture included (čl. 3, 12, 13), once turnover passes 100.000 KM or the person was registered before (čl. 44, 57). Witness: an institution whose farm sells for 150.000 KM a year sells vegetables to a shop for 1.000 KM; the first law lets it pay no VAT, the second asks for 170 KM. Priority: two legal orders and no clause on either side, so nothing settles the pair. What the finding rests on: whether 'prihodi … izuzimaju se' reaches VAT. For the wide reading: 'poreza' names no tax, and 'drugih obaveza koje nastanu obavljanjem ove djelatnosti' fits a tax whose liability arises on delivery (VAT law čl. 17, 18). For the narrow reading: what is freed is income, while VAT is charged on goods and services (state law on the system of indirect taxation čl. 1 st. 2, 'poreze zaračunate na robu i usluge'); and the FBiH profit tax law čl. 4 st. 2 taxes just such institutions for 'druge prihode sa tržišta', so st. 4 has a use without VAT. On the narrow reading nothing collides (no_collision_if_income_taxes_only). No clause decides, so the doubt stays after any second proof. Other limits: at or below the threshold and without an earlier registration no VAT is owed (no_collision_below_threshold). Čl. 12 st. 6 leaves out authorities, and persons founded for administrative tasks, only when they act as such, and not where they compete with private firms (st. 7). Of the exemptions, čl. 24 tač. 3 is nearest: the VAT rulebook čl. 26 applies it to institutions of social protection, but for food supplied 'u ovim ustanovama', not for sales to outside buyers. Profit tax is another matter: there 64/22 is the later and special law of the same order. The VAT law is read in the unofficial consolidated text of the Parliamentary Assembly (April 2025). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
     "status": "candidate",
     "found_in": "MH-1566",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2600",
+      "theorem": "BihLaw.Findings.Bih2600.conflict"
+    }
   },
   {
     "id": "BIH-2601",
@@ -141676,12 +141689,22 @@
         "article": "čl. 151 st. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
         "quote": "Prijem maloljetnika u ustanovu vrši se na osnovu naloga o izvršenju sankcije koji izdaje sud"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 86 st. 2",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Na sva pitanja koja se odnose na primjenu odredbi iz čl. 10. i 26. ovoga zakona, kao i druga pitanja iz predmetne oblasti koja nisu uređena ovim zakonom, primjenjuju se odredbe Zakona o zaštiti i postupanju s djecom i maloljetnicima u krivičnom postupku"
       }
     ],
     "explanation": "Addressee: the federal institution for care, education and upbringing in Sarajevo, which carries out the court measure of sending a juvenile to an educational institution (64/22 čl. 17 st. 1 and st. 2 item b). Čl. 37 st. 1 opens with 'dužne su uskratiti prijem na smještaj' and lists three cases, the third being a person whose aggressive behaviour or illness may endanger the health and safety of other residents; it has no exception for placements by a court. Under the juvenile law admission follows the court's order; the institution reports it to the court (čl. 165 st. 2), and a juvenile who refuses is brought in by the police (čl. 167 st. 1). The law gives the institution no ground to turn the juvenile away: it can only propose a transfer, which the court decides (čl. 168). Witness: a boy who has attacked other children is sent to the institution by a final measure. It cannot both refuse and admit him. Priority: 64/22 is later; each law is special in its own way (the institution against the execution of a court measure). 64/22 čl. 86 st. 2 applies the juvenile law to 'sva pitanja koja se odnose na primjenu odredbi iz čl. 10. i 26.' and to other questions 64/22 does not regulate. Doubts: (1) if the first half of čl. 86 st. 2 is read without the condition 'koja nisu uređena ovim zakonom', the juvenile law prevails for the measure of čl. 10 and the pair is settled by an express clause; if the condition covers both halves, čl. 37 regulates refusal and stands; the text allows both; (2) 'lice za koje se traži smještaj' may be read of requests only, not of court orders, although čl. 83 item a and čl. 27 st. 2 speak of the same admission; (3) čl. 151 st. 1 is read as a duty to admit, not only as the document needed for it. The same question arises for čl. 37 st. 2 (refusal for unpaid costs) and for temporary placement under čl. 94 of the juvenile law. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1566",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Decided in MH-2667 (BihLaw.Findings.Bih2601.not_genuine : for either reading of čl. 86 st. 2, ¬ GenuineConflict). Čl. 86 st. 2 of 64/22 applies the juvenile law to 'sva pitanja koja se odnose na primjenu odredbi iz čl. 10.', and čl. 10 is the very measure for which a court sends a juvenile to the institution in Sarajevo. The condition 'koja nisu uređena ovim zakonom' stands with 'druga pitanja'; where the law wants it on all questions it says so (st. 3: 'Na sva pitanja u pogledu procedure …, koja nisu regulisana odredbama ovoga zakona'). So čl. 86 st. 2 is an exception of čl. 37 for these juveniles, and the institution admits on the court's order; it can propose a transfer for reasons of safety, which the court decides (juvenile law čl. 168). This is an inference from the wording. The other reading, on which the condition covers both halves and čl. 37 stands, does not leave the collision open either: the conditions cross (čl. 37 also covers persons no court sent, čl. 151 juveniles who endanger nobody and other institutions), both are laws of the Federation, and 64/22 is the later one (2022 against 2014), so it prevails (settled_if_no_exception). The literal collision is kept as a control (collide_if_no_exception)."
   },
   {
     "id": "BIH-2602",
@@ -141725,17 +141748,30 @@
         "article": "čl. 137 st. 1",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
         "quote": "Dužnost i pravo roditelja je zastupanje djeteta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o vanparničnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+        "article": "čl. 29 st. 1",
+        "url": "https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf",
+        "quote": "sud utvrđuje da li je punoljetna osoba zbog potupune ili djelomične nesposobnosti za rasuđivanje u stanju da se samo brine o svojim pravima i interesima"
       }
     ],
     "defect": {
       "duty_norm": 1,
       "situation": "A child of five with an intellectual disability and a diagnosed behavioural disorder, in social need, is placed in the institution in Pazarić by the parents (čl. 16 st. 2). No court has decided on the child's ability to express a will.",
-      "why_impossible": "The representative's consent counts only where a court has found the person unable to express a will or grasp the consequences. No court has done so for the child, whose incapacity follows from the law itself: capacity begins with majority, a limited one at 14, and until then the parents represent the child (Porodični zakon čl. 157 st. 1 and 5, čl. 137 st. 1). So the parents' signature does not meet the condition, and a child of five can give no valid written consent."
+      "why_impossible": "The representative's consent counts only where a court has found the person unable to express a will or grasp the consequences. The court proceedings on capacity are for adults only (Zakon o vanparničnom postupku čl. 29 st. 1), so no such finding can be had for the child, whose incapacity follows from the law itself: capacity begins with majority, a limited one at 14, and until then the parents represent the child (Porodični zakon čl. 157 st. 1 and 5, čl. 137 st. 1). So the parents' signature does not meet the condition, and a child of five can give no valid written consent."
     },
-    "explanation": "Addressee: a federal institution of social protection that admits a child. Čl. 27 st. 3 asks for the written consent of the person placed, or of the legal representative if court proceedings have established that the person cannot express a will. Children are among the residents of Pazarić and Sarajevo (čl. 16 st. 2 item e, čl. 17 st. 2), and čl. 3 item g names the parent of a child as legal representative, but čl. 27 st. 3 gives that parent a say only after a court decision that is not made for children. Juveniles sent under the juvenile criminal law are excepted (čl. 27 st. 2). Doubts: (1) the court condition may be read as meant for adults only, with the parent signing for a child under the family law; čl. 86 st. 15 applies family rules by analogy, but only 'ako ovim zakonom nije drugačije određeno', and čl. 27 st. 3 does determine it; (2) the institution could stay within the law by not admitting the child; the duty is read for the admission of a person the law makes its user, as with a document that must accompany an application; (3) whether a small child's written consent is impossible or only without legal effect is taken from the family law's rules on capacity, which speak of legal transactions. The family law is read with 31/14 and the judgment 32/19 applied in the corpus; the correction 41/05 was not found. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "explanation": "Formalized and proved in MH-2667 (BihLaw.Findings.Bih2602.defect : ImpossibleDuty) on the literal reading. Who: a federal institution of social protection that admits a child. Čl. 27 st. 3 asks for the written consent of the person placed, or of the legal representative if court proceedings have established that the person cannot express a will. Children are among the residents of Pazarić and Sarajevo (čl. 16 st. 2 item e, čl. 17 st. 2). Witness: a child of five placed by the parents. The child's own consent has no effect, since even limited capacity begins at 14 (family law čl. 157 st. 5); the parents' consent counts only with a court's finding; and the proceedings on legal capacity are for adults only (Zakon o vanparničnom postupku čl. 29 st. 1). Juveniles sent under the juvenile criminal law are excepted (čl. 27 st. 2). What the finding rests on: (1) the court's finding is asked for everyone, as the words say. The other reading is that it is meant for those whose capacity the law presumes, and that a parent signs for a small child under the family law: čl. 3 item g names the parent as the child's representative, čl. 91 lets representatives consent to a longer stay without a court, and čl. 86 st. 15 applies family rules 'shodno', though only 'ako ovim zakonom nije drugačije određeno'. On that reading the duty can be met (met_if_parent_signs). No clause decides, so the doubt stays after any second proof. (2) The duty is read for an admission that is carried out, as with a document that must accompany an application; an institution that turns the child away does not breach it. (3) That a small child's written consent is without effect is taken from the family law's rules on capacity, which speak of legal transactions. (4) 'Postupak sudskog odlučivanja' names no procedure; a court also decides on placement where both parents are unable to care for the child (family law čl. 142 st. 5) and on forced placement in a health institution (law on persons with mental disorders čl. 10, 22), but neither finds that a child cannot express a will, and neither fits a child placed by its parents. For adults with a guardian the rule works (met_for_adults). The family law is read with 31/14 and the judgment 32/19 applied in the corpus; the correction 41/05 was not found. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
     "status": "candidate",
     "found_in": "MH-1566",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2602",
+      "theorem": "BihLaw.Findings.Bih2602.defect"
+    }
   },
   {
     "id": "BIH-2603",

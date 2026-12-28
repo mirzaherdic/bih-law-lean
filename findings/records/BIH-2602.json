@@ -40,15 +40,28 @@
       "article": "čl. 137 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf",
       "quote": "Dužnost i pravo roditelja je zastupanje djeteta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 39/04, 73/05, 11/21",
+      "article": "čl. 29 st. 1",
+      "url": "https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/zakon_o_vanparnicnom_postupku.pdf",
+      "quote": "sud utvrđuje da li je punoljetna osoba zbog potupune ili djelomične nesposobnosti za rasuđivanje u stanju da se samo brine o svojim pravima i interesima"
     }
   ],
   "defect": {
     "duty_norm": 1,
     "situation": "A child of five with an intellectual disability and a diagnosed behavioural disorder, in social need, is placed in the institution in Pazarić by the parents (čl. 16 st. 2). No court has decided on the child's ability to express a will.",
-    "why_impossible": "The representative's consent counts only where a court has found the person unable to express a will or grasp the consequences. No court has done so for the child, whose incapacity follows from the law itself: capacity begins with majority, a limited one at 14, and until then the parents represent the child (Porodični zakon čl. 157 st. 1 and 5, čl. 137 st. 1). So the parents' signature does not meet the condition, and a child of five can give no valid written consent."
+    "why_impossible": "The representative's consent counts only where a court has found the person unable to express a will or grasp the consequences. The court proceedings on capacity are for adults only (Zakon o vanparničnom postupku čl. 29 st. 1), so no such finding can be had for the child, whose incapacity follows from the law itself: capacity begins with majority, a limited one at 14, and until then the parents represent the child (Porodični zakon čl. 157 st. 1 and 5, čl. 137 st. 1). So the parents' signature does not meet the condition, and a child of five can give no valid written consent."
   },
-  "explanation": "Addressee: a federal institution of social protection that admits a child. Čl. 27 st. 3 asks for the written consent of the person placed, or of the legal representative if court proceedings have established that the person cannot express a will. Children are among the residents of Pazarić and Sarajevo (čl. 16 st. 2 item e, čl. 17 st. 2), and čl. 3 item g names the parent of a child as legal representative, but čl. 27 st. 3 gives that parent a say only after a court decision that is not made for children. Juveniles sent under the juvenile criminal law are excepted (čl. 27 st. 2). Doubts: (1) the court condition may be read as meant for adults only, with the parent signing for a child under the family law; čl. 86 st. 15 applies family rules by analogy, but only 'ako ovim zakonom nije drugačije određeno', and čl. 27 st. 3 does determine it; (2) the institution could stay within the law by not admitting the child; the duty is read for the admission of a person the law makes its user, as with a document that must accompany an application; (3) whether a small child's written consent is impossible or only without legal effect is taken from the family law's rules on capacity, which speak of legal transactions. The family law is read with 31/14 and the judgment 32/19 applied in the corpus; the correction 41/05 was not found. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+  "explanation": "Formalized and proved in MH-2667 (BihLaw.Findings.Bih2602.defect : ImpossibleDuty) on the literal reading. Who: a federal institution of social protection that admits a child. Čl. 27 st. 3 asks for the written consent of the person placed, or of the legal representative if court proceedings have established that the person cannot express a will. Children are among the residents of Pazarić and Sarajevo (čl. 16 st. 2 item e, čl. 17 st. 2). Witness: a child of five placed by the parents. The child's own consent has no effect, since even limited capacity begins at 14 (family law čl. 157 st. 5); the parents' consent counts only with a court's finding; and the proceedings on legal capacity are for adults only (Zakon o vanparničnom postupku čl. 29 st. 1). Juveniles sent under the juvenile criminal law are excepted (čl. 27 st. 2). What the finding rests on: (1) the court's finding is asked for everyone, as the words say. The other reading is that it is meant for those whose capacity the law presumes, and that a parent signs for a small child under the family law: čl. 3 item g names the parent as the child's representative, čl. 91 lets representatives consent to a longer stay without a court, and čl. 86 st. 15 applies family rules 'shodno', though only 'ako ovim zakonom nije drugačije određeno'. On that reading the duty can be met (met_if_parent_signs). No clause decides, so the doubt stays after any second proof. (2) The duty is read for an admission that is carried out, as with a document that must accompany an application; an institution that turns the child away does not breach it. (3) That a small child's written consent is without effect is taken from the family law's rules on capacity, which speak of legal transactions. (4) 'Postupak sudskog odlučivanja' names no procedure; a court also decides on placement where both parents are unable to care for the child (family law čl. 142 st. 5) and on forced placement in a health institution (law on persons with mental disorders čl. 10, 22), but neither finds that a child cannot express a will, and neither fits a child placed by its parents. For adults with a guardian the rule works (met_for_adults). The family law is read with 31/14 and the judgment 32/19 applied in the corpus; the correction 41/05 was not found. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
   "status": "candidate",
   "found_in": "MH-1566",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2602",
+    "theorem": "BihLaw.Findings.Bih2602.defect"
+  }
 }
