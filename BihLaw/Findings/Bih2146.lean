@@ -49,6 +49,8 @@ structure Officer where
   detained : Bool
   /-- a ground of čl. 114 st. 2 and 3 is given -/
   otherGround : Bool
+  /-- the 24 hours from learning of the circumstances have run out (added in MH-1926) -/
+  dayPassed : Bool
   deriving Repr
 
 /-- What the head of the police decides. -/
@@ -68,11 +70,11 @@ def zkp (article : String) : Source :=
   { jurisdiction := .fbih, rank := .law, act := "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
     gazette := "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20", article }
 
-/-- čl. 114 st. 1 (quoted above). Conditions: proceedings started, or the indictment confirmed, or detention ordered. Compliant: the officer is suspended, because of the proceedings or on another ground
+/-- čl. 114 st. 1 (quoted above). Conditions: proceedings started, or the indictment confirmed, or detention ordered; the 24 hours have run out. Compliant: the officer is suspended, because of the proceedings or on another ground
 that is given. -/
 def suspend : Norm Officer Decision :=
   { source := cantonalSource
-    scope := fun s => s.started = true ∨ s.indictmentConfirmed = true ∨ s.detained = true
+    scope := fun s => (s.started = true ∨ s.indictmentConfirmed = true ∨ s.detained = true) ∧ s.dayPassed = true
     deontic := .duty fun s d => d = .becauseOfProceedings ∨ (d = .onOtherGround ∧ s.otherGround = true) }
 
 /-- ZKP čl. 19: when consequences of the proceedings have begun. Up to five years or a fine: with the convicting judgment. Otherwise: with the
@@ -94,16 +96,16 @@ def notBefore (isConsequence : Prop) : Norm Officer Decision :=
 
 def witness : Officer :=
   { started := true, indictmentConfirmed := true, convicted := false, maxPrisonYears := 3, restrictedByCourt := false, detained := false,
-    otherGround := false }
+    otherGround := false, dayPassed := true }
 
 theorem unsettled (r : Prop) : ¬ Settled suspend (notBefore r) ∧ ¬ Settled (notBefore r) suspend :=
   unsettled_of_order_ne (fun h => Jurisdiction.noConfusion h) (fun h => h) (fun h => h)
 
-/-- The witness in words: the indictment of an officer of the canton for an offence punishable by up to three years is confirmed. There is no detention, no ban by the court, no judgment, no disciplinary proceedings and no harm to the
+/-- The witness in words: the indictment of an officer of the canton for an offence punishable by up to three years is confirmed, and the police have known it for a day. There is no detention, no ban by the court, no judgment, no disciplinary proceedings and no harm to the
 service. The cantonal law orders the suspension; under ZKP čl. 19 such a consequence begins only on the day of the convicting judgment. -/
 theorem conflict : GenuineConflict suspend (notBefore True) :=
   ⟨witness,
-    ⟨Norm.applies_of_no_exceptions rfl (Or.inl rfl),
+    ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl rfl, rfl⟩,
       ⟨⟨trivial, rfl⟩, fun e he => by
         cases List.mem_singleton.1 he
         exact fun hx => hx.elim Bool.false_ne_true Bool.false_ne_true⟩,
@@ -134,9 +136,10 @@ theorem no_collision_in_detention (s : Officer) (h : s.detained = true) : ¬ Col
 /-- A heavier offence before the indictment is confirmed, on the reading that proceedings can be 'pokrenut' earlier: the first alternative of čl. 114
 st. 1 then collides with the first sentence of čl. 19 too. The witness of `conflict` does not need this reading. -/
 theorem collision_heavier_before_indictment (s : Officer) (hs : s.started = true) (hy : 5 < s.maxPrisonYears)
-    (hi : s.indictmentConfirmed = false) (hd : s.detained = false) (hr : s.restrictedByCourt = false) (ho : s.otherGround = false) :
+    (hi : s.indictmentConfirmed = false) (hd : s.detained = false) (hr : s.restrictedByCourt = false) (ho : s.otherGround = false)
+    (h24 : s.dayPassed = true) :
     Collide suspend (notBefore True) s :=
-  ⟨Norm.applies_of_no_exceptions rfl (Or.inl hs),
+  ⟨Norm.applies_of_no_exceptions rfl ⟨Or.inl hs, h24⟩,
     ⟨⟨trivial, by simp [begun, Nat.not_le.2 hy, hi]⟩, fun e he => by
       cases List.mem_singleton.1 he
       exact fun hx => hx.elim (fun h => Bool.false_ne_true (hd.symm.trans h)) (fun h => Bool.false_ne_true (hr.symm.trans h))⟩,
