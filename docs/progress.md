@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2676 · Cross-check: BIH-2137 and BIH-2138 certified (Kanton Sarajevo social protection law čl. 173 against the FBiH Zakon o prekršajima čl. 22 st. 5 and čl. 10); both sessions read 'subjekt' alike.
 - 2026-12-28 · MH-2677 · BIH-2749 and BIH-2750 rejected (¬ DeadRule): entry as a legal associate or trainee lawyer (FBiH Zakon o advokaturi čl. 68, 77) has cases; no cross-check needed
 - 2026-12-28 · MH-2674 · Certify, Tier 1 closure: BIH-2735 proved once (ban for an air protection misdemeanour from 30 days, Zakon o prekršajima from three months), on a craftsman (čl. 78 st. 2) instead of the responsible person. New doubt: čl. 1 st. 2 of the air law may be a priority clause; the finding stays a candidate also after the cross-check (rule in docs/method/conflicts--fines-and-penalties.md). Air law compared with a second public copy: same words; no gazette page found. Cross-check MH-2756
 - 2026-12-28 · MH-2675 · Certify BIH-2707 (widow's family benefit at 45, widower's at 60): proved once as a duty conflict, resting on the open terms of čl. 5 of the state discrimination law; cross-check filed
