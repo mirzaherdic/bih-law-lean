@@ -3,7 +3,7 @@
   "title": "Minimum fine for a company, a legal person, that does not keep order on its premises or stages fireworks against the rules: 100 KM (ZDK Zakon o javnom redu i miru čl. 8 st. 2, čl. 9) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -61,11 +61,16 @@
       "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
     }
   ],
-  "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2793.conflict for čl. 8 st. 2, conflict_9 for čl. 9, both GenuineConflict). Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide (no_conflict_if_no_floor_for_court in BihLaw.Findings.Bih2793). A misdemeanour order may impose only the minimum of a range (čl. 54 st. 2), so for these offences it is 100 KM.",
+  "explanation": "Formalized and proved in MH-2003 (BihLaw.Findings.Bih2793.conflict for čl. 8 st. 2, conflict_9 for čl. 9, both GenuineConflict). Who: the police or the court fining a legal person. Witness: a company that runs a café does not report a fight on its premises and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The two laws share the amounts from 500 KM up. The canton's other fines for legal persons (čl. 7, 7a) start at 500 KM. Čl. 22 st. 4 is worded for the legislator, but it meets the power to fine through čl. 113 st. 2 and čl. 19 (decided in MH-1285, BIH-1776). Priority: the cantonal and the federal law belong to different legal orders, so neither the later nor the special rule decides; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts.md, 'Čl. 113 of the FBiH misdemeanour law'). Text: the consolidated text 12/16 with 6/17 and 10/21 applied in corpus/; no official consolidated text of the whole. Found in MH-1651 (documentation/leads/mh-1651-public-order.md). If čl. 22 st. 4 bound the legislator only, čl. 19 would still collide with the range in the mitigated case (conflict_with_mitigation_floor); only if čl. 19 too is read without čl. 22 st. 4 does nothing collide (no_conflict_if_no_floor_for_court in BihLaw.Findings.Bih2793). A misdemeanour order may impose only the minimum of a range (čl. 54 st. 2), so for these offences it is 100 KM. Cross-check (MH-2721, BihLaw.Findings.Bih2793CrossCheck, built and committed before the first module was opened): both modules prove the conflict on the same conditions: a legal person; for čl. 8 st. 2 a breach of st. 1 (measures possible without danger and not taken, or a disturbance not reported), for čl. 9 the offence of čl. 3 tač. 23; ranges from 100 KM against a floor of 500 KM. The witness of each is a case of the other. Differences, none of which removes the conflict: (a) the first asks for a disturbance on the premises for both duties of čl. 8 st. 1, the second only for the duty to report; both witnesses have one. (b) The second writes out the three ways of breaking tač. 23, the first names the item. (c) The second has the day of the fine (after 14. 8. 2014) as a condition, the first leaves it to the situation. (d) On the reading that čl. 22 st. 4 binds only the lawmaker, the second proves that nothing collides if čl. 19 does not bind the court either (no_conflict_if_lawmaker_only); the first is finer and shows that čl. 19 alone still collides in a mitigated case. That čl. 22 st. 4 reaches the fine imposed stays an inference and the main doubt for a lawyer. No error was found in the first module.",
   "found_in": "MH-1651",
   "found_at": "2026-12-25",
   "lean": {
     "module": "BihLaw.Findings.Bih2793",
-    "theorem": "BihLaw.Findings.Bih2793.conflict"
+    "theorem": "BihLaw.Findings.Bih2793.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih2793CrossCheck",
+      "theorem": "BihLaw.Findings.Bih2793CrossCheck.conflict",
+      "issue": "MH-2721"
+    }
   }
 }
