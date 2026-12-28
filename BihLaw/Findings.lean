@@ -3515,6 +3515,7 @@ import BihLaw.Findings.Bih3032
 import BihLaw.Findings.Bih3033
 import BihLaw.Findings.Bih3035
 import BihLaw.Findings.Bih3048
+import BihLaw.Findings.Bih3048CrossCheck
 import BihLaw.Findings.Bih3059
 import BihLaw.Findings.Bih3061
 import BihLaw.Findings.Bih3068
