@@ -4283,6 +4283,7 @@ import BihLaw.Findings.Bih3656
 import BihLaw.Findings.Bih3657
 import BihLaw.Findings.Bih3657CrossCheck
 import BihLaw.Findings.Bih3659
+import BihLaw.Findings.Bih3659CrossCheck
 import BihLaw.Findings.Bih3660
 import BihLaw.Findings.Bih3661
 import BihLaw.Findings.Bih3662
@@ -4305,7 +4306,9 @@ import BihLaw.Findings.Bih3673CrossCheck
 import BihLaw.Findings.Bih3674
 import BihLaw.Findings.Bih3675
 import BihLaw.Findings.Bih3680
+import BihLaw.Findings.Bih3680CrossCheck
 import BihLaw.Findings.Bih3681
+import BihLaw.Findings.Bih3681CrossCheck
 import BihLaw.Findings.Bih3682
 import BihLaw.Findings.Bih3682CrossCheck
 import BihLaw.Findings.Bih3683
