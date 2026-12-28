@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-28 · MH-2762 · Cross-check: BIH-2928 (minor of 14 or 15 with a category D weapon, Kanton Sarajevo weapons law čl. 76 st. 1 tač. o against FBiH Zakon o prekršajima čl. 41 st. 1) certified.
 - 2026-12-28 · MH-2768 · Cross-check: BIH-3088 and BIH-3089 (conditional on the open term 'Kantonalni propisi') certified
 - 2026-12-28 · MH-2769 · Cross-check: BIH-3068 certified (one procedure for several foreigners or requests, state Zakon o upravnom postupku čl. 118, against the rulebook on foreigners čl. 4); second module `BihLaw/Findings/Bih3068CrossCheck.lean`. It was built before the first was opened but committed after, unchanged: the commit command had failed.
 - 2026-12-28 · MH-2766 · Cross-check: BIH-3031, BIH-3032, BIH-3033 proved twice, stay candidates (whether the Agency for identification documents is a controller, and whether čl. 21 of its law is the law the number law and the data protection law ask for, no words decide)
