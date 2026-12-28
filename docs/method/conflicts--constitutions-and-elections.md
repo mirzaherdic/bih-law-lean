@@ -89,3 +89,10 @@ Decided in MH-2635 on the transfer of prisoners (BIH-3942, rejected):
 
 - **'Nije dozvoljena žalba' with no administrative dispute, against čl. 16 st. 2 and 113 st. 2**: look for the remedies left before claiming there is none. Zakon o upravnim sporovima (109/05) čl. 53 and 54 give a request to the district court against a
   final act that breaches a right of the Constitution, 'ako nije osigurana druga pravna zaštita'; a complaint the special law gives counts as 'drugo pravno sredstvo'. The second is an inference: prove the reading without it as a control.
+
+## The head of a civil service body in a city or municipality
+
+Decided in MH-2092 on the civil service law of Kanton Sarajevo (BIH-3015, rejected):
+
+- **'Rukovodilac organa državne službe' in a city or municipality is the mayor**, also for an independent organisation with a director: 35/05 čl. 62 st. 1 has the mayor lead them all, and čl. 60 st. 3 gives the minister's powers over staff to the directors
+  of federal and cantonal bodies only. So a rule on that head does not collide with the mayor's constitutional competence for civil servants. An inference: prove the director as the head as a control, and read the canton's own law first.
