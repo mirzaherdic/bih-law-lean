@@ -41,9 +41,36 @@
       "article": "čl. 17 st. 1",
       "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
       "quote": "Nosilac podataka ima pravo da dobije potvrdu od kontrolora podataka o tome da li se obrađuju njegovi lični podaci i, ako se obrađuju, pristup ličnim podacima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o zaštiti ličnih podataka",
+      "gazette": "Službeni glasnik BiH 12/25",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/aCRNh0ohz4nh78h77P7BE=",
+      "quote": "Kontrolor podataka osigurava kopiju ličnog podatka koji se obrađuje. Za sve dodatne kopije koje zatraži nosilac podataka, kontrolor podataka može naplatiti opravdanu naknadu na osnovu administrativnih troškova."
     }
   ],
-  "explanation": "A citizen asks the Agency, for the first time, which data it keeps on them, and encloses no proof of payment. The decision of the Council of Ministers charges natural persons 5 KM for each occasional access and has the request refused if the fee is not paid; it makes no exception for one's own data. The data protection law gives everyone access to their own data and a copy without charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or a further copy (čl. 17 st. 3), and this is neither. The Agency cannot both refuse the request and answer it free of charge. Priority: the law is higher and later (12/25, the decision 43/10); it does not repeal the decision by name. Doubts: (1) the decision could be read as covering only access to other persons' data; but it charges access 'in accordance with' the rulebook on access, whose čl. 8 st. 2, on occasional access, has the Agency give natural persons data under the laws on access to information and on personal data; (2) the Agency keeps the registers for the source authorities (čl. 8 st. 5 of its law), so it could answer that they are the controllers; the decision still charges for the access given by the Agency. The data protection law applies since the beginning of October 2025 (čl. 120: 210 days after 8. 3. 2025) and gives other laws, and processing already begun, two years from its entry into force to be aligned (čl. 116 st. 1, 2), so until 8. 3. 2027; whether an unaligned rule already collides before that day is open. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+  "explanation": "A citizen who got their first identity card in December 2025 asks the Agency in June 2026, for the first time, which data on them its register holds, and encloses no proof of payment. The decision of the Council of Ministers charges natural persons 5 KM for each occasional access and has the request refused if the fee is not paid; it makes no exception for one's own data. The data protection law gives everyone access to their own data and a first copy without charge; a fee is allowed only for a manifestly unfounded or excessive request (čl. 14 st. 5) or a further copy (čl. 17 st. 3). The Agency cannot both refuse the request and answer it free of charge. The theorem rests on two open terms: that a first request is not excessive, and that the fee, set under čl. 4 st. 3 of the law on the Agency, is not a restriction which čl. 25 st. 1 of the data protection law admits (neither that law nor the decision names an aim or restricts the right of access). Priority: the law is higher; it does not repeal the decision by name. Doubts: (1) the main one: čl. 14 and 17 bind the controller. The Agency does not own the data, the source authority does (čl. 8 st. 5 of its law), and by čl. 1 st. 1 of the rulebook on access it keeps them 'u ime izvornih organa'; whoever processes 'uime kontrolora' is a processor (data protection law čl. 4 tač. k). If the Agency is only that, the right is held against the source authority and nothing collides (no_collision_if_processor). Taken here: it is a controller, alone or together with that authority, because a law gives it the registers to keep (čl. 8 st. 3, 20 st. 1) and the decision on requests (čl. 9 st. 3 tač. g), and the rulebook on access lays the duty to give natural persons access under the data protection law on the Agency itself (čl. 8 st. 2). No provision names the controller; (2) the fee is paid 'u skladu sa Pravilnikom', whose čl. 8 st. 2 sends to the data protection law; if that makes the fee give way, the pair is settled (settled_if_reference_gives_way). Not taken: the reference is about access, not its price, and names the earlier law, 49/06; čl. 16 of the rulebook sends natural persons to the fee decision without exception; (3) the decision could be read as covering only data of other persons (no_collision_if_others_only); its words do not say so, and čl. 8 of the rulebook treats access of natural persons as occasional access. Dates: the data protection law applies since the beginning of October 2025 (čl. 120). Čl. 116 st. 1 tells lawmakers to align other laws by 8. 3. 2027; it names laws, not bylaws, and suspends nothing. Čl. 116 st. 2 gives controllers the same time for processing already begun; it is read widely, as an exception, so the witness's record was opened after October 2025; for older records the conflict starts after 8. 3. 2027 (conflict_after_alignment). Not checked: whether the Agency in fact charges for one's own data. Twin question for the Federation: BIH-3822. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md), formalized in MH-2690.",
   "found_in": "MH-1721",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3031",
+    "theorem": "BihLaw.Findings.Bih3031.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "neophodnu i proporcionalnu mjeru u demokratskom društvu",
+      "article": "čl. 25 st. 1",
+      "decided_by": "the Personal Data Protection Agency of BiH and the courts",
+      "why": "čl. 25 st. 1 of the data protection law lists the aims for which the rights may be restricted on the basis of a special law and leaves the weighing to whoever applies it"
+    },
+    {
+      "term": "očito neosnovani ili pretjerani",
+      "article": "čl. 14 st. 5",
+      "decided_by": "the controller, who bears the burden of proof (čl. 14 st. 6), then the Personal Data Protection Agency of BiH and the courts",
+      "why": "čl. 14 st. 5 of the data protection law names repetition as an example and gives no measure"
+    }
+  ]
 }
