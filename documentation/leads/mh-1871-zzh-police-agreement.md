@@ -13,7 +13,7 @@ Models: `mh-1053-…`, `mh-1817-…`, `mh-1825-bpk-police-agreement.md`. The can
 | KU čl. 3 st. (3) | the most favourable right; a clause of the lower act, does not settle a clash with ZPS (MH-1070) |
 | KU čl. 64 (3) | a new pay law obliges the parties to negotiate; it changes nothing by itself |
 
-- KU: in force 11. 9. 2024, for 24 months, then at most 90 days (čl. 62, 67): to about 10. 12. 2026. No amendment in 21/24 to 27/25. Whether it was extended or replaced in 2026 is not known (issues open to subscribers only; the press reported a change in May 2026).
+- KU: in force 11. 9. 2024, for 24 months, then at most 90 days (čl. 62, 67): to about 10. 12. 2026. No amendment in 21/24 to 27/25. By press reports it was changed and extended to 11. 9. 2028 in 16/26, whose text is not readable (MH-2669, `corpus/sources/canton-zapadnohercegovacki.md`).
 - ZPS's pay articles ended for the police on 1. 6. 2026 where 14/26 differs (its čl. 35 a). 14/26 is held as the Government's bill for most pages (MH-946).
 - KU binds police officers, civil servants and employees; ZPS, 14/26 and PPL only the first.
 

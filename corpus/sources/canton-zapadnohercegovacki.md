@@ -315,3 +315,12 @@ Recipe: `scripts/corpus/zzh_labour.py` (both files with their SHA-256; edits in 
 - **Amendments between**: none; 23/25 names the law with 11/17 only. **After 23/25**: the two ministries' lists name no later one; the gazette's issues of 2026 were not read.
 - **Other places**: `uip-zzh.com` posts 23/25 on its own but answered 503. The Assembly's bill of the amending law (`Documents/2025/7029/`) is a scan without text.
 - **Print**: a stray closing quotation mark at the end of čl. 165 st. 5; the title of part VI lacks 'POGLAVLJE'; čl. 168 ends with a comma.
+
+## ŽZH: 2026 amendment of the interior ministry's collective agreement, not readable (MH-2669)
+
+Searched on 2026-12-28 for a change or extension of the Kolektivni ugovor za djelatnike u MUP-u ŽZH (20/24).
+
+- **It exists**: a 'Sporazum o izmjenama i dopunama Kolektivnog ugovora', signed on 25. 5. 2026 and published in Narodne novine ŽZH **16/26**, reported by hercegovina.info (25. 5. and 23. 7. 2026). By that report it extends the agreement to
+  11. 9. 2028 and changes čl. 32, the supplements for special conditions, clothing money and pay for a vacant post; daily rest (čl. 13) is not named. It is to apply once the canton's pay laws do.
+- **Text**: not read. The Assembly's gazette archive opens issues to guests only after 365 days. No other copy turned up in two web searches. Press reports are no source for the corpus.
+- **For the findings on this agreement** (BIH-2521 to 2532, 2564 to 2573): the end 'about 10. 12. 2026' holds only without this extension, and those on supplements and vacant posts meet changed articles.
