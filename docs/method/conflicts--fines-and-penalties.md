@@ -24,6 +24,10 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
 - **A police power without the conditions of čl. 17** (MH-2003, BIH-2796, proved once): a cantonal law lets the police bring an offender before the judge and names none of the federal conditions for depriving a suspect of liberty. Čl. 17 is a
   limit ('pod sljedećim uvjetima', st. 3 'Svako … samo ako'); whether the power is meant as written or only within it, no words decide. The danger of a new offence and the need for the measure are open terms, one of them denied is
   enough. Prove as a control that nothing collides if the power is limited; the finding stays a `candidate`, also after a cross-check. A cantonal law that names conditions of its own on these points, or refers to the federal law, is read on its words.
+- **A cantonal fine for a 'prekršajno odgovorno' minor against čl. 41 st. 1** (only educational measures at 14 and 15; MH-2684, BIH-2928, proved once): liability is read as in čl. 2 st. 2 and 40, apart from the kind of sanction. An inference: prove 'one who may be fined'
+  as a control.
+- **'Vratit će se vlasniku' against confiscation without a finding of liability** (čl. 31 st. 4; criminal procedure law čl. 412; MH-2684, BIH-2927, rejected): where the same cantonal law has weapons taken in final proceedings dealt with as the court decides, the return is for
+  the cases without such a ruling. An inference: prove the return article alone as a control. Look for that second article before filing.
 
 ## An attempt named in a misdemeanour item
 

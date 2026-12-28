@@ -3,7 +3,7 @@
   "title": "Weapon temporarily seized in Bosansko-podrinjski kanton from an owner found not liable: it is returned (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 52 st. 5) vs it is confiscated where public safety requires (FBiH Zakon o krivičnom postupku čl. 412 st. 1, Zakon o prekršajima čl. 31 st. 4)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -13,7 +13,16 @@
       "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
       "article": "čl. 52 st. 5",
       "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
-      "quote": "Уколико се у поступку утврди да власник није прекршајно, односно кривично одговоран, одузето оружје, муниција и исправе о оружју ће се вратити власнику"
+      "quote": "Уколико се у поступку утврди да власник није прекршајно, односно кривично одговоран, одузето оружје, муниција и исправе о оружју ће се вратити власнику, уз издавање потврде о враћању привремено одузетих предмета"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о набављању, држању и ношењу оружја и муниције",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/17, 13/19, 11/21, 16/23",
+      "article": "čl. 54",
+      "url": "https://www.bpkg.gov.ba/media/images/2017/10/novine-10-17.pdf",
+      "quote": "С оружјем и муницијом и исправама о оружју одузетим у правоснажно окончаном прекршајном или кривичном поступку поступа се у складу с одлуком надлежног суда."
     },
     {
       "jurisdiction": "fbih",
@@ -22,7 +31,7 @@
       "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
       "article": "čl. 412 st. 1",
       "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
-      "quote": "Predmeti koji se po KZFBiH moraju oduzeti oduzet će se i kad se krivični postupak ne završi presudom kojom se optuženi proglašava krivim, ako to zahtijevaju interesi opće sigurnosti"
+      "quote": "Predmeti koji se po KZFBiH moraju oduzeti oduzet će se i kad se krivični postupak ne završi presudom kojom se optuženi proglašava krivim, ako to zahtijevaju interesi opće sigurnosti i interesi morala o čemu se donosi posebno rješenje"
     },
     {
       "jurisdiction": "fbih",
@@ -45,5 +54,24 @@
   ],
   "explanation": "Who: the police, the court and the owner of a registered pistol. Witness: the owner threatens a neighbour with the pistol in a psychotic state; the court finds that he was not accountable and therefore not guilty. The cantonal law says the seized weapon 'će se vratiti vlasniku'. The federal laws order it confiscated all the same when public safety requires it. Priority: different legal orders, so neither the later nor the special rule decides; for misdemeanours čl. 113 st. 2 of the Zakon o prekršajima names the law to apply, which is kept as a finding. Main doubt: čl. 54 of the cantonal law says that weapons seized in concluded proceedings are dealt with as the court decides; if it covers this case, čl. 52 st. 5 is left for cases without a court decision on the weapon and nothing collides (control). Against that, čl. 52 st. 5 speaks of the outcome of the same proceedings and has no exception. The police could also take the weapon again in administrative proceedings (čl. 50), which does not change the duty to return it. 'Interesi opće sigurnosti' is an open term for the court: the proof needs it as a hypothesis. The Sarajevo law avoids the clash (čl. 53 st. 5: as the competent authority decides).",
   "found_in": "MH-1673",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2927",
+    "theorem": "BihLaw.Findings.Bih2927.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-2684 (BihLaw.Findings.Bih2927.not_genuine : ¬ GenuineConflict, against each federal law). Under the Zakon o krivičnom postupku čl. 412 st. 1, 2 and the Zakon o prekršajima čl. 31 st. 4 the weapon of an owner who is not found liable is taken by one means only: a special ruling ('posebno rješenje') of the court that ends the proceedings. Čl. 54 of the cantonal law says that a weapon taken in final misdemeanour or criminal proceedings is dealt with 'u skladu s odlukom nadležnog suda', and names no outcome of the proceedings as a condition. So where the court confiscates, the cantonal law itself has the police follow the ruling; where it does not, čl. 52 st. 5 has them return the weapon, and no federal rule stands against that. Čl. 52 st. 5 keeps its use: every case in which the court found no reason to confiscate. This is an inference from the two articles, not a clause: čl. 54 does not say 'izuzetno od člana 52.' and čl. 52 st. 5 names no exception. The reading not taken, čl. 52 st. 5 by itself, is proved as a control (conflict_if_alone, conflict_if_alone_misdemeanour): there the clash is genuine if the court finds that public safety and morals (in misdemeanour proceedings: or morals) require the confiscation.",
+  "open_terms": [
+    {
+      "term": "ako to zahtijevaju interesi opće sigurnosti i interesi morala",
+      "article": "Zakon o krivičnom postupku čl. 412 st. 1",
+      "decided_by": "the judge or panel that ends the criminal proceedings, on appeal the higher court",
+      "why": "the law gives no criteria for either interest; only the control conflict_if_alone rests on it"
+    },
+    {
+      "term": "ako to zahtjevaju interesi opće sigurnosti ili razlozi morala",
+      "article": "Zakon o prekršajima čl. 31 st. 4",
+      "decided_by": "the court that ends the misdemeanour proceedings, on appeal the cantonal court",
+      "why": "the law gives no criteria for either interest; only the control conflict_if_alone_misdemeanour rests on it"
+    }
+  ]
 }
