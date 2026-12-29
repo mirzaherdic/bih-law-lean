@@ -1,0 +1,562 @@
+# Norms of the RS law on weapons and ammunition (26/16, 18/17, 31/18, 58/19, 62/25, 67/26; U-80/23), written by hand after reading each article (MH-2900).
+# Format and addressee codes: rs_violence_weapons_norms.py.
+1 | d | LAW | governs acquiring, holding, carrying and seizing weapons, essential parts and ammunition, weapon documents, trade and transport, repair, alteration and deactivation, handling and use, collecting, brokering, civilian shooting ranges and records, amnesty and legalisation
+2.1 | x | NP | acquire, hold or carry weapons and ammunition otherwise than under this Law
+2.2 | x | LP | acquire, hold, entrust, trade in, transport, repair, alter or broker weapons and ammunition otherwise than under this Law
+2.3 | d | LAW | applies to the acquiring, holding and carrying of weapons and ammunition by foreign nationals too | they have approved permanent residence in the territory of RS
+3 | d | LAW | does not apply to republic bodies of RS and to bodies of BiH that acquire, hold and transport weapons in the territory of RS | in accordance with special regulations
+4.1 | d | weapon (oružje) | is a device made or adapted to eject a grain, bullet, shot or other projectile, or disperse gas or liquid, under the pressure of air, powder or other gases or another propellant, another device meant for self-defence or attack, hunting or sport, and the essential parts of weapons | in the meaning of this Law
+4.2 | d | weapons by purpose | are weapons for personal safety, hunting, sporting, trophy, old, gas, starting, air, alarm and signal, and parade and acoustic weapons | in the meaning of this Law
+4.3 | d | weapons by kind | are pistols, revolvers, rifles with rifled barrels, rifles with smooth barrels and semi-automatic rifles with rifled or smooth barrels | in the meaning of this Law
+4.4 | d | essential parts of weapons (bitni dijelovi oružja) | are the barrel, barrel adapter, frame of a pistol or revolver, receiver (sanduk) if the weapon has one, slide, cylinder of a revolver, rifle head (glava puške) and breech-block
+4.5 | d | ammunition (municija) | is the charge for a firearm | in the meaning of this Law
+5.1 | d | what is not a weapon | is the objects of points 1) to 5) | in the meaning of this Law
+5.1.1 | d | decorative weapons | are not weapons
+5.1.2 | d | imitations of weapons | are not weapons
+5.1.3 | d | weapons permanently disabled by technical procedures set by special regulations | are not weapons
+5.1.4 | d | underwater guns and other objects that eject spears or harpoons by a spring, stretched rubber or compressed gas | are not weapons | meant only for fishing
+5.1.5 | d | weapons used for industrial or technical purposes | are not weapons
+5.2 | d | weapons for rescuing, stunning and killing animals | are not weapons | in the meaning of this Law
+6 | d | LAW | gives the terms of points 1) to 56) their meaning
+6..1 | d | firearm (vatreno oružje) | every rifle, pistol and revolver and every device that ejects a grain, bullet, shot or other projectile from a barrel under the pressure of powder gases
+6..2 | d | short firearm (kratko vatreno oružje) | a weapon with a barrel of not more than 30 cm, or a total length of not more than 60 cm | | barrel_length_cm_max=30;total_length_cm_max=60
+6..3 | d | long firearm (dugo vatreno oružje) | a weapon with a barrel longer than 30 cm, or a total length over 60 cm | | barrel_length_cm_over=30;total_length_cm_over=60
+6..4 | d | automatic firearm (automatsko vatreno oružje) | reloads automatically after each shot and can fire at least two rounds with one pull of the trigger | | rounds_min=2
+6..5 | d | semi-automatic firearm (poluautomatsko vatreno oružje) | reloads automatically after each shot and cannot fire more rounds with one pull of the trigger
+6..6 | d | repeating firearm (repetirajuće vatreno oružje) | after a shot the next round is inserted into the barrel by hand through a mechanism
+6..7 | d | single-shot firearm (vatreno oružje za pojedinačnu paljbu) | a weapon without a magazine, loaded by hand before each shot
+6..8 | d | weapon for personal safety (oružje za ličnu bezbjednost) | firearms that are pistols and revolvers of various calibres
+6..9 | d | hunting weapon (lovačko oružje) | a firearm with which game may be hunted in accordance with the regulations on hunting
+6..10 | d | combined weapon (kombinovano oružje) | a weapon with two or more rifled and smooth barrels of different calibre
+6..11 | d | sporting weapon (sportsko oružje) | all kinds of firearms, air weapons and cold weapons and weapons with a string or spring used in shooting and other sports
+6..12 | d | air weapon (vazdušno oružje) | all rifles, pistols, revolvers and other devices that eject a projectile through a barrel under the pressure of compressed air or another gas
+6..13 | d | weapon with a string (oružje sa tetivom) | a crossbow, bow, sling or other device that ejects an arrow or other projectile by a string or other elastic matter
+6..14 | d | starting weapon (startno oružje) | a firearm that fires ammunition without a projectile meant only for the effect of a shot
+6..15 | d | electroshock device (uređaj za izazivanje elektrošokova) | a hand device that temporarily disables persons by high voltage
+6..16 | d | gas weapon (gasno oružje) | rifles, pistols, revolvers and other devices that disperse harmless irritants with a short effect on human health under the pressure of powder gases or compressed gas
+6..17 | d | gas sprays (gasni sprejovi) | devices for the civilian market that disperse irritant chemical compounds in concentrations allowed by accepted international standards
+6..18 | d | cold weapon (hladno oružje) | a knuckleduster, dagger, dirk, sword, sabre, bayonet and other objects whose basic purpose is attack | | | hladno oružje je...namjena napad
+6..18 | d | cold weapon (hladno oružje) | also other objects suitable for attack or injury | carried in a public place, where the manner or circumstances of carrying show that they could be used | | kao i drugi predmeti
+6..19 | d | alarm and signal weapon (oružje za uzbunjivanje i signalizaciju) | devices with a cartridge holder that fire only ammunition without a projectile, harmless irritants, other active substances or pyrotechnic signal cartridges | cannot be altered to fire a projectile by the combustion of a propellant
+6..20 | d | old weapon (staro oružje) | a weapon that has historical value or was made before 1900 | | made_before_year=1900
+6..21 | d | prangije (noise mortars) | hand or free-standing devices for a loud shot that cannot take a complete cartridge, are loaded from the front with black powder and lit by a stick, flint or primer
+6..22 | d | deactivated firearm (onesposobljeno vatreno oružje) | a firearm made permanently unusable so that all essential parts are permanently unusable and cannot be removed, replaced or altered to make it work again
+6..23 | d | trophy weapon (trofejno oružje) | a demilitarised and deactivated firearm, and a cold weapon, kept from uprisings and liberation wars or as a personal or family memento or trophy of the owner
+6..24 | d | weapon reproductions (reprodukcije oružja) | copies of firearms loaded from the muzzle with black powder and lit by a wick, flint or primer
+6..25 | d | decorative weapon (dekorativno oružje) | a weapon made for decoration that cannot be used as, or altered into, a firearm
+6..26 | d | military weapons and ammunition (vojno oružje i municija) | weapons and ammunition acquired under special regulations
+6..27 | d | ammunition with penetrating bullets | military ammunition whose bullet is in a case and has a penetrating hard core
+6..28 | d | ammunition with explosive bullets | military ammunition whose bullet has a charge that explodes on impact
+6..29 | d | ammunition with incendiary bullets | military ammunition whose bullet has a chemical mixture that ignites on contact with air or on impact
+6..30 | d | mines and explosive devices (minsko-eksplozivna sredstva) | all bombs, mines, grenades and other devices with an explosive or adequate non-explosive material or a detonator that suddenly release energy and burst
+6..31 | d | imitations of weapons (imitacije oružja) | objects that look similar or identical to weapons but cannot be used as, or altered into, a firearm
+6..32 | d | firearm equipment (oprema za vatreno oružje) | a sound moderator (silencer) for a hunting weapon, optoelectronic sights with electronic light amplification, infrared or thermal devices, and magazines | | | oprema za...okviri za oružje
+6..32 | d | sound moderator (silencer) for a hunting weapon (moderator zvuka / prigušivač pucnja) | a noise-reducing device used with standard hunting ammunition | in accordance with the regulations on hunting | | Moderator zvuka
+6..33 | d | repair of a weapon (popravljanje) | removing faults and replacing or fitting original or adequate parts that do not change the weapon's characteristics
+6..34 | d | alteration of a weapon (prepravljanje) | adapting it to other ammunition and other work that affects its functioning and permanently or temporarily changes the manufacturer's technical characteristics and design
+6..35 | d | trade in weapons (promet oružja) | acquiring and selling weapons
+6..36 | d | authorised arms dealer (ovlašćeni prodavac oružja) | a legal person and entrepreneur whom the competent authority's ruling allows to trade in weapons, essential parts and ammunition
+6..37 | d | authorised weapons repairer (ovlašćeni serviser oružja) | a legal person or entrepreneur whom the competent authority's ruling allows to repair and alter weapons
+6..38 | d | authorised expert organisation (ovlašćena stručna organizacija) | a legal person whose activity is training persons to handle firearms
+6..39 | d | registered weapon (registrovano oružje) | a weapon for which the competent authority issued a document
+6..40 | d | legalisation of weapons (legalizacija oružja) | registering an unregistered weapon held without approval, without proof of its origin | the conditions of this Law are met | | | čl. 77
+6..41 | d | amnesty of persons (amnestija lica) | freeing from liability for the illegal possession of weapons, ammunition and mines and explosive devices | they are handed in voluntarily | | | čl. 78
+6..42 | d | weapon licence (oružni list) | the document on the basis of which a weapon is held, or held and carried, under this Law, with data on the weapon, its essential parts and its owner
+6..43 | d | permit to carry a weapon (dozvola za nošenje oružja) | the document that gives the right to carry a pistol or revolver registered as a category B weapon for personal safety
+6..44 | d | authorised official (ovlašćeno službeno lice) | a person with powers in the police bodies of RS or BiH, the court police, customs or tax bodies, and expert associates or investigators acting under the prosecutor's office's powers
+6..45 | d | representative of a legal person (predstavnik pravnog lica) | a natural person who acts in law in the name of a legal person within powers given by contract
+6..46 | d | broker (posrednik u prometu oružjem) | a legal person and entrepreneur who, by a ruling of the Ministry of the Interior of RS, negotiates, contracts and mediates in deals on buying or selling weapons and ammunition and does not trade in them
+6..47 | d | weapon owners (vlasnici oružja) | natural persons, legal persons and entrepreneurs | in the meaning of this Law
+6..48 | d | airsoft and paintball devices | rifles, pistols or sports props that eject plastic, rubber or gelatine projectiles like an air weapon, may have a larger calibre and an automatic mode, and have a lower projectile energy than air weapons
+6..49 | d | parade and acoustic weapon (paradno i akustično oružje) | a firearm specially altered only to fire ammunition without a projectile, for theatre, photography, film and television, historical re-enactments, events, sports events and training
+6..50 | d | collector (kolekcionar) | any natural or legal person devoted to collecting and preserving firearms, essential parts or ammunition for historical, cultural, scientific, technical, educational and sports purposes or to preserve heritage
+6..51 | d | collector's permit (kolekcionarska dozvola) | the weapon document issued to a natural person, legal person or entrepreneur (collector) who holds more than ten different registered weapons | čl. 33 speaks of at least ten and only of a natural person | count_over=10 | | čl. 33
+6..52 | d | approval to hold an old weapon (odobrenje za držanje starog oružja) | the weapon document that allows a natural and legal person to hold an old weapon
+6..53 | d | certificate of reporting (potvrda o prijavi oružja) | the document issued for a category C weapon
+6..54 | d | civilian shooting range (civilno strelište) | an open or closed space that meets the spatial, technical and safety conditions for using weapons, meant for shooting or for training in handling firearms
+6..55 | d | museum (muzej) | a cultural institution open to the public that acquires, keeps, studies and exhibits firearms, essential parts or ammunition for historical, cultural, scientific, technical, educational, heritage or recreational purposes
+6..56 | d | imitation of ammunition (imitacija municije) | ammunition without a primer, powder or explosive charge, meant for practice or training
+7 | d | LAW | sorts weapons into four categories, A, B, C and D | | count=4
+7..1 | d | LAW | puts the weapons of items 1 to 11 in category A | category A is forbidden (čl. 8 st. 2 tač. 1) | | | čl. 8 st. 2 tač. 1
+7..1.@1 | d | LAW | mines and explosive devices
+7..1.@2 | d | LAW | explosive military projectiles and launchers
+7..1.@3 | d | LAW | automatic weapons
+7..1.@4 | d | LAW | weapons disguised as another object
+7..1.@5 | d | LAW | weapons with integral silencers, silencers for weapons and their parts | except a sound moderator (silencer) for a hunting weapon
+7..1.@6 | d | LAW | ammunition with penetrating, explosive, tracer or incendiary projectiles, and the projectiles
+7..1.@7 | d | LAW | ammunition for pistols and revolvers with an expanding projectile, and the projectiles | except ammunition for hunting or sports shooting for persons allowed to use those weapons
+7..1.@8 | d | LAW | weapons made or altered without an approval for trade in weapons
+7..1.@9 | d | LAW | semi-automatic firearms for civilian use whose authentic look matches an automatic weapon | except weapons for hunting and sports shooting
+7..1.@10 | d | LAW | other firearms not covered by categories B, C or D
+7..1.@11 | d | LAW | special equipment for firearms that changes the weapon's category when used on it
+7..2 | d | LAW | puts the weapons of items 1 to 12 in category B | category B needs an approval (čl. 8 st. 3 tač. 1) | | | čl. 8 st. 3 tač. 1
+7..2.@1 | d | LAW | semi-automatic or repeating short-barrelled firearms
+7..2.@2 | d | LAW | single-shot short-barrelled firearms with centre-fire ignition
+7..2.@3 | d | LAW | single-shot short-barrelled firearms with rim-fire ignition of a total length up to 28 cm | | total_length_cm_max=28
+7..2.@4 | d | LAW | semi-automatic long-barrelled firearms that can hold more than three rounds in magazine and chamber together | | rounds_over=3
+7..2.@5 | d | LAW | semi-automatic long-barrelled firearms with a magazine and chamber for at most three rounds | the magazine or its spring can be removed, or it is not certain that ordinary tools could not alter the weapon to hold more than three rounds | rounds_max=3
+7..2.@6 | d | LAW | repeating and semi-automatic long-barrelled firearms with a smooth barrel of a total length up to 60 cm | | total_length_cm_max=60
+7..2.@7 | d | LAW | repeating long-barrelled firearms not covered by item 6 | | | | čl. 7 tač. 2
+7..2.@8 | d | LAW | semi-automatic long-barrelled firearms not covered by items 4, 5 and 7 of category B and item 9 of category A | item 7 is on repeating weapons: item 6 is the one on semi-automatic weapons | | | =čl. 7 tač. 2; čl. 7 tač. 1
+7..2.@9 | d | LAW | single-shot long-barrelled firearms with one or more rifled barrels
+7..2.@10 | d | LAW | single-shot long-barrelled firearms with one or more smooth barrels
+7..2.@11 | d | LAW | old weapons
+7..2.@12 | d | LAW | combined weapons
+7..3 | d | LAW | puts the weapons of items 1 to 10 in category C | category C is reported to the competent authority (čl. 8 st. 3 tač. 2) | | | čl. 8 st. 3 tač. 2
+7..3.@1 | d | LAW | gas weapons
+7..3.@2 | d | LAW | starting weapons
+7..3.@3 | d | LAW | alarm and signal weapons
+7..3.@4 | d | LAW | parade and acoustic weapons
+7..3.@5 | d | LAW | a sound moderator (silencer) for a hunting weapon
+7..3.@6 | d | LAW | reproductions of firearms that do not use a centre-fire or rim-fire round
+7..3.@7 | d | LAW | air weapons with a kinetic energy of 10,5 J or more, or a projectile speed of 200 m/s or more, and a calibre over 4,5 mm | | energy_j_min=10.5;speed_m_s_min=200;calibre_mm_over=4.5
+7..3.@8 | d | LAW | weapons with a string with a draw force over 450 N, or a draw weight over 101 lb | | draw_force_n_over=450;draw_weight_lb_over=101
+7..3.@9 | d | LAW | prangije (noise mortars)
+7..3.@10 | d | LAW | trophy weapons
+7..4 | d | LAW | puts the weapons of items 1 to 5 in category D | category D needs no approval or report (čl. 8 st. 3 tač. 3) | | | čl. 8 st. 3 tač. 3
+7..4.@1 | d | LAW | air weapons with a kinetic energy under 10,5 J, or a projectile speed under 200 m/s, and a calibre of at most 4,5 mm | | energy_j_under=10.5;speed_m_s_under=200;calibre_mm_max=4.5
+7..4.@2 | d | LAW | electroshock devices
+7..4.@3 | d | LAW | gas sprays
+7..4.@4 | d | LAW | weapons with a string with a draw force under 450 N, or a draw weight up to 101 lb | | draw_force_n_under=450;draw_weight_lb_max=101
+7..4.@5 | d | LAW | cold weapons
+8.1 | d | LAW | sorts the weapons of čl. 7 into forbidden and allowed weapons
+8.2 | d | forbidden weapons (zabranjeno oružje) | are the weapons of points 1) to 3)
+8.2.1 | d | forbidden weapons | weapons and ammunition of category A | | | | čl. 7 tač. 1
+8.2.2 | d | forbidden weapons | cold weapons whose basic purpose is attack or injury | | | hladno oružje...nanošenje povreda
+8.2.2 | d | forbidden weapons | objects suitable for attack or injury | when carried, where the manner and circumstances of carrying show that they could be used | | predmeti pogodni
+8.2.3 | d | forbidden weapons | weapons of categories C and D | when used for harassment, attack or injury | | | čl. 7 tač. 3; čl. 7 tač. 4
+8.3 | d | allowed weapons (dozvoljeno oružje) | are the weapons of points 1) to 3)
+8.3.1 | d | allowed weapons | weapons of category B, for which the competent authority's approval is needed | | | | čl. 7 tač. 2
+8.3.2 | d | allowed weapons | weapons of category C, which must be reported to the competent authority | | | | čl. 7 tač. 3
+8.3.3 | d | allowed weapons | weapons of category D, for which neither approval nor report is needed | except the cold weapons of čl. 8 st. 2 tač. 2 | | | čl. 7 tač. 4
+9.1 | d | procedure for acquiring, holding and carrying weapons | begins with a request to the competent organisational unit of the Ministry
+9.2 | o | CA | issue the documents of points 1) to 7) on the basis of the request | the conditions are met; the text names no actor
+9.2.1 | d | weapon document (isprava o oružju) | approval to acquire a weapon (odobrenje za nabavljanje oružja)
+9.2.2 | d | weapon document (isprava o oružju) | weapon licence (oružni list)
+9.2.3 | d | weapon document (isprava o oružju) | permit to carry a weapon (dozvola za nošenje oružja)
+9.2.4 | d | weapon document (isprava o oružju) | approval to hold a weapon (odobrenje za držanje oružja)
+9.2.5 | d | weapon document (isprava o oružju) | approval to hold an old weapon (odobrenje za držanje starog oružja)
+9.2.6 | d | weapon document (isprava o oružju) | collector's permit (kolekcionarska dozvola)
+9.2.7 | d | weapon document (isprava o oružju) | certificate of reporting (potvrda o prijavi)
+9.3 | c | M | lay down by a bylaw the content and look of the forms of requests and weapon documents
+10 | d | competent authority (nadležni organ) | is the organisational unit of the Ministry for the applicant's permanent residence, or seat of the legal person and entrepreneur | in the meaning of this Law
+11.1 | x | ANY | acquire a category B weapon without the competent authority's approval | | | | čl. 70 st. 1 tač. 1
+11.2 | o | CA | issue the approval to acquire a category B weapon on the request of a natural person who meets the general and special conditions | | | | čl. 11 st. 3; čl. 11 st. 4
+11.3 | o | APP | meet the general conditions of points 1) to 8) | condition for the approval to acquire a weapon
+11.3.1 | o | APP | be at least 21 years old | condition for the approval to acquire a weapon; weapon for personal safety | age_min=21 | ima navršenu...ličnu bezbjednost
+11.3.1 | o | APP | be at least 18 years old | condition for the approval to acquire a weapon; sporting or hunting weapon | age_min=18 | a za sportsko
+11.3.2 | o | APP | have a justified reason for acquiring a weapon | condition for the approval to acquire a weapon | | | čl. 12
+11.3.3 | o | APP | not have been convicted of a criminal offence laid down in the Criminal Code of RS or the Criminal Code of BiH | condition for the approval to acquire a weapon; except offences against the environment (but killing and torturing animals and unlawful hunting do bar), against the economy and payment system, against legal transactions and against traffic safety | | | Krivični zakonik Republike Srpske; Krivični zakon Bosne i Hercegovine
+11.3.4 | o | APP | not have criminal proceedings running for a criminal offence laid down in the Criminal Code of RS or the Criminal Code of BiH | condition for the approval to acquire a weapon; except offences against the environment (but killing and torturing animals and unlawful hunting do bar), against the economy and payment system, against legal transactions and against traffic safety | | | Krivični zakonik Republike Srpske; Krivični zakon Bosne i Hercegovine
+11.3.5 | o | APP | not have been punished or found liable in the last two years for a misdemeanour against public order with elements of violence, one of this Law with an obligatory protective measure, or one with elements of violence laid down in another law | condition for the approval to acquire a weapon | period_years=2
+11.3.6 | o | APP | not have misdemeanour proceedings running for a misdemeanour against public order with elements of violence, one of this Law with an obligatory protective measure, or one with elements of violence laid down in another law | condition for the approval to acquire a weapon
+11.3.7 | o | APP | have no unpaid fine, costs of misdemeanour proceedings or other obligation recorded in the Register of Fines under the laws on misdemeanours in BiH | condition for the approval to acquire a weapon
+11.3.8 | o | APP | not show by conduct that he or she will be a danger to self or others, and in particular not take or hold narcotic drugs or other intoxicants, not drink alcohol excessively, not behave aggressively and not show other conduct that endangers self or others | condition for the approval to acquire a weapon | | da lice...sebe ili druge, | čl. 21 st. 2
+11.3.8 | c | CA | establish the applicant's conduct by an operative field check (operativno-terenska provjera) | | | a što se utvrđuje
+11.4 | o | APP | meet the special conditions of points 1) and 2) | condition for the approval to acquire a weapon
+11.4.1 | o | APP | be medically fit to hold and carry a weapon | condition for the approval to acquire a weapon | | | čl. 13
+11.4.2 | o | APP | be trained to handle firearms | condition for the approval to acquire a weapon | | | čl. 15
+11.5 | o | APP | send proof of meeting the special conditions within 60 days of receiving the notice that the general conditions are met | the applicant meets the general conditions | deadline_days=60;deadline_from=receipt of the notice that the general conditions are met
+11.6 | d | applicant who does not send the proof in time | is taken to have withdrawn the request | the time limit of čl. 11 st. 5 passed | | Ukoliko podnosilac...od zahtjeva
+11.6 | o | CA | discontinue the procedure by a conclusion (zaključak) | the applicant did not send the proof in time | | a nadležni organ | čl. 11 st. 5
+11.7 | d | person who asks for a weapon of the same purpose on the basis of a valid weapon licence | does not prove that the conditions are met | | | Lice koje...stava 2. ovog člana
+11.7 | o | person who asks for a further weapon on the basis of a valid weapon licence | send with the request proof of a justified reason and of training | the weapon is of another purpose | | a ukoliko se
+11.8 | c | M | lay down by a bylaw the manner of establishing whether the request is justified
+12.1 | d | justified reason for a weapon for personal safety | is that the natural person makes it probable that his or her personal safety could be endangered because of an occupation, profession or work done now or before or other circumstances named in the request
+12.2 | d | justified reason for a weapon for personal safety | is also that the weapon was inherited | exception to st. 1
+12.3 | d | justified reason for a hunting weapon | is a passed hunting examination and membership of a hunting association | | | Fizičko lice...lovačkog udruženja
+12.3 | o | APP | prove it by a certificate of membership not older than six months and a certificate of the passed hunting examination | hunting weapon | document_age_months_max=6 | što dokazuje
+12.4 | d | justified reason for a hunting weapon | also exists in the cases of points 1) and 2) | exception to st. 3
+12.4.1 | d | justified reason for a hunting weapon | is that the weapon is necessary to protect herds of livestock or farm production, or that the person lives in a rural, mountain or hardly accessible area
+12.4.2 | d | justified reason for a hunting weapon | is that the weapon was inherited
+12.5 | d | justified reason for a sporting weapon | exists in the cases of points 1) and 2)
+12.5.1 | d | justified reason for a sporting weapon | is membership of a sports shooting organisation | | | je član...organizacije
+12.5.1 | o | APP | prove the membership by a certificate not older than six months | sporting weapon | document_age_months_max=6 | što dokazuje
+12.5.2 | d | justified reason for a sporting weapon | is that the weapon was inherited
+12.6 | o | APP | prove by a certificate of the competent court, not older than six months, that no criminal or misdemeanour proceedings are running | the text names no actor | document_age_months_max=6
+12.7 | o | CA | establish of its own motion that the applicant was not convicted or punished | | | Postojanje uslova...službenoj dužnosti
+12.7 | o | CA | refer the applicant to obtain the data personally | the authority cannot make the check officially because other legal systems regulate the matter differently | | a u slučaju da | čl. 11 st. 3 tač. 3; čl. 11 st. 3 tač. 5
+12.8 | o | CA | establish of its own motion the conditions on age, justified reason, unpaid fines and conduct | the text says 'člana 11. … ovog člana'
+12.9 | o | hunting, sports or shooting association (lovačko, sportsko ili streljačko udruženje) | send the competent authority proof that a membership ended within eight days | | deadline_days=8;deadline_from=end of the membership | | čl. 74 st. 1 tač. 1
+13.1 | o | APP | prove medical fitness by a certificate of an authorised health institution | | | Postojanje uslova...podnosioca zahtjeva
+13.1 | o | authorised official (ovlašćeno službeno lice) | prove fitness by the medical certificate of fitness for work that involves holding and carrying weapons | | | a za ovlašćena | čl. 6 tač. 44; čl. 11 st. 4 tač. 1
+13.2 | o | APP | give a certificate not older than six months | | document_age_months_max=6
+13.3 | c | MH | adopt, in cooperation with the minister of the interior, the regulation on establishing medical fitness for acquiring, holding and carrying weapons and ammunition
+14.1 | o | health institution (zdravstvena ustanova); any person who knows of the change | inform the competent authority, immediately on learning of it, of a change in a weapon owner's health | the change can affect fitness to hold and carry weapons
+14.2 | o | CA | send the weapon owner to an extraordinary medical examination at an authorised health organisation | there is a justified suspicion that the owner is no longer medically fit
+14.3 | o | OWN | send the competent authority a certificate of medical fitness within 15 days of receiving the ruling | sent to an extraordinary medical examination | deadline_days=15;deadline_from=receipt of the ruling | | čl. 54 st. 1 tač. 4; čl. 70 st. 1 tač. 2
+14.4 | o | CA | bear the costs of the examination | the owner was found fit
+14.5 | o | OWN | bear the costs of the examination | the owner was found unfit
+15.1 | o | APP | prove training by a certificate of an authorised expert organisation | the text names no actor
+15.2 | d | persons freed of training | are those who do or did the work of a police officer or of security of persons and property, professional soldiers, reserve military officers and persons with a registered firearm, and others who prove that they were trained through schooling and other training
+16.1 | d | authorised training organisation (stručna ovlašćena organizacija) | can be a shooting organisation or another legal person with the necessary rooms, range and expert staff that meets other laid down conditions | holds the competent authority's approval
+16.2 | d | training in handling category B firearms | has a theoretical and a practical part and a test of knowledge, and covers points 1) to 5)
+16.2.1 | d | training in handling category B firearms | covers the legal aspect of holding weapons
+16.2.2 | d | training in handling category B firearms | covers carrying and using weapons
+16.2.3 | d | training in handling category B firearms | covers safe handling of weapons
+16.2.4 | d | training in handling category B firearms | covers the basics of ballistics and shooting technique
+16.2.5 | d | training in handling category B firearms | covers practical shooting with firearms
+16.3 | c | training commission appointed by the minister (komisija koju imenuje ministar) | carry out the training | st. 1 and 5 speak of the training of the authorised organisation
+16.4 | d | training commission (komisija) | has five members, at least two of them representatives of the Ministry | | count_members=5;count_ministry_min=2
+16.5 | o | TRO | issue a certificate of training in handling category B firearms | after the training
+16.6 | c | M | lay down by a bylaw the training in handling category B firearms and its programme
+17 | o | CA | issue the approval to acquire a weapon to a legal person and entrepreneur who meets points 1) to 3) | the text names no actor (čl. 20 st. 1 does) | | | čl. 20 st. 1
+17..1 | o | LPE | have a justified reason for acquiring the weapon | condition for the approval to acquire a weapon | | | čl. 18
+17..2 | o | LPE | have the conditions for safe placing and keeping of the weapon | condition for the approval to acquire a weapon
+17..3 | o | LPE | have an employee on security work who meets the conditions of čl. 11 st. 2 | condition for the approval to acquire a weapon
+18 | d | justified reason of a legal person and entrepreneur | is an organised own security service, or registration for hunting, game breeding, shooting, running civilian ranges, security of persons and property, training in handling firearms, research that needs weapons, filming, theatre, museum exhibits and similar
+19.1 | o | LPE | ask the competent authority for approval to entrust a weapon to an employed adult who meets the conditions of čl. 11 | čl. 11 st. 3 tač. 3 to 6 are cited as before 67/26, when tač. 6 was the interests of security (conduct, now tač. 8): as printed, tač. 6 is now the running misdemeanour proceedings
+19.2 | c | CA | decide by a ruling on the request to entrust the weapon
+19.3 | p | APP | appeal to the minister against the ruling within 15 days of its delivery | | deadline_days=15;deadline_from=delivery of the ruling
+19.4 | x | PC | bring an administrative dispute against the ruling on the appeal | | | | čl. 19 st. 3
+19.5 | o | LPE | issue the laid down document to the person to whom the weapon is entrusted | | | | čl. 74 st. 1 tač. 3
+19.6 | x | ENT | use and handle the weapon outside the time of work in the building or space of the activity and the direction of the transport secured | | | Lice kojem...koji obezbjeđuje
+19.6 | o | ENT | keep the weapon in a safe place that unauthorised persons cannot reach | while the weapon is not used; the text names no actor | | a u periodu
+20.1 | c | CA | approve by a ruling the acquiring of a weapon by a natural person who meets the conditions of čl. 11 and a legal person and entrepreneur who meet those of čl. 17 and 18
+20.2 | d | approval to acquire a weapon | is valid six months from the day of issue | | validity_months=6;validity_from=day of issue
+21.1 | o | CA | refuse by a ruling the approval to acquire a category B weapon | a natural person does not meet the conditions of čl. 11 st. 2
+21.2 | p | CA | decide on the basis of facts not fully established or only indirectly established by evidence | the reason for refusal is čl. 11 st. 3 tač. 8 (danger to self or others)
+21.3 | p | CA | limit the reasons of the ruling to what the protection of security interests needs | refusal because of data in the Ministry's official records marked with a degree of secrecy or data whose disclosure would be contrary to security interests
+21.4 | p | APP | appeal to the minister against the refusal within 15 days of its delivery | the text names no appellant | deadline_days=15;deadline_from=delivery of the ruling
+21.5 | p | PC | bring an administrative dispute against the ruling on the appeal
+22.1 | p | OWN | acquire essential parts of weapons | with a valid weapon document | | Vlasnik oružja...ispravu o oružju
+22.1 | o | OWN | report the acquired essential parts to the competent authority | the text sets no time limit | | uz obavezu prijave | čl. 70 st. 1 tač. 4
+22.2 | o | CA | enter the data on acquired parts in the weapon documents and records | the text names no actor
+23 | x | ANY | acquire ammunition for a kind of weapon for which the person has no valid weapon document | | | | čl. 70 st. 1 tač. 5
+24.1 | p | hunting and shooting organisations and their members | acquire components of ammunition and gunpowder to load ammunition for their own needs | they have a registered category B weapon
+24.2 | d | loading ammunition | is not counted as producing ammunition
+24.3 | x | ANY | put loaded ammunition (punjena municija) on sale | | | | čl. 70 st. 1 tač. 6; čl. 73 st. 1 tač. 2
+24.4 | o | hunting and shooting organisations and their members | place and keep the components of ammunition and gunpowder so that they do not come into the possession of unauthorised persons
+25.1 | o | NP | ask the competent authority for a weapon licence within eight days of acquiring the weapon | the approval to acquire it was issued | deadline_days=8;deadline_from=day the weapon was acquired | | čl. 71 st. 1 tač. 1
+25.2 | o | LPE | ask the competent authority for an approval to hold the weapon within eight days of acquiring it | the approval to acquire it was issued | deadline_days=8;deadline_from=day the weapon was acquired | | čl. 73 st. 1 tač. 3
+25.3 | o | CA | issue a weapon licence to natural persons | the weapon was acquired on the basis of an approval; the text names no actor | | Za oružje...oružni list
+25.3 | o | CA | issue an approval to hold a weapon to legal persons and entrepreneurs | the weapon was acquired on the basis of an approval; the text names no actor | | a pravnim licima
+26.1 | p | NP | exchange weapons with each other | the weapon licences are for the same kind of firearm
+26.2 | p | NP; LPE | exchange a weapon at an authorised arms dealer, old for new | only for the kind of weapon for which they have a weapon licence or approval to hold
+26.3 | o | NP; LPE | inform the competent authority of the exchange, hand over the weapon licence or approval and ask for a new one within eight days of the exchange | | deadline_days=8;deadline_from=day of the exchange | | čl. 72 st. 1 tač. 2
+27.1 | d | weapon licence for a weapon for personal safety | is valid ten years | | validity_years=10 | Oružni list...deset godina
+27.1 | d | weapon licence for a weapon for personal safety | is permanent for persons over 65 | | age_over=65;validity=permanent | izuzev za
+27.2 | d | weapon licence for a weapon for personal safety acquired under čl. 11 st. 5 | is valid as long as the licence on the basis of which the weapon was acquired | the reference follows the order before 67/26: acquiring on the basis of a valid licence is now čl. 11 st. 7 | | | =čl. 11 st. 7
+27.3 | d | weapon licence for a hunting and sporting weapon | is issued in the name of the owner or user for an indefinite time | | validity=indefinite
+27.4 | d | weapon licence of čl. 26 | is valid until the licence of the exchanged weapon expires
+27.5 | o | owner of a weapon for personal safety (vlasnik oružja za ličnu bezbjednost) | ask for a new weapon licence at least 30 days before the licence expires, with proof that no criminal or misdemeanour proceedings are running and of medical fitness | | deadline_days_before=30 | | čl. 54 st. 1 tač. 5; čl. 71 st. 1 tač. 2
+27.6 | o | CA | establish of its own motion that the owner was not convicted or punished and has no unpaid fines | in the procedure for a new weapon licence
+27.7 | p | CA | issue three weapon licences in the names of different persons for one hunting or sporting weapon | with the certified consent of the owner; the text names no actor | count_max=3
+28.1 | x | CA | issue a weapon licence or an approval to hold a weapon in the cases of points 1) to 3)
+28.1.1 | x | CA | issue a weapon licence or an approval to hold | the origin of the weapon cannot be proved
+28.1.2 | x | CA | issue a weapon licence or an approval to hold | the weapon was not marked with a stamp before being put on the market, or its serial number is damaged or destroyed
+28.1.3 | x | CA | issue a weapon licence or an approval to hold | reasons for refusing the approval to acquire a weapon are found in the procedure
+28.2 | o | CA | refuse the request by a ruling and take away the approval to acquire and the weapon without compensation | the case of čl. 28 st. 1 tač. 1 or 2
+28.3 | o | CA | destroy the weapon taken away | | | | čl. 28 st. 2
+28.4 | o | CA | act in accordance with čl. 54 st. 1 | the case of čl. 28 st. 1 tač. 3 | | | čl. 54 st. 1 tač. 6
+29.1 | x | ANY | carry a pistol or revolver without a permit to carry a weapon | | | | čl. 70 st. 1 tač. 7
+29.2 | o | APP | give reasons in the request for approval to carry a weapon, filed with the competent authority
+29.3 | o | CA | approve carrying the weapon by a ruling | it finds that there are justified reasons
+29.4 | o | CA | refuse the request to carry a weapon by a ruling | it finds that there are no justified reasons
+29.5 | p | APP | appeal to the minister against the refusal within 15 days of its delivery | the text names no appellant | deadline_days=15;deadline_from=delivery of the ruling
+29.6 | x | PC | bring an administrative dispute against the ruling on the appeal | | | | čl. 29 st. 5
+30.1 | o | CA | issue the permit to carry a weapon on the basis of the ruling that approved carrying | the applicant makes it probable that his or her personal safety could be endangered because of an occupation, profession or work or other circumstances; the text names no actor | | | čl. 29 st. 3
+30.2 | o | CARR | carry the weapon safely so as not to cause a feeling of danger, distress or indignation of citizens | | | | čl. 71 st. 1 tač. 4
+30.3 | d | permit to carry a weapon | is valid while the reasons for it last, and at the longest until the weapon licence on which it is based expires
+30.4 | o | CA | forbid carrying by a ruling and take away the permit | it finds that the reasons ceased before the permit expired
+30.5 | p | PC | appeal to the minister against the ruling within 15 days of its delivery | the text names no appellant | deadline_days=15;deadline_from=delivery of the ruling
+30.6 | x | PC | bring an administrative dispute against the ruling on the appeal | | | | čl. 30 st. 5
+30.7 | c | M | lay down by a rulebook the procedure and conditions for issuing the permit to carry a weapon
+31.1 | d | approval to hold a weapon | is issued to a legal person and entrepreneur for an indefinite time | | validity=indefinite
+31.2 | o | LPE | inform the competent authority, return the approval to hold and hand over the weapon for keeping within 15 days | the need to hold the weapon ceased | deadline_days=15 | | čl. 55 st. 1; čl. 73 st. 1 tač. 4
+31.3 | d | weapon handed over for keeping | becomes the property of RS | the legal person or entrepreneur finds no buyer within six months of handing it over | deadline_months=6;deadline_from=day the weapon was handed over
+32.1 | c | CA | issue the approval to hold an old weapon for an indefinite time | on the request of a natural person, legal person or entrepreneur | validity=indefinite
+32.2 | o | CA | refuse the request by a ruling | the natural person does not meet the conditions of čl. 11, or the legal person and entrepreneur those of čl. 18
+32.3 | p | APP | appeal to the minister against the refusal within 15 days of its delivery | the text names no appellant | deadline_days=15;deadline_from=delivery of the ruling
+32.4 | x | PC | bring an administrative dispute against the ruling on the appeal | | | | čl. 32 st. 3
+32.5 | p | museums (muzeji) | acquire and hold category A weapons to exhibit them, besides old weapons | the weapon is permanently disabled | | | čl. 73 st. 1 tač. 5
+33 | p | CA | issue a collector's permit to a natural person who holds at least ten different registered weapons | the person has the spatial and technical conditions that keep weapons and ammunition from unauthorised persons and do not endanger people and buildings; čl. 6 tač. 51 speaks of more than ten and also of legal persons and entrepreneurs | count_min=10 | | čl. 6 tač. 51
+34.1 | p | persons over 21; LPE | acquire and hold category C weapons without the competent authority's prior approval | | age_over=21 | | čl. 7 tač. 3
+34.2 | o | persons over 21; LPE | report the category C weapon to the competent authority within eight days of acquiring it, with proof of its origin | | deadline_days=8;deadline_from=day the weapon was acquired | | čl. 54 st. 1 tač. 7; čl. 70 st. 1 tač. 8
+34.3 | o | CA | issue a certificate of reporting
+34.4 | o | DEAL | inform the competent authority of the sale of a category C weapon within eight days of the sale | | deadline_days=8;deadline_from=day of the sale | | čl. 74 st. 1 tač. 4
+34.5 | o | person reporting a trophy weapon | add to the proof of origin a certificate of deactivation from an authorised organisation or individual
+35 | p | persons over 14; LPE | acquire and hold category D weapons without approval and report | | age_over=14 | | čl. 7 tač. 4
+36.1 | x | ANY | sell a weapon to a person who has no approval to acquire a weapon | the text makes no exception for categories C and D, which need no approval | | | čl. 70 st. 1 tač. 11; čl. 74 st. 1 tač. 5
+36.2 | x | ANY | sell ammunition for a kind of weapon for which the buyer has no valid weapon document | | | | čl. 74 st. 1 tač. 6
+37.1 | o | DEAL | inform the competent authority of the sale of a weapon acquired on the basis of an approval, and of an exchange, within eight days | | deadline_days=8;deadline_from=day of the sale or exchange
+37.2 | o | NP; LPE | sign off the sold weapon at the competent authority within eight days of the sale | a weapon document was issued for it | deadline_days=8;deadline_from=day of the sale | | čl. 72 st. 1 tač. 3; čl. 73 st. 1 tač. 8
+39 | o | NP; LPE | report a change of permanent residence or seat within 15 days to the competent authority of the new residence or seat | they have a weapon document | deadline_days=15;deadline_from=the change | | čl. 72 st. 1 tač. 5; čl. 74 st. 1 tač. 8
+40.1 | o | ANY | handle weapons and ammunition with special care | | | | čl. 70 st. 1 tač. 12
+40.2 | d | special care (naročita pažnja) | is the laid down keeping, correct, expert and careful handling, carrying and transferring, and keeping in good order
+40.3 | o | OWN; user of a weapon (korisnik) | keep weapons and ammunition in the owner's or user's dwelling or business space in a safe place where unauthorised persons cannot come into their possession | | | | čl. 73 st. 1 tač. 9
+40.4 | p | HSO | keep weapons and ammunition in a dwelling, business or other adequate space | in accordance with the spatial and technical conditions
+40.5 | c | M | lay down by a bylaw the spatial and technical conditions for placing and keeping weapons and ammunition
+41.1 | x | ANY | use weapons in public and other places where the safety of people and property can be endangered, public order disturbed or a feeling of danger or distress of citizens caused | | | | čl. 70 st. 1 tač. 13
+41.2 | x | ANY | carry weapons at public gatherings and in catering establishments | | | | čl. 70 st. 1 tač. 14
+41.3 | x | ANY | carry weapons under the influence of alcohol, narcotic drugs or other intoxicants | the text sets no threshold | | | čl. 70 st. 1 tač. 15
+42.1 | x | ANY | use a hunting weapon outside hunting areas | | | | čl. 70 st. 1 tač. 16
+42.2 | x | ANY | use a sporting weapon outside civilian shooting ranges | | | | čl. 70 st. 1 tač. 17
+42.3 | o | ANY | hold or carry the weapon in a suitable holster or case | outside hunting areas or ranges | | Van lovnih...i kovčezima | čl. 71 st. 1 tač. 5
+42.3 | x | ANY | have the weapon loaded | outside hunting areas or ranges | | i ne smije biti | čl. 71 st. 1 tač. 5
+43 | o | ANY | use electroshock devices and gas sprays for self-defence, without endangering the safety of others | | | | čl. 70 st. 1 tač. 18
+44.1 | x | ANY | use and carry an old weapon | | | Zabranjena je...nošenje starog | čl. 70 st. 1 tač. 19
+44.1 | x | ANY | carry a trophy weapon | | | i nošenje trofejnog oružja | čl. 70 st. 1 tač. 19
+44.1 | x | ANY | acquire and hold ammunition for an old or trophy weapon | | | kao i nabavljanje | čl. 70 st. 1 tač. 19
+44.2 | x | ANY | make a disabled firearm usable | | | | čl. 70 st. 1 tač. 20
+45.1 | o | ANY | carry the document that allows holding or carrying the weapon with the weapon | the weapon is carried or transferred under this Law
+45.2 | p | OWN; user of a weapon (korisnik) | transfer (prenositi) a weapon held on the basis of a weapon licence and approval | on a change of residence or address, death of the owner or user, repair and alteration, hunting, sports competition or training and in other justified cases
+45.3 | o | person transferring a weapon | transfer the weapon without ammunition and taken apart so that one or more essential parts are separate | | | Prilikom prenošenja...budu odvojeni
+45.3 | o | person transferring a weapon | disable the weapon for immediate use in another way (folded, in a holster, trigger lock, magazine out and similar) | hunting weapons and weapons that cannot be taken apart | | a lovačko oružje
+46.1 | p | OWN | hand over a weapon to the competent authority voluntarily, in favour of RS and without compensation | with a statement
+46.2 | o | OWN | hand over a worn-out weapon to the competent authority for destruction, without compensation | it is no longer usable and cannot be repaired and altered | | | čl. 70 st. 1 tač. 22; čl. 74 st. 1 tač. 9
+46.3 | o | CA | issue a certificate of the handover and delete the weapon from the records | the text names no actor
+47.1 | x | ANY | lend a weapon for personal safety | | | | čl. 70 st. 1 tač. 21
+47.2 | x | NP | lend a hunting and sporting weapon, with the weapon licence, except to a person who has a weapon licence for the same kind of weapon | | | | čl. 70 st. 1 tač. 23
+47.3 | p | ANY | lend a hunting and sporting weapon also in the cases of čl. 48 and 49
+48.1 | p | HG | lend a hunting weapon to persons who have the right to hunt under the regulations on hunting | with a certificate | | | čl. 73 st. 1 tač. 10
+48.2 | p | legal person taking part in the organisation and commercialisation of hunting | lend a hunting weapon without meeting the condition of managing a hunting ground | it obtained the competent authority's approval for the activity before entry in the court register or register of entrepreneurs
+48.3 | o | CA | issue the approval of st. 2 | the applicant meets the conditions of čl. 58 st. 2; the text says 'stava 2. ovog zakona', st. 2 of this article is meant
+48.4 | d | certificate allowing a hunting weapon to be carried and used | contains data on the time for which it is valid | | | Potvrda kojom...koje važi | čl. 48 st. 1
+48.4 | o | HG | keep records of the certificates | the text names no actor | | o čemu se
+49.1 | p | SHO | lend a sporting weapon to persons training to handle firearms and to members of shooting organisations | | | | čl. 73 st. 1 tač. 10
+49.2 | o | SHO | issue a document to the person using a sporting weapon | | | | čl. 73 st. 1 tač. 12
+50.1 | o | OWN | report the disappearance of a weapon or weapon documents to the competent authority immediately, and within 48 hours at the latest | the text names no actor | deadline_hours=48 | Nestanak oružja...48 sati | čl. 70 st. 1 tač. 24; čl. 74 st. 1 tač. 11
+50.1 | o | CA | issue a certificate of the report | a weapon or document disappeared; the text names no actor | | o čemu se
+50.2 | o | OWN | publish the disappearance of a weapon document in the Official Gazette of RS | the text names no actor | | Nestanak isprave...Republike Srpske
+50.2 | o | CA | declare the missing weapon document invalid by a ruling | | | a nadležni organ
+50.3 | o | OWN | hand over the weapon document to the competent authority immediately, and within eight days at the latest | the weapon disappeared | deadline_days=8
+50.4 | o | finder of a weapon, ammunition or weapon document | inform the competent authority immediately | | | | čl. 70 st. 1 tač. 25
+50.5 | d | found weapon | becomes the property of RS | the owner does not come forward within one year | deadline_years=1
+51 | o | family members or other persons in possession of the weapon | inform the competent authority of the owner's death and hand over the weapon within 30 days | the weapon owner died | deadline_days=30 | | čl. 72 st. 1 tač. 7
+52.1 | o | HEIR | do what points 1) to 4) say within six months of the inheritance ruling becoming final | the points are joined by 'i' although they exclude one another | deadline_months=6;deadline_from=day the inheritance ruling became final | | čl. 72 st. 1 tač. 8
+52.1.1 | o | HEIR | ask for a weapon licence with proof that the conditions of this Law are met | within the time limit of čl. 52 st. 1 | deadline_months=6
+52.1.2 | o | HEIR | find a buyer or sell the weapon through an authorised company for trade in weapons and ammunition | within the time limit of čl. 52 st. 1 | deadline_months=6
+52.1.3 | o | HEIR | turn the weapon into a trophy | within the time limit of čl. 52 st. 1 | deadline_months=6
+52.1.4 | o | HEIR | hand over the weapon into the property of RS | within the time limit of čl. 52 st. 1 | deadline_months=6
+52.2 | d | weapon of a deceased person without heirs | becomes the property of RS
+52.3 | d | weapon of a deceased person | becomes the property of RS | the legal heirs do not take it over from the competent authority within three years of its handover | deadline_years=3;deadline_from=day of the handover
+53.1 | o | owner of a weapon for personal safety (vlasnik oružja za ličnu bezbjednost) | hand over the weapon and ammunition to the competent authority for keeping | leaving the place of residence for more than 60 days | absence_days_over=60 | | čl. 72 st. 1 tač. 9
+53.2 | o | owner of a hunting and sporting weapon (vlasnik lovačkog i sportskog oružja) | hand over the weapon and ammunition for keeping to the competent authority, an authorised arms dealer or repairer, or a natural person with the document for that kind of weapon and the conditions for keeping it | leaving the place of residence for more than 60 days | absence_days_over=60 | | čl. 72 st. 1 tač. 9
+54.1 | o | PA | seize weapons, ammunition and weapon documents from a natural person in the cases of points 1) to 8)
+54.1.1 | o | PA | seize weapons, ammunition and weapon documents | the person acquired the weapon contrary to čl. 11 st. 1
+54.1.2 | o | PA | seize weapons, ammunition and weapon documents | the person ceases to meet a condition on justified reason, convictions, misdemeanours or medical fitness
+54.1.3 | o | PA | seize weapons, ammunition and weapon documents | the person ceases to meet the condition of čl. 11 st. 3 tač. 8 (danger to self or others)
+54.1.4 | o | PA | seize weapons, ammunition and weapon documents | the person does not send the certificate of medical fitness under čl. 14 st. 3
+54.1.5 | o | PA | seize weapons, ammunition and weapon documents | the person does not ask for a new weapon licence under čl. 27 st. 5
+54.1.6 | o | PA | seize weapons, ammunition and weapon documents | the case of čl. 28 st. 1 tač. 3
+54.1.7 | o | PA | seize weapons, ammunition and weapon documents | the person does not report a category C weapon under čl. 34 st. 2
+54.1.8 | o | PA | seize weapons, ammunition and weapon documents | the person does not act in accordance with other provisions of this Law
+54.2 | o | PA | seize weapons, ammunition and weapon documents from a natural person | the person committed a misdemeanour with a weapon or with a serious threat that a weapon would be used
+54.3 | p | PA | seize weapons, ammunition and weapon documents from a natural person | the person committed a misdemeanour against public order with elements of violence, one of this Law, or one with elements of violence laid down in another law
+54.4 | d | seizure under čl. 54 st. 1 tač. 1 | is without the right to compensation
+54.5 | p | CA | leave out of the ruling facts based on data of čl. 21 st. 3 | seizure under čl. 54 st. 1 tač. 3
+54.6 | p | PC | appeal to the minister against the ruling on seizure within 15 days of its delivery | the text names no appellant; it cites the rulings 'iz st. 5. i 6.', the numbers before 67/26: st. 5 is now on the reasons and st. 6 is this paragraph | deadline_days=15;deadline_from=delivery of the ruling | Protiv rješenja...uručenja rješenja | =čl. 54 st. 1; čl. 54 st. 2; čl. 54 st. 3
+54.6 | d | appeal against seizure | does not postpone the execution of the ruling | | | s tim da žalba
+54.7 | p | PC | bring an administrative dispute against the ruling on the appeal | the text cites st. 7 for the appeal, which 67/26 made st. 6 | | | =čl. 54 st. 6
+54.8 | c | M | decide on weapons and ammunition seized under čl. 54 st. 1 tač. 1, those seized by a security measure or protective measure of confiscation, and on found and voluntarily handed over weapons
+55.1 | o | PA | seize weapons, ammunition and weapon documents from a legal person and entrepreneur | the reasons for holding the weapon under this Law ceased | | Oružje, municiju...ovim zakonom
+55.1 | o | PA | seize weapons, ammunition and weapon documents from a legal person and entrepreneur | they do not act in accordance with čl. 31 st. 2 | | i u slučaju
+55.2 | p | PC | appeal to the minister against the ruling within 15 days of its delivery | the text names no appellant | deadline_days=15;deadline_from=delivery of the ruling
+55.3 | p | PC | bring an administrative dispute against the ruling on the appeal | | | | čl. 55 st. 2
+55.4 | d | weapon seized from a legal person or entrepreneur | becomes the property of RS | no buyer is found within six months of the temporary seizure | deadline_months=6;deadline_from=temporary seizure
+56.1 | o | PA | instruct the owner in the ruling on seizure to find a buyer or sell the weapon through an authorised dealer within six months of the ruling becoming final | the text cites čl. 54 st. 5 and 6 by the numbers before 67/26: the seizure is in st. 1 to 3; it names no actor | deadline_months=6;deadline_from=day the ruling became final | | =čl. 54 st. 1; čl. 54 st. 2; čl. 54 st. 3; čl. 55 st. 1
+56.2 | x | PA | put the instruction in the ruling | the weapon is seized under čl. 54 st. 1 tač. 1; the text names no actor
+56.3 | d | seized weapons and ammunition | become the property of RS | the owner does not act in accordance with čl. 56 st. 1
+57.1 | o | CA | temporarily seize weapons, ammunition and weapon documents, immediately and before administrative, misdemeanour and criminal proceedings | circumstances show that the weapon could be misused, in particular frequent and excessive drinking, possession and use of narcotic drugs or other intoxicants, disturbed family relations, urgent measures for protection from domestic violence, or the protection of public order, that cannot be postponed | | | Zakon o zaštiti od nasilja u porodici
+57.2 | o | CA | issue a certificate of temporary seizure
+57.3 | o | CA | deposit the weapons, ammunition and documents in the organisational unit of the Ministry that seized them | the text names no actor | | Oružje, municija...privremeno oduzela
+57.3 | o | CA | return them to the owner with a certificate | the proceedings establish that the owner is not criminally or for a misdemeanour liable; the text names no actor | | a ukoliko se | čl. 57 st. 1
+58.1 | x | LPE | trade in weapons, essential parts and ammunition without the competent authority's approval, obtained before entry in the court register or register of entrepreneurs | | | | čl. 73 st. 1 tač. 13
+58.2 | o | CA | issue the approval to trade | the conditions of points 1) and 2) are met
+58.2.1 | o | LPE | meet the spatial and technical conditions that keep weapons, essential parts and ammunition from unauthorised persons and do not endanger people and buildings | condition for the approval to trade
+58.2.2 | o | RESP | meet the conditions of čl. 11 st. 3 | condition for the approval to trade | | odgovorno lice...stav 3. ovog zakona
+58.2.2 | o | person who directly handles the weapons | meet the conditions of čl. 11 st. 3 and 4 | condition for the approval to trade | | a lice koje
+58.3 | o | DEAL | inform the competent authority within eight days of entry in the court register or register of entrepreneurs | | deadline_days=8;deadline_from=day of entry in the register
+59.1 | p | DEAL | sell weapons as points 1) to 3) say
+59.1.1 | p | DEAL | sell category B weapons to natural persons, legal persons and entrepreneurs with the competent authority's approval
+59.1.2 | p | DEAL | sell category C weapons and essential parts | | | kategorije C...bitne dijelove oružja
+59.1.2 | o | DEAL | inform the competent authority of the sale of category C weapons and essential parts within eight days | | deadline_days=8;deadline_from=day of the sale | uz obavezu | čl. 74 st. 1 tač. 13
+59.1.3 | p | DEAL | sell category D weapons without reporting to the competent authority
+59.2 | x | DEAL | sell ammunition to persons without a valid weapon document
+59.3 | o | DEAL | keep records of acquired and sold weapons by category and kind and of sold ammunition | | | | čl. 67 st. 2
+60.1 | o | DEAL | obtain the competent authority's special approval for trade in weapons of categories B, C and D, essential parts and ammunition between dealers
+60.2 | d | approval for trade between dealers | is issued on the buyer's request for each contracted quantity and is valid 12 months from the day of issue | | validity_months=12;validity_from=day of issue
+61.1 | x | LPE | broker trade in weapons, essential parts and ammunition without the competent authority's approval, obtained before entry in the court register or register of entrepreneurs | čl. 6 tač. 46 speaks of a ruling of the Ministry | | | čl. 6 tač. 46; čl. 73 st. 1 tač. 14
+61.2 | o | CA | issue the approval to broker | the conditions of points 1) and 2) are met
+61.2.1 | o | LPE | give proof of ownership or a lease of business premises | condition for the approval to broker
+61.2.2 | o | responsible persons and employees of the legal person or entrepreneur | meet the conditions of čl. 11 st. 3 tač. 3, 4, 5 and 6 | condition for the approval to broker; the points are cited as before 67/26, when tač. 6 was the interests of security (conduct, now tač. 8): as printed, tač. 6 is now the running misdemeanour proceedings
+61.3 | o | BROK | meet also the conditions of the regulations on the transport, trade, control and movement of weapons and ammunition | condition for brokering
+61.4 | o | BROK | keep the laid down records | | | | čl. 67 st. 5
+61.5 | o | CA | refuse the request, or annul the ruling that approved brokering, by a ruling | the conditions of this Law are not met and public safety would be endangered; the text names no actor
+61.6 | x | PC | appeal against the minister's ruling | st. 1 and 2 give the approval to the competent authority | | Protiv rješenja...nije dopuštena
+61.6 | p | PC | bring an administrative dispute against the minister's ruling | | | već se može
+62.1 | o | CA | issue the approval for a legal person and entrepreneur to transport weapons, essential parts and ammunition | the text names no actor | | | čl. 73 st. 1 tač. 15
+62.2 | p | LPE | transport a small quantity of weapons (up to five), essential parts and ammunition (up to 500 rounds) without the approval | in accordance with čl. 45 st. 3; the text names no actor | weapons_max=5;rounds_max=500
+62.3 | o | sender (pošiljalac) | ask for the approval at least 48 hours before the transport begins | | deadline_hours_before=48 | Zahtjev za...početnog prevoza
+62.3 | o | sender (pošiljalac) | give in the request the sender's name and address, the kind, quantity and packing of the weapons, parts and ammunition, the carrier's name and address or the names of the driver, co-driver or escort, the date and hour of departure, the route and end place, the kind, type and registration of the vehicle and the recipient's name and address | | | i sadrži
+62.4 | p | CA | order the carrier to take special security measures | if needed | | Nadležni organ...municije.
+62.4 | o | carrier (prevoznik) | bear the costs of the special security measures | | | Troškove posebnih
+62.5 | x | CA | issue the approval for transport | reasons of security so require
+63.1 | x | LPE | repair, alter and disable weapons without the competent authority's approval, obtained before entry in the court register or register of entrepreneurs | | | | čl. 73 st. 1 tač. 6; čl. 73 st. 1 tač. 16
+63.2 | o | CA | issue the approval to a legal person or entrepreneur who meets the conditions of čl. 58 st. 2
+64.1 | x | SERV | take for repair, alteration and deactivation a weapon without a valid weapon document | | | | čl. 73 st. 1 tač. 7; čl. 73 st. 1 tač. 17
+64.2 | o | SERV | issue a certificate of each repair, alteration and permanent deactivation to the person | | | Ovlašćeni serviseri...izdati potvrdu | čl. 74 st. 1 tač. 7
+64.2 | o | SERV | inform the competent authority in writing within 48 hours | a weapon was repaired, altered or permanently disabled | deadline_hours=48 | i u roku od 48
+64.3 | o | SERV | give in the notice the date the weapon was received, data on the owner, the weapon, its essential parts and the weapon document, a note that it was disabled in accordance with the technical specifications, the date of deactivation and the identity of the repairer
+64.4 | o | CA | enter the data in the weapon documents and records | on receiving the report of an alteration
+64a.1 | o | SERV | ask the competent authority to verify the disabled weapon within eight days of disabling it | | deadline_days=8;deadline_from=day of deactivation
+64a.2 | c | CA | check whether the firearm was disabled in accordance with the technical specifications | | | Nadležni organ...podzakonskim aktom
+64a.2 | c | M | adopt the bylaw on disabling firearms | | | podzakonskim aktom o
+64a.3 | o | CA | issue the applicant and the owner a certificate of verification of the disabled weapon | it was disabled in accordance with the technical specifications
+64a.4 | o | CA | give in the certificate data on the verifying body, the name of the person who disabled the weapon, the date of the deactivation certificate, and data on the firearm and its essential parts (kind, maker or make, model, calibre, serial number) | the text names no actor
+64a.5 | o | ANY | keep the certificate of verification permanently | the text names no actor | retention=permanent
+64a.6 | o | ANY | attach the certificate of deactivation to a disabled firearm put on the market | the text names no actor
+64b.1 | o | CA | mark a disabled firearm with the common unique mark that shows it was disabled in accordance with the technical specifications | the text names no actor | | | čl. 64b st. 3
+64b.2 | o | SERV | preserve the original serial numbers when disabling a firearm | the text names no actor
+64b.3 | o | CA | put on all essential parts altered to disable the firearm a mark made up of points 1) to 4)
+64b.3.1 | o | CA | put in the mark the deactivation mark D
+64b.3.2 | o | CA | put in the mark the ISO mark BA (printed 'ICO')
+64b.3.3 | o | CA | put in the mark the symbol of the verifying entity RS
+64b.3.4 | o | CA | put in the mark the number and year of verification
+64b.4 | o | CA | make the mark clearly visible and put it on so that it cannot be removed | the text names no actor
+65.1 | x | LPE | found a civilian shooting range for sports and other activities without the competent authority's approval, obtained before entry in the court register or register of entrepreneurs | | | | čl. 73 st. 1 tač. 18
+65.2 | o | CA | issue the approval for a civilian shooting range | on the request of a legal person or entrepreneur who meets the conditions of čl. 17 and of points 1) to 3)
+65.2.1 | o | LPE | own the range or have a contract on its use | condition for the approval for a civilian range
+65.2.2 | o | LPE | engage at least one expert | condition for the approval for a civilian range | count_experts_min=1
+65.2.3 | o | LPE | meet the safety, spatial and technical conditions | condition for the approval for a civilian range | | ispunjava bezbjednosne...tehničke uslove
+65.2.3 | c | range commission appointed by the minister (komisija) | establish whether the safety, spatial and technical conditions are met | in accordance with the bylaw of čl. 65 st. 4 | | a koje
+65.3 | d | LAW | does not apply to hunting ranges used for shooting and testing the hunting weapons of their members under the regulations on hunting
+65.4 | c | M | adopt the bylaw on the conditions for founding a civilian shooting range
+66.1 | p | NP | use a firearm at a civilian range | the person has the document for the weapon | | | čl. 73 st. 1 tač. 19
+66.2 | x | NP | shoot otherwise than under the supervision of the range's expert and with weapons and ammunition owned by the range | the person has no weapon document | | | čl. 73 st. 1 tač. 20
+66.3 | o | RNG | forbid shooting and access | the persons of st. 1 and 2 are under the influence of alcohol or narcotics, or their mental and physical state shows that they cannot handle a weapon | | | čl. 73 st. 1 tač. 21
+66a.1 | x | minor (maloljetno lice) | use a weapon at a civilian range | except in the cases laid down by law | | | čl. 66a st. 2
+66a.2 | p | minor who is a member of a sports shooting club (maloljetno lice, član sportskog streljačkog kluba) | use a sporting weapon at a civilian range | only under the supervision of a person trained for the correct use of weapons, and in accordance with the regulations on sport
+67.1 | o | LPE | keep the records of points 1) and 2) | | | | čl. 74 st. 1 tač. 14
+67.1.1 | o | LPE | keep records of acquired weapons and essential parts
+67.1.2 | o | LPE | keep records of documents issued to persons to whom weapons are entrusted
+67.2 | o | DEAL | keep the records of points 1) and 2) | | | | čl. 74 st. 1 tač. 14
+67.2.1 | o | DEAL | keep records of acquired weapons, essential parts and ammunition
+67.2.2 | o | DEAL | keep records of sold weapons, essential parts and ammunition
+67.3 | o | SERV | keep records of disabled, repaired and altered weapons
+67.4 | o | TRO | keep records of persons trained to handle firearms
+67.5 | o | BROK | keep records of each brokering done
+67.6 | o | legal person authorised to run a civilian range | keep records of acquired weapons and ammunition, those given for use and ammunition spent
+67.7 | o | LPE | keep the records permanently | | retention=permanent | Evidencije iz...čuvaju se trajno
+67.7 | o | LPE | hand over the records to the competent authority | the legal person or entrepreneur ceases to exist | | a u slučaju | čl. 67 st. 1; čl. 67 st. 2; čl. 67 st. 3; čl. 67 st. 4; čl. 67 st. 5; čl. 67 st. 6
+68.1 | o | CA | keep, in writing and electronically, records of requests and approvals to acquire weapons, weapon licences, permits to carry, approvals to hold weapons and old weapons, category C reports and certificates, and seized, found, handed over and missing weapons
+68.2 | o | CA | process the personal data in the records in accordance with the regulation on the protection of personal data | the text names no actor
+68.3 | c | M | lay down by a bylaw the content and keeping of the records of čl. 67 and čl. 68 st. 1
+69 | c | MIN | supervise the implementation of this Law
+70.1 | x | NP | commit a misdemeanour of points 1) to 26) | the article's title says 1.200 to 1.500 KM | M70
+70.1.1 | x | NP | acquire a category B weapon without the competent authority's approval | | M70
+70.1.2 | x | NP | fail to send the certificate within 15 days of being sent to an extraordinary medical examination | | M70;deadline_days=15
+70.1.3 | x | ENT | use and handle an entrusted weapon when not doing the work, or outside the building, the space of the activity and the direction of movement | | M70
+70.1.4 | x | NP | acquire essential parts of weapons without reporting to the competent authority | | M70
+70.1.5 | x | NP | acquire ammunition for a weapon for which no weapon licence was issued to the person | | M70
+70.1.6 | x | NP | put loaded ammunition on sale | | M70
+70.1.7 | x | NP | carry a pistol and revolver without a permit to carry | | M70
+70.1.8 | x | NP | acquire, hold and carry a category C weapon without reporting to the competent authority | | M70
+70.1.9 | x | NP | sell a category C weapon to a person under 21 | | M70;age_under=21
+70.1.10 | x | minor under 14 (maloljetnik mlađi od 14 godina) | acquire, hold and carry a category D weapon | | M70;age_under=14
+70.1.11 | x | NP | sell a weapon to a person who has no approval to acquire | | M70
+70.1.12 | x | NP | fail to handle weapons and ammunition with special care and to keep the weapon in a safe place | | M70
+70.1.13 | x | NP | use a weapon in public and other places where the safety of people and property can be endangered, disturb public order or cause a feeling of danger or distress of citizens | | M70
+70.1.14 | x | NP | carry a weapon at public gatherings and in catering establishments | | M70
+70.1.15 | x | NP | carry a weapon under the influence of alcohol, narcotic drugs or other intoxicants | | M70
+70.1.16 | x | NP | use a hunting weapon outside hunting areas | | M70
+70.1.17 | x | NP | use a sporting weapon outside civilian shooting ranges | | M70
+70.1.18 | x | NP | use electroshock devices and gas sprays in a way that endangers the safety of others | | M70
+70.1.19 | x | NP | carry and use an old weapon and carry a trophy weapon | | M70 | nosi i...trofejno oružje | čl. 44 st. 1
+70.1.19 | x | NP | acquire and hold ammunition for an old or trophy weapon | | M70 | nabavlja i drži
+70.1.20 | x | NP | make a disabled weapon usable | | M70
+70.1.21 | x | NP | lend a weapon for personal safety to another person | | M70
+70.1.22 | x | NP | fail to hand over a worn-out weapon and one no longer usable | | M70
+70.1.23 | x | NP | lend a hunting and sporting weapon to a person without a weapon licence for the same kind of weapon | | M70
+70.1.24 | x | NP | fail to inform the competent authority of the disappearance of a weapon or weapon documents | | M70
+70.1.25 | x | NP | fail to inform the competent authority of a found weapon, ammunition and weapon documents | | M70
+70.1.26 | x | NP | fail to ask by 31 December 2018 for the exchange of an invalid weapon licence or for a weapon licence | | M70;deadline_date=2018-12-31
+70.2 | o | C | impose the protective measure of confiscating the weapon, ammunition, essential parts and weapon document besides the fine | every misdemeanour of čl. 70 st. 1; the text names no actor
+71.1 | x | NP | commit a misdemeanour of points 1) to 5) | | M71
+71.1.1 | x | NP | fail to ask for a weapon licence within the time limit | | M71
+71.1.2 | x | NP | fail to ask for a new weapon licence at least 30 days before the old one expires | | M71;deadline_days_before=30
+71.1.3 | x | NP | carry a cold weapon whose basic purpose is attack or injury, and objects suitable for attack or injury | the manner and circumstances of carrying show that they could be used | M71
+71.1.4 | x | CARR | carry the weapon in a way that causes a feeling of danger, distress and indignation of citizens | | M71
+71.1.5 | x | NP | hold or carry a weapon without a holster or case and loaded, outside hunting areas or ranges | | M71
+71.2 | o | C | impose also the protective measure of confiscating the weapon, essential parts and weapon documents besides the fine | the misdemeanours of čl. 71 st. 1 tač. 3 to 5; the text names no actor | | Za prekršaj...isprava o oružju | čl. 71 st. 1
+71.2 | x | C | impose the protective measure | the misdemeanours of čl. 71 st. 1 tač. 1 and 2; the text names no actor | | osim za prekršaj
+72.1 | x | NP | commit a misdemeanour of points 1) to 9) | | M72
+72.1.1 | x | NP | fail to inform the competent authority of a change in health that can affect fitness to hold and carry weapons | | M72
+72.1.2 | x | NP | fail to inform the competent authority of the exchange of a weapon within the time limit | | M72
+72.1.3 | x | NP | fail to inform the competent authority of the sale of a weapon within the time limit | | M72
+72.1.4 | x | NP | fail to report a permanently disabled weapon | čl. 34 st. 2, which it cites, is on category C weapons: trophy weapons are among them | M72
+72.1.5 | x | NP | fail to report a change of permanent residence within the time limit | | M72
+72.1.6 | x | NP | transfer a sporting weapon without the shooting organisation's document | | M72
+72.1.7 | x | NP | fail to hand over the weapon to the competent authority within the time limit after the owner's death | | M72
+72.1.8 | x | HEIR | fail to act in accordance with this Law within six months of the inheritance ruling becoming final | | M72;deadline_months=6
+72.1.9 | x | NP | fail to hand over the weapon to the competent authority, an authorised arms dealer or repairer or a natural person when leaving the place of residence for more than 60 days | | M72;absence_days_over=60
+72.2 | o | C | impose also the protective measure of confiscating the weapon, ammunition and weapon documents besides the fine | the misdemeanours of čl. 72 st. 1 tač. 1, 2, 7, 8 and 9; the text names no actor | | Za prekršaj...isprava o oružju | čl. 72 st. 1
+72.2 | x | C | impose the protective measure | the misdemeanours of čl. 72 st. 1 tač. 3, 4, 5 and 6; the text names no actor | | osim za prekršaj
+73.1 | x | LP | commit a misdemeanour of points 1) to 21) | | M73
+73.1.1 | x | LP | entrust a weapon to a natural person who does not meet the conditions of čl. 11 | | M73
+73.1.2 | x | HSO | put loaded ammunition on sale | | M73
+73.1.3 | x | LP | fail to ask for the approval to hold a weapon within the time limit | | M73
+73.1.4 | x | LP | fail to inform the competent authority within the time limit that the need to hold the weapon ceased and to hand over the weapon for keeping | | M73
+73.1.5 | x | museums (muzeji) | acquire and hold for exhibition a category A weapon that is not permanently disabled | | M73
+73.1.6 | x | LP | repair, alter and disable weapons without the competent authority's approval | tač. 16 punishes repair and alteration again | M73 | | čl. 73 st. 1 tač. 16
+73.1.7 | x | SERV | take for repair, alteration and deactivation a weapon without a valid weapon document | tač. 17 punishes repair and alteration again | M73 | | čl. 73 st. 1 tač. 17
+73.1.8 | x | LP | fail to inform the competent authority of the sale of a weapon and to sign off the weapon within the time limit | | M73
+73.1.9 | x | LP | fail to hold and keep weapons and ammunition in the business building in a safe place where unauthorised persons cannot come into their possession | | M73
+73.1.10 | x | HG | give a hunting weapon for use to persons without the right to hunt under the regulations on hunting | | M73 | pravno lice...pravo na lov | čl. 48 st. 1
+73.1.10 | x | SHO | give a weapon for use to a person who is not training to handle firearms and is not a member of a shooting organisation | | M73 | ili streljačka
+73.1.11 | x | LP | fail to issue the certificate for carrying and using a hunting weapon and to keep records | the item cites čl. 48 st. 2, which 67/26 made st. 4 | M73 | | =čl. 48 st. 4; čl. 48 st. 1
+73.1.12 | x | SHO | fail to issue a document to a person transferring a sporting weapon | | M73
+73.1.13 | x | LP | trade in weapons, essential parts and ammunition without the competent authority's approval | | M73
+73.1.14 | x | LP | broker trade in weapons and ammunition without the competent authority's approval | | M73
+73.1.15 | x | LP | transport weapons, essential parts and ammunition without the competent authority's approval | small quantities need none (čl. 62 st. 2) | M73 | | čl. 62 st. 2
+73.1.16 | x | LP | repair and alter weapons without the competent authority's approval | the same conduct as tač. 6 | M73 | | čl. 73 st. 1 tač. 6
+73.1.17 | x | SERV | take for repair and alteration a weapon without a valid document | the same conduct as tač. 7 | M73 | | čl. 73 st. 1 tač. 7
+73.1.18 | x | LP | open a civilian shooting range without the competent authority's approval | | M73
+73.1.19 | x | LP | give a firearm for use at a civilian range to a natural person without the document for the weapon | čl. 66 st. 2 allows such a person to shoot under supervision with the range's weapon | M73 | | čl. 66 st. 2
+73.1.20 | x | LP | let a person without the document for a weapon use the civilian range without the supervision of the range's authorised person | | M73
+73.1.21 | x | LP | let a person under the influence of alcohol and narcotics have access to the civilian range and shoot | | M73
+73.2 | o | C | impose also the protective measure of confiscating weapons and ammunition | the misdemeanours of čl. 73 st. 1 tač. 1, 4 and 13 to 19 (not 6 and 7, which repeat 16 and 17); the text names no actor
+73.3 | x | RESP | commit a misdemeanour of čl. 73 st. 1 | misdemeanour | fine_min_km=2000;fine_max_km=3000
+73.4 | o | C | impose the protective measure of a ban on trade, brokering, repair and alteration of weapons or running a civilian range for six months besides the fine | every misdemeanour of čl. 73 st. 1; the text names no actor | ban_months=6
+74.1 | x | LP | commit a misdemeanour of points 1) to 14) | | M74
+74.1.1 | x | LP | fail to send the competent authority proof within eight days that a membership of a hunting association ended | the item cites čl. 12 st. 8: the duty is in st. 9 | M74;deadline_days=8 | | =čl. 12 st. 9
+74.1.2 | x | LP | fail to inform the competent authority, immediately on learning of it, of a change in a weapon owner's health that can affect fitness to hold and carry weapons | | M74
+74.1.3 | x | LP | fail to issue the laid down document to the natural person to whom it entrusts a weapon | | M74
+74.1.4 | x | DEAL | fail to inform the competent authority of the sale of a category C weapon | | M74
+74.1.5 | x | LP | sell a weapon to a person without an approval to acquire | | M74
+74.1.6 | x | LP | sell ammunition for a kind of weapon for which the person has no valid document | | M74
+74.1.7 | x | SERV | fail to issue the owner a certificate of repair, alteration and permanent deactivation | | M74
+74.1.8 | x | LP | fail to report a change of seat within the time limit | | M74
+74.1.9 | x | LP | fail to hand over for destruction a worn-out weapon that is no longer usable | | M74
+74.1.10 | x | HSO | fail to issue a certificate for carrying a weapon to the range | the item cites čl. 48 st. 2, which 67/26 made st. 4 | M74 | | =čl. 48 st. 4; čl. 49 st. 2
+74.1.11 | x | LP | fail to report the disappearance or theft of a weapon or weapon documents within the time limit | | M74
+74.1.12 | x | LP | fail to hand over the weapon to the competent authority within the time limit after the owner's death | | M74
+74.1.13 | x | LP | fail to report the sale of essential parts to the competent authority within eight days | | M74;deadline_days=8
+74.1.14 | x | LP | fail to keep the laid down records | | M74
+74.2 | x | RESP | commit a misdemeanour of čl. 74 st. 1 | misdemeanour | fine_min_km=1000;fine_max_km=3000
+75.1 | d | proceedings not completed by the day this Law enters into force | are completed under the law in force when they were opened
+75.2 | o | owner of a weapon for personal safety (vlasnik oružja za ličnu bezbjednost) | ask for a weapon licence by 31 December 2018, meeting the conditions of čl. 11 st. 3 | held the weapon under an expired weapon licence on the day this Law entered into force | deadline_date=2018-12-31 | | čl. 70 st. 1 tač. 26
+75.3 | p | owner of a weapon for personal safety (vlasnik oružja za ličnu bezbjednost) | ask for the exchange of the weapon licence until the time limit of st. 2 passes | handed over the weapon because the licence expired before this Law entered into force; meets the conditions of čl. 11 st. 3 and st. 4 tač. 1 | deadline_date=2018-12-31
+75.4 | o | HEIR | take over the weapon or start the procedure for it within six months of this Law's entry into force | the weapon was in keeping at the competent authority for more than three years on the day this Law entered into force | deadline_months=6;deadline_from=entry into force of this Law | Zakonski nasljednici...snagu ovog zakona,
+75.4 | d | weapon not taken over by the heirs | becomes the property of RS | the time limit passed | | u suprotnom
+76.1 | o | M | adopt the bylaws of points 1) to 8) within six months of this Law's entry into force | | deadline_months=6;deadline_from=entry into force of this Law
+76.1.1 | o | M | adopt a bylaw on the content and look of the forms of requests and weapon documents | cites čl. 9 st. 2: the bylaw is in st. 3 | deadline_months=6 | | =čl. 9 st. 3
+76.1.2 | o | M | adopt a bylaw on establishing whether a request to acquire a weapon is justified | cites čl. 11 st. 7, which 67/26 made st. 8 | deadline_months=6 | | =čl. 11 st. 8
+76.1.3 | o | M | adopt a bylaw on training in handling firearms and its programme | | deadline_months=6
+76.1.4 | o | M | adopt a bylaw on the spatial and technical conditions for placing and keeping weapons | cites čl. 40 st. 4, which 67/26 made st. 5 | deadline_months=6 | | =čl. 40 st. 5
+76.1.5 | o | M | adopt a bylaw on disabling firearms | added by 67/26, although the time limit runs from this Law's entry into force | deadline_months=6
+76.1.6 | o | M | adopt a bylaw on the conditions for founding a civilian range | added by 67/26, although the time limit runs from this Law's entry into force | deadline_months=6
+76.1.7 | o | M | adopt a bylaw on the content and keeping of records | | deadline_months=6
+76.1.8 | o | M | adopt a bylaw on the procedure and conditions for the permit to carry a weapon | | deadline_months=6
+76.2 | d | regulations in force in this field | apply until the regulations of čl. 76 st. 1 are adopted | if not contrary to this Law
+76.3 | o | MH | adopt, in cooperation with the minister of the interior, the regulation on medical fitness within 45 days of this Law's entry into force | | deadline_days=45;deadline_from=entry into force of this Law
+77.1 | o | person holding a weapon without a weapon document | ask for a weapon document by 30 June 2027 at the latest | the weapon was not registered under earlier regulations | deadline_date=2027-06-30
+77.2 | d | person asking for legalisation | does not have to prove the weapon's origin | | | | čl. 77 st. 1
+77.3 | x | CA | issue the weapon document | the person does not meet the conditions of čl. 11 st. 2, the weapon is sought by the competent authorities or it is already registered; the text names no actor
+78.1 | o | person holding weapons, ammunition, mines and explosive devices or other weapons forbidden by this Law | hand over the weapon to the competent authority immediately
+78.2 | d | person who voluntarily hands over the weapon of čl. 78 st. 1 | is not liable for illegal possession
+79 | d | weapon documents issued under the regulations in force when they were issued | are valid until the date stated in the document
+80 | o | person holding a category C weapon | report the weapon to the competent authority within 90 days of this Law's entry into force | | deadline_days=90;deadline_from=entry into force of this Law
+81 | d | Law on Weapons and Ammunition (70/07, 24/09, 118/09, 40/11) | ceases to be in force when this Law enters into force
+82 | d | LAW | enters into force on the eighth day after publication in the Official Gazette of RS | | in_force_days_after_publication=8

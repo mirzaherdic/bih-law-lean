@@ -65,6 +65,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Property and economic offences (MH-1303, čl. 225–302) | `conventions/criminal-law.md` |
 | Offences against safety, justice, public order, office and data (MH-1304, čl. 303–398) | `conventions/criminal-law.md` |
 | RS Krivični zakonik (MH-2314) | `conventions/criminal-law.md` |
+| RS law on protection from domestic violence (MH-2900, 102/12 to 84/19) | `conventions/criminal-law.md` |
 | Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) | `conventions/criminal-law.md` |
 | The state criminal code (MH-2313, state/krivicni-zakon-bosne-i-hercegovine, čl. 1–252) | `conventions/criminal-law.md` |
 | The state law on the execution of criminal sanctions (MH-2618, čl. 1–129; MH-2621, čl. 130–260) | `conventions/criminal-law.md` |
@@ -237,3 +238,4 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | ŽZH weapons law (MH-1666, the Zakon o oružju i streljivu 5/17, 16/18, 9/19, 2/21; Croatian) | `conventions/weapons.md` |
 | HNK weapons law (MH-1679, the Zakon o oružju i municiji u Hercegovačko-neretvanskom kantonu 5/17, 5/20) | `conventions/weapons.md` |
 | Kanton 10 weapons law (MH-1684, the Zakon o oružju i streljivu Hercegbosanske županije 7/26; Croatian) | `conventions/weapons.md` |
+| RS weapons law (MH-2900, the Zakon o oružju i municiji 26/16 to 67/26, Cyrillic) | `conventions/weapons.md` |

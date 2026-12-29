@@ -245,6 +245,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs--criminal-law.md` |
 | Krivični zakonik Republike Srpske (MH-2314) | `notes/rs--criminal-law.md` |
 | Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs--criminal-law.md` |
+| Zakon o zaštiti od nasilja u porodici (MH-2900) | `notes/rs--criminal-law.md` |
+| Zakon o oružju i municiji (MH-2900) | `notes/rs--criminal-law.md` |
 | Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--criminal-law.md` |
 | Confiscation of property derived from crime; corruption, organised and economic crime: norms (MH-2888) | `notes/rs--criminal-law.md` |
 | Zakon o kulturnim dobrima: norms (MH-2901) | `notes/rs--criminal-law.md` |

@@ -108,3 +108,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - 'Mogu se baviti … koje dobiju odobrenje' (čl. 54, 57, 59, 61, 65) is a `prohibition` of the activity without the approval. A misdemeanour item that joins conducts breaching different provisions has one norm per conduct; the
     paragraph has a `definition` with the range of the fine.
   - Further value keys: `alcohol_over_g_kg`, `validity_hours`, `magazine_over_long`, `count_max`, `access_years_max`, `retention` ("permanent"), `validity` ("indefinite").
+
+- RS weapons law (MH-2900, the Zakon o oružju i municiji 26/16 to 67/26, Cyrillic) follows the MH-1644 rules, with `competent authority (nadležni organ)` for the Ministry's unit of čl. 10 and `competent police department (nadležna policijska uprava)` only in čl. 54 to 56. Further
+  addressees: the table WHO of `scripts/corpus/rs_violence_weapons_norms.py`, among them `legal person or entrepreneur (pravno lice i preduzetnik)`, `authorised weapons repairer (ovlašćeni serviser oružja)`, `authorised training organisation (…)`, `person entrusted with a weapon (…)`,
+  `holder of a permit to carry (…)`, `responsible person in the legal person, and entrepreneur (…)`, `person concerned` (appeals and disputes whose text names nobody).
+  - Terms: `approval to acquire a weapon`, `weapon licence` (oružni list), `approval to hold a weapon` (legal persons), `permit to carry a weapon` (dozvola za nošenje), `certificate of reporting` (category C), `essential part` (bitni dio).
+  - The points of the categories under `čl. 7 tač. 1` to `4` are norms `.2`, `.3`, … on that point; the action opens with `category A item 3:`. All offences are misdemeanours: the paragraph has a norm with the range, each point one more.
+    'Mogu se baviti … koji dobiju odobrenje' is a `prohibition` without the approval; a weapon that 'postaje vlasništvo' of RS is a `definition`. An obligatory protective measure is an `obligation` of the court, the points left out of it a `prohibition`.
+  - Further value keys: `rounds_min`, `count_over`, `count_min`, `count_max`, `count_members`, `count_ministry_min`, `count_experts_min`, `document_age_months_max`, `absence_days_over`, `weapons_max`, `deadline_hours_before`, `retention`, `in_force_days_after_publication`.

@@ -1,0 +1,222 @@
+# Norms of the RS law on protection from domestic violence (102/12, 108/13, 82/15, 84/19), written by hand after reading each article (MH-2900).
+# Format and addressee codes: rs_violence_weapons_norms.py.
+1 | d | LAW | governs protection from violence in the family or family community (domestic violence), the persons counted as family members, the protection entities and the procedure for protecting victims, the founding of the Council, and the measures for the victim's protection
+2 | d | LAW | has as its basic aim the protection of victims by preventing and suppressing domestic violence, which violates basic human rights and freedoms guaranteed by the constitution and laws
+3 | d | LAW | is applied together with other regulations on the rights of victims of domestic violence to give protection
+4.1 | c | NA | adopt the Strategy for the suppression of domestic violence | on the proposal of the Government
+4.2 | c | GOV | adopt yearly action plans | on the proposal of the Ministry of Family, Youth and Sports
+4.3 | o | NA | adopt the Strategy for a period of at least five years | | period_years_min=5 | | čl. 4 st. 1
+5 | d | LAW | uses words of the masculine or feminine gender for both sexes
+6.1 | d | domestic violence (nasilje u porodici) | exists where there are grounds for suspicion (osnov sumnje) that a member of the family or family community committed acts of physical, sexual, psychological or economic violence, or threats causing fear of such harm, against another member | in the meaning of this Law
+6.2 | d | acts of domestic violence (radnje nasilja u porodici) | are the acts of items a) to n)
+6.2.@a | d | act of domestic violence | use of force on the physical or psychological integrity of a family member
+6.2.@b | d | act of domestic violence | conduct that can cause, or create a danger of causing, physical or psychological pain or suffering of a family member
+6.2.@v | d | act of domestic violence | causing fear, personal danger or injury to the dignity of a family member by blackmail or other coercion
+6.2.@g | d | act of domestic violence | verbal attack, insults, swearing, name-calling and other rough harassment of a family member
+6.2.@d | d | act of domestic violence | sexual violence
+6.2.@đ | d | act of domestic violence | preventing access to health protection and care
+6.2.@e | d | act of domestic violence | following and all other similar forms of harassing a family member
+6.2.@ž | d | act of domestic violence | deliberately damaging or destroying the property of a family member, joint property or property in possession
+6.2.@z | d | act of domestic violence | denying or taking away the right to economic independence by a ban on work, or keeping a family member dependent or subordinate
+6.2.@i | d | act of domestic violence | bringing up children in a humiliating way
+6.2.@j | d | act of domestic violence | taking away children or evicting a family member from the dwelling
+6.2.@k | d | act of domestic violence | exhausting a family member by work, starvation or denial of sleep or necessary rest
+6.2.@l | d | act of domestic violence | not complying with the competent body's decision on personal contact of children with parents
+6.2.@lj | d | act of domestic violence | keeping a travel document or another document of a family member
+6.2.@m | d | act of domestic violence | violent isolation or restriction of a family member's freedom of movement
+6.2.@n | d | act of domestic violence | any other act that is violence in the family or family community
+6.3 | d | threats with the acts of st. 2 | are also an act of domestic violence
+7 | d | member of the family or family community | is a person of items a) to z) | in the meaning of this Law
+7.@a | d | family member | spouses or former spouses, their children and the children of each of them
+7.@b | d | family member | extramarital partners or former extramarital partners, their children or the children of each of them
+7.@v | d | family member | relatives by marriage (tazbina) up to the second degree | also after the marital community has ended | kinship_degree_max=2
+7.@g | d | family member | parents of present and former marital and extramarital partners
+7.@d | d | family member | relatives by full adoption in the direct line without limit and in the collateral line up to the fourth degree, and relatives by incomplete adoption | | kinship_degree_max=4
+7.@đ | d | family member | persons bound by guardianship
+7.@e | d | family member | persons who live or lived in the same family household, whatever their kinship
+7.@ž | d | family member | persons who have a child together or have conceived one | even if they never lived in the same family household
+7.@z | d | family member | persons who were or still are in an emotional or intimate relationship | whether or not the perpetrator shares or shared a household with the victim
+8.1 | p | V | receive psychosocial help and social and medical protection | in accordance with the laws on health and social protection
+8.2 | d | victims with special help and protection under this Law | are the persons of items a) to g)
+8.2.@a | p | V | enjoy special help and protection | the victim is a child
+8.2.@b | p | V | enjoy special help and protection | the victim is an elderly person
+8.2.@v | p | V | enjoy special help and protection | the victim is a person with a disability
+8.2.@g | p | V | enjoy special help and protection | the victim is a person under guardianship
+8.3 | d | child (dijete) | is a victim too if it was present at violence against another family member | although the acts were not taken against the child
+9.1 | o | SP | give protection, help and support to victims of domestic violence | the entities are the members of the Ministry of the Interior (police), the prosecutor's office, centres for social work or social protection services, health and educational institutions and the competent court
+9.2 | o | SP | act under this Law, protect, support and help victims and prevent the violence from being repeated | whether or not criminal or misdemeanour proceedings have been opened against the perpetrator
+10.1 | p | V | have access to all protection entities | | | Žrtve nasilja...subjektima zaštite
+10.1 | d | V | is freed of all costs of the proceedings | | | oslobođene su
+10.2 | o | SP | inform the victim at the first contact, in a way the victim understands, of all rights and of the institutions, bodies, legal persons and organisations that give help, support and protection
+10.3 | p | V | receive free legal aid in proceedings for their rights and protection | in accordance with the regulations on free legal aid
+11.1 | o | SP | secure the urgent handling of domestic violence cases without delay, with the victim's interest and well-being as the priority | especially where the victim is a child, an elderly person, a person with a disability or a person under guardianship
+11.2 | o | SP | cooperate in the victim's best interest | in protecting, helping and supporting victims
+11.3 | o | institutions, bodies and organisations protecting victims in the unit of local self-government | conclude a protocol on procedure | the text names no actor | | Na području...o postupanju
+11.3 | o | institutions, bodies and organisations protecting victims in the unit of local self-government | form a group for coordination and cooperation from their representatives | the text names no actor | | i formira se grupa
+11.4 | o | MIN | follow and analyse the use of the protocol | on the basis of yearly reports
+11.5 | o | institutions, bodies and organisations protecting victims in the unit of local self-government | form the group for coordination and cooperation within 30 days of this Law's entry into force | the text names no actor | deadline_days=30;deadline_from=entry into force of this Law
+12.1 | o | family members; protection entities (subjekti zaštite); employees of educational, social and health institutions; any other citizen | report domestic violence to the police immediately after learning of it | it was committed or there are grounds for suspicion that it was
+12.2 | o | PO | inform the centre for social work immediately | after receiving a report of domestic violence | | Nakon prijema...centar za socijalni rad
+12.2 | o | CSW | immediately and directly give the victim social protection and psychosocial help, take other measures within its competence and draw up an official report | informed by the police of a report of domestic violence | | koji će odmah
+12.3 | o | HI | give the victim a free medical examination | to establish injuries to physical or psychological integrity
+12.4 | o | PO | immediately inform the competent public prosecutor and send, with the report, the evidence collected and the risk assessment | domestic violence was committed
+12.5 | o | PP | inform the competent police officer in writing of the indictment or of the discontinuance of the investigation and its reasons | after the investigation ends
+12.6 | o | PO | send the notices and the risk assessment also to the centre for social work | besides the competent public prosecutor
+12a.1 | o | PO | make a risk assessment on every report of domestic violence | the text names no actor (čl. 12a st. 2 does) | | | čl. 12a st. 2
+12a.2 | o | PO | base the risk assessment on information about the circumstances of items a) to ž)
+12a.2.@a | o | PO | assess whether the perpetrator committed domestic or other violence earlier or just before, and is ready to repeat it
+12a.2.@b | o | PO | assess whether the perpetrator threatened murder or suicide
+12a.2.@v | o | PO | assess whether the perpetrator possesses a weapon
+12a.2.@g | o | PO | assess whether the perpetrator is mentally ill or abuses psychoactive substances
+12a.2.@d | o | PO | assess whether there is a conflict over custody of the child or over the personal contact of the child with the parent who is the perpetrator
+12a.2.@đ | o | PO | assess whether an urgent measure or a protective measure was imposed on the perpetrator
+12a.2.@e | o | PO | assess whether the victim feels fear and how the victim judges the risk of repeated violence
+12a.2.@ž | o | PO | assess other facts and circumstances relevant to the risk
+12a.3 | c | MI | adopt the rulebook on the procedure and manner of risk assessment
+13.1 | p | C | impose urgent protection measures (hitne mjere zaštite) on the perpetrator | to remove a direct danger to physical and psychological integrity, prevent repetition and guarantee the victim's safety; before or during the proceedings; the text of st. 1 names no actor (st. 2 does) | | | čl. 13 st. 2
+13.2 | c | C | impose urgent protection measures in misdemeanour proceedings
+13.3 | p | PO; CSW; V | propose an urgent protection measure | | | Prijedlog za...porodičnoj zajednici
+13.3 | o | C | impose the urgent protection measures within 24 hours at the latest | a proposal was received or the perpetrator was brought before the court | deadline_hours=24;deadline_from=receipt of the proposal, or the bringing of the perpetrator before the court | a izriču se
+13.4 | d | urgent protection measures (hitne mjere zaštite) | are the measures of items a) and b), together or alone
+13.4.@a | p | C | order the removal of the perpetrator from the flat, house or other dwelling
+13.4.@b | p | C | forbid the perpetrator to approach and contact the victim
+14.1 | x | C | impose urgent protection measures for longer than 30 days | | period_days_max=30
+14.2 | c | judge of the misdemeanour department of the competent basic court (sudija prekršajnog odjeljenja osnovnog suda) | impose urgent protection measures by a ruling | st. 1 is cited, which only sets the length: the measures are in čl. 13 st. 4 | | Hitne mjere...suda rješenjem
+14.2 | p | PC | appeal against the ruling on an urgent protection measure within three days of the day it was imposed | the text names no appellant | deadline_days=3;deadline_from=day the measure was imposed | na koje se može
+14.3 | d | appeal against an urgent protection measure | does not postpone its execution
+14.4 | o | panel of the basic court that gave the decision (vijeće nadležnog osnovnog suda) | decide on the appeal within 48 hours of receiving it | | deadline_hours=48;deadline_from=receipt of the appeal | | čl. 14 st. 2
+14.5 | p | PERP | take personal belongings necessary for everyday life | on leaving the flat, house or other dwelling | | Prilikom napuštanja...svakodnevni život
+14.5 | o | PERP | hand over the keys of the flat, house or other dwelling | on leaving it | | i obavezu da preda
+14.6 | o | C | send the ruling to the competent organisational unit of the Ministry of the Interior for execution | the court that imposed the measure | | Sud koji...na sprovođenje
+14.6 | o | C | examine how the measure is carried out and whether its duration is justified | in the period for which it was imposed | | i ispituje njeno
+14.7 | d | manner of carrying out urgent protection measures | is governed by the rulebook of čl. 26 st. 3
+15.1 | p | CSW | make a ruling on the temporary placement of the victim in a safe house (sigurna kuća), with the assistance of the police | with the victim's prior consent; to secure physical protection and the victim's rights and interests
+15.2 | p | V | apply to the competent centre for social work or social protection service for temporary placement in a safe house | because of the violence, fear and distress suffered; for physical protection, the victim's rights and interests and to prevent repetition
+15.3 | d | safe house (sigurna kuća) | is a special support measure that gives victims safe accommodation and help | | | Sigurna kuća...nasilja u porodici
+15.3 | p | LP | run a safe house | | | koju može
+15.4 | o | POL | escort the victim to the house, flat or other dwelling to take the victim's own personal belongings and those of other persons who left with the victim | the belongings are necessary for everyday needs
+15.5 | o | CSW | set the placement in the safe house for the time needed to reach the measure's aim | the text names no actor | | Mjera iz...cilja mjere
+15.5 | x | CSW | let the placement last longer than six months | the extension of st. 6 is the exception | period_months_max=6 | s tim da ne može | čl. 15 st. 1; čl. 15 st. 6
+15.6 | p | CSW | extend the placement by six more months, or until the end of the proceedings and the execution of the ruling imposing a protective measure on the perpetrator | in justified cases; the text names no actor | extension_months=6
+16.1 | o | SH | meet the laid down standards for space, equipment and staff
+16.2 | c | commission appointed by the Minister of Family, Youth and Sports (komisija) | establish whether the standards are met | | | | čl. 16 st. 1
+16.3 | c | M | make a ruling that the standards are met | on the basis of the commission's proposal
+16.4 | o | M | review the ruling on the standards after two years from its receipt | the text names no actor | period_years=2;period_from=receipt of the ruling
+16.5 | o | MIN | watch over the expiry of the two-year period of its own motion
+16.6 | d | ruling on the standards | is final (konačno) | | | Rješenje iz...je konačno
+16.6 | x | PC | appeal against the ruling on the standards | | | protiv njega...žalba
+16.6 | p | PC | bring an administrative dispute before the competent court against the ruling on the standards | | | ali se može | čl. 16 st. 3
+16.7 | c | M | adopt the rulebook on standards for safe houses
+17.1 | o | MIN | enter safe houses in the Register of Safe Houses, which it keeps | on the basis of the ruling that the standards are met
+17.2 | c | M | adopt the rulebook on the content and keeping of the Register of Safe Houses
+18 | o | Republika Srpska | provide 70% of the set price of the victim's placement in safe houses from its budget | the text names no actor | share_percent=70 | Sredstva za...u iznosu od 70%
+18 | o | units of local self-government (jedinice lokalne samouprave) | provide 30% of the set price of the victim's placement from their budgets | the text names no actor | share_percent=30 | a iz budžeta
+19.1 | o | MIN | pay the costs of placement borne by the budget of RS | | | Isplata troškova...putem Ministarstva
+19.1 | o | units of local self-government (jedinice lokalne samouprave) | pay the costs of placement borne by their budgets in accordance with their own acts | | | a isplata troškova
+19.2 | o | MIN | announce a public call for the payment of placement costs borne by the budget of RS
+*19.3 | o | MIN | set in the call a) the time limit for applying, b) the period covered, v) the documents to be filed, g) the financial report for the previous year, d) the work plan, đ) the financial plan for the period and e) other questions relevant to the call | the text names no actor | | | čl. 19 st. 2
+19.4 | p | safe houses entered in the Register | compete under equal conditions for the payment of placement costs from the budget of RS
+19.5 | c | M | adopt the rulebook on allotting funds to safe houses
+19.6 | c | M | make the ruling on the price of placing victims in a safe house
+19.7 | o | M | publish the ruling on the price in the Official Gazette of RS | the text names no actor
+20.1 | o | legal person granted payment of placement costs | conclude a contract with the Ministry | after the call
+20.2 | d | contract with the Ministry | governs the mutual rights and obligations of the Ministry and the legal person
+20.3 | c | MIN | supervise whether the funds are used for their purpose
+20.4 | o | legal person granted the placement of victims in a safe house | send the Ministry all data on the number of victims and the documents on the spending of budget funds within 30 days | on the Ministry's request | deadline_days=30 | | čl. 43a
+21.1 | o | CSW | set up an expert team of representatives of the centre, local bodies and services, the police, non-governmental organisations and experts | to draw up the plan of help to the victim and coordinate the help, in accordance with the victim's needs and choice
+21.2 | o | expert team (stručni tim) | put in the plan the measures to be taken under the law on social, health and child protection | the text names no actor | | | čl. 21 st. 1
+21.3 | o | expert team (stručni tim) | put in the plan also measures for the child's protection under the law on family relations and the regulations on children's rights | the victim is a child; the text names no actor | | | čl. 21 st. 1
+21a.1 | p | V | choose a person of trust (lice od povjerenja) to be present during one or more proceedings or actions connected with the protection | before or during the proceedings
+21a.2 | d | person of trust (lice od povjerenja) | can be any adult except the perpetrator
+21a.3 | o | competent bodies (nadležni organi) | make possible the presence of the person of trust in all proceedings and actions that involve the victim | in accordance with the regulations of their competence
+21a.4 | p | V | have a proxy (punomoćnik) in the proceedings
+22 | x | ANY | publish information on the victim or perpetrator from which the victim or a member of the victim's family can be recognised | except where the adult victim expressly agrees
+23.1 | d | measures for protecting the victim from domestic violence | are the protective measures (zaštitne mjere)
+23.2 | d | purpose of the protective measures | is to secure the necessary protection and safety of the victim and to remove circumstances that may favour or encourage further acts of domestic violence
+23.3 | d | protective measures (zaštitne mjere) | are the measures of items a) to d)
+23.3.@a | d | protective measure | removal from the flat, house or other dwelling | | | | čl. 24
+23.3.@b | d | protective measure | ban on approaching the victim | | | | čl. 25
+23.3.@v | d | protective measure | ban on harassing or stalking the victim | | | | čl. 26
+23.3.@g | d | protective measure | compulsory psychosocial treatment | | | | čl. 27
+23.3.@d | d | protective measure | compulsory treatment of addiction | | | | čl. 28
+23.4 | c | C | impose protective measures in misdemeanour proceedings | | | Zaštitne mjere...prekršajnom postupku
+23.4 | p | PO; CSW; V | propose protective measures | | | na prijedlog
+23.5 | o | C | impose the protective measures within 30 days of the filing of the proposal | | deadline_days=30;deadline_from=filing of the proposal
+23a | d | protective measures of čl. 23 st. 3 | are imposed independently and are directly executed by the bodies competent for carrying them out
+24.1 | o | C | impose removal from the flat, house or other dwelling on the perpetrator | the violence was against a family member with whom the perpetrator lives in the dwelling; the court finds a danger that the violence would be repeated without the measure; the text is passive (izriče se)
+24.2 | o | PERP | leave the flat, house or other dwelling without delay in the presence of a police officer | removal was imposed
+24.3 | x | C | set removal for less than 30 days or more than six months | | period_days_min=30;period_months_max=6
+25.1 | o | C | impose the ban on approaching the victim on the perpetrator | there is a danger that the violence could be repeated, or the perpetrator's presence near the victim would cause a high degree of mental suffering that prevents the victim's normal psychological activities; the text is passive (izriče se)
+25.2 | o | C | set in the ruling the places or areas, and a distance of at least 200 metres within which the perpetrator may not approach the victim | the ban on approaching is imposed | distance_m_min=200
+25.3 | x | C | set the ban on approaching for less than 30 days or more than one year | | period_days_min=30;period_years_max=1
+26.1 | o | C | impose the ban on harassing or stalking the victim on the perpetrator | the violence was committed by harassing or stalking; there is a danger of repeating it; the text is passive (izriče se)
+26.2 | x | C | set the ban on harassing or stalking for less than 30 days or more than one year | | period_days_min=30;period_years_max=1
+26.3 | c | MI | adopt the rulebook on carrying out the urgent and protective measures within the competence of the Ministry of the Interior
+27.1 | o | C | impose compulsory psychosocial treatment on the perpetrator | to remove the causes of violent behaviour, re-educate the perpetrator and reduce and remove the danger of repetition; the text is passive (izriče se)
+27.2 | d | compulsory psychosocial treatment | may last until the reason for which it was ordered ceases | | | Mjera iz...određena
+27.2 | x | C | let compulsory psychosocial treatment last longer than one year | the text names no actor | period_years_max=1 | ali ne može | čl. 27 st. 1
+27.3 | c | MH | adopt the rulebook on carrying out compulsory psychosocial treatment
+28.1 | o | C | impose compulsory treatment of addiction on the perpetrator | the violence was committed under the influence of addiction to alcohol, narcotic drugs or other psychotropic substances; there is a danger of repetition because of the addiction; the text is passive (izriče se)
+28.2 | o | C | set compulsory treatment of addiction for the time needed for the treatment, on the opinion of the specialists in charge of it | | | Mjera iz...za liječenje
+28.2 | x | C | let compulsory treatment of addiction last longer than one year | | period_years_max=1 | ali ne može | čl. 28 st. 1
+28.3 | c | MH | adopt the rulebook on carrying out compulsory treatment of addiction
+29.1 | p | C | impose one or more protective measures on the perpetrator | the conditions of this Law for imposing them are met
+29.2 | p | C | ask the centre for social work for the help of items a) and b)
+29.2.@a | p | C | ask the centre for social work for help in obtaining the necessary evidence
+29.2.@b | p | C | ask the centre for social work for its opinion on whether the measure sought serves its purpose
+30.1 | p | PC | appeal to the competent court against the ruling on a protective measure within three days of its delivery | the text names no appellant | deadline_days=3;deadline_from=delivery of the ruling
+30.2 | o | competent district court (nadležni okružni sud) | decide on the appeal within three days of receiving it | | deadline_days=3;deadline_from=receipt of the appeal | | čl. 30 st. 1
+30.3 | d | appeal against a protective measure | does not postpone the execution of the ruling
+31.1 | o | PERP | act in accordance with the protective measure imposed | | | | čl. 43
+31.2 | o | SP | inform the competent court and the centre for social work that the perpetrator does not act in accordance with the protective measure | the entity learns of it within its field of work
+32.1 | o | C | send the ruling on a protective measure to the body or institution competent for its execution within three days of making it | | deadline_days=3;deadline_from=making of the ruling
+32.2 | o | C | send the ruling on the measures of čl. 24, 25 and 26 to the police for execution | the text names no actor
+32.3 | o | C | send the ruling on the measures of čl. 27 and 28 to the centre for social work and to the body or institution that carries out the measure under the law on the treatment and rehabilitation of addicts | the text names no actor
+33.1 | o | C | take account of the purpose, gravity, length and effectiveness of the measure | when imposing protective measures; the text names no actor
+33.2 | o | EX | follow the execution of the protective measures, report on it to the court and propose that the measure be stopped, extended or replaced by another
+33.3 | o | EX | send the court a report on the execution within six months of the day the measure was imposed at the latest, and earlier if needed | | deadline_months=6;deadline_from=day the measure was imposed
+34.1 | o | protection entities (subjekti zaštite) and other bodies authorised to act under this Law | keep records of the actions taken and data on the number of proceedings opened and completed and other measures | | | Subjekti zaštite...drugih preduzetih mjera
+34.1 | o | protection entities (subjekti zaštite) and other bodies authorised to act under this Law | send reports on it to the Ministry of Family, Youth and Sports | | | te izvještaje | čl. 42 st. 4
+34.2 | o | MIN | collect, process and record data on domestic violence
+34.3 | c | M | adopt the rulebook on the content of the records and reports on domestic violence
+35 | o | Centre for the Education of Judges and Prosecutors of RS (Centar za edukaciju sudija i tužilaca Republike Srpske) | see to the special knowledge and continuous professional training of judges and prosecutors in the field of domestic violence
+36 | o | GOV | found the Council for the Suppression of Domestic Violence | to follow and assess policies and measures and improve coordinated and effective action
+37.1 | c | GOV | appoint and dismiss the members of the Council | on the proposal of the Ministry
+37.2 | d | COU | has nine members, representatives of competent ministries and other republic bodies, public institutions and expert services | | count_members=9
+37.3 | p | COU | include in its work representatives of institutions and non-governmental organisations and experts of the academic and research community | as needed
+38.1 | d | mandate of the Council's members | lasts four years | | mandate_years=4
+38.2 | c | COU | elect its president from among its members
+38.3 | d | work of the Council's members | is voluntary and unpaid
+38.4 | d | election and appointment of new members of the Council | follows the same procedure as for the members replaced | a member is replaced or resigned | | | čl. 37 st. 1
+39 | c | COU | does the work of items a) to d) within its competence
+39.@a | c | COU | follow and assess policies and measures against domestic violence and give recommendations and opinions
+39.@b | c | COU | give the Ministry recommendations and opinions when laws on domestic violence are proposed and adopted
+39.@v | c | COU | design and take part in scientific, expert, research and other projects on domestic violence
+39.@g | c | COU | take part in the activities of social partners against domestic violence
+39.@d | c | COU | consider other questions relevant to preventing and suppressing domestic violence
+40.1 | o | MIN | do the administrative and technical work for the Council
+40.2 | d | work of the Council | is governed by its Rules of Procedure (Poslovnik)
+40.3 | c | COU | adopt the Rules of Procedure by a majority of all its members
+41.1 | c | MIN | supervise the implementation of this Law
+41.2 | c | Gender Centre (Gender centar) | follow the application of this Law with regard to domestic and international standards against violence against women and gender-based violence and for the equality of the sexes
+42.1 | x | employee of an educational, social or health institution (zaposleni u obrazovnoj, socijalnoj i zdravstvenoj ustanovi) | fail to report domestic violence | misdemeanour | fine_min_km=1000;fine_max_km=3000 | | čl. 12 st. 1
+42.2 | x | citizen (građanin) | fail to report domestic violence | misdemeanour | fine_min_km=300;fine_max_km=900 | | čl. 12 st. 1
+42.3 | x | member of the family or family community (član porodice ili porodične zajednice) | fail to report domestic violence against a child | misdemeanour; except where the member is also a victim of domestic violence | fine_min_km=300;fine_max_km=900 | | čl. 12 st. 1
+42.4 | x | protection entities (subjekti zaštite) and other bodies authorised to act under this Law | fail to keep the records and send the reports of čl. 34 st. 1 | misdemeanour | fine_min_km=3000;fine_max_km=5000
+42a | d | police officer (policijski službenik) | is liable in accordance with law for not acting on a report of domestic violence as this Law requires | the law that sets the liability is not named
+43 | x | PERP | breach the urgent protection measures or protective measures ordered by the court under this Law | punished under the law that lays down criminal offences: no penalty is set here | | | čl. 13 st. 4; čl. 23 st. 3; Krivični zakonik Republike Srpske
+43a | x | SH | fail to act in accordance with čl. 20 st. 4 (data and documents for the Ministry) | misdemeanour (the text does not say so: it sets a fine) | fine_min_km=3000;fine_max_km=7000
+44 | o | SH | meet the standards of čl. 16 within six months of the entry into force of the rulebook on standards | | deadline_months=6;deadline_from=entry into force of the rulebook on standards for safe houses
+45.1 | o | M | adopt the rulebooks of items a) to g) within six months of this Law's entry into force | | deadline_months=6;deadline_from=entry into force of this Law
+45.1.@a | o | M | adopt the rulebook on standards for safe houses | | deadline_months=6
+45.1.@b | o | M | adopt the rulebook on the content and keeping of the Register of Safe Houses | | deadline_months=6
+45.1.@v | o | M | adopt the rulebook on allotting funds to safe houses | | deadline_months=6
+45.1.@g | o | M | adopt the rulebook on the content of records and reports on domestic violence | | deadline_months=6
+45.2 | o | MI | adopt the rulebook on carrying out the protective measures within the competence of the Ministry of the Interior within six months of this Law's entry into force | | deadline_months=6;deadline_from=entry into force of this Law
+45.3 | o | MH | adopt the rulebooks of items a) and b) within six months of this Law's entry into force | | deadline_months=6;deadline_from=entry into force of this Law
+45.3.@a | o | MH | adopt the rulebook on the manner and place of compulsory psychosocial treatment | | deadline_months=6
+45.3.@b | o | MH | adopt the rulebook on the manner and place of compulsory treatment of addiction | | deadline_months=6
+45a | o | MI | adopt the rulebook on the procedure and manner of risk assessment within six months of this Law's entry into force | added by 84/19: the words "this Law" as printed do not say whose entry into force counts | deadline_months=6;deadline_from=entry into force of this Law
+46 | d | bylaws adopted under the Law on Protection from Domestic Violence 118/05 and 17/08 | apply until the regulations of čl. 45 are adopted | if not contrary to this Law
+47 | d | Law on Protection from Domestic Violence (118/05, 17/08) | ceases to be in force when this Law enters into force
+48 | d | LAW | enters into force on the eighth day after publication in the Official Gazette of RS | | in_force_days_after_publication=8

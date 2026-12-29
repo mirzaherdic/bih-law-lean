@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2900 · Norms of the RS laws on protection from domestic violence (220) and on weapons and ammunition (560), every paragraph and list item linked; leads for MH-2904 in corpus/notes/rs--criminal-law.md
 - 2026-12-29 · MH-2898 · Extracted 656 norms of seven FBiH acts on confiscation of proceeds of crime, corruption and organised crime (laws 71/14 and 59/14, rulebook 5/16, decrees 49/22 and 95/24, instruction 57/16, decision 60/16); every paragraph and list item linked. Search: MH-2899.
 - 2026-12-29 · MH-2906 · Six state bylaws on the execution of sanctions ingested (103/12, 8/25, 97/15, 20/12, 73/13, 35/10); norms MH-2954, search MH-2955
 - 2026-12-29 · MH-2867 · State law on financing political parties (95/12, 41/16) and five by-laws of the Central Election Commission ingested (132 articles); the audit rulebook's original is 103/08, on izbori.ba; no lint errors; extraction MH-2932 filed

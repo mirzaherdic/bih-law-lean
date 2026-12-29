@@ -63,6 +63,59 @@ Acts: `rs/zakon-o-krivicnom-postupku-republike-srpske`
   čl. 46b st. 1 for the injured party's time limit, which is in st. 2.
 - **Slips in the text, as printed**: čl. 191 st. 2 'donošenje' (for 'dovođenje'), čl. 88 st. 2 'opozivanju', čl. 388 'službenoj ocjeni' (the parallel laws: 'slobodnoj ocjeni').
 
+## Zakon o zaštiti od nasilja u porodici (MH-2900)
+
+Acts: `rs/zakon-o-zastiti-od-nasilja-u-porodici`
+
+- **Norms**: 220, every paragraph and list item of the 54 articles with text (čl. 23b is deleted). Written by hand in `scripts/corpus/rs_domestic_violence_norms.txt`; change them there and run
+  `rs_violence_weapons_norms.py`. Conventions: `corpus/conventions/criminal-law.md`, "RS law on protection from domestic violence".
+- **Reading**: 'hitne mjere zaštite' (čl. 13, 14) are urgent protection measures, 'zaštitne mjere' (čl. 23 to 28) protective measures. Čl. 45a, added by 84/19, counts six months from the entry into force of 'this Law'.
+- **Leads for MH-2904, read but not searched or decided**:
+  - čl. 14 st. 4: an appeal against an urgent measure goes to a panel of the basic court that gave the decision; čl. 30 st. 2: against a protective measure to the district court;
+  - čl. 14 st. 2: three days from the day the measure was *imposed*; čl. 30 st. 1: three days from delivery. The Zakon o prekršajima gives eight days from delivery (its čl. 204);
+  - čl. 13 st. 1 'mogu se izreći' (urgent measures) beside čl. 24 to 28 'izriče se' and čl. 29 st. 1 'može' (protective measures): is the court bound once the conditions are met;
+  - čl. 23 st. 5 (30 days to impose a protective measure) beside čl. 14 st. 1 (an urgent measure lasts at most 30 days): the urgent measure can end before the appeal on the protective one does;
+  - čl. 15 st. 5 and 6: placement in a safe house at most six months, then six more 'odnosno' until the end of the proceedings: is there an outer limit;
+  - čl. 33 st. 3: a report on the measure within six months of its imposing, while the measures of čl. 24 to 26 can last 30 days, and čl. 24 at most six months; čl. 33 st. 2 speaks of an extension, čl. 24 to 28 set maximum lengths without one;
+  - čl. 12 st. 1 obliges every citizen and family member, the victim not excepted; čl. 42 st. 2 fines a citizen without an exception, st. 3 a family member only for violence against a child and not where the member is a victim: does st. 2 reach a family member; compare the
+    duty to report in the Criminal Code and the professional secrets;
+  - čl. 6 st. 1 needs only 'osnov sumnje' for violence to exist; compare the presumption of innocence;
+  - čl. 43 beside čl. 190 st. 5 of the Criminal Code (fine *and* prison up to three years, for breach of both kinds of measures); čl. 7 beside its čl. 190 st. 6, whose list breaks off after 'te' where čl. 7 item z) has persons in an emotional or intimate relationship (check that text first);
+  - čl. 42 st. 4 fines the protection entities, courts and prosecutors' offices among them (čl. 9 st. 1), for not keeping records; compare who can be liable under the Zakon o prekršajima;
+  - čl. 14 st. 2 cites st. 1 for the measures, which stand in čl. 13 st. 4.
+
+## Zakon o oružju i municiji (MH-2900)
+
+Acts: `rs/zakon-o-oruzju-i-municiji`
+
+- **Norms**: 560, every paragraph and list item of the 84 articles with text (čl. 38 is deleted). Written by hand in `scripts/corpus/rs_weapons_norms.txt`; change them there and run `rs_violence_weapons_norms.py`.
+  Conventions: `corpus/conventions/weapons.md`, "RS weapons law".
+- **Reading**: 'nadležni organ' is the unit of the Ministry for the residence or seat (čl. 10); only čl. 54 and 55 say 'nadležna policijska uprava', and the norms keep the two apart.
+- **References left behind by the amendments** (compared with 26/16 as first published; `refs` names the provision meant unless said otherwise, `conditions` says so): čl. 27 st. 2 (čl. 11 st. 5, now st. 7); čl. 54 st. 6, 7 and čl. 56 st. 1 (numbers of čl. 54 before 67/26);
+  čl. 73 st. 1 tač. 11 and čl. 74 st. 1 tač. 10 (čl. 48 st. 2, now st. 4); čl. 74 st. 1 tač. 1 (čl. 12 st. 8, now st. 9); čl. 76 st. 1 tač. 1, 2 and 4 (čl. 9 st. 2, 11 st. 7, 40 st. 4: now st. 3, 8, 5). Čl. 19 st. 1 and čl. 61 st. 2 cite čl. 11 st. 3 tač. 6, which
+  until 67/26 was the interests of security (now tač. 8, conduct); their `refs` stay as printed. Čl. 7 tač. 2 item 8 cites item 7 (repeating weapons), where item 6 has the semi-automatic ones.
+- **Leads for MH-2904, read but not searched or decided**:
+  - čl. 70 st. 1 tač. 1, 7 and 8 and čl. 73 st. 1 tač. 6, 13 and 16 punish as misdemeanours acquiring, carrying, altering and trading without approval, which čl. 361 st. 1 and 4 of the Criminal Code makes offences;
+  - čl. 78 st. 2 frees from liability whoever hands weapons in; čl. 361 of the Criminal Code has no such ground; čl. 78 st. 1 orders the handover of forbidden weapons 'odmah', čl. 77 st. 1 gives until 30 June 2027 for unregistered ones;
+  - čl. 19 st. 4, 29 st. 6, 30 st. 6 and 32 st. 4 exclude an administrative dispute, čl. 21 st. 5, 54 st. 7, 55 st. 3 and 61 st. 6 allow it: compare čl. 16 of the RS Constitution, the Zakon o upravnim sporovima and U-80/23;
+  - čl. 21 st. 2 and 3 and čl. 54 st. 5: a decision on facts not fully established, and reasons withheld: compare the Zakon o opštem upravnom postupku and U-80/23;
+  - čl. 11 st. 3 tač. 3 to 7 (bars because of a conviction, running proceedings or an unpaid fine): the questions of MH-2833 on the cantonal permits; tač. 3 has no limit in time and says nothing of a deleted conviction;
+  - čl. 36 st. 1: a weapon may be sold only to a person with an approval to acquire it, while čl. 34 st. 1, 35 and 59 st. 1 tač. 2 and 3 need none for categories C and D; čl. 23 and 36 st. 2 ask for a valid document for ammunition, which category D weapons do not have;
+  - čl. 34 st. 1 'stariji od 21 godinu' beside čl. 11 st. 3 tač. 1 (21 completed); čl. 35 'starija od 14' beside čl. 70 st. 1 tač. 10 'mlađi od 14';
+  - čl. 6 tač. 51 (more than ten weapons, also legal persons and entrepreneurs) beside čl. 33 (at least ten, natural persons only);
+  - čl. 8 st. 2 tač. 2 and čl. 71 st. 1 tač. 3 forbid cold weapons for attack without a condition of place, while čl. 7 tač. 4 item 5 and čl. 35 put all cold weapons in category D, free from the age of 14;
+  - čl. 52 st. 1: the heir's four duties are joined by 'i' though they exclude one another; čl. 52 st. 1 (six months from the final inheritance ruling), st. 3 (three years from the handover) and čl. 51 (30 days from the death) run side by side;
+  - čl. 55 st. 4 (six months from the temporary seizure) beside čl. 56 st. 1 and 3 (six months from the final ruling) for the same weapon of a legal person;
+  - čl. 73 st. 1: tač. 6 and 7 repeat tač. 16 and 17, but st. 2 confiscates only for tač. 16 and 17; st. 1 tač. 19 fines giving a weapon to a person without a document, which čl. 66 st. 2 allows under supervision; st. 4 bans an activity for every misdemeanour of st. 1, also those of a museum or of tač. 9;
+  - čl. 73 st. 2 leaves out tač. 5 (a museum's category A weapon that is not disabled) from confiscation;
+  - čl. 70 st. 1 tač. 10 fines a minor under 14: compare the age of liability in the Zakon o prekršajima; no norm fines a minor who breaks čl. 66a;
+  - čl. 70 st. 1 tač. 26 fines for missing 31 December 2018, a time limit of the past; čl. 70 st. 2 confiscates for every misdemeanour of st. 1, also for a lost document (tač. 24) or an unreported find (tač. 25), and čl. 57 st. 3 returns the weapon only where there is no liability;
+  - čl. 70 to 74 beside the limits on fines and protective measures in the Zakon o prekršajima; čl. 70 says 1.200 to 1.500 KM in its title and 300 to 500 KM in its text;
+  - čl. 16 st. 1 and 5 (the authorised organisation trains and certifies) beside st. 3 (a commission appointed by the minister carries the training out);
+  - čl. 61 st. 5 refuses or annuls brokering only where the conditions are not met *and* public safety would be endangered, while st. 2 and 3 make the conditions necessary;
+  - čl. 61 st. 6 speaks of the minister's ruling, st. 1 and 2 of the competent authority's;
+  - čl. 11 st. 3 tač. 5 bars for two years, čl. 54 st. 1 tač. 2 seizes for the same reason; čl. 54 st. 2 obliges and st. 3 permits seizure for misdemeanours that overlap (a weapon misdemeanour with violence).
+
 ## Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622)
 
 Acts: `rs/zakon-o-izvrsenju-krivicnih-i-prekrsajnih-sankcija-republike-srpske`

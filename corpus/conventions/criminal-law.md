@@ -38,6 +38,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   - Value keys: `daily_amount_min_km`, `daily_amount_max_km`, `served_min_months`, `served_min_years` (part served before parole or pardon), `amount_max_km` (a value up to the amount), `offence_prison_over_years`
     (strictly more than), `speed_over_limit_kmh`, `alcohol_over_g_kg`, `multiplier`, `amount_km` (the amount equal to a day of prison).
   - The lowest prison sentence is three months and the highest thirty years (čl. 46 st. 1): a bound missing in a norm's values is that one.
+- RS law on protection from domestic violence (MH-2900, 102/12 to 84/19) uses `victim (žrtva nasilja u porodici)`, `perpetrator of domestic violence (učinilac nasilja)`, `protection entities (subjekti zaštite)` for all the bodies of čl. 9 together, `centre for social work or social
+  protection service (…)`, `competent police officer (…)`, `police (policija)`, `legal person running a safe house (…)` and the ministers and ministries of the table WHO of `scripts/corpus/rs_violence_weapons_norms.py`.
+  - An act of violence and a kind of family member is a `definition`, one per item; the items are lettered in Cyrillic, so their norms sit on the paragraph and the action opens with `(tač. b)` in Latin letters.
+  - 'Mjera se izriče' is an `obligation` of the court with its grounds in `conditions` and "the text is passive"; 'mogu se izreći' a `permission`. The bounds of a measure's length are one `prohibition` (`period_days_min`, `period_months_max`, `period_years_max`).
+  - Further value keys: `distance_m_min`, `share_percent`, `extension_months`, `kinship_degree_max`, `mandate_years`, `count_members`.
 - Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) uses, besides `court (sud)`, `convicted person (osuđeni)` and `convicted minor (osuđeni
   maloljetnik)`: `prison administration (ustanova za izdržavanje kazne)` for 'ustanova', also where a duty in the passive ('osigurat će se') names nobody; `prison director (rukovodilac /
   direktor ustanove)`; `prison official (službena osoba ustanove)`; `prison doctor (ljekar ustanove)`; `disciplinary commission (disciplinska komisija ustanove)`; `Conditional Release Commission
