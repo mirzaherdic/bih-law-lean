@@ -125,6 +125,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) | `conventions/health.md` |
 | General human rights treaties (MH-2071, the Covenant on Civil and Political Rights, the European Convention and Protocols 1, 4, 7, 12, 16) | `conventions/human-rights.md` |
 | Discrimination against women (MH-2873, CEDAW) | `conventions/human-rights.md` |
+| Personal data treaties (MH-2914, Convention 108, ETS 181, CETS 223) | `conventions/human-rights.md` |
+| An amending treaty kept as an act of its own (MH-2914, CETS 223) | `conventions/human-rights.md` |
 | Bankruptcy and liquidation laws (MH-2321, FBiH and Brčko; scripts/corpus/insolvency_norms.py holds the codes) | `conventions/insolvency.md` |
 | RS Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322; the codes are in WHO of scripts/corpus/rs_insolvency_norms.py) | `conventions/insolvency--rs.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |

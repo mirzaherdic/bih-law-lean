@@ -40,7 +40,9 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Citing**: Convention čl. 12 prints '1.' twice: cite the second as the act's second paragraph and say so. Čl. 2 and 5 have points without letters. Convention čl. 13 to 27 use other terms than čl. 1 to 11 for the same things.
 - **CETS 223**: 'st. N' is the Protocol's paragraph; the articles of the amended Convention stand quoted inside it (its čl. 7 holds the new čl. 5, čl. 17 the new čl. 14, čl. 19 the new čl. 15).
 - **Wording**: a translation with slips (list in `meta.json`); compare the English text before a finding rests on one word.
-- **Next**: norms in MH-2914, candidate search against the state law 12/25 in MH-2915. The amendments of 1999 are not extracted: not shown to be in force, and they only name the European Communities in procedural articles.
+- **Norms** (MH-2914): 102 on the Convention, 27 on ETS 181, 185 on CETS 223 (13 of them on its `Dodatak`). Convention čl. 12: the paragraph printed '1.' a second time is `čl. 12` (`#cl-12`), the one printed '2.' is `čl. 12 st. 2`. Every norm of CETS 223 ends with the condition that it is not in force on 2026-12-29: when that changes, change the condition.
+  One more doubtful word: Convention čl. 9 st. 2 a 'prikrivanja krivičnih prestupa' (concealment) makes sense only as the suppression of criminal offences.
+- **Next**: candidate search against the state law 12/25 in MH-2915. The amendments of 1999 are not extracted: not shown to be in force, and they only name the European Communities in procedural articles.
 
 ## Economic and social rights, persons with disabilities, prevention of torture (MH-2872)
 
