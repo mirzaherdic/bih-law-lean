@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **179** · reference to a deleted provision: **45** · repeated word: **67**
+Total: broken reference to another act: **3** · broken internal reference: **181** · reference to a deleted provision: **45** · repeated word: **67**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48239,6 +48239,13 @@ reference to a deleted provision: 1
 broken reference to another act: 1
 
 - LINT-00028 (certain, broken reference to another act) čl. 16: “članom 66. stav (6) Zakona o postupku indirektnog oporezivanja” → state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 st. 6. state/zakon-o-postupku-indirektnog-oporezivanja čl. 66 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOPostupkuPrinudneNaplateIndirektnihPoreza.lint_00028`
+
+### corpus/state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini
+
+broken internal reference: 2
+
+- LINT-00356 (certain, broken internal reference) čl. 16: “člana 2. st. (1), (2) i (3) ovog Zakona” → čl. 2 st. 2. state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonOProgramuZastiteSvjedokaUBosniIHercegovini.lint_00356`
+- LINT-00357 (certain, broken internal reference) čl. 16: “člana 2. st. (1), (2) i (3) ovog Zakona” → čl. 2 st. 3. state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.StateZakonOProgramuZastiteSvjedokaUBosniIHercegovini.lint_00357`
 
 ### corpus/state/zakon-o-radu-u-institucijama-bosne-i-hercegovine
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2821 · Ingested three state laws: protection of threatened and vulnerable witnesses (21/03 with 61/04 and 55/05 applied, 29 articles), witness protection programme (36/14, 27 articles, no čl. 26 printed), transfer of cases from the ICTY (61/04 with 46/06 and 53/06 applied, 10 articles); two lint entries (LINT-00356, LINT-00357); filed MH-2882 (extract norms) and the candidate search blocked by it.
 - 2026-12-29 · MH-2788 · Tier 2 inventory of misdemeanours: 36 acts, 57 open candidates; public order laws of RS and Brčko and all implementing acts are missing; 14 batches filed (MH-2839 to MH-2852), 28 candidates stay open with the reason; the public order laws of Posavina and Zapadna Hercegovina get this domain (documentation/tier2/mh-2788.md)
 - 2026-12-29 · MH-2786 · Tier 2 inventory of constitutional law and elections (documentation/tier2/mh-2786.md): 42 acts, 74 open candidates, gazette act lists of the state, FBiH, RS and Kanton Sarajevo searched; 16 batches filed, MH-2864 to MH-2879 (9 ingests, 1 extraction, 5 candidate searches, 1 cross-check).
 - 2026-12-29 · MH-2787 · Tier 2 inventory of personal data (documentation/tier2/MH-2787.md): 14 legal orders, 20 open findings; 11 follow-ups filed (MH-2853 to MH-2863); 14 acts also tagged Personal data

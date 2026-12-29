@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o zaštiti svjedoka pod prijetnjom i ugroženih svjedoka",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 3/03, 21/03, 61/04, 55/05 (ispravka)",
+  "source_urls": [
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_zastiti_svjedoka_21_03_-_bos_(1).pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_zastiti_svjedoka_izmjene_i_dopune_61_04_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_zastiti_svjedoka_ispravka_55_05_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_zastiti_svjedoka_3_03_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/ZAKON_O_ZASTITI_SVJEDOKA_POD_PRIJETNJOM_I_UGROZENIH_SVJEDOKA_-_precisceni,_nezvanicni_tekst_b.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:25:48Z",
+  "consolidated": false,
+  "articles": 29,
+  "notes": [
+    "Copies of the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, 'Zakoni'), retyped or pasted, not gazette pages. Not an official consolidated text: 21/03, the law of the Parliamentary Assembly, with 61/04 and its correction 55/05 applied. 61/04 čl. 1 amends the text of 21/03.",
+    "3/03 is the same law as enacted by the High Representative's decision 102/03 'na privremenoj osnovi, sve dok' the Parliamentary Assembly adopts it. Compared word for word (state_witnesses.py --compare): 21/03 changes only capital letters ('tužitelj', 'zakon'), 'čl.' for 'člana' and single words ('saglasnost' for 'suglasnost'), no rule. 21/03 was published on 24. 7. 2003 and keeps čl. 27 of 3/03: the law enters into force on 1. 3. 2003, before its own publication.",
+    "Compared word for word with the Prosecutor's unofficial consolidated text ('PREČIŠĆENI, NEZVANIČNI TEKST', 3/03, 21/03, 61/04, 55/05), which stands on 3/03. Apart from those words of 3/03, commas and slips it differs in one place: čl. 19 st. 3 (below).",
+    "Readings of 61/04. Čl. 9 st. 2 replaces the words 'uvijek imati na umu' of čl. 12 st. 8, which the text does not have ('uvijek voditi računa'): read as 'voditi računa' without 'uvijek', as the unofficial text does. Čl. 15 st. 3 puts words before 'neće se lično pojaviti'; the text has 'se neće lično pojaviti', and the words stand after 'se', as in the unofficial text. Čl. 15 st. 5 replaces 'vijeće' in čl. 19 st. 3: applied to both places where the word stands; the unofficial text keeps the second ('koje vijeće smatra neophodnim'). Čl. 16 st. 1 and čl. 17 st. 2 are applied to the word in its case form ('vijeća', 'Sudiji odnosno vijeću'). Čl. 13 st. 3 cites 'vijeće' in a small letter: 'Nadležno vijeće'. Čl. 11 st. 2 leaves 'Prijedlog mora', the capital letter added.",
+    "Not changed by 61/04, though the panel is gone elsewhere: čl. 16 st. 2 tač. b ('dostavljena vijeću'). Čl. 19 of 61/04 replaces čl. 23 without a title; the title of 21/03 is kept, as in the unofficial text. The new čl. 5a and 24a have none; 61/04 places čl. 5a in GLAVA II, before čl. 6.",
+    "Kept as printed: 'Utvrđivanje potrebe saslušanjem' (title of čl. 16), 'optužnom' (čl. 10 st. 2; 61/04 cites 'Optuženom'), 'bez odagađanja' (čl. 16 st. 3), 'Sud osigura' (čl. 20 st. 4, left by the deletion of 'preduzima mjere da se'). 'sta tus' in 61/04 is read as 'status'.",
+    "Amendment check (MH-2821, 2026-12-29): the act lists of Službeni glasnik BiH 2003–2026 (gazette_toc.py, titles with 'SVJEDOK', 'SVEDOK', 'USTUPANJU PREDMETA') show 3/03, 21/03, 61/04 (amendment) and 55/05 (correction), and no later act on this law. Issues whose page lists no act and whose PDF edition is not conclusive stay unchecked; corpus/sources/state--criminal-law.md names them. ",
+    "Slips of the copy and lines it breaks inside a sentence corrected (3): 'ukinuti rješenje iz stava l. ovog' -> 'ukinuti rješenje iz stava 1. ovog'; 'sazna podatke iz stava l. ovog' -> 'sazna podatke iz stava 1. ovog'; 'na način- koji' -> 'na način koji'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-zastiti-svjedoka-pod-prijetnjom-i-ugrozenih-svjedoka.json; every inserted text was found in the amending act's page): 61/04 čl. 1: replace čl. 1; 61/04 čl. 2: replace čl. 2; 61/04 čl. 2: replace_article čl. 2; 61/04 čl. 3 st. 1: replace čl. 3; 61/04 čl. 3 st. 2: delete_paragraph čl. 3; 61/04 čl. 3 st. 2: replace čl. 3; 61/04 čl. 3 st. 2: replace čl. 3; 61/04 čl. 4: replace_paragraph čl. 5; 61/04 čl. 5: insert_article čl. 5a; 61/04 čl. 6: replace čl. 6; 61/04 čl. 7: replace čl. 8; 61/04 čl. 8: replace čl. 10; 61/04 čl. 9 st. 1: replace čl. 12; 61/04 čl. 9 st. 1: replace čl. 12; 61/04 čl. 9 st. 2: replace čl. 12; 61/04 čl. 10 st. 1: replace čl. 13; 61/04 čl. 10 st. 2: replace čl. 13; 61/04 čl. 11 st. 1: replace_paragraph čl. 15; 61/04 čl. 11 st. 2: replace čl. 15; 61/04 čl. 11 st. 3: insert_paragraph čl. 15; 61/04 čl. 11 st. 3: insert_paragraph čl. 15; 61/04 čl. 12 st. 1: replace čl. 16; 61/04 čl. 12 st. 2: insert_paragraph čl. 16; 61/04 čl. 13 st. 1: replace čl. 17; 61/04 čl. 13 st. 2: replace čl. 17; 61/04 čl. 13 st. 3: replace čl. 17; 61/04 čl. 14: replace čl. 18; 61/04 čl. 14: replace čl. 18; 61/04 čl. 15 st. 1: replace čl. 19; 61/04 čl. 15 st. 2: replace čl. 19; 61/04 čl. 15 st. 3: replace čl. 19; 61/04 čl. 15 st. 4: replace čl. 19; 61/04 čl. 15 st. 5: replace čl. 19; 61/04 čl. 15 st. 5: replace čl. 19; 61/04 čl. 16 st. 1: replace čl. 20; 61/04 čl. 16 st. 1: replace čl. 20; 61/04 čl. 16 st. 2: replace čl. 20; 61/04 čl. 17 st. 1: replace čl. 21; 61/04 čl. 17 st. 2: replace čl. 21; 61/04 čl. 17 st. 2: replace čl. 21; 61/04 čl. 17 st. 3: replace čl. 21; 61/04 čl. 18: replace_paragraph čl. 22; 61/04 čl. 19: replace_article čl. 23; 61/04 čl. 20: insert_article čl. 24a; 55/05: replace čl. 23."
+  ],
+  "published": {
+    "issue": "21/03",
+    "date": "2003-07-24",
+    "source": "act list of Službeni glasnik BiH 21/03 on sluzbenilist.ba (gazette_toc.py, MH-2821)"
+  }
+}

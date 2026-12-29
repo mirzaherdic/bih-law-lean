@@ -17,3 +17,24 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **Amendment check**: act lists of Službeni glasnik BiH 2003–2026 (`gazette_toc.py --gazette bih`): every amending act in the table is there, 32/07 as 'Zakon o usvajanju Zakona o izmjenama i dopunama Krivičnog zakona', and no other. The lists print some decisions of the High Representative without a title (so 31/23 and 47/23 are not found by a title search): the free PDF editions of 49/11, 22/22, 12/23, 24/24 and 44/25 were searched too and do not amend the code. Unchecked, because the page lists no act and gives no readable edition: since 47/23 the issues 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26 (89/23 and 80/25 open with the customs tariff and are scans after that). Earlier gaps do not matter: 47/23 cites the amendments before it.
 - **The register's list was wrong**: 8/17 and 81/23 are decisions on the commission that monitors prisons, not amendments; 31/23 (decision 10/23 of the High Representative, čl. 219b) and 47/23 (decision 13/23, čl. 156, 203a, 239, in force on 2. 7. 2023) were missing.
 - **Not read**: judgments of the Constitutional Court of BiH and the Court of BiH on this law; the gazette pages of 37/03 to 8/10 (the Prosecutor's copies are retyped).
+
+## Witness protection and cases transferred from the ICTY (MH-2821)
+
+`scripts/corpus/state_witnesses.py` (`--offline` uses `raw/`, `--compare` lists the differences from the texts only compared), edits in `scripts/corpus/amendments/state-zakon-o-zastiti-svjedoka-….json` and `state-zakon-o-ustupanju-predmeta-….json`. Library of the Prosecutor's Office of BiH, `https://tuzilastvobih.gov.ba/?opcija=sadrzaj&kat=4&id=40` (each URL in `meta.json`).
+
+| Act | Text | Use |
+|---|---|---|
+| Zakon o zaštiti svjedoka pod prijetnjom i ugroženih svjedoka | 21/03 (24. 7. 2003), law of the Parliamentary Assembly, Latin YU font | The base; 61/04 amends it by name |
+| | 3/03 (10. 2. 2003), the same law enacted by the High Representative's decision 102/03 | Compared: capital letters and single words only |
+| | 61/04 (29. 12. 2004), 55/05 (15. 8. 2005, correction: čl. 19 '13' reads '14') | Applied |
+| | Unofficial consolidated text | Compared |
+| Zakon o programu zaštite svjedoka u BiH | 36/14 (12. 5. 2014): parlament.ba, law 651; gazette pages at the Prosecutor's Office (`files/docs/novi_zakoni/`) | The first is split, the second compared: the same words. Neither has a čl. 26 |
+| | 29/04 (28. 6. 2004), the earlier law | Repealed by 36/14 čl. 27; not ingested |
+| Zakon o ustupanju predmeta … | 61/04 (29. 12. 2004) | The base |
+| | 46/06 (19. 6. 2006, the High Representative's decision 16/06), 53/06 (13. 7. 2006) | Applied |
+| | 76/06 (25. 9. 2006), law adopting 46/06 | Read; no change of text |
+| | Unofficial consolidated text | Compared: the same words |
+
+- **Amendment check**: the act lists of Službeni glasnik BiH 2003–2026 (`gazette_toc.py --gazette bih`, titles with 'SVJEDOK', 'SVEDOK', 'USTUPANJU PREDMETA') confirm every number and date above and show no other amendment. On 2026-12-29 www.sluzbenilist.ba refused connections from the runner; the lists were read from the pages other sessions had cached the same day. Unchecked, because the page lists no act and the PDF edition is not conclusive: 17, 25/07; 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26. A decision the list prints without a title would not be found either.
+- **Seen, not ingested**: the Council of Ministers' decisions appointing the Commission for the programme (52/15, 20/16, 14/17, 23/22, 21/23, 56/26), appointments without rules; the decision adopting the rules on the protection of victims of trafficking who are citizens of BiH (66/07), outside this issue. The rulebooks of the director of SIPA under 36/14 (čl. 9, 11, 15, 25) were not searched for.
+- **Not read**: the gazette pages of 3/03 to 76/06 (the Prosecutor's copies are retyped or pasted); court decisions on these laws.

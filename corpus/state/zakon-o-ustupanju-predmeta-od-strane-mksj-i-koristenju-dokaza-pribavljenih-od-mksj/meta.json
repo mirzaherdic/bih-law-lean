@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o ustupanju predmeta od strane Međunarodnog krivičnog suda za bivšu Jugoslaviju Tužilaštvu Bosne i Hercegovine i korištenju dokaza pribavljenih od Međunarodnog krivičnog suda za bivšu Jugoslaviju u postupcima pred sudovima u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 61/04, 46/06, 53/06, 76/06",
+  "source_urls": [
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_ustupanju_predmeta_-_61_04_-_bos_(1).pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_izmjenama_zakona_o_ustupanju_predmeta_izmjene_i_dopune_46_06_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_izmjenama_zakona_o_ustupanju_predmeta_53_06_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/Zakon_o_usvajanju_izmjena_zakona_o_ustupanju_predmeta_-_76_06_-_bos.pdf",
+    "https://tuzilastvobih.gov.ba/files/docs/05_Zakon_o_ustupanju_predmeta_-_precisceni,_nezvanicni_tekst_(1)_-__.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:25:49Z",
+  "consolidated": false,
+  "articles": 10,
+  "notes": [
+    "Copies of the Prosecutor's Office of BiH (tuzilastvobih.gov.ba, 'Zakoni'), retyped or pasted, not gazette pages. Not an official consolidated text: 61/04 with 46/06 and 53/06 applied. 46/06 is the law enacted by the High Representative's decision 16/06; 76/06 is the Parliamentary Assembly's law adopting it without changes, so it has no edit.",
+    "The result agrees word for word with the Prosecutor's unofficial consolidated text (61/04, 46/06, 53/06, 76/06), apart from one missing space and the name of the gazette in čl. 10.",
+    "53/06 calls the law 'Zakon o ustupanju predmeta od Međunarodnog krivičnog suda …', without 'strane'; it cites 61/04 and means this law. The folder's name shortens the title. Kept as printed: 'pravosnažnom odlukama' (title of čl. 4), 'Pravilom 71. Statuta i Pravilnika' (čl. 5 st. 1).",
+    "Amendment check (MH-2821, 2026-12-29): the act lists of Službeni glasnik BiH 2003–2026 (gazette_toc.py, titles with 'SVJEDOK', 'SVEDOK', 'USTUPANJU PREDMETA') show 61/04, 46/06, 53/06 and 76/06, and no later act on this law. Issues whose page lists no act and whose PDF edition is not conclusive stay unchecked; corpus/sources/state--criminal-law.md names them. ",
+    "Slips of the copy and lines it breaks inside a sentence corrected (2): 'ZKPBiH,ali' -> 'ZKPBiH, ali'; 'zakon stu pa na' -> 'zakon stupa na'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-ustupanju-predmeta-od-strane-mksj-i-koristenju-dokaza-pribavljenih-od-mksj.json; every inserted text was found in the amending act's page): 46/06 čl. 1 st. 1: insert_paragraph čl. 2; 46/06 čl. 1 st. 2: replace čl. 2; 46/06 čl. 1 st. 2: replace čl. 2; 53/06 čl. 1: replace čl. 8; 53/06 čl. 1: replace_article čl. 8."
+  ],
+  "published": {
+    "issue": "61/04",
+    "date": "2004-12-29",
+    "source": "act list of Službeni glasnik BiH 61/04 on sluzbenilist.ba (gazette_toc.py, MH-2821)"
+  }
+}

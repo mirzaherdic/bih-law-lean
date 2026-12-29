@@ -4712,5 +4712,35 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.RsZakonOIzvrsnomPostupku.lint_00355",
   "found_in": "MH-2617"
+ },
+ {
+  "id": "LINT-00356",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini",
+  "article": "čl. 16",
+  "quote": "člana 2. st. (1), (2) i (3) ovog Zakona",
+  "target": "čl. 2 st. 2",
+  "target_act": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini",
+  "target_article": "čl. 2",
+  "target_paragraph": 2,
+  "evidence": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOProgramuZastiteSvjedokaUBosniIHercegovini.lint_00356",
+  "found_in": "MH-2821"
+ },
+ {
+  "id": "LINT-00357",
+  "category": "broken_internal_ref",
+  "act": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini",
+  "article": "čl. 16",
+  "quote": "člana 2. st. (1), (2) i (3) ovog Zakona",
+  "target": "čl. 2 st. 3",
+  "target_act": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini",
+  "target_article": "čl. 2",
+  "target_paragraph": 3,
+  "evidence": "state/zakon-o-programu-zastite-svjedoka-u-bosni-i-hercegovini čl. 2 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOProgramuZastiteSvjedokaUBosniIHercegovini.lint_00357",
+  "found_in": "MH-2821"
  }
 ]

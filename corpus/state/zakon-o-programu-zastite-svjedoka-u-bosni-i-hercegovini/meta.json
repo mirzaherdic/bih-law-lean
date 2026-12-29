@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o programu zaštite svjedoka u Bosni i Hercegovini",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 36/14",
+  "source_urls": [
+    "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=adb1cbf5-7d8b-4e39-98b0-ac17c81be67e&langTag=bs",
+    "https://tuzilastvobih.gov.ba/files/docs/novi_zakoni/Zakon_o_programu_zastite_svjedoka_u_Bosni_i_Hercegovini_36_14_bos.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:25:49Z",
+  "consolidated": false,
+  "articles": 27,
+  "notes": [
+    "The text of parlament.ba (law 651), the same word for word as the gazette page 36/14 of 12. 5. 2014 (Bosnian edition) that the Prosecutor's Office of BiH posts; the build stops if they differ. No amendment.",
+    "There is no čl. 26: the law goes from čl. 25 to čl. 27 in both texts. Čl. 16 st. 2 cites 'člana 2. st. (1), (2) i (3)', but čl. 2 is a list a) to g) without paragraphs; the paragraphs meant are probably those of čl. 3. Both kept as published.",
+    "Čl. 27 repeals the earlier Zakon o programu zaštite svjedoka u Bosni i Hercegovini (29/04), which is not ingested: it no longer applies, and its text was not looked for.",
+    "Amendment check (MH-2821, 2026-12-29): the act lists of Službeni glasnik BiH 2003–2026 (gazette_toc.py, titles with 'SVJEDOK', 'SVEDOK', 'USTUPANJU PREDMETA') show 29/04 (the repealed law), 36/14, and no amendment; the Council of Ministers still changed the Commission's members under this law in 56/26 (7. 8. 2026). Issues whose page lists no act and whose PDF edition is not conclusive stay unchecked; corpus/sources/state--criminal-law.md names them. ",
+    "Slips of the copy and lines it breaks inside a sentence corrected (3): 'godinа' -> 'godina'; 'primijeniti kao hitne\\nmjere.' -> 'primijeniti kao hitne mjere.'; 'popunjava upitnik.\\nSadržaj upitnika' -> 'popunjava upitnik. Sadržaj upitnika'."
+  ],
+  "published": {
+    "issue": "36/14",
+    "date": "2014-05-12",
+    "source": "act list of Službeni glasnik BiH 36/14 on sluzbenilist.ba (gazette_toc.py, MH-2821); the gazette page's masthead"
+  }
+}
