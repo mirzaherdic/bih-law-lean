@@ -26,7 +26,7 @@ were not conclusive, listed in the act's notes).
 - **Struck-through text.** The Assembly's PDF prints deleted words with a line drawn over them. A plain text extraction (`pdftotext`)
   reads them as law. `python3 scripts/corpus/state_road_traffic.py --offline --struck` lists the 133 stretches. Expect the same in
   other 'neslužbeni prečišćeni tekst' files of parlament.ba, and check any act taken from one.
-- **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
+- **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12 (the amending acts), 8/13 (but for one), 13/13, 14/13, 41/14, 46/21, 10/26 (102/12 on biometric data with 96/14, and 8/13 on data exchange: MH-2855 below); the rulebooks under the road
   traffic law were not looked for.
 
 ## Travel documents, JMB, registers (MH-890)
@@ -253,7 +253,7 @@ every line was found in the free PDF of the whole issue.
 | Odluka o visini naknade za pristup podacima iz evidencija Agencije | 43/10 (`PW57zSQDe5Q=`) | **Ingested** (6 articles, 14 norms); every line found in the free PDF of the issue (YU font) and in IDDEEA's copy. It repealed 82/05 |
 | Pravilnik o načinu čuvanja i posebnim mjerama tehničke zaštite ličnih podataka | 67/09 (IDDEEA's PDF, folder 4) | **Ingested** (21 articles, 66 norms), not compared with the gazette. **Repealed** by the Zakon o zaštiti ličnih podataka 12/25, čl. 119 st. 2 |
 | Zakon o zaštiti ličnih podataka | 12/25 (`aCRNh0ohz4nh78h77P7BE=`) | **Ingested** in MH-1424: `state.md`, "Personal data protection law" |
-| Uputstvo o načinu razmjene podataka između Agencije i nadležnih organa | 8/13 (`LAr6nYpeBSU=`) | Not ingested; opened: four articles, applies the rulebook on access to the identity card records |
+| Uputstvo o načinu razmjene podataka između Agencije i nadležnih organa | 8/13 (`LAr6nYpeBSU=`) | Ingested in MH-2855 (below) |
 
 - **67/09**: the PDF of the issue is not free (the address returns a web page) and the 2009 act list has no act pages.
 - **Amendments**: act lists 2005–2026 (`gazette_toc.py --gazette bih`, patterns in `meta.json`, 2026-12-25) show no act that amends or repeals 31/25 or 43/10.
@@ -275,3 +275,26 @@ every line was found in the free PDF of the whole issue.
 - **Entry into force** of the treaties with Yugoslavia and Croatia was not found.
 - **Amendments**: act lists 2001–2026 (`gazette_toc.py --gazette mu --match DRZAVLJANST`, 2026-12-25) show none; issues not checked are in `meta.json`.
   The European Convention on Nationality (Međunarodni ugovori 2/08) is not in the corpus.
+
+## Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855)
+
+`scripts/corpus/state_identity_data_bylaws.py` (`--only SLUG` builds one act). Act pages `https://www.sluzbenilist.ba/page/akt/<id>`, id in brackets; every line was found in
+the free PDF of the issue.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o načinu uzimanja biometrijskih podataka u postupku izdavanja ličnih karata | 102/12 (`Tdc5juKce38=`), 96/14 (`vhe8yUgAa8A=`) | **Ingested** (7 articles, Prilog 1), 96/14 applied. In force |
+| Uputstvo o načinu razmjene podataka između Agencije i nadležnih organa | 8/13 (`LAr6nYpeBSU=`) | **Ingested** (4 articles). In force |
+| Pravilnik o vođenju evidencija i korištenju ličnih podataka … u Sudskoj policiji BiH | 63/11 (`m9gFcGsSPY0=`), 85/12 (`ohz4nh78h77gGIqvrRBiA=`) | **Ingested** (12 articles), 85/12 applied. In force: not among the bylaws that 12/25 čl. 119 st. 2 ended |
+| Odluka o početku izdavanja elektronske lične karte | 13/13 (`s3cWemqWvRo=`) | Opened, not ingested: a single measure; made on 6. 2. 2013, issuing from 1. 3. 2013. It fixes the day from which 102/12 and 8/13 apply |
+| Uputstvo o sadržaju elektronskog memorijskog elementa lične karte | 46/21 (`rJeCYFYBVok=`) | Opened, not ingested: replaced the instruction of the same title of 8/13, nothing else |
+| Uputstvo o izmjenama i dopunama Uputstva o … uvjerenja … o ličnim kartama elektronskim putem | 10/26 (`rlnC4tvq97g=`) | Opened, not ingested: amends that instruction of 8/13 only |
+| Zakon o sudskoj policiji BiH (parent law of 63/11) | 3/03, 21/03, 18/13 | Act lists only: not in the corpus |
+
+- **PDFs**: 63/11 is in a Latin YU font. Page 13 of 102/12 is drawn in vertical strips with the letters at their edges drawn twice; `strips()` in the recipe reads it.
+- **Pictures**: the drawing of Prilog 1 (102/12) and the forms of the Court Police (63/11, 85/12) are pictures on the act pages. The drawing's words are transcribed; the forms are left out.
+- **Amendments**: act lists 2001–2026 (`gazette_toc.py --gazette bih`, patterns in `meta.json`, 2026-12-29) show no later act. Issues that could not be checked: 2007: 17, 25; 2013: 16;
+  2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50;
+  2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+- **Speed**: `gazette_toc.py` reads a year in a few minutes from the network and in seconds from a filled `--cache`; pages of past issues can be copied from an earlier run's
+  cache, but fetch the list of issues of the current year anew.

@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o vođenju evidencija i korištenju ličnih podataka iz Upisnika naredbi i Evidencije zadržanih lica u Sudskoj policiji Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 63/11, 85/12",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/m9gFcGsSPY0=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=63&NivoIzdavanja_FK=1&GodinaIzdanja=2011",
+    "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77gGIqvrRBiA=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=85&NivoIzdavanja_FK=1&GodinaIzdanja=2012"
+  ],
+  "fetched_at": "2026-12-29T09:15:02Z",
+  "consolidated": false,
+  "articles": 12,
+  "published": {
+    "issue": "63/11",
+    "date": "2011-08-08",
+    "source": "the act list of the issue on sluzbenilist.ba ('broj 63/11 [8.8.2011.]')"
+  },
+  "notes": [
+    "Bylaw of the Minister of Justice of BiH under čl. 24 with čl. 5 of the Zakon o sudskoj policiji Bosne i Hercegovine (3/03, 21/03, later amended by 18/13; not in corpus/) and čl. 4 of the earlier Zakon o zaštiti ličnih podataka (49/06). Juli 2011, Broj 05-02-3-7744/11. In force on the eighth day after publication (čl. 12), 16. 8. 2011; records to be aligned within 60 days (čl. 11).",
+    "The Zakon o zaštiti ličnih podataka 12/25 (corpus/state/zakon-o-zastiti-licnih-podataka) ended the law of 49/06 when it began to apply. Its čl. 119 st. 2 names the bylaws that ended with that law; this rulebook is not among them, so it is read as in force. Its references to the earlier law (čl. 5 st. 2, čl. 9: transfer abroad under čl. 18) and to the Pravilnik 67/09 (čl. 7 st. 5), which čl. 119 st. 2 ended, are left as printed.",
+    "85/12 (Oktobar 2012, Broj 05-02-3-9037/12; published 29. 10. 2012, in force 6. 11. 2012) added a third book, the Upisnik zadržanih lica. How it was read: čl. 2 and 4 put 'Upisnik zadržanih lica' before 'Upisnik naredbi' in čl. 3 st. 1 and čl. 7 st. 2 without a comma; the comma is added here. The title of the rulebook, čl. 6 st. 2 and the other provisions that name only the two older books were not amended.",
+    "Text: the act pages of sluzbenilist.ba, every line found in the free PDF of the issue (Bosnian edition); that of 63/11 is in a YU font, decoded.",
+    "The three forms (čl. 2 st. 5), pictures on the act page of 85/12, are left out. They were looked at: the columns are those of čl. 2 st. 2 to 4, but the form of the Evidencija zadržanih lica is made out for one day and shift and also has the total number of persons held during the shift, a note and the signature of the officer on duty ('Dežurni pritvora'), which čl. 2 does not mention.",
+    "Kept as printed: čl. 5 st. 1 cites the rulebook on official secrets as 87/07, while the act list has it in 89/07; the head of the Court Police is 'zapovjednik' in čl. 3 st. 3 and 'komandir' in čl. 8; 'koji, izvršava naredbu' (čl. 2 st. 2).",
+    "Amendments: the act lists of Službeni glasnik BiH 2001–2026 (gazette_toc.py --gazette bih, patterns 'LICN\\w* KART', 'BIOMETRI', 'IDENTIFIKACION', 'SUDSK\\w* POLICIJ', 'RAZMJEN\\w* PODATAK', read 2026-12-29) show 63/11, 85/12 and no later act that amends or repeals the rulebook. Issues whose page lists no act and whose PDF was not conclusive are not covered; corpus/sources/state--registers-and-travel.md (MH-2855) lists them.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-pravilnik-o-vodjenju-evidencija-i-koristenju-licnih-podataka-u-sudskoj-policiji-bosne-i-hercegovine.json): 85/12 čl. 1: replace_article čl. 2; 85/12 čl. 2: replace čl. 3; 85/12 čl. 2: replace čl. 3; 85/12 čl. 3: replace čl. 4; 85/12 čl. 4: replace čl. 7."
+  ]
+}

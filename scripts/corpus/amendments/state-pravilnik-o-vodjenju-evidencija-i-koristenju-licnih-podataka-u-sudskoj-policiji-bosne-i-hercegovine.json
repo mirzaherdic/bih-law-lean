@@ -1,0 +1,59 @@
+[
+ {
+  "op": "replace_article",
+  "by": "85/12 čl. 1",
+  "article": "čl. 2",
+  "expect": "(1) U cilju zakonskog",
+  "paragraphs": [
+   "(1) S ciljem zakonitog provođenja svojih nadležnosti Sudska policija vodi u formi knjiga: Upisnik zadržanih lica, Upisnik naredbi i Evidenciju zadržanih lica.",
+   "(2) Upisnik naredbi vodi se na propisanom obrascu koji sadrži sljedeće podatke: redni broj, ime i prezime sprovedenog lica, broj i datum naredbe, ko je naredbu izdao, relaciju sprovođenja, datum dovođenja/sprovođenja, ime i prezime sudskog policajca koji, izvršava naredbu, realizacija ili način rješavanja i primjedba.",
+   "(3) Evidencija zadržanih lica vodi se na propisanom obrascu koji sadrži sljedeće podatke: redni broj, prezime i ime zadržanog lica, vrijeme dolaska lica u prostorije za zadržavanje, broj ćelije u koju je smješteno lice, vrijeme odlaska iz prostorije za zadržavanje na ročište/saslušanje, broj sudnice/kancelarije u koju se lice vodi, pauze tokom kojih se lice dovodi u prostorije za zadržavanje, vrijeme dolaska lica s ročišta/saslušanja u prostorije za zadržavanje, vrijeme odlaska lica iz prostorija za zadržavanje, posjeta i vrijeme posjeta, broj naredbe, sudski policajci koji sprovode lice u Sud Bosne i Hercegovine ili Tužilaštvo Bosne i Hercegovine.",
+   "(4) Upisnik zadržanih lica vodi se na propisanom obrascu koji sadrži sljedeće podatke: redni broj, prezime (ime oca) ime, adresa i JMB zadržanog lica, ko je zadržavanje naredio, datum i broj naredbe, kada je zadržavanje počelo, do kada je zadržavanje trajalo i realizacija ili primjedba.",
+   "(5) Obrazac Upisnika naredbi, Upisnika zadržanih lica i Evidencija zadržanih lica sastavni su dio ovog pravilnika."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "85/12 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "(1) Upisnik naredbi",
+  "new": "(1) Upisnik zadržanih lica, Upisnik naredbi",
+  "inserts": [
+   "Upisnik zadržanih lica"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "85/12 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "stavovi (2) i (3)",
+  "new": "st. (2), (3) i (4)",
+  "inserts": [
+   "st. (2), (3) i (4)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "85/12 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "stavovi (2) i (3)",
+  "new": "st. (2), (3) i (4)",
+  "inserts": [
+   "st. (2), (3) i (4)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "85/12 čl. 4",
+  "article": "čl. 7",
+  "paragraph": 2,
+  "old": "podataka u Upisnik naredbi",
+  "new": "podataka u Upisnik zadržanih lica, Upisnik naredbi",
+  "inserts": [
+   "Upisnik zadržanih lica"
+  ]
+ }
+]
