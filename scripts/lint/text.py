@@ -156,6 +156,18 @@ PERIOD_ENDS = {
         "'Podaci sadržani u prijavama zaključno sa 31. oktobrom 2009. godine se moraju prenijeti …, najkasnije do 30. novembra "
         "2009. godine': the last day of the applications whose data are to be transferred; the deadline is 30 November 2009, a "
         "week after publication (23 November 2009); MH-1554",
+    ("rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske", "čl. 17", "најкасније до 19. јуна 1996"):
+        "'… ангажовања у периоду од 17. августа 1990. године до демобилизације, а најкасније до 19. јуна 1996. године': the end of the "
+        "war service counted, past by design; MH-3040",
+    ("rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske", "čl. 25", "најкасније до 21. новембра 1995"):
+        "'Вријеме ангажовања у зони борбених дејстава може се признати најкасније до 21. новембра 1995. године': the last day of service "
+        "that counts as combat-zone service, past by design; MH-3040",
+    ("rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske", "čl. 26", "најкасније до 21. новембра 1995"):
+        "'то вријеме сматра се ангажовањем у зони борбених дејстава најкасније до 21. новембра 1995. године, а након тога датума …': the "
+        "same end of the combat-zone period; MH-3040",
+    ("rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske", "čl. 31b", "најкасније до 19. јуна 1996"):
+        "'за вријеме проведено у заробљеништву, које се може рачунати најкасније до 19. јуна 1996. године': the end of the captivity "
+        "counted, past by design; MH-3040",
 }
 
 

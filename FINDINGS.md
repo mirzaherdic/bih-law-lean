@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **193** · reference to a deleted provision: **46** · repeated word: **71**
+Total: broken reference to another act: **3** · broken internal reference: **194** · reference to a deleted provision: **46** · repeated word: **71**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48476,6 +48476,12 @@ broken internal reference: 1 · repeated word: 1
 
 - LINT-00075 (probable, broken internal reference) čl. 66: “става 1. тачка 3. овог члана” → čl. 66 st. 1 tač. 3. rs/zakon-o-poljoprivrednom-zemljistu čl. 66 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 3; its list has 3 lettered points (a, b, v). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonOPoljoprivrednomZemljistu.lint_00075`
 - LINT-00076 (probable, repeated word) čl. 29: “након након”. 'након након' in čl. 29 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.RsZakonOPoljoprivrednomZemljistu.lint_00076`
+
+### corpus/rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske
+
+broken internal reference: 1
+
+- LINT-00505 (probable, broken internal reference) čl. 131: “(члан 31. став 4)” → čl. 31 st. 4. rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske čl. 31 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOPravimaBoracaVojnihInvalidaIPorodicaPoginulihBoracaO.lint_00505`
 
 ### corpus/rs/zakon-o-radu
 

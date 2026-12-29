@@ -166,3 +166,21 @@ The annexes of 69/24 as first published and as replaced by 53/26 (its čl. 1 and
   ingested).
 - **Act lists** 2020–2026: no amending act; not conclusive 2020/113, 2021/003, 2022/116, 2024/074, 2024/104.
 - **Bylaws, not ingested**: rulebook on joint planning of release, 120/20; rulebook on the general risk assessment, 55/21; programmes of promotion, 13/21 and 49/25; decision on records, 32/23.
+
+## Laws on veterans, civilian war victims and victims of war torture (MH-3040)
+
+`corpus/rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske`, `corpus/rs/zakon-o-zastiti-civilnih-zrtava-rata` and `corpus/rs/zakon-o-zastiti-zrtava-ratne-torture`, built by `scripts/corpus/rs_veterans.py`. Read on 2026-12-29.
+
+| Act | Source read |
+|---|---|
+| 134/11, 40/12 | gazette pages, `vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/DJEL/Documents/broj 134-11.pdf`, `broj 040-12.pdf` (Wayback; the live site did not answer). Text layer spaced into syllables |
+| 9/12 (correction) | **not found**: `broj 009-12.pdf` there is page 1 of the issue only, without the correction. Also searched: the web, and the copies of the law on udas.rs.ba, advokatvukajlovic.ba, and the municipalities' sites (Sokolac, Srbac). The effect on čl. 102 st. 3 is deduced from the advokatvukajlovic.ba copy, which lists 9/12 |
+| 18/15, 13/24 | decisions U-3/14 and U-19/23, `ustavnisud.org/database/pdf/U-3_14.pdf`, `U-19_23.pdf` |
+| 31/25, 49/26, 67/26 | adopted texts in the ZIPs of the RS Council of Peoples (`vijecenarodars.net/images/…`): sessions of 26 March 2025, 20 May 2026 (Cyrillic) and 9 July 2026 (Latin). Gazette pages **not found** (Ministry's folder in the Wayback Machine, names 'broj 31-25.pdf' and variants) |
+| 24/10 | gazette pages, `…/mpb/DJEL/Documents/broj 024-10.pdf` (Wayback): official consolidated text |
+| 90/18 | gazette pages, `…/mpb/PAO/Documents/broj 90 -18.pdf` (Wayback) |
+
+- **Hosts**: vijecenarodars.net, ustavnisud.org and web.archive.org refuse connections now and then; space the requests. narodnaskupstinars.net refused all day.
+- **Act lists**: several parallel scans of online.slglasnik.org make it refuse connections; run one.
+- **Bylaws**: the Ministry's page 'Ресор борачко-инвалидске заштите и заштите цивилних жртава рата' links the gazette pages of the decree on the veterans' supplement and the rulebooks (52/13, 53/14, 6/19, 26/19, 77/20, 17/06, 62/06, 72/06, 45/07, 100/12, 116/12, 32/14, 103/16, 46/12, 66/12, 1/17, 81/12, 48/24, 86/21, 118/20). Not ingested, not read.
+- **Lead**: BiH Constitutional Court U-6/20 (Službeni glasnik BiH 25/21) on čl. 128 st. 4 of the veterans law; the paragraph still stands beside the new st. 4 of 31/25.

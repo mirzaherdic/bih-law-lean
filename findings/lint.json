@@ -5017,5 +5017,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPedagoskiStandardiINormativiZaSrednj.lint_00504",
   "found_in": "MH-3010"
+ },
+ {
+  "id": "LINT-00505",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske",
+  "article": "čl. 131",
+  "quote": "(члан 31. став 4)",
+  "target": "čl. 31 st. 4",
+  "target_act": "rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske",
+  "target_article": "čl. 31",
+  "target_paragraph": 4,
+  "evidence": "rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske čl. 31 has 3 paragraph(s) (numbered 1 to 3). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOPravimaBoracaVojnihInvalidaIPorodicaPoginulihBoracaO.lint_00505",
+  "found_in": "MH-3040"
  }
 ]
