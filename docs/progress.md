@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3034 · Social security agreements with Turkey, Hungary, Belgium, Luxembourg, Switzerland and the Czech Republic ingested with five administrative agreements (eleven acts, 386 articles); no text of the Belgian administrative agreement in a language of BiH; extraction and search filed as MH-3230 to MH-3241.
 - 2026-12-29 · MH-3040 · Ingested the RS laws on the rights of veterans (134/11 to 67/26, applied by hand; the correction 9/12 not found, its effect deduced), on civilian war victims (24/10, official consolidated text) and on victims of war torture (90/18, still applies); lint entry LINT-00505; norms, candidate search and bylaws filed.
 - 2026-12-29 · MH-3042 · Brčko law on employment and rights during unemployment ingested (1/23 with 19/23, 31/24, 38/26 applied, 85 articles, no lint entry); the Employment Institute's bylaws found on zzzbrcko.org and filed (MH-3263), extraction MH-3264 and candidate search filed
 - 2026-12-29 · MH-3036 · Ingested four FBiH laws: parent carers 75/21, pensions of members of the armed forces 25/22 (whole law unconstitutional, U-19/22) and 81/23, voluntary pension funds 104/16; no linter errors; follow-ups MH-3243 to MH-3247 and two candidate searches filed

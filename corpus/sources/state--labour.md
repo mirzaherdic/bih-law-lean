@@ -46,3 +46,27 @@ whole-issue PDFs of Službeni glasnik BiH – Međunarodni ugovori, Bosnian edit
   liaison bodies agree on, and the earlier Austrian–Yugoslav agreement (Austria čl. 37 st. 3).
 - **Free issues**: the whole-issue PDFs 2/01, 6/01, 1/06, 8/07, 1/08, 3/11 and 10/25 are free and have a text layer (until 2011 in the old YU font, 10/25 in
   Unicode), so the row for Međunarodni ugovori in `corpus/SOURCES--state.md` ("PDFs of 2003 free") holds for other years too.
+
+## Social security agreements with Turkey, Hungary, Belgium, Luxembourg, Switzerland and the Czech Republic (MH-3034)
+
+`scripts/corpus/social_security_agreements.py` (`--offline` uses `raw/`), texts and notes in `social_security_agreements_data.py`. All from the
+free whole-issue PDFs of Službeni glasnik BiH – Međunarodni ugovori; decision numbers and consents are in each `meta.json`.
+
+| State | Treaty | Administrative agreement | In force (source) |
+|---|---|---|---|
+| Turkey, signed 27 May 2003 (the ratification decision prints 2002) | 16/03, 40 articles, Serbian only | 16/03, 25 articles, Dodatak 1 | 1 September 2004 (fzmiopio.ba, csgb.gov.tr) |
+| Hungary, 12 June 2008 | 12/08, 42 articles | 12/08, 17 articles | 1 August 2009 (njt.jog.gov.hu, KüM 18/2009) or 1 July 2009 (fzmiopio.ba): **unresolved**; čl. 41 st. 1 supports August |
+| Belgium, 6 March 2006 | 10/07, 50 articles | **no text found**, see below | 1 June 2009 (fzmiopio.ba, UNTS vol. 2859 No. 50000) |
+| Luxembourg, 8 April 2011 | 7/11, 56 articles | 7/11, 30 articles, Prilog | 1 December 2012 (fzmiopio.ba, Mémorial A 212/2012) |
+| Switzerland, 1 October 2018 | 12/20, 44 articles | 12/20, 26 articles | 1 September 2021 (fzmiopio.ba, SR 0.831.109.191.1) |
+| Czech Republic, 18 May 2021 | 8/22, 39 articles | 8/22, 17 articles | 1 March 2023 (fzmiopio.ba, cssz.cz) |
+
+- **Belgian administrative agreement** (Sarajevo, 4 November 2008): Dutch and French in Belgisch Staatsblad, 3 July 2012 (numac 2012203439; erratum
+  28 May 2018, numac 2018202753), with an accord on prostheses of 6 July 2012. **Unavailable in a language of BiH**: not in the act lists of Međunarodni
+  ugovori 2003-2026, not on fzmiopio.ba, and fondpiors.org has only the treaty (`belgija.pdf`); a web search found none; zdravstvo-srpske.org did not answer.
+- **Amendments**: none listed for the six states (act lists 2003-2026, read 2026-12-29). Issues with no act listed: 6/03, 4, 5, 10, 11/08, 1, 3, 4/12, 9/22.
+  The other states' collections were not searched for amending agreements.
+- **Not read**: the Parliamentary Assembly's consent decisions, the Croatian and Serbian editions, the other states' authentic texts, the forms.
+- **Conventions taken over from Yugoslavia**: `corpus/sources/state--social-security.md` (MH-3035).
+- **Free issues**: the whole-issue PDFs 16/03, 10/07, 12/08, 7/11, 12/20 and 8/22 are free and have a text layer (until 2011 in the old YU fonts; 8/22 gives
+  č, ž, đ as ĉ, ţ, Ċ), so the row for Međunarodni ugovori in `corpus/SOURCES--state.md` ("PDFs of 2003 free") holds for these years too.
