@@ -136,3 +136,29 @@ Acts: `rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-dje
   - S čl. 18 st. 3, 19 st. 2 and 21 st. 2 (salary supplements of 10 and 20%) beside the RS law on the salaries of judges and prosecutors.
   - S čl. 25 st. 2 begins the appointments on the day of publication, before the law is in force (1 July 2016); S čl. 25 gives duties to the High Judicial and Prosecutorial Council, a state body.
   - S čl. 27 st. 1 leaves confirmed cases to the earlier courts, st. 2 gives those of the earlier special department to the new one.
+
+## Zakon o kulturnim dobrima: norms (MH-2901)
+
+Acts: `rs/zakon-o-kulturnim-dobrima`
+
+- **Norms**: 463 on all 106 articles; every paragraph and list item has its own norm, no review record. Conventions: `corpus/conventions/environment.md` (MH-2901). The numbered sub-items '1.' inside items '1)' (čl. 18 st. 2, 34 st. 4, 38 st. 1) have no form of their own: the item's norm lists them all.
+- **References that fit their target badly, as printed**: čl. 93 st. 1 tač. 1 ('postupci uspostavljanja zaštite') cites čl. 35 st. 1, which is the duty to research, valorise and propose; čl. 93 st. 1 tač. 4 speaks of goods 'whose temporary export is permanently forbidden', čl. 71 of goods whose export would permanently impoverish the heritage; čl. 96 cites čl. 53 st. 1, a duty of the contractor.
+- **Leads for MH-2904, seen at extraction, not searched or decided**:
+  - Against čl. 244 of the Criminal Code: st. 3 (unauthorised conservation, restoration or research works on a monument, or unauthorised excavation, where the monument is heavily damaged or destroyed) beside the consents and approvals of čl. 43, 45, 52 and 57 and the fines of čl. 94 st. 1 tač. 5 (with čl. 79 tač. 2) and čl. 98; st. 1 (appropriating excavated objects) beside čl. 53 st. 3 (finds are owned by Republika Srpska), 56 st. 5 and 96; st. 2 (destroying or damaging) beside čl. 94 st. 1 tač. 5. The Code says 'spomenik kulture', here only one kind of immovable cultural good (čl. 12 st. 1 tač. 1).
+  - Čl. 68 st. 1 forbids permanent export of any cultural good; čl. 74 has the Institute approve permanent export of antiques and works of art, and čl. 75 lets čl. 68 to 73 be applied to such objects.
+  - Čl. 68 st. 2 leaves out goods of exceptional significance, st. 3 does not. Čl. 69 st. 1 gives the approval to the Institute, st. 5 to its director on the commission's proposal.
+  - Čl. 22 st. 1 has four categories; čl. 37 st. 3 to 5 says who proclaims three of them: none for a good on the World Heritage list.
+  - Čl. 34 st. 3 names the directors of the Institute and of the protection institutions, not of the Archive, though čl. 32 st. 2 and 33 st. 1 give the Archive the procedure; čl. 35 st. 3 leaves it out too, čl. 37 st. 6 does not.
+  - Čl. 34 st. 7 gives an appeal against preliminary protection; none is named against the decision proclaiming the good (čl. 37 st. 6), handing it over (čl. 42 st. 4) or appointing a custodian (čl. 80 st. 1). Čl. 8 refers to general administrative procedure.
+  - Čl. 35 st. 1 sets three years for research; čl. 34 st. 4 tač. 5 lets the decision set how long the preliminary protection lasts, and čl. 35 st. 3 ends it when that period expires.
+  - Appeals against decisions of the same director on works: to the minister (čl. 46 st. 3), to the ministry for spatial planning (čl. 47 st. 5). In čl. 46 st. 1 the director orders demolition, in čl. 47 st. 4 the Institute asks the inspection for it.
+  - Čl. 43 st. 4 asks consent also for works by the owner (čl. 77 tač. 4: 'the Institute or the competent protection institution'; čl. 30 tač. 4 and 45 st. 2: the Institute alone).
+  - Čl. 57 st. 1 needs the approval of the Institute for a metal detector; čl. 98 st. 1 fines its use without the approval of the Institute or the competent protection institution.
+  - Čl. 53 st. 1 has the contractor notify at once, and only the Institute; čl. 96 fines a natural person who does not notify the Institute or the protection institution within 24 hours. No penal provision names the contractor who does not stop the works.
+  - Čl. 53 st. 3 (finds are owned by Republika Srpska) beside čl. 53 st. 2 and 101, which take lawful possession of finds with proof of origin as given, and čl. 4 st. 1 (whoever possesses is 'sopstvenik').
+  - Čl. 60 st. 1 puts the management plan on the legal person that manages the good; čl. 94 st. 1 tač. 2 fines the owner. Who adopts the plan: the manager (čl. 60 st. 1), the National Assembly (čl. 61 st. 3), the body that proclaimed the good (čl. 66 st. 2, under a concession).
+  - Čl. 95 fines only a legal person for the investor's duties of čl. 47 st. 1 and 48 st. 1. No fine is attached to čl. 70 st. 3 (reporting an import), 73 (traders in antiques) or 82 (pre-emption).
+  - Čl. 97 st. 1 tač. 2 fines acting contrary to the whole of čl. 56, whose st. 5 and 7 give rights and st. 6 binds the leader of the research.
+  - Čl. 82 st. 6 allows an action within five years of the contract, while st. 7 sends pre-emption to the law on obligations: compare its time limits. St. 3 words the offer as a duty without saying 'if the owner sells'.
+  - Čl. 39 st. 3 and 83 use the expropriation procedure to remove a structure that endangers a cultural good: compare the RS law on expropriation. Čl. 65 to 67: compare the RS law on concessions.
+  - Čl. 100 keeps earlier protection until recording and categorisation, for which no time limit is set (čl. 99 and 102 set limits only for general acts and rulebooks).

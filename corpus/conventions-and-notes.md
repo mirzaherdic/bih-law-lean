@@ -100,6 +100,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Secondary raw materials (MH-1657, the FBiH law 35/98 to 15/16) | `conventions/environment.md` |
 | Fines for a repeated misdemeanour (MH-1632) | `conventions/environment.md` |
 | Protection of national monuments (MH-1632, 2/02 to 51/07) | `conventions/environment.md` |
+| Cultural goods (MH-2901, the RS Zakon o kulturnim dobrima 38/22) | `conventions/environment.md` |
 | Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) | `conventions/environment.md` |
 | Value keys of these laws (MH-1633) | `conventions/environment.md` |
 | Nature protection laws (MH-1652, the FBiH Zakon o zaštiti prirode 66/13) | `conventions/environment.md` |

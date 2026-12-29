@@ -60,6 +60,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   conditions before comparing amounts. A criminal offence in such a law is a `prohibition` with the `prison_…` keys of `corpus/conventions/criminal-law.md`; a fine
   without an amount stands in `action`.
 - Protection of national monuments (MH-1632, 2/02 to 51/07): the general addressees, with `Ministry (Federal Ministry of Physical Planning)`.
+- Cultural goods (MH-2901, the RS Zakon o kulturnim dobrima 38/22) use `Institute (Republički zavod …)`, `Archive (…) or competent protection institution (…)`, the three together as `Institute, Archive or competent protection institution (…)`,
+  `director of the Institute`, `minister`, `Ministry`, `owner (sopstvenik dobra)` (čl. 4 st. 1: anyone who possesses or uses the good; `owner (vlasnik) of the cultural good` where the text says vlasnik, čl. 82), `investor`, `contractor (izvođač radova)`,
+  `holder of the approval (nosilac odobrenja)`, `leader of the research`, `legal person managing the cultural good`, `concessionaire`, `custodian (staralac)`, `body adopting the act of proclamation` (čl. 37 st. 3 to 6: by category). Where the text leaves out the Archive or the
+  Institute, the addressee does too. Works that 'mogu se preduzimati ako se …' (čl. 43 st. 4, 51 st. 2) are a `prohibition` without each condition. The fine is only on the penal article's norm, whose `refs` name the duty, one norm per omission and kind of
+  offender (as MH-1998, `corpus/conventions/misdemeanours.md`). Values: `age_years_min_exclusive` (older than 100 years), `interval_years_max`, `count_per_year_min`, `period_years_max`, `deadline_months_max` with `deadline_max_from` (the outer limit runs from another event).
 - Hunting and freshwater fishing laws (MH-1633, the FBiH Zakon o lovstvu and Zakon o slatkovodnom ribarstvu) use these addressees: hunting:
   `hunting ground user (korisnik lovišta)`, `gamekeeper (lovočuvar)`, `hunting association union (Lovački savez)`, `bodies establishing hunting grounds`,
   `user of a special hunting ground`; fishing: `user of the fishing area (korisnik)`, `holder of the fishing right`, `fishing guard (ribočuvar)`, `anglers

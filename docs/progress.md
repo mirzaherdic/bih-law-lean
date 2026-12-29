@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2901 · Norms of the RS law on cultural goods (38/22): 463 norms on 106 articles, every paragraph and list item linked; leads for MH-2904 in the notes
 - 2026-12-29 · MH-2887 · Ingested the free legal aid laws of Unsko-sanski (22/12, 3/16, 7/24), Bosansko-podrinjski (2/13) and Hercegovačko-neretvanski kanton (7/13, 3/26), amendments applied (145 articles); lint finds no error; extraction MH-2947 and candidate search MH-2948 filed
 - 2026-12-29 · MH-2894 · Norms of the state laws on international legal assistance in criminal matters (490) and on the application of the Rome Statute (125), every paragraph and item linked; next: candidate search MH-2895
 - 2026-12-29 · MH-2896 · Extracted 392 norms of seven FBiH acts (witness protection, pardon, register of sexual offenders against children with its rulebook and forms, three amnesties); every paragraph and list item linked. Search: MH-2897.
