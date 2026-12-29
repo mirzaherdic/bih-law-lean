@@ -16,6 +16,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `remainder_threshold`, `rounding_unit`. A clock hour is never a `deadline_hours` value.
 - Passive rules on packing and delivering election material go to the body that the same act makes provide it.
 - A list of grounds for an invalid ballot, or of definitions, has one norm per point, as further norms on the article (`.2`, `.3`, …).
+- Brčko laws on elections, political organisations, party financing, immunity and deputies (MH-2931): the election law follows the norms of the state election law (MH-2330), the immunity law those of the FBiH one, in the same wording, so that they pair.
+  Addressees: `municipal election commission (Election Commission of the Brčko District)`, `Assembly of the Brčko District`, `deputy of the Assembly of the Brčko District`, `political organisation (politička organizacija)`,
+  `Basic Court of the Brčko District (registration court, registarski sud)`, `Appellate Court of the Brčko District`, `Finance Directorate of the Brčko District (…)`. Passive rules on allocating mandates go to `body allocating the mandates`, with the condition
+  'the text names no actor (passive)'. An exclusive 'samo' ('mogu biti samo državljani', 'može biti nosilac samo jedne') is a `prohibition` of the rest.
+  Values: `threshold_percent`, `deadline_days_before`, `deadline_hours` with `deadline_from`, `count_min` (signatures, as in the state law), `term_years`, `founders_min`, `members_min`; `share_of_revenue_percent` with `amount_max_km` ('whichever is lower').
 - Acts on the financing of political parties and of election campaigns (MH-2932) use the addressees of chapter 15 of the election law: `political party`, `independent candidate`,
   `political party and independent candidate`, `authorised person for financial reports`, `Central Election Commission of BiH`; further `Audit Service of the Central
   Election Commission of BiH` (Služba za reviziju), `auditor`, `natural person`, `legal person`, `member of a political party`.

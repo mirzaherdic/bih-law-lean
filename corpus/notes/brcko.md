@@ -4,6 +4,7 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 `corpus/conventions/`. Each section names its acts' directories under `corpus/`.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/notes/brcko--constitution-and-elections.md`: elections, political organisations, party financing, immunity and deputies.
 `corpus/notes/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws.
 
 ## Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
@@ -195,24 +196,3 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
     likvidacionom postupku; the eight days to report a change (čl. 19), the data and documents of čl. 157 and 346, and the liquidation entries with the law on registration; the fines of čl. 432 to 438 with the
     limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
   - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.
-
-## Elections, political organisations, party financing, immunity, deputies (MH-2869)
-
-Acts: `brcko/izborni-zakon-brcko-distrikta-bosne-i-hercegovine` (E), `brcko/zakon-o-politickim-organizacijama` (O),
-`brcko/zakon-o-finansiranju-politickih-stranaka-iz-budzeta-brcko-distrikta-bosne-i-hercegovine` (F), `brcko/zakon-o-imunitetu` (I), `brcko/zakon-o-poslanicima-skupstine-brcko-distrikta-bosne-i-hercegovine` (D)
-
-- **E** numbers its articles per chapter, like the state election law: `čl. 6.1 st. 1`, `#cl-6.1-1`. Items '1.' (čl. 1.2, 1.4, 2.4) have no `tač.` form. čl. 1.1 st. 2 applies the state law to whatever E does not
-  settle: read it before calling a missing rule a gap.
-- **O and I** number no paragraph; each entry is one, cited by position. F numbers them '1.' in čl. 3 and 14, '(1)' in čl. 9.
-- **Doubtful amendments** (reasons in `meta.json`): 43/08 čl. 3 on E čl. 2.2 (made in st. 1, not st. 2), 14/07 čl. 2 on F (čl. 4 tač. 2, 8, 10, 13).
-- **Leads** seen at ingest, not searched:
-  - E čl. 6.1 to 6.5 (complaint within 48 hours, decision within 48 hours, appeal within 48 hours), čl. 4.4 to 4.6 (135 and 110 days), čl. 2.2 st. 3 (seven years) and čl. 2.7 next to the state election law as amended up to 24/24.
-  - E čl. 2.3 (judges as members of the election commission) next to the laws on courts and on the High Judicial and Prosecutorial Council.
-  - E čl. 8.2 st. 2 ('više od tri (3) %'), 8.1 and 9.1 next to the Statute and the state law; čl. 8.4 st. 1 sends the end of a mandate to čl. 1.8, though the grounds are those of čl. 1.9.
-  - O čl. 31 fines a breach of 'člana 23. stav 1.', which sets no duty (čl. 21 or 24 does); čl. 30 tač. 4 fines acting against čl. 20, which binds only the court. O čl. 30 and 31 set fixed fines: compare the misdemeanour law.
-  - O čl. 32 st. 3 cites 'odredbama od 24. do 26.'. O čl. 27 applies criminal procedure to a ban a registration court decides.
-  - F čl. 1 st. 2 and 13 rely on the state law 22/00; the present state law is 95/12 (MH-2867); F čl. 13 names the 'Izborna komisija Bosne i Hercegovine'.
-  - F čl. 9 st. 1 shares 30 % among clubs of deputies, čl. 4 tač. 2 provides money for parties and their clubs; a party with one deputy has no club (D čl. 12 asks for two).
-  - I čl. 3 (the mayor: civil immunity only) next to the Statute; I čl. 6 (the Appellate Court decides) next to the criminal procedure law; I čl. 9 names the gazette of BiH.
-  - D čl. 9 st. 1 (search and interception only with the Assembly's consent) next to the criminal procedure law and to I čl. 4, where immunity is no general bar to prosecution.
-  - D čl. 13 st. 7 ('nadležna skupštinska komisija') and čl. 16a st. 2; D čl. 6 st. 3 next to the civil service law on officials elected as deputies.
