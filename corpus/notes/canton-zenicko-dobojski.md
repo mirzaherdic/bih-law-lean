@@ -302,3 +302,12 @@ Act: `canton-zenicko-dobojski/zakon-o-radu-zenicko-dobojskog-kantona` (30 norms)
 - Leads, not findings: čl. 7 has the employer set the length of the absence of čl. 6 only, and nothing says so for čl. 6a (24/25). Čl. 6 st. (2) gives absence for a death in the immediate family without a number of days; the federal čl. 53 has seven days a year.
   Čl. 6a st. (3) and (4) speak of an employer seated outside the canton, st. (2) of one 'to whom this law applies'. Čl. 13 fines the employer who does not enable the absence of čl. 6 and 6a, not a breach of čl. 4.
 - Čl. 13 st. (1): two norms per item, the fine and the fine for a repeated misdemeanour.
+
+## Law on declaring officials' property (MH-2924)
+
+Act: `canton-zenicko-dobojski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosilaca-javnih-funkcija` (12/26, 29 articles)
+
+- In force since 6. 6. 2026. The decree on the Register is not made (to 29/26), and čl. 27 counts the 30 days for officials already in office, and for the first list of them, from that decree.
+- **Citing.** Čl. 2 has items a) to h) and no numbered paragraph. The Register is kept under čl. 6 st. (3), though čl. 18 st. (9) cites st. (5). Čl. 10 and čl. 12 st. (1) each list what is declared, in different words (insurance policies, and debts other than those to banks and financial organisations, only in čl. 12).
+- **Leads, not findings**: čl. 23 (a criminal offence with prison from six months to three years, in a cantonal law) against the Federation's competence and the FBiH criminal code; čl. 8 st. (8) and (9), čl. 11 st. (2) and čl. 13 st. (2) (a second 30 days) beside
+  the fines of čl. 24 st. (1), of which only d) and g) wait for the second period; čl. 22 st. (2) (publication of all data of čl. 10) and čl. 10 st. (2) against the state law on personal data; čl. 6 st. (2) d) (data destroyed after five years).

@@ -275,3 +275,15 @@ All files are in the Government's Proton Drive share of the gazette (paths and S
 
 - **Judgments** (operative parts in `amending_acts.jsonl`): U-12/97, U-25/98 (Narodne novine ŽP 1/99), U-48/17. The provisions they name were replaced or deleted by 2021, so nothing is emptied; the name 'županija' stands.
 - U-30/04 (14. 12. 2004) found that the proposed Amendments XIII–XLIV of that time concerned a vital interest of the Bosniak people; those were not adopted (XIII–XXXIII are of 2021).
+
+## Županija Posavska: law and decree on the register of officials' property (MH-2924)
+
+Recipe: `scripts/corpus/zdk_zp_officials_property.py zp` and `zpu`. Files: whole issues in the Government's Proton Drive share of the gazette (text layer; address in `meta.json`), folder `2026`.
+
+| Act | Gazette | File, SHA-256 | Status |
+|---|---|---|---|
+| Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj | 10/26 (4. 9. 2026, pp. 619–627) | `Narodne novine ŽP br.10.pdf`, `97851ec1adb071a1…` | **Ingested**, as published, with its form (pp. 624–627) |
+| Uredba o uspostavljanju i vođenju Registra osobnih podataka o imovini i postupku provjere imovine nositelja javnih funkcija u Županiji Posavskoj | 15/26 (14. 12. 2026, pp. 1031–1034) | `Narodne novine ŽP br. 15.pdf`, `20aa3b00cd90f1b8…` | **Ingested**, as published |
+
+The form is ruled tables: the rows and blank cells were read from the rules' positions, and every printed line is compared with the page.
+Norms: MH-2979. Amendment check (2026-12-29): the text of 11/26 to 15/26 (15/26 is the last in the share). Not ingested: the rulebook on the Office for the fight against corruption (12/26), a rule of one body.

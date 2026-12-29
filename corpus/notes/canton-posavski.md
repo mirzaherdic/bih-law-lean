@@ -201,3 +201,14 @@ Act: `canton-posavski/ustav-zupanije-posavske` (official consolidated text 15/23
 - **Leads**, settled in MH-2254 (`documentation/leads/mh-2254-k10-posavina-constitutions.md`): čl. 25 st. 2 (no arrest of a member without the Assembly's approval) beside the ZKP, the pair of BIH-1861 and BIH-2286; čl. 54a, last item (other questions by two thirds of a club) beside Amendment CXVI, as BIH-3019;
   čl. 54 st. 2 (immunity of judges in the Constitution) against čl. 52 st. 3 and 74 st. 3 (set by law); čl. 70 st. 1 (municipal courts founded by a law of the canton) against čl. 48 ('zakonom') and the FBiH courts law, as BIH-3024;
   čl. 21 (closed lists) beside the Izborni zakon, as BIH-3021; čl. 75 st. 1 (who proposes amendments).
+
+## Law and decree on the register of officials' property (MH-2924)
+
+Acts: `canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj` (10/26, 27 articles and the form); `canton-posavski/uredba-o-uspostavljanju-i-vodjenju-registra-osobnih-podataka-o-imovini-nositelja-javnih-funkcija-u-zupaniji-posavskoj` (15/26, 25 articles)
+
+- **Both apply only from 1. 1. 2027** (law čl. 27, decree čl. 25); every norm needs that condition. Officials in office have 90 days from then (law čl. 25). The decree is in force 'danom donošenja', before its publication: see the note on čl. 29 of the Constitution (MH-2253).
+- **Citing.** Law čl. 4 has items a) to l) and no numbered paragraph. The form is `Prilog`, one paragraph per printed line or row, a part of the law (čl. 17 st. (2)).
+- **Leads, not findings**: law čl. 22 st. (1) (a case may be opened up to five years after the breach, and within 30 days of learning of it) against čl. 50 of the FBiH Zakon o prekršajima (two or three years); law čl. 21 st. (1) (ranges of fines) and decree čl. 22 and 23 (fines by
+  misdemeanour order) beside čl. 54 st. (2) of that law, which lets an order set only the lowest fine of a range; decree čl. 13 st. (3) (a faulty declaration goes to čl. 21 of the law) against the law's čl. 18 st. (3) (15 days to correct it);
+  law čl. 14 st. (3) (a gift to 200 KM is kept) with st. (4) (all gifts of a year to 1000 KM, also from several persons); law čl. 20 st. (3) and (4) (everything of čl. 8 and 17 published, relatives not left out) and čl. 19 st. (4) (consent in the form) against the state law
+  on personal data; law čl. 7 st. (2) (the Government may not ask about single cases) with st. (6) a) (the report names single cases).

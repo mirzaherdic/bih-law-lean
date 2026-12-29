@@ -426,3 +426,5 @@ Every section of the source records in this directory and the files that hold it
 | Kanton Sarajevo: law and decree on the register of officials' property (MH-2921) | `canton-sarajevo--constitution-and-government` |
 | Unsko-sanski kanton: law and decree on the register of officials' property (MH-2922) | `canton-unsko-sanski` |
 | Tuzlanski kanton: officials' property and the protection of schools (MH-2923) | `canton-tuzlanski` |
+| Zeničko-dobojski kanton: law on declaring officials' property (MH-2924) | `canton-zenicko-dobojski` |
+| Županija Posavska: law and decree on the register of officials' property (MH-2924) | `canton-posavski` |
