@@ -47,7 +47,7 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki`, `canton-zapadnohercegovacki--education`, `canton-zapadnohercegovacki--health-and-planning`, `canton-zapadnohercegovacki--police` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1515) | `canton-sarajevo` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211, MH-1288, MH-1580) | `canton-sarajevo--police-and-pay` |
-| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10`, `canton-10--police-and-weapons` |
+| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211) | `canton-10`, `canton-10--education`, `canton-10--police-and-weapons` |
 | Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih--property-and-planning` |
 | Company law (MH-303) | `rs--finance` |
 | Concession bylaws (MH-307) | `state--finance`, `fbih--business`, `rs--finance`, `brcko`, `several` |
@@ -437,3 +437,4 @@ Every section of the source records in this directory and the files that hold it
 | Treaties on the recognition of qualifications (MH-3007) | `state--education` |
 | Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | `canton-sarajevo--education` |
 | BPK Goražde: pedagogical standards for four levels of education (MH-3010) | `canton-bosansko-podrinjski--education` |
+| Education: research, textbooks, student standard and implementing acts, not found (MH-3012) | `brcko` |

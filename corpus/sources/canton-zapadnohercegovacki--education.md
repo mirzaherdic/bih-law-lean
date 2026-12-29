@@ -148,3 +148,43 @@ chronological indexes 1996–2020 (`https://www.mpiuzzh.gov.ba/Kronoloska_kazala
 **Amendment check.** 11/24 cites the law as 3/09 alone; a bill of 2019 to amend it (`Documents/2019/560/`) is not cited there.
 The Ministry's media library lists no later act. The indexes of 2010–2020 were not read for it, and the gazette's own lists
 after 2020 need a login.
+
+### ŽZH: research law found, implementing acts (MH-3012)
+
+Searched on 2026-12-29. Ingest issues: MH-3186 (research), MH-3187 (standards, hiring), MH-3188 (assessment, supervision, boards,
+qualifications, exams), MH-3189 (workload, registers, vocational, adult and higher education).
+
+**Searched.** The yearly indexes 1996–2020 (`mpiuzzh.gov.ba/Kronoloska_kazala.aspx`; the index of 2020 has no text layer, those of 2003
+and 2016/17 are partly garbled), the issue texts of 2017–2018 and 2020–2025 (guest archive of `skupstina-zzh.ba`, issues older than a year) and the Ministry's
+pages (`mozkszzh.gov.ba`, slow). Issues of 2026 need a subscription.
+
+**The canton has a law on research**: Zakon o znanstvenoistraživačkoj djelatnosti, Narodne novine ŽZH 7/98, p. 327 (index 1998, item 12;
+adopted 26. 5. 1998). The issue is in the guest archive; its text layer garbles č, ž and others. No amendment was found; 22/15 (item 328) and
+26/22 cite it as 7/98. Its rulebooks: register of scientific organisations 22/15, p. 706; scientific fields 14/17, p. 535.
+
+| Act | Gazette | Notes |
+|---|---|---|
+| Pedagoški standard, osnovna and srednja škola | 15/08, items 531 and 532, pp. 530 and 544 | adopted under the earlier school laws |
+| Jedinstveni kriteriji i postupak izbora uposlenika u školama | 15/08 | list of contents: p. 594 |
+| Pedagoški standardi predškolskog odgoja | 8/17 | earlier 2007, item 209 |
+| Praćenje i ocjenjivanje učenika | 15/18, p. 947 | amendment posted by the Ministry in December 2026, scan |
+| Stručno-pedagoški nadzor | 15/18, p. 959 | |
+| Školski odbori | 12/18, p. 878; am. 13/18, p. 900 | |
+| Registri osnovnih and srednjih škola; obvezni udžbenici | 12/18, pp. 879, 882; 885 | |
+| Stručna sprema, osnovna škola | 15/14, p. 1202 | secondary school: Ministry scan, number not established |
+| Stručni ispit u školama | 4/23 | earlier 11/21, 28/21, 1/22; preschools: am. 7/12, 11/12 |
+| Matura; predmetni i razredni ispiti | 2013 (index, items 10 and 9) | issue numbers to be read in the index |
+| Psihofizičko stanje djece prije upisa | 11/20, item 217, p. 332 | |
+| Daroviti učenici | 5/25, p. 303 | |
+| Učenici s teškoćama u razvoju | 2026 | Ministry, October 2026, scan |
+| Tjedni poslovi u osnovnoj školi; tajnik | 4/20, items 130, 131 | |
+| Tjedni poslovi u srednjoj školi; tajnik | 23/20, items 393, 394 | the first amended in August 2026, scan |
+| Županijski stručni aktivi | 15/24, item 482, p. 610 | |
+| Savjetodavna vijeća za strukovno obrazovanje | 25/25, item 751 | |
+| Praktična nastava; obuka mentora; postupanje u slučajevima ugroze | 2026 | Ministry, August and September 2026, scans |
+| Dokumentacija: osnovna, srednja, andragoška | 20/19; 21/19, am. 30/22; 28/19 | mostly forms; new editions 2025 and 2026 |
+| Obrazovanje odraslih: standardi; upis, registar | 1/18, p. 37; 23/17, pp. 1186, 1188 | |
+| Visoko obrazovanje: registar; matičari; diploma; akreditacija and costs | 15/12, p. 376; 10/14, p. 692; 14/09; 2013 | |
+
+Not found: a rulebook on disciplinary measures. "Pedagoška mjerila" on the number of pupils and on teaching hours are named in the exam literature of
+11/21 and 4/23, but no issue with them was found. Files of the Ministry: `mozkszzh.gov.ba/wp-content/uploads/<year>/<month>/`.

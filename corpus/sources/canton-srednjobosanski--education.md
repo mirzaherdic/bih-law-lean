@@ -248,3 +248,46 @@ Recipe: `scripts/corpus/sbk_primary_assessment_amendments.py`; the files, pages 
 | 7/20, item 569 | PDF page 133 | PDF page 58 |
 
 - Publication days are those of the mastheads and running headers: 27. 6. 2016 and 3. 7. 2020. The signatures give the days of adoption: 3. 6. 2016 and 4. 5. 2020.
+
+### SBK: laws not found, implementing acts found (MH-3012)
+
+Searched on 2026-12-29. "Text layer" means the file was opened and its opening and article numbers seen; no file was compared with a
+second copy. Ingest issues: MH-3190 (standards, textbooks, hiring), MH-3191 (school rulebooks), MH-3192 (higher and adult education).
+
+**Searched.** 158 issue files of Službene novine SBK (2013–2019, 2026), the registers of 2016 and 2020–2025, the Assembly's work
+programmes 2014–2026 and the pages of the Ministry (`mozks-ksb.ba/dokumenti/`). Not covered: issues before 2013 are not posted, and
+of 2013 only 1, 2, 4 and 5.
+
+| Law | Result |
+|---|---|
+| Research | None found. The higher education law 4/13 čl. 6 st. 2 promises a special law within a year |
+| Education inspection | None found. The primary law čl. 68 and the secondary law čl. 96 refer to a "special law"; the programmes plan only a general inspection law (drafts 8/14, 10/15, 2/17, 2/18, 5/19, 2/21, 4/25, 4/26) |
+| Textbooks | None found. The proposal was postponed at the Assembly's session of 30. 11. 2011; 8/14 planned it again. The rulebook on the textbook standard 6/24 governs instead |
+| Primary school law čl. 6–12 and 92–99 | Not searched again; the record of MH-851 stands |
+
+**Implementing acts.** Files under `https://mozks-ksb.ba/wp-content/uploads/` unless another address is given.
+
+| Act | Gazette | File | State |
+|---|---|---|---|
+| Udžbenički standard | 6/24; am. 4/26, item 378 | `sbk-ksb.gov.ba/media/documents/Binder%206.pdf`; `…/NOVINEE%204-26.pdf` | text layer |
+| Pedagoška mjerila, predškolski odgoj | 17/04, 8/06 | `2024/06/Pravilnik.pdf` | scan |
+| Pedagoška mjerila, osnovne škole | 8/05 | `2019/11/Pravilnik-o-pedagoškim-mjerilima-za-osnovne-škole.pdf` | text layer |
+| Pedagoška mjerila, srednje škole | 15/02 | `2019/11/Pravilnik-o-pedagoskim-mjerilima-za-srednje-skole.pdf` | scan |
+| Kriteriji i procedure prijema radnika, smanjenja norme, tehnološkog viška | 9/18 | `sbk-ksb.gov.ba/media/documents/sluzbene/2018/Slubene%20novine%20SBK%20br.9.pdf` | text layer; earlier 4/13, item 146 |
+| Kriteriji i procedure za zbrinjavanje nastavnika | not established | `2021/09/Kriteriji-i-procedure-za-zbrinjavanje-nastavnika-….pdf` | scan; may replace 9/18 |
+| Stručno-pedagoški nadzor | 6/15 | `2019/11/Pravilnik-o-strucno-pedagoskom-nadzoru-….pdf` | text layer |
+| Školski odbori | 8/15 (earlier 5/05) | `2019/11/Pravilnik-o-izboru-imenovanju-i-radu-skolskih-odbora-….pdf` | text layer |
+| Djeca s teškoćama u razvoju | 13/06 | `2019/11/Pravilnik-o-odgoju-i-obrazovanju-djece-s-teskocama-….pdf` | text layer |
+| Stručni ispit | 3/14; am. 2020, 2/22 | `2025/12/3_14-….pdf`, `2025/12/2_22-….pdf` | text layer |
+| Predmetni i razredni ispiti | 10/03 | `2019/11/Pravilnik-o-polaganju-predmetnih-i-razrednih-ispita-u-osnovnoj-skoli.pdf` | text layer |
+| Izleti; vlastiti prihodi; registar srednjih škola; eksperimentalni programi | 13/14; 13/15; 3/05; 4/03 | `2019/11/` | text layer |
+| Dokumentacija, osnovna and srednja | 9/14; am. in 2020, 2021, 10/25 and 7/20 | `2019/11/`, `2024/03/` | text layer; mostly forms |
+| Predškolski odgoj: posebni uvjeti, dokumentacija, program predškole | not established | `2019/10/`, `2024/03/` | text layer |
+| Standardi i normativi visokog obrazovanja | 11/13 | `2019/11/Standardi-i-normativi-….pdf` | text layer |
+| Akreditacija visokoškolskih ustanova | 5/25 (earlier 6/14, 14/14, 2/20); costs 8/25 | `2025/10/H.-Pravilnik-o-postupku-akreditacije-….pdf`, `2025/09/Odluka-o-visini-troskova-….pdf` | text layer |
+| Registar visokoškolskih ustanova | 5/26 (replaces 8/06) | `2026/05/Pravilnik-o-registru-….pdf` | text layer |
+| Matičari; diploma; znanstvena područja; akademske titule | 9/13; 5/25; 5/25; 8/25 | `2019/11/`, `2025/08/`, `2025/09/` | text layer |
+| Obrazovanje odraslih: standardi; organizator | not established; 2/25 | `2020/01/`, `2025/03/Pravilnik.pdf` | text layer |
+
+Not found: a rulebook on disciplinary measures against pupils or workers of schools. Enrolment is decided by yearly decisions. General
+decree on admission to the public sector: 7/19, amended 1/25.

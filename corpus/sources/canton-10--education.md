@@ -1,0 +1,128 @@
+# Sources: Kanton 10 / Hercegbosanska županija: school, higher and adult education laws, recognition, education inspection and research; the minister's rules
+
+Part of `corpus/sources/canton-10.md`, which names the other parts; moved here word for word.
+
+## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211)
+
+### Kanton 10: education laws (MH-229)
+
+Roadmap phase 5, Kanton 10, education. Recipe: `scripts/corpus/hbz_education.py` (readings of the 12/04 scan:
+`scripts/corpus/hbz_readings/<slug>.json`; edit lists of 12/08: `scripts/corpus/amendments/canton-10-<slug>.json`).
+Searched and read on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o osnovnom školstvu | Narodne novine Hercegbosanske županije 12/04 of 31. 12. 2004 (from p. 326; Assembly, 30. 11. 2004, Broj: 01-02-146.5/04; in force on publication, čl. 100), Zakon o izmjenama i dopunama Zakona o osnovnom školstvu 12/08 of 16. 12. 2008 (item 325, from p. 444, Broj: 01-02-78.2/08; in force on publication); čl. 75 and 76 repealed by 1/17 čl. 41 (MH-882) | **Ingested**, 12/08 applied (31 edits) and the repeal; 100 articles, two of them without text, 406 norms |
+| Zakon o srednjem školstvu | 12/04 (from p. 342; same session and number), Zakon o izmjenama i dopunama zakona o srednjem školstvu 12/08 (item 326, from p. 445, Broj: 01-02-78.3/08); čl. 46–49 repealed by 1/17 čl. 41 (MH-882) | **Ingested**, 12/08 applied (38 edits, then čl. 15 deleted and čl. 16–119 renumbered 15–118) and the repeal; 118 articles, four of them without text, 457 norms |
+| Zakon o visokom obrazovanju | 9/09 of 20. 11. 2009 (item 211, from p. 331; Assembly session of 10. 11. 2009, Broj: 01-02-44.2/09 of 13. 11. 2009; in force on the eighth day after publication, čl. 169) | **Ingested**, as published (no amending act found); 169 articles, 827 norms |
+| The same school laws as enacted by the High Representative | 7/04 of 25. 7. 2004 (items 90–93: Odluke Visokog predstavnika 292/04 and 293/04 with the laws) | Not ingested as acts: enacted 'na privremenom temelju, sve dok ga Skupština Kantona 10 ne usvoji u istom obliku'; the Assembly's 12/04 text replaced them. Used as the text layer the 12/04 scan was read against |
+| Zakon o predškolskom odgoju i obrazovanju (8/09), Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava (11/06, 5/09), Zakon o prosvjetnoj inspekciji (9/14, amended 2026), Zakon o znanstveno istraživačkoj djelatnosti (5/99), Zakon o obrazovanju odraslih (1/17) | on the Ministry's page | Outside "primary, secondary and higher education" (the issue's scope); ingested in MH-827 (section below) |
+
+**Where the texts are.** The Government of Hercegbosanska županija (`https://www.vladahbz.com`, WordPress) keeps the
+gazette archive at `/narodne-novine/`: one PDF per issue, 1996–2020 under `/sadrzaj/dokumenti/narodne-novine/YYYY/`
+(`NN_12_2004.pdf`, `NN_12_2008.pdf`, `NN_09_2009.pdf`; some years `BROJ_N.pdf`), 2021–2025 under
+`/sadrzaj/slike/objave/YYYY/MM/` (`narodne-novine-N.pdf`, `…-oglasni-dio.pdf`); the 2026 issues are for subscribers
+only ('Ovaj sadržaj dostupan je samo za pretplatnike Narodnih novina za 2026. godinu'). Most issues from 2007 on have a
+text layer; 12/04 is images only. The **Ministry of Science, Education, Culture and Sport** (Ministarstvo znanosti,
+prosvjete, kulture i športa) lists its laws on `/ministarstvo-znanosti-prosvjete-kulture-i-sporta/propisi-ministarstva/`
+and links them under `/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/`:
+`Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf` and `Zakon%20o%20srednjem%20%C5%A1kolstvu.pdf` (each: the 12/04 pages as
+CCITT scans with an invisible Acrobat OCR layer, then the 12/08 pages with a text layer; made 11. 2. 2021) and
+`Zakon%20o%20visokom%20obrazovanju.pdf` (the 9/09 pages, made with ABBYY PDF Transformer, no page image).
+
+**How the school laws were read.** 12/04's OCR layer drops most č, ć, đ and misreads letters, so the text is taken from
+7/04 (the High Representative's versions, a real text layer) and every place where the 12/04 page differs was read on
+the scan: `scripts/corpus/hbz_education.py` aligns the 7/04 text with the 12/04 OCR layer (č/ć/đ folded), the
+differences were cropped from the scan (`g4.py`, about 4.2 pixels per point) and read; 109 readings for the primary and
+104 for the secondary law are edits in `scripts/corpus/hbz_readings/<slug>.json` (each with its scan page), and the 135
+and 173 differences left are OCR misreadings (dropped list dashes and words 'i', misread letters, specks read as
+punctuation) pinned in the same files, so the recipe stops if the reading or the source changes. Paragraph breaks were
+compared with the indentation of the scan's lines; the joins and splits are readings of their own ('page structure'). The Assembly's 12/04 text differs from 7/04 in
+substance in places: e.g. primary čl. 2 drops 'tjelesni', čl. 24 drops the sentence 'Svi nastavnici će u nastavnom
+procesu poštivati razlike …', čl. 88 adds 'Razredno vijeće čine učitelji razrednog odjela.', čl. 95 fines 'do 500,00 -
+2000,00 KM'; secondary čl. 45 (12/04 numbering) repeats the last paragraph of čl. 44, čl. 93 drops 'Učenik koji je
+isključen iz škole može nastaviti školovanje u drugoj srednjoj školi.'. Not verified: the diacritics of words 12/04 shares
+with 7/04 are 7/04's (the OCR cannot tell č from ć from c; misprints of a diacritic in 12/04 would be missed).
+
+**12/08.** Both amending laws are in `NN_12_2008.pdf` (text layer). They amend by phrases ('umjesto riječi … dodaju se
+riječi …', 'mijenja se i glasi') and cite some paragraphs off by one (primary čl. 41 'stavak 3.' for the paragraph
+'Ministarstvo može …', st. 4): each edit carries a note where it reads the amending article.
+
+**9/09.** The higher education law's file has a text layer and no image, so its words are the published file's,
+including conversion slips ('ka1endarom', 'tješenje' for 'rješenje', 'Gedan)'); the layer lacks the heading 'Članak 8.'
+(restored, the numbers running 7, 9) and breaks lines at column ends (joined by rule; listed in the recipe).
+
+**Amendment check.** All issues 2009–2025 in the archive were downloaded and searched (2026-12-21): 166 have a text
+layer, in which no 'Zakon o izmjenama …' of these laws appears, and every later act that cites them names 'broj 12/04. i
+12/08.' (more than 70 citations, the last in 2025) and '9/09'; three issues are scans with no text (2010/3, 2010/8 and
+a copy filed under 2022/12 of 2/06) and were not read; the 2026 issues need a subscription. The ministry's law list
+(2021, still on the page with 2026 entries) names 12/04 and 12/08 and 9/09 only.
+
+### Kanton 10: preschool, adult education, recognition, education inspection and research laws (MH-827)
+
+Recipe: `scripts/corpus/hbz_education_other.py` (notes: `hbz_education_other_notes.py`); edit lists
+`scripts/corpus/amendments/canton-10-zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava.json` and
+`…-zakon-o-prosvjetnoj-inspekciji.json`. Searched and read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji | Narodne novine Hercegbosanske županije 8/09 of 23. 10. 2009 (item 167, pp. 287–299; Broj: 01-02-36.2/09 of 14. 10. 2009) | **Ingested**, as published; 82 articles, 304 norms |
+| Zakon o obrazovanju odraslih | 1/17 of 31. 1. 2017 (item 1, pp. 2–11; Broj: 01-02-60.2/16 of 5. 12. 2016) | **Ingested**, as published; 43 articles, 190 norms |
+| Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava | 11/06 of 16. 10. 2006 (item 239, pp. 334–338; Broj: 01-02-39.4/06), Zakon o izmjenama i dopunama 5/09 of 29. 6. 2009 (item 86, pp. 154–155; Broj: 01-02-16.2/09) | **Ingested**, 5/09 applied (2 edits); 34 articles, 56 norms |
+| Zakon o prosvjetnoj inspekciji | 9/14 of 27. 6. 2014 (item 203, pp. 671–681; Broj: 01-02-37.2/14), Zakon o izmjenama i dopunama 10/26 of 18. 8. 2026 (pp. 1056–1057; Broj: 01-02-40.2/26; in force 26. 8. 2026) | **Ingested**, 10/26 applied (16 edits); 38 articles, 204 norms |
+| Zakon o znanstvenoistraživačkoj djelatnosti | 5/99 of 10. 5. 1999 (item 42, pp. 156–162; Broj: 01-02-22-3/99) | **Ingested**, as published; 48 articles, 132 norms |
+
+**Where the texts are.** The Ministry's page and folder are those of MH-229 (above): `Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf`,
+`Zakon%20o%20obrazovanju%20odraslih.pdf`, `Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf` (11/06 and
+5/09), `Zakon%20o%20prosvjetnoj%20inspekciji.pdf` (9/14) and `Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf`:
+gazette pages with a text layer. 10/26 is
+`/sadrzaj/slike/objave/2026/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-prosvjetnoj-inspekciji.pdf`, page images only,
+transcribed by hand (`scripts/corpus/transcribed/`). Slips of the printed texts are kept and listed in each `meta.json`.
+
+**Amendment check.** All 346 files of the gazette archive for 1996–2025 were searched in their text for acts that amend,
+correct or repeal the five laws; only 5/09 was found (10/26 comes from the Ministry). Seventeen issues have no text layer:
+of 1/99, 13–15/99, 1–3/2001, 10–13/2001, 7/2002, 15/2003, 5/2005, 2/2006, 3/2010 and 8/2010 all but 1/99 (older than the
+five laws) had the first page of their contents read as an image, and none lists such an act; where the list runs on to a
+second page, that page was not read. The archive's `7/09` file holds issue 8/09, so 7/09 was not seen; the 2026 issues need
+a subscription. Later acts cite the preschool law wrongly as '6/09' (6/15, 8/17, 3/22, 1/24, 3/24) and '9/09' (4/18).
+
+**Effect on the school laws.** 1/17 čl. 41 repeals čl. 75 and 76 of the Zakon o osnovnom školstvu and čl. 46–49 of the Zakon
+o srednjem školstvu from 8. 2. 2017. Applied in MH-882 by `scripts/corpus/hbz_education.py` (a `repeal` edit in each act's edit list,
+the words checked against `corpus/canton-10/zakon-o-obrazovanju-odraslih`), as printed; the numbers for the secondary law do not
+fit its renumbering by 12/08 (`corpus/notes/canton-10.md`).
+
+### Kanton 10: no textbook law, the minister's rules (MH-3012)
+
+Searched on 2026-12-29. Ingest issues: MH-3194 (standards, workload, class size, qualifications), MH-3195 (assessment, special needs,
+matura, supervision, enrolment), MH-3196 (adult and higher education).
+
+**Searched.** 346 issue files of Narodne novine Hercegbosanske županije 1996–2025 (`vladahbz.com`; the scans before about 2007 have
+little or no text layer) and the Ministry's page "Propisi Ministarstva"
+(`/ministarstvo-znanosti-prosvjete-kulture-i-sporta/propisi-ministarstva/`). Issues of 2026 need a subscription.
+
+**No law on textbooks was found.** One was planned in 8/08, 8/14 and the programme of 2018; the bill was twice before the panel for vital
+interests of the Constitutional Court of the Federation (5/15, 3/17). The school laws let schools use only textbooks approved by the
+Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. The draft law on secondary vocational education (2016) was not found adopted.
+
+| Act | Gazette | Notes |
+|---|---|---|
+| Pedagoški standard osnovne škole | 9/02 | with class size and staff numbers |
+| Norma nastavnika, osnovna; srednja škola | 12/03, 7/06, am. 1/24; 7/06 | |
+| Broj učenika u razrednom odjelu, osnovna and srednja | 7/06; later 5/21 (Ministry) or 5/22 (gazette search) | Ministry copies are scans |
+| Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | |
+| Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | two Ministry files with different names have the same text |
+| Radno vrijeme osnovnih škola | 9/22, 10/24, 3/25 | |
+| Vrednovanje učenika | 6/11, am. 9/22 | also pedagogical measures |
+| Učenici s poteškoćama u razvoju | 8/17, am. 3/22, 1/24, 3/24 | earlier 7/05 |
+| Stručno-pedagoški nadzor; ocjenjivanje i napredovanje učitelja | 7/18; 4/18 | |
+| Matura i završni ispit; popravni ispiti | 7/05, 5/11, 10/17, 12/17; 7/10 | |
+| Upis: osnovna; elementi i kriteriji za srednje | 5/05; 7/22, 8/22, 6/23, 7/25 | the first a scan |
+| Daroviti učenici; umjetničko školovanje; registri škola | 7/05; 5/05; 5/05 | the last two scans |
+| Stručni ispiti; dopunsko obrazovanje | 4/01, 4/02, 3/06, 2/09, preschool 5/10; 4/01, 5/10 | |
+| Dokumentacija, osnovna; srednja | 6/21, 7/21, 11/22, 1/24; 6/22, 11/22, 5/23 | mostly forms |
+| Naputak o podršci; prevencija diskriminacije | 7/22; 7/24 | the Ministry's page gives 7/21 for the first, its file is 7/22 |
+| Obrazovanje odraslih (five rulebooks) | 3/22, 4/22 | text layer |
+| Akreditacija; diploma; naknada za nostrifikaciju | 2/13; 1/10; 5/09, 4/21, 4/22 | |
+| Naputak o zapošljavanju u školama | December 2026 | Ministry, scan, 4 pages |
+
+Not found: a rulebook on disciplinary measures. Hiring: the general decree already in `corpus/` (MH-974).

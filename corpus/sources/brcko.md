@@ -308,3 +308,17 @@ What was searched:
 - **Government** (bdcentral.net): no answer again, http and https. In the Internet Archive no file with prekršaj, pravosudn- or dobro in its name is an implementing act; the hits are the law of 2000 with its amendments, the law on the tax administration's page, procurement and news.
   No issue of the gazette is archived there either (names with 'službeni glasnik': tenders for printing and binding it, and copies of single laws of 2000 to 2005).
 - **Gazette** (sg.skupstinabd.ba): login page. The Assembly's register holds laws (MH-98). Web searches, also limited to the sites of the Police, the Assembly, the Government and the courts: no copy.
+
+## Education: research, textbooks, student standard and implementing acts, not found (MH-3012)
+
+Searched on 2026-12-29. No ingest issue: nothing readable was found.
+
+**Laws.** The Assembly's register of laws (`skupstinabd.ba`, about 200 titles) has as education laws only the four in `corpus/`
+(preschool, primary and secondary, adult, higher). It has no law on research, textbooks or the standard of pupils and students. The Assembly's
+decisions of 2019–2026 have no education bylaw either.
+
+**Implementing acts: unavailable.** The laws leave these to the Government or the head of the department: school law čl. 5, 7, 10, 19, 23, 25, 26, 38, 41, 50,
+52, 56, 66, 69, 78, 90, 102, 103, 105, 110, 110a, 113, 139; preschool law čl. 10, 24, 26, 28, 33a, 47, 50; higher education law
+čl. 27, 29, 34b, 36, 70a, 128, 148, 149, 153, 154, 160; adult education law čl. 15, 18, 23, 25, 34, 38, 41, 48, 54, 60, 64, 66. No text was found:
+`bdcentral.net` (Government) timed out as before, the Wayback Machine refused the list of its archived pages (rate limit), and three web searches gave
+none. Earlier searches: MH-143, MH-420.

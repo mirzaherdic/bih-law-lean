@@ -179,3 +179,36 @@ register 'Propisi' (above; files `https://www.monkshnk.gov.ba/storage/propisi/<i
 - New preschool law: the Assembly accepted the Nacrt zakona o predškolskom odgoju i obrazovanju on 13. 5. 2025 (post of that day,
   public debate of 60 days); none of its 67 posts of 2025–2026 reports the law's adoption, so 5/00 is taken as in force. Check again
   in each maintenance round.
+
+### HNK: laws not found, implementing acts (MH-3012)
+
+Searched on 2026-12-29. Ingest issue: MH-3193 (higher education bylaws).
+
+**Searched.** The Assembly's lists of acts 1998–2024 (`skupstina-hnz-k.ba`; the list of 2000 lacks 5/00; none exists for the years before
+1998 and for 2025–2026), its posts and session reports to 23. 12. 2026, the Ministry's register of regulations (`monkshnk.gov.ba`,
+43 entries) and web searches.
+
+| Law | Result |
+|---|---|
+| Research | None in the lists |
+| Textbooks | None in the lists. The work programme of 2016 (item 15) planned one |
+| Student work (Zakon o studentskom radu), 1/25 | **Exists, text unavailable.** Adopted on 23. 12. 2024 (item 7 of the XIV session, shortened procedure); a post of 21. 9. 2026 speaks of its application. No text on the pages of the Assembly or the Ministry, on `unmo.ba` or in web searches; only a paid database has it |
+| Preschool | Only the draft was accepted, on 13. 5. 2025; no report to 23. 12. 2026 says that a law was adopted. 5/00 is taken as in force |
+
+**Readable**: `https://www.monkshnk.gov.ba/storage/propisi/<id>.pdf`, gazette pages with a text layer.
+
+| Act | Gazette | id |
+|---|---|---|
+| Uredba o kriterijima, standardima i normativima u visokom obrazovanju | 7/12, item 308 | `01K8N04WGAX93Q49YRNEFK2VA9` |
+| Rad komisije matičara | 1/13, item 61 | `01K94Q7GTHN1YVMVV5MZ6VE1PK` |
+| Registar visokoškolskih ustanova | 1/13, item 62 | `01K94NF6SWTHK7YYK1G32J1JKE` |
+| Akreditacija; supplement | 4/14, item 193; 8/24 | `01K94PAJE5584D3KXN2AQ9SR5Q`; `01K94PV819A469MA6E3TV5SF9K` |
+| Troškovi akreditacije | 9/14, item 652 | `01K8N116PTJH5THY3N65MR4GZS` |
+| Stipendije | 15/24, item 660 | `01K8MZB3DTY84648WCBC95QT6R` |
+| Iskaznica prosvjetnog inspektora | 6/05, item 155 | `01K94S2N806N99JDKFHRZAKMKQ` |
+
+**Known only by title** from the lists; no text found on the pages above, so unavailable: provisional pedagogical standards of primary and secondary
+schools (2004, items 461, 462); pedagogical standards and norms of primary and secondary schools (2005, items 84, 85); education of
+children of national minorities (2005, item 10); children with special needs (2005, item 11); professional supervision (6/05, item 156);
+register of preschool institutions (4/04, item 408); professional exam in preschools (2/04, item 356); primary education of adults
+(2/04, item 357). After 2006 the lists have no ministerial rulebook on schools. No rulebook on assessment, discipline or hiring was found.
