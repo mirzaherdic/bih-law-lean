@@ -331,3 +331,23 @@ Act: `canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji` (7/04, as publis
 - **Čl. 25 st. 1** excepts 'vlasnike arhivske građe koja nije vlasništvo Kantona': whether such owners need no approval or their material is excluded is open, and the norm says so.
 - **Čl. 44 t. 10** speaks of 'predaja' and cites čl. 27 st. 1, which is about 'prodaja'; **čl. 47 st. 2** cites a čl. 38 st. 2 that does not exist. Both are kept as printed, with the doubt in `conditions`.
 - Leads for the candidate search: `documentation/leads/mh-1715-archive-law.md`.
+
+## Statut Grada Mostara (MH-2933)
+
+Act: `canton-hercegovacko-neretvanski/statut-grada-mostara` (4/04 with 8/09; 302 norms, three of them on `odluka`)
+
+- **Not up to date.** The amendment 15/10 was not found and what it changes is not known (`meta.json`): a finding that rests on this text says so.
+- **U-9/09** (Constitutional Court of BiH, operative part read again in MH-2933): čl. 7 st. 1 and 3, 15 st. 2, 17 st. 1 (both sentences) and 38 st. 1 are contrary to čl. II/4 of the Constitution with čl. 25 of the Covenant; not executed, the
+  text stands as published. The norms say so in `conditions`. In conformity: čl. 16, 44 and 45, the rest of čl. 7, 15, 17 and 38, čl. 19.4 st. 1 and 9 and 19.7 of the Election Law as it then read, and čl. VI.C st. 7 of the Constitution of the Federation.
+- **Press reports only** (July 2026) say that the Constitutional Court of FBiH struck at čl. 25 st. 2 and čl. 51: also a condition of those norms. The judgment was not found.
+- **Values**: `majority_min` "2/3" with `majority_of` "all elected councillors" (čl. 4, 26, 29, 33, 44, 45, 55, 58); `councillors_per_city_area` 3, `councillors_city_wide` 17, `councillors_per_constituent_people_min` 4 and `_max` 15,
+  `councillors_others_min` 1; `percent_city_area` 80 and `percent_city` 20 (čl. 56).
+- **Citing**: the budget's and its explanation's lists in čl. 52 st. 5 both begin at a), so their items are norms on the paragraph; dashes (čl. 38 st. 2, 41 st. 3) are named "(indent N)" in `action`.
+- **Read with care**: čl. 35 st. 6 cites čl. IV.A.18a of the Constitution of the Federation, deleted by Amendment CXIX (79/22), while Amendment CXXVII changed the same reference in čl. VI.C tač. 6. Čl. 39 st. 4 says 'ovim Poslovnikom'
+  in the Statute; čl. 56 st. 6 'Gradski odbor' for the City Council. Where the text names no actor, `conditions` say so: rest no finding on such an addressee.
+- **Leads for the candidate search** (MH-2986), seen while extracting, not searched or decided:
+  - within the Statute: čl. 26 st. 5 names one winner 'president' and the 'two remaining candidates' deputies, which assumes three clubs; čl. 33 st. 2 tač. c asks two thirds for the 'execution' of the budget too; čl. 55 st. 5 (dismissal on a
+    committee's recommendation, with approval) beside st. 6 (the mayor, with two thirds); čl. 41 st. 1 gives no day the three days run from; čl. 35 st. 8 'većinom glasova' beside čl. 33;
+  - with the Constitution of the Federation čl. VI.C: tač. 7 (two thirds elect and remove the mayor) beside čl. 44 st. 5, where a simple majority of those present elects in the third round;
+  - with the Election Law: three from each area and 17 city-wide (čl. 17 st. 1) beside two to seven and 13 (čl. 19.4); the limit of 15 for the Others too in čl. 19.4 st. 2, only for constituent peoples in čl. 16 st. 2;
+  - with the FBiH law on the principles of local self-government: the mayor's three days (čl. 41) and its procedure between council and mayor; two thirds for the budget (čl. 33) beside a majority of all councillors.

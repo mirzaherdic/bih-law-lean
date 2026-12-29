@@ -47,6 +47,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o oružju i municiji (MH-1679) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o arhivskoj građi (MH-2134) | `notes/canton-hercegovacko-neretvanski.md` |
+| Statut Grada Mostara (MH-2933) | `notes/canton-hercegovacko-neretvanski.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
 | Zakon o državnim službenicima i namještenicima (MH-934) | `notes/canton-posavski.md` |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2933 · Norms of the state immunity law (29) and the Statute of Mostar with its decision (302), every paragraph and item linked; U-9/09 and the press reports in the conditions; candidate search filed as MH-2986.
 - 2026-12-29 · MH-2935 · Extracted the conventions on the rights of the child (207 norms), against torture (150) and on racial discrimination (129) and four protocols (331): 203 articles, 817 norms, coverage complete. Candidate searches filed as MH-2988 and MH-2989
 - 2026-12-29 · MH-2936 · Ingested the Optional Protocol to the convention on discrimination against women (Međunarodni ugovori 5/02, item 36; 21 articles, in force for BiH since 4 December 2002, inquiries included). Lint: no errors. Norms: MH-2990
 - 2026-12-29 · MH-2924 · Ingested the laws on declaring officials' property of Zenica-Doboj (12/26, 29 articles) and Posavina (10/26, 27 articles and the form of the declaration) and the Posavina decree on the register (15/26, 25 articles; both Posavina acts apply from 1. 1. 2027); no amendment found, the Zenica-Doboj decree not yet published (to 29/26); norms filed as MH-2979
