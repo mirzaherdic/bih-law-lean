@@ -5,6 +5,7 @@ Records of the sources of particular acts of Srednjobosanski kanton / Kanton Sre
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-srednjobosanski--education.md`: education.
 `corpus/sources/canton-srednjobosanski--government-and-pay.md`: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws, police allowances.
+`corpus/sources/canton-srednjobosanski--social-protection.md`: the social protection law and the law on supplementary rights of veterans.
 
 ## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977)
 

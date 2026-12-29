@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **212** · reference to a deleted provision: **49** · repeated word: **74**
+Total: broken reference to another act: **3** · broken internal reference: **216** · reference to a deleted provision: **52** · repeated word: **74**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47944,6 +47944,15 @@ broken internal reference: 1
 
 - LINT-00309 (probable, broken internal reference) čl. 42: “član 12 tačka 2)” → čl. 12 st. 1 tač. 2. canton-srednjobosanski/zakon-o-arhivskoj-gradji čl. 12 st. 1 (čl. 12 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act; it is in a penal provision (the article sets a fine) and ends its clause, so it is read as this act, as a parenthesis in a penal provision is. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOArhivskojGradji.lint_00309`
 
+### corpus/canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca
+
+broken internal reference: 4
+
+- LINT-00533 (probable, broken internal reference) čl. 9: “tačkama 17. i 18. stava 1. ovoga člana” → čl. 9 st. 1 tač. 17. canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 17; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00533`
+- LINT-00534 (probable, broken internal reference) čl. 9: “tačkama 17. i 18. stava 1. ovoga člana” → čl. 9 st. 1 tač. 18. canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 18; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00534`
+- LINT-00535 (probable, broken internal reference) čl. 55: “tačkama 17. i 18. stava 1. člana 9. ovoga zakona” → čl. 9 st. 1 tač. 17. canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 17; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00535`
+- LINT-00536 (probable, broken internal reference) čl. 55: “tačkama 17. i 18. stava 1. člana 9. ovoga zakona” → čl. 9 st. 1 tač. 18. canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 18; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00536`
+
 ### corpus/canton-srednjobosanski/zakon-o-gradjenju
 
 broken internal reference: 1
@@ -47976,6 +47985,14 @@ broken internal reference: 4
 repeated word: 1
 
 - LINT-00248 (probable, repeated word) čl. 15: “se se”. 'se se' in čl. 15, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPrekrsajimaProtivJavnogRedaIMira.lint_00248`
+
+### corpus/canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom
+
+reference to a deleted provision: 3
+
+- LINT-00537 (probable, reference to a deleted provision) čl. 173: “članu 144. ovoga zakona” → čl. 144. canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 144 reads only '(brisano)'. Deleted by 9/22 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00537`
+- LINT-00538 (probable, reference to a deleted provision) čl. 184: “člana 40. ovoga zakona” → čl. 40. canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 40 reads only '(brisano)'. Deleted by 3/18 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00538`
+- LINT-00539 (probable, reference to a deleted provision) čl. 186: “članom 160. ovoga zakona” → čl. 160. canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 160 reads only '(brisano)'. Deleted by 9/22 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00539`
 
 ### corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca
 

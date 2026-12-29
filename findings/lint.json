@@ -5451,6 +5451,127 @@
   "found_in": "MH-3048"
  },
  {
+  "id": "LINT-00533",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "article": "čl. 9",
+  "quote": "tačkama 17. i 18. stava 1. ovoga člana",
+  "target": "čl. 9 st. 1 tač. 17",
+  "target_act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "target_article": "čl. 9",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "17"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 17; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00533",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00534",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "article": "čl. 9",
+  "quote": "tačkama 17. i 18. stava 1. ovoga člana",
+  "target": "čl. 9 st. 1 tač. 18",
+  "target_act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "target_article": "čl. 9",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "18"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 18; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00534",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00535",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "article": "čl. 55",
+  "quote": "tačkama 17. i 18. stava 1. člana 9. ovoga zakona",
+  "target": "čl. 9 st. 1 tač. 17",
+  "target_act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "target_article": "čl. 9",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "17"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 17; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00535",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00536",
+  "category": "broken_internal_ref",
+  "act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "article": "čl. 55",
+  "quote": "tačkama 17. i 18. stava 1. člana 9. ovoga zakona",
+  "target": "čl. 9 st. 1 tač. 18",
+  "target_act": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca",
+  "target_article": "čl. 9",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "18"
+  },
+  "evidence": "canton-srednjobosanski/zakon-o-dopunskim-pravima-branilaca čl. 9 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 18; its list has 18 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, r, s). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonODopunskimPravimaBranilaca.lint_00536",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00537",
+  "category": "ref_to_deleted",
+  "act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "article": "čl. 173",
+  "quote": "članu 144. ovoga zakona",
+  "target": "čl. 144",
+  "target_act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "target_article": "čl. 144",
+  "target_paragraph": null,
+  "evidence": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 144 reads only '(brisano)'. Deleted by 9/22 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00537",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00538",
+  "category": "ref_to_deleted",
+  "act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "article": "čl. 184",
+  "quote": "člana 40. ovoga zakona",
+  "target": "čl. 40",
+  "target_act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "target_article": "čl. 40",
+  "target_paragraph": null,
+  "evidence": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 40 reads only '(brisano)'. Deleted by 3/18 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00538",
+  "found_in": "MH-3050"
+ },
+ {
+  "id": "LINT-00539",
+  "category": "ref_to_deleted",
+  "act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "article": "čl. 186",
+  "quote": "članom 160. ovoga zakona",
+  "target": "čl. 160",
+  "target_act": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom",
+  "target_article": "čl. 160",
+  "target_paragraph": null,
+  "evidence": "canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 160 reads only '(brisano)'. Deleted by 9/22 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00539",
+  "found_in": "MH-3050"
+ },
+ {
   "id": "LINT-00544",
   "category": "repeated_word",
   "act": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom",
