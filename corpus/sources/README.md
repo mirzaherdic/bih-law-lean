@@ -197,7 +197,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH rulebook on leasing the capacities of health care institutions (MH-1505) | `fbih--health-and-pensions` |
 | The law on the Indirect Taxation Authority (MH-1512) | `state--finance` |
 | Civil service law (MH-1516) | `state--courts-and-officials` |
-| Kanton Sarajevo: paying for places in kindergartens (MH-1520) | `canton-sarajevo` |
+| Kanton Sarajevo: paying for places in kindergartens (MH-1520) | `canton-sarajevo--education` |
 | Kanton Sarajevo: social protection law (MH-1529) | `canton-sarajevo` |
 | The law on the basics of social protection, civilian victims of war and families with children (MH-1536) | `fbih--health-and-pensions` |
 | Material support to families with children (MH-1537) | `fbih` |
@@ -434,3 +434,4 @@ Every section of the source records in this directory and the files that hold it
 | Student standard, pupil standard and student organising (MH-3004) | `rs--education` |
 | Education bylaws, part 4 (MH-3005) | `rs--education` |
 | Treaties on the recognition of qualifications (MH-3007) | `state--education` |
+| Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | `canton-sarajevo--education` |

@@ -5,6 +5,7 @@ Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`)
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-sarajevo--police-and-pay.md`: internal affairs, police, civil service and pay.
 `corpus/sources/canton-sarajevo--constitution-and-government.md`: the Constitution, the Government and the administration.
+`corpus/sources/canton-sarajevo--education.md`: kindergartens and the implementing acts on preschools and schools (the education laws themselves are in the main file)..
 
 ## Zakon o ustanovama: whether the canton has a law of its own (MH-1190)
 
@@ -262,26 +263,6 @@ Source: Općina Centar Sarajevo's copy, https://www.centar.ba/upload/modules/doc
 351ffa1cb58192315f03e659249ac32f5253786a6ad33dbe6824bbbac2cb9c7a). It does not print the number 22/00, which the two bills and the association of municipalities cite.
 Amendment check (2026-12-24): the act lists 1997 to 2026 (`gazette_toc.py --gazette ks`) name no other act on the law; issues with an empty list are named in the act's `meta.json`. The Constitutional Court of the
 FBiH found (U-14/09, U-21/09) that the canton had not adapted its law to 49/06. **Norms**: extracted in MH-1378 (`corpus/notes/canton-sarajevo.md`).
-
-## Kanton Sarajevo: paying for places in kindergartens (MH-1520)
-
-Gap found in MH-1515. Recipe: `scripts/corpus/ks_kindergartens.py`; edit list `scripts/corpus/amendments/canton-sarajevo-uredba-o-subvencioniranju-boravka-djece-….json`. Read on 2026-12-24.
-
-| Act | Gazette (Službene novine KS) | Status |
-|---|---|---|
-| Uredba o subvencioniranju boravka djece u predškolskim ustanovama na području Kantona Sarajevo | 9/20 (12. 3. 2020), 16/21 (22. 4. 2021), 22/22 (2. 6. 2022), 46/22 (17. 11. 2022), 46/23 (2. 11. 2023) | **Ingested**, the four amending decrees applied (4 edits); 17 articles, 40 norms |
-| Program sufinansiranja boravka djece predškolske dobi u privatnim predškolskim ustanovama … u školskoj 2026/27. godini | 16/26 (23. 4. 2026), pp. 68–69 | **Ingested**, as published; one entry, 48 norms |
-| Uredba o subvencioniranju troškova boravka djece … | 23/02 | Repealed by 9/20 čl. 16; not ingested (`U23-02.pdf` on the list below) |
-| Program sufinansiranja … u školskoj 2023./2024. godini; Odluka o sufinansiranju boravka djece … sa liste čekanja JU "Djeca Sarajeva" za školsku 2021./2022. godinu | 24/23; 32/21 | Earlier school years; act lists only |
-| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (basis of the decree) | 38/14 – prečišćeni tekst, 38/16, 44/17, 28/18, 52/21, 40/22, 13/25 | **Ingested** in MH-1529, last section |
-
-- **Where.** 9/20 and 16/26: `https://mo.ks.gov.ba/propisi-ministarstvo?page=12` and `?page=2`. All five decrees stand in one row of the list of the Ministry for Labour, Social Policy,
-  Displaced Persons and Refugees, `https://mrsri.ks.gov.ba/propisi?page=2` (`16_21.pdf`, `22-22.pdf`, `46_22.pdf`; 46/23 is named `uredba.pdf`). That list has 11 pages (`?page=0` … `10`). File
-  URLs and SHA-256 are in each `meta.json`. The same Ministry posted the draft of 16/21 (`/node/1947`; not used).
-- **Kinds of file.** 9/20, 16/21, 22/22: Type 3 fonts; the MH-808 glyph table lacked five of their drawings (y, w; bold s, f, m), all outside the decree, added from the sheet. The
-  Ministry for Labour's own copy of 9/20 gives only parts of its text and was not used. 46/22: a scan of page 1 of the issue (JPEG background, CCITT masks), transcribed from renderings of `g4.py --place`,
-  which now reads a filter given as a list of one. 46/23: a text layer with ĉ, Ĉ, ţ, Ţ, Ċ for č, Č, ž, Ž, đ. 16/26: proper Unicode.
-- **Amendment check.** Act lists of 2020 to 50/26 (`gazette_toc.py --gazette ks`; SUBVENCION, SUFINANSIRANJ, PREDŠKOLSK; only 3/21 could not be checked): no other act.
 
 ## Kanton Sarajevo: social protection law (MH-1529)
 

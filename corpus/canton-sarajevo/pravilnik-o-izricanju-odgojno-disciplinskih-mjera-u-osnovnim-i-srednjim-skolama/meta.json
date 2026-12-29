@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o izricanju odgojno-disciplinskih mjera u osnovnim i srednjim školama",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 33/24, 51/24, 15/25",
+  "published": {
+    "issue": "33/24",
+    "date": "2024-08-22",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-08/Pravilnik%20o%20izricanju%20odgojnih%20mjera.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-01/Pravilnik%20o%20izmjeni%20Pravilnika%20o%20izricanju%20odgojno%20disciplinskih%20mjera%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20SN%20KS%2051%2024.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-04/Pravilnik%20o%20izmjenama%20i%20dopunama%20Prvailnika%20o%20izricanju%20odgojno%20%20disciplinskih%20mjera%20u%20O%C5%A0%20i%20S%C5%A0%20SNKS%2015%2025.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:55Z",
+  "consolidated": false,
+  "articles": 14,
+  "notes": [
+    "Made by the Minister for Upbringing and Education of Kanton Sarajevo, Broj 11-07-02-34-37870-4/24 of 20. 8. 2024, published 22. 8. 2024. In force the day after publication, applied from the first day of the school year 2024/25. Čl. 13 repeals the rulebook on unexcused absence, 2/20 and 24/20.",
+    "No official consolidated text was found. Applied: 51/24 (26. 12. 2024, Broj 11-07-02-34-53335-3/24: the whole of čl. 11) and 15/25 (17. 4. 2025, Broj 11-07/02-34-8449-7/25: čl. 6 st. 3, 4, 8, 10 and 11, čl. 7 st. 4, čl. 9 st. 2). Each is in force the day after its publication.",
+    "Prilog 1 was referred to in čl. 11 st. 2 as first published. 51/24 replaced that article and does not order the annex deleted, so it is kept although no article mentions it now.",
+    "Kept as printed: 'Prestanak važenja ranije propisa' (heading), 'i /ili' (51/24), a stray quotation mark in čl. 10 st. 3.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'arajevo (u daljem tekstu:' / 'Ministarstvo), Javne usta'; by hand: 'ODGOJNO-\\nDISCIPLINSKIH'; 'disciplinske mjere.\\nOdgojno-disciplinska mjera se izriče'; 'IPP ili\\nIPB.'; 'izostanaka s nastave.\\nUčeniku koji'; 'stručne službe škole.\\nOdređene informacije'. Titles that ran into the text, moved to the heading: čl. 5. Unnumbered paragraphs split off: none.",
+    "Edits applied: 51/24 čl. 1: replace_article čl. 11; 15/25 čl. 1 st. 1: replace čl. 6; 15/25 čl. 1 st. 2: replace_paragraph čl. 6; 15/25 čl. 1 st. 3: replace čl. 6; 15/25 čl. 1 st. 4: replace čl. 6; 15/25 čl. 1 st. 5: replace čl. 6; 15/25 čl. 2: replace_paragraph čl. 7; 15/25 čl. 3: replace_paragraph čl. 9.",
+    "Read 2026-12-29. SHA-256: 33/24 a63d8fdd1b6b0c9648f50566c01f43c03a78f01271a869a2e7855c93a083de74; 51/24 b425e3839e82a99e335fb08363f14f8eb7970369e1da1296992d0743113f02e9; 15/25 8e2c99f1e52c63ab7779a021e8060add4c4dc8a3d3cceba687dcf157326c781b."
+  ]
+}

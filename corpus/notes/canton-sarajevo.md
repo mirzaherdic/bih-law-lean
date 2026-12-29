@@ -229,3 +229,15 @@ Act: `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` (1/12 with 26/14
 | Fees (takse) | exemption included, čl. 2 st. 3 | included, čl. 2 st. 3 | court and administrative fees not included, čl. 6 st. 3; none on the request, čl. 20 st. 3 |
 | Return of awarded costs | on the institute's request, no time limit, čl. 20 | not regulated | 30 days from finality, čl. 23 |
 | Representative's experience after or with the bar exam | 3 years, čl. 26 | director 5, assistant 3, čl. 30, 32 | 5 and 5, čl. 33, 35 |
+
+## Implementing acts on schools (MH-3008)
+
+Acts: `canton-sarajevo/pravilnik-o-izricanju-odgojno-disciplinskih-mjera-u-osnovnim-i-srednjim-skolama`, `canton-sarajevo/pravilnik-o-vodjenju-evidencije-o-neprihvatljivim-oblicima-ponasanja-i-ili-drugim-faktorima-koji-mogu-ugroziti-najbolji-interes-ucenika-i-zastiti-ucenika`, `canton-sarajevo/pravilnik-o-prepoznavanju-prevenciji-i-zastiti-od-diskriminacije-u-osnovnim-i-srednjim-skolama`, `canton-sarajevo/pravilnik-za-prijem-radnika-u-radni-odnos-u-osnovnim-i-srednjim-skolama-kao-javnim-ustanovama-na-podrucju-kantona-sarajevo`, `canton-sarajevo/pravilnik-o-uvjetima-za-upis-ucenika-u-prvi-razred-osnovne-skole`, `canton-sarajevo/odluka-o-kriterijima-za-upis-ucenika-u-prvi-razred-srednjih-skola-kantona-sarajevo`, `canton-sarajevo/pravilnik-o-nostrifikaciji-i-ekvivalenciji-inostranih-svjedodzbi-obrazovnih-isprava-u-osnovnoj-i-srednjoj-skoli`, `canton-sarajevo/pravilnik-o-inkluzivnom-obrazovanju`. For the extraction and the search; leads, not findings:
+
+- Tables: Prilog 1 and 2 of the record rulebook, čl. 11 of the enrolment criteria and čl. 6 st. (4) of the recognition rulebook have one row per line, cells separated by ' | '. The last has no column heads.
+- Admission: 16/26 and 37/25 changed čl. 4, 7, 10, 11, 14, 15, 17 and 18; it applies from 1. 5. 2025. čl. 21 st. (4) annuls the competition when the chosen applicant's papers are late or do not match, while čl. 20
+  st. (6) passes to the next one on the list when an applicant does not answer. Compare čl. 22 st. (6) (action within 30 days) with the labour law and the law on schools.
+- Enrolment criteria čl. 5 st. (9) sends the programme of the entrance examination to the Ministry seven days before the test; st. (10) has it published by the day the competition is announced.
+- Discipline: compare the measures, bodies and time limits with čl. 94 and following of the law on schools (27/24). Prilog 1 has had no article that refers to it since 51/24.
+- Discrimination čl. 27 repeats the actions of the state law on the prohibition of discrimination, down to 'ovim zakonom'; compare the wording and the time limits. No division IV exists.
+- Recognition čl. 6 st. (6) and (7) (29/26) let a pupil sit an examination in a subject without an equivalent. čl. 7 st. (4) cites the FBiH law on administrative procedure.

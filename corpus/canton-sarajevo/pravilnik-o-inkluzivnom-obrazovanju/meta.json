@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o inkluzivnom obrazovanju",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 37/25, 14/26",
+  "published": {
+    "issue": "37/25",
+    "date": "2025-09-18",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/Pravilnik%20o%20inkluzivnom%20obrazovanju%20SN%20KS%2037%2025.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-04/Pravilnik%20o%20izmjenama%20Pravilnika%20o%20inkluzivnom%20obrazovanju%20SN%20KS%2014%2026.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:55Z",
+  "consolidated": false,
+  "articles": 34,
+  "notes": [
+    "Made by the Minister for Upbringing and Education of Kanton Sarajevo, Broj 11-07/02-34-5076-3/25 of 10. 9. 2025, published 18. 9. 2025, in force the next day. Čl. 32 repeals the rulebook 32/19 and 30/24.",
+    "No official consolidated text was found. 14/26 (9. 4. 2026, Broj 11-06/02-34-3914-9/26) replaces čl. 31 st. 2 and 3.",
+    "Obrazac 3c and 3d are both headed 'IV DIO' in the gazette, while the instructions call the transition programme part V. In Obrazac 4 the items of the first column stand under each other; they are joined with commas here. The forms are images and were transcribed by eye; blanks as ___.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'obuhvataju prilagođavanje' / 'ciljeva, metoda, materija'; 'ednostavnih i razumljivih' / 'informacija, prilagođavan'; 'zovanje (u daljem tekstu:' / 'Ministarstvo) donosi Odlu'; 'grupni rad s učenicima sa' / 'teškoćama, pruža stručnu '; 'aganja mature, u skladu s' / 'njihovim individualnim po'; 'om, zahtjevati da njegovo' / 'dijete ne učestvuje u vrš'; by hand: 'odgojno-obrazovnom procesu.\\nPodaci u pedagoškom'; 'direktni/ne-posredni'. Titles that ran into the text, moved to the heading: none. Unnumbered paragraphs split off: none.",
+    "Edits applied: 14/26 čl. 1: replace_paragraph čl. 31; 14/26 čl. 1: replace_paragraph čl. 31.",
+    "Read 2026-12-29. SHA-256: 37/25 37ce1f4d2633299aff812df7d9d5735120a18e93cb08139e1f287950c1558ef6; 14/26 bf6bc6743dfd498f1c9cdaa707b2846f02898165afc668c2914040464a757608."
+  ]
+}

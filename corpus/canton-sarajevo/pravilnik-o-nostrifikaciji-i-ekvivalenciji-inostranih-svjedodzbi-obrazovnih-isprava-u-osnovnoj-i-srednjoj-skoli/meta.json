@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o nostrifikaciji i ekvivalenciji inostranih svjedodžbi/obrazovnih isprava u osnovnoj i srednjoj školi",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 10/25, 29/26",
+  "published": {
+    "issue": "10/25",
+    "date": "2025-03-13",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Pravilnik%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedo%C4%91bi%20obrazovnih%20isprava%20SN%20KS%2010%2025.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-08/Pravilnik%20o%20izmjeni%20i%20dopuni%20Pravilnika%20o%20nostrifikaciji%20i%20ekvivalenciji%20inostranih%20svjedod%C5%BEbi%20obrazovnih%20isprava%20uosnovnoj%20i%20srednjoj%20%C5%A1koli.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:56Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Made by the Minister for Upbringing and Education of Kanton Sarajevo, Broj 11-07/01-02-48832-5/24 of 9. 3. 2025, published 13. 3. 2025. It repeals the rulebook 23/21.",
+    "No official consolidated text was found. 29/26 (23. 7. 2026, Broj 11-06/01-02-2422-4/26) adds čl. 6 st. 6 and 7 and replaces čl. 7 st. 3.",
+    "The table of čl. 6 st. 4 (foreign grades and their equivalents) has no column heads in the gazette, so the systems the columns stand for are not named; an empty cell is empty there.",
+    "Kept as printed: 'evivalencijom' (čl. 7 st. 3, 29/26), the footnote of Obrazac N/E 3 that says 'N/E 2', 'Čaševića' in the forms. The forms are images and were transcribed by eye; blanks as ___.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'arajevo (u daljem tekstu:' / 'Ministarstvo), na Obrascu'; 'a, trajanje obrazovanja i' / 'drugi uvjeti pod kojima j'; 'cije, podnosilac zahtjeva' / 'iz člana 7. stav (1) ovog'; by hand: none. Titles that ran into the text, moved to the heading: čl. 10. Unnumbered paragraphs split off: none.",
+    "Edits applied: 29/26 čl. 1: insert_paragraph čl. 6; 29/26 čl. 1: insert_paragraph čl. 6; 29/26 čl. 2: replace_paragraph čl. 7.",
+    "Read 2026-12-29. SHA-256: 10/25 b05a9a9b8aab0759fb79e3bcc67119e042dca02177e686659f25a7cb1de14ce7; 29/26 091de9c85b48455656da224180ff1b372ab44e1a5f1f75e812c0f8040d6abd99."
+  ]
+}

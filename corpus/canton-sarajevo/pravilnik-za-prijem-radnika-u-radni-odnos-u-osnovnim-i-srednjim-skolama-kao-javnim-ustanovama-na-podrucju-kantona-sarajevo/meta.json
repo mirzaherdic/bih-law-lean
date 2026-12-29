@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik za prijem radnika u radni odnos u osnovnim i srednjim školama kao javnim ustanovama na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 8/25, 37/25, 16/26",
+  "published": {
+    "issue": "8/25",
+    "date": "2025-02-27",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-02/Pravilnik%20za%20prijem%20radnika%20u%20radni%20odnos%20u%20osnovnim%20i%20srednjim%20%C5%A1kolama%20kao%20javnim%20ustanovama%20na%20podru%C4%8Dju%20KS.%20SNKS%208%2025.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/PRAVIL_1.PDF",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2026-04/PRAVILNIK%20O%20IZMJENAMA%20PRAVILNIKA%20ZA%20PRIJEM%20RADNIKA%20U%20RADNI%20ODNOS%20U%20OSNOVNIM%20I%20SREDNJIM%20%C5%A0KOLAMA%20KAO%20JAVNIM%20USTANOVAMA%20NA%20PODRU%C4%8CJU%20KANTONA%20SARAJEVO.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:54Z",
+  "consolidated": false,
+  "articles": 30,
+  "notes": [
+    "Made by the Minister for Upbringing and Education of Kanton Sarajevo, Broj 11-02-549-20/25, published 27. 2. 2025. In force the next day, applied from 1. 5. 2025. Čl. 29 repeals the rulebooks for secondary schools (12/22, 22/22) and for primary schools (12/22, 22/22, 30/24).",
+    "No official consolidated text was found. Applied: 37/25 (18. 9. 2025, Broj 11-02-43850/25) and 16/26 (23. 4. 2026, Broj 11-02-3324-35/26). 16/26 also replaces Obrazac 1 and 1a: those two are its versions, the other forms are of 8/25.",
+    "POGLAVLJE VII is printed twice (čl. 22 to 24 and čl. 25). Misprints kept: 'konkusa' (čl. 23 st. 6), 'ko ja' and 'provođena' (forms). The forms are images in the gazette and were transcribed by eye; blanks as ___.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'arajevo (u daljem tekstu:' / 'Ministarstvo) za raspisiv'; 'dovi iz tačke d) st. (1),' / '(2), i (3).'; by hand: 'APLIKANATA\\n/KANDIDATA'; 'prebivalištu/ boravištu'; 'dokumenta-ciju'; 'aplikant/kan-didat'; 'aplikanata/kan-didata'; 'aplikana-ta/kandidata'; 'popunja-vanjem'; 'Federalnog zavoda\\nPIO/MIO.'; 'na Obrascu\\n4. koji'; 'Bosne i Hercegovine\\n- Kantonalni odbor Kantona Sarajevo.'; 'br.\\n12/22'; 'tač. a) i\\nb) dobija'; 'st. (1),\\n(2) i (3)'. Titles that ran into the text, moved to the heading: none. Unnumbered paragraphs split off: none.",
+    "Edits applied: 37/25 čl. 1: replace_paragraph čl. 4; 37/25 čl. 2: replace_paragraph čl. 7; 37/25 čl. 3 st. 1: replace čl. 10; 37/25 čl. 3 st. 2: replace čl. 10; 37/25 čl. 4: replace_paragraph čl. 11; 37/25 čl. 5: replace čl. 15; 37/25 čl. 6 st. 1: replace čl. 18; 37/25 čl. 6 st. 2: replace čl. 18; 16/26 čl. 1: replace_paragraph čl. 10; 16/26 čl. 2: replace_paragraph čl. 14; 16/26 čl. 2: replace_paragraph čl. 14; 16/26 čl. 2: replace_paragraph čl. 14; 16/26 čl. 2: replace_paragraph čl. 14; 16/26 čl. 3: replace čl. 17.",
+    "Read 2026-12-29. SHA-256: 8/25 1bb7a6e1b9338398ddb2d1f54fa0688bb3dc78c37a3860531118c1fd776a2d8c; 37/25 39697fa941aaf49cbc9ca7ee3dcc1c67f064a73149df4784c6e213b2b85cac3b; 16/26 378bc006cd9f2c60fe724e233546ccbb46688ca61f590a0b9e63403d2a8dc80f."
+  ]
+}

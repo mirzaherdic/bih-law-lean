@@ -1,0 +1,24 @@
+{
+  "title": "Pravilnik o uvjetima za upis učenika u prvi razred osnovne škole",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 19/25",
+  "published": {
+    "issue": "19/25",
+    "date": "2025-05-15",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-05/Pravilnik%20o%20%20uvjetima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20osnovne%20%C5%A1kole%20SN%20KS%2019%2025.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:53Z",
+  "consolidated": false,
+  "articles": 12,
+  "notes": [
+    "Made by the Minister for Upbringing and Education of Kanton Sarajevo, Broj 11-07/01-02-10971-5/25, published 15. 5. 2025, applied from 1. 9. 2025. No amendment.",
+    "Misprints kept: 'nakasnije', 'obavezo', 'mišljenja Komisija', 'da mišljenje da je to'. An image in the ministry's file belongs to another act on the same gazette page (register of budget users) and is not part of this one.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'arajevo (u daljem tekstu:' / 'Ministarstvo) o odgodi up'; by hand: 'Roditelj i/staratelj i/usvojitelj i'; 'odgoj no-obrazovnom'. Titles that ran into the text, moved to the heading: none. Unnumbered paragraphs split off: none.",
+    "Read 2026-12-29. SHA-256: 19/25 320207951cba175805314a86d376719c38793978e57a084f6dd696c43890a068."
+  ]
+}

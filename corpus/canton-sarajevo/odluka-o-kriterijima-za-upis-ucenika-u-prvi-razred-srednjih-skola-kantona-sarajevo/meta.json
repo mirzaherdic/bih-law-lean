@@ -1,0 +1,27 @@
+{
+  "title": "Odluka o kriterijima za upis učenika u prvi razred srednjih škola Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 11/25, 37/25",
+  "published": {
+    "issue": "11/25",
+    "date": "2025-03-20",
+    "source": "the running header of the gazette page and the act list of the issue on sluzbenilist.ba"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-03/Odluka%20o%20kriterijim%20aza%20upis%20u%C4%8Denika%20u%20prvi%20razred%20srednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%2011%2025.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-09/Odluka%20o%20izmjeni%20Odluke%20o%20kriterijima%20za%20upis%20u%C4%8Denika%20u%20prvi%20razred%20drednjih%20%C5%A1kola%20Kantona%20Sarajevo%20SN%20KS%20%2037%2025.pdf"
+  ],
+  "fetched_at": "2026-12-29T18:23:55Z",
+  "consolidated": false,
+  "articles": 24,
+  "notes": [
+    "A decision of the Government of Kanton Sarajevo, not of the Minister: Broj 02-04-7346-7/25 of 6. 3. 2025, published 20. 3. 2025, in force the next day. It repeals the decision 16/24 and 23/24. The ministry's page lists it as 'za prijem'; the gazette's title is used.",
+    "No official consolidated text was found. 37/25 (18. 9. 2025, Broj 02-04-44422-20/25) replaces čl. 21 with its heading.",
+    "The table of čl. 11 is rebuilt from the positions of the words: one row for each kind of school, two cells separated by ' | '. A comma missing between subjects that stand on separate lines of a cell is missing in the gazette.",
+    "Later repeal or amendment: none in the act lists of Službene novine Kantona Sarajevo from the act's issue to 51/26 (24. 12. 2026) on sluzbenilist.ba (scripts/corpus/gazette_toc.py --gazette ks, read 2026-12-29).",
+    "Text as extracted (scripts/corpus/ks_school_bylaws.py, text layer of the gazette pages): enacting clause, title and signature left out, running headers dropped. Lines rejoined where the layout step broke a paragraph: 'ajevo (u daljnjem tekstu:' / 'Ministarstvo), donosi Vla'; 'briti samo Vlada, osim za' / 'privatne srednje škole, J'; 'atoličkog školskog centra' / '(Opća-realna gimnazija i '; 'Srednja medicinska škola)' / 'provodi se kombinirano: d'; ' Katolički školski centar' / '(Opća-realna gimnazija il'; 'Srednja medicinska škola)' / 'pristupaju intervjuu koji'; 'ge\" (\"Evropski medicinski' / 'koledž\") polažu prijemni '; 'nja poslovna škola Ilidža' / 'Matematika, Informatika, '; 'matika, prvi strani jezik' / 'gimnazija-sportsko izborn'; 'sportsko izborno područje' / 'Bosanski jezik i književn'; ' informacione tehnologije' / 'Bosanski jezik i književn'; 'ubotehnička, veterinarska' / 'Hemija/Kemija, Biologija,'; 'redna, kozmetičar, frizer' / 'Hemija/Kemija, Biologija,'; 'a, Biologija, Informatika' / 'ugostiteljsko-turistička '; 'a, saobraćajna, grafička)' / 'Matematika, Fizika, Infor'; 'portista prema ostvarenim' / 'rezultatima (\"Službene no'; by hand: 'zanima-nja'; 'okviru kategorije\\n(I1, I2, I3).'; 'br.\\n31/22 i 8/24), prednost'; 'slijedi:\\nVRSTA SREDNJE ŠKOLE/\\nSTRUKA/ZANIMANJE\\nPredmeti'. Titles that ran into the text, moved to the heading: čl. 11. Unnumbered paragraphs split off: none.",
+    "Edits applied: 37/25 čl. 1: replace_article čl. 21; 37/25 čl. 1: replace čl. 21.",
+    "Read 2026-12-29. SHA-256: 11/25 c360f97e796f0f5248d8d8f2e0cc4e0644015407d5b8e444a4b239dad3bd63a6; 37/25 f043f1fb4c5f210c730822a18d1f2c79c35016f4b063352e979c68ae1dc9dc2d."
+  ]
+}
