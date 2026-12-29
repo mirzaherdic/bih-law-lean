@@ -40,6 +40,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906) | `notes/state--criminal-law-bylaws.md` |
 | Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907) | `notes/state--criminal-law-bylaws.md` |
 | Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919) | `notes/state--elections.md` |
+| Central Election Commission by-laws on candidacy, ballot order and media (MH-2927) | `notes/state--elections.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |
 | Convention 108 on personal data and its protocols (MH-2853) | `notes/state--human-rights.md` |

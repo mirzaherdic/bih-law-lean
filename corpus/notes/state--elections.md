@@ -42,3 +42,29 @@ Acts:
 
 In the other acts: ballot decision čl. 3 st. 5 cites čl. 2 st. 3 (none; the colours are in st. 2); complaints instruction čl. 11 st. 3 cites st. 1 where st. 2
 fits, and čl. 12 st. 3 says 'ovog zakona'. Which article "fits" is the extraction's reading, not a correction made by the Commission.
+
+## Central Election Commission by-laws on candidacy, ballot order and media (MH-2927)
+
+Acts:
+- `state/pravilnik-o-prijavi-i-uvjetima-za-ovjeru-politickog-subjekta-za-ucesce-na-opcim-izborima-2026-godine` ("candidacy rulebook")
+- `state/uputstvo-o-postupku-dostavljanja-prijema-obrade-i-arhiviranja-prijave-politickog-subjekta-elektronskim-putem` ("portal instruction")
+- `state/uputstvo-o-postupku-zrijebanja-politickih-subjekata-za-utvrdjivanje-redoslijeda-na-glasackom-listicu` ("lot instruction")
+- `state/pravilnik-o-medijskom-predstavljanju-i-javnom-oglasavanju-politickih-subjekata-u-izbornom-periodu` ("media rulebook")
+
+**Norms**: every paragraph and item of the four acts (91, 92, 26 and 88 norms).
+
+- **Which election**: the candidacy rulebook governs only the General Elections of 2026. The other three are not limited to one election. The portal instruction (2024) names the
+  candidacy rulebook of the Local Elections of 2024 (čl. 8 st. 6, 9 st. 3, 12 st. 2 b), which ceased to apply with čl. 14 of the 2026 one; the 2026 rulebook applies the portal instruction
+  by name. Its norms keep the 2024 title.
+- **Passive rules**: storing, checking and notifying under the portal instruction go to the Commission; the final report (čl. 14 st. 2, 3) to the service of the Secretariat that čl. 14 st. 1 makes
+  report; the direct address and the advertising (media rulebook čl. 12, 13) to the electronic media. These are readings of the extraction.
+- **'I obrnuto'** (candidacy rulebook čl. 7 st. 1 c): the reverse case is printed out after the semicolon and is the second norm of the item.
+
+Cross-references that miss their target or look wrong, kept as printed in `refs`:
+
+| Where | Cites | Problem |
+|---|---|---|
+| candidacy rulebook čl. 5 st. 3 | election law čl. 5.13 st. 2 | the match of the signatures is in st. 3, which čl. 9 st. 7 of the rulebook cites |
+| portal instruction čl. 12 st. 4 | st. 5 of the same article | the change of status is in st. 3 |
+
+Which provision fits is the extraction's reading, not a correction made by the Commission.

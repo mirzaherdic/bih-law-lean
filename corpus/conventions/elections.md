@@ -16,3 +16,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `remainder_threshold`, `rounding_unit`. A clock hour is never a `deadline_hours` value.
 - Passive rules on packing and delivering election material go to the body that the same act makes provide it.
 - A list of grounds for an invalid ballot, or of definitions, has one norm per point, as further norms on the article (`.2`, `.3`, …).
+- By-laws of the Central Election Commission on candidacy, the order on the ballot and media (MH-2927) add these addressees: `political subject` (politički subjekt: party, independent
+  candidate, coalition or list of independent candidates; the narrower `political party or independent candidate`, `coalition or list of independent candidates` where the provision names only
+  them), `person responsible for collecting signatures`, `user of the electronic services` and `applicant for certification` (the by-law's own words for the same subject), `media`, `electronic media`,
+  `public electronic media`, `private electronic media`, `online media`, `print media`, `Communications Regulatory Agency`, `Press and Online Media Council in BiH`. They are those of chapters 4, 7 and 16 of the election law.
+- A rule that frees a party from collecting signatures, or says that it does not, is a `definition` with the mandate or the signatures already held as a condition, as in čl. 4.5 of the election law.
+  A fee has one norm per kind of applicant and body, with `amount_km`.
+- Further value keys: `document_age_max_days`, `period_months`, `period_days`, `period_minutes`, `silence_hours`, `minutes_min` (as in the election law), `period_start_days_before`, `length_min_characters`.
