@@ -433,5 +433,6 @@ Every section of the source records in this directory and the files that hold it
 | Quality assurance and the Agency (MH-3003) | `rs--education` |
 | Student standard, pupil standard and student organising (MH-3004) | `rs--education` |
 | Education bylaws, part 4 (MH-3005) | `rs--education` |
+| The Agency for preschool, primary and secondary education and bylaws of higher education (MH-3006) | `state--education` |
 | Treaties on the recognition of qualifications (MH-3007) | `state--education` |
 | Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | `canton-sarajevo--education` |

@@ -137,7 +137,7 @@ ACTS = [
         "notes": [
             "Text: Agency for Preschool, Primary and Secondary Education (Agencija za predškolsko, osnovno i srednje "
             "obrazovanje, aposo.gov.ba, 'Zakoni i propisi'), the original act as adopted on 27 and 30 June 2003 "
-            "(Službeni glasnik BiH 18/03). No amending law: none in the act lists of Službeni glasnik BiH "
+            "(Službeni glasnik BiH 18/03). No amending law (čl. 46–48 were repealed by another law, below): none in the act lists of Službeni glasnik BiH "
             "2003–2026 (scripts/corpus/gazette_toc.py --match OBRAZOVANJ, checked 2026-12-13; the 2003 issue list "
             "names the act in 18/03 of 1. 7. 2003)." + UNCHECKED,
             AGENCY_NOTE.format(year=2003, agency="APOSO"),
@@ -146,7 +146,16 @@ ACTS = [
             "inside its text; they are kept as paragraphs and list items of čl. 1, not read as titles.",
             "The PDF's font prints a capital 'Š' as 'š' in some places and two letters in an old YU font "
             "(']' for 'Ć', '\\' for 'Đ'); the corrections below restore the capitals (no word is changed).",
+            "čl. 46–48 (the Agency for Standards and Assessment and the Agency for Curricula) are repealed since 28. 11. 2007 by the "
+            "Zakon o Agenciji za predškolsko, osnovno i srednje obrazovanje (88/07) čl. 17 st. 1: kept without text (MH-3006).",
         ],
+        "repealed": {
+            "articles": ["čl. 46", "čl. 47", "čl. 48"],
+            "by": "88/07 čl. 17 st. 1 (Zakon o Agenciji za predškolsko, osnovno i srednje obrazovanje, Službeni glasnik BiH 88/07 of "
+                  "20. 11. 2007, in force on the eighth day after publication: 28. 11. 2007)",
+            "footnote": "(1) Stupanjem na snagu ovoga Zakona prestaju važiti čl. 46, 47. i 48. Okvirnog zakona o osnovnom i srednjem "
+                        "obrazovanju u Bosni i Hercegovini (\"Službeni glasnik BiH\", broj 18/03).",
+        },
     },
     {
         "url": APOSO + "Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
@@ -600,6 +609,17 @@ def move_titles(act: dict) -> None:
                               + "; sub-sections are written '4. … / 4.1. …'."])
 
 
+def repeal_articles(act: dict) -> None:
+    """Articles another law repealed: their text goes, their titles stay, meta.json 'repealed' names the law (MH-3006)."""
+    spec, base = act["repealed"], folder(act)
+    articles = [json.loads(line) for line in (base / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+    amend.repeal(articles, {"article": spec["articles"][0], "through": spec["articles"][-1]})
+    write(act, articles, [], [])
+    meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
+    meta["repealed"] = {a: {"by": spec["by"], "footnote": spec["footnote"], "kind": "act"} for a in spec["articles"]}
+    (base / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
 def write(act: dict, articles: list[dict], urls: list[str], notes: list[str]) -> None:
     base = folder(act)
     meta = json.loads((base / "meta.json").read_text(encoding="utf8"))
@@ -634,6 +654,8 @@ def main() -> int:
             move_titles(act)
         if act.get("divisions"):
             move_divisions(act)
+        if act.get("repealed"):
+            repeal_articles(act)
         if act.get("amendments"):
             apply_amendments(act, args.offline)
     return 0

@@ -1,0 +1,28 @@
+{
+  "title": "Uputstvo o formi i sadržaju diplome i dodatka diplome koju izdaju akreditirane visokoškolske ustanove",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 86/09, 39/23",
+  "source_urls": [
+    "https://hea.gov.ba/datoteke/shared/diploma_82eeaf6482814402.pdf",
+    "https://www.sluzbenilist.ba/page/akt/2m2icgztz5k76kjn45hkom9s=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=39&NivoIzdavanja_FK=1&GodinaIzdanja=2023"
+  ],
+  "fetched_at": "2026-12-29T18:16:12Z",
+  "consolidated": false,
+  "articles": 14,
+  "published": {
+    "issue": "86/09",
+    "date": "2009-11-03",
+    "source": "act list of Službeni glasnik BiH 86/09 on sluzbenilist.ba (gazette_toc.py, MH-3006)"
+  },
+  "notes": [
+    "Bylaw of the director of the Agencija za razvoj visokog obrazovanja i osiguranje kvaliteta with the consent of its Upravni odbor, under the Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini čl. 50; čl. 2 calls it a binding framework for the ministries and the accredited institutions. The act 39/23 names it 'Uputstvo o formi i sadržaju diplome i dodatka diplomi …'.",
+    "Not an official consolidated text: 86/09 with 39/23 (in force the eighth day after 30. 5. 2023) applied by amend.py, edits in scripts/corpus/amendments/state-uputstvo-o-formi-i-sadrzaju-diplome-i-dodatka-diplome-koju-izdaju-akreditirane-visokoskolske-ustanove.json.",
+    "Text of 86/09: the Agency's copy (hea.gov.ba), the adopted text 'Broj:01-50-624-2/09' of 6. 10. 2009, not a gazette page: sluzbenilist.ba gives the PDF of 86/09 to subscribers only. Text of 39/23: the act page on sluzbenilist.ba, every line found in the free PDF of the issue.",
+    "39/23 replaces čl. 10 and 11 without printing titles in brackets; the titles of 86/09 are kept.",
+    "Aneks I (the form of the diploma supplement) is two images on the act page, transcribed by hand; '___' stands for an empty field. The form numbers the date of birth and the student number 1.1 and 1.2 again (čl. 10: 1.3 and 1.4), and its 4.5 reads 'Ukupna klasifikacija kvalifikacija' (čl. 10: 'Ukupna kvalifikacija'). Kept as printed.",
+    "No other amendment in the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py, read 2026-12-29); the issues whose page lists no act and whose PDF is not free are listed in corpus/sources/state--education.md.",
+    "Amendments applied by amend.py (edits in scripts/corpus/amendments/state-uputstvo-o-formi-i-sadrzaju-diplome-i-dodatka-diplome-koju-izdaju-akreditirane-visokoskolske-ustanove.json): 39/23 čl. 1: replace čl. 6; 39/23 čl. 2: replace_article čl. 10; 39/23 čl. 3: replace_article čl. 11; 39/23 čl. 4: insert_article čl. 11a."
+  ]
+}

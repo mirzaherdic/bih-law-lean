@@ -87,6 +87,40 @@ print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name th
 a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANSTVEN`) gives the same; 64 of the
 1,389 issues could not be checked (no act listed, PDF not conclusive).
 
+## The Agency for preschool, primary and secondary education and bylaws of higher education (MH-3006)
+
+Recipe: `scripts/corpus/state_education_agency_acts.py` (`--offline` re-splits `raw/`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o Agenciji za predškolsko, osnovno i srednje obrazovanje | 88/07 | `https://aposo.gov.ba/sadrzaj/uploads/Zakon-o-Agenciji.pdf` | **Ingested** (18), the Agency's copy, Croatian edition |
+| state | Odluka o normama kojima se određuju minimalni standardi u području visokog obrazovanja | 100/11, 26/19, 36/26 | act pages `h4A34rGMbG0=`, `MbpOT17hw3E=`, `5UmYppWjPpA=` | **Ingested** (3 and Prilog), 66 edits |
+| state | Odluka o načinu formiranja Komisije za izbor … stručnjaka; Odluka o kriterijima za izbor … stručnjaka; Pravilnik o načinu provođenja javnog konkursa … | 22/23 | act pages `GvLvDWAsTPU=`, `OXkg6la7fohz4nh78h770=`, `ja3obdUVrxk=` | **Ingested** (9, 15, 10) |
+| state | Uputstvo o formi i sadržaju diplome i dodatka diplome | 86/09, 39/23 | `https://hea.gov.ba/datoteke/shared/diploma_82eeaf6482814402.pdf`; act page `2m2icgztz5k76kjn45hkom9s=` | **Ingested** (14 and Aneks I, II), 4 edits |
+| state | Pravilnik o načinu ostvarivanja prava na obrazovanje osoba kojima je priznata međunarodna zaštita | 42/17 | act page `jpmScYoTohz4nh78h77VI=` | **Ingested** (18) |
+
+Act pages are `https://www.sluzbenilist.ba/page/akt/<id>`. The PDFs of the issues of 2011 to 2026 above are free; those of 88/07 and 86/09 answer
+without the right to read them, so these two texts are the agencies' copies and no gazette page was compared.
+
+**This replaces two rows of MH-143 above** (kept as written): 100/11 was left out as guidance, but since 26/19 it sets minimum standards; the acts on experts
+and the instruction on diplomas were left out as internal procedure. The Agency's other instructions and recommendations stay out.
+
+**Repeal found**: 88/07 čl. 17 st. 1 ended čl. 46–48 of the Okvirni zakon o osnovnom i srednjem obrazovanju (18/03), which the corpus had kept as in
+force; they now stand without text (`meta.json` `repealed`) and their 12 norms are gone. No finding cites them.
+
+**Replaced acts, not ingested**: the decisions on the commission for choosing experts (88/09, 2/18), on the criteria for experts (3/13, 30/15, 2/18,
+6/19), the rulebook on the competition (9/17, 2/18; 22/23 cites it as 7/17) and the rulebook on education of 67/08.
+
+**Amendment check** (`gazette_toc.py`, act lists of Službeni glasnik BiH 2007–2026, read 2026-12-29; patterns `VISOKO… OBRAZOVANJ`, `DIPLOM`,
+`PREDSKOLSK`, `OBRAZOVANJE (OSOB|LICA)`, `MEDUNARODN.. ZASTIT`, `VISOKOSKOLSK`, `STRUCNJAK`): nothing beyond the acts above. Issues whose page lists no
+act and whose PDF is not free, so unchecked: 2007: 17, 25; 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65;
+2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33,
+67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+
+**HEA's new site** (2026-12-29; the row in `corpus/SOURCES--state.md` describes the old one): a JavaScript shell over a JSON API that answers `curl`.
+`https://hea.gov.ba/api/bs/navigation` lists the sections, `/api/bs/entries/<section>` (`zakoni`, `dokumenti-agencije`, `dokumenti-akreditacije`) the
+documents, whose files are under `/datoteke/`.
+
 ## Treaties on the recognition of qualifications (MH-3007)
 
 Six treaties, all ratified by the Presidency and printed in Službeni glasnik BiH – Međunarodni ugovori. The free PDF of each whole issue

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3006 · Seven state education acts ingested (Agency for preschool, primary and secondary education 88/07; minimum standards in higher education 100/11, 26/19, 36/26; experts for accreditation 22/23 ×3; diplomas 86/09, 39/23; education of persons with international protection 42/17); čl. 46–48 of the framework law 18/03 recorded as repealed by 88/07, 12 norms dropped; extraction filed.
 - 2026-12-29 · MH-3013 · RS rulebook on the qualifications of teachers in technical and vocational schools: norms of all rows of Prilog 2 to 14 (944 new, 974 in all); the glyph 'џ' of the 29/12 fonts corrected; its search is MH-3018
 - 2026-12-29 · MH-3008 · Kanton Sarajevo: eight implementing acts on schools ingested (discipline, records, discrimination, inclusion, admission of workers, enrolment, enrolment criteria, recognition), 175 articles with forms and annexes, no lint error; preschool supervision 42/26 unavailable; filed MH-3177 to MH-3181
 - 2026-12-29 · MH-3004 · Sources of the RS laws on student standard, pupil standard and student organising recorded; none ingested (the Assembly, the Ministry and the Internet Archive did not answer); the ingest continues in MH-3168
