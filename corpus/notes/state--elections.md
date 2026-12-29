@@ -101,6 +101,63 @@ Cross-references that miss their target or look wrong, kept as printed in `refs`
 
 Which provision fits is the extraction's reading, not a correction made by the Commission.
 
+## Central Election Commission by-laws on polling station committees and election commissions, 2026 (MH-2929)
+
+Acts:
+- `state/pravilnik-o-postupku-imenovanja-i-razrjesenja-predsjednika-i-clanova-birackih-odbora-u-bosni-i-hercegovini` ("committee rulebook")
+- `state/uputstvo-o-utvrdjivanju-kvalifikacija-broju-imenovanju-obuci-i-razrjesenju-clanova-izborne-komisije-osnovne-izborne-jedinice-u-bosni-i-hercegovini` ("commission instruction")
+- `state/odluka-o-nazivu-i-broju-clanova-izborne-komisije-osnovne-izborne-jedinice-u-bosni-i-hercegovini` ("numbers decision")
+
+**Norms**: every paragraph and item of the three acts (273, 107 and 7 norms); čl. 41 of the committee rulebook is deleted.
+
+- **Committee rulebook čl. 34** prints '(6)' and '(7)' twice. The second ones (contact data; certificates) are cited as `čl. 34`.
+- **Numbers decision čl. 1**: 83 commissions have three members, 43 five and 17 seven (143). The decision gives no numbers of voters, so whether a number follows from
+  čl. 5 and 6 of the instruction cannot be read from the corpus.
+- **Commission instruction čl. 5**: st. 2 gives three members up to 20,000 voters and st. 3 five members 'do 50.000', with no lower limit. Read alone, both cover a municipality
+  of up to 20,000; read as a scale, st. 3 starts above 20,000. The norms keep the words.
+- **Commission instruction čl. 8 st. 1**: 'u roku od 60 dana prije isteka mandata', in an election year 'najkasnije u roku od 30 dana'. The first is extracted with the
+  condition that it is not an election year, which the text implies.
+- **Committee rulebook čl. 7 st. 2 and 3** speak of more than 350 and fewer than 350 voters who voted; exactly 350 is in neither.
+
+**Time limits of the committee rulebook**, by the event they count from:
+
+| Provision | Act | Limit |
+|---|---|---|
+| čl. 36 st. 1 | public advertisement for the reserve list | 10 days after the elections are called |
+| čl. 27 st. 1 | presidents and deputies entered with their polling stations | 61 days before the elections |
+| čl. 32 st. 3 | drawing of lots | 7 days after the list is received, and 60 days before the elections |
+| election law čl. 2.19 st. 11 | names of candidates from the political subjects | 7 days after the drawing of lots |
+| čl. 44 st. 1, 3, 4 | missions abroad: request; proposal; appointment | 50 days before; 10 days after the request; 30 days before |
+| čl. 14 st. 1 b; 27 st. 2; 28 | training of presidents by instructors; names of members entered; members appointed | 45 days before the elections |
+| čl. 40 st. 3 | training of members | 20 days before the elections |
+| čl. 47 st. 3, 4, 6 | mobile teams: request; proposal; appointment | 15 days before; 3 days after the request; 10 days before |
+
+**Places to compare with the election law**, seen while reading; leads for the candidate search, not findings:
+
+| By-law | Election law | Point |
+|---|---|---|
+| committee rulebook čl. 8 st. 4, 29 st. 6 | čl. 2.2, 2.3 | the by-law bars every person against whom criminal proceedings were initiated; the law, through čl. 1.6, 1.7 and 1.7a, bars before a sentence only those who did not obey an order to appear before a court for war crimes |
+| committee rulebook čl. 48 st. 2 | čl. 2.19 st. 4 | the list of candidates is updated twice in a non-election year; under the law every six months |
+| committee rulebook čl. 29 st. 1 d | čl. 2.3 st. 1 tač. 5 | any sanction of the Commission, without the law's four years and serious violation (čl. 9 d cites the law's point) |
+| committee rulebook čl. 33 st. 6, 35 | čl. 2.19 st. 12 | two rules on names not delivered: čl. 33 has the commission appoint 'samostalno', čl. 35 and the law from the reserve list |
+| commission instruction čl. 4 st. 2 | čl. 2.3 st. 1 tač. 4 | candidates at the last general 'i/ili' local elections; the law says 'i' |
+| commission instruction čl. 16 st. 2 | čl. 2.12 st. 6 | the Central Election Commission may itself remove a member; the law gives dismissal to the council with its consent |
+
+**Cross-references that miss their target**, kept as printed in `refs`. Which article fits is the extraction's reading, not a correction made by the Commission.
+
+| Where | Cites | Problem |
+|---|---|---|
+| committee rulebook čl. 2 tač. 4 | 'člana 2.19 ovog zakona' | the election law is meant |
+| čl. 2 tač. 20 | čl. 15 st. 1, 2 (additional points) | čl. 15 is on instructors; the points are in čl. 13 |
+| čl. 16 st. 6 | st. 4 (repeated test) | the repeated test is in st. 3 and 5 |
+| čl. 17 st. 2 | candidates 'iz člana 15. stav (1)' | čl. 15 st. 1 has the instructors |
+| čl. 24 st. 2 | appointed 'u skladu s članom 22.' | čl. 22 is on records; čl. 23 fits |
+| čl. 32 st. 1 | čl. 27 or 28 (right to propose) | čl. 30 and 31 fit |
+| čl. 33 st. 2 | 'ovog Uputstva' | the act is a rulebook |
+| čl. 35 st. 1 | time limit of čl. 29 | čl. 29 has none; čl. 2.19 st. 11 of the election law has it |
+| čl. 36 st. 1 | čl. 31 st. 9 (reserve list) | does not exist; čl. 34 st. 9 fits |
+| commission instruction čl. 12 st. 3 | 'članom 2.12 stav (5) ovog Zakona' | the election law is meant |
+
 ## Central Election Commission by-laws on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928)
 
 Acts:

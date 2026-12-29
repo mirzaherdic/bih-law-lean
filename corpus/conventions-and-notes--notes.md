@@ -43,6 +43,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919) | `notes/state--elections.md` |
 | Financing of political parties and its by-laws (MH-2932) | `notes/state--elections.md` |
 | Central Election Commission by-laws on candidacy, ballot order and media (MH-2927) | `notes/state--elections.md` |
+| Central Election Commission by-laws on polling station committees and election commissions, 2026 (MH-2929) | `notes/state--elections.md` |
 | Central Election Commission by-laws on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928) | `notes/state--elections.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |
