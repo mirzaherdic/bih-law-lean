@@ -288,13 +288,30 @@ every line was found in the free PDF of the whole issue.
 | Pravilnik o pravilima vođenja, korištenja i pristupa podacima o putnicima … (Border Police) | 6/26 (`HsIfM4KHnBM=`), 27. 1. 2026; correction 27/26 (`hpGnY4jLXMg=`), 17. 4. 2026 | **Ingested** (22 articles), correction applied: numbers of the last two chapters |
 | Pravilnik o postavljanju i upotrebi tehničke opreme i videonadzora (Border Police) | 17/26 (`HdYxs0D9KBw=`), 3. 3. 2026 | **Ingested** (15 articles) |
 | Its predecessor | 5/10 (`PZSRSkCUVCI=`) | Not ingested: repealed by 17/26 čl. 15 st. 2 |
-| Pravilnik o Centralnoj bazi podataka o strancima; Pravilnik o sadržaju, načinu vođenja i korištenja službenih evidencija o strancima (Ministry of Security) | 46/25 (`Ok1N7FjcdIU=`, 57 articles, readable; `3YgUl3RJw6U=`) | Not ingested here; 46/25 on biometric data refers to the first for access and protection: MH-2917 |
+| Pravilnik o Centralnoj bazi podataka o strancima; Pravilnik o sadržaju, načinu vođenja i korištenja službenih evidencija o strancima (Ministry of Security) | 46/25 (`Ok1N7FjcdIU=`, 57 articles, readable; `3YgUl3RJw6U=`) | Ingested in MH-2917 (next section) |
 
 - **Amendments**: act lists 2009–2026 (`gazette_toc.py --gazette bih`, titles with 'BIOMETRI', 'PUTNICIMA', 'VIDEO NADZOR', 'TEHNICKIH POMAGALA', 'TEHNICKE OPREME', 'PODATAKA O
   STRANCIMA', 2026-12-29) show no act that amends or repeals any of the four. Issues not checked: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73;
   2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89;
   2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 - **Not found**: the 'Instrukcija o korištenju sistema videonadzora' that 17/26 čl. 12 st. 4 applies (act lists 2009–2026, titles with 'INSTRUKCIJ').
+
+## Central database and official records on foreigners (MH-2917)
+
+Same script as MH-2854 (`--only SLUG` builds one act), same issue PDF of 46/25.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o Centralnoj bazi podataka o strancima (Ministry of Security) | 46/25 (`Ok1N7FjcdIU=`), 1. 8. 2025 | **Ingested** (57 articles) |
+| Its predecessors | 25/09, 78/13 (`MFnHhJlVFFM=`), 19/17 (`iYVrgje5lxs=`) | Not ingested: 19/17 čl. 61 repealed 25/09 and 78/13, 46/25 čl. 56 repealed 19/17 |
+| Pravilnik o sadržaju, načinu vođenja i korištenja službenih evidencija o strancima (Ministry of Security) | 46/25 (`3YgUl3RJw6U=`), 1. 8. 2025 | **Ingested** (64 articles) |
+| Its predecessors | 73/10 (`0ptK3Zd0uhM=`), 50/13 (`5TKyohz4nh78h77Mx8S4k=`), 51/16 (`lLb0vek7Lxg=`) | Not ingested: 50/13 čl. 44 repealed 73/10, 51/16 čl. 61 repealed 50/13, 46/25 čl. 63 repealed 51/16 |
+
+- **Page and PDF**: every line is in the PDF but one, which differs by a stroke (čl. 17 st. 2 of the second act, `meta.json`). The page breaks four sentences and a citation over two
+  lines (joined), and prints some list items '(1)' like paragraphs (kept in their list).
+- **Amendments**: act lists 2009–2026 (`gazette_toc.py --gazette bih`, titles with 'STRANCIMA', 'STRANACA', 'CENTRALN… BAZ', 2026-12-29) show none. Issues not checked: those listed
+  under MH-2854.
+- **Not found**: the minister's instructions that the first act (čl. 6, 38, 48, 53, 55) and the second (čl. 5 st. 3) call for within three months (act lists 2025–2026, titles with 'INSTRUKCIJ').
 
 ## Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855)
 

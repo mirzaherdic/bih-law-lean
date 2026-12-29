@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00501",
+  "category": "broken_internal_ref",
+  "act": "state/pravilnik-o-centralnoj-bazi-podataka-o-strancima",
+  "article": "čl. 38",
+  "quote": "stava (6) ovog člana",
+  "target": "čl. 38 st. 6",
+  "target_act": "state/pravilnik-o-centralnoj-bazi-podataka-o-strancima",
+  "target_article": "čl. 38",
+  "target_paragraph": 6,
+  "evidence": "state/pravilnik-o-centralnoj-bazi-podataka-o-strancima čl. 38 has 3 paragraph(s) (numbered 1 to 3).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOCentralnojBaziPodatakaOStrancima.lint_00501",
+  "found_in": "MH-2917"
+ }
+]

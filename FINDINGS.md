@@ -47170,7 +47170,7 @@ As BIH-1862 (Hercegovačko-neretvanski kanton), 3266 (Kanton 10) and 3276 (Posav
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **189** · reference to a deleted provision: **46** · repeated word: **70**
+Total: broken reference to another act: **3** · broken internal reference: **190** · reference to a deleted provision: **46** · repeated word: **70**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48233,6 +48233,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00254 (probable, broken internal reference) čl. 32j: “stava (1) tačka d) ovog člana” → čl. 32j st. 1 tač. d. state/poslovnik-visokog-sudskog-i-tuzilackog-vijeca-bosne-i-hercegovine čl. 32j st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.StatePoslovnikVisokogSudskogITuzilackogVijecaBosneIHercegovi.lint_00254`
+
+### corpus/state/pravilnik-o-centralnoj-bazi-podataka-o-strancima
+
+broken internal reference: 1
+
+- LINT-00501 (certain, broken internal reference) čl. 38: “stava (6) ovog člana” → čl. 38 st. 6. state/pravilnik-o-centralnoj-bazi-podataka-o-strancima čl. 38 has 3 paragraph(s) (numbered 1 to 3). Lean: `BihLaw.Lint.Generated.StatePravilnikOCentralnojBaziPodatakaOStrancima.lint_00501`
 
 ### corpus/state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje
 

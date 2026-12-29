@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2917 · Two state rulebooks of 46/25 on data of foreigners ingested (central database, 57 articles; official records, 64 articles), 1 lint entry; extraction MH-2972 and MH-2973 filed
 - 2026-12-29 · MH-2919 · Norms of four Central Election Commission by-laws of 2026: conduct of the general elections (822), complaints (62), ballot (39), Main Counting Centre (175); every paragraph and item read, coverage recorded; new corpus/conventions/elections.md and corpus/notes/state--elections.md (with a table of the cross-references that miss their target); candidate search with BIH-0533 and BIH-2298 filed as MH-2971
 - 2026-12-29 · MH-2909 · House rules of the prisons in Sarajevo (2024, 110 articles) and Zenica (2017, 211 articles) ingested, internal acts not in the gazette; one lint entry; leads in corpus/notes/fbih--prisons.md; norms MH-2959, search MH-2960
 - 2026-12-29 · MH-2912 · norms of the RS laws on pardon 31/25 (98), the register of sexual offenders against children 28/23 (65), amnesty 61/18 (25) and witness protection 48/03 (76): 264, every paragraph and item; leads for MH-2913 in corpus/notes/rs--pardon-amnesty-and-witnesses.md
