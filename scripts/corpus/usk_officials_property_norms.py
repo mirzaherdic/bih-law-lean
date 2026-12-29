@@ -42,6 +42,21 @@ def listed(text: str) -> list[str]:
     return [expand(x.strip()) for x in text.split(";") if x.strip()]
 
 
+def norm(line: str, act: str, entries: dict, seen: dict) -> dict:
+    """The norm of one line; `seen` counts the norms already written on each provision."""
+    key, mod, who, action, *rest = [x.strip() for x in line.split(" | ")]
+    extra = dict(x.split(": ", 1) for x in rest)
+    if len(extra) != len(rest) or set(extra) - set("cvqr"):
+        sys.exit(f"wrong fields: {line}")
+    article, seen[key] = writer.cite(key), seen.get(key, 0) + 1
+    entry = entries[re.split(r" (?:st|tač)\. ", article)[0]]
+    return {
+        "id": f"{act}#{writer.ident(key)}" + (f".{seen[key]}" if seen[key] > 1 else ""), "article": article,
+        "modality": writer.MODALITY[mod], "addressee": WHO.get(who, who), "action": expand(action), "conditions": listed(extra.get("c", "")),
+        "values": {k: writer.value(v) for k, v in (x.split("=") for x in re.split(r", (?=[a-z_]+=)", extra.get("v", "")) if x)},
+        "refs": listed(extra.get("r", "")), "quote": writer.quote(entry, article, extra.get("q", ""))}
+
+
 def main() -> int:
     act, norms, seen, entries = "", {}, {}, {}
     for line in Path(__file__).with_suffix(".txt").read_text(encoding="utf-8").splitlines():
@@ -52,17 +67,7 @@ def main() -> int:
             continue
         if not line or line.startswith("#"):
             continue
-        key, mod, who, action, *rest = [x.strip() for x in line.split(" | ")]
-        extra = dict(x.split(": ", 1) for x in rest)
-        if len(extra) != len(rest) or set(extra) - set("cvqr"):
-            sys.exit(f"wrong fields: {line}")
-        article, seen[key] = writer.cite(key), seen.get(key, 0) + 1
-        entry = entries[re.split(r" (?:st|tač)\. ", article)[0]]
-        norms[act].append({
-            "id": f"{act}#{writer.ident(key)}" + (f".{seen[key]}" if seen[key] > 1 else ""), "article": article,
-            "modality": writer.MODALITY[mod], "addressee": WHO.get(who, who), "action": expand(action), "conditions": listed(extra.get("c", "")),
-            "values": {k: writer.value(v) for k, v in (x.split("=") for x in re.split(r", (?=[a-z_]+=)", extra.get("v", "")) if x)},
-            "refs": listed(extra.get("r", "")), "quote": writer.quote(entry, article, extra.get("q", ""))})
+        norms[act].append(norm(line, act, entries, seen))
     for name, lines in norms.items():
         (writer.CORPUS / name / "norms.jsonl").write_text("".join(json.dumps(n, ensure_ascii=False) + "\n" for n in lines), encoding="utf-8")
         print(name, len(lines), "norms")

@@ -1,0 +1,114 @@
+# Norms of the earlier versions of the Una-Sana law and decree on the register of officials' property, after reading each article (MH-2976).
+# Format: scripts/corpus/usk_officials_property_earlier_norms.py ('=' and '~' take over norms of the later version) and usk_officials_property_norms.py.
+@ law-17-22 law
+1.1 | d | LAW | lays down the duty of elected and appointed officials, holders of executive office, advisers and other holders of public office (holders of public office), and of managing civil servants, to declare the property and income they have, its origin and changes, and the gifts received in office, how the data are collected, processed, used, protected and kept, the content and checking of the declaration, and the duties of the bodies that carry out and supervise the Law
+= 1.2
+1.3 | d | LAW | the duty of st. 1 also covers delivering data on the property of close relatives of the holder of public office | c: the text sets no condition of a common household | r: čl. 1 st. 1
+= 2 3 4..a
+4..b | d | LAW | 'holders of executive office' (nosioci izvršnih funkcija) are the premier and members of the Government of the Canton, the city and municipal mayors, directors and deputy directors of agencies, funds, institutes, public enterprises, public institutions and institutions founded by the Canton, a city or a municipality, and members of the assemblies, management and supervisory boards of directorates, institutes, public institutions, public enterprises and other institutions in the Canton, who were elected and appointed, or whose election or appointment was approved by the legislature of the Canton, a city or municipal council or the Government
+= 4..c
+4..d | d | LAW | 'other holders of public office' (ostali nosioci javnih funkcija) are the cantonal attorney, the city or municipal attorney and deputy attorneys (pravobranilac)
+= 4..e
+4..f | d | LAW | 'institution' (institucija) of tač. b) is every subject founded by the Canton that has public powers and is a legal person | r: čl. 4 tač. b
+= 4..h > 4..g
+= 4..i > 4..h
+4..i | d | LAW | 'business share' (poslovni udjel) is the investment of money, things and rights in the ownership structure of an enterprise | c: the text cites 'stav (1) tačka f)', the institution, where property is tač. h) | r: čl. 4 tač. f;čl. 4 tač. h
+= 4..k > 4..j
+= 4..l > 4..k
+= 4..m > 4..l
+= 4..n > 4..m
+= 5.1 5.2
+5.3 | o | head of the Office (lice koje rukovodi Uredom) | hold a university degree of level VII, or of the first (240 ECTS), second or third Bologna cycle, in law | c: besides the general conditions;until 10/23 replaced the special conditions from 13. 6. 2023 | v: ects_min=240 | q: Lice koje rukovodi Uredom...studiranja pravne struke;
+5.3 | o | head of the Office (lice koje rukovodi Uredom) | have at least seven years of work experience in the profession | c: besides the general conditions;10/23 kept this condition from 13. 6. 2023 | v: experience_years_min=7 | q: najmanje 7 (sedam) godina radnog iskustva u struci
+5.3 | o | head of the Office (lice koje rukovodi Uredom) | have passed the judicial examination (pravosudni ispit) | c: besides the general conditions;until 10/23 replaced the special conditions from 13. 6. 2023 | q: položen pravosudni ispit
+5.3 | o | head of the Office (lice koje rukovodi Uredom) | have passed the examination for managing civil servants issued by the Civil Service Agency of the Federation | c: besides the general conditions;until 10/23 replaced the special conditions from 13. 6. 2023 | q: položen ispit za rukovodeće državne službenike izdat od Agencije za državnu službu F BiH
+= 6.1 6.2 6.3 6.4 7 8 9
+10 | o | P1 | declare the property of čl. 8 every year from 1 to 31 January for the past year | c: during the office, the term or the work in the post of a managing civil servant;PASSIVE | v: start_day=1, start_month=1, end_day=31, end_month=1 | r: čl. 8
+= 11 11a.1 11a.2 11a.3 12 13 14 15 16.1.a 16.1.b 16.1.c 16.1.d
+16.1.e | o | PM | state in the form of declaration the immovable property: kind, municipality or city, the state if abroad, area, origin, purchase value, owner, co-ownership and its percentage, kind and source of the means it was bought with
+= 16.1.f 16.1.g 16.1.h 16.1.i 16.1.j 16.1.k 16.2 16.3 16.4
+17.1 | d | form of declaration of property (obrazac prijave imovine) | is a part of this Law and annexed to it | r: čl. 16
+= 17.2 17.3 18.1 18.2 18.3 18.4 19 20
+21 | o | OF | start the procedure for sanctions for a breach of this Law within 30 days of learning of it | c: PASSIVE | v: deadline_days=30, deadline_from=learning of the breach | q: Postupak za primjenu...slučajevima kršenja ovog Zakona
+21 | o | OF | start the procedure for sanctions for a breach of this Law at the latest within five years of the breach | c: PASSIVE | v: deadline_years=5, deadline_from=the breach | q: Postupak za primjenu sankcija koji se odnosi na kršenje ovog Zakona obavezno se pokreće … a najkasnije u roku od pet...kršenja ovog Zakona
+= 22
+22a.1.a | x | PM | be late with the yearly declaration of property (misdemeanour) | c: the Law does not define the delay | v: fine_min_km=1000, fine_max_km=2500 | r: čl. 10
+22a.1.b | x | PM | fail to declare property on taking office or on placement in the post of a managing civil servant (misdemeanour) | v: fine_min_km=5000, fine_max_km=10000 | r: čl. 9
+22a.1.c | x | PM | fail to declare property at the request of the Office (misdemeanour) | v: fine_min_km=5000, fine_max_km=10000 | r: čl. 11a
+22a.1.d | x | PM | fail to declare property after the end of the office, placement in another post or the end of employment (misdemeanour) | v: fine_min_km=5000, fine_max_km=10000 | r: čl. 11
+22a.1.e | x | PM | give false data on property (misdemeanour) | c: with intent to conceal data on property and a gift | v: fine_min_km=5000, fine_max_km=10000
+22a.1.f | x | CR | refuse to deliver data to the Office in accordance with this Law (misdemeanour) | v: fine_min_km=5000, fine_max_km=10000
+22a.2 | x | PM | repeat the misdemeanour of st. 1 a), delay in the yearly declaration of property | v: fine_min_km=3000, fine_max_km=6000 | r: čl. 22a st. 1 tač. a
+= 22a.6 > 22a.3
+= 22a.7 > 22a.4
+= 23 24 25 26 27
+= 29 > 28
+= 30 > 29
+@ law-7-21 law-17-22
+1.1 | d | LAW | lays down the duty of elected and appointed officials, holders of executive office, holders of judicial office, advisers, other holders of public office and public employees (javni uposlenici) (holders of public office), and of managing and other civil servants and employees (namještenici) in the civil service bodies, to declare the property and income they have, its origin and changes, and the gifts received in office, how the data are collected, processed, used, protected and kept, the content and checking of the declaration, and the duties of the bodies that carry out and supervise the Law
+= 1.2 2 3
+~ 4..a
+= 4..b
+4..c | d | LAW | 'holders of judicial office' (nosioci pravosudnih funkcija) are the president and judges of the cantonal court, the presidents and judges of the municipal courts, the chief cantonal prosecutor and the prosecutors of the cantonal prosecutor's office
+= 4..c > 4..d
+4..e | d | LAW | 'other holders of public office' (ostali nosioci javnih funkcija) are the cantonal attorney, the city or municipal attorney and deputy attorneys (pravobranilac), doctors, and university and other professors
+= 4..e > 4..f
+= 4..f > 4..g
+= 4..h
+4..i | d | LAW | 'business share' (poslovni udjel) is the investment of money, things and rights in the ownership structure of an enterprise | c: the text cites 'stav (1) tačka f)', the managing civil servants, where property is tač. h) | r: čl. 4 tač. f;čl. 4 tač. h
+= 4..j 4..k 4..l 4..m
+5 | o | AS | adopt a law founding the Office for the Fight against Corruption for the area of the Canton, which regulates in detail the competence, rights, duties and organisation of the Office
+= 6.1 6.2 6.3
+~ 6.4
+= 7.1 7.2 7.3 7.4
+~ 7.5
+= 8.1 8.2
+9 | o | P1 | declare the property of čl. 8 for the past calendar year on taking public office or on placement in a post | c: the text does not say which posts | v: deadline_days=30, deadline_from=the day of taking the public office or of the placement | r: čl. 1;čl. 8
+= 10
+11 | o | P1 | declare the property of čl. 8 for the past calendar year after the end of the public office | v: deadline_days=30, deadline_from=the end of the public office | r: čl. 1;čl. 8
+= 12 13 14 15
+= 16.1.a > 16..a
+= 16.1.b > 16..b
+= 16.1.c > 16..c
+= 16.1.d > 16..d
+= 16.1.e > 16..e
+= 16.1.f > 16..f
+= 16.1.g > 16..g
+= 16.1.h > 16..h
+= 16.1.k > 16..i
+= 17 18 19 20.1 20.2 20.3
+~ 20.4
+= 21 22
+23 | o | GOV | issue the decree on setting up and keeping the Register and on the procedure for checking property, which regulates the form, content and keeping of the Register | v: deadline_days=90, deadline_from=the entry into force of this Law | r: čl. 1
+= 24 25 26 27
+28 | d | LAW | enters into force on the eighth day from its publication in the Službeni glasnik Unsko-sanskog kantona | v: days_after_publication=8
+@ decree-20-22 decree
+= 1 2
+3.1 | d | REG | is a collection of personal data on the property of the persons of čl. 1 of the Law | r: ZPI čl. 1
+3.2 | o | OF | keep the Register in a hard-bound blue book of 297 x 420 mm, in horizontal format | c: PASSIVE | v: width_mm=297, height_mm=420
+3.3 | o | OF | have the names of the state, the Federation, the Canton and the Office printed in large white letters in the upper part of the Register and its title in the middle of the cover | c: PASSIVE
+3.4 | d | REG | has leaves of white paper with numbered pages
+= 3.2 > 3.5
+3.6 | o | OF | publish the data from the Register on its website in accordance with the Law | c: PASSIVE | r: ZPI
+= 4.1 4.2
+4.3 | o | OF | record the collected forms of declaration in the Register | c: PASSIVE
+4.4 | o | OF | enter in the Register the number and date of receipt of the form of declaration and the personal data of the holder of public office | c: PASSIVE;the text does not say which personal data
+= 5 6 7 8 9 10.1 10.2 10.3
+10.4 | o | OP | enter the data from the form of declaration and the form of the table in the Register | c: the text does not say who receives the forms | v: deadline_working_days=30, deadline_from=receipt of the forms | r: čl. 10 st. 1;čl. 10 st. 2
+= 11
+12.1 | o | OF | complete the columns of the Register with the data marked for each | c: PASSIVE | q: Rubrike u Registru...posebno
+12.1 | x | OF | erase or correct the text entered in the Register | c: except as in st. 2;PASSIVE | q: Tekst upisan...ispravljati | r: čl. 12 st. 2
+~ 12.2
+~ 13.1
+= 13.2 13.3
+14 | o | OF | keep the files of holders of public office in separate rooms, in metal or wooden cabinets with locks, with adequate protection | c: PASSIVE
+= 15 16 17.1 17.2
+17.3 | o | OF | check in a calendar year the data on property, gifts and income of at least 200 holders of public office | v: count_min=200
+= 17.4 17.5 18 19 20 21 22 23 24 25
+26 | c | SE | issue a misdemeanour order when a holder of public office is late with the yearly declaration, or does not declare property on taking office, at the request of the Office or after the end of the public office
+= 27 28 29.1 29.2
+29.3 | d | MO | delivered by post: delivery is deemed made when five working days have passed since the Office handed it to the post | v: deadline_working_days=5, deadline_from=the day the Office handed the order to the post
+= 30 31
+32.1 | o | OF | keep the Register in a hard-bound book as laid down in čl. 3 | c: PASSIVE | r: čl. 3
+32.2 | o | OF | set up also an electronic database of personal data on the property of the persons of čl. 1 of the Law by June 2023 | v: deadline_month=6, deadline_year=2023 | r: ZPI čl. 1
+= 32 > 33

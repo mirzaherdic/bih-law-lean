@@ -180,6 +180,13 @@ Acts: `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o
   appointment within 15 days of its adoption (law čl. 6 st. (7)) against 15 days from the appointment (decree čl. 9 st. (1)); the web form (law čl. 16 st. (2)) against two forms signed by hand (decree čl. 8 st. (5)); all gifts entered in
   the Register (čl. 15 st. (1)) against gifts up to 200 KM not declared (čl. 13 st. (2)); čl. 4 o) defines delay for čl. 11a too, but čl. 22a st. (1) a) has no fine for it; a repeated delay (čl. 22a st. (5), to 6.000 KM) is fined higher
   than no declaration (to 5.000 KM); the Office's content of the statement (law čl. 17 st. (1)) against the Government's (decree čl. 8 st. (4)).
+- **Norms of the earlier versions** (MH-2976): law 17/22 145, law 7/21 116, decree 20/22 115; candidate search: MH-3162. Source `scripts/corpus/usk_officials_property_earlier_norms.txt`: '=' takes over the norms of the later version where
+  the provision is word for word the same (the script checks it), '~' where only spelling or a register's name differs, and the other lines are the provisions that differ. The norms of čl. 5 st. (3) in 17/22 say what 10/23 changed from 13. 6. 2023.
+- **Leads in the earlier versions, not findings** (MH-2976): 17/22 čl. 21 (proceedings within 30 days of learning, at the latest five years) against the limitation periods of the FBiH misdemeanour law, and its fines to 10.000 KM (čl. 22a) against
+  that law's limits; čl. 22a st. (1) f) fines a close relative for refusing data, while čl. 11a st. (1) to (3) names only the holder and the managing civil servant; čl. 22a fines a late yearly declaration but not a missing one, and no other delay;
+  the decree's čl. 26 names no order for false data or a close relative (čl. 22a st. (1) e), f)). Decree 20/22: no erasure or correction in the Register (čl. 12 st. (1)) against the right to both (law čl. 12) and its own erasure after five years
+  (čl. 3 st. (5)); delivery by post deemed made after five working days (čl. 29 st. (3)) against the misdemeanour law. 7/21: čl. 4 h) and j) use 'bliski srodnik' without a definition; items l) and m) leave out item e), the 'ostali nosioci'; the Office starts
+  misdemeanour proceedings (čl. 6 st. (1)) though the law lays down no misdemeanour.
 
 ## Zakon o pružanju besplatne pravne pomoći (MH-2947)
 
