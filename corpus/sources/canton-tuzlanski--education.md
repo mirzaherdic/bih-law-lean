@@ -154,3 +154,28 @@ searched for acts naming the rulebooks or their registers. Not read: issues afte
 
 Quirks: running headers and the mastheads inside the text column are dropped by position and pattern; 4/26 has 'Č' as two characters (joined,
 NFC); 3/26 and 4/26 are Croatian editions, so the consolidated texts mix 'članka' and 'člana'.
+
+## Education laws and bylaws not yet in the corpus (MH-3011)
+
+Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
+
+**Basis.** The Assembly's chronological registers 1994 to 2025 and the text of 1/26 to 14/26, searched for law titles; the registers from 2011 also for bylaws. Some registers of 2000 to 2004 are poor scans or fonts, so a law of those years can be missed. The Ministry's lists of 'propisi' (montk.gov.ba) name no further law.
+
+| Subject | Act | Gazette | State |
+|---|---|---|---|
+| Recognition | Zakon o priznavanju inostranih obrazovnih isprava | 11/11 (item 331, p. 1196), 8/18 (item 389, p. 547), 16/24 (item 1049, p. 2274) | **Exists**, issues readable. The law before it: register of 1997, item 23 |
+| Inspection, education | Zakon o inspekciji za obrazovanje (1996) | ended by the Zakon o prestanku važenja …, 15/11 (item 541, p. 1478) | not in force |
+| Inspection, general | Zakon o inspekcijama Tuzlanskog kantona | 12/20 (p. 1183), 1/22 (p. 1), 11/22 (item 483, p. 1218); correction 5/22 (p. 508) | in force |
+| Pupils' and students' cooperatives | Zakon o učeničkim i studentskim zadrugama | register 1994 to 2005, item 54 of its year | **Exists** by title; year, issue and readability not established |
+| Textbooks | none | – | no title in the registers |
+| Student organising, student and pupil standard | none | – | no title in the registers |
+
+Main bylaws (issue/page from the registers; the Ministry posts most at `https://montk.gov.ba/wp-content/uploads/…`, some with amendments merged; four of the five PDFs opened, all of 2020, are scans without a text layer, so take the text from the gazette):
+
+- **Standards**: preschool 8/19 (p. 771), primary 12/22 (p. 1404), secondary (register 2022, same act list), adult education 15/15 (p. 1734), higher education 8/15 (p. 1127). The Ministry's copies of 2022, 2023 and 2026 show later versions; look for amendments.
+- **Staff**: employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
+- **Pupils**: assessment, primary 16/15 (p. 1783), 2020, 2024; modular 15/13 (p. 1710), 2020, 2024; secondary, on the Ministry's site, amended 5/20 (p. 310), 15/24 (p. 1905); discipline, primary 2023, secondary 4/24 (p. 738); external matura 2/24 (p. 243), 2024; matura 2/24 (p. 250), 2024, 2025; enrolment in secondary schools 6/24 (p. 944), 2024; special needs, primary 7/19 (p. 693), secondary 17/24 (p. 2313); extra and repeat exams 2011, 8/26; practical teaching 4/24 (p. 742); supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26.
+- **Higher education**: accreditation 2/26 (older 2/22, p. 170); licensing of programmes 9/22 (p. 1116), of institutions 7/14 (p. 275); titles 10/24 (p. 1326); public documents, amended 4/26; register of institutions 2016, 9/26.
+- **Adult education**: conditions and register 14/15 (pp. 1666, 1674), records 7/17 (p. 608), public documents 12/24 (p. 1628), 2025 (two).
+
+A year alone means that the register's line was read but its issue number was not legible there.

@@ -150,3 +150,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | canton-sarajevo--education |
 | Kanton Sarajevo: acts on higher education (MH-3009) | canton-sarajevo--education |
 | BPK Goražde: pedagogical standards for four levels of education (MH-3010) | canton-bosansko-podrinjski--education |
+| Education laws and bylaws not yet in the corpus (MH-3011) | canton-bosansko-podrinjski--education, canton-posavski--education, canton-tuzlanski--education, canton-unsko-sanski--education, canton-zenicko-dobojski--education |

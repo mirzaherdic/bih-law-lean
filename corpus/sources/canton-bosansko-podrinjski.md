@@ -3,7 +3,7 @@
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
-`corpus/sources/canton-bosansko-podrinjski--education.md`: BPK Goražde: pedagogical standards for preschool, primary, secondary and higher education.
+`corpus/sources/canton-bosansko-podrinjski--education.md`: BPK Goražde: pedagogical standards for preschool, primary, secondary and higher education; education laws and bylaws found by survey, to ingest.
 `corpus/sources/canton-bosansko-podrinjski--police-and-pay.md`: BPK Goražde: internal affairs laws, police and authorities' pay, civil service, weapons and public order.
 
 ## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)

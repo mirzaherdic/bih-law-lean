@@ -1,4 +1,4 @@
-# Sources: Bosansko-podrinjski kanton Goražde: education standards
+# Sources: Bosansko-podrinjski kanton Goražde: education
 
 Part of `corpus/sources/canton-bosansko-podrinjski.md`, which names the other parts and holds the records of the education laws (MH-184, MH-759).
 
@@ -33,3 +33,25 @@ MH-759 record said; only the higher education decision is the Government's.
 - How each unclear amending instruction was applied is in the acts' `meta.json` notes.
 
 Norms: MH-3182 (primary), MH-3183 (secondary, higher), MH-3184 (preschool).
+
+## Education laws and bylaws not yet in the corpus (MH-3011)
+
+Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
+
+**Basis.** The text of the gazette's issues 2009 to 15/26 (address: `corpus/SOURCES.md`), searched for law titles and enacting clauses; for 1997 to 2004 only a few scanned issues a year are online, so laws of those years are known only from later citations. Pedagogical standards: ingested in MH-3010 (above).
+
+| Subject | Act | Gazette | State |
+|---|---|---|---|
+| Recognition | Zakon o priznavanju inostranih (inozemnih) visokoškolskih obrazovnih kvalifikacija | 4/21, item 280, p. 721 (`novine-4-21.pdf`) | **Exists**, readable; no amendment found |
+| Inspection, education | Zakon o inspekciji za obrazovanje | 17/99 | **Unavailable**: named as legal basis in 5/21 (inspector's identity card); the issue is neither among the gazette's PDFs nor in the site's scans for 1997 to 2004 |
+| Inspection, general | Zakon o inspekcijama u Bosansko-podrinjskom kantonu Goražde | 13/15 (item 688, p. 2143), 5/22, 1/25 | in force |
+| Research | none | – | no title in any issue from 2009 |
+| Textbooks | none | – | no title in any issue from 2009 |
+| Pupils' and students' cooperatives | planned only | – | in the Assembly's programmes of 2012 and 2021, never printed |
+
+Main bylaws in the latest state found:
+
+- **Staff**: assessment and titles 15/11, 4/15, 2/17, 10/23, 6/25; professional exam 10/16; workers' discipline in secondary schools 8/24; directors 2/17; supervision 2/17, 3/24; engaging teachers 2/14; code of ethics 10/16.
+- **Pupils**: assessment, primary 10/16, secondary 5/21, 2/25; matura and final exam 5/21, 7/25; admission to secondary schools 6/25; part-time pupils 10/23, 10/25; discrimination 6/22; documentation, primary and secondary 8/24, 12/24, 7/25, 8/25, 11/25, 8/26.
+- **Adult education**: 1/16 (four), 4/18, 1/20, 3/21, 5/26, 8/26. **Fifth degree**: 11/19, 3/21.
+- **Higher education**: accreditation, licensing of institutions and of programmes, public documents, register, matičari 12/26 (accreditation before: 5/25); standards: MH-3010 (above).

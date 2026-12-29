@@ -1,0 +1,27 @@
+# Sources: Županija Posavska: education laws and bylaws to ingest
+
+Part of `corpus/sources/canton-posavski.md`, which names the other parts and holds the records of the education laws already ingested.
+
+## Education laws and bylaws not yet in the corpus (MH-3011)
+
+Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses; the acts below are **not in the corpus** and may not be cited until ingested.
+
+**Basis.** The text of every issue of Narodne novine Županije Posavske from 1996 to 14/26 in the Government's Proton share (414 texts; how to fetch them: `corpus/SOURCES.md`), searched for law titles and for the enacting clauses of education bylaws. All acts below have a text layer or are Word files.
+
+| Subject | Act | Gazette (file) | State |
+|---|---|---|---|
+| Inspection | Zakon o prosvjetnoj inspekciji | 5/01, p. 133 (`2000-2009/2001/Broj 5-01.DOC`) | **Exists**; still the legal basis of bylaws of 2018 and 2022; no amendment or repeal found |
+| Inspection, general | Zakon o inspekcijama Županije Posavske | 9/13, p. 581 (`Narodne Novine NN Broj 9-13.pdf`) | in force as far as found; does not name 5/01 among the acts it ends |
+| Recognition | Zakon o priznavanju inozemnih obrazovnih kvalifikacija | 8/17 (`2017/Narodne novine ŽP broj 8_.pdf`) | **Exists**; čl. 35 repeals 7/98, 2/08; no amendment found |
+| Textbooks | Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole | 1/10, p. 29 (`Godina 15 NN ŽP 1-10.pdf`), 7/24, p. 348 | **Exists**; later decisions misprint 1/10 as '11/10' |
+| Research | Zakon o znanstvenoistraživačkoj djelatnosti | 17/25 (`2025/Narodne novine ŽP br. 17.pdf`) | **Exists** |
+| Student and pupil standard | none | – | no title in any issue |
+
+Main bylaws in the latest state found:
+
+- **Staff**: qualifications of secondary teachers 19/22 – pročišćeni tekst, 9/23, 11/24, 9/25, 10/26; of primary teachers 18/22 – pročišćeni tekst, 10/23, 5/24, 12/24, 16/24, 4/25, 9/25, 10/26; assessment and promotion 16/22, 4/24, 1/26; internship and professional exam 2/05, 3/07, 2/10, 6/16, 7/17, 3/23.
+- **Pupils**: monitoring and assessment 5/99, 4/20, 7/26; modular programmes 18/23; matura and final exam 2/25, 2/26; enrolment in primary school 18/22; gifted pupils 1/26 (secondary), 5/99 (primary); pupils with difficulties 4/98, 8/17; protection from violence 1/25; from discrimination 8/25; extended stay 11/23; art schooling 7/23.
+- **Textbooks**: Udžbenički standard 9/24, 7/25, 3/26.
+- **Schools**: pedagogical documentation, primary and secondary 5/22, amended 7/23 (primary), 6/23, 5/25, 2/26 (secondary); space and equipment, primary 1/06, secondary 9/08; norm of direct work 7/99, 2/06; pedagogical supervision 5/99.
+- **Preschool**: documentation 4/15, 6/15; register 12/21. **Adult education**: 6/21 (three), 7/21 (two), 11/21, 12/21. **Inspection**: inspector's identity card 19/22; register form 7/01, 4/18, 3/22.
+- Not found: preschool pedagogical standards, a rulebook on the competition for school posts, a rulebook on workers' discipline. The search was for enacting clauses, so an act printed without one could be missed.

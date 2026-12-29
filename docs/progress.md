@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3011 · Education laws and bylaws of Una-Sana, Posavina, Tuzla, Zenica-Doboj and Goražde surveyed in their gazettes: eight education laws missing from the corpus found (one by title only), one unavailable, 15 ingest issues filed.
 - 2026-12-29 · MH-3041 · RS: ingested the laws on the social card (62/25) and on voluntary pension funds (13/09 to 100/25), and the rulebooks on foster care (27/14) and independent social protection work (90/17); the Pension Reserve Fund law and the scanned rulebooks filed as MH-3268 to MH-3272
 - 2026-12-29 · MH-3043 · Ingested the Brčko laws on social protection (20/20 with 27/25 applied, 120 articles), child protection (consolidated 7/26, applied from 1 May 2026, 48) and parent carers (37/25, 22 and its form). Filed the extraction MH-3265 and the search MH-3266.
 - 2026-12-29 · MH-3009 · Kanton Sarajevo, higher education: norms 41/26 (outlines read with a glyph table), rulebooks on titles 46/23 (without 26/24), registers 46/23 and accreditation 48/23 (without 21/25), and the co-financing law 17/24; the education inspection law 9/00 found and left out, repealed by 51/25; act lists 2004 to 2026 read; 26/24 and 21/25 unavailable; norms filed as MH-3174 and MH-3175, other rulebooks as MH-3176.
