@@ -388,6 +388,7 @@ Every section of the source records in this directory and the files that hold it
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |
 | State laws on pardon and amnesty (MH-2828) | `several--legal-aid` |
+| Criminal procedure, juvenile and execution of sanctions bylaws (MH-2829) | `several--criminal-bylaws` |
 | Laws on domestic violence, cultural goods, nature, weapons and hunting (MH-2834) | `rs--criminal-law` |
 | Public order laws of RS and Brčko (MH-2839) | `several--public-order` |
 | Misdemeanour bylaws (MH-2840) | `state--criminal-law` |

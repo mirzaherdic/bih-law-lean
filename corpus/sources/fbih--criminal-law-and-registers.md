@@ -200,6 +200,8 @@ Službene novine FBiH 2006–2026 (from 2014 also every act of the Federal Minis
 
 ## Criminal procedure bylaws: the dependency check (MH-93)
 
+Tier 2 looked for these bylaws in MH-2829: `corpus/sources/several--criminal-bylaws.md`.
+
 Tier 1 check of what the criminal codes, the criminal procedure laws, the laws on children and juveniles and the laws on the execution of sanctions (state, FBiH, RS, Brčko; 15 acts in `corpus/`) leave to a bylaw, 2026-12-26. A bylaw
 is taken in only where a core provision or a live finding cannot be decided without it. **One qualifies, and its text is not freely available; nothing was ingested.** Bylaws that do not qualify were not looked for: a missing number below means that, not that there is none.
 

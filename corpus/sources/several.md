@@ -4,6 +4,7 @@ Blocks of the per-issue source records that concern several legal orders at once
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/several--public-order.md`: Laws on weapons, public order, public gatherings and defamation, and on entity citizenship in Brčko.
+`corpus/sources/several--criminal-bylaws.md`: Bylaws under the criminal procedure, juvenile and execution of sanctions laws.
 `corpus/sources/several--legal-aid.md`: Laws on free legal aid in all legal orders, and the state laws on pardon and amnesty.
 `corpus/sources/several--personal-data.md`: Personal data, biometrics and video surveillance in the FBiH, its cantons and Brčko.
 

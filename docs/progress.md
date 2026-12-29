@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2829 · Sources of the bylaws under the criminal procedure, juvenile and execution of sanctions laws: every row of MH-93's table has a source, a reason or a record of the search (`corpus/sources/several--criminal-bylaws.md`). Seven ingest issues filed, MH-2905 to MH-2911. The juvenile disciplinary rulebooks FBiH 10/15 and RS 101/10 stay unfound; the RS correctional home's house rules 31/12 bear on BIH-3677 (MH-2910).
 - 2026-12-29 · MH-2839 · Ingested the public order laws of RS (11/15, 58/19; 37 articles, transcribed from the gazette pages) and Brčko (32/09, 14/10; 42 articles); lint clean; norm extraction MH-2925 and candidate search MH-2926 filed. The RS law prescribes the small fine with a long prison term BIH-3874 asks about
 - 2026-12-29 · MH-2856 · Sources: official texts found for FBiH 72/15 (and its law 78/08, 67/13) and Kanton Sarajevo 25/19, 19/22 (and its law 18/19, 12/22); FBiH 3/14 unavailable. Gazettes of eight cantons searched by text, those of Brčko and Herzegovina-Neretva not open; laws on officials' property registers found in Una-Sana, Tuzla, Zenica-Doboj and Posavina. Five ingest issues filed (MH-2920 to MH-2924)
 - 2026-12-29 · MH-2855 · Ingested three state bylaws on personal data: biometric data for identity cards (102/12, 96/14), data exchange between IDDEEA and the authorities (8/13), records of the Court Police (63/11, 85/12); all in force by the act lists 2001–2026; lint clean; extraction filed as MH-2916
