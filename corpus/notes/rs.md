@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/rs--finance.md`: taxes, contributions, companies, insolvency, state aid and free zones.
 `corpus/notes/rs--administration.md`: administrative disputes, courts and constitutional review, access to information.
 `corpus/notes/rs--civil-procedure.md`: the law on civil procedure.
+`corpus/notes/rs--constitution-and-elections.md`: election law, referendum, immunity, party financing.
 `corpus/notes/rs--criminal-law.md`: criminal code, criminal procedure, juveniles, misdemeanours, execution of sanctions.
 `corpus/notes/rs--health.md`: persons with mental disorders.
 

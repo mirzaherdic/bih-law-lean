@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **183** · reference to a deleted provision: **45** · repeated word: **69**
+Total: broken reference to another act: **3** · broken internal reference: **184** · reference to a deleted provision: **46** · repeated word: **69**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48031,6 +48031,13 @@ broken internal reference: 2
 
 - LINT-00011 (probable, broken internal reference) čl. 170: “člana 162. stav 1. tačka 5) ovog zakona” → čl. 162 st. 1 tač. 5. rs/zakon-o-radu čl. 162 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 5. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00011`
 - LINT-00012 (probable, broken internal reference) čl. 265: “člana 175. tačka b) ovog zakona” → čl. 175 st. 1 tač. b. rs/zakon-o-radu čl. 175 st. 1 (čl. 175 is printed as a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point b; its list has 8 numbered points (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.RsZakonORadu.lint_00012`
+
+### corpus/rs/zakon-o-referendumu-i-gradjanskoj-inicijativi
+
+broken internal reference: 1 · reference to a deleted provision: 1
+
+- LINT-00495 (probable, broken internal reference) čl. 75: “члана 22. став 5. овог закона” → čl. 22 st. 5. rs/zakon-o-referendumu-i-gradjanskoj-inicijativi čl. 22 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOReferendumuIGradjanskojInicijativi.lint_00495`
+- LINT-00496 (probable, reference to a deleted provision) čl. 75: “члана 30. овог закона” → čl. 30. rs/zakon-o-referendumu-i-gradjanskoj-inicijativi čl. 30 is printed with its heading and no text; the source's footnote on it reads 'U skladu sa članom 61. stav (1) Pravila Ustavnog suda Bosne i Hercegovine i čl. I/2. i III/3.b) Ustava Bosne i Hercegovine, odredbe člana 22. stav (5), člana 24. stav (4), člana 26. i člana 30. Zakona o referendumu i građanskoj inicijativi Republike Srpske („Službeni glasnik RS“ broj 61/24) stavljaju se van snage i prestaju važiti od dana objavljivanja u „Službenom glasniku Republike Srpske“ („Službeni glasnik RS“ broj 61/24).' (repealed by Ustavni sud BiH, U-13/24, 27. 3. 2025; meta.json 'repealed', read in https://web.archive.org/web/20251124170013id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zak_o_referendumu_i_gradj_inicijativi_rs.zip). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.RsZakonOReferendumuIGradjanskojInicijativi.lint_00496`
 
 ### corpus/rs/zakon-o-registraciji-poslovnih-subjekata-u-republici-srpskoj
 

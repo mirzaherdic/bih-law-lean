@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00495",
+  "category": "broken_internal_ref",
+  "act": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi",
+  "article": "čl. 75",
+  "quote": "члана 22. став 5. овог закона",
+  "target": "čl. 22 st. 5",
+  "target_act": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi",
+  "target_article": "čl. 22",
+  "target_paragraph": 5,
+  "evidence": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi čl. 22 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOReferendumuIGradjanskojInicijativi.lint_00495",
+  "found_in": "MH-2870"
+ },
+ {
+  "id": "LINT-00496",
+  "category": "ref_to_deleted",
+  "act": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi",
+  "article": "čl. 75",
+  "quote": "члана 30. овог закона",
+  "target": "čl. 30",
+  "target_act": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi",
+  "target_article": "čl. 30",
+  "target_paragraph": null,
+  "evidence": "rs/zakon-o-referendumu-i-gradjanskoj-inicijativi čl. 30 is printed with its heading and no text; the source's footnote on it reads 'U skladu sa članom 61. stav (1) Pravila Ustavnog suda Bosne i Hercegovine i čl. I/2. i III/3.b) Ustava Bosne i Hercegovine, odredbe člana 22. stav (5), člana 24. stav (4), člana 26. i člana 30. Zakona o referendumu i građanskoj inicijativi Republike Srpske („Službeni glasnik RS“ broj 61/24) stavljaju se van snage i prestaju važiti od dana objavljivanja u „Službenom glasniku Republike Srpske“ („Službeni glasnik RS“ broj 61/24).' (repealed by Ustavni sud BiH, U-13/24, 27. 3. 2025; meta.json 'repealed', read in https://web.archive.org/web/20251124170013id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zak_o_referendumu_i_gradj_inicijativi_rs.zip). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.RsZakonOReferendumuIGradjanskojInicijativi.lint_00496",
+  "found_in": "MH-2870"
+ }
+]

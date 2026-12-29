@@ -400,3 +400,4 @@ Every section of the source records in this directory and the files that hold it
 | Personal data, biometrics, video surveillance: titles and gazettes (MH-2856) | `several--personal-data` |
 | By-laws of the Central Election Commission on candidacy, mandates, indirect elections and media (MH-2866) | `state--elections` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `brcko--constitution-and-elections` |
+| RS election law, referendum, immunity and party financing (MH-2870) | `rs--constitution-and-elections` |

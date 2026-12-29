@@ -231,6 +231,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o parničnom postupku: norms of čl. 268 to 382b (MH-2626) | `notes/rs--civil-procedure.md` |
 | Zakon o parničnom postupku: norms of čl. 383 to 461 (MH-2627) | `notes/rs--civil-procedure.md` |
 | Zakon o izvršnom postupku: norms of čl. 116 to 233 (MH-2630) | `notes/rs--civil-procedure.md` |
+| Election law, referendum, immunity and party financing (MH-2870) | `notes/rs--constitution-and-elections.md` |
 | Zakon o prekršajima Republike Srpske (MH-98) | `notes/rs--criminal-law.md` |
 | Zakon o prekršajima Republike Srpske: norms (MH-100) | `notes/rs--criminal-law.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku: norms (MH-2315) | `notes/rs--criminal-law.md` |

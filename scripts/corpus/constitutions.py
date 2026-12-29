@@ -62,7 +62,7 @@ ACTS = [
         "slug": "ustav-republike-srpske",
         "title": "Ustav Republike Srpske",
         "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, "
-                   "21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+                   "21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05, 48/11",
         "consolidated": True,
         "options": ["--preamble", "Poštujući volju", "--line-paragraphs",
                     "--replace", "71 Član 94. Ustava dopunjen je tačkama 3, 4. i 5. Amandmana XLI", "",
@@ -73,11 +73,13 @@ ACTS = [
             "Latin script with amendments up to CXXI applied; its first footnote lists Službeni glasnik RS 21/92 – "
             "prečišćeni tekst … 117/05. Per-article footnotes naming the amendment that replaced, added or deleted "
             "each provision are dropped (pypdf extraction, listed on stderr).",
-            "Later amendments: the OHR's English consolidated translation (ohr.int, 2024-RS-Constitution.pdf) lists "
-            "Službeni glasnik RS 27/08 and 48/11 (Amendment CXXII: in čl. 79 'dva' becomes 'dva do četiri' "
-            "potpredsjednika). This text's čl. 79 already reads 'dva do četiri', so CXXII is in substance applied; "
-            "what 27/08 changed was not found (the OHR list names no amendment for it). Not checked against the "
-            "gazette (slglasnik.org needs a login).",
+            "Later amendments: Amendment CXXII, Službeni glasnik RS 48/11 of 3 May 2011 (the decision proclaiming it is "
+            "in the issue's act list), changes čl. 79: 'dva' becomes 'dva do četiri' potpredsjednika. This text's čl. 79 "
+            "already reads so. The OHR's English consolidated translation (ohr.int, 2024-RS-Constitution.pdf) lists 27/08"
+            " as well, but that issue (25 March 2008) has only the National Assembly's decision fixing a draft of "
+            "amendments (01-469/08), which changed nothing. No later amendment in the act lists to 124/26 (gazette_toc.py"
+            " --gazette rs, MH-2870, read 2026-12-29). The texts were not compared with the gazette (slglasnik.org needs "
+            "a login).",
             "Constitutional Court of BiH, U-16/22 of 19 November 2026 (ustavnisud.ba; MH-1152, read 2026-12-24): "
             "Amendments LXXVII and LXXXII are in conformity with the Constitution of BiH; the part of the request "
             "on the clause of two thirds of a club was discontinued. No provision changed.",

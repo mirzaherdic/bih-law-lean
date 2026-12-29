@@ -1,0 +1,6 @@
+[
+ {"op": "delete_paragraph", "by": "U-13/24 (Ustavni sud BiH, 27. 3. 2025)", "article": "čl. 22", "paragraph": 5, "expect": "(5) Републичка комисија"},
+ {"op": "delete_paragraph", "by": "U-13/24 (Ustavni sud BiH, 27. 3. 2025)", "article": "čl. 24", "paragraph": 4, "expect": "(4) Републичка комисија"},
+ {"op": "repeal", "by": "U-13/24 (Ustavni sud BiH, 27. 3. 2025)", "article": "čl. 26", "expect": ["Републичка комисија, за потребе"]},
+ {"op": "repeal", "by": "U-13/24 (Ustavni sud BiH, 27. 3. 2025)", "article": "čl. 30", "expect": ["Републичка комисија доноси упутство"]}
+]

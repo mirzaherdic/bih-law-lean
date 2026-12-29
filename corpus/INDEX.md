@@ -82,7 +82,7 @@ Uputstvo 30/15, 7/16, 52/16) rest on the Zakon o upravi, not on the administrati
 
 Death penalty (MH-244, for BIH-0022): the protocols to the European Convention and the ICCPR that abolish the death penalty; Protocol 13 (no exception, no derogation, no reservation) is the one read in a BiH gazette. The Convention itself and the ICCPR are not ingested.
 
-Elections (MH-243): the Izborni zakon BiH governs the elections of the state and entity bodies and sets the principles for all levels (čl. 1.1); the entity and Brčko election laws are not ingested.
+Elections (MH-243): the Izborni zakon BiH governs the elections of the state and entity bodies and sets the principles for all levels (čl. 1.1); of the entity and Brčko election laws only that of RS is ingested (MH-2870).
 
 Labour (MH-67, MH-256, MH-68, MH-257): the main labour law of the state (for the institutions of BiH), FBiH, Brčko District and RS is
 ingested; the RS Zakon o radu has no official consolidated text and was consolidated by hand (MH-256). Bylaws ingested
