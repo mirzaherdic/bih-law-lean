@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00550",
+  "category": "repeated_word",
+  "act": "state/pravilnik-o-nacinu-prijavljivanja-prikupljanja-i-pracenja-nezeljenih-reakcija-na-lijekove",
+  "article": "čl. 2",
+  "quote": "je je",
+  "target": "'je' twice",
+  "word": "je",
+  "paragraph": 1,
+  "offset": 936,
+  "evidence": "'je je' in čl. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikONacinuPrijavljivanjaPrikupljanjaIPracenjaNeze.lint_00550",
+  "found_in": "MH-3090"
+ }
+]

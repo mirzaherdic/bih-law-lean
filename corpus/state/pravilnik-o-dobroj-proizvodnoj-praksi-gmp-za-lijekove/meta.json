@@ -1,0 +1,25 @@
+{
+  "title": "Pravilnik o dobroj proizvodnoj praksi (GMP) za lijekove",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 24/10",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/cUtPHUKohz4nh78h77ojk="
+  ],
+  "fetched_at": "2026-12-29T22:17:01Z",
+  "consolidated": false,
+  "articles": 24,
+  "published": {
+    "issue": "24/10",
+    "date": "2010-03-29",
+    "source": "act list of Službeni glasnik BiH 24/10 on sluzbenilist.ba (gazette_toc.py, MH-3090)"
+  },
+  "notes": [
+    "Adopted by the Minister of Civil Affairs on the proposal of the Agency's Expert Council under čl. 58 st. (9) of the Zakon o lijekovima i medicinskim sredstvima 58/08; signed 8. 3. 2010. In force the eighth day after publication (čl. 24), 6. 4. 2010, and applied until the rules transposing the EU directives are adopted.",
+    "The title 'POGLAVLJE I - Kontrola primjene Pravilnika' is printed under the heading 'Član 3.'; it is recorded as the chapter of čl. 3.",
+    "The annex is ingested: 'Prilog 1' (Načela i smjernice GMP, chapters I to IX), 'Dodatak 1' to 'Dodatak 14' and 'Rječnik' (the glossary after the supplements; those of Dodaci 10 and 11 stay in them). One printed line is one paragraph, list items stay with the paragraph they belong to, table rows have ' | ' between cells. It is a translation of the EU GMP guide as of its time.",
+    "Tabela 1 and Tabela 2 of Dodatak 9 (labels of medicines for clinical trials; release of batches) are three images on the act page, transcribed by eye from them (scripts/corpus/transcribed/state-dobra-proizvodna-praksa-24-10-tabele.txt). '[prazno]' stands for an empty cell; ' / ' separates the lines of a cell, which in rows e) and f) belong to the cases listed in the first cell in an order that the print does not make clear.",
+    "Source: the act page https://www.sluzbenilist.ba/page/akt/cUtPHUKohz4nh78h77ojk=, which says 'Ovaj akt nije unešen na bosanskom jeziku' but carries the Bosnian edition. Compared line by line, whitespace, hyphens and quotation marks removed, and then for word spaces, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=24&NivoIzdavanja_FK=1&GodinaIzdanja=2010): no difference in the articles, setting aside q and w, which the YU font decoder misreads; in Dodatak 1 the page loses signs that are restored from the print: 'm³' and '°C' (unreadable characters), 'µm' for particle sizes (the page has 'mm'), 'čestica/m³' in the head of the particle table (so in the Croatian and Serbian editions; the Bosnian one prints 'čestica³') and '<1' in the row for class A of the table of microbiological limits (empty on the page).",
+    "Amendment check (2026-12-29, MH-3090): the act lists of Službeni glasnik BiH 2008-2026 (gazette_toc.py --gazette bih, by title and by issuing body, 2026 to its 89th issue) show no amendment or later rulebook on good manufacturing practice for medicines (49/18 is for medical gases only). The issues listing no act are named in corpus/sources/state--medicines-practice.md."
+  ]
+}
