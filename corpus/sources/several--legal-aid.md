@@ -1,0 +1,76 @@
+# Sources: records that cover several legal orders: laws on free legal aid, and the state laws on pardon and amnesty
+
+Part of `corpus/sources/several.md`, which names the other parts.
+
+## Laws on free legal aid and free defence in criminal proceedings (MH-2828)
+
+Searched on 2026-12-29. The criminal procedure laws give a person without means free counsel; these laws say who gives the aid and to whom. No text is ingested here: the
+ingest issues are named in the table. "Read" means that the title, the gazette and the rules on criminal proceedings were read, not the whole law.
+Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.md`).
+
+| Legal order | Law in force | Text | Issue |
+|---|---|---|---|
+| State | 83/16 | Act page, free: `https://www.sluzbenilist.ba/page/akt/swszK4T5D5Y=`; read | MH-2884 |
+| FBiH | **None.** The law is a matter of the cantons | see below | – |
+| RS | 67/20, amended 67/26 (21. 7. 2026) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-ostvarivanju-prava-na-besplatnu-pravnu-pomoc-u-republici-srpskoj` and `…/zakon-o-izmjenama-i-dopunama-zakona-o-…`; **not read**: the site refused every connection all day, and the Wayback Machine gave no copy | MH-2885 |
+| Brčko | Zakon o Kancelariji za pravnu pomoć 19/07 (annex VIII of the Supervisor's order of 26. 6. 2007), 23/19 (deletes čl. 9 st. 2) | Assembly's register; both read. The republic's law of 1977 was ended by 2/02 | MH-2885 |
+| Sarajevo | 1/12, 26/14, 40/17, 19/23 | Gazette pages in one PDF, Ministry of Justice and Administration; read | MH-2886 |
+| Zeničko-dobojski | 1/14 | Whole issue, Bosnian edition, fileId 7341; read | MH-2886 |
+| Tuzlanski | 17/23 (item 978); repeals 10/08, 11/17, 22/21 | Whole issue; read | MH-2886 |
+| Unsko-sanski | 22/12, 3/16, 7/24 (applies from 1. 4. 2024) | The institute's site; 22/12 has a text layer, the amendments are one scanned page each; read | MH-2887 |
+| Bosansko-podrinjski | 2/13 (item 122) | Government's site; 11 pages drawn as vector outlines; first page read | MH-2887 |
+| Hercegovačko-neretvanski | 7/13 (item 284), amended 3/26 (29. 1. 2026) | Ministry of Justice; 7/13 is 8 scanned pages, 3/26 has a text layer; first page and the amendment read | MH-2887 |
+| Posavski | 6/20; repeals 3/10, 1/12, 2/13 | Whole issue, Proton Drive share; read | MH-2889 |
+| Kanton 10 | 9/16 (item 298; adopted 28. 10. 2016) | Whole issue, Government's gazette archive; read | MH-2889 |
+| Zapadnohercegovački | 5/08, 4/09, 20/13, 10/17, 26/24 | ingested | search: MH-2886 |
+| Srednjobosanski | **None found** | see below | – |
+
+Bylaws met on the way: state 43/18 (two rulebooks: records; forms), 17/19 with 29/25 (list of providers), 25/19 (Council of Ministers, tariff and costs in criminal proceedings);
+RS 39/21 (form of the request); Sarajevo 47/12 (forms and records); Zeničko-dobojski 2/14 (office days, cited); Posavski 1/22 (records); Kanton 10 4/17 (forms and records).
+
+| File | SHA-256 |
+|---|---|
+| `https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf` | `5f4ca65b651af430ba632e487609eb917743f444e7eabed20a49d020cba11fde` |
+| `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341` | `2fa6eb29329882255d82c9aee0c3f2b263b511fbe94c454c86f9eb2a082b7811` |
+| `https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf` | `3829b2da58699bf88e1b6c7e9a157cb4c5a159658735024d17960c8ddae54f5b` |
+| `https://www.zbpp-usk.ba/files/media/676e76b5160b5.pdf` (22/12) | `551481f9fc10a7ca7a3b10cc9954812873b50de7df48250ef7a27c67cbd355fd` |
+| `https://www.zbpp-usk.ba/files/media/676e76cb78b3b.pdf` (3/16) | `61403ed72ae87c53058e0ff1167c1eb2c9668a58063ef10eff45897f039125d5` |
+| `https://www.zbpp-usk.ba/files/media/676e76e097704.pdf` (7/24) | `ae21a28e59ba8a008ca081d304c0be5195ee17027e98d296cf5e2cb2b5337b79` |
+| `https://www.bpkg.gov.ba/media/images/2011/05/Zakon-o-pru%C5%BEanju-besplatne-pravne-pomo%C4%87i-u-BPK.pdf` | `d1bc3298457ddb07a565a32199f78968edbe5cc6ee5bab6a934108e911513d82` |
+| `http://mpulshnk.gov.ba/wp-content/uploads/2024/01/Zakon-o-pruzanju-besplatne-pravne-pomoci.pdf` | `34780826a9c20272224cd2d92183f56c21159f94d018e7fb8960b8b2c3aa77c9` |
+| `http://mpulshnk.gov.ba/wp-content/uploads/2026/05/Zakon-o-izmjenama-i-dopunama-Zakona-o-pruzanju-besplatne-pravne-pomoci-HNK-3-26.pdf` | `964cdf8fb7ec5847c986d3b5bcfb5c7fdfdbd63e321edfbb0ab35c1a490f43ad` |
+| Proton Drive share: `2020/Narodne novine ŽP br. 6_ .pdf` | `ba13c6a09f36a445e32ed230f8c8a8596579621f6cc2156ddcc8fbea47f6d12e` |
+| Proton Drive share: `2022/Narodne novine ŽP br. 1._  .pdf` | `1c40f651aff7de85d5e9058f928eba5444645314a5dba3aa7211a4da2e9d05bc` |
+| `https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE_NOVINE_BR_9-2016.pdf` | `b2f3587033073896de8e07123795921078b94699b5986da2fb0594a815a3ab99` |
+| `https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2017/narodne%20novine%204.pdf` | `b43ca705cc025cdc5ce78968ed6a0d334cf542fd24c0040eebead3ea1752da7e` |
+| Brčko register, folder `Zakon o Kancelariji za pravnu pomoc-`: 19/07 | `1e82b57ae010198277d11bfaa5e4899fd22a0d1efc4f1eb0317b3cd86be981a9` |
+| the same folder: 23/19 | `eda2f135b2fb914f3fb4bc87121cdfd573874af8c40e61712455f1a0559578e9` |
+
+**No law of the Federation.** The act lists of Službene novine FBiH 2004–2026 (unchecked, no act listed: 2012/072, 2018/090, 2019/059, 2019/061, 2022/004, 2022/005) have no law on
+legal aid; the hits are Government decisions, such as those on premises for a foundation.
+
+**Srednjobosanski: no law found.**
+
+- A project of the European Union reported on 9. 11. 2021 that a working group of the Ministry of Justice and Administration had begun the first draft on 4. 11. 2021
+  (`https://eu4cs.ba/zakon-o-besplatnoj-pravnoj-pomoci/`; not an official source). So no law is expected before that date.
+- The gazette's yearly registers of 2020 to 2025, and that of 2016, list no law on legal aid; of 2026 the text of issues 1 to 12, 14 and 15 was searched, 13/26 did not download.
+  The only hits are programmes that pay foundations for the defence of veterans.
+- The Assembly's pages of laws of 2023 to 2026 list none. Issues before 2013 are not online; about 25 issues of 2014 to 2019 did not download.
+
+**Amendment check.** State: act lists of Službeni glasnik BiH 1997–2026; no amendment of 83/16. RS: act lists 2020–2026 (unchecked: 2020/113, 2021/003, 2022/116, 2024/074, 2024/104); the list
+of 67/26 prints several laws in one line. Sarajevo: act lists 2012–2026, which miss 40/17 (that issue lists no act, like 26 to 53 of 2014 and some others), so the Ministry's list was relied on.
+Zeničko-dobojski, Posavski and Kanton 10: the text of the issues that earlier sessions downloaded (from 2013; the whole archive; 1996 to 2025). Tuzlanski: registers of 2023 to 2025 and
+the issues of 2026 (1 to 14). Unsko-sanski and Hercegovačko-neretvanski: the institutes' own citations. Bosansko-podrinjski: the Assembly's list of laws and the text of the issues of
+2017 to 2026; 2013 to 2016 not searched. Brčko: the Assembly's folder.
+
+## State laws on pardon and amnesty (MH-2828)
+
+- **Pardon: Zakon Bosne i Hercegovine o pomilovanju, 93/05** (30. 12. 2005), 23 articles. The act lists of Službeni glasnik BiH show no amendment to 2026. The gazette gives no free text of 2005. Text: the Ministry
+  of Justice's library, `https://www.mpr.gov.ba/biblioteka/zakoni/bs/default.aspx?id=2031&langTag=bs-BA`, unreachable from the runner; the Wayback Machine's copy
+  (`https://web.archive.org/web/2023id_/<url>`) is a PDF with a text layer, SHA-256 `6262a5832775f5c3c4de3c2887bd0ee03c0f237ac1343ca2ca3163fd0d8543a9`. A lawyer's copy
+  (advokat-prnjavorac.com) has the same words; it is not a source. Ingest: MH-2884.
+- Its čl. 22 orders the entities and Brčko to bring their laws into line within three months: a lead for the pardon laws of MH-2824, MH-2826, MH-2827.
+- **Earlier law**: 42/04 (in force from 18. 9. 2004), repealed by the High Representative's decision 300/04 (54/04), which Parliament adopted in 32/07. Decision 366/05 (65/05) suspended every power to pardon until each
+  level had a law that respects the state's competence; the texts are on ohr.int.
+- **Amnesty: no state law found.** The act lists 1997–2026 have no act with 'amnest' in the title (issues listing no act, unchecked: among others 2000/025, 2007/017, 2007/025, 2013/016). Lists before 1997 were not read; web
+  collections name a law of 1996 (refworld.org), which was not looked into: it is older than the criminal codes in force.

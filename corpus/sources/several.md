@@ -4,6 +4,7 @@ Blocks of the per-issue source records that concern several legal orders at once
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/several--public-order.md`: Laws on weapons, public order, public gatherings and defamation, and on entity citizenship in Brčko.
+`corpus/sources/several--legal-aid.md`: Laws on free legal aid in all legal orders, and the state laws on pardon and amnesty.
 
 ## Administrative procedure bylaws (MH-58)
 
