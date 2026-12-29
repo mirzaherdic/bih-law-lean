@@ -13,7 +13,8 @@ transcribe it. It does not recognise text. PAGE counts from 0; --crop is in PDF 
 --text also draws the page's text from the outlines of its embedded TrueType fonts (Type0, Identity-H, FontFile2 with
 an Identity CIDToGIDMap). PDFs printed with 'Microsoft: Print To PDF' draw the Cyrillic letters as outlines but keep
 Latin letters, digits and punctuation as text (the Fund's copies of Službeni glasnik Republike Srpske 44/23, 48/23 and
-72/23, MH-416); without --text those are blank gaps. Other fonts are skipped.
+72/23, MH-416); without --text those are blank gaps. It draws Type 3 fonts too, whose glyphs are paths under codes with no
+letters (pages of Službene novine FBiH on mz.ks.gov.ba that pdf_text.py reads as '/1□//', MH-3095). Other fonts are skipped.
 
 Python 3 standard library plus the vendored pypdf wheel (requirements.txt).
 """
@@ -149,9 +150,45 @@ class TrueType:
         return out
 
 
-def text_font(font) -> "tuple[TrueType, dict, float] | None":
-    """An embedded TrueType font that --text can draw: (outlines, widths by CID in 1/1000 em, default width)."""
+class Type3:
+    """A Type 3 font: each glyph is a content stream of its own (CharProcs), drawn like a page."""
+
+    def __init__(self, font, reader):
+        self.matrix = tuple(float(v) for v in font["/FontMatrix"])
+        self.first, self.widths = int(font["/FirstChar"]), [float(v) for v in font["/Widths"]]
+        self.glyphs, code = {}, 0
+        for item in font["/Encoding"]["/Differences"]:
+            if isinstance(item, int):
+                code = int(item)
+            else:
+                if item in font["/CharProcs"]:
+                    self.glyphs[code] = Glyph(ContentStream(font["/CharProcs"][item].get_object(), reader))
+                code += 1
+
+    def width(self, code: int) -> float:
+        i = code - self.first
+        return self.widths[i] * self.matrix[0] if 0 <= i < len(self.widths) else 0.0
+
+
+class Glyph:
+    """The part of a page object that edges() reads, for the content stream of a glyph."""
+
+    def __init__(self, stream):
+        self.stream = stream
+
+    def get(self, _key):
+        return None
+
+    def get_contents(self):
+        return self.stream
+
+
+def text_font(font, reader) -> "tuple[TrueType, dict, float] | Type3 | None":
+    """A font that --text can draw: a Type 3 font, or an embedded TrueType one as (outlines, widths by CID in 1/1000 em,
+    default width)."""
     font = font.get_object()
+    if font.get("/Subtype") == "/Type3":
+        return Type3(font, reader)
     if font.get("/Subtype") != "/Type0" or font.get("/Encoding") != "/Identity-H":
         return None
     cid = font["/DescendantFonts"][0].get_object()
@@ -173,14 +210,15 @@ def text_font(font) -> "tuple[TrueType, dict, float] | None":
     return TrueType(descriptor["/FontFile2"].get_object().get_data()), widths, float(cid.get("/DW", 1000))
 
 
-def edges(page, reader, scale: float, height: float, text: bool = False) -> list[tuple[float, float, float, float]]:
+def edges(page, reader, scale: float, height: float, text: bool = False,
+          ctm=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0)) -> list[tuple[float, float, float, float]]:
     """Edges (x0, y0, x1, y1) in pixels (y down) of every filled path on the page, and with text=True of the glyphs
-    of its embedded TrueType fonts."""
-    ctm, stack, out = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0), [], []
+    of its embedded TrueType and Type 3 fonts."""
+    stack, out = [], []
     fonts = {}
     resources = page.get("/Resources")
     for name, font in (resources.get_object().get("/Font", {}) if resources else {}).items():
-        fonts[name] = text_font(font) if text else None
+        fonts[name] = text_font(font, reader) if text else None
     tm = tlm = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
     font, size, leading, char_space, word_space, hscale, rise = None, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0
     light = False
@@ -194,6 +232,14 @@ def edges(page, reader, scale: float, height: float, text: bool = False) -> list
 
     def show(string: bytes):
         nonlocal tm
+        if isinstance(font, Type3):
+            for code in string:
+                if code in font.glyphs:
+                    m = mult(font.matrix, mult((size * hscale, 0, 0, size, 0, rise), mult(tm, ctm)))
+                    out.extend(edges(font.glyphs[code], reader, scale, height, ctm=m))
+                space = word_space if code == 32 else 0.0
+                tm = mult((1, 0, 0, 1, (font.width(code) * size + char_space + space) * hscale, 0), tm)
+            return
         for k in range(0, len(string) - 1, 2):
             gid = string[k] << 8 | string[k + 1]
             if font:
@@ -342,7 +388,7 @@ def main() -> int:
     parser.add_argument("out", type=Path)
     parser.add_argument("--scale", type=float, default=3.0)
     parser.add_argument("--crop", help="X0,Y0,X1,Y1 in PDF points")
-    parser.add_argument("--text", action="store_true", help="also draw text set in embedded TrueType fonts")
+    parser.add_argument("--text", action="store_true", help="also draw text set in embedded TrueType and Type 3 fonts")
     args = parser.parse_args()
     crop = [float(v) for v in args.crop.split(",")] if args.crop else None
     width, height, data = render(args.file, args.page, args.scale, crop, args.text)

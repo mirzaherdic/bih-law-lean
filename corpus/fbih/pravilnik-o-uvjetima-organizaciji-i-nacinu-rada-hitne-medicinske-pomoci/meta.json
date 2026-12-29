@@ -1,0 +1,34 @@
+{
+  "title": "Pravilnik o uvjetima, organizaciji i načinu rada hitne medicinske pomoći",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 98/13, 82/14, 51/17, 22/19",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/HITNA%252098-13.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1118_pravilnik-o-uvjetima-hitna-pomoc-98-13.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/izmjena_pravilnik_hitna_pomoc.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/za_hitnu_broj051.pdf.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1120_pravilnik-o-uvjetima-hitna-pomoc-51-17.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/microsoft_word_-_broj022_hitna.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1120_pravilnik-o-uvjetima-hitna-pomoc-22-19.pdf",
+    "https://mz.ks.gov.ba/propisi/propisi-ministarstva",
+    "https://uip-zzh.com/zakoni-detaljno?id=5"
+  ],
+  "fetched_at": "2026-12-29T23:39:12Z",
+  "consolidated": false,
+  "articles": 59,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 90 st. 4 with čl. 236 st. 1 alineja 14 of the Zakon o zdravstvenoj zaštiti (46/10, fbih/zakon-o-zdravstvenoj-zastiti), no. 01-37-6768/13, Službene novine Federacije BiH 98/13 of 11. 12. 2013, in force on the eighth day after publication (čl. 59), 19. 12. 2013.",
+    "Text: gazette pages with a text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba), the Bosnian version. The script checks on every run that the Croatian version (file of the institute for public health of West Herzegovina (uip-zzh.com)) has the same paragraphs, list items and numbers in every article.",
+    "Amendments applied by amend.py, each in force on the eighth day after publication: 82/14 (8. 10. 2014, no. 01-37-6461/14), čl. 37; 51/17 (7. 7. 2017, no. 01-37-3244/17), čl. 40, 46, 50, 53, 54 and 56; 22/19 (5. 4. 2019, no. 01-37-1889-1/19), čl. 35 st. 2 and čl. 55. The deadlines of čl. 54 (1. 1. 2019) and čl. 56 (1. 6. 2020) are those of 51/17.",
+    "The Bosnian text of 51/17 and 22/19 is drawn as outlines on the pages of the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba): it was typed from their rendering (render_outlines.py --text) into scripts/corpus/transcribed/fbih-hitna-medicinska-pomoc-51-17-22-19.txt, and the numbers of every line are compared with the Croatian text layer of the institute for public health of West Herzegovina (uip-zzh.com). Compare the wording of an amended article with the page before a finding quotes it.",
+    "Not ingested: Prilog 1 to 9 (forms, vehicles and equipment, drugs, education programmes), page images in 98/13, although the articles make them part of the rulebook.",
+    "Amendments: no other act in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, matched by title words, read 2026-12-29, MH-3095). Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Kept as printed: 'Uvjerenje iz stava (2)' in čl. 50 st. 2 (51/17), 'obavlja se skladu' (čl. 45), 'prijavno dojavne', '12m2'. Hyphens lost at line ends are restored; a section title over two printed lines is joined with a dash."
+  ],
+  "published": {
+    "issue": "98/13",
+    "date": "2013-12-11",
+    "source": "act list of Službene novine FBiH 98/13 on sluzbenilist.ba (gazette_toc.py, MH-3095)"
+  }
+}

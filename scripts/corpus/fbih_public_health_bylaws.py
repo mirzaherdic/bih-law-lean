@@ -59,16 +59,17 @@ SLUGS = {
     "hospital": "pravilnik-o-uslovima-i-nacinu-sprovodjenja-mjera-za-sprecavanje-i-suzbijanje-bolnickih-infekcija",
     "extent": "pravilnik-o-obimu-i-vrsti-javnozdravstvene-djelatnosti-koja-ne-moze-biti-predmetom-privatne-djelatnosti",
 }
-ARTICLE = re.compile(r"(?:Član|Članak|Члан) (\d+)\.")
+ARTICLE = re.compile(r"(?:Član|Članak|Члан) (\d+[a-z]?)\.")
 PART = re.compile(r"[IVX]+(?:\.| ?[-–—]) ?\S.*")
 SECTION = re.compile(r"[A-J]\. \S.*")
 ITEM = re.compile(r"(?:\d{1,2}[.)] ?(?=[^\W\d_])|[a-zčćđšž]\) ?|[-–•] ?)\S")
 NUMBERED = re.compile(r"\(\d+\) ")
-DATE = r"[А-Яа-яA-Za-zčćžšđČĆŽŠĐ]+, \d+\. ?\d+\. ?\d{4}\."
+DATE = r"[А-Яа-яЂ-Џђ-џA-Za-zčćžšđČĆŽŠĐ]+, \d+\. ?\d+\. ?\d{4}\."
 PAGE = r"(?:Broj|Број) \d+ - (?:Страна|Stranica|Strana) \d+"
 PAPER = r"(?:СЛУЖБЕНЕ НОВИНЕ ФЕДЕРАЦИЈЕ БиХ|SLUŽBENE NOVINE FEDERACIJE BiH)"
 RUNNING = re.compile(f" ?(?:{DATE} {PAPER} {PAGE}|{PAGE} {PAPER} {DATE})")      # the page's running header
 ARGS = argparse.Namespace()
+ISSUE = "MH-3094"                                                                        # fbih_health_services.py sets its own
 LISTS = ("Amendments: the act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match IMUNIZ "
          "--match ZARAZN --match 'BOLNI.K' --match 'JAVNO.?ZDRAV' --match NADZOROM; read 2026-12-29, MH-3094) show {}. Not "
          "conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act "
@@ -104,9 +105,11 @@ def heading_of(line: str) -> tuple[str, str]:
     raise SystemExit(f"open bracket: {line[:80]}")
 
 
-def split(lines: list[str], titled: bool = False, positional: bool = False, inner: tuple[str, ...] = ()) -> list[dict]:
+def split(lines: list[str], titled: bool = False, positional: bool = False, inner: tuple[str, ...] = (),
+          sections: dict[str, str] | None = None) -> list[dict]:
     """Articles of a bylaw. In one with numbered paragraphs a line with no number continues the paragraph; with `positional`
-    each line is a paragraph, but for list items and the lines that start as `inner` says (a second paragraph in an item)."""
+    each line is a paragraph, but for list items and the lines that start as `inner` says (a second paragraph in an item).
+    `sections`: section titles of another form than SECTION, by the line that prints them."""
     articles: list[dict] = []
     titles = {"part": "", "section": ""}
     open_title = None
@@ -116,6 +119,10 @@ def split(lines: list[str], titled: bool = False, positional: bool = False, inne
         if m := ARTICLE.fullmatch(line):
             articles.append({"article": f"čl. {m[1]}", **{k: v for k, v in titles.items() if v}, "paragraphs": []})
             open_title = None
+            continue
+        if line in (sections or {}):
+            titles["section"] = sections[line]
+            open_title = "section"
             continue
         # A title stands directly above an article, in up to three lines, or above another title.
         if following is not None and following - i <= 5:
@@ -214,7 +221,7 @@ def write(title: str, gazette: str, names: list[str], articles: list[dict], note
         "fetched_at": old["fetched_at"] if ARGS.offline and old else dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles), **more, "notes": notes,
         "published": {"issue": issue, "date": date,
-                      "source": f"act list of Službene novine FBiH {issue} on sluzbenilist.ba (gazette_toc.py, MH-3094)"},
+                      "source": f"act list of Službene novine FBiH {issue} on sluzbenilist.ba (gazette_toc.py, {ISSUE})"},
     }
     for key in ("validity", "norms_partial"):
         if key in old:

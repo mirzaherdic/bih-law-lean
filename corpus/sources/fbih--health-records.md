@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders; patients' rights, doctors, nurses and midwives; public health bylaws
+# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders; patients' rights, doctors, nurses and midwives; public health bylaws; bylaws on health services and health workers
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -89,3 +89,29 @@ Not found, so not ingested. Searched for each: the rules pages of the Federal Mi
   - 96/25: not found.
 - **Commission on patients with mental disorders, 44/13** (7. 6. 2013), and **the change of the instruction on forms, 77/19** (18. 10. 2019): not found; both stand in the act lists. The earlier acts of 53/01 are posted: the instruction by the Ministry (section on mental disorders above, `511e9381777c…`), the rulebook on commissions at `http://eservisiappi.fbih.gov.ba/Content/FileValidRegulations/693782BE-7ADF-483D-9537-45E5163033C4.pdf`.
 - **Act lists** 2003–2026: no further amendment of the six acts; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
+
+## FBiH bylaws on health services and health workers (MH-3095)
+
+Twelve acts under `corpus/fbih/`, built by `scripts/corpus/fbih_health_services.py` (addresses in its `SOURCES`, legal basis and dates in each `meta.json`). Read on 2026-12-29. KS, UIP and FMOH as in the section above; KOM = Chamber of doctors of FBiH, `https://fmcbih.ba/`.
+
+| Text | Where (SHA-256) | Use |
+|---|---|---|
+| Emergency care, 98/13 (11. 12. 2013) | KS `HITNA 98-13.pdf` (`cf7f5ef7b1b7…`), UIP (`3ead79e622fd…`) | used: Bosnian from KS, compared with the Croatian from UIP; Prilog 1–9 are 31 page images |
+| its amendments 82/14, 51/17, 22/19 | KS (`f845e02919c8…`, `a55a98271390…`, `48695951abf7…`), UIP 51/17 (`21ad635d4f73…`), 22/19 (`1f0509d756db…`) | applied; the Bosnian 51/17 (outlines) and 22/19 (Type 3 fonts) were rendered (`render_outlines.py --text`) and transcribed, `scripts/corpus/transcribed/fbih-hitna-medicinska-pomoc-51-17-22-19.txt` |
+| Additional work, 60/12 (13. 7. 2012) | UIP (`88f89b96f3ed…`), KS (`9a7e8048ca09…`) | used: Croatian, compared with the Bosnian |
+| its amendment 45/26 (17. 6. 2026) | chamber of doctors of Tuzla Canton, ljktk.ba (`1c29fd6aad70…`) | applied; Croatian only |
+| Additional work of doctors and licensing criteria, 15/26 (25. 2. 2026) | KOM (`b921bcd6d2b2…`, `f652b0be0908…`), the Chamber's own copies | used, one version only |
+| their amendments of 28. 11. 2026 | KOM, posted 28. 12. and 24. 12. 2026 | read, not applied: not in force on 2026-12-29 |
+| Internship and professional exam, 99/21 (8. 12. 2021), 12/22 (16. 2. 2022) | UIP (`8f27c1af8b7c…`), FMOH (`9339da53fe60…`) | used: Bosnian; programmes at FMOH `/stranica/16` |
+| Internship and exam done abroad, 70/12 (22. 8. 2012) | KS (`6abaa1f88999…`) | used, one version only |
+| Licences, 82/13 (23. 10. 2013), not named in the inventory | KS (`3865e33aea66…`), UIP (`9251a6d65776…`) | used: Bosnian, compared with the Croatian |
+| Directors, 77/17 (11. 10. 2017), 61/21 (4. 8. 2021) | UIP (`8b4bacd86548…`, `8578c13b0ea5…`) | used: Croatian; the Bosnian 77/17 at KS is drawn in Type 3 fonts |
+| Home care, 60/12 (13. 7. 2012) | KS (`f6ad79a2159d…`) | used, one version only |
+| Alternative medicine, 79/13 (11. 10. 2013) | KS (`ec98323a7fe9…`), UIP (`7295e9ec6142…`) | used: Bosnian, compared with the Croatian |
+| New technologies, 84/14 (15. 10. 2014) | KS (`b9618d3f4e1e…`), UIP (`99add39bc565…`) | used: Bosnian, compared with the Croatian |
+| University hospital, 85/12 (5. 10. 2012) | KS (`694ea97c5d53…`) | used, one version only |
+
+- **Dialysis, not ingested** (MH-3359): 89/11 at KS `Pravilnik%2520prostor%2520kadar%2520i%2520oprema%2520za%2520dijalizu%2520slnfbih%252089-11.pdf` and FMOH `Pravilnik_uvjeti_za_dijalizne_centre.pdf` (old font: `pdf_text.page_lines(raw, 0.15)`, `yu_font.decode`); 1/18 in the HNK health ministry's `2018/Pravilnik%20o%20djelatnosti%20dijalize%201-18.pdf`. Its amendments 101/14 (12. 12. 2014), 21/22 (18. 3. 2022) and 24/25 (2. 4. 2025) were **not found**.
+- **Not found**: 100/22 (16. 12. 2022, addition to the university hospital rulebook); 24/19 (12. 4. 2019, health care in social institutions); 106/21 (31. 12. 2021, recognition of specialist training done abroad), which replaced the rulebook in 70/12.
+- **Searched**: FMOH `/zakoni/1` to `/45` and `/stranica/13, 14, 16, 20, 22, 36`; all 17 pages of the KS list; the UIP list; the ministry of HNK; the list of the institute of Tuzla Canton (zjztk.ba, 2024); the Ministry's list of 17. 2. 2023; web search, standard and extended. The Wayback Machine refused requests; propisi.ks.gov.ba gave nothing.
+- **Act lists** 2010–2026: no further amendment of the twelve acts; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
