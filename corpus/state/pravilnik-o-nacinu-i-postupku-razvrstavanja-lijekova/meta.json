@@ -1,0 +1,25 @@
+{
+  "title": "Pravilnik o načinu i postupku razvrstavanja lijekova",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 50/25",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/3pgKorgrqDo="
+  ],
+  "fetched_at": "2026-12-29T22:03:07Z",
+  "consolidated": false,
+  "articles": 16,
+  "published": {
+    "issue": "50/25",
+    "date": "2025-08-22",
+    "source": "act list of Službeni glasnik BiH 50/25 on sluzbenilist.ba (gazette_toc.py, MH-3089)"
+  },
+  "notes": [
+    "Adopted by the Agency's Expert Council on the director's proposal under čl. 28 st. (2) of the Zakon o lijekovima i medicinskim sredstvima 58/08, session of 19. 6. 2025; signed 8. 8. 2025. In force the eighth day after publication (čl. 16), 30. 8. 2025; holders of authorisations have 180 days to align (čl. 15). Čl. 14 repeals the rulebook 69/14 (amended by 38/24, which čl. 14 does not name); neither is ingested (of 69/14 only the opening and final articles were read).",
+    "Source: the act page https://www.sluzbenilist.ba/page/akt/3pgKorgrqDo=, which says 'Ovaj akt nije unešen na bosanskom jeziku' but carries the Bosnian edition. Compared by paragraph, whitespace, hyphens and quotation marks removed, with the text layer of the free issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=50&NivoIzdavanja_FK=1&GodinaIzdanja=2025): no difference; the sign for radiopharmaceuticals (čl. 8 st. (4)) is an image in the source and is written here '☢'; word spaces lost or added by the source are corrected in čl. 6 ('ga je'), čl. 7 st. (2) ('da je') and čl. 8 st. (5) and (6) ('uticajem').",
+    "Aneks I (35 psychotropic substances not marked with §) is an image on the act page, transcribed by eye from it (scripts/corpus/transcribed/state-aneks-psihotropne-supstance-50-25-52-26.txt). The annexes of 50/25 and 52/26 list the same substances with the same names. Čl. 8 st. (2) cites it as 'prilog 1'.",
+    "Čl. 8 st. (1) refers to the 'Pravilnik o sadržaju i načinu označavanja spoljašnjeg i unutrašnjeg pakovanja lijeka' (40/10, 36/13), since replaced by 52/26.",
+    "Printed as in the gazette (not corrected): the headings 'Članak 15.' and 'Članak 16.'; 'namjenjenom', 'mjenjati', 'kvanitativno', 'potojeće', 'sastavnog djela'; čl. 10 numbers its only paragraph '(1)'.",
+    "Amendment check (2026-12-29, MH-3089): the act lists of Službeni glasnik BiH 2009-2026 (gazette_toc.py --gazette bih --match LIJEK --match FARMAKO, 2026 to its 89th issue) show no amendment. Issues listing no act whose PDF was not conclusive are named in corpus/sources/state--medicines.md."
+  ]
+}

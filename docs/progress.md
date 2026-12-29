@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3089 · Ingested nine state bylaws on medicines (authorisation 75/11, classification 50/25, labelling 52/26, advertising 40/10, prices 3/17, import 23/11 twice, humanitarian import 54/14, costs 70/09; 241 articles), no lint entries; follow-ups MH-3321 to MH-3324
 - 2026-12-29 · MH-3091 · FBiH laws on patients' rights (40/10), doctors (56/13), nursing and midwifery (43/13) and the rulebook on consent forms (95/13, forms transcribed) ingested: 214 articles, no lint entries, no amendment found; follow-ups MH-3325, MH-3326, MH-3327, MH-3328, MH-3329
 - 2026-12-29 · MH-3047 · Ingest: Tuzlanski kanton's social protection law (18/23 with 7/24 applied, 124 articles) and veterans' supplementary-rights law (8/26, official consolidated text, 68 articles; the inventory had not found it); lint 0 errors. Filed MH-3280 (norms), MH-3281 (candidates), MH-3282 (bylaws).
 - 2026-12-29 · MH-3053 · Ten Kanton 10 acts ingested: social protection law 5/98 with 6/23, employment mediation 1/13, instructions, child and maternity allowances; 3 reference errors; norms MH-3301, MH-3302

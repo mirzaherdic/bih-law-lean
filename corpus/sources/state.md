@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/state--courts-and-officials.md`: courts, the High Judicial and Prosecutorial Council, administrative procedure and disputes, misdemeanours, civil service, conflict of interest.
 `corpus/sources/state--criminal-law.md`: the criminal code of BiH, international legal assistance, the Rome Statute.
 `corpus/sources/state--social-security.md`: social security conventions taken over from Yugoslavia (MH-3035).
+`corpus/sources/state--medicines.md`: bylaws on medicines (authorisation, classification, labelling, advertising, prices, import, costs).
 `corpus/sources/state--labour.md`: treaties on work and social rights (European Social Charter, ILO Convention 183, CEDAW).
 `corpus/sources/state--health.md`: health treaties (biomedicine, MEDICRIME, tobacco, water and health; MH-3088).
 `corpus/sources/state--constitutional-law.md`: immunity, the law on a vacancy in the Presidency.
@@ -114,7 +115,7 @@ is about 27 MB (the forms of the annexes embedded as images).
 | state | Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava) (Expert Council of the Agency; Zakon o lijekovima i medicinskim sredstvima čl. 121) | 58/12 | act page `/page/akt/s1DybcHMdvw=`; issue PDF 58/2012 (Croatian, Serbian, Bosnian editions in that order) | **Ingested** (37 articles, 227 norms); Prilozi 1–5 (forms) not transcribed |
 | state | Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (Minister of Civil Affairs; čl. 106 st. 5, čl. 112 st. 3 of the law) | 71/12, ispravka 64/13 | act pages `/page/akt/ZsE9t4VT7us=` (71/12) and `/page/akt/cKwKJEAyn3Y=` (64/13); issue PDFs 71/2012 and 64/2013 | **Ingested** (18 articles, 123 norms), the Ispravka applied by amend.py (4 edits); its čl. 18 repeals čl. 29–33 and 75–84 of the Pravilnik o medicinskim sredstvima 4/10 (not yet applied there: MH-668) |
 | state | Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (Expert Council of the Agency; čl. 16 st. 1 tač. e, f of the law) | 75/18 | act page `/page/akt/VgKdE3QOlbk=`; issue PDF 75/2018 | **Ingested** (38 articles, 239 norms) |
-| state | Uputstvo o postupanju u procedurama za uvoz lijekova i medicinskih sredstava humanitarnog karaktera … (Council of Ministers) | 54/14 | act list only | Not read (humanitarian imports; not needed for BIH-0579, whose import consent cases exclude humanitarian aid, 71/12 čl. 14 st. 2) |
+| state | Uputstvo o postupanju u procedurama za uvoz lijekova i medicinskih sredstava humanitarnog karaktera … (Council of Ministers) | 54/14 | act list only | Ingested by MH-3089 (`state--medicines.md`); at MH-653 not read (humanitarian imports; not needed for BIH-0579, whose import consent cases exclude humanitarian aid, 71/12 čl. 14 st. 2) |
 
 ## Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664)
 
