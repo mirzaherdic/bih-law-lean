@@ -199,3 +199,10 @@ bills: parlament.ba lists the state bills of the current and earlier terms (`ola
 MandateId=7&Status=-1`; each bill's page links its PDFs, mostly scans with an OCR layer); the National Assembly of RS
 lists its bills under `la/akti/zakoni-u-proceduri` (ZIPs with DOCX, or legacy `.doc`, which
 `scripts/corpus/doc_text.py` reads).
+
+## A constitution whose edits cannot be undone (MH-2878)
+
+The first form stops at an edit that does not record the text it replaced. For the constitutions of Kanton 10, Bosansko-podrinjski, Sarajevo, Tuzlanski,
+Unsko-sanski and Zeničko-dobojski kanton `scripts/lint/constitution_base.py` takes the first text from the ingest recipe, checks that the edits applied to it give
+`corpus/` word for word, and writes both files for the second form (`--base`, `--edits`). Another act with an ingest recipe that keeps its first text can be added the same way.
+In the second form the articles `meta.json` calls repealed are taken as repealed only in the text after.

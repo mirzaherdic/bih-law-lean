@@ -162,6 +162,13 @@ class Invert(unittest.TestCase):
         with self.assertRaisesRegex(amend.EditError, "found 2 times"):
             amend.invert(after, [{**edits[0], "article": "*", "count": 1}])
 
+    def test_meta_before(self):
+        # 'repealed' records the text after: before it the article has text, or is not there yet
+        before = [{"article": "čl. 1", "paragraphs": ["Tekst."]}, {"article": "čl. 2", "paragraphs": []}]
+        meta = {"title": "x", "repealed": {"čl. 1": {"footnote": "a"}, "čl. 2": {"footnote": "b"}, "čl. 2a": {"footnote": "c"}}}
+        self.assertEqual(amendment.meta_before(meta, before)["repealed"], {"čl. 2": {"footnote": "b"}})
+        self.assertEqual(len(meta["repealed"]), 3)
+
 
 class Cli(unittest.TestCase):
     def test_text_report(self):

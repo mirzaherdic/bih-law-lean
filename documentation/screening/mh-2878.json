@@ -1,0 +1,459 @@
+{
+ "issue": "MH-2878",
+ "kind": "sweep",
+ "title": "The ten cantonal constitutions: joint compliance, gap, temporal scope, amendment regression and the comparisons earlier issues left open",
+ "date": "2026-12-29",
+ "acts": [
+  {
+   "dir": "canton-10/ustav-hercegbosanske-zupanije",
+   "fingerprint": "c8cb46f5a970b4435524c2ec053314115a222424831c5193515f04ef9e6b9426",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "6d1165fa6ab2246adc6564320c466668f4daca9fc1392db4b6f4cc5e5a552472",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "ff86f4ca6e79f3fd196a9d52a50b2598eaa60d7cb416e793d521a37298faa1e3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/ustav-zupanije-posavske",
+   "fingerprint": "4a02b69190d2bae836feabde30a4d880fc4068f18dbe8fa7ec6f3012861cd744",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/ustav-kantona-sarajevo",
+   "fingerprint": "fa773603a54b939377fe2da519831f7241b775dd4aa11dcee1bda054b4f32d7d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+   "fingerprint": "997b9722278b4c197ad6295f1cc324573583f64c9123ade78a29c8353837649e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/ustav-tuzlanskog-kantona",
+   "fingerprint": "52af90fd805115884f4bbc51b2e57e777558b342cfa2033bf972c37cba94c918",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+   "fingerprint": "c73061f21cc6030384a3548798d5fc1446e92d7d152692daeea698902b5cc974",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+   "fingerprint": "f4dc95c46ed737a92f6228c655372b4a259df6f3de2d310a0c9844c7937529b3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+   "fingerprint": "2f4c40fa72b78c1dc7a7cef93c2d1d83d9d377700ba9aaff64f52a5f28d02c89",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-10/ustav-hercegbosanske-zupanije",
+     "canton-posavski/ustav-zupanije-posavske"
+    ],
+    "provisions": [
+     "Ustav K10 čl. 83",
+     "Ustav Posavina čl. 84"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "The lead kept by MH-2343: read here against the election law and the FBiH Constitution. Twins of BIH-3507.",
+    "findings": [
+     "BIH-3967",
+     "BIH-3968"
+    ],
+    "related": [
+     "BIH-3507"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 79 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "Compared with the FBiH courts law, which came into the corpus after MH-1329. Twin of BIH-3024, 3267, 3277.",
+    "findings": [
+     "BIH-3969"
+    ],
+    "related": [
+     "BIH-3277"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 42 tač. d",
+     "Ustav ŽZH čl. 49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "Compared with the FBiH courts law and criminal procedure law, which came into the corpus after MH-1075. Twins of BIH-3267 and BIH-1862.",
+    "findings": [
+     "BIH-3970",
+     "BIH-3971"
+    ],
+    "related": [
+     "BIH-3267",
+     "BIH-1862"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 8, 34 st. 2, 51 tač. e, 53"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "What MH-1152 left open: each has its finding, made since the laws it was waiting for came into the corpus. Čl. 8 was also searched for in the words on languages and scripts of the canton's laws in the corpus: nothing new.",
+    "related": [
+     "BIH-1861",
+     "BIH-1862",
+     "BIH-1863",
+     "BIH-2287"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav ŽZH čl. 51, 55 st. 2",
+     "ZFP čl. 26 st. 4",
+     "P14 čl. 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "What MH-1152 left open: čl. 51 and 55 st. 2 and the rulebook's čl. 9 have their findings; ZFP čl. 26 st. 4 (immunity of the federal attorney for opinions and decisions) does not collide with the FBiH criminal procedure law, whose čl. 231 st. 3 takes in what excludes prosecution.",
+    "related": [
+     "BIH-1562",
+     "BIH-1563",
+     "BIH-1576",
+     "BIH-2374"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "HNK, KS and ŽZH read whole in this issue for gap and temporal scope; the other seven were not searched again for this technique, their earlier entries stand. No two provisions of an act sort the same cases by several features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "HNK, KS and ŽZH read whole in this issue for gap and temporal scope; the other seven were not searched again for this technique, their earlier entries stand. The numbers are single conditions or outcomes; no two provisions of an act sort the same cases by an amount."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "HNK, KS and ŽZH read whole in this issue for gap and temporal scope; the other seven were not searched again for this technique, their earlier entries stand. The transitional articles are spent, not dead; HNK čl. 37 st. 4–6 after U-48/17 is BIH-1821 (rejected)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "HNK, KS and ŽZH read whole in this issue for gap and temporal scope; the other seven were not searched again for this technique, their earlier entries stand. Every time limit read with what starts it; each can be kept."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "definitions.py: 1 definition, 11 aliases, no circle, no pair of one term in one scope. The other seven keep their earlier entries.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona corpus/canton-sarajevo/ustav-kantona-sarajevo corpus/canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "Read whole: vacant or prevented offices, a Government not confirmed, dismissal of the Assembly, a deadlock over a vital interest, an unrepresented people, the courts and municipalities. No situation the acts expressly take up was found without an outcome.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/ustav-hercegovacko-neretvanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke"
+    ],
+    "provisions": [
+     "Ustav HNK čl. 1–90, V.A (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav ŽZH čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "Read whole: final and transitional provisions, amended articles beside untouched ones, the census rules, what U-48/17 stopped from applying. The clashes that come from one side being amended later are recorded (BIH-1559, 1560). No other.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+     "canton-10/ustav-hercegbosanske-zupanije",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+     "canton-tuzlanski/ustav-tuzlanskog-kantona",
+     "canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+     "canton-posavski/ustav-zupanije-posavske"
+    ],
+    "provisions": [
+     "Ustav K10 čl. 1–86 (all)",
+     "Ustav BPK čl. 1–71 (all)",
+     "Ustav Posavina čl. 1–86 (all)",
+     "Ustav KS čl. 1–52 (all)",
+     "Ustav SBK čl. 1–97 (all)",
+     "Ustav TK čl. 1–91 (all)",
+     "Ustav USK čl. I.1–X.14 (all)",
+     "Ustav ZDK čl. 1–101 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md",
+     "BihLaw/Collective/CantonalConstitutions.lean"
+    ],
+    "note": "Every paragraph with a word on composition, share, majority, number or office listed by script and read (KS whole); four groups of provisions put several demands on one composition, and each has a witness that meets all: offices of the Assembly and the premier, mayor and council chair, city council, police. Rounding and the figures of the census are the next entry.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build BihLaw.Collective.CantonalConstitutions"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-2064",
+     "MH-2074",
+     "MH-2083",
+     "MH-2089",
+     "MH-2254",
+     "MH-2338",
+     "MH-2343"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+     "canton-10/ustav-hercegbosanske-zupanije",
+     "canton-sarajevo/ustav-kantona-sarajevo",
+     "canton-srednjobosanski/ustav-srednjobosanskog-kantona",
+     "canton-tuzlanski/ustav-tuzlanskog-kantona",
+     "canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+     "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+     "canton-posavski/ustav-zupanije-posavske"
+    ],
+    "provisions": [
+     "Ustav K10 čl. 12 tač. c, 37, 41 tač. e, 51",
+     "Ustav BPK čl. 3, 33, 35 tač. f, 39, 51",
+     "Ustav Posavina čl. 38 st. 7, 41 tač. e",
+     "Ustav KS čl. 11a, 27, 28 tač. f, 32, 37 st. 5, 37a",
+     "Ustav SBK čl. 4, 49, 53 tač. f, 68, 89",
+     "Ustav TK čl. 3, 41 tač. h",
+     "Ustav USK čl. IV.5, V.B.1, V.B.5 tač. e, V.C.5, V.C.14, VI.3, VI.16",
+     "Ustav ZDK čl. 5, 49, 50 tač. f"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md",
+     "BihLaw/Collective/CantonalConstitutions.lean"
+    ],
+    "note": "Whether whole numbers of ministers, judges, officials and police officers can meet the shares of the population: the figures of the census are not in the corpus. The rules themselves do not contradict each other."
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/ustav-hercegbosanske-zupanije",
+     "canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+     "canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+     "canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+     "canton-tuzlanski/ustav-tuzlanskog-kantona",
+     "canton-sarajevo/ustav-kantona-sarajevo"
+    ],
+    "provisions": [
+     "every edit of each act's amend.py edit list"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2878-cantonal-constitutions.md"
+    ],
+    "note": "Forward from the first text of each ingest recipe (14, 42, 90, 23, 109 and 67 edits): applied, they give corpus/ word for word; no defect before or after, none new, stale or shifted. The lint does not follow the marks for the BPK paragraphs read only in English (čl. 53 st. 4, čl. 56 st. 2, 3, 5).",
+    "command": [
+     "python3 scripts/lint/constitution_base.py k10 corpus/canton-10/ustav-hercegbosanske-zupanije/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-10/ustav-hercegbosanske-zupanije/raw/before/base.jsonl --meta corpus/canton-10/ustav-hercegbosanske-zupanije/meta.json --edits corpus/canton-10/ustav-hercegbosanske-zupanije/raw/before/edits.json --rel canton-10/ustav-hercegbosanske-zupanije",
+     "python3 scripts/lint/constitution_base.py bpk corpus/canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde/raw/before/base.jsonl --meta corpus/canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde/meta.json --edits corpus/canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde/raw/before/edits.json --rel canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde",
+     "python3 scripts/lint/constitution_base.py zdk corpus/canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona/raw/before/base.jsonl --meta corpus/canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona/meta.json --edits corpus/canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona/raw/before/edits.json --rel canton-zenicko-dobojski/ustav-zenicko-dobojskog-kantona",
+     "python3 scripts/lint/constitution_base.py usk corpus/canton-unsko-sanski/ustav-unsko-sanskog-kantona/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-unsko-sanski/ustav-unsko-sanskog-kantona/raw/before/base.jsonl --meta corpus/canton-unsko-sanski/ustav-unsko-sanskog-kantona/meta.json --edits corpus/canton-unsko-sanski/ustav-unsko-sanskog-kantona/raw/before/edits.json --rel canton-unsko-sanski/ustav-unsko-sanskog-kantona",
+     "python3 scripts/lint/constitution_base.py tk corpus/canton-tuzlanski/ustav-tuzlanskog-kantona/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-tuzlanski/ustav-tuzlanskog-kantona/raw/before/base.jsonl --meta corpus/canton-tuzlanski/ustav-tuzlanskog-kantona/meta.json --edits corpus/canton-tuzlanski/ustav-tuzlanskog-kantona/raw/before/edits.json --rel canton-tuzlanski/ustav-tuzlanskog-kantona",
+     "python3 scripts/lint/constitution_base.py ks corpus/canton-sarajevo/ustav-kantona-sarajevo/raw/before",
+     "python3 scripts/lint/amendment.py --base corpus/canton-sarajevo/ustav-kantona-sarajevo/raw/before/base.jsonl --meta corpus/canton-sarajevo/ustav-kantona-sarajevo/meta.json --edits corpus/canton-sarajevo/ustav-kantona-sarajevo/raw/before/edits.json --rel canton-sarajevo/ustav-kantona-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}

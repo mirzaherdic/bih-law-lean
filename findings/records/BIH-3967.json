@@ -1,0 +1,49 @@
+{
+  "id": "BIH-3967",
+  "found_in": "MH-2878",
+  "found_at": "2026-12-29",
+  "status": "candidate",
+  "title": "Person against whom proceedings for war crimes have been started, not convicted: cannot be elected to a public office in Kanton 10 (Constitution of the canton čl. 83) vs may stand and be elected as every voter (Izborni zakon BiH čl. 1.4 st. 1, 1.7b; FBiH Constitution čl. V.5 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.4 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Svaki državljanin Bosne i Hercegovine sa navršenih osamnaest (18) godina života ima pravo da glasa i da bude biran (u daljnjem tekstu: biračko pravo), u skladu s odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "article": "čl. 83",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "quote": "Nijedna osoba osuđena za ratne zločine ili protiv koje je pokrenut sudski postupak zbog počinjenih ratnih zločina, ne može biti izabrana ni na jednu javnu funkciju u Županiji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.7b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Nijedna osoba koja je osuđena od strane bilo kojeg međunarodnog ili domaćeg suda za zločin genocida, zločine protiv čovječnosti ili ratne zločine ne može se kandidirati na izborima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.5 st. 5",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Svaki birač može biti biran za kantonalnog poslanika."
+    }
+  ],
+  "explanation": "The twin of BIH-3507 (Zeničko-dobojski kanton), certified on almost the same words; BIH-3470 and 3471 are the like bars of Unsko-sanski and Tuzlanski kanton. Addressee: the election authority that certifies candidates, and the voter who stands. Witness: a citizen of age on the central voters' register, on trial for a war crime before a court in Bosnia and Herzegovina, who answers every summons and is not convicted, stands for the Assembly of Kanton 10. čl. 83 of the canton's Constitution lets nobody be elected to any public office in the canton once such proceedings have been started. The election law gives the right to be elected 'u skladu s odredbama ovog zakona' and bars for war crimes only persons who are serving a sentence or did not obey an order to appear (čl. 1.6, 1.7, 1.7a) and, by čl. 1.7b, persons who were convicted; the federal Constitution lets every voter be elected and has only the bar of čl. IX.4 st. 3. For a convicted person čl. 83 and čl. 1.7b agree. Points to decide, as in BIH-3507: (1) čl. 83 is read as a standing rule: it names no period and no body in transition. (2) 'Izabrana … na javnu funkciju' is read to include the election by the voters: čl. 21 st. 5 uses 'biran' for a deputy ('Svaki glasač s pravom glasa može biti biran za zastupnika u Skupštini'). (3) The right of čl. 1.4 st. 1 has the limits of the election law only. (4) Inside the canton's Constitution čl. 21 st. 5 gives way to čl. 83 as the narrower rule. Not compared: the presumption of innocence of the European Convention. Priority: two legal orders, neither yields by its own words. Text: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project; no official consolidated text of today. Lead: documentation/leads/mh-2878-cantonal-constitutions.md."
+}

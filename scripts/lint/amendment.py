@@ -142,6 +142,14 @@ def snapshots(args) -> tuple[str, dict, list[dict], list[dict], list[dict], list
     return rel, meta, before, after, edits, log
 
 
+def meta_before(meta: dict, before: list[dict]) -> dict:
+    """meta.json as it fits the text before: an article it calls repealed that still has text there, or is not there yet, is not."""
+    if "repealed" not in meta:
+        return meta
+    empty = {e["article"] for e in before if not e["paragraphs"]}
+    return meta | {"repealed": {a: why for a, why in meta["repealed"].items() if a in empty}}
+
+
 def lint_snapshot(rel: str, meta: dict, entries: list[dict], edits: list[dict] | None,
                   corpus: list) -> tuple[list[dict], list[str], list[tuple], list[tuple]]:
     """The defects of the act as these entries, and of the acts of its legal order that cite it; its unresolved
@@ -493,7 +501,7 @@ def run(args, corpus: list) -> tuple[str, dict]:
     """The report on the parsed arguments, against these corpus acts (tests pass none)."""
     pilot = json.loads(Path(args.pilot).read_text(encoding="utf8")) if args.pilot else {}
     rel, meta, before, after, edits, log = snapshots(args)
-    linted_before = lint_snapshot(rel, meta, before, None, corpus)
+    linted_before = lint_snapshot(rel, meta_before(meta, before), before, None, corpus)
     linted_after = lint_snapshot(rel, meta, after, edits, corpus)
     recorded = json.loads(lint.LINT.read_text(encoding="utf8")) if args.act and lint.LINT.exists() else None
     return report(rel, log, edits, (before, after), linted_before, linted_after, recorded, pilot)

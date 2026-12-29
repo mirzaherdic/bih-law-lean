@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2878 · Ten cantonal constitutions, techniques left open: 5 candidates (BIH-3967 to 3971: war crimes bars in Kanton 10 and Posavina, founding of courts in HNK and ŽZH, supervision of investigations in ŽZH); joint compliance proved for eight constitutions (BihLaw.Collective.CantonalConstitutions); amendment lint run forward on six constitutions from their first text (scripts/lint/constitution_base.py), no new defect; certify batch MH-2940.
 - 2026-12-29 · MH-2864 · Ingest: four by-laws of the Central Election Commission of BiH of 2026 on voting, complaints, ballots and the counting centre (32/26, 56/26, 60/26, 66/26, 74/26; 210 articles); none settles a tied vote (BIH-0533, BIH-2298 stay open, MH-2866 brings the mandates instruction); 2 lint entries; extraction filed as MH-2919.
 - 2026-12-29 · MH-2873 · Extracted the whole Convention on the Elimination of Discrimination against Women: 134 norms (6 before), coverage complete, norms_partial cleared. Candidate search filed as MH-2934
 - 2026-12-29 · MH-2870 · Four RS acts ingested: the election law (34/02 to 18/20, consolidated by hand; read as in force after U-12/24), the referendum law 61/24 and the immunity law 39/24 without what the Constitutional Court of BiH struck, the party financing law 65/08 (read as in force after U-35/25). Gazette field and 27/08 note of the RS Constitution corrected. Extraction filed as MH-2937.

@@ -866,7 +866,16 @@
   "article": "čl. 75",
   "after": 1,
   "text": "Mandat članova gradskog vijeća utvrđuje se statutom općine i grada na identičan način.",
-  "renumber": "Postojeći stav 2. postaje stav 3."
+  "renumber": {
+   "clause": "Postojeći stav 2. postaje stav 3.",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
  },
  {
   "op": "replace_article",
