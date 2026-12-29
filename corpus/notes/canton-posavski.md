@@ -212,3 +212,23 @@ Acts: `canton-posavski/zakon-o-prijavi-i-postupku-provjere-podataka-o-imovini-no
   misdemeanour order) beside čl. 54 st. (2) of that law, which lets an order set only the lowest fine of a range; decree čl. 13 st. (3) (a faulty declaration goes to čl. 21 of the law) against the law's čl. 18 st. (3) (15 days to correct it);
   law čl. 14 st. (3) (a gift to 200 KM is kept) with st. (4) (all gifts of a year to 1000 KM, also from several persons); law čl. 20 st. (3) and (4) (everything of čl. 8 and 17 published, relatives not left out) and čl. 19 st. (4) (consent in the form) against the state law
   on personal data; law čl. 7 st. (2) (the Government may not ask about single cases) with st. (6) a) (the report names single cases).
+
+## Free legal aid (MH-2950)
+
+Acts: `canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci` (6/20; 142 norms), `canton-posavski/pravilnik-o-nacinu-vodjenja-i-sadrzaju-evidencije-o-pruzenoj-pravnoj-pomoci` (1/22; 98 norms, 18 of them on forms 1 to 4).
+
+- **Norms**: every paragraph and item is linked. Written by hand in `scripts/corpus/legal_aid_zp_k10_norms/zp-law.txt` and `zp-rulebook.txt`; change them there and run `legal_aid_zp_k10_norms.py`. Conventions: `corpus/conventions/legal-profession.md`. Side by side with Kanton 10: `corpus/notes/canton-10.md`.
+- **Readings.** Čl. 9 a) is two norms: a citizen with residence or temporary residence in the canton, and any other natural person with temporary residence anywhere in BiH. Čl. 28 st. (2) keeps the printed 'nije imenovao', the doubt in `conditions`. The separate decisions of čl. 18 to 20 name no actor; the addressee is the director, because čl. 17 applies to them. In the rulebook, entries that name no actor have the employees who keep the registers (čl. 9 st. (1)) as addressee.
+- **Forms against the Law** (forms 1 to 4). Form 1 repeats čl. 11 st. (1) a) to h) word for word, and forms 3 and 4 the 30% of čl. 13. Differences:
+  - form 2 asks for certified statements on property and inspection from both the applicant and the household; čl. 15 st. (2) asks for a 'pisana' statement on property and a certified one only on inspection; čl. 4 of the rulebook and forms 3 and 4 do not mention certification;
+  - forms 2 and 4 speak of the household's members, čl. 15 st. (2) of its adult members; form 2 also asks for a household list, certificates of the employment service and confirmation of receipts, which the Law does not name;
+  - form 2 takes the unemployment certificate as proof of poor means, while čl. 11 st. (1) e) gives an unemployed person the right by status, with no test of means.
+- **Leads** for MH-2951, seen while reading, not searched or decided:
+  - čl. 12: status is proved by documents issued 'od Zavoda'; čl. 15 st. (4) and form 1 speak of the competent body;
+  - čl. 17 st. (2) and (3): eight days to appeal and eight to decide, against the time limits of the FBiH administrative procedure law, which st. (1) applies;
+  - čl. 17 st. (2) gives the appeal to the 'korisnik', by čl. 3 c) a person already granted aid; the refused applicant is not named;
+  - čl. 25 st. (2) lets one representative act for several parties with the same procedural role in all proceedings, criminal ones too: compare the FBiH criminal procedure law on defence counsel of several accused;
+  - čl. 11 st. (3): defence counsel 'under the conditions of the criminal procedure law' beside the tests of čl. 11 and 13; čl. 14 st. (4) cancels aid for behaviour also where defence is mandatory (čl. 29 st. (2) ends the duty only by the court);
+  - čl. 26 st. (1): the exceptions to the official secret against the secrecy rules for defence counsel;
+  - čl. 24 st. (3) (three years after the bar exam) and rulebook čl. 17 st. (2) (an expert adviser as representative) against the cantonal civil service law;
+  - čl. 44 asks for a form of the statement on inspection; the rulebook joins it with the statement on property. It was made on 25. 1. 2022, the 60 days ran out in August 2020.

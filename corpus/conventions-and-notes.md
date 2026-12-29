@@ -150,6 +150,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Treaties on maternity protection (MH-1970) | `conventions/labour.md` |
 | Strike, safety at work and labour disputes in RS and Brčko (MH-2325) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
+| Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of scripts/corpus/legal_aid_zp_k10_norms.py) | `conventions/legal-profession.md` |
 | Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) | `conventions/legal-profession.md` |
 | State law on free legal aid and its bylaws (MH-2941, 83/16; table WHO of scripts/corpus/state_pardon_legal_aid_norms.py) | `conventions/legal-profession.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |

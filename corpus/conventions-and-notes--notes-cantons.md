@@ -19,6 +19,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Law on the execution of the budget for 2024 (MH-1842) | `notes/canton-10.md` |
 | Zakon o arhivskoj građi (MH-2140) | `notes/canton-10.md` |
 | Ustav Hercegbosanske županije (MH-2253) | `notes/canton-10.md` |
+| Free legal aid (MH-2950) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
 | Preschool and adult education laws (MH-759) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |
@@ -61,6 +62,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj građi (MH-2140) | `notes/canton-posavski.md` |
 | Ustav Županije Posavske (MH-2253) | `notes/canton-posavski.md` |
 | Law and decree on the register of officials' property (MH-2924) | `notes/canton-posavski.md` |
+| Free legal aid (MH-2950) | `notes/canton-posavski.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25, canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo) | `notes/canton-sarajevo.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881 …) | `notes/canton-sarajevo.md` |
 | The KS collective agreement for the police (MH-1053; 13/26, canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo) | `notes/canton-sarajevo.md` |

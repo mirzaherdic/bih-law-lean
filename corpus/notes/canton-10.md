@@ -235,3 +235,37 @@ Act: `canton-10/ustav-hercegbosanske-zupanije` (3/96 with Amendments I to X and 
 - **Leads**, settled in MH-2254 (`documentation/leads/mh-2254-k10-posavina-constitutions.md`): the župan of čl. 26 b), 30 to 39, 51, 75 beside chapter V of the FBiH Constitution; two-year term of the župan (čl. 33); čl. 62 c) (the council elects the mayor) against čl. 67 (the voters do);
   čl. 26 i) (a deputy president) against čl. 22 (two vice-presidents); the election and dismissal of judges (čl. 26 c), 51 to 53, 73, 74) beside the law on the High Judicial and Prosecutorial Council; čl. 43 (no prosecution of ministers) beside the
   FBiH law on immunity 19/03; čl. 29 (no regulation in force before publication) against bylaws in force 'danom donošenja'; čl. 59 (15 to 50 councillors) and 21, 61 (closed lists) beside the Izborni zakon; no club of a people or vital interest anywhere.
+
+## Free legal aid (MH-2950)
+
+Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `canton-10/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci` (4/17; 100 norms, 20 of them on forms 1 to 4).
+
+- **Norms**: every paragraph and item is linked. Written by hand in `scripts/corpus/legal_aid_zp_k10_norms/k10-law.txt` and `k10-rulebook.txt`; change them there and run `legal_aid_zp_k10_norms.py`. Conventions: `corpus/conventions/legal-profession.md`.
+- **Citing.** The second paragraph of čl. 28 (printed '(1)') and the first of čl. 22 (printed '(l)', a letter) have no `st.` form: their norms sit on the article. Rulebook čl. 26 has no st. (2).
+- **Readings.** Čl. 16 st. (5), with no verb, is a further ground of st. (1). Čl. 14 st. (2) says 25% of the 'najniže prosječne' pay; the norm and forms 3 and 4 keep the words, and what the lowest average is stays open. The register forms 1, 1a and 1b of rulebook čl. 26 st. (4) are the parts of each register form, not form 1. Forms 5 to 18 are not in the text.
+- **Forms against the Law** (forms 1 to 4). Form 1 repeats čl. 12 st. (1) a) to f), forms 3 and 4 the 25% of čl. 14. Differences:
+  - form 2, form 4 and rulebook čl. 4 ask the adult members for a certified statement also on inspection; čl. 17 st. (2) asks for certification only of their statement on property;
+  - form 4 has no property 'to meet the costs of the proceedings', čl. 14 st. (2) and form 3 'the costs of the legal aid asked for'; forms 3 and 4 say 'redovna primanja i mjesečni prihodi', the Law 'ukupna imovna primanja i prihodi';
+  - form 2 asks for a household list, certificates of the employment service and confirmation of receipts, which the Law does not name; only form 1 has a case for the lowest pension with form 3a.
+- **Posavina and Kanton 10 side by side**, leads for MH-2951, not findings:
+
+| Question | Županija Posavska (6/20) | Kanton 10 (9/16) |
+|---|---|---|
+| Status | eight groups, also the unemployed and defenders, čl. 11 | six groups, čl. 12 |
+| Child | every child 'in line with the Convention' | without parental care |
+| Income limit | 30% of the FBiH average net pay per member, čl. 13 | 25% of the lowest average, čl. 14 |
+| Living with an adult who can pay | no rule | not of poor means, čl. 14 st. (3) |
+| Partial aid | none | čl. 2 st. (1), 15 |
+| Fees (pristojbe) | not included, čl. 2 st. (3) | included, čl. 2 st. (3) |
+| Criminal proceedings | without limit, čl. 6 g) | only counsel appointed for poor means, čl. 6 g) |
+| Decision; appeal; decision on it | 8, 8, 8 days, čl. 17 | 15, 8, 15 days, čl. 19 |
+| Return of awarded costs | awarded, čl. 19 | awarded and paid, čl. 21 |
+| Representative's experience after the bar exam | 3 years, čl. 24 | 3 years, čl. 34, 35, 38 |
+
+- **Further leads** for MH-2951, seen while reading, not searched or decided:
+  - čl. 16 st. (1) a) refuses aid when 'the conditions of čl. 12' are not met; poor means are also tested by čl. 14;
+  - čl. 20 st. (3) applies čl. 19 to the decision of st. (1), the separate decision being that of st. (2) (Posavina čl. 18 st. (3) cites st. (2));
+  - čl. 19 st. (2) gives the appeal to the 'korisnik', by čl. 3 c) a person already granted aid; the eight days against the FBiH administrative procedure law, which st. (1) applies; st. (3) does not say from when its 15 days run;
+  - čl. 9 a) asks a citizen for residence (prebivalište) only, čl. 2 st. (4) speaks of residence or temporary residence, and čl. 12 st. (3) opens criminal defence to persons without residence in the canton;
+  - čl. 16 st. (2) and čl. 40 (refusal, cancelling) where defence is mandatory, beside čl. 42 st. (2), which ends the duty only by the court; čl. 39 st. (2) against the secrecy rules for defence counsel;
+  - čl. 32 st. (1) and 52 st. (1) set the same duty twice; čl. 38 st. (4) (30% pay increase) against the cantonal pay law.

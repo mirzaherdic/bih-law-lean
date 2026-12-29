@@ -22,6 +22,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `prison_months_min_exclusive`, `arrears_months`, `arrears_months_min_exclusive`, `traineeship_years_max`, `extension_years_max`, `exam_years_max`,
   `limitation_years`, `limitation_years_max`, `limitation_multiplier`, `deletion_years`, `deletion_multiplier`, `ban_min_months`, `ban_max_years`,
   `term_years`, `notice_days_min`, `notice_months_min`.
+- Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of `scripts/corpus/legal_aid_zp_k10_norms.py`) follow the block of MH-2945, action and value key alike:
+  `Cantonal Legal Aid Institute (Županijski zavod za pružanje pravne pomoći)`, also for 'nadležno tijelo' and 'nadležni organ', `director of the Institute (…)` with the act's own word, `applicant for legal aid (podnositelj zahtjeva)`,
+  `person of poor means (osoba lošeg imovinskog stanja)`, `right to free legal aid (…)`. A paragraph that grants and refers in one sentence is two norms (the duty to return costs, the separate decision on it).
+  - **Forms**: one norm for what the request states, one per attachment, one for each declaration; the applicant's and the household members' forms have their own addressee. Where a form asks for more than the Law, or words a condition otherwise,
+    `conditions` says so and `refs` names the article of the Law. The declared income limit has the Law's keys (`income_limit_percent`, `income_base`), months of receipts `reference_months` with `period_from`, printed choices `count_options`.
 - Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) use `notary (notar)`, `deputy notary (zamjenik notara)`, `acting notary (vršilac dužnosti notara)`,
   `notarial assistant (notarski pomoćnik)`, `professional associate (stručni saradnik)`, `Notary Chamber (Notarska komora)`, `cantonal administrative authority
   (kantonalni organ za upravu)` and, where the text names its head, `head of the cantonal administrative authority (rukovodilac …)`, `Federal Ministry of Justice`,
