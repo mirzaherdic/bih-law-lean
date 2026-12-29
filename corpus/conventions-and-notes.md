@@ -85,6 +85,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Witness protection laws and the transfer of ICTY cases (MH-2882, the state laws) | `conventions/criminal-procedure.md` |
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
 | By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |
+| By-laws of the Central Election Commission on polling places, voter lists, observers and its own procedure (MH-2930) | `conventions/elections.md` |
+| Further value keys (MH-2930) | `conventions/elections.md` |
 | Brčko laws on elections, political organisations, party financing, immunity and deputies (MH-2931) | `conventions/elections.md` |
 | Acts on the financing of political parties and of election campaigns (MH-2932) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on candidacy, the order on the ballot and media (MH-2927) | `conventions/elections.md` |

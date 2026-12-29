@@ -41,6 +41,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906) | `notes/state--criminal-law-bylaws.md` |
 | Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907) | `notes/state--criminal-law-bylaws.md` |
 | Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919) | `notes/state--elections.md` |
+| Central Election Commission by-laws on polling places, voter lists, observers and its rules of procedure (MH-2930) | `notes/state--elections.md` |
 | Financing of political parties and its by-laws (MH-2932) | `notes/state--elections.md` |
 | Central Election Commission by-laws on candidacy, ballot order and media (MH-2927) | `notes/state--elections.md` |
 | Central Election Commission by-laws on polling station committees and election commissions, 2026 (MH-2929) | `notes/state--elections.md` |

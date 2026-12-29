@@ -8,6 +8,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `polling station committee` (birački odbor), `president of the polling station committee`, `president and members of the polling station committee`,
   `member of the polling station committee in charge of …` (identification, issuing ballots, the ballot box, the scanner, order), `supplier` and `operator`
   (of the election technologies), `Main Counting Centre`, `counting team`. The minutes of the committee are 'minutes (ZARBO)'.
+- By-laws of the Central Election Commission on polling places, voter lists, observers and its own procedure (MH-2930) use the same addressees, and: `Voters' Register Centre`
+  (Centar za birački spisak) with `official of the Voters' Register Centre`, `competent municipal body` (the body that establishes the centre), `international observer`,
+  `citizens' association`, `observer`, `election administration body` (organ za provođenje izbora), `president` / `member of the Central Election Commission of BiH`,
+  `general secretary of the Secretariat of the Central Election Commission of BiH`.
+- Further value keys (MH-2930): `days_before` (a state or act fixed on that day, not a last day: the Register closed 'sa stanjem' 75 days before), `period_start_days_before` and
+  `period_end_days_before` (a period counted back from election day), `until_date`, `voters_min`, `voters_threshold`, `serial_min` / `serial_max` (numbers of polling stations), `max_minutes`,
+  `count_per_year`, `document_age_max_days` / `document_age_max_months`. `days_before` with `deadline_hour` 24 is the end of that day.
 - A rulebook that sets out the same procedure twice, for polling stations with and without election technologies: each norm carries the condition that
   says which part applies, and parallel articles have the same wording, so that a search can pair them. Without the condition the two parts look like
   duplicates or conflicts.

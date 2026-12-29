@@ -43,6 +43,37 @@ Acts:
 In the other acts: ballot decision čl. 3 st. 5 cites čl. 2 st. 3 (none; the colours are in st. 2); complaints instruction čl. 11 st. 3 cites st. 1 where st. 2
 fits, and čl. 12 st. 3 says 'ovog zakona'. Which article "fits" is the extraction's reading, not a correction made by the Commission.
 
+## Central Election Commission by-laws on polling places, voter lists, observers and its rules of procedure (MH-2930)
+
+Acts:
+- `state/uputstvo-o-vrstama-nacinu-i-rokovima-za-odredjivanje-birackih-mjesta` ("polling-place instruction", 67 norms)
+- `state/pravilnik-o-formi-sadrzaju-upotrebi-i-izradi-izvoda-iz-centralnog-birackog-spiska` ("voter-list rulebook", 172)
+- `state/uputstvo-o-uvjetima-i-procedurama-za-akreditiranje-izbornih-posmatraca-u-bosni-i-hercegovini` ("observer instruction", 130)
+- `state/poslovnik-centralne-izborne-komisije-bosne-i-hercegovine` ("rules of procedure", 113)
+
+**Norms**: every paragraph and item of the four acts. The forms are pictures and are not in the corpus.
+
+- **Voter-list rulebook čl. 9** prints '(2)' twice. The second one (the official's responsibility) is cited as `čl. 9`; its coverage key is `čl. 9 ¶3`.
+- **Two ways to count back**: 'najkasnije 75 dana prije' is `deadline_days_before`; the Register closed 'sa stanjem' 75 or 45 days before (čl. 3 st. 1), and the request a political subject may
+  file '45 dana prije' (čl. 21 st. 1, without 'najkasnije'), are `days_before`.
+- **Withdrawal of the status of observer** (observer instruction čl. 21): the four grounds are joined by 'i'. The norm keeps this in its condition; the grounds are those of čl. 17.2 of the law.
+- **Passive rules** of the rules of procedure on delivering the invitation and material (čl. 14, 15) go to the general secretary, whom čl. 13 st. 4 charges with it.
+- **Member's 'pravo i dužnost'** (rules of procedure čl. 5 st. 1): one obligation for the items that ask something of the member, permissions for f) and g).
+
+**Cross-references that miss their target**, kept as printed in `refs`:
+
+| Act | Where | Cites | Problem |
+|---|---|---|---|
+| Polling-place instruction | čl. 3 st. 4 | st. 4 of the same article | itself; st. 2 has the stations |
+| | čl. 12 st. 1 | čl. 5 | locations; the types are in čl. 3 st. 2 |
+| | čl. 16 a, b | čl. 16 st. 3, 4 | čl. 16 has one paragraph; the boxes of the decision are in čl. 15 st. 3, 4 |
+| | čl. 16 c | čl. 10 st. 2 | the form is in čl. 9 st. 2 |
+| Voter-list rulebook | čl. 33 st. 2 | election law čl. 3.15 st. 3 | the evidence is in st. 8 |
+| Observer instruction | čl. 9 st. 6 b | čl. 3 | the conditions for a person are in čl. 7 |
+| | čl. 20 st. 2 | the counting rulebook for the Local Elections 2024 | the one in the corpus is for the General Elections 2026 |
+
+Which article "fits" is the extraction's reading, not a correction made by the Commission.
+
 ## Financing of political parties and its by-laws (MH-2932)
 
 Acts (ingest and sources: MH-2867, `corpus/sources/state--elections.md`):
