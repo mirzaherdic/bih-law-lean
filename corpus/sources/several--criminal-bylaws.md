@@ -92,6 +92,6 @@ Left out: fees of commissioners (1/13, `138020`), programme of education (`79521
 The disciplinary rulebooks FBiH 10/15 and RS 101/10 were searched again at the sites above and not found. Two texts say something on the question:
 
 - **RS house rules of the correctional home, 31/12, čl. 103**, list among the benefits inside the home "чешће примање посјета и пакета" and "проширено право на пријем посјета". Čl. 110: a juvenile given the disciplinary measure of withdrawal of benefits cannot use benefits for the period set, from 30 days to six months. The family's weekly visit is a right of its own.
-  So the Minister treated the extended visits as a benefit the measure takes away, and the weekly visit as untouched. It is a lower act: evidence for a reading, and it cannot bind the law. MH-2910 takes it up.
+  So the Minister treated the extended visits as a benefit the measure takes away, and the weekly visit as untouched. It is a lower act: evidence for a reading, and it cannot bind the law. MH-2910 read it with BIH-3677: the status stays.
 - **Brčko's rulebook** has two articles and sends juveniles held in an entity to that entity's rulebook.
 - Zenica's house rules leave juvenile prison to the juvenile law and its bylaws, so they add nothing.

@@ -243,3 +243,23 @@ Acts: `rs/zakon-o-kulturnim-dobrima`
   - Čl. 82 st. 6 allows an action within five years of the contract, while st. 7 sends pre-emption to the law on obligations: compare its time limits. St. 3 words the offer as a duty without saying 'if the owner sells'.
   - Čl. 39 st. 3 and 83 use the expropriation procedure to remove a structure that endangers a cultural good: compare the RS law on expropriation. Čl. 65 to 67: compare the RS law on concessions.
   - Čl. 100 keeps earlier protection until recording and categorisation, for which no time limit is set (čl. 99 and 102 set limits only for general acts and rulebooks).
+
+## House rules for prison sentences and for the correctional home for juveniles (MH-2910)
+
+Acts: `rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora` (P, 58/20), `rs/pravilnik-o-kucnom-redu-za-izvrsenje-vaspitne-mjere-upucivanja-u-vaspitno-popravni-dom` (J, 31/12)
+
+- **Citing P**: the labels in čl. 13 after st. 3, čl. 58 after st. 2 and čl. 47 st. 2 are as the page prints them and probably one too low; three passages have no label. Quote the words.
+- **Citing J**: paragraphs by position (`paragraphs_by_position`). Do not build a norm's number or reference on the eleven places listed in `meta.json` where the page lost one (among them the hours of čl. 45).
+- **Terms**: in P 'Закон' is the execution law; in J it is the juvenile law, 'Одјељење' the unit for the measure and 'Установа' the prison it belongs to.
+- **Leads, seen at ingest, not searched or decided.** P against the execution law, J against the juvenile law:
+  - J čl. 103 e) makes a stay with the spouse or partner a benefit; the law's čl. 151 st. 1 k) gives it as a right, once a month for up to three hours. J čl. 110 lets discipline take benefits away.
+  - J čl. 51 st. 1 gives weekly visits to the 'ужа породица'; the law's čl. 151 st. 1 j) names a wider circle, to the fourth degree in the collateral line. For others J čl. 51 st. 2 'може одобрити', the law's čl. 151 st. 1 l) two visits a month as a right.
+  - J čl. 48 st. 2 and 51 st. 5 allow limits on contact that may harm re-education; the law names a ban only for the visits of l), by a reasoned ruling. J čl. 48 st. 6 allows listening to calls for security 'и других разлога', no court decision: čl. 22 of the RS Constitution, čl. 8 of the ECHR.
+  - J čl. 74 st. 2 makes annual leave depend on six months of work; the law's čl. 151 st. 1 o) names no such condition.
+  - J čl. 92 makes every breach of the rules a disciplinary offence; the law's čl. 153 st. 1 leaves the offences to the rulebook on discipline.
+  - P čl. 17 and 18 (visits broken off or banned) beside the law's čl. 96 st. 4 and 97; P čl. 19 st. 4 does not repeat the limits of the law's čl. 98 st. 2 and 4 (solitary confinement, life sentence).
+  - P čl. 23 st. 1 and 4 (two parcels a month, eight kilograms) beside the right of the law's čl. 99 st. 1.
+  - P čl. 28 st. 4 and 5 (religious signs only in the rooms for worship): čl. 9 of the ECHR.
+  - P čl. 41 st. 4 (two hours a day of unpaid work beside working hours), čl. 45 st. 1 (base of at least 20% of the lowest wage) and čl. 52 beside the law's rules on work and pay.
+  - P čl. 58: no benefits outside for a prisoner who has not agreed to work, beside the law's conditions for benefits.
+- **BIH-3677**: J čl. 48, 51, 75, 103 and 110 were read for it; what they show is in its explanation.

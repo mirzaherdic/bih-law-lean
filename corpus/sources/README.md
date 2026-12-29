@@ -416,3 +416,4 @@ Every section of the source records in this directory and the files that hold it
 | Rulebooks under the law on the confiscation of property derived from crime (MH-2893) | `rs--criminal-law` |
 | Prison and detention: house rules, discipline, classification, use of force (MH-2905) | `state--criminal-law` |
 | Bylaws on assignment to prisons, pay, work for the common good, security measures, testing and detainees' money (MH-2906) | `state--criminal-law` |
+| House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `rs--criminal-law` |

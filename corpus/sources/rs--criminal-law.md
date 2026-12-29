@@ -103,6 +103,23 @@ What was searched:
 `https://www.mup.vladars.net/zakoni/rs_cir/ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O PREKRSAJIMA REPUBLIKE SRPSKE (Sluzbeni glasnik RS, broj 90.23).pdf`, archive capture 20240530134858. Its čl. 1 to 8 were compared with the edits applied to
 `corpus/rs/zakon-o-prekrsajima-republike-srpske` (whole new paragraphs and čl. 191 letter by letter after transliteration, the inserted words by reading): no difference. The note in that act's `meta.json` that no gazette page was found is superseded by this.
 
+## House rules for prison sentences and for the correctional home for juveniles (MH-2910)
+
+Built by `scripts/corpus/rs_house_rules.py` (its notes: `rs_house_rules_notes.py`). Read on 2026-12-29. The recipe is tied to the SHA-256 of each page's text.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| `corpus/rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora` | 58/20 (17. 6. 2020) | `https://kpzbanjaluka.net/paviljon/`, page last changed on 13 August 2020 |
+| `corpus/rs/pravilnik-o-kucnom-redu-za-izvrsenje-vaspitne-mjere-upucivanja-u-vaspitno-popravni-dom` | 31/12 (5. 4. 2012) | `https://kpzbanjaluka.net/pravilnik-o-kucnom-redu-vp-dom/`, page last changed on 19 February 2015 |
+
+- **State of the texts.** Both pages are the gazette's text pasted into WordPress. In 58/20 two paragraphs and one item have run on to the one before and lost their labels (čl. 13, 47, 58), so the labels after them are probably one too low.
+  In 31/12 every line that began with a number lost it: the paragraphs have no numbers, and eleven sentences lack a number or a dash (čl. 19, 45, 49, 59, 68, 89, 100, 102, 109; list in `meta.json`). Nothing was guessed.
+- **Second copy, not found.** The site's page data (`/wp-json/wp/v2/pages/220`, `223`) have the same text. The Internet Archive's list of the site's files has no PDF of either act; its lists of captures of the two pages and of the Ministry's folder did not answer on 29 December (seven tries each).
+  Web search by title and number, in both scripts: only other acts. The gazette needs a login. A readable gazette page of 31/12 would settle the missing numbers.
+- **The site answers only some requests** (about one in ten that day): repeat.
+- **Amendment check**: MH-2829 read the act lists to 124/2026 (`corpus/sources/several--criminal-bylaws.md`). MH-2910 opened again the issues it names as not conclusive from 2012/050 on (2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104): their pages list no act, so they stay not conclusive. 124/2026 is the latest issue.
+- **Detention**: 58/20 also has the house rules in detention; no text (the prison's page has those of 2011).
+
 ## Rulebooks under the law on the confiscation of property derived from crime (MH-2893)
 
 Bylaws of the Minister of Justice under 65/18, built by `scripts/corpus/rs_confiscated_property_bylaws.py`. Read on 2026-12-29. All files are on
