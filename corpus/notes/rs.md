@@ -9,7 +9,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/rs--administration.md`: administrative disputes, courts and constitutional review, access to information.
 `corpus/notes/rs--civil-procedure.md`: the law on civil procedure.
 `corpus/notes/rs--constitution-and-elections.md`: election law, referendum, immunity, party financing.
-`corpus/notes/rs--criminal-law.md`: criminal code, criminal procedure, juveniles, misdemeanours, execution of sanctions.
+`corpus/notes/rs--criminal-law.md`: criminal code, criminal procedure, juveniles, misdemeanours.
+`corpus/notes/rs--prisons.md`: the law on the execution of sanctions, house rules for prison sentences and for the correctional home for juveniles.
 `corpus/notes/rs--legal-aid.md`: the law on free legal aid.
 `corpus/notes/rs--health.md`: persons with mental disorders.
 `corpus/notes/rs--environment.md`: nature protection.

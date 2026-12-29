@@ -1,0 +1,636 @@
+# Norms of the RS house rules for prison sentences (58/20) and for the correctional home for juveniles (31/12), written by hand after reading each article (MH-2963).
+# cite | modality | addressee | action | conditions | values | quote | further refs; format and codes: rs_house_rules_norms.py.
+@ pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora
+1 | d | RB | lays down the way of life and the organisation of the work of prisoners
+1 | c | D | sets the particulars of the way of life and work of prisoners in the schedule of daily activities | | | које одређује...активности
+2 | d | RB | governs food, clothing, contacts with the outside world, visits (also intimate and family visits in special rooms), parcels, religious holidays, pay for work and its use, rest, and the benefits used within the prison
+3.1 | o | P | make this Rulebook available to prisoners | during the prison sentence; PASS
+3.2 | o | PR | comply with the Law on execution, the house rules and other regulations on serving a prison sentence | | | Затвореници се придржавају...казне затвора
+3.2 | o | PR | act on the lawful orders of officials | the orders accord with the Law | | поступају по...са Законом
+3.3 | o | employees of the admission department (radnici prijemnog odjeljenja) | acquaint the prisoner in a clear and understandable way with the provisions of st. 2 | during the stay in the admission department
+4.1 | o | P | give prisoners three meals a day | PASS | meals_per_day=3
+4.2 | o | P | serve the meals at regular intervals | PASS | | Оброци се дијеле у правилним размацима
+4.2 | o | P | give meals whose quality and quantity meet (treba) nutritional and hygienic standards and suit the prisoners' age, health, kind of work and religious requirements | PASS | | а квалитетом
+4.3 | o | P | give prisoners an additional meal, which may be taken at the workplace | the prisoner does heavier work or works the night shift; PASS
+4.4 | c | D | sets the menu seven days in advance, on the basis of the food table | | period_days=7 | На основу...унапријед
+4.4 | o | D | obtain the opinion of the prison doctor when setting the menu | the menu is for prisoners who are ill; PASS | | а за затворенике
+4.5 | o | P | show in the menu the calorific value of each meal in joules, and display it where prisoners can see it | PASS
+4.6 | o | P | enable prisoners who are believers to eat by the religious rules of a fast | during the fast; PASS
+4.7 | o | P | make drinking water available to every prisoner | PASS
+4.8 | p | PR | keep non-perishable food in dormitories and day rooms | the food was bought in the prison shop, received in a parcel or received during a visit
+5.1 | o | HW; official on duty (dežurno službeno lice) | taste the food made in the prisoners' kitchen before it is served and enter the observations in the control book | the official on duty acts only when the health worker is absent
+5.2 | o | P | take a sample of each meal and keep it for 72 hours in a separate container in the prescribed way | PASS | keep_hours=72
+6.1 | d | time of serving the daily meals | is set by the schedule of daily activities
+6.2 | x | P | let a meal last longer than 30 minutes | PASS | duration_minutes_max=30 | Оброк траје најдуже 30 минута
+6.2 | x | P | leave less than four or more than eight hours between meals | PASS | interval_hours_min=4; interval_hours_max=8 | а размак
+6.3 | x | PR | take meals in the prisoners' dining room outside the prescribed time and the schedule set for each educational group
+7.1 | p | P | organise a shop (prodavnica - kantina) in which prisoners, detainees and juveniles can buy basic food and other things for personal use | PASS
+7.2 | c | D | decides on the kinds of goods, the way of buying and the opening hours of the shop
+7.3 | o | P | display the price list of all goods in a visible place in the shop | PASS | | На видном...за личну употребу
+7.3 | x | P | sell goods in the shop above the purchase price increased only by the prescribed tax, or with any profit | PASS | | који се продају
+7.4 | p | P | organise a coffee kitchen within the shop where prisoners can have coffee and soft drinks | PASS
+7.5 | o | D | ensure the supply of the goods in another suitable way | the prison has no shop
+8.1 | d | purchase in the shop or the coffee kitchen | requires money on the prisoner's own deposit
+8.2 | x | P | sell goods in the shop and the coffee kitchen on deferred payment | PASS
+9.1 | o | PR | undergo regular medical or sanitary examinations | the prisoner is assigned to work in the kitchen, the shop, food stores or another place in direct contact with foodstuffs, food and people
+9.2 | o | PR | wear white working clothes or coats | the prisoner is one of st. 1; during work
+10.1 | p | P | provide prisoners with free underwear, clothing and footwear suited to the local climate and the season | in accordance with the Law; PASS
+10.2 | p | PR | have special working clothes and other suitable protective equipment | the work done requires it; in accordance with the Law
+11.1 | o | PR | be properly and decently dressed on all occasions, in line with the season and the climate
+11.2 | p | PR | wear sports clothes | during and directly after sports and other organised activities
+11.3 | o | PR | wear their own clothes | when using benefits outside the prison
+12.1 | o | PR | clean daily and keep with care the clothing and footwear issued to them
+12.2 | o | PR | fold clothing and footwear neatly in the place provided | before the night rest begins
+13.1 | p | PR | receive visits by members of the immediate family twice a month | in accordance with the Law | count_per_month=2 | Затвореници имају...у току мјесеца
+13.1 | p | PR | receive visits by other persons who can have a good influence on the course of the sentence | exceptionally; on the proposal of the treatment service; the prison director approves; in accordance with the Law | | а на приједлог
+13.2 | o | P | approve a regular visit of 60 minutes at least twice a month | PASS | count_per_month_min=2; duration_minutes=60
+13.3 | p | D | approve more frequent regular visits and a longer duration of a visit | depending on the prisoner's classification and incentive group; on the proposal of the treatment service
+13.¶4 | p | D | approve extraordinary visits to the prisoner | in exceptional cases; for justified reasons; the page prints this paragraph without a number, after st. 3
+13.4 | o | SO | supervise visits directly in the room intended for them
+13.5 | o | PR | behave decently during a visit
+14.1 | c | D | sets the time and days of visits in the schedule of daily activities
+14.2 | o | P | receive visits on state holidays and other days that are by law non-working, whatever day of the week is set for visits | PASS
+15.1 | o | P | keep the visiting room spacious, clean, lit, heated as needed and aired, with suitable sanitary rooms, enough chairs and tables, and displayed notices on the time and conditions of visits | PASS
+15.2 | p | P | arrange in the visiting room a corner with tables, chairs and toys for children | depending on the space; PASS
+15.3 | p | P | put machines for coffee and soft drinks in the visiting room
+15.4 | o | P | enter all visits in the book of visits | PASS
+16 | o | AO | search the persons who come to visit | reasons of security require it
+17.1 | o | AO | break off the visit | the prisoner or the visitor behaves rudely or indecently during it; the official of st. 2 decides
+17.2 | c | AO | decides on breaking off a visit | | | О прекиду...за посјете
+17.2 | o | AO | inform the educator and the prison director in writing of the breaking off | | | о чему
+18.1 | p | D | ban visits temporarily | an epidemic has appeared or there are security reasons; only while the reasons for the ban last
+18.2 | o | P | enable prisoners to inform members of the immediate family of the ban, at the prison's expense | visits are banned under st. 1
+19.1 | p | D | allow the prisoner an intimate visit by the spouse or extramarital partner | depending on the prisoner's classification and incentive group
+19.2 | o | spouse of the prisoner (bračni drug) | have a marriage certificate not older than six months | the spouse comes for an intimate visit | document_age_months_max=6 | Брачни друг...шест мјесеци
+19.2 | o | extramarital partner of the prisoner (vanbračni drug) | have a certificate of the extramarital union issued by the competent social protection body | the partner comes for an intimate visit; not needed in the cases of st. 3 | | а ванбрачни друг | čl. 19 st. 3
+19.3 | d | certificate of an extramarital union | is not needed | the prisoner and the partner can prove by extracts from the birth register that they have children together, or by a residence certificate that they share a residence
+19.4 | p | D | approve the intimate visit once a month, for up to five hours, in the room intended for it, without supervision by officials | | count_per_month=1; duration_hours_max=5
+20 | o | P | keep the room for intimate visits spacious, clean, lit, heated as needed and aired, with sanitary facilities, a double bed, clean bed linen and towels, a table, two chairs, a wardrobe and displayed notices on the time and conditions of the visit | PASS
+21.1 | p | D | allow the prisoner a stay with family members in special rooms of the prison equipped for visits by minor children | depending on the prisoner's classification and incentive group
+21.2 | o | P | keep (treba) the room of st. 1 spacious, clean, lit, heated as needed and aired, with sanitary facilities, the furniture needed, a corner for minor children and displayed notices on the time and conditions of the visit | PASS
+21.3 | p | D | approve the visit of st. 1 for up to five hours a day | depending on the prisoner's classification and incentive group; PASS | hours_per_day_max=5
+22.1 | p | PR | be visited by the lawyer who represents him or her in exercising his or her rights | in accordance with the Law
+22.2 | x | SO | supervise the lawyer's visit directly | the visit is in the visiting room of čl. 15 st. 1
+23.1 | p | PR | receive parcels twice a month from family members, by post and during a visit | | count_per_month=2
+23.2 | p | D | approve the receipt of parcels also from the other persons of čl. 13 st. 1 | exceptionally
+23.3 | d | parcel for a prisoner | may contain underwear, articles for personal hygiene, press, food and cigarettes
+23.4 | x | PR | receive a parcel with a net weight above eight kilograms | | weight_kg_max=8
+23.5 | p | PR | receive up to one kilogram of cigarettes a month | | weight_kg_per_month_max=1
+23.6 | p | PR | bring a parcel of the contents and weight of st. 3 and 4 | on returning from a benefit used outside the prison
+23.7 | p | PR | receive one more parcel of the weight and contents of st. 3 and 4 | on state holidays and other days that are by law non-working | count=1
+24.1 | o | P | inspect parcels and other items sent to prisoners before they are handed over | PASS
+24.2 | o | AO | carry out the inspection in the presence of the prisoner
+24.3 | o | P | hand over the items on the day they arrive in the prison, against a signature of receipt | PASS | deadline_days=0
+24.4 | o | P | take away and deposit the objects that may not be held, and give the prisoner a certificate | in accordance with the Law; PASS
+24.5 | o | P | destroy perishable things with a record, in the presence of the prisoner | PASS
+25.1 | p | PR | receive an unlimited number of money remittances by postal order from family members | | | =Затвореник може од чланова своје породице … да прима неограничен
+25.1 | p | PR | receive an unlimited number of money remittances by postal order from other persons | the prison director approves | | а по одобрењу
+25.2 | o | P | put on the prisoner's deposit the money he or she brings, receives during a visit or by postal order, and the money from awards and pay for work | PASS
+26.1 | x | PR | keep money on his or her person
+26.2 | o | P | take the money away temporarily and put it on the prisoner's deposit | money is found on the prisoner during a search; PASS
+26.3 | o | P | hand over to the prisoner all things, objects and money that were kept in the prison | on release; PASS
+26.4 | o | P | pay the prisoner the rest of the unspent money from the deposit | on release; PASS
+27.1 | o | P | keep the money of čl. 25 st. 2 on the prisoner's personal deposit | PASS
+27.2 | p | PR | use the money on the personal deposit for purchases in the shop | | | Новац који...кантини
+27.2 | p | PR | use the money on the personal deposit for other purposes (needs of the family, of the lawyer, when using benefits and the like) | the prison director approves | | а по одобрењу
+27.3 | x | P | transfer money from the deposit of one prisoner to that of another | PASS
+27.4 | d | means of payment in the shop | is the convertible mark
+27.5 | p | PR | obtain information on the state of the money on the deposit directly from the official in charge
+28.1 | p | PR | satisfy their religious and spiritual needs, take part in religious rites or gatherings organised in the prison and use religious literature | in accordance with the religious rules of their confession
+28.2 | p | PR | satisfy the religious needs of st. 1 also in the admission and release department, in solitary confinement as a disciplinary punishment and under the measure of isolation | this does not disturb the security situation in the prison
+28.3 | x | PR | impose their religious beliefs on other prisoners or spread religious intolerance towards them
+28.4 | x | PR | display religious symbols outside the rooms where they can satisfy their religious needs
+28.5 | x | PR; prison officials (službena lica ustanove) | display religious symbols in the common rooms where prisoners stay or in the official rooms of the prison
+29.1 | o | P | have rooms for religious rites and regular visits by religious officials | PASS
+29.2 | o | prisoners who are believers (zatvorenici-vjernici) | maintain the rooms for religious needs | | | Просторије за...вјерници
+29.2 | d | rooms for religious needs | are used for the time needed to satisfy the religious needs by the rules of the confession | | | користе се
+29.3 | p | representatives of religious communities and religious officials (predstavnici vjerskih zajednica i vjerski službenici) | visit prisoners to perform religious rites
+30.1 | o | P | enable prisoners to read the daily and periodical press and to follow radio and television daily | PASS
+30.2 | o | P | subscribe to a sufficient number of daily and weekly papers
+30.3 | p | PR | subscribe to daily, weekly or periodical papers and magazines and other entertaining and professional literature
+31.1 | o | P | change the prisoners' bed linen twice a month, and more often if needed | PASS | count_per_month=2
+31.2 | o | PR | wash and dry his or her own underwear | the prison has no conditions for organised washing and drying of personal underwear
+32.1 | o | P | enable prisoners to stay in the fresh air (walk) within the prison grounds for at least three hours a day | the prisoners are engaged in work, stay permanently in closed rooms or are not sent to work for security or other reasons; PASS | hours_per_day_min=3
+32.2 | o | P | enable a walk and a stay in the fresh air for at least one hour a day, at a specially set place in the prison grounds | the prisoner is in solitary confinement as a disciplinary punishment or under the measure of isolation; PASS | hours_per_day_min=1
+32.2 | o | SO | supervise the walk | the prisoner is in solitary confinement as a disciplinary punishment or under the measure of isolation | | уз обавезан...установе
+33 | c | DOC | sets the time in the fresh air of prisoners treated in the prison's infirmary | depending on the state of health and the treatment needed
+34.1 | o | PR | greet employees and other officials of the prison standing, or return their greeting, by the time of day | on meeting them; not in the cases of st. 2 | | | čl. 34 st. 2
+34.2 | d | duty to greet standing | does not apply | the prisoner lies ill, is in the infirmary or is having a meal
+34.3 | o | PR | introduce himself or herself by name and surname and address employees by their title in the service | when addressing prison officials
+34.4 | o | prison officials (službena lica ustanove) | address the prisoner by name and surname, return the greeting and behave decently
+35 | c | D | sets the daily schedule of activities for working and non-working days
+36.1 | o | PR | get up, do personal hygiene, tidy the rooms and prepare for work between 6.00 and 7.30 | not on the days of čl. 37 st. 1, when it is one hour later | time_from=6.00; time_to=7.30 | | čl. 37 st. 1
+36.2 | d | breakfast (doručak) | is between 7.00 and 10.00 | | time_from=7.00; time_to=10.00 | Временски...10.00 часова
+36.2 | d | lunch (ručak) | is between 13.00 and 15.30 | | time_from=13.00; time_to=15.30 | ручак од 13.00 до 15.30 часова
+36.2 | d | dinner (večera) | is between 18.00 and 20.30 | | time_from=18.00; time_to=20.30 | вечера од
+36.3 | d | bedtime (povečerje) | is at 22.00 | | time_from=22.00 | Повечерје је у 22.00 часа
+36.3 | d | night rest (noćni odmor) | lasts from 22.00 to 6.00 | | time_from=22.00; time_to=6.00 | ноћни одмор
+37.1 | d | getting up and the other morning activities | are one hour later | on Sundays, state holidays and other days that are by law non-working | shift_hours=1
+37.2 | d | duty to get up at the signal | does not apply to prisoners excused from work by the prison doctor or using annual leave within the prison
+37.3 | o | P | put out the lights at the signal for bedtime | PASS | | На знак за повечерје гасе се свјетла
+37.3 | o | PR | go to bed at the signal for bedtime | not where watching television is allowed under st. 4 | | а затвореници обавезно | čl. 37 st. 4
+37.4 | p | D; person authorised by the director | allow watching television also after the signal for bedtime
+37.5 | o | PR | spend the daily, Sunday and annual rest in the day rooms and other rooms provided for free time
+38.1 | o | P | provide an expert to give prisoners legal aid in the protection of their rights and lawful interests in connection with serving the sentence | in accordance with the Law
+38.2 | d | LEG | is assigned to the post set for legal aid by the prison's rulebook on internal organisation and job classification
+38.3 | p | PR | ask for legal aid by handing the educator a written request with the questions | | | Затвореник може...предаје васпитачу
+38.3 | o | VAS | deliver the request to the expert for legal aid with the information needed on the prisoner, the subject and what was already done | | | који тај захтјев
+38.4 | o | LEG | prepare the answers, communicate them to the prisoner and keep proper records of it
+39.1 | d | work of prisoners | is done in the economic unit in the prison and outside it, and on tasks of common interest for the life and work of prisoners and those of the treatment programme | in accordance with the Law
+39.2 | o | ECU | deliver its needs for labour to the treatment service by a written request, as a rule daily and at least once a week | | count_per_week_min=1
+40.1 | o | PR | undergo training and then sign a statement of being trained for the job | before being included in work | | Прије укључивања...одређени посао
+40.1 | o | WI | certify the statement by signature | the prisoner was trained by the instructor | | а изјаву
+40.2 | o | economic and instruction service (privredno-instruktorska služba) | keep the statement of st. 1 | PASS
+40.3 | o | PR | follow the instructions of the work instructors and other officials supervising the work | | | Затвореник поступа...надзором ради
+40.3 | o | PR | comply with the law on fire protection (94/19) and the law on safety at work (1/08, 13/10) | | | придржава се | Zakon o zaštiti od požara; Zakon o zaštiti na radu
+40.4 | x | PR | leave the workplace, hold private conversations or otherwise disturb work discipline | during working time
+40.5 | x | PR | make any objects for himself or herself or for others in the work units or at any other workplace | without a work order
+41.1 | x | P | set the prisoner's working time above 40 hours a week | in accordance with the Law; except in the cases of st. 2 | hours_per_week_max=40 | | čl. 41 st. 2
+41.2 | c | D | decides that working time may last longer than 40 hours a week | exceptionally; only in the cases and under the conditions laid down by law; in accordance with the Law
+41.3 | d | overtime work of st. 2 | requires the consent or the request of the prisoner | | | Рад из става 2...затвореника
+41.3 | c | D | decides on organising the overtime work of st. 2 | the prisoner consents or asks for it | | о чему
+41.4 | p | P | employ the prisoner two hours a day, besides regular working time, on keeping the prison clean and other current work | PASS | hours_per_day=2 | Поред редовног...текућим пословима
+41.4 | d | work of two hours a day for cleanliness and other current tasks | is not paid | | | за тај рад
+42.1 | p | PR | have daily, weekly and annual rest and pay for work | the prisoner works; in accordance with the Law
+42.2 | d | daily rest during work (dnevni odmor) | lasts 30 minutes | | duration_minutes=30 | Дневни одмор...30 минута
+42.2 | x | P | put the 30-minute rest at the beginning or the end of working time | PASS | | не може бити
+42.3 | o | P | ensure the prisoner eight hours of uninterrupted rest in 24 hours | PASS | rest_hours_per_day_min=8 | У току 24...непрекидни одмор
+42.3 | o | P | ensure the prisoner one free day a week | PASS | free_days_per_week=1 | један слободан
+42.4 | o | P | ensure the prisoner annual leave of 18 working days a year | the sentence is longer than one year; the prisoner worked in the prison 11 months without interruption; PASS | leave_working_days=18; work_months_min=11; prison_over_years=1
+42.5 | o | P | ensure the prisoner annual leave of one working day for each completed month of work | the sentence is up to one year; the prisoner worked in the prison at least six months without interruption; PASS | leave_working_days_per_month=1; work_months_min=6; prison_max_years=1
+42.6 | d | uninterrupted work in the prison | covers work in the prison where the sentence is served and the time in treatment for an injury at work or an occupational disease caused by work in the prison
+42.7 | o | P | ensure the prisoner one more day of annual leave for each further completed year of work in the prison | PASS | leave_days_per_year=1
+42.8 | x | P | let the annual leave last longer than 30 days in all | the text cites st. 3 and 5 for the leave, which stands in st. 4 and 5; PASS | leave_days_max=30
+43.1 | o | PR | use annual leave in the rooms of the prison intended for it | as a rule | | Затвореник годишњи...установе
+43.1 | o | P | enable the prisoner to use the unused part of the annual leave by the end of June of the next calendar year | | | а установа
+43.2 | d | annual leave | includes Saturdays, except those that fall on republic holidays and other days that are by law non-working
+43.3 | p | PR | use annual leave in two parts | the nature of the prisoner's work requires it; depending on the prisoner's wish and need | count_parts=2 | Због организације...потребе затвореника
+43.3 | x | P | leave less than two months between the two parts of the annual leave | PASS | interval_months_min=2 | водећи рачуна
+43.4 | c | D | issues the ruling on the prisoner's annual leave
+44.1 | p | PR | receive pay for work | the prisoner works within the economic unit; in accordance with the Law
+44.2 | p | PR | freely dispose of the money earned as pay and awards for work | except in the cases laid down by the Law
+44.3 | d | monthly pay of the prisoner (mjesečna novčana naknada) | is all money received for work in one month
+45.1 | x | P | set the base for the monthly pay below 20% of the lowest price of labour in Republika Srpska | PASS | share_percent_min=20
+45.2 | d | base of st. 1 | has the value of coefficient 1 | | coefficient=1
+46 | d | amount of the pay for work | is set by the kind of work, its quantity and quality, the length of working time and the contribution to productivity and economy
+47.1 | o | P | set the pay by a categorisation of all jobs and tasks prisoners work on | by the kind of work; PASS
+47.2.t1 | d | first category of jobs (prva kategorija) | is work that is heavy because of physical and mental strain, complex because of the technological process, or done in hard conditions | | category=1 | прва категорија
+47.2.t1 | d | second category of jobs (druga kategorija) | is jobs and tasks done in standard conditions and circumstances | the page prints this item without a number, after item 1) | category=2 | друга категорија
+47.2.t2 | d | third category of jobs (treća kategorija) | is lighter jobs and tasks that need less physical and mental strain, are less complex and are done in lighter conditions | printed as item 2), while čl. 48 calls the third category 3) | category=3
+48.t1 | d | coefficient for work of the first category | is 3.5 with university or higher education (levels VII and VI) | | category=1; coefficient=3.5 | 1. ВСС
+48.t1 | d | coefficient for work of the first category | is 3 for a highly skilled worker (VKV, level V) | | category=1; coefficient=3 | 2. ВКВ
+48.t1 | d | coefficient for work of the first category | is 2.5 with secondary education (levels IV and III) | | category=1; coefficient=2.5 | 3. ССС
+48.t1 | d | coefficient for work of the first category | is 2 for a semi-skilled or unskilled worker (levels I and II) | | category=1; coefficient=2 | 4. ПК
+48.t2 | d | coefficient for work of the second category | is 3 with university or higher education (levels VII and VI) | | category=2; coefficient=3 | 1. ВСС
+48.t2 | d | coefficient for work of the second category | is 2.5 for a highly skilled worker (VKV, level V) | | category=2; coefficient=2.5 | 2. ВКВ
+48.t2 | d | coefficient for work of the second category | is 2 with secondary education (levels IV and III) | | category=2; coefficient=2 | 3. ССС
+48.t2 | d | coefficient for work of the second category | is 1.5 for a semi-skilled or unskilled worker (levels I and II) | | category=2; coefficient=1.5 | 4. ПК
+48.t3 | d | coefficient for work of the third category | is 2 for a highly skilled worker (VKV, level V) | | category=3; coefficient=2 | 1. ВКВ
+48.t3 | d | coefficient for work of the third category | is 1.5 with secondary education (levels IV and III) | | category=3; coefficient=1.5 | 2. ССС
+48.t3 | d | coefficient for work of the third category | is 1 for a semi-skilled or unskilled worker (levels I and II) | | category=3; coefficient=1 | 3. ПК
+49.t1 | o | P | increase the base for the pay by 10% | the work grade for the month is excellent (5); PASS | share_percent=10; grade=5
+49.t2 | o | P | increase the base for the pay by 5% | the work grade for the month is very good (4); PASS | share_percent=5; grade=4
+50.1 | o | P | set the prisoner's monthly pay by the effective work done at the workplace | PASS
+50.2 | d | effective work (efektivni rad) | is measured in hours and includes the 30 minutes of rest during the working day | | duration_minutes=30
+51 | d | monthly pay for the prisoner's work | is calculated by the formula MN = O/FS • ER • K • PRO (base divided by the average fund of working hours in the month, times effective work, the coefficient of čl. 48 and the percentage for the work grade of čl. 49)
+52.1.t1 | p | PR | receive pay of 100% of the average monthly pay of the last three months of work in the prison | the prisoner is engaged in work; during sick leave because of an injury at work or an occupational disease acquired in the prison | share_percent=100; reference_months=3
+52.1.t2 | p | PR | receive pay of 100% of the average monthly pay of the last three months of work in the prison | the prisoner is engaged in work; during annual leave | share_percent=100; reference_months=3
+52.2 | p | PR | receive pay of 80% of the average monthly pay of the last three months of work in the prison | during sick leave that arose in circumstances not covered by st. 1 | share_percent=80; reference_months=3
+52.3 | o | P | take the pay of the last month of work in the prison as the average | the prisoner did not work for three months before the sick leave; PASS | reference_months=1
+52.4 | d | prisoner on sick leave because of self-injury | has no right to pay
+52.5 | d | prisoner who has escaped | earns no pay during the escape | | | Накнаду за рад...вријеме бјекства
+52.5 | d | prisoner in solitary confinement as a disciplinary punishment | earns no pay while the punishment lasts | | | затвореници који издржавају
+53.1 | o | P | increase the pay by 30% for night work | PASS | share_percent=30 | Накнада за рад...рад ноћу
+53.1 | o | P | increase the pay by 35% for overtime work | PASS | share_percent=35 | 35% за прековремени рад
+53.1 | o | P | increase the pay by 50% for work on state holidays | PASS | share_percent=50 | 50% за рад
+53.2 | c | D | approves work longer than full working time in all cases
+54 | p | PR | receive pay of 70% of the base of čl. 45 st. 1 | the prisoner is acquiring vocational education and works a set number of hours of practical work by the curriculum | share_percent=70
+55.1 | c | D; person authorised by the director | approves the benefits a prisoner can use under the Law and the Rulebook on the classification and reclassification of prisoners (59/19) | | | | Pravilnik o klasifikaciji i reklasifikaciji zatvorenika (Službeni glasnik Republike Srpske 59/19)
+55.2 | o | D | issue a written exit permit | a benefit that involves leaving the prison is approved
+56.1.t1 | d | sentence served, as the basis for benefits outside the prison | includes the remaining part of the unserved sentence reduced by the time spent in detention | the prisoner came to serve the sentence from liberty
+56.1.t2 | d | sentence served, as the basis for benefits outside the prison | includes the time spent in detention | the prisoner was sent to serve the sentence from detention
+56.2 | x | D; person authorised by the director | approve benefits outside the prison | the prisoner is in the preparatory classification and incentive group; also where the formal conditions for the benefits are already met; PASS | | | čl. 55 st. 1
+57 | d | length of the prison sentence imposed | is the cumulative sum of the sentences | the prisoner has two or more final prison sentences that were not merged | count_min=2
+58.1.t1 | o | D; person authorised by the director | take into account the prisoner's behaviour since the beginning of the sentence | when approving benefits outside the prison; PASS | | | čl. 55 st. 1
+58.1.t2 | o | D; person authorised by the director | take into account the prisoner's attitude to work and to the means of work and the results of work | when approving benefits outside the prison; PASS | | | čl. 55 st. 1
+58.1.t3 | o | D; person authorised by the director | take into account the prisoner's attitude to cultural and educational work and engagement in free activities | when approving benefits outside the prison; PASS | | | čl. 55 st. 1
+58.2 | p | D | deny prisoners the use of benefits outside the prison for a set time | in exceptional cases, in particular an epidemic or when security interests require it
+58.¶3 | o | D; person authorised by the director | grant benefits used outside the prison, those of the classification group below the prisoner's own | the prisoner is able to work but has no work because the prison cannot provide suitable work; the page prints this paragraph without a number, after st. 2; PASS | | | čl. 55 st. 1
+58.3 | x | D; person authorised by the director | approve benefits outside the prison | the prisoner did not declare himself or herself in favour of working; PASS | | | čl. 55 st. 1
+58.4 | p | D; person authorised by the director | approve benefits outside the prison | the prison doctor found the prisoner permanently unable to work; PASS | | | čl. 55 st. 1
+59.1 | x | PR | join granted benefits together or carry them over from one month to another | except the benefits of čl. 141 st. 1 tač. 1, 5 and 6 of the Law | | | L čl. 141 st. 1 tač. 1; L čl. 141 st. 1 tač. 5; L čl. 141 st. 1 tač. 6
+59.2 | p | D; person authorised by the director | extend a benefit used outside the prison by the time needed to travel from the prison to the place of its use | the benefit is approved in days; in justified cases; PASS | | | čl. 55 st. 1
+59.3.t1 | x | PR | use benefits outside the prison | the prisoner is treated in a health institution because of illness
+59.3.t2 | x | PR | use benefits outside the prison | the prisoner is in the prison's infirmary because of illness
+59.3.t3 | x | PR | use benefits outside the prison | the prisoner is excused from work
+60.t1 | p | D; person authorised by the director | grant the prisoner the use of his or her own radio and television set | GROUP
+60.t2 | p | D; person authorised by the director | grant the prisoner the arrangement of the living space with personal things | GROUP
+60.t3 | p | D; person authorised by the director | grant the prisoner more frequent visits and parcels | GROUP
+60.t4 | p | D; person authorised by the director | grant the prisoner awards in money or in kind | GROUP
+60.t5 | p | D; person authorised by the director | grant the prisoner a longer stay in the common rooms (library, day room, playground or other places for free time) | GROUP
+60.t6 | p | D; person authorised by the director | grant the prisoner a transfer from the closed to the semi-open department of the prison with a milder regime | GROUP
+60.t7 | p | D; person authorised by the director | grant the prisoner visits without supervision in the visiting rooms of the prison | GROUP
+60.t8 | p | D; person authorised by the director | grant the prisoner a stay of up to five hours with family members in special rooms of the prison equipped for visits by minor children | GROUP | duration_hours_max=5
+60.t9 | p | D; person authorised by the director | grant the prisoner a stay of up to five hours with the spouse or extramarital partner in the special room for intimate visits | GROUP | duration_hours_max=5
+61 | d | RB | leaves the special measure of isolation and the disciplinary punishment of solitary confinement to the Rulebook on the disciplinary responsibility of prisoners (67/19) | | | | Pravilnik o disciplinskoj odgovornosti zatvorenika (Službeni glasnik Republike Srpske 67/19)
+62 | d | Rulebook on the house rules for serving a prison sentence (36/11) | ceases to apply | when this Rulebook enters into force
+63 | d | RB | enters into force on the eighth day after its publication | | in_force_days=8
+@ pravilnik-o-kucnom-redu-za-izvrsenje-vaspitne-mjere-upucivanja-u-vaspitno-popravni-dom
+1 | d | RB | governs the organisation of work and the way of life of minors and young adults serving the educational measure of committal to a correctional home (juveniles) in special units of the prisons, in particular admission, treatment programme, accommodation, food, clothing, health care, money, duties and rights, daily activities, re-education, order and discipline, liability, classification, benefits and release
+2 | o | U | execute the educational measure of committal to a correctional home in accordance with the Law and the regulations made under it | PASS
+3 | d | purpose of executing criminal sanctions against juveniles | is to influence the development of the juvenile's personal responsibility by protection, care, help, supervision and general and vocational training, to ensure upbringing and proper development, and so the juvenile's return to the community
+4 | o | U | treat juveniles in the same way regardless of race, colour, sex, language, religion, political or other belief, national, ethnic or social origin, property, status acquired by birth or other status of the juvenile or his or her parent, adoptive parent or guardian and other forms of diversity | PASS | | Према малољетницима се поступа на исти начин...различитости
+4 | o | U | treat juveniles in a way suited to their age, maturity and other personal characteristics, with respect for their dignity, encouraging their full development and part in their own resocialisation, by modern pedagogical, psychological and penological knowledge | PASS | | на начин који одговара
+5 | x | U | apply to juveniles restrictions other than those necessary for the purpose of the educational measure | in accordance with the Law; PASS
+6.1 | o | U | acquaint juveniles with this Rulebook on admission and keep it available to them throughout the stay | PASS
+6.2 | o | J | comply with the Law, the rulebook, and the orders and instructions of the head and other authorised persons in the unit
+7.1 | o | U | admit a juvenile on the basis of the order for the execution of the sanction issued by the competent court | PASS
+7.2 | o | U | establish the juvenile's identity on admission from the data of the court decision and personal documents (identity card, travel document or others suitable) | in accordance with the Law; PASS
+7.3 | p | U | establish the identity on the basis of a written statement of a parent, the guardianship body or the officials bringing the juvenile | it cannot be established from the documents of st. 2; PASS
+7.4 | o | U | record separately the juvenile's visible physical injuries on admission | PASS
+7.5 | o | U | issue the escort an official document on the admission | PASS
+7.6 | o | U | enter the juvenile in the admission book | the identity has been established; PASS
+7.7 | o | U | hand the referral act and the other documents of the admission to the person on duty | PASS | | Упутни акт...дежурном лицу
+7.7 | o | person on duty (dežurno lice) | forward the documents of the admission to the main register | | | које их
+7.8 | o | U | inform at once of the admission the court that imposed the measure, the court that sent the juvenile, the parents, adoptive parent or guardian, and the police station and centre for social work of the juvenile's residence
+8.1 | o | U | search the juvenile and his or her things on admission | PASS
+8.2 | o | O | be of the same sex as the juvenile searched | when carrying out the search
+8.3 | d | search of the juvenile | is not regarded as done if only clothes and personal things were looked over from the outside
+9.1 | o | U | take away temporarily money, valuables, means of electronic communication, photo and other cameras, medicines and all objects suitable for self-injury, attack or escape | on admission; PASS
+9.2 | p | J | keep orthopaedic aids, things for personal hygiene, clothing, footwear, books, writing things, sports clothes and trainers, pyjamas, underwear, socks and handkerchiefs, a pair of gloves, a water glass, family photographs, a watch and a ring
+9.3 | p | J | keep other things as well | the head of the unit approves
+10.1 | o | U | enter the things and money taken away in the register of the juvenile's things taken away, kept in three copies | PASS | copies=3 | Одузете ствари...три примјерка
+10.1 | o | O; J | sign the register of things taken away | | | коју обавезно
+10.2 | o | U | give one copy to the juvenile, put the second with the things or money taken away and keep the third in the book | PASS
+10.3 | o | J | sign that he or she has taken over the things taken away temporarily | on release
+11.1 | o | U | keep the things taken away temporarily in the institution and hand medicines to the health service | PASS
+11.2 | o | U | keep money, valuables and means of electronic communication in the safe or another secure place | PASS
+11.3 | o | U | hand or send the things taken away to the family or a person the juvenile names | PASS | | Ствари које...одреди
+11.3 | o | U | keep the things in deposit | the juvenile has nobody to send them to; PASS | | а ствари лица
+11.4 | x | U | deposit perishable things | PASS | | Ствари подложне кварењу неће се депоновати
+11.4 | o | U | enter perishable things in a record and destroy them | they cannot be sent to the juvenile's family; PASS | | већ се
+12.1 | o | U | place juveniles after admission in the admission department, in separate rooms equipped for the purpose | PASS
+12.2 | o | U | carry out a medical examination of the juvenile within 24 hours of admission and enter the finding in the health file | PASS | deadline_hours=24; deadline_from=admission
+12.3 | o | U | separate the juvenile into a hospital or the infirmary of the unit | the juvenile has an infectious disease; PASS
+12.4 | x | U | keep juveniles in the admission department for longer than 30 days | PASS | period_days_max=30
+12.5 | o | U | have the juvenile bathed, given a haircut and shaved directly after admission | PASS
+13 | o | U | acquaint juveniles with the Law, this Rulebook, the Rulebook on disciplinary responsibility, the instructions of the head of the unit, life and work in the unit, the powers of officials, the staff caring for them, contacts with the family and the outside world, visits, telephone calls, parcels, the way of sending requests and appeals and other important questions | PASS
+14.1 | o | U | study the juvenile from the psychological, pedagogical, criminological, social and other aspects and establish in particular the maturity and other characteristics of the personality, the possibility of education and work training, the use of free time, the work with parents, adoptive parent or guardian and family, and other forms of influence | PASS
+14.2 | o | U | open a personal file for every juvenile, with the data needed | PASS
+14.3 | o | U | draw up individual treatment programmes from a complete view of the juvenile's maturity and personality, age, education, earlier life and behaviour, behavioural disorder, kind of offence and its circumstances | PASS
+14.4 | o | U | set in the treatment programme the classification and incentive group, the need for education, medical treatment, the need for work on family relations, the intensity and form of educational work, the kind and extent of free activities and other contents | PASS
+15.1 | o | U | change the treatment programme depending on the juvenile's behaviour, effort in work habits and vocational training, discipline, trust gained and the results of re-education | PASS
+15.2 | c | admission department (prijemno odjeljenje) | sets the proposal of the treatment programme | | | Приједлог програма...пријемно одјељење
+15.2 | c | H | approves the treatment programme and its change | | | а програм поступања
+15.3 | c | TS | proposes the change of the treatment programme
+16.1 | o | U | place juveniles in the rooms intended for their accommodation | after they leave the admission department; PASS
+16.2 | c | VAS | assigns juveniles to rooms
+16.3 | o | U | assign juveniles to educational groups by age, maturity and other personal characteristics that allow the same educational measures and procedures | PASS
+17.1 | o | U | issue every juvenile a separate bed, bed linen, wardrobe, clothing and footwear | PASS
+17.2 | o | U | acquaint juveniles with the time the equipment and clothing issued must last | PASS | | Малољетници се...одијевних предмета
+17.2 | o | J | keep the equipment and clothing issued | | | да су дужни да их чувају
+17.2 | o | U | recover the damage in accordance with the law | the juvenile damages or destroys the equipment or clothing intentionally or by gross negligence; PASS | | а уколико их
+17.3 | o | J | keep (treba) the beds neatly made all day and personal things folded in the set place | PASS
+17.4 | o | J | spend free time in the day rooms | | | Слободно вријеме...дневни боравак
+17.4 | p | J | stay in the dormitories | during the afternoon and the night rest, by the schedule of daily activities | | а боравак
+17.5 | p | J | rest for up to two hours | on Sundays and holidays; in the afternoon | duration_hours_max=2
+18.1 | p | J | stay in the dormitory during the day | the doctor ordered rest; for the time stated in the doctor's approval
+18.2 | p | U | place the juvenile in specially intended rooms or a separate room of the infirmary | health reasons require it; PASS
+19.1 | o | U | keep (treba) dormitories and other rooms for juveniles in line with health and hygiene needs, with enough light, heating and ventilation | PASS
+19.2 | o | U | ensure every juvenile free access to drinking water and the other sanitary conditions needed for personal and collective hygiene | PASS
+19.3 | o | U | heat the rooms where juveniles stay and work | PASS
+19.4 | d | heating of the rooms | depends on the climate and lasts as a rule from October to 15 April | the page lost the number of the day in October: the day on which heating begins is unknown | | Загријавање...по правилу траје … =до 15. априла
+19.5 | p | H | approve a shorter or longer heating season | the weather or other objective reasons require it
+20.1 | o | U | maintain and clean all rooms of the unit | PASS | | Све просторије...и чисте
+20.1 | o | J | act on the orders of officials | personal and collective hygiene has to be maintained | | а малољетници
+20.2 | o | J | keep order and cleanliness in the dormitories they stay in
+20.3 | o | juveniles on duty (redari) | clean the corridors, day rooms and other rooms | the educator appointed them
+21.1 | o | U | ensure juveniles at least three meals a day of varied food of good quality | PASS | meals_per_day_min=3 | Малољетницима се...хране.
+21.1 | o | U | serve the meals at regular intervals, of a quality and quantity that meet (treba) nutritional and hygienic standards and suit the juveniles' age, health and religious needs | PASS | | Оброци се дијеле
+21.2 | c | H | sets the menu seven days in advance, on the basis of the food table | | period_days=7 | На основу...унапријед
+21.2 | o | H | obtain the doctor's opinion when setting the menu | the menu is for juveniles who are ill; PASS | | за малољетнике који
+21.2 | o | U | display the menu in a visible place where juveniles can see it | PASS | | а јеловник се поставља
+21.3 | o | U | show in the menu the calorific value of each meal in joules | PASS
+21.4 | o | U | enable juveniles who are believers to eat in line with the religious customs of their confession | PASS
+21.5 | p | J | keep food in dormitories and day rooms | the food was bought in the institution's shop, received in a parcel or received during a visit
+22.1 | d | time of serving the daily meals | is set by the schedule of daily activities
+22.2 | x | U | let meals last longer than 30 minutes | PASS | duration_minutes_max=30 | Оброци трају најдуже 30 минута
+22.2 | x | U | leave less than three or more than five hours between meals | PASS | interval_hours_min=3; interval_hours_max=5 | а размак
+22.3 | o | J | keep to the daily schedule of meals and behave decently during meals
+23.1 | p | J | buy food and other things for personal use in the institution's shop (kantina)
+23.2 | c | H | decides on the kinds of goods obtained for the shop and the way of buying
+23.3 | o | U | display the price list of all goods in a visible place in the unit | PASS | | На видном...за личну употребу
+23.3 | x | U | sell goods in the shop above the purchase price increased only by the prescribed tax, or with any profit | PASS | | који се продају
+23.4 | d | purchase in the shop | requires money on the juvenile's own deposit
+23.5 | d | means of payment in the shop | is the convertible mark
+23.6 | x | U | sell goods in the shop on deferred payment | PASS
+23.7 | o | U | ensure the supply of the goods needed in another suitable way | the institution has no shop
+24.1 | o | U | provide juveniles with clothing and footwear suited to the climate and the season
+24.2 | x | U | give clothing that is in any way degrading or humiliating | PASS
+25.1 | o | J | keep and maintain with care the clothing and footwear issued to them
+25.2 | o | U | recover the damage in accordance with the general regulations on damages | the damage was caused intentionally or by gross negligence (krajnja nepažnja); PASS
+26.1 | o | J | be (treba) suitably dressed on all occasions
+26.2 | p | J | wear sports clothes | during and directly after sports and other organised activities
+26.3 | p | J | wear their own clothes | when using benefits outside the unit
+27.1 | o | doctor (ljekar) | examine every juvenile to establish the state of health | after admission
+27.2 | o | U | provide health care in the unit through the institution's health service and the specialist examinations needed in health institutions | PASS
+27.3 | o | U | enter the finding on the state of health in the juvenile's health file and personal file | PASS
+27.4 | o | U | carry out a systematic medical examination of juveniles at least once a year | in accordance with the Law; PASS | count_per_year_min=1
+27.5 | o | U | establish the juvenile's state of health also on release | PASS
+28 | o | U | organise a general clinic, a dental clinic, a pharmacy and an infirmary for the health care of juveniles | PASS
+29.1 | o | J | report to the member of the security service on duty in the unit for a medical examination | | | Ради обављања...у Одјељењу
+29.1 | o | U | provide medical examinations and other medical services on every working day | PASS | | а љекарски преглед
+29.2 | p | J | ask for medical help throughout the day
+29.3 | d | medical examinations | are carried out in the institution's clinic by its schedule
+29.4 | o | person on duty in the unit (dežurni Odjeljenja) | send the juvenile for a medical examination to the local health institution, consulting the institution's doctor, and inform the head of the institution at once | in urgent cases; after regular working hours
+30.1 | o | U | bear the costs | the juvenile is sent for treatment to a health institution
+30.2 | o | U | enable the juvenile to have teeth treated, repaired and extracted in the dental clinic | during the educational measure; PASS
+30.3 | o | U | bear the costs of dental prosthetics | the juvenile fell ill during the measure
+31.1 | o | J | follow the instructions of the doctor and health workers and use the medicines prescribed
+31.2 | o | U | send the juvenile for treatment to a health institution | the juvenile is seriously ill; treatment in the infirmary of the unit is not possible; PASS
+31.3 | c | DR | sends the juvenile for treatment | with the consent of the head of the institution
+32.1 | d | specialist medical examination | is carried out on the referral of the institution's doctor
+32.2 | o | health worker of the institution (zdravstveni radnik) | be present at the specialist examination of st. 1
+32.3 | o | J | pay for the specialist examination | the juvenile asked for it; the institution's doctor did not order it
+32.4 | c | H | approves the specialist examination of st. 3 | on the basis of the doctor's proposal and opinion
+32.5 | o | U | apply the medical measures needed, set by the competent doctor, also without the juvenile's consent | the juvenile refuses food or treatment; life or health is thereby endangered; PASS
+33.1 | p | J | obtain medicines and orthopaedic aids at their own expense or receive them from the family | the doctor approves; the institution does not have them
+33.2 | x | J | keep any medicines on their person
+33.3 | o | U | apply the therapy by the doctor's instructions, under the supervision of a health worker or a member of the security service | PASS
+34 | o | J | undergo regular medical or sanitary examinations | the juvenile works in the kitchen, the shop or another place in the unit in direct contact with foodstuffs, food and people | | Малољетници који раде...прегледу
+34 | o | J | be dressed as catering workers in line with the general regulations | the juvenile works in the kitchen, the shop or another place in the unit in direct contact with foodstuffs, food and people | | а у складу
+35.1 | o | HW | inspect regularly the rooms where juveniles stay, their equipment, things, food, drinking water, clothing and footwear | | | Просторије у којима...здравственог радника
+35.1 | o | sanitary inspection (sanitarna inspekcija) | inspect regularly the rooms for preparing, keeping and distributing food | | | а просторије
+35.2 | o | HW | taste daily the food made in the institution's kitchen before it is served | | | Храну која...здравствени радник
+35.2 | o | U | keep records of the tasting | PASS | | о чему се
+35.3 | o | U | keep a sample of each meal for 24 hours in a separate container in the prescribed way | PASS | keep_hours=24
+35.4 | o | J | maintain personal and general hygiene daily
+35.5 | p | J | bathe daily
+36.1 | o | U | change the juveniles' bed linen twice a month, and more often if needed | PASS | count_per_month=2
+36.2 | o | J | wash and dry personal underwear in the rooms of the unit intended for it or in the institution's laundry
+37.1 | o | J | have his or her hair cut and be shaved, and keep the hair neat
+37.2 | o | J | shave himself or herself daily
+37.3 | d | haircuts of juveniles | are organised by the institution's barber shop
+37.4 | p | J | be shaved in the institution's barber shop | the juvenile has psychophysical difficulties; or while the juvenile is in the infirmary
+38.1 | o | J | clean daily and keep with care the clothing and footwear they wear
+38.2 | o | J | fold clothing and footwear neatly in the suitable place | before the night rest begins
+39.1 | o | J | keep clean the rooms where they stay and work | | | Малољетници су...и раде.
+39.1 | o | U | whitewash the rooms where juveniles sleep as needed and at least once a year | PASS | count_per_year_min=1 | Просторије у којима спавају
+39.2 | o | U | air and clean the rooms in daily use every day | PASS | | Просторије које...сваког дана
+39.2 | o | U | have the blankets shaken out twice a month | PASS | count_per_month=2 | а ћебад
+39.3 | o | U | clean the common rooms thoroughly every seven days | PASS | interval_days=7
+39.4 | o | VAS; member of the security service on duty; HW | supervise directly the hygiene of the common rooms where juveniles stay
+40 | o | U | disinfect the rooms and rid them of insects and rodents twice a year, and more often if needed | by the regulations in force; PASS | count_per_year=2
+41.1 | x | any person | smoke in dormitories, the dining room and work rooms | PASS
+41.2 | x | any person | smoke in the day rooms | a suitable place for smoking is provided in the unit; PASS
+42.1 | o | U | enable juveniles to stay in the fresh air (walk) within the grounds of the unit for at least three hours a day | the juveniles work and stay permanently in closed rooms or are not sent to work for security or other reasons; PASS | hours_per_day_min=3
+42.2 | c | DR | sets the time in the fresh air of juveniles treated in the institution's infirmary | depending on the state of health and the treatment needed
+43 | o | J | behave as laid down by law, this Rulebook and the orders and instructions of the head of the institution | during the educational measure in the unit
+44.1 | o | J | greet employees of the unit and other persons decently or return their greeting, by the time of day | on meeting them
+44.2 | o | J | introduce himself or herself by name and surname and address the employees of the unit and the institution formally and by their title | when addressing them
+44.3 | o | employees (zaposleni radnici) | address juveniles by name, treat them properly and return their greeting
+45.1 | d | getting up, personal hygiene, tidying the rooms, breakfast and preparing for work | are done until 7.00 | the page lost a number before 'до 7.00 часова': the time at which they begin is unknown; on the days of čl. 46 st. 1 one hour later | time_to=7.00 | Устајање...дневне активности … =до 7.00 часова | čl. 46 st. 1
+45.2 | d | lunch (ručak) | lasts until 15.30 | the page lost a number before 'до 15.30 часова': the time at which lunch begins is unknown | time_to=15.30 | =Малољетници ручак обављају … =до 15.30 часова
+45.2 | d | dinner (večera) | is between 18.30 and 19.30 | | time_from=18.30; time_to=19.30 | вечеру од 18.30
+45.3 | d | bedtime (povečerje) | is at 22.00 | | time_from=22.00 | Повечерје је у 22,00 часа
+45.3 | d | night rest (noćni odmor) | lasts from 22.00 to 6.00 | | time_from=22.00; time_to=6.00 | ноћни одмор
+46.1 | d | getting up and the other morning activities | are one hour later | on Sundays, republic holidays and other days that are by law non-working | shift_hours=1
+46.2 | o | U | put out the lights at the signal for bedtime | PASS | | На знак за повечерје гасе се свјетла
+46.2 | o | J | go to bed at the signal for bedtime | not where watching television is allowed under st. 3 | | а малољетници | čl. 46 st. 3
+46.3 | p | HD; person authorised by the head of the unit | allow watching television also after the signal for bedtime
+46.4 | o | J | spend the daily, Sunday and annual rest in the day rooms and other rooms provided for free time
+47 | c | H | sets the schedule of the other daily activities too (working time, free activities and others)
+48.1 | p | J | receive visits and mail
+48.2 | p | J | be in contact with members of their families, legal representatives, and institutions and organisations, to protect their rights and lawful interests | | | Малољетници имају...интересе.
+48.2 | p | U | restrict these contacts | it is assessed that they can have a harmful influence on re-education; PASS | | Евентуална ограничења
+48.3 | d | post of juveniles | is received and sent through the administration of the institution
+48.4 | p | J | send telegrams to members of the immediate family and other persons | in urgent cases; the head of the unit approves
+48.5 | p | J | make telephone calls, for which the unit has a telephone booth
+48.6 | o | U | inform the juvenile that the telephone call is listened to | the call is listened to for security or other reasons; PASS
+48.7 | x | J | use a mobile telephone
+48.8 | x | J | misuse the telephone or the telephone booth in any way | the misuse is regarded as a disciplinary offence
+48.9 | c | H | regulates by a special instruction the way and time of telephoning, the length of calls and the restrictions on using the telephone
+49.1 | p | J | address requests or appeals in writing to the head of the unit, the courts or other institutions, and to the persons and bodies authorised to supervise the work of the institutions
+49.2 | o | J | file the submission in two identical copies, one of which is kept in the juvenile's personal file | the page lost the number of the paragraph cited ('из става овог члана') | copies=2 | =Поднесак … подноси се...листу малољетника.
+50.1 | o | U | enable the juvenile to read the daily and periodical press and to follow radio and television daily | PASS | | Малољетнику ће се...ТВ програма
+50.1 | o | U | take care that the choice of contents does not have a bad influence on re-education | PASS | | с тим да се
+50.2 | p | U | subscribe to a sufficient number of daily and weekly papers | the text names the unit (Odjeljenje)
+50.3 | p | J | subscribe to daily, weekly or periodical papers and magazines and other entertaining and professional literature | the contents are suitable
+51.1 | p | J | receive visits by members of the immediate family once a week | | count_per_week=1
+51.2 | p | HD | approve visits by other persons | on the basis of the proposal and assessment of the treatment service | | Руководилац...других лица
+51.2 | p | HD | approve extraordinary visits by members of the immediate family | for justified reasons | | а из оправданих
+51.3 | o | O | supervise visits directly in the room of the unit intended for them
+51.4 | o | J | behave decently during a visit
+51.5 | p | HD | forbid the juvenile to receive visits by certain persons | exceptionally; on the proposal of the treatment service; the persons could have a bad influence on the juvenile's re-education
+51.6 | d | regular visit to a juvenile | lasts up to two hours | it may last longer if there is a need | duration_hours_max=2 | Редовне посјете...потреба.
+51.6 | c | HD; person authorised by the head of the unit | approves the extension of a visit | | | Продужење посјете
+51.7 | o | U | keep records of the visits to juveniles | PASS
+52 | c | H | sets the days and time of visits in the schedule of daily activities
+53 | o | VAS | acquaint the juvenile with the right to receive visits and enable him or her to inform the immediate family, guardian or adoptive parent of it | on admission
+54 | p | J | be visited by a lawyer or proxy who represents him or her in accordance with the law | on the juvenile's request or as the need arises
+55.1 | p | O | search the persons who come to visit | the official supervises the visits; in justified cases; reasons of security require it
+55.2 | o | female official (službeno lice ženskog pola) | carry out the search of women visitors under st. 1
+56.1 | p | O | break off the visit | the juvenile or the visitor behaves rudely or indecently, or the content of their conversation harms the re-education; the official on duty of st. 2 decides
+56.2 | c | official on duty (dežurno službeno lice) | decides on breaking off a visit | | | О прекиду...службено лице
+56.2 | o | official on duty (dežurno službeno lice) | inform the educator and the head of the unit in writing of the breaking off | | | о чему
+57.1 | p | H | ban visits temporarily | an epidemic has appeared; until the Ministry of Justice gives its final decision | | У случају...забранити посјете
+57.1 | c | Ministry of Justice (Ministarstvo pravde) | gives the final decision on the ban of visits | an epidemic has appeared | | све док
+57.2 | o | U | enable juveniles to inform members of the immediate family of the ban, at the institution's expense | visits are banned; PASS
+58.1 | p | J | receive parcels from members of the immediate family, by post and during a visit
+58.2 | d | parcel for a juvenile | may contain food, articles for personal use, press and books, in the weight allowed in postal traffic
+58.3 | p | J | bring a parcel of the contents of st. 2 | on returning from a benefit used outside the unit
+59.1 | o | U | inspect parcels and other items sent to juveniles before they are handed over | PASS
+59.2 | o | O | carry out the inspection in the presence of the juvenile
+59.3 | o | U | hand over the items on the day they arrive in the institution, against a signature of receipt | PASS | deadline_days=0
+59.4 | o | U | apply the rulebook's provisions on things taken away to the objects | objects that may not be held under this Rulebook are found in the parcel; the page lost one of the article numbers cited; PASS | | Ако се у пакету...одредбе
+60.1 | p | J | satisfy their religious and spiritual needs, take part in religious rites or gatherings organised in the unit and use religious literature | in accordance with the religious rules of their confession
+60.2 | x | any person | misuse religion on any basis | PASS
+61.1 | o | U | provide rooms for religious rites and regular visits by qualified religious officials
+61.2 | d | rooms for religious needs | are used for the time needed to satisfy the religious needs, by the rules of the confession
+61.3 | p | representatives of religious communities and religious officials (predstavnici vjerskih zajednica i vjerski službenici) | visit juveniles to perform religious rites
+61.4 | o | juveniles who are believers and use the rooms (maloljetnici-vjernici) | maintain the rooms for religious needs
+62.1 | p | J | receive an unlimited number of money remittances by postal order
+62.2 | o | U | put on the juvenile's deposit the money he or she brings, receives during a visit or by postal order, and the money from awards and pay for work | PASS
+62.3 | o | U | settle from the juvenile's money the damages for harm done in the unit and the juvenile's money obligations to third persons | the damages are established by a final ruling of the head of the institution, the obligations by a decision of the competent court; in accordance with the general regulations; PASS
+63.1 | x | J | have money on his or her person
+63.2 | o | U | take the cash away and put it on the juvenile's deposit | cash is found on the juvenile during a search; PASS
+63.3 | o | U | pay the juvenile the rest of the unspent money from the deposit | on release; PASS
+64.1 | o | U | keep the money of čl. 62 st. 2 on the juvenile's personal deposit | in accordance with the law and the regulations on financial business; PASS
+64.2 | p | J | use the money on the personal deposit for purchases in the shop | | | Новац који...кантини
+64.2 | p | J | use the money on the personal deposit for other purposes (needs of the family, of the lawyer, when using benefits and the like) | the head of the institution approves | | а по одобрењу
+64.3 | x | U | transfer money from the deposit of one juvenile to that of another | PASS
+64.4 | p | J | obtain information on the state of the money on the deposit directly from the official in charge
+65.1 | c | LJ | gives juveniles legal aid | the official is assigned to the post by the regulations on internal organisation and job classification
+65.2 | d | legal aid to a juvenile | concerns the exercise of the juvenile's rights and obligations in the unit and consists of the steps needed to protect the rights and interests connected with the educational measure
+65.3 | p | J | ask for legal aid by handing the educator a written request with the questions | | | Сваки малољетник...васпитачу
+65.3 | o | VAS | deliver the request to the official for legal aid with the information needed on the juvenile, the subject and what was already done | | | који тај захтјев
+65.4 | o | LJ | prepare the answers and communicate them to the juvenile directly | | | Службено лице...непосредно
+65.4 | o | LJ | keep proper records of the answers | PASS | | о чему
+*66 | o | U | set for every juvenile a suitable individual treatment programme, carried out by educational work, work (vocational training and work habits), education and vocational training, cultural, educational and sports activities, the council of juveniles and work on family relations | PASS
+67.1 | o | employees of the unit (radnici Odjeljenja) | take part in carrying out the treatment programme by personal example and direct contact with juveniles | | | У реализацији...малољетницима.
+67.1 | c | TS | carries the direct educational work | | | Носилац
+67.2 | o | U | carry out the re-education programme systematically by a yearly programme and monthly work plans, with modern forms, methods and means of pedagogical work | PASS
+68.1 | d | basic forms of educational work | are individual, group and collective
+68.2 | o | U | organise individual work by the method of conversation and interview, suited to its purpose, aimed at a concrete problem and mindful of the juvenile's personality | PASS | | Индивидуални рад организује...методом разговора … који је прилагођен
+68.3 | d | group and collective work | group work is group counselling, sociotherapy, psychotherapy and discussion groups, collective work is conferences, information meetings and lectures
+69.1 | o | U | organise the juveniles' work within the economic unit of the institution and on tasks of common interest for life and work | by the treatment programme; PASS
+69.2 | o | U | set the kind of work as far as possible by the juvenile's mental and physical abilities, vocational qualifications and wishes, mindful of the duty to execute the measure | PASS
+69.3 | o | U | connect vocational training and work habits as far as possible with suitable education programmes for young people at liberty | 'требало би': a recommendation; PASS | | Стручно оспособљавање...грађанству.
+69.3 | o | U | take care first (treba) of vocational training useful to juveniles after the measure ends | PASS | | Првенствено
+69.4 | x | U | subordinate the juvenile's interest and work to making profit for the institution or another natural or legal person | PASS
+70.1 | o | J | follow the instructions of the expert workers and other officials supervising the work and comply with the regulations on fire protection and safety at work | while at work
+70.2 | x | J | leave the workplace, hold private conversations or otherwise disturb work discipline | during working time
+70.3 | x | J | make any objects for themselves or for others in the work units or at any other workplace | without a work order
+71.1 | x | U | let the juveniles' working time last longer than the regular working time for the same kind of work | PASS
+71.2 | x | U | employ juveniles longer than full working time | the juvenile is younger than 18; by the labour law; PASS | age_under=18 | | Zakon o radu
+71.3 | d | work for cleanliness and normal life and work in the unit | is not regarded as work longer than full working time | it does not last longer than one hour a day | hours_per_day_max=1
+71.4 | d | time at work for work habits and vocational training | is desirably shorter than the regular working time | 'пожељно је': a recommendation
+71.5 | x | U | let working time last longer than 30 hours a week | the juvenile attends classes of general or vocational education; PASS | hours_per_week_max=30
+71.6 | o | J | work full working time | the juvenile does not attend school
+72.1 | p | J | receive pay for their work | paid from the budget funds the RS Government pays to the institution and from the funds earned by its economic unit
+72.2 | d | monthly pay of the juvenile | is all money received for work in one month
+72.3 | p | J | dispose of the money earned as pay and awards for work | in accordance with the Law
+72.4 | o | U | calculate the monthly pay of juveniles by the regulations on the pay of persons serving a prison sentence | PASS
+73 | p | J | have a rest of 30 minutes, not at the beginning or the end of working time | during regular working time | duration_minutes=30
+74.1 | p | J | have eight hours of uninterrupted rest in 24 hours | | rest_hours_per_day_min=8 | Малољетници имају право...24 часа
+74.1 | p | J | have two days of rest at the weekend and rest on state holidays | | rest_days_per_week=2 | одмор два дана
+74.2 | p | J | have annual leave of 18 to 30 days a year | the juvenile worked in the unit six months without interruption | leave_days_min=18; leave_days_max=30; work_months_min=6
+75.1 | p | J | use annual leave with the parents, adoptive parent or guardian | | | Годишњи одмор...стараоца
+75.1 | o | U | organise a joint annual leave in the unit | the juvenile has nobody to spend it with, is inclined to escape, is under the disciplinary measure taking away benefits outside the unit, or there is a danger of further offences; PASS | | а за малољетнике
+75.2 | p | J | engage in free activities during annual leave in the unit
+76 | o | H; AUT | set the way, place and length of annual leave separately for each case, by the trust gained, success in re-education, effort at work, behaviour and other conditions important for the purpose of the measure | PASS | | Начин, мјесто...заводске мјере. | čl. 77 st. 1
+76 | d | annual leave | is used as a rule during the school holidays (summer and winter) | | | Годишњи одмор се по
+77.1 | c | H; AUT | decides on annual leave in the unit or outside it and on its length | on the proposal of the educator
+77.2 | o | U | issue the juvenile a ruling on the use of annual leave | PASS
+77.3 | d | time spent on annual leave | counts as time spent serving the educational measure
+78.1 | o | U | organise education for juveniles who have not completed primary and secondary school | in accordance with the law
+78.2 | o | U | cooperate with the Ministry of Education and Culture and the Republic Pedagogical Institute, and by contracts with a primary school and secondary vocational schools
+79.1 | o | U | teach primary and secondary school classes by the curriculum adopted under the laws of Republika Srpska and the regulations of the Ministry of Education and Culture and the Republic Pedagogical Institute | PASS
+79.2 | o | U | issue the juvenile a certificate of the school or class completed | after schooling or the school year ends; PASS | | По завршетку...разреду
+79.2 | x | U | let the certificate show that the education was acquired during the educational measure | PASS | | а из свједочанства
+80 | p | H | allow juveniles to go and take examinations at schools and faculties | they began schooling before admission; they deserve it by their work and behaviour during the measure
+81.1 | d | vocational training of juveniles | is done by theoretical preparation and practical training in the rooms and facilities of the institution
+81.2 | o | U | organise courses and seminars to extend the knowledge gained by practical training | according to its possibilities
+82.1 | o | U | organise cultural, educational and sports activities of juveniles in the unit | PASS
+82.2 | d | cultural, educational and sports activities | are activities juveniles can choose of their own will for rest, entertainment, information, education or sport
+82.3 | c | TS | sets the special programme by which cultural, educational and sports activities are organised
+82.4 | p | U | organise the juveniles' cultural, educational and sports activities outside the unit | the head of the institution approves; on the proposal of the treatment service; PASS
+82.5 | o | educator for extracurricular activities and sport (vaspitač za vannastavne aktivnosti i sport) | see to the carrying out of the programme
+83.1 | d | tasks of cultural, educational and sports work | are carried out by the library, press and publications, lectures and meetings, radio and television, films, theatre, electronic devices, visits to sports and other events, clubs and sport | by the possibilities of the unit
+83.2 | o | U | organise clubs: music, drama, folklore, recitation, art, sport and others | depending on the juveniles' interests and inclinations; PASS
+83.3 | d | activities of st. 2 | are organised as a rule in free time
+83.4 | d | cultural, educational and sports activities | give juveniles no right to pay for work
+84 | p | U | restrict the inclusion of juveniles in organised forms of using free time | on the basis of the security assessment of the security service and the treatment service; PASS
+85.1 | o | U | set up councils of juveniles in the unit, to develop independence and responsibility | PASS
+85.2 | d | council of juveniles (savjet maloljetnika) | is the way juveniles take a more active part in solving the problems of daily life in the unit
+85.3 | p | J | give proposals and start initiatives through the council on order, discipline, hygiene, education, culture, sport and other useful activities, propose the menu and check the food
+86.1 | o | TS | organise cooperation with the juvenile's family
+86.2 | o | TS | cooperate with the social services and work on establishing, improving and keeping the ties between the juvenile and the family | family relations are disturbed or broken; PASS | | | čl. 86 st. 1
+87.1 | d | order and discipline | are maintained in the interest of the security of the unit, the prescribed way of life and the aims of re-education
+87.2 | o | J | comply with the Law, this Rulebook, other regulations and the orders of officials | during the educational measure
+88.1 | o | J | behave towards one another properly, decently and with respect for the personality of others
+88.2 | x | person insulted by a juvenile | return the insult in the same way | a juvenile behaves insolently, insults another person or acts in another way that is not allowed | | У случају...истом мјером
+88.2 | o | person insulted by a juvenile | inform the educator or another official of every such case | a juvenile behaves insolently, insults another person or acts in another way that is not allowed | | већ је дужно
+89.1 | x | J | keep on their person objects other than those allowed by this Rulebook or by the approval of the head of the unit | the page lost the number of the article cited ('чланом овог правилника') | | Малољетницима није...који су дозвољени … =или одобрењем руководиоца Одјељења
+89.2 | o | O | search the juvenile | it is suspected that the juvenile has or keeps objects that are not allowed | | У случају...претрес.
+89.2 | o | O | take away the objects that are not allowed, with a certificate | they are found on the juvenile; PASS | | Недозвољени предмети
+89.3 | o | U | deal with the objects taken away by the rulebook's provisions on things taken away | the page lost one of the article numbers cited; PASS | | =Са одузетим предметима ће се поступати
+90 | o | J | keep carefully the property issued to them (clothing, footwear, bed linen, tools, machines, inventory and other things)
+91 | o | J | make good damage in accordance with the general regulations | the damage was caused intentionally or by gross negligence (gruba nepažnja)
+92 | x | J | act contrary to the provisions of this Rulebook | every such act is regarded as a disciplinary offence | | Дисциплинским прекршајем...овог правилника
+92 | o | H; AUT | take the disciplinary offence into account when approving benefits | PASS | | узеће се | čl. 107 st. 1
+93.1 | x | U | apply to juveniles, to keep order and discipline, measures other than those provided by the Law | also only within the limits necessary for the normal functioning and security of the unit and in proportion to the degree of danger and the risk caused; PASS
+93.2 | p | SEC | use means of coercion to prevent a juvenile's self-injury, a physical attack on or injury of an official or other juveniles, or the destruction of property on a larger scale | the head of the institution orders it; in accordance with the Law | | По наређењу...размјера
+93.2 | o | U | inform the court, the prosecutor's office and the Ministry of Justice at once | means of coercion were used; PASS | | о чему
+94.1 | o | J | make good the damage he or she causes intentionally or by gross negligence (krajnja nepažnja) | in accordance with the Law
+94.2 | o | juveniles who took part in a revolt (učesnici pobune) | make good the damage jointly and severally, regardless of fault | the damage arose in a revolt of juveniles; individual responsibility cannot be established
+94.3 | o | J | make good the damage caused by an escape and in other cases | in accordance with the Law
+95.1 | c | commission for damage (komisija) | establishes the existence and the amount of the damage | the head of the institution sets the commission up
+95.2 | d | commission for damage (komisija) | has a president and two members, who have deputies | | count_members=3
+95.3 | o | H | hear the juvenile and gather other evidence to judge whether the damage was caused intentionally, by gross or ordinary negligence or by force majeure | before giving the ruling on damages; PASS | | | čl. 96 st. 1
+95.4 | o | H | give a ruling on damages | the damage was caused intentionally or by gross negligence | | Ако је штета...накнади штете
+95.4 | x | H | give a ruling on damages | the damage was caused by ordinary negligence or force majeure | | а ако је штета...рјешење о накнади штете
+95.4 | o | U | establish the damage by a record and write off its value | the damage was caused by ordinary negligence or force majeure; PASS | | већ ће се
+96.1 | c | H | gives the ruling on damages | on the basis of the commission's record
+96.2 | o | U | execute the ruling on damages against the juvenile's money | PASS
+96.3 | p | J | appeal to the Ministry of Justice against the ruling on damages | | deadline_days=8; deadline_from=receipt of the ruling
+96.4 | o | U | sue for damages before the competent court | the juvenile refuses to pay the damage he or she caused; the damage is above 300 KM | threshold_km=300
+97.1 | o | U | classify juveniles into classification and incentive groups by behaviour in the group, effort and results in work and education, part in cultural, sports and other activities and the degree of re-education reached | PASS
+97.2 | d | basis of the classification for a treatment | is the results of the examination of the juvenile's personality in the admission department
+97.3 | d | classification | is the method by which the planning and the execution of the treatment programme are coordinated in the individual case
+*98 | o | U | reclassify juveniles by the results of the treatment programme, taking into account in particular behaviour during the measure, school duties and success, attitude to work, means and results of work, attitude to cultural and educational work and free activities, attitude to officials, other juveniles and the immediate family, and disciplinary measures during the stay | PASS
+99 | o | expert team of the admission department (stručni tim prijemnog odjeljenja) | give the proposal of the treatment programme from the study of the documents and the juvenile's personality from the psychological, pedagogical, social and security standpoints | | | На основу...програма поступања
+99 | c | H | approves the proposal of the treatment programme at the official assignment | | | који одобрава
+100.1 | o | U | assign juveniles to the starting group P for three months | the expert work in the admission department is finished; PASS | period_months=3
+100.2 | o | U | reclassify juveniles into one of the classification and incentive groups | three months in group P have passed; on the basis of the results of following the elements; the page lost the number of the article cited for the elements; PASS | period_months=3 | Након три мјесеца...праћењем свих елемената … =малољетници се рекласификују у једну од класификационо-стимулативних група
+100.2.а | o | U | assign to group A juveniles who stand out in particular by all elements of čl. 98 | they spent at least six months, or two classification periods, in the unit; PASS | stay_months_min=6
+100.2.б | o | U | assign to group B (Б) juveniles who stand out positively by all elements followed | PASS
+100.2.в | o | U | assign to group C (Ц) juveniles who reach satisfactory results and whose treatment is carried out without particular difficulties | PASS
+100.2.г | o | U | assign to group D (Д) juveniles whose treatment is difficult to carry out and who do not meet the criteria of čl. 98 | PASS
+101 | p | U | reclassify the juvenile from one group to another independently of the three-month dates | in exceptional situations; significant positive or negative changes in the juvenile's behaviour have arisen; PASS
+102.1 | p | H; AUT | approve benefits to juveniles | depending on the degree of re-education, behaviour in the group, effort and results in work and education and active part in cultural, sports and other useful activities
+102.2 | p | J | use benefits | in accordance with the Law, the regulations made under it and the instructions of the competent bodies
+*102.3 | d | benefits (pogodnosti) | are those used within the unit and those used outside it | the page lost the number of the paragraph cited | | а) погодности...круга Одјељења
+103.а | d | benefits within the unit | include using one's own electronic device for playing sound
+103.б | d | benefits within the unit | include arranging the living space with personal things
+103.в | d | benefits within the unit | include awards in money or in kind
+103.г | d | benefits within the unit | include visits without supervision in the visiting rooms of the unit
+103.д | d | benefits within the unit | include more frequent visits and parcels
+103.ђ | d | benefits within the unit | include an extended right to receive visits
+103.е | d | benefits within the unit | include a stay with the spouse or extramarital partner in the room intended for it
+104.а | d | benefits outside the unit | include a free outing to town with the family
+104.б | d | benefits outside the unit | include a free outing to town alone
+104.в | d | benefits outside the unit | include visits to sports, cultural and other suitable events outside the unit
+104.г | d | benefits outside the unit | include visits to the family, relatives and other close persons at weekends and on holidays
+104.д | d | benefits outside the unit | include additional absences from the unit of up to 15 days | | leave_days_max=15
+*105 | d | criteria for approving benefits | are behaviour since the beginning of the measure, school duties and success, attitude to work, means and results of work, attitude to cultural and educational work and free activities, the kinds of offence with the attitude of the juvenile to it and of the social surroundings to the juvenile, the social and health state of the immediate family and the juvenile's health, the part of the measure served and the length of stay in the unit, the educational effect of the benefits, the attitude to officials, other juveniles and the immediate family, and disciplinary measures during the stay
+106.1 | d | kind, way of use and length of a benefit | are set by the classification and incentive group A, B (Б), C (Ц), D (Д) or P (П) of the juvenile
+106.2 | p | U | give the juvenile awards besides the benefits of čl. 103 and 104 | exceptional behaviour and success in cultural, sports and other socially useful activities; PASS
+106.3 | d | awards (nagrade) | can be diplomas, oral and written praise, material awards and money awards
+107.1 | c | H; AUT | approves all benefits | on the proposal of the treatment service
+107.2 | c | H | decides on the need for supervision, the costs and the need to report the juvenile to the police station | while benefits outside the unit are used
+107.3 | o | TS | base its proposals on the assessments given at the meetings of the micro-team
+107.4 | o | U | keep records of the benefits approved | PASS
+108.1 | x | J | join approved benefits together
+108.2 | x | J | use approved benefits outside the territory of Republika Srpska or Bosnia and Herzegovina
+109.1 | x | H; AUT | approve benefits other than those within the unit of čl. 103 | the juvenile is in the starting group P; PASS | | | čl. 107 st. 1
+109.2 | p | H; AUT | approve all benefits within the unit and the benefits outside the unit of items a) to d) | the juvenile is in group A; the page lost the number of the article cited for the benefits within the unit; PASS | | Малољетницима...све погодности унутар Одјељења | čl. 107 st. 1
+109.2.а | p | H; AUT | approve one weekend leave a month of three days | the juvenile is in group A; PASS | count_per_month=1; leave_days=3 | | čl. 107 st. 1
+109.2.б | p | H; AUT | approve one free outing to town alone a month of up to five hours | the juvenile is in group A; PASS | count_per_month=1; duration_hours_max=5 | | čl. 107 st. 1
+109.2.в | p | H; AUT | approve one free outing to town with the family a month of up to eight hours | the juvenile is in group A; PASS | count_per_month=1; duration_hours_max=8 | | čl. 107 st. 1
+109.2.г | p | H; AUT | approve an absence of up to seven days once in a classification period | the juvenile is in group A; PASS | count_per_classification_period=1; leave_days_max=7 | | čl. 107 st. 1
+109.2.д | p | H; AUT | approve an additional absence with the family of at most 30 days, at most 20 in summer and at most ten in winter | the juvenile is in group A; during the school holidays or annual leave, after the end of the school year or half-year; it may be divided into several parts; PASS | leave_days_max=30; summer_days_max=20; winter_days_max=10 | | čl. 107 st. 1
+109.3 | p | H; AUT | approve all benefits within the unit and the benefits outside the unit of items a) to d) | the juvenile is in group B (Б); PASS | | Малољетницима | čl. 107 st. 1
+109.3.а | p | H; AUT | approve two weekend leaves of three days each in a classification period | the juvenile is in group B (Б); PASS | count_per_classification_period=2; leave_days=3 | | čl. 107 st. 1
+109.3.б | p | H; AUT | approve two free outings to town of five hours each in a classification period | the juvenile is in group B (Б); PASS | count_per_classification_period=2; duration_hours=5 | | čl. 107 st. 1
+109.3.в | p | H; AUT | approve one free outing to town with the family a month of eight hours | the juvenile is in group B (Б); PASS | count_per_month=1; duration_hours=8 | | čl. 107 st. 1
+109.3.г | p | H; AUT | approve a leave of five days once in a classification period | the juvenile is in group B (Б); PASS | count_per_classification_period=1; leave_days=5 | | čl. 107 st. 1
+109.3.д | p | H; AUT | approve an additional absence with the family of at most 20 days, at most ten in summer and at most five in winter | the juvenile is in group B (Б); during the school holidays or annual leave, after the end of the school year or half-year; it may be divided into several parts; PASS | leave_days_max=20; summer_days_max=10; winter_days_max=5 | | čl. 107 st. 1
+109.4 | p | H; AUT | approve all benefits within the unit and the benefits outside the unit of items a) to g) | the juvenile is in group C (Ц); PASS | | Малољетницима | čl. 107 st. 1
+109.4.а | p | H; AUT | approve one weekend leave of three days in a classification period | the juvenile is in group C (Ц); PASS | count_per_classification_period=1; leave_days=3 | | čl. 107 st. 1
+109.4.б | p | H; AUT | approve one free outing to town of five hours in a classification period | the juvenile is in group C (Ц); PASS | count_per_classification_period=1; duration_hours=5 | | čl. 107 st. 1
+109.4.в | p | H; AUT | approve one free outing to town with the family a month of eight hours | the juvenile is in group C (Ц); PASS | count_per_month=1; duration_hours=8 | | čl. 107 st. 1
+109.4.г | p | H; AUT | approve an additional absence with the family of at most 15 days, at most ten in summer and at most five in winter | the juvenile is in group C (Ц); during the school holidays or annual leave, after the end of the school year or half-year; PASS | leave_days_max=15; summer_days_max=10; winter_days_max=5 | | čl. 107 st. 1
+109.5 | x | H; AUT | approve benefits other than those used within the unit | the juvenile is in group D (Д); PASS | | | čl. 107 st. 1
+110 | x | J | use benefits | the disciplinary measure taking away benefits was imposed; in the period set by the decision of the disciplinary commission | | Малољетник којем...дисциплинске комисије
+110 | x | disciplinary commission (disciplinska komisija) | set the period without benefits shorter than 30 days or longer than six months | | period_days_min=30; period_months_max=6 | а који не може
+111.1 | o | U | issue the juvenile a written permit with its number and date, the juvenile's name, the day and hour of leaving and returning, the place of the visit, the signature of the authorised person and the seal of the institution | benefits that involve leaving the unit are approved; PASS
+111.2 | o | U | enter in the juvenile's personal file the benefits approved or denied, in particular the date, kind and length of a benefit or the date and reason of the denial | PASS
+111.3 | p | U | deny or restrict the use of benefits for a certain period | in exceptional circumstances, in particular an epidemic or when security interests require it; PASS
+112.1 | o | U | release the juvenile in the way laid down by the Law | PASS
+112.2 | o | U | release the juvenile on the day stated in the court's ruling on conditional release or on replacing or stopping the measure, or when the longest duration laid down by law expires | PASS
+113.1 | o | U | provide the travel costs to the place where the juvenile will stay, and clothing and food if needed | on release
+113.2 | o | U | inform the guardianship body of the planned release in good time, at least three months before it, and propose the measures that body will take to receive the juvenile | | deadline_months_before=3
+113.3 | o | U | inform at once of the release the court that imposed the measure, the court that sent the juvenile, the parents, adoptive parent or guardian, and the police station and centre for social work of the juvenile's residence
+113.4 | o | U | free the juvenile from all work in the unit three days before release and place him or her in the admission department to prepare for it | PASS | days_before_release=3
+113.5 | o | U | settle all its obligations to the juvenile (pay, personal things, money and others) | in the three days before release | | За то вријеме...и друго)
+113.5 | o | U | take from the juvenile a written statement whether he or she has claims against the institution and on what ground | in the three days before release; PASS | | а од њега
+113.6 | o | J | give the statement before the authorised employee of the unit | | | Изјава се...Одјељења
+113.6 | o | J; authorised employee of the unit; witnesses | sign the statement | two witnesses were present when it was given | count_witnesses=2 | а потписују је
+114 | o | DR | examine the juvenile and enter the state of health in the health file | before release
+115 | o | J | return in good time the means of work issued to him or her | on release | | Малољетник који...средствима рада
+115 | o | J | pay the institution the real value of the means of work | the juvenile who is released did not return them | | а уколико
+116.1 | o | U | provide the juvenile with clothing at the institution's expense | on release; the juvenile has no clothing and footwear of his or her own or means to obtain them; PASS
+116.2 | o | U | contact the competent social services in good time to ensure the basic conditions for receiving the juvenile in the place of stay | before release
+117 | d | Rulebook on the house rules for the correctional home (63/07) | ceases to apply | when this Rulebook enters into force
+118 | d | RB | enters into force on the eighth day after its publication | | in_force_days=8

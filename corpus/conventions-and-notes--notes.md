@@ -264,11 +264,9 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o krivičnom postupku Republike Srpske (MH-2581) | `notes/rs--criminal-law.md` |
 | Zakon o zaštiti od nasilja u porodici (MH-2900) | `notes/rs--criminal-law.md` |
 | Zakon o oružju i municiji (MH-2900) | `notes/rs--criminal-law.md` |
-| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--criminal-law.md` |
 | Confiscation of property derived from crime; corruption, organised and economic crime: norms (MH-2888) | `notes/rs--criminal-law.md` |
 | Zakon o lovstvu (MH-2903) | `notes/rs--criminal-law.md` |
 | Zakon o kulturnim dobrima: norms (MH-2901) | `notes/rs--criminal-law.md` |
-| House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `notes/rs--criminal-law.md` |
 | Zakon o zaštiti prirode: norms (MH-2902) | `notes/rs--environment.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
@@ -282,6 +280,8 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
 | Zakon o ostvarivanju prava na besplatnu pravnu pomoć: norms (MH-2943) | `notes/rs--legal-aid.md` |
 | Pardon, register of sexual offenders against children, amnesty, witness protection: norms (MH-2912) | `notes/rs--pardon-amnesty-and-witnesses.md` |
+| Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske (MH-2619, MH-2622) | `notes/rs--prisons.md` |
+| House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `notes/rs--prisons.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |
