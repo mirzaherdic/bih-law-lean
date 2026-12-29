@@ -18,6 +18,19 @@ Part of `corpus/notes/state.md`, which names the other parts.
   (still prints the death penalty, which Protocols 6 and 13 abolish), čl. 13 ('pravni lijek' without 'djelotvorni', which only the heading has), čl. 28 st. 3, čl. 47 st. 2 and 3. The norm's `action` says so.
 - The candidate search follows in MH-2084 (within themselves, criminal and misdemeanour procedure). Against the laws on foreigners, associations, defamation and gatherings it was done in MH-2085 (BIH-3371 to BIH-3385 without 3379 and 3384).
 
+## The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871)
+
+- **What binds**: all seven. The conventions are in Aneks I of the Constitution (tač. 12, 10, 6); the protocols are ratified (since 2003, 2002, 2018 and 2008). BiH postponed Dio IV of the torture protocol (national preventive
+  mechanism) for at most three years by a declaration dated 23 March 2012. No declaration under čl. 14 of the racial discrimination convention is shown, so its complaints procedure does not reach BiH.
+- **Addressee**: `state party`, printed 'država članica' in the conventions, 'država-članica' in 5/02, 'država potpisnica' in 2/18, 'država ugovornica' in 8/08: one addressee. Most articles order the state to make law or
+  take measures; ask whether the domestic law gives less. Several leave the choice of means to domestic law ('u skladu sa svojim nacionalnim zakonima'). A higher rank does not settle a pair (`docs/method/conflicts.md`).
+- **More favourable law is kept**: rights of the child čl. 41, torture čl. 1 st. 2 and čl. 16 st. 2, armed conflict čl. 5, sale of children čl. 11.
+- **Citing**: 'čl. 37 (a)' in the child convention, 'a)' or '(a)' in the others as printed. Racial discrimination čl. 5 has '(i)' to '(ix)' inside '(d)' and '(i)' to '(vi)' inside '(e)': cite both, 'čl. 5 (d) (iii)'.
+  The source prints čl. 40 of the child convention as a second 'Član 41.'; cite čl. 40.
+- **Wording to compare with the authentic text before a finding rests on it** (more in `meta.json`): child čl. 1, čl. 3 st. 1, čl. 7 st. 1, čl. 21 (d); torture čl. 14 st. 1, čl. 16 st. 1; torture protocol čl. 15 and čl. 21 st. 1;
+  racial discrimination čl. 5 (d) (iii), čl. 14 st. 5 and 7.
+- **Next**: norms in MH-2935, which files the candidate search.
+
 ## Convention 108 on personal data and its protocols (MH-2853)
 
 - **What binds**: Convention 108 (`konvencija-za-zastitu-lica-s-obzirom-na-automatsku-obradu-licnih-podataka`) and the Additional Protocol ETS 181 (`dodatni-protokol-uz-konvenciju-za-zastit…`), both since 2006. CETS 223 (`protokol-kojim-se-mijenja-i-dopunjuje-ko…`) is

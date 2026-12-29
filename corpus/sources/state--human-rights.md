@@ -23,6 +23,26 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **Status of the Covenant**: UN Treaty Collection, chapter IV-4 (read 2026-12-25).
 - **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (2026-12-25); issues not checked are in `meta.json`.
 
+## The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871)
+
+`scripts/corpus/un_conventions.py` (`--offline` uses `raw/`). Full URLs, slips and repairs in each `meta.json`.
+
+| Treaty | Published for BiH | Text read | Status |
+|---|---|---|---|
+| Rights of the Child, 1989 | Službeni list SFRJ – Međunarodni ugovori 15/90; succession 1 September 1993; reservation to čl. 9 st. 1 withdrawn 16 September 2008 | UN Mission in Kosovo, Bosnian translation (`BConrightsChildren.pdf`) | **Ingested** (54 articles) |
+| – children in armed conflict, 2000 | Međunarodni ugovori 5/02, decision 01-486/02 | the gazette, Bosnian edition, PDF pages 2–4 | **Ingested** (13) |
+| – sale of children, 2000 | Međunarodni ugovori 5/02, decision 01-487/02 | the gazette, Bosnian edition, PDF pages 6–9 | **Ingested** (17) |
+| – communications, 2011 | Međunarodni ugovori 2/18, decision 01-50-1-541-16/18 | the gazette, Bosnian edition, PDF pages 115–119 | **Ingested** (24) |
+| Against Torture, 1984 | Službeni list SFRJ – Međunarodni ugovori 9/91; succession 1 September 1993; čl. 22 accepted 4 June 2003 | UN Mission in Kosovo, Bosnian translation (`BConAgainstTorture.pdf`) | **Ingested** (33) |
+| – Optional Protocol, 2002 | Međunarodni ugovori 8/08, decision 01-011-1496-21/08 | the gazette, Bosnian edition, PDF pages 171–176 | **Ingested** (37) |
+| Racial Discrimination, 1965 | Službeni list SFRJ 31/67, Međunarodni ugovori 6/67; succession 16 July 1993 | UN Mission in Kosovo, Bosnian translation (`BRacialdiscrimination.pdf`) | **Ingested** (25) |
+
+- **Not read**: the Yugoslav gazette's own texts; the numbers come from search results on Serbian government copies of the ratification laws.
+- **Status**: UN Treaty Collection, chapters IV-2, 9, 11 and their parts (read 2026-12-29).
+- **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (2026-12-29) name none; issues not checked are in `meta.json`.
+- **Same places, other treaties**: item 36 of 5/02 (PDF pages 4–6) is the Optional Protocol to the women's convention (MH-2936). The UN Mission's folder also has Bosnian PDFs named
+  `BIntCovEcSocCulRights.pdf` and `Boptional1IntCovCivilPoliticalRights.pdf` (names from the Internet Archive's list; not opened).
+
 ## Economic and social rights, persons with disabilities, prevention of torture (MH-2872)
 
 `scripts/corpus/social_rights_treaties.py` (`--offline` uses `raw/`). Read 2026-12-29.

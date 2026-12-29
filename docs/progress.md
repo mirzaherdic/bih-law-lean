@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2871 · Ingested the UN conventions on the rights of the child, against torture and on racial discrimination (UNMIK Bosnian translations) and four protocols (Međunarodni ugovori 5/02, 8/08, 2/18): 203 articles, no norms yet. Filed MH-2935 (norms) and MH-2936 (Optional Protocol to the women's convention).
 - 2026-12-29 · MH-2884 · Ingest: state laws on pardon (93/05, 23 articles) and free legal aid (83/16, 48) with four bylaws (43/18 records and forms with the five forms, 17/19 with 29/25 applied, 25/19 tariff); every line of the 2016–2025 acts compared with the issue PDFs; `check_norms.py` reads forms named by letters (`Obrazac ZOPP-I`). Filed MH-2941 (norms), MH-2942 (search).
 - 2026-12-29 · MH-2880 · Extracted 452 norms of five Brčko laws (witness protection, confiscation of unlawful property, register of sexual offenders against children, pardon, amnesty); every paragraph and list item linked. Search: MH-2881.
 - 2026-12-29 · MH-2865 · Seven by-laws of the Central Election Commission ingested (polling boards, election commissions and their numbers, polling places, voter-list extracts, observers, rules of procedure; 190 articles), with nine amending acts of 2026 applied; the voter register rulebook 32/16 recorded as ended in 2018. Extraction filed in two issues.
