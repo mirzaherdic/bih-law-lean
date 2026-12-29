@@ -147,6 +147,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Strike, safety at work and labour disputes in RS and Brčko (MH-2325) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) | `conventions/legal-profession.md` |
+| State law on free legal aid and its bylaws (MH-2941, 83/16; table WHO of scripts/corpus/state_pardon_legal_aid_norms.py) | `conventions/legal-profession.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |
 | State misdemeanour law (MH-1475, state/zakon-o-prekrsajima) | `conventions/misdemeanours.md` |
 | Cantonal public order laws (MH-1646, the Zakon o javnom redu i miru of USK, ZDK and TK) | `conventions/misdemeanours.md` |

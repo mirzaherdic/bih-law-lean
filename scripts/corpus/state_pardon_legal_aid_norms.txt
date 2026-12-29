@@ -1,0 +1,477 @@
+# Norms of the state pardon law, the free legal aid law and its bylaws, written by hand after reading each article and form (MH-2941).
+# Format and codes: scripts/corpus/state_pardon_legal_aid_norms.py.
+@ state/zakon-bosne-i-hercegovine-o-pomilovanju
+1 | d | LAW | regulates which body is competent for granting a pardon, the offences for which none can be granted, the forms of pardon and the pardon procedure, for offences within the jurisdiction of the Court of BiH and for criminal sanctions not imposed by a court in BiH but executed in BiH
+2..a | p | PRE | grant a pardon to convicted persons for criminal sanctions imposed by the Court of BiH, or by another court in BiH to which the Court of BiH transferred the conduct of the proceedings
+2..b | p | PRE | grant a pardon to convicted persons for criminal sanctions not imposed by a court in BiH but executed in BiH
+2..c | p | PRE | grant a pardon to convicted persons for legal consequences of convictions
+3 | x | PRE | grant a pardon for genocide, war crimes and crimes against humanity | PASSIVE
+4..a | d | PAR | releases a person, by name, fully or partly from execution of the punishment, or replaces the punishment by a milder one or by a suspended sentence
+4..b | d | PAR | revokes or shortens, for a person by name, the security measure banning a profession, activity or duty
+4..c | d | PAR | revokes or shortens, for a person by name, a legal consequence of the conviction
+4..d | d | PAR | orders, for a person by name, the deletion of the conviction
+5 | d | PAR | does not affect the rights of third persons based on the conviction
+6 | d | LAW | the provisions of the criminal code on the conditions, effect and revocation of a suspended sentence apply | the pardon replaces the punishment by a suspended sentence |  | U slučaju...opozivanju | KZ
+6 | x | PRE | order protective supervision or special obligations with the suspended sentence | the pardon replaces the punishment by a suspended sentence;PASSIVE |  | U slučaju...uvjetnom osudom … uz uvjetnu osudu ne određuje...posebnih obaveza
+7.1 | d | DEL | is not limited by the length of the punishment or the kind of offence | except the offences of čl. 3 |  |  | čl. 3
+7.2 | d | DEL | has the same effect as deletion of a conviction under the criminal code |  |  |  | KZ
+8.1 | d | pardon procedure (postupak za pomilovanje) | starts with the convicted person's petition for pardon (molba)
+8.2 | p | person entitled to appeal in favour of the accused (lice ovlašteno na podnošenje žalbe u korist optuženog) | submit the petition | under the criminal procedure law |  |  | ZKP
+8.3 | d | petition for pardon (molba) | does not postpone the execution of the criminal sanction
+9.1 | p | PET | submit the petition | the judgment is final;PASSIVE
+9.2 | p | PET | repeat the petition after one year | PASSIVE | interval_years=1, period_from=the last decision on the earlier petition | Molba se može ponoviti...ranijoj molbi
+9.2 | p | PET | repeat the petition after six months | a prison sentence of one year or a milder punishment was imposed;PASSIVE | interval_months=6, period_from=the last decision on the earlier petition, prison_max_years=1 | ako je izrečena...ranijoj molbi
+9.3 | p | PET | repeat the petition after three years | a long-term prison sentence (dugotrajni zatvor) was imposed;PASSIVE | interval_years=3, period_from=the last decision on the earlier petition
+10.1.a | o | PET | state in the petition (treba) the convicted person's personal data: name and earlier names, parents' names, date and place of birth, residence, citizenship and the like
+10.1.b | o | PET | state in the petition (treba) the legal name of the offence and the article of the criminal code
+10.1.c | o | PET | state in the petition (treba) data on the judgment
+10.1.d | o | PET | state in the petition (treba) data on the criminal sanction imposed with finality
+10.1.e | o | PET | state in the petition (treba) data on compensation or reduction of the damage caused by the offence and on confiscation of the material gain from it
+10.1.f | o | PET | state in the petition (treba) whether the convicted person is serving the sentence, or whether the fine was executed
+10.1.g | o | PET | state in the petition (treba) the factual description of the offence
+10.1.h | o | PET | state in the petition (treba) what the plea was
+10.1.i | o | PET | state in the petition (treba) data on the convicted person's family circumstances: number of children, especially minors, maintenance duties and the like
+10.1.j | o | PET | state in the petition (treba) data on the convicted person's work and education, with the source of support if unemployed
+10.1.k | o | PET | state in the petition (treba) data on earlier convictions
+10.1.l | o | PET | state in the petition (treba) whether there are unfulfilled financial obligations to the public budget |  |  | navod postoje li...javnom budžetu
+10.1 | o | PET | (tač. lj) state in the petition (treba) whether there are unfulfilled maintenance obligations |  |  | navodi postoje li neizvršene obaveze izdržavanja
+10.2.a | o | PET | include in the petition (treba) the reasons
+10.2.b | o | PET | include in the petition (treba) a statement confirming that the data in it are true to the petitioner's best knowledge
+10.2.c | o | PET | include in the petition (treba) a statement that the convicted person will respect the legal order of BiH
+10.2.d | o | PET | include in the petition (treba) the date of submission, signature and address of the petitioner
+11.1 | o | PET | hand the petition to the Ministry of Justice of BiH | PASSIVE |  | Molba se predaje Ministarstvu pravde Bosne i Hercegovine
+11.1 | o | other body or institution executing criminal sanctions (drugi organ ili ustanova) | deliver the petition to the Ministry of Justice of BiH without delay | the petition was handed to it |  | Ako je molba predata...Ministarstvu pravde
+11.2 | o | CP | send the petition to the Ministry of Justice of BiH through the administration of the institution where the sentence is served | the person is serving a prison sentence |  | Osuđeno lice...izdržava kaznu
+11.2 | o | PRI | attach a report on the convicted person's physical and mental state, psychological profile and conduct, with other data that could matter for deciding on the petition | it delivers the petition to the Ministry of Justice of BiH |  | Uprava je dužna...po molbi
+12 | o | MJ | inform the petitioner, and deliver the petition with the written notice to the Presidency | the petition was submitted by an unauthorised person or before the time limit of čl. 9 expired |  |  | čl. 9
+13.1.a | o | MJ | establish that there are no reasons to conduct the pardon procedure | the punishment or security measure was executed on the convicted person after the petition was submitted;not where the petition concerns deletion of the conviction (st. 2) |  |  | čl. 13 st. 2
+13.1.b | o | MJ | establish that there are no reasons to conduct the pardon procedure | the person entitled to submit the petition withdrew it
+13.1.c | o | MJ | establish that there are no reasons to conduct the pardon procedure | the convicted person died;not where the petition concerns deletion of the conviction (st. 2) |  |  | čl. 13 st. 2
+13.1.d | o | MJ | establish that there are no reasons to conduct the pardon procedure | a court decision on an extraordinary legal remedy was made
+13.2 | d | LAW | st. 1 tač. a) and c) do not apply | the petition concerns deletion of the conviction |  |  | čl. 13 st. 1 tač. a;čl. 13 st. 1 tač. c
+14.1 | o | MJ | inform the administration of the institution executing criminal sanctions and the court of the first-instance criminal proceedings of the petition, and ask them for the data of čl. 15 and other data that can matter for the report on the petition |  |  |  | čl. 15
+14.2 | o | PRC | deliver without delay the data and information the Ministry of Justice of BiH asked for |  |  | Organi iz stava...Ministarstvo pravde | čl. 14 st. 1
+14.2 | p | PRC | deliver also other data and information that can matter for deciding on the petition |  |  | a mogu dostaviti...o molbi | čl. 14 st. 1
+14.3 | o | PRC | deliver with the data an explained opinion on the pardon, with the reasons for and against set out separately |  |  |  | čl. 14 st. 1
+14.4 | p | MJ | check the data of the petition also with other bodies, institutions, organisations and legal persons, and ask them for other data that could matter for deciding on the petition
+15 | o | MJ | draw up a report on the petition |  |  | Ministarstvo pravde sastavlja izvještaj o molbi
+15..a | o | MJ | state in the report the convicted person's personal data: name and earlier names, parents' names, residence, citizenship, date and place of birth and the like
+15..b | o | MJ | state in the report data on the convicted person's physical and mental state and psychological profile
+15..c | o | MJ | state in the report data on the convicted person's family circumstances: number of children, especially minors, maintenance duties and the like
+15..d | o | MJ | state in the report data on the convicted person's work and education
+15..e | o | MJ | state in the report the factual description of the offence and its legal name with the article of the criminal code
+15..f | o | MJ | state in the report data on the judgment and on the sanction imposed with finality, with the circumstances the court took into account in choosing the kind and length of the punishment and the mitigating and aggravating circumstances
+15..g | o | MJ | state in the report data on the execution of the punishment and other sanctions, for persons not sent to serve the sentence the reasons and the period of postponement, and whether the person is on parole and until when
+15..h | o | MJ | state in the report data on the convicted person's conduct: respect for the rules and orders of the administration, relations with other convicted persons and employees, privileges, disciplinary measures and the like
+15..i | o | MJ | state in the report data on earlier convictions: for which offences, to which punishment and other sanction, and whether they were executed
+15..j | o | MJ | state in the report data on compensation or reduction of the damage caused by the offence and on confiscation of the material gain from it
+15..k | o | MJ | state in the report an expert assessment of the convicted person's characteristics, of the inclination to reoffend, and of how far the executed part of the punishment and other sanction affected the person
+15..l | o | MJ | state in the report the explained opinion on the pardon of the institution executing criminal sanctions and of the court of the first-instance criminal proceedings |  |  |  | čl. 14 st. 3
+16 | o | MJ | deliver to the Presidency the petition, the report of čl. 15 and its own reasoned proposal for the decision on the pardon | the text sets no time limit |  |  | čl. 15
+17..a | o | PRE | state in the decision the name, parents' names, citizenship, date and place of birth of the person it concerns
+17..b | o | PRE | state in the decision the year of the first-instance judgment, the year in which it became final, the punishment and other sanction imposed and the offence, with its legal name and the article of the criminal code
+17..c | o | PRE | state in the decision the form of pardon granted
+17..d | o | PRE | state in the decision the time by which the punishment, sanction or legal consequence is shortened | the pardon is of such a form
+18.1 | o | PRE | deliver the decision on the pardon to the person it concerns through the Ministry of Justice of BiH
+18.2 | o | MJ | inform of the decision of st. 1 the petitioner, the court that conducted the first-instance criminal proceedings, the Court of BiH where it did not conduct them, and the administration of the institution executing criminal sanctions |  |  |  | čl. 18 st. 1
+19.1 | o | PRE | inform the public of the decision on the pardon through the media |  |  | O odluci o pomilovanju Predsjedništvo...javnog informiranja
+19.1 | o | PRE | give only the initials of the person and leave out the parents' names when informing the public | the person was a minor when the offence was committed |  | Ako se odluka...imena roditelja
+19.2 | o | PRE | publish the decision on the pardon in the Službeni glasnik BiH | PASSIVE
+19.3 | o | PRE | publish with each decision in the Službeni glasnik BiH whether the opinion of the court of the first-instance criminal proceedings and the proposal of the Ministry of Justice were positive or negative | PASSIVE
+20.1 | o | PRE | report to the Parliamentary Assembly of BiH once a year on the pardon decisions of the previous calendar year |  | interval_years=1
+20.2 | o | PRE | deliver the information of st. 1 by 31 March each year for the previous calendar year | PASSIVE | deadline_date=03-31 | Obavještenje iz stava...kalendarsku godinu | čl. 20 st. 1
+20.2 | o | PRE | state in the information the number of pardons, the legal names of the offences pardoned and the article of the criminal code, the form of the pardons, and for each pardon whether the opinion of the court of the first-instance criminal proceedings and the proposal of the Ministry of Justice were positive or negative |  |  | sadrži broj datih...svako pomilovanje
+20.3 | o | PRE | deliver the information of st. 2 also to the media | PASSIVE |  |  | čl. 20 st. 2
+21.1 | o | MIN | set up the Pardon Commission | for efficient handling of petitions
+21.2 | d | COM | has five members |  | count_members=5 | Komisiju za pomilovanja čini pet članova
+21.2 | x | MIN | appoint holders of judicial office to the Pardon Commission | PASSIVE |  | Komisiju za pomilovanja...pravosudnih funkcija
+21.3 | o | MIN | set up the Pardon Commission within 30 days | PASSIVE | deadline_days=30, deadline_from=entry into force of this Law
+22 | o | Entities and Brčko District of BiH | bring their laws and other regulations in this field into line with this Law within three months |  | deadline_months=3, deadline_from=entry into force of this Law
+23 | d | LAW | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+@ state/zakon-o-pruzanju-besplatne-pravne-pomoci
+1 | d | LAW | regulates the forms of free legal aid, the bodies that provide it and its beneficiaries, the conditions and manner of obtaining, financing and controlling it before the bodies and institutions of BiH, and supervision over the implementation of the Law
+2.1 | d | LAW | aims to ensure for every natural person effective and equal access to justice in proceedings before the bodies and institutions of BiH that decide on or protect individual rights, obligations and interests
+2.2 | d | LAW | its aim is implemented by setting up an efficient and sustainable system of free legal aid in BiH |  |  |  | čl. 2 st. 1
+2.3 | o | competent authority | apply and interpret the provisions of the Law in line with its aim | PASSIVE |  |  | čl. 2 st. 1
+3.1 | d | FLA | is a form of realising a natural person's right to a fair trial and equal access to justice before the Court of BiH, administrative bodies and other bodies of BiH, whose costs are borne fully or partly by the budget of the institutions of BiH and international obligations of BiH
+3.2 | x | OFF | revoke or limit free legal aid already approved | except for the reasons laid down by this Law;PASSIVE
+3.3 | d | RFLA | once obtained, is the precondition for release from court and administrative fees (takse) |  |  | Ostvareno pravo...oslobađanje od taksi
+3.3 | c | competent authority | decide on release from fees (takse) in line with a special law | the right to free legal aid was obtained |  | o čemu odlučuje...posebnim zakonom
+4.1.a | d | LAW | right to free legal aid: the right of a natural person to ask for and obtain free legal aid under this Law | certain conditions are met
+4.1.b | d | LAW | beneficiary of free legal aid: a natural person who uses one of its forms under this Law
+4.1.c | d | LAW | provider of free legal aid: a natural person authorised by this Law to give the beneficiary professional legal aid of the approved form, and responsible for legal aid given unprofessionally or negligently
+4.1.d | d | LAW | entities providing free legal aid: the competent body laid down by this Law, lawyers who are members of the bar associations in BiH, and associations and foundations registered for providing free legal aid, in line with this and other laws of the field
+4.1.e | d | LAW | competent body for providing free legal aid: the Office of the Ministry of Justice of BiH, set up by this Law, in the scope and forms it lays down
+4.1.f | d | LAW | forms of free legal aid: acts and procedures that enable the beneficiary to protect the right to a fair trial and equal access to justice
+4.1.g | d | LAW | person of poor means (lice lošeg imovinskog stanja): a person who, by their general means and those of the members of their family household, has no funds to pay a proxy or the proxy's acts and the costs of the proceedings without harm to the necessary support of themselves and their family |  |  |  | čl. 17
+4.1.h | d | LAW | members of the beneficiary's family household: the persons whom the family laws of the FBiH, RS and Brčko District provide for as such
+4.1.i | d | LAW | international conventions: all international acts on the individual's right to a fair trial and equal access to justice that BiH ratified
+4.1.j | d | LAW | cross-border disputes: disputes conducted in legal systems outside BiH by users of legal aid who acquired the right under this Law and in line with the international obligations of BiH on legal aid outside its legal system
+4.2 | d | LAW | terms given in one grammatical gender refer to men and women without discrimination
+5..a | d | SYS | is based on the equal availability of the right to all persons, in line with this Law and the law on the prohibition of discrimination, whatever the personal characteristics of providers and users |  |  |  | Zakon o zabrani diskriminacije
+5..b | d | SYS | is based on the provider's professional conduct and respect for the beneficiary's dignity
+5..c | d | SYS | is based on orientation to the users' needs and on organisation in line with established priority needs
+5..d | d | SYS | is based on encouraging general legal information and advice
+5..e | d | SYS | is based on encouraging the peaceful settlement of disputes
+5..f | d | SYS | is based on its efficiency, economy and sustainability
+5..g | d | SYS | is based on improving and using all social capacities in providing free legal aid
+5..h | d | SYS | is based on encouraging partnership and coordination in the work of providers
+5..i | d | SYS | is based on the public nature of all forms of work (managing, directing, deciding) in the system
+5..j | d | SYS | is based on the constant monitoring of users' needs
+5..k | d | SYS | is based on controlling and improving the quality of services
+5..l | d | SYS | is based on encouraging and training providers
+6 | x | other laws and regulations (drugi zakoni i propisi) | reduce the rights laid down by this Law, which are the minimum of rights
+7.1 | d | OFF | is the competent body for providing free legal aid before the bodies and institutions of BiH, in line with this Law
+7.2 | d | OFF | is an internal organisational unit of the Ministry of Justice of BiH
+8.1 | o | MIN | answer for the management of the Office
+8.2 | o | MIN | ensure that the tasks of the Office are performed lawfully
+8.3 | o | CS | organise the work and ensure the proper and efficient performance of the Office's tasks, and answer to the Minister of Justice for their own work and that of the Office | the civil servant in charge of the Office
+9 | o | MIN | adopt the rulebook setting the number of employees, the internal organisation and the classification of posts in the Office within 30 days | with the consent of the Council of Ministers of BiH | deadline_days=30, deadline_from=entry into force of this Law
+10 | o | competent authority | secure the funds for the work of the Office in the budget of the Ministry of Justice of BiH | PASSIVE
+11.1.a | d | RFLA | includes the right to general information on rights and obligations
+11.1.b | d | RFLA | includes the right to help in filling in forms
+11.1.c | d | RFLA | includes the right to legal advice
+11.1.d | d | RFLA | includes the right to legal aid in drafting all kinds of submissions
+11.1.e | d | RFLA | includes the right to representation before administrative bodies, administrative organisations and institutions of BiH
+11.1.f | d | RFLA | includes the right to representation before the Court of BiH
+11.1.g | d | RFLA | includes the right to the drafting of appeals to the Constitutional Court (apelacije)
+11.1.h | d | RFLA | includes the right to legal aid in proceedings of peaceful dispute settlement (mediation)
+11.1.i | d | RFLA | includes the right to the drafting of submissions to international bodies for the protection of human rights
+11.2 | p | ANY | has the right to general information on rights and obligations and to help in filling in the forms for the right to free legal aid | also where the conditions of čl. 15 are not met |  |  | čl. 15
+12.1 | d | FLA | is given to beneficiaries in proceedings in which their rights and interests based on law are realised and protected
+12.2.a | d | FLA | is given in administrative proceedings |  |  |  | čl. 12 st. 1
+12.2.b | d | FLA | is given in administrative disputes |  |  |  | čl. 12 st. 1
+12.2.c | d | FLA | is given in civil proceedings (parnični postupak) |  |  |  | čl. 12 st. 1
+12.2.d | d | FLA | is given in enforcement proceedings |  |  |  | čl. 12 st. 1
+12.2.e | d | FLA | is given in criminal proceedings, in line with the laws on criminal procedure |  |  |  | čl. 12 st. 1
+12.3 | p | BEN | has the right to free legal aid also in proceedings on extraordinary legal remedies, before the Constitutional Court of BiH and the European Court of Human Rights, and before other international bodies for the protection of human rights | in line with this Law;unless an international treaty provides otherwise
+13..a | d | BEN | can be a citizen of BiH or another natural person who resides (boravište) in the territory of BiH
+13..b | d | BEN | can be a natural person under international protection in the territory of BiH, especially asylum seekers, refugees, persons under subsidiary or temporary protection, persons in expulsion proceedings, stateless persons and victims of trafficking in human beings | in line with the international standard and the obligations of BiH under international conventions
+13..c | d | BEN | can be a person whose rights are protected by the Conventions on the Civil Aspects of International Child Abduction, on the Recovery Abroad of Maintenance, on Civil Procedure and on facilitating Access to Courts
+14 | p | ANY | has the right to free legal aid without discrimination on any ground, in line with the law on the prohibition of discrimination | under the conditions laid down by this Law |  |  | Zakon o zabrani diskriminacije
+15.1.a | p | person receiving social assistance (lice koje prima socijalnu pomoć) | has the right to free legal aid by status
+15.1.b | p | child (dijete) | has the right to free legal aid by status | a child under the Convention on the Rights of the Child
+15.1.c | p | person deprived of legal capacity or mentally ill person | has the right to free legal aid by status
+15.1.d | p | pensioner (uživalac penzije) | has the right to free legal aid by status | the pension is lower than the average salary at the level of BiH
+15.1.e | p | unemployed person (nezaposleno lice) | has the right to free legal aid by status | the person has no other regular receipts and income
+15.1.f | p | victim of domestic violence or gender-based violence | has the right to free legal aid by status
+15.1.g | p | asylum seeker, person under subsidiary or temporary protection, person in expulsion proceedings, stateless person or victim of trafficking in human beings | has the right to free legal aid by status
+15.2 | p | person of poor means (lice lošeg imovinskog stanja) | has the right to free legal aid | the competent body for free legal aid establishes that the person is of poor means |  |  | čl. 17
+16 | o | AP | prove the status of čl. 15 st. 1 by suitable documents of the competent bodies | PASSIVE |  |  | čl. 15 st. 1
+17.1 | d | person of poor means (lice lošeg imovinskog stanja) | is a person whose total regular monthly receipts and income per household member do not exceed 40% of the average monthly net salary paid in the previous fiscal year at the level of BiH |  | share_percent_max=40
+17.2 | o | OFF | take into account, in establishing poor means, all income and receipts not regarded as income, receipts on which the applicant and the members of the family household pay no tax, and the property they own | unless this Law provides otherwise;PASSIVE
+17.3 | x | OFF | take into account, in establishing eligibility by poor means, the income and property of members of the family household who are the applicant's opposing party in the proceedings for which free legal aid is asked | PASSIVE
+18.1 | d | income (prihod) | receipts laid down by the income tax and profit tax laws which the applicant and the members of the family household receive in the six months before the month in which the request is submitted |  | reference_months=6, period_from=the month in which the request is submitted (counted back)
+18.2 | d | income (prihod) | includes also extraordinary income and property, namely inheritance, gifts, severance pay, awards and other income which the applicant or a member of the family household received at least once in the six months before the request |  | reference_months=6, period_from=submission of the request (counted back) |  | čl. 18 st. 1
+19 | o | OFF | determine which costs of the proceedings it bears and which the applicant bears | the applicant has some funds that can be used in the proceedings, but not enough for the costs, especially those of representation
+20.1.a | x | OFF | approve free legal aid | the request, its evidence and facts show that it is obviously unfounded;PASSIVE
+20.1.a | o | OFF | cancel (otkazati) free legal aid already approved | the request, its evidence and facts show that it is obviously unfounded;PASSIVE
+20.1.b | x | OFF | approve free legal aid | the conduct of the proceedings is unjustified;PASSIVE |  |  | čl. 20 st. 2
+20.1.b | o | OFF | cancel (otkazati) free legal aid already approved | the conduct of the proceedings is unjustified;PASSIVE |  |  | čl. 20 st. 2
+20.1.c | x | OFF | approve free legal aid | the right to free legal aid is abused;PASSIVE |  |  | čl. 20 st. 3
+20.1.c | o | OFF | cancel (otkazati) free legal aid already approved | the right to free legal aid is abused;PASSIVE |  |  | čl. 20 st. 3
+20.2 | d | unjustified conduct of proceedings (neopravdano vođenje postupka) | exists where the applicant is in obvious disproportion to the real prospect of success (so printed), or wants to conduct the proceedings for a purpose contrary to the principles of honesty and morals |  |  |  | čl. 20 st. 1 tač. b
+20.3 | d | abuse of the right to free legal aid (zloupotreba prava) | exists where the applicant gave false data on meeting the criteria of this Law, or did not report to the competent body circumstances that changed during the proceedings |  |  |  | čl. 20 st. 1 tač. c
+21.1 | o | AP | submit the request for free legal aid in proceedings before the bodies and institutions of BiH on the prescribed form of the Office | PASSIVE
+21.2 | o | OFF | give legal aid to every person who acquired the right to free legal aid on a request submitted under st. 1 |  |  |  | čl. 21 st. 1
+22.1 | o | AP | attach to the request proof that the conditions are met
+22.2 | o | AP | attach a certified written statement and a statement of the adult members of the household on their property, and statements allowing inspection of all data on property and income
+22.3 | o | AP | answer materially and criminally for the accuracy of the data in the request and the statements
+22.4 | o | person under subsidiary or temporary protection, refugee, stateless person or victim of trafficking in human beings | attach to the request the documents of the competent body that confirm the status
+23.1 | p | OFF | verify, by its own assessment, the facts stated in the applicant's statement on property |  |  | Ured će prema vlastitoj...podnosioca zahtjeva
+23.1 | o | OFF | verify the facts stated in the applicant's statement on property | the Court, the Prosecutor's Office of BiH or other prosecuting bodies, administrative bodies at state level, the person conducting the proceedings or a person with a legal interest points to it |  | obavezno kada na to ukažu...pravni interes
+23.2 | o | competent bodies and legal persons (nadležni organi i pravna lica) | deliver the data they have, or facts on which they keep records, stated in the applicant's statement on status or property | the Office asks for them
+24.1 | c | OFF | decide on the right to free legal aid under this Law |  |  | Ured odlučuje...ovog zakona
+24.1 | o | OFF | issue to the applicant a decision (rješenje) on the approved legal aid | the right is approved |  | podnosiocu zahtjeva izdaje...pravnoj pomoći
+24.2 | o | OFF | issue a decision (rješenje) refusing the request | it establishes that the applicant does not meet the conditions
+24.3 | p | AP | appeal to the Minister of Justice of BiH within eight days | the request was refused by a decision of st. 2 | deadline_days=8, deadline_from=delivery of the decision | Protiv rješenja...žalbu ministru pravde | čl. 24 st. 2
+24.3 | o | MIN | decide on the appeal within eight days at the latest |  | deadline_days=8, deadline_from=receipt of the appeal | ministru pravde, koji će...prijema žalbe | čl. 24 st. 2
+24.4 | p | AP | start an administrative dispute before the Court of BiH | the Minister of Justice refused the appeal by a decision;PASSIVE
+24.5 | d | refusal of the request, appeal procedure and decision in the administrative dispute | do not postpone time limits running in other proceedings |  |  | Odbijanje zahtjeva...drugim postupcima
+24.5 | d | refusal of the request, appeal procedure and decision in the administrative dispute | cannot be the basis of an action for damages for not giving legal aid |  |  | Odbijanje zahtjeva...upravnom sporu … niti mogu biti...pravne pomoći
+24.6 | o | OFF | issue a separate decision for proceedings on extraordinary legal remedies before domestic bodies, before the Constitutional Court of BiH, the European Court of Human Rights and other international bodies for the protection of human rights | the party submits a request;PASSIVE |  |  | čl. 12 st. 3
+25.1 | p | CS | give every form of legal aid under this Law | except representation in criminal proceedings before the Court of BiH and in cross-border disputes |  |  | čl. 25 st. 3
+25.2 | p | LEG | represent in criminal proceedings before the Court of BiH and in cross-border disputes | a member of a bar association in BiH;on the list of providers of free legal aid
+25.3 | p | CS | represent in criminal proceedings persons injured by the offence | exception from st. 1;exclusively to realise a property claim |  | Izuzetno...Ureda … imaju pravo da...imovinskopravnog zahtjeva | čl. 25 st. 1
+25.3 | p | ASS | represent in criminal proceedings persons injured by the offence | exception from st. 1;registered for providing free legal aid;exclusively to realise a property claim |  | udruženja i fondacije...imovinskopravnog zahtjeva | čl. 25 st. 1
+25.4 | c | MIN | adopt the rulebook on the manner of application for, keeping and updating the list of st. 2 |  |  |  | čl. 25 st. 2
+25.5 | o | representative in criminal proceedings (zastupnik) | exercise the right of representation in criminal proceedings in line with the ZKP |  |  |  | ZKP
+26.1 | o | OFF | issue an order (nalog) setting the kind and form of the legal aid approved and naming the lawyer who will give it | it approved the free legal aid of čl. 25 st. 2 |  |  | čl. 25 st. 2
+26.2 | o | LEG | return the completed order to the Office with the bills and evidence of the costs and a copy of the court decision | the legal aid was given;the Law sets no time limit |  | Advokat je dužan...sudske odluke
+26.2 | o | OFF | control and calculate the costs on the basis of the documents returned with the order |  |  | na osnovu kojih...obračun troškova
+26.3 | x | OFF | pay the total costs before the Minister of Justice approves them | PASSIVE
+26.4 | o | OFF | calculate the costs by the tariff | PASSIVE |  | Troškovi se obračunavaju po tarifi
+26.4 | c | CM | adopt the tariff on the proposal of the Minister of Justice of BiH |  |  | po tarifi, koju...Bosne i Hercegovine
+27 | p | PRO | engage, or ask for the engagement of, expert witnesses, court interpreters and other persons in a proceeding | it is necessary;only with the prior approval of the Office
+28.1 | d | RFLA | once approved, is valid until the proceedings end with finality | unless the approved legal aid was cancelled or revoked earlier
+28.2.a | d | RFLA | once approved, ends | the beneficiary dies
+28.2.b | d | RFLA | once approved, ends | the service was performed
+28.2.c | d | RFLA | once approved, ends | the competent body establishes that the beneficiary gave false data on which the right was recognised
+28.2.d | d | RFLA | once approved, ends | the circumstances connected with the conditions for recognising the right change
+28.3 | o | OFF | issue a decision (rješenje) that the right to approved free legal aid has ended | in the cases of st. 2 tač. a), c) and d) |  |  | čl. 28 st. 2 tač. a;čl. 28 st. 2 tač. c;čl. 28 st. 2 tač. d
+29 | o | BEN | return to the budget the costs incurred on the approved free legal aid | the beneficiary succeeded fully or partly in the proceedings and was awarded the costs;the Office asks for it |  | Kada je korisnik...pravne pomoći
+29 | o | OFF | issue a separate decision (rješenje) on the return of the costs | PASSIVE |  | o čemu se donosi posebno rješenje
+30 | o | BEN | pay the costs of the legal aid given | it is established during the proceedings that the financial situation of the beneficiary or a member of the family household changed substantially (inheritance, gift, change of job, win in a game of chance or the like), so that the beneficiary can return the costs fully or partly |  | Kada se u toku...pružene pravne pomoći
+30 | o | OFF | issue a separate decision (rješenje) on the payment of the costs |  |  | o čemu Ured donosi posebno rješenje
+31.1 | d | PRO | is a civil servant of the Office, a lawyer on the list of providers of free legal aid, or an authorised employee of an association or foundation registered for providing free legal aid
+31.2 | c | PRO | take the actions in the proceedings in which the legal aid is given |  |  | Pružaoci besplatne...pruža pravna pomoć | čl. 31 st. 1
+31.2 | o | PRO | give the legal aid in time, with quality and in line with the rules of the profession |  |  | obavezni su...profesije | čl. 31 st. 1
+32.1 | p | CS | represent the beneficiary, in line with this Law and the procedural laws in BiH | a graduate lawyer with the bar exam (pravosudni ispit) and at least three years of experience in legal work after it | experience_years_min=3
+32.2 | p | LEG | represent the beneficiary under this Law, in line with the procedural laws in BiH | on the list of providers of free legal aid |  | Pravo zastupanja...besplatne pravne pomoći … u skladu s procesnim zakonima u Bosni i Hercegovini
+32.2 | p | AE | represent the beneficiary under this Law, in line with the procedural laws in BiH |  |  | ovlašteni zaposlenici...procesnim zakonima u Bosni i Hercegovini
+32.3 | o | PRO | inform the party of the actions taken and of all other facts relevant to the course and outcome of the proceedings | as legal representative of st. 1 and 2 |  |  | čl. 32 st. 1;čl. 32 st. 2
+33 | o | PRO | train and attend suitable education programmes, in line with the job description, needs and conditions of the post
+34.1 | o | competent authority | secure the funds for organising and giving free legal aid through the Office in the budget of the institutions of BiH and international obligations of BiH | PASSIVE
+34.2 | d | ASS | is financed in line with the laws on associations and foundations in BiH on the basis of approved projects
+35.1 | o | OFF | keep a record of the free legal aid given
+35.2 | o | MIN | adopt acts regulating in detail the manner of keeping and the content of the records of st. 1 |  |  |  | čl. 35 st. 1
+36.1 | c | BP | supervise ex officio whether free legal aid is given conscientiously and professionally | the party exercises the right to legal aid in the proceedings before it
+36.2 | o | BP | make a note in the file, warn the beneficiary and inform the Minister of Justice of BiH | it establishes that the legal aid was given negligently or unprofessionally
+37.1.a | d | negligent and unprofessional legal aid (nesavjesno i nestručno pružanje) | is missing certain acts or time limits, or acting contrary to the general rules of the profession | because of it the beneficiary did not realise the right or interest for which the aid was given
+37.1.b | d | negligent and unprofessional legal aid (nesavjesno i nestručno pružanje) | is charging a fee for the legal aid directly to the beneficiary or agreeing its payment with the beneficiary
+37.2 | d | negligent and unprofessional legal aid (nesavjesno i nestručno pružanje) | is established by quality control, while the legal aid is being given or on the basis of its effects
+38.1 | o | MJ | appoint a commission to establish the circumstances that led to the negligent or unprofessional legal aid
+38.2 | p | QC | ask the provider and the beneficiary for the necessary explanations and additional information |  |  | Komisija može...dodatne informacije
+38.2 | p | QC | summon the provider or the beneficiary to give a statement on essential facts | it assesses that this is necessary |  | kada ocijeni...bitnim činjenicama
+38.3 | o | QC | conduct the control procedure by the rules that govern administrative proceedings | PASSIVE |  |  | Zakon o upravnom postupku
+39.1 | o | QC | submit a report to the Minister of Justice of BiH | responsibility for negligent or unprofessional legal aid is established
+39.2 | o | MIN | warn the provider | the commission's report establishes that the legal aid was given unprofessionally and negligently;the beneficiary suffered no damage |  |  | čl. 39 st. 1
+39.3 | o | MIN | start the procedure of establishing responsibility | negligent or unprofessional legal aid is established;the beneficiary suffered damage because of it
+40.1 | o | MIN | inform the bar association where the lawyer is registered of the unprofessional or negligent legal aid | the legal aid was given by a lawyer
+40.2 | c | BAR | establish the responsibility of the lawyer in proceedings before its bodies, in line with its acts |  |  |  | čl. 40 st. 1
+40.3 | o | MIN | issue a decision (rješenje) deleting the lawyer from the list of providers | after two warnings of negligent or unprofessional legal aid;whatever the decision of the body of the bar association | count_warnings=2
+40.4 | x | LEG | have the costs of the actions taken in giving legal aid calculated (no right to it) | deleted from the list of providers for negligent or unprofessional legal aid |  |  | čl. 40 st. 3
+41.1 | p | PRO | appeal to the Appeals Council at the Council of Ministers of BiH within eight days | against the Minister's decision on a measure or on deletion from the list | deadline_days=8, deadline_from=receipt of the decision |  | čl. 40 st. 3
+41.2 | d | decision of the Appeals Council (rješenje Žalbenog vijeća) | is final in the administrative procedure |  |  | Rješenje Žalbenog vijeća...upravnom postupku
+41.2 | p | PRO | start an administrative dispute before the Court of BiH against the decision of the Appeals Council | PASSIVE |  | protiv njega može...pred Sudom
+42 | p | BEN | has the right to another provider being appointed, without delay | the Minister's decision established negligent or unprofessional legal aid
+43 | c | MJ | supervise the implementation of this Law
+44.1 | o | OFF | deliver a report on its work to the Minister of Justice of BiH twice a year |  | reports_per_year=2
+44.2 | o | MIN | submit to the Council of Ministers of BiH an annual report on the number and kind of cases received and of cases in which legal aid was given in the previous year, the length of proceedings, the number of unfinished cases, and the funds calculated and paid for legal aid |  | reports_per_year=1
+45 | o | OFF | cooperate with the competent bodies set up by the laws of the Entities, the Brčko District and the cantons in the FBiH | to monitor the quality and transparency of free legal aid in BiH;the duty is mutual
+46.1 | d | LAW | its provisions apply to the beneficiaries of čl. 13 when free legal aid is granted in cross-border disputes, in line with the international regulations and obligations of BiH |  |  |  | čl. 13
+46.2 | c | OFF | decide, with exclusive competence, on granting the free legal aid of st. 1 |  |  |  | čl. 46 st. 1
+46.3 | o | OFF | name in the decision the provider from the verified list of čl. 25 st. 2 and 3 and the manner of paying the costs | it decides on a request for free legal aid in a cross-border dispute |  |  | čl. 25 st. 2;čl. 25 st. 3
+47.1 | o | MIN | adopt within 30 days the rulebook on the forms: the request for legal aid, the statement on property, the statement allowing inspection of data on property, the order, and the list of providers |  | deadline_days=30, deadline_from=entry into force of this Law
+47.2 | o | MIN | prepare and deliver to the Council of Ministers of BiH for adoption within 30 days the tariff for calculating the costs of representation, the rulebook on application for, keeping and updating the list of providers, and the rulebook on keeping the record of orders issued |  | deadline_days=30, deadline_from=entry into force of this Law |  | čl. 25 st. 4;čl. 26 st. 4
+48 | d | LAW | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+@ state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-evidencija-o-pruzanju-besplatne-pravne-pomoci
+1 | d | RB | lays down the content and manner of keeping the records on free legal aid: of the services given by the Office, of the services given by lawyers, and of the orders issued |  |  | Ovim pravilnikom...pružanje besplatne pravne pomoći
+1 | o | OFF | keep the records on free legal aid: of the services given by the Office, of the services given by lawyers, and of the orders issued |  |  | evidencije o pruženim uslugama...Ministarstvu pravde BiH
+2.1.a | o | OFF | enter in the record of services given by the Office: ordinal number and date of entry | PASSIVE
+2.1.b | o | OFF | enter in the record of services given by the Office: number and date of the decision approving free legal aid | PASSIVE
+2.1.c | o | OFF | enter in the record of services given by the Office: data on the act by which it was decided that the approved free legal aid ends or that another form of it is given | PASSIVE
+2.1.d | o | OFF | enter in the record of services given by the Office: data on the beneficiary (first name, surname, address, number of the identity card) | PASSIVE
+2.1.e | o | OFF | enter in the record of services given by the Office: data on the beneficiary's means | the means are the ground for approving free legal aid;PASSIVE
+2.1.f | o | OFF | enter in the record of services given by the Office: data on the form of legal aid | PASSIVE
+2.1.g | o | OFF | enter in the record of services given by the Office: duration of the legal advice given | PASSIVE
+2.1.h | o | OFF | enter in the record of services given by the Office: manner and time of the reimbursement of costs for free legal aid approved without justification | PASSIVE
+2.1.i | o | OFF | enter in the record of services given by the Office: data on a ban on approving free legal aid | PASSIVE
+2.1.j | o | OFF | enter in the record of services given by the Office: decisions refusing the request because false data were given | PASSIVE
+2.2 | d | record of services given by the Office | has as its integral part the request for free legal aid, a copy of the decision approving it and the other forms that are part of the decision under the rulebook on forms, no. 01-50-5189/18 of 16. 4. 2018 |  |  |  | PISM
+3.1.a | o | OFF | enter in the record of services given by lawyers engaged by the Office: ordinal number and date of entry | PASSIVE
+3.1.b | o | OFF | enter in the record of services given by lawyers engaged by the Office: number and date of the decision approving free legal aid | PASSIVE
+3.1.c | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on the act by which it was decided that the approved free legal aid ends | PASSIVE
+3.1.d | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on the beneficiary (first name, surname, address, number of the identity card) | PASSIVE
+3.1.e | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on the beneficiary's means | the means are the ground for approving free legal aid;PASSIVE
+3.1.f | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on the form of legal aid given | PASSIVE
+3.1.g | o | OFF | enter in the record of services given by lawyers engaged by the Office: duration of the legal aid given | PASSIVE
+3.1.h | o | OFF | enter in the record of services given by lawyers engaged by the Office: overview of the services given within the approved form of free legal aid | PASSIVE
+3.1.i | o | OFF | enter in the record of services given by lawyers engaged by the Office: amount of the costs approved and collected, with the time of payment | PASSIVE
+3.1.j | o | OFF | enter in the record of services given by lawyers engaged by the Office: manner and time of the reimbursement of costs for free legal aid approved without justification | PASSIVE
+3.1.k | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on a ban on approving free legal aid | PASSIVE
+3.1.l | o | OFF | enter in the record of services given by lawyers engaged by the Office: decisions refusing the request because false data were given | PASSIVE
+3.2.a | o | OFF | enter in the record of services given by lawyers engaged by the Office: data on securing the translation of the request and its documents | domestic disputes with a foreign element, disputes of čl. 46 of the Law;PASSIVE |  |  | ZBPP čl. 46;čl. 3 st. 1
+3.2.b | o | OFF | enter in the record of services given by lawyers engaged by the Office: amount paid for translations | domestic disputes with a foreign element, disputes of čl. 46 of the Law;PASSIVE |  |  | ZBPP čl. 46;čl. 3 st. 1
+3.2.c | o | OFF | enter in the record of services given by lawyers engaged by the Office: the decision of the competent body of the state where the dispute is conducted on the request for free legal aid | domestic disputes with a foreign element, disputes of čl. 46 of the Law;PASSIVE |  |  | ZBPP čl. 46;čl. 3 st. 1
+3.2.d | o | OFF | enter in the record of services given by lawyers engaged by the Office: amount returned for translations | domestic disputes with a foreign element, disputes of čl. 46 of the Law;PASSIVE |  |  | ZBPP čl. 46;čl. 3 st. 1
+3.3 | d | record of services given by lawyers engaged by the Office | has as its integral part the request for free legal aid, the decision approving it and the other forms under the rulebook on forms |  |  |  | PISM
+4.1 | o | OFF | keep the records in written or electronic form | electronic form: suitable technical conditions and adequate software are secured;PASSIVE |  | Evidencije propisane...adekvatan softver
+4.1 | o | OFF | secure the protection of the data entered and their storage | PASSIVE |  | pri čemu je neophodno...skladištenje
+4.2 | o | OFF | scan all acts and annexes and put them in digital form in the file | the records are kept electronically;PASSIVE
+4.3 | d | record in written form | is a book with hard covers, of format A4 |  |  | Evidencija u pisanom obliku...formata A4
+4.3 | o | OFF | keep the documents on which the entries are based in a separate cover, as an integral part of the record | the record is in written form;PASSIVE |  | dokumenti na osnovu...dio evidencije
+4.4 | d | record in electronic form | is an electronically kept database |  |  | Evidencija u elektronskom obliku...bazu podataka
+4.4 | o | OFF | scan the documents on which the entries are based, which are an integral part of the record | the record is in electronic form;PASSIVE |  | dokumenti na osnovu...dio evidencije
+5 | d | RB | the provisions of the Instruction on office work in the institutions of BiH apply equally to entering data in the records and to keeping them |  |  |  | Uputstvo o načinu vršenja uredskog poslovanja u institucijama Bosne i Hercegovine
+6 | d | RB | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+@ state/pravilnik-o-obliku-i-sadrzaju-obrazaca-potrebnih-u-postupku-ostvarivanja-prava-na-besplatnu-pravnu-pomoc
+1.1 | d | RB | lays down the form and content of the forms: the request for legal aid, the statement on property, the statement allowing inspection of data on property, and the order
+1.2 | d | forms of čl. 1 st. 1 | are available in electronic form on the website of the Ministry of Justice of BiH |  |  |  | čl. 1 st. 1
+2 | d | forms of čl. 1 | are an integral part of the Rulebook |  |  |  | čl. 1
+3.1 | o | AP | submit the request in writing, directly or by registered post, to the Free Legal Aid Office at the Ministry of Justice of BiH | PASSIVE
+3.2 | o | OFF | decide on the request within 15 days |  | deadline_days=15, deadline_from=receipt of the request
+3.3 | o | OFF | decide on requests in the order in which they were received | PASSIVE
+3.4 | o | OFF | decide on the request within a period shorter than 15 days that lets the applicant take the action in time, whatever the order of receipt | the applicant would lose, because a time limit expires, the right to take the action for which the request was submitted |  |  | čl. 3 st. 2
+4.1 | o | AP | give in the request data on the applicant and the members of the household, on their means, on the kind of legal aid asked for, and other data needed to decide on the request | PASSIVE
+4.2 | o | AP | attach a written statement of the applicant and the members of the household allowing inspection of all data on their total income and property, given on form ZOPP-I | PASSIVE |  |  | ZBPP čl. 22 st. 2;čl. 6
+4.3 | o | AP | answer materially and criminally for the accuracy of the data in the request and the statements
+4.4 | o | person of čl. 15 st. 1 of the Law (right by status) | attach to the request the documents of the competent body that confirm the status |  |  |  | ZBPP čl. 15 st. 1
+5.1 | o | AP | (tač. a) give data on the applicant: name, parents' names, sex, date and place of birth, citizenship, number and kind of the identification document and the body that issued it, unique personal number (JMBG), whether the applicant is a person with a disability, address of residence and telephone number |  |  | Podatke o podnosiocu zahtjeva, odnosno...broju telefona
+5.1 | o | legal representative or guardian (zakonski zastupnik ili staratelj) | (tač. a) submit the request in the person's name | free legal aid is needed by a minor or a person deprived of legal capacity |  | U slučaju da je...ili staratelj
+5.1 | o | legal representative or guardian (zakonski zastupnik ili staratelj) | (tač. a) give data on themselves: name, legal basis of the representation or guardianship, kind and number of the identification document, unique personal number (JMBG), address of residence and telephone number | the request is submitted for a minor or a person deprived of legal capacity;PASSIVE |  | u tom slučaju se unose...broju telefona
+5.1 | o | AP | (tač. b) describe the legal matter for which free legal aid is asked |  |  | Podatke o pravnoj stvari...o pravnoj stvari.
+5.1 | o | AP | (tač. c) give the kind of proceedings: administrative proceedings, administrative dispute, civil proceedings, enforcement proceedings, or criminal proceedings in line with the laws on criminal procedure |  | count_options=5 | Podatke o vrsti postupka...o krivičnom postupku
+5.1 | x | AP | (tač. c) choose more than one of the proceedings offered |  | count_max=1 | podnosilac zahtjeva može odabrati samo jedan od ponuđenih postupaka
+5.1 | o | AP | (tač. d) give the form of legal aid needed: legal advice; general information on rights and obligations; aid in drafting submissions (filling in forms, submissions, appeals, submissions to international bodies for the protection of human rights); representation before administrative bodies, administrative organisations and institutions of BiH or before the Court of BiH; aid in mediation; aid in proceedings before the Constitutional Court of BiH |  |  | Podatke o potrebnom obliku...Ustavnim sudom Bosne i Hercegovine
+5.1 | x | AP | (tač. d) choose more than one of the forms of free legal aid |  | count_max=1 | može odabrati samo jedan od oblika pružanja besplatne pravne pomoći
+5.1 | p | AP | (tač. d) state that release from the costs of court proceedings or from court fees is asked for, besides the form of legal aid |  |  | Pored navedenog...sudskih taksi
+5.1 | o | AP | (tač. e) give data on the ground for free legal aid by status |  |  | Podatke o osnovi...imovnog stanja
+5.1 | o | OFF | (tač. e, I) approve legal aid without establishing the means | the applicant receives social assistance;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … osoba koja prima socijalnu pomoć | ZBPP čl. 15 st. 1 tač. a
+5.1 | o | OFF | (tač. e, II) approve legal aid without establishing the means | the applicant is a child under the Convention on the Rights of the Child;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … dijete u skladu s Konvencijom o pravima djeteta | ZBPP čl. 15 st. 1 tač. b
+5.1 | o | OFF | (tač. e, III) approve legal aid without establishing the means | the applicant is deprived of legal capacity or mentally ill;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … osoba kojoj je oduzeta poslovna sposobnost i duševno oboljela osoba | ZBPP čl. 15 st. 1 tač. c
+5.1 | o | OFF | (tač. e, IV) approve legal aid without establishing the means | the applicant has a pension lower than the average salary at the level of BiH;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … uživalac penzije...nivou Bosne i Hercegovine | ZBPP čl. 15 st. 1 tač. d
+5.1 | o | OFF | (tač. e, V) approve legal aid without establishing the means | the applicant is unemployed and has no other regular receipts and income;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … osoba koja je nezaposlena...prihoda | ZBPP čl. 15 st. 1 tač. e
+5.1 | o | OFF | (tač. e, VI) approve legal aid without establishing the means | the applicant is a victim of domestic violence or gender-based violence;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … žrtva nasilja u porodici ili nasilja na osnovu spola | ZBPP čl. 15 st. 1 tač. f
+5.1 | o | OFF | (tač. e, VII) approve legal aid without establishing the means | the applicant is an asylum seeker, a person under subsidiary or temporary protection or in expulsion proceedings, a stateless person or a victim of trafficking in human beings;PASSIVE |  | korištenje pravne pomoći odobriti...podnosilac zahtjeva: … tražilac azila...trgovine ljudima | ZBPP čl. 15 st. 1 tač. g
+5.1 | o | AP | (tač. f) give data on the members of the household: their number with the applicant, name, date of birth and relationship to the applicant |  |  | Podatke o članovima domaćinstva...na podnosioca zahtjeva
+5.1 | o | AP | (tač. g) give data on the income of the applicant and each member of the household in the 12 months before the start of the month in which the request is submitted |  | reference_months=12, period_from=the start of the month in which the request is submitted (counted back) | podatke o dohotku i prihodima...zahtjev podnosi
+5.1 | x | OFF | (tač. g) take into account, in establishing the means, the income and property of members of the family household who are the applicant's opposing party in the proceedings for which free legal aid is asked | PASSIVE |  | Izuzetno, pri utvrđivanju...protivstranka podnosiocu zahtjeva | ZBPP čl. 17 st. 3
+5.1 | d | RB | (tač. g) data on earnings (dohodak) are not stated | the applicant or a member of the household stopped earning before the request was submitted |  | Ako je podnosilac zahtjeva ili član...ne iskazuju
+5.1 | o | AP | (tač. g) give data on movables, immovables, property rights, cash in domestic and foreign currency, savings and funds on accounts, gifts, securities, shares, business interests and other property of the applicant and the members of the household in BiH and abroad |  |  | podatke o pokretninama...i članova njegovog domaćinstva
+5.1 | o | AP | (tač. g) give data on the flat or house that meets the basic housing needs, or the part of the immovable necessary for the basic needs of life, and on other immovables owned or co-owned by the applicant and the members of the household, with their usable area in m2 and market value |  |  | podaci o stanu ili kući...tržišnoj vrijednosti
+5.1 | o | AP | (tač. g) give data on the means of transport of the applicant and the members of the household: owner, kind, make and type, year of production, registration mark and approximate market value |  |  | podaci o prijevoznim sredstvima...vozila ili plovila)
+5.1 | o | AP | (tač. g) give data on other property and income: cash, savings and funds on accounts, securities, business interests and other property, and pensions of the applicant and the members of the household |  |  | podaci o ostaloj imovini prihodima...članova domaćinstva)
+6.1 | o | AP | attach to the request, as its integral part, the written statements allowing inspection of data on total income and property: the applicant's own on form ZOPP-I and that of each adult member of the household on form ZOPP-II
+6.2 | o | OFF | proceed on the statement of st. 1 in the manner of čl. 23 of the Law |  |  |  | čl. 6 st. 1;ZBPP čl. 23
+7.1 | c | HO | issue the decision (rješenje) approving legal aid, in line with the Law and the law on administrative procedure |  |  |  | Zakon o upravnom postupku
+7.2 | o | HO | state in the operative part (treba) data on the applicant, the description of the legal matter for which legal aid is approved, and the kind and form of the free legal aid |  |  | Izreka rješenja...besplatne pravne pomoći
+7.2 | o | HO | state in the operative part (treba) the extent of the release, as a percentage only | release from the costs of the proceedings or from court fees is approved |  | Izreka rješenja treba sadržavati … kada se radi o odobravanju...procentualnom iznosu
+7.3 | o | HO | state in the operative part that the decision concerns only the legal matter for which it was issued
+7.4 | o | HO | state in the operative part the name and address of the lawyer appointed to give the legal aid | the free legal aid is given by a lawyer
+7.5 | o | HO | state in the reasons the period of validity of the right recognised and a warning of the legal consequences of not complying with the Law | PASSIVE |  |  | ZBPP čl. 28;ZBPP čl. 29;ZBPP čl. 30
+8.1 | o | HO | draw up, besides the decision, an order (nalog) to the lawyer who is to give the legal aid | the free legal aid is given under čl. 25 st. 2 of the Law |  |  | ZBPP čl. 25 st. 2
+8.2 | d | RB | the layout and content of the order to the lawyer (form N) are an integral part of the Rulebook
+8.3 | o | LEG | enter in form N the name of the provider, the kind of proceedings or legal actions taken, the date on which the proceedings ended, the total costs and the annexes | PASSIVE
+9.1 | o | LEG | return the completed order to the Office within 30 days, with the bills and evidence of the costs and a copy of the court decision |  | deadline_days=30, deadline_from=the day the legal aid was given | Nakon pružanja...sudske odluke | ZBPP čl. 26 st. 2
+9.1 | o | OFF | control and calculate the costs on the basis of the documents returned with the order |  |  | na osnovu kojih...obračun troškova
+9.2 | o | AO | fill in form OTS | the lawyer delivered the order or form
+9.3 | o | AO | give consent to the order delivered by signature, stating the amount to be returned or reimbursed in the calculation of costs | the calculation of costs and the documents were examined
+10 | d | RB | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+F ZOPP | d | form of the request for legal aid (Obrazac ZOPP) | asks for: A. data on the applicant; A.1. data on the legal representative or guardian; B. the legal matter; C. the kind of proceedings; D. the form of legal aid; E. approval by status; F. data on the members of the household; G. the means of the applicant and the members of the household (tables G.1 to G.4) |  |  | #1 … #18 … #30 … #32 … #42 … #51 … #61 … #64
+F ZOPP | o | legal representative or guardian (zakonski zastupnik ili staratelj) | fill in part A.1, data on the legal representative or guardian | the legal aid is needed by a minor or a person deprived of legal capacity, in whose name the request is submitted;PASSIVE |  | #19 | čl. 5 st. 1
+F ZOPP | x | AP | choose in part C more than one of the possibilities offered |  | count_max=1 | #33 | čl. 5 st. 1
+F ZOPP | d | form of the request for legal aid (Obrazac ZOPP) | offers seven kinds of proceedings: administrative proceedings, administrative dispute, civil proceedings, enforcement proceedings, criminal proceedings in line with the laws on criminal procedure, proceedings before the Constitutional Court of BiH, proceedings before international bodies for the protection of human rights |  | count_options=7 | #34-41 | čl. 5 st. 1
+F ZOPP | d | form of the request for legal aid (Obrazac ZOPP) | offers five forms of legal aid: legal advice; general information on rights and obligations; legal aid in drafting submissions; representation; legal aid in mediation |  | count_options=5 | #42-47 | čl. 5 st. 1
+F ZOPP | p | AP | choose, besides the form of free legal aid, one of the two: release from the costs of court proceedings (D.1) or release from court fees (D.2) | it is needed with the form of legal aid chosen | count_max=1 | #48-50 | čl. 5 st. 1
+F ZOPP | d | form of the request for legal aid (Obrazac ZOPP) | offers the seven grounds of the right by status: social assistance; child; deprived of legal capacity or mentally ill; pension lower than the average salary at the level of BiH; unemployed without other regular receipts and income; victim of domestic or gender-based violence; asylum seeker, person under subsidiary or temporary protection or in expulsion proceedings, stateless person or victim of trafficking |  | count_options=7 | #51-59 | čl. 5 st. 1;ZBPP čl. 15 st. 1
+F ZOPP | p | AP | leave out the data on means (not necessary to fill them in) | the right to free legal aid is based on status |  | #60 | ZBPP čl. 15 st. 1
+F ZOPP | o | AP | give in part F the number of members of the household, the applicant included, and for each the name, date of birth and relationship to the applicant |  |  | #61-63 | čl. 5 st. 1
+F ZOPP | d | table G.1, earnings and income (Obrazac ZOPP) | has the columns: name of the applicant and the members of the household; income from employment or self-employment; name, seat or address of the employer; and a total |  |  | #65-67
+F ZOPP | o | AP | enter in table G.1 separately for the applicant and each member of the household the income in the 12 months before the start of the month in which the request is submitted |  | reference_months=12, period_from=the start of the month in which the request is submitted (counted back) | #68 | čl. 5 st. 1
+F ZOPP | d | table G.2, all immovables (Obrazac ZOPP) | has the columns: kind of immovable, owner, address, usable area in m2, market value, note; and the rows: immovable necessary for the basic needs of life (flat or house), business premises, land, other immovables |  |  | #69-74
+F ZOPP | o | AP | enter in table G.2 the flat or house that meets the basic housing needs, or the part of the immovable necessary for the basic needs of life, and separately the other immovables owned or co-owned by the applicant and the members of the household |  |  | #75 | čl. 5 st. 1
+F ZOPP | d | table G.3, means of transport (Obrazac ZOPP) | has for each vehicle or vessel: owner, kind, make, type and year of production, registration mark, approximate market value |  |  | #76-81
+F ZOPP | o | AP | state in table G.3 the means of transport (vehicles, vessels and others) of the applicant and the members of the household |  |  | #82 | čl. 5 st. 1
+F ZOPP | d | table G.4, other property and income (Obrazac ZOPP) | has the columns: kind of property or income (savings, securities, business interests, pension and other property), name of the owner or user, amount in KM |  |  | #83-84
+F ZOPP | o | AP | enter in table G.4 cash in domestic and foreign currency, savings and funds on accounts, securities, business interests, pensions and other property in BiH and abroad of the applicant and the members of the household |  |  | #85 | čl. 5 st. 1
+F ZOPP | o | AP | enter the data on the back of the request | there are more members of the household, immovables or means of transport than places in tables G.1 to G.3 |  | Ako ima više članova...poleđini zahtjeva … Ako ima više nekretnina...poleđini zahtjeva … Ako ima više prijevoznih sredstava...poleđini zahtjeva
+F ZOPP | o | AP | declare under material and criminal responsibility that all the data are accurate, and sign the request with place and date |  |  | #86-88 | čl. 4 st. 3
+F ZOPP | o | AP | enter all the data in the request legibly, in large block letters (instruction 1) |  |  | #90
+F ZOPP | d | incomplete and unclear data (nepotpuni i nejasni podaci) | can delay the procedure of approving the request (instruction 1) |  |  | Nepotpuni i nejasni podaci...odobravanja zahtjeva
+F ZOPP | o | AP | hand in the request personally or by registered post to the Free Legal Aid Office (instruction 2) | PASSIVE |  | #91 | čl. 3 st. 1
+F ZOPP | d | request for legal aid (zahtjev) | is free of administrative fees (instruction 2) |  |  | Za podnošenje ovog zahtjeva ne plaćaju se administrativne takse
+F ZOPP | d | inaccurate, incomplete and imprecise information (netačne, nepotpune i neprecizne informacije) | can postpone the handling of the request (instruction 3) |  |  | #92
+F ZOPP | d | inaccurate or incomplete information (netačne ili nepotpune informacije) | can lead to negative legal consequences, for example refusal of the request or a charge of a criminal offence (instruction 4) |  |  | #93 | čl. 4 st. 3
+F ZOPP | o | AP | attach all the necessary documents to the request (instruction 5) | PASSIVE |  | #94
+F ZOPP | d | submission of the request (podnošenje zahtjeva) | does not affect the prescribed time limits for starting court proceedings or lodging an appeal (instruction 6) |  |  | #95 | ZBPP čl. 24 st. 5
+F ZOPP-I | o | AP | give name, address, place and date, and sign the statement |  |  | #1-3 … #13-14
+F ZOPP-I | o | AP | declare that, given their means, they have no funds to pay a proxy or the proxy's acts and the costs of the proceedings without harm to the necessary support of themselves and their family |  |  | #6 | ZBPP čl. 4 st. 1 tač. g
+F ZOPP-I | o | AP | declare that all the data in the request are true |  |  | #8
+F ZOPP-I | o | AP | declare that they know the duty to report changes and to pay the costs of the legal aid | their financial situation or that of members of the household changes substantially during the proceedings, so that they can return the costs fully or partly |  | #9 | ZBPP čl. 30
+F ZOPP-I | o | AP | declare that they know the duty to return to the budget the costs of the approved free legal aid | they succeed fully or partly in the proceedings and acquire property or income (so printed) |  | #10 | ZBPP čl. 29
+F ZOPP-I | o | AP | declare that they consent to the competent body checking ex officio the data on their property and income |  |  | #11 | ZBPP čl. 22 st. 2
+F ZOPP-I | o | AP | declare that they answer criminally and materially for the accuracy of the data in the request |  |  | #12 | ZBPP čl. 22 st. 3
+F ZOPP-II | o | HM | give name, address, place and date, and sign the statement |  |  | #1-3 … #10-11
+F ZOPP-II | o | HM | declare that all the data stated on their property and income are true |  |  | #7
+F ZOPP-II | o | HM | declare that they consent to the competent body checking ex officio the data on their property and income |  |  | #8 | ZBPP čl. 22 st. 2
+F ZOPP-II | o | HM | declare that they answer criminally and materially for the accuracy of the data stated |  |  | #9 | ZBPP čl. 22 st. 3
+F N | o | OFF | state in part I of the order the applicant's name, JMB and place, and the number and date of the decision approving free legal aid | PASSIVE |  | #6 | ZBPP čl. 26
+F N | d | order to the lawyer (Obrazac N) | names as forms of the aid: 1. criminal proceedings before the Court of BiH (a) first instance, b) on appeal, c) on extraordinary legal remedies); 2. proceedings before the European Court of Human Rights; 3. proceedings before other international bodies for the protection of human rights |  |  | #7-13 | ZBPP čl. 25 st. 2
+F N | o | OFF | name in part III the lawyer, entered in the list of providers, who will give the approved form of free legal aid | PASSIVE |  | #14-15 | ZBPP čl. 26 st. 1
+F N | o | authorised person (ovlaštena osoba) | sign the order |  |  | #16
+F OTS | o | AO | declare that the calculation of costs and the documents were examined and that consent is given to the calculation delivered, stating the number and date of the decision that authorises them |  |  | #2 | čl. 9 st. 3
+F OTS | o | AO | state the calculation of costs or the amounts to be returned or reimbursed |  |  | #3 | čl. 9 st. 3
+F OTS | o | AO | sign the consent |  |  | #4 | čl. 9 st. 3
+@ state/pravilnik-o-nacinu-prijave-vodjenju-i-azuriranju-liste-pruzalaca-besplatne-pravne-pomoci
+1 | d | RB | regulates the application procedure for, and the keeping and updating of, the List of providers of the free legal aid that lawyers give in criminal proceedings before the Court of BiH and in cross-border disputes |  |  |  | ZBPP
+2 | d | FLA | is legal aid given on the basis of a decision of the Free Legal Aid Office at the Ministry of Justice of BiH, in line with čl. 24 of the Law |  |  |  | ZBPP čl. 24
+3.1 | o | MJ | publish a public call for lawyers interested in giving legal aid to apply
+3.2 | o | MJ | deliver the public call to the Bar Association of the FBiH and the Bar Association of RS | PASSIVE |  | Javni poziv iz stava...Republike Srpske | čl. 3 st. 1
+3.2 | o | MJ | publish the public call in the Službeni glasnik BiH and on the website of the Ministry of Justice of BiH | PASSIVE |  | a objavljuje se...Ministarstva pravde | čl. 3 st. 1
+3.3 | o | CAN | fill in and deliver within the period set the special application form that is part of the public call, and other documents if named in it | the text of the public call directs the candidates to it
+3.4 | o | MJ | publish the public call every two years | PASSIVE | interval_years=2 | Javni poziv iz stava...dvije (2) godine | čl. 3 st. 1
+3.4 | p | MJ | publish the public call before two years have passed | there is a need;by decision of the Minister of Justice;PASSIVE |  | Javni poziv iz stava (1) ovog člana se objavljuje … u slučaju potrebe...ovog roka | čl. 3 st. 1
+4.1 | o | OFF | draw up the List of lawyers who provide free legal aid from the data on meeting the conditions of the public call, and deliver it to the Minister of Justice for approval |  |  | Na osnovu podataka...na odobravanje
+4.1 | c | MIN | approve the List |  |  | dostavlja ministru pravde na odobravanje
+4.2 | o | OFF | form the List in alphabetical order of the providers' surnames and names, with the address of the law office, telephone and fax numbers and e-mail address | PASSIVE
+4.3 | o | MJ | publish the List on the website of the Ministry of Justice of BiH | PASSIVE
+5.1 | o | CAN | sign the form of čl. 3 st. 3, which guarantees the accuracy of the data |  |  |  | čl. 3 st. 3
+5.2 | o | OFF | ask the candidate to complete the form within a set period | the candidate gave incomplete data in the application form;PASSIVE
+5.3 | o | OFF | ask the candidate to deliver proof of meeting the conditions within a set period | there are indications that the candidate gave false data in the application form;PASSIVE
+5.4 | d | CAN | is regarded as having withdrawn the application | the candidate does not act on the request of st. 2 or 3 |  | Ako kandidat ne postupi...odustao od prijave | čl. 5 st. 2;čl. 5 st. 3
+5.4 | x | OFF | enter the candidate in the List | the candidate does not act on the request of st. 2 or 3;PASSIVE |  | Ako kandidat ne postupi...ovog člana … neće se uvrstiti na listu | čl. 5 st. 2;čl. 5 st. 3
+5.5 | x | OFF | enter the candidate in the List | it is established that the candidate does not meet the conditions of the public call;PASSIVE
+6.1.a | o | MJ | delete the provider from the List | the lawyer entered asks for it in writing;PASSIVE
+6.1.b | o | MJ | delete the provider from the List | the Minister of Justice issued the decision of čl. 40 st. 3 of the Law;PASSIVE |  |  | ZBPP čl. 40 st. 3
+6.1.c | o | MJ | delete the provider from the List | the right to practise as a lawyer ended, or the lawyer was temporarily banned from practising, under the FBiH or RS law on advocates;PASSIVE |  |  | Zakon o advokaturi Federacije Bosne i Hercegovine;Zakon o advokaturi Republike Srpske
+6.2 | o | MJ | update the List as needed, and at least once in two years |  | interval_years_max=2
+7.1 | o | OFF | determine the kind and form of the legal aid, and instruct the beneficiary on the right to choose a provider from the List presented and on the consequences of not choosing one in time |  |  | Ured će odrediti...izabere pružaoca pravne pomoći
+7.1 | p | BEN | choose a provider from the List presented |  |  | pravu na izbor pružaoca s predočene Liste
+7.2 | o | OFF | appoint the provider in the order of the List | the beneficiary does not choose a provider from the List presented
+7.3 | o | BEN | sign by hand the statement on how the counsel was chosen as provider |  |  |  | čl. 7 st. 1;čl. 7 st. 2
+7.4 | o | OFF | inform the chosen provider without delay |  |  | Ured će bez odgode obavijestiti odabranog pružaoca
+7.4 | o | OFF | call the next lawyer on the List | the lawyer called is not able to take on the legal aid |  | ako pozvani advokat...Liste pružalaca
+7.5 | o | OFF | issue to the chosen provider an order setting the kind and form of the legal aid |  |  | Odabranom pružaocu...oblik pravne pomoći
+7.5 | o | LEG | present the order to the Court of BiH |  |  | odabrani pružalac će...Bosne i Hercegovine
+8.1 | o | LEG | give the legal aid conscientiously and impartially, in line with the rules of the profession, especially the law on advocates and the code of lawyers' ethics, taking into account the best interest of the beneficiary
+8.2 | o | LEG | inform the Office in writing without delay of the circumstances that prevent them from carrying out the task and of the lawyer on the List who will replace them | the provider is prevented |  | Pružalac će u slučaju...ga zamijeniti
+8.2 | o | LEG | have the beneficiary's consent to the replacement | another lawyer on the List replaces the provider |  | koji advokat s Liste...besplatne pravne pomoći
+8.3 | d | RB | the Office issues no separate act on the replacement | a unilateral replacement (jednostrana zamjena) under st. 2 |  | U slučaju jednostrane...poseban akt | čl. 8 st. 2
+8.3 | o | OFF | make an official note of the replacement | a unilateral replacement (jednostrana zamjena) under st. 2 |  | U slučaju jednostrane...stava (2) ovog člana … će sačiniti službenu zabilješku | čl. 8 st. 2
+8.4 | o | OFF | appoint a new provider on the basis of čl. 5 (so printed) and put the earlier order out of force | the provider is permanently prevented from performing the duties of the order |  |  | čl. 5
+8.5 | x | LEG | refuse to give legal aid | unless there are reasons laid down by the laws on advocates;the provider is on the List |  |  | Zakon o advokaturi Federacije Bosne i Hercegovine;Zakon o advokaturi Republike Srpske
+8.6 | d | RB | supervision over conscientious and professional free legal aid, and its control, are carried out in line with the Law |  |  |  | ZBPP
+9 | d | RB | the fee and costs of the legal aid given are calculated and paid in line with the Law and the decision of the Council of Ministers of BiH on the tariff |  |  |  | ZBPP;Odluka o tarifi i naknadi troškova krivičnog postupka prema Zakonu o pružanju besplatne pravne pomoći
+10 | o | MJ | publish the first public call under this Rulebook within 30 days at the latest |  | deadline_days=30, deadline_from=entry into force of this Rulebook
+11 | d | RB | enters into force on the day of publication in the Službeni glasnik BiH |  | days_after_publication=0
+@ state/odluka-o-tarifi-i-naknadi-troskova-krivicnog-postupka-prema-zakonu-o-pruzanju-besplatne-pravne-pomoci
+1 | d | DEC | regulates the tariff for calculating and reimbursing the costs of criminal proceedings due to counsel who, on an order of the Ministry of Justice of BiH, represents in criminal proceedings before the Court of BiH and in cross-border disputes a person with the right to free legal aid |  |  |  | ZBPP
+2.1 | p | CO | is due 20% of the fee of čl. 4 st. 1 for submissions in the preliminary procedure, after confirmation of the indictment and during the main trial |  | share_percent=20 |  | čl. 4 st. 1
+2.2 | p | CO | is due 50% of the fee of čl. 4 st. 1 for an objection against the indictment |  | share_percent=50 |  | čl. 4 st. 1
+2.3.a | p | CO | is due for a proposal to postpone execution of the punishment, for parole or for deletion of the conviction: 50 points | ORG | points=50
+2.3.b | p | CO | is due for a proposal to postpone execution of the punishment, for parole or for deletion of the conviction: 30 points | OTH | points=30
+2.4.a | p | CO | is due for a proposal for rehabilitation or a petition (molba): 50 points | ORG | points=50
+2.4.b | p | CO | is due for a proposal for rehabilitation or a petition (molba): 30 points | OTH | points=30
+2.5.a | p | CO | is due for another submission with a shorter notice or information in connection with actions in the proceedings: 10 points | ORG | points=10
+2.5.b | p | CO | is due for another submission with a shorter notice or information in connection with actions in the proceedings: 5 points | OTH | points=5
+3.1 | p | LA | is due 50% of the defence fee of čl. 4 st. 1 for taking part as counsel in the investigation at the questioning of the accused |  | share_percent=50 | Za učestvovanje...ove odluke | čl. 4 st. 1
+3.1.a | p | LA | is due, besides the fee, for the second and every further hour begun of the questioning in the investigation: 25 points | the lawyer takes part as counsel;ORG | points_per_hour=25
+3.1.b | p | LA | is due, besides the fee, for the second and every further hour begun of the questioning in the investigation: 15 points | the lawyer takes part as counsel;OTH | points_per_hour=15
+3.2 | p | LA | is due 50% of the fee of st. 1 (printed 'tačka 1') for taking part as counsel in actions of proof (search of a dwelling, premises, persons and the like) |  | share_percent=50 | Za učestvovanje...tački 1. ovog člana | čl. 3 st. 1
+3.2 | p | LA | is due, for the second and every further hour begun of the actions of proof, the fee laid down in st. 1 |  |  | te nagrada za svaki...predviđeno | čl. 3 st. 1
+3.3 | p | LA | is due, besides the fee for time spent, the fee of st. 1 (printed 'tačka (1)') and the reimbursement of costs of čl. 9 | the actions are carried out outside the Court |  |  | čl. 3 st. 1;čl. 9
+4.1.a | p | LA | is due for the defence of the accused before the criminal panel and the appellate panel: 200 points | 'in the case of a quashed judgment' (u slučaju ukinute presude): unclear whether this limits only the appellate panel;ORG | points=200
+4.1.b | p | LA | is due for the defence of the accused before the criminal panel and the appellate panel: 120 points | 'in the case of a quashed judgment' (u slučaju ukinute presude): unclear whether this limits only the appellate panel;OTH | points=120
+4.2.a | p | LA | is due for the defence of the accused before the appellate panel on an appeal against the first-instance judgment: 160 points | ORG | points=160
+4.2.b | p | LA | is due for the defence of the accused before the appellate panel on an appeal against the first-instance judgment: 120 points | OTH | points=120
+4.3 | p | LA | is due the fee of st. 1 (printed 'tačka 1') for the first day of the trial and 50% for the second and every further day | the main trial lasts without interruption longer than one day | share_percent=50 | Kada glavni pretres...svaki dalji dan pretresa | čl. 4 st. 1
+4.3 | p | LA | is due the fee of st. 1 for the repeated trial | the main trial starts anew because of an interruption or adjournment |  | Ako zbog prekida...ovog člana | čl. 4 st. 1
+4.4 | p | LA | is due the reimbursements of čl. 9 | after the indictment was brought and before evidence was taken, the proceedings were discontinued or the trial was adjourned |  |  | čl. 9
+4.5 | p | LA | is due the defence fee of this article and the reimbursement of čl. 9 | presence at testimony, reconstructions and other court actions carried out outside the Court's building |  |  | čl. 4;čl. 9
+5 | p | LA | is due the fee for taking part in the defence under čl. 4 st. 1 for taking part in negotiations with the prosecutor on the guilt of the suspect | the negotiations led to a plea agreement |  |  | čl. 4 st. 1
+6 | p | LA | is due 30% of the defence fee of čl. 4 st. 1 for taking part in the plea the accused enters before the judge for the preliminary hearing |  | share_percent=30 |  | čl. 4 st. 1
+7.1 | p | LA | is due for an appeal against a judgment the same fee as for defence or representation under čl. 4 st. 1 |  | share_percent=100 |  | čl. 4 st. 1
+7.2 | p | LA | is due 50% of the fee of st. 1 for an answer to an appeal against a judgment |  | share_percent=50 |  | čl. 7 st. 1
+7.3 | p | LA | is due 25% of the fee of st. 1 for appeals against decisions on security measures, on committal to an institution for treatment or a psychiatric institution, on confiscation of objects, other decisions open to appeal, and the decision on costs |  | share_percent=25 |  | čl. 7 st. 1
+7.4 | p | LA | is due 50% of the fee of čl. 4 st. 1 for proposals to reopen the proceedings and appeals against decisions refusing them |  | share_percent=50 |  | čl. 4 st. 1
+8 | p | LA | is due an increase of 20% of the basic items of this Decision | the lawyer represents more than one person in the same proceedings | share_percent=20
+9.1 | p | LA | is due the reimbursement of all actual expenses that were necessary to perform the tasks entrusted
+9.2 | p | LA | is due the reimbursement of travel costs for transport | the tasks are performed outside the seat of the law office
+9.3 | p | LA | is due the reimbursement of transport costs at the price of the air ticket or of another means of public transport used
+9.4 | p | LA | is due 20% of the current price of petrol for every kilometre travelled | the lawyer uses their own car | share_percent=20
+10 | x | OFF | pay the total costs of counsel before the Minister of Justice approves the calculation made by the Office on the basis of this Decision and the evidence of the costs | PASSIVE |  | Ukupni troškovi...nastale troškove | ZBPP čl. 26 st. 3
+10 | c | MIN | approve the calculation of the costs of counsel made by the Office |  |  | ministar pravde odobri obračun...pravne pomoći
+10 | o | CO | submit the evidence of the costs with the completed order that sets the kind and form of the free legal aid |  |  | dokaza za nastale troškove...branilac | ZBPP čl. 26 st. 2
+11 | d | value of a point (vrijednost boda) | is 3 KM |  | amount_km=3
+12 | d | DEC | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
