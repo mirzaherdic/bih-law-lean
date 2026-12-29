@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2790 · Tier 2 inventory of pensions and social security; 54 batches filed
 - 2026-12-29 · MH-2990 · Norms of the Optional Protocol to the convention on discrimination against women: 21 articles, 59 norms, every paragraph and item linked; joined to the candidate search MH-2934
 - 2026-12-29 · MH-2975 · Norms of the Una-Sana law (174) and decree (109) on the register of officials' property, texts in force, every paragraph and item covered; conventions and leads recorded; candidate search filed as MH-2998
 - 2026-12-29 · MH-2957 · Norms of the three state bylaws on prison discipline (168), classification of prisoners with its nine forms (270) and the security service and use of force (269); every paragraph and item linked; new leads for MH-2958 in corpus/notes/state--criminal-law-bylaws.md.
