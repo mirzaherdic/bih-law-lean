@@ -1,0 +1,525 @@
+[
+ {
+  "op": "replace",
+  "by": "6/23 čl. 1",
+  "article": "čl. 13",
+  "old": "Zakon o općem upravnom postupku",
+  "new": "Zakon o upravnom postupku",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 2",
+  "article": "čl. 14",
+  "old": "samac ili obitelj",
+  "new": "samac, član obitelji ili obitelj",
+  "count": 2,
+  "added": "član obitelji",
+  "paragraph": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "expect": "Korisnik socijalne skrbi su i",
+  "text": "2) Korisnici socijalne skrbi su:\na) djeca:\n- djeca bez roditeljske skrbi;\n- odgojno zanemarena djeca;\n- odgojno zapuštena djeca - djeca u sukobu sa zakonom;\n- djeca čiji je razvoj ometen obiteljskim prilikama;\n- djeca s invaliditetom;\n- djeca žrtve obiteljskog i drugog nasilja;\n- djeca žrtve trgovine ljudima;\n- djeca žrtve zlouporabe psihoaktivnih tvari i drugih oblika ovisnosti;\n- djeca s društveno negativnim ponašanjem;\n- djeca bez pratnje;\n- djeca kojoj je zbog posebnih okolnosti potreban odgovarajući oblik socijalne skrbi;\nb) punoljetne osobe:\n- osobe s invaliditetom;\n- materijalno neosigurane osobe, osobe u stanju siromaštva i za rad nesposobne osobe,starije osobe bez obiteljske skrbi;\n- osobe s društveno negativnim ponašanjem;\n- žrtve obiteljskog i drugog nasilja;\n- žrtve trgovine ljudima;\n- žrtve zlouporabe psihoaktivnih tvari i drugih oblika ovisnosti;\n- osobe kojima je zbog posebnih okolnosti potreban odgovarajući oblik socijalne skrbi."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 3",
+  "article": "čl. 15",
+  "expect": "Prava socijalne skrbi",
+  "paragraphs": [
+   "(1) Prava socijalne skrbi utvrđena ovim Zakonom osiguravaju se državljanima BiH koji imaju stalno mjesto prebivališta na području Županije prije podnošenja zahtjeva.",
+   "(2) Strani državljani i osobe bez državljanstva na području Hercegbosanske županije mogu ostvariti prava utvrđena ovim Zakonom, u skladu s važećim propisima u Bosni i Hercegovini, međunarodnim ugovorima i konvencijama."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 4",
+  "article": "čl. 16",
+  "old": "samac ili obitelj",
+  "new": "samac, član obitelji ili obitelj",
+  "count": 1,
+  "added": "član obitelji"
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 4",
+  "article": "čl. 16",
+  "old": "pomoć za podmirenje troškova stanovanja, ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 5",
+  "article": "čl. 19",
+  "old": "samac ili obitelj",
+  "new": "samac, član obitelji ili obitelj",
+  "count": 1,
+  "added": "član obitelji",
+  "paragraph": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 6",
+  "article": "čl. 20",
+  "expect": "Osnovicu na temelju",
+  "paragraphs": [
+   "(3) Osnovicu na temelju koje se izračunava iznos pomoći za uzdržavanje odlukom utvrđuje Vlada Hercegbosanske županije, a ista ne može biti niža od 10% prosječne plaće u Federaciji BiH.",
+   "(4) Iznos pomoći za uzdržavanje za samca ili člana obitelji utvrđuje se u iznosu od 100% osnovice iz stavka 1. ovog članka, dok se za obitelj utvrđuje u-iznosu koji predstavlja zbroj udjela za svakog člana obitelji, s tim da udjeli članova obitelji iznose:\na) za samohranog roditelja: 100% osnovice iz stavka 1. ovog članka;\nb) za odraslog člana kućanstva: 60% osnovice iz stavka 1. ovog članka;\nc) za dijete: 40% osnovice iz stavka 1. ovog članka.",
+   "(5) Ako samac ili obitelj ostvaruje prihod, visina pomoći za uzdržavanje utvrđuje se kao razlika između iznosa pomoći za uzdržavanje određene stavkom 2. ovoga članka i prosječnog mjesečnog prihoda samca ili obitelji ostvarenog u tri mjeseca prije mjeseca u kojem je podnesen zahtjev, odnosno pokrenut postupak.",
+   "(6) Iznos pomoći za uzdržavanje iz stavka 2. ovoga članka za obitelj ne može biti veći od neto iznosa minimalne plaće u Federaciji BiH prema zadnjim objavljenim podatcima Federalnog zavoda za statistiku."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 7",
+  "article": "čl. 22",
+  "expect": [
+   "Visina pomoći"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 8",
+  "article": "čl. 23",
+  "expect": [
+   "Ako samac"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 9",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "expect": "Prihodima u smislu",
+  "text": "(1) Prihodima u smislu odredaba ovog Zakona smatraju se sva financijska i materijalna sredstva koja samac ili obitelj ostvari po osnovu rada, mirovine, prihoda po osnovu prava iz braniteljsko-invalidske zaštite i zaštite civilnih žrtava rata, prihoda od imovine ili na drugi način."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 9",
+  "article": "čl. 24",
+  "paragraph": 2,
+  "expect": "U prihode",
+  "text": "(2) U prihode iz stavka 1. ovog članka ne uračunava se novčana naknada za tjelesno oštećenje, dječji dodatak, nagrade, otpremnine, alimentacije, stipendije, jednokratne pomoći te osobna invalidnina, dodatak za njegu i pomoć druge osobe i ortopedski dodatak osobe s invaliditetom i osobe ometene u tjelesnom i duševnom razvoju sukladno važećem federalnom zakonu iz oblasti socijalne skrbi"
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 10",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "\n• trudnicu nakon 12 tjedana trudnoće i rodilju do 2 mjeseca nakon poroda, te roditelja koji čuva i odgaja dijete do godinu dana života, blizance do 3. godine života ili troje i više djece do 10. godina žvota, ili teže tjelesno ili mentalno oštećeno ili psihički bolesno dijete pod roditeljskom skrbi",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 11",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "expect": "Nalaz i mišljenje",
+  "text": "(1) Nalaz i mišljenje o radnoj nesposobnosti te nalaz i mišljenje o tjelesnom i mentalnom oštećenju daju stručna povjerenstva koja u prvom i drugom stupnju osniva nadležnoministarstvo."
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 12",
+  "article": "čl. 33",
+  "expect": [
+   "Pomoć za uzdržavanje"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 13",
+  "article": "čl. 37",
+  "paragraph": 3,
+  "expect": "Prilikom utvrđivanja",
+  "text": "(3) Prilikom utvrđivanja nove osnovice iz članka 20. ovog Zakona o promjeni iznosa pomoći donijet ćese novo rješenje."
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 14",
+  "article": "čl. 40",
+  "through": "čl. 45"
+ },
+ {
+  "op": "delete_title",
+  "by": "6/23 čl. 14",
+  "article": "čl. 40",
+  "through": "čl. 45",
+  "field": "section",
+  "expect": "4. Pomoć za podmirenje troškova stanovanja"
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 15",
+  "article": "čl. 46",
+  "old": "Rođenja djeteta, ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 16",
+  "article": "čl. 48",
+  "expect": "Jednokratna pomoć",
+  "paragraphs": [
+   "(l)Jednokratna pomoć može se odobriti do iznosa koji podmiruje potrebu,a najviše do trostrukog iznosa osnovice iz članka 20. ovog Zakona.",
+   "(2) Jednokratna pomoć može se dodijeliti istom korisniku najviše tri puta u tijeku kalendarske godine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 17",
+  "article": "čl. 49",
+  "expect": "Jednokratna pomoć",
+  "paragraphs": [
+   "(1) Izuzetna novčana pomoć može se odobriti osobi kojoj za podmirenje potrebe iz članka 48. stavka 1. treba osigurati iznos veći od trostrukog iznosa osnovice iz članka 20. stavak 1. ovoga Zakona.",
+   "(2) O dodjeli izuzetne pomoći odlučuje centar za socijalnu skrb uz prethodnu suglasnost ministarstva ili osnivača.",
+   "(3) Visina izuzetne novčane pomoći iz stavka 1. ovog članka utvrđuje se do visine tri maksimalne jednokratne pomoći i može se dodijeliti istom korisniku samo jedanput u tijeku kalendarske godine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 18",
+  "article": "čl. 63",
+  "expect": "Pravo na osobnu",
+  "paragraphs": [
+   "Pravo na osobnu invalidninu regulirat će se sukladno federalnim propisima iz oblasti socijalne skrbi."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 19",
+  "article": "čl. 64",
+  "through": "čl. 67"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 20",
+  "article": "čl. 68",
+  "expect": "Prava na osposobljavanje",
+  "paragraphs": [
+   "(1) Pravo na osposobljavanje za samostalan život i rad osigurava se djeci ometenoj u psihičkom i fizičkom razvoju i djeci kod kojih postoji invalidnost prouzrokovana povredom ili bolešću do navršenih 15 godina života kroz osnovno školovanje u redovnim školama ili školama specijalnog tipa koje mogu imati internatski smještaj.",
+   "(2)Izuzetno od prethodnog stavka, pravo na školovanje i osposobljavanje za život i rad ostvaruju djeca do navršenih 18 godina života ukoliko zbog fizičkih ili psihičkih smetnji nisu bila u stanju završiti osnovno školovanje i osposobljavanje za život i rad u predviđenom roku."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 21",
+  "article": "čl. 69",
+  "expect": "Pravo na",
+  "paragraphs": [
+   "(1) Djeca ometena u psihičkom ili fizičkom razvoju sa navršenih 15 godina, odnosno 18 godina života ostvaruju pravo na školovanje i osposobljavanje za samostalni život i rad kroz redovne srednje škole ili srednje škole specijalnog tipa koje mogu imati internatski smještaj, ako su ispunjeni slijedeći uvjeti:\n- daje dijete završilo osnovno obrazovanje;\n- da postoji vjerojatnost da se dijete, s obzirom na ometenost u fizičkom ili psihičkom razvoju i stupanj preostale sposobnosti, može primjenom ovog prava osposobiti za samostalan život i rad;\n- da postoji vjerojatnost da se osposobljavanje djeteta može postići u trajanju od četiri godine.",
+   "2) Pravo na školovanje i osposobljavanje osoba za život i rad osigurava se djetetu do navršenih 26 godina života, odnosno i poslije navršenih 26 godina života, ukoliko je to pravo ranije uspostavljeno, a najkasnije do navršenih 29 godina života.",
+   "(3) Pravo na osposobljavanje za život i rad imaju i odrasle osobe koje to pravo nisu mogle ostvariti u skladu sa stavkom 2.ovog članka ili kod kojih je onesposobljenost nastupila poslije 26 godina života, ako to pravo ne mogu ostvariti po nekom drugom osnovu a najkasnije do navršenih 40 godina života."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 22",
+  "article": "čl. 70",
+  "expect": "Utvrđivanje",
+  "paragraphs": [
+   "(1) Utvrđivanje postojanja osnova za ostvarivanje prava na školovanje i osposobljavanje za život i rad za osobe iz članka 69. stavak 1. ovog Zakona vrši stručno povjerenstvo za utvrđivanje sposobnosti i razvrstavanje djece i mladeži ometene u psihičkom ili fizičkom razvoju, (u daljnjem tekstu: stručno povjerenstvo), a za osobe iz članka 69. stavak 2. i 3. ovog Zakona, stručna institucija.",
+   "(2) Postupak za utvrđivanje činjenica iz prethodnog stavka, način rada stručnog povjerenstva, način ostvarivanja suradnje s drugim sudionicima u postupku, ocjenjivanje radne sposobnosti, medicinska i druga dokumentacija potrebna za ocjenjivanje radne sposobnosti, sadržaj nalaza, ocjene i mišljenja, obrasci koji se upotrebljavan]u i druga pitanja od značaja za ostvarivanje ovih prava regulirat će se posebnih pravilnikom koji donosi ministar uz prethodno pribavljenu suglasnost ministarstva prosvjete."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 23",
+  "article": "čl. 71",
+  "expect": "Troškove",
+  "paragraphs": [
+   "Djeca i odrasle osobe koje se nalaze na specijalnom školovanju imaju pravo na dnevni boravak u specijalnim ustanovama ili smještaj u ustanovama intematskog tipa ukoliko je takav boravak ili smještaj preporučen mišljenjem stručnog povjerenstva, odnosno stručne institucije."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 24",
+  "article": "čl. 72",
+  "expect": "Visinu",
+  "paragraphs": [
+   "(1) Troškove dnevnog boravka, smještaja, ishrane, putne i druge troškove korisnika za vrijeme ostvarivanja prava na osposobljavanje na samostalan život i rad snosi centar za socijalnu skrb koji je utvrdio to pravo.",
+   "(2) Korisnik prava, roditelj, usvojitelj, staratelj, srodnik ili druga pravna ili fizička osoba koja je dužna uzdržavati korisnika sudjeluje u podmirenju troškova iz stavka 1. ovog članka ukoliko im je iznos prihoda po članu obitelji viši od iznosa osnovice iz članka 20. ovoga Zakona.",
+   "(3) Visina prihoda utvrđuje se sukladno članku 24. ovoga Zakona.",
+   "(4) Visinu udjela u snošenju troškova korisnika prava na osposobljavanje za samostalan život i rad utvrđuje nadležni centar za socijalnu skrb."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 25",
+  "article": "čl. 73",
+  "expect": "Osobe",
+  "paragraphs": [
+   "Pravo na osposobljavanje za život i rad prestaje ako kod osobe nastupe takve promjene u tjelesnom ili psihičkom stanju koje onemogućavaju njezino osposobljavanje i više ne postoji mogućnost da se osoba može osposobiti za samostalan život i rad, što se utvrđuje ponovnom ocjenom stručnog povjerenstva odnosno stručne institucije."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 26",
+  "article": "čl. 74",
+  "expect": "Sredstva",
+  "paragraphs": [
+   "(1) Djeci i odraslim osobama koji su u skladu s ovim i federalnim zakonom osposobljeni za život i rad pripada pravo na novčanu naknadu za vrijeme čekanja na zaposlenje.",
+   "(2) Osobe iz prethodnog stavka po završetku osposobljavanja za život i rad imaju pravo na novčanu naknadu do trenutka zaposlenja, pod uvjetom da se redovito javljaju službi za zapošljavanje.",
+   "(3) Novčana naknada za vrijeme čekanja na zaposlenje utvrđuje se u iznosu od 50% osnovice iz članka 20. ovoga Zakona.",
+   "(4) Sredstva iz prethodnog stavka osiguravaju se u proračunu županije, a korisniku isplaćuju putem nadležnog zavoda za zapošljavanje.",
+   "(5) Pravo na novčanu naknadu za vrijeme čekanja na zaposlenje prestaje:\n- ako se osoba zaposli,\n- ako odbije posao za koji je osposobljena.",
+   "(6) Zaposlena osoba koja je ranije koristila ili je mogla koristiti novčanu naknadu za vrijeme čekanja zaposlenja, a koja izgubi posao bez svoje krivnje, može istu ponovno ostvariti nakon što iskoristi pravo po osnovu propisa iz radnog zakonodavstva."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 27",
+  "article": "čl. 94",
+  "old": "upisnik ustanova",
+  "new": "registar ustanova",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 27",
+  "article": "čl. 94",
+  "old": "upisnika ustanova",
+  "new": "registra ustanova",
+  "count": 1,
+  "inflected": true,
+  "paragraph": 2
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 28",
+  "article": "čl. 101",
+  "expect": [
+   "Ministar nadležan"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 29",
+  "article": "čl. 102",
+  "old": "upisnik",
+  "new": "registar",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/23 čl. 30",
+  "article": "čl. 104",
+  "paragraph": 4,
+  "expect": "Za ravnatelja",
+  "text": "(4) Za ravnatelja centra za socijalnu skrb može biti imenovan državljanin BiH koji ima završen VII stupanj stručne spreme, odnosno visoko obrazovanje prvog, drugog ili trećeg ciklusa Bolonjskog sustava studiranja- studij socijalnog rada, socijalne pedagogije, ekonomije, prava ili psihologije, najmanje pet godina radnog iskustva u djelatnosti socijalne skrbi i položen stručni ispit."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/23 čl. 30",
+  "article": "čl. 104",
+  "after": 6,
+  "text": "(7) U slučaju razrješenja ravnatelja centra za socijalnu skrb prije isteka mandata ili u slučaju da se na natječaj za ravnatelja nitko ne prijavi ili nitko od prijavljenih kandidata ne bude izabran, do imenovanja ravnatelja na temelju ponovljenog natječaja imenovat će se vršitelj dužnosti ravnatelja, najduže do 6 mjeseci. Osoba imenovana za vršitelja dužnosti ravnatelja mora ispunjavati uvjete za ravnatelja iz stavka 4. ovog članka te ima sva prava i obveze kao i ravnatelj."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 31",
+  "article": "čl. 109",
+  "expect": "Za predstojnika",
+  "paragraphs": [
+   "Za ravnatelja podružnice centra za socijalnu skrb može biti imenovan državljanin BiH koji ima završenVII stupanj stručne spreme, odnosno visoko obrazovanje prvog, drugog ili trećeg ciklusa Bolonjskog sustava studiranja- studij socijalnog rada, socijalne pedagogije, ekonomije, prava ili psihologije, najmanje pet godina radnog iskustva u djelatnosti socijalne skrbi i položen stručni ispit."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 32",
+  "article": "*",
+  "field": "part",
+  "old": "UDOMITELJSKA OBITELJ",
+  "new": "UDOMITELJSTVO",
+  "count": 9
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 33",
+  "article": "čl. 133",
+  "expect": "Udomiteljska",
+  "paragraphs": [
+   "(1) UdomiteIjstvo predstavlja oblik skrbi izvan vlastite obitelji kojim se djetetu ili odrasloj osobi osigurava smještaj i skrb u obiteljskom okruženju.",
+   "(2) Pravo na smještaj u udomiteljsku obitelj mogu ostvariti osobe na način i pod uvjetima propisanimZakonom o udomiteljstvu Federacije Bosne i Hercegovine.",
+   "(3) Bliži uvjeti za korištenje usluga udomiteljstva, pojam i vrste, uvjeti za obavljanje udomiteljstva i druga pitanja vezana za udomiteljstvo propisana su Zakonom o udomiteljstvu Federacije Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 34",
+  "article": "čl. 134",
+  "through": "čl. 141"
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 35",
+  "article": "čl. 159",
+  "expect": "Državni organi",
+  "paragraphs": [
+   "Tijela uprave i nadležne ustanove socijalne skrbi ovlaštene za provedbu propisa iz oblasti socijalne skrbi ostvaruju suradnju sa invalidskim udrugama kod utvrđivanja politike i sredstava za ostvarivanje programa socijalne skrbi."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 36",
+  "article": "čl. 160",
+  "old": "Zakona o općem upravnom postupku",
+  "new": "Zakona o upravnom postupku",
+  "count": 1,
+  "inflected": true,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 37",
+  "article": "čl. 170",
+  "old": "član",
+  "new": "plan",
+  "count": 1,
+  "word": true,
+  "paragraph": 1
+ },
+ {
+  "op": "insert_article",
+  "by": "6/23 čl. 38",
+  "after": "čl. 174",
+  "article": {
+   "article": "čl. 174a",
+   "paragraphs": [
+    "(1) Rješenje doneseno u prvome stupnju, kojim je priznato pravo na temelju ovoga zakona, podliježe reviziji osim prava na jednokratnu pomoć.",
+    "(2) Reviziju po službenoj dužnosti obavlja mjerodavno ministarstvo ili tijelo lokalne samouprave u okviru prava koja financira sukladno ovom Zakonu.",
+    "(3) Ako je protiv rješenja prvostupanjskog tijela podnijeta žalba, o reviziji i žalbi rješava se istim rješenjem.",
+    "(4) Ako protiv rješenja iz stavka 1. ovoga članka nije podnijeta žalba, prvo stupanj sko tijelo koje je donijelo to rješenje dostavit će ga, zajedno sa spisima predmeta, tijelu mjerodavnom za reviziju u roku od osam dana od dana isteka roka za žalbu.",
+    "(5) Revizija odgađa izvršenje rješenja.",
+    "(6) Upostupku revizije nadležno drugostupanjsko tijelo može dati suglasnost na prvostupanjsko rješenje ili ga izmijeniti, poništiti ili ukinuti.",
+    "(7) Drugostupanjsko tijelo će u postupku revizije poništiti ili ukinuti prvostupanjsko rješenje i predmet vratiti na ponovni postupak ili sam riješiti stvar ako ustvrdi da su u prvostupanjskom postupku nepotpuno ili pogrešno utvrđene činjenice ili da se u postupku nije vodilo računa o pravilima postupka, koji bi bili od utjecaja na rješenje stvari, ili ako ustvrdi da su pogrešno ocijenjeni dokazi, ili daje iz utvrđenih činjenica izveden pogrešan zaključak o činjeničnom stanju, ili daje pogrešno primijenjen propis na temelju kojega je stvar riješena.",
+    "(8) Prvostupanjsko tijelo čije je rješenje u postupku revizije poništeno ili ukinuto i predmet vraćen na ponovni postupak donosi novo rješenje.",
+    "(9) Protiv rješenja iz stavka 8. ovoga članka može se podnijeti žalba i voditi revizijski postupak."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 39",
+  "article": "čl. 179",
+  "old": "Zakona o općem upravnom postupku",
+  "new": "Zakona o upravnom postupku",
+  "count": 1,
+  "inflected": true,
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 40",
+  "article": "čl. 181",
+  "old": " i defektolog",
+  "new": "",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 41",
+  "article": "čl. 185",
+  "old": "12 mjeseci",
+  "new": "6 mjeseci",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 41",
+  "article": "čl. 185",
+  "old": "20 mjeseci",
+  "new": "12 mjeseci",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 42",
+  "article": "čl. 230",
+  "old": "pomoć za podmirenje troškova stanovanja, ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 43",
+  "article": "čl. 231",
+  "old": "5.000.00 do 20.000.00 kuna",
+  "new": "500,00 do 3.000,00 konvertibilnih maraka (u daljnjem tekstu: KM)",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 43",
+  "article": "čl. 231",
+  "old": " ili u udomiteljsku obitelj",
+  "new": "",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 44",
+  "article": "čl. 232",
+  "old": "3.000,00 do 10.000,00 kuna",
+  "new": "500,00 do 1.000,00 KM",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 44",
+  "article": "čl. 232",
+  "old": "1.000,00 do 3.000,00 kuna",
+  "new": "100,00 do 300,00 KM",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 45",
+  "article": "čl. 233",
+  "old": "2.000,00 do 5.000,00 kuna",
+  "new": "300,00 do 500,00 KM",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "repeal",
+  "by": "6/23 čl. 46",
+  "article": "čl. 234",
+  "expect": [
+   "Novčanom kaznom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/23 čl. 47",
+  "article": "čl. 235",
+  "old": "500,00 do 2.000,00 kuna",
+  "new": "100,00 do 300,00 KM",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "6/23 čl. 48",
+  "article": "čl. 239",
+  "expect": "Općine su",
+  "paragraphs": [
+   "(1) Općine su dužne osnovati centre za socijalnu skrb sukladno ovom Zakonu u roku od 6 mjeseci od stupanja na snagu ovog Zakona.",
+   "(2) Do osnivanja centara za socijalnu skrb u općinama u kojima nisu osnovani, djelatnost socijalne skrbi će obavljati općinske službe nadležne za poslove socijalne skrbi."
+  ]
+ }
+]

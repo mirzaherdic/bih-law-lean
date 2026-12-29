@@ -158,4 +158,5 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | SBK: social protection; supplementary rights of veterans (MH-3050) | canton-srednjobosanski--social-protection |
 | Social protection, families with children and veterans of Hercegovačko-neretvanski kanton (MH-3051) | canton-hercegovacko-neretvanski--social-protection |
 | ŽZH: social protection, families with children, veterans (MH-3052) | canton-zapadnohercegovacki--social-protection |
+| Kanton 10: social protection, employment mediation, allowances (MH-3053) | canton-10--social-protection |
 | Kanton Sarajevo: veterans' law and bylaws under the social protection law (MH-3054) | canton-sarajevo--social-protection |

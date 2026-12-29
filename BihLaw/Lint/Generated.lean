@@ -17,6 +17,7 @@ import BihLaw.Lint.Generated.Canton10ZakonODrzavnimSluzbenicimaINamjestenicimaUT
 import BihLaw.Lint.Generated.Canton10ZakonOOruzjuIStreljivu
 import BihLaw.Lint.Generated.Canton10ZakonOPolicijskimSluzbenicimaKantona10
 import BihLaw.Lint.Generated.Canton10ZakonOProstornomUredjenju
+import BihLaw.Lint.Generated.Canton10ZakonOSocijalnojSkrbi
 import BihLaw.Lint.Generated.Canton10ZakonOUnutarnjimPoslovimaKantona10
 import BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti
 import BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti

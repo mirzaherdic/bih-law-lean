@@ -6,6 +6,7 @@ fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/canton-10--police-and-weapons.md`: internal affairs, police, weapons, public order.
+`corpus/sources/canton-10--social-protection.md`: social protection, the unemployed, child and maternity allowances; the veterans' law found.
 `corpus/sources/canton-10--education.md`: school, higher and adult education laws, recognition, education inspection and research; the minister's rules.
 
 ## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211)

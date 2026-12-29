@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3053 · Ten Kanton 10 acts ingested: social protection law 5/98 with 6/23, employment mediation 1/13, instructions, child and maternity allowances; 3 reference errors; norms MH-3301, MH-3302
 - 2026-12-29 · MH-3088 · Health treaties ingested: biomedicine convention with the protocols on research and cloning, MEDICRIME, WHO tobacco convention, protocols on illicit tobacco trade (in force for BiH only from 3 February 2027) and on water and health; recipe `health_treaties.py`; norms filed as MH-3314, MH-3316, MH-3318, searches MH-3315, MH-3317, MH-3319, health regulations MH-3320.
 - 2026-12-29 · MH-3050 · Ingested two laws of Srednjobosanski kanton: social protection (10/05 with six amending laws applied; 2/06 not found) and supplementary rights of veterans (7/16 with 6/26). 7 lint entries. Extraction: MH-3289, search: MH-3290.
 - 2026-12-29 · MH-3048 · Two Zenica-Doboj laws ingested: social protection (official consolidated text 4/25, 156 articles, compared word by word with 13/07 and its amendments) and veterans' supplementary rights (15/24, 65 articles); 1 lint entry; norms MH-3283, candidates MH-3284, bylaws MH-3285

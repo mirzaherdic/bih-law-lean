@@ -269,3 +269,13 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
   - čl. 9 a) asks a citizen for residence (prebivalište) only, čl. 2 st. (4) speaks of residence or temporary residence, and čl. 12 st. (3) opens criminal defence to persons without residence in the canton;
   - čl. 16 st. (2) and čl. 40 (refusal, cancelling) where defence is mandatory, beside čl. 42 st. (2), which ends the duty only by the court; čl. 39 st. (2) against the secrecy rules for defence counsel;
   - čl. 32 st. (1) and 52 st. (1) set the same duty twice; čl. 38 st. (4) (30% pay increase) against the cantonal pay law.
+
+## Social protection and maternity acts (MH-3053)
+
+Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci`
+
+- The social protection law (5/98 with 6/23 applied) cites paragraphs by position. In čl. 20, on the base and the amount of the
+  maintenance aid, 6/23 prints the four paragraphs as (3) to (6) while the text cites 'stavka 1.' and 'stavka 2.': cite them by
+  position, st. 1 to 4. Čl. 231 st. 1 fines in KM, its st. 2 still in kuna.
+- In the maternity decision, točka III st. 1 holds two sentences on separate lines (10/26): the numbers 10/26 gives the later
+  paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.

@@ -1,0 +1,94 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 točka I",
+  "article": "čl. III",
+  "paragraph": 1,
+  "expect": "Naknada umjesto",
+  "text": "Naknada umjesto plaće utvrđuje se u 100% iznosu od ostvarene osnovne plaće, ostvarene za redovan rad i uvećane za minuli rad (bez prekovremenog rada i ostalih dodataka na plaću) koju je žena-majka ostvarila u mjesecu koji prethodio odlasku na porodiljni dopust."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 točka II",
+  "article": "čl. VI",
+  "expect": "Postupak za",
+  "paragraphs": [
+   "O pravima iz ove odluke rješava u prvom stupnju Zavod za zdravstveno osiguranje HBŽ, prema mjestu prebivališta podnositelja zahtjeva, a o žalbama protiv rješenja donesenih u prvom stupnju rješava Ministarstvo rada, zdravstva, socijalne skrbi i prognanih.",
+   "Postupak za ostvarivanje prava pokreće se predajom zahtjeva u pismenom obliku.",
+   "Uz zahtjev se prilaže slijedeća dokumentacija:\na. Uvjerenje o državljanstvu,\nb. Izvod iz matične knjige rođenih za dijete,\nc. Prijava mjesta prebivališta-boravišta (izdana od MUP-a),\nd. Potvrda od poslodavca da je prije odlaska na porodiljni dopust ostvarila radni staž u neprekidnom trajanju od najmanje jedan (1) mjesec,\ne. Liječničke doznake pojedinačno za svaki mjesec počevši od prvog dana korištenja porodiljnog dopusta, pa sve dok porodiljni dopust traje,\nf. Platna lista.",
+   "Za ostvarivanje prava osoba iz točke II. stavka 2. Odluke (slučaj kada otac odnosno usvojitelj koristi pravo na naknadu umjesto plaće) potrebno je dostaviti i sljedeću dokumentaciju:\na. izvod iz matične knjige umrlih za majku, ili\nb. dokaz da je majka napustila dijete ili je iz opravdanih razloga spriječena koristiti to pravo (odgovarajuća odluka suda, odnosno tijelo skrbništva),\nc. dokaz o posvojenju djeteta.",
+   "Za ostvarivanje prava na naknadu umjesto plaće stranka je dužna podnijeti zahtjev u roku 90 dana od dana rođenja djeteta.",
+   "Ukoliko se zahtjev podnese po isteku 90 dana od dana rođenja djeteta, pravo se ostvaruje u razmjernom broju mjeseci od podnošenja zahtjeva pa sve dok koristi porodiljni dopust.",
+   "U slučaju da je pravo na naknadu stečeno tijekom mjeseca, isplaćuje se razmjerni dio naknade tako što se mjesečna naknada dijeli sa 30 dana i množi sa brojem dana za koje pripada pravo na naknadu."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 točka III",
+  "article": "čl. VIII",
+  "expect": "Nadzor nad",
+  "paragraphs": [
+   "Nadzor nad radom prvostupanjskog tijela iz ove Odluke vrše ovlašteni službenici Ministarstva rada, zdravstva, socijalne skrbi i prognanih."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/26 točka I",
+  "article": "čl. II",
+  "paragraph": 1,
+  "old": "jedan (1) mjesec.",
+  "new": "šest (6) mjeseci ili najmanje devet (9) mjeseci radnog staža s prekidima u posljednje dvije (2) godine prije početka korištenja porodiljnog dopusta.",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 točka I",
+  "article": "čl. II",
+  "after": 1,
+  "text": "Iznimno iz stavka 1. ove točke, žena-majka koja ne ispunjava uvjet od najmanje šest (6) mjeseci neprekidnog radnog staža ili najmanje devet (9) mjeseci radnog staža s prekidima u posljednje dvije (2) godine prije početka korištenja porodiljnog dopusta ostvaruje pravo na naknadu prema ovoj Odluci, s tim da se visina naknade utvrđuje u iznosu jednakom novčanoj pomoći utvrđenoj Odlukom o pravu na novčanu pomoć nezaposlenoj porodilji",
+  "renumber": {
+   "clause": "dosadašnji stavak 2. postaje stavak 3.",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 točka II",
+  "article": "čl. III",
+  "paragraph": 1,
+  "expect": "Naknada umjesto",
+  "text": "Naknada umjesto plaće utvrđuje se u visini prosječne plaće (osnovne plaće, ostvarene za redovan rad i uvećane za minuli rad, bez prekovremenog rada i ostalih dodataka na plaću) koju je žena- majka ostvarila u periodu od 6 mjeseci prije odlasku na porodiljni dopust"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 točka II",
+  "article": "čl. III",
+  "paragraph": 1,
+  "old": "na porodiljni dopust",
+  "new": "na porodiljni dopust.\nAko žena- majka pravo ostvaruje na temelju najmanje devet (9) mjeseci radnog staža s prekidima u posljednje dvije (2) godine prije početka korištenja porodiljnog dopusta, naknada umjesto plaće utvrđuje se prema prosječnoj plaći (osnovna plaća, ostvarena za redovan rad i uvećana za minuli rad, bez prekovremenog rada i ostalih dodataka na plaću) ostvarenoj tijekom posljednjih šest (6) mjeseci rada ostvarenih unutar tog razdoblja od dvije (2) godine.",
+  "added": "Ako žena- majka pravo ostvaruje na temelju najmanje devet (9) mjeseci radnog staža s prekidima u posljednje dvije (2) godine prije početka korištenja porodiljnog dopusta, naknada umjesto plaće utvrđuje se prema prosječnoj plaći (osnovna plaća, ostvarena za redovan rad i uvećana za minuli rad, bez prekovremenog rada i ostalih dodataka na plaću) ostvarenoj tijekom posljednjih šest (6) mjeseci rada ostvarenih unutar tog razdoblja od dvije (2) godine.",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 točka II",
+  "article": "čl. III",
+  "after": 3,
+  "text": "Odredba ovog članka ne primjenjuje se na korisnice iz točke II. stavka 2. ove Odluke"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 točka III",
+  "article": "čl. VI",
+  "paragraph": 3,
+  "old": "jedan (1) mjesec,",
+  "new": "šest (6) mjeseci ili najmanje devet (9) mjeseci radnog staža s prekidima u posljednje dvije (2) godine prije početka korištenja porodiljnog dopusta,",
+  "count": 1
+ }
+]

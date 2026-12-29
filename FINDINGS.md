@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **216** · reference to a deleted provision: **52** · repeated word: **74**
+Total: broken reference to another act: **3** · broken internal reference: **219** · reference to a deleted provision: **52** · repeated word: **74**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47657,6 +47657,14 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00132 (probable, broken internal reference) čl. 37: “članka 19. stavak 2. točka a) ovog Zakona” → čl. 19 st. 2 tač. a. canton-10/zakon-o-prostornom-uredjenju čl. 19 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOProstornomUredjenju.lint_00132`
+
+### corpus/canton-10/zakon-o-socijalnoj-skrbi
+
+broken internal reference: 3
+
+- LINT-00541 (probable, broken internal reference) čl. 155: “stavka 1. točke 2. ovoga članka” → čl. 155 st. 1 tač. 2. canton-10/zakon-o-socijalnoj-skrbi čl. 155 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 3 indents (1, 2, 3). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOSocijalnojSkrbi.lint_00541`
+- LINT-00542 (probable, broken internal reference) čl. 231: “(članak 196. i članak 303. do 206.)” → čl. 303. canton-10/zakon-o-socijalnoj-skrbi has 244 numbered articles, čl. 1 to čl. 243, and no čl. 303 (article list: canton-10/zakon-o-socijalnoj-skrbi/articles.jsonl). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10ZakonOSocijalnojSkrbi.lint_00542`
+- LINT-00543 (probable, broken internal reference) čl. 231: “stavka 1. točke 6. ovoga članka” → čl. 231 st. 1 tač. 6. canton-10/zakon-o-socijalnoj-skrbi čl. 231 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 6; its list has 7 indents (1, 2, 3, 4, 5, 6, 7). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.Canton10ZakonOSocijalnojSkrbi.lint_00543`
 
 ### corpus/canton-10/zakon-o-unutarnjim-poslovima-kantona-10
 
