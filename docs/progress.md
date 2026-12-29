@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3051 · Hercegovačko-neretvanski kanton: ingested the law on the supplementary rights of veterans (6/18 with 4/21, 7/22, 11/23; 62 articles, 32 edits). No readable official text of the social protection law (1/25) or the law on support to families with children (9/22): searches recorded in corpus/sources/
 - 2026-12-29 · MH-3055 · Norms of the FBiH law on employment mediation and the social security of the unemployed: 219, whole act, every paragraph and item read; no new law in the 2026 act lists to 101/26; search filed as MH-3295
 - 2026-12-29 · MH-3038 · RS law on employment mediation and unemployment rights (30/10 to 114/25, 76 articles; consolidated text to 112/23 from the Employment Institute, 114/25 applied; gazette page of 30/10 not read) and rulebook 6/26 (13 articles, three forms) ingested; lint: no errors; MH-3250 (norms) filed, search waits for it
 - 2026-12-29 · MH-3049 · Ingested Bosansko-podrinjski kanton's social protection law (8/22 with 2/24, 6/25, 7/26) and law on veterans' supplementary rights (2/24 with the correction 3/24 and 4/24), 220 articles, 81 edits; lint: 17 entries (rights numbered 1–11 cited by letters); norms MH-3286, MH-3287, search MH-3288

@@ -154,3 +154,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Social protection law and the veterans' supplementary-rights law (MH-3045) | canton-unsko-sanski |
 | Županija Posavska: social protection, families with children, veterans (MH-3046) | canton-posavski |
 | BPK Goražde: social protection and veterans' supplementary rights (MH-3049) | canton-bosansko-podrinjski--social-protection |
+| Social protection, families with children and veterans of Hercegovačko-neretvanski kanton (MH-3051) | canton-hercegovacko-neretvanski--social-protection |
