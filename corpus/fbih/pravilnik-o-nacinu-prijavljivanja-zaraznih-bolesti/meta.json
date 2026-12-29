@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o načinu prijavljivanja zaraznih bolesti",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 101/12",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Zarazne%2520bolesti%2520101-2012.pdf",
+    "https://mz.ks.gov.ba/propisi/propisi-ministarstva"
+  ],
+  "fetched_at": "2026-12-29T22:47:39Z",
+  "consolidated": false,
+  "articles": 24,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 19 of the Zakon o zaštiti stanovništva od zaraznih bolesti (29/05), no. 01-37-7242/12 of 14. 11. 2012, Službene novine Federacije BiH 101/12 of 28. 11. 2012, in force on the eighth day after publication (čl. 24), 6. 12. 2012. Čl. 23 repeals the rulebooks 11/92 (SFRJ) and 46/89 (SR BiH).",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba), the Bosnian version, whole. The file also has the Serbian text from čl. 14 st. 1 on; the script checks that čl. 15 to 24 have the same paragraphs and numbers.",
+    "Čl. 2 item 1: the table of 84 diseases is one line per row, cells joined by ' | ' (number, MKB code, disease, Latin name), from scripts/corpus/fbih_public_health_diseases.txt, checked letter for letter against the text layer. A cell is empty where the page has none (codes of no. 3, 5, 6, 13, 23, 32–34, 38, 79, 80; Latin name of no. 38).",
+    "Amendments: the act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match IMUNIZ --match ZARAZN --match 'BOLNI.K' --match 'JAVNO.?ZDRAV' --match NADZOROM; read 2026-12-29, MH-3094) show no amendment of this rulebook. Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Not ingested: the forms 1 to 10, page images in the file.",
+    "Kept as printed: 'CRVENKA KONGENTALNA', 'RUBELOA', 'MIKROSPORIDIJZA', 'E. COLLI', the bracket never closed after 'broj 84/10' (čl. 12 st. 1 item 1), items cited 'tač. 1. - 5.' though printed '1)'. Hyphen put back in 'higijensko-epidemiološkoj' (čl. 13), lost at a line end."
+  ],
+  "published": {
+    "issue": "101/12",
+    "date": "2012-11-28",
+    "source": "act list of Službene novine FBiH 101/12 on sluzbenilist.ba (gazette_toc.py, MH-3094)"
+  }
+}

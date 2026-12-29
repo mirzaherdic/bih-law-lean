@@ -1,0 +1,28 @@
+{
+  "title": "Naredba o programu obaveznih imunizacija stanovništva protiv zaraznih bolesti u 2026. godini",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 5/26",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Naredba-imunizacija.pdf",
+    "https://fmoh.gov.ba/zakoni/9/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti"
+  ],
+  "fetched_at": "2026-12-29T22:47:38Z",
+  "consolidated": false,
+  "articles": 4,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Order of the Federal Minister of Health on the proposal of the Institute of Public Health of FBiH, under čl. 44 of the Zakon o zaštiti stanovništva od zaraznih bolesti (29/05), no. 03-02-0034-1/26 of 20. 1. 2026, Službene novine Federacije BiH 5/26 of 23. 1. 2026 (act 107), in force on the day after publication (chapter IV), 24. 1. 2026. It is the programme for 2026; one is issued each year (2025: 26/25).",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Health, the Bosnian version (pp. 23–28 of the issue's text). The script checks on every run that the Serbian and the Croatian version have the same paragraphs, list items and numbers in each section, but for the differences listed in it (KNOWN_ORDER).",
+    "The order has no articles: chapter I is 'čl. I' (its opening text) and 'čl. I.A' to 'čl. I.M' (its lettered sections; section I is 'čl. I.I'), chapters II to IV are 'čl. II' to 'čl. IV'. Paragraphs are not numbered; each entry is one paragraph as the indents show it, a sub-title 'a) Vakcinacija' standing on the first line of the paragraph below it.",
+    "Prilog 1 (calendar) and Prilog 2 (tetanus after exposure) are page images, transcribed from the Bosnian ones: one paragraph per table row, cells joined by ' | ', '; ' between two lines of one cell; the two-row header of Tabela 1 is one row.",
+    "The versions differ in section A. The Croatian one has a paragraph that the Bosnian and the Serbian do not: 'Djeca koja se prvi put cijepe nakon navršenih dvanaest mjeseci, docjepljuju se jednom dozom kombiniranog DTaP-IPV cjepiva do navršene sedme godine života, s razmakom od najmanje godinu dana nakon cjepljenja.' The next one speaks of 'Docjepljivanje' (revaccination) up to the age of thirteen, where the Bosnian, paragraph 13, has 'Vakcinacija'.",
+    "Amendments: the act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match IMUNIZ --match ZARAZN --match 'BOLNI.K' --match 'JAVNO.?ZDRAV' --match NADZOROM; read 2026-12-29, MH-3094) show no amendment of this order. Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Corrected: '+20C do +80C' (section M), a raised zero for the degree sign, to '+2°C do +8°C', as the same section prints it further on. Kept as printed: 'kombirane', 'vakcinom koje sadrži', 'odnosno revakcinisana'."
+  ],
+  "published": {
+    "issue": "5/26",
+    "date": "2026-01-23",
+    "source": "act list of Službene novine FBiH 5/26 on sluzbenilist.ba (gazette_toc.py, MH-3094)"
+  }
+}

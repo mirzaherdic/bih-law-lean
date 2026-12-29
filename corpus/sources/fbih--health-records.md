@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders; patients' rights, doctors, nurses and midwives
+# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders; patients' rights, doctors, nurses and midwives; public health bylaws
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -65,3 +65,27 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 - **Bylaws of these laws seen there**: 55/13 (17. 7. 2013), the rulebook on the medical consilium (patients' law čl. 20 st. 3), posted at `https://mz.ks.gov.ba/node/7640`, not ingested (MH-3329);
   11/20, consent forms for assisted reproduction (law 59/18); 15/26, two rulebooks of the chambers of doctors (MH-3095). No rulebook on the tasks of nurses and midwives (43/13 čl. 11 st. 6,
   čl. 51), on their further training (čl. 28 st. 4) or on their documentation (čl. 42 st. 3) shows under these words.
+
+## FBiH bylaws on public health (MH-3094)
+
+Six acts under `corpus/fbih/`, built by `scripts/corpus/fbih_public_health_bylaws.py` (addresses in its `SOURCES`). Read on 2026-12-29. KS = Ministry of Health of Kanton Sarajevo, `https://mz.ks.gov.ba/propisi/propisi-ministarstva`; UIP = institute for public health of West Herzegovina, `https://uip-zzh.com/zakoni-detaljno?id=5`; FMOH = Federal Ministry of Health, `https://fmoh.gov.ba/zakoni/9/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti`.
+
+| Text | Where (SHA-256) | Use |
+|---|---|---|
+| Compulsory immunisation, 23/25 (28. 3. 2025) | FMOH `…23-25.pdf` (`21d59cea7675…`), 28 pages | used: Croatian čl. 1–64; the Serbian text stops in čl. 5; forms 1–15 are page images |
+| its amendment 53/25 (16. 7. 2025) | FMOH `Izmjena-Pravilnika-imunizacija.pdf` (`3b2e3832827c…`) | applied (čl. 34a, 58a) |
+| Programme for 2026, 5/26 (23. 1. 2026) | FMOH `Naredba-imunizacija.pdf` (`87c45012cd91…`) | used: Bosnian; annexes transcribed from the page images |
+| Reporting of communicable diseases, 101/12 (28. 11. 2012) | KS `Zarazne…101-2012.pdf` (`e496eed33a9a…`) | used: Bosnian; forms 1–10 are page images |
+| Health supervision, 20/08 (17. 4. 2008) | KS `…20-08_.pdf` (`fa6dc84ad64b…`), a retyped copy | used, one version only; the form of the sanitary card is an image |
+| its amendment 39/14 (21. 5. 2014), act 1139 | KS `osobe_pod_zdr_nadzorom.pdf` (`2ea2632fec20…`) | applied: čl. 10 deleted |
+| Hospital infections, 84/10 (15. 12. 2010) | KS `…Bolnicke…84-10.pdf` (`aa7ce76bb3c3…`), a retyped copy | used, one version only; forms 1–4 are images |
+| Extent of public health work, 69/12 (17. 8. 2012) | KS `19 broj 69 od 2012…` (`326cbf3bb2db…`) and UIP `…69-12.pdf` (`fb8000f3c6ac…`) | used: Bosnian from KS, compared with the Croatian from UIP |
+| its amendments 39/14, act 1138, and 22/16 (23. 3. 2016), act 613 | KS `ne_privatna.pdf` (`a22a83b5325e…`), UIP `…22-16.pdf` (`4a2cc9c991d0…`) | applied: čl. 7 alineja 5 replaced, then deleted |
+
+Not found, so not ingested. Searched for each: the rules pages of the Federal Ministry of Health (`fmoh.gov.ba/zakoni/1` to `/45`), the lists of KS (15 pages) and UIP, web searches by title and number, and the Government's file server `eservisiappi.fbih.gov.ba`, which has no open index. The Wayback Machine refused the requests (429), so its copies were not checked.
+
+- **Treatment of persons who committed family violence, 23/08** (30. 4. 2008): not found, and no longer the current one. The act lists have a later rulebook on it in 99/15 (25. 12. 2015) and one in 96/25 (17. 12. 2025), 'Pravilnik o načinu i mjestu provođenja zaštitne mjere obaveznog liječenja od ovisnosti počinitelja nasilja u porodici i nasilja prema ženama'. Only the act lists were read, so whether each repeals the one before is not confirmed.
+  - 99/15: seen, not read: KS `nasilje_u_porodici_microsoft_word_-_broj-99.pdf` (`8dfaffc6e1e2…`), four page images without text.
+  - 96/25: not found.
+- **Commission on patients with mental disorders, 44/13** (7. 6. 2013), and **the change of the instruction on forms, 77/19** (18. 10. 2019): not found; both stand in the act lists. The earlier acts of 53/01 are posted: the instruction by the Ministry (section on mental disorders above, `511e9381777c…`), the rulebook on commissions at `http://eservisiappi.fbih.gov.ba/Content/FileValidRegulations/693782BE-7ADF-483D-9537-45E5163033C4.pdf`.
+- **Act lists** 2003–2026: no further amendment of the six acts; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.

@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o načinu provedbe obvezne imunizacije, imunoprofilakse i kemoprofilakse protiv zaraznih bolesti te o osobama koje se podvrgavaju toj obvezi",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 23/25, 53/25",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/hrv-Pravilnik%20o%20na%C4%8Dinu%20provedbe%20obvezne%20imunizacije_Sl.n.FBiH%20br.%2023-25.pdf",
+    "https://fmoh.gov.ba/uploads/files/Izmjena-Pravilnika-imunizacija.pdf",
+    "https://fmoh.gov.ba/zakoni/9/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti"
+  ],
+  "fetched_at": "2026-12-29T22:47:37Z",
+  "consolidated": false,
+  "articles": 66,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 45 st. 1 of the Zakon o zaštiti stanovništva od zaraznih bolesti (29/05), no. 03-02-6913-2/24 of 17. 3. 2025, Službene novine Federacije BiH 23/25 of 28. 3. 2025, in force on the eighth day after publication (čl. 64), 5. 4. 2025. Čl. 63 repeals the rulebook 22/19 with 12/21, 47/21 and 69/21.",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Health, the Croatian version ('članak', 'stavak', 'cjepivo'), the only one the file has whole; the Serbian one ends in čl. 5, and the script checks that čl. 1 to 4 of the two have the same paragraphs, items and numbers. The Bosnian version was not found. Its title, in the act list: 'Pravilnik o načinu provedbe obavezne imunizacije, imunoprofilakse i hemoprofilakse protiv zaraznih bolesti te o osobama koje se podvrgavaju toj obavezi'.",
+    "53/25 (16. 7. 2025, in force 24. 7. 2025, its čl. 3), Croatian version of the Ministry's gazette pages, applied by amend.py: čl. 1 inserts the section 'G. Imunizacija protiv pneumokokne bolesti' with čl. 34a and renames the sections G to J as H to K; čl. 2 inserts čl. 58a. No official consolidated text was found.",
+    "Amendments: the act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match IMUNIZ --match ZARAZN --match 'BOLNI.K' --match 'JAVNO.?ZDRAV' --match NADZOROM; read 2026-12-29, MH-3094) show no other amendment of 23/25 after 53/25. Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Čl. 63 does not name an amendment 12/22 of the repealed rulebook, which the Ministry's list of regulations of 17. 2. 2023 gives; the act lists show none in 12/22.",
+    "Not ingested: the forms 1 to 15 (čl. 62), page images in the file. They are blank forms and plan or report tables.",
+    "Kept as published: 'obavIja' with a capital I (čl. 39), 'na daju' (čl. 9 st. 2), 'kontinutetu' (čl. 58a), 'influence', two articles with the same title (čl. 32 and 33), DTP-IPV-Hib in both items d) and e) of čl. 5 (e adds hepatitis B; the order 5/26 has DTP-IPV-Hib-HepB). Line-end hyphens in 'DTP-IPV-Hib' and 'DTaP-IPV-Hib' closed up."
+  ],
+  "published": {
+    "issue": "23/25",
+    "date": "2025-03-28",
+    "source": "act list of Službene novine FBiH 23/25 on sluzbenilist.ba (gazette_toc.py, MH-3094)"
+  }
+}
