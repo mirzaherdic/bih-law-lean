@@ -1,0 +1,95 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "3/24 ispravka",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "expect": "(1) Lica iz člana 1.",
+  "text": "(1) Lica iz člana 1. ovog Zakona, koja prvi put rješavaju svoje stambeno pitanje, pod uvjetom da su izvršila pribavljanje građevinskog zemljišta i odobrenja za građenje, imaju pravo na participaciju troškova u minimalnom iznosu od 50% za:\na) Naknadu namijenjenu za preuzeto ili kupljeno zemljište površine do 400 m2,\nb) Naknadu iz osnova prirodnih pogodnosti gradskog građevinskog zemljišta i pogodnosti već izgrađene komunalne infrastrukture, koje mogu nastati prilikom korištenja tog zemljišta, a koje nisu rezultat ulaganja sredstava vlasnika ili korisnika nekretnina – rente, neto građevinske površine do 100 m2,\nc) Naknadu za uređenje gradskog građevinskog zemljišta za izgradnju porodične stambene zgrade za vlastite potrebe neto građevinske površine do 100 m2."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "3/24 ispravka",
+  "article": "čl. 44",
+  "paragraph": 3,
+  "expect": "(2) Naknadu za uređenje"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "3/24 ispravka",
+  "article": "čl. 44",
+  "paragraph": 2,
+  "expect": "(1) Naknadu iz osnova"
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "(1) Đački",
+  "new": "Đački",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "egzistencijalnu naknadu prestaje:",
+  "new": "egzistencijalnu naknadu prestaje sa navršenih 57 godina života korisnika, kao i:",
+  "added": "sa navršenih 57 godina života korisnika, kao i:"
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 1,
+  "old": "decembar 2018.godine",
+  "new": "decembar prethodne godine",
+  "added": "prethodne"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 2",
+  "article": "čl. 54",
+  "after": 1,
+  "text": "(2) Korisnik prava dužan je prvostepenom organu prijaviti svaku promjenu koja utiče na prestanak prava u roku od 15 dana od dana nastanka promjene, a koji će po službenoj dužnosti na osnovu prijave korisnika ili na osnovu saznanja o nastalim promjenama na drugi način, donijeti rješenje o prestanku prava.",
+  "renumber": "Dosadašnji stav (2) postaje stav (3)."
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 3,
+  "old": "(2) Pravo",
+  "new": "(3) Pravo",
+  "inflected": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/24 čl. 3",
+  "article": "čl. 56",
+  "paragraph": 3,
+  "expect": "(3) Visina",
+  "text": "(3) Osnovica za utvrđivanje visine dječijeg dodatka je 8% prosječne neto plate ostvarene u Kantonu u prethodnoj godini.",
+  "note": "4/24 quotes the text without its number."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 3",
+  "article": "čl. 56",
+  "after": 3,
+  "text": "(4) Visinu iznosa dječijeg dodatka, na prijedlog Ministarstva, utvrđuje Vlada Kantona za svaku budžetsku godinu u skladu sa raspoloživim budžetskim sredstvima.",
+  "renumber": "Dosadašnji stav (4) postaje stav (5).",
+  "note": "4/24 quotes the text without its number."
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 3",
+  "article": "čl. 56",
+  "paragraph": 5,
+  "old": "(4) Način",
+  "new": "(5) Način",
+  "inflected": true
+ }
+]

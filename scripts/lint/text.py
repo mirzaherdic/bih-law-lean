@@ -96,6 +96,9 @@ GAZETTE_CHECKED = {
     ("rs/zakon-o-lovstvu", "čl. 23", "са са"):
         "the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the "
         "copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834)",
+    ("canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-sa-djecom", "čl. 53", "овог овог"):
+        "the gazette page of Službene novine Bosansko-podrinjskog kantona Goražde 8/22 (page 1944) prints 'тења права из члана 51. овог "
+        "овог / Закона' (text layer of the issue on bpkg.gov.ba, read in MH-3049)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):

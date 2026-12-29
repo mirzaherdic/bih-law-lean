@@ -291,3 +291,15 @@ Act: `canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci` (2/13
   (work shared with the expert advisers); čl. 29 st. (2) (as printed, the 30 days fall away when the beneficiary has **not** appointed another representative) beside čl. 30 st. (2); čl. 34 st. (1) (money from the
   municipalities' budgets too); čl. 12 st. (1) (an income limit of its own, 35%) beside st. (3) (income and property as the social protection law sets them); čl. 17 st. (3) (appeal to the Ministry, eight days to decide)
   against the FBiH law on administrative procedure.
+
+## Social protection law and veterans' supplementary rights law (MH-3049)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-sa-djecom`,
+`canton-bosansko-podrinjski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica-u-bosansko-podrinjskom-kantonu-gorazde`
+
+- **Dates.** Social protection 8/22 in force 17. 9. 2022; 2/24 in force 12. 3. 2024, applied from 1. 4. 2024; 6/25 in force 12. 6. 2025; 7/26 in force 5. 6. 2026. Veterans 2/24 in force
+  19. 3. 2024, 4/24 in force 8. 5. 2024; the correction 3/24 (čl. 44) works from the law's own start.
+- **Script.** The social protection law is Cyrillic, but the words of its amending laws are Latin (čl. 58a, 60a, 87–93b, 97–103 wholly): search in both scripts. The veterans law is Latin throughout.
+- **Citing.** Social protection čl. 88 st. (2) numbers the rights '1.' to '11.'; st. (3) and čl. 89–93b cite them as items a) to k), as the gazette prints them (LINT-00515 to 00530). Čl. 58 st. (1) has a second, unnumbered sentence on a line of its own.
+- **Leads, not findings** (search: MH-3288)**.** Čl. 103 st. (1) and (3) let the parent file until 30 April, st. (5) ends the right by 31 March; čl. 105 st. (3) was upheld in U-9/24 (4/25): a candidate about its 60 days
+  starts from that judgment; veterans čl. 78 st. (2) finishes pending procedures under the old law, social protection čl. 133 st. (2) under the new one.
