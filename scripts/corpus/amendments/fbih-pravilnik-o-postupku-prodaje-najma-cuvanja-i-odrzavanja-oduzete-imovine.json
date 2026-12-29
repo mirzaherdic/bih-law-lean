@@ -1,0 +1,48 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "106/21 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 3,
+  "expect": "(3) Ukoliko je to određeno",
+  "text": "(3) Ukoliko je rješenjem Suda privremeno oduzeta nekretnina povjerena Agenciji na upravljanje, direktor Agencije može odlučiti da privremeno oduzeta nekretnina ostane u posjedu vlasnika ili člana njegove porodice, uz obavezu da se o njoj stara sa pažnjom dobrog domaćina. Vlasnik, odnosno korisnik nekretnine snosi režijske troškove, troškove čuvanja i održavanja nekretnine, što se detaljnije reguliše ugovorom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "106/21 čl. 1",
+  "article": "čl. 6",
+  "after": 3,
+  "text": "(4) Članovi porodice, u smislu ovog pravilnika, jesu: bračni i vanbračni partner, bivši bračni i vanbračni partner, krvni rođak u ravnoj liniji, usvojitelj i posvojenik, rođak u pobočnoj liniji do trećeg stepena zaključno i srodnik po tazbini do drugog stepena zaključno."
+ },
+ {
+  "op": "replace",
+  "by": "106/21 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 5,
+  "old": "(4)",
+  "new": "(5)",
+  "renumber": {
+   "clause": "Dosadašnji stav (4) postaje stav (5).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  },
+  "expect": "(4) U opravdanim"
+ },
+ {
+  "op": "insert_article",
+  "by": "106/21 čl. 2",
+  "after": "čl. 12",
+  "article": {
+   "article": "čl. 12a",
+   "paragraphs": [
+    "(1) Do okončanja postupaka propisanih članom 32. Zakona o oduzimanju nezakonito stečene imovine krivičnim djelom, odnosno prodaje, poklona ili uništenja, na trajno oduzetu imovinu primjenjuju se pravila i postupci propisani ovim pravilnikom koji se odnose na upravljanje privremeno oduzetom imovinom.",
+    "(2) Trajno oduzete pokretne i nepokretne stvari Agencija može dati na upravljanje privrednim društvima čiji udjeli su povjereni Agenciji na privremeno upravljanje, a sve u svrhu obavljanja registrovane djelatnosti, odnosno sticanja prihoda ovih privrednih društava i to na period do okončanja postupaka za trajno oduzetu imovinu propisanih članom 32. Zakona o oduzimanju nezakonito stečene imovine krivičnim djelom."
+   ]
+  }
+ }
+]

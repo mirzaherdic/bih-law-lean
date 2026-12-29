@@ -1,6 +1,7 @@
 # Sources: Federation of BiH: criminal law and procedure, misdemeanours, family, names, registers, citizenship
 
-Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
+Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word. Confiscation of
+proceeds of crime and corruption: `corpus/sources/fbih--confiscation.md`.
 
 ## FBiH law on citizenship of the Federation (MH-517)
 

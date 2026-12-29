@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o postupku prodaje, najma, čuvanja i održavanja oduzete imovine",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 5/16, 106/21",
+  "source_urls": [
+    "https://www.fazuoi.gov.ba/images/Dokumenti/Pravilnik_o_postupku_prodaje_najma_%C4%8Duvanja_i_odr%C5%BEavanja_oduzete_imovine_Sl.nov._br._5-16.pdf",
+    "https://www.fazuoi.gov.ba/images/Dokumenti/Pravilnik_o_izmjeni_i_dopuni_Pravilnika_o_postupku_prodaje_najma_%C4%8Duvanja_i_odr%C5%BEavanja_Sl.nov_br_106-21.pdf",
+    "https://faolex.fao.org/docs/pdf/bih198049.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:51:53Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Rulebook of the Government of the Federation under čl. 32 st. 7 of the Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom (71/14), adopted on 25. 2. 2015 (V. broj 367/2015), published on 22. 1. 2016. čl. 14 puts it in force 'danom donošenja', eleven months before its publication. Amended by 106/21 (31. 12. 2021), in force the day after publication. Not an official consolidated text.",
+    "Text: gazette pages of 5/16 and 106/21 (Bosnian text) posted by the Federal Agency for the Management of Confiscated Property, read from their text layer. FAOLEX has a page of 5/16 with čl. 10-14, the same words. The running header inside čl. 2, a line break inside čl. 7 st. 2 and the split word 'pri hvatanju' (čl. 11 st. 3, twice) are the PDF's and were undone.",
+    "'izršiti' (čl. 12 st. 2) is kept as printed.",
+    "Amendment check: the act lists of Službene novine FBiH 2014-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, matches ODUZIM, ODUZET, KORUPC, NEZAKONITO STEC, POSEBN… ODJEL; read 2026-12-29, MH-2823) show 106/21 and no other amending act. Issues 2018/090, 2019/059, 061 and 2022/004, 005 list no act and were not conclusive.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-pravilnik-o-postupku-prodaje-najma-cuvanja-i-odrzavanja-oduzete-imovine.json; every inserted text was found in the amending act's page): 106/21 čl. 1: replace_paragraph čl. 6; 106/21 čl. 1: insert_paragraph čl. 6; 106/21 čl. 1: replace čl. 6; 106/21 čl. 2: insert_article čl. 12a."
+  ],
+  "published": {
+    "issue": "5/16",
+    "date": "2016-01-22",
+    "source": "act list of Službene novine FBiH 5/16 on sluzbenilist.ba (gazette_toc.py, MH-2823)"
+  }
+}
