@@ -1,0 +1,24 @@
+{
+  "title": "Pravilnik o obrascu saglasnosti, odnosno pristanka pacijenta na predloženu medicinsku mjeru, te obrascu izjave o odbijanju pojedine medicinske mjere",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 95/13",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/PRISTANAK%2520PAC%252095-13.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:15:09Z",
+  "consolidated": false,
+  "articles": 9,
+  "notes": [
+    "Rulebook of the federal minister of health, 01-37-6560/13 of 20. 11. 2013, Službene novine Federacije BiH 95/13 of 29. 11. 2013, in force on the eighth day after publication (čl. 9), 7. 12. 2013. Made under čl. 19 st. 5 and čl. 80 of the Zakon o pravima, obavezama i odgovornostima pacijenata (40/10).",
+    "Text: gazette pp. 51–55 posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7564), with a Unicode text layer for the articles; the Bosnian text only, so the script compares no other version (scripts/corpus/fbih_health_workers.py).",
+    "Prilog 1 and Prilog 2 are pictures on pp. 52–55, read by eye and transcribed in scripts/corpus/transcribed/fbih-pravilnik-o-obrascu-saglasnosti-95-13-prilozi.txt: one paragraph per printed row, cells joined by ' | ', '___' for a blank to fill in. The script checks that the pictures are the ones transcribed. As printed: Prilog 2 has no row '3. ovlaštujem …' and no declaration for a patient who names another person, which Prilog 1 has.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI --match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN; read 2026-12-29, MH-3091; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "Kept as printed: 'mogućnošću' (čl. 6, second dash), 'pravima iz zdravstvenog osiguranja' (čl. 6, last dash). Čl. 5 st. 1 is joined over a column break."
+  ],
+  "published": {
+    "issue": "95/13",
+    "date": "2013-11-29",
+    "source": "act list of Službene novine FBiH 95/13 on sluzbenilist.ba (gazette_toc.py, MH-3091)"
+  }
+}

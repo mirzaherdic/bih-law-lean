@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o liječništvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 56/13",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_lijecnistvu_56_13.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:15:12Z",
+  "consolidated": false,
+  "articles": 69,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH (House of Representatives 28. 11. 2012, House of Peoples 16. 5. 2013; promulgated by decree 01-02-652-02/13 of 9. 7. 2013), Službene novine Federacije BiH 56/13 of 19. 7. 2013, in force on the eighth day after publication (čl. 69), 27. 7. 2013.",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Health, as published (scripts/corpus/fbih_health_workers.py). The Bosnian text is taken; the script checks on every run that the Croatian and the Serbian text of the same pages have the same articles, paragraphs, list items and numbers, but for the differences it lists. The decree of promulgation and the signatures are left out.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI --match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN; read 2026-12-29, MH-3091; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show. The chambers' rulebooks in 15/26 (common criteria for licences; additional work of doctors) are seen there, not read.",
+    "Corrected: the hyphens of 'stranca-liječnika', 'stranaca-liječnika' (čl. 12, 13), printed at line ends, and the line break before the last paragraph of čl. 25, which the Croatian and the Serbian text print and čl. 25 st. 4 presupposes ('planom iz stava 3. ovog člana'). Kept as printed: 'iz tačke 1. stav 3. ovog člana' (čl. 5), 'ovom zakonu' (čl. 12 st. 1), 'u slučajevima iz stava 1. ovog člana' (čl. 14 st. 1), 'bez odlaganje' (čl. 36), 'u okviru koje' (čl. 46), 'člana 62. tač. 2), 5), 7) i 11)' without the paragraph (čl. 63).",
+    "The title before čl. 48 is two titles, one above the other: 'Obaveze liječnika iz posebnih oblasti' over čl. 48–56 (čl. 62 tač. 11 cites them so) and 'Planiranje porodice i regulacija ljudske plodnosti'; `section` joins them with ' / '.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items follow after line breaks, dashes are cited as 'alineja'. The titles printed between articles are in `section`; one stands until the next title or part."
+  ],
+  "published": {
+    "issue": "56/13",
+    "date": "2013-07-19",
+    "source": "act list of Službene novine FBiH 56/13 on sluzbenilist.ba (gazette_toc.py, MH-3091)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Zakon o sestrinstvu i primaljstvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 43/13",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_sestrinstvu_i_primaljstvu_43_13.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:15:11Z",
+  "consolidated": false,
+  "articles": 53,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 43/13 of 5. 6. 2013, in force on the eighth day after publication (čl. 53), 13. 6. 2013.",
+    "Text: gazette pages with a Unicode text layer posted by the Federal Ministry of Health, as published (scripts/corpus/fbih_health_workers.py). The Bosnian text is taken; the script checks on every run that the Croatian and the Serbian text of the same pages have the same articles, paragraphs, list items and numbers, but for the differences it lists. The decree of promulgation and the signatures are left out.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI --match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN; read 2026-12-29, MH-3091; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change inside another act would not show.",
+    "Corrected: the hyphens and spaces of 'ginekološko-akušerskog/primaljskog' (čl. 4, 16) and 'dijagnostičko-terapeutskom' (čl. 11), printed at line ends. Kept as printed: 'medicinskih sestara primalja' (čl. 1), 'moralno etičkim', 'u obavljaju' (čl. 35), 'samostalne medicinske sestre' (čl. 51; čl. 11 st. 6 'samostalno').",
+    "Čl. 30 st. 3 prints a dash inside its sentence ('odnosno inostranstvu - može joj biti'), no list item. Čl. 37 is headed by the title 'Obaveze i odgovornosti medicinskih sestara i primalja' of čl. 35.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items follow after line breaks, dashes are cited as 'alineja'. The titles printed between articles are in `section`; one stands until the next title or part."
+  ],
+  "published": {
+    "issue": "43/13",
+    "date": "2013-06-05",
+    "source": "act list of Službene novine FBiH 43/13 on sluzbenilist.ba (gazette_toc.py, MH-3091)"
+  }
+}

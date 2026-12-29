@@ -1,4 +1,4 @@
-# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders
+# Sources: Federation of BiH: rulebooks on report forms and documentation in health care; persons with mental disorders; patients' rights, doctors, nurses and midwives
 
 Part of `corpus/sources/fbih.md`, which names the other parts; moved here word for word.
 
@@ -44,3 +44,24 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
 - **Not found**: gazette pages of 37/01 and 40/02; the consolidated text 14/13 čl. 7 orders.
 - **Not ingested**: the instruction on forms under this law, 53/01 (the ministry's `Uputstvo_o_sadrzaju_obrazaca…__53-01.pdf`), changed by 77/19; the rulebook on the federal commission, 44/13.
 - **Act lists** 1998–2026: no other amendment; not conclusive 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.
+
+## FBiH laws on patients' rights, doctors, nursing and midwifery; rulebook on consent forms (MH-3091)
+
+`corpus/fbih/zakon-o-pravima-obavezama-i-odgovornostima-pacijenata` (40/10), `zakon-o-lijecnistvu` (56/13), `zakon-o-sestrinstvu-i-primaljstvu` (43/13) and
+`pravilnik-o-obrascu-saglasnosti-odnosno-pristanka-pacijenta-na-predlozenu-medicinsku-mjeru` (95/13), built by `scripts/corpus/fbih_health_workers.py`. Probed on 2026-12-29.
+
+| Issue | Text used | SHA-256 |
+|---|---|---|
+| 40/10 (14. 7. 2010) | `https://uip-zzh.com/files/zakoni/2305/40-10.pdf`, the whole issue (YU font; the text layer loses word spaces), Bosnian text | `3ef22ace7c04…` |
+| 40/10, word spaces | `https://mz.ks.gov.ba/node/7698`, retyped Bosnian copy without list dashes; otherwise the same letter for letter | `fc0946ae67f8…` |
+| 56/13 (19. 7. 2013) | `https://fmoh.gov.ba/uploads/files/Zakon_o_lijecnistvu_56_13.pdf`, gazette pages, three language versions | `dcffba590867…` |
+| 43/13 (5. 6. 2013) | `https://fmoh.gov.ba/uploads/files/Zakon_o_sestrinstvu_i_primaljstvu_43_13.pdf`, gazette pages, three language versions | `6f1f806be833…` |
+| 95/13 (29. 11. 2013) | `https://mz.ks.gov.ba/node/7564`, `…/files/2023-08/PRISTANAK%2520PAC%252095-13.pdf`, gazette pp. 51–55: Bosnian articles with a text layer, the two forms as pictures | `a8b815cf6519…` |
+
+- **Not used**: `https://fmoh.gov.ba/uploads/files/Zakon_o_pravima_obavezama_i_odg_pacijenata_40-10.pdf` is the Serbian version in Latin letters (as its copy of the pharmacy law of the
+  same issue); `https://mz.ks.gov.ba/node/7620` has pages of 43/13, not needed. The Ministry's pages of the three laws link nothing but the law.
+- **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI --match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN`;
+  the six usual issues not conclusive). Four ranges of years in parallel over a full cache take under two minutes.
+- **Bylaws of these laws seen there**: 55/13 (17. 7. 2013), the rulebook on the medical consilium (patients' law čl. 20 st. 3), posted at `https://mz.ks.gov.ba/node/7640`, not ingested (MH-3329);
+  11/20, consent forms for assisted reproduction (law 59/18); 15/26, two rulebooks of the chambers of doctors (MH-3095). No rulebook on the tasks of nurses and midwives (43/13 čl. 11 st. 6,
+  čl. 51), on their further training (čl. 28 st. 4) or on their documentation (čl. 42 st. 3) shows under these words.
