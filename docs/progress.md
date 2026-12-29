@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3035 · Sources of the eleven social security conventions taken over from Yugoslavia: in force for BiH (Czechoslovakia for Slovakia only), texts located for all; ingests MH-3227 to MH-3229 filed
 - 2026-12-29 · MH-3012 · Education sources of SBK, HNK, ŽZH, Kanton 10 and Brčko: ŽZH research law 7/98 found; no research or textbook law found in the others searched for one; 11 ingest issues filed (MH-3186 to MH-3196); education part split off canton-10.md
 - 2026-12-29 · MH-3020 · Unsko-sanski kanton preschool, primary and secondary school laws and their three pedagogical standards read whole for every open technique: nine new candidates (BIH-3972 to BIH-3980), two new schedules, certify batches MH-3212 and MH-3213.
 - 2026-12-29 · MH-3010 · Ingested Bosansko-podrinjski kanton's standards for preschool, primary, secondary and higher education (4 acts, 88 edits); Prilog 1 of the primary standards is image pages (MH-3185); norms MH-3182 to MH-3184

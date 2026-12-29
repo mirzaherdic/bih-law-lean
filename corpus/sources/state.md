@@ -10,6 +10,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/state--education.md`: education, preschool and adult education, scientific research.
 `corpus/sources/state--courts-and-officials.md`: courts, the High Judicial and Prosecutorial Council, administrative procedure and disputes, misdemeanours, civil service, conflict of interest.
 `corpus/sources/state--criminal-law.md`: the criminal code of BiH, international legal assistance, the Rome Statute.
+`corpus/sources/state--social-security.md`: social security conventions taken over from Yugoslavia (MH-3035).
 `corpus/sources/state--labour.md`: treaties on work and social rights (European Social Charter, ILO Convention 183, CEDAW).
 `corpus/sources/state--constitutional-law.md`: immunity, the law on a vacancy in the Presidency.
 `corpus/sources/state--human-rights.md`: general human rights treaties (Covenant on Civil and Political Rights, European Convention with its protocols).
