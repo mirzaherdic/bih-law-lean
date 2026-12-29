@@ -53,3 +53,23 @@ Built by `scripts/corpus/brcko_social_protection.py` from the Assembly's registe
 - **Bosnian file of 20/20**: it prints 'ČLAN 19' over twelve articles besides čl. 19. The Serbian edition prints their numbers. The Croatian page answered 503.
 - **Implementing acts** the three laws call for (Government and Department of Health) were not looked for: the register holds laws only, and bdcentral.net does not answer from the runner (MH-3012).
 - The register answers 503 at times, also between two requests: the recipe repeats a request a few times.
+
+## Civilian war victims and veterans (MH-3044)
+
+Built by `scripts/corpus/brcko_veterans.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-29.
+
+| Act, gazette | File in the register | SHA-256 |
+|---|---|---|
+| Zakon o civilnim žrtvama rata, 24/22 | folder 'Zakon o civilnim z--rtvama rata Brc--ko distrikta BiH', '01B24-22 …' | `33525e048c0c594ddbb022dfe6f645ae35661de17b0264a4b9f844678524311e` |
+| Zakon o dopunskim pravima demobilisanih boraca i članova porodica demobilisanih boraca, 13/26 | folder 'Zakon o dopunskim pravima demobilisanih boraca i c--lanova porodica demobilisanih boraca', '01B13-26 …' | `2bc11a012c2c5f81ec2e1ca174a3f4b6c7b5da35b1847d3b23614183fafc2033` |
+| Zakon o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida, 26/04 | folder 'Zakon o dopunskim prav. porodica poginulih boraca', '000 26-04 …' | `05dca690de0818478eff19d505fbff78b1c8fb0989aa203357dbc40784a73444` |
+| its amending law of 25. 2. 2015, 3/15 | the same folder, '000 00-00 …' | `476037ee299e7d002bafce792ce41b4fa859ad67c908c50cd2eba2abf4c68852` |
+| judgment of the Appellate Court of 23. 4. 2015, 6/15 (gazette pages) | the same folder, '01P6-15 …' | `ea4891146b01e2014fa7336d754739002769ce27ae665ea37ce55ba8d24b1176` |
+
+- **The amending law '000 00-00' is 3/15**: its file prints no gazette number; the judgment names it, quotes its čl. 3, 4 and 7 and gives 'broj 3/15'.
+- **What is in force of 26/04**: the judgment ended čl. 3, 4 and 7 of 3/15 on 5. 5. 2015, which had replaced čl. 9 (spa treatment) and 13 (housing) and inserted čl. 24a. Whether the old
+  wording of čl. 9 and 13 is valid again it does not say; the corpus keeps the three articles empty and the old wording in the `meta.json` notes.
+- **Amendment check**: the folders hold nothing else. The gazette has no free act lists and, apart from the judgment, its pages were not read, so the days of publication are not known.
+- **Not ingested**: the Odluka o zaštiti civilnih žrtava rata 33/12, repealed by 24/22 čl. 24; the Zakon o povjeravanju javnih ovlašćenja 6/04, 19/07, 11/09, which the judgment applies. The bylaws the three
+  laws call for (24/22 čl. 12 st. 5; 13/26 čl. 5, 7 to 9, 11, 12; 26/04 čl. 20, 26, 28) are the Government's or the mayor's, whose site (bdcentral.net) the runner does not reach: not searched.
+- The register's server refuses connections after a few requests in a row ('No route to host', 503); it answered again after about a minute.

@@ -1,0 +1,96 @@
+[
+ {
+  "op": "replace",
+  "by": "3/15 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "kategorije ratnih",
+  "new": "kategorije porodica poginulih boraca i ratnih",
+  "inserts": [
+   "porodica poginulih boraca i"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "3/15 čl. 2",
+  "article": "čl. 6",
+  "after": 1,
+  "text": "(2) Prava utvrđena stavom 1 ovog člana pripadaju i korisnicima koji su stekli status ratnog vojnog invalida po osnovu bolesti ili pogoršanju bolesti koja je osnov za priznavanje statusa ove kategorije."
+ },
+ {
+  "op": "replace_article",
+  "by": "3/15 čl. 3",
+  "article": "čl. 9",
+  "expect": "Prijedlog za banjsko",
+  "paragraphs": [
+   "(1) Postupak utvrđivanja prava na banjsko-klimatsko liječenje, kao i provođenje cjelokupne procedure upućivanja Korisnika u ustanovu za banjsko-klimatsko liječenje provodi nadležno udruženje porodica poginulih boraca – ratnih vojnih invalida.",
+   "(2) Novčana sredstva potrebna za realizaciju poslova iz stava 1 ovog člana nadležnim udruženjima doznačavaju se u vidu granta.",
+   "(3) Prilikom utvrđivanja i ostvarivanja prava iz stava 1 ovog člana ne primjenjuje se Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "3/15 čl. 4",
+  "article": "čl. 13",
+  "expect": "Korisnici prava iz ovog zakona",
+  "paragraphs": [
+   "(1) Postupak utvrđivanja prava na rješavanje stambene problematike, kao i provođenje cjelokupne procedure u vezi sa dodjelom sredstava za rješavanje stambene problematike u skladu s ovim zakonom provodi nadležno udruženje porodica poginulih boraca – ratnih vojnih invalida.",
+   "(2) Novčana sredstva potrebna za realizaciju poslova iz stava 1 ovog člana nadležnim udruženjima doznačavaju se u vidu granta.",
+   "(3) Prilikom utvrđivanja i ostvarivanja prava iz stava 1 ovog člana ne primjenjuje se Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "3/15 čl. 5",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "expect": "Iznos sredstava",
+  "text": "(2) Iznos sredstava potrebnih za nabavku udžbenika za potrebe redovnog ili vanrednog školovanja u srednjim školama, kao i na visokoškolskim ustanovama osigurava Odjeljenje za zdravstvo i ostale usluge."
+ },
+ {
+  "op": "replace",
+  "by": "3/15 čl. 6",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "iz ovog zakona vršit",
+  "new": "iz ovog zakona izuzev poslova iz člana 9 i člana 13 ovog zakona vršit",
+  "inserts": [
+   "izuzev poslova iz člana 9 i člana 13 ovog zakona"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "3/15 čl. 7",
+  "after": "čl. 24",
+  "article": {
+   "article": "čl. 24a",
+   "paragraphs": [
+    "Udruženje porodica poginulih boraca i ratnih vojnih invalida: Udruženje ratnih vojnih invalida „RVI 91“ Brčko, Udruženje porodica poginulih boraca Republike Srpske Brčko distrikt BiH, Udruga obitelji hrvatskih branitelja poginulih i nestalih u Domovinskom ratu Ravne Brčko, Udruga hrvatskih vojnih invalida Domovinskog rata „Udruga HVIDR-a Ravne Brčko“ Brčko, Organizacija porodica šehida i poginulih boraca Brčko distrikta BiH, Udruženje građana „ORGANIZACIJA RATNIH VOJNIH INVALIDA“ Brčko distrikt BiH, registrovano u skladu sa Zakonom o udruženjima i fondacijama Brčko distrikta BiH, dobija status udruženja od posebnog interesa."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "6/15 (presuda Apelacionog suda)",
+  "article": "čl. 9",
+  "expect": [
+   "(1) Postupak"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/15 (presuda Apelacionog suda)",
+  "article": "čl. 13",
+  "expect": [
+   "(1) Postupak"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "6/15 (presuda Apelacionog suda)",
+  "article": "čl. 24a",
+  "expect": [
+   "Udruženje porodica"
+  ]
+ }
+]

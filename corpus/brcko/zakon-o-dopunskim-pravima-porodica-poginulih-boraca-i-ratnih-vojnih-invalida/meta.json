@@ -1,0 +1,41 @@
+{
+  "title": "Zakon o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida",
+  "jurisdiction": "brcko",
+  "rank": "law",
+  "gazette": "Službeni glasnik Brčko distrikta BiH 26/04, 3/15, 6/15",
+  "source_urls": [
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20dopunskim%20prav.%20porodica%20poginulih%20boraca/000%2026-04%20Zakon%20o%20dopunskim%20pravima%20porodica%20poginulih%20boraca%20i%20ratnih%20vojnih%20invalida.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20dopunskim%20prav.%20porodica%20poginulih%20boraca/000%2000-00%20ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20DOPUNSKIM%20PRAVIMA%20PORODICA%20POGINULIH%20BORACA%20I%20RATNIH%20VOJNIH%20INVALIDA.pdf",
+    "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20dopunskim%20prav.%20porodica%20poginulih%20boraca/01P6-15%20Presuda%20Apelacionog%20suda%20o%20stavljanju%20van%20snage%20odredbi%20Zakona.pdf",
+    "https://skupstinabd.ba/index.php/ba/zakon.html?lang=ba&id=/Zakon%20o%20dopunskim%20prav.%20porodica%20poginulih%20boraca"
+  ],
+  "fetched_at": "2026-12-29T20:12:35Z",
+  "consolidated": false,
+  "articles": 30,
+  "notes": [
+    "Law of the Assembly of Brčko District BiH, adopted on 22 July 2004 (Broj: 0-02-022-234/04), Službeni glasnik Brčko distrikta BiH 26/04. In force on the eighth day after publication (čl. 29).",
+    "Not an official consolidated text: the Assembly's register (skupstinabd.ba) holds the original, an amending law and a judgment, no consolidated version. The text is the Bosnian edition of 26/04 with both applied. The gazette page was not read, so the day of publication is not known; the District's gazette has no free act lists to check the register against (read 2026-12-29).",
+    "The amending law, adopted on 25 February 2015 (Broj: 01-02-427/15), has the number '000 00-00' in the register's file name. It is Službeni glasnik Brčko distrikta BiH 3/15: the judgment names its title and quotes its čl. 3, 4 and 7 with that number.",
+    "Judgment of the Appellate Court of Brčko District of 23 April 2015, Službeni glasnik Brčko distrikta BiH 6/15 of 5 May 2015, item 150: čl. 3, 4 and 7 of 3/15 are not in accordance with čl. 8 st. 3 of the Statute and cease to be valid on the day the judgment is published. They had replaced čl. 9 and 13 and inserted čl. 24a. The judgment does not say that the wording of 26/04 is valid again, so čl. 9, 13 and 24a are kept without text (meta.json 'repealed'). Whether the old čl. 9 and 13 revived is a legal question this text leaves open. Čl. 6 of 3/15 was not challenged: čl. 21 st. 1 still excepts 'poslova iz člana 9 i člana 13'.",
+    "Layout: the act numbers no paragraph; each printed paragraph is one entry. The titles '(1) …' to '(12) …' above čl. 5 to 19 are the articles' 'section', not paragraphs; čl. 20 is under the last. Paragraphs 3/15 inserted keep the number it prints ('(2)').",
+    "Wording of 26/04 that 3/15 replaced and the judgment did not say to be valid again, verbatim. Čl. 9: 'Prijedlog za banjsko-klimatsko liječenje daje nadležni doktor - specijalist na osnovu medicinske indikacije za istim, a banjsko-klimatsko liječenje odobrava nadležna komisija Odjeljenja za zdravstvo i ostale usluge.' Čl. 13: 'Korisnici prava iz ovog zakona imaju pravo na rješavanje stambenih potreba, prema osnovama, mjerilima, kriterijima i postupcima za određivanje sredstava za te svrhe, utvrđenim aktom gradonačelnika.'",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/brcko-zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida.json; every inserted text was found in the amending act's page): 3/15 čl. 1: replace čl. 3; 3/15 čl. 2: insert_paragraph čl. 6; 3/15 čl. 3: replace_article čl. 9; 3/15 čl. 4: replace_article čl. 13; 3/15 čl. 5: replace_paragraph čl. 16; 3/15 čl. 6: replace čl. 21; 3/15 čl. 7: insert_article čl. 24a; 6/15 (presuda Apelacionog suda): repeal čl. 9; 6/15 (presuda Apelacionog suda): repeal čl. 13; 6/15 (presuda Apelacionog suda): repeal čl. 24a."
+  ],
+  "repealed": {
+    "čl. 9": {
+      "by": "6/15 (Apelacioni sud Brčko distrikta BiH, 23. 4. 2015)",
+      "footnote": "UTVRĐUJE SE da odredbe članova 3., 4. i 7. Zakona o izmjenama i dopunama Zakona o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida („Službeni glasnik Brčko distrikta Bosne i Hercegovine\", broj 3/15) nisu u skladu sa odredbom člana 8. stav 3. Statuta Brčko distrikta Bosne i Hercegovine i prestaju da važe od dana objavljivanja ove presude u Službenom glasniku Brčko distrikta Bosne i Hercegovine.",
+      "kind": "act"
+    },
+    "čl. 13": {
+      "by": "6/15 (Apelacioni sud Brčko distrikta BiH, 23. 4. 2015)",
+      "footnote": "UTVRĐUJE SE da odredbe članova 3., 4. i 7. Zakona o izmjenama i dopunama Zakona o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida („Službeni glasnik Brčko distrikta Bosne i Hercegovine\", broj 3/15) nisu u skladu sa odredbom člana 8. stav 3. Statuta Brčko distrikta Bosne i Hercegovine i prestaju da važe od dana objavljivanja ove presude u Službenom glasniku Brčko distrikta Bosne i Hercegovine.",
+      "kind": "act"
+    },
+    "čl. 24a": {
+      "by": "6/15 (Apelacioni sud Brčko distrikta BiH, 23. 4. 2015)",
+      "footnote": "UTVRĐUJE SE da odredbe članova 3., 4. i 7. Zakona o izmjenama i dopunama Zakona o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida („Službeni glasnik Brčko distrikta Bosne i Hercegovine\", broj 3/15) nisu u skladu sa odredbom člana 8. stav 3. Statuta Brčko distrikta Bosne i Hercegovine i prestaju da važe od dana objavljivanja ove presude u Službenom glasniku Brčko distrikta Bosne i Hercegovine.",
+      "kind": "act"
+    }
+  }
+}

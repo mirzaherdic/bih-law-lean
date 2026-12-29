@@ -197,6 +197,21 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
     limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
   - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.
 
+## Civilian war victims and veterans (MH-3044)
+
+Acts: `brcko/zakon-o-civilnim-zrtvama-rata-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-dopunskim-pravima-demobilisanih-boraca-i-clanova-porodica-demobilisanih-boraca-brcko-distrikta-bosne-i-hercegovine`, `brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida`
+
+Not yet extracted. Leads read in the text while ingesting, not searched or decided:
+
+- **26/04 after the judgment 6/15**: čl. 9, 13 and 24a are without text (`corpus/sources/brcko--social-security.md`, MH-3044). Čl. 21 st. 1 still excepts the matters of čl. 9 and 13 from the veterans' service, so for spa treatment and
+  housing no body is named, although čl. 4 tač. 2 and 6 and čl. 8 still give the rights. A finding on this must state both readings (the old čl. 9 and 13 revived, or not).
+- **26/04 čl. 2 and 3**: 3/15 added the families of the fallen to čl. 3 (residents of the District).
+- **13/26**: čl. 3 st. 2 gives one-off aid (c, d) to the soldier alone; čl. 7 st. 1 and 8 st. 1 give it to the 'korisnik prava', whom čl. 2 tač. b defines to include members of the family.
+- **24/22**: čl. 3 st. 1 tač. d and st. 3 (a person with entity status who 'ostvaruje pravo na zaštitu' cannot have the same rights in the District); čl. 2 tač. f covers tač. a), b) and d) but not c), the wounded of tač. c)
+  who died; čl. 12 st. 3 and čl. 5 st. 6 name the competent medical commission differently.
+- **BIH-2821** (FBiH law 54/19 čl. 50d st. 3 makes the District's veterans' service decide on the Federation's borački dodatak): 13/26 čl. 14 st. 1 and 26/04 čl. 21 st. 1 give that service only the rights 'po ovom zakonu',
+  'iz ovog zakona'. Neither takes over a task of the Federation. 13/26 čl. 2 tač. a takes the definition of a soldier from the two entity laws.
+
 ## Employment and rights during unemployment in Brčko District (MH-3042)
 
 Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms yet (MH-3264). What the text shows on a first reading; leads, not findings:

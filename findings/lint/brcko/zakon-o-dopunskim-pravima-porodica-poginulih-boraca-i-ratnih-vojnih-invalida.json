@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LINT-00510",
+  "category": "ref_to_deleted",
+  "act": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida",
+  "article": "čl. 21",
+  "quote": "člana 9 i člana 13 ovog zakona",
+  "target": "čl. 9",
+  "target_act": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida",
+  "target_article": "čl. 9",
+  "target_paragraph": null,
+  "evidence": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida čl. 9 was repealed by 6/15 (Apelacioni sud Brčko distrikta BiH, 23. 4. 2015), which reads 'UTVRĐUJE SE da odredbe članova 3., 4. i 7. Zakona o izmjenama i dopunama Zakona o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida („Službeni glasnik Brčko distrikta Bosne i Hercegovine\", broj 3/15) nisu u skladu sa odredbom člana 8. stav 3. Statuta Brčko distrikta Bosne i Hercegovine i prestaju da važe od dana objavljivanja ove presude u Službenom glasniku Brčko distrikta Bosne i Hercegovine.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonODopunskimPravimaPorodicaPoginulihBoracaIRatnihVoj.lint_00510",
+  "found_in": "MH-3044"
+ },
+ {
+  "id": "LINT-00511",
+  "category": "ref_to_deleted",
+  "act": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida",
+  "article": "čl. 21",
+  "quote": "člana 9 i člana 13 ovog zakona",
+  "target": "čl. 13",
+  "target_act": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida",
+  "target_article": "čl. 13",
+  "target_paragraph": null,
+  "evidence": "brcko/zakon-o-dopunskim-pravima-porodica-poginulih-boraca-i-ratnih-vojnih-invalida čl. 13 was repealed by 6/15 (Apelacioni sud Brčko distrikta BiH, 23. 4. 2015), which reads 'UTVRĐUJE SE da odredbe članova 3., 4. i 7. Zakona o izmjenama i dopunama Zakona o dopunskim pravima porodica poginulih boraca i ratnih vojnih invalida („Službeni glasnik Brčko distrikta Bosne i Hercegovine\", broj 3/15) nisu u skladu sa odredbom člana 8. stav 3. Statuta Brčko distrikta Bosne i Hercegovine i prestaju da važe od dana objavljivanja ove presude u Službenom glasniku Brčko distrikta Bosne i Hercegovine.'; it is kept without text (meta.json 'repealed'). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonODopunskimPravimaPorodicaPoginulihBoracaIRatnihVoj.lint_00511",
+  "found_in": "MH-3044"
+ }
+]
