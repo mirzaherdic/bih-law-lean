@@ -81,3 +81,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   without the references, `quote` keeps the printed number and `refs` gives the number in force. Value keys: `deadline_days_min` (at least so many days before),
   `deadline_hours`, `deadline_hours_min`, `deadline_working_days`, `duration_days_min`, `duration_days_max`, `hours_max`, `workplaces_min`, `waiting_years`, `profession_years_min`,
   `prison_months_max`, `share_max`.
+
+- Employment mediation and unemployment benefits (MH-3055, the FBiH law 41/01): `unemployed person (nezaposlena osoba)`, `employment service (cantonal; služba za zapošljavanje)`, `Federal Employment Institute
+  (Federalni zavod za zapošljavanje)` with its organs in brackets (`governing board; Upravni odbor`, `advisory commission; savjetodavna komisija`), `Federal Employment Institute and employment services (…)` where both are
+  bound, `private agency (privatna agencija)`, `federal ministry responsible for labour (federalno ministarstvo)`. A row of the table of the benefit's duration is an `obligation` of the service with `period_months` and
+  `work_years_min` / `work_years_max` (`work_months_min`, `work_years_over`), a bound printed in two rows named in `conditions`. A ground for removal from the records is an `obligation` of the service, one per item; a ground on which rights
+  end a `definition`. Other value keys: `reference_period_months`, `percent_of_average_net_pay`, `percent_of_average_pay_max`, `missing_service_years_max`, `sentence_months_over`, `limitation_months`, `waiting_months`, `interval_months`, `mandate_years`.

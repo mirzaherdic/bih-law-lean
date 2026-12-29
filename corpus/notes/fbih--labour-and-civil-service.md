@@ -242,3 +242,18 @@ Acts: `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-pove
   st. 5: a doctor or psychologist engaged by contract must meet st. 1, which asks for permanent full-time employment. 24/21 čl. 12 st. 5: 'na kraju
   svake kalendarske godine, najkasnije do 15. januara'. Injury reports: čl. 4 st. 1 g) puts the inspector's opinion in every report, čl. 6 st. 5
   asks for it only in severe, collective and fatal cases.
+
+## Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba (MH-3055)
+
+Act: `fbih/zakon-o-posredovanju-u-zaposljavanju-i-socijalnoj-sigurnosti-nezaposlenih-osoba` (norms: `scripts/corpus/fbih_employment_norms.py`)
+
+- **Text.** An unofficial consolidation of 41/01, 22/05 and 9/08; the wording of the amended articles is unchecked (`meta.json` notes). In force on 29. 12. 2026: the act lists of 2026
+  to 101/26 show no new law and no amendment (36/26 amends the law on the employment of foreigners, another act).
+- **čl. 3 st. 1 f)** reads 'ostvaruje prihod po bilo kom osnovu', without 'ne', among the features of an unemployed person, while st. 2 counts persons of a) and f) as unemployed only with an income up to
+  25 % of the average pay. The norm keeps the printed words; whether 22/05 prints 'ne' is unknown.
+- **Old references.** čl. 20 and 37 b) cite the labour law of 43/99 and 32/00 (čl. 98, 99, 5), čl. 5 j) the law on the employment of foreigners 8/99, čl. 5 n) and 51 the budget law 20/98.
+- **Leads for the search**, none tested: čl. 38 suspends the benefit during military service and a prison sentence over six months and st. 2 resumes it, while the same facts are grounds of čl. 3b st. 1 h) and i), on which
+  čl. 44 c) ends the rights; refusing a suitable job ends the rights under čl. 44 a) only without a justified reason, but under čl. 3b st. 1 b) with čl. 44 c) in every case; the rows of čl. 30 st. 2 share their
+  bounds (5, 10, 15, 25, 30 years); čl. 30a st. 2 bars registration until the paid time ends, and čl. 3b st. 2 lets a removed person register again; čl. 8 st. 4 g) gives work permits to the services, čl. 5 j) the approval to the Federal
+  Institute; čl. 31 st. 2 secures pension insurance for up to three missing years; the 30 days of čl. 33 stand beside health insurance law čl. 19 item 12, which has no second time limit for a justified delay in the part read; the
+  eight months in 18 of čl. 29 beside the 12 months of čl. 26 of the agreement with the FR Yugoslavia (now Serbia).

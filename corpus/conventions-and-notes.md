@@ -167,6 +167,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) | `conventions/labour.md` |
 | Treaties on maternity protection (MH-1970) | `conventions/labour.md` |
 | Strike, safety at work and labour disputes in RS and Brčko (MH-2325) | `conventions/labour.md` |
+| Employment mediation and unemployment benefits (MH-3055, the FBiH law 41/01) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of scripts/corpus/legal_aid_zp_k10_norms.py) | `conventions/legal-profession.md` |
 | Cantonal laws on free legal aid (MH-2945: Kanton Sarajevo 1/12, Zeničko-dobojski 1/14 with its two rulebooks of 2/14, Tuzlanski 17/23) | `conventions/legal-profession.md` |
