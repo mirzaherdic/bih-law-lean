@@ -29,7 +29,10 @@ Part of `corpus/notes/state.md`, which names the other parts.
   The source prints čl. 40 of the child convention as a second 'Član 41.'; cite čl. 40.
 - **Wording to compare with the authentic text before a finding rests on it** (more in `meta.json`): child čl. 1, čl. 3 st. 1, čl. 7 st. 1, čl. 21 (d); torture čl. 14 st. 1, čl. 16 st. 1; torture protocol čl. 15 and čl. 21 st. 1;
   racial discrimination čl. 5 (d) (iii), čl. 14 st. 5 and 7.
-- **Next**: norms in MH-2935, which files the candidate search.
+- **Norms** (MH-2935): all 203 articles, 817 norms, written by hand in `scripts/corpus/human_rights_treaties_norms.txt` (change them there and run the `.py` of the same name). The ratification decisions (`odluka`) have none. Candidate searches: MH-2988, MH-2989.
+- **Reading**: where the print says something other than the English text, the norm follows the print and its `action` or condition says so ("printed '…'"). Torture čl. 4 st. 1 'nastoji' is read as a duty (English 'shall ensure'); in racial discrimination
+  čl. 14 st. 7 the print reverses the rule on domestic remedies, so its norm is only a `definition` that says this. Child čl. 43 st. 2 has the original ten members. Torture protocol čl. 24 prints 'dijelu II ili dijelu IV'; the parts with duties of the state are III and IV.
+- **Strictest duties to compare**: child čl. 9 st. 1 (separation only after judicial review), čl. 37 (a) to (d), čl. 40 st. 2 (b), armed conflict čl. 2 and 4, sale of children čl. 3 st. 1, torture čl. 3, 4, 5 st. 1 and 15, racial discrimination čl. 4 and 5; torture protocol čl. 14, 15, 20 and 21 for the prisons.
 
 ## Convention 108 on personal data and its protocols (MH-2853)
 

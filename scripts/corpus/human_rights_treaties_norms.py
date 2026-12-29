@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Writes norms.jsonl (and coverage.jsonl) of the Covenant on Civil and Political Rights and the European Convention with
 Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071), and of the Convention on the Elimination of
-Discrimination against Women (maternity_treaties.py; MH-2873).
+Discrimination against Women (maternity_treaties.py; MH-2873), and of the conventions on the rights of the child, against
+torture and on racial discrimination with their four protocols (human_rights_treaties.py; MH-2935).
 
   python3 scripts/corpus/human_rights_treaties_norms.py
 
@@ -10,7 +11,7 @@ names the issue of its review records), then one line per norm: cite | modality 
 tač. a; in an article of one paragraph '25.a' is the item). `<cite> | KEEP` leaves the provision's norms as they are in
 norms.jsonl (Covenant čl. 15 and Convention čl. 7, which BIH-2989 rests on). A `o*` modality also writes a `covered` record: the
 action names every item. The quote: empty, the whole provision without its number; '^', its first line without the items;
-'#2' or '#1-2', its sentences; '@b', the item printed 'b.';
+'#2' or '#1-2', its sentences; '@b', the item printed 'b.', '@(ii)' or '@ii)' the one printed so (an item cited as 'tač.' keeps the points nested in it);
 'a...b', from the words a to the words b; anything else, those words. Run it again after a rebuild of the text.
 """
 import json
@@ -36,6 +37,11 @@ WHO = {
     "CDW": "Committee on the Elimination of Discrimination against Women (Komitet)",
     "MCD": "members of the Committee on the Elimination of Discrimination against Women",
     "CHD": "chairman of the Committee on the Elimination of Discrimination against Women (predsjednik Komiteta)",
+    "CRC": "Committee on the Rights of the Child (Komitet za prava djeteta)", "MCR": "members of the Committee on the Rights of the Child",
+    "CAT": "Committee against Torture (Komitet protiv torture)", "MCT": "members of the Committee against Torture",
+    "CERD": "Committee on the Elimination of Racial Discrimination (Komitet)",
+    "MCE": "members of the Committee on the Elimination of Racial Discrimination", "ERC": "ad hoc Conciliation Commission (Komisija)",
+    "SPT": "Subcommittee on Prevention (Potkomitet za sprečavanje)", "NPM": "national preventive mechanism (nacionalni mehanizam za sprečavanje)",
     "GA": "General Assembly of the United Nations (Generalna skupština)", "SPA": "specialised agencies (specijalizirane agencije)",
     "REQ": "requesting court or tribunal (sud ili tribunal koji traži mišljenje)",
 }
@@ -53,6 +59,20 @@ def ref(text: str) -> str:
     return cite(text) if text[0].isdigit() else re.sub(r"^CONV\b", CONVENTION, text)
 
 
+def item(lines: list[str], letter: str, key: str) -> str:
+    """Item '(a)', else 'a)', else 'a.' without its letter, with the points of another form nested in it ('(i)', 'i)', 'a.')."""
+    for form in (r"\({}\) ", r"{}\) ", r"{}\. "):
+        at = [i for i, x in enumerate(lines) if re.match(form.format(letter), x)]
+        if at:
+            break
+    if len(at) != 1:
+        sys.exit(f"{key}: item not found once")
+    end = at[0] + 1
+    while end < len(lines) and re.match(r"\(?[ivx]+[).] |[a-z]\. ", lines[end]) and not re.match(form.format(chr(ord(letter) + 1)), lines[end]):
+        end += 1
+    return re.sub(r"^\(?[a-z][).] ", "", "\n".join(lines[at[0]:end]))
+
+
 def provision(entry: dict, key: str) -> str:
     """The text of the provision `key` names, without its number or letter."""
     _, *rest = key.split(".")
@@ -61,10 +81,7 @@ def provision(entry: dict, key: str) -> str:
     if len(pars) > 1 and not rest:
         sys.exit(f"{entry['article']}: cite the paragraph")
     if rest and not rest[-1].isdigit():
-        lines = [x for x in par.split("\n") if re.match(rf"\(?{rest[-1]}[).] ", x)]
-        if len(lines) != 1:
-            sys.exit(f"{key}: item not found once")
-        return re.sub(r"^\(?[a-z][).] ", "", lines[0])
+        return item(par.split("\n"), rest[-1], key)
     return re.sub(r"^\d+\. ", "", par)
 
 
@@ -79,10 +96,11 @@ def quote(entry: dict, key: str, choice: str) -> str:
         parts = SENTENCE.split(text)
         return " ".join(parts[int(first) - 1:int(last or first)])
     if choice[0] == "@":
-        lines = [x for x in text.split("\n") if x.startswith(choice[1:] + ". ")]
+        label = choice[1:] + (" " if choice.endswith(")") else ". ")
+        lines = [x for x in text.split("\n") if x.startswith(label)]
         if len(lines) != 1:
             sys.exit(f"{key} {choice}: item not found once")
-        return lines[0][3:]
+        return lines[0][len(label):]
     start, dots, end = choice.partition("...")
     if text.count(start) < 1:
         sys.exit(f"{key}: no {start!r}")
@@ -111,7 +129,7 @@ def norm(slug: str, entry: dict, fields: list[str], n: int) -> dict:
         else:
             found[last] += ", " + piece
     return {"id": f"state/{slug}#{ident}" + (f".{n}" if n > 1 else ""), "article": article, "modality": MODALITY[mod[0]],
-            "addressee": WHO.get(who, who), "action": action, "conditions": [c.strip() for c in conditions.split(";") if c.strip()],
+            "addressee": "; ".join(WHO.get(w.strip(), w.strip()) for w in who.split(";")), "action": action, "conditions": [c.strip() for c in conditions.split(";") if c.strip()],
             "values": {k: value(v) for k, v in found.items()}, "refs": [ref(r.strip()) for r in refs.split(";") if r.strip()],
             "quote": quote(entry, key, choice)}
 
