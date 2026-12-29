@@ -1,0 +1,68 @@
+{
+  "id": "BIH-3987",
+  "title": "Vice-rectors of a university: elected by the senate (Okvirni zakon o visokom obrazovanju čl. 16 st. 2) vs appointed and dismissed by the rector in Unsko-sanski kanton (Zakon o visokom obrazovanju čl. 84 st. 1 tač. i; Zakon o Univerzitetu u Bihaću čl. 30 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 16 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "bira rektora i prorektora univerziteta, odnosno direktora visoke škole"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 84 st. 1 tač. i",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "imenuje i razrješava prorektore"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 79 st. 2 tač. g",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "bira i razrješava rektora univerziteta, odnosno direktora visoke škole"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 26 tač. i",
+      "url": "https://www.sluzbeniglasnikusk.com/files/6889ef77cf737_19.pdf",
+      "quote": "imenuje i razrješava prorektore"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/6889ef77cf737_19.pdf",
+      "quote": "Rektoru u radu pomažu prorektori, koje imenuje i razrješava rektor."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: the senate and the rector of a university in the canton. Witness: the post of vice-rector for teaching at the University of Bihać is to be filled. The framework lists the election of rector and vice-rectors among the matters the senate decides. Both cantonal laws give the choice to the rector, and the canton's list of the senate's powers repeats the framework's item without vice-rectors. If the choice of a vice-rector is one act of one organ, no act honours both. Doubts: (1) the senate could elect and the rector then formally appoint the person elected; MH-474 dropped the pair for that reason and left it open to a later session. Against it: nothing in the cantonal laws binds the rector to a choice by the senate, and čl. 30 st. 1 also gives the dismissal. (2) 'imenuje' may be read as different from 'bira'. Same shape as BIH-0332 and 0797 (powers the framework gives the senate, given to another organ). Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Po okvirnom zakonu prorektore bira senat, a po kantonalnim zakonima ih imenuje rektor.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

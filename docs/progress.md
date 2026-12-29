@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3021 · Unsko-sanski kanton, higher and adult education, the University of Bihać, recognition, research: five laws read whole for every technique still open; 13 candidates (BIH-3981 to 3993), certify batches MH-3214 to 3216; two gaps stay candidates (no proof predicate)
 - 2026-12-29 · MH-3033 · Ingested ten acts: the social security agreements with Croatia, Slovenia (with the 2010 amendment, provisionally applied), Montenegro, North Macedonia and Austria and their implementing agreements; five extraction and five search batches filed
 - 2026-12-29 · MH-3035 · Sources of the eleven social security conventions taken over from Yugoslavia: in force for BiH (Czechoslovakia for Slovakia only), texts located for all; ingests MH-3227 to MH-3229 filed
 - 2026-12-29 · MH-3012 · Education sources of SBK, HNK, ŽZH, Kanton 10 and Brčko: ŽZH research law 7/98 found; no research or textbook law found in the others searched for one; 11 ingest issues filed (MH-3186 to MH-3196); education part split off canton-10.md

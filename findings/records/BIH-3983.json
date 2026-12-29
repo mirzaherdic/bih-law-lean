@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3983",
+  "title": "Employment contract of academic staff: fixed-term, for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 4) vs Unsko-sanski kanton allows a contract of indefinite duration, as the institution's statute provides (Zakon o visokom obrazovanju čl. 110 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 4",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 110 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na neodređeno ili određeno vrijeme u skladu sa statutom visokoškolske ustanove"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 1 tač. f",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "docent i docent magistar – na period od pet godina s mogućnošću jednog ponovnog izbora"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: the institution and a member of its academic staff elected for a period. Witness: a docent elected in 2025 for five years; the statute provides for contracts of indefinite duration and the parties sign one. The canton permits it ('na neodređeno ili određeno vrijeme'); the framework requires a fixed-term contract for the period of election. A full professor is not a witness: the framework itself gives that contract indefinite duration (čl. 33 st. 2). Doubts: (1) as in BIH-0663, the finding rests on reading 'na određeno vrijeme' as the form of the contract; if it is enough that employment depends on a new election, the canton's 'uz obavezu provođenja ponovnog izbora' honours the framework. (2) The statute may choose fixed-term contracts, so the collision arises only under a statute that uses the permission. Same shape as BIH-0663, 0734 and 0793. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Okvirni zakon traži ugovor na određeno vrijeme za izborni period, a kantonalni zakon dozvoljava i ugovor na neodređeno vrijeme.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

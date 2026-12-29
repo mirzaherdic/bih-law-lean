@@ -1,0 +1,78 @@
+{
+  "id": "BIH-3993",
+  "title": "Appeal against the Ministry's decision on recognising a foreign qualification in Unsko-sanski kanton: every applicant has the right of appeal, but no appeal body is named and only a lawsuit is given (Zakon o priznavanju inostranih obrazovnih kvalifikacija čl. 2 st. 2 tač. g, čl. 12 st. 6, 7)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih kvalifikacija",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 2 st. 2 tač. g",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "svaki podnosilac zahtjeva ima pravo žalbe na rješenje o priznavanju njegove inostrane kvalifikacije"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih kvalifikacija",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 12 st. 6",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Protiv prvostepenog rješenja visokoškolske ustanove, podnosilac zahtjeva ima pravo izjaviti žalbu Ministarstvu"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih kvalifikacija",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 12 st. 7",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Protiv rješenja Ministarstva, podnosilac zahtjeva ima pravo podnijeti tužbu nadležnom sudu"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o priznavanju inostranih obrazovnih kvalifikacija",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 15 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "a posebno informacije o pravima podnosioca zahtjeva na žalbu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Zakonima iz st. 1. i 2. ovog člana određuje se i organ koji će rješavati o žalbi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 224 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i ustanova donesenih na osnovu zakona i drugih propisa kantona rješava nadležni organ kantona određen zakonom kantona."
+    }
+  ],
+  "explanation": "Who: a person whose foreign qualification the Ministry itself decides on, for access to the labour market. The law promises every applicant an appeal (čl. 2 st. 2 tač. g) and tells the Ministry to inform applicants about it (čl. 15 tač. b). Čl. 12 names an appeal body only for decisions of higher education institutions; against the Ministry's decision it gives a lawsuit. The federal administrative procedure law leaves both the appeal and the body that decides it to cantonal law (čl. 222 st. 2, 4, čl. 224 st. 1), so it fills nothing. Doubts: (1) čl. 12 st. 7 may be meant to exclude the appeal; then the applicant has an outcome, the lawsuit, and what remains is a clash with the principle of čl. 2. The federal law allows an appeal to be excluded only for specially justified reasons (čl. 222 st. 3) and then opens the court directly (st. 6). (2) St. 7 may speak only of the Ministry's second-instance decisions, which leaves its first-instance ones with nothing. (3) A general cantonal law on administration may name an appeal body; none was found cited in the act. The kind has no proof predicate, so this stays a candidate. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Zakon svakom podnosiocu daje pravo žalbe, ali za rješenje Ministarstva ne određuje ko odlučuje o žalbi.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29",
+  "defect": {
+    "domain": "the right of every applicant to appeal against the decision on recognising their foreign qualification",
+    "domain_norm": 1,
+    "situation": "The Ministry, deciding in first instance, refuses to recognise a foreign vocational diploma for employment and the applicant wants to appeal.",
+    "searched": [
+      "Zakon o priznavanju inostranih obrazovnih kvalifikacija, every article: čl. 12 st. 6 (appeal to the Ministry against an institution's decision), st. 7 (lawsuit against the Ministry's decision), čl. 15 tač. b (information on the appeal)",
+      "Zakon o upravnom postupku FBiH čl. 222 st. 1–7 and čl. 224 st. 1–7: the appeal and the body deciding it are left to cantonal law; st. 2 of čl. 224 covers only bodies placed within a cantonal administrative body"
+    ],
+    "not_discretion": "Čl. 2 st. 2 tač. g gives the right in express words to every applicant; naming the body is for the legislator (čl. 222 st. 4 of the federal law), not for the Ministry."
+  }
+}

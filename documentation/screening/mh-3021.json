@@ -1,0 +1,498 @@
+{
+ "issue": "MH-3021",
+ "kind": "sweep",
+ "title": "Unsko-sanski kanton: higher education, the University of Bihać, adult education, recognition of qualifications and research, the techniques the ledger showed open",
+ "date": "2026-12-29",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "74c7b6facbf93172bf415a0e507279b5b8166f2e4b1c48aed59a36d36a238ae4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+   "fingerprint": "107343cd858f0d14fcdeab63a6836e929e946b46c0f32319e22a4f88c2340084",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+   "fingerprint": "c09af58e7050ade30b56969e3bf5720b10bdc5f867414d11e16d5c98c1faa3ed",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+   "fingerprint": "6ae0e995770395b45d45b252999d169dee0602cfad3527b676cb89fa2d66349f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona",
+   "fingerprint": "1531753bb3059b3a52335b333a49c8a9d596e27a73e253df503cfb131a86c4de",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)",
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Read whole; VIS against UNI article by article, both against the state framework law on higher education. Pairs dropped, with the reasons, are in the leads file. The comparisons of VIS with the criminal procedure and criminal laws stay with MH-1298 and MH-1451.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3981",
+     "BIH-3982",
+     "BIH-3983",
+     "BIH-3984",
+     "BIH-3985",
+     "BIH-3986",
+     "BIH-3987",
+     "BIH-3988"
+    ],
+    "related": [
+     "BIH-0278",
+     "BIH-0280",
+     "BIH-1717",
+     "BIH-1770",
+     "BIH-1771",
+     "BIH-2150",
+     "BIH-2205"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "VIS čl. 35 st. 2, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Only čl. 35 st. 2 and 4 sort founders by kind with different lengths of registration. The four alternatives of st. 2 are one sentence the discovery engine cannot cite apart. Read by hand: a foreign accredited university (20 years) is also a foreign legal person (10 years); st. 4 names the narrower founder and prevails.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu"
+    ],
+    "provisions": [
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "No two provisions of an act sort the same cases by several features. The triage (scripts/bulk/triage.py) finds no eligible group.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu"
+    ],
+    "provisions": [
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Numbers are single conditions or outcomes; no two provisions sort the same cases by an amount. The triage finds no eligible group.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "VIS čl. 91, 96, 97, 136, 137"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "The periods and counts (čl. 91, 96, 97) are single conditions of different titles, and the fines of čl. 136 and 137 each have their own acts. No two rules answer one question on one measure, so there is nothing to put on a grid.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)",
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Every condition read for whether it can hold; the transitional articles are spent, not dead. NIR čl. 21 st. 11, ODR čl. 30 st. 5 and 52 st. 2 and VIS čl. 27 st. 5 and 40 st. 2 cite a wrong provision, which is mechanical.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Every document, organ and time limit read with what makes it possible.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3989",
+     "BIH-3990",
+     "BIH-3991"
+    ],
+    "related": [
+     "BIH-0844"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Every document, organ and time limit read with what makes it possible; each duty can be met.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)",
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "definitions.py: 101 definitions. The circles are words used in their own definition and fix no second meaning; 'nastava na daljinu' (VIS čl. 2 and 51) and 'obrazovanje odraslih' (ODR čl. 2 and 36) are defined twice with no case decided differently.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "PRIZ (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Read with the FBiH laws on misdemeanours and administrative procedure, which apply subsidiarily.",
+    "whole_act": true,
+    "findings": [
+     "BIH-3992",
+     "BIH-3993"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "ODR (the whole law)",
+     "UNI (the whole law)",
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Every domain the act names has an outcome or a power to decide. VIS čl. 107 and 108 are no gap (MH-474).",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-naucnoistrazivackoj-djelatnosti",
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih",
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija",
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu",
+     "canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona"
+    ],
+    "provisions": [
+     "NIR (the whole law)",
+     "ODR (the whole law)",
+     "PRIZ (the whole law)",
+     "UNI (the whole law)",
+     "VIS (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Transitional and final articles read with the dates of publication. UNI čl. 45 and 49a, 46 and 50b belong to different amendments; NIR, ODR, PRIZ and VIS have one version. UNI čl. 39 is older than VIS, which matters for BIH-3988.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-obrazovanju-odraslih"
+    ],
+    "provisions": [
+     "ODR čl. 23 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "The commission of 1 + 1 + 3 members is five, read by hand; no schedule or Lean model was made.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu"
+    ],
+    "provisions": [
+     "UNI čl. 21 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "Four students in the senate and their share fit a senate of up to 26 members, read by hand; no schedule or Lean model was made.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-priznavanju-inostranih-obrazovnih-kvalifikacija"
+    ],
+    "provisions": [
+     "PRIZ (the whole law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3021-usk-higher-adult-education-research.md"
+    ],
+    "note": "No composition, quota or sum.",
+    "whole_act": true,
+    "replaces": [
+     "MH-509",
+     "MH-531",
+     "MH-533",
+     "MH-538",
+     "MH-543",
+     "MH-548"
+    ]
+   }
+  ]
+ }
+}

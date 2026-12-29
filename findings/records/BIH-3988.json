@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3988",
+  "title": "Tuition at the University of Bihać: decided by its Senate with the Government's prior consent (Zakon o Univerzitetu u Bihaću čl. 39 st. 5) vs decided by the Government on the Minister's proposal (Zakon o visokom obrazovanju Unsko-sanskog kantona čl. 126 st. 2, 3, čl. 17 tač. i)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 39 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf",
+      "quote": "donosi odluku o visini školarine, koju plaćaju studenti na Univerzitetu, uz prethodnu saglasnost Vlade Kantona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 126 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Vlada donosi odluku o visini školarine za sve studijske programe na javnoj visokoškolskoj ustanovi za svaku akademsku godinu"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 126 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Ministar predlaže Vladi visinu školarine za sve studijske programe na javnim visokoškolskim ustanovama"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 17 tač. i",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "donosi odluku o visini školarine za sve studijske programe na javnoj visokoškolskoj ustanovi za svaku akademsku godinu"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 144 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "će se uskladiti sa ovim Zakonom u roku od šest mjeseci od dana stupanja na snagu ovog Zakona"
+    }
+  ],
+  "explanation": "Who: the Senate of the University, the Minister and the Government; students, who need to know whose decision binds them. Witness: tuition for the 2026/27 academic year is to be set. The law on the University gives the decision to the Senate, with the Government only consenting. The later law on higher education gives it to the Government for every public institution, on the Minister's proposal. One decision has one author, so an act of the Senate does not meet the later law and an act of the Government does not meet the earlier one. No rule of precedence settles it: the University law is the special one and čl. 39 was not touched by its amendment in 2025 (19/25), so it is earlier than the general law of September 2024 (26/24). Doubts: (1) čl. 144 st. 3 orders the University law to be harmonised within six months, which suggests the later law should win; the 2025 amendment did not change čl. 39 st. 5. (2) MH-474 dropped the pair because two decisions with the same content would honour both; that needs both organs to act and agree, and leaves neither with the decision its law gives it. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Isti iznos školarine po jednom zakonu određuje Senat uz saglasnost Vlade, a po drugom Vlada na prijedlog ministra.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

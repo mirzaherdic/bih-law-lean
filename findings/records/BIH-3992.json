@@ -1,0 +1,60 @@
+{
+  "id": "BIH-3992",
+  "title": "Fine for the responsible person of a research institute in Unsko-sanski kanton: punishable for the misdemeanours of čl. 36 st. 1, but no amount or range is set (Zakon o naučnoistraživačkoj djelatnosti čl. 36 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 36 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se i odgovorno lice za zastupanje naučnoistraživačkog instituta kao organizacione jedinice ili ustanove u pravnom prometu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 36 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Novčanom kaznom u iznosu od 1.000 KM do 5.000 KM kaznit će se za prekršaj naučnoistraživački institut kao organizaciona jedinica ili ustanova, ako:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 4/21",
+      "article": "čl. 36 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500 KM do 3.000 KM kaznit će se za prekršaj odgovorno lice naučnoistraživačkog instituta kao organizacione jedinice ili ustanove, ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna može se propisati u određenom rasponu ili u fiksnom iznosu."
+    }
+  ],
+  "explanation": "Who: the person who represents a research institute, and the court or inspectorate that must fine them. Čl. 36 st. 3 says this person is also punished for the seven misdemeanours of st. 1. St. 1 gives a range only for the institute, and st. 2 a range only for two other misdemeanours of the responsible person. St. 3 gives none. The federal law on misdemeanours says a fine may be prescribed as a range or a fixed sum (čl. 22 st. 1); its st. 4 and 5 bind whoever writes the law and are not a penalty of their own. Doubts: (1) st. 3 may be read as taking over the range of st. 1 (1.000 to 5.000 KM), which stays under the limit for a responsible person; the words 'kaznit će se i' lend themselves to it, but st. 1 names the institute as the one so fined. (2) The range of st. 2 is as near by the person fined. The kind has no proof predicate, so this stays a candidate. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Odgovorno lice se kažnjava za prekršaje iz stava 1, ali zakon ne određuje iznos ni raspon kazne.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29",
+  "defect": {
+    "domain": "the punishment of the person responsible for representing a research institute for the misdemeanours of čl. 36 st. 1",
+    "domain_norm": 1,
+    "situation": "An institute concludes an employment contract with a researcher contrary to the law (st. 1 tač. d) and its director, who represents it, is to be fined.",
+    "searched": [
+      "Zakon o naučnoistraživačkoj djelatnosti, every article: čl. 36 is the only one with fines; st. 1 sets a range for the institute, st. 2 for the responsible person's two other misdemeanours",
+      "Zakon o prekršajima FBiH čl. 22 st. 1, 3, 4, 5: how fines may be prescribed, how a court chooses within a range set by law, and the lowest and highest sums a law may set; no fine of its own"
+    ],
+    "not_discretion": "The court chooses a sum within the range a law sets (Zakon o prekršajima čl. 22 st. 3); it has no power to set the range. The law orders the punishment, so it is not silent on the matter."
+  }
+}

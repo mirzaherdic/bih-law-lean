@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3984",
+  "title": "Police entry into a higher education institution on a valid court order: no access without the approval of the rector or director (Okvirni zakon o visokom obrazovanju čl. 23 st. 2) vs allowed in Unsko-sanski kanton (Zakon o visokom obrazovanju čl. 9 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 23 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "policija i drugi organi za gonjenje i sprečavanje krivičnih djela ne smiju ući u objekte i prostore visokoškolskih ustanova, osim u slučaju kada imaju validan sudski nalog"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: police and other prosecuting bodies in the canton. Witness: police with a court order want to enter a faculty to look for evidence of bribes taken for examinations already held; the rector refuses. The cantonal law excepts the case of a valid order from its ban; the framework denies access without approval, and its only exception, to prevent or stop an offence, does not cover an offence already completed. Doubts, as in the mirror BIH-0840: (1) 'osim u slučaju kada imaju validan sudski nalog' is read as allowing entry; if it only ends the cantonal ban and leaves the case to other law, nothing collides. (2) Criminal procedure law may itself open the way for a court order against the framework; that relation is not decided here. (3) The dean's approval, also named by the canton, opens access only a contrario and is not part of the claim. (4) Theological institutions are outside the framework rule (čl. 65). Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Okvirni zakon ne dozvoljava pristup policiji bez odobrenja rektora ni uz sudski nalog, a kantonalni zakon ga dozvoljava.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

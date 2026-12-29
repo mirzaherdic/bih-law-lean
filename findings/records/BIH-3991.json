@@ -1,0 +1,73 @@
+{
+  "id": "BIH-3991",
+  "title": "Election to a teaching title at a college in Unsko-sanski kanton: the senate must decide on the proposal of a faculty council, an organ a college does not have (Zakon o visokom obrazovanju čl. 107 st. 2 with čl. 76 st. 2, 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 107 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Odluka o izboru u zvanje donosi se većinom glasova ukupnog broja članova senata, a na osnovu prijedloga odluke vijeća fakulteta i izvještaja komisije iz člana 105. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 107 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Izbor kandidata u naučno-nastavna, umjetničko-nastavna, nastavna i saradnička zvanja vrši senat."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 90 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Nastavna zvanja na visokoj školi su:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 76 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Organi visoke škole su:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 105 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Vijeće organizacione jedinice visokoškolske ustanove imenuje komisiju za pripremanje prijedloga za izbor u akademsko zvanje."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 104 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Vijeće organizacione jedinice univerziteta, odnosno senat visoke škole obrazuje komisiju"
+    }
+  ],
+  "explanation": "Who: the senate of a college (visoka škola) and its candidates for college lecturer or professor. Čl. 107 covers the election to 'nastavna zvanja', which čl. 90 st. 4 knows only at a college. The decision must rest on the draft decision of a faculty council and the report of the commission of čl. 105, which the council of an organisational unit appoints. A college's organs are the managing board, the senate and the director (čl. 76 st. 2); a council is an organ of a faculty or academy (st. 3), and a faculty is a unit of a university (čl. 74 st. 1). Where the law thinks of a college it says so: in čl. 104 st. 1 the senate of the college takes the council's place. Doubts: (1) čl. 76 st. 4 lets an institution set up other organs by its statute, and čl. 2 tač. mm speaks of units of any higher education institution, so a college might create a unit with a council; even then it would not be a faculty council. (2) A practical reading by analogy with čl. 104 st. 1 would let the senate act alone. (3) The defect is one of coverage, not of a time limit. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Senat visoke škole mora odlučiti na prijedlog vijeća fakulteta, a visoka škola nema fakultet ni vijeće.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A college lecturer (predavač visoke škole) is to be elected at an independent college with no faculties; its organs are those of čl. 76 st. 2.",
+    "why_impossible": "The decision must be based on the draft decision of a faculty council. A faculty exists only as a unit of a university (čl. 74 st. 1) and its council is an organ of the faculty (čl. 76 st. 3), so at a college no organ can give the draft, and every decision of its senate lacks the basis čl. 107 st. 2 requires."
+  }
+}

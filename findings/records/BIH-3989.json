@@ -1,0 +1,37 @@
+{
+  "id": "BIH-3989",
+  "title": "Natural person founding a college in Unsko-sanski kanton: must enclose a registration and proof of the structure of existing study programmes, which a natural person cannot have (Zakon o visokom obrazovanju čl. 36 st. 1 with čl. 35 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 36 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Osnivač visokoškolske ustanove podnosi zahtjev Ministarstvu za osnivanje nove visokoškolske ustanove uz koji obavezno prilaže elaborat o osnivanju, dokaze o urednoj finansijskoj i poslovnoj historiji, dokaz o nekažnjavanju, zatim registraciju i dokaz o strukturi postojećih studijskih programa"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 35 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Osnivač visoke škole može biti domaće pravno ili fizičko lice, kao i strano pravno ili fizičko lice, koje ima minimalno deset godina iskustva u obrazovanju ili istraživanju"
+    }
+  ],
+  "explanation": "Who: a natural person who wants to found a college (visoka škola). Čl. 35 st. 5 admits such a founder with ten years of experience in education or research; experience, not a registered activity. Čl. 36 st. 1 obliges every founder to enclose ('obavezno prilaže') the registration and proof of the structure of the existing study programmes. A researcher with ten years of work has no registration and runs no study programmes. Doubts: (1) the words may be read as 'if any', or as meant only for founders under st. 2 and 4; the paragraph makes no such difference. (2) 'postojećih studijskih programa' may mean the programmes drafted for the new college; then only the registration remains. (3) The Minister's rulebook (st. 5) may adjust the documents; it is not in corpus/ and was not read. The proof of no convictions in the same paragraph is BIH-2150. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Fizičko lice može osnovati visoku školu, ali mora priložiti registraciju i dokaz o postojećim studijskim programima, koje ne može imati.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A domestic natural person with twelve years of work as a researcher and an orderly financial history applies to found a private college (čl. 35 st. 5).",
+    "why_impossible": "The application must include the founder's registration and proof of the structure of the existing study programmes. A natural person is not registered for higher education and only an institution runs study programmes, so the documents do not exist, whatever the founder does."
+  }
+}

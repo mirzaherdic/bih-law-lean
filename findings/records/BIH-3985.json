@@ -1,0 +1,50 @@
+{
+  "id": "BIH-3985",
+  "title": "Police measures in a higher education institution to prevent an offence that has not begun: allowed without approval by the Okvirni zakon o visokom obrazovanju čl. 23 st. 3 vs forbidden in Unsko-sanski kanton, whose exception covers only an offence under way (Zakon o visokom obrazovanju čl. 9 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "policija i drugi organi za gonjenje i sprečavanje krivičnih djela ne smiju ući u objekte i prostore visokoškolskih ustanova, osim u slučaju kada imaju validan sudski nalog"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 9 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Izuzetno od stava (2) ovog člana, u slučaju krivičnog djela koje je u toku, policija i drugi organi gonjenja mogu preduzeti neophodne mjere"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: police in the canton. Witness: police learn that a person armed with a knife is waiting in a faculty building to attack a student who is expected in ten minutes; nobody with power to approve can be reached and there is no court order. The framework allows the necessary measures 's ciljem sprečavanja krivičnog djela' and names stopping an offence separately. The canton forbids entry without approval or an order, and its exception is only for an offence 'koje je u toku'. This is the reverse of the court-order pair: here the canton is stricter. Doubts: (1) an attempt or a punishable preparation may already be an offence under way, so the witness must be one where nothing punishable has begun. (2) The canton's stricter rule may be seen as added protection of autonomy, which the framework's exception ('mogu se preduzeti') does not forbid; the conflict needs that exception read as a power given to the police. (3) Police laws on urgent entry were not compared. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Okvirni zakon dozvoljava mjere radi sprečavanja krivičnog djela, a kantonalni zakon samo kad je djelo već u toku.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "BIH-3982",
+  "title": "Re-election of a docent, associate professor and college lecturer: 'with the possibility of re-election', no number (Okvirni zakon o visokom obrazovanju čl. 33 st. 1, 3) vs Unsko-sanski kanton allows one re-election (Zakon o visokom obrazovanju čl. 96 st. 1 tač. f, g, čl. 97 tač. c)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "docent na period od pet godina s mogućnošću ponovnog izbora"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "vanredni profesor na period od šest godina s mogućnošću ponovnog izbora"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 3",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "predavač visoke škole na period od pet godina s mogućnošću ponovnog izbora"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 1 tač. f",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "docent i docent magistar – na period od pet godina s mogućnošću jednog ponovnog izbora"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 1 tač. g",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "vanredni profesor i vanredni profesor magistar – na period od šest godina s mogućnošću jednog ponovnog izbora"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 97 tač. c",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "predavač visoke škole – na period od pet godina s mogućnošću jednog ponovnog izbora"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: the senate and a docent, associate professor or college lecturer whose second term in the title ends. Witness: a docent elected in 2015 and re-elected in 2020 meets the conditions for docent again but not those for associate professor, and stands for docent in 2025. The framework gives the possibility of re-election with no number, and limits it expressly where it means to ('bez mogućnosti reizbora', 'isključivo ako postigne stepen trećeg ciklusa'); the cantonal law allows one re-election. The canton itself writes 'bez ograničavanja broja izbora' for a lektor (čl. 96 st. 1 tač. e), so its 'jednog' is a real limit. Doubt, as in BIH-0325: the framework's words may say only that re-election is not excluded and leave the number to the canton; then nothing collides. Same shape as the certified BIH-0325, 0334, 0703 and 0834. Left out: the titles 'docent magistar' and 'vanredni profesor magistar', which the framework does not know. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Okvirni zakon daje mogućnost ponovnog izbora bez broja, a kantonalni zakon samo jedan ponovni izbor.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

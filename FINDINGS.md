@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1765** (cross-checked: **1765**) · Candidates: **1067** · Rejected: **875**
+Certified: **1765** (cross-checked: **1765**) · Candidates: **1080** · Rejected: **875**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -40631,6 +40631,194 @@ Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or 
 - **Canton Unsko-sanski**, Zakon o srednjem obrazovanju, čl. 135 st. 5 (Službeni glasnik Unsko-sanskog kantona 29/25) [source](https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf)
   > kao i djela za koje se može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica do okončanja krivičnog postupka
 
+### BIH-3982 · Re-election of a docent, associate professor and college lecturer: 'with the possibility of re-election', no number (Okvirni zakon o visokom obrazovanju čl. 33 st. 1, 3) vs Unsko-sanski kanton allows one re-election (Zakon o visokom obrazovanju čl. 96 st. 1 tač. f, g, čl. 97 tač. c)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: the senate and a docent, associate professor or college lecturer whose second term in the title ends. Witness: a docent elected in 2015 and re-elected in 2020 meets the conditions for docent again but not those for associate professor, and stands for docent in 2025. The framework gives the possibility of re-election with no number, and limits it expressly where it means to ('bez mogućnosti reizbora', 'isključivo ako postigne stepen trećeg ciklusa'); the cantonal law allows one re-election. The canton itself writes 'bez ograničavanja broja izbora' for a lektor (čl. 96 st. 1 tač. e), so its 'jednog' is a real limit. Doubt, as in BIH-0325: the framework's words may say only that re-election is not excluded and leave the number to the canton; then nothing collides. Same shape as the certified BIH-0325, 0334, 0703 and 0834. Left out: the titles 'docent magistar' and 'vanredni profesor magistar', which the framework does not know. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 33 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > docent na period od pet godina s mogućnošću ponovnog izbora
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 33 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > vanredni profesor na period od šest godina s mogućnošću ponovnog izbora
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 33 st. 3 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > predavač visoke škole na period od pet godina s mogućnošću ponovnog izbora
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 96 st. 1 tač. f (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > docent i docent magistar – na period od pet godina s mogućnošću jednog ponovnog izbora
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 96 st. 1 tač. g (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > vanredni profesor i vanredni profesor magistar – na period od šest godina s mogućnošću jednog ponovnog izbora
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 97 tač. c (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > predavač visoke škole – na period od pet godina s mogućnošću jednog ponovnog izbora
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3983 · Employment contract of academic staff: fixed-term, for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 4) vs Unsko-sanski kanton allows a contract of indefinite duration, as the institution's statute provides (Zakon o visokom obrazovanju čl. 110 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: the institution and a member of its academic staff elected for a period. Witness: a docent elected in 2025 for five years; the statute provides for contracts of indefinite duration and the parties sign one. The canton permits it ('na neodređeno ili određeno vrijeme'); the framework requires a fixed-term contract for the period of election. A full professor is not a witness: the framework itself gives that contract indefinite duration (čl. 33 st. 2). Doubts: (1) as in BIH-0663, the finding rests on reading 'na određeno vrijeme' as the form of the contract; if it is enough that employment depends on a new election, the canton's 'uz obavezu provođenja ponovnog izbora' honours the framework. (2) The statute may choose fixed-term contracts, so the collision arises only under a statute that uses the permission. Same shape as BIH-0663, 0734 and 0793. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 33 st. 4 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran.
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 110 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na neodređeno ili određeno vrijeme u skladu sa statutom visokoškolske ustanove
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 96 st. 1 tač. f (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > docent i docent magistar – na period od pet godina s mogućnošću jednog ponovnog izbora
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3984 · Police entry into a higher education institution on a valid court order: no access without the approval of the rector or director (Okvirni zakon o visokom obrazovanju čl. 23 st. 2) vs allowed in Unsko-sanski kanton (Zakon o visokom obrazovanju čl. 9 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: police and other prosecuting bodies in the canton. Witness: police with a court order want to enter a faculty to look for evidence of bribes taken for examinations already held; the rector refuses. The cantonal law excepts the case of a valid order from its ban; the framework denies access without approval, and its only exception, to prevent or stop an offence, does not cover an offence already completed. Doubts, as in the mirror BIH-0840: (1) 'osim u slučaju kada imaju validan sudski nalog' is read as allowing entry; if it only ends the cantonal ban and leaves the case to other law, nothing collides. (2) Criminal procedure law may itself open the way for a court order against the framework; that relation is not decided here. (3) The dean's approval, also named by the canton, opens access only a contrario and is not part of the claim. (4) Theological institutions are outside the framework rule (čl. 65). Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 23 st. 2 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi.
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 23 st. 3 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 9 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > policija i drugi organi za gonjenje i sprečavanje krivičnih djela ne smiju ući u objekte i prostore visokoškolskih ustanova, osim u slučaju kada imaju validan sudski nalog
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3985 · Police measures in a higher education institution to prevent an offence that has not begun: allowed without approval by the Okvirni zakon o visokom obrazovanju čl. 23 st. 3 vs forbidden in Unsko-sanski kanton, whose exception covers only an offence under way (Zakon o visokom obrazovanju čl. 9 st. 2, 3)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: police in the canton. Witness: police learn that a person armed with a knife is waiting in a faculty building to attack a student who is expected in ten minutes; nobody with power to approve can be reached and there is no court order. The framework allows the necessary measures 's ciljem sprečavanja krivičnog djela' and names stopping an offence separately. The canton forbids entry without approval or an order, and its exception is only for an offence 'koje je u toku'. This is the reverse of the court-order pair: here the canton is stricter. Doubts: (1) an attempt or a punishable preparation may already be an offence under way, so the witness must be one where nothing punishable has begun. (2) The canton's stricter rule may be seen as added protection of autonomy, which the framework's exception ('mogu se preduzeti') does not forbid; the conflict needs that exception read as a power given to the police. (3) Police laws on urgent entry were not compared. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 23 st. 3 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 9 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > policija i drugi organi za gonjenje i sprečavanje krivičnih djela ne smiju ući u objekte i prostore visokoškolskih ustanova, osim u slučaju kada imaju validan sudski nalog
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 9 st. 3 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Izuzetno od stava (2) ovog člana, u slučaju krivičnog djela koje je u toku, policija i drugi organi gonjenja mogu preduzeti neophodne mjere
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3986 · Election of a full professor without third-cycle mentorship: Unsko-sanski kanton lets two more papers or two second-cycle mentorships replace it (Zakon o visokom obrazovanju čl. 91 st. 2, 3) vs mentorship at the second and third cycles as a minimum condition (Okvirni zakon o visokom obrazovanju čl. 28)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Who: the senate and an associate professor who stands for full professor. Witness: the candidate has the full term, ten papers and two books since the last election and second-cycle mentorship, but no third-cycle candidate, because the faculty runs no third cycle (st. 3 tač. a); two further indexed papers as first author are added. The canton allows the election; the framework's 'minimalni uslovi' ask for successful third-cycle mentorship. The certified BIH-0278 is limited to associate professors and second-cycle mentorship and leaves this case open. Also: čl. 91 st. 1 tač. f asks only for the third cycle, while the framework asks for the second too. Doubts: (1) the framework's minimum may be read as open to replacement for objective reasons, though it names none. (2) Whether other conditions (a project) are met does not matter here. Same shape as BIH-0704 and 0836. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 28 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > redovni profesor: proveden najmanje jedan izborni period u zvanju vanrednog profesora, najmanje dvije objavljene knjige, najmanje osam naučnih radova objavljenih u priznatim publikacijama, sve nakon sticanja zvanja vanrednog profesora, te uspješno mentorstvo kandidata za stepen drugog i trećeg ciklusa
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 91 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > ukoliko nije ispunio mentorstvo na trećem ciklusu, onda je kandidat dužan objaviti još dva rada u priznatim publikacijama, kao prvi autor, koje su indeksirane u citatnim bazama ili još dva mentorstva na drugom ciklusu, računajući od posljednjeg izbora
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 91 st. 3 tač. a (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > ako na fakultetu nije organiziran studij drugog i trećeg ciklusa, odnosno postdiplomski studij
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 91 st. 1 tač. f (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > je uspješno realizirao mentorstvo kandidata za stepen trećeg ciklusa nakon sticanja zvanja vanrednog profesora
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3987 · Vice-rectors of a university: elected by the senate (Okvirni zakon o visokom obrazovanju čl. 16 st. 2) vs appointed and dismissed by the rector in Unsko-sanski kanton (Zakon o visokom obrazovanju čl. 84 st. 1 tač. i; Zakon o Univerzitetu u Bihaću čl. 30 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+Who: the senate and the rector of a university in the canton. Witness: the post of vice-rector for teaching at the University of Bihać is to be filled. The framework lists the election of rector and vice-rectors among the matters the senate decides. Both cantonal laws give the choice to the rector, and the canton's list of the senate's powers repeats the framework's item without vice-rectors. If the choice of a vice-rector is one act of one organ, no act honours both. Doubts: (1) the senate could elect and the rector then formally appoint the person elected; MH-474 dropped the pair for that reason and left it open to a later session. Against it: nothing in the cantonal laws binds the rector to a choice by the senate, and čl. 30 st. 1 also gives the dismissal. (2) 'imenuje' may be read as different from 'bira'. Same shape as BIH-0332 and 0797 (powers the framework gives the senate, given to another organ). Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 16 st. 2 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > bira rektora i prorektora univerziteta, odnosno direktora visoke škole
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 84 st. 1 tač. i (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > imenuje i razrješava prorektore
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 79 st. 2 tač. g (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > bira i razrješava rektora univerziteta, odnosno direktora visoke škole
+- **Canton Unsko-sanski**, Zakon o Univerzitetu u Bihaću, čl. 26 tač. i (Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25) [source](https://www.sluzbeniglasnikusk.com/files/6889ef77cf737_19.pdf)
+  > imenuje i razrješava prorektore
+- **Canton Unsko-sanski**, Zakon o Univerzitetu u Bihaću, čl. 30 st. 1 (Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25) [source](https://www.sluzbeniglasnikusk.com/files/6889ef77cf737_19.pdf)
+  > Rektoru u radu pomažu prorektori, koje imenuje i razrješava rektor.
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3988 · Tuition at the University of Bihać: decided by its Senate with the Government's prior consent (Zakon o Univerzitetu u Bihaću čl. 39 st. 5) vs decided by the Government on the Minister's proposal (Zakon o visokom obrazovanju Unsko-sanskog kantona čl. 126 st. 2, 3, čl. 17 tač. i)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+Who: the Senate of the University, the Minister and the Government; students, who need to know whose decision binds them. Witness: tuition for the 2026/27 academic year is to be set. The law on the University gives the decision to the Senate, with the Government only consenting. The later law on higher education gives it to the Government for every public institution, on the Minister's proposal. One decision has one author, so an act of the Senate does not meet the later law and an act of the Government does not meet the earlier one. No rule of precedence settles it: the University law is the special one and čl. 39 was not touched by its amendment in 2025 (19/25), so it is earlier than the general law of September 2024 (26/24). Doubts: (1) čl. 144 st. 3 orders the University law to be harmonised within six months, which suggests the later law should win; the 2025 amendment did not change čl. 39 st. 5. (2) MH-474 dropped the pair because two decisions with the same content would honour both; that needs both organs to act and agree, and leaves neither with the decision its law gives it. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **Canton Unsko-sanski**, Zakon o Univerzitetu u Bihaću, čl. 39 st. 5 (Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25) [source](https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf)
+  > donosi odluku o visini školarine, koju plaćaju studenti na Univerzitetu, uz prethodnu saglasnost Vlade Kantona
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 126 st. 3 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Vlada donosi odluku o visini školarine za sve studijske programe na javnoj visokoškolskoj ustanovi za svaku akademsku godinu
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 126 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Ministar predlaže Vladi visinu školarine za sve studijske programe na javnim visokoškolskim ustanovama
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 17 tač. i (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > donosi odluku o visini školarine za sve studijske programe na javnoj visokoškolskoj ustanovi za svaku akademsku godinu
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 144 st. 3 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > će se uskladiti sa ovim Zakonom u roku od šest mjeseci od dana stupanja na snagu ovog Zakona
+
+### BIH-3991 · Election to a teaching title at a college in Unsko-sanski kanton: the senate must decide on the proposal of a faculty council, an organ a college does not have (Zakon o visokom obrazovanju čl. 107 st. 2 with čl. 76 st. 2, 3)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Who: the senate of a college (visoka škola) and its candidates for college lecturer or professor. Čl. 107 covers the election to 'nastavna zvanja', which čl. 90 st. 4 knows only at a college. The decision must rest on the draft decision of a faculty council and the report of the commission of čl. 105, which the council of an organisational unit appoints. A college's organs are the managing board, the senate and the director (čl. 76 st. 2); a council is an organ of a faculty or academy (st. 3), and a faculty is a unit of a university (čl. 74 st. 1). Where the law thinks of a college it says so: in čl. 104 st. 1 the senate of the college takes the council's place. Doubts: (1) čl. 76 st. 4 lets an institution set up other organs by its statute, and čl. 2 tač. mm speaks of units of any higher education institution, so a college might create a unit with a council; even then it would not be a faculty council. (2) A practical reading by analogy with čl. 104 st. 1 would let the senate act alone. (3) The defect is one of coverage, not of a time limit. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- Duty: Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 107 st. 2
+- Situation in its scope: A college lecturer (predavač visoke škole) is to be elected at an independent college with no faculties; its organs are those of čl. 76 st. 2.
+- Why it cannot be met: The decision must be based on the draft decision of a faculty council. A faculty exists only as a unit of a university (čl. 74 st. 1) and its council is an organ of the faculty (čl. 76 st. 3), so at a college no organ can give the draft, and every decision of its senate lacks the basis čl. 107 st. 2 requires.
+
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 107 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Odluka o izboru u zvanje donosi se većinom glasova ukupnog broja članova senata, a na osnovu prijedloga odluke vijeća fakulteta i izvještaja komisije iz člana 105. ovog Zakona.
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 107 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Izbor kandidata u naučno-nastavna, umjetničko-nastavna, nastavna i saradnička zvanja vrši senat.
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 90 st. 4 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Nastavna zvanja na visokoj školi su:
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 76 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Organi visoke škole su:
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 105 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Vijeće organizacione jedinice visokoškolske ustanove imenuje komisiju za pripremanje prijedloga za izbor u akademsko zvanje.
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 104 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Vijeće organizacione jedinice univerziteta, odnosno senat visoke škole obrazuje komisiju
+
+### BIH-3992 · Fine for the responsible person of a research institute in Unsko-sanski kanton: punishable for the misdemeanours of čl. 36 st. 1, but no amount or range is set (Zakon o naučnoistraživačkoj djelatnosti čl. 36 st. 3)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: the person who represents a research institute, and the court or inspectorate that must fine them. Čl. 36 st. 3 says this person is also punished for the seven misdemeanours of st. 1. St. 1 gives a range only for the institute, and st. 2 a range only for two other misdemeanours of the responsible person. St. 3 gives none. The federal law on misdemeanours says a fine may be prescribed as a range or a fixed sum (čl. 22 st. 1); its st. 4 and 5 bind whoever writes the law and are not a penalty of their own. Doubts: (1) st. 3 may be read as taking over the range of st. 1 (1.000 to 5.000 KM), which stays under the limit for a responsible person; the words 'kaznit će se i' lend themselves to it, but st. 1 names the institute as the one so fined. (2) The range of st. 2 is as near by the person fined. The kind has no proof predicate, so this stays a candidate. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- Intended domain: the punishment of the person responsible for representing a research institute for the misdemeanours of čl. 36 st. 1
+- declared in: Zakon o naučnoistraživačkoj djelatnosti, čl. 36 st. 3
+- Situation with no applicable outcome: An institute concludes an employment contract with a researcher contrary to the law (st. 1 tač. d) and its director, who represents it, is to be fined.
+- Provisions read: Zakon o naučnoistraživačkoj djelatnosti, every article: čl. 36 is the only one with fines; st. 1 sets a range for the institute, st. 2 for the responsible person's two other misdemeanours; Zakon o prekršajima FBiH čl. 22 st. 1, 3, 4, 5: how fines may be prescribed, how a court chooses within a range set by law, and the lowest and highest sums a law may set; no fine of its own
+- Why not silence or a discretion: The court chooses a sum within the range a law sets (Zakon o prekršajima čl. 22 st. 3); it has no power to set the range. The law orders the punishment, so it is not silent on the matter.
+
+- **Canton Unsko-sanski**, Zakon o naučnoistraživačkoj djelatnosti, čl. 36 st. 3 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Za prekršaje iz stava (1) ovog člana kaznit će se i odgovorno lice za zastupanje naučnoistraživačkog instituta kao organizacione jedinice ili ustanove u pravnom prometu.
+- **Canton Unsko-sanski**, Zakon o naučnoistraživačkoj djelatnosti, čl. 36 st. 1 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Novčanom kaznom u iznosu od 1.000 KM do 5.000 KM kaznit će se za prekršaj naučnoistraživački institut kao organizaciona jedinica ili ustanova, ako:
+- **Canton Unsko-sanski**, Zakon o naučnoistraživačkoj djelatnosti, čl. 36 st. 2 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Novčanom kaznom u iznosu od 500 KM do 3.000 KM kaznit će se za prekršaj odgovorno lice naučnoistraživačkog instituta kao organizacione jedinice ili ustanove, ako:
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna može se propisati u određenom rasponu ili u fiksnom iznosu.
+
+### BIH-3993 · Appeal against the Ministry's decision on recognising a foreign qualification in Unsko-sanski kanton: every applicant has the right of appeal, but no appeal body is named and only a lawsuit is given (Zakon o priznavanju inostranih obrazovnih kvalifikacija čl. 2 st. 2 tač. g, čl. 12 st. 6, 7)
+
+Severity: medium · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Who: a person whose foreign qualification the Ministry itself decides on, for access to the labour market. The law promises every applicant an appeal (čl. 2 st. 2 tač. g) and tells the Ministry to inform applicants about it (čl. 15 tač. b). Čl. 12 names an appeal body only for decisions of higher education institutions; against the Ministry's decision it gives a lawsuit. The federal administrative procedure law leaves both the appeal and the body that decides it to cantonal law (čl. 222 st. 2, 4, čl. 224 st. 1), so it fills nothing. Doubts: (1) čl. 12 st. 7 may be meant to exclude the appeal; then the applicant has an outcome, the lawsuit, and what remains is a clash with the principle of čl. 2. The federal law allows an appeal to be excluded only for specially justified reasons (čl. 222 st. 3) and then opens the court directly (st. 6). (2) St. 7 may speak only of the Ministry's second-instance decisions, which leaves its first-instance ones with nothing. (3) A general cantonal law on administration may name an appeal body; none was found cited in the act. The kind has no proof predicate, so this stays a candidate. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- Intended domain: the right of every applicant to appeal against the decision on recognising their foreign qualification
+- declared in: Zakon o priznavanju inostranih obrazovnih kvalifikacija, čl. 2 st. 2 tač. g
+- Situation with no applicable outcome: The Ministry, deciding in first instance, refuses to recognise a foreign vocational diploma for employment and the applicant wants to appeal.
+- Provisions read: Zakon o priznavanju inostranih obrazovnih kvalifikacija, every article: čl. 12 st. 6 (appeal to the Ministry against an institution's decision), st. 7 (lawsuit against the Ministry's decision), čl. 15 tač. b (information on the appeal); Zakon o upravnom postupku FBiH čl. 222 st. 1–7 and čl. 224 st. 1–7: the appeal and the body deciding it are left to cantonal law; st. 2 of čl. 224 covers only bodies placed within a cantonal administrative body
+- Why not silence or a discretion: Čl. 2 st. 2 tač. g gives the right in express words to every applicant; naming the body is for the legislator (čl. 222 st. 4 of the federal law), not for the Ministry.
+
+- **Canton Unsko-sanski**, Zakon o priznavanju inostranih obrazovnih kvalifikacija, čl. 2 st. 2 tač. g (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > svaki podnosilac zahtjeva ima pravo žalbe na rješenje o priznavanju njegove inostrane kvalifikacije
+- **Canton Unsko-sanski**, Zakon o priznavanju inostranih obrazovnih kvalifikacija, čl. 12 st. 6 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Protiv prvostepenog rješenja visokoškolske ustanove, podnosilac zahtjeva ima pravo izjaviti žalbu Ministarstvu
+- **Canton Unsko-sanski**, Zakon o priznavanju inostranih obrazovnih kvalifikacija, čl. 12 st. 7 (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > Protiv rješenja Ministarstva, podnosilac zahtjeva ima pravo podnijeti tužbu nadležnom sudu
+- **Canton Unsko-sanski**, Zakon o priznavanju inostranih obrazovnih kvalifikacija, čl. 15 tač. b (Službeni glasnik Unsko-sanskog kantona 4/21) [source](https://www.sluzbeniglasnikusk.com/files/601d60687dcec_04.pdf)
+  > a posebno informacije o pravima podnosioca zahtjeva na žalbu
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 222 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Zakonima iz st. 1. i 2. ovog člana određuje se i organ koji će rješavati o žalbi.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 224 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i ustanova donesenih na osnovu zakona i drugih propisa kantona rješava nadležni organ kantona određen zakonom kantona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -46408,6 +46596,55 @@ Addressee: the expert body that assesses the child. The plan must be drawn up by
   > izrada lično usmjerenog plana podrške najkasnije do 6 mjeseci nakon upisa u Registar procjene
 - **Canton Unsko-sanski**, Pedagoški standardi i normativi za osnovno obrazovanje, čl. 35 st. 3 (Službeni glasnik Unsko-sanskog kantona 20/24) [source](https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf)
   > izdaju lično usmjereni plan podrške nakon najmanje 6 mjeseci procjene djeteta
+
+### BIH-3981 · Re-election of a rector or college director: elected for four years 'and may be re-elected' (Okvirni zakon o visokom obrazovanju čl. 18 st. 5) vs Unsko-sanski kanton allows one re-election only (Zakon o visokom obrazovanju čl. 86 st. 4; Zakon o Univerzitetu u Bihaću čl. 23 st. 3, 6)
+
+Severity: low · Kind: permission conflict · Scope: entity vs state
+
+Who: the senate that elects the rector or director, and a candidate who has already served two mandates. Witness: a professor elected rector of the University of Bihać in 2018 and again in 2022 applies in 2026 and meets every other condition. The framework says the rector 'may be re-elected' and sets no number; both cantonal laws exclude a third election. Doubts: (1) the main one, as in BIH-0326: 'može biti ponovo izabran' may only say that re-election is not excluded and leave the number to other law; on that reading nothing collides. MH-474 dropped the pair for this reason (documentation/leads/mh-474-usk-education.md); it is recorded now because the same pair was since certified for other legislators on the stated reading (BIH-0326, 0701, 0790, 0830). (2) Čl. 22 of the framework lets institutions elect their governing bodies and set their mandate, in accordance with the law. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 18 st. 5 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Rektor, odnosno direktor bira se na mandat od četiri godine i može biti ponovo izabran.
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 86 st. 4 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Rektor univerziteta, odnosno direktor visoke škole bira se na period od četiri godine sa mogućnošću jednog reizbora.
+- **Canton Unsko-sanski**, Zakon o Univerzitetu u Bihaću, čl. 23 st. 3 (Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25) [source](https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf)
+  > na mandat od četiri godine i može biti ponovo izabran još jedan mandat.
+- **Canton Unsko-sanski**, Zakon o Univerzitetu u Bihaću, čl. 23 st. 6 (Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25) [source](https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf)
+  > Ista osoba može biti izabrana za rektora Univerziteta ukupno dva mandata računajući od osnivanja Univerziteta.
+- **BiH (state)**, Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini, čl. 63 st. 1 (Službeni glasnik BiH 59/07, 59/09) [source](https://www.hea.gov.ba/Content/Open/105)
+  > Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu.
+
+### BIH-3989 · Natural person founding a college in Unsko-sanski kanton: must enclose a registration and proof of the structure of existing study programmes, which a natural person cannot have (Zakon o visokom obrazovanju čl. 36 st. 1 with čl. 35 st. 5)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a natural person who wants to found a college (visoka škola). Čl. 35 st. 5 admits such a founder with ten years of experience in education or research; experience, not a registered activity. Čl. 36 st. 1 obliges every founder to enclose ('obavezno prilaže') the registration and proof of the structure of the existing study programmes. A researcher with ten years of work has no registration and runs no study programmes. Doubts: (1) the words may be read as 'if any', or as meant only for founders under st. 2 and 4; the paragraph makes no such difference. (2) 'postojećih studijskih programa' may mean the programmes drafted for the new college; then only the registration remains. (3) The Minister's rulebook (st. 5) may adjust the documents; it is not in corpus/ and was not read. The proof of no convictions in the same paragraph is BIH-2150. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- Duty: Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 36 st. 1
+- Situation in its scope: A domestic natural person with twelve years of work as a researcher and an orderly financial history applies to found a private college (čl. 35 st. 5).
+- Why it cannot be met: The application must include the founder's registration and proof of the structure of the existing study programmes. A natural person is not registered for higher education and only an institution runs study programmes, so the documents do not exist, whatever the founder does.
+
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 36 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Osnivač visokoškolske ustanove podnosi zahtjev Ministarstvu za osnivanje nove visokoškolske ustanove uz koji obavezno prilaže elaborat o osnivanju, dokaze o urednoj finansijskoj i poslovnoj historiji, dokaz o nekažnjavanju, zatim registraciju i dokaz o strukturi postojećih studijskih programa
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 35 st. 5 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Osnivač visoke škole može biti domaće pravno ili fizičko lice, kao i strano pravno ili fizičko lice, koje ima minimalno deset godina iskustva u obrazovanju ili istraživanju
+
+### BIH-3990 · Education institution founding a university in Unsko-sanski kanton: must enclose proof that at least five university study programmes exist (Zakon o visokom obrazovanju čl. 36 st. 2), though čl. 35 st. 2 admits founders that are not higher education institutions
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: an institution registered in education for ten years, such as an adult education centre, that wants to found a university. Čl. 35 st. 2 names it as a founder beside higher education institutions. Čl. 36 st. 2 obliges it to enclose proof that at least five study programmes for the university exist, in line with čl. 30, which speaks of programmes a university carries out. The founder carries out none and the university does not exist yet. Mirror of BIH-0844 (Kanton Sarajevo), which asks for proof of accreditation; the text here is weaker. Doubts: (1) the main one: 'postojanje' of programmes may mean that they are drafted and adopted by the founder in the elaborate; then the duty can be met and there is no defect. (2) Programmes of another institution might do. (3) The rulebook of čl. 36 st. 5 is not in corpus/ and was not read. Found in MH-3021 (documentation/screening/mh-3021.json).
+
+- Duty: Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 36 st. 2
+- Situation in its scope: An adult education institution registered for twelve years applies to found a private university (čl. 35 st. 2).
+- Why it cannot be met: Proof is due with the application that at least five study programmes for the university exist in line with čl. 30. The founder is not a higher education institution and carries out no academic programmes, and the university that would carry them out is founded only after the application.
+
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 36 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > dokaz o postojanju najmanje pet studijskih programa za univerzitet u skladu sa članom 30. ovog Zakona
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 35 st. 2 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > ustanova registrovana za obavljanje djelatnosti u oblasti obrazovanja i to nakon registracije u vremenskom trajanju od najmanje deset godina
+- **Canton Unsko-sanski**, Zakon o visokom obrazovanju na području Unsko-sanskog kantona, čl. 30 st. 1 (Službeni glasnik Unsko-sanskog kantona 26/24) [source](https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf)
+  > Univerzitet je visokoškolska ustanova koja provodi najmanje pet različitih akademskih studijskih programa iz najmanje tri naučne oblasti
 
 ## Rejected candidates
 

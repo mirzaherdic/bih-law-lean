@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3981",
+  "title": "Re-election of a rector or college director: elected for four years 'and may be re-elected' (Okvirni zakon o visokom obrazovanju čl. 18 st. 5) vs Unsko-sanski kanton allows one re-election only (Zakon o visokom obrazovanju čl. 86 st. 4; Zakon o Univerzitetu u Bihaću čl. 23 st. 3, 6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 18 st. 5",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Rektor, odnosno direktor bira se na mandat od četiri godine i može biti ponovo izabran."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 86 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Rektor univerziteta, odnosno direktor visoke škole bira se na period od četiri godine sa mogućnošću jednog reizbora."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 23 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf",
+      "quote": "na mandat od četiri godine i može biti ponovo izabran još jedan mandat."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 23 st. 6",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf",
+      "quote": "Ista osoba može biti izabrana za rektora Univerziteta ukupno dva mandata računajući od osnivanja Univerziteta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: the senate that elects the rector or director, and a candidate who has already served two mandates. Witness: a professor elected rector of the University of Bihać in 2018 and again in 2022 applies in 2026 and meets every other condition. The framework says the rector 'may be re-elected' and sets no number; both cantonal laws exclude a third election. Doubts: (1) the main one, as in BIH-0326: 'može biti ponovo izabran' may only say that re-election is not excluded and leave the number to other law; on that reading nothing collides. MH-474 dropped the pair for this reason (documentation/leads/mh-474-usk-education.md); it is recorded now because the same pair was since certified for other legislators on the stated reading (BIH-0326, 0701, 0790, 0830). (2) Čl. 22 of the framework lets institutions elect their governing bodies and set their mandate, in accordance with the law. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Okvirni zakon dozvoljava ponovni izbor rektora bez ograničenja broja, a kantonalni zakoni dozvoljavaju samo jedan reizbor.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}

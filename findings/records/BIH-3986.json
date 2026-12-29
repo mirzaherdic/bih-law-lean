@@ -1,0 +1,59 @@
+{
+  "id": "BIH-3986",
+  "title": "Election of a full professor without third-cycle mentorship: Unsko-sanski kanton lets two more papers or two second-cycle mentorships replace it (Zakon o visokom obrazovanju čl. 91 st. 2, 3) vs mentorship at the second and third cycles as a minimum condition (Okvirni zakon o visokom obrazovanju čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 28",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "redovni profesor: proveden najmanje jedan izborni period u zvanju vanrednog profesora, najmanje dvije objavljene knjige, najmanje osam naučnih radova objavljenih u priznatim publikacijama, sve nakon sticanja zvanja vanrednog profesora, te uspješno mentorstvo kandidata za stepen drugog i trećeg ciklusa"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "ukoliko nije ispunio mentorstvo na trećem ciklusu, onda je kandidat dužan objaviti još dva rada u priznatim publikacijama, kao prvi autor, koje su indeksirane u citatnim bazama ili još dva mentorstva na drugom ciklusu, računajući od posljednjeg izbora"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 3 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "ako na fakultetu nije organiziran studij drugog i trećeg ciklusa, odnosno postdiplomski studij"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 1 tač. f",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "je uspješno realizirao mentorstvo kandidata za stepen trećeg ciklusa nakon sticanja zvanja vanrednog profesora"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Who: the senate and an associate professor who stands for full professor. Witness: the candidate has the full term, ten papers and two books since the last election and second-cycle mentorship, but no third-cycle candidate, because the faculty runs no third cycle (st. 3 tač. a); two further indexed papers as first author are added. The canton allows the election; the framework's 'minimalni uslovi' ask for successful third-cycle mentorship. The certified BIH-0278 is limited to associate professors and second-cycle mentorship and leaves this case open. Also: čl. 91 st. 1 tač. f asks only for the third cycle, while the framework asks for the second too. Doubts: (1) the framework's minimum may be read as open to replacement for objective reasons, though it names none. (2) Whether other conditions (a project) are met does not matter here. Same shape as BIH-0704 and 0836. Doubt on competence, as for all pairs with this framework law: education is not among the matters čl. III st. 1 of the BiH Constitution gives to the institutions of BiH; not decided here. Found in MH-3021 (documentation/screening/mh-3021.json).",
+  "explanation_bs": "Kantonalni zakon dozvoljava da dodatni radovi zamijene mentorstvo na trećem ciklusu, koje je po okvirnom zakonu minimalni uslov.",
+  "found_in": "MH-3021",
+  "found_at": "2026-12-29"
+}
