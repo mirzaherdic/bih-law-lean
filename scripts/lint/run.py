@@ -981,13 +981,14 @@ def applied_provisions(before: str) -> bool:
 
 # "za krivična djela propisana Krivičnim zakonikom Republike Srpske …:" and a list "1. teško ubistvo (član 125. stav 2),": the
 # introduction names the code the articles in parentheses are of (MH-2825, RS laws 65/18 čl. 2, 39/16 čl. 13).
-CODE_OFFENCES = re.compile(r"(?![^\n]*\bov(?:og|oga|im)[ \t]+zakon)[^\n]*\b(?:krivičn|kaznen)\w*[ \t]+dj?el\w*[ \t]+propisan\w*[ \t]+"
-                           r"(?:Krivičn|Kaznen)\w*[ \t]+zakon\w*[^\n]*:[ \t]*\n", re.I)
+# The list may also run on in the introduction's own line, or open inside an item (MH-2826, RS laws on pardon čl. 4 and amnesty čl. 5).
+CODE_OFFENCES = re.compile(r"^(?![^\n]*\bov(?:og|oga|im)[ \t]+zakon)[^\n]*\b(?:krivičn|kaznen)\w*[ \t]+dj?el\w*[ \t]+propisan\w*[ \t]+"
+                           r"(?:Krivičn|Kaznen)\w*[ \t]+zakon\w*[^\n]*:", re.I | re.M)
 
 
 def code_offences(before: str) -> bool:
-    """Whether `before` opens with the introduction of a list of offences the criminal code prescribes."""
-    return bool(CODE_OFFENCES.match(before))
+    """Whether `before` holds the introduction of a list of offences the criminal code prescribes."""
+    return bool(CODE_OFFENCES.search(before))
 
 
 def deleting_edit(act: Act, art: str) -> str | None:

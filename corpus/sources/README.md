@@ -385,6 +385,7 @@ Every section of the source records in this directory and the files that hold it
 | Confiscation of proceeds of crime; corruption and organised crime (MH-2823) | `fbih--confiscation` |
 | Witness protection, pardon, amnesty, register of sexual offenders (MH-2824) | `fbih--pardon-amnesty-and-witnesses` |
 | Confiscation of property derived from crime; corruption, organised and economic crime (MH-2825) | `rs--criminal-law` |
+| Pardon, amnesty, register of sexual offenders against children, witness protection (MH-2826) | `rs--criminal-law` |
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |
 | State laws on pardon and amnesty (MH-2828) | `several--legal-aid` |

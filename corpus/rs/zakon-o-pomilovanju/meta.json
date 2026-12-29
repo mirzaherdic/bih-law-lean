@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o pomilovanju",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 31/25",
+  "source_urls": [
+    "https://web.archive.org/web/20250614061851id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/zakoni/cir/usvojeni_zakoni/zakon_o_pomilovanju.zip",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-pomilovanju-0",
+    "https://www.tuzilastvobih.gov.ba/files/docs/Krivicni_zakonik_izmjene_i_dopune_31_25_s.pdf"
+  ],
+  "fetched_at": "2026-12-29T08:56:42Z",
+  "consolidated": true,
+  "articles": 23,
+  "notes": [
+    "Law of the National Assembly of Republika Srpska, adopted on 26 March 2025 (Broj: 02/1-021-443/25), Službeni glasnik Republike Srpske 31/25 of 4 April 2025, in force on the eighth day after publication (čl. 23). It repealed the Zakon o pomilovanju, 34/06 (čl. 22), which is not in corpus/.",
+    "Text: one gazette issue, no amendment. The words are the National Assembly's adopted Cyrillic text (a DOCX in a ZIP), read on 2026-12-29 from the Internet Archive's copy of the file on the Assembly's site, which refused every connection that day.",
+    "Gazette check: page 3 of 31/25 (čl. 16 st. 1 tač. 3 to čl. 23), at the head of the Prosecutor's Office of BiH's copy of the criminal code's amendment of the same issue, was compared word for word: the same words. The gazette's page 2 (čl. 1 to 16) was not found, so the printed law may differ there in small ways.",
+    "Normalised: a zero-width character the file puts inside 'дјела', 'дјеце' and 'дјетета' is removed (15 places); in čl. 4 st. 1 it stands instead of the space in 'са дјететом'.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2025 and 2026, to issue 124/2026 (gazette_toc.py --match POMILOV, 2026-12-29), name no act that amends it.",
+    "Čl. 4 st. 1 names Glava XXIII of the criminal code and its čl. 172, 175 and 180 as the code stood in 2025."
+  ],
+  "published": {
+    "issue": "31/25",
+    "date": "2025-04-04",
+    "source": "act list of Službeni glasnik Republike Srpske 31/25 on online.slglasnik.org (gazette_toc.py, MH-2826: '031/2025 [04. април 2025.]')"
+  },
+  "consolidation": {
+    "status": "as_published",
+    "by": "National Assembly of Republika Srpska",
+    "by_bs": "Narodna skupština Republike Srpske",
+    "evidence": "one gazette issue, no amendment"
+  }
+}

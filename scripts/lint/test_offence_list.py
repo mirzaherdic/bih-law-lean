@@ -46,6 +46,19 @@ class OffenceListTest(unittest.TestCase):
                               "zakona Federacije."), [])
         self.assertEqual(hits("Obustavljaju se postupci (čl. od 213. do 220.) i izvršenje kazni."), ["čl. 213", "čl. 220"])
 
+    def test_list_of_offences_the_code_prescribes(self):
+        for text in ("Pomilovanje se ne daje za krivična djela propisana Krivičnim zakonikom Republike Srpske (u daljem tekstu: Krivični zakonik), i "
+                     "to: obljuba sa djetetom (član 172), navođenje na prostituciju (član 180).",
+                     "(1) Upisuju se lica osuđena za krivična djela propisana Krivičnim zakonikom Republike Srpske (\"Službeni glasnik\", broj 64/17), i "
+                     "to:\n1) trgovina djecom (član 146),\n2) obljuba (član 172).",
+                     "Лица која су починила кривична дјела прописана Кривичним законом Републике Српске: против привреде (члан 257. до члана 292а.)."):
+            self.assertEqual(hits(text), [])
+
+    def test_the_code_named_without_a_list(self):
+        self.assertEqual(hits("Za krivična djela propisana Krivičnim zakonikom sud odlučuje (član 210.)."), ["čl. 210"])
+        self.assertEqual(hits("Za krivična djela propisana Krivičnim zakonikom, i to: obljuba (član 172), odlučuje sud iz člana 210. ovog zakona."),
+                         ["čl. 210"])
+
     def test_one_item_printed_with_two_parentheses(self):
         text = "Nema odgovornosti:\na) za mišljenje;\nb) po zakonu;\n(c) ako je razumno. Sud cijeni razloge iz tačke %s) stava 1. ovog člana."
         self.assertEqual(hits(text % "c"), [])

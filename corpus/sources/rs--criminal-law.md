@@ -2,6 +2,25 @@
 
 Part of `corpus/sources/rs.md`, which names the other parts and still holds the section on the Criminal Code's chapters (MH-584).
 
+## Pardon, amnesty, register of sexual offenders against children, witness protection (MH-2826)
+
+Four laws built by `scripts/corpus/rs_pardon_register.py`, read on 2026-12-29. The Assembly's site refused every connection that day; its files and the Ministry's were read from the Internet Archive (`web.archive.org/web/<time>id_/<url>`; the
+recipe has each address and SHA-256). The Archive answers 503 'Temporarily Offline' to a browser's user agent and serves a plain one (curl, urllib).
+
+| Act | Gazette | Text used |
+|---|---|---|
+| `corpus/rs/zakon-o-pomilovanju` | 31/25 (4. 4. 2025) | National Assembly, adopted text, Cyrillic DOCX. Čl. 16 st. 1 tač. 3 to čl. 23 compared with page 3 of the gazette, which the Prosecutor's Office of BiH posts with the code's amendment (`tuzilastvobih.gov.ba/files/docs/Krivicni_zakonik_izmjene_i_dopune_31_25_s.pdf`): the same words |
+| `corpus/rs/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-seksualne-zloupotrebe-i-iskoristavanja-djece` | 28/23 (23. 3. 2023) | National Assembly, adopted text, Latin DOCX |
+| `corpus/rs/zakon-o-amnestiji` | 61/18 (6. 7. 2018) | National Assembly, adopted text, Cyrillic Word 97 file with list numbering |
+| `corpus/rs/zakon-o-zastiti-svjedoka-u-krivicnom-postupku` | 48/03 (24. 6. 2003) | RS Ministry of the Interior, retyped Cyrillic PDF (`mup.vladars.net/zakoni/rs_cir/…`, archived 27 October 2011); found through a footnote of a Human Rights Watch report of 2008. The Assembly's list starts in December 2003 |
+
+- **Act lists** 2003 to 2026, to issue 124/2026 (`gazette_toc.py --gazette rs`, patterns POMILOV, AMNESTI, SVJEDO, SVEDO, POSEBNOM REGISTRU, SEKSUALN): no act amends or repeals the four laws. Issues not conclusive: 2003/004, 025, 046, 072; 2004/079; 2006/048, 055,
+  080, 089, 096, 114; 2007/021, 025, 033; 2008/050, 058, 082, 109, 119; 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104.
+- **Earlier laws, not ingested** (repealed): pardon 34/06; register 31/18, 61/21, with the Constitutional Court's decision 51/21; amnesty 95/05. All are in the Assembly's files (`…/usvojeni_zakoni/old/`).
+- **Amnesties that are spent, not ingested**: misdemeanours 64/06 (courts were to decide by 1 September 2006); mines, explosives and weapons 67/13 (1 September 2013 to 31 December 2014, its čl. 10 st. 2). The amnesty of 2018 is ingested because it sets no last day for a request.
+- **No text found**: the Supreme Court's rules on witness protection measures, 102/04 and 64/13 (act lists; web search; a guide of the District Court in Banja Luka of 2019 cites 64/13 and 48/03 as its basis). No rulebook on the register appears in the act lists.
+- **Retroactive effect of the register law**: the Assembly's decision is in 27/23; its draft, in the ZIP of the bill, names čl. 4. The printed decision was not read.
+
 ## Juvenile justice law (MH-2315)
 
 `corpus/rs/zakon-o-zastiti-i-postupanju-sa-djecom-i-maloljetnicima-u-krivicnom-postupku`, built by `scripts/corpus/rs_juveniles.py`. Read on 2026-12-26.
