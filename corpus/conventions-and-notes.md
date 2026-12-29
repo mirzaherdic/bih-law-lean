@@ -70,6 +70,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) | `conventions/criminal-law.md` |
 | The state criminal code (MH-2313, state/krivicni-zakon-bosne-i-hercegovine, čl. 1–252) | `conventions/criminal-law.md` |
 | The state law on the execution of criminal sanctions (MH-2618, čl. 1–129; MH-2621, čl. 130–260) | `conventions/criminal-law.md` |
+| State bylaws on the execution of sanctions (MH-2954: assignment, prisoners' pay, work for the common good, security measures, testing, detainees' money) | `conventions/criminal-law.md` |
 | Confiscation of property derived from crime and special departments for corruption (MH-2888, the RS laws 65/18 and 39/16) | `conventions/criminal-law.md` |
 | Witness protection, confiscation of unlawful property, register of sexual offenders against children, pardon and amnesty (MH-2880 …) | `conventions/criminal-law.md` |
 | FBiH confiscation of proceeds of crime, corruption and organised crime (MH-2898 …) | `conventions/criminal-law.md` |

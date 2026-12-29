@@ -1,0 +1,643 @@
+# Norms of six state bylaws on the execution of criminal sanctions, written by hand after reading each article (MH-2954).
+# cite | modality | addressee | action | conditions | values | quote | further refs; format and codes: state_sanctions_bylaws_norms.py.
+@ pravilnik-o-kriterijima-za-upucivanje-osudjenih-lica-na-izdrzavanje-kazne-zatvora
+1 | d | RB | lays down the criteria for sending convicted persons to serve a prison sentence in the state prisons (Zavod) or in other institutions found most suitable
+2 | d | other institutions (druge institucije) | are the institutions of čl. 226 of the Law on execution and the institutions the Ministry of Justice of BiH designates under its čl. 125 | | | | čl. 1; L226; L125
+3 | p | C | detain persons in the detention units of the prisons of either entity | as long as BiH does not have the prisons the law provides for | | Sve dok...bilo kojeg od entiteta
+3 | p | OS | serve prison sentences imposed by the Court of BiH in the entity prisons | as long as BiH does not have the prisons the law provides for | | lica koja Sud BiH osudi...entitetskim zavodima
+4 | o | bodies of the entities and the Brčko District competent for the execution of criminal sanctions | give the highest level of cooperation to the Ministry of Justice, the Court and the Prosecutor's Office of BiH in legal assistance and official cooperation on the execution of prison sentences and other sanctions
+5 | d | persons subject to criminal sanctions, detention and other measures | keep all their rights | | | Lica prema kojima...zadržavaju sva prava
+5 | x | authorities executing criminal sanctions, detention and other measures | deprive a person of rights or restrict them beyond the limits necessary for the aim for which the sanction or measure was imposed | restrictions must accord with the Law and an international treaty; PASS | | lišavaju se prava
+6.1 | o | KC | start the execution of a criminal sanction, detention or another measure when the decision imposing it becomes final | there are no legal obstacles; the text names detention too; PASS
+6.2 | x | KC | start the execution of a criminal sanction or another measure before the decision imposing it is final | unless a law specially provides for it; PASS
+7.1 | o | KC | take the steps needed for the sanction to be executed without delay | the conditions for executing the criminal sanction, detention or other measure are met
+7.2 | x | KC | postpone the execution | outside the cases and conditions laid down by law; PASS
+8.1 | c | PKC | sends the convicted person to serve the prison sentence | | | S ciljem osiguranja...osuđenog lica
+8.1 | o | PKC | ask the competent body to take away, until the sentence is executed, the documents that can be used to cross the state border | the president finds that the convicted person could frustrate the execution by going abroad | | ukoliko ocijeni
+8.2 | o | body that takes away the travel documents (nadležni organ) | issue a certificate on taking away and keeping the documents that can be used to cross the state border | PASS
+9.1 | d | person subject to a criminal sanction, detention or another measure | does not pay the costs of execution | except the costs of a fine and other costs in accordance with the Law
+9.2 | d | submissions, official acts and decisions on the execution of sanctions | are free of fees (taksa)
+10.1 | o | KC | send finally convicted persons to serve a prison sentence in the way and by the procedure of čl. 127 of the Law on execution and of this Rulebook | PASS | | | L127
+10.2 | o | C | deliver a copy of the medical documentation with the referral act to the prison to which the detainee or convicted person was sent to serve a sentence, security measure or educational measure | the Court used a medical finding when establishing the general, physical or mental health of the detained or accused person
+10.3 | o | KC | deliver a copy of the referral act to the Ministry of Justice of BiH, for the supervision of the court administration in sending convicted persons to serve sentences
+*11.1 | d | criteria for sending convicted persons | are: sex, age, length of the sentence imposed, earlier serving of a prison sentence, place of permanent or temporary residence, kinds of security measure and kinds of educational measure
+11.2 | p | C | send convicted persons to suitable prisons of either entity of čl. 13 or 14, regardless of their residence | the persons need only match the kind and length of the sentence, the category of the prison, the kind of offence, earlier convictions or other conditions of st. 1 | | | čl. 14; čl. 11 st. 1
+12.1 | o | prison administration of the prison where the sentence is served | carry out the judgment of the Court of BiH in the prisons of čl. 3 in line with the criteria of čl. 10 and 11, the treatment programme and the house rules of the place of serving | the programme and rules are not contrary to the Law and the bylaws of BiH; PASS
+12.2 | d | RB | the law and bylaws of BiH apply to rights or privileges used outside the prison and to sending to another prison | | | U ostvarivanju...podzakonski akti Bosne i Hercegovine
+12.2 | d | RB | the law of the place where the judgment is executed applies to rights or privileges used outside the prison and to sending to another prison | only where the legal situation is not regulated at the level of BiH | | a samo u slučaju
+13 | o | C | place convicted persons sent to prisons in the Federation of BiH by the criteria of the Federation's Rulebook on the criteria for sending convicted persons (34/11) | the criteria are not contrary to the Law and this Rulebook; PASS | | | Pravilnik o kriterijima za upućivanje osuđenih lica na izdržavanje kazne zatvora (Službene novine Federacije BiH 34/11)
+14 | o | C | place convicted persons sent to prisons in the Republika Srpska by the criteria of its Rulebook on the criteria for sending convicted persons (34/11) | the criteria are not contrary to the Law and this Rulebook; PASS | | | Pravilnik o kriterijima za upućivanje osuđenih lica na izdržavanje kazne zatvora (Službeni glasnik Republike Srpske 34/11)
+15.1 | o | Z | place a convicted person in a health institution | the person falls mentally ill or shows severe mental disturbances while serving the sentence; PASS
+15.2 | c | M | decides on the placement of st. 1 | on the proposal of the prison director; on the basis of a reasoned opinion of a team of doctors appointed by the Minister
+15.3 | d | placement in a health institution | lasts until the reasons for it end and at the longest until the prison sentence expires | unless another decision was given under the relevant law
+16.1 | p | P | file a request for transfer to another prison in the entity of residence | the person has served one half of the prison sentence; the person uses annual leave with the family | share_min=1/2
+16.2 | c | M | decides on the transfer of a convicted person | after obtaining the opinion of the prison
+16.3 | o | M | reject the request for transfer as premature | it was filed before the time of st. 1; PASS
+16.4 | p | P | file a new request for transfer | six months have passed since the decision refusing the request became final | interval_months=6
+16.5 | p | P | appeal to the Ministry of Justice of BiH against the decision on the transfer | the text cites the decision of st. 1, but the decision is in st. 2 | deadline_days=3; deadline_from=receipt of the decision
+17.1 | p | U | propose the transfer of a convicted person to another prison in the entity of the person's residence | for a more effective treatment, or when necessary for security reasons
+17.2 | c | M | may decide on a transfer also without the prison director's proposal
+17.3 | o | Z | bear the costs of the transfer
+18.1 | d | appeal (žalba) | against the decision allowing a transfer does not delay its execution
+18.2 | d | decision on the appeals of čl. 16 st. 5 | is final | | | Rješenje po žalbama...je konačno
+18.2 | x | P | start an administrative dispute against the decision on the appeal of čl. 16 st. 5 | | | protiv njega
+19 | o | Z | carry out detention ordered by the Criminal Division of the Court of BiH in the special detention department of the prison, in a separate prison for detention (the detention unit of the state prison) or in the detention unit of either entity | PASS
+20.1 | o | Z | place a detainee in a health institution | the detainee falls mentally ill or shows severe mental disturbances (the text says: while serving a prison sentence); PASS
+20.2 | c | C | decides on the placement of st. 1 | on the proposal of the prison director; on the basis of a reasoned opinion of two doctors, one of them a psychiatrist | count_doctors=2
+20.3 | d | placement of a detainee in a health institution | lasts until the reasons for it end and at the longest until the detention expires | unless another decision was given under the relevant law
+21.1 | d | M | is not bound by the category of the prison when deciding on the transfer of a convicted person to another prison of an entity | on the person's request, the prison director's proposal or in other forms of transfer; except in cases specially laid down in a law
+21.2 | p | M | transfer a convicted person who has served part of the sentence in a closed prison to a semi-open or open prison | besides the other formal and material conditions; for a more effective treatment; it is judged, by the degree of re-education, classification and reclassification, that the placement will favour further treatment and resocialisation; PASS
+22.1 | p | M | transfer a convicted person to the special department with increased supervision of a closed prison | the reasons for the administrative measure of isolation (usamljenje) have not ended after it was carried out; the person is in a semi-open prison, or a closed one without such a department; PASS
+22.2 | c | M | gives the decision on the transfer of st. 1 | | | rješenje o premještaju donosi...ministar pravde BiH
+22.2 | p | P | appeal to the Ministry of Justice of BiH against the decision on the transfer of st. 1 | | deadline_days=3 | protiv kojeg
+22.3 | d | appeal (žalba) | against the decision allowing the transfer does not delay its execution | | | Žalba na rješenje...izvršenje rješenja
+22.3 | d | decision on the appeal against the transfer | is final | | | Rješenje po žalbi...je konačno
+22.3 | x | P | start an administrative dispute against the decision on the appeal | | | protiv njega
+22.4 | c | U | gives the decision on transfer | the person of st. 1 is moved to the special department with increased supervision within the same prison | | Ukoliko se...upravnik zavoda
+22.4 | d | RB | čl. 160 st. 3 of the Law on execution applies to the prison director's decision | the transfer is within the same prison | | na takvo rješenje | L160 st. 3
+23 | d | RB | the Law and this Rulebook govern the execution of criminal sanctions, detention and other measures imposed by the Court of BiH, or by another court to which it transferred the proceedings
+24 | d | RB | the Law and this Rulebook govern the execution of final decisions of foreign courts for offences laid down by the law of BiH | unless a special law of BiH or an international treaty BiH has signed provides otherwise
+25 | d | RB | the Law and this Rulebook govern the execution of criminal sanctions, detention and other measures imposed by the Court of BiH on foreign nationals and stateless persons | unless a special law of BiH or an international treaty BiH has signed provides otherwise
+26 | d | RB | sanctions imposed by entity courts for offences laid down in the Criminal Code of BiH are executed under the Law and this Rulebook | at the request of the convicted person | | | Krivični zakon Bosne i Hercegovine
+27.1 | o | authorities executing detention | execute detention imposed by the Court of BiH under the Law, also when it is carried out in an entity prison | PASS
+27.2 | o | authorities executing criminal sanctions | execute criminal sanctions imposed by the Court of BiH under the Law, also when they are served in an entity prison | PASS
+28 | o | prison or prison department that received the person (kazneno-popravni zavod odnosno odjeljenje) | send a wrongly referred convicted person at once, and at the latest within three days, to the right prison or department by the criteria of this Rulebook | | deadline_days=3; deadline_from=receipt of the wrongly referred person
+28 | d | court (sud) | bears the cost of sending on a wrongly referred person | | | o trošku suda
+29 | d | RB | the Rulebook on the criteria for sending convicted persons (consolidated text 47/09) and its amendment 37/11 cease to apply when this Rulebook enters into force
+30 | d | RB | enters into force on the eighth day after publication in Službeni glasnik BiH
+@ pravilnik-o-naknadama-za-rad-pritvorenika-i-zatvorenika-u-zavodu-za-izvrsenje-krivicnih-sankcija-pritvora-i-drugih-mjera
+1.1 | d | RB | lays down the bases for, and how to set the amount of, the payment for work and other income from work of detainees and prisoners in the state prison (Zavod)
+1.2 | d | work of prisoners | is a part of the individual programme of serving the sentence and is voluntary | | | Rad zatvorenika...dobrovoljan je
+1.2 | o | Z | see that the work is useful for the prisoner as part of work and occupational therapy, and assess it | PASS | | mora biti koristan
+2.1 | d | monthly payment (mjesečna novčana naknada) | is all money income for work in one month
+2.2 | o | Z | calculate and pay the payment for work once a month, as a rule at the beginning of the month for the month before | PASS | count_per_month=1 | Naknada za rad...protekli mjesec
+2.2 | o | Z | hand the prisoner a pay slip for the payment for work | PASS | | zatvoreniku se uručuje...naknade za rad
+2.2 | o | P | sign the pay slip by hand | | | koji zatvorenik
+2.3 | o | Z | pay the payment for work from the budget of the prison and from the means the prison's economic unit earns, in line with the rulebook on the posts of prisoners and detainees | PASS
+2.4 | d | payment for work (naknada za rad) | is from one quarter to one half of the average wage on similar jobs earned in the last three months in the economy of BiH | | share_min=1/4; share_max=1/2; reference_months=3
+2.5 | o | P | maintain and clean, for up to two hours a day and without payment, all rooms and other areas (the text says: of the 'krivični organ') | | hours_per_day_max=2 | Svi zatvorenici...bez novčane naknade
+2.5 | o | O | organise and supervise the maintenance and cleaning work and keep a record of it | | | navedene poslove
+3.1 | x | Z | set the base for the monthly payment for work below 20% of the base for the salaries of civil servants and employees in the institutions of BiH | | share_percent_min=20 | Osnovica za obračun...institucijama BiH
+3.1 | c | Z | sets the base at the beginning of the year for the current year, in line with the means approved for it in its budget | | | Zavod je utvrđuje
+3.2 | d | base of st. 1 | has the value of the coefficient 1 | | coefficient=1
+4.1 | d | amount of the payment for a prisoner's work | is the base multiplied by the coefficient of the group of jobs, for the full monthly hours | the text cites čl. 4 for the groups of jobs, which are in čl. 5 and 6 | | Visina naknade...sati rada | čl. 5 st. 3; čl. 6
+4.1 | o | Z | see that the amount as a sum matches the payment of čl. 2 st. 4 | PASS | | u zbiru mora
+4.2 | p | P | keep the coefficient for the payment for work when moved from one job to another | the move is because of the needs of the work; it lasts up to one month | period_months_max=1 | Zatvorenik koji...do mjesec dana
+4.2 | o | U | give a new decision on the assignment to work with the coefficient of the job the prisoner does | the move lasts longer than one month | duration_months_over=1 | U slučajevima premještaja
+4.3 | d | full monthly hours (puni mjesečni fond sati rada) | are set by the rulebook on the posts for the work of prisoners
+4.4 | o | Z | set the value of the payment for one hour of work for each group of jobs | so that work in fewer or more hours than the full monthly hours can be paid; the text cites čl. 4 for the groups of jobs, which are in čl. 5 and 6; PASS | | | čl. 5 st. 3; čl. 6
+4.6 | d | payment for overtime and for work on non-working days and holidays | is raised under čl. 16
+4.7 | d | working time (radno vrijeme) | is the time spent at the place of work
+4.8 | o | work instructor (radni instruktor) | keep the record of prisoners' working time by the procedure of the rulebook on the posts for the work of prisoners
+4.9 | d | P | does not earn the payment for work | the person is on the run, for that time; or serves the disciplinary punishment of solitary confinement (samica), for its duration
+5.1 | d | payment for a prisoner's work | is set by the kind of job, the quantity and quality of work, the length of working time and the contribution to productivity and economy
+5.2 | o | Z | set the payment by kind of job through a categorisation of all jobs and tasks of prisoners, by the kind of job, working conditions, complexity, responsibility and physical effort | PASS
+5.3.ta | d | first category of jobs | is hard jobs because of physical and mental effort, complex jobs because of the technological process, and hard working conditions
+5.3.tb | d | second category of jobs | is jobs and tasks done in standard conditions and circumstances
+5.3.tc | d | third category of jobs | is lighter jobs and tasks that need less physical and mental effort, are less complex and are done in lighter conditions
+5.4 | c | U | issues the rulebook on the posts for the work of prisoners, taking into account the categories of jobs, working time, protection measures, rest, responsibilities and all other rights, duties and restrictions
+5.5 | d | each post | has a category of st. 3
+6.ta | d | coefficient of the first category | is 4.00 | | coefficient=4
+6.tb | d | coefficient of the second category | is 3.50 | | coefficient=3.5
+6.tc | d | coefficient of the third category | is 3.00 | | coefficient=3
+7.1 | o | Z | raise the base for the calculation by a percentage that depends on the work mark the person gets for the month | the mark reflects quantity and quality of work, work discipline and care of the means of work; PASS | | Naknada pritvorenicima...naknada za rad:
+7.1.ta | d | raise for the mark 'particular achievements' (5) | is 15% of the base | | share_percent=15
+7.1.tb | d | raise for the mark 'achievements above the expected goals' (4) | is 10% of the base | | share_percent=10
+7.1.tc | d | raise for the mark 'satisfactory' | is 5% of the base | | share_percent=5
+7.2 | o | work instructor (radni instruktor) | give the work mark at the end of the month for the month before, with indicators showing that quantity and quality of work, discipline and care of the means of work were taken into account
+7.3 | o | work instructor (radni instruktor) | give special reasons for the marks of st. 1 a) and b) | | | Radna ocjena iz...radnog instruktora | čl. 7 st. 1 tač. a; čl. 7 st. 1 tač. b
+7.3 | o | treatment service (Služba tretmana) | give its view on the mark of st. 1 a) | | | o ocjeni iz...Služba tretmana | čl. 7 st. 1 tač. a
+7.3 | c | U | gives the final mark 'particular achievements' | | | konačno ocjenu...upravnik
+7.3 | o | Z | put the mark 'particular achievements' in the prisoner's personal file | PASS | | ta se ocjena
+8.1 | o | Z | set the monthly payment of detainees and prisoners by effective work at the post | PASS
+8.2 | x | Z | set the working time of detainees and prisoners above 40 hours a week | an exception is in st. 3 | hours_per_week_max=40 | Radno vrijeme...40 sati sedmično | čl. 8 st. 3
+8.2 | o | Z | spread the working time over at least five working days, in line with čl. 4 | PASS | working_days_per_week_min=5 | raspoređuje se
+8.3 | c | U | decides on working time longer than laid down | only in the cases and under the conditions of the labour regulations for the economy; the text makes it an exception from st. 1, though the limit is in st. 2 | | | čl. 8 st. 2
+8.4 | p | DP | have a break of 30 minutes during the working day | the person works full time | break_minutes=30
+9 | p | DP | receive a payment for productivity and economy in the proportions of this Rulebook | the employees of the economic unit receive a payment on that basis
+*10 | d | monthly payment (MN) | is O/FS × ER × K × PRO: O the base of čl. 3; FS the average working hours in the month; ER the effective work at the post; K the coefficient of the post from the rulebook on prisoners' posts; PRO the percentage for the work mark under čl. 7 st. 1 | | | | čl. 3
+11.1 | p | U | reward detainees and prisoners with money or articles in kind | on the initiative of the expert instructors; for exceptional results and good conduct at work; the person earned at least the mark of čl. 7 st. 1 b) in that month | | | čl. 7 st. 1 tač. b
+11.2 | x | U | give a reward above 20% of the payment earned in the month before | the text says 'visina naknade' for the reward of st. 1 | share_percent_max=20
+12.1 | p | DP | receive 100% of the payment the person would have earned by working | sick leave because of an injury at work, or in connection with work, acquired in the prison; or annual leave | share_percent=100
+12.2 | d | RB | the payment for sick leave because of an injury at work or an occupational disease acquired in the prison is tied to the monthly payment of the month before the event | the sentence has no verb as printed
+12.3 | d | P | has no right to the payment during sick leave | the sick leave is because of self-injury
+*13.1 | p | DP | be assigned to work by the remaining capacity, be retrained or further trained, and be assigned to posts for which he or she is trained | the person falls ill at or in connection with work, or gets an occupational disease or disability through work in the prison; working capacity is reduced because of it
+13.2 | p | DP | be insured against accidents at work and occupational disease under the same conditions as workers in enterprises
+14 | p | DP | receive 70% of the payment earned in the month before the start of practical training | the person attends practical training | share_percent=70
+15 | d | DP | has no right to the monthly payment | the person is not working | | ako nisu radno angažovani
+15 | d | DP | has no right to the monthly payment | the person serves the disciplinary punishment of solitary confinement (samica) or the measure of isolation (usamljenje) | | ako izdržavaju
+15 | d | DP | has no right to the monthly payment | the person is on sick leave on any ground other than that of čl. 12 st. 1 | | ako su na bolovanju
+15 | d | DP | has no right to the monthly payment | the person is on the run | | ako su u bjekstvu
+15 | d | DP | has no right to the monthly payment | any other absence from work for which this Rulebook or a law gives no right to it | | i u svim drugim
+16.1 | o | Z | raise the payment for overtime by 35% | PASS | share_percent=35 | Naknada za prekovremeni...35%
+16.1 | o | Z | raise the payment for work on state holidays by 50% | the lead-in names non-working days too, for which no rate is given; PASS | share_percent=50 | po osnovu rada u dane
+16.2 | o | instructor (instruktor) | record overtime hours and hours on state holidays separately in the shift list, with detailed reasons
+17 | o | Z | make the protection at work of detainees and prisoners match that in enterprises doing similar jobs (treba) | PASS
+18 | p | DP | have the rights under the general regulations for inventions and technical improvements | made while serving the prison sentence
+19 | x | Z | employ prisoners on jobs outside the prison grounds | the prisoner serves long-term imprisonment (dugotrajni zatvor); the prisoner has not begun to use privileges outside the prison grounds; PASS
+20.1 | p | DP | dispose freely of the means received as payment for work
+20.2 | d | amount a prisoner may send monthly through the prison's deposit | equals the base for the salaries of civil servants and employees in the institutions | at the prisoner's own cost
+20.3 | p | U | allow a prisoner to send money through the prison's deposit in an amount of st. 2 or more | exceptionally, for justified reasons; not more than the average net wage in BiH
+20.4 | p | P | keep money on his or her person in the amount the prison director sets | while using the privileges of leave and extraordinary leave
+20.4 | c | U | sets the amount of money the prisoner may keep while on leave or extraordinary leave | | | novac u iznosu
+20.5 | p | Z | allow the prisoner to withdraw money from the deposit up to the amount of st. 2 | when using leave, extraordinary leave or annual leave outside the prison; PASS
+20.6 | p | U | allow the prisoner to withdraw money from the deposit in an amount of st. 5 or more, up to the amount of st. 3 | exceptionally, at the prisoner's written request, for justified reasons; when using leave and extraordinary leave
+21 | d | payment for work | may be subject to enforcement as to 50% | on the basis of an enforceable court decision; the detainee or prisoner has to maintain persons whom the law obliges him or her to maintain, or to compensate damage caused by the offence | share_percent_max=50
+22 | o | U | issue the rulebook on the posts for the work of prisoners | | deadline_months=1; deadline_from=entry into force of this Rulebook | | čl. 5 st. 4
+23 | d | RB | the Rulebook on payments for the work of detainees and prisoners 50/05 is repealed when this Rulebook enters into force
+24 | d | RB | enters into force on the day of publication in Službeni glasnik BiH
+@ pravilnik-o-testiranju-pritvorenika-i-zatvorenika-na-zarazne-bolesti-ili-uzimanja-opojnih-droga-ili-psihoaktivnih-sredstava
+1 | d | RB | lays down the testing of detainees and prisoners for infectious diseases or the taking of narcotic drugs or psychoactive substances in the state prison (Zavod), the way of testing, the records and reports and the keeping of data
+2 | d | testing (testiranje) | is carried out to prevent infectious disease from arising or spreading and drugs from being brought in and used in the prison, to stop the spread of drug abuse and to take the health, treatment and security measures needed
+3.1 | p | Z | test every prisoner or detainee, besides the regular medical examination, also by random choice | in the cases of items a) to e); PASS | | Za vrijeme izdržavanja...slučajevima:
+3.1.ta | p | Z | test a prisoner or detainee, also by random choice | suspicion, or conduct or appearance noticed, that points to possible abuse of narcotic drugs; PASS
+3.1.tb | p | Z | test a prisoner, also by random choice | when the person starts serving the prison sentence; PASS
+3.1.tc | p | Z | test a detainee or prisoner, also by random choice | on return to the prison after every stay outside it (interruption of the sentence, hospital, annual leave, privileges and other exits); PASS
+3.1.td | p | Z | test a detainee or prisoner, also by random choice | on a move to another department of the same prison or to another prison; PASS
+3.1.te | p | Z | test a prisoner or detainee, also by random choice | to meet the terms of the therapeutic treatment for addicts in programmes of addiction treatment; PASS
+3.2 | o | O | tell the detainee or prisoner that the sample or test is asked for under čl. 76 of the Law on execution and that refusing it is a breach of discipline | a sample of blood or urine is asked for or a test is to be applied | | Kada se od...prekršaj | L76; L100 st. 3 tač. 2, 7 i 13; Pravilnik o kućnom redu u ustanovama za izdržavanje krivične sankcije, pritvora ili drugih mjera (55/09, 4/12) čl. 70 st. 3 tač. 2, 7 i 13
+3.2 | d | refusal to submit to the test | is a breach of discipline under čl. 100 st. 3 items 2, 7 and 13 of the Law on execution and čl. 70 st. 3 items 2 c), 7 and 13 of the house rules 55/09 and 4/12 | | | odbijanje da se podvrgne | L100 st. 3 tač. 2, 7 i 13; Pravilnik o kućnom redu u ustanovama za izdržavanje krivične sankcije, pritvora ili drugih mjera (55/09, 4/12) čl. 70 st. 3 tač. 2, 7 i 13
+3.3 | x | Z | test a detainee or prisoner for the HIV virus or the hepatitis C virus without the person's consent | PASS
+3.4 | d | testing (testiranje) | is carried out as a rule in the prisons, and may be carried out in outside health institutions
+3.5 | o | L | supervise the placement in a separate room on suspicion of the medical conditions of čl. 76 st. 1 of the Law on execution, and the tests for infectious diseases, narcotic drugs or psychoactive substances | | | | L76 st. 1
+4.1 | c | L | decides on testing | on the proposal of the medical team, the treatment service or an authorised prison officer | | Odluku o provođenju...zavodima
+4.1 | c | L | decides on testing after consulting the prison director | suspicion of abuse of narcotic drugs, or meeting the terms of the therapeutic treatment | | osim u slučaju
+4.2 | o | O | search the detainee or prisoner in detail, to prevent manipulation of the body sample | after the decision on testing was communicated; PASS
+5.1 | o | Z | keep a separate record of the testing and its results and draw up a report (zapisnik), which is part of the person's medical file | PASS
+5.2 | o | Z | acquaint the detainee or prisoner with the content of the report, which is part of this Rulebook | before the sample is taken; PASS | | | Obrazac ZAPISNIK
+5.3 | o | Z | hand one copy of the report to every detainee or prisoner asked for a sample | PASS | | Jedan primjerak...zatražen uzorak
+5.3 | o | Z | put one copy of the report each in the personal file and the health card of the detainee or prisoner | PASS | | po jedan primjerak
+5.4 | d | results of the analysis of blood and urine samples | are confidential | | | Rezultati analize...povjerljive prirode
+5.4 | c | L | decides to what extent the results are available to other employees, in accordance with the general health care regulations and medical ethics | | | ljekar u skladu...zaposlenim licima
+5.4 | d | record of the test and its results | is confidential | | | Evidencija testa
+5.5 | o | Z | state in the report: the personal data of the detainee or prisoner and of the authorised officer; the reason for testing; the statements of the detainee or prisoner; the date and time of taking the sample or using the test; the report on the results; the statements if the results are contested | PASS | | U zapisniku se...tekstom zapisnika
+5.5 | o | L; another authorised medical person; O; DP | sign the report | | | Zapisnik potpisuje...zatvorenik
+5.5 | o | Z | note the refusal to sign under the heading on contesting the results | the detainee or prisoner refuses to sign the report; PASS | | Ukoliko pritvorenik
+6.1 | o | Z | carry out the testing by taking a body sample and applying a suitable test, by the rules of the medical profession | PASS
+6.2 | o | Z | take the body sample in the presence of an authorised prison officer of the same sex | PASS | | Tjelesni uzorak...istog spola
+6.2 | o | Z | ensure privacy when the sample is given | PASS | | osigurat će se...uzorka
+6.2 | o | O | be present to prevent the sample from being falsified, exchanged or contaminated | | | ovlašteni zavodski službenik
+6.3 | o | Z | use chemically clean and sterile instruments when taking the sample | PASS
+6.4 | o | Z | keep part of the same urine sample in a refrigerator for six days, so that it can be checked and tested again | the detainee or prisoner contests a positive urine test and asks for a new test; PASS | period_days=6
+6.5 | o | Z | keep the urine sample with the label bearing the record number of the test stuck over the lid and the tube | PASS
+6.6 | o | DP | stay in a separate room under the supervision of an authorised prison officer until the sample is given | the person cannot give the urine sample asked for | | U slučaju nemogućnosti...davanja uzorka
+6.6 | x | DP | drink more than 1.5 decilitres of water in one hour during the stay in the separate room | for the purpose of taking the sample | water_dl_per_hour_max=1.5 | Za vrijeme boravka...tokom jednog sata
+6.6 | x | Z | keep the person in the separate room longer than five hours | an exception is in st. 7 | duration_hours_max=5 | takvo izdvajanje može | čl. 6 st. 7
+6.7 | o | L | review the situation after three hours | the person is kept apart under st. 6 | deadline_hours=3 | Za vrijeme postupanja...tri sata
+6.7 | p | Z | extend the separation by one more hour for taking the urine sample | exceptionally; PASS | extension_hours_max=1 | izuzetno izdvajanje
+7.1 | o | Z | conduct disciplinary proceedings against the detainee or prisoner | the test is positive; PASS
+7.2 | o | Z | check whether the positive result comes from prescribed medication taken before the test, another acute or chronic physiological condition or illness, or work with chemicals that can cause it | before disciplinary proceedings are proposed; PASS
+7.3 | p | DP | prove that the drug or substance was planted, that he or she was forced to take it or took it by mistake, or that the analysis was wrong | during the disciplinary proceedings
+7.4 | x | DP | refuse to give a sample for testing for narcotic or psychoactive substances (a grave breach of discipline) | | | | L100 st. 3 tač. 2, 7 i 13; Pravilnik o kućnom redu u ustanovama za izdržavanje krivične sankcije, pritvora ili drugih mjera (55/09, 4/12) čl. 70 st. 3 tač. 2, 7 i 13
+7.5 | d | DP | is deemed to be under the influence of addictive substances | the person refuses to give a body sample for testing
+8.1 | p | DP | ask for the test to be repeated in specialised health institutions | within the time and in the way laid down in this Rulebook (no article lays down a time)
+8.2 | o | DP | bear the costs of the repeated test | the repeated finding is positive
+8.3 | o | Z | keep a urine sample for a possible new test, in line with čl. 6 st. 4 and 5 | the prison tests by saliva sample; PASS | | | čl. 6 st. 4; čl. 6 st. 5
+9 | d | RB | enters into force on the eighth day after publication in Službeni glasnik BiH
+F | d | form of the report on testing (Obrazac ZAPISNIK) | records the person's name, personal number and the record number of the test, and the grounds for testing: čl. 76 of the Law on execution and this Rulebook | | | Ime i prezime pritvorenika/zatvorenika...drugih mjera Bosne i Hercegovine. | L76; čl. 5 st. 2
+F | o | O | mark one reason for testing only: random choice, justified suspicion, risk assessment, frequent test programme or admission (chosen at random) | PASS | | Razlog za testiranje...slučajnog odabira.
+F | o | DP | sign a statement that the sample is his or her own | at the end of the collection procedure | | Na kraju postupka
+F | o | Z | conduct disciplinary proceedings | the finding is positive or the person refuses to give a sample for testing for narcotic substances; PASS | | U slučaju pozitivnog nalaza | čl. 7 st. 1; čl. 7 st. 4
+F | o | DP | stay in a separate room under the supervision of an authorised prison officer until the sample is given | the person cannot give the sample | | U slučaju nemogućnosti | čl. 6 st. 6
+F | p | DP | confirm by marking the boxes that he or she understands why the sample is asked for and what may follow from refusing, that the sample is his or her own, and that no medicines were taken except those prescribed | | | Potvrđujem da (označiti kućice...nadležni ljekar.
+F | o | O | record the test used and the result for each of the ten substances: cannabis, opiates, benzodiazepines, methadone, ecstasy, barbiturates, amphetamines, cocaine, methamphetamine, phencyclidine | the text does not say who fills it in | | Korišten test...fenciklidin
+F | o | DP | say at once whether he or she asks for a new test, to be carried out in a specialised health institution | the person contests the results | | U slučaju Vašeg osporavanja | čl. 8 st. 1
+F | o | DP | bear the costs of the repeated test | the repeated finding is positive | | Potvrđujem da sam upoznat | čl. 8 st. 2
+F | p | DP | confirm that the urine sample was properly closed and stored for a new test in his or her presence | | | Potvrđujem da je moj uzorak | čl. 6 st. 4
+F | o | Z | test for HIV by modern diagnostics and medical techniques such as the ELISA, Western blot or PCR test | PASS | | Testiranje na zarazne bolesti kao što je HIV | čl. 3 st. 3
+F | o | Z | test for hepatitis C by modern diagnostics proving antibodies to HCV, then by a PCR test proving the virus RNA in the blood, and then do other medical tests by the rules of the profession | PASS | | Testiranje na zarazne bolesti kao što je hepatitis | čl. 3 st. 3
+@ uputstvo-o-principima-vodjenja-blagajne-novcanog-depozita-pritvorenih-osoba
+1 | d | INS | gives recommendations and guidelines on keeping the cash desk of the money deposit of detained persons in the Detention Unit and the state prison
+2 | o | UP | have one responsible person, the cashier, keep the cash desk of the deposit (treba) | PASS
+3 | o | BL | hold one key of the cash desk | | | Blagajnik se zadužuje...ključem blagajne
+3 | o | FIN | keep the spare key in a sealed envelope in the safe of the Ministry's cash desk | PASS | | rezervni ključ čuva...materijalne poslove
+3 | c | assistant minister for personnel, general, financial and material affairs (pomoćnik ministra) | alone may consent to the use of the spare key | on the written request of the head of the Detention Unit; only in urgent or extraordinary situations | | Saglasnost za upotrebu...situacijama
+3 | x | UP | use the spare key more than once on one consent | PASS | count_max=1 | Upotreba rezervnog ključa...jednokratnu upotrebu
+3 | o | UP | have a commission check the cash desk before the spare key is used and again after it is used | PASS | | uz komisijski pregled...nakon upotrebe ključa
+3 | o | UP | deliver the reports from before and after the use when the spare key is returned to the safe | PASS | | Vraćanje rezervnog ključa
+4 | o | UP | sign and approve every payment into and out of the deposit beforehand | | | Svaka uplata...državnom nivou
+4 | o | LI | check the financial documents on which a payment in or out is based, by signing the column of the cash order | | | Kontrolu ispravnosti
+5 | o | BL | obtain, for every payment in or out, the signature of the detained person concerned in the column on the right side of the deposit record card | PASS
+6 | o | BL | keep a cash journal and record cards of the detained persons and enter in them, in order of time, all money coming in and going out | | | Blagajnik je obavezan da...izlaze novca u depozit blagajni pritvorenih osoba
+6 | o | BL | draw up the cash journal at the end of each day, separately by currency | the state of the deposit changed on that day | | Blagajnik je obavezan redovno
+7 | o | BL; LI | sign the state of the deposit in the cash journal
+8 | o | BL | keep the state of the deposit in the cash journal, by currency, equal to the total on the record cards | PASS | | Stanje novčanog depozita...pritvorenih osoba. 
+8 | o | BL | keep the actual money equal to the state in the cash journal and on the record cards | PASS | | Stvarno stanje
+9 | x | BL | enter money going out in a currency that is not covered on the record card | PASS
+10 | o | BL | compare every day the actual money with the state in the cash journal and on the record cards | | interval_days_max=1
+11 | o | BL | report to the head of the Detention Unit on the state of the deposit on the record cards and in the safe at least once a week | | interval_days_max=7
+12 | o | UP | report to the Minister of Justice of BiH on the state of the deposit on the record cards and in the cash desk at least once a month | | interval_months=1
+13 | o | M | appoint, from time to time and without notice, and at least once a year, a commission that makes an inventory of the cash desk of the deposit | | interval_years=1
+14 | o | BL | keep the original financial documents with all forms of payments with the cash journals and record cards | | | Blagajnik je dužan...pritvorenih osoba
+14 | o | BL | deliver the documents to the archive of the Ministry of Justice of BiH at the end of each year | | interval_years=1 | navedenu dokumentaciju
+15 | o | UP | designate in writing the person who takes over the cash desk and the record cards until the end of the annual leave | the cashier uses annual leave | | Prilikom korištenja...odrediti osobu
+15 | o | BL | hand over the state of the cash desk and the record cards with a written record to the designated person | the cashier uses annual leave | | kojoj će blagajnik
+16 | o | UP | have a commission establish the state of the cash desk and the record cards | the cashier is suddenly absent because of illness or force majeure; PASS | | U slučaju iznenadnog...konstatira
+16 | o | UP | designate in writing another person to take over for the time of the illness or absence | the cashier is suddenly absent because of illness or force majeure | | predaje drugoj osobi
+17 | o | BL; person replacing the cashier | hand over and take over the state of the cash desk and the deposit | the cashier returns to work | | Po povratku...mijenjala
+17 | o | BL; person replacing the cashier | make a written record of the handover | PASS | | O izvršenoj primopredaji
+18 | c | accounting service of the Ministry of Justice of BiH (stručna računovodstvena služba) | alone may give the financial recommendations for orderly work of the cash desk
+19 | o | UP | build in the recommendations of this Instruction and other additional procedures for the orderly keeping of the cash desk and the precise setting of the competences and duties of the officials
+20 | d | breach of this Instruction | may be a breach of disciplinary and material liability under the regulations of BiH in force
+21 | d | INS | enters into force on the 30th day after publication in Službeni glasnik BiH
+@ pravilnik-o-vrsti-i-uslovima-za-izvrsenje-krivicne-sankcije-rada-za-opce-dobro-na-slobodi
+1.1 | d | RB | lays down the kinds and conditions of executing work for the common good at liberty (rad za opće dobro na slobodi), an alternative criminal sanction imposed by the Court of BiH, by a foreign court for offences of the Criminal Code of BiH or under an international treaty, or, at the convicted person's request, by an entity court for offences of that Code | | | | Krivični zakon Bosne i Hercegovine
+1.2 | c | MP | executes work for the common good
+2.1 | p | CT | order, when imposing a prison sentence, that it be replaced by work for the common good | the prison sentence imposed is at most one year; the accused consents | prison_max_years=1
+2.2 | d | decision to replace prison by work for the common good | rests on the assessment that serving the sentence is not necessary for the purpose of punishment, but a suspended sentence would not be enough for the general purpose of criminal sanctions | all circumstances that determine the kind and range of the punishment are taken into account
+3.1 | o | CT | set work for the common good in proportion to the prison sentence, from ten to ninety working days | PASS | working_days_min=10; working_days_max=90 | Rad za opće dobro određuje...radnih dana
+3.1 | o | CT | set the time for doing the work at no less than one month and no more than one year | PASS | period_months_min=1; period_years_max=1 | Rok izvršenja
+3.2 | d | working day (radni dan) | is eight hours of work; the working week of an assigned person is 40 hours, spread over at least five working days | | hours_per_day=8; hours_per_week=40; working_days_per_week_min=5
+3.3 | p | OS | have a break of 30 minutes during the working day | the person works full time on this measure | break_minutes=30
+4.1 | o | CT | take into account the prison sentence being replaced and the offender's possibilities in view of the personal situation and employment | when setting the length of the work and the time for doing it
+4.2 | o | CT | set the number of working days in a month, with at least ten in the first month and at most eighty in all other months together | | first_month_working_days_min=10; other_months_working_days_max=80
+4.3 | p | CT | set the length of the work also in hours, fewer than an eight-hour working day | for a proportionate setting of the work, its partial execution and the circumstances of st. 1 and 2; PASS
+5.1 | o | CT | decide that the prison sentence be executed for a time proportionate to the work not done | the convicted person did not do the work, or did only part of it, by the end of the time set
+5.2 | o | CT | seek the proportion between the prison sentence and the length of the work, which is from 10 to 90 working days in proportion to the sentence | especially where the person did only part of the work | working_days_min=10; working_days_max=90
+6 | p | CT | replace prison by work for the common good also where a fine was replaced by prison | by a court decision under čl. 47 of the Criminal Code of BiH; PASS | | | Krivični zakon Bosne i Hercegovine čl. 47
+7.1 | d | execution of work for the common good | begins after the court judgment is final
+7.2 | d | work for the common good | lasts from 10 to 90 days, in accordance with the judgment | the text says days, čl. 3 st. 1 working days | days_min=10; days_max=90 | | čl. 7 st. 1; čl. 3 st. 1
+7.3 | o | MP | have the work done in the place of permanent or temporary residence of the convicted person | PASS
+7.4 | o | MP | send the convicted person to the work no earlier than one month and no later than one year from delivery of the judgment to the Ministry | PASS | deadline_months_min=1; deadline_years_max=1; deadline_from=delivery of the judgment to the Ministry of Justice
+7.5 | d | OS | does not bear the costs of executing the work and pays no fees for submissions, official acts and decisions under this Rulebook
+7.6 | d | work for the common good | is free of charge and does not serve to make a profit
+8 | d | purpose of work for the common good | is that the convicted person is not excluded from society but, with the help and supervision of the community, develops through his or her own actions, work and attitude to the consequences an awareness of the harm of certain conduct and responsibility for it
+9.1 | x | MP; EM | use work for the common good to make a profit | the work is free of charge; PASS | | Rad za opće dobro...postizanju dobiti
+9.1 | d | OS | does not bear the costs of execution | | | lice prema kojem
+9.2 | o | bodies implementing the law (organi za provođenje zakona) | have adequate funds from the public budget for sanctions or measures in the community (trebaju)
+9.3 | d | work for the common good | is a sanction or measure of unpaid work useful to the community that meets the purpose of punishment through work discipline and compulsory unpaid work and lets the convicted person feel a useful member of the community and repay it
+10 | o | state bodies, institutions and other legal persons | cooperate with the Ministry of Justice in executing work for the common good | when the Ministry asks for it
+11.1 | p | EM | have work for the common good done with it | the activity allows the general purpose of punishment and the special purpose of the work to be achieved
+11.2 | o | EM | have a humanitarian, ecological, communal, service or other activity by which the Ministry considers the purposes of the sanction can be achieved (treba)
+*12 | d | jobs in state bodies | may be: administrative and technical; operational and technical; auxiliary
+13 | d | jobs in institutions | may be auxiliary and administrative and technical jobs in public institutions founded by the Council of Ministers of BiH, the Federation, the Republika Srpska, the Brčko District or the cantons, or entrusted by them with public powers, in municipalities, and in other institutions of physical culture, culture, education, science, health, child protection, social protection and social security
+14 | d | jobs in other legal persons | may be jobs of an unskilled to a highly skilled worker, or auxiliary and administrative and technical jobs, in public enterprises founded by the bodies of čl. 13, enterprises, firms, other legal persons or associations
+15 | d | jobs with the employer where the convicted person was employed | may be the same jobs as before or other jobs
+16.1 | c | MP | assigns convicted persons to the work and sets the kind of job and the post, with regard to their abilities and knowledge
+16.2 | c | MP | takes measures to improve the execution of the work, gives expert help, collects and processes statistical data and does other tasks laid down in regulations
+16.3 | o | MP | cooperate with other state bodies, scientific and other institutions, professional associations, other legal persons and individuals to improve the conditions of the work and help convicted persons
+16.4 | o | MP | inform the public of the conditions and state of execution of the work, to involve the community | it is in the public interest or the Ministry finds it necessary
+17.1 | o | MP; EM | have the work done in a way that guarantees the convicted person and the family respect for human dignity, basic rights and freedoms and privacy | PASS
+17.2 | x | any person | discriminate on grounds of race, skin colour, sex, language, religion or belief, political or other conviction, national or social origin
+17.3 | p | OS | receive compensation for damage | the person was subjected to unlawful treatment or to the discrimination of st. 2
+18.1 | o | MP | execute the work under an individual programme, in line with this Rulebook | PASS
+18.2 | o | CS; CO | set the individual programme for each convicted person, on the basis of personality, personal circumstances, health, employment, ability and expertise
+19.1 | o | MP | execute the final judgment replacing prison by work for the common good through a civil servant of the Ministry and a commissioner
+19.2 | d | commissioner (povjerenik) | is an employee of the legal person where the work is done who directly supervises the execution of the work | | | Povjerenik je...za opće dobro | 
+19.2 | c | M | appoints the commissioner by a decision | on the proposal of the head of that legal person | | kojeg na prijedlog...ministar pravde
+19.3 | o | CS; CO | have university education, at least three years of work experience and human qualities fit to be a model for the convicted person | | experience_years_min=3
+19.4 | d | CO | need not have university education | exceptionally; the legal person has no suitable employees with university education
+19.5 | o | MP | keep a register of commissioners
+19.6 | d | CS; CO | answer for their work to the Minister of Justice
+20.1 | o | MP | organise training of the commissioners and acquaint them with their rights and duties
+20.2 | p | MP | ask for help with the training from the ministries competent for health, labour and social protection, education and sport, and as needed from other state bodies, institutions, associations and experts
+20.3 | c | M | issues the rulebook on the way of work, responsibility, training and register of commissioners
+21.1 | o | EM | have an activity that matches the general purpose of criminal sanctions and the special aim of the work
+21.2 | p | OS | do the work with the employer where he or she was employed until then | the employer and the convicted person agree
+21.3 | c | M | concludes contracts with state bodies, institutions, employers of st. 2 and other legal persons on the common interest in the work and on sending convicted persons to it | | | | čl. 21 st. 2
+*21.4 | o | M; EM | set out in the contract the employer's activity, the kinds of jobs, the place of work, the list of persons who can be appointed commissioners, the duration, the conditions for terminating the contract, the rights and duties of the Ministry and the employer and other relevant questions | PASS | | | čl. 21 st. 3
+21.5 | o | MP | keep a register of the employers with contracts under st. 3 and a list of posts
+22.1 | o | MP | give the decision assigning the convicted person to work and the decision appointing the commissioner | | deadline_days=15; deadline_from=receipt of the final judgment
+22.2 | o | MP | assign the convicted person by a decision to an available post, in line with this Rulebook | PASS
+22.3 | o | MP | send the convicted person to a medical examination of fitness for the jobs to be assigned | before the decision on assignment
+22.4 | o | MP | set in the decision, in agreement with the employer, the beginning, schedule and end of the work | PASS
+22.5 | p | MP | adapt the time of the work to the needs of the convicted person by changing the decision | on the convicted person's proposal; depending on the need, kind and place of the work; PASS
+22.6 | o | MP | inform the court that gave the judgment of the beginning of the work
+23 | d | decision of the Minister on assigning the convicted person to work | is final | | | Rješenje ministra...je konačno
+23 | x | OS | start an administrative dispute against the decision on assignment | | | protiv njega
+24 | o | M | inform the Court, so that it decides on executing the prison sentence first imposed | the convicted person does not report to the civil servant within eight days of being summoned, or the summons could not be delivered to the address given, or the person does not report to the employer, or refuses to work; not for the reasons of čl. 31 and 32 | report_days=8 | | čl. 22 st. 4
+25.1 | o | MP | set in the decision appointing the commissioner: the commissioner's rights and duties, the period of appointment, the name of the convicted person supervised and the fee for the commissioner's work | PASS
+25.2 | c | MP | issues the rulebook on the criteria for the commissioners' fee
+26.1 | p | persons entitled to appeal | appeal to the Ministry of Justice against the Minister's decision appointing the commissioner | the text names no appellant | deadline_days=3; deadline_from=receipt of the decision
+26.2 | d | appeal (žalba) | against the decision of st. 1 does not delay its execution
+26.3 | d | decision on the appeal | is final | | | Rješenje po žalbi...je konačno | čl. 26 st. 1
+26.3 | x | persons entitled to appeal | conduct an administrative dispute against the decision on the appeal | | | protiv njega
+27.1.t1 | p | M | replace a commissioner at the commissioner's own request | PASS
+27.1.t2 | p | M | replace a commissioner who is suddenly prevented from doing the tasks | PASS
+27.1.t3 | p | M | replace a commissioner on a founded doubt about impartiality or circumstances that point to a possible conflict of interest | PASS
+27.2 | p | M | dismiss the commissioner and appoint another | the commissioner does not supervise conscientiously and in line with regulations; on the proposal of the head of the legal person where the sanction is executed
+27.3 | p | CO | appeal to the Ministry of Justice against the decision of st. 2 | | deadline_days=3; deadline_from=receipt of the decision
+27.4 | d | appeal (žalba) | does not delay the execution of the decision
+27.5 | d | decision on the appeal | is final | | | Rješenje doneseno po žalbi...je konačno
+27.5 | x | CO | start an administrative dispute against the decision on the appeal | | | protiv njega
+27.6 | o | MP | enter the decision of st. 2 in the register of commissioners | PASS | | | čl. 19 st. 5; Pravilnik o izboru, načinu rada, odgovornosti, obučavanju i evidenciji povjerenika (54/07, 41/10) čl. 11
+28.1 | d | RB | the general regulations or the employer's acts apply to the convicted person's working time, break, daily and weekly rest and use of protective equipment
+28.2 | o | EM | insure convicted persons against accidents at work and occupational diseases | during the work for the common good
+28.3 | d | OS | is liable for damage caused to the employer | intentionally or by gross negligence; during the work for the common good
+29 | p | MP | recognise transport costs up to the monthly transport allowance of employees and civil servants of the institutions of BiH | on the employer's proposal; the employer cannot organise collective transport with the other workers; the distance from home to work requires public transport
+30.1 | p | OS | have a hot meal during work | while doing the work with an employer or another legal person
+30.2 | p | EM | ask the Ministry of Justice to refund the costs of the hot meal | not above the amount per working day set for employees and civil servants of the institutions of BiH
+31.1 | p | MP | postpone or interrupt the work | at the request of the convicted person, defence counsel or a centre for social work; PASS
+31.2 | o | AP | file the request with the Ministry of Justice | PASS | | Molba se podnosi...Ministarstvu pravde.
+31.2 | o | AP | state in the request the reasons and evidence of the facts that justify the postponement or interruption under čl. 132 st. 3 and 4 of the Law on execution | PASS | | U molbi se moraju | L132 st. 3; L132 st. 4
+31.3 | p | AP | file the request for postponement | within three days of delivery of the decision on assignment | deadline_days=3; deadline_from=delivery of the decision on assignment to the work | Molba za odgodu...rasporedu na rad za opće dobro
+31.3 | p | AP | file the request for postponement after the three days | the reasons arose later; the work has not yet begun; not later than 48 hours after learning of them | deadline_hours=48; deadline_from=learning of the reasons | a nakon proteka
+31.4 | d | request (molba) | 'contains' (sadržava) the execution of the decision on the work, as printed; st. 6 has 'delays' (zadržava) | | | | čl. 31 st. 6
+31.5 | p | AP | file the request for interruption | | deadline_hours=24; deadline_from=the circumstance that is the reason for the interruption
+31.6 | d | request (molba) | delays the execution of the decision on assignment to the work
+31.7 | o | M | give the decision on postponement or interruption | | deadline_days=3; deadline_from=receipt of the request
+32.1.t1 | d | reason for postponing or interrupting the work | is a sudden illness of the convicted person
+32.1.t2 | d | reason for postponing or interrupting the work | is a death, serious illness or circumstances in which, in the opinion of the centre for social work, the convicted person became the only one obliged to care for minor children, a spouse or extramarital partner, a parent, an adoptive parent or an adopted child
+32.1.t3 | d | reason for postponing or interrupting the work | is the need to do or finish work caused by a natural or other disaster | not doing it would cause considerable material damage; the close family has no other person able to work
+32.2 | p | MP | interrupt the work also in other justified cases | exceptionally; not longer than the period of st. 4 (three days) | period_days_max=3
+32.3 | o | OS | prove the reasons of st. 1 and 2 by a certificate or another document
+32.4 | p | M | postpone or interrupt the work while the illness lasts | the reason of st. 1 item 1; PASS | | Izvršavanje rada...bolest traje | čl. 32 st. 1 tač. 1
+32.4 | x | M | postpone or interrupt the work for longer than twenty days for the reason of st. 1 item 2 | PASS | period_days_max=20 | zbog razloga iz tačke 2....dvadeset dana | čl. 32 st. 1 tač. 2
+32.4 | x | M | postpone or interrupt the work beyond the completion of the job, and in any case for longer than twenty days, for the reason of st. 1 item 3 | PASS | period_days_max=20 | zbog razloga iz tačke 3....dvadeset dana | čl. 32 st. 1 tač. 3
+32.4 | x | MP | interrupt the work for longer than three days in the case of st. 2 | PASS | period_days_max=3 | u slučaju iz stava (2)
+32.5 | x | M | allow repeated postponements for longer than six months in all | PASS | period_months_max=6
+32.6 | o | MP | inform the court that gave the judgment | repeated postponement because of an illness of the convicted person that lasts longer than six months | duration_months_over=6 | U slučaju ponovljene...izrekao presudu
+32.6 | c | CT | decides on the further execution of the judgment | the case of repeated postponement for illness over six months | | koji donosi odluku
+32.7 | x | M | allow repeated interruptions for longer than thirty days | PASS | period_days_max=30
+32.8 | o | MP | inform the court that gave the judgment | repeated interruption because of an illness of the convicted person that lasts longer than thirty days | duration_days_over=30 | U slučaju ponovljenog...izrekao presudu
+32.8 | c | CT | decides on the further execution of the judgment | the case of repeated interruption for illness over thirty days | | koji donosi odluku
+32.9 | d | RB | the law on postponing a prison sentence for persons liable to military service applies accordingly to postponement for them
+32.10 | x | M | allow a postponement or interruption that would make the execution of the work time-barred | PASS
+33.1 | o | CS | acquaint the convicted person with the rights and duties during the work, the way to exercise the rights and the consequences of irregular or failed execution | when sending the person to the work
+33.2 | o | CO | introduce the convicted person to the job, give the help and protection needed and, with the civil servant, supervise the fulfilment of the work
+33.3 | p | CS | give the commissioner closer instructions and set conditions for the execution of the work
+33.4 | o | CS | inspect the execution of the work in person at least once in ten days and note it in the personal sheet of the convicted person | | interval_days_max=10
+34.1 | o | MP | keep the register of convicted persons (matična knjiga) and the personal sheet (osobni list) of convicted persons | PASS
+34.2 | o | CO | keep a personal sheet for each convicted person supervised
+34.3 | c | M | issues the instruction on the register of convicted persons and the personal sheet
+35 | o | MP | keep in the register personal data, data on the judgment, on the time and place of the work and from the concluding report, and other data under the instruction | PASS
+36.1 | o | MP | keep a personal sheet for every convicted person | PASS
+36.2 | o | MP | enter in the personal sheet data on the convicted person and the documents needed to follow the lawfulness of the execution, in particular those of items 1 to 8 | PASS | | U osobni list...a posebno:
+36.2.t1 | o | MP | put the judgment in the personal sheet | PASS
+36.2.t2 | o | MP | put the decision on assignment and other decisions on the work and its execution in the personal sheet | PASS
+36.2.t3 | o | MP | put the programme of execution and its changes in the personal sheet | PASS
+36.2.t4 | o | MP | put notes on the observations and opinions of the civil servant and the commissioner in the personal sheet | PASS
+36.2.t5 | o | MP | put the commissioner's notices on the execution or neglect of the work in the personal sheet | PASS
+36.2.t6 | o | MP | put the convicted person's objection and the Minister's decision on it in the personal sheet | PASS
+36.2.t7 | o | MP | put the commissioner's report on the completed work in the personal sheet | PASS
+36.2.t8 | o | MP | put the concluding report on the work done in the personal sheet | PASS
+36.3 | o | CO | keep a personal sheet for every convicted person with the data and documents needed to follow the execution of the work, in particular those of items 1 to 5 | | | Povjerenik vodi...a posebno:
+36.3.t1 | o | CO | put the decision on assignment in the personal sheet
+36.3.t2 | o | CO | put the programme of execution and its changes in the personal sheet
+36.3.t3 | o | CO | put the commissioner's observations and opinions in the personal sheet
+36.3.t4 | o | CO | put the report on the work and conduct of the convicted person in the personal sheet
+36.3.t5 | o | CO | put the report on the completion of the work in the personal sheet
+36.4 | p | OS | inspect all data in the personal sheet
+37.1 | o | CO | report to the Ministry of Justice on the work and conduct of the convicted person
+37.2 | o | CO | file the report after each third of the work done, and more often if needed | PASS | share_interval=1/3
+37.3 | o | CO | inform the Ministry of Justice without delay of neglect of the duty to work
+37.4 | o | CO | file with the Ministry of Justice a report on the completed work | after the work is done
+37.5 | o | MP | draw up the concluding report on the work done and deliver it to the court that gave the judgment | on the basis of the commissioner's report on the completed work
+38.1 | d | neglect of the duty to work (zanemarivanje obaveze rada) | is being late, unjustified absence, leaving work, intentionally bringing oneself into a state of reduced capacity, intentionally damaging the means of work, not respecting the organisation and way of work, and conduct and relations with the employer's staff or users that do not serve the special aim of the work
+38.2 | o | CO | inform the Ministry of Justice without delay | the case of st. 1
+38.3 | p | EM | terminate the contract with the Ministry | repeated neglect of the duty to work; under the conditions laid down in the contract; the text cites čl. 21 st. 5, the contract is in čl. 21 st. 3 and 4 | | | čl. 21 st. 3; čl. 21 st. 4
+38.4 | o | EM | inform the Ministry of Justice in writing and without delay of the intention to terminate the contract | | | Poslodavac je dužan...raskidanja ugovora
+38.4 | o | MP | inform the court that replaced prison by the work | the employer intends to terminate the contract | | a Ministarstvo pravde
+38.5 | o | MP | ensure that the convicted person does the work with another employer | the court does not decide within 15 days of receiving notice of the termination that the person be returned to serve the prison sentence | court_decision_days=15
+39.1 | p | OS | object to the Minister of Justice about the data in the personal sheet, the work programme, the commissioner's report and improper treatment by the civil servant and the commissioner
+39.2 | o | CS; CO | note the objections in the personal sheet and deliver them to the Minister of Justice
+39.3 | o | MP | hear the convicted person, the civil servant and the commissioner and establish whether the objection is justified | | deadline_days=8; deadline_from=receipt of the objection | U roku ne dužem...opravdanost prigovora
+39.3 | o | MP | give written instructions for removing the justified reasons of the objection, or designate another civil servant or commissioner for that person | | deadline_days=3; deadline_from=the end of the eight days for the hearing | u daljnjem roku
+40 | c | MP | supervises the implementation of this Rulebook, the execution of the work and the work of the commissioners
+41.t1 | o | M | issue the rulebook on the choice, way of work, responsibility, training and register of commissioners | a transitional rule of the first text, 18/06 | deadline_months=3; deadline_from=entry into force of this Rulebook
+41.t2 | o | M | issue the rulebook on the criteria for the commissioners' fee | a transitional rule of the first text, 18/06 | deadline_months=3; deadline_from=entry into force of this Rulebook
+41.t3 | o | M | issue the instruction on the register and the personal sheet of convicted persons | a transitional rule of the first text, 18/06 | deadline_months=3; deadline_from=entry into force of this Rulebook
+42.t1 | o | MP | establish the list of employers that meet the conditions for the work | a transitional rule of the first text, 18/06 | deadline_days=90; deadline_from=adoption of this Rulebook
+42.t2 | o | MP | conclude contracts with employers on the work | a transitional rule of the first text, 18/06 | deadline_days=90; deadline_from=adoption of this Rulebook
+42.t3 | o | MP | appoint a commissioner | a transitional rule of the first text, 18/06 | deadline_days=90; deadline_from=adoption of this Rulebook
+42.t4 | o | MP | organise the training of commissioners | a transitional rule of the first text, 18/06 | deadline_days=90; deadline_from=adoption of this Rulebook
+43 | o | MP | inform the Court of BiH of the possibility of executing work for the common good, the kinds of jobs and the number of convicted persons who can do it
+44 | d | RB | the Rulebook 18/06, 43/10 and 18/14 ceases to apply when this Rulebook enters into force
+45 | d | RB | is published as a consolidated text in Službeni glasnik BiH and enters into force on the day of publication
+@ pravilnik-o-izvrsenju-mjera-sigurnosti-obaveznog-psihijatrijskog-lijecenja-i-obaveznog-lijecenja-od-ovisnosti
+1 | d | RB | lays down the treatment and way of life of persons on whom, with a prison sentence, the security measures of mandatory psychiatric treatment or mandatory treatment of addiction were imposed, singly or together, in the state prison (Zavod) or in the Public Institution Institute for Forensic Psychiatry Sokolac
+2.1 | o | FPI | carry out the security measures of mandatory psychiatric treatment and mandatory treatment of addiction | the measures were imposed with a prison sentence; PASS
+2.2 | o | FPI | carry out the measures in the special forensic department (Odjeljenje) | PASS
+2.3 | o | H | carry out the security measures in the psychiatric departments of the general health or hospital institution of the person's place of residence | the measures were imposed with a suspended sentence, a suspended sentence with protective supervision or work for the common good; PASS
+2.4 | p | bodies sending the person to treatment | send the persons of st. 3 to the Institute for Forensic Psychiatry | treatment within primary, hospital or other specialised health care was not made possible in the place of residence; PASS | | | čl. 2 st. 3
+2.5 | o | FPI | provide accommodation, treatment, stay and guarding under the Agreement on accommodation and compensation of costs for security measures (89/09) | a security measure or another measure requiring placement in the Institute was imposed; PASS | | | Sporazum o smještaju i naknadi troškova za izvršenje mjera sigurnosti (Službeni glasnik BiH 89/09)
+3.1 | d | execution of the security measures | comes before the serving of the prison sentence
+3.2 | d | time spent in institutions for treatment in executing the security measures | counts towards the prison sentence
+4.1 | o | HS | provide psychiatric treatment to all prisoners who need it and take special care to prevent self-harm and suicide or attempts | persons with lesser mental disorders who do not fall under čl. 2
+4.2 | o | Z | have available for the persons of st. 1 a prison hospital inside or outside the prison, or special departments under medical supervision, and other suitable forms of health care under the Law | PASS
+5 | d | person with an imposed security measure (lice sa izrečenom mjerom sigurnosti) | is a person sentenced by a final judgment to prison with a security measure that is carried out in the Zavod | | | 1. Lice sa izrečenom
+5 | d | person with mental disorders (lice s duševnim smetnjama) | is a mentally ill person, a person with a mental disorder, an insufficiently mentally developed person, a person addicted to alcohol or drugs | | | 2. Lice s duševnim
+5 | d | Department (Odjeljenje) | is the special forensic department at the Zavod where hospital treatment in psychiatry connected with the security measures is given | | | 3. Odjeljenje je
+5 | d | psychiatrist (psihijatar) | is a doctor of medicine specialised in psychiatry or neuropsychiatry | | | 4. Psihijatar
+5 | d | doctor of medicine (doktor medicine) | is a person who has completed medical school and passed the state examination | | | 5. Doktor
+5 | d | minor (maloljetno lice) | is a person older than fourteen and under eighteen who has not acquired legal capacity | | age_over=14; age_under=18 | 6. Maloljetno
+5 | d | medical procedure (ljekarski postupak) | is a form of treatment, a diagnostic procedure, admission and placement in the Department for diagnosis and treatment, inclusion in its educational programmes, and research on protecting and improving the health of persons with mental disorders | | | 7. Ljekarski
+5 | d | substantially diminished responsibility (bitno smanjena uračunljivost) | is a mental state at the time of the offence that, because of a permanent or temporary mental illness, temporary mental disturbance or retarded development, substantially reduced the ability to understand the significance of the act or to control one's conduct | | | 8. Bitno
+5 | d | diminished responsibility (smanjena uračunljivost) | exists where the ability to understand the significance of the act and to control one's conduct at the time of the offence was reduced, but not substantially | | | 9. Smanjena
+5 | d | narcotic drug (opojna droga) | is a medicine or dangerous substance with addictive and psychotropic properties, or one easily turned into it, if it is under control by an international convention ratified by BiH or was declared a narcotic drug by the competent institution of BiH or of an entity | | | 10. Opojna
+5 | d | alcoholism (alkoholizam) | is an illness, and an alcoholic a patient, from excessive and long use of alcoholic drinks that causes mental and physical addiction, health problems and family and social disturbances | | | 11. Alkoholizam
+6.1 | o | DEP | apply suitable psychotherapy, pharmacotherapy, sociotherapy and, if possible, work therapy, in line with the medical finding of the competent specialist and the person's mental and physical health | during the security measure in the Department; PASS
+6.2 | o | any person dealing with the person under a security measure | treat the person humanely and with respect for human dignity | PASS
+7 | o | DEP | apply modern methods to the treatment of addiction to alcohol and drugs, covering the biological, psychological and social dimensions, on a multidimensional and integral principle | PASS
+8 | o | SM | comply with this Rulebook and the orders and instructions of the prison director, the head of the Department and other employees and authorised persons
+9.1 | o | DEP | admit the person on the basis of a final judgment of the competent court | PASS
+9.2 | o | DEP | establish the person's identity from the identity card and the personal data in the judgment | at admission to the Department; PASS
+9.3 | x | DEP | admit a person brought without a referral act and an identity card | PASS
+9.4 | c | authorised person of the Department (ovlašteno lice Odjeljenja) | carries out the admission
+10 | p | SM | be acquainted with the rights and duties and be instructed how to exercise the rights | at admission, and later at the person's express request | | - biti upoznato u
+10 | p | SM | be acquainted with the reasons and aims of the placement, the aim, nature, consequences, benefits and dangers of the proposed treatment, and the benefits and dangers of other possible treatment | | | - biti upoznato s
+10 | p | SM | take an active part in planning and carrying out the treatment, recovery and resocialisation | | | - aktivno
+10 | p | SM | be educated and trained for work under the general programme or a special one for persons with learning difficulties | | | - obrazovati
+10 | p | SM | receive a suitable money payment for work in work-therapy jobs | the Zavod earns income from the jobs | | - na odgovarajuću
+10 | p | SM | complain to the head of the Department about the form of treatment, the diagnosis and a breach of rights and freedoms | | | - podnositi
+10 | p | SM | consult a doctor or lawyer of his or her choice in private | at the person's own cost | | - savjetovati
+10 | p | SM | associate with other persons in the Department and receive visits | | | - družiti
+10 | p | SM | send and receive mail, parcels and press, and telephone | at the person's own cost | | - о svom trošku slati
+10 | p | SM | follow radio and television programmes | | | - pratiti
+10 | p | SM | possess articles for personal use | | | - posjedovati
+10 | p | SM | take part in religious activities of his or her choice | within the possibilities of the Zavod | | - učestvovati
+10 | p | SM | propose a transfer to another Zavod | | | - predlagati
+11 | p | family members and other persons acting in the person's interest | exercise the rights of čl. 10 items 1, 2, 3, 5, 6 and 13 in the name of the person under the security measure | | | | čl. 10
+12.1 | p | SM | have articles of personal hygiene, writing materials, linen in the quantity needed, clothes, books and other written and printed things | during the stay in the Department
+12.2 | o | staff member searching the person (radnik koji vrši pretres) | take away, during the search, things the person may not have in the Department | PASS
+13.1 | o | staff member searching the person (radnik koji vrši pretres) | draw up a record of the things taken away, in three copies | PASS | count_copies=3 | O oduzetim stvarima...tri primjerka
+13.1 | o | staff member searching the person (radnik koji vrši pretres); SM | sign the record of the things taken away | | | koji potpisuju
+13.2 | o | staff member searching the person (radnik koji vrši pretres) | give one copy of the signed record to the person, put the second in the parcel with the things and keep the third in the block of records | PASS
+14.1 | o | DEP | return the things taken away to the person's family with a record signed by the receiver and the giver | PASS
+14.2 | o | DEP | confiscate things that are not in legal circulation or are prohibited | PASS
+15 | o | DEP | acquaint the person with this Rulebook and with his or her rights and duties | after admission to the Department; PASS
+16 | o | SM | do household work (cleaning and maintaining the rooms used and the fenced walking area) and other work that can be organised in the Department | during the stay in the Department
+17 | o | TEAM | propose suitable work therapy within the grounds of the Department | after the suitable treatment is established; the person's state of health is satisfactory; PASS
+18 | o | DEP | place all persons under a security measure in common rooms, with regard to the needs of their health | PASS
+19.1 | p | SM | have a bed, a suitcase and bed linen of his or her own
+19.2 | o | DEP | change the bed linen every 15 days, and more often if possible | PASS | interval_days_max=15
+20 | p | SM | have clothes and shoes sent by the family | | | Lica sa izrečenom...pošalje porodica
+20 | o | DEP | give the person a suitable uniform | if possible | | po mogućnosti
+21.1 | o | SM | keep all equipment issued conscientiously and maintain it hygienically
+21.2 | o | SM | compensate the damage in the value of the equipment | intentional destruction or gross negligence; by the assessment of the head of the Department, depending on the person's health
+22 | o | SM | keep the beds made during the day | | | Kreveti lica...zategnuta
+22 | p | SM | rest on the bed during the day | the person is in poorer health; the expert staff allows it | | ako su u pitanju
+23.1 | o | DEP | have the rooms where the persons stay cleaned and aired every day by a schedule set in advance | PASS | interval_days_max=1
+23.2 | o | DO | directly supervise the hygiene in the rooms
+24 | o | HW | regularly check all equipment (shoes, clothes, bed linen) and the drinking water
+25.1 | o | SM | keep up personal hygiene every day
+25.2 | o | SM | bathe once a week | | count_per_week=1 | Kupanje je obavezno...jedanput sedmično
+25.2 | p | DEP | allow bathing more often than once a week | with regard to the work therapy; PASS | | može se odobriti
+26.1 | o | SM | be shaved and have the hair cut regularly by the barber in the barber's shop of the Zavod
+26.2 | p | SM | shave himself or herself, only with disposable razors ('bicevi') kept by the health staff in the meantime | depending on the person's health
+27 | o | HW | take suitable measures to treat the sick and prevent the spread of the disease | an infectious disease or similar appears
+28.1 | o | Z | give the persons food from the prisoners' kitchen that by kind, quantity and calories matches the Rulebook on the food of detainees and prisoners and the tables of calorific value | PASS | | | Pravilnik o ishrani pritvorenika i zatvorenika
+28.2 | o | DEP | have the food brought from the kitchen to the Department in the quantity needed | PASS
+29.1 | p | SM | receive three meals a day | | meals_per_day=3
+29.2 | p | DL | prescribe a diet for sick persons | in line with the assessed gravity of their health
+30.1 | o | DEP | set the food by a menu every 7 days | PASS | interval_days=7
+30.2 | o | SM | eat in the dining room of the Department | PASS
+30.3 | p | SM | keep food bought in the shop of the Zavod or received in a parcel from the family in the bedrooms and day rooms
+31.1 | p | SM | use the shop of the Zavod
+31.2 | o | DEP | have the things bought in the shop brought to the Department in line with its organisational possibilities | PASS
+*32 | d | health care of persons under a security measure | consists of medical examinations, treatment in the Department, hospital treatment, vaccination, specialist examinations and dental care
+*33 | d | protection and improvement of the health of persons under a security measure | is achieved by: suitable diagnosis and psychiatric and addiction treatment; scientific research, with protection from medical and scientific research without the consent of the person or representative; inclusion in educational programmes; recovery and inclusion in the family, work and social environment; suitably trained staff; encouraging association of the persons to exercise their rights and for self-help and help
+34.1 | p | SM | have his or her health protected and improved
+34.2 | p | SM | have the same conditions of treatment as persons placed in other health institutions
+34.3 | x | any authority | limit the freedoms and rights of a person under a security measure otherwise than by a law | also by law only if necessary to protect the health or safety of that person or others
+35.1 | o | any person dealing with the person under a security measure | protect and respect the person's dignity in all circumstances | PASS
+35.2 | p | SM | be protected from any form of ill-treatment and degrading treatment
+35.3 | x | any person dealing with the person under a security measure | put the person in an unequal position because of the mental disorder | PASS | | Lica sa izrečenom...duševne smetnje
+35.3 | d | special measures to protect the rights or improve the health of persons with mental disorders | are not a form of unequal treatment | | | Posebne mjere
+36 | o | PSY; HW | organise the treatment so that it restricts the persons' freedoms and rights, causes physical and mental discomfort or offends their personality and dignity as little as possible
+37 | o | PSY; HW | give voluntary cooperation in treatment and respect for the persons' wishes and needs priority over coercive measures
+38.1 | x | HW; PSY | examine the person or subject the person to a medical procedure without the person's oral consent | the person can understand the nature, consequences and danger of the procedure and can decide and express his or her will; also with consent only if there are medical reasons; PASS
+38.2 | c | doctor of medicine or psychiatrist (doktor medicine ili psihijatar) | establishes the ability to consent at the time when the person makes the decision | | | Sposobnost davanja...donosi odluku | čl. 38 st. 1
+38.2 | p | doctor of medicine or psychiatrist (doktor medicine ili psihijatar) | carry out the examination that establishes the ability to consent | the person does not openly oppose it; PASS | | Pregled kojim se...obavljanju tog pregleda.
+38.2 | p | doctor of medicine or psychiatrist (doktor medicine ili psihijatar) | examine the ability to consent also against the person's will | the person opposes it; because of the mental disorder the person seriously or directly endangers his or her own life, health or safety or that of others; PASS | | U slučaju protivljenja
+38.3 | o | HW | enter the oral consent in the health documentation | PASS | | Usmeni pristanak...zdravstvenu dokumentaciju
+38.3 | p | SM | ask that a person he or she trusts be present at the giving of consent | the person of st. 1 | | Lice iz stava 1.
+38.4 | x | HW; PSY | subject a person unable to consent to a medical procedure other than one in the person's best interest | the person cannot at the moment understand the nature, consequences or danger of the procedure, or cannot decide or express a free will; PASS
+38.5 | x | HW; PSY | examine a minor unable to consent or subject the minor to another medical procedure without the consent of the legal representative | PASS | | Maloljetno lice...zastupnika
+38.5 | o | HW; PSY | take the minor's opinion into account according to age and maturity (treba) | PASS | | Mišljenje maloljetnika
+38.6 | x | HW; PSY | examine a person unable to consent or subject the person to another medical procedure without the consent of the legal representative | an exception for persons without one is in the same paragraph; PASS | | Lice sa izrečenom...zakonskog zastupnika
+38.6 | p | HW; PSY | examine a person unable to consent by the standards of st. 2 and 3 | the person has no legal representative; PASS | | ako ga nema
+38.7 | o | PSY | give the persons who consent the same information, under the same conditions, that must be given to the person with mental disorders who consents | consent is given by the persons of st. 4 and 5
+38.8 | p | SM; legal representative who gave consent | withdraw the consent of st. 1, 4 and 5 at any moment | PASS | | Pristanak iz stava...trenutku
+38.8 | o | HW; PSY | explain to the person withdrawing consent the consequences of ending the medical procedure | PASS | | Licu koje povlači
+39 | d | consent of čl. 38 st. 1, 4 and 5 | need not be sought | obtaining it would directly endanger the person's life, or a serious and direct danger of faster deterioration of health would threaten | | Traženje pristanka...njegovog zdravlja
+39 | x | HW; PSY | apply the medical procedure without consent after the danger has ended | PASS | | Ljekarski postupak se
+40.1 | x | HW; PSY | apply electroconvulsive or hormonal treatment without the written consent of the person or, if the person is unable to give it, of a person of čl. 11 | all conditions of the paragraph must be met; an exception is in st. 2; PASS | | na osnovu pismenog...ovog Pravilnika
+40.1 | x | HW; PSY | apply electroconvulsive or hormonal treatment without a positive opinion of a second psychiatrist on the need for it and its consequences | all conditions of the paragraph must be met; PASS | | uz pozitivno
+40.1 | x | HW; PSY | apply electroconvulsive or hormonal treatment before all other methods of treatment are exhausted | all conditions of the paragraph must be met; PASS | | ako su prethodno
+40.1 | x | HW; PSY | apply electroconvulsive or hormonal treatment that is not necessary for treating the person | all conditions of the paragraph must be met; PASS | | ako je primjena
+40.1 | x | HW; PSY | apply electroconvulsive or hormonal treatment that is expected to have harmful side effects | all conditions of the paragraph must be met; PASS | | ako se ne očekuje
+40.2 | p | HW; PSY | apply electroconvulsive treatment without the consent of the person or of the persons of čl. 11 | obtaining it would directly endanger the person's life, or a serious and direct danger of grave deterioration of health would threaten; PASS | | Prema licu sa...njegovog zdravlja
+40.2 | x | HW; PSY | apply the procedure without consent after the danger has ended | PASS | | Ljekarski postupak se
+40.3 | o | HW; PSY | enter the treatment of st. 1 and 2 in the medical documentation, with the written consent and the opinion of the second doctor | PASS
+40.4 | x | HW; PSY | apply psychosurgery and castration | PASS
+41 | x | researchers (biomedicinska istraživanja) | undertake biomedical research on persons under a security measure if there is another suitable possibility of research on people | all conditions of the article must be met; PASS | | ako nema druge
+41 | x | researchers (biomedicinska istraživanja) | undertake biomedical research on persons under a security measure if its danger is disproportionate to its benefit | all conditions of the article must be met; PASS | | ako opasnost
+41 | x | researchers (biomedicinska istraživanja) | undertake biomedical research on persons under a security measure who were not informed of their rights and legal protection | all conditions of the article must be met; PASS | | ako su lica sa izrečenom mjerom sigurnosti, koja
+41 | x | researchers (biomedicinska istraživanja) | undertake biomedical research on persons under a security measure who have not given written consent, which can be withdrawn at any moment | all conditions of the article must be met; PASS | | ako su lica sa izrečenom mjerom sigurnosti koja
+42.1 | o | CARE | keep as a professional secret everything they learn or notice while protecting and treating the persons
+42.2 | x | CARE | disclose what they learned or noticed about mentally ill persons without the consent of these persons or their legal representative | exceptions are in st. 3 | | | čl. 42 st. 3
+42.3 | p | CARE | disclose without consent what they learn during treatment to another psychiatrist or doctor of medicine | it is necessary for giving medical help to the person | | drugom psihijatru
+42.3 | p | CARE | disclose without consent what they learn during treatment to officials of centres for social work and other state bodies | it is necessary for them to act on persons under a security measure within their powers | | službenim licima
+42.3 | p | CARE | disclose without consent what they learn during treatment | it is necessary in the general interest, or in an interest of another person more important than the secret | | ako je to nužno učiniti | čl. 42 st. 5
+42.4 | x | CARE | disclose more data than necessary for the purpose of st. 3 | PASS | | Otkrit će se...ovog člana
+42.4 | x | recipients of the data; CARE | use the data for purposes other than those for which they were given | PASS | | ti podaci
+42.5 | d | general interest, or an interest more important than the secret | is disclosing that the person is preparing an act for which a law lays down five years of prison or a heavier punishment | | offence_prison_from_years=5 | otkrivanje saznanja
+42.5 | d | general interest, or an interest more important than the secret | is discovering or trying the gravest offences, if this would be considerably slowed or made impossible without disclosing the data, and protecting public health and safety | | | otkrivanje ili suđenje
+42.5 | d | general interest, or an interest more important than the secret | is preventing another person from being exposed to a direct and serious danger to life or health | | | sprečavanje izlaganja
+42.6 | o | persons using clinical and other materials in lectures or research | hide the identity of the persons under a security measure in the materials
+43.1 | x | DEP | make the health documentation on the treatment available to anyone but the court | st. 4 and čl. 42 st. 3 let data be given to others; PASS | | | čl. 43 st. 4; čl. 42 st. 3
+43.2 | o | DEP | include in the health documentation only the data necessary for the aim for which its delivery is asked | PASS
+43.3 | x | CT | use as evidence the person's statements in the medical documentation on having committed an offence | PASS
+43.4 | p | DEP | give data from the medical documentation for official purposes to the bodies competent for health, social, family or pension protection | at their request; the data are needed for that protection; only with the consent of the person or, if the person is unable to give it, of the legal representative; PASS
+44 | o | DEP | cooperate with the health service of the Zavod, which has a surgery, an infirmary and a pharmacy, in giving health care
+45 | c | DL | sends persons to health institutions outside the Department | with the consent of the head of the Department
+46.1 | p | SM | ask to be examined by a specialist | the doctor of the Department did not order the examination; at the person's own cost
+46.2 | o | DEP | bear the costs of treatment and transport | the doctor sends the person for treatment to a health institution outside the Department
+47.1 | o | DEP | give health services in the surgery of the Department | PASS
+47.2 | p | SM | ask for medical help during the whole day | urgent cases
+48.1 | p | SM | obtain medicines at his or her own cost or receive them from family members | the Department does not have them
+48.2 | o | SM | have the prior consent of the doctor of the Department for obtaining the medicines | PASS | | | čl. 48 st. 1
+49.1 | o | SM | take medicines under the control of a medical technician, at the time set in advance or as needed
+49.2 | o | HW | keep all medicines in the surgery under their control | PASS
+50.1 | o | SM | keep to the daily schedule of treatment and activities in the Department
+50.2 | o | SM | get up half an hour before breakfast in the Zavod | | minutes_before=30 | Ustajanje lica...u Zavodu
+50.2 | o | SM | go to night rest at 23 hours at the latest | | time_latest=23:00 | odlazak na noćni
+51.1 | o | DEP | organise breakfast from 7.00 to 10.00, lunch from 12.30 to 15.30 and dinner from 18.00 to 20.00 | PASS | breakfast=07:00-10:00; lunch=12:30-15:30; dinner=18:00-20:00
+51.2 | c | HD | sets the schedule of meals by a special instruction
+51.3 | d | RB | čl. 15 to 26 of the Rulebook on clothing and shoes, food, disciplinary procedure and solitary confinement (20/05) apply to food, its calorific value, the inspection of food and the kitchen, hygiene and refusal of food | not where contrary to the medical treatment and this Rulebook | | | Pravilnik o odjeći i obući, ishrani, disciplinskom postupku, uslovima i načinu izdržavanja disciplinske kazne upućivanja u samicu i mjere usamljenja (20/05) čl. 15 do 26
+52.1 | p | SM | stay in the fresh air for at least 3 hours a day | | hours_per_day_min=3
+52.2 | o | DEP | organise the morning walk from 8.00 to 10.00 and the afternoon walk from 14.00 to 16.00 | PASS | morning=08:00-10:00; afternoon=14:00-16:00
+52.3 | p | DL | recommend a longer stay in the fresh air to some persons
+53 | c | DL | sets the persons' stay in the fresh air by their health needs
+54 | x | DEP | allow the stay in the fresh air during precipitation and other natural disasters | PASS
+55.1 | p | SM | correspond with family members and friends
+55.2 | p | HD | limit or ban the correspondence | the head judges that it harms the person's health
+56.1 | o | SM | put letters to be sent in the mailbox in an open envelope | | | Slanje pisama...poštansko sanduče
+56.1 | o | chief technician of the Department (glavni tehničar Odjeljenja) | take the letters over from the mailbox | | | odakle ih
+56.2 | x | DEP | send a letter whose content has a negative effect on the person's health | the letter is put in the health card; PASS | | Ako je pismo...se neće otpremiti
+56.2 | o | DEP | put the letter not sent in the health card and inform the person | PASS | | nego će se
+56.3 | o | DEP | return a written item of harmful content to the sender at the person's cost, or put it in the health card, and inform the person | the item arrived for the person; PASS
+56.4 | o | DEP | send money received in a letter or parcel to the person's personal deposit and hand the letter to the person | PASS
+57 | p | SM | send letters and written submissions to bodies and organisations, and receive them from them, without limit | to protect the person's legal rights
+58.1 | p | SM | receive money by money order | | | Lica sa izrečenom...novčane uplatnice
+58.1 | o | DEP | put on the personal deposit the money received and the money brought when the measure began | PASS | | koji će se
+58.2 | p | SM | send money from personal savings to close family members | grave material circumstances or other justified cases; the head of the Department approves
+58.3 | p | SM | use the money from the deposit | the head of the Department approves
+59.1 | x | SM | keep money on his or her person
+59.2 | o | DEP | take away money found on the person and put it on the personal deposit with a written certificate in two copies, one for the person and one for the health card | PASS | count_copies=2
+60 | p | SM | send personal things from the Department in a parcel to close family members | justified cases; the head of the Department approves
+61.1 | p | SM | receive several parcels every month with a total weight of up to 30 kg | | weight_kg_per_month_max=30
+*61.2 | d | parcel (paket) | may contain linen, articles for personal use, press and books, cigarettes, tobacco and various food
+62 | p | HD | suspend the receipt of parcels temporarily | an epidemic of infectious diseases
+63.1 | p | SM | receive a visit of close family members, a girlfriend or a friend four times a month | by a schedule made in advance | visits_per_month=4
+63.2 | p | SM | have two free visits of two hours each, or one of four hours, within the four visits | the person is married | visits_per_month=2; visit_hours=2; single_visit_hours=4 | | čl. 63 st. 1
+63.3 | o | SM | have a certificate of the local community on the extramarital union to use the right to free visits | the person lives in an extramarital union
+63.4 | o | DEP | have visits received in a specially furnished room under the direct supervision of the guard | PASS
+64.1 | d | right to a visit | belongs only to persons for whom the expert team of the Department judges that the visit will not harm their health
+64.2 | o | SM | behave properly during the visit | | | Za vrijeme trajanja...primjerno ponašati
+64.2 | o | DO | break off the visit and inform the head of the Department in writing | the person does not behave properly during the visit | | u protivnom
+64.3 | o | guard of the Department (stražar sa Odjeljenja) | bring the person to the visit and take the person back
+65.1 | o | DEP | have visits take place every working day from 7.00 to 15.00, except Tuesday and Wednesday | PASS | visiting_hours=07:00-15:00
+65.2 | o | DEP | receive visits on state holidays whatever the day of the week | PASS
+66.1 | p | SM | complain in writing to the head of the Department, through a medical technician, about a breach of rights or other irregularities
+66.2 | p | SM | make the complaint to the head of the Department orally | PASS
+66.3 | o | HD | consider whether the complaint is justified and inform the person
+66.4 | o | HD; bodies receiving submissions | settle complaints and other submissions (requests, appeals) without delay | PASS
+66.5 | p | SM | send requests and complaints to the state ombudsmen, the inspector supervising the Zavod, the Ministry of Justice of BiH, the human rights department of the Ministry for Human Rights and Refugees or another commission founded by law for the rights of persons with mental disorders | under this Rulebook and the Rulebook on sending requests, appeals and other submissions (42/05) | | | Pravilnik o upućivanju molbi, žalbi i drugih podnesaka zatvorenika i pritvorenika (42/05)
+67 | p | SM | be visited, at his or her request, by the representative (punomoćnik) | the visit lasts up to 2 hours | duration_hours_max=2
+68.1 | o | SM | behave properly in the rooms of the Department
+68.2 | x | SM | shout, swear, fight, heat food, prepare drinks, gamble, resell goods, keep money, smoke in places where it is not allowed, destroy property, or do other things that disturb life, work and treatment in the Department or the Zavod
+69 | o | staff of the Department (radnici Odjeljenja) | search the persons and their things | it is supposed that the person has things that are not allowed
+70.1 | p | HD | impose one of these punishments: a reprimand; loss of work therapy; loss of visits; loss of the right to the weekend | the person knowingly breached this Rulebook; PASS | | | čl. 71
+70.2 | p | SM | appeal to the prison director against the decision of the head of the Department | the text names no appellant | deadline_days=3; deadline_from=receipt of the written decision
+70.3 | d | decision of the prison director on the appeal | is final
+70.4 | x | HD | take away privileges for longer than one month | the length depends on the gravity of the breach; PASS | period_months_max=1
+71 | c | HD | imposes the punishment of čl. 70 after hearing the person and reviewing the circumstances | | | | čl. 70
+72.1 | p | SM | complain against the prison director's decision to the Ministry of Justice of BiH, the Ombudsmen, the human rights department of the Ministry for Human Rights and Refugees or other commissions founded by law for the rights of persons with mental disorders
+72.2 | p | M | ask the inspector to check the claims of the complaint before giving an answer | the complaint was delivered to the Ministry of Justice of BiH | | Ukoliko je pritužba...od strane inspektora
+72.2 | p | I | ask for the opinion of a medical expert or a team and deliver the report with the opinion to the prison director, who is to act on the measures ordered | the complaint raises expert medical questions | | U slučajevima u kojima | L49
+72.3 | o | I | inform the Ministry of Justice of BiH at once, in a written report, of the measures taken, the findings of the inspection and the opinion of the health experts | PASS
+73.1 | x | H | apply physical force or separation (izdvajanje) to the person | unless it is the only means to prevent the person from endangering, by an attack, another's or his or her own life or health, or from violently destroying or damaging another's property of greater value; PASS
+73.2 | x | H | apply physical force or separation beyond the extent and way necessary to remove the danger caused by the attack | PASS
+73.3 | x | H | continue physical force or separation longer than necessary for the purpose of st. 1 | PASS
+74 | d | physical force (fizička sila) | is the use of means of physically restraining the movement and actions of a person with mental disorders, with diminished or substantially diminished responsibility or addicted to drugs, alcohol or similar toxic states
+75.1 | c | PSY | decides on physical force or separation and supervises its application
+75.2 | p | doctor of medicine; nurse or technician (medicinska sestra-tehničar) | decide on physical force or separation | because of exceptional urgency the psychiatrist's decision cannot be awaited | | Kada zbog izuzetne...medicinska sestra-tehničar
+75.2 | o | doctor of medicine; nurse or technician (medicinska sestra-tehničar) | inform the psychiatrist at once of the decision | the decision was made without the psychiatrist | | koji su dužni...psihijatra
+75.2 | c | PSY | decides on the further application of physical force or separation | after being informed of the urgent decision | | koji će odlučiti
+76 | o | MS | ensure constant monitoring of the person's physical and mental state | the person is separated, or a straitjacket or another form of physical restraint is used; PASS
+77.1 | o | person applying physical force | warn the person beforehand | if possible in the circumstances of the case; PASS
+77.2 | o | H | enter in the medical documentation the reasons, way and extent of the physical force and the name of the person who decided on it | PASS
+77.3 | o | H | inform at once the parents of a minor, or the legal representative or guardian, of the physical force or separation | PASS
+78.1 | o | POL | help health workers overcome the person's physical resistance | at the call of a doctor of medicine; only while the person resists and until care is ensured and the direct danger removed
+78.2 | o | POL | give suitable help urgently | at the call of the director, the head of the Department, a doctor of medicine or another health worker authorised by the director; direct danger that the person will attack another's life or body in the health institution, or take, destroy or gravely damage its property
+78.3 | o | person who called the police | give written reasons for the call afterwards and put them in the medical documentation
+79 | p | SM | have a therapeutic weekend of 8 days in a period of 2 months | the expert team judges that the person's health is satisfactory and that the person is not a potential danger to himself or herself or others | leave_days_per_interval_max=8; interval_months=2
+80 | p | HD | reward the person with an additional therapeutic weekend or more visits a month | the expert team judges the person's health satisfactory; PASS
+81.1 | x | HD | allow an unsupervised visit in a special room with anyone but the spouse or the person with whom the person lives in a permanent extramarital union | PASS
+81.2 | o | staff of the Department (radnici Odjeljenja) | search the person and the visitors before and after the visit | PASS
+82 | p | HD; U | give an additional privilege under the Rulebook on privileges and annual leave of prisoners (67/09) | it is not contrary to the medical treatment or this Rulebook | | | Pravilnik o pogodnostima i godišnjem odmoru zatvorenika (67/09)
+83.1 | o | TEAM | inform the court that imposed the measure of the person's health at least once a year | | interval_years=1
+83.2 | o | TEAM | deliver the notice of st. 1 after six months from the start of the treatment | the prison sentence is up to one year | deadline_months=6; deadline_from=start of the treatment measure; prison_max_years=1
+84.1 | o | TEAM | inform the first-instance court that imposed the security measure | the team finds that the treatment is completed | | Kada stručni tim...mjeru sigurnosti
+84.1 | p | TEAM | propose conditional release | the treatment is completed; the sentence has not yet expired | | a može predložiti
+84.2 | o | body competent to revoke conditional release | revoke the conditional release or set the decision aside | the convicted person does not continue the psychiatric or addiction treatment during the conditional release; PASS | | | L177
+85.1 | o | FPI; other specialised institution (druga specijalizovana ustanova) | inform the social protection body of the released person's place of residence of the need for and kind of social help, at once and at the latest within 24 hours | the person under the measure was released from the medical institution, the measure having lasted at the longest until the end of the prison sentence, or the court having granted conditional release | deadline_hours=24; deadline_from=the release
+85.2 | o | FPI; other specialised institution (druga specijalizovana ustanova) | deliver the notice of st. 1 to the social protection body before the release | it finds that, because of the living conditions outside or the material, housing, family, employment or other circumstances, the person is unable to care for himself or herself
+86 | p | CT | revoke a suspended sentence for failure to meet the obligations, under čl. 63 of the Criminal Code of BiH | the sentence was imposed with mandatory psychiatric or addiction treatment; the offender does not undergo the treatment during the probation period; PASS | | | Krivični zakon Bosne i Hercegovine čl. 63
+87.1 | p | authorities executing the security measures | execute the security measure also with work for the common good at liberty | the court imposed a prison sentence of at most six months and replaced it, with the accused's consent, by work for the common good; PASS | prison_max_months=6
+87.2 | p | CT | decide, under čl. 43 st. 5 of the Criminal Code of BiH, that prison be executed for a time proportionate to the work not done and that the security measures be carried out further in the institution where the rest of the sentence is served | the person sentenced to work for the common good does not undergo the mandatory treatment | | | Krivični zakon Bosne i Hercegovine čl. 43 st. 5
+88 | c | HD | lays down closer rules on the daily activities by orders and instructions, in line with the law and this Rulebook
+89 | o | DEP | make this Rulebook available to persons under a security measure | PASS
+90 | d | RB | is published as a consolidated text in Službeni glasnik BiH and becomes official on the day of publication

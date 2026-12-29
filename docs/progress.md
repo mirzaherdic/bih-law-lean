@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2954 · Norms of six state bylaws on the execution of criminal sanctions (103/12, 8/25, 97/15, 20/12, 73/13, 35/10): 635 norms, no unread or ambiguous unit; the search is MH-2955
 - 2026-12-29 · MH-2929 · Norms of three Central Election Commission by-laws on election bodies: polling station committees (273), qualifications and appointment of election commissions (107), their names and numbers of members (7); every paragraph and item read, coverage recorded; notes with the time limits by event, leads against the election law and cross-references that miss their target; candidate search filed as MH-2982
 - 2026-12-29 · MH-2937 · Norms of the RS election law (300), the law on referendum and citizens' initiative (287), the immunity law (10) and the party financing law (35), every paragraph and item read; candidate search filed
 - 2026-12-29 · MH-2938 · Extracted the norms of the Covenant on Economic, Social and Cultural Rights and of the first optional protocols to both Covenants: 67 articles, 234 norms, coverage complete; candidate searches filed as MH-2991 and MH-2992
