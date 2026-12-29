@@ -117,3 +117,24 @@ Parent laws: execution law 31/11 (E), juvenile law 44/11 (J), criminal code (K).
   - R čl. 12 st. 1 (replacement only on the joint proposal of juvenile and victim, or of the representatives, st. 3) next to J čl. 27 st. 3.
   - R čl. 7 st. 1 cites 'tačka 1) i 2)' of čl. 2, whose points are a) to f) (LINT-00499, LINT-00500).
   - D čl. 1 st. 1 names the breaches only in general and sets no duration, no deciding body and no appeal, which J čl. 153 st. 1 asks the rulebook to lay down.
+
+## Zakon o Kancelariji za pravnu pomoć Brčko distrikta BiH: norms (MH-2943)
+
+Act: `brcko/zakon-o-kancelariji-za-pravnu-pomoc-brcko-distrikta-bosne-i-hercegovine` (19/07 with 23/19 applied). Sources: `corpus/sources/several--legal-aid.md`.
+
+- **Norms**: complete, 185, every paragraph and item. Written by hand in `scripts/corpus/legal_aid_norms/brcko.txt`; change them there and run `legal_aid_norms.py`. Items with dashes or '1.' sit on the paragraph with "(item N)".
+- **How it was read**:
+  - čl. 9 st. 2 was deleted by 23/19 and has no norm; st. 3 keeps its number.
+  - čl. 17 st. 1 and 2 are passive; the addressee is the director, whom st. 3 names. St. 3 says 'iz stavova 1 i 2'; whether either is enough is not said, and the norm keeps the words.
+  - čl. 18 st. 1: the exception for mandatory defence can belong to filing the request or to the evidence of means; the norm keeps it as an exception to 'in all proceedings'.
+  - čl. 19 st. 3 gives 15 days without saying from when; čl. 17 st. 3 gives no time limit. The conditions say so.
+  - čl. 20 st. 2 has no condition of its own and is read with st. 1. In čl. 32 st. 1 each ground is one norm: recusal, or exclusion by the judge.
+- **Leads** for MH-2944, seen while reading, not searched or decided:
+  - Who decides: čl. 19 st. 1 (the president of the Basic Court, on the right in general), čl. 18 st. 2 (the director, in administrative procedure), čl. 17 st. 3 (the director refuses, with no limit to administrative procedure), čl. 19 st. 2 (president, judge or panel in criminal proceedings).
+  - The appeal against the director's refusal: 15 days in čl. 19 st. 3, no time limit in čl. 17 st. 3; both go to the Judicial Commission.
+  - čl. 7 names the two courts and the Prosecutor's Office; čl. 9 st. 3 and čl. 10 add administrative bodies and appellations.
+  - čl. 25 st. 2 (the District may claim back damages from the director and lawyers) beside čl. 45 st. 1 (no civil liability for acts done in performing their duties).
+  - čl. 27 item 3 allows testimony on character in some criminal proceedings; čl. 32 st. 3 bars the director and lawyers from being witnesses 'u postupku', which may mean only the proceedings in which they act.
+  - čl. 32 st. 5 (the judge decides on recusal) and st. 7 (the director, before the proceedings start); st. 6 gives the Judicial Commission cases where the performance of duty is called into question.
+  - čl. 45 st. 3 asks for the director's opinion before a lawyer's immunity is taken away; for the director's own immunity no opinion is named.
+  - čl. 20 st. 2 lets the president or the director set the decision aside, čl. 21 has only the president decide on the costs, and names no appeal.

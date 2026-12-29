@@ -5,7 +5,7 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/notes/brcko--constitution-and-elections.md`: elections, political organisations, party financing, immunity and deputies.
-`corpus/notes/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws.
+`corpus/notes/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws, Office for Legal Aid.
 
 ## Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75)
 

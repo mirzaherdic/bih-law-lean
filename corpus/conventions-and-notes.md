@@ -154,6 +154,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of scripts/corpus/legal_aid_zp_k10_norms.py) | `conventions/legal-profession.md` |
 | Laws on notaries (MH-2020, the FBiH Zakon o notarima 45/02) | `conventions/legal-profession.md` |
 | State law on free legal aid and its bylaws (MH-2941, 83/16; table WHO of scripts/corpus/state_pardon_legal_aid_norms.py) | `conventions/legal-profession.md` |
+| Free legal aid (MH-2943, the RS law 67/20 and the Brčko law 19/07; the table WHO of scripts/corpus/legal_aid_norms.py) | `conventions/legal-profession.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) | `conventions/misdemeanours.md` |
 | State misdemeanour law (MH-1475, state/zakon-o-prekrsajima) | `conventions/misdemeanours.md` |
 | Cantonal public order laws (MH-1646, the Zakon o javnom redu i miru of USK, ZDK and TK) | `conventions/misdemeanours.md` |
