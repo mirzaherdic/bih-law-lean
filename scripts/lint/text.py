@@ -131,6 +131,9 @@ TWO_WORDS = {
     ("rs/zakon-o-privrednim-drustvima", "čl. 397", "друштво друштво"): "subject and predicate noun ('друштво које престаје')",
     ("rs/zakon-o-privrednim-drustvima", "čl. 398", "друштво друштво"): "subject and predicate noun ('друштво стицалац')",
     ("rs/zakon-o-privrednim-drustvima", "čl. 416", "друштво друштво"): "subject and predicate noun ('друштво стицалац')",
+    ("rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom", "čl. 34", "продаје продаје"):
+        "'Имовина која је предмет продаје продаје се по истој или вишој цијени …': the noun 'продаја' (genitive, 'the subject "
+        "of the sale') followed by the verb 'продавати се' ('is sold'); MH-2893",
 }
 
 

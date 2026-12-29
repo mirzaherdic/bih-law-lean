@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2893 · Ingested three RS rulebooks under the law on confiscated property 65/18 from the managing Agency's media library: management 91/20 (122 articles), records and registers 21/19 (21 articles, 13 forms; an XPS with outlined letters, new reader `scripts/corpus/xps_text.py`), identity card 100/18 (10 articles). The rulebook on costs (čl. 51 st. 2) has no title in the act lists 2010-2026 and is recorded as unavailable. Filed MH-2952 (norms) and MH-2953 (candidates).
 - 2026-12-29 · MH-2903 · Norms of the RS law on hunting (63/24): 504 norms, every paragraph and list item of the 90 articles; leads for MH-2904 in corpus/notes/rs--criminal-law.md
 - 2026-12-29 · MH-2889 · Laws on free legal aid of Županija Posavska (6/20) and Kanton 10 (9/16) ingested with their rulebooks on records (1/22, 4/17): 183 articles, 9 forms, no lint entry; MH-2950 (norms) and MH-2951 (search) filed
 - 2026-12-29 · MH-2900 · Norms of the RS laws on protection from domestic violence (220) and on weapons and ammunition (560), every paragraph and list item linked; leads for MH-2904 in corpus/notes/rs--criminal-law.md

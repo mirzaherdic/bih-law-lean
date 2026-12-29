@@ -77,10 +77,7 @@ Built by `scripts/corpus/rs_protection_weapons_hunting.py` (its notes: `rs_prote
   (`ustavnisud.ba/uploads/documents/opci-akti-institucija-rs-bs_1793622859.pdf`) names neither. Decisions of the RS Constitutional
   Court were not searched one by one (the act lists name none on these laws).
 - **Not compared**: the National Assembly's adopted texts; `narodnaskupstinars.net` refused every connection on 2026-12-29.
-- **Bylaws under 65/18** shown by the act lists, not ingested: rulebooks of the Ministry of Justice on the identity card (100/18), on the records
-  and registers of the Agency (21/19) and on the management of confiscated property (91/20). The Agency's page 'Подзаконски акти'
-  (`auoirs.net`) posts only the issues with its internal organisation rulebook (86/20, 11/21, 80/23, 14/25, 89/26). No title in the act lists shows
-  the rulebook on the costs of keeping the property (čl. 51 st. 2).
+- **Bylaws under 65/18**: ingested by MH-2893 from the Agency's media library, see "Rulebooks under the law on the confiscation of property" below.
 
 ## Implementing acts of the misdemeanour law (MH-2841)
 
@@ -105,3 +102,24 @@ What was searched:
 **Gazette page of 90/23 found** (MH-98 had only the adopted text): the Ministry of the Interior's copy, Cyrillic, text layer, issue pp. 7-8:
 `https://www.mup.vladars.net/zakoni/rs_cir/ZAKON O IZMJENAMA I DOPUNAMA ZAKONA O PREKRSAJIMA REPUBLIKE SRPSKE (Sluzbeni glasnik RS, broj 90.23).pdf`, archive capture 20240530134858. Its čl. 1 to 8 were compared with the edits applied to
 `corpus/rs/zakon-o-prekrsajima-republike-srpske` (whole new paragraphs and čl. 191 letter by letter after transliteration, the inserted words by reading): no difference. The note in that act's `meta.json` that no gazette page was found is superseded by this.
+
+## Rulebooks under the law on the confiscation of property derived from crime (MH-2893)
+
+Bylaws of the Minister of Justice under 65/18, built by `scripts/corpus/rs_confiscated_property_bylaws.py`. Read on 2026-12-29. All files are on
+`auoirs.net/wp-content/uploads/` (Agencija za upravljanje oduzetom imovinom RS).
+
+| Provision of 65/18 | Act | Gazette | Result |
+|---|---|---|---|
+| čl. 49 st. 4 | Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom | 91/20 (16. 9. 2020) | Ingested: whole issue, text layer, Cyrillic, `2020/09/Правилник-о-начину-….pdf` (full address in `meta.json`) |
+| čl. 50 st. 2 | Pravilnik o sadržini i načinu sačinjavanja zapisnika i sadržini i načinu vođenja evidencija o poslovima Agencije | 21/19 (14. 3. 2019) | Ingested: issue pp. 15-22, `2021/06/Pravilnik.xps`. The Cyrillic letters are outlines: read by `scripts/corpus/xps_text.py` with a labelled glyph table. The two PDF copies beside it have the same defect |
+| čl. 7 st. 4 | Pravilnik o sadržaju i izgledu legitimacije za zaposlene u Agenciji | 100/18 (30. 10. 2018) | Ingested, because it also sets duties (use, return, replacement and register of the card); `2020/03/broj-100.pdf`. The drawings of the card (annexes 1 and 2) are left out |
+| čl. 51 st. 2 | rulebook on the kinds and determination of the costs of keeping, maintaining and managing the property | none found | **Not available**: no such title in the act lists, no text anywhere searched |
+| čl. 81 (bylaws of the earlier law 12/10) | Pravilnik o sadržini zapisnika o oduzetoj imovini … | 101/10 (12. 10. 2010) | Not ingested: repealed by 21/19 čl. 20. Text: `2020/08/Службени-гласник-101-10.pdf` |
+
+- **The Agency's media library** lists all its files through the WordPress API (`auoirs.net/wp-json/wp/v2/media?per_page=100&page=1` to `5`, 457 files). It holds
+  gazette issues that no page of the site links to; the page 'Подзаконски акти' posts only the internal organisation rulebook (86/20, 11/21, 80/23, 14/25, 89/26; the first, 101/18, is in the library). All 457 names were read: no costs rulebook.
+- **Act lists** of Službeni glasnik Republike Srpske 2010 to 2026 (to issue 124/2026; `gazette_toc.py --gazette rs`, titles with 'oduzet', 'oduzimanj', 'čuvanj … imovin', 'legitimacij'): the three rulebooks above, no act amending or repealing them,
+  no rulebook on costs under 65/18 or 12/10; under 12/10 the only bylaw of the Ministry is 101/10. Issues not conclusive: 2010/045, 048, 051, 130; 2012/050, 080, 108; 2014/039, 105; 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. A rulebook in one of them, or under a title without these words, would be missed.
+- **Ministry of Justice**: vladars.rs, vladars.net and narodnaskupstinars.net do not answer from the runner. The Internet Archive's index of the ministry's folder on both domains (196 and 75 documents) and its archived page of rulebooks (8. 12. 2013) show none under either law.
+- **Web search** by title in both scripts: nothing on the costs rulebook. Commercial databases were not used.
+- **Next**: norms MH-2952, candidate search MH-2953.

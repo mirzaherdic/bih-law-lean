@@ -413,4 +413,5 @@ Every section of the source records in this directory and the files that hold it
 | Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886) | `several--legal-aid` |
 | Legal aid laws of Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton: ingest (MH-2887) | `several--legal-aid` |
 | Laws on free legal aid of Županija Posavska and Kanton 10 (MH-2889) | `several--legal-aid` |
+| Rulebooks under the law on the confiscation of property derived from crime (MH-2893) | `rs--criminal-law` |
 | Bylaws on assignment to prisons, pay, work for the common good, security measures, testing and detainees' money (MH-2906) | `state--criminal-law` |
