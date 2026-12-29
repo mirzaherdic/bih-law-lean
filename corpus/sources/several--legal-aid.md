@@ -12,8 +12,8 @@ Zapadnohercegovački is in the corpus since MH-994 (`canton-zapadnohercegovacki.
 |---|---|---|---|
 | State | 83/16 | Act page, free: `https://www.sluzbenilist.ba/page/akt/swszK4T5D5Y=`; read | MH-2884 |
 | FBiH | **None.** The law is a matter of the cantons | see below | – |
-| RS | 67/20, amended 67/26 (21. 7. 2026) | National Assembly, `/la/akti/usvojeni-zakoni/zakon-o-ostvarivanju-prava-na-besplatnu-pravnu-pomoc-u-republici-srpskoj` and `…/zakon-o-izmjenama-i-dopunama-zakona-o-…`; **not read**: the site refused every connection all day, and the Wayback Machine gave no copy | MH-2885 |
-| Brčko | Zakon o Kancelariji za pravnu pomoć 19/07 (annex VIII of the Supervisor's order of 26. 6. 2007), 23/19 (deletes čl. 9 st. 2) | Assembly's register; both read. The republic's law of 1977 was ended by 2/02 | MH-2885 |
+| RS | 67/20, amended 67/26 (21. 7. 2026) | ingested; sources below ("RS and Brčko") | MH-2885 |
+| Brčko | Zakon o Kancelariji za pravnu pomoć 19/07 (annex VIII of the Supervisor's order of 26. 6. 2007), 23/19 (deletes čl. 9 st. 2) | ingested from the Assembly's register. The republic's law of 1977 was ended by 2/02 | MH-2885 |
 | Sarajevo | 1/12, 26/14, 40/17, 19/23 | Gazette pages in one PDF, Ministry of Justice and Administration; read | ingested by MH-2886 |
 | Zeničko-dobojski | 1/14 | Whole issue, Bosnian edition, fileId 7341; read | ingested by MH-2886 |
 | Tuzlanski | 17/23 (item 978); repeals 10/08, 11/17, 22/21 | Whole issue; read | ingested by MH-2886 |
@@ -62,6 +62,23 @@ of 67/26 prints several laws in one line. Sarajevo: act lists 2012–2026, which
 Zeničko-dobojski, Posavski and Kanton 10: the text of the issues that earlier sessions downloaded (from 2013; the whole archive; 1996 to 2025). Tuzlanski: registers of 2023 to 2025 and
 the issues of 2026 (1 to 14). Unsko-sanski and Hercegovačko-neretvanski: the institutes' own citations. Bosansko-podrinjski: the Assembly's list of laws and the text of the issues of
 2017 to 2026; 2013 to 2016 not searched. Brčko: the Assembly's folder.
+
+## Legal aid: RS and Brčko ingested (MH-2885)
+
+Read on 2026-12-29; recipe `scripts/corpus/legal_aid.py`. Follow-ups: norms MH-2943, search MH-2944.
+
+| Text | Source | SHA-256 |
+|---|---|---|
+| RS 67/20, gazette pp. 43–47 (text layer) | `https://mpr-centar.org/wp-content/uploads/2023/10/Zakon-o-ostvarivanju-prava-na-BPP-u-Republici-Srpskoj.pdf` | `410562f9ad337b4e39a186a5f7fc6c3cf0c8a57ec52d941d9dd15ab8e7a7ea9c` |
+| RS 67/26, adopted text of 9. 7. 2026 (Cyrillic; Word 97 file in the ZIP of the 39th special session) | RS Council of Peoples, linked from `https://www.vijecenarodars.net/index.php/materijali-za-sjednice` | `55459060496182d86bf25d2939334dc04ae8e19af45efb16e7e1c9b08cedb69a` |
+| the same, Latin edition (compared, not used) | the same page | `d972119ba84787e5b76445a7b5ec4a5593ace6456f071c2beb931d0a2e320984` |
+| Brčko 19/07 and 23/19 | Assembly's register; hashes in the MH-2828 table above | |
+
+- **Rulebook RS 39/21** (Pravilnik o izgledu i sadržaju obrasca zahtjeva za pružanje besplatne pravne pomoći, 29. 4. 2021): **unavailable**. Searched: the Centre's site and media library, the Internet Archive's lists of the
+  Centre's old site and of vladars.net, web searches, the municipality of Nevesinje. Only the form it prescribes is online (`Zahtjev-za-odobravanje-BPP-prema-Pravilniku2021.pdf`, archived 17. 2. 2022; `Obrazac-1.docx`, `Obrazac-2.docx`
+  on the Centre's site). The forms still list the statuses of 67/20, not those of 67/26.
+- **Decision RS 33/22** (15. 4. 2022, office days of the Centre in municipalities; čl. 21 st. 2 of the law): on the Centre's site, not ingested, organisational. SHA-256 `6453f6c002f7b2fad9022df7a66f5e275c975d785e656446de81bcb21acf54cf`.
+- The National Assembly's site refused every connection. The act lists of 2020 to 124/2026 name no other act on the law (unread: 2020/113, 2021/003, 2022/116, 2024/074, 2024/104). Constitutional court decisions were not searched.
 
 ## Laws on free legal aid of Sarajevo, Zeničko-dobojski and Tuzlanski (MH-2886)
 
