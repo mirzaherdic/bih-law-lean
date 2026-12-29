@@ -94,6 +94,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
 | Una-Sana law and decree on the register of officials' property (MH-2975, the texts in force; written with the wording and value keys MH-2974 uses for the same acts of Kanton Sarajevo) | `conventions/data-protection.md` |
 | Zenica-Doboj and Posavina laws on officials' property and the Posavina decree on the register (MH-2979 …) | `conventions/data-protection.md` |
+| Cantonal laws and decrees on the register of officials' property (MH-2974 …) | `conventions/data-protection.md` |
 | Laws and decrees on the property of officials (MH-2977; Tuzlanski kanton 22/21, 7/22) | `conventions/data-protection.md` |
 | Decrees on video surveillance and guards in schools (MH-2977; Tuzlanski kanton 15/23) | `conventions/data-protection.md` |
 | By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |

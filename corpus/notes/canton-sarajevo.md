@@ -200,6 +200,15 @@ Acts: `canton-sarajevo/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imo
   form's data at once, before any check. Compare with the state data protection law of 2025; the decree (čl. 15 st. (3)) still cites the law 49/06, 76/11, 89/11.
 - Law čl. 1 st. (2) covers members of the household since 12/22; čl. 8 st. (2), 17 st. (1) b) and 18b st. (2) still name only close relatives. The form of 12/22 has a part on the household.
 - Decree čl. 8 st. (2), not changed by 19/22, still asks for 'imena lica' that gave a gift; the law since 12/22 (čl. 16 st. (1)) also for the names of institutions.
+- Norms (MH-2974): both versions of both acts, every paragraph and item. More leads from the extraction:
+  - Law 18/19 čl. 21 st. (1): the opening words cover undeclared gifts and false data given with intent, but items a) to d) set fines only for late or missing declarations of property. Since 12/22 čl. 21 names no gifts either, though čl. 14 st. (5)
+    orders them declared. The 15 days to correct (18/19) have no starting event; items b) to d) fine a mere omission under opening words that ask for intent.
+  - Decree čl. 28 fines being late ('kasni') with the yearly declaration, the law since 12/22 not making it ('ne izvrši', čl. 21 st. (1) b)). Decree čl. 18 st. (4) treats a declaration not corrected in 15 days as a breach of the Law, for which čl. 21 has no fine.
+  - Decree čl. 3 st. (1) and law čl. 6 st. (3): the Register is electronic in decree čl. 3 st. (1), kept 'ručno ili sredstvima za automatsku obradu' in the law. Decree čl. 3 st. (2) erases after five years; law čl. 6 st. (2) c) and d) agree.
+  - Decree čl. 10 st. (2) of 25/19 asks, in a form of its own (Obrazac tabele), for data the law's form of 18/19 does not have (gifts, purchase value, end of the office): law čl. 17 st. (1) f) and g) name the purchase value, the form only the estimated one.
+  - Law čl. 4 h) and čl. 14 st. (3): gifts up to 200 KM are outside the law, but čl. 14 st. (4) adds up gifts of one person in a year. Čl. 14 st. (6) forbids money 'bez obzira na iznos', which čl. 4 h) leaves outside when it is up to 200 KM.
+  - 'Protokolarni poklon' has two definitions: čl. 4 i) since 12/22 (also domestic organisations, institutions and companies), čl. 15 st. (1), unchanged (foreign countries and international organisations only).
+  - Decree čl. 29 and 31 repeat the FBiH Zakon o prekršajima on the misdemeanour order (content, eight days, delivery by post after five working days): compare each with its čl. 55 and 56.
 
 ## Zakon o pružanju besplatne pravne pomoći (MH-2945)
 

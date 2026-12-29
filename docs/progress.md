@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2974 · Norms of the Kanton Sarajevo law and decree on the register of officials' property, both versions of each: 525 norms, every paragraph and item linked; candidate search filed as MH-2997
 - 2026-12-29 · MH-3007 · Ingested six treaties on the recognition of qualifications from Međunarodni ugovori: Lisbon Convention (16/03), Global Convention (2/25), the Western Balkans agreements on recognition (1/24) and on access to higher education (6/25), the CEFTA agreements on doctors, dentists, architects (1/24) and on nurses, veterinarians, pharmacists, midwives (6/24); entry into force recorded for each, not established for the last of each pair. Norms filed as MH-3169 to MH-3171.
 - 2026-12-29 · MH-3005 · Sources of the RS education bylaws: act lists 2004–2026 read (no textbook law; of the education laws of 2004–2012 only the research law 6/12 has no successor); 14 bylaws found (the 70/23 school register from two copies, 56/23 without its amendment 114/23), 6 in part or without their amendments, 15 rows not found; ingest filed as MH-3165 and MH-3166, archived Ministry copies as MH-3167; RS education sources split into corpus/sources/rs--education.md.
 - 2026-12-29 · MH-2976 · Norms of the earlier versions of the Una-Sana law (17/22: 145, 7/21: 116) and decree (20/22: 115) on the register of officials' property, every paragraph and item covered; identical provisions taken over by a checked comparison; leads recorded; candidate search filed as MH-3162
