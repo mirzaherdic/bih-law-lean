@@ -280,6 +280,15 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#obrazac-1", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#obrazac-broj-1")])))
 
+    def test_only_printed_form(self):   # MH-2923: "Obrazac", the form of a Tuzla law, printed without a number
+        form = {"article": "Obrazac", "heading": "OBRAZAC PRIJAVE", "paragraphs": ["Ime", "Naknada | DA | NE"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [form]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Obrazac", "obrazac", "Ime"), norm("Obrazac", "obrazac.2", "Naknada | DA | NE")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+
     def test_printed_form_named_by_letters(self):   # MH-2884: "Obrazac ZOPP-I" of the state rulebook on forms for free legal aid
         form = {"article": "Obrazac ZOPP-I", "heading": "Izjava", "paragraphs": ["IZJAVU", "- da su svi podaci istiniti;"]}
         (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [form]))

@@ -39,7 +39,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski--education` |
 | Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
-| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
+| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski--spatial-planning` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski`, `canton-zenicko-dobojski--police-and-pay` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski`, `canton-bosansko-podrinjski--police-and-pay` |
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski`, `canton-srednjobosanski--education` |
@@ -93,7 +93,7 @@ Every section of the source records in this directory and the files that hold it
 | State framework law on scientific research (MH-730) | `state--education`, `fbih` |
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski--health` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
-| Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
+| Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski--spatial-planning` |
 | Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
@@ -107,7 +107,7 @@ Every section of the source records in this directory and the files that hold it
 | Aliens, border, residence laws (MH-878) | `state--registers-and-travel` |
 | Travel documents, JMB, registers (MH-890) | `state--registers-and-travel`, `fbih--criminal-law-and-registers` |
 | Classified information (MH-899) | `state` |
-| Tuzlanski kanton: legalisation law: the amending laws (MH-902) | `canton-tuzlanski` |
+| Tuzlanski kanton: legalisation law: the amending laws (MH-902) | `canton-tuzlanski--spatial-planning` |
 | Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
 | Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
 | BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski--police-and-pay` |
@@ -421,3 +421,4 @@ Every section of the source records in this directory and the files that hold it
 | House rules for prison sentences and for the correctional home for juveniles (MH-2910) | `rs--criminal-law` |
 | Central database and official records on foreigners (MH-2917) | `state--registers-and-travel` |
 | Kanton Sarajevo: law and decree on the register of officials' property (MH-2921) | `canton-sarajevo--constitution-and-government` |
+| Tuzlanski kanton: officials' property and the protection of schools (MH-2923) | `canton-tuzlanski` |

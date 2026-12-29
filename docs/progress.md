@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2923 · Three acts of Tuzlanski kanton ingested as published: the law on officials' property 22/21 (30 articles and its form), the decree on its register 7/22 (25) and the decree on the protection of schools 15/23 (11); no amendment to 14/26. An act's only form is cited as Obrazac. Norm extraction filed.
 - 2026-12-29 · MH-2921 · Sarajevo law on declaring officials' property (18/19, 12/22) and decree on its Register (25/19, 19/22) ingested, each as published and as amended; norms: MH-2974
 - 2026-12-29 · MH-2907 · State bylaws on costs of criminal procedure (44/05 with 62/10, 80/12, 90/24), DNA samples (35/07) and prisoners' complaints (42/05) ingested; 44/05 has no rule on the defence's expert after an acquittal (BIH-3857); norms MH-2961, search MH-2962.
 - 2026-12-29 · MH-2917 · Two state rulebooks of 46/25 on data of foreigners ingested (central database, 57 articles; official records, 64 articles), 1 lint entry; extraction MH-2972 and MH-2973 filed
