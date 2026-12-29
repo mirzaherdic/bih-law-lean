@@ -47101,7 +47101,7 @@ Who is affected: bodies of the Brčko District and the persons in their records.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **183** · reference to a deleted provision: **45** · repeated word: **68**
+Total: broken reference to another act: **3** · broken internal reference: **183** · reference to a deleted provision: **45** · repeated word: **69**
 
 ### corpus/brcko/zakon-o-izvrsnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
@@ -48157,6 +48157,12 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00258 (probable, broken internal reference) čl. 76: “člana 74. stav (1) tačka d) ovog Pravilnika” → čl. 74 st. 1 tač. d. state/pravilnik-o-disciplinskoj-i-materijalnoj-odgovornosti-zaposlenih-u-upravi-za-indirektno-oporezivanje čl. 74 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point d. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikODisciplinskojIMaterijalnojOdgovornostiZaposle.lint_00258`
+
+### corpus/state/pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka
+
+repeated word: 1
+
+- LINT-00489 (certain, repeated word) čl. 6: “i i”. 'i i' in čl. 6, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 6/26 print 'Vrsta (tip i i troslovna oznaka zemlje' in the Bosnian, the Croatian and the Serbian text (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-2854). Lean: `BihLaw.Lint.Generated.StatePravilnikOPravilimaVodjenjaKoristenjaIPristupaPodacimaO.lint_00489`
 
 ### corpus/state/pravilnik-o-primjeni-zakona-o-akcizama-u-bosni-i-hercegovini
 

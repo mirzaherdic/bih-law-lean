@@ -4795,5 +4795,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.RsZakonOLovstvu.lint_00465",
   "found_in": "MH-2834"
+ },
+ {
+  "id": "LINT-00489",
+  "category": "repeated_word",
+  "act": "state/pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka",
+  "article": "čl. 6",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 1,
+  "offset": 209,
+  "evidence": "'i i' in čl. 6, the same word twice in a row. Checked: the pages of Službeni glasnik BiH 6/26 print 'Vrsta (tip i i troslovna oznaka zemlje' in the Bosnian, the Croatian and the Serbian text (text layer of the free PDF of the issue on sluzbenilist.ba, read in MH-2854).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StatePravilnikOPravilimaVodjenjaKoristenjaIPristupaPodacimaO.lint_00489",
+  "found_in": "MH-2854"
  }
 ]

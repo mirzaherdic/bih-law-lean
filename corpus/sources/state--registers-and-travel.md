@@ -276,6 +276,26 @@ every line was found in the free PDF of the whole issue.
 - **Amendments**: act lists 2001–2026 (`gazette_toc.py --gazette mu --match DRZAVLJANST`, 2026-12-25) show none; issues not checked are in `meta.json`.
   The European Convention on Nationality (Međunarodni ugovori 2/08) is not in the corpus.
 
+## Data of foreigners and passengers, video surveillance at the border (MH-2854)
+
+`scripts/corpus/state_foreigners_data_bylaws.py` (`--offline` uses `raw/`). Act pages `https://www.sluzbenilist.ba/page/akt/<id>`; the free PDFs of the five issues have a good text layer.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Odluka o obavezi davanja biometrijskih podataka stranaca (Council of Ministers) | 37/25 (`4UwWrj3wQf0=`), 20. 6. 2025 | **Ingested** (4 articles) |
+| Pravilnik o registrovanju biometrijskih podataka stranaca (Ministry of Security) | 46/25 (`cvyJgCppUB8=`), 1. 8. 2025 | **Ingested** (21 articles); its form is a picture, looked at and left out |
+| Its predecessors, Pravilnik o registrovanju biometrijskih karakteristika stranaca | 62/14 (`u68JKQQEx9A=`), 55/16 (`CLIGFhBIwy8=`) | Not ingested: 55/16 čl. 19 repealed 62/14, 46/25 čl. 20 repealed 55/16 |
+| Pravilnik o pravilima vođenja, korištenja i pristupa podacima o putnicima … (Border Police) | 6/26 (`HsIfM4KHnBM=`), 27. 1. 2026; correction 27/26 (`hpGnY4jLXMg=`), 17. 4. 2026 | **Ingested** (22 articles), correction applied: numbers of the last two chapters |
+| Pravilnik o postavljanju i upotrebi tehničke opreme i videonadzora (Border Police) | 17/26 (`HdYxs0D9KBw=`), 3. 3. 2026 | **Ingested** (15 articles) |
+| Its predecessor | 5/10 (`PZSRSkCUVCI=`) | Not ingested: repealed by 17/26 čl. 15 st. 2 |
+| Pravilnik o Centralnoj bazi podataka o strancima; Pravilnik o sadržaju, načinu vođenja i korištenja službenih evidencija o strancima (Ministry of Security) | 46/25 (`Ok1N7FjcdIU=`, 57 articles, readable; `3YgUl3RJw6U=`) | Not ingested here; 46/25 on biometric data refers to the first for access and protection: MH-2917 |
+
+- **Amendments**: act lists 2009–2026 (`gazette_toc.py --gazette bih`, titles with 'BIOMETRI', 'PUTNICIMA', 'VIDEO NADZOR', 'TEHNICKIH POMAGALA', 'TEHNICKE OPREME', 'PODATAKA O
+  STRANCIMA', 2026-12-29) show no act that amends or repeals any of the four. Issues not checked: 2013: 16; 2014: 91; 2015: 15, 47, 49, 64, 66; 2016: 27, 50, 73; 2017: 31, 61, 63, 65; 2018: 73;
+  2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89;
+  2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
+- **Not found**: the 'Instrukcija o korištenju sistema videonadzora' that 17/26 čl. 12 st. 4 applies (act lists 2009–2026, titles with 'INSTRUKCIJ').
+
 ## Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855)
 
 `scripts/corpus/state_identity_data_bylaws.py` (`--only SLUG` builds one act). Act pages `https://www.sluzbenilist.ba/page/akt/<id>`, id in brackets; every line was found in

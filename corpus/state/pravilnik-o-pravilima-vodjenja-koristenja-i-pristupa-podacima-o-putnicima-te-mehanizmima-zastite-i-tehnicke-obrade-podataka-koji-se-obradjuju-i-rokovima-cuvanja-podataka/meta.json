@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o pravilima vođenja, korištenja i pristupa podacima o putnicima, te mehanizmima zaštite i tehničke obrade podataka koji se obrađuju i rokovima čuvanja podataka",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 6/26, 27/26 (ispravka)",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/HsIfM4KHnBM=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=6&NivoIzdavanja_FK=1&GodinaIzdanja=2026",
+    "https://www.sluzbenilist.ba/page/akt/hpGnY4jLXMg=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=27&NivoIzdavanja_FK=1&GodinaIzdanja=2026"
+  ],
+  "fetched_at": "2026-12-29T09:28:22Z",
+  "consolidated": false,
+  "articles": 22,
+  "published": {
+    "issue": "6/26",
+    "date": "2026-01-27",
+    "source": "act list of Službeni glasnik BiH 6/26 on sluzbenilist.ba (gazette_toc.py, MH-2854)"
+  },
+  "notes": [
+    "Bylaw of the director of the Border Police of BiH under čl. 21 st. 5 and čl. 82 st. 6 of the Zakon o graničnoj kontroli 7/25 (corpus/state/zakon-o-granicnoj-kontroli), signed 9. 1. 2026, Broj 17-05-1-04-3-4464-98/22. In force on the eighth day after publication (čl. 22), 4. 2. 2026. Data on air passengers sent in advance ('API podaci'). It repeals nothing, and the act lists of 2009–2026 show no earlier rulebook with 'PUTNICIMA' in its title.",
+    "The correction 27/26 (17. 4. 2026, act page hpGnY4jLXMg=, Broj 17-05-1-04-3-4464-10/22; the act list prints the Ministry of Security as its body, the text the Border Police) only renumbers the two last chapters: 6/26 printed 'POGLAVLJE III' twice. It changes no article.",
+    "Text: the act page of sluzbenilist.ba, every line from the first article on found in the free PDF of the issue (Bosnian edition). The page says 'Ovaj akt nije unešen na bosanskom jeziku' and still carries the Bosnian text. So was every line of the correction.",
+    "Kept as printed: čl. 19 st. 4 counts the year for which logs are kept from the time limit of 'člana 12. stava (3)' (a transfer that failed for technical reasons); the ordinary time limits for deletion are in čl. 16. Čl. 14 is titled 'Pristup evidenciji i razmjena podataka' and speaks of access only; exchange is in čl. 15. Slips: 'sekundardnih' (čl. 1), 'tip i i troslovna' (čl. 6), 'zrakopolov' (čl. 8), 'informcionog' (čl. 20), 'članka' (čl. 19 st. 6).",
+    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih, read 2026-12-29) show 6/26, its correction 27/26 and no other act that amends or repeals it. Issues whose page lists no act and whose PDF was not conclusive are not covered; corpus/sources/state--registers-and-travel.md (MH-2854) lists them.",
+    "Correction applied (edits in scripts/corpus/amendments/state-pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka.json): 27/26 čl. 1: set_title čl. 16; 27/26 čl. 1: set_title čl. 20."
+  ]
+}

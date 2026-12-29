@@ -394,5 +394,6 @@ Every section of the source records in this directory and the files that hold it
 | Misdemeanour bylaws (MH-2840) | `state--criminal-law` |
 | Implementing acts of the misdemeanour law (MH-2841) | `rs--criminal-law`, `brcko` |
 | Council of Europe treaties on personal data (MH-2853) | `state` |
+| Data of foreigners and passengers, video surveillance at the border (MH-2854) | `state--registers-and-travel` |
 | Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2855) | `state--registers-and-travel` |
 | Personal data, biometrics, video surveillance: titles and gazettes (MH-2856) | `several--personal-data` |
