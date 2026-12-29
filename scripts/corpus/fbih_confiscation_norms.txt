@@ -1,0 +1,665 @@
+# Norms of seven FBiH acts on the confiscation of proceeds of crime, corruption and organised crime, written by hand after reading each article (MH-2898).
+# cite | modality | addressee | action | conditions | values | quote | further refs; codes: fbih_confiscation_norms.py.
+@ zakon-o-oduzimanju-nezakonito-stecene-imovine-krivicnim-djelom
+1.1 | d | LAW | regulates the conditions and procedure for confiscating material gain acquired by a criminal offence in the Federation, the management of temporarily and permanently confiscated property and the founding of the body competent for managing it
+*1.2 | d | procedure under this Law (postupak) | covers: (a) establishing the material gain acquired by an offence; (b) securing its confiscation; (c) executing decisions on its confiscation
+1.3 | d | LAW | provisions of other laws on establishing, securing and confiscating material gain, executing the decisions and managing confiscated property apply only where this Law does not provide otherwise
+2.1 | x | any person | keep material gain acquired by a criminal offence
+2.2 | d | permanently confiscated property (trajno oduzeta imovina) | becomes property of the Federation | confiscated under this Law
+2.3 | o | CT; other bodies applying this Law | see to it, during the whole confiscation procedure, that the rights of persons injured by the offence are realised and the rights of third persons protected
+2.4 | d | LAW | the provisions of the criminal procedure law and the criminal code on a submitted property claim that excludes confiscation apply in full while the institutions act under this Law | | | | Zakon o krivičnom postupku Federacije BiH; Krivični zakon Federacije BiH
+2.5 | o | CT | act under this Law on the proposal of the prosecutor | the text names no actor (passive)
+2.6 | o | CT | decide of its own motion on the confiscation of the material gain | the prosecutor in proceedings under this Law submits no proposal for confiscation
+3 | d | LAW | applies in procedures for confiscating material gain from offences of the criminal code for which three years of prison or a heavier punishment can be imposed | | penalty_years_min=3 | | Krivični zakon Federacije BiH
+4.1.a | d | property (imovina) | is things and rights acquired by the perpetrator of the offence or a connected person: all that can be the object of enforcement, in particular real estate and movables, claims, business shares, securities, money, works of art, precious metals and stones, owned, possessed or controlled by the perpetrator or a connected person
+4.1.b | d | material gain acquired by a criminal offence (imovinska korist pribavljena krivičnim djelom) | is every increase, or prevented decrease, of property that stems from a criminal offence | under this and other law
+4.1.c | d | owner (vlasnik) | is the perpetrator of the unlawful act or a person connected with the perpetrator
+4.1.d | d | connected person (povezana osoba) | is an instigator or aider in the offence, a legal successor of the perpetrator and accomplices, or another natural or legal person to whom, as the court finds, things or rights that are material gain acquired by the offence were transferred, the transfer not being in good faith
+4.1.e | d | third person (treća osoba) | is a person who claims to have, on the property dealt with under this Law, a right that prevents its application, and who asks that the securing or the execution be declared inadmissible
+4.1.f | d | proposer of securing (predlagač osiguranja) | is the competent prosecutor
+4.1.g | d | opponent of securing (protivnik osiguranja) | is the accused and the connected person
+4.1.h | d | confiscation (oduzimanje) | is the temporary or permanent taking away of property acquired by an offence
+4.1.i | d | AG | is the Federal Agency for the Management of Confiscated Property
+4.1.j | d | special procedure for confiscation (poseban postupak) | is the procedure described in čl. 5, 6 and 7, conducted in the exceptional cases laid down in this Law
+4.1.k | d | parties to the confiscation procedure (stranke) | are the prosecutor and the owner | the special procedure is conducted
+4.1.l | d | LAW | other terms are defined by the criminal procedure law, the civil procedure law, the bankruptcy law and the enforcement procedure law of the Federation | | | | Zakon o krivičnom postupku Federacije BiH; Zakon o parničnom postupku; Zakon o stečajnom postupku; Zakon o izvršnom postupku
+5.1.a | o | CT | conduct the special confiscation procedure because the suspect or accused has died | reasonable suspicion that material gain was acquired by an offence; for this reason the conditions for criminal proceedings are not met; the text names no actor (passive)
+5.1.b | o | CT | conduct the special confiscation procedure because the suspect or accused is on the run | reasonable suspicion that material gain was acquired by an offence; for this reason the conditions for criminal proceedings are not met; prosecution is in danger of becoming time-barred; the text names no actor (passive)
+5.2 | o | PR | submit to the competent court a request to start the special confiscation procedure | in the cases of st. 1
+5.3 | o | PR | explain in the request of st. 2 that there are procedural obstacles that prevent the regular confiscation procedure
+5.4 | c | CT | decides by a procedural decision on the request of st. 2 | it would have jurisdiction to try the offence by which the gain was acquired
+5.5 | p | parties | appeal against the decision of st. 4 (right) | | | Stranke imaju pravo...stava 4. ovog člana
+5.5 | c | panel of three judges of the same court (vijeće istog suda) | decides on the appeal against the decision of st. 4 | | count_judges=3 | o kojoj odlučuje
+5.6 | o | PR | submit to that court the proposal to confiscate the material gain | the decision of st. 4 starting the special procedure is final
+5.7 | o | PR | state in the proposal of st. 6: data on the person from whom the gain is confiscated; the description and legal name of the offence; data on or a description of the property; evidence on the property found in the financial investigation; evidence on the person's lawful income; the circumstances showing an obvious disproportion between property and income; the reasons that justify permanent confiscation | | | Prijedlog iz stava 6....trajnim oduzimanjem imovine
+5.7 | o | PR | include in a proposal against a connected person evidence that the person inherited property acquired by an offence | | | Prijedlog protiv povezane osobe...pribavljenu krivičnim djelom
+5.7 | o | PR | include in a proposal against a third person evidence that property acquired by an offence was transferred without payment, or for a payment that does not match its real value, in order to prevent confiscation | | | prijedlog protiv treće osobe
+5.8 | o | CT | apply the criminal procedure law accordingly in the special procedure of st. 1 | this Law does not provide otherwise | | | Zakon o krivičnom postupku Federacije BiH
+5.9 | o | CT | summon the suspect or accused for questioning and for proposing evidence in the person's own favour | the person was on the run and the special procedure of st. 1 was started; the person becomes available before that procedure ends with finality
+6.1 | p | CT | hold a pre-trial hearing (pretpretresno ročište) to consider questions important for the main confiscation hearing | the decision of čl. 5 st. 4 to conduct the special procedure is final; the proposal of čl. 5 st. 7 was submitted
+6.2 | o | CT | take evidence, and if needed question the connected person, to establish whether the material gain was acquired by an offence and what makes it up | at the main hearing of the special procedure | | Na glavnom ročištu...šta čini imovinsku korist
+6.2.a | o | CT | give a judgment establishing that the material gain was acquired by an unlawful act with the statutory elements of an offence | the taking of evidence is completed
+6.2.b | o | CT | establish the composition or value of the material gain: which things and rights make it up and their equivalent in money | the taking of evidence is completed
+6.2.c | o | CT | establish that those things or rights become property of the Federation | the taking of evidence is completed
+6.2.d | o | CT | order the connected person to hand over certain things or transfer certain rights to the Federation at once, or to pay their amount in money proportionate to the gain | the taking of evidence is completed; the things or rights have not already passed to the Federation; the time limit is for the payment | deadline_days=15; deadline_from=finality of the judgment
+6.2.e | o | CT | order the entry of the Federation's ownership in the public books or register | the taking of evidence is completed
+6.3 | o | CT | conduct the procedure of st. 1 and 2 under the corresponding rules of criminal procedure | the text names no actor (passive) | | Postupak prema...krivičnog postupka | čl. 6 st. 1; čl. 6 st. 2
+6.3 | c | CT | has exclusive jurisdiction to give the judgment of st. 2 | it would have jurisdiction to conduct the criminal proceedings for the offence by which the gain was acquired | | Za donošenje presude
+6.4 | o | CT | appoint counsel of its own motion for the suspect, the accused or the connected person | the person does not take counsel | | Ako osumnjičeni ili optuženi...po službenoj dužnosti
+6.4 | o | CT | appoint a guardian of the property (staratelj imovine) | the suspect or accused has died | | sud će im postaviti
+6.5 | o | CT | act under čl. 11 st. 2 and 3 | it does not establish that the suspect or accused committed an unlawful act and acquired material gain, or the gain is covered by a property claim awarded
+6.6 | p | parties | appeal against the judgment of st. 2 to the directly higher court (right)
+6.7 | o | CT | deliver the judgment of st. 2 to the Agency for further procedure | the judgment is final
+7.1 | d | limitation (zastara) | does not run against the prosecutor's proposal to start the special procedure | the text cites čl. 5 st. 3, which lays down the content of the request of čl. 5 st. 2
+7.2 | o | CT | continue with the special confiscation procedure at the prosecutor's request | the criminal proceedings are discontinued or interrupted, before the indictment is confirmed or while they last, because the suspect or accused died or fled; there is reasonable suspicion that material gain was acquired by an offence; the text names no actor (passive)
+7.3 | o | PR | submit the request of st. 2, collect evidence and look into the circumstances important for establishing the material gain
+7.4 | d | limitation (zastara) | is interrupted by submitting the request to start the procedure under this Law
+8.1 | p | PR | issue an order for a financial investigation | it is needed to establish fully the real origin, value and structure of the material gain; there are grounds for suspicion that the gain was acquired by an offence
+8.2 | d | LAW | the provisions of the criminal procedure law on the conditions and ways of conducting the acts that by purpose and content are acts of a financial investigation apply | this Law does not provide otherwise | | | Zakon o krivičnom postupku Federacije BiH
+8.3 | o | all bodies of authority and institutions in the Federation (organi vlasti i institucije) | act on the orders of the prosecutor who ordered the financial investigation: in particular the cantonal internal affairs bodies, the Federal Ministry of Internal Affairs, the Financial Police, the Tax Administration, the Securities Commission and the Register of Securities | within their competence
+9.1 | d | financial investigation (finansijska istraga) | aims to collect all evidence on the extent, amount, kind, real value and other circumstances of the lawful income of the suspect, accused or connected person, their living costs and their real possibilities of lawfully acquiring the property suspected to be acquired by an offence
+9.2 | o | IN | draw up a report on the results of the measures, stating all data and information gained in the financial investigation | | | O rezultatima...tokom finansijske istrage
+9.2 | o | IN | attach to the report all evidence, documents, official notes and other material that can serve the prosecutor | the text names no actor (passive) | | Uz izvještaj
+9.3 | o | IN | deliver the report of st. 2 to the prosecutor who issued the order | | deadline_months=3; deadline_from=delivery of the order for execution | Izvještaj iz stava 2....na postupanje
+9.3 | o | collegium of the Prosecutor's Office (kolegij tužilaštva) | take the measures needed to complete the financial investigation | the financial investigation was not completed within the period | period_months=6; period_from=issue of the order for the financial investigation | Ako se finansijska istraga
+9.4 | o | PR; IN | apply the corresponding provisions of the criminal procedure law | acts of taking evidence are needed to carry out the order for a financial investigation; the text names no actor (passive) | | | Zakon o krivičnom postupku Federacije BiH
+9.5 | p | PR | use all evidence gained in the financial investigation in the regular or the special confiscation procedure
+9.6 | o | PR | discontinue the financial investigation by an order | it is found that there is not enough evidence that the suspect, accused or connected person acquired material gain from an offence
+9.7 | p | any person | lodge a complaint (pritužba) with the office of the chief prosecutor against the prosecutor's decision of st. 6 | the text does not say who may complain | | | čl. 9 st. 6
+9.8 | p | PR | reopen the financial investigation | new facts and circumstances give grounds for suspicion that the suspect, accused or connected person acquired material gain from an offence
+9.9 | o | PR | end the financial investigation | the prosecutor finds the state of affairs clear enough to submit a proposal for confiscation under this Law
+10.1 | c | CT | establishes the material gain by the judgment that finds the accused guilty
+10.2 | o | PR | submit the proposal for confiscation when filing the indictment | | | koji podnosi nadležni tužilac
+10.2 | o | CT | give the judgment of st. 1 on the basis of the prosecutor's proposal for confiscation | the text names no actor (passive) | | Presuda iz stava 1....pribavljene krivičnim djelom
+10.3 | o | PR | state in the proposal of st. 2: data on the person from whom the gain is confiscated; the description and legal name of the offence; data on or a description of the material gain; evidence on the property found in the financial investigation; evidence on the person's lawful income; the circumstances showing an obvious disproportion between property and income | | | Prijedlog iz stava 2....prihoda tog lica
+10.3 | o | PR | include in a proposal against a connected person evidence that the person inherited property acquired by an offence | | | Prijedlog protiv povezane osobe...pribavljenu krivičnim djelom
+10.3 | o | PR | include in a proposal against a third person evidence that property acquired by an offence was transferred without payment, or for a payment that does not match its real value, in order to prevent confiscation | | | prijedlog protiv treće osobe
+10.4 | o | CT | confiscate by the judgment of st. 1 also the material gain for which the prosecutor gives enough evidence for a justified belief that it was acquired by an offence | the perpetrator gave no evidence that the gain was lawful
+10.5 | o | CT | give reasons for the part of the operative part of the judgment of st. 1 on establishing and confiscating the material gain
+10.6 | p | parties | appeal against the judgment of st. 1 to the directly higher court (right)
+10.7 | o | CT | deliver the judgment of st. 1 to the Agency for its action | the judgment is final
+11.1.a | o | CT | establish in the judgment which things or rights are material gain acquired by the offence and their equivalent in money | the judgment finds the accused guilty
+11.1.b | o | CT | establish in the judgment that those things and rights become property of the Federation | the judgment finds the accused guilty
+11.1.c | o | CT | establish in the judgment that the accused or connected persons must hand over certain things or transfer certain rights to the Federation at once, or pay their amount in money proportionate to the gain | the judgment finds the accused guilty; the things or rights have not already passed to the Federation; the time limit is for the payment | deadline_days=15; deadline_from=finality of the judgment
+11.1.d | o | CT | establish in the judgment that the Federation's ownership is entered in the public books or registers | the judgment finds the accused guilty
+11.2 | o | CT | deliver the data from the file to the Tax Administration of the Federation | the court refuses the prosecutor's proposal for confiscation; the text names no actor (passive)
+11.3 | o | CT | apply the corresponding provisions of the criminal procedure law and the criminal code | the accused is not acquitted and a property claim is awarded; the text names no actor (passive) | | | Zakon o krivičnom postupku Federacije BiH; Krivični zakon Federacije BiH
+12.1 | d | LAW | its provisions are not affected by the legal consequences of opening bankruptcy proceedings
+12.2.a | d | FED | is a creditor with a right to separate satisfaction (razlučni povjerilac) for money claims from decisions under this Law that were secured under it | bankruptcy proceedings are opened; the securing is on things or rights entered in a public book or register
+12.2.b | d | FED | is a creditor with a right to exclusion (izlučni povjerilac) for objects that are its property under this Law | bankruptcy proceedings are opened
+13.1 | p | CT | order state bodies, banks, financial institutions and other legal and natural persons to deliver the data and information needed for decisions under this Law | during the confiscation procedure
+13.2 | p | CT | order the legal and natural persons of st. 1 to deliver a report on establishing the facts needed for decisions under this Law | it is needed
+13.3 | o | legal and natural persons addressed by the order of st. 1 | act with particular urgency
+13.4 | o | CT | set in the order of st. 1 the time limit for carrying it out, no longer than one month | | deadline_months_max=1
+13.5 | p | CT | fine a legal person up to 200.000 KM by a procedural decision | the order of st. 1 is not carried out in the set time or is carried out incompletely | fine_max_km=200000 | Za neizvršavanje...do 200.000,00 KM
+13.5 | p | CT | fine a natural person, or the responsible person in a legal person or state body, 2.000 to 50.000 KM by a procedural decision | the order of st. 1 is not carried out in the set time or is carried out incompletely | fine_min_km=2000; fine_max_km=50000 | fizičko lice i odgovorno lice...do 50.000,00 KM
+13.5 | p | CT | punish a natural person or the responsible person in a legal person with prison until the order is carried out, at most three months | the person was fined under this paragraph and still does not act on the court's order | prison_max_months=3 | Ako fizičko lice i odgovorno lice
+13.6 | p | person punished under st. 5 (kažnjeno lice) | appeal to the directly higher court against the decision of st. 5 | the text names no appellant | | Protiv rješenja...neposredno višem sudu
+13.6 | d | appeal against the decision of st. 5 (žalba) | does not postpone its execution | | | koja ne odgađa
+13.7 | x | CT | punish the suspect and the accused for not carrying out the court's order of st. 1 | the text names no actor (passive)
+14.1 | o | CT | issue a decision confiscating the objects | it finds during the procedure under this Law that objects which must be confiscated under the criminal code were acquired by the offence | | | Krivični zakon Federacije BiH
+14.2 | c | CT | issues the decision of st. 1 | the procedure was conducted before it and is completed or discontinued; the law does not provide otherwise | | Ako Zakonom...ili obustavljen
+14.2 | p | parties | appeal against the decision of st. 1 | the text names no appellant | | Protiv ovog rješenja je dozvoljena žalba | čl. 14 st. 1
+14.2 | c | HC | decides on the appeal against the decision of st. 1 | | | o kojoj odlučuje | čl. 14 st. 1
+15 | x | CT | recognise as costs the means invested in preparing, committing, taking part in or concealing the offence | it gives the judgment confiscating the material gain
+16.1 | d | danger to the Federation's claims (postojanje opasnosti) | is presumed: that the Federation's claims on confiscation could not be realised, or only with difficulty, if no temporary measure is ordered | in the procedure of securing by a temporary measure
+16.2 | p | CT | order the securing of st. 1 before the suspect, accused or connected person is enabled to respond to the prosecutor's proposal | the text names no actor (passive)
+17.1 | p | PR | propose securing the material gain by any temporary measure that achieves the purpose of securing most effectively | the gain is suspected to be acquired by an offence; during or after the criminal proceedings, or when the conditions for them are not met because of the circumstances of čl. 5 st. 1
+17.2.a | p | CT | secure the gain by a ban on alienating and encumbering real estate or rights entered on it, noted in the land books, by taking the real estate and entrusting its keeping and management to the Agency | the prosecutor proposed securing; the text names no actor (passive)
+17.2.b | p | CT | secure the gain by banning the suspect, accused or connected person from alienating, hiding, encumbering or disposing of movables, by taking them and entrusting them to the Agency for keeping | the prosecutor proposed securing; the text names no actor (passive)
+17.2.c | p | CT | secure the gain by taking cash and securities and handing them to the Agency | the prosecutor proposed securing; the text names no actor (passive)
+17.2.d | p | CT | secure the gain by banning a debtor of the suspect, accused or connected person from voluntarily performing the obligation, and banning those persons from receiving performance or disposing of their claims | the prosecutor proposed securing; the text names no actor (passive)
+17.2.e | p | CT | secure the gain by ordering a bank or other legal person to refuse the suspect, accused or connected person payments from their account up to the value for which the measure is ordered | the prosecutor proposed securing; the text names no actor (passive)
+17.2.f | p | CT | secure the gain by a ban on alienating or encumbering shares, securities, fund units or business shares, noted at the Register of Securities and the register of companies, by a ban on using or disposing of rights from them, by entrusting their management to the Agency, or by setting up a temporary administration in the company | the prosecutor proposed securing; the text names no actor (passive)
+17.2.g | p | CT | secure the gain by banning a debtor of the suspect, accused or connected person from handing them things, transferring a right or carrying out another money transaction | the prosecutor proposed securing; the text names no actor (passive)
+17.3 | c | CT | decides by a procedural decision on the prosecutor's proposal for temporary measures of st. 1 | it would have jurisdiction to try the offence from which the gain to be secured stems | | O prijedlogu tužioca...predmet osiguranja
+17.3 | o | CT | state in the decision the exact time for which the temporary measure is ordered | | | Ovo rješenje mora...privremena mjera određena
+17.3 | o | CT | issue a decision extending or revoking the temporary measure | the time for which it was ordered has passed; depending on the outcome of the criminal proceedings or the special confiscation procedure | | nakon čega sud
+17.4 | c | PJ | issues the decision ordering securing measures | until the indictment is filed | deadline_working_days=7; deadline_from=submission of the prosecutor's proposal of st. 1
+17.4 | c | HJ | issues the decision ordering securing measures | after the indictment is filed and until it is confirmed | deadline_working_days=7; deadline_from=submission of the prosecutor's proposal of st. 1
+17.4 | c | single judge (sudija pojedinac) or panel (vijeće) of the criminal department | issues the decision ordering securing measures | after the indictment is confirmed; in line with the criminal procedure law | deadline_working_days=7; deadline_from=submission of the prosecutor's proposal of st. 1 | | Zakon o krivičnom postupku Federacije BiH
+17.5 | c | CT | decides on a proposal to secure the confiscation | the proposal is submitted in the special procedure of čl. 5; it would have jurisdiction to try the offence from which the gain stems
+17.6 | p | parties | appeal to the directly higher court against the decision of st. 3 | the text names no appellant | deadline_days=3; deadline_from=delivery of the decision | Protiv rješenja...njegovog dostavljanja
+17.6 | d | appeal against the decision of st. 3 (žalba) | does not postpone the execution of the decision | | | Žalba ne zadržava | čl. 17 st. 3
+17.7 | c | CT; AG; another body set by law | carries out the decision of st. 3
+17.8 | o | CT | deliver the decision of st. 3 to the court, the Agency or another body competent for its execution at once, at the latest on the first working day after the day it is issued | the text names no actor (passive) | deadline_working_days=1; deadline_from=the day the decision is issued
+17.9 | d | execution of the decision of st. 3 (postupak izvršenja) | is deemed urgent
+18.1 | o | CT | include in its decision an order to enter the temporary measure in public books or registers | the measure has to be entered in them
+18.2 | o | CT | include in its decision an order to delete the temporary measure from public books or registers | the measure has to be deleted from them
+18.3 | x | registration bodies (organi koji vode javne knjige i registre) | charge fees in the procedure of st. 1 and 2 | except where the measure is entered in or deleted from a register; the text names no actor (passive) | | U postupku...ne naplaćuju se takse | čl. 18 st. 1; čl. 18 st. 2
+18.3 | d | charge set by special regulations (naknada) | is paid from the money collected by selling confiscated property under this Law | the temporary measure is entered in or deleted from a register | | osim u slučajevima
+19 | d | legal transaction of the opponent of securing (pravni posao) | by which the opponent disposes of things or a right under securing has no legal effect | concluded after the temporary measure was entered in the public book or register
+20.1 | o | CT | revoke the securing by a temporary measure | the proposal of čl. 17 st. 1 was submitted where the conditions for criminal proceedings are not met because of the circumstances of čl. 5 st. 1; within the time limit no hearing on the property claim was set and no request of čl. 5 st. 2 submitted; the text names no actor (passive) | period_years=2; period_from=the day the measure was ordered
+20.2 | p | CT | revoke the temporary measure or replace it by another before its time or the time limit of st. 1 expires | on the proposal of the opponent of securing; the court finds that it is not needed or that another temporary measure can achieve the securing; the opponent of securing or a third person gives bail | | Privremena mjera se može...položi jemstvo
+20.2 | o | opponent of securing (protivnik osiguranja); third person (treća osoba) | give the bail in cash, exceptionally in things or rights that in the court's assessment can be turned into money in a short time | the text names no actor (passive) | | Jemstvo se uvijek
+20.3 | p | PR | propose extending the temporary measure | the measure was ordered for a time shorter than the time limit of st. 1; the text says 'predlagač osiguranja', who is the prosecutor (čl. 4 st. 1 tač. f)
+20.4 | d | LAW | čl. 17 applies accordingly to the procedure for revoking, extending or replacing a temporary measure or ordering an additional one
+21.1 | d | securing by a temporary measure (osiguranje privremenom mjerom) | lasts at most 60 days after the court informs the proposer of securing that the judgment of čl. 6, 10 and 11 is final | | duration_days_max=60; period_from=delivery of the notice that the judgment is final
+21.2 | d | time limit of st. 1 (rok) | runs from the day the second-instance decision confirming the judgment is delivered to the proposer of securing | the judgment of čl. 6, 10 and 11 was appealed
+22.1 | o | FED | answer for the damage caused by a temporary measure securing confiscation
+22.2 | p | opponent of securing (protivnik osiguranja) | start civil proceedings for damages before the competent court | the accused was acquitted or the charge rejected, or the proposal for the judgment of čl. 6 was refused | deadline_years=1; deadline_from=finality of the judgment | Protivnik osiguranja...iz člana 6. ovog zakona
+22.2 | p | opponent of securing (protivnik osiguranja) | start civil proceedings | in the case of st. 1; the request for mediation was refused | deadline_days=30; deadline_from=the day the request for mediation is refused | U slučaju iz stava 1.
+23.1 | p | third person (treća osoba) | lodge an objection and ask that the temporary measure be revoked (right) | until the decision on execution is issued
+23.2 | c | CT | decides on the objection of st. 1 | it issued the decision on securing by a temporary measure | | O prigovoru...privremenom mjerom
+23.2 | p | third person (treća osoba) | appeal against the decision on the objection | the text names no appellant | deadline_days=3; deadline_from=delivery of the decision | Protiv tog rješenja...njegovog dostavljanja
+23.2 | d | appeal against the decision on the objection (žalba) | does not postpone the execution of the securing | except under st. 3 | | Žalba ne odgađa...po ovom zakonu | čl. 23 st. 3
+23.2 | c | HC | decides on the appeal against the decision on the objection | | | O žalbi odlučuje
+23.3 | d | appeal against the decision on the objection (žalba) | postpones carrying out the decision on securing by a temporary measure | the third person proves the right by a public document, or the right can be established by the rules on legal presumptions | | | čl. 23 st. 2
+24.1 | o | CT | order and carry out execution for confiscation on the proposal of the Federal Attorney's Office (Federalno pravobranilaštvo), in line with the enforcement procedure law of the Federation | this Law does not provide otherwise; the text names no actor (passive) | | | Zakon o izvršnom postupku
+24.2 | c | municipal court (općinski sud) | issues the decision on execution of the judgment confiscating the gain and the other decisions in that procedure | it has territorial jurisdiction at the seat of the court that gave the judgment of čl. 6 and 10
+24.3 | c | CT | carries out the execution on the basis of the decision of st. 2
+24.4 | p | CT | entrust the execution of the decision of st. 2 to the Agency, in full or in part
+25.1 | d | AG | is founded to perform the tasks and carry out the measures of this Law
+25.2 | d | AG | has its seat in Sarajevo | | | Sjedište Agencije je u Sarajevu
+25.2 | p | AG | have special organisational units outside its seat | regulated by the rulebook on internal organisation | | a može imati
+25.3 | o | FED | secure the means for the Agency's work in the budget of the Federation | the text names no actor (passive) | | Sredstva potrebna...Bosne i Hercegovine
+25.3 | p | FED | secure means for the Agency's work also from other sources | in line with the law; the text names no actor (passive) | | a mogu se osigurati
+25.4 | o | state and other bodies, public services and organisations (državni i drugi organi) | help the Agency in its work
+26.1 | d | AG | is an independent federal administrative organisation with legal personality
+26.2 | c | DIR | manages and heads the Agency | | | Agencijom upravlja i rukovodi direktor
+26.2 | c | GOV | appoints the director of the Agency | after a competition; in line with the civil service law of the Federation | | kojeg nakon provedene | Zakon o državnoj službi u Federaciji Bosne i Hercegovine
+26.3 | d | DIR | has the status of a leading civil servant
+26.4 | o | GOV | appoint the director of the Agency | the text names no actor (passive), st. 2 does | deadline_days=60; deadline_from=entry into force of this Law | Direktor Agencije bit će...ovog zakona | čl. 26 st. 2
+26.4 | o | GOV | appoint an acting director | the director was not appointed in that time | | Vlada Federacije Bosne i Hercegovine imenovat
+26.5 | x | DIR | be a member of a body of a political party | | | Direktor ne smije...političke stranke
+26.5 | d | DIR | is elected for a term of four years | | mandate_years=4 | Direktor Agencije se bira...četri godine
+26.5 | x | GOV | appoint one person for more than two consecutive terms | the text names no actor (passive), st. 2 does | terms_max=2 | a jedna osoba | čl. 26 st. 2
+27 | d | LAW | the civil service law and the law on employees (namještenici) of the Federation apply to the employment status of the Agency's staff | | | | Zakon o državnoj službi u Federaciji Bosne i Hercegovine; Zakon o namještenicima u Federaciji Bosne i Hercegovine
+28 | c | DIR | heads, acts for and represents the Agency | | | Direktor rukovodi...predstavlja Agenciju
+28 | o | DIR | answer for the lawfulness of the Agency's work and for the correct and lawful conduct of its material and financial operations | | | te odgovara
+29 | o | DIR | submit to the Government a report on the Agency's work and financial and material operations every six months | | interval_months=6 | Direktor je dužan...Vladi Federacije Bosne i Hercegovine
+29 | o | GOV | pass the director's report to the Parliament of the Federation for adoption | | | koja ga dostavlja...na usvajanje
+29 | o | GOV | start the procedure for dismissing the director | the report is not adopted | | Ako izvještaj
+30.1.a | c | AG | manages temporarily confiscated and confiscated property under this and other laws
+30.1.b | c | AG | carries out analyses in the field of confiscating material gain acquired by offences
+30.1.c | c | AG | gives professional education on financial investigations and confiscation
+30.1.d | c | AG | performs also other tasks laid down in this Law
+30.2 | d | AG | has no operative competence for conducting financial investigations and confiscating material gain
+31.1.a | c | AG | stores, keeps, sells and rents out property confiscated under the law | | | skladišti, čuva...na osnovu Zakona
+31.1.a | p | AG | entrust the property to another institution for keeping, by a special contract | there is a justified need | | Ako za to postoji
+31.1.b | c | AG | carries out the expert valuation of temporarily confiscated and confiscated property | under this and other laws
+31.1.c | o | AG | keep records of the property it disposes of and manages and of the court proceedings deciding on such property
+31.1.d | o | AG | collect from the competent institutions data, statistical reports and other information from confiscation procedures ended with finality, to process and analyse them and to notice trends in offences that bring a material gain
+31.1.e | o | AG | collect information on the ownership of property from court registers, the tax administration, the register of securities and other public registers
+31.1.f | o | AG | carry out analyses and risk assessments to identify the factors and circumstances that favour acquiring material gain by offences
+31.1.g | o | AG | publish regular and annual reports on the state of confiscation and deliver them to the Government and the Parliament of the Federation | | interval_years=1
+31.1.h | o | AG | inform the Government and the Parliament of the Federation of the results of its analyses on the application of regulations on financial investigations and confiscation
+31.1.i | c | AG | initiates and recommends improvements of the regulations on financial investigations and confiscation
+31.1.j | o | AG | draw up the proposal of the Strategy for confiscation and the action plan for it and send them to the Government and the Parliament of the Federation for adoption
+31.1.k | o | AG | coordinate and monitor the carrying out of the Strategy and the action plan and give opinions and recommendations for carrying them out more efficiently
+31.1.l | o | AG | take part, with other competent institutions, in training state and police officers and holders of judicial office on financial investigations and confiscation
+32.1 | o | AG | sell the property it manages and disposes of by public bidding published in the Službene novine Federacije BiH and in at least two daily newspapers distributed in the whole of BiH | the text names no seller (passive); čl. 33 st. 1 excepts some temporarily confiscated movables | count_newspapers_min=2 | | čl. 33 st. 1
+32.2 | x | AG | sell the property below the assessed value it set | the first public bidding; st. 3 lowers the limit for the second; the text says 'po istoj ili višoj cijeni' and names no seller (passive) | share_percent_min=100 | Imovina se prodaje...odredila Agencija | čl. 32 st. 3
+32.2 | o | GOV | adopt a special regulation laying down the criteria for assessing the value of the property | | | Vlada Federacije Bosne i Hercegovine donijet
+32.3 | p | AG | sell the property at a second public bidding | it was not sold after one public bidding; the text names no actor (passive) | | U slučaju da...drugom javnom nadmetanju
+32.3 | x | AG | sell the property at the second public bidding for less than 50% of its assessed value | the text names no actor (passive) | share_percent_min=50 | ali za cijenu
+32.4 | p | GOV | give the property away to an institution financed primarily from the budget of the Federation or for humanitarian purposes, or have it destroyed | it is not sold within one year; the text names no actor (st. 5 does) and no start of the period | period_years=1 | | čl. 32 st. 5
+32.5 | c | GOV | decides on giving away and on destroying the property | on the proposal of the director of the Agency; the text cites st. 1, the case is that of st. 4 | | Odluku o poklonu...direktora Agencije | čl. 32 st. 4
+32.5 | o | AG | bear the costs of destroying the property | | | Troškove uništenja
+32.6 | o | AG | sell shares and other securities in line with the laws on the securities market | the text names no actor (passive) | | | zakoni koji uređuju tržište vrijednosnih papira
+32.7 | o | GOV | lay down by a special rulebook the procedure for selling, renting out, keeping and maintaining confiscated property | on the proposal of the Federal Minister of Justice
+33.1.a | p | AG | decide to sell temporarily confiscated movables without first publishing a public bidding | keeping them is dangerous
+33.1.b | p | AG | decide to sell temporarily confiscated movables without first publishing a public bidding | there is an immediate danger that they will decay or lose considerable value
+33.1.c | p | AG | decide to sell temporarily confiscated movables without first publishing a public bidding | their ownership cannot be reliably established
+33.2 | p | DIR | decide to rent out or lease temporarily confiscated things in line with their purpose
+33.3 | d | LAW | the public procurement law does not apply to selling, renting out, keeping and maintaining the confiscated property the Agency manages, because of the urgency of the procedure | | | | Zakon o javnim nabavkama
+33.4 | o | AG | inform the court that ordered the securing of the sale of property under st. 1
+34.1 | o | AG | hold the money from selling the property of čl. 33 st. 1 on a special account until the court's final decision on its origin | | | Novčana sredstva dobijena...o njenom porijeklu
+34.1 | x | AG | place this money on term deposit elsewhere than with banks in majority ownership of the Federation | the text names no actor (passive) | | Ova novčana sredstva...Bosne i Hercegovine
+34.1 | d | interest on the deposited money (prihod od kamate) | belongs to the Agency | | | Prihod od kamate
+34.2 | o | AG | return to the owner without delay the money from selling the temporarily confiscated property, with the interest on demand deposits | it was established under this Law that the property does not stem from an offence; the text names no actor (passive)
+34.3 | p | owner (vlasnik) | submit to the Agency a claim for the damage caused by the temporary confiscation | the owner considers that the payment of st. 2 is not an adequate value of the property | | | čl. 34 st. 2
+34.4 | p | owner (vlasnik) | sue the Federation for damages before the competent court | the claim for damages is not granted, or the Agency does not decide on it in time | period_months=3; period_from=submission of the claim | | čl. 34 st. 3
+34.5 | p | owner (vlasnik) | sue for the remaining part of the claim | the claim is granted in part | | | čl. 34 st. 3
+35 | p | GOV | hand over confiscated objects of cultural, historical, artistic and scientific value for keeping or use to specialised institutions financed primarily from the state, federal or cantonal budget | temporarily or permanently confiscated
+36 | d | proceeds of selling confiscated property (prihodi) | belong to the budget of the Federation | the property is temporarily or permanently confiscated; čl. 34 st. 1 and 2 on temporarily confiscated movables | | | čl. 34 st. 1; čl. 34 st. 2
+37.1 | o | AG | cooperate as needed with the competent bodies in BiH in procedures of international legal assistance for temporary or permanent confiscation
+37.2 | o | competent bodies in BiH (nadležni organi u Bosni i Hercegovini) | deliver to the Agency for execution decisions on the temporary confiscation of objects or material gain and their handing over to foreign judicial bodies | the decisions are based on the law on international legal assistance in criminal matters; as needed; the text names no actor (passive) | | | Zakon o međunarodnoj pravnoj pomoći u krivičnim stvarima
+37.3 | d | LAW | st. 2 applies accordingly to decisions of the competent bodies in BiH recognising and executing foreign court decisions | those decisions contain a measure of confiscating material gain
+38.1 | d | LAW | procedures on securing confiscation and on confiscation continue under the regulations in force when they were started | a first-instance decision was given by the day this Law starts to apply
+38.2 | d | LAW | applies to procedures on securing confiscation and on confiscation | on the day it starts to apply no decision was given, or the first-instance decision of st. 1 was quashed and the case returned to the first-instance court
+39 | d | LAW | final confiscation decisions are executed under the regulations that were in force before this Law started to apply | the decisions were given on the basis of those regulations
+40.1 | o | GOV | appoint a commission to conduct the selection of the director of the Agency | | deadline_days=15; deadline_from=entry into force of this Law
+40.2 | o | DIR | adopt the rulebook on internal organisation and job classification | with the consent of the Government | deadline_days=30; deadline_from=the director's appointment
+40.3 | o | GOV | adopt the rulebook of čl. 32 st. 7 | | deadline_days=60; deadline_from=entry into force of this Law
+41 | d | LAW | enters into force on the eighth day after its publication in the Službene novine Federacije BiH | | in_force_days=8 | Ovaj zakon stupa...Federacije BiH"
+41 | d | LAW | starts to apply six months after its entry into force | | applies_after_months=6 | a počet će se
+@ zakon-o-suzbijanju-korupcije-i-organiziranog-kriminala-u-federaciji-bosne-i-hercegovine
+1.a | d | LAW | regulates the founding, organisation, jurisdiction, powers and way of work of the Special Department of the Federal Prosecutor's Office for suppressing corruption, organised and inter-cantonal crime
+1.b | d | LAW | regulates the founding, organisation, jurisdiction and procedure of the Special Department of the Supreme Court of the Federation for corruption, organised and inter-cantonal crime
+1.c | d | LAW | regulates the selection of the special deputy chief federal prosecutor and of the federal prosecutors assigned to the Special Department of the Prosecutor's Office, its management and their work
+1.d | d | LAW | regulates the selection of the judges of the Special Department of the Court
+1.e | d | LAW | regulates the cooperation of administrative bodies, administrative organisations, other bodies, legal persons and persons with the Special Department of the Prosecutor's Office
+1.f | d | LAW | regulates the conditions and procedure for granting and revoking the status of collaborator of justice
+1.g | d | LAW | regulates the competences and tasks of the court police in assisting both special departments
+1.h | d | LAW | regulates the financing of both special departments
+2.1.a | d | organised crime (organizirani kriminal) | is all acts of organised commission of criminal offences as defined by the Criminal Code of the Federation | | | | Krivični zakon Federacije BiH
+2.1.b | d | corruption (korupcija) | is the offences of chapters XXII, XXIII and XXXI of the Criminal Code of the Federation that are in the jurisdiction of the Special Department of the Court under čl. 25 st. 1 tač. d | | | | Krivični zakon Federacije BiH
+2.1.c | d | inter-cantonal crime (međukantonalni kriminal) | is the offences of čl. 25 st. 1 tač. a to e committed or attempted in the areas or on the border of two or more cantons | | | | čl. 25 st. 1 tač. a; čl. 25 st. 1 tač. b; čl. 25 st. 1 tač. c; čl. 25 st. 1 tač. d; čl. 25 st. 1 tač. e
+2.1.d | d | SD | is the head of the Special Department of the Prosecutor's Office
+2.1.e | d | investigator of the Prosecutor's Office (istražilac tužilaštva) | is an authorised official employed in the Federal Prosecutor's Office who with expert knowledge helps the special deputy to detect and prove offences in the jurisdiction of the Special Department of the Court
+2.1.f | d | CJ | is a person whom the chief federal prosecutor gave immunity from prosecution under this Law, or a person finally convicted, who by testifying in criminal proceedings can considerably help to clarify the offences of čl. 25 st. 1 | under the conditions of this Law
+2.1.g | d | police (policija) | is the Federal Police Administration, the police administrations of the cantonal ministries of internal affairs and other bodies whose staff have police powers under the laws on police officers
+2.1.h | d | CP | is the Court Police of the Federation of BiH
+2.2 | d | LAW | terms for persons in the masculine or feminine gender are neutral and refer to men and women
+3.1 | d | SP | is founded by this Law
+3.2 | d | SP | is an internal organisational unit of the Federal Prosecutor's Office
+3.3 | o | Federal Prosecutor's Office (Federalno tužilaštvo) | plan the means for financing the Special Department within its budget | the text names no actor (passive)
+3.4 | d | SP | is abolished by a law
+4 | d | LAW | the law on the Federal Prosecutor's Office applies to the organisation, jurisdiction and activity of the Special Department of the Prosecutor's Office | this Law does not provide otherwise | | | Zakon o Federalnom tužilaštvu Federacije Bosne i Hercegovine
+5.1 | d | SP | consists of the special deputy chief federal prosecutor and the federal prosecutors assigned to it
+5.2 | c | SD | heads the Special Department of the Prosecutor's Office | | | Posebni zamjenik...odjelom tužilaštva
+5.2 | o | SD | answer for the work of the Special Department of the Prosecutor's Office | | | i odgovoran je
+5.3 | d | SD; FP | are independent in their work | | | Posebni zamjenik...u svom radu
+5.3 | o | SD; FP | answer to the chief federal prosecutor for their work | | | i za svoj rad
+5.4 | c | federal prosecutor designated by the chief federal prosecutor (federalni tužilac) | replaces the special deputy | the special deputy is absent or prevented
+5.5 | o | staff of the Special Department of the Prosecutor's Office (radnici) | protect in their work the realisation of human rights and fundamental freedoms protected by the constitutions of BiH and of the Federation | | | | Ustav Bosne i Hercegovine; Ustav Federacije Bosne i Hercegovine
+6 | p | SP | use foreign languages in official communication | in cooperation with the competent bodies of foreign states
+7 | c | SP | carries out investigative acts and detects and prosecutes the perpetrators of offences of corruption, organised and inter-cantonal crime | the offences are in the jurisdiction of the Special Department of the Court under čl. 25 st. 1
+8.1 | o | officials and responsible persons in administrative bodies, administrative organisations and all legal persons (službene i odgovorne osobe) | inform the Special Department of the Prosecutor's Office at once of circumstances and data that point to an offence of čl. 25 st. 1, especially those that by the planning, commission, handling of money, business dealings, conspiratorial behaviour, foreign connections, corruption or similar conduct indicate an organised crime group | they learn of them in their field of work or in performing their activity
+8.2 | o | bodies taking part in the proceedings for the offences of čl. 25 st. 1 (tijela) | act urgently, but in a way that does not reduce their ability to investigate with equal care the facts in favour of and against the suspect or accused
+8.3 | o | heads of prisons (rukovodioci kazneno-popravnih zavoda) | inform the Special Department of the Prosecutor's Office without delay of all important data on a person convicted of an offence of čl. 25 st. 1 | learnt while that person serves the prison sentence
+9.1 | o | SP; POL | do all that is needed to penetrate the centre of the organised crime group, expose its members and organisers and collect all data and evidence needed for the criminal proceedings | there are grounds for suspicion that an offence of čl. 25 st. 1 was committed
+9.2 | o | SP | pay particular attention to urgent investigations and evidentiary acts and to measures securing the confiscation of material gain | | | Posebni odjel tužilaštva...imovinske koristi
+9.2 | o | SP | consult the police, the Financial Police, the Tax Administration and other competent bodies and institutions on taking those measures | | | O poduzimanju tih mjera
+10.1 | p | SD | request that a police body, the Tax Administration, the Financial Police, the Federal Administration for Inspection Affairs, the Securities Commission or another administrative body or organisation in the Federation send an employee to work in the Special Department | it is needed for criminal proceedings for the offences of čl. 25 st. 1
+10.2 | o | head of the body of st. 1 (rukovodilac organa) | decide on the special deputy's request without delay
+10.3 | x | head of the body of st. 1 (rukovodilac organa) | send an employee to work under st. 1 without the employee's consent | the text names no actor (passive) | | Upućivanje na rad...uz saglasnost zaposlenog
+10.3 | d | sending to work under st. 1 (upućivanje na rad) | lasts at most one year | | duration_years_max=1 | i traje najduže | čl. 10 st. 1
+10.4 | o | director of the Federal Police Administration (direktor Federalne uprave policije) | assign to the Special Department police officers whose task is to coordinate the police activities in its cases | at the request of the special deputy | | Direktor Federalne uprave policije...u Posebnom odjelu tužilaštva
+10.4 | o | SP; Federal Police Administration (Federalna uprava policije) | regulate the details of their cooperation by a special protocol | the text names no actor (passive) | | Pojedinosti saradnje
+11.a | o | POA | give all necessary help and support | at the request of the special deputy
+11.b | o | POA | make possible without delay the use of official premises, equipment and every technical device they have | at the request of the special deputy
+11.c | o | POA | ensure that each of their members or employees, heads included, responds in time to give information and to be questioned and heard as a suspect or witness | at the request of the special deputy
+11.d | o | POA | hand over to the Special Department without delay every document or other evidence they have, or otherwise communicate information that can help to clarify offences of čl. 25 st. 1 | at the request of the special deputy
+12.1 | p | SD | request the chief federal prosecutor to grant a person the status of collaborator of justice | to process the offences of čl. 25 st. 1 more efficiently
+*12.2 | p | court (sud) | hear as a witness, in the capacity of collaborator of justice, a person who became a member of an organised crime group | a) an official report was submitted, an order for an investigation issued or criminal proceedings conducted against the person for offences of čl. 25 st. 1 committed within an organised crime group; b) the person's testimony is important for detecting and proving offences committed within such a group or their perpetrators, or for preventing its offences; the text names no actor (passive)
+12.3 | p | SD | submit the request of st. 1 at the latest until the start of the main trial against the person to be given the status | the person is a suspect or an accused
+12.4 | c | CFP | decides on the request of st. 1 on the basis of documents and other evidence | | | Glavni federalni tužilac odlučuje...drugih dokaza
+12.4 | o | CFP | summon the special deputy, the person for whom the request was submitted and the person's counsel | | | Glavni federalni tužilac će pozvati
+12.5 | o | CFP | decide on the special deputy's request of st. 1 | the text says 'iz stava 1. ovog zakona' and names no start of the period | deadline_days=8 | | čl. 12 st. 1
+12.6 | o | CFP | state in the decision granting the status that no prosecution will be undertaken against the collaborator of justice at the latest until the criminal proceedings against the members of the organised crime group end with finality
+12.7 | p | CFP | state in the decision granting the status that the damage the collaborator of justice caused to persons by offences will be compensated from the means collected under the special regulation on confiscating unlawfully acquired property | | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+13.1 | p | CFP | grant the status of collaborator of justice to a person already finally convicted in other criminal proceedings and serving the sentence, in order to detect, clarify and prove offences of čl. 25 st. 1 | the special deputy requests the status; the prior opinion of the court that gave the final judgment is requested
+13.2 | p | SD | propose to the commission for conditional release a decision on conditional release before the period of čl. 45 of the Criminal Code of the Federation expires | the person was granted the status under st. 1; at least one fifth of the imposed sentence | share_min=1/5 | | Krivični zakon Federacije BiH
+13.3 | p | SD | submit to the Federal Ministry of Justice an initiative for a proposal to pardon a person granted the status of collaborator of justice
+13.4 | p | SD | submit to the Federal Ministry of Justice a request to transfer the convicted person to another prison | the person was granted the status under st. 1
+13.5 | x | bodies deciding on conditional release, pardon and transfer | release conditionally, pardon or transfer the person of st. 1 granted the status, under this Law, before the person testifies at the main trial as a witness collaborator of justice under čl. 14 st. 1 | the text names no actor (passive)
+14.1 | o | SD | obtain a written statement by which the collaborator of justice of čl. 12 st. 2 undertakes the obligations of tač. a to d | the person declared that he or she will answer as a witness on the offences of čl. 25 st. 1, also questions likely to expose the person or someone close to prosecution | | Nakon što...ta osoba obavezuje
+14.1.a | o | CJ | undertake in the written statement to tell the truth as a witness and to conceal nothing known about the offence of čl. 25 st. 1 and its perpetrator
+14.1.b | o | CJ | undertake in the written statement to tell the truth as a witness and to conceal nothing known about another offence and its perpetrator
+14.1.c | o | CJ | undertake in the written statement to tell the truth as a witness and to conceal nothing known about material or other gain, income, objects, property acquired or another circumstance connected with the offences of čl. 25 st. 1
+14.1.d | o | CJ | declare in the written statement that nothing else than what he or she will testify is known to him or her on any other circumstances of tač. a to c | | | | čl. 14 st. 1 tač. a; čl. 14 st. 1 tač. b; čl. 14 st. 1 tač. c
+14.2 | o | CFP | order, in the decision granting the status, that the records of the person's earlier statements as a suspect or accused be separated from the file | | | Odlukom glavnog federalnog...odnosno optuženog
+14.2 | x | court (sud) | use those earlier statements as evidence in criminal proceedings | except in the cases of čl. 18; the text names no actor (passive) | | i te izjave
+14.3 | o | prosecutor of the Special Department (tužilac Posebnog odjela tužilaštva) | hear the person as a witness and make a record of it | the chief federal prosecutor granted the person of st. 2 the status | | Nakon što glavni federalni...sačiniti zapisnik
+14.3 | p | court (sud) | use that record as evidence at the main hearing | the text names no actor (passive) | | koji se može koristiti
+15.a | x | CFP | grant the status of collaborator of justice to a person suspected or accused of one or more offences of murder, terrorism, hostage-taking, rape, sexual intercourse with a helpless person or with a child (čl. 166, 201, 200 st. 2, 203, 204 and 207 of the Criminal Code of the Federation) | the text says that such a person cannot have the status | | | Krivični zakon Federacije BiH
+15.b | x | CFP | grant the status of collaborator of justice to the organiser of an organised crime group | the text says that such a person cannot have the status
+15.c | x | CFP | grant the status of collaborator of justice to a person who instigated an offence of čl. 25 st. 1 so that proceedings be started against the person instigated | the text says that such a person cannot have the status
+16.1 | o | CFP | refuse the request to grant the status of collaborator of justice | the testimony of the person of čl. 12 st. 2 and čl. 13 st. 1 is not in the interest of detecting and prosecuting other members of the organised crime group | | | čl. 12 st. 2; čl. 13 st. 1
+16.2 | p | CFP | refuse the special deputy's request | it is not likely that the person of čl. 12 st. 2 and čl. 13 st. 1 will give a full and relevant testimony, or it is likely that the person will withhold information important for detecting or preventing other offences and members of the group or for clarifying the circumstances of the offences
+17 | p | CDC | exclude the public from the part of the main trial in which a collaborator of justice is questioned as a witness | under the conditions of the criminal procedure law; the text names no actor (passive) | | U dijelu glavnog pretresa...postupku FBiH | Zakon o krivičnom postupku Federacije BiH
+17 | p | CDC | apply measures of audio-visual protection of the identity of the collaborator of justice or other protective measures | in the part of the main trial in which the collaborator is questioned; under the witness protection law; the text names no actor (passive) | | ili se mogu primijeniti | Zakon o zaštiti svjedoka pod prijetnjom i ugroženih svjedoka
+18.1 | d | CJ | is liable for giving false testimony
+18.2.a | o | SD | request the chief federal prosecutor to revoke the status, in order to continue or start criminal proceedings | the collaborator did not state all facts and circumstances of čl. 14 or gave false testimony
+18.2.b | o | SD | request the chief federal prosecutor to revoke the status, in order to continue or start criminal proceedings | the collaborator commits a new offence of čl. 25 st. 1 before the criminal proceedings end with finality
+18.2.c | o | SD | request the chief federal prosecutor to revoke the status, in order to continue or start criminal proceedings | the collaborator became a member of an organised crime group within the period and committed an offence of čl. 25 st. 1 within it | period_years=2; period_from=the day the status was obtained
+18.3 | x | prosecutor (tužilac) | prosecute a collaborator of justice for the offence of čl. 25 st. 1 tač. a | the collaborator testified in line with the obligations of čl. 14; the text names no actor (passive) | | Saradnik pravosuđa koji...tačka a) ovog zakona
+18.3 | o | CFP | desist from prosecution | the collaborator testified in line with the obligations of čl. 14 | | a glavni federalni tužilac | čl. 14
+19.1 | d | LAW | the criminal procedure law of the Federation applies to hearing a collaborator of justice | | | | Zakon o krivičnom postupku Federacije BiH
+19.2 | d | LAW | special regulations govern the protection of a collaborator of justice and persons close to him or her outside criminal proceedings
+20.1 | d | LAW | the special deputy is appointed and dismissed in line with the law on the High Judicial and Prosecutorial Council of BiH | | | | Zakon o Visokom sudskom i tužilačkom vijeću Bosne i Hercegovine
+20.2 | o | CFP | initiate the procedure for appointing the special deputy | | deadline_months_before=3; deadline_from=end of the period for which the special deputy was appointed
+20.3 | c | CFP | assigns a certain number of federal prosecutors to the Special Department | on the proposal of the special deputy; in line with the rulebook on internal organisation of the Federal Prosecutor's Office
+20.4 | p | CFP | assign federal prosecutors to the Special Department and out of it | in line with the needs of the Federal Prosecutor's Office
+21.1 | p | CFP | send a deputy chief cantonal prosecutor or a cantonal prosecutor temporarily to work in a certain case in the Special Department, also without his or her consent | st. 2 names the actor | duration_years_max=1 | | čl. 21 st. 2
+21.2 | c | CFP | decides on the temporary sending to the Special Department | at the request of the special deputy | | Odluku o privremenom...zamjenika glavnog federalnog tužioca
+21.2 | o | CFP | inform the High Judicial and Prosecutorial Council of the decision | | | i o tome shodno
+22.1 | o | STF | give a statement on the property they own or dispose of, by a property card (imovinski karton), and a statement consenting to security checks | in the procedure of employment in the Special Department of the Prosecutor's Office
+22.2 | o | professional associates and investigators of the Prosecutor's Office (stručni saradnici i istražioci) | help the prosecutors in cases that need special knowledge | | | Stručni saradnici...posebna znanja
+22.2 | p | professional associates and investigators of the Prosecutor's Office (stručni saradnici i istražioci) | perform tasks independently | a law or another regulation so provides | | a mogu i samostalno
+22.3 | o | investigators of the Prosecutor's Office (istražioci tužilaštva) | act on the order of the special deputy or of a special federal prosecutor in the Special Department in individual cases | as experts in criminal investigation, law, economics, informatics and other professions
+22.4 | d | LAW | the rulebook on internal organisation of the Special Department regulates the number of investigators and the conditions for their employment and dismissal
+23.1 | d | CDC | is founded by this Law
+23.2 | d | CDC | is an internal organisational unit of the Supreme Court of the Federation
+23.3 | d | CDC | has its seat in Sarajevo
+23.4 | o | SC | plan the means for financing the Special Department of the Court within its budget | the text names no actor (passive)
+23.5 | d | CDC | is abolished by a law
+24.1 | d | CDC | consists of a certain number of judges | | | Posebni odjel suda čini određeni broj sudija
+24.1 | c | HJPC | appoints the judges to the Special Department of the Court | | | koje u Posebni odjel suda
+24.2 | c | PSC | appoints the president of the Special Department of the Court from among its judges | in line with the rules on internal operations
+24.3 | c | PDC | heads the Special Department of the Court
+24.4 | c | judge of the Special Department designated by the president of the Supreme Court (sudija Posebnog odjela suda) | replaces the president of the Special Department of the Court | the president of the Special Department is absent or prevented
+24.5 | x | judge of the Supreme Court of the Federation (sudija Vrhovnog suda Federacije) | take part in the work of the Special Department of the Court | the decision on appointment does not assign the judge to it | | Sudija Vrhovnog suda...u radu Posebnog odjela suda
+24.5 | x | judge of the Special Department of the Court (sudija Posebnog odjela suda) | take part in the work of the other departments of the Supreme Court of the Federation | | | Sudija Posebnog odjela suda ne može
+25.1.a | c | CDC | has subject-matter and territorial jurisdiction for association to commit offences (čl. 340 of the Criminal Code of the Federation) and organised crime (čl. 342), including all offences committed by an organised crime group | | | | Krivični zakon Federacije BiH
+25.1.b | c | CDC | has subject-matter and territorial jurisdiction for the offences of terrorism of chapter XVIII of the Criminal Code of the Federation | | | | Krivični zakon Federacije BiH
+25.1.c | c | CDC | has subject-matter and territorial jurisdiction for the offences against the constitutional order of the Federation of chapter XV of the Criminal Code of the Federation | | | | Krivični zakon Federacije BiH
+25.1.d | c | CDC | has subject-matter and territorial jurisdiction for the offences of bribery and against official duty (chapter XXXI), against the economy, business and payments (chapter XXII) and on taxes (chapter XXIII) of the Criminal Code of the Federation | the perpetrator is an official or responsible person elected or appointed by the Parliament or Government of the Federation or the High Judicial and Prosecutorial Council, or appointed with the Government's prior consent | | krivična djela podmićivanja...prethodnu saglasnost | Krivični zakon Federacije BiH
+25.1.d | c | CDC | has subject-matter and territorial jurisdiction for the same offences of chapters XXXI, XXII and XXIII of the Criminal Code of the Federation in all other cases | the material gain requested, promised or acquired, or the damage caused, exceeds the amount | threshold_km=100000 | kao i u svim drugim slučajevima | Krivični zakon Federacije BiH
+25.1.e | c | CDC | has subject-matter and territorial jurisdiction for false testimony, preventing evidence, breach of the secrecy of proceedings, revealing the identity of a protected witness and breach of law by a judge (čl. 348, 349, 350, 352 and 357 of the Criminal Code of the Federation) | committed in connection with the offences of tač. a to d | | | Krivični zakon Federacije BiH; čl. 25 st. 1 tač. a; čl. 25 st. 1 tač. b; čl. 25 st. 1 tač. c; čl. 25 st. 1 tač. d
+25.2 | d | LAW | applies also to other offences committed in concurrence with the offences of st. 1 | in line with the criminal procedure law on joining proceedings and conducting single proceedings | | | Zakon o krivičnom postupku Federacije BiH
+26.1 | d | LAW | the provisions of the criminal procedure law on appeals against procedural decisions apply accordingly to appeals against procedural decisions of the Special Department of the Court | | | Na odlučivanja...žalbi na rješenje | Zakon o krivičnom postupku Federacije BiH
+26.1 | c | panel of the Supreme Court of the Federation (vijeće Vrhovnog suda Federacije) | decides on appeals against a judgment of the Special Department of the Court | | | O žalbama izjavljenim protiv presude
+26.2 | c | CDC | designates the detention units of prisons in the Federation in which the detention it ordered is carried out
+26.3 | o | FED | bear the costs of detention ordered by the Special Department of the Court
+27.1 | o | CP | help both special departments directly in their work by securing information and the presence of witnesses, bringing accused persons, keeping order in the courtroom and the security of the court, and carrying out court orders
+27.2.a | c | CP | secures information
+27.2.b | c | CP | brings suspects, accused persons, witnesses and expert witnesses by force
+27.2.c | c | CP | deprives of liberty convicted persons and persons for whom detention is ordered
+27.2.d | c | CP | escorts persons deprived of liberty
+27.2.e | c | CP | holds persons deprived of liberty
+27.2.f | c | CP | carries out the execution of court decisions
+27.2.g | c | CP | protects buildings and property physically and technically
+27.2.h | c | CP | keeps order in courtrooms and other premises or areas so that the proceedings are conducted successfully
+27.2.i | c | CP | protects physically and technically judges, prosecutors, other employees, their property and members of their close family | their safety is endangered; in line with the expert assessment of the Court Police
+27.2.j | c | CP | protects witnesses whose status is set under the witness protection law and this Law | | | | Zakon o zaštiti svjedoka pod prijetnjom i ugroženih svjedoka
+27.2.k | c | CP | carries out other orders of both special departments that ensure the successful conduct of the proceedings
+27.3 | o | police bodies, administrative bodies, administrative organisations and other bodies (policijski organi, organi uprave) | give help to the Court Police or act on its requests, by which the execution of the orders of both special departments is ensured
+28.1 | c | unit of the Court Police organised at the level of the Federation (organizaciona jedinica Sudske policije) | carries out the tasks and powers of the Court Police | the text cites čl. 26, the tasks are those of čl. 27 | | Poslove i ovlaštenja...Bosne i Hercegovine | čl. 27
+28.1 | p | unit of the Court Police organised at the level of the Federation (organizaciona jedinica Sudske policije) | request help from the units of the Court Police in the cantons | there is a need | | koja za slučaj potrebe
+28.2 | o | officers of the Court Police (službenici Sudske policije) | give a statement on the property they own or dispose of and a statement consenting to security checks | assigned to the unit of st. 1, or engaged directly in tasks for the special departments
+29.1 | o | FED | secure in its budget the means for the work of both special departments and the means for special purposes | the text names no actor (passive)
+29.2.a | d | means for special purposes (sredstva za posebne namjene) | include means for fees of experts
+29.2.b | d | means for special purposes (sredstva za posebne namjene) | include means for special needs in prosecution and proceedings
+29.2.c | d | means for special purposes (sredstva za posebne namjene) | include means for the costs of proceedings
+29.3 | p | SP | use the means for special needs in prosecution and proceedings also for a cash desk for special operative tasks and special investigative actions | the text names no actor (passive) | | Sredstva za posebne potrebe...Posebnom odjelu tužilaštva
+29.3 | c | CFP | adopts the special rulebook on using the cash desk | | | čije korištenje
+30.1 | p | federal prosecutors of the Special Department (federalni tužioci); judges of the Special Department of the Court (sudije) | receive pay and allowances in line with the law on pay and other allowances of judges and prosecutors in the Federation (right) | | | Federalni tužioci Posebnog odjela...u Federaciji Bosne i Hercegovine | Zakon o plaćama i drugim naknadama sudija i tužilaca u Federaciji Bosne i Hercegovine
+30.1 | p | federal prosecutors of the Special Department (federalni tužioci); judges of the Special Department of the Court (sudije) | receive a special supplement of 10% for the complexity and risk of the work (right) | | share_percent=10 | te pravo na posebni dodatak
+30.2 | p | judges of the Supreme Court deciding on appeals against decisions of the Special Department of the Court (sudije Vrhovnog suda) | receive a special supplement of 15% for the complexity and risk of the work (right) | | share_percent=15
+30.3 | p | person sent to work in the Special Department of the Prosecutor's Office (upućena osoba) | receive earnings equal to those of an employee of the Special Department, or to the person's own earnings in the post from which he or she was sent if that is more favourable (right) | during the work in the Special Department
+31.1 | o | HJPC | set the number of judges of the Supreme Court and of prosecutors of the Federal Prosecutor's Office in line with the needs of founding the special departments | | deadline_days=60; deadline_from=entry into force of this Law
+31.2 | o | PSC; CFP | adopt or align the rulebooks on internal organisation and job classification and the other rulebooks needed for the special departments to start and function | | deadline_days=90; deadline_from=entry into force of this Law
+31.3 | o | HJPC | conduct the selection and appointment of the special deputy, a certain number of federal prosecutors and the judges of the Special Department of the Court | after this Law enters into force and before it starts to apply
+31.4 | o | CFP | assign prosecutors to the Special Department of the Prosecutor's Office | on the day this Law starts to apply
+31.5 | o | CFP | adopt the rulebook of čl. 29 st. 3 | | deadline_days=30; deadline_from=entry into force of this Law
+32.1 | o | MOJ | align its bylaws on giving proposals for pardons with čl. 13 st. 2 | the text cites čl. 13 st. 2 (conditional release), pardon is in čl. 13 st. 3 | deadline_days=60; deadline_from=entry into force of this Law | | čl. 13 st. 3
+32.2 | o | commission for the pardon of convicted persons at the Federal Ministry of Justice (Komisija za pomilovanje osuđenih osoba) | align its rules of procedure with čl. 13 st. 3 | | deadline_days=60; deadline_from=entry into force of this Law
+33.1 | d | LAW | the laws on the Federal Prosecutor's Office, courts, criminal procedure, civil service and employees (namještenici) of the Federation apply to the employment, conditions and rights of employees, civil servants, investigators and professional advisers in the special departments | | | | Zakon o Federalnom tužilaštvu Federacije Bosne i Hercegovine; Zakon o sudovima u Federaciji Bosne i Hercegovine; Zakon o krivičnom postupku Federacije BiH; Zakon o državnoj službi u Federaciji Bosne i Hercegovine; Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine
+33.2 | o | civil servants and employees of the Federal Prosecutor's Office and the Supreme Court of the Federation (državni službenici i namještenici) | perform the tasks of the civil servants and employees of the special departments | until the needed posts in the special departments are filled
+34 | c | courts that had subject-matter and territorial jurisdiction before this Law started to apply (sudovi) | complete the criminal proceedings for offences in the jurisdiction of the Special Department of the Court | the indictment was confirmed by the day this Law starts to apply
+35 | d | LAW | enters into force on the eighth day after its publication in the Službene novine Federacije BiH | | in_force_days=8 | Ovaj zakon stupa...Federacije BiH"
+35 | d | LAW | starts to apply six months after its entry into force | | applies_after_months=6 | a počet će se
+@ pravilnik-o-postupku-prodaje-najma-cuvanja-i-odrzavanja-oduzete-imovine
+1 | d | RB | regulates the procedure for selling, renting out, keeping and maintaining property temporarily or permanently confiscated by a decision of the competent court in the procedure for confiscating material gain acquired by an offence
+2.1 | c | AG | manages and disposes of the property in line with the Law and this rulebook
+2.2 | o | AG | manage and dispose of the property on the principles of publicity, efficiency, expertise, responsibility, predictability and the good host
+2.3 | o | AG | set up records of managing and disposing of property in line with the Law
+2.4 | o | DIR | lay down the kinds and content of the records of st. 3 by a special instruction | | | | čl. 2 st. 3
+3.1 | d | managing and disposing of property (upravljanje i raspolaganje) | covers real estate, movables, money, money transactions, shares, securities, fund units, business shares, things, rights, precious metals and stones, objects of cultural, historical, artistic and scientific value, debts and claims and other forms of property
+3.2 | o | AG | carry out without delay the procedure of executing court decisions on securing, temporary confiscation and confiscation of property
+3.3 | o | AG | bear the costs of managing and disposing of the property
+4.1 | o | AG | sell the property on the basis of a public bidding in line with the Law
+4.2 | p | AG | decide to sell temporarily confiscated movables | under the conditions of the Law
+4.3 | p | AG | give certain property for keeping, rent it out, give it away and destroy it | in line with the Law
+5.1 | c | AG | manages and disposes of property secured or temporarily confiscated by a decision of the competent court
+5.2 | d | court decision of st. 1 (rješenje) | has the character of an enforceable document (izvršna isprava)
+5.3 | o | AG | act with particular urgency | the court's decision of st. 1 ordering securing or temporary confiscation has been delivered
+5.4 | o | AG | conduct the procedure of managing the property of st. 1 in line with the instructions in the court's decision on securing or temporary confiscation
+5.5 | o | DIR | set by a special decision the criteria for calculating the costs of keeping and maintaining temporarily confiscated property
+6.1 | o | AG | take over the care of the real estate and manage it until the court's decision | the court issued a decision on securing or temporary confiscation of the real estate
+6.2 | o | AG | make a record of taking over the real estate | the court's decision of st. 1 was received and the care taken over | | Agencija će...o preuzimanju nekretnine
+6.2 | o | AG | carry out the expert valuation of the real estate in the shortest possible time and inform the court that issued the decision of st. 1 | the court's decision of st. 1 was received and the care taken over | | te u što kraćem roku
+6.3 | p | DIR | decide that temporarily confiscated real estate remain in the possession of the owner or a member of the owner's family, who must care for it with the care of a good host | the court's decision entrusted the real estate to the Agency for management | | Ukoliko je rješenjem Suda...dobrog domaćina
+6.3 | o | owner or user of the real estate (vlasnik, odnosno korisnik nekretnine) | bear the utility costs and the costs of keeping and maintaining the real estate, regulated in detail by a contract | the real estate remains in the possession of the owner or a family member | | Vlasnik, odnosno korisnik
+6.4 | d | family members (članovi porodice) | are the present and former spouse and extramarital partner, blood relatives in the direct line, adopter and adoptee, collateral relatives to the third degree and in-laws to the second degree inclusive | | collateral_degree_max=3; in_law_degree_max=2
+6.5 | p | DIR | entrust the management of temporarily confiscated real estate to another natural or legal person by a contract | in justified cases; in line with the Law
+7.1 | o | AG | take over the care of the movables and manage them until the court's decision | the court issued a decision on securing or temporary confiscation of the movables
+7.2 | o | AG | make a record of taking over the things | the court's decision of st. 1 was received and the care taken over | | Agencija će...o preuzimanju stvari
+7.2 | o | AG | carry out the expert valuation of the things in the shortest possible time and inform the court that issued the decision of st. 1 | the court's decision of st. 1 was received and the care taken over | | te u što kraćem roku
+7.3 | p | DIR | decide that temporarily confiscated things remain in the possession of the owner, who must care for them with the care of a good host | the court's decision so provides | | Ukoliko je to...dobrog domaćina
+7.3 | o | owner (vlasnik) | bear the costs of keeping and maintaining those things | the things remain in the owner's possession | | Vlasnik snosi
+7.4 | o | AG | take adequate measures to protect and keep the objects in line with special regulations | the property of st. 1 is weapons, tools or other dangerous materials
+8.1 | o | AG | take over the management of the shares, securities, fund units or business shares by order of the court | the court issued a decision banning their alienation or encumbrance or the use or disposal of rights from them
+8.2 | o | AG | cooperate officially as needed with the Register of Securities and the register of companies | in performing the tasks of st. 1
+8.3 | p | AG | transfer the right to manage the shares, securities, fund units or business shares to a third natural or legal person by a contract | by order of the court
+8.4 | d | person to whom the right of management of st. 3 is transferred (lice na koje je preneseno pravo upravljanja) | has the powers, duties and responsibilities of a representative of state capital in line with the law
+9.1 | o | DIR | decide on the urgent sale of temporarily confiscated property | movables whose keeping is dangerous, or in immediate danger of decay or considerable loss of value, or things whose ownership cannot be reliably established
+9.2 | o | AG | inform the court that issued the decision on securing and temporary confiscation | the sale of the movables of st. 1 is completed
+9.3 | d | sale of the property of st. 1 (prodaja) | is carried out in an urgent procedure of direct agreement (neposredna pogodba) | | | Prodaja imovine...neposredne pogodbe
+9.3 | c | DIR | decides on the sale by direct agreement | | | o čemu odluku
+9.4 | o | AG | hold the money from selling the property of st. 1 on a special account until the court's final decision on its origin
+9.5 | x | AG | place the money of st. 4 on term deposit elsewhere than with banks in majority ownership of the Federation | the text names no actor (passive) | | Novčana sredstva...Federacije BiH
+9.5 | d | interest on the deposited money (prihod od kamate) | belongs to the Agency | | | Prihod od kamate
+9.6 | o | AG | make an expert valuation of the property of st. 1 when taking it over and when selling it
+9.7 | c | GOV | decides on destroying the property of st. 1 | on the proposal of the director of the Agency
+9.8 | o | GOV | take into account in particular the health, veterinary, phytosanitary, safety and other reasons laid down by law | it decides on destroying the property of st. 1; the text names no actor (passive), st. 7 does | | | čl. 9 st. 7
+9.9 | o | AG | bear the costs of destroying the property of st. 1
+10.1 | p | GOV | hand over temporarily confiscated objects of cultural, historical, artistic and scientific value for keeping or use to specialised institutions financed primarily from the state, federal or cantonal budget | the objects are temporarily confiscated by the court's decision; the text names no actor (passive), st. 2 does | | | čl. 10 st. 2
+10.2 | c | GOV | decides on handing over the property of st. 1 | on the proposal of the director of the Agency
+11.1 | o | AG | return to the owner without delay the money from selling the temporarily confiscated property, with the interest on demand deposits | it was established in court proceedings that the property does not stem from an offence
+11.2 | p | owner (vlasnik) | submit to the Agency a claim for the damage caused by the temporary confiscation | the owner considers that the payment is not an adequate value of the property
+11.3 | o | AG | decide to accept, refuse or accept in part the claim of st. 2 | | deadline_months=3; deadline_from=submission of the claim
+11.4 | o | AG | inform the court that issued the decision on temporary confiscation of the outcome of the procedure of st. 3
+11.5 | o | AG | return the money of st. 1 of its own motion or at the owner's request
+12.1 | o | AG | start the procedure of selling the property | the decision on execution is final; the property is permanently confiscated by a judgment and has become property of the Federation
+12.2 | o | AG | carry out the expert valuation of the property and inform the Federal Attorney's Office and the court that gave the judgment on permanent confiscation | before the procedure of selling the property of st. 1 is started
+12.3 | o | AG | sell the property of st. 1 by public bidding published in the Službene novine Federacije BiH and in at least two daily newspapers distributed in the whole of BiH | the text names no seller (passive) | count_newspapers_min=2
+12.4 | x | AG | sell the property of st. 1 below the assessed value it set | the first public bidding; the text says 'po istoj ili višoj cijeni' and names no seller (passive) | share_percent_min=100 | | čl. 12 st. 6
+12.5 | o | GOV | regulate the criteria for assessing the value of the property of st. 1 in more detail by a special decision
+12.6 | p | AG | sell the property of st. 1 at a second public bidding | it was not sold after one public bidding; the text names no actor (passive) | | U slučaju...drugom javnom nadmetanju
+12.6 | x | AG | sell the property at the second public bidding for less than 50% of its assessed value | the text names no actor (passive) | share_percent_min=50 | ali za cijenu
+12.7 | p | GOV | give the property of st. 1 away to an institution financed primarily from the budget of the Federation or for humanitarian purposes, or have it destroyed | it is not sold within one year; the text names no actor (st. 8 does) and no start of the period | period_years=1 | | čl. 12 st. 8
+12.8 | c | GOV | decides on giving away and on destroying the property of st. 1 | on the proposal of the director of the Agency
+12.9 | o | AG | bear the costs of destroying the property
+12.10 | o | AG | inform the Federal Attorney's Office and the court that gave the judgment on permanent confiscation of the outcome of the sale or destruction of the property of st. 1
+12a.1 | d | RB | its rules on managing temporarily confiscated property apply to permanently confiscated property | until the procedures of čl. 32 of the Law (sale, giving away or destruction) are completed | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+12a.2 | p | AG | give permanently confiscated movables and real estate for management to companies whose shares are entrusted to it for temporary management | for the companies' registered activity or income; until the procedures of čl. 32 of the Law for permanently confiscated property are completed | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+13.1 | o | DIR | adopt a special instruction on the way of conducting the public bidding for permanently confiscated property
+13.2 | o | GOV | adopt special decisions recognising and paying the costs of managing, disposing of and destroying property | at the request of the director of the Agency; the costs are not in the Agency's annual budget
+14 | d | RB | enters into force on the day of its adoption
+@ uredba-o-kriterijima-za-procjenu-vrijednosti-oduzete-imovine
+1.1 | d | DE | regulates the criteria and procedures for the expert valuation of confiscated property the Agency manages and disposes of
+1.2 | d | confiscated property (oduzeta imovina) | is property temporarily confiscated by court decisions on temporary securing measures and property permanently confiscated by final judgments
+2.1 | o | AG | value the confiscated property after it takes the property over or comes into its possession | the text names no actor (passive), st. 2 does | | | čl. 2 st. 2
+2.2 | c | AG | values the confiscated property | | | Procjenu vrijednosti...obavlja Agencija
+2.2 | o | AG | engage a court expert or another expert (authorised valuer) to value the property | it cannot carry out the valuation | | a u slučaju da
+3.1.a | o | AG | base the valuation on the comparable market price of property of the same or similar kind and characteristics on the domestic market
+3.1.b | o | AG | base the valuation on credible documents on the value of the property | such documents accompany the property
+3.1.c | o | AG | base the valuation on the data in the court decision on confiscation | the decision states that the value was established by an authorised valuer or an expert of the corresponding profession
+4.1 | o | AG | base the valuation of real estate also on the value established by the Tax Administration of the Federation | besides the criteria of čl. 3; the text names no actor (passive)
+4.2 | o | Tax Administration of the Federation (Porezna uprava Federacije BiH) | deliver all needed data and information on the value of the real estate | at the Agency's request; it has them
+5.1 | o | AG | value motor vehicles also by the catalogue of motor vehicle prices applied on the domestic market at the time of the valuation | besides the criteria of čl. 3; the text names no actor (passive)
+5.2 | o | AG | value other movables by comparison with the market selling prices of similar movables | the text names no actor (passive)
+5.3.a | o | AG | take into account the technical specification of the movables | the text names no actor (passive)
+5.3.b | o | AG | take into account the remaining useful, economic or effective life, current and periodic maintenance included | the text names no actor (passive)
+5.3.c | o | AG | take into account the condition of the property, the past maintenance included | the text names no actor (passive)
+5.3.d | o | AG | take into account every functional, physical and technological obsolescence or damage | the text names no actor (passive)
+5.3.e | o | AG | take into account every potential loss from the connection of the movables with other property | the text names no actor (passive)
+5.3.f | o | AG | take into account questions of environmental protection | the text names no actor (passive)
+6.1 | c | authorised valuers (ovlašteni procjenitelji) | value legal persons
+6.2 | o | AG | have shares and other securities valued under the regulations on the securities market | the text names no actor (passive) | | | propisi koji uređuju tržište vrijednosnih papira
+7.1 | o | DIR | appoint from among the Agency's employees the Commission for the expert valuation of confiscated property | the Agency carries out the valuation
+7.2 | d | COM | consists of a president and two members, who have deputies, and is appointed for one year | | members=3; mandate_years=1
+7.3 | p | DIR | designate an expert of a certain field to replace one member of the Commission | the complexity of the valuation so requires; for particular kinds of valuation
+7.4 | x | president and members of the Commission | have direct or indirect interests in the matter of the valuation that could cause a conflict of interest
+7.5 | o | member of the Commission (član Komisije) | request his or her exemption from the director of the Agency | in the case of st. 4
+8 | o | COM | inspect the record of the confiscated property and all available documents, examine the physical condition of the property and take all other necessary actions to establish its value as efficiently as possible
+9.1 | o | COM | make a record of the valuation procedure | the text names no actor (passive)
+9.2.a | o | COM | state in the record the composition of the Commission
+9.2.b | o | COM | state in the record the date and place it is made
+9.2.c | o | COM | state in the record the matter of the valuation: kind, quantity and condition of the property
+9.2.d | o | COM | state in the record the actions taken and data collected for the valuation
+9.2.e | o | COM | state in the record the result of the valuation, the established value
+9.2.f | o | COM | attach to the record the enclosures on the data collected
+9.2.g | o | COM | include photographs in the record
+9.2.h | o | COM | state remarks in the record
+9.2.i | o | COM | include in the record the signatures of its members
+9.3 | o | COM | make a report stating the reasons why the valuation could not be carried out, with a proposal to the director of the Agency that an authorised valuer carry it out | it concludes that it cannot establish the value
+10.1 | o | AG | engage authorised valuers in line with the public procurement law | the text names no actor (passive) | | | Zakon o javnim nabavkama
+10.2 | p | AG | decide to engage an authorised valuer before the Commission conducts the valuation procedure | in exceptional cases; the urgency of the procedure, the special circumstances of the case and the complexity of the matter so require
+11.1 | o | AG | enter the data on the assessed value in the record books | the text names no actor (passive)
+11.2 | p | AG | deliver the valuation of temporarily confiscated property to the court that issued the decision on temporary confiscation and to the prosecutor's office that proposed it
+12 | o | AG | have an expert valuation carried out under this decree | the confiscated property it manages was not valued by the day this decree entered into force; the text names no actor (passive)
+13 | d | DE | enters into force on the day after its publication in the Službene novine Federacije BiH | | in_force_days=1
+@ uredba-o-postupku-preuzimanja-oduzete-imovine
+1.1 | d | DE | regulates the procedure of taking over unlawfully acquired property the competent court entrusts to the Agency for management: shares in companies, cash, motor vehicles, real estate, objects of cultural, historical, artistic and scientific value, objects of precious metals and stones and other movables, and the conduct of the Agency's officials in taking it over | | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+1.2 | d | confiscated property (oduzeta imovina) | is property temporarily confiscated by court decisions on temporary securing measures, property permanently confiscated by final judgments, and temporarily seized objects the court entrusts to the Agency for keeping in criminal proceedings | | | | Krivični zakon Federacije BiH; Zakon o krivičnom postupku Federacije BiH
+2.1 | o | AG | examine whether the court's decision contains all elements prescribed by čl. 11 and 17 of the confiscation law | the decision of the competent court was received | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+2.2 | o | AG | report to the court that gave the decision and initiate that the decision be supplemented or the actions preceding the taking over be carried out | the decision does not contain all elements needed for taking the property over
+2.3 | o | AG | start the procedure of taking over the property without delay | an enforceable (provodiva) decision was received from the competent court
+2.4 | o | OA | take all needed preparatory actions to identify the property: collect information on its address or location, obtain land register extracts from the court, collect basic data on the company whose share is taken over and other | before the physical taking over and entry into possession; depending on the kind of property
+3.1 | c | OA | take over the confiscated property
+3.2 | o | OA | ask for a photocopy of the certificate or record of the seizure from the person from whom the property was confiscated, and for a certificate that the property was handed over to the Agency | the property is taken over from a body that already holds it (court, prosecutor's office, police body and similar)
+3.3 | o | AG | request the support of the Court Police or another police body to ensure the needed security from the start of carrying out the court's decision until the property is taken over | the property is taken over directly from the person from whom it was confiscated, or physical entry into possession is necessary
+3.4 | o | OA | interrupt the taking over and inform the court that gave the decision | they find that the property examined does not match the data in the court decision (kind, quantity, characteristics and similar); the text names no actor for the interruption (passive)
+3.5 | x | AG | take over objects not named in the court's decision | they are found when movables are taken over and cannot be considered spare or belonging parts or equipment | | Ako se prilikom...neće preuzeti
+3.5 | o | AG | inform the court that gave the decision of such objects | | | te o navedenom
+4.1 | o | OA | make a record of taking over the confiscated property
+4.2 | o | OA | attach to the record photographs of the condition of the property at the time of taking over, the completed form of this decree and the documents accompanying the property | the text names no actor (passive)
+4.3 | o | AG | enter the data from the record in the record books it keeps | the text names no actor (passive)
+5 | o | AG | transport the property taken over in a suitable way to its warehouse or another suitable storage | if needed with the assistance of the Court Police or another police body; the text names no actor (passive)
+6 | o | AG | report on the procedure to the court that gave the confiscation decision and attach the record of taking over | the property was taken over
+7.1 | o | AG | obtain from the competent department of the register of legal persons the current extract and all needed documents available there, to inspect the data on the company, in particular on the person authorised to represent it | the court decision entrusting a company or a share in it to the Agency for management was received
+7.2 | o | OA | present the court's decision to the company's director or other responsible person, or to another employee if the representative is not available, take over the founding acts and other documents and make a record | at the seat of the confiscated company
+*7.3 | o | OA | take over at once: a) the decision on registration; b) the statute; c) internal acts; d) employment contracts and pay data; e) contracts with other legal or natural persons on its business; f) data on real estate and movables it owns; g) the list of its debts and claims; h) court disputes it takes part in; i) insurance policies; j) financial, commercial and accounting reports; k) other acts important for its business | the acts are available; the text names no actor (passive), st. 2 does | | | čl. 7 st. 2
+8.1.a | o | AG | obtain the certificate of the competent tax administrations on the company's tax obligations
+8.1.b | o | AG | obtain the certificate on open accounts with commercial banks from the central register of accounts and the central register of credits of the Central Bank of BiH
+8.1.c | o | AG | obtain other needed data and information from the competent bodies
+8.2 | p | AG | request a bank to block the disposal of the funds on an account until it fully takes over control of the confiscated company | there is a need; it learns of open accounts of companies whose shares are entrusted to it for management
+9.1 | o | AG | take over confiscated real estate by its officials' physical entry into possession, with a record and the completed Form 1 | with the support and assistance of the Court Police or another police body where the court decision orders police action
+9.2.a | o | OA | leave a notice that the real estate is subject to confiscation and that its user must contact the Agency in the time set, so that possession is entered without hindrance | the owner or user is not found in the real estate; alternative to tač. b, depending on the assessment of the situation | | | čl. 9 st. 2 tač. b
+9.2.b | o | OA | engage a registered locksmith to open the lock or other obstacle to entry into possession | the owner or user is not found in the real estate; alternative to tač. a, depending on the assessment of the situation | | | čl. 9 st. 2 tač. a
+9.3 | o | OA | make a list of the things found, record the condition found and photograph the interior | possession of the real estate was entered
+9.4 | p | OA | not enter into possession of the real estate | the real estate is leased or used on another basis; the user delivers to the Agency a list, signed by hand, of the things inside; depending on the assessment of the situation; the time limit is that for the list | deadline_days=8; deadline_from=the Agency's request
+9.5 | o | OA | take the actions of st. 1 to 3 | the person of st. 4 does not act on the obligation | | | čl. 9 st. 1; čl. 9 st. 2; čl. 9 st. 3; čl. 9 st. 4
+10.1 | o | OA | seal or otherwise mark the confiscated real estate | possession was entered; the real estate has no user; it is assessed as justified
+10.2 | o | OA | lock all locks on the entrance doors, or have them replaced where locking is not possible | the real estate is sealed; the text names no actor (passive)
+10.3 | o | OA | seal by placing a guarantee thread on all entrances, fixed with sealing wax into which the Agency's metal seal is pressed | the text names no actor (passive)
+10.4 | o | OA | display on all entrances the notice of sealing on Form 2 | the sealing is completed; the text names no actor (passive)
+11 | d | DE | the provisions of čl. 9 and 10 on overcoming physical obstacles to entry into possession apply accordingly to taking over confiscated companies | the companies' premises are locked or entry is otherwise made impossible
+12.1 | o | AG | take over the confiscated motor vehicle from the body that holds it, or directly from the person from whom it is confiscated | in the second case, after the vehicle is located and physically secured by the Court Police or another police body on an order of the competent court or prosecutor's office
+12.2 | o | OA | examine the vehicle (make and type, chassis number, engine number, registration marks) and check whether it matches the data in the court decision
+12.3 | o | OA | interrupt the taking over and inform the court that gave the decision | the examination shows that the real condition differs from that in the court decision; the text names no actor (passive)
+12.4 | o | OA | ask for a photocopy of the certificate or record of the seizure of the vehicle from its owner, and for a certificate that the vehicle was handed over to the Agency | the vehicle is taken over from the body that seized it
+12.5 | o | OA | establish whether all documents on the vehicle are enclosed (registration certificate and plates, ownership card, insurance policy and similar) | | | Prilikom preuzimanja...i sl.)
+12.5 | o | OA | report to the court that gave the confiscation decision | the needed documents do not accompany the vehicle | | te ukoliko oduzeto
+12.6 | x | AG | take over objects not named in the court's decision | they are found when the vehicle is taken over and cannot be considered spare or belonging parts or equipment | | Ako se prilikom...neće preuzeti
+12.6 | o | AG | inform the competent court that gave the decision of such objects | | | te će o navedenom
+12.7 | o | OA | make a record and complete Form 3 (data on the vehicle) | a confiscated vehicle is taken over; the text names no actor (passive)
+13 | o | AG | organise the transport of the confiscated vehicle to an authorised service for a visual and technical inspection, by a towing or other suitable service, and afterwards to its warehouse | with the assistance of the Court Police or another police body, if engaged
+14.1 | o | AG | take over confiscated cash from the court, prosecutor's office, police body or other body that holds it
+14.2 | o | OA | count the cash and check whether the total matches the data in the court decision | in the presence and with the participation of the authorised person of the body where the money is deposited
+14.3 | o | OA | interrupt the taking over and inform the court that gave the decision | the counting shows that the real condition differs from that in the court decision; the text names no actor (passive)
+14.4 | o | OA | sort the cash when counting it | | | Prilikom prebrojavanja...sortiranje gotovog novca
+14.4 | o | OA | sort separately and list damaged or worn banknotes | such banknotes are found | | te ukoliko utvrdi
+15.1 | o | official of the Agency who took over the cash (službeno lice Agencije) | organise the transport of the cash | with the assistance of the Court Police or another police body, if engaged
+15.2 | o | OA | transport the confiscated cash to a bank's payment point to be paid into the Agency's special purpose account | the text names no actor (passive)
+15.3 | o | authorised person of the Agency (ovlašteno lice Agencije) | take from the bank's employee a copy of the payment slip and other documents, which with the record form part of the documents on taking over the cash | the payment was made
+15.4 | o | OA | transport the banknotes to the bank where the Agency has a safe and deposit them until their final purpose is determined | foreign banknotes that could not be paid into the Agency's foreign currency account or converted into convertible marks, or cash the court entrusted to the Agency as evidence or an object of the commission of the offence; the text names no actor (passive)
+16.1 | o | AG | take over also money blocked on an account of suspects, accused or convicted persons, by payment into its special purpose account | the court decision so provides
+16.2 | o | AG | take over money into its special purpose account by order of the prosecutor | the money is a matter of negotiations on the conditions of a guilty plea | | Agencija vrši preuzimanje...priznavanja krivnje
+16.2 | p | PR | secure the confiscation of material gain beforehand, in that the owner or a connected person voluntarily hands property to the Agency for keeping until the court decides on the plea agreement | before the plea agreement is concluded | | kada nadležni tužilac
+17.1 | o | OA | examine the objects of cultural, historical, artistic and scientific value and of precious metals and stones and any accompanying documents on authenticity, verification, expert examination or valuation, and check whether they match the data in the court decision
+17.2 | o | AG | interrupt the taking over and inform the court | the check shows a difference between the real condition and the data in the court decision, or the authenticity of the object cannot be reliably established from them
+17.3 | o | OA | sort and pack the objects so that any possibility of exchange is excluded | the condition matches the data in the court decision
+17.4 | o | OA | ask that the certificate or record of handing over state all available data on the objects (marks, kind, pieces, quantity, weight, shape, stamps and other characteristics), so that any possibility of exchange is excluded, and that the accompanying documents on authenticity, expert examination or valuation be handed over
+17.5 | o | OA | photograph the objects, make a record and complete Form 4 (data on movables) | the text names no actor (passive)
+18.1 | p | AG | request the competent institution to carry out a verification procedure for expert identification and description of the condition | the objects were taken over
+18.2 | o | OA | photograph the objects also after the verification and make photographic documentation accompanying the object
+18.3 | p | AG | hand the objects over for keeping or use to specialised institutions competent for keeping such objects | the taking over or verification is completed; the text names no actor (passive)
+19 | d | DE | its provisions apply in a suitable way to taking over other kinds of property not expressly covered by it
+20.1 | x | OA | enter into possession of the property of the person from whom it is taken over | unless it is necessary for taking the property over; the text names no actor (passive)
+20.2 | o | OA | act with due regard for the person from whom the property is taken over and for the members of the household | when entering into possession of real estate and taking other actions of taking over
+20.3 | x | OA | carry out the actions of taking over real estate or a legal person | the person from whom the real estate is taken over, or the person's proxy, is not present; unless at least three officials of the Agency are present; the text names no actor (passive) | count_officials_min=3
+20.4 | o | OA | take the action of čl. 9 st. 2 tač. b or open the room by other suitable means | the action has to be carried out in a locked room; the person from whom the real estate is taken over or the proxy is not present or will not open it | | | čl. 9 st. 2 tač. b
+20.5 | o | OA | make a special record of all actions under st. 2 to 4, signed by all officials present | | | O obavljanju...službenici Agencije | čl. 20 st. 2; čl. 20 st. 3; čl. 20 st. 4
+20.5 | o | OA | fix a copy of the record or a notice of the action carried out to the door of the flat or room | the text names no actor (passive) | | a primjerak zapisnika
+21.1 | p | OA | remove a person who obstructs the actions of taking over property
+21.2 | o | OA | take only coercive actions that are necessary for taking over, with force or coercion proportionate to the circumstances of the case | coercive actions provided for in this decree are carried out; the text names no actor (passive)
+21.3 | o | police (policija) | give the Agency's official all help necessary for the actions of taking over | during the procedure of this decree
+21.4 | d | DE | the regulations on official actions by police officers and on the Court Police apply in a suitable way to police action by order of an official of the Agency
+22 | d | DE | the rulebook on internal organisation lays down a special organisational unit for internal control of the civil servants and employees in taking over and managing confiscated property, of the companies the Agency manages and of its other competences
+23 | d | DE | enters into force on the day after its publication in the Službene novine Federacije BiH | | in_force_days=1
+@ uputstvo-o-nacinu-provodjenja-postupka-javnog-nadmetanja-prodaje-trajno-oduzete-imovine
+1 | d | INS | regulates the way of selling permanently confiscated property handed to the Agency on the basis of a final judgment of the competent court, to ensure publicity
+2 | o | AG | sell the permanently confiscated property it manages by public bidding | the text names no seller (passive) | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+3 | d | sale of permanently confiscated property (prodaja) | is as seen (u viđenom stanju), without a right to later complaints on any ground | | | Trajno oduzeta imovina...bilo kojem osnovu
+3 | o | AG | make available for inspection all documents and data on the public bidding (land register extract, copy of the cadastral plan, data on the value and other) | the text names no actor (passive) | | a sve isprave
+4 | o | AG | set the starting selling price, taking into account the market value of the property or by engaging a court expert of the corresponding profession
+5 | c | BC | conducts the sale by public bidding | the director of the Agency appoints it by a decision | members=3 | Postupak prodaje...direktor Agencije
+5 | c | PC | directs the work of the commission | | | Radom komisije
+6.1 | o | AG | publish the notice of the public bidding in the Službene novine Federacije BiH and in at least two daily newspapers distributed in the whole of BiH | the text names no actor (passive) | count_newspapers_min=2 | Oglas o javnom...Bosne i Hercegovine
+6.1 | d | date of the last publication (datum zadnje objave) | counts as the start of the time limit | the notices are not published at the same time | | Ukoliko oglasi
+6.2 | p | AG | sell permanently confiscated property also electronically, by a specialised online platform it uses for that purpose
+6.3 | o | AG | publish the notice of the sale by bidding at least eight days before the day set for the bidding | | deadline_days_before=8; deadline_from=the day of the public bidding
+*7 | o | AG | state in the public notice: the object of sale; the starting price; the day, hour and place of the sale or of opening written offers; the amount and way of giving the deposit; who may take part; when and where the object can be seen; the address and time limit for written offers; that participants may attend the opening of offers and that attendance is the condition for objections during it; the criterion for choosing an offer; the time limit for informing participants of the choice; the time limit and way of payment and the conditions for taking the property over; where other data can be obtained; other data important for the sale (sold as seen, without guarantee, the buyer obtains the permits and documents, and similar) | the text names no actor (passive)
+8.1 | p | legal and natural persons who can acquire ownership of property in the Federation under the law on real rights (pravna i fizička lica) | take part in the public bidding, themselves or by authorised representatives or proxies (right) | they paid the deposit of 10% of the assessed starting value of the property | share_percent=10 | | Zakon o stvarnim pravima u Federaciji Bosne i Hercegovine
+8.2 | o | authorised representative or proxy (ovlašteni zastupnik odnosno punomoćnik) | enclose with the identity document an authorisation to represent drawn up as a notarially processed document
+9.1 | x | employees of the Agency and members of their close family (lica zaposlena u Agenciji) | take part in the public bidding
+9.2 | d | member of the close family (član uže porodice) | is the spouse and extramarital partner, child (marital, extramarital, adopted, stepchild and a child without parents taken into support), brothers and sisters and their spouses, parents, the spouse's parents and the children's spouses
+*10.1 | o | applicant for the public bidding (podnosilac prijave) | submit the application in writing with: for natural persons the name, a certified copy of the identity card, address and telephone, the name of the property and proof of the deposit paid; for legal persons the name, seat, ID and VAT number, telephone, signature of the authorised person and stamp, the name of the property and proof of the deposit paid | the text names no actor (passive)
+10.2 | d | application (prijava) | is deemed incomplete | it does not contain all data of st. 1, or the evidence and documents laid down in this instruction and the notice are not enclosed
+11 | x | BC | consider late and incomplete applications | the text names no actor (passive) | | Neblagovremene i nepotpune...razmatrati
+11 | o | AG | return the deposit paid with a late or incomplete application | the text names no actor (passive) | deadline_days=8; deadline_from=conclusion of the public bidding procedure | a uplaćeni depozit
+12.1 | x | persons who have not paid the deposit in advance | take part in the sale by public bidding | the text says that only persons who paid it may take part
+12.2 | d | deposit (jamčevina) | is 10% of the assessed value of the permanently confiscated property and is paid to a specially opened account of the Agency | | share_percent=10
+12.3 | o | participant in the public bidding (učesnik) | hand the proof of the deposit paid to the commission | before the public bidding starts; the text names no actor (passive)
+13 | o | AG | return the deposit to a participant whose offer was not accepted | the text names no actor (passive) | deadline_days=8; deadline_from=conclusion of the public bidding procedure
+14 | x | AG | return the deposit to a participant who does not come to the bidding, withdraws the offer before the sale is concluded, withdraws from concluding the contract or does not pay the price of point 40 and the costs of point 44 in the agreed time | the text names no actor (passive)
+15 | c | PC | directs the public bidding | | | Javnim nadmetanjem rukovodi predsjednik komisije
+15 | o | PC | establish beforehand whether all conditions for the bidding are met: the notice, the conditions, the needed number of participants, the deposits and other conditions | | | koji prethodno utvrđuje
+16 | o | BC | establish which persons take part in their own name and which as proxies or statutory representatives | the text names no actor (passive) | | Prilikom utvrđivanja...zakonski zastupnici
+16 | o | natural persons taking part in the bidding themselves, as proxies or as representatives (fizička lica) | deliver to the commission a certified copy of a valid identity document (identity card or passport) at the latest by the start of the bidding | | | Fizička lica
+17.1 | o | PC | establish the number of participants and inform them that by being present they accept the published conditions and that they may object to the course of the bidding until it or the choice of offers ends | at the start of the bidding
+17.2 | x | BC | hold the public bidding with fewer than two participants | the text names no actor (passive) | count_min=2 | Javno nadmetanje može...dva učesnika
+17.2 | p | BC | sell by direct agreement (neposredna pogodba) at no less than the starting price published in the notice | only one participant comes to the bidding | share_percent_min=100 | Ako se na javno
+18 | x | persons who did not give the deposit by the time of point 12 st. 3 | take part in the public bidding
+19 | o | PC | inform the participants of the way and procedure of the public bidding | it was established that the conditions for it are met
+20 | o | BC | sell the object of sale to the participant who offered the highest price | the text names no actor (passive)
+21.1 | o | BC | conduct an additional oral bidding with the bidders present | several offers with the same highest price were delivered
+21.2 | d | offer of a participant (ponuda) | binds until a higher offer is given | | | Svakom učesniku...veća ponuda
+21.2 | d | public bidding (javno nadmetanje) | lasts as long as higher offers are given and is concluded when no higher offer is given within five minutes after the second call | | deadline_minutes=5; deadline_from=the second call | Javno nadmetanje traje...nije data veća ponuda
+21.3 | o | PC | repeat the last offer once more and then announce that the bidding is concluded | before the bidding is concluded
+22 | x | AG | sell the permanently confiscated property at the first public bidding for less than the starting price published in the notice | the text names no actor (passive) | share_percent_min=100
+23.1 | o | AG | declare the sale to the highest bidder invalid by a conclusion, annul the contract of sale and determine by a new conclusion that the property is sold to the second bidder | the highest bidder does not pay the agreed price in the time and way of point 40
+23.2 | o | new bidder (novi ponuđač) | pay the offered price to the specially opened account of the Agency | the contract of sale is concluded with the new bidder | deadline_days=15; deadline_from=conclusion of the contract
+23.3 | o | AG | apply these rules also to the third bidder | the second bidder does not pay in time either
+24.1 | o | AG | proceed to a second public bidding | the first public bidding failed; the text names no actor (passive) | deadline_days=30
+24.2 | d | public bidding (javno nadmetanje) | is deemed failed | no price higher than the starting price was offered; the text joins with 'i' (and) the case that the three participants with the highest offers did not pay the price in the time of point 40
+24.3 | o | AG | publish the second public bidding in the same way as the first and state expressly in the notice that it is the second | the text names no actor (passive)
+25 | o | BC | determine in the conditions of sale whether the property will be sold also to participants who offered less than the starting price if the bidders with a higher price do not pay it in the prescribed time
+26 | x | AG | sell the permanently confiscated property at the second public bidding below 50% of the starting price set under point 4 | the text names no actor (passive) | share_percent_min=50
+27 | o | BC | keep a record of the sale by public bidding with the whole course of the procedure and the data on the object, the price set, the participants, the offers received, the price reached and the buyer
+28 | o | president and members of the commission; participants present; person who lodged an objection | sign the record | | | Zapisnik potpisuju...izjavilo prigovor
+28 | o | buyer (kupac) | sign the record | the sale succeeded | | te ako je prodaja
+29.1 | d | bidding (nadmetanje) | is deemed completed when the persons of point 28 sign the record
+29.2 | d | bidding (nadmetanje) | is deemed completed also when a person of point 28 did not sign the record without a justified reason
+30 | x | participants in the public bidding (učesnici) | lodge objections after the record of the bidding is concluded
+31 | o | AG | publish the record of the sale on its notice board and web portal at once after the bidding ends | the text names no actor (passive) | | Zapisnik o prodaji...završetku nadmetanja
+31 | o | AG | keep the published record displayed at least three days | the text names no actor (passive) | period_days_min=3 | Objavljeni zapisnik
+32.1 | o | PC | inform the participants that they may at once lodge objections to the bidding procedure | before the bidding is concluded
+32.2 | c | BC | decides on the objection | | deadline_days=8; deadline_from=the day the objection is lodged
+*33 | d | objection (prigovor) | can be based on these reasons: the Agency's decision on the conditions of the bidding is not in line with this instruction; the notice does not contain all data of point 7; the bidding was conducted improperly and that had an essential influence on the choice of the best offer; the participant with the best offer is not capable of concluding the contract or acquiring ownership, or the person appearing as statutory representative or proxy lacks the prescribed authorisation
+34 | o | BC | remove the shortcomings and decide that the bidding continue | it finds that the shortcomings the objection points to can be removed at once | | Ako komisija ustanovi...da se javno nadmetanje nastavi
+34 | d | offers of the participants (ponude) | remain valid | the bidding continues after the shortcomings are removed; unless they ceased to be valid because higher offers were given | | U ovom slučaju
+35 | o | BC | conclude the bidding procedure and at once establish and publish which offer is accepted as the best and with which participant the contract is concluded | it finds that the objections are unfounded
+36 | o | BC | interrupt the bidding until the objection is decided | because of its nature the objection cannot be discussed and decided at once
+37 | o | BC | decide to annul the bidding procedure as a whole and to conduct it again | it finds that the objection is founded
+38 | o | BC | conclude the bidding procedure and at once establish and publish which offer is accepted as the best and with which participant the contract is concluded as a notarially processed document | it finds later that the objections are unfounded
+39 | o | AG | conclude with the participant with the best offer a contract of sale as a notarially processed document, regulating the price, the transfer of ownership and possession, the time and way of handing over, the payment of prescribed charges and other rights and duties | the text names no actor (passive)
+40.1 | o | buyer (kupac) | pay the price reached at the public bidding to the specially opened account of the Agency | | deadline_days=15; deadline_from=conclusion of the contract of sale | Kupac je dužan...ugovora o prodaji
+40.1 | o | buyer (kupac) | pay the price reached at the public bidding to the specially opened account of the Agency | the price of the property sold exceeds 10.000 KM | deadline_days=7; deadline_from=obtaining the opinion of the competent attorney's office; threshold_km=10000 | odnosno u roku od sedam
+40.2 | o | buyer (kupac) | pay statutory default interest besides the price for the time of delay, from the due date to payment | the buyer is late in paying the agreed price
+40.3 | d | contract of sale (kupoprodajni ugovor) | is deemed unilaterally terminated by the buyer, who loses the right to the return of the deposit under point 14 | the buyer does not pay the agreed price | | | čl. 14
+41 | x | buyer (kupac) | pay the price in instalments | the text names no actor (passive)
+42 | d | deposit paid (uplaćena jamčevina) | counts towards the price of point 40
+43.1 | o | AG | hand the property over into the buyer's possession | the text names no actor (passive) | deadline_days=2; deadline_from=payment of the price
+43.2 | x | buyer (kupac) | take over the object of the bidding before paying the price of st. 1
+44 | o | buyer (kupac) | bear all costs, including those of the notarial processing of the contract, taxes, the transfer and registration of ownership and other costs of the sale | | | Sve troškove...snosi kupac
+44 | d | contract of sale (kupoprodajni ugovor) | is deemed unilaterally terminated by the buyer | the buyer does not pay these costs in time | deadline_days=15; deadline_from=conclusion of the contract of sale | Ukoliko kupac
+45 | d | proceeds of selling permanently confiscated property (prihodi) | less the costs of the procedure are revenue of the budget of the Federation
+46 | o | BC | draw up an account of the proceeds of selling permanently confiscated property by public bidding for the previous month at the latest by the 10th day of the month | | deadline_day_of_month=10
+47 | d | AG | bears no costs of the participants and has no liability towards them for annulling or changing the notice | | | Agencija ne snosi nikakve...javnog nadmetanja, te
+47 | p | AG | annul the public notice in every phase of the procedure or change it (reserved right) | | | zadržava pravo
+48 | d | INS | enters into force on the eighth day after its publication in the Službene novine Federacije BiH | | in_force_days=8
+@ odluka-o-utvrdjivanju-kriterija-obracuna-troskova-cuvanja-i-odrzavanja-privremeno-oduzete-imovine
+*I | d | criteria for calculating the costs of keeping and maintaining temporarily confiscated property (kriteriji obračuna troškova) | are: the kind of property; the amount of the fee for entering and deleting the temporary measure in the register; the costs of valuing the property; the costs of taking over and transporting it; machinery and labour for loading and unloading when taking over and returning it; storage; renting out; the length of keeping and maintenance; insurance; special conditions needed for keeping it; the costs of destroying it | the competent court handed the property to the Agency under the confiscation law | | | Zakon o oduzimanju nezakonito stečene imovine krivičnim djelom
+II | o | AG | determine which criteria of point I it uses by the kind of property (material or non-material, movable or immovable), its lifespan and whether it can itself take over, keep and maintain the property or must entrust that to another | it calculates the costs of keeping and maintaining temporarily confiscated property
+III | o | AG | calculate the costs by the price list of all services needed for keeping and maintaining the property | it performs all needed actions itself; guided by the criteria of point I and current market prices; the text names no actor (passive) | | Ukoliko će sve...koje su za to potrebne
+III | c | DIR | adopts the price list | | | a koje donosi
+IV | o | AG | entrust the taking over, keeping and maintenance to specialised legal persons registered for those services | it lacks the staff, machinery or premises for keeping and maintaining the property | | Ukoliko za čuvanje...tih vrsta usluga
+IV | o | AG | calculate the costs by the price list of the service provider, guided by the criteria of point I | the services are entrusted to a specialised legal person | | a obračun troškova
+V | d | this Decision | enters into force on the eighth day after its publication in the Službene novine Federacije BiH | | in_force_days=8

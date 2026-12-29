@@ -116,6 +116,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o izvršenju krivičnih sankcija FBiH (MH-1310) | `notes/fbih--criminal-law.md` |
 | Krivični zakon FBiH (MH-1292) | `notes/fbih--criminal-law.md` |
 | Request to open misdemeanour proceedings (MH-2840) | `notes/fbih--criminal-law.md` |
+| Confiscation of proceeds of crime; corruption and organised crime (MH-2898) | `notes/fbih--criminal-law.md` |
 | Zakon o krivičnom postupku Federacije BiH (MH-1289) | `notes/fbih--criminal-procedure.md` |
 | Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku FBiH (MH-1297) | `notes/fbih--criminal-procedure.md` |
 | Zakon o imunitetu Federacije BiH (MH-1706) | `notes/fbih--criminal-procedure.md` |

@@ -192,3 +192,21 @@ Act: `fbih/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka` (105
 - **Leads, not findings** (read at ingest, not searched):
   - 105/14 čl. 3 c) asks for a foreigner's passport number only; the FBiH law's čl. 62 st. 1 item 3 also for the state that issued it and the date of birth;
   - gap: FBiH čl. 99 st. 5 and čl. 102 st. 3 call for acts the act lists of 2014 to 2026 do not show; the acts of 2007 rest on the law 31/06, ended by čl. 113.
+
+## Confiscation of proceeds of crime; corruption and organised crime (MH-2898)
+
+Acts: `fbih/zakon-o-oduzimanju-nezakonito-stecene-imovine-krivicnim-djelom`, `fbih/zakon-o-suzbijanju-korupcije-i-organiziranog-kriminala-u-federaciji-bosne-i-hercegovine`,
+`fbih/pravilnik-o-postupku-prodaje-najma-cuvanja-i-odrzavanja-oduzete-imovine`, `fbih/uredba-o-kriterijima-za-procjenu-vrijednosti-oduzete-imovine`, `fbih/uredba-o-postupku-preuzimanja-oduzete-imovine`,
+`fbih/uputstvo-o-nacinu-provodjenja-postupka-javnog-nadmetanja-prodaje-trajno-oduzete-imovine`, `fbih/odluka-o-utvrdjivanju-kriterija-obracuna-troskova-cuvanja-i-odrzavanja-privremeno-oduzete-imovine`
+
+- **Text and gazettes.** `corpus/sources/fbih--confiscation.md`. All articles and points have norms. Forms 1 to 4 of the decree 95/24 are not in the corpus.
+- **Citations that miss their target**, read so in the norms' conditions. Law 71/14: čl. 7 st. 1 cites čl. 5 st. 3 for the request of st. 2; čl. 32 st. 5 cites st. 1 for the giving away and destruction of st. 4.
+  Law 59/14: čl. 12 st. 5 'iz stava 1. ovog zakona'; čl. 28 st. 1 cites čl. 26 for the tasks of čl. 27; čl. 32 st. 1 cites čl. 13 st. 2 (conditional release) for pardons, which are in st. 3.
+- **Paragraphs of the instruction 57/16** are numbered by position ('stav (1) ove tačke'), so `čl. 24 st. 2` is the second paragraph of point 24.
+- **Leads, not searched** (for the candidate search, MH-2899):
+  - Lowest price: the law (čl. 32 st. 2 and 3) and the rulebook 5/16 (čl. 12 st. 4 and 6) measure it by the assessed value, the instruction (points 22 and 26) by the starting price, which point 4 lets the Agency set by the market value or a court expert.
+  - First bidding failed: point 24 st. 2 requires a price higher than the starting price, the law allows the same price. Point 17 st. 2 lets the commission sell by direct agreement to a single bidder; the law speaks of public bidding.
+  - Costs: rulebook čl. 3 st. 3 lays them on the Agency, čl. 6 st. 3 and 7 st. 3 on the owner who keeps the property.
+  - Proceeds: čl. 36 of the law gives also those of temporarily confiscated property to the budget, čl. 34 st. 1 and 2 keep them on an account and return them to the owner.
+  - Public procurement: čl. 33 st. 3 of the law leaves the procurement law out for selling, renting out, keeping and maintaining property; the decree 49/22 (čl. 10 st. 1) applies it to engaging valuers, whom the law does not name there.
+  - Rulebook čl. 14: in force on the day of adoption (25. 2. 2015), published on 22. 1. 2016.

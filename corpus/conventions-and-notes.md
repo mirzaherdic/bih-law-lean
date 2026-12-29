@@ -70,6 +70,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The state law on the execution of criminal sanctions (MH-2618, čl. 1–129; MH-2621, čl. 130–260) | `conventions/criminal-law.md` |
 | Confiscation of property derived from crime and special departments for corruption (MH-2888, the RS laws 65/18 and 39/16) | `conventions/criminal-law.md` |
 | Witness protection, confiscation of unlawful property, register of sexual offenders against children, pardon and amnesty (MH-2880 …) | `conventions/criminal-law.md` |
+| FBiH confiscation of proceeds of crime, corruption and organised crime (MH-2898 …) | `conventions/criminal-law.md` |
 | Criminal procedure (MH-1293, the FBiH Zakon o krivičnom postupku) | `conventions/criminal-procedure.md` |
 | Evidence and detention (MH-1294, čl. 65–161) | `conventions/criminal-procedure.md` |
 | Investigation to reopening (MH-1295, čl. 228–349) | `conventions/criminal-procedure.md` |
