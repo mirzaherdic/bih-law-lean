@@ -15,7 +15,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, health. Recipe: `scripts/corpus/zz
 | Zakon o zdravstvenoj zaštiti | Narodne novine Županije Zapadnohercegovačke 3/13 of 8. 2. 2013 (item 27, pp. 38–73; Assembly, 8. 2. 2013, Broj: 01-02-1-XXIV-136/13); Zakoni o izmjenama i dopuni / dopunama 21/17 (item 481, Broj: 01-02-1-XXVIII-1218/17), 23/20 (item 372, Broj: 01-02-1-XVIII-868/20), 19/22 (item 469, Broj: 01-02-1-XXX-696/22) | **Ingested**, the three amending laws applied by amend.py; 209 articles (čl. 61a inserted, čl. 202 deleted), 994 norms. It ended the application of the earlier law 7/99 (čl. 207; not ingested) |
 | Zakon o ljekarničkoj djelatnosti | 6/21 of 31. 3. 2021 (item 195, pp. 370–382; Assembly, 31. 3. 2021, Broj: 01-02-1-XXII-336/21) | **Ingested**, as published (no amending law); 69 articles, 328 norms |
 | Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 (adopted the same day, 11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws 2/25 of 23. 1. 2025 (items 51 and 52) | **Not ingested**: the gazette text of 35/23 was not found on a free official site (MH-796, "laws on single health institutions" below) |
-| Zakon o zdravstvenom osiguranju (cantonal) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | Not ingested: health insurance, not health care (as MH-168, MH-177 left the cantonal insurance laws) |
+| Zakon o zdravstvenom osiguranju (posted by the canton's institute) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | **No cantonal law** (MH-2792, file opened 2026-12-29): the file is the federal Zakon o zdravstvenom osiguranju, Službene novine FBiH 30/97, 7/02, 70/08, 48/11, which is in the corpus |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
 (`skupstina-zzh.ba`); its archive ('E - Narodne novine', `/NarodneNovineApp/nn.aspx`) needs a subscriber's login. The
@@ -26,7 +26,7 @@ under `/propisi/sektor-zdravstva/zakoni-zzh/<file name>` (file names with spaces
 laws: the Zakon o zdravstvenoj zaštiti 3/13 and its three amending laws, and the Zakon o ljekarničkoj djelatnosti 6/21;
 its rulebooks are the canton's pharmacy rulebook and its amendments and the federal rulebook on examining the dead
 (not ingested). The insurance institute (`zzozzh.com`, WordPress, page 'Zakoni') posts the same 3/13 issue, the
-federal health laws and the cantonal Zakon o zdravstvenom osiguranju; the Zavod za javno zdravstvo (`zjz-zzh.ba`,
+federal health laws and the federal Zakon o zdravstvenom osiguranju; the Zavod za javno zdravstvo (`zjz-zzh.ba`,
 'Propisi') posts federal and older laws only.
 
 **Files read** (SHA-256 checked in the recipe; read 2026-12-20):
