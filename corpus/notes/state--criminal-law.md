@@ -177,6 +177,23 @@ Acts: `state/zakon-bosne-i-hercegovine-o-pomilovanju` (93/05), `state/zakon-o-pr
   - 83/16 čl. 25 st. 1 and 2 leave defence before the Court to lawyers on the list, and the criminal procedure law's čl. 46 has the judge appoint counsel for a person without means: two routes with two tests (čl. 17 of 83/16: 40% of the average net pay; čl. 46 of the procedure law: cannot bear the costs) and two tariffs (25/19; the rules on costs under čl. 185 of the procedure law, 44/05 and 90/24: MH-2905 to MH-2907);
   - 25/19 čl. 4 st. 1 names the fee for defence before the criminal and the appellate panel 'u slučaju ukinute presude'; it is unclear whether these words limit only the appellate panel. Čl. 3 cites its paragraphs as points.
 
+## Prison and detention bylaws (MH-2905)
+
+Four bylaws of the Minister of Justice under the state law on execution of criminal sanctions ('Zakon' in their texts). Norms: MH-2956 (house rules), MH-2957 (the other three); candidate search: MH-2958.
+
+| Act | In force | Text |
+|---|---|---|
+| `state/pravilnik-o-kucnom-redu-zavoda-za-izvrsenje-krivicnih-sankcija-pritvora-i-drugih-mjera` | 7. 3. 2020; 65/20 on 24. 10. 2020, 19/21 on 3. 4. 2021, 50/25 on 16. 7. 2025 | consolidated by us, 131 articles |
+| `state/pravilnik-o-disciplinskom-postupku-uslovima-i-nacinu-izdrzavanja-disciplinske-kazne-upucivanja-u-samicu-i-mjere-usamljenja` | 16. 3. 2023; 50/23 on 31. 3. 2023 | consolidated by us, 48 articles |
+| `state/pravilnik-o-klasifikaciji-i-reklasifikaciji-zatvorenika` | 16. 4. 2021 | original, 24 articles and nine forms |
+| `state/pravilnik-o-nacinu-vrsenja-sluzbe-osiguranja-naoruzanju-i-opremi-i-upotrebi-vatrenog-oruzja-i-drugih-sredstava-prinude` | 27. 4. 2021; 85/26 on 17. 11. 2026 | consolidated by us, 84 articles |
+
+- All but 15/20, 65/20 and 19/21 came into force on adoption, before they were published.
+- **House rules**: čl. 3 to 82 speak of convicted persons, čl. 83 to 124 of detainees; čl. 83 st. 1 lists the articles that apply to detainees and st. 2 extends the rest unless excluded. 19/21 čl. 19 st. 1 orders the deletion of a word in words čl. 53 st. 3 does not have: not applied. Čl. 91 is deleted. Paragraph numbers are as printed: čl. 30, 74 and 85 begin with a paragraph without a number, the third paragraph of čl. 46 is '(9)', and in čl. 79b the item after k) is '1)' (read l).
+- **Discipline**: 22/23 had no čl. 11; 50/23 put one in. Before 31. 3. 2023 the text goes from čl. 10 to 12.
+- **Classification**: the forms are entries 'Obrazac broj 1' to 'Obrazac broj 9' (id `#obrazac-broj-1`), a paragraph for each printed line or row. Forms 7 to 9 have rules of their own (signs of radicalisation, the decision after the assessment, how often the educator talks with the prisoner).
+- **Leads** seen while ingesting, not findings: in the issue MH-2958.
+
 ## Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906)
 
 Acts: `state/pravilnik-o-kriterijima-za-upucivanje-osudjenih-lica-na-izdrzavanje-kazne-zatvora` (103/12), `state/pravilnik-o-naknadama-za-rad-pritvorenika-i-zatvorenika-u-zavodu-za-izvrsenje-krivicnih-sankcija-pritvora-i-drugih-mjera` (8/25), `state/pravilnik-o-vrsti-i-uslovima-za-izvrsenje-krivicne-sankcije-rada-za-opce-dobro-na-slobodi` (97/15), `state/pravilnik-o-izvrsenju-mjera-sigurnosti-obaveznog-psihijatrijskog-lijecenja-i-obaveznog-lijecenja-od-ovisnosti` (20/12), `state/pravilnik-o-testiranju-pritvorenika-i-zatvorenika-na-zarazne-bolesti-ili-uzimanja-opojnih-droga-ili-psihoaktivnih-sredstava` (73/13), `state/uputstvo-o-principima-vodjenja-blagajne-novcanog-depozita-pritvorenih-osoba` (35/10)

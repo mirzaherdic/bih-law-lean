@@ -21,10 +21,10 @@ Tier 2, searched on 2026-12-29: the bylaws in force that set rights, duties, lim
 
 | Bylaw | In force | Official text | Batch |
 |---|---|---|---|
-| House rules of the institution (prisoners and detainees) | 15/20, am. 65/20, 19/21, 50/25 | `akt/Ld2mkuHDeMg=`, `akt/yhAk7SGFm78=`, `akt/LbVgztz5k76kjn45h9gztz5k76kjn45hmohz4nh78h77ohz4nh78h77x4=`, `akt/gztz5k76kjn45hMBnMiXagp0=` | MH-2905 |
-| Disciplinary procedure, solitary confinement and isolation | 22/23, am. 50/23 | `akt/o8Evb3r6Rjo=`, `akt/TnP2sgztz5k76kjn45hfbUUY=` | MH-2905 |
-| Classification of prisoners | 28/21 | `akt/ohz4nh78h77vr85vvBPohz4nh78h77I=` | MH-2905 |
-| Use of force | 28/21, am. 85/26 | `akt/auE2UUD9geY=`, `akt/4wLGvx6XCsw=`. Taken in: it limits what may be done to a prisoner | MH-2905 |
+| House rules of the institution (prisoners and detainees) | 15/20, am. 65/20, 19/21, 50/25 | `akt/Ld2mkuHDeMg=`, `akt/yhAk7SGFm78=`, `akt/LbVgztz5k76kjn45h9gztz5k76kjn45hmohz4nh78h77ohz4nh78h77x4=`, `akt/gztz5k76kjn45hMBnMiXagp0=` | MH-2905 (ingested) |
+| Disciplinary procedure, solitary confinement and isolation | 22/23, am. 50/23 | `akt/o8Evb3r6Rjo=`, `akt/TnP2sgztz5k76kjn45hfbUUY=` | MH-2905 (ingested) |
+| Classification of prisoners | 28/21 | `akt/ohz4nh78h77vr85vvBPohz4nh78h77I=` | MH-2905 (ingested) |
+| Use of force | 28/21, am. 85/26 | `akt/auE2UUD9geY=`, `akt/4wLGvx6XCsw=`. Taken in: it limits what may be done to a prisoner | MH-2905 (ingested) |
 | Criteria for assignment to prisons | 103/12 | `akt/JCx1m3pMCuQ=` | MH-2906 (ingested) |
 | Pay for prisoners' work | 8/25 | `akt/zux6F3Yohz4nh78h773m4=` | MH-2906 (ingested) |
 | Work for the common good | consolidated 97/15 | `akt/t3JrZJMWgztz5k76kjn45hjo=` | MH-2906 (ingested) |

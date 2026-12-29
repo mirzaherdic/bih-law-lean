@@ -36,6 +36,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o primjeni Rimskog statuta (MH-2822) | `notes/state--criminal-law.md` |
 | Witness protection, the protection programme and ICTY cases (MH-2882) | `notes/state--criminal-law.md` |
 | Pardon and free legal aid (MH-2884) | `notes/state--criminal-law.md` |
+| Prison and detention bylaws (MH-2905) | `notes/state--criminal-law.md` |
 | Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906) | `notes/state--criminal-law.md` |
 | The Covenant on Civil and Political Rights and the European Convention with its protocols (MH-2059) | `notes/state--human-rights.md` |
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |

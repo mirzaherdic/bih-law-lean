@@ -100,6 +100,23 @@ State and FBiH bylaws on the misdemeanour record, the register of fines, the for
 - **Not read**: the gazette page of 93/05 (no act page, no free PDF); the rulebook on the staff of the legal aid office (83/16 čl. 9), which the lists do not show; court decisions on these laws.
 - **Access**: on 2026-12-29 the Wayback Machine sent now an HTML page 'Temporarily Offline', now error 503; repeat.
 
+## Prison and detention: house rules, discipline, classification, use of force (MH-2905)
+
+`scripts/corpus/state_prison_bylaws.py` (`--offline` uses `raw/`; the acts and their notes are in `state_prison_bylaws_notes.py`), edits in `scripts/corpus/amendments/state-<slug>.json`. The texts were found by MH-2829 (`several--criminal-bylaws.md`). Pages: `http://www.sluzbenilist.ba/page/akt/<id>`.
+
+| Act | Act page | Use |
+|---|---|---|
+| House rules 15/20 (28. 2. 2020) | `Ld2mkuHDeMg=` | **Ingested**, 131 articles with the amendments |
+| 65/20 (16. 10. 2020), 19/21 (26. 3. 2021), 50/25 (22. 8. 2025) | `yhAk7SGFm78=`, `LbVgztz5k76kjn45h9gztz5k76kjn45hmohz4nh78h77ohz4nh78h77x4=`, `gztz5k76kjn45hMBnMiXagp0=` | applied (108 edits), except 19/21 čl. 19 st. 1 |
+| Discipline 22/23 (31. 3. 2023) with 50/23 (18. 7. 2023) | `o8Evb3r6Rjo=`, `TnP2sgztz5k76kjn45hfbUUY=` | **Ingested**, 48 articles, 50/23 applied |
+| Classification 28/21 (7. 5. 2021) | `ohz4nh78h77vr85vvBPohz4nh78h77I=`; its eleven images are the nine forms | **Ingested**, 24 articles and the forms, transcribed by hand |
+| Use of force 28/21 with 85/26 (27. 11. 2026) | `auE2UUD9geY=`, `4wLGvx6XCsw=` | **Ingested**, 84 articles, 85/26 applied |
+
+- **Act pages against the gazette**: every line of the nine pages was looked up in the free PDF of its issue. Six places were typed differently; the PDF is followed (`PRINTED` in the recipe). The page of 19/21 leaves out the heading 'Član 5.', which the PDF prints.
+- **Amendment check**: act lists of Službeni glasnik BiH 2020 to 89/26 (`gazette_toc.py --gazette bih`, patterns SANKCIJ, PRITVOR, ZATVOR, OSUĐEN), read 2026-12-29: the amendments above and no other, no repeal. Issues whose page lists no act and whose PDF is not conclusive: 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26.
+- **Unavailable**: the telephone number form of house rules čl. 40a, a part of the rulebook that neither the act page (in three languages) nor the text of the PDF of 65/20 has.
+- **Not read**: the rulebook 20/05, 56/21, whose chapters IV and V 22/23 čl. 47 ended (its other chapters, on clothing and food, may still be in force); court decisions and inspection reports on these acts.
+
 ## Bylaws on assignment to prisons, pay, work for the common good, security measures, testing and detainees' money (MH-2906)
 
 `scripts/corpus/state_sanctions_bylaws.py` (`--offline` uses `raw/`). The texts were found by MH-2829 (`several--criminal-bylaws.md`). All are act pages, `sluzbenilist.ba/page/akt/<id>`.
