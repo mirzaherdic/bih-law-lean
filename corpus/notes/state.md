@@ -16,6 +16,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--judiciary.md`: the High Judicial and Prosecutorial Council: its law, rules of procedure and rulebook on reports of property and interests..
 `corpus/notes/state--elections.md`: the Central Election Commission's by-laws on voting, counting and complaints.
 `corpus/notes/state--state-aid.md`: state aid: the state law on the state aid system, its bylaws and the decision on de minimis aid.
+`corpus/notes/state--criminal-law-bylaws.md`: bylaws under the criminal procedure and execution laws of BiH: prison and detention, sanctions outside prison, costs, DNA samples, prisoners' complaints.
 
 ## Izborni zakon BiH (MH-243)
 
