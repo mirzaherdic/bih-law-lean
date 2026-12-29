@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2787 · Tier 2 inventory of personal data (documentation/tier2/MH-2787.md): 14 legal orders, 20 open findings; 11 follow-ups filed (MH-2853 to MH-2863); 14 acts also tagged Personal data
 - 2026-12-29 · MH-2789 · Tier 2 inventory of criminal law and procedure (documentation/tier2/mh-2789.md): state of the main acts, missing laws and open findings per legal order; 18 batches filed (MH-2821 to MH-2838)
 - 2026-12-29 · MH-2785 · Tier 2 authorized across all 35 registered domains and all applicable legal orders. Scoped inventory and delivery batches use the existing Linear runner, candidate and independent proof checks.
 - 2026-12-28 · MH-239 · Tier 1 closure audit repeated after the remediation: of the 267 findings 202 certified, 21 rejected, 44 open on a recorded doubt; register remainder 0; 292 open candidates and 122 late blind commits listed for the owner's decision; v1.0 not declared closed (docs/releases/v1.0-readiness.md)
