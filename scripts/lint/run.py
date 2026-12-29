@@ -640,7 +640,7 @@ class Linter:
         quote = para[ch.start:quote_end]
         if draft_ref(act, citing, quote):
             return self.skip(act, citing, para, ch, "citation of the draft text")
-        if anchor == "paren" and offence_list(lat[:ch.start]):
+        if anchor == "paren" and (offence_list(lat[:ch.start]) or code_offences(lat[:ch.start])):
             return self.skip(act, citing, para, ch, "article of the criminal code in a list of offences")
         if anchor == "paren" and CODE_AFTER.match(lat[ch.end:]):
             return self.skip(act, citing, para, ch, "article of the criminal code named after the parenthesis")
@@ -971,6 +971,17 @@ APPLIED = re.compile(r"[^\n]*primjenjuj\w*[^\n:]*\bodred[^\n:]*[ \t]Zakona[ \t]+
 def applied_provisions(before: str) -> bool:
     """Whether `before` opens with the introduction of a list of another act's provisions that apply here."""
     return bool(APPLIED.match(before))
+
+
+# "za krivična djela propisana Krivičnim zakonikom Republike Srpske …:" and a list "1. teško ubistvo (član 125. stav 2),": the
+# introduction names the code the articles in parentheses are of (MH-2825, RS laws 65/18 čl. 2, 39/16 čl. 13).
+CODE_OFFENCES = re.compile(r"(?![^\n]*\bov(?:og|oga|im)[ \t]+zakon)[^\n]*\b(?:krivičn|kaznen)\w*[ \t]+dj?el\w*[ \t]+propisan\w*[ \t]+"
+                           r"(?:Krivičn|Kaznen)\w*[ \t]+zakon\w*[^\n]*:[ \t]*\n", re.I)
+
+
+def code_offences(before: str) -> bool:
+    """Whether `before` opens with the introduction of a list of offences the criminal code prescribes."""
+    return bool(CODE_OFFENCES.match(before))
 
 
 def deleting_edit(act: Act, art: str) -> str | None:

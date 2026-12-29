@@ -54,6 +54,12 @@ class OffenceListTest(unittest.TestCase):
     def test_list_of_this_laws_provisions(self):
         self.assertEqual(hits("Na vlastitu mjenicu primjenjuju se odredbe ovog zakona:\n- o plaćanju (čl. 42.),"), ["čl. 42"])
 
+    def test_list_of_offences_the_criminal_code_prescribes(self):
+        text = "(1) Zakon se primjenjuje na krivična djela propisana %s:\n1) protiv života:\n1. teško ubistvo (član 125. stav 2),"
+        self.assertEqual(hits(text % "Krivičnim zakonikom Republike Srpske (u daljem tekstu: Krivični zakonik)"), [])
+        self.assertEqual(hits(text % "ovim zakonom i Krivičnim zakonikom"), ["čl. 125"])
+        self.assertEqual(hits("Krivična djela propisana Krivičnim zakonikom goni tužilac (član 125)."), ["čl. 125"])
+
 
 if __name__ == "__main__":
     unittest.main()
