@@ -223,3 +223,17 @@ Acts: `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` (37/01, 40/02, 52/11, 1
 - **Paragraphs carry no numbers** and are cited by position; items are '1.', '2.', so their norms stay on the paragraph.
 - **Searched in MH-2456** (`documentation/leads/mh-2456-mental-disorders.md`): BIH-3825 (čl. 34 vs the fine of čl. 54 st. 1 tač. 9, which 52/11 left at 30 days), BIH-3826.
 - **Not searched:** čl. 43a and 44 (insane offenders) against the criminal laws; the articles outside placement.
+
+## Medicines, accreditation, tobacco, financial consolidation (MH-3093)
+
+Ten acts ingested, no norms yet: `fbih/zakon-o-lijekovima`, `fbih/zakon-o-sistemu-poboljsanja-kvaliteta-sigurnosti-i-o-akreditaciji-u-zdravstvu`, `fbih/zakon-o-kontroli-i-ogranicenoj-upotrebi-duhana-…` with two rulebooks,
+`fbih/zakon-o-finansijskoj-konsolidaciji-…` with four. Sources: `corpus/sources/fbih--medicines-tobacco-and-accreditation.md`.
+
+- **Dates of the tobacco law.** In force 28. 5. 2022, applied from 28. 5. 2023; fines collected 12 months after that, or after the bylaws (čl. 41 st. 5); parts of it wait for a like rule in RS and Brčko (čl. 41 st. 3). A norm on packages or fines needs these dates.
+- **Leads seen while reading, not findings.**
+  - Tobacco law čl. 7 st. 3 lets ('može') a café that serves only drinks set its space aside for smoking; čl. 35 st. 4 fines whoever, contrary to čl. 7 st. 3 and 4, 'ne odredi posebnu prostoriju za pušenje'.
+  - Tobacco law čl. 7 st. 5 asks for full physical separation of smoking spaces in all the cases of st. 1 to 3; rulebook 41/24 čl. 11 has its own rule for cafés that cannot meet čl. 10 b) and c).
+  - Tobacco law čl. 24 st. 6 cites 'članom 6.' for the ban on aromas, which is in čl. 8; čl. 42 st. 1 b) cites čl. 15 for the act on labelling, which čl. 14 st. 3 provides for.
+  - Accreditation law čl. 43 gives an appeal against withdrawal under čl. 42 st. 1 and 3; withdrawal is also provided for in st. 2 and 4. Čl. 46 cites čl. 40 and 45 for the procedure and time limits of renewal.
+  - Accreditation law after 52/11: board, director and accreditation rules no longer have the Council's opinion; čl. 34 st. 2 still cites the health care law 29/97.
+  - Consolidation law čl. 6 st. 6 says the period 'prestaje teći', st. 7 calls the same event 'prekid roka'; whether it starts anew is not said.

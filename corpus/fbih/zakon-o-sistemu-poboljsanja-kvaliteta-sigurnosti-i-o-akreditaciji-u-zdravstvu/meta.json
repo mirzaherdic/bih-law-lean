@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o sistemu poboljšanja kvaliteta, sigurnosti i o akreditaciji u zdravstvu",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 59/05, 52/11, 6/17",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_sistemu_poboljsanja_kvalitete__sigurnosti_i_o_akreditaciji_u_zdravstvu__59-05.pdf",
+    "https://fmoh.gov.ba/uploads/files/Izmjene_AKAZ_52_11.pdf",
+    "https://fmoh.gov.ba/uploads/files/AKAZ_izmjena_6_17.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj-59_akaz.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:31:45Z",
+  "consolidated": false,
+  "articles": 56,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 59/05 (12. 10. 2005), in force on the eighth day after publication, 20. 10. 2005 (čl. 56). MH-3093.",
+    "Not an official consolidated text: 59/05 with 52/11 (12. 8. 2011, in force on the next day, 13. 8. 2011) and 6/17 (27. 1. 2017, in force on 4. 2. 2017) applied by scripts/corpus/fbih_medicines_tobacco_consolidation.py (amend.py, 11 edits). Every inserted text is checked against the gazette page of the amending act.",
+    "Text of 59/05: the Federal Ministry of Health's retyped copy (PDF; its fonts give wrong code points for č, ž and đ, which are set right), corrected from the gazette pages 5001–5007 that the Ministry of Health of Canton Sarajevo posts (mz.ks.gov.ba, letters drawn as outlines, read from a rendering of p. 5002–5007): 'farmaceutsko-inspekcijskog' in čl. 20 st. 1, and in čl. 33 the sentence 'Nakon toga Agencija će se samofinansirati.', which the gazette prints at the end of st. 4 and the copy as a paragraph of its own.",
+    "52/11 and 6/17: the Ministry's copies of the gazette pages. 52/11 is printed in Serbian (Latin letters), Bosnian and Croatian; the Bosnian text is used.",
+    "Reading of 52/11: čl. 1 deletes 'alineja 10' 'u članu 4. u stavu 2. u tački b)'. Čl. 4 has one paragraph; counted from the indent after point b) of the definition 'Standard', the tenth is 'Savjetodavno vijeće', the body 52/11 abolishes. Čl. 8 deletes st. 4 of čl. 33, and with it both sentences on the first three years and on self-financing.",
+    "Čl. 24 and 25 (the Advisory Council) are deleted without renumbering: kept as entries '(brisano)' under their title. The abbreviations 'Ministarstvo' and 'kantonalno ministarstvo', which the deleted indent of čl. 4 introduced, are still used. 6/17 changes only the word 'pet' in čl. 26 st. 2, which gives 'tri članova'.",
+    "Transitional provisions not in the text. 52/11 čl. 10: the minister's rules on the criteria for the board within 30 days, the board and the director appointed within 90 days, the statute aligned within 120 days of the appointment. 6/17 čl. 2: the rules aligned within 30 days, the board appointed within 60 days, the statute aligned within 60 days of the appointment.",
+    "Act lists of Službene novine FBiH 2003 to 101/26 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29): no other act amends or repeals this law. Not ingested: the start of the Agency's work 68/05; its statute 94/07, 96/14, 31/16; rulebooks on its board 57/11 and 79/13, 19/17, 28/18. The lists give titles only, so a change inside another act would not show. Not conclusive (no act listed): 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "Paragraphs are not numbered and are cited by position; the indents print '–', written '-'. The titles between articles are in `section`. Čl. 34 st. 2 cites the health care law 29/97, since replaced; čl. 46 st. 1 cites 'čl. 40. i 45.' for the procedure of renewal, as printed. Čl. 45 st. 2 prints two documents in its first indent."
+  ],
+  "published": {
+    "issue": "59/05",
+    "date": "2005-10-12",
+    "source": "act list of Službene novine FBiH 59/05 on sluzbenilist.ba (gazette_toc.py, MH-3093)"
+  }
+}

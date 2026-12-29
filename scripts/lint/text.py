@@ -180,6 +180,9 @@ PERIOD_ENDS = {
         "'… da imaju prijavljeno prebivalište, odnosno boravište na području Kantona, a najkasnije do 06.02.1999. godine i dalje "
         "neprekidno': the latest day from which a claimant must have been registered in the canton, a condition past by design "
         "(čl. 67 asks for residence on the same day); MH-3054",
+    ("fbih/zakon-o-finansijskoj-konsolidaciji-i-restrukturiranju-javnih-zdravstvenih-ustanova", "čl. 2", "zaključno s 31.12.2021"):
+        "'\"porezni dug\" uključuje iznose duga … koji je dužnik obračunao …, a nije platio zaključno s 31.12.2021. godine': the day up to which "
+        "unpaid tax debt counts, past by design (čl. 10 st. 1 and čl. 12 st. 1 take the debt on the same day); MH-3093",
 }
 
 

@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o finansijskoj konsolidaciji i restrukturiranju javnih zdravstvenih ustanova u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 34/22, 77/22",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon%20o%20finansijskoj%20konsolidaciji.pdf",
+    "https://fbihvlada.gov.ba/bs/23-zakon-o-finansijskoj-konsolidaciji-i-restrukturiranju-javnih-zdravstvenih-ustanova-u-federaciji-bosne-i-hercegovine",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2022/Ispravka_Zakona-fin-konsolidacija-zdr-ustanova-77-22.pdf"
+  ],
+  "fetched_at": "2026-12-29T22:31:56Z",
+  "consolidated": false,
+  "articles": 33,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 34/22 (6. 5. 2022), in force on the eighth day after publication, 14. 5. 2022 (čl. 33). MH-3093.",
+    "Not an official consolidated text: 34/22 with the correction (ispravka) 77/22 of 28. 9. 2022 applied by scripts/corpus/fbih_medicines_tobacco_consolidation.py (amend.py, 1 edit): in čl. 31 st. 2, first indent, 'član 12.' became 'član 15.', in all three languages. The correction was read as the Parliament posts it, not on the gazette page.",
+    "Text: the Federal Ministry of Health's copy of the gazette pages (fmoh.gov.ba, PDF with a text layer), Bosnian text; its fonts give wrong code points for č, ž and đ, which are set right. On every run the script compares it word for word with the Government's register of laws of 2022: the same words; the hyphen of 'univerzitetsko-kliničkih' (čl. 20, title), lost at a line end, is taken from the register.",
+    "Act lists of Službene novine FBiH 2003 to 101/26 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29): no act amends or repeals this law; its four rulebooks 52/22 and 101/22 are in the corpus. Decisions on single hospitals and on the commission (87/22, 88/22, 90/22, 99/22, 30/23, 16/26) are not ingested. No act on the end of the procedure (čl. 27 st. 4) or on taking over tax debt (čl. 15 st. 4) was found in the lists. The lists give titles only, so a change inside another act would not show. Not conclusive (no act listed): 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "The paragraphs of čl. 15 are printed '1)' to '4)', though the article cites them as 'st. (1) i (2)'. The sub-parts 'DIO A' to 'DIO D' of part III are in `section`.",
+    "Kept as printed: 'zvršno tijelo vlasti' (čl. 19 st. 4), 'u iznosu 500 KM' (čl. 29 st. 2), 'proglašenju' (čl. 25 st. 3), 'upravni odbor … dužno je' (čl. 30 st. 1), quotation marks and spaces in hospital names (čl. 21 st. 4). The amounts of čl. 20 st. 3 (119 million KM) and čl. 21 st. 4 (106 million KM) add up."
+  ],
+  "published": {
+    "issue": "34/22",
+    "date": "2022-05-06",
+    "source": "act list of Službene novine FBiH 34/22 on sluzbenilist.ba (gazette_toc.py, MH-3093)"
+  }
+}

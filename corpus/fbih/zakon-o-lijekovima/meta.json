@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o lijekovima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 109/12",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_lijekovima_109_12.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/34bos.html"
+  ],
+  "fetched_at": "2026-12-29T22:31:44Z",
+  "consolidated": false,
+  "articles": 20,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 109/12 (19. 12. 2012), in force on the eighth day after publication, 27. 12. 2012 (čl. 20). It repealed the Zakon o lijekovima 51/01 and 29/05 (čl. 17). 'Državni zakon' is the state law on medicines and medical devices, Službeni glasnik BiH 58/08. MH-3093.",
+    "Text: the Federal Ministry of Health's copy of the gazette pages (fmoh.gov.ba, PDF with a text layer), which print the law in Bosnian, Croatian and Serbian; the Bosnian text is taken. On every run the script compares it word for word with the Government's old register (the same words, without the numbers 'I.' and '1.' of two titles; the register lists the law under 110/12 by mistake) and the other two versions by articles, list items and numbers.",
+    "Act lists of Službene novine FBiH 2003 to 101/26 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-29): no act amends or repeals this law. The lists give titles only, so a change inside another act would not show. Not conclusive (no act listed): 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'). The title '1. Liste lijekova' (no 2. follows) is in `section`.",
+    "Kept as printed: 'orginatora' (čl. 9 st. 3); 'br.' before a single gazette number (čl. 1, 6).",
+    "Čl. 17 st. 2 keeps older federal rulebooks in application until new ones are made; which of them still apply was not checked."
+  ],
+  "published": {
+    "issue": "109/12",
+    "date": "2012-12-19",
+    "source": "act list of Službene novine FBiH 109/12 on sluzbenilist.ba (gazette_toc.py, MH-3093)"
+  }
+}

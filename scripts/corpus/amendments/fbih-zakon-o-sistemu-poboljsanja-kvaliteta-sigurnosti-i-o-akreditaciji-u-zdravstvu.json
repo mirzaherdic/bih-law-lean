@@ -1,0 +1,99 @@
+[
+ {
+  "op": "replace",
+  "by": "52/11 čl. 1",
+  "article": "čl. 4",
+  "old": "- \"Savjetodavno vijeće\" je savjetodavni organ koji predstavlja interese Federalnog ministarstva zdravstva (u daljnjem tekstu: Ministarstvo), kantonalnih ministarstava zdravstva (u daljnjem tekstu: kantonalno ministarstvo), komora, udruženja zdravstvenih radnika, zavoda za javno zdravstvo, zavoda zdravstvenog osiguranja, zdravstvenih ustanova i udruženja korisnika zdravstvenih usluga,\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "52/11 čl. 2",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "- Savjetodavno vijeće,\n",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "52/11 čl. 3",
+  "article": "čl. 24",
+  "expect": "Savjetodavno vijeće (u daljnjem",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "52/11 čl. 3",
+  "article": "čl. 25",
+  "expect": "Vijeće vrši sljedeće dužnosti",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "52/11 čl. 4",
+  "article": "čl. 26",
+  "expect": "Upravni odbor upravlja Agencijom.",
+  "paragraphs": [
+   "Upravni odbor upravlja Agencijom.",
+   "Upravni odbor broji pet članova.",
+   "Predsjednika i članove Upravnog odbora imenuje i razrješava federalni ministar saglasno proceduri utvrđenoj propisom o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine.",
+   "Predsjednik i članovi Upravnog odbora imenuju se na period od četiri godine i mogu biti ponovno imenovani za još jedan mandatni period.",
+   "Bliži kriteriji za izbor predsjednika i članova Upravnog odbora uređuju se propisom federalnog ministra."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "52/11 čl. 5",
+  "article": "čl. 29",
+  "expect": "Direktora Agencije imenuje",
+  "paragraphs": [
+   "Direktora Agencije imenuje i razrješava Upravni odbor, uz prethodnu saglasnost federalnog ministra zdravstva na period od četiri godine sa mogućnošću ponovnog izbora za još jedan mandatni period, a u skladu sa procedurom utvrđenom propisom o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine.",
+   "Za direktora Agencije može se imenovati lice koje pored općih uvjeta utvrđenih propisima o radu, ima VII stepen školske spreme - doktor medicine, diplomirani pravnik ili diplomirani ekonomista sa najmanje tri godine radnog iskustva na poslovima u oblasti poboljšanja kvaliteta, sigurnosti i akreditacije u zdravstvu, odnosno na poslovima zdravstva.",
+   "Ako za direktora Agencije bude izabrano lice sa završenim pravnim ili ekonomskim fakultetom, pomoćnik direktora Agencije mora biti doktor medicine."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "52/11 čl. 6",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "Članovi Vijeća, Upravnog odbora",
+  "new": "Članovi Upravnog odbora"
+ },
+ {
+  "op": "replace",
+  "by": "52/11 čl. 7",
+  "article": "čl. 32",
+  "paragraph": 2,
+  "old": "odbor, uz mišljenje Vijeća.",
+  "new": "odbor."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "52/11 čl. 8",
+  "article": "čl. 33",
+  "paragraph": 4,
+  "expect": "Ovako regulirano finansiranje"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "52/11 čl. 9",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "expect": "Agencija ima pravo izvršavati",
+  "text": "Agencija ima pravo obavljati najavljene godišnje kontrolne posjete akreditiranim zdravstvenim ustanovama, kao i pojedinačne nenajavljene kontrolne posjete akreditiranim zdravstvenim ustanovama."
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 1",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "pet",
+  "new": "tri",
+  "word": true
+ }
+]

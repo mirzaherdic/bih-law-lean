@@ -173,6 +173,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Rulebook on individual report forms in health care (MH-2176) | `notes/fbih--health.md` |
 | Rulebook on the basic medical documentation (MH-2180) | `notes/fbih--health.md` |
 | Zakon o zaštiti osoba sa duševnim smetnjama (MH-2456) | `notes/fbih--health.md` |
+| Medicines, accreditation, tobacco, financial consolidation (MH-3093) | `notes/fbih--health.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/fbih--insolvency.md` |
 | The four bankruptcy and liquidation laws of FBiH and Brčko: candidate search (MH-2351) | `notes/fbih--insolvency.md` |
 | Zakon o državnoj službi and Zakon o namještenicima (MH-792) | `notes/fbih--labour-and-civil-service.md` |
