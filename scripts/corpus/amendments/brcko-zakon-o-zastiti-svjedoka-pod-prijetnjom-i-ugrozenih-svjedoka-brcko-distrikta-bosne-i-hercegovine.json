@@ -1,0 +1,450 @@
+[
+ {
+  "op": "replace",
+  "by": "8/07 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "Javni tužilac Brčko Distrikta Bosne i Hercegovine",
+  "new": "Javno tužilaštvo Brčko distrikta BiH"
+ },
+ {
+  "op": "set_title",
+  "by": "8/07 čl. 2",
+  "article": "čl. 2",
+  "field": "heading",
+  "text": "Značenje pojmova"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/07 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "expect": "Izrazi koji se",
+  "text": "(1) U smislu ovog zakona, pojam porodice odnosi se na lica kojima je dozvoljeno da odbiju da svjedoče u skladu s odredbama člana 83 Zakona o krivičnom postupku Brčko distrikta BiH (u daljnjem tekstu: ZKPBDBiH);"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/07 čl. 2",
+  "article": "čl. 2",
+  "after": 1,
+  "text": "(2) Ostali izrazi koji se koriste u ovom zakonu imaju značenje u skladu sa ZKP-om BDBiH, Krivičnim zakonom BDBiH i Zakonom o sudovima Brčko distrikta BiH, osim ako nije drugačije predviđeno ovim zakonom.",
+  "inserts": [
+   "(2) Ostali izrazi koji se koriste u ovom zakonu imaju značenje u skladu sa ZKP-om BDBiH, Krivičnim zakonom BDBiH i Zakonom o sudovima Brčko distrikta BiH, osim ako nije drugačije predviđeno ovim zakonom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 3",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "vezane za njegovo svjedočenje.",
+  "new": "vezane za njegovo svjedočenje, ili svjedok koji smatra da postoji razumna osnova za bojazan da bi takva opasnost vjerovatno nastala kao posljedica njegovog svjedočenja.",
+  "inserts": [
+   "ili svjedok koji smatra da postoji razumna osnova za bojazan da bi takva opasnost vjerovatno nastala kao posljedica njegovog svjedočenja"
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "8/07 čl. 3",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) Porodica iz stava 1.",
+  "renumber": "Stavovi 3 i 4 postaju stavovi 2 i 3."
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 3",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "old": "(3) Ugroženi",
+  "new": "(2) Ugroženi",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 3",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "old": "(4) Zaštićeni",
+  "new": "(3) Zaštićeni",
+  "inserts": []
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/07 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 2,
+  "expect": "(2) Svjedok pod prijetnjom",
+  "text": "(2) Svjedok pod prijetnjom i ugroženi svjedok ima pravo na pravnu pomoć i pomoć i podršku organa za socijalno staranje, u skladu sa zakonom.",
+  "inserts": [
+   "(2) Svjedok pod prijetnjom i ugroženi svjedok ima pravo na pravnu pomoć i pomoć i podršku organa za socijalno staranje, u skladu sa zakonom"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "8/07 čl. 5",
+  "after": "čl. 5",
+  "article": {
+   "article": "čl. 5a",
+   "part": "GLAVA II - MJERE ZAŠTITE SVJEDOKA",
+   "paragraphs": [
+    "Mjere zaštite primjenjuju se samo uz saglasnost svjedoka."
+   ]
+  },
+  "inserts": [
+   "Mjere zaštite primjenjuju se samo uz saglasnost svjedoka"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 6",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "optužnice Sud, obavještava",
+  "new": "optužnice Sud pod uslovom da postoji saglasnost svjedoka i bez objavljivanja bilo kakvih ličnih podataka o svjedoku, obavještava",
+  "inserts": [
+   "pod uslovom da postoji saglasnost svjedoka i bez objavljivanja bilo kakvih ličnih podataka o svjedoku"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 7",
+  "article": "čl. 8",
+  "paragraph": 2,
+  "old": "izuzetnim okolnostima,",
+  "new": "izuzetnim okolnostima ako sud utvrdi da je to u najboljem interesu svjedoka,",
+  "inserts": [
+   "ako sud utvrdi da je to u najboljem interesu svjedoka"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 8",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "old": "(2) Optužnom će",
+  "new": "(2) Ako je udaljen iz sudnice optužnom će",
+  "inserts": [
+   "ako je udaljen iz sudnice"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 9 st. 1",
+  "article": "čl. 12",
+  "paragraph": 3,
+  "old": "donese rješenje iz stava 1",
+  "new": "izda rješenje iz stava 1"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 9 st. 1",
+  "article": "čl. 12",
+  "paragraph": 3,
+  "old": "mora donijeti rješenje u roku od 72 sata",
+  "new": "mora izdati rješenje u roku od 72 sata"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 9 st. 2",
+  "article": "čl. 12",
+  "paragraph": 8,
+  "old": "(8) Sud će uvijek",
+  "new": "(8) Sud će u svim fazama postupka uvijek",
+  "inserts": [
+   "u svim fazama postupka"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/07 čl. 10 st. 1",
+  "article": "čl. 13",
+  "field": "heading",
+  "text": "Dodatne mjere kojima se obezbjeđuje neotkrivanje identiteta svjedoka"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 10 st. 2",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "odlučiti da se anonimnost svjedoka sačuva tako što će se dozvoliti svjedoku",
+  "new": "odlučiti da identitet svjedoka ne bude otkriven tako što će se dozvoliti svjedoku"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/07 čl. 11 st. 1",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "expect": "(1) Prijedlog za saslušanje",
+  "text": "(1) Sud može utvrditi je li opravdano saslušati zaštićenog svjedoka, bilo po službenoj dužnosti, bilo na zahtjev tužioca, osumnjičenog, optuženog ili njegovog advokata.",
+  "inserts": [
+   "(1) Sud može utvrditi je li opravdano saslušati zaštićenog svjedoka, bilo po službenoj dužnosti, bilo na zahtjev tužioca, osumnjičenog, optuženog ili njegovog advokata"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 11 st. 2",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "old": "(3) Ako prijedlog podnese Tužitelj ili osumnjičeni, odnosno optuženi ili njegov branitelj, prijedlog",
+  "new": "(3) Prijedlog",
+  "inserts": []
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/07 čl. 11 st. 3",
+  "article": "čl. 15",
+  "after": 3,
+  "text": "(4) Koverta s prijedlogom za saslušanje zaštićenog svjedoka, bez odgađanja, dostavlja se predsjedniku suda. Predsjednik suda obavezan je prijedlog proslijediti odgovarajućem pretresnom vijeću ili ako do tada još nije potvrđena optužnica, izdati nalog kojim se imenuju predsjednik i dva dodatna člana vijeća, koji će raspravljati o tom pitanju.",
+  "inserts": [
+   "(4) Koverta s prijedlogom za saslušanje zaštićenog svjedoka, bez odgađanja, dostavlja se predsjedniku suda. Predsjednik suda obavezan je prijedlog proslijediti odgovarajućem pretresnom vijeću ili ako do tada još nije potvrđena optužnica, izdati nalog kojim se imenuju predsjednik i dva dodatna člana vijeća, koji će raspravljati o tom pitanju"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/07 čl. 11 st. 3",
+  "article": "čl. 15",
+  "after": 4,
+  "text": "(5) Sud može da pozove lice koje je podnijelo prijedlog da dodatno pojasni činjenice od značaja za prijedlog.",
+  "inserts": [
+   "(5) Sud može da pozove lice koje je podnijelo prijedlog da dodatno pojasni činjenice od značaja za prijedlog"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 12 st. 1",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "vijeće Osnovnog suda sastavljeno od trojice sudija",
+  "new": "sud"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/07 čl. 12 st. 2",
+  "article": "čl. 16",
+  "after": 2,
+  "text": "(3) O odluci suda u skladu sa stavom 1 ovog člana, obavještavaju se sve stranke bez odgađanja, a najkasnije tri dana od dana donošenja odluke o prijedlogu. Navedeno obavještavanje vrši se pismenim putem, ali ne sadrži ime ili bilo koju drugu informaciju koja bi ukazivala na identitet svjedoka na kojeg se prijedlog odnosi.",
+  "inserts": [
+   "(3) O odluci suda u skladu sa stavom 1 ovog člana, obavještavaju se sve stranke bez odgađanja, a najkasnije tri dana od dana donošenja odluke o prijedlogu. Navedeno obavještavanje vrši se pismenim putem, ali ne sadrži ime ili bilo koju drugu informaciju koja bi ukazivala na identitet svjedoka na kojeg se prijedlog odnosi"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/07 čl. 13 st. 1",
+  "article": "čl. 17",
+  "field": "heading",
+  "text": "Žalba na odluku",
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 13 st. 2",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "dopuštena je žalba.",
+  "new": "dopuštena je žalba, a žalba se mora podnijeti u pisanom obliku, u roku od sedam dana od dana donošenja odluke suda, a u skladu s postupkom iz člana 15 stava 3 ovog zakona.",
+  "inserts": [
+   "a žalba se mora podnijeti u pisanom obliku, u roku od sedam dana od dana donošenja odluke suda, a u skladu s postupkom iz člana 15 stava 3 ovog zakona"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 13 st. 3",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "old": "(2) Vijeće Apelacionog",
+  "new": "(2) Nadležno vijeće Apelacionog",
+  "inserts": [
+   "nadležno"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 14",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "predsjednik vijeća",
+  "new": "sud"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 14",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "mjesto saslušanja.",
+  "new": "mjesto saslušanja čim to bude praktično izvodljivo.",
+  "inserts": [
+   "čim to bude praktično izvodljivo"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 1",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "vijeće iz stava 1. člana 16. ovog Zakona",
+  "new": "sud"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 2",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "članovima vijeća i zapisničaru vijeća",
+  "new": "članovima suda i operateru - asistentu suda"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 3",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "c) se neće lično pojaviti pred vijećem",
+  "new": "c) ako je dobio status zaštićenog svjedoka se neće lično pojaviti pred sudom",
+  "inserts": [
+   "ako je dobio status zaštićenog svjedoka",
+   "sudom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 4",
+  "article": "čl. 19",
+  "paragraph": 2,
+  "old": "nije obavezan odgovarati",
+  "new": "ne može biti prisiljen da odgovara"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 5",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "(3) Vijeće će",
+  "new": "(3) Sud će",
+  "inserts": [
+   "sud"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 15 st. 5",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "koje vijeće smatra",
+  "new": "koje sud smatra",
+  "inserts": [
+   "sud"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 16 st. 1",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "određuje vijeće",
+  "new": "određuje sud",
+  "inserts": [
+   "sud"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 16 st. 1",
+  "article": "čl. 20",
+  "paragraph": 3,
+  "old": "Članovi vijeća i zapisničar vijeća",
+  "new": "Članovi suda i zapisničar suda",
+  "inserts": [
+   "sud"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 16 st. 2",
+  "article": "čl. 20",
+  "paragraph": 4,
+  "old": "Sud preduzima mjere da se osigura",
+  "new": "Sud osigura",
+  "inserts": []
+ },
+ {
+  "op": "set_title",
+  "by": "8/07 čl. 17 st. 1",
+  "article": "čl. 21",
+  "field": "heading",
+  "text": "Korištenje iskaza zaštićenog svjedoka"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 17 st. 2",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "Sudiji odnosno vijeću",
+  "new": "Sudu",
+  "inserts": [
+   "sud"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 17 st. 2",
+  "article": "čl. 21",
+  "paragraph": 3,
+  "old": "Sudija odnosno vijeće",
+  "new": "Sud"
+ },
+ {
+  "op": "replace",
+  "by": "8/07 čl. 17 st. 3",
+  "article": "čl. 21",
+  "paragraph": 4,
+  "old": "saslušanju zaštićenog svjedoka.",
+  "new": "saslušanju zaštićenog svjedoka u skladu s odredbama člana 19 stava 2 tačke c ovog zakona.",
+  "inserts": [
+   "u skladu s odredbama člana 19 stava 2 tačke c ovog zakona"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/07 čl. 18",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "expect": "(2) Vijeće će održati",
+  "text": "(2) Sud će održati dodatno saslušanje zaštićenog svjedoka, na način propisan članovima 18-20 ovog zakona u mjeri potrebnoj za potpuno i pravilno utvrđivanje činjenica. Pitanja i odgovori bilježe se i čitaju glasno na način propisan u članu 21 ovog zakona.",
+  "inserts": [
+   "(2) Sud će održati dodatno saslušanje zaštićenog svjedoka, na način propisan članovima 18-20 ovog zakona u mjeri potrebnoj za potpuno i pravilno utvrđivanje činjenica. Pitanja i odgovori bilježe se i čitaju glasno na način propisan u članu 21 ovog zakona"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/07 čl. 19",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "expect": "Sud ne može zasnivati",
+  "text": "Sud ne može da zasnuje osuđujuću presudu isključivo ili u odlučujućoj mjeri na dokazima pribavljenim u skladu s članom 11 ili članovima 14-22 ovog zakona.",
+  "inserts": [
+   "Sud ne može da zasnuje osuđujuću presudu isključivo ili u odlučujućoj mjeri na dokazima pribavljenim u skladu s članom 11 ili članovima 14-22 ovog zakona"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "8/07 čl. 20",
+  "after": "čl. 24",
+  "article": {
+   "article": "čl. 24a",
+   "paragraphs": [
+    "Opće odredbe vezane za otkrivanje informacija, propisane aktom o slobodi informisanja BiH, ne primjenjuju se na obradu ličnih podataka svjedoka u skladu s ovim zakonom."
+   ]
+  },
+  "inserts": [
+   "Opće odredbe vezane za otkrivanje informacija, propisane aktom o slobodi informisanja BiH, ne primjenjuju se na obradu ličnih podataka svjedoka u skladu s ovim zakonom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/07 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "Javno tužilaštvo Brčko distrikta",
+  "new": "Tužilaštvo Brčko distrikta"
+ }
+]

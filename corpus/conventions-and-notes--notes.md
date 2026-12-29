@@ -260,6 +260,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81) | `notes/brcko.md` |
 | Zakon o preduzećima Brčko distrikta BiH: norms (MH-2574) | `notes/brcko.md` |
 | Zakon o izvršenju krivičnih sankcija, pritvora i drugih mjera Brčko distrikta BiH: norms (MH-2620) | `notes/brcko.md` |
+| Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `notes/brcko.md` |
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |

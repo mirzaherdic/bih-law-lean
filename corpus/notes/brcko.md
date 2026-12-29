@@ -255,3 +255,23 @@ Act: `brcko/zakon-o-izvrsenju-krivicnih-sankcija-pritvora-i-drugih-mjera-u-brcko
     (supervision by the judge) agrees with čl. 74, and its čl. 133 st. 2 names the guardianship body, which this law does not.
   - With the state law: its čl. 1 st. 6 executes sanctions of the Court of BiH under itself also in an entity institution, čl. 1 st. 4 here under this law; its čl. 202 on who decides conditional release of prisoners of
     other courts, beside čl. 48.
+
+## Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827)
+
+Acts: `brcko/zakon-o-zastiti-svjedoka-pod-prijetnjom-i-ugrozenih-svjedoka-brcko-distrikta-bosne-i-hercegovine` (W), `brcko/zakon-o-oduzimanju-nezakonito-stecene-imovine` (C),
+`brcko/zakon-o-posebnom-registru-lica-pravosnazno-osudjenih-za-krivicna-djela-spolnog-zlostavljanja-i-iskoristavanja-djeteta` (R), `brcko/zakon-o-pomilovanju-brcko-distrikta-bih` (P), `brcko/zakon-o-amnestiji` (A)
+
+- **W refers to old article numbers.** čl. 2 st. 1 cites čl. 83 of the criminal procedure law as of 2007; the consolidated text 33/13 in the corpus still has the right to refuse testimony there.
+- **C čl. 16** numbers its paragraphs '1)' and '2)'; they are two entries (`čl. 16 st. 1`, `st. 2`). C čl. 30 st. 1 and W čl. 4 have paragraphs without a number.
+- **A can still apply** (reasons in its `meta.json`). Its čl. 6 cites the procedure law 7/00, which 10/03 repealed.
+- **Leads** seen at ingest, not searched:
+  - C čl. 3 st. 5 (the court acts on the prosecutor's proposal) and st. 6 (without one it decides on its own motion).
+  - C čl. 22 st. 2 (action within a year, on acquittal or refusal of the proposal) next to čl. 29 st. 4 and 5 (claim to the service first, then an action 'in line with čl. 22').
+  - C čl. 13 st. 5 (a natural person who ignores the order: up to three months in prison) next to the criminal procedure law's rules on such orders.
+  - C and the criminal code's chapter on confiscation of gain; C čl. 4 st. 2 gives C priority.
+  - W čl. 16 st. 1 (the court, since 8/07) next to čl. 15 st. 4 (a panel of three named by the president of the court).
+  - W čl. 17 st. 1 (appeal within seven days of the decision) next to čl. 16 st. 3 (the parties are told of it within three days).
+  - R čl. 5 st. 2 (data kept for good, never deleted) next to deletion of a conviction in the criminal code and by pardon (P čl. 4 tač. d, čl. 7).
+  - R čl. 3 st. 1 lists offences 'against children and juveniles', though after 14/24 the code defines a child as anyone under 18.
+  - R čl. 15 st. 1 fines the 'responsible person' of čl. 6, who is an official of the court or the institution; its ranges next to the misdemeanour law's limits.
+  - P čl. 13 st. 2 cites tač. a and c for a request to delete a conviction, so a request can go on after the convicted person's death.

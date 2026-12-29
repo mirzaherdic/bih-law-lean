@@ -317,3 +317,27 @@ Read on 2026-12-26; built by `scripts/corpus/mental_disorders.py --only brcko`.
 
 - **Amendments**: the register's folder holds this one file. The District's gazette has no free act lists, so nothing else could be checked.
 - **Not found**: the gazette pages and the day of publication.
+
+## Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827)
+
+Built by `scripts/corpus/brcko_criminal_special.py` from the Assembly's register (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-29.
+
+| Act, gazette | File in the register | SHA-256 | Use |
+|---|---|---|---|
+| Zakon o zaštiti svjedoka pod prijetnjom i ugroženih svjedoka, 10/03 | folder 'Zakon o zas--titi svjedoka', '000 10-03 …' | `009d8ed8752632b0ff234b1d77ca513ba28683a78c34fa1033ad213ee4f34c3c` | the text |
+| 8/07 | the same folder, '000 08-07 …' | `1a4f2892379691964f53409b2f642e6d1fd6956b65bcf9686cb3eb6ab323c014` | applied |
+| 19/07 | the same folder, '000 19-07 …' | `5e0e3fbe74ca6f4744ac6b75d06306cdede3d5f84f48e76bc0da889e814ce7e0` | applied |
+| Zakon o oduzimanju nezakonito stečene imovine, 29/16 | folder 'Zakon o oduzimanju nezakonito stec--ene imovine', '001 29-16 …' | `263492028f825038fde115e70c87e89629745726c10ba1f70512be1d1665513d` | the text |
+| 13/19 | the same folder, '002 13-19 …' | `fe730cf7027a0011760c4df54c653f47d7b89ced3be653f6c9ecc01531608b99` | applied |
+| Zakon o posebnom registru lica pravosnažno osuđenih …, 39/25 | folder 'Zakon o posebnom registru lica …', '01B39-25 …' | `bdd4f5598ad21f4462a9eddba4df3c3e8f733ed691b65e3a4aa7368b07c4a976` | the text |
+| Zakon o pomilovanju, 13/07 | folder 'Zakon o pomilovanju Brc--ko Distrikta BiH', '000 13-07 …' | `78a7ee0fc877c1b27c562afef90392d1b2f188909e58a44bc683ee7420952b9f` | the text |
+| Zakon o amnestiji, 10/01 | folder 'Zakon o amnestiji Brc--ko Distrikta BiH', '000 10-01 …' | `fcde951e2d2690821303785fee60d2a77230544c4cf4a6d9caa003e44e379948` | the text |
+| ispravka 16/01 | the same folder, '000 16-01 …' | `c7ec3f04b01144a871be3da088e624efef37d893aa8010ff93d08a49a08d1f5c` | read; the text of 10/01 already has the corrected word |
+| 19/07 | the same folder, '000 19-07 …' | `afaa1a13ead2e1bead93fa2e6fac17beed4b9e21c12337236dfb15ffb613a0ef` | applied |
+
+- **Amendment check**: the Bosnian folders hold nothing else. The Croatian folders ('Zakon o oprostu …' for the amnesty law) list the same gazette numbers and no further correction; the Croatian 8/07 agrees with the Bosnian one in čl. 15 and 16. The Serbian folders list the same numbers too.
+- **Not read**: the gazette pages, so the days of publication are not known; `gazette_toc.py` does not cover the District's gazette. The numbers above are those of the file names; those of the
+  amended acts are also cited in the amending acts, and the pardon law's file name is the only source for 13/07, as 39/25 for the register law.
+- **Pardon law**: a Ghostscript PDF whose Type 1 fonts name no encoding for č, ć, đ, š, ž; `pdf_text.py` leaves these letters out. The recipe reads them from the fonts' `/CharSet`.
+- **Access**: the server refuses connections for some minutes after about fifteen quick requests (2026-12-29); leave several seconds between them.
+- **Not ingested**: the earlier pardon law 8/00, 1/01, repealed by 13/07 čl. 21; the bylaws under the confiscation law.
