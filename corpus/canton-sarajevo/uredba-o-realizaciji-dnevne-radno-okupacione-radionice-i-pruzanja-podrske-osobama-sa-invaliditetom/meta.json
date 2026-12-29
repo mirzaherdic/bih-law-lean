@@ -1,0 +1,33 @@
+{
+  "title": "Uredba o realizaciji dnevne/radno-okupacione radionice i pružanja podrške osobama sa invaliditetom",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 39/24, 41/25",
+  "published": {
+    "issue": "39/24",
+    "date": "2024-10-03",
+    "source": "the date on the gazette page ('Četvrtak, 3. 10. 2024. godine')"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-10/Uredba%20o%20realizaciji%20dnevne%20radno%20okupacione%20radionice%20....%20%20SNKS%2039%2024.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2025-10/Uredba%20o%20izmjenama%20i%20dopunu%20Uredbe%20o%20realizaciji%20dnevne%20radno%20okupacione%20radionice%20i%20pru%C5%BEanja%20podr%C5%A1ke%20osobama%20sa%20invaliditetom%20SNKS%2041%2025.pdf"
+  ],
+  "fetched_at": "2026-12-29T21:22:47Z",
+  "consolidated": false,
+  "articles": 5,
+  "repealed": {
+    "čl. 4": {
+      "by": "41/25 čl. 3",
+      "footnote": "Član 4. se briše."
+    }
+  },
+  "notes": [
+    "Made by the Government of Kanton Sarajevo on 26. 9. 2024 (Broj 02-04-44436-6/24) under čl. 26 and 28 st. (1) of the Zakon o Vladi Kantona Sarajevo, čl. 24 st. (5) of the UN Convention on the Rights of Persons with Disabilities and čl. 4 of the Zakon o Zavodu za specijalno obrazovanje i odgoj djece Mjedenica (Službeni list RBiH 36/94), not under the social protection law; in force the day after publication (čl. 5).",
+    "Amendment applied: 41/25 (16. 10. 2025; Broj 02-04-47720-8/25 of 2. 10. 2025), in force the day after publication: čl. 1 st. (2), the services extended from 31. 12. 2025 to 31. 12. 2026 (čl. 2), čl. 4 deleted. It adds st. (2) to čl. 1 'iza stava (1)', whose only paragraph had no number: '(1)' is added here. **By its own words the decree carries the services only to 31. 12. 2026.**",
+    "Kept as printed: 'radno okupacione' in the title of čl. 2, 'dnevne /radno-okupacione' (čl. 3), 'dnevno/radnim-okupacionim' (čl. 1 st. (2)). 41/25 quotes the replaced words of čl. 2 with 'dnevne/radno-okupacione', where 39/24 prints 'dnevne/radno - okupacione'.",
+    "Amendment check (2026-12-29, MH-3054): the act lists of every issue of Službene novine Kantona Sarajevo 2022 to the end of 2026 (scripts/corpus/gazette_toc.py --gazette ks) searched for 'RADIONIC' and 'INVALIDITET': 39/24, 41/25 and no later act extending, amending or repealing the decree.",
+    "Extracted by scripts/corpus/ks_veterans.py; enacting clause, title, running headers and signature left out.",
+    "Edits applied: 41/25 čl. 1: replace čl. 1; 41/25 čl. 1: insert_paragraph čl. 1; 41/25 čl. 2: replace čl. 2; 41/25 čl. 3: repeal čl. 4.",
+    "Read 2026-12-29. SHA-256: 39/24 75de62459506250c0470700cba1f4c05bed9b0357c9dd2e96b112f9ef3cb92a6; 41/25 ee66c9cd040b6f6d436770b516eb4701988ab553855438731421a32ad85ff2f5."
+  ]
+}

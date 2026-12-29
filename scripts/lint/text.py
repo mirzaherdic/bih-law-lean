@@ -171,6 +171,10 @@ PERIOD_ENDS = {
     ("rs/zakon-o-pravima-boraca-vojnih-invalida-i-porodica-poginulih-boraca-odbrambeno-otadzbinskog-rata-republike-srpske", "čl. 31b", "најкасније до 19. јуна 1996"):
         "'за вријеме проведено у заробљеништву, које се може рачунати најкасније до 19. јуна 1996. године': the end of the captivity "
         "counted, past by design; MH-3040",
+    ("canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine", "čl. 40", "najkasnije do 06.02.1999"):
+        "'… da imaju prijavljeno prebivalište, odnosno boravište na području Kantona, a najkasnije do 06.02.1999. godine i dalje "
+        "neprekidno': the latest day from which a claimant must have been registered in the canton, a condition past by design "
+        "(čl. 67 asks for residence on the same day); MH-3054",
 }
 
 
