@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3004 · Sources of the RS laws on student standard, pupil standard and student organising recorded; none ingested (the Assembly, the Ministry and the Internet Archive did not answer); the ingest continues in MH-3168
 - 2026-12-29 · MH-3003 · Ingested six RS acts on quality assurance in higher education: the laws 67/20 (repealed by 42/24), 42/24 and 33/14 with their amendments, and three rulebooks of the Agency; two follow-ups filed
 - 2026-12-29 · MH-2974 · Norms of the Kanton Sarajevo law and decree on the register of officials' property, both versions of each: 525 norms, every paragraph and item linked; candidate search filed as MH-2997
 - 2026-12-29 · MH-3007 · Ingested six treaties on the recognition of qualifications from Međunarodni ugovori: Lisbon Convention (16/03), Global Convention (2/25), the Western Balkans agreements on recognition (1/24) and on access to higher education (6/25), the CEFTA agreements on doctors, dentists, architects (1/24) and on nurses, veterinarians, pharmacists, midwives (6/24); entry into force recorded for each, not established for the last of each pair. Norms filed as MH-3169 to MH-3171.
