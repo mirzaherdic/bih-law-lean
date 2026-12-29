@@ -66,3 +66,13 @@ Part of `corpus/notes/state.md`, which names the other parts.
   temporary special measures (quotas) and maternity protection.
 - **Reading**: in čl. 14 st. 2 the words 'na osnovu ravnopravnosti muškaraca i žena' stand before 'posebno'; the points' norms do not repeat them, so whether a point asks more than equal treatment is open. Čl. 17 st. 1 prints '35 država članica' for the number of ratifications.
 - **Wording**: an unofficial translation; compare the English or French text before a finding rests on one word, in particular čl. 1 ('u pogledu spola'), čl. 4 st. 1 ('imati za posljedicu'), čl. 16 st. 1 c ('prilikom razvoda') and st. 1 f ('upravljanja imovinom'), čl. 20 st. 1.
+
+## Optional Protocol to the convention on discrimination against women (MH-2936)
+
+- **What binds**: the whole protocol, since 4 December 2002: complaints (čl. 1 to 7) and, as no declaration of BiH under čl. 10 is shown, inquiries (čl. 8 and 9). It is not in Aneks I of the BiH Constitution, which lists only the convention
+  (tač. 9): it binds as a ratified treaty.
+- **Addressee**: mostly the Committee (`Committee on the Elimination of Discrimination against Women (Komitet)`). `state party (država-članica)` has few duties: answers within six months (čl. 6 st. 2, čl. 7 st. 4, čl. 8 st. 4), protection of those who complain
+  from ill-treatment and intimidation (čl. 11), publicity (čl. 13). It gives no rule on how domestic remedies are to be shaped; čl. 4 st. 1 only asks that they are exhausted.
+- **Citing**: points are '(a)' (čl. 4 st. 2, čl. 20). The text cites 'članu 8.4' for čl. 8 st. 4 (čl. 9 st. 2).
+- **Wording**: a complaint is 'predstavka', in čl. 19 st. 2 'saopćenje'; compare the English text for čl. 6 st. 2 (`meta.json`).
+- **Next**: norms in MH-2990, which files or joins the candidate search.

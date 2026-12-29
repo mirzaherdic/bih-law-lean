@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Ingests the UN conventions on the rights of the child, against torture and on racial discrimination, with their protocols (MH-2871).
+"""Ingests the UN conventions on the rights of the child, against torture and on racial discrimination, with their protocols (MH-2871),
+and the Optional Protocol to the convention on discrimination against women (MH-2936; the convention itself: maternity_treaties.py).
 
-  python3 scripts/corpus/un_conventions.py [--offline]
+  python3 scripts/corpus/un_conventions.py [--offline] [--only SLUG]
 
   1. The three conventions, which bind BiH by succession: the Bosnian translations posted by the UN Mission in Kosovo.
-  2. The protocols to the first two, each with its ratification decision (entry "odluka"): Službeni glasnik BiH – Međunarodni ugovori
-     5/02 (children in armed conflict, PDF pages 2-4; sale of children, 6-9), 8/08 (Convention against Torture, 171-176) and
+  2. The protocols to the first two and to the women's convention, each with its ratification decision (entry "odluka"): Službeni glasnik BiH – Međunarodni ugovori
+     5/02 (children in armed conflict, PDF pages 2-4; women, 4-6; sale of children, 6-9), 8/08 (Convention against Torture, 171-176) and
      2/18 (communications, 115-119), Bosnian editions of the free PDFs of the whole issues.
 
 Entries: "odluka", "preambula", the articles. Left out: the lines on adoption and entry into force under a title, closing formulas, the
@@ -36,6 +37,7 @@ OPSC = "fakultativni-protokol-uz-konvenciju-o-pravima-djeteta-koji-se-odnosi-na-
 OPIC = "fakultativni-protokol-uz-konvenciju-o-pravima-djeteta-koji-se-odnosi-na-postupak-po-predstavkama"
 CAT = "konvencija-protiv-torture-i-drugih-surovih-neljudskih-ili-ponizavajucih-kazni-i-postupaka"
 OPCAT = "fakultativni-protokol-uz-konvenciju-protiv-mucenja-i-drugih-okrutnih-neljudskih-ili-ponizavajucih-postupaka-ili-kaznjavanja"
+OPCEDAW = "fakultativni-protokol-uz-konvenciju-o-ukidanju-svih-oblika-diskriminacije-zena"
 CERD = "medjunarodna-konvencija-o-ukidanju-svih-oblika-rasne-diskriminacije"
 
 TRANSLATION = ("Source: an unofficial Bosnian translation posted by the United Nations Interim Administration Mission in Kosovo (unmik.unmissions.org), as "
@@ -149,14 +151,31 @@ ACTS = {
             "dana' (ninety days).",
             "The amendment of 15 January 1992 to čl. 8 (the Committee's costs) is not in force (UN Treaty Collection, chapter IV-2-a, read 2026-12-29).",
             LEFT_OUT, LISTS]},
+    OPCEDAW: {
+        "title": "Fakultativni protokol uz Konvenciju o ukidanju svih oblika diskriminacije žena",
+        "url": ISSUE.format(5, 2002), "file": "issue.pdf", "pages": (4, 6), "articles": 21, "gazette": MU + "5/02",
+        "domains": ["Constitutional law and elections", "Equality and non-discrimination"],
+        "published": ("5/02", "2002-05-28"), "number": "Broj 01-485/02", "glase": "Tekst Protokola u prijevodu glasi", "issue": "MH-2936",
+        "head": "Odluka o ratifikaciji (Predsjedništvo BiH, broj 01-485/02, 19. marta 2002. godine)",
+        "notes": [
+            TREATY + "Entry 'odluka' is the Presidency's ratification decision of 19 March 2002 (consent of the Parliamentary Assembly 33/02 of 7 March 2002, Međunarodni ugovori "
+            "3/02, title only read). Signed on 7 September 2000, ratification deposited on 4 September 2002 " + UNTC.format("8-b") + ", so the protocol binds BiH since 4 December "
+            "2002 (čl. 16 st. 2). That page shows no declaration of BiH under čl. 10, so the inquiry procedure of čl. 8 and 9 applies to it too. (MH-2936)",
+            "The convention it belongs to is state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena.",
+            "Source: Bosnian edition (the first) in the free PDF of the whole issue, item 36, pp. 162-164; its text layer is in the old YU font. " + SET +
+            " Among the slips kept: 'ovirn protokolom' (čl. 6 st. 1), 'država članica' without a hyphen in čl. 5 st. 1 and čl. 8 st. 2.",
+            "Wording that differs from the English text (read in the copy of the University of Minnesota, hrlibrary.umn.edu, 2026-12-29), kept as printed: preamble 'Međunarodni pakt' (the "
+            "Covenants, plural); čl. 6 st. 2 'pravne lijekove … koje može osigurati' (the remedy that may have been provided); čl. 19 st. 2 'saopćenje podneseno u skladu sa članom 2.' "
+            "(communication, elsewhere 'predstavka').", LISTS]},
 }
-SPLIT = [("stu pa ", "stupa ", {OPAC: 8, OPSC: 5, OPCAT: 5})]
+SPLIT = [("stu pa ", "stupa ", {OPAC: 8, OPSC: 5, OPCAT: 5, OPCEDAW: 4})]
 FIXES = {
     CRC: [("drugih; ili (b) radi", "drugih; ili\\n(b) radi", 1), ("članice ili (b) u međunarodnom", "članice ili\\n(b) u međunarodnom", 1)],
     OPAC: [("min i mum", "minimum", 2), ("sta tus", "status", 1), ("in stru ment", "instrument", 1)],
     OPSC: [("min i mum", "minimum", 1), ("instru ment", "instrument", 1), ("administra tivne", "administrativne", 1)],
     OPCAT: [("or gan ", "organ ", 1), ("sta tus", "status", 1), ("pe riod", "period", 1), ("in stru ment", "instrument", 1)],
     CAT: [("rješenja; ii. ako", "rješenja;\\nii. ako", 1)],
+    OPCEDAW: [("in stance", "instance", 1), ("instru ment", "instrument", 1)],
     OPIC: [], CERD: [],
 }
 HEAD = re.compile(r"(?:Član|ČLAN) (\d+)\.?")
@@ -281,12 +300,12 @@ def build(slug: str, offline: bool, got: dict[str, bytes]) -> list[str]:
             "fetched_at": old_meta.get("fetched_at", now) if offline else now, "consolidated": False, "articles": len(numbers)}
     if "published" in act:
         meta["published"] = {"issue": "Međunarodni ugovori " + act["published"][0], "date": act["published"][1],
-                             "source": "the header of the issue's pages (sluzbenilist.ba PDF, MH-2871)"}
+                             "source": f"the header of the issue's pages (sluzbenilist.ba PDF, {act.get('issue', 'MH-2871')})"}
     meta["notes"] = act["notes"]
     meta |= {k: old_meta[k] for k in ("norms_partial",) if k in old_meta}
     meta_file.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     (folder / "articles.jsonl").write_text(text, encoding="utf8")
-    domains = {"domains": act["domains"], "reviewed_in": "MH-2871"}
+    domains = {"domains": act["domains"], "reviewed_in": act.get("issue", "MH-2871")}
     (folder / "domains.json").write_text(json.dumps(domains, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     print(f"corpus/state/{slug}: {len(entries)} entries, {len(numbers)} articles, {len(problems)} problems")
     return problems
@@ -295,9 +314,10 @@ def build(slug: str, offline: bool, got: dict[str, bytes]) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="use the originals in raw/")
+    parser.add_argument("--only", action="append", choices=list(ACTS), metavar="SLUG", help="only this act (repeatable)")
     args = parser.parse_args()
     got: dict[str, bytes] = {}
-    problems = [p for slug in ACTS for p in build(slug, args.offline, got)]
+    problems = [p for slug in args.only or ACTS for p in build(slug, args.offline, got)]
     print("\n".join(problems))
     return 1 if problems else 0
 

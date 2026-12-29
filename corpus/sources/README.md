@@ -428,3 +428,4 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: officials' property and the protection of schools (MH-2923) | `canton-tuzlanski` |
 | Zeničko-dobojski kanton: law on declaring officials' property (MH-2924) | `canton-zenicko-dobojski` |
 | Županija Posavska: law and decree on the register of officials' property (MH-2924) | `canton-posavski` |
+| Optional Protocol to the convention on discrimination against women (MH-2936) | `state--human-rights` |

@@ -40,7 +40,7 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **Not read**: the Yugoslav gazette's own texts; the numbers come from search results on Serbian government copies of the ratification laws.
 - **Status**: UN Treaty Collection, chapters IV-2, 9, 11 and their parts (read 2026-12-29).
 - **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (2026-12-29) name none; issues not checked are in `meta.json`.
-- **Same places, other treaties**: item 36 of 5/02 (PDF pages 4–6) is the Optional Protocol to the women's convention (MH-2936). The UN Mission's folder also has Bosnian PDFs named
+- **Same places, other treaties**: item 36 of 5/02 (PDF pages 4–6) is the Optional Protocol to the women's convention, ingested by MH-2936 (below). The UN Mission's folder also has Bosnian PDFs named
   `BIntCovEcSocCulRights.pdf` and `Boptional1IntCovCivilPoliticalRights.pdf` (names from the Internet Archive's list; not opened).
 
 ## Economic and social rights, persons with disabilities, prevention of torture (MH-2872)
@@ -63,3 +63,15 @@ Part of `corpus/sources/state.md`, which names the other parts.
 - **Not reached**: mhrr.gov.ba (timeout), the Internet Archive (offline on the day). The Yugoslav gazette was not looked for.
 - **Status**: UN Treaty Collection, chapters IV-3, IV-3-a, IV-5, IV-15, IV-15-a. The date of ratification of the torture prevention convention was not read.
 - **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 and, for the torture prevention convention, of Službeni glasnik BiH 1997–2003; issues not checked are in `meta.json`.
+
+## Optional Protocol to the convention on discrimination against women (MH-2936)
+
+`scripts/corpus/un_conventions.py --only fakultativni-protokol-uz-konvenciju-o-ukidanju-svih-oblika-diskriminacije-zena`. Slips and repairs in `meta.json`. The convention itself: `corpus/sources/state--labour.md`.
+
+| Treaty | Published for BiH | Text read | Status |
+|---|---|---|---|
+| Optional Protocol, 1999 | Međunarodni ugovori 5/02 (28 May 2002), item 36, decision 01-485/02; consent 33/02 in 3/02 (act list only) | the gazette, Bosnian edition, PDF pages 4–6 | **Ingested** (21 articles) |
+
+- **Status**: UN Treaty Collection, chapter IV-8-b (read 2026-12-29): signed 7 September 2000, ratified 4 September 2002, no declaration of BiH under čl. 10.
+- **English text** for comparison: hrlibrary.umn.edu (`instree/cedawopprot-2000.html`); the UN's own page (`womenwatch/daw/cedaw/protocol/text.htm`) has only a summary of each article.
+- **Amendments and denunciation**: act lists of Međunarodni ugovori 2001–2026 (2026-12-29) name none; issues not checked are in `meta.json`.
