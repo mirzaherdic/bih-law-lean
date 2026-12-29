@@ -57,3 +57,23 @@ Gap found in MH-1651: ZDK public order law čl. 1 announces the conditions for p
 - **Not read**: a gazette page of any of the five. The Internet Archive was offline on 26 December 2026, so the RS Government's archived files were not searched; a page of 118/08 would settle what follows item đ) of čl. 12.
 - **Gazette lists**: the RS list of 37/01 names no law, and 38 issues of 2001 list nothing.
 - **Win2PDF in Times** (14/03): `win2pdf.py` now reads its letters and quotation marks.
+
+## Public order laws of RS and Brčko (MH-2839)
+
+`scripts/corpus/public_order_rs_brcko.py` (`--offline` uses `raw/`). Read on 2026-12-29. Checks and repairs: each act's `meta.json`.
+
+| Text | Source | SHA-256 | Use |
+|---|---|---|---|
+| RS 11/15, gazette pp. 1-4 | the Ministry of the Interior, `mup.vladars.rs/zakoni/rs_cir/ZAKON O JAVNOM REDU I MIRU(Sluzbeni glasnik RS broj 11.15).pdf`, Internet Archive 20240901164519 | `d1084c83cc0f` | the text: a scan traced to outlines, transcribed |
+| RS 11/15, adopted text | the National Assembly, `…/upload/dokumenti/materijali_za_sjednice/lat/Zakon_o_javnom_redu_i_miru.zip`, Internet Archive 20251129124028 | `b4396fd535f6` | comparison: all figures agree, seven word forms and the commas differ |
+| RS 58/19, gazette p. 6 | the Ministry of the Interior, same folder, `… (Sluzbeni Glasnik RS, broj 58.19).pdf`, Internet Archive 20240714103835 | `ecd539bcda9d` | the amendment, text layer |
+| Brčko 32/09 | the Assembly's register, folder 'Zakon o javnom redu i miru', `000 32-09 …` | `1a88100b73fa` | the text |
+| Brčko 14/10 | the same folder, `000 14-10 Ispravka …` | `8184d6da4290` | the correction of čl. 23 |
+
+- **Sites on 2026-12-29**: narodnaskupstinars.net refused every connection and mup.vladars.rs did not answer, also while other sites did. The runner's own IPv4 link came and went, and the Internet Archive's playback was offline for about an hour: a single refusal proves nothing, so repeat it.
+- **The Ministry's folder** `mup.vladars.rs/zakoni/rs_cir/` (also `rs_lat/`, `mup.vladars.net`) holds gazette pages of the RS laws on internal affairs; the Internet Archive has about 200 files (`/cdx/search/cdx?url=mup.vladars.rs/zakoni/&matchType=prefix`).
+- **Cut captures**: the captures of 11/15 of 2024-07-14 and 2025-02-15 stop at 1 MiB (length about 1018990 in the CDX list) and do not open; those of 2015-10-10, 2024-09-01 and 2025-01-19 (about 5.5 MB) are whole.
+- **Not the law in force**: the Assembly's `…/usvojeni_zakoni/old/zakon_o_javnom_redu_i_miru.zip` (2007) is the earlier law, 20/07. A bill amending the law is among the Ministry's drafts (`nacrt_lat/`); it was not used.
+- **Amendments, RS**: `gazette_toc.py --gazette rs`, 2015 to issue 124 of 2026, names 11/15 (17 February 2015) and 58/19 (9 July 2019) only. Not conclusive: 2016: 75, 99; 2018: 55, 110; 2020: 113; 2021: 3; 2022: 116; 2024: 74, 104. The Assembly's search could not be used.
+- **Amendments, Brčko**: the register's folder holds the law and the correction only. The gazette has no free act lists.
+- **Constitutional Court of RS**: a news item of 29 December 2016 (paragraf.ba, 'dnevne vijesti') lists the law among those of which provisions were reviewed and not found unconstitutional; the decision was not found, so its number and the articles are not known.

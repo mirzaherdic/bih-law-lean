@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2839 · Ingested the public order laws of RS (11/15, 58/19; 37 articles, transcribed from the gazette pages) and Brčko (32/09, 14/10; 42 articles); lint clean; norm extraction MH-2925 and candidate search MH-2926 filed. The RS law prescribes the small fine with a long prison term BIH-3874 asks about
 - 2026-12-29 · MH-2856 · Sources: official texts found for FBiH 72/15 (and its law 78/08, 67/13) and Kanton Sarajevo 25/19, 19/22 (and its law 18/19, 12/22); FBiH 3/14 unavailable. Gazettes of eight cantons searched by text, those of Brčko and Herzegovina-Neretva not open; laws on officials' property registers found in Una-Sana, Tuzla, Zenica-Doboj and Posavina. Five ingest issues filed (MH-2920 to MH-2924)
 - 2026-12-29 · MH-2855 · Ingested three state bylaws on personal data: biometric data for identity cards (102/12, 96/14), data exchange between IDDEEA and the authorities (8/13), records of the Court Police (63/11, 85/12); all in force by the act lists 2001–2026; lint clean; extraction filed as MH-2916
 - 2026-12-29 · MH-2841 · Sources: the implementing acts of the RS misdemeanour law (21/19, 32/17, 2/15, 72/14) and of the Brčko one have no readable official text (ministries, gazettes, judicial portal, Internet Archive searched); nothing ingested, the branch ends. Found the gazette page of RS 90/23: it agrees with the law's text in the corpus.

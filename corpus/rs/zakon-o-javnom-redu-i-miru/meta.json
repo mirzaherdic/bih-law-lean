@@ -1,0 +1,30 @@
+{
+  "title": "Закон о јавном реду и миру",
+  "jurisdiction": "rs",
+  "rank": "law",
+  "gazette": "Službeni glasnik Republike Srpske 11/15, 58/19",
+  "source_urls": [
+    "https://web.archive.org/web/20240901164519id_/https://mup.vladars.rs/zakoni/rs_cir/ZAKON%20O%20JAVNOM%20REDU%20I%20MIRU(Sluzbeni%20glasnik%20RS%20broj%2011.15).pdf",
+    "https://web.archive.org/web/20240714103835id_/https://mup.vladars.rs/zakoni/rs_cir/ZAKON%20O%20IZMJENAMA%20I%20DOPUNAMA%20ZAKONA%20O%20JAVNOM%20REDU%20I%20MIRU%20(Sluzbeni%20Glasnik%20RS,%20broj%2058.19).pdf",
+    "https://web.archive.org/web/20251129124028id_/https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/materijali_za_sjednice/lat/Zakon_o_javnom_redu_i_miru.zip",
+    "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-javnom-redu-i-miru"
+  ],
+  "fetched_at": "2026-12-29T09:47:06Z",
+  "consolidated": false,
+  "articles": 37,
+  "published": {
+    "issue": "11/15",
+    "date": "2015-02-17",
+    "source": "the masthead of the gazette page; the free act list of online.slglasnik.org gives the same date (gazette_toc.py --gazette rs, MH-2839)"
+  },
+  "notes": [
+    "Law of the National Assembly of Republika Srpska of 5 February 2015 (Број: 02/1-021-121/15), Službeni glasnik Republike Srpske 11/15 of 17 February 2015; in force on the eighth day after publication (čl. 36). It ended the law of the same title 20/07 (čl. 35).",
+    "Not an official consolidated text: the law amending it, 58/19 of 9 July 2019 (Број: 02/1-021-641/19, 27 June 2019; in force on the eighth day after publication, its čl. 9), is applied here (scripts/corpus/amendments/rs-zakon-o-javnom-redu-i-miru.json): čl. 5, 15, 18, 24, 25, 30, 30a, 32.",
+    "Text of 11/15: the Ministry of the Interior's copy of the gazette pages (Cyrillic), read through the Internet Archive because mup.vladars.rs does not answer. It is a scan traced to vector outlines, with no text layer: rendered with scripts/corpus/render_outlines.py and transcribed (scripts/corpus/transcribed/rs-zakon-o-javnom-redu-i-miru-11-15.txt). The transcription was compared word by word with the National Assembly's adopted text (.doc, the same number): all figures agree, and the words differ only in čl. 7 ('изнесено', adopted 'iznešeno'), 8 (below), 15 st. 4 ('сматрају', 'smatra') and 29 st. 1 ('на згради или огради', 'na zgradu ili ogradu'); the gazette also leaves out commas before 'казниће се'. Each was read again on the page; the gazette's words are kept.",
+    "Text of 58/19: the same Ministry's copy of the gazette page, with a text layer; every inserted text is looked up in it when the act is built.",
+    "Reading of 58/19: its čl. 1 changes 'осам' to '15', so čl. 5 st. 1 reads 'најкасније 15 дана прије'. Its čl. 8 cites the words of čl. 32 st. 1 in the nominative ('власник … или лице'), while the law prints the dative ('власнику … или лицу'); the replacement ('угоститељу као предузетнику') is in the dative and is put in their place.",
+    "Kept as printed: 'националнмј основу' (čl. 8, a misprint; adopted text 'nacionalnoj osnovi'); 'од 200 до 800 КМ' (čl. 18); 'казном затвора од 60 дана' (čl. 31, where the other articles say 'до'); čl. 32 st. 1 lists čl. 14, which st. 2 leaves out.",
+    "Not this law: the National Assembly's files 'old/zakon_o_javnom_redu_i_miru.zip' (2007) hold the earlier law, with other articles.",
+    "Amendments: the act lists of Službeni glasnik Republike Srpske 2015-2026 (gazette_toc.py --gazette rs, 29 December 2026, to issue 124 of 2026) name 11/15 and 58/19 only; issues that list no act and are not conclusive: 2016: 75, 99; 2018: 55, 110; 2020: 113; 2021: 3; 2022: 116; 2024: 74, 104. The National Assembly's own search could not be used (the site refused connections). Constitutional Court of Republika Srpska: a news item of 29 December 2016 says it did not find provisions of this law unconstitutional; the decision itself was not found or read."
+  ]
+}
