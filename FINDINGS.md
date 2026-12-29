@@ -47170,7 +47170,7 @@ As BIH-1862 (Hercegovačko-neretvanski kanton), 3266 (Kanton 10) and 3276 (Posav
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **193** · reference to a deleted provision: **46** · repeated word: **70**
+Total: broken reference to another act: **3** · broken internal reference: **193** · reference to a deleted provision: **46** · repeated word: **71**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47313,6 +47313,12 @@ broken internal reference: 2
 
 - LINT-00153 (probable, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 13 st. 3. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 13 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00153`
 - LINT-00154 (certain, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 36 st. 2. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 36 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00154`
+
+### corpus/canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj
+
+repeated word: 1
+
+- LINT-00504 (probable, repeated word) čl. 10: “za za”. 'za za' in čl. 10 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPedagoskiStandardiINormativiZaSrednj.lint_00504`
 
 ### corpus/canton-bosansko-podrinjski/zakon-o-izvrsenju-proracuna-bosansko-podrinjskog-kantona-gorazde-za-2024-godinu
 

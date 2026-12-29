@@ -5002,5 +5002,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.RsZakonONaucnoistrazivackojDjelatnostiITehnoloskomRazvoju.lint_00502",
   "found_in": "MH-3002"
+ },
+ {
+  "id": "LINT-00504",
+  "category": "repeated_word",
+  "act": "canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj",
+  "article": "čl. 10",
+  "quote": "za za",
+  "target": "'za' twice",
+  "word": "za",
+  "paragraph": 2,
+  "offset": 110,
+  "evidence": "'za za' in čl. 10 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiPedagoskiStandardiINormativiZaSrednj.lint_00504",
+  "found_in": "MH-3010"
  }
 ]

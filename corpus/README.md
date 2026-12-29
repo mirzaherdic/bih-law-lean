@@ -75,6 +75,8 @@ A paragraph a constitutional court found contrary to the constitution, in an art
 
 An act with no articles that is divided into numbered chapters, each with paragraphs "(1)", "(2)", …, and cited by chapter, paragraph and item ("u poglavlju VIII … u stavu (1) tačka a)"), has one entry per chapter, `"article": "čl. VIII"` with the chapter's title as `heading`, and an unnumbered closing part is an entry named as printed (`"Završne odredbe"`; USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, MH-435, `scripts/corpus/usk_preschool_standards.py`; its norm conventions: `corpus/conventions/education.md`).
 
+Where the titled parts of such an act carry no number at all, they get `čl. I`, `čl. II`, … in their order, and `meta.json` says that the numbers are ours (BPK preschool standards, MH-3010).
+
 Annexes of a bylaw printed after its signature that are short and normative are entries after the articles, named as the act names them (`"Prilog I"`, with the annex's title as `heading`; FBiH Odluka o izračunavanju kapitala banke, MH-322). An annex an amending act replaced is the entry in its new version; where the earlier version is still needed (a transitional article citing the act by its first gazette number), it follows as a further entry named with that gazette number in brackets (`"Prilog 1 (69/24)"` after `"Prilog 1"`; RS rulebook on medical rehabilitation, MH-467). check_findings.py reads a bracketed note after an entry's name, so a finding citing `Prilog 1 (69/24)` is checked against both entries.
 
 Points of an annex printed as text (MH-1211): one paragraph per numbered point in `"Prilog"`, cited `Prilog tač. 1.3.1`, ids `#prilog-t1-3-1`, `#prilog-t1-3-1.2`. Once one point is cited, each needs a norm; titles ("1. …") do not.

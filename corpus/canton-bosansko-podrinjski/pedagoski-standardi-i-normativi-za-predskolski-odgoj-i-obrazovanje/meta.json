@@ -1,0 +1,32 @@
+{
+ "title": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje Bosansko-podrinjskog kantona Goražde",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 9/10, 12/14, 4/18, 1/22",
+ "source_urls": [
+  "https://bpkg.gov.ba/dokumenti/sluzbene_novine/2010/novine-09-10.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/novine-12-14.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/novine-04-18.pdf",
+  "https://bpkg.gov.ba/media/images/2022/01/novine-1-22.pdf"
+ ],
+ "fetched_at": "2026-12-29T18:19:17Z",
+ "consolidated": false,
+ "articles": 31,
+ "published": {
+  "issue": "9/10",
+  "date": "2010-07-08",
+  "source": "the issue's masthead ('Godina XIII–Broj 9, 08.jul/srpanj 2010.')"
+ },
+ "notes": [
+  "Not an official consolidated text: none was found. The text is the act as the cantonal Ministry of education published it in 9/10 (item 570, Broj: 10–38-1725/10 of 29. 6. 2010; in force on adoption; it ended the standards 12/01) with its amendments applied edit by edit (scripts/corpus/amendments/canton-bosansko-podrinjski-pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje.json): 12/14 (item 647, Broj: 10-38-2504/14), 4/18 (item 254, Broj: 10-38-1079/18), 1/22 (item 65, Broj: 10-34-3985/21). Every text an edit inserts was checked against the amending act's gazette text. 10/26 cites the act as '09/10, 12/14, 04/18, 01/22', which agrees.",
+  "Form of the entries: the act numbers neither articles nor chapters. Its titled parts, in their order, are the entries 'čl. I' … 'čl. XXXI', and its closing part is 'Završne odredbe'; the numerals are OURS, not the gazette's, so a citation outside this corpus names the part's title (the entry's 'heading'). A title over several parts is in their 'part'. Paragraphs are the printed ones, cited by position.",
+  "Where 12/14 and 1/22 edit 'Rukovodno osoblje', the administrative or the technical staff in the part 'Broj stručnih radnika i saradnika', those headings are printed under 'ODGAJATELJI' (čl. XII); the edits are made where the words stand.",
+  "Applying 12/14: t. 4 announces 'Rukovodno osoblje' but gives the table of the expert staff, and replaces that table (čl. XI; its footnotes kept). T. 5 ('zdravstveni radnik' becomes 'medicinski radnik') and t. 9 ('učitelj' becomes 'odgajatelj') are applied to every case form in the text, which gives in one place 'odgajatelj-odgajatelji djece'. T. 8 replaces the whole part on technical staff by the kitchen posts, as it says.",
+  "Applying 4/18: its chapter replaces the text from 'Stručni suradnici' to the item 'Sarađuje sa zdravstvenom …'; the lists of the speech therapist and the special-needs teacher printed below the health worker's stay. Applying 1/22: t. 4 leaves the paragraph 'Zavisno od potreba …' in place.",
+  "Kept as printed: 'ZAVRŠNE ODEDBE', 'Nziv sredstava', 'dogajateljima', 'raditelja' and other misprints. Letters the text layer spaces apart in 'antropome trijska' are joined.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe checks each file's SHA-256 (scripts/corpus/bpk_standards.py).",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word (bpk_education.decide_hyphens), hyphens and misprints printed inside a line kept. The act as published was compared with a second extraction of the same pages: no letter or number is missing.",
+  "Tables: one row per line, its cells joined by ' | ', in the paragraph above them. A cell over several rows or columns is given once, in the row and column it begins in; empty cells at the end of a row are left out, so the columns of a short row are those of the header's first cells. Items printed on several lines of one cell stand one after the other in it.",
+  "Amendment check (2026-12-29): all 257 issues on bpkg.gov.ba from 2009 to 15/26 were read as text and searched, in Latin and Cyrillic, for every act whose title names standards or normatives of preschool, primary, secondary or higher education. Two issues, 4/16 and 7/16, are mostly scans without a text layer and could not be searched; later acts cite none of these standards with either. Not checked: issues after 15/26."
+ ]
+}

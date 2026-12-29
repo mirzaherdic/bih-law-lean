@@ -1,0 +1,32 @@
+{
+ "title": "Pedagoški standardi i normativi za srednje obrazovanje i odgoj",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/25, 10/25, 4/26, 14/26",
+ "source_urls": [
+  "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/Broj-7-2.pdf",
+  "https://bpkg.gov.ba/media/images/2025/10/novine-10-25.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/novine-4-26-1.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/novine-14-26.pdf"
+ ],
+ "fetched_at": "2026-12-29T18:19:15Z",
+ "consolidated": false,
+ "articles": 36,
+ "published": {
+  "issue": "10/23",
+  "date": "2023-08-29",
+  "source": "the issue's masthead ('Godina XXVI–Broj 10, 29. avgust/kolovoz 2023.')"
+ },
+ "notes": [
+  "Not an official consolidated text: none was found. The text is the act as the Ministarstvo za obrazovanje, mlade, nauku, kulturu i sport published it in 10/23 (item 839, Broj: 10-34-2267/23 of 5. 7. 2023, under čl. 16 of the Zakon o srednjem obrazovanju i odgoju; in force on adoption, čl. 35) with its amendments applied edit by edit (scripts/corpus/amendments/canton-bosansko-podrinjski-pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj.json): 7/25 (item 747, čl. 24), 10/25 (item 1101, čl. 11 and 15), 4/26 (item 346, čl. 18 with its title), 14/26 (item 1339, čl. 21 st. (2)). Every text an edit inserts was checked against the amending act's gazette text. 14/26 cites the act as '10/23, 07/25, 10/25, 04/26', which agrees. Čl. 36 ends the standards 11/17, 12/18, 4/20, 7/21, 8/21, 7/22, 8/22, 6/23.",
+  "The table of čl. 21 st. (2) is a picture in 14/26; its rows were transcribed by reading the page.",
+  "Script: the base, 4/26 and 14/26 are in Latin; 7/25 and 10/25 are printed in Cyrillic, so the words they wrote stand in Cyrillic inside the Latin text (čl. 11, 24).",
+  "Article numbers: the gazette prints no čl. 22 and 23. The text it prints without an article number under 'XI - SARADNICI U ŠKOLI' (before čl. 24) is the entry 'čl. XI', and that under 'XIII – ADMINISTRATIVNO-FINANSIJSKO OSOBLJE' (before čl. 30) the entry 'čl. XIII'; these two ids are ours.",
+  "Paragraphs: čl. 10 numbers its paragraphs (1), (2) and then begins again with (1)–(16), as printed. The footnote ¹ of the table in čl. 15 st. (1), printed below st. (5) at the foot of the page, is put with its table.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe checks each file's SHA-256 (scripts/corpus/bpk_standards.py).",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word (bpk_education.decide_hyphens), hyphens and misprints printed inside a line kept. The act as published was compared with a second extraction of the same pages: no letter or number is missing.",
+  "Tables: one row per line, its cells joined by ' | ', in the paragraph above them. A cell over several rows or columns is given once, in the row and column it begins in; empty cells at the end of a row are left out, so the columns of a short row are those of the header's first cells. Items printed on several lines of one cell stand one after the other in it.",
+  "Amendment check (2026-12-29): all 257 issues on bpkg.gov.ba from 2009 to 15/26 were read as text and searched, in Latin and Cyrillic, for every act whose title names standards or normatives of preschool, primary, secondary or higher education. Two issues, 4/16 and 7/16, are mostly scans without a text layer and could not be searched; later acts cite none of these standards with either. Not checked: issues after 15/26."
+ ]
+}

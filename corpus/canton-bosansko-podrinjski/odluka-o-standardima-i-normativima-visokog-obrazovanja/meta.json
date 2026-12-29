@@ -1,0 +1,26 @@
+{
+ "title": "Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/26",
+ "source_urls": [
+  "https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf"
+ ],
+ "fetched_at": "2026-12-29T18:29:17Z",
+ "consolidated": false,
+ "articles": 51,
+ "published": {
+  "issue": "13/26",
+  "date": "2026-11-16",
+  "source": "the issue's masthead ('Godina XXIX–Broj 13, 16. novembar/studeni 2026.')"
+ },
+ "notes": [
+  "The act as published in 13/26 (item 1238; Government of the canton, 29. 10. 2026, Broj: 03-34-2583/26, under čl. 24 st. (2) of the Zakon o visokom obrazovanju 3/26); in force on the day after publication, 17. 11. 2026 (čl. 51). No amending act was found. Čl. 50 ends the Odluka of the same title in 12/14 (item 629), which is not ingested.",
+  "Kept as printed: čl. 12 st. (3) repeats st. (2); čl. 30, on student services, repeats the library table of čl. 29 with its column titles 'Broj bibliotekara' and 'Broj viših knjižničara'; čl. 23 gives the lecturers 5, 5, 10, 5, 15 hours, čl. 18 other numbers for the same week; misprints such as 'proctor', 'realizeje', 'minamalno', 'optrećenje', 'jedn-om', 'normativema'.",
+  "In the table of čl. 12 st. (1) the numeral 'I' covers two rows: the row 'b) Grupna nastava …' belongs to it.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe checks each file's SHA-256 (scripts/corpus/bpk_standards.py).",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word (bpk_education.decide_hyphens), hyphens and misprints printed inside a line kept. The act as published was compared with a second extraction of the same pages: no letter or number is missing.",
+  "Tables: one row per line, its cells joined by ' | ', in the paragraph above them. A cell over several rows or columns is given once, in the row and column it begins in; empty cells at the end of a row are left out, so the columns of a short row are those of the header's first cells. Items printed on several lines of one cell stand one after the other in it.",
+  "Amendment check (2026-12-29): all 257 issues on bpkg.gov.ba from 2009 to 15/26 were read as text and searched, in Latin and Cyrillic, for every act whose title names standards or normatives of preschool, primary, secondary or higher education. Two issues, 4/16 and 7/16, are mostly scans without a text layer and could not be searched; later acts cite none of these standards with either. Not checked: issues after 15/26."
+ ]
+}

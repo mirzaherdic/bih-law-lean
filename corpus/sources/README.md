@@ -436,3 +436,4 @@ Every section of the source records in this directory and the files that hold it
 | The Agency for preschool, primary and secondary education and bylaws of higher education (MH-3006) | `state--education` |
 | Treaties on the recognition of qualifications (MH-3007) | `state--education` |
 | Kanton Sarajevo: implementing acts on preschools and schools (MH-3008) | `canton-sarajevo--education` |
+| BPK Goražde: pedagogical standards for four levels of education (MH-3010) | `canton-bosansko-podrinjski--education` |

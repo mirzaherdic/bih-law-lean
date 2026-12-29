@@ -1,0 +1,34 @@
+{
+ "title": "Pedagoški standardi i normativi za osnovni odgoj i obrazovanje",
+ "jurisdiction": "canton-bosansko-podrinjski",
+ "rank": "bylaw",
+ "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26",
+ "source_urls": [
+  "https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf",
+  "https://bpkg.gov.ba/media/images/2024/08/novine-07-24-1.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/Broj-7-2.pdf",
+  "https://bpkg.gov.ba/media/images/2025/10/novine-10-25.pdf",
+  "https://bpkg.gov.ba/media/images/2026/01/novine-13-25.pdf",
+  "https://bpkg.gov.ba/media/images/2011/07/novine-9-26.pdf",
+  "https://bpkg.gov.ba/media/images/2026/08/novine-10-26.pdf"
+ ],
+ "fetched_at": "2026-12-29T18:19:18Z",
+ "consolidated": false,
+ "articles": 75,
+ "published": {
+  "issue": "10/23",
+  "date": "2023-08-29",
+  "source": "the issue's masthead ('Godina XXVI–Broj 10, 29. avgust/kolovoz 2023.')"
+ },
+ "notes": [
+  "Not an official consolidated text: none was found. The text is the act as the Ministarstvo za obrazovanje, mlade, nauku, kulturu i sport published it in 10/23 (item 840, Broj: 10-34-2268/23 of 5. 7. 2023; in force on adoption, čl. 75) with its amendments applied edit by edit (scripts/corpus/amendments/canton-bosansko-podrinjski-pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje.json): 7/24 (item 891, čl. 24 st. (4)), 7/25 (item 746, čl. 28), 10/25 (item 1100, čl. 16 and 35 st. (8)) with its correction in 13/25 (Broj: 10-34-3479-1/25), 13/25 (item 1368, čl. 35 st. (4)), 9/26 (item 821, čl. 35 st. (5) and the new (9)) with its correction in 10/26 (Broj: 10-34-2716-2/26 of 20. 7. 2026). Every text an edit inserts was checked against the amending act's gazette text. The gazette cites the act as '10/23, 07/24, 07/25, 10/25, 13/25 – Ispravka, 13/25' (9/26), which agrees. Čl. 74 ends the standards 13/16, 4/20, 7/21, 8/21, 7/22, 9/22.",
+  "Script: the base is in Latin. 7/24, 7/25, 10/25, 13/25 and 9/26 are printed in Cyrillic, so the words they wrote stand in Cyrillic inside the Latin text (čl. 24 st. (4), 28, 35 st. (4), (5), (8), (9)); the correction 10/26 is in Latin.",
+  "Prilog broj 1 (gazette pp. 2176–2193), the tables of teaching equipment by subject and grade that čl. 50 and 73 make part of the act, is printed as 18 pages of pictures with no text layer. It is NOT transcribed here.",
+  "Correction 10/26 applied literally: in čl. 35 st. (9) it puts, in place of the words '1 извршилац', the sentence 'Radno mjesto portira organizuje se u dvije smjene …', which gives 'портир – Radno mjesto portira organizuje se … u prvoj i drugoj smjeni: III или IV степен стручне спреме'.",
+  "Kept as printed: čl. 14, the row 'Nastavnici predmeta sa normom 18 časova' gives '31' in column 2, where the row's sum (24) needs 3; čl. 31, the item '(4) Analitičko-studijski rad' is numbered like a paragraph but is an item of the list in st. (2), and is kept inside it; 'opti-malnog', 'knji-ge', 'dru-štvenom', 'ošteće-ja', 'čl-anovima' inside lines.",
+  "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue). The recipe checks each file's SHA-256 (scripts/corpus/bpk_standards.py).",
+  "Text as extracted: the issue's text layer; masthead, running lines, the enacting clause above the title and the signature are left out; line-end hyphens decided word by word (bpk_education.decide_hyphens), hyphens and misprints printed inside a line kept. The act as published was compared with a second extraction of the same pages: no letter or number is missing.",
+  "Tables: one row per line, its cells joined by ' | ', in the paragraph above them. A cell over several rows or columns is given once, in the row and column it begins in; empty cells at the end of a row are left out, so the columns of a short row are those of the header's first cells. Items printed on several lines of one cell stand one after the other in it.",
+  "Amendment check (2026-12-29): all 257 issues on bpkg.gov.ba from 2009 to 15/26 were read as text and searched, in Latin and Cyrillic, for every act whose title names standards or normatives of preschool, primary, secondary or higher education. Two issues, 4/16 and 7/16, are mostly scans without a text layer and could not be searched; later acts cite none of these standards with either. Not checked: issues after 15/26."
+ ]
+}

@@ -3,6 +3,7 @@
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
+`corpus/sources/canton-bosansko-podrinjski--education.md`: BPK Goražde: pedagogical standards for preschool, primary, secondary and higher education.
 `corpus/sources/canton-bosansko-podrinjski--police-and-pay.md`: BPK Goražde: internal affairs laws, police and authorities' pay, civil service, weapons and public order.
 
 ## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)
@@ -68,7 +69,7 @@ Roadmap phase 5, Bosansko-podrinjski kanton Goražde, education. Recipe: `script
 | Закон о средњем образовању и одгоју (Zakon o srednjem obrazovanju i odgoju) | 10/11 (item 431, Serbian only; Assembly, 1. 7. 2011, Број: 01-02-522/11), 5/16 (item 272, Serbian and Bosnian), 9/20 (item 564, Serbian), 4/24 (item 424, Serbian), 6/25 (item 496, Croatian) | **Ingested**, the four amending laws applied; 187 articles (čl. 41a, 108a, 117a, 129a inserted; čl. 70–75 deleted by 5/16); 927 norms |
 | Закон о високом образовању (Zakon o visokom obrazovanju) | 3/26 (item 167, Serbian only; Assembly, Број: 01-02-98/26) | **Ingested**, as published; 161 articles; 1 047 norms |
 | Zakon o visokom obrazovanju (2/10, Croatian; 12/14; 10/17, Serbian) | read in the issues | Not ingested: repealed by 3/26 čl. 159 |
-| Zakon o predškolskom odgoju i obrazovanju (15/09, 7/14), Zakon o obrazovanju odraslih (5/15), the Government's pedagogical standards for preschool, primary, secondary and higher education | the Ministry's list 'Zakoni i propisi'; cited in the issues | Not ingested: outside "primary, secondary and higher education" (the standards are bylaws); the two laws were ingested in MH-759 (below) |
+| Zakon o predškolskom odgoju i obrazovanju (15/09, 7/14), Zakon o obrazovanju odraslih (5/15), the Government's pedagogical standards for preschool, primary, secondary and higher education | the Ministry's list 'Zakoni i propisi'; cited in the issues | Not ingested: outside "primary, secondary and higher education" (the standards are bylaws); the two laws were ingested in MH-759 (below), the standards in MH-3010 (part `--education`) |
 
 Files: the whole issues on bpkg.gov.ba, linked from the list 'Službene novine BPK Goražde'
 (`https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/`, one link per issue, 2005–2026; the links read
@@ -134,7 +135,7 @@ Follow-up of MH-184. Recipe: `scripts/corpus/bpk_education.py`; edit lists
 | Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde | 15/09 (item 1329, Bosnian; Assembly, 24. 12. 2009, Broj: 01-02-1160/09), 7/14 (item 316, Croatian) | **Ingested**, the amending law applied; 79 articles; 369 norms |
 | Закон о образовању одраслих Босанско-подрињског кантона Горажде (Zakon o obrazovanju odraslih) | 5/15 (item 264, Serbian; Assembly, 12. 5. 2015), 12/19 (item 502, Serbian), 7/26 (item 628, Bosnian) | **Ingested**, the two amending laws applied; 79 articles; 369 norms |
 | Zakon o predškolskom odgoju i obrazovanju 8/99 | the 1999 file's table of contents | Not ingested: repealed by 15/09 čl. 79 |
-| The Government's Pedagoški standardi i normativi: preschool (9/10, 12/14, 4/18, 1/22, as 10/26 cites them), primary (10/23, 7/24, 7/25, 10/25, 13/25 and its correction, amended again in 9/26), secondary (10/23, 7/25, 10/25, 4/26, amended again in 14/26) | cited in the issues | Not ingested (bylaws). Those for higher education were not looked up |
+| The Government's Pedagoški standardi i normativi: preschool (9/10, 12/14, 4/18, 1/22, as 10/26 cites them), primary (10/23, 7/24, 7/25, 10/25, 13/25 and its correction, amended again in 9/26), secondary (10/23, 7/25, 10/25, 4/26, amended again in 14/26) | cited in the issues | Ingested in MH-3010, with those for higher education (13/26): part `--education` |
 
 Files (whole issues from the list 'Službene novine BPK Goražde'; SHA-256 in `bpk_education.ISSUES`): 15/09
 `www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf`, 7/14 `…/media/images/2011/07/novine-07-14.pdf`, 5/15
