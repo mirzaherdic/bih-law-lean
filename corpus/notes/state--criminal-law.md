@@ -99,6 +99,10 @@ Acts: `state/zakon-bosne-i-hercegovine-o-izvrsenju-krivicnih-sankcija-pritvora-i
 
 Acts: `state/zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima`
 
+- **Norms** (MH-2894): `scripts/corpus/state_legal_assistance_norms.txt`, 490 norms, every paragraph and item. The references of čl. 94 and 24a st. 8 are given as meant (čl. 4 st. 5, 24; 24a st. 2 tač. d), the action says what is printed;
+  čl. 38 st. 6 and 85 st. 5 say who is meant. Čl. 14 and 94 are cited by position (st. 1, st. 2).
+- **More leads, not judged** (MH-2894): čl. 35 st. 3 sends the request by the diplomatic channel where reciprocity exists, st. 2 already makes that channel the rule; čl. 51 st. 4 (surrender within 30 days of the decision) beside st. 5 and 6 (release 5, at most 15 days after the agreed day);
+  čl. 65 asks for the listed documents only if a treaty lets the parties set further requirements, while čl. 74 st. 1 and 79 st. 4 take the list as always due; čl. 19 st. 1 hands objects over, čl. 20 st. 3 only on a final foreign decision (different purposes: evidence, confiscation).
 - **Text.** 53/09 with 58/13 applied here; read `meta.json` notes first. čl. 41 is deleted; čl. 14 and 94 have two paragraphs without numbers. 58/13 deleted the definition of 'okrivljeni' (čl. 2) and of the bodies in misdemeanour matters, but čl. 13, 14, 17 and 91 and the title of chapter III still use the word.
 - **Trap.** čl. 93 st. 1 and čl. 98 name chapters XXX and XXXI of the Zakon o krivičnom postupku BiH as they stood in 2009 (legal assistance, extradition). 93/09 deleted them and gave the numbers to the chapters on compensation and on search notices: those are not repealed.
 - **Wrong references as printed**: čl. 94 (čl. 3 and 10 are the amending law's), čl. 24a st. 8 (st. 1 tač. d for st. 2 tač. d). čl. 85 st. 5 speaks of the 'organ države moliteljice' where st. 4 sends the letter back to the domestic body that wrote it; čl. 38 st. 6 of the 'zamoljena država' that sends no extradition request, which is the requesting one.
@@ -119,6 +123,8 @@ Acts: `state/zakon-o-medjunarodnoj-pravnoj-pomoci-u-krivicnim-stvarima`
 
 Acts: `state/zakon-o-primjeni-rimskog-statuta-medjunarodnog-krivicnog-suda-i-saradnji-s-medjunarodnim-krivicnim-sudom`
 
+- **Norms** (MH-2894): the same script, 125 norms, every paragraph and item.
+- **More leads, not judged** (MH-2894): čl. 26 st. 2 has the prosecutor propose detention once identity is established, čl. 27 st. 2 only for a reason of the procedure law where the person surrenders voluntarily; čl. 9 st. 3 and 14 st. 2 bar parallel proceedings at once, čl. 14 st. 3 interrupts them only from the surrender or appearance.
 - **Text.** 84/09 as published. It leans on the Rome Statute, which is not in the corpus: a norm whose content is a cited article of the Statute cannot be compared further.
 - **Leads, not judged**: čl. 12 st. 3 and 4: the proceedings are discontinued ('obustavlja se'), the discontinuance lasts until the Court's case ends, and then the prosecutor discontinues them again; čl. 14 st. 3 and 5 call it a stay ('prekid'), čl. 15 speaks of 'obustavljen' proceedings that may go on.
   čl. 7 sets aside every immunity 'predviđeni posebnim zakonima': compare the Constitution and the laws on immunity. čl. 32 st. 1 has the final decision 'konačno', st. 3 lets the Minister postpone the surrender. čl. 40 gives 6 March 2002 as the entry into force of
