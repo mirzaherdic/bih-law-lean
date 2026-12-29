@@ -22,6 +22,12 @@ class OffenceListTest(unittest.TestCase):
         self.assertEqual(hits("za krivična djela:\na) Ubistvo (član 166.), Izazivanje rasne, vjerske mržnje (član 163a.), Otmica "
                               "(član 180. st. 2. i 3.)."), [])
 
+    def test_offences_in_small_letters_of_the_code_the_introduction_names(self):
+        items = "a) silovanje (član 203.),\nb) trgovina ljudima (član 210a.)."
+        self.assertEqual(hits("Upisuju se lica osuđena za krivična djela iz Glave XIX (Krivična djela protiv morala) Krivičnog zakona "
+                              "Federacije, a to su:\n" + items), [])
+        self.assertEqual(hits("Upisuju se lica osuđena za krivična djela, a to su:\n" + items), ["čl. 203", "čl. 210a"])
+
     def test_offences_on_the_line_of_the_introduction(self):
         self.assertEqual(hits("c) krivičnih djela: Ubistvo (član 166.), Silovanje (član 203.),"), [])
 

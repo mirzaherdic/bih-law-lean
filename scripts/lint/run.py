@@ -957,10 +957,16 @@ OFFENCE_TITLE = re.compile(r"(?:[:)]|\n[a-z]\))[ \t]*[,;]?[ \t\n]*[A-ZČĆŽŠĐ
 CODE_AFTER = re.compile(r"[ \t]*\)[ \t]*(?:Krivičnog|Kaznenog)[ \t]+zakon(?:a|ika)\b", re.I)
 
 
+# "… krivična djela iz Glave XIX … Krivičnog zakona Federacije …, a to su:\na) silovanje (član 203.),": the introduction names the
+# code, and each item is an offence in small letters with that code's article (MH-2824, FBiH register of sexual offenders, čl. 2).
+CODE_LIST = re.compile(r"[^\n]*\b(?:krivičn|kaznen)\w*[ \t]+dj?el[^\n]*\b(?:Krivičnog|Kaznenog)[ \t]+zakon(?:a|ika)\b[^\n]*:[ \t]*\n"
+                       r"(?:[a-z]\)[^\n]*\n)*[a-z]\)[^():;\n]*\([ \t]*$", re.I)
+
+
 def offence_list(before: str) -> bool:
     """Whether a parenthesis opened at the end of `before` follows an offence's title in a list of criminal offences."""
     title = OFFENCE_TITLE.search(before)
-    return bool(title and OFFENCES.search(before[:title.start() + 1]))
+    return bool(title and OFFENCES.search(before[:title.start() + 1]) or CODE_LIST.match(before))
 
 
 # "Na ček se primjenjuju sljedeće odredbe Zakona o mjenici (…):" and a list "5) o plaćanju (član 42.),": the introduction

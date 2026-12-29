@@ -383,6 +383,7 @@ Every section of the source records in this directory and the files that hold it
 | Witness protection and cases transferred from the ICTY (MH-2821) | `state--criminal-law` |
 | International legal assistance and the Rome Statute (MH-2822) | `state--criminal-law` |
 | Confiscation of proceeds of crime; corruption and organised crime (MH-2823) | `fbih--confiscation` |
+| Witness protection, pardon, amnesty, register of sexual offenders (MH-2824) | `fbih--pardon-amnesty-and-witnesses` |
 | Confiscation of property derived from crime; corruption, organised and economic crime (MH-2825) | `rs--criminal-law` |
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `brcko` |
 | Laws on free legal aid and free defence in criminal proceedings (MH-2828) | `several--legal-aid` |

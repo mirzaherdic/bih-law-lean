@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o pomilovanju",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 22/09, 91/15",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/12bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/21.html",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/12hrv.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/21h.html"
+  ],
+  "fetched_at": "2026-12-29T08:40:07Z",
+  "consolidated": false,
+  "articles": 24,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 22/09 (6. 4. 2009), in force the day after publication (čl. 24), amended by 91/15 (27. 11. 2015), in force the day after publication: the duty to consult the vice-presidents (čl. 2, second sentence) and the bar on a second pardon (end of čl. 3) were deleted. A report of the President of the Federation cites the amending law as '9/15'; the act list and the Government's register have it in 91/15.",
+    "It repealed the Zakon o pomilovanju, 9/96, 47/01, 28/04, 69/04 and 18/05, and the instruction 14/96 (čl. 22), which are not ingested.",
+    "Text: the Government of FBiH's old register of laws, Bosnian page, its copy of the law as published, not a gazette page. The Croatian page was compared article by article: the same articles and the same numbers and citations; it differs only in line breaks.",
+    "Amendment check: the act lists of Službene novine FBiH 1994-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match POMILOVANJ, read 2026-12-29): 22/09, 91/15, the repealed law's issues, decisions on single pardons, and no other amending or repealing act. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 were not conclusive. Judgments of the Constitutional Court of FBiH were not searched.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. člana …').",
+    "Lines the register's page breaks inside a sentence joined (4×): 'ujući i prijašnja imena i' / 'prezimena, imena i prezim'; ', datum i mjesto rođenja,' / 'prebivalište, državljanst'; 'bezbjednosti već izvršena' / 'u odnosu na osuđeno lice;'; 'e molbe povuklo podnesenu' / 'molbu;'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-pomilovanju.json; every inserted text was found in the amending act's page): 91/15 čl. 1: replace čl. 2; 91/15 čl. 2: replace čl. 3."
+  ],
+  "published": {
+    "issue": "22/09",
+    "date": "2009-04-06",
+    "source": "act list of Službene novine FBiH 22/09 on sluzbenilist.ba (gazette_toc.py, MH-2824)"
+  },
+  "paragraphs_by_position": true
+}

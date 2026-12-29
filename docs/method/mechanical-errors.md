@@ -27,6 +27,7 @@ errors, and all of them to the generated `findings/lint.json` (`documentation/fi
   cite; read as this act and marked `probable`; not in a list introduced by "primjenjuju se … odredbe Zakona o X:", whose
   articles are X's, MH-1964; nor before a law or constitution named right after it, "(član 11a.) Ustava Kantona Sarajevo", MH-2042). Everything else is counted as unresolved and never reported.
 - A parenthesis right before "Krivičnog zakona" or "Kaznenog zakona" ("(čl. od 213. do 220.) Krivičnog zakona Federacije …") cites that code, not this act (MH-2030).
+  So does the parenthesis of each item "a) silovanje (član 203.)," in a list whose introduction names krivična djela and that code (MH-2824).
   A list introduced by "krivična djela propisana Krivičnim zakonikom …:" ("1. teško ubistvo (član 125. stav 2),") cites that code too, unless the introduction also names "ovim zakonom" (MH-2825).
   One item printed "(c)" in a list "a)", "b)" that it continues exactly is item c) of that list; "(a)" and "(i)" can open sub-items and are left alone.
 - Anchor rules for chains with none (MH-263), each read as this act and marked `probable`; `--show rules` lists every
