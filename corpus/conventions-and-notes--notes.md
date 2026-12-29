@@ -215,6 +215,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o premjeru i katastru zemljišta (MH-1473) | `notes/fbih--property-and-planning.md` |
 | Zakon o veterinarstvu (MH-1634) | `notes/fbih--property-and-planning.md` |
 | Zakon o lijekovima koji se upotrebljavaju u veterinarstvu (MH-1657) | `notes/fbih--property-and-planning.md` |
+| Security agencies law and decree on technical protection (MH-2978) | `notes/fbih--security-agencies.md` |
 | Own provisions of 14/09 on social protection (MH-1569) | `notes/fbih--social-protection.md` |
 | Zakon o hraniteljstvu (MH-1548) | `notes/fbih--social-protection.md` |
 | Zakon o jedinstvenim načelima i okviru materijalne podrške licima sa invaliditetom (MH-1547) | `notes/fbih--social-protection.md` |

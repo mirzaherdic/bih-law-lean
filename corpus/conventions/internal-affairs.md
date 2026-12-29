@@ -215,3 +215,12 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 - Collective agreements of an interior ministry (MH-1871, ŽZH 20/24): the addressee 'djelatnik' is `worker (djelatnik)`, police officers included. Value keys beside the pay keys above: `percent_min_of_average_salary`,
   `increase_percent_per_year`, `per_service_years`, `overtime_hours_max` and `overtime_hours_above` (hours in a month), `free_minutes_per_overtime_hour`, `amount_km_per_hour`, `amount_max_km_per_week`, `hours_divisor` (meal
   allowance of turns), `distance_km_above`, `protection_years` (union officers after the mandate).
+
+- Private security laws (MH-2978, the FBiH Zakon o agencijama i unutrašnjim službama za zaštitu ljudi i imovine 78/08, 67/13, Bosnian, and the Uredba o poslovima tehničke zaštite 72/15, Croatian). Addressees: the table COMMON of
+  `scripts/corpus/fbih_security_agencies_norms.py`, among them `agency (agencija …)`, `internal guard service (unutrašnja zaštitarska služba)`, `agency or internal guard service (…)`, `guard (čuvar)`, `founder of the agency (osnivač)`,
+  `legal person (pravno lice)` for the client or the founder of a service, `cantonal internal affairs authority (kantonalni organ unutrašnjih poslova)`, `Federal Ministry of the Interior (…)`, `federal minister of the interior (…)`.
+  - 'Mogu obavljati samo' and 'može … samo' are a `prohibition` with the exception in the action. A condition for the approval or the certificate is an `obligation`, one per item, with "condition for …" in `conditions`. A power of a guard is a `permission`.
+    A technical requirement of a device ('mora imati', 'ugrađuje se') is an `obligation` of the agency or guard service with "the text names no actor".
+  - A penal paragraph has a `definition` with the range of the fine; each item is a `prohibition` with the same range, two where it joins duties of different paragraphs. A wrong reference is said in `conditions`, `refs` names the provision meant.
+  - Value keys: `retention_days`, `retention_months`, `retention_years_min`, `retention_from`, `recording_capacity_days_min`, `backup_minutes_min`, `backup_hours_min`, `deadline_minutes`, `deadline_days_before`, `count_certified_physical` /
+    `_technical`, `capacity_m3_over` / `_max`, `shift_hours_max`, `rest_hours_min`, `hours_per_week_max`, `extension_days_max`, `deadline_days_max_longer` / `period_days_max_longer` (the second of two limits printed '30, odnosno 60').

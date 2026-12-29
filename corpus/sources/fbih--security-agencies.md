@@ -15,7 +15,7 @@ Read on 2026-12-29. All three acts: `scripts/corpus/fbih_security_agencies.py`. 
 | Zakon o agencijama za zaštitu ljudi i imovine | 50/02 | | Not ingested: repealed by 78/08 čl. 66 |
 
 - **Amendments**: act lists of Službene novine FBiH 2008 to the 100 issues of 2026 then listed: none but 67/13. Not conclusive: 72/12, 90/18, 59/19, 61/19, 4/22, 5/22.
-- **Norms**: MH-2978 (the law as amended and the decree).
+- **Norms**: extracted by MH-2978 (the law as amended and the decree); notes: `corpus/notes/fbih--security-agencies.md`.
 - **Not used**: the `.doc` files of these titles on fmup.gov.ba (that of the decree is a draft of July 2014).
 
 ### Bylaws met by title

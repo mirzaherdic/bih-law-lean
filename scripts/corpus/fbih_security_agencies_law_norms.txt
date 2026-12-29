@@ -1,0 +1,400 @@
+# Norms of the FBiH law on security agencies and internal guard services (78/08, 67/13), written by hand after reading each article (MH-2978).
+# Format and addressee codes: fbih_security_agencies_norms.py.
+1 | d | LAW | governs the conditions for founding agencies for the protection of people and property, their activity, the conditions for the certificate, how agencies operate, the obligatory organising of a guard service, the internal guard service, records and other questions of agencies and internal services in the territory of the FBiH
+2.1 | d | LAW | protection of people and property of companies, institutions and other legal persons is carried out by founding agencies or by organising an internal guard service in the legal person | in accordance with this Law
+2.2 | x | AG | carry out protection of people and property for the Armed Forces of BiH and for administrative bodies that act on powers set by special laws
+2.3 | x | AG | mediate in the collection of claims or do the work of a private detective
+2.4 | p | institutions of BiH (institucije Bosne i Hercegovine) | organise the protection of people and property in accordance with this Law | until a law of BiH for this field is adopted
+3 | d | AG | has the status of a legal person
+3a | o | FM;CA | decide on requests of parties under the Administrative Procedure Act of the FBiH (2/98, 48/99) | unless this Law provides otherwise | | | Zakon o upravnom postupku
+4.1 | d | activity of an agency (djelatnost agencije) | covers the protection of people and property, carried out as physical and/or technical protection | in the way set by this Law and the bylaws under it
+4.2 | d | physical protection (fizička zaštita) | is close protection of people and property against destruction, damage, theft and other dangerous or harmful action on health and life or property, and physical protection of persons on the move (close protection) | in the meaning of this Law
+4.3 | d | technical protection (tehnička zaštita) | is the protection of people and property by technical means and equipment meant for that purpose | in the meaning of this Law
+4.4 | d | RP | answers for the lawful work of the agency and for the carrying out of physical and technical protection
+4.5 | c | RP | manages, organises and carries out other work for the protection of premises, spaces and persons done by the agency
+*4a | d | activity of an agency (djelatnost agencije) | covers: 1) securing business, residential and other premises, 2) physical protection of persons (close protection), 3) securing the transport, escort and transfer of money, securities and valuables, 4) protection of natural resources and the environment, 5) securing sports competitions, cultural and other events and public gatherings
+5 | d | protection of people and property | does not include street patrols in settlements, patrols in industrial and traffic centres, or patrols by vehicles or vessels on the sea, rivers and lakes, which are within the competence of the police
+6.1 | x | AG | have police powers or powers of judicial bodies (courts, prosecutors' offices and others) | | | Agencija ne može...tužilaštava i dr.)
+6.1 | x | AG | work for domestic or foreign state defence, security or counter-intelligence services, or do work within the competence of internal affairs bodies | | | niti može obavljati...organa unutrašnjih poslova
+6.2 | x | AG | organise or associate to carry out violent or other acts against any public bodies in BiH, or do acts that threaten the territorial integrity or independence of BiH or of another state
+7 | x | AG | use operative methods and means which administrative bodies use on the basis of special regulations and powers set by special laws
+8.1 | d | LAW | agencies are founded to carry out the protection of čl. 4
+8.2 | x | any person | found an agency without being a legal or natural person that meets the conditions of this Law
+8.3 | x | political parties (političke stranke) | found an agency
+9.1 | o | FO | obtain an operating approval from the competent cantonal internal affairs authority | in founding an agency for the protection of čl. 4 | | U postupku...kantonalnog organa unutrašnjih poslova
+9.1 | o | FO | apply to the competent court for the entry of the agency in the court register | after the operating approval is obtained | | a nakon toga...u sudski registar
+9.2 | c | competent court (nadležni sud) | enters agencies in the court register, by the seat of the agency | in accordance with the rules on the entry of companies in the court register | | Upis agencije...u sudski registar
+9.2 | x | competent court (nadležni sud) | enter in the court register an agency without the operating approval of st. 1, which is attached to the application | | | s tim što se u sudski registar...za upis u sudski registar
+9.2 | p | competent court (nadležni sud) | enter in the court register also the servicing and maintenance of technical protection systems | | | U sudski registar mogu
+10.1 | o | AG | found a branch with the status of a branch of a company | it intends to carry out physical protection only, or physical and technical protection, in the territory of another canton than that of its seat
+10.2 | o | BR | obtain an approval for physical protection, or for physical and technical protection, from the cantonal internal affairs authority of its seat
+10.3 | d | LAW | the technical means and equipment for physical protection in branches and for the technical protection of čl. 10a are set by the regulation of čl. 11 st. 2
+10.4 | p | RP | be at the same time the responsible person of the branch | no separate responsible person is appointed for the branch
+10.5 | o | competent court (nadležni sud) | enter the branch in the register of the court in which the agency is entered, and send a copy of the decision to the cantonal internal affairs authority of the seat of the branch | the text names no actor for sending the copy
+10.6 | d | LAW | no branch need be founded for close protection of persons, escort of transport and transfer of money, securities and valuables, securing demining work and other work that does not last longer than five days in a month | by way of exception from st. 1 | period_days_per_month_max=5 | Izuzetno, podružnica...u toku mjeseca
+10.6 | o | AG | notify in writing the cantonal internal affairs authority of the territory where the work is done, and send it a certified copy of the contract for the work | it works in another canton without a branch, under the exception of this paragraph | deadline_days_before=3;deadline_from=start of the work | s tim što je agencija dužna...tih poslova.
+10a | d | LAW | an agency that intends to carry out only technical protection in another canton need not found a branch in the cases of points 1) and 2)
+10a..1 | d | LAW | no branch is needed for technical protection of the legal persons of čl. 26 st. 2, čl. 26b st. 2 and čl. 37 st. 5 | the agency has the consent of the Federal Ministry | | ima saglasnost...ovog zakona
+10a..1 | o | AG | notify in writing the cantonal internal affairs authority of the territory where the work is to be done, and send it a certified copy of the contract | it carries out technical protection in another canton with the consent of the Federal Ministry and without a branch | deadline_days_before=3;deadline_from=start of the work | s tim što je dužna
+10a..2 | o | AG | obtain beforehand only an approval for technical protection from the cantonal internal affairs authority of the territory where the work is to be done | it intends to carry out technical protection in another canton for the legal persons of čl. 26 st. 3, čl. 26b st. 1 and čl. 37
+11.1 | d | LAW | the operating approval may be issued to an agency founded by a legal person under the conditions of points 1) to 3)
+11.1.1 | o | AG | have at least five persons, four of them certified for physical protection and one responsible person | condition for the operating approval for physical protection | count_min=5;count_certified_physical=4;count_responsible=1 | najmanje pet lica...odgovorno lice
+11.1.1 | o | AG | have suitable technical means and equipment for physical protection | condition for the operating approval for physical protection | | imati odgovarajuća
+11.1.2 | o | AG | have at least five persons, four of them certified for technical protection and one responsible person | condition for the operating approval for technical protection | count_min=5;count_certified_technical=4;count_responsible=1 | najmanje pet lica...odgovorno lice
+11.1.2 | o | AG | have suitable technical means and equipment for technical protection | condition for the operating approval for technical protection | | imati odgovarajuća
+11.1.3 | o | AG | have at least nine persons, four of them certified for physical protection, four for technical protection, and one responsible person | condition for the operating approval for physical and technical protection | count_min=9;count_certified_physical=4;count_certified_technical=4;count_responsible=1 | najmanje devet lica...odgovorno lice
+11.1.3 | o | AG | have suitable technical means and equipment for physical and technical protection | condition for the operating approval for physical and technical protection | | imati odgovarajuća
+11.2 | c | FMIN | prescribes the technical means and equipment for physical and technical protection
+12.1 | o | FO | meet also the conditions of points 1) to 4), beside those of čl. 11 | the founder of the agency is a natural person
+12.1.1 | o | FO | be a citizen of BiH | the founder is a natural person
+12.1.2 | o | FO | have no criminal proceedings pending, no conviction for a criminal offence for which a prison sentence was imposed (except offences against traffic safety), and no conviction for a misdemeanour against public order with features of violent behaviour | the founder is a natural person
+12.1.3 | x | FO | found an agency, having been dismissed by a law enforcement body in BiH for negligent performance of duty | the founder is a natural person
+12.1.4 | x | FO | found an agency, having been removed from military service by COMSFOR under the Instructions to the Parties | the founder is a natural person; unless the competent body has settled the question of these persons otherwise
+12.2 | o | CA | establish of its own motion that a person has no criminal conviction (st. 1 point 2) and čl. 16 st. 1 point 4)), from the official records it keeps | only if the datum on that person is in that body's records | | | =čl. 12 st. 1 tač. 2;čl. 16 st. 1 tač. 4
+12a.1 | p | foreign legal or natural person (strano pravno i fizičko lice) | found an agency | it has an approval for the protection of people and property issued by a member state of the European Union
+12a.2 | c | FM | issues the operating approval on which a foreign person founds an agency, in accordance with this Law | | | Osnivanje agencije...Federalno ministarstvo
+12a.2 | o | FM | issue the approval by the principle of reciprocity | | | Odobrenje se izdaje
+13.1 | o | FO | file the application for the operating approval with the cantonal internal affairs authority of the seat of the agency
+13.2 | o | FO | file the application on the prescribed form | | | Zahtjev se podnosi na obrascu
+13.2 | c | FMIN | prescribes the form of the application | | | koji propisuje
+13.3 | o | FO | attach to the application evidence that the conditions of čl. 11 and 12 are met
+13.4 | o | AG | apply to the cantonal internal affairs authority for a change of the decision granting the operating approval | the name, responsible person, seat, founder or activity (physical or technical protection) of the agency, or the name, responsible person or seat of a branch, has changed; those facts are stated in the decision
+13.5 | o | CA | make the changes in the decision within eight days, on the basis of the act of the register court attached to the application | printed 'promjene iz stava 1.', the changes meant are those of st. 4; the text names no actor, and čl. 62 st. 1 point 4) fines the agency for not reporting the changes of st. 5, so the period may be the agency's | deadline_days=8;deadline_from=receipt of the act of the register court | | =čl. 13 st. 4
+13.6 | o | AG | notify the cantonal internal affairs authority that issued the approval, or apply for an extension of the approval, within eight days | it works with the minimum of five or ten persons (printed so; čl. 11 has five and nine) and their number falls below the minimum for any reason | deadline_days=8;deadline_from=the change;count_min=5;count_min_both=10 | Ako agencija obavlja...važenja odobrenja | čl. 11 st. 1
+13.6 | p | CA | extend the approval by up to 30 days, until the agency fills the missing places | the text names no actor | extension_days_max=30 | Odobrenje se može produžiti
+14.1 | o | CA | issue the operating approval in the form of a decision (rješenje) | the text names no actor
+14.2 | p | party | appeal to the Federal Ministry against the decision on the operating approval | | deadline_days=15;deadline_from=receipt of the decision
+14.3 | d | LAW | the decision on the appeal is final | | | Rješenje doneseno...je konačno
+14.3 | p | party | bring an administrative dispute before the cantonal court of the seat of the first-instance authority | against the decision on the appeal | | i protiv njega
+15.1 | x | AG | begin to work before it receives the decision on the entry in the court register
+15.2 | d | operating approval (odobrenje za rad) | ceases to be valid | the agency does not begin to work within six months of obtaining the approval | deadline_months=6;deadline_from=obtaining the approval
+15.3 | o | FO | notify the cantonal internal affairs authority that issued the approval, or apply before the period ends for its extension | the founder has not begun to work within the period of st. 2 | extension_days_max=60 | Ako osnivač agencije...do 60 dana
+15.3 | p | CA | extend the approval | it is established that the agency could not begin to work for objective reasons (serious illness of the founder or other justified reasons) | extension_days_max=60 | Odobrenje se može produžiti
+16.1 | x | AG | have physical and technical protection carried out by persons who do not meet the conditions of points 1) to 6)
+16.1.1 | o | WORK | be a citizen of BiH | condition for physical and technical protection work
+16.1.2 | o | WORK | have the certificate for protection work under this Law; a certificate of the competent body of a state of the European Union that matches the programme of čl. 17 is also taken into account | condition for physical and technical protection work
+16.1.3 | o | WORK | be physically and mentally fit for protection work | condition for physical and technical protection work
+16.1.4 | o | WORK | have no criminal proceedings brought, no conviction for a criminal offence for which a prison sentence was imposed (except offences against traffic safety), and no conviction for a misdemeanour against public order with features of violent behaviour | condition for physical and technical protection work
+16.1.5 | x | WORK | do protection work, having been dismissed by a law enforcement body in BiH for negligent performance of duty
+16.1.6 | o | WORK | have the schooling of čl. 18 st. 1 | condition for physical and technical protection work
+16.2 | o | RP | meet the conditions of st. 1
+16.3 | o | AG | notify the cantonal internal affairs authority | its employee has been finally convicted of a misdemeanour against public order with features of violent behaviour, an indictment for a criminal offence has taken legal effect, or the employee has been finally convicted of a criminal offence
+16.4 | o | AG | give the notice of st. 3 within eight days | | deadline_days=8;deadline_from=learning of the facts
+16.5 | o | FM | prohibit by decision the person from working in physical and technical protection, at least for the period of the suspended sentence | the person has been finally given a suspended sentence for a criminal offence of st. 1 point 4) | | | =čl. 16 st. 1 tač. 4
+16.6 | c | FMIN | prescribes, with the federal minister of health, the criteria for checking the fitness of st. 1 point 3) | | | | =čl. 16 st. 1 tač. 3
+17.1 | p | any person | acquire the certificate for protection work | the person attends the training and passes the examination
+17.2 | c | FMIN | sets the training programme | | | Obuka iz stava 1...ministar unutrašnjih poslova
+17.2 | p | FM | engage scientific, research, higher education and other institutions in drawing up and carrying out the programme | the text names no actor | | u izradi i provođenju
+17.3 | c | FM | organises and carries out the training
+17.4 | d | LAW | persons who served at least three years as a police officer, court or prison police officer or military police officer are exempt from the training | | service_years_min=3 | Obuke iz stava 1...vojnog policajca
+17.4 | c | FMIN | issues a separate decision on the exemption from the training | | | o čemu federalni ministar...posebno rješenje
+17.4 | o | CAND | take the examination of st. 6 | the person is exempt from the training | | s tim da su dužna
+17.5 | d | LAW | the decision of st. 4 is final | | | Rješenje iz stava 4. ovog člana je konačno
+17.5 | p | party | bring an administrative dispute before the cantonal court of the seat of the first-instance authority | against the decision of st. 4 | | protiv njega
+17.6 | o | CAND | take the examination before the commission | the candidate has completed the training | | Kandidati koji...pred komisijom
+17.6 | c | FMIN | appoints the examination commission | | | komisijom koju imenuje
+17.7 | o | FM | issue the certificate (uvjerenje) to a person who passes the examination
+18.1 | o | CAND | meet the conditions of čl. 16 st. 1 points 1), 3), 4) and 5) and have completed at least secondary school | condition for attending the training for physical and technical protection | education_level_min=secondary school | Obuku za sticanje...najmanje srednju školu | =čl. 16 st. 1 tač. 1;čl. 16 st. 1 tač. 3;čl. 16 st. 1 tač. 4;čl. 16 st. 1 tač. 5
+18.1 | o | CAND | have completed secondary school of level IV in mechanical engineering, electrical engineering and traffic, or of level III as electronics technician or telecommunications electrician | condition for persons who carry out technical protection | education_level_min=III or IV | a lica koja obavljaju...telekomunikacija
+18.1 | o | RP | have at least higher schooling (viša školska sprema) | | education_level_min=VI | odgovorno lice treba
+18.2 | x | CAND | acquire the certificate, having been removed from military service by COMSFOR under the Instructions to the Parties | unless the competent body has settled the question of these persons otherwise
+18.3 | o | CAND | apply for the training to the cantonal internal affairs authority of the place of residence
+18.4 | o | CAND | attach to the application evidence that the conditions of st. 1 are met
+18.5 | o | CA | decide on the application by decision | printed 'zahtjevu iz stava 2.', the application meant is that of st. 3 | | O zahtjevu...donošenjem rješenja | =čl. 18 st. 3
+18.5 | d | decision approving the training (rješenje kojim se odobrava pohađanje obuke) | is valid for one year | | validity_years=1 | rješenje kojim se odobrava
+18.6 | p | party | appeal to the Federal Ministry against the decision on the training | printed 'rješenja iz stava 4.', the decision meant is that of st. 5 | deadline_days=8;deadline_from=receipt of the decision | | =čl. 18 st. 5
+18.7 | o | CA | send a copy of the decision to the Federal Ministry, for the organising of the training | printed 'rješenja iz stava 4.', the decision meant is that of st. 5 | | | =čl. 18 st. 5
+19.1 | d | certificate (certifikat) | is issued for physical protection, for technical protection and for the work of the responsible person
+19.2 | c | FM | prescribes the form and content of the certificate
+20.1 | x | AG | carry out protection without a contract concluded in writing with a legal or natural person
+20.2 | o | AG;user of the protection (ugovorna strana) | set out precisely in the contract the rights and duties of the parties | the text names no actor
+20.3 | o | AG | send a copy of the contract to the cantonal internal affairs authority of the seat of the agency or the branch | the contract is concluded or terminated | deadline_days=7;deadline_from=conclusion or termination of the contract | Agencija je obavezna...odnosno raskidanja
+20.3 | o | AG | send a copy of the contract also to the Federal Ministry, in the same period | the contract concerns the legal persons of čl. 26 st. 2 or those determined by the act of the Government of the FBiH under čl. 26a | deadline_days=7;deadline_from=conclusion or termination of the contract | s tim što je dužna
+21 | x | AG | carry out protection on the basis of a contract for services (ugovor o djelu) | the text names no actor
+22.1 | o | AG | have the persons engaged in protection in an employment relationship with the agency | in accordance with the Labour Act and other general rules on labour | | | Zakon o radu
+22.2 | o | AG | arrange shifts so that the total working time of an employee does not exceed 40 hours a week on average in the year, by an act on the shift schedule | it works continuously or periodically in shifts of 24 hours | hours_per_week_max=40;averaging_period_years=1 | Ako agencija obavlja...40 sati sedmično
+22.2 | x | AG | have one shift last longer than 12 hours | it works in shifts of 24 hours | shift_hours_max=12 | jedna smjena...12 sati
+22.2 | o | AG | give employees a daily rest of at least 12 hours without a break | it works in shifts of 24 hours | rest_hours_min=12 | u ovim slučajevima zaposlenim
+23 | c | G | carry out physical protection by directly taking the measures and acts this Law allows, to prevent and detect harmful events and unlawful acts | they may damage the property of čl. 4 st. 2 or endanger the life or body of the protected person, or public order has been seriously disturbed | | | =čl. 4 st. 2
+24.1 | p | AG | possess short-barrelled firearms for at most half of its certified physical protection staff, the responsible person included, which guards carry for self-defence | it carries out physical protection | fraction_max=0.5
+24.2 | p | AG | acquire at most one long-barrelled, semi-automatic weapon (shotgun, pump-action) for each armoured vehicle that has the approval of the Federal Ministry | it transports money and other valuables | count_max_per_vehicle=1
+24.3 | p | internal guard service of an airport; other legal persons set by the regulation of čl. 24 st. 5 | acquire the weapon of st. 2 | printed 'propisom iz stava 6.', the regulation is in st. 5 | | | =čl. 24 st. 2;čl. 24 st. 5
+24.4 | o | authority issuing the approval to acquire weapons | issue the approval to acquire the weapons of st. 1 to 3 only with the prior consent of the Federal Ministry | the text names no actor
+24.5 | c | FMIN | sets the notion of a short-barrelled weapon, the calibre and other questions on the weapons of st. 1 to 3
+24.6 | o | AG | acquire firearms in accordance with the laws in force on acquiring weapons and ammunition
+25.1 | o | AG | organise a periodic check of the ability to handle weapons | for persons who carry out physical protection | | Agencije su dužne...poslove fizičke zaštite
+25.1 | o | AG | organise a check of the health and psychophysical fitness | for all persons who carry out physical or technical protection | | provjeru zdravstvene...ili tehničke zaštite
+25.1 | p | AG | engage disabled persons who can do the work, at certain posts of technical protection | the text names no actor | | na određenim radnim mjestima...te poslove
+25.1 | o | AG | organise professional training | for persons who carry out physical and technical protection | | kao i organizirati
+25.2 | c | FMIN | prescribes how the periodic check of handling weapons, the check of health and psychophysical fitness and the professional training are organised
+26.1 | o | LP | organise its own internal guard service for the physical and technical protection of its people, premises and spaces, or engage an agency by contract | it does the work of st. 2 or 3 of this article or of čl. 26a
+26.2 | x | LP | have physical and technical protection carried out by others than its own internal guard service or an agency which, beside the operating approval of the cantonal internal affairs authority, has the special consent of the Federal Ministry | it monitors, secures the transport of and transfers money, securities and valuables, or the FBiH has a share in its capital, or it produces, uses, stores and transports radioactive or flammable matter, explosives, nuclear fuel and waste, or it produces, processes, distributes and stores oil and oil products of a capacity over 1,000 m3 and gas, or it produces and distributes electricity | capacity_m3_over=1000 | Poslove fizičke...Federalnog ministarstva
+26.2 | o | FM | issue the special consent in the form of a decision | the text names no actor | | Saglasnost se izdaje
+26.3 | p | LP | have physical and technical protection carried out by its own internal guard service or by an agency engaged by contract | it exploits sources of drinking and mineral water, or produces or uses matter dangerous and harmful to people, goods and the environment that st. 2 does not cover, or produces, processes, distributes and stores oil and oil products of a capacity up to 1,000 m3 | capacity_m3_max=1000
+26.4 | c | GOV | determines the minimum amount and quantity of dangerous and harmful matter to be protected, the way and procedure of its protection and other questions on it
+26a | c | GOV | determines the legal persons in which the FBiH has a share and those it founded by its act | | | Pravna lica u kojima...Vlada Federacije
+26a | c | government of the canton (vlada kantona) | determines the legal persons for the same questions within the competence of the canton | | | pravna lica za ista pitanja...vlada kantona
+26a | c | municipal mayor or city mayor (općinski načelnik, gradonačelnik) | determines the legal persons for those questions within the competence of the municipality and the city | | | za ta pitanja
+26b.1 | o | LP | organise its own internal guard service or engage an agency for physical and technical protection | it keeps and handles money, securities and valuables: banks, microcredit organisations, savings banks, exchange offices, betting shops, gambling houses, casinos, the Lottery of BiH, post offices, telecommunications operators and payment points for money and securities of public enterprises and other legal persons
+26b.2 | o | banks, postal centres, the Lottery of BiH and telecommunications operators | have the consent of the Federal Ministry for organising their own internal guard service or engaging an agency
+26b.3 | d | protection of st. 1 | covers the protection of cash, securities and valuables transported and transferred in the territory of the FBiH, of persons who handle cash, securities and valuables, and of the data obtained by the protection measures
+26b.4 | x | any person | transport and transfer money, securities and valuables otherwise than by an armoured vehicle and a security safe or container that has the approval of the Federal Ministry under the regulation of st. 5 | | | Prijevoz i prijenos...stava 5. ovog člana
+26b.4 | o | FM | issue the approval in the form of a decision | the text names no actor | | Odobrenje se izdaje
+26b.5 | c | GOV | prescribes, on the proposal of the federal minister of the interior, how protection measures are carried out, the conditions for armoured vehicles, safes and containers, the transport and transfer of cash, securities and valuables and other questions of that transport
+26c.1 | o | LP | draw up a threat assessment (procjena ugroženosti) and a protection study (elaborat o zaštiti) under the regulation of st. 3 | it is a legal person of čl. 26, 26a or 26b st. 1 | | | čl. 26b st. 1
+26c.2 | c | FM | consents to the threat assessment and the protection study of the legal persons of čl. 26 st. 2 and čl. 26a determined by the act of the Government of the FBiH, and of čl. 26b st. 2 | | | Federalno ministarstvo...člana 26.b stav 2. ovog zakona | =čl. 26c st. 1;čl. 26 st. 2;čl. 26a;čl. 26b st. 2
+26c.2 | c | CA | consents to the threat assessment and the protection study of the legal persons of čl. 26 st. 3 and čl. 26a determined by the act of the cantonal government, municipal mayor or city mayor, and of čl. 26b st. 1 that its st. 2 does not cover | printed 'člana 26.b stav 1. ovog člana' | | kantonalni organi | =čl. 26c st. 1;čl. 26 st. 3;čl. 26a;čl. 26b st. 1;čl. 26b st. 2
+26c.3 | c | FMIN | adopts the methodology of the content and drawing up of the threat assessment and the protection study
+27.1 | d | G | is authorised to take the acts of points 1) to 9) | in the physical protection of premises, spaces and property
+27.1.1 | p | G | check the identity of persons who enter or leave the protected premises or space, and in the protected space itself
+27.1.2 | p | G | warn a person to leave the secured space or premises | the person is or stays there without authorisation
+27.1.3 | p | G | prevent an unauthorised person from entering the secured space or premises
+27.1.4 | p | G | hold a person found committing a criminal offence in the secured space or premises until the police arrive
+27.1.5 | p | G | prevent the unauthorised entry or exit of vehicles or persons with luggage, and search those vehicles and persons
+27.1.6 | p | G | restrict temporarily the movement of a person in the protected premises or space | it is necessary
+27.1.7 | p | G | secure the scene of an event until the police arrive
+27.1.8 | p | G | use physical force
+27.1.9 | p | G | use a firearm
+27.2 | x | G | use more than the least force necessary | in the work of st. 1 | | U obavljanju poslova...najmanju potrebnu silu
+27.2 | o | G | inform the responsible person of the agency at once of the force used | | | o upotrebljenoj sili
+27.3 | x | G | exercise the rights and duties of st. 1 outside the protected premises or space | | | Prava i dužnosti...objektu ili prostoru
+27.3 | p | G | use the powers of points 8) and 9) of st. 1 in the escort, transport and transfer of money, securities and valuables and in close protection of persons | | | a ovlaštenja iz tač. | =čl. 27 st. 1 tač. 8;čl. 27 st. 1 tač. 9
+27.4 | x | G | subject anyone to torture or inhuman or degrading treatment | in applying the powers of st. 1 | | Primjenom ovlaštenja...ponižavajućem postupanju
+27.4 | x | G | cause harmful consequences greater than those that would have followed had the powers not been applied | in applying the powers of st. 1 | | niti se smiju
+27.5 | o | G | inform the police at once and tell them the reasons for the holding | the guard holds a person under st. 1 point 4) | | Čuvar koji zadrži...razlozima zadržavanja | =čl. 27 st. 1 tač. 4
+27.5 | o | G | act on the instructions of the police until they arrive | the guard holds a person under st. 1 point 4) | | postupati prema uputama | =čl. 27 st. 1 tač. 4
+27.6 | c | FMIN | prescribes the content, duties and way of carrying out the acts of st. 1, how physical force (čl. 28) and firearms (čl. 29) are used, and other questions of these rights and duties
+28.1 | x | G | use physical force and other means the law allows, unless the guard cannot otherwise repel an unlawful and direct attack that endangers the guard's life or the life of the protected person, or is aimed at destroying, damaging or taking the protected property
+28.2 | d | use of physical force (upotreba fizičke sile) | means holds used in the skill of defence to overcome the resistance of a person who physically attacks the guard or the protected person or property
+28.3 | x | G | use additional means to prevent an attack or for self-defence, or force greater than is needed to repel an unlawful attack | in physical protection work
+29.1 | x | G | use a firearm, unless it is necessary to protect the life of the guarded person or the guard's own life and the direct unlawful attack could not be repelled by physical force, or a direct attack on the protected property could not be repelled in another way
+29.2 | o | G | warn the person against whom the guard intends to use a firearm
+29.3 | d | LAW | the warning of st. 2 is not given | it would endanger the lives of the protected persons or of the guard
+29.4 | x | G | fire warning shots | the text names no actor
+29.5 | o | G | inform the police and the responsible person at once | the guard has used physical force or a firearm | | Kada čuvar...i odgovorno lice
+29.5 | o | G | draw up a written report and submit it to the responsible person of the agency | the guard has used physical force or a firearm | deadline_hours=24 | a najkasnije
+29.6 | o | AG | send the report on the use of physical force or a firearm to the competent cantonal internal affairs authority | | deadline_days=3;deadline_from=receipt of the report of st. 5
+29.7 | x | G | carry the firearm of čl. 24 outside the protected premises and space or after working hours | except in the transport and transfer of cash, securities and valuables, close protection of persons and intervention (activated alarm device and similar) | | Zabranjeno je nošenje...zaštitno-dojavno sredstvo i dr.)
+29.7 | o | RP | see to it that the ban on carrying firearms is kept | | | o čemu se brine
+29.8 | o | AG | provide a suitable container for keeping firearms in the guarded premises after working hours
+30.1 | d | technical protection (tehnička zaštita) | is carried out by technical means that prevent unlawful acts against the protected persons or property, for the purposes of points 1) to 10) | | | | =čl. 4 st. 3
+30.1.1 | d | technical protection (tehnička zaštita) | concerns techniques against burglary, robbery and sabotage
+30.1.2 | d | technical protection (tehnička zaštita) | concerns the protection of people and the environment
+30.1.3 | d | technical protection (tehnička zaštita) | concerns the protection of data and documentation
+30.1.4 | d | technical protection (tehnička zaštita) | concerns protection against unauthorised access to protected spaces and premises
+30.1.5 | d | technical protection (tehnička zaštita) | concerns protection against bringing in explosive, ionising and other dangerous matter
+30.1.6 | d | technical protection (tehnička zaštita) | concerns protection against carrying off or taking protected objects
+30.1.7 | d | technical protection (tehnička zaštita) | concerns protection by video surveillance (videonadzor)
+30.1.8 | d | technical protection (tehnička zaštita) | concerns protection in securing the escort, transport and transfer of money, securities and valuables
+30.1.9 | d | technical protection (tehnička zaštita) | concerns the protection of stored data collected in technical protection work
+30.1.10 | d | technical protection (tehnička zaštita) | concerns fire protection by a technical alarm system | in accordance with the rules on fire alarm systems
+30.2 | d | technical protection (tehnička zaštita) | is organised and carried out in the area of the protected space, buildings and other premises, and in the escort and securing of protected persons (close protection), of passengers in public transport and of money, securities and valuables in transport
+30.3 | o | AG | provide intervention within 15 minutes | the alarm system is activated or a report is received | deadline_minutes=15;deadline_from=activation of the alarm or the report | Agencija mora...odnosno prijave
+30.3 | p | AG | intervene itself or by engaging another agency that carries out physical protection | a contract on the services is concluded | | Intervencija može
+30.4 | o | AG | intervene with at least two armed guards who are employees of the agency | | count_min=2 | Intervencija iz stava 3...zaposlenici agencije
+30.4 | o | AG | mark the vehicle with the sign (logo) of the agency | the intervention is made by vehicle | | Ukoliko se intervencija
+30.5 | c | GOV | adopts, on the proposal of the federal minister of the interior, regulations on technical protection by alarm systems, video surveillance or other technical means whose devices must be able to detect, signal and store data, on linking alarm systems to an alarm centre, on video surveillance not linked to one, and on intervention when an alarm is activated
+31 | x | any person | design technical protection, unless as an authorised person registered for the activity with the competent court, or as an agency or an internal guard service of a legal person that has persons who meet the conditions for design work
+32.1 | o | WORK;RP | carry the official identity card during the work | | | Lica koja obavljaju...službenu iskaznicu
+32.1 | o | AG | provide the official identity card | | | službenu iskaznicu koju osigurava
+32.2 | o | CA | issue the official identity card, by the seat of the agency or branch | on the request of the agency
+32.3 | c | FMIN | prescribes the form and content of the official identity card and other questions on carrying it
+33.1 | o | WORK | return the official identity card to the agency, or report its loss, within three days | the person's employment with the agency has ended | deadline_days=3;deadline_from=end of employment or loss of the card
+33.2 | o | AG | send the returned card for destruction to the cantonal internal affairs authority that issued it | | deadline_days=3;deadline_from=receipt of the returned card
+33.3 | o | CA | issue a decision annulling the lost or damaged card before a new card is issued
+34.1 | o | AG | provide a work uniform for the persons who carry out physical or technical protection | | | Agencije su dužne...radnu uniformu
+34.1 | x | AG | have a uniform equal or similar in colour, cut and markings to the uniform of the police, the Armed Forces of BiH or officials of other authorities | | | koja po boji
+34.2 | o | AG;WORK | have the uniform marked in a visible place with the sign of the agency, and the official identity card of the wearer displayed on it | the text names no actor
+34.3 | o | G | wear civilian clothes | the guard is assigned to the physical protection of persons, during that work
+34.4 | x | WORK | wear the work uniform outside physical and technical protection work
+35.1 | o | AG | compensate the contracting party or third persons for damage its employee causes in or in connection with physical or technical protection
+35.2 | p | AG | recover the compensation paid from the employee | the employee caused the damage intentionally or by gross negligence
+36 | o | AG | conclude a contract of insurance against liability for damage to contracting parties or third persons in physical or technical protection
+37.1 | p | LP | organise its own internal guard service to protect its property, premises, vehicles, the persons in them and its spaces, or engage an agency by contract | its work is not covered by čl. 26, 26a and 26b
+37.2 | d | LAW | the protection of st. 1 is carried out inside the spaces and premises in which the activity is carried on
+37.3 | p | ADM | protect their buildings and property by organising their own internal guard service | unless a special regulation provides otherwise for some of them | | Organi uprave...unutrašnje zaštitarske službe
+37.3 | o | ADM | organise a joint internal guard service by a written contract, or engage an agency | they are in the same building; unless a special regulation provides otherwise for some of them | | s tim što ti organi...drugačije određeno
+37.4 | p | LP | conclude a written contract on a joint internal guard service or engage an agency | several legal persons are in the same premises or location
+37.5 | o | CA | issue the operating approval for internal services in the federal bodies of st. 3 only with the prior consent of the Federal Ministry | the text names no actor
+37.6 | c | GOV | determines, on the proposal of the federal minister of the interior, the federal administrative bodies and organisations that must organise an internal guard service or engage agencies
+39.1 | o | LP;ADM | adopt a separate act organising the internal guard service, through the competent body of the legal person or the head of the administrative or other body | it organises an internal guard service | | Nadležni organ...unutrašnju zaštitarsku službu
+39.1 | o | LP;ADM | found the service under the conditions of čl. 11 | | | Ova služba
+39.2 | o | LP;ADM | set in the act the concrete physical or technical protection work, the space, premises and property in which the service works, its internal organisation, the total number of guards and the responsible person of the service
+39.3 | c | CA | consents to the act organising the guard service
+40.1 | o | LP | obtain an operating approval from the cantonal internal affairs authority, beside the consent of čl. 39 st. 3 | it organises a guard service
+40.2 | o | CA | issue the consent to the act and the operating approval in the form of a decision | the text names no actor
+41.1 | o | LP | apply for the consent and the operating approval to the cantonal internal affairs authority of the seat of the legal person, or of its branch, that organised the guard service
+41.2 | o | LP | file the application on the prescribed form | | | Zahtjev se podnosi na obrascu
+41.2 | c | FMIN | prescribes the form of the application | | | koji propisuje
+41.3 | o | LP;ADM | attach to the application the founding act of the guard service and evidence of the facts of čl. 11
+43 | o | CA | send a copy of the decision of čl. 40 st. 2 to the Federal Ministry | the guard service is organised in legal persons determined by the act of the Government of the FBiH under čl. 26a | deadline_days=8;deadline_from=adoption of the decision
+44.1 | p | party | appeal to the Federal Ministry against the decision of čl. 40 st. 2 | | deadline_days=15;deadline_from=receipt of the decision
+44.2 | d | LAW | the decision on the appeal is final | | | Rješenje doneseno...je konačno
+44.2 | p | party | bring an administrative dispute before the cantonal court of the seat of the first-instance authority | against the decision on the appeal | | i protiv njega
+45 | d | LAW | čl. 2 to 7, 9, 10, 10a and 11, čl. 13 st. 4 to 6, čl. 14 to 19, 24, 25, 30 and 31 apply with the necessary changes to internal guard services | | | | =čl. 2;čl. 3;čl. 3a;čl. 4;čl. 4a;čl. 5;čl. 6;čl. 7;čl. 9;čl. 10;čl. 10a;čl. 11;čl. 13 st. 4;čl. 13 st. 5;čl. 13 st. 6;čl. 14;čl. 15;čl. 16;čl. 17;čl. 18;čl. 19;čl. 24;čl. 25;čl. 30;čl. 31
+46.1 | d | G | has the rights and duties of čl. 27 to 29 in the work of an internal guard service
+46.2 | d | LAW | čl. 16, 32, 33 and 34 apply to the guards of guard services
+46.3 | o | SV | have physical and technical protection carried out by persons who are employed in the legal person and have the certificate for physical protection, for technical protection or for responsible persons of čl. 19
+47 | o | LP | compensate damage a guard causes to third persons in the work of the guard service, in the way of čl. 35 | the text names no actor
+48.1 | o | FM | keep the records of points 1) to 7)
+48.1.1 | o | FM | keep a record of the approvals issued under čl. 12a
+48.1.2 | o | FM | keep a record of the bans on working in physical and technical protection | printed 'člana 16. stav 4.', the ban is in st. 5 | | | =čl. 16 st. 5
+48.1.3 | o | FM | keep a record of the persons to whom a certificate for physical and technical protection or for responsible persons was issued or from whom it was withdrawn
+48.1.4 | o | FM | keep a record of the consents of čl. 24 st. 4
+48.1.5 | o | FM | keep a record of the special consents issued under čl. 26 st. 2, čl. 26b st. 2 and čl. 37 st. 5
+48.1.6 | o | FM | keep a record of the special approvals issued under čl. 26b st. 4
+48.1.7 | o | FM | keep a record of the consents issued to threat assessments and protection studies | printed 'stav 2. alineja 2.', the indent on the cantonal bodies; the Federal Ministry's consents are in indent 1 | | | =čl. 26c st. 1;čl. 26c st. 2
+48.2 | o | CA | keep the records of points 1) to 7)
+48.2.1 | o | CA | keep a record of the agencies and branches to which an operating approval was issued
+48.2.2 | o | CA | keep a record of the branches to which the approval of čl. 10 st. 2 and čl. 10a point 2) was issued
+48.2.3 | o | CA | keep a record of the legal persons to which the consent to the act organising an internal guard service and the operating approval were issued
+48.2.4 | o | CA | keep a record of the persons to whom an official identity card was issued, and a record of cards issued and destroyed
+48.2.5 | o | CA | keep a record of the approvals to acquire firearms for agencies and internal guard services
+48.2.6 | o | CA | keep a record of the contracts concluded and terminated
+48.2.7 | o | CA | keep a record of the consents issued to threat assessments and protection studies | | | | =čl. 26c st. 1;čl. 26c st. 2
+48.3 | o | AG;BR;LPS | keep the records of points 1) to 10)
+48.3.1 | o | AG;BR;LPS | keep a record of the persons employed in physical and technical protection
+48.3.2 | o | AG;BR;LPS | keep a record of the firearms and ammunition acquired for the persons who carry out physical and/or technical protection
+48.3.3 | o | AG;BR;LPS | keep a record of the premises and spaces for which the special consent of čl. 26 st. 2, čl. 26b st. 2 and čl. 37 st. 5 was issued
+48.3.4 | o | AG;BR;LPS | keep a record of the persons issued with an official uniform
+48.3.5 | o | AG;BR;LPS | keep a record of the premises and spaces under technical protection
+48.3.6 | o | AG;BR;LPS | keep a record of the premises under physical protection
+48.3.7 | o | AG;BR;LPS | keep a record of the contracts concluded and terminated with users
+48.3.8 | o | AG;BR;LPS | keep a record of the firearm shooting checks held
+48.3.9 | o | AG;BR;LPS | keep a record of the use of means of coercion, physical force and firearms
+48.3.10 | o | AG;BR;LPS | keep a record of the regular medical examinations of guards
+49 | c | FMIN | prescribes the content, the forms of the books and the way of keeping the records of čl. 48
+50.1 | p | AG | associate in a chamber (komora) as their professional association
+50.2 | p | SV | be a member of the chamber
+50.3 | d | CH | has the status of a legal person
+51.1 | o | CH | have a statute
+51.2 | d | statute of the chamber (statut) | sets the organisation, the bodies of the chamber and their competences, how they are elected and other questions of its organisation and work
+52 | c | CH | sees to the improvement of its members' work and sets the rules of their business conduct | | | Komora se brine...poslovnog ponašanja
+52 | p | CH | propose to the competent authorities solutions for questions of the work of agencies and guard services | | | može predlagati
+53.1 | o | CH | adopt a code of professional ethics and measures for carrying it out
+53.2 | o | WORK | keep to the principles of the code in physical and technical protection work
+53.3 | o | CH | publish the code in Službene novine Federacije BiH and in the official gazettes of the cantons | the text names no actor
+54 | c | FM;CA | supervise the carrying out of this Law
+55.1 | o | CA | withdraw by decision the operating approval of an agency or legal person in the cases of points 1) to 5)
+55.1.1 | o | CA | withdraw the operating approval | the data on which it was issued are found to be false or forged
+55.1.2 | o | CA | withdraw the operating approval | the agency or legal person does not remove in the set period the irregularities established in the decision of čl. 59b and 60
+55.1.3 | o | CA | withdraw the operating approval | the agency is found in its work not to meet a condition of čl. 11, 12 or 16
+55.1.4 | o | CA | withdraw the operating approval | the agency has not begun to work while the approval of čl. 15 st. 2 was valid and has not applied for its extension
+55.1.5 | o | CA | withdraw the operating approval | the legal person is found in its work not to meet a condition of čl. 41 st. 3 or čl. 45
+55.2 | d | LAW | st. 1 applies also to branches of an agency and to the guard service
+55.3 | p | party | appeal to the Federal Ministry against the decision withdrawing the approval | | deadline_days=15;deadline_from=receipt of the decision
+56 | o | CA | send the final decision withdrawing the operating approval to the competent court, for the deletion of the agency from the court register, to the chamber and to the legal person
+57.1 | o | FM | withdraw by decision the special consent of an agency, or of a legal person that organised a guard service | it stops doing the work of čl. 26 st. 2, čl. 26b st. 2 or čl. 37 st. 5
+57.2 | d | LAW | the decision of st. 1 is final | | | Rješenje iz stava 1. ovog člana je konačno
+57.2 | p | party | bring an administrative dispute before the cantonal court of the seat of the first-instance authority | against the decision of st. 1 | | protiv njega
+58.1 | o | FM | withdraw by decision a person's certificate for physical or technical protection or for responsible persons in the cases of points 1) to 3)
+58.1.1 | o | FM | withdraw the certificate | the data on which it was issued are found to be false or forged
+58.1.2 | o | FM | withdraw the certificate | a condition of čl. 16 has ceased to be met
+58.1.3 | o | FM | withdraw the certificate | the person has become permanently unfit for protection work, by the finding of the competent health institution
+58.2 | d | LAW | the decision withdrawing the certificate is final | | | Rješenje o oduzimanju...je konačno
+58.2 | p | party | bring an administrative dispute before the cantonal court of the seat of the first-instance authority | against the decision withdrawing the certificate | | protiv njega
+59.1 | c | FM;CA | carry out inspection under this Law
+59.2 | c | FM | carries out inspection in the subjects of points 1) to 4)
+59.2.1 | c | FM | inspects the legal persons of čl. 26 st. 2 to which it gave its special consent, those determined by the act of the Government of the FBiH under čl. 26a, and the agencies and branches with a contract to protect them
+59.2.2 | c | FM | inspects the legal persons of čl. 26b st. 2 and the agencies and branches with a contract to protect them
+59.2.3 | c | FM | inspects the federal administrative bodies, organisations and other federal institutions of čl. 37 st. 3 to which it gave its consent, and the agencies and branches with a contract to protect them
+59.2.4 | c | FM | inspects the first-instance administrative procedure under this Law in the cantonal internal affairs authorities
+59.3 | c | FM | carries out the inspection of the cantonal internal affairs authority | the cantonal authority has not organised inspection under this Law, until the day it sets that inspection up
+59.4 | o | FM | organise every year professional training of federal inspectors and inspectors of the cantonal internal affairs authorities | | times_per_year=1 | Federalno ministarstvo svake godine...kantonalnih organa unutrašnjih poslova
+59.4 | c | FMIN | adopts the programme of the training of inspectors | | | progamom obuke koji
+59a | c | CA | carries out inspection in the subjects of points 1) to 3)
+59a..1 | c | CA | inspects the legal persons of čl. 26 st. 3, those determined under čl. 26a by the act of the cantonal government, municipal mayor or city mayor, those of čl. 26b st. 1 except those of its st. 2, and the agencies and branches with a contract to protect them | | | | =čl. 26 st. 3;čl. 26a;čl. 26b st. 1;čl. 26b st. 2
+59a..2 | c | CA | inspects the cantonal, municipal and city administrative bodies, organisations and other institutions, and the agencies and branches with a contract to protect them
+59a..3 | c | CA | inspects the legal persons of čl. 37 st. 1 and the agencies and branches with a contract to protect them
+59b.1 | o | LP;AG;BR;ADM | act on the decision of the federal or cantonal inspector in the period it sets, not longer than 30 or 60 days | they are subjects of čl. 59 or 59a | deadline_days_max=30;deadline_days_max_longer=60;deadline_from=service of the decision
+59b.2 | p | party | appeal to the Federal Ministry against the inspector's decision | | deadline_days=8;deadline_from=receipt of the decision
+59b.3 | d | LAW | the appeal does not suspend the execution of the decision
+59b.4 | o | FM | decide on the appeal | | deadline_days=15;deadline_from=receipt of the appeal and the case file
+59b.5 | d | LAW | the decision on the appeal is final | | | Rješenje doneseno po žalbi je konačno
+59b.5 | p | party | bring an administrative dispute before the competent cantonal court | against the decision on the appeal | deadline_days=30;deadline_from=receipt of the decision | protiv njega
+59c.1 | o | INS | act in inspection under this Law and the bylaws under it
+59c.2 | o | INS | act in inspection under čl. 117 to 136 of the law on the organisation of administrative bodies in the FBiH (35/05) and under the Administrative Procedure Act | | | | =Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine;Zakon o upravnom postupku
+59d.1 | o | INS | have at least university education (level VII, or the first cycle of 240 ECTS, or the second or third cycle) at a faculty of law, electrical engineering, mechanical engineering, informatics, criminology, economics or political science, at least three years of service, the professional examination for work in the state administration and the examination for inspectors for the protection of people and property | condition for appointment | education_level_min=VII;ects_credits_min=240;service_years_min=3
+59d.2 | o | INS | take the examination for inspectors by the programme of čl. 59e before the commission | | | Ispit za inspektore...pred komisijom
+59d.2 | c | FMIN | appoints the commission for the examination of inspectors | | | komisijom koju imenuje
+59e.1 | d | inspection (inspekcijski nadzor) | covers all questions of the founding and work of agencies and internal guard services, administrative decisions and other questions governed by this Law and all the bylaws under it
+59e.2 | c | FMIN | prescribes the content and way of the inspection, adopts the programme of the examination for inspectors and prescribes how it is taken
+60.1 | p | INS | prohibit temporarily by decision an agency or a legal person with an internal guard service from physical or technical protection, for the period of up to 30 or 60 days set for removing the irregularities | in inspection, in the cases of points 1) to 4) | period_days_max=30;period_days_max_longer=60
+60.1.1 | p | INS | prohibit the protection work temporarily | the agency or legal person does work not provided for in the decision on the entry in the court register
+60.1.2 | p | INS | prohibit the protection work temporarily | persons without a certificate are engaged in physical or technical protection
+60.1.3 | p | INS | prohibit the protection work temporarily | the agency or legal person has no operating approval, or no special consent or approval of the Federal Ministry
+60.1.4 | p | INS | prohibit the protection work temporarily | the agency or legal person has no security study and threat assessment
+60.2 | p | party | appeal to the Federal Ministry against the inspector's decision | | deadline_days=8;deadline_from=receipt of the decision
+60.3 | d | LAW | the appeal does not suspend the execution of the decision
+60.4 | o | FM | decide on the appeal | | deadline_days=15;deadline_from=receipt of the appeal
+61.1 | d | LAW | sets a fine for a legal person for the misdemeanours of points 1) to 3) | misdemeanour | F=7000-15000
+61.1.1 | x | LP | not organise the guard service of čl. 26a and 26b or not engage an agency | misdemeanour | F=7000-15000
+61.1.2 | x | LP | entrust the protection of čl. 26 st. 2 and čl. 26b st. 2 to an agency without the consent of the Federal Ministry | misdemeanour | F=7000-15000 | | =čl. 26 st. 2;čl. 26b st. 2
+61.1.3 | x | LP | do the work of an agency or guard service without an operating approval | misdemeanour | F=7000-15000 | | čl. 9 st. 1;čl. 40 st. 1
+61.2 | x | RPL | commit the misdemeanours of st. 1 | misdemeanour | F=1000-3000 | | čl. 61 st. 1
+61a.1 | d | LAW | sets a fine for an agency or a legal person with an internal guard service for the misdemeanours of points 1) to 15) | misdemeanour | F=5000-15000
+61a.1.1 | x | AGL | do the work of čl. 2 st. 2 and 3 | misdemeanour | F=5000-15000
+61a.1.2 | x | AGL | do the work of čl. 6 | misdemeanour | F=5000-15000
+61a.1.3 | x | AGL | use operative methods and means, or act contrary to čl. 7, in protection work | misdemeanour | F=5000-15000
+61a.1.4 | x | AGL | not have suitable technical means and equipment for physical and technical protection in a branch | misdemeanour | F=5000-15000
+61a.1.5 | x | AGL | carry out protection without an operating approval, or before receiving the decision on the entry in the court register | misdemeanour | F=5000-15000
+61a.1.6 | x | AGL | engage in protection persons who do not meet the conditions of čl. 16 st. 1 or have no certificate | misdemeanour | F=5000-15000
+61a.1.7 | x | AGL | not conclude a written employment contract with a person engaged in protection, or not ensure the working time of čl. 22 | misdemeanour | F=5000-15000
+61a.1.8 | x | AGL | use in protection a firearm not acquired as the law prescribes, possess more kinds of firearms than allowed, or hold a prohibited weapon | misdemeanour | F=5000-15000
+61a.1.9 | x | AGL | carry out protection without the special consent of the Federal Ministry | misdemeanour | F=5000-15000
+61a.1.10 | x | AGL | not organise physical and technical protection under čl. 26 st. 3 | misdemeanour | F=5000-15000
+61a.1.11 | x | AGL | organise an internal guard service or engage an agency without the consent of the Federal Ministry | misdemeanour | F=5000-15000 | organizira unutrašnju...(član 26.b stav 2.)
+61a.1.11 | x | AGL | not transport and transfer money, securities and valuables by an armoured vehicle and a security safe or container that has the approval of the Federal Ministry | misdemeanour | F=5000-15000 | ne obavlja poslove prijevoza
+61a.1.12 | x | AGL | not draw up a threat assessment and protection study, or not obtain the consent of the competent body to them | misdemeanour | F=5000-15000
+61a.1.13 | x | AGL | have technical protection designed by a person not registered for the activity | misdemeanour | F=5000-15000
+61a.1.14 | x | AGL | not conclude a contract of insurance against liability for damage | misdemeanour | F=5000-15000
+61a.1.15 | x | AGL | not act on the decision of the inspector | misdemeanour | F=5000-15000
+61a.2 | x | RPA | commit the misdemeanours of st. 1 | misdemeanour | F=1500-3000 | Novčanom kaznom...odnosno pravnog lica
+61a.2 | x | head of the legal person (rukovodilac pravnog lica) | commit the misdemeanour of st. 1 point 10) | misdemeanour | fine_km=3000 | s tim da se za prekršaj
+61a.3 | p | C | impose on the legal person, beside the fine, the protective measure of a ban on physical or technical protection of up to six months | repeated misdemeanours of st. 1 points 1), 2), 3), 6) and 9) | ban_max_months=6 | | =čl. 61a st. 1 tač. 1;čl. 61a st. 1 tač. 2;čl. 61a st. 1 tač. 3;čl. 61a st. 1 tač. 6;čl. 61a st. 1 tač. 9
+62.1 | d | LAW | sets a fine for an agency or a legal person with an internal guard service for the misdemeanours of points 1) to 13) | misdemeanour | F=3000-10000
+62.1.1 | x | AGL | carry out protection in another canton than that of its seat without having founded a branch | misdemeanour | F=3000-10000
+62.1.2 | x | AGL | not obtain the operating approval of čl. 10 st. 2 for a branch | misdemeanour | F=3000-10000
+62.1.3 | x | AGL | not notify in time the cantonal internal affairs authority of the work of čl. 10 st. 6 and čl. 10a point 1) | misdemeanour | F=3000-10000 | u roku ne obavijesti...tačka 1) ovog zakona
+62.1.3 | x | AGL | carry out technical protection in another canton without the approval of čl. 10a point 2) | misdemeanour | F=3000-10000 | obavlja poslove a nije
+62.1.4 | x | AGL | not report the changes of čl. 13 st. 4, 5 and 6 | misdemeanour | F=3000-10000
+62.1.5 | x | AGL | act under the provision of čl. 15 st. 3 (duty to report that work has not begun) | misdemeanour; printed 'postupi prema odredbi', which fines complying with the provision; a breach of it seems meant | F=3000-10000
+62.1.6 | x | AGL | carry out protection on the basis of a contract for services | misdemeanour | F=3000-10000
+62.1.7 | x | AGL | not provide the periodic check of handling weapons or of the health and psychophysical fitness of employees, or not organise professional training | misdemeanour | F=3000-10000
+62.1.8 | x | AGL | not send the report to the cantonal internal affairs authority in the period of čl. 29 st. 6 | misdemeanour | F=3000-10000
+62.1.9 | x | AGL | not see to the duty of čl. 29 st. 7, or not provide a container for keeping firearms | misdemeanour | F=3000-10000 | | =čl. 29 st. 7;čl. 29 st. 8
+62.1.10 | x | AGL | not carry out technical protection in accordance with the regulation of čl. 30 st. 5 or the rules on fire alarm systems of čl. 30 st. 1 point 10) | misdemeanour | F=3000-10000 | | =čl. 30 st. 1;čl. 30 st. 5;čl. 30 st. 1 tač. 10
+62.1.11 | x | AGL | not provide suitable intervention within 15 minutes of the activation of the alarm system or the report | misdemeanour | F=3000-10000;deadline_minutes=15 | ne osigura odgovarajuću...ili dojave | =čl. 30 st. 3
+62.1.11 | x | AGL | intervene by a vehicle not marked with the sign of the agency | misdemeanour | F=3000-10000 | intervenciju obavlja vozilom | =čl. 30 st. 4
+62.1.12 | x | AGL | not provide a work uniform for the persons who carry out physical or technical protection | misdemeanour | F=3000-10000
+62.1.13 | x | AGL | engage in physical and technical protection persons who are not in an employment relationship | misdemeanour | F=3000-10000
+62.2 | x | RPA | commit the misdemeanours of st. 1 | misdemeanour | F=500-2000
+62a.1 | d | LAW | sets a fine for an agency or a legal person with an internal guard service for the misdemeanours of points 1) to 6) | misdemeanour | F=1000-5000
+62a.1.1 | x | AGL | not report the changes of čl. 16 st. 3 | misdemeanour | F=1000-5000
+62a.1.2 | x | AGL | carry out protection without a written contract | misdemeanour | F=1000-5000
+62a.1.3 | x | AGL | not send in time a concluded or terminated contract to the cantonal internal affairs authority, or a copy to the Federal Ministry | misdemeanour | F=1000-5000
+62a.1.4 | x | AGL | not provide the necessary official identity cards | misdemeanour | F=1000-5000
+62a.1.5 | x | AGL | not send in time an official identity card to the cantonal internal affairs authority for destruction | misdemeanour | F=1000-5000
+62a.1.6 | x | AGL | not keep the records of čl. 48 st. 3 | misdemeanour | F=1000-5000
+62a.2 | x | RPA | commit the misdemeanours of st. 1 | misdemeanour | F=300-1000
+63 | d | LAW | sets a fine for a guard of an agency or internal guard service for the misdemeanours of points 1) to 7) | misdemeanour | F=200-1000
+63..1 | x | G | not carry out the acts of čl. 27 st. 1 in the way set by the regulation of čl. 27 st. 6 | misdemeanour | F=200-1000 | | =čl. 27 st. 1;čl. 27 st. 6
+63..2 | x | G | not submit in time the written report of čl. 29 st. 5 | misdemeanour | F=200-1000
+63..3 | x | G | carry a weapon outside the protected premises during protection work or after working hours | misdemeanour | F=200-1000
+63..4 | x | G | not carry the official identity card during protection work | misdemeanour | F=200-1000
+63..5 | x | G | not return the official identity card in time or not report its loss | misdemeanour | F=200-1000
+63..6 | x | G | not wear the official identity card in a visible place on the uniform during protection work | misdemeanour | F=200-1000
+63..7 | x | G | not wear the work uniform during protection work, or wear it after working hours | misdemeanour | F=200-1000
+63a.1 | d | responsible person (odgovorno lice) in the penal provisions | is the head of the agency and, in a legal person with an internal guard service, the head of the legal person | | | Pod odgovornim licem...unutrašnja zaštitarska služba
+63a.1 | d | head of the internal guard service (rukovodilac službe) | answers only for the work within that head's competence under the act organising the service | | | rukovodilac te službe | =čl. 39 st. 2
+63a.2 | d | LAW | misdemeanour proceedings are started and misdemeanour warrants issued under the misdemeanours law of the FBiH (31/06) | | | | Zakon o prekršajima
+64 | o | CA;FM | complete the applications for an operating approval or consent under the rules in force until the day this Law entered into force | the application was filed before this Law entered into force; the text names no actor
+64a | p | INS | continue as inspector in accordance with this Law | the person was an inspector on the day 67/13 entered into force | | Federalni i kantonalni...u skladu s ovim zakonom
+64a | o | INS | take the examination of čl. 59d st. 2 within one year | the person was an inspector on the day 67/13 entered into force | deadline_years=1;deadline_from=entry into force of the regulation of čl. 59e | s tim što su dužni
+64b | p | WORK | stay in technical protection work without the schooling of čl. 18 st. 1 | the person was in that work on the day 67/13 entered into force and has a certificate for technical protection issued before that day; only for these persons
+64c | o | AG;LPS | found the branches of čl. 10 | they carry out physical protection, or physical and technical protection, in another canton without a branch | deadline_months=6;deadline_from=adoption of the regulation of čl. 11 st. 2
+65.1 | o | GOV;FM | adopt the regulations this Law authorises them to adopt | | deadline_months=6;deadline_from=entry into force of this Law
+65.2 | d | LAW | the rules applied until the day this Law entered into force apply until the regulations of st. 1 are adopted
+65a | c | legislative and legal commissions of both Houses of the Parliament of the FBiH | establish the consolidated text of this Law | | deadline_days=30;deadline_from=entry into force of the amending law 67/13
+66 | d | LAW | repeals the law on agencies for the protection of people and property (50/02) on the day of its entry into force | | | | Zakon o agencijama za zaštitu ljudi i imovine
+67 | d | LAW | enters into force on the day after its publication in Službene novine Federacije BiH | | in_force_days_after_publication=1
