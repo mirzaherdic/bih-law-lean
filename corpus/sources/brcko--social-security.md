@@ -34,3 +34,22 @@ Bylaws: the Employment Institute posts them on `zzzbrcko.org`, a JavaScript app 
 
 - **Left out**: the Institute's internal acts on the same page (work, discipline, hiring, stamps, procurement, accounts, travel, fire).
 - **Not found**: the Government's bylaw on premises and staff of employment agencies (law čl. 23 st. 2); the Institute's page does not list it.
+
+## Social protection, child protection and parent carers (MH-3043)
+
+Built by `scripts/corpus/brcko_social_protection.py` from the Assembly's register of laws (`skupstinabd.ba/3-zakon/ba/`, addresses in `meta.json`). Read on 2026-12-29.
+
+| Act, gazette | File in the register | SHA-256 | Use |
+|---|---|---|---|
+| Zakon o socijalnoj zaštiti, consolidated text 20/20 | folder 'Zakon o socijalnoj zas--titi', '07B20-20 …' | `dca89a252e0507664b04fd2f9a82097024a250aac408220aa5c3465812efcd11` | the text |
+| 27/25 | the same folder, '08B27-25 …' | `191b9d5385122d3b7a7f08c08698c7755808262ed76fe86a1fcb82888ff76f0a` | applied |
+| 20/20, Serbian edition | the same folder under `/sr/`, '08S20-20 …' | `e78a4bb653aa1bd314ef7b10d58b04ed7d3a5fdd886e5837e9463de4f0708b03` | article numbers |
+| Zakon o dječijoj zaštiti, consolidated text 7/26 | folder 'Zakon o djec--ijoj zas--titi', '18B7-26 …' | `85f5a7c66e73343f9785a254012890718c5a301587bf0a05571e0f4cbfc2e0db` | the text |
+| 29/20, 41/20, 13/21, 17/23, 8/25, 43/25 | the same folder, '12B29-20 …' to '17B43-25 …' | – | comparison |
+| Zakon o roditeljima njegovateljima, 37/25 | folder 'Zakon o roditeljima njegovateljima u Brc--ko distriktu Bosne i Hercegovine', '01B37-25 …' | `1e045c9adf1056555edc4f1d43c21c7bd7adeee5e530890a1282a8bb22379e15` | the text |
+
+- **Later amendments**: the folders list none. The District's gazette has no free act lists to check that against, and its pages were not read, so the days of publication are not known.
+- **Not ingested**: the child protection law as it stood until 30 April 2026 (18/20, '11B18-20 …', with the five acts to 8/25). All of it is in the same folder, if a finding needs that period.
+- **Bosnian file of 20/20**: it prints 'ČLAN 19' over twelve articles besides čl. 19. The Serbian edition prints their numbers. The Croatian page answered 503.
+- **Implementing acts** the three laws call for (Government and Department of Health) were not looked for: the register holds laws only, and bdcentral.net does not answer from the runner (MH-3012).
+- The register answers 503 at times, also between two requests: the recipe repeats a request a few times.

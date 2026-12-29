@@ -1,0 +1,40 @@
+[
+ {
+  "id": "LINT-00512",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta",
+  "article": "čl. 34",
+  "quote": "člana 33 tački c) i d) ovog zakona",
+  "target": "čl. 33 st. 1 tač. c",
+  "target_act": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta",
+  "target_article": "čl. 33",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "c"
+  },
+  "evidence": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta čl. 33 st. 1 (čl. 33 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point c; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOSocijalnojZastitiBrckoDistrikta.lint_00512",
+  "found_in": "MH-3043"
+ },
+ {
+  "id": "LINT-00513",
+  "category": "broken_internal_ref",
+  "act": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta",
+  "article": "čl. 34",
+  "quote": "člana 33 tački c) i d) ovog zakona",
+  "target": "čl. 33 st. 1 tač. d",
+  "target_act": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta",
+  "target_article": "čl. 33",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "d"
+  },
+  "evidence": "brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta čl. 33 st. 1 (čl. 33 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point d; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoZakonOSocijalnojZastitiBrckoDistrikta.lint_00513",
+  "found_in": "MH-3043"
+ }
+]

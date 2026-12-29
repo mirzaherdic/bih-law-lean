@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **194** · reference to a deleted provision: **46** · repeated word: **71**
+Total: broken reference to another act: **3** · broken internal reference: **196** · reference to a deleted provision: **46** · repeated word: **71**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47592,6 +47592,13 @@ reference to a deleted provision: 4 · repeated word: 1
 broken internal reference: 1
 
 - LINT-00343 (probable, broken internal reference) čl. 73: “(član 53 stav 3)” → čl. 53 st. 3. brcko/zakon-o-sigurnosti-i-zastiti-zdravlja-radnika-na-radu čl. 53 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.BrckoZakonOSigurnostiIZastitiZdravljaRadnikaNaRadu.lint_00343`
+
+### corpus/brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta
+
+broken internal reference: 2
+
+- LINT-00512 (probable, broken internal reference) čl. 34: “člana 33 tački c) i d) ovog zakona” → čl. 33 st. 1 tač. c. brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta čl. 33 st. 1 (čl. 33 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point c; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.BrckoZakonOSocijalnojZastitiBrckoDistrikta.lint_00512`
+- LINT-00513 (probable, broken internal reference) čl. 34: “člana 33 tački c) i d) ovog zakona” → čl. 33 st. 1 tač. d. brcko/zakon-o-socijalnoj-zastiti-brcko-distrikta čl. 33 st. 1 (čl. 33 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point d; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.BrckoZakonOSocijalnojZastitiBrckoDistrikta.lint_00513`
 
 ### corpus/brcko/zakon-o-upravnom-postupku-brcko-distrikta-bosne-i-hercegovine
 
