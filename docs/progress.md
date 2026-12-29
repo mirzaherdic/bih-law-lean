@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2956 · Extracted the norms of the state house rules for prison and detention (15/20 with 65/20, 19/21, 50/25): 682 norms, every paragraph and list item linked; čl. 83 keeps the extension to detainees in norms of its own. Candidate search: MH-2958.
 - 2026-12-29 · MH-2972 · Norms of the state rulebook on the central database on foreigners (46/25): 521 norms, every paragraph and list item; candidate search of both 46/25 rulebooks filed as MH-2996
 - 2026-12-29 · MH-2963 · Norms of the RS house rules for prison sentences (58/20, 234 norms) and for the correctional home for juveniles (31/12, 398 norms); every paragraph and list item read, lost numbers marked unknown; notes on RS prisons in their own file; search: MH-2964
 - 2026-12-29 · MH-2961 · Norms of three state bylaws: decision on costs of criminal procedure (130), rulebook on DNA samples (46), rulebook on prisoners' and detainees' submissions (50); every paragraph and item read; conventions added, one lead of MH-2907 on the opening of letters corrected (law čl. 90 st. 3); candidate search MH-2962 waits for this

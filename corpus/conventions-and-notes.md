@@ -70,6 +70,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | RS law on protection from domestic violence (MH-2900, 102/12 to 84/19) | `conventions/criminal-law.md` |
 | Execution of criminal sanctions (MH-1315, the FBiH Zakon o izvršenju krivičnih sankcija) | `conventions/criminal-law.md` |
 | The state criminal code (MH-2313, state/krivicni-zakon-bosne-i-hercegovine, čl. 1–252) | `conventions/criminal-law.md` |
+| State bylaws on life in prison and detention (MH-2956, the house rules 15/20 to 50/25) | `conventions/criminal-law.md` |
 | The state law on the execution of criminal sanctions (MH-2618, čl. 1–129; MH-2621, čl. 130–260) | `conventions/criminal-law.md` |
 | State bylaws on the execution of sanctions (MH-2954: assignment, prisoners' pay, work for the common good, security measures, testing, detainees' money) | `conventions/criminal-law.md` |
 | RS house rules for prison sentences and for the correctional home for juveniles (MH-2963; the table WHO of scripts/corpus/rs_house_rules_norms.py) | `conventions/criminal-law.md` |
