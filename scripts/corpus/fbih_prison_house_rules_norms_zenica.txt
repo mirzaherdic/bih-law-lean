@@ -1,0 +1,579 @@
+# Norms of the house rules of the prison in Zenica (December 2017), by hand (MH-2959); format: fbih_prison_house_rules_norms.py
+1 | d | RB | regulates in detail the organisation and way of life of convicted persons serving a prison sentence, long-term imprisonment, juvenile imprisonment and home imprisonment with electronic monitoring in the closed prison in Zenica: admission, housing, food and clothing, health care and hygiene, religious needs, letters, visits and parcels, the kind and quantity of food they may receive, the uninterrupted rest, work and payment, order and discipline, the procedure for disciplinary penalties and isolation and their execution, privileges and who grants them, limits on parcels, visits and privileges, disposal of money, cultural, educational, entertainment and sports life, education, prisoners' councils, juvenile imprisonment, release and help on release
+2.1 | d | RB | prison sentences, long-term, home and juvenile imprisonment are executed in the prison in line with the law on the execution of criminal sanctions, the law on children and juveniles in criminal proceedings and the implementing regulations of the Federal Ministry and Minister of Justice | | | | L; M
+2.2 | o | PA | execute detention in the prison under the regulations in force so far ('u skladu sa dosadašnjim propisima') | until cantonal regulations on the conditions and manner of executing detention are adopted; ~
+3.1 | o | PA | admit convicted persons to serve a prison sentence, long-term, home or juvenile imprisonment on the basis of the court's committal document (uputni akt suda) | ~
+3.2 | o | PA | refuse to admit the convicted person | the person reports to the prison alone, without the committal document of st. 1; ~
+4.1 | o | PA | establish the identity of the convicted person on admission | ~
+4.2 | o | PA | establish identity from the identity card, or from a passport or driving licence if the person has no identity card | ~
+4.3 | p | PA | establish identity from the statement of two witnesses who know the convicted person, or of the officials escorting the person and their written statement that they know the person | identity cannot be established from the documents of st. 2; ~ | count_min=2
+4.4 | o | MTN | be present at the admission, carry out the medical check and make an official note of it | | | Prijemu...zabilješku.
+4.4 | d | medical check (medicinski pregled) | covers an interview with the convicted person, a visual check and inspection of the medical documents if the person has them | | | Medicinski pregled podrazumijeva
+4.5 | x | PA | admit the convicted person before a medical examination in an appropriate health institution | the person says he or she has injuries; there is no medical finding of them; ~
+4.6 | o | PA | establish later, as st. 2 lays down, the identity of a person admitted on the basis of a statement | ~
+5.1 | o | O | search the personal belongings of the convicted person | on arrival to serve the sentence; the official is authorised
+5.2 | p | C | keep orthopaedic aids, prescription glasses, articles for personal hygiene and the care of clothes and footwear, books, writing materials, 40 packs of cigarettes, smoking articles, the clothes listed, family photographs, a wedding ring and other things the prison director approves | | cigarette_packs_max=40
+5.3 | p | C | exchange the things of st. 2 and use them permanently | while serving the prison sentence; the text names no actor (passive)
+6.1 | o | PA | take away things not named in čl. 5 | ~
+6.2 | o | PA | take away the money the convicted person has | on admission; ~
+6.3 | o | O | make a record of the things and money taken away in three copies, signed by the official and the convicted person | | copies=3
+6.4 | o | PA | put one copy of the record with the things taken away, hand the second to the convicted person and keep the third (original) in the block of records | ~
+7.1 | o | PA | keep the things taken away in the prison store and return them to the convicted person on release, or hand them to family members with the convicted person's written consent | ~
+7.2 | o | person receiving the things; person handing them over | sign the record | the things are handed over
+7.3 | o | PA | keep the things left in its care in a safe place with the record, so that they are returned undamaged to the convicted person after the sentence or later handed to the family | ~
+7.4 | o | PA | hand over or post to the family, or to a person the convicted person names, the things that may not be kept while serving the sentence, especially perishable ones | with the convicted person's written consent; at the convicted person's cost; ~
+7.5 | x | PA | deposit perishable things | ~ | | Stvari...deponovati
+7.5 | o | PA | enter perishable things in the record and destroy them | they cannot be sent to the family; ~ | | već se
+7.6 | o | PA | take away, with a record, medicines not confirmed by an appropriate medical finding | the convicted person brought them; ~ | | Lijekovi...zapisnik.
+7.6 | o | PA | keep the medicines taken away by the procedure laid down, like other impermissible things | ~ | | Oduzeti lijekovi
+8.1 | o | PA | place the convicted person in the admission room and carry out all the medical diagnostics needed within 7 days, with stress on finding blood-borne, sexually transmitted and other infectious diseases | after admission; ~ | period_days=7
+8.2 | o | PA | place the convicted person in the admission and observation unit | after the search; ~
+8.3 | o | PA | hand the documents on which the admission was based to the shift leader of the guards | ~
+8.4 | o | GS | deliver the documents of st. 3 to the director for inspection
+8.5 | o | D | pass the documents of st. 4 to the registry, from which they go to the records unit and the admission and observation unit
+9.1 | o | C | bathe and change into the prescribed clothing and footwear | in the admission and observation unit
+9.2 | o | PA | photograph the convicted person | the prison sentence is longer than 6 months; ~ | prison_over_months=6
+9.3 | o | medical staff of the prison | examine the convicted person within 24 hours at the latest, that is, on the first working day | the person's health is visibly impaired | deadline_hours=24
+9.4 | o | PA | place the convicted person in the prison's infirmary (stacionar) | by the prison doctor's assessment; the text says the person 'of st. 2' (as printed; st. 3 has the person of impaired health); ~
+10 | o | PA | acquaint the convicted person with the law on the execution of criminal sanctions, the house rules, the rulebooks on classification, on payments for work, on safety at work, on firearms and other means of coercion, the European rules on the treatment of convicted persons, the Standard Minimum Rules for the Treatment of Prisoners and the other regulations on the execution of prison sentences that concern the rights and duties of convicted persons | in the admission and observation unit; ~ | | | L
+11.1 | p | C | acquaint the family by letter or telephone with his or her rights on letters, visits and parcels | after admission to the prison
+11.2 | o | PA | enable the contact of st. 1 at the prison's cost | the convicted person has no money; ~
+12.1 | o | C | do household work (cleaning and maintaining the rooms in which they stay) and other work that can be organised in the unit | during the stay in the admission and observation unit
+12.2 | p | AT | approve sending convicted persons in the admission and observation unit to certain work outside it, under the supervision of a guard and as a rule apart from other convicted persons | as needed
+13.1 | o | G | escort and supervise convicted persons who leave the admission and observation unit, alone or in a group, for medical examinations, meals, visits and other places
+13.2 | o | G | supervise convicted persons while they are in the fresh air and on walks, at the time laid down by the law and bylaws
+14 | o | PA | organise the going of convicted persons in the admission and observation unit to the prison shop in groups, under the supervision of the guards | ~
+15.1 | c | group of professionals of the prison | examine personality and establish the treatment programme; its members are the head of the admission and observation unit, a psychologist, a pedagogue, a social worker, the prison doctor, a graduate lawyer and other professionals as needed
+15.2 | o | PA | establish the proposal of treatment, which sets the starting classification group, work therapy, the intensity of individual and group work, specific individual needs, the manner of inclusion in general and vocational education, and other contents for re-education | on the basis of the findings obtained; ~
+16.1 | c | AT | determine the treatment of the convicted person | the proposal of treatment was established | | | čl. 15
+16.2 | p | PA | change the treatment while the sentence is served | depending on how far the treatment is carried out, new knowledge of the person, the intensity of individual and group work, changes in health and other circumstances; ~
+16.3 | c | AU | change the treatment | on the proposal of the competent educator
+16.4 | o | ED | include in the proposal a short report on the course of the treatment, the actions and other measures taken and their effects, and a closing proposal on the kind of treatment and the intensity of re-education work
+17 | o | PA | assign convicted persons from the admission and observation unit to re-education collectives with a stimulative classification group, by the criteria the director issues | ~ | | Osuđene...grupom
+17 | c | D | issue the criteria for assignment to the classification groups | | | prema kriterijima
+18.1 | o | PA | follow in the classification groups the convicted person's behaviour and the acceptance and carrying out of treatment, and assess the results achieved in the activities | ~
+18.2 | p | PA | reclassify convicted persons into the classification groups | on the basis of the study of personality and the results achieved in treatment; ~
+19.1 | c | MT | establish the proposals for reclassification at its meetings | | | Prijedlozi...mikro-timova
+19.1 | o | ED; G; WI | take part in the work of the micro-teams; other professionals as needed | | | u čijem
+19.2 | c | T | adopt the final reclassification groups at its meetings
+19.3 | c | D | regulate the organisation of the micro-teams' work by an instruction
+20.1 | d | RB | the criteria for placement in the classification groups, the granting of privileges and other details are laid down by the rulebook on the classification of convicted persons
+20.2 | o | PA | enter the data on the reclassification group and the privileges granted in a standard form, an auxiliary sheet to form 6 of the file | ~
+*20.3 | o | PA | enter in the form: name, registry number, year and place of birth, article of the offence, sentence imposed, start of the sentence, time in detention, date of admission, end of the sentence, changes of data, earlier convictions, whether the person was brought or came alone, escape or abuse of privileges, period for which privileges are approved, kind of privilege, reclassification group, and the opinions of the educator, of the unit for carrying out treatment and of the director | ~
+20.4 | o | PA | enter the data on the reclassification group and the privileges granted in the standard form | the paragraph repeats st. 2; ~
+21.1 | o | PA | assign convicted persons to the rooms meant for housing them | ~
+21.2 | p | PA | place the convicted person in specially meant rooms or in the prison's infirmary | reasons of health require it; ~
+22.1 | p | C | have a separate bed, a bedside cabinet and bedding
+22.2 | d | bedding (posteljina) | consists of a sponge mattress with cover, a pillow, four sheets, two pillowcases and two or more blankets as needed
+22.3 | o | PA | change the sheets and pillowcases every 15 days, and more often as needed | ~ | interval_days=15
+23.1 | o | C | keep the bed tidily made 'in white' | from getting up until the evening roll-call; the text names no actor (passive)
+23.2 | o | C | make the bed without the white band | on Sundays and state holidays; the text names no actor (passive) | | Nedjeljom...mašne
+23.2 | p | C | rest on the bed | on Sundays and state holidays; the person does not work on these days | | a osuđene
+23.3 | p | DR | allow old and frail persons to rest and sleep on the bed on other days too
+23.4 | p | PA | allow rest on the bed during sick leave | the convicted person stays in the bedroom; the doctor orders it; ~
+24.1 | o | PA | heat the rooms in which convicted persons stay in winter, from 15 October to 15 April of the next year | ~ | period_from=15 October; period_to=15 April
+24.2 | p | D | decide to depart from the dates of st. 1 | depending on the weather
+25.1 | o | PA | give convicted persons 3 meals a day | the prison doctor does not prescribe otherwise; ~ | meals_per_day=3
+25.2 | p | C | receive one additional meal, which can be taken at the workplace | the person works on heavier physical jobs and in heavier conditions | extra_meals=1
+25.3 | o | DR | prescribe a diet | the convicted person is ill; it is established that the person cannot use the regular menu, for the sake of health
+26.1 | o | PA | set the kind of food by a menu every 7 days in advance | ~ | period_days=7
+26.2 | c | D | issue the menu of st. 1
+26.3 | o | PA | serve meals in the prisoners' dining room | ~
+26.4 | p | C | keep food that does not spoil in the bedrooms and day rooms | it was bought in the prison shop, or received in a parcel or at a visit
+27 | d | RB | one meal lasts 30 minutes | | duration_minutes=30 | Vrijeme...30 minuta
+27 | x | PA | leave less than four or more than eight hours between meals | ~ | interval_hours_min=4; interval_hours_max=8 | a razmak
+28.1 | c | D | set the schedule of meals in the prisoners' kitchen by an order
+28.2 | c | D | determine which convicted persons need increased or other kinds of meals | on the proposal of the prison doctor
+29.1 | c | DR | set a diet for the convicted person, for each person separately
+29.2 | o | prisoners' kitchen (osuđenička kuhinja) | set in the menu the weekly plan of the diet by days and meals
+30.1 | x | C | use meals in the prisoners' kitchen outside the times and the schedule of meals by collectives set by the director's order
+30.2 | p | PA | approve the use of a meal outside the schedule | exceptionally; the convicted person was prevented from attending the meal; the official on whose order the person was held gave notice beforehand; ~
+31.1 | o | PA | record every day the number of convicted persons, detainees, persons under the measure of compulsory custody and treatment, and persons in the infirmary | ~
+31.2 | o | GS | establish the information of st. 1 and give it orally at least one hour before meals are distributed, and earlier if possible | | deadline_hours_before=1
+32.1 | p | C | buy food, articles for personal use, technical devices (television, DVD, transistor radio), supplements and all other articles the director approves in the prison shop
+32.2 | o | PA | have in a visible place in the shop a price list of the goods, sold at the purchase price increased by value added tax, without any profit | ~
+32.3 | c | D | approve the kinds of goods obtained for the shop
+33 | c | D | set the working hours of the canteen, displayed in a visible place
+34.1 | x | C | buy goods in the canteen without money on the deposit account
+34.2 | x | PA | sell goods on deferred payment | ~
+35.1 | d | RB | a cafeteria for convicted persons exists within the prisoners' canteen
+35.2 | o | C | use the coffee machines in the pavilions in line with the order or orders on daily activities | ~
+35.3 | p | C | consume hot drinks made in the cafeteria at the prescribed times
+35.4 | x | C | consume hot drinks outside the prescribed times (disciplinary breach)
+36 | c | D | set the working hours and their schedule in the canteen and the cafeteria
+37 | p | C | receive clothing and footwear suited to the climate, so that health is not endangered | in line with the rulebook on the clothing and footwear of convicted persons issued by the Federal Minister
+38.1 | o | C | return the winter or summer suit to the prison store after its use
+38.2 | o | C | leave the footwear, after cleaning, in the cupboard in the corridor | ~ | | Obuća...hodniku.
+38.2 | o | C | keep the clothes tidily stacked in the wardrobe cupboard | while sleeping | | Za vrijeme
+38.3 | p | C | receive special sleeping clothes and a dressing gown for the day | the person is treated in the prison's infirmary
+39 | o | C | take conscientious care of all equipment issued and maintain it | | | Svu...održavati
+39 | o | PA | recover the damage under čl. 77 of the law on the execution of criminal sanctions | the convicted person caused it intentionally or by gross negligence; ~ | | a u slučaju | L čl. 77
+40.1 | o | PA | replace winter suits after three years and summer suits after two years | ~ | winter_suit_years=3; summer_suit_years=2 | - zimska...dvije godine
+40.1 | o | PA | replace shoes and shirts after a year | ~ | interval_years=1 | - zamjena
+40.2 | p | PA | replace winter suits after two years and summer suits after 18 months | exceptionally; depending on quality; ~ | winter_suit_years=2; summer_suit_months=18 | - zimska...18 mjeseci
+40.2 | p | PA | replace shoes, shirts and other things after 6 months | exceptionally; depending on quality; ~ | interval_months=6 | - zamjena
+40.3 | p | C | buy a suit and footwear in the prison store at his or her own cost
+40.4 | p | C | receive underwear and articles for personal hygiene at the prison's cost | the person has no money and no visits of family members
+40.5 | o | PA | issue safety equipment in line with the safety at work regulations and for the period they set | ~
+41 | c | D | issue the instruction on the clothing of convicted persons, which regulates all other questions these house rules do not
+42.1 | o | DR; dentist (ljekar stomatolog) | examine the convicted person to establish the state of health and the ability to work | after admission to the prison
+42.2 | o | PA | enter the finding on health and ability to work in the health record and the file | ~
+43.1 | o | PA | provide convicted persons with health care: medical examinations, treatment in the prison, hospital treatment, vaccination, specialist examinations and dental care | ~
+43.2 | o | PA | engage specialist doctors of other health institutions for specialist examinations | ~
+43.3 | o | PA | carry out the treatment in the prison's infirmary by the specialist's instructions | the specialist treatment does not require sending the person to a health institution outside the prison; ~
+44.1 | o | PA | bear the costs of treatment and of travel there and back | the convicted person is sent to treatment in a health institution outside the prison
+44.2 | o | C | bear the costs of treatment personally | the person injured himself or herself intentionally
+44.3 | c | D | give the decision on recovering the costs of treatment of st. 2, on the basis of their calculation
+44.4 | c | D | issue the instruction on obtaining external specialist medical and dental services | the convicted person wants the service at his or her own cost
+45.1 | o | PA | enable convicted persons to have the oral cavity treated and teeth extracted in the dental surgery | while serving the sentence; ~
+45.2 | o | C | bear the costs of making dentures and of the treatment and repair of teeth
+45.3 | p | C | file a request for dental treatment or new teeth | the person came to serve the sentence with diseased teeth; the person wants them treated or wants new ones for aesthetic reasons
+45.4 | c | D | decide on the request | | | O zahtjevu...Zavoda
+45.4 | d | RB | obtaining the service and paying for it are regulated by the instruction of čl. 44 st. 4 | | | a pribavljanje
+46.1 | o | PA | carry out medical examinations in the prison's outpatient room by the work schedule of the health care sector | ~
+46.2 | o | C | report for a medical examination of the next day to the guard in the pavilion during the evening roll-call
+46.3 | p | C | ask for the doctor's help during the whole day | an injury at the workplace or another urgent case
+47.1 | p | C | obtain medicines and orthopaedic aids at his or her own cost or receive them from family members | the prison does not have them
+47.2 | c | DR | approve the medicines and aids of st. 1 | with the prison director's consent
+48.1 | o | PA | house ill convicted persons for whom treatment is ordered in the prison's infirmary | ~
+48.2 | c | assistant director for health care (pomoćnik direktora za poslove zdravstvene zaštite) | be responsible for the stay of convicted persons in the infirmary
+49 | o | C | undergo a regular sanitary examination under the general regulations, and be shaved and have the hair cut tidily | the person works in the kitchen, bakery, shop, barber's shop or another place in direct contact with food and people
+49 | o | PA | supply the convicted person with the prescribed clothing and footwear | the person works in the kitchen, bakery, shop, barber's shop or another place in direct contact with food and people; ~ | | a moraju...obućom
+50.1 | d | RB | hygiene measures cover personal and collective hygiene
+50.2 | o | C | carry out personal and collective hygiene
+50.3 | d | C | answers in discipline for not carrying out personal and collective hygiene
+51.1 | o | C | keep up personal hygiene every day
+51.2 | o | PA | enable every convicted person to bathe at least once a week in the central bathroom | ~ | count_per_week_min=1
+51.3 | p | PA | enable convicted persons to bathe or shower every day | in view of the workplace and the conditions of work and stay; ~
+52.1 | o | C | hand personal things in to the prison laundry for washing and drying
+52.2 | o | PA | wash and dry the laundry by the schedule set in the order on daily activities | ~
+52.3 | p | C | have own things washed and dried apart from those of other convicted persons | at the person's request; at the person's own cost
+52.4 | c | D | regulate the use of the service of st. 3 by a separate instruction
+53.1 | o | PA | provide for the regular shaving and haircutting of convicted persons
+53.2 | o | C | shave regularly without help
+53.3 | p | PA | enable convicted persons to wear a tidy beard and longer hair | for reasons of health or religion; to preserve the person's self-respect; ~
+53.4 | o | C | have the hair cut in the barber's shop | the person is not in solitary confinement, in isolation, in the admission and observation unit or, for reasons of health or others, in separate rooms
+53.5 | p | PA | enable a convicted person to be shaved in the barber's shop | the person has no means for shaving, has psychophysical impairments or is treated in the infirmary; ~
+53.6 | o | PA | cut the hair of convicted persons in pavilions IV and VI by the schedule of the order on daily activities | ~
+54.1 | o | PA | clean and air every day the rooms in which convicted persons stay and which they use every day | ~ | count_per_day_min=1 | Prostorije...provjetravaju
+54.1 | o | PA | shake out blankets at least twice a month | ~ | count_per_month_min=2 | a najmanje
+54.2 | o | C | take part in the general cleaning of the common rooms, held every seven days | | interval_days=7
+54.3 | o | ED; G; medical staff of the prison | supervise directly the hygiene of the bedrooms and rooms in which convicted persons stay
+54.4 | o | HC | check the hygiene of all rooms in which convicted persons stay at least once a week | | count_per_week_min=1
+54.5 | o | HC | make a record of the check, with the defects seen, the measures and the time limit for the responsible person to remedy them
+54.6 | o | HC | inform the prison director that the measures of st. 5 were not carried out
+55.1 | c | D | appoint the hygiene commission by a decision
+55.2 | d | HC | has a mandate of two years | | mandate_years=2
+56.1 | o | HS | take the measures and actions within its competence | an infectious disease appears, or in comparable situations
+56.2 | o | competent services (nadležne službe) | disinfect the rooms in which convicted persons live and work and rid them of rodents
+57.1 | p | C | satisfy religious needs in line with the religious rules of his or her denomination
+57.2 | p | C | exercise the right of st. 1 in the admission and observation unit, in solitary confinement and in isolation | the security of the prison is not disturbed; convicted persons of another faith are not hindered
+57.3 | x | C | press other convicted persons to pray, carry on any kind of propaganda in this field, impose own religious views on others or abuse the practice of religion on any ground
+58.1 | p | C | use the rooms specially adapted for religious needs
+58.2 | o | PA | maintain the rooms of st. 1 as to hygiene and preparation for the services | ~
+58.3 | o | C | maintain the rooms for religious needs | the person is a believer who uses them
+59.1 | d | RB | the rooms for religious needs are used at the time needed for religious needs and duties, in line with the religious rules of the denomination
+59.2 | p | D | approve the use of the rooms of st. 1 at another time | exceptionally
+60.1 | p | C | possess religious books and other articles that serve religious services
+60.2 | x | C | possess books and other means that propagate violence and discrimination against others and those who are different
+60.3 | p | representatives of religious communities; religious officials | visit convicted persons for religious services and confession | at the time of religious holidays, lectures and similar religious events
+61.1 | p | C | be absent from work while the religious duty lasts | the person is at work at the time of the religious duty
+61.2 | o | WI | refuse the convicted person leave to attend the service, and enable the missed service to be held later | the production process does not allow the absence
+61.3 | o | C | report to work immediately after the religious service ends
+62.1 | o | PA | enable a believer to have food by the religious rules of the fast | during the fast; ~
+62.2 | o | C | announce the intention to fast to the prison director in writing
+62.3 | o | PA | enable believers to meet religious officials without restriction | during religious holidays; ~
+63.1 | p | C | be absent from work in line with the law | the person is a believer
+63.2 | o | C | announce the use of the right of st. 1 at least seven days before the religious holiday | | deadline_days_before=7
+63.3 | o | PA | enable the convicted person to spend religious holidays with the family | the person uses privileges outside the prison; ~
+64.1 | p | C | receive letters from authorities and other institutions and send them submissions to protect rights and legally protected interests, without restriction and control
+64.2 | p | convicted foreign national (osuđeni strani državljanin) | address the consular bodies of his or her state or of the state protecting its interests | a separate law does not provide otherwise
+65.1 | o | C | hand in complaints, appeals, requests and other written submissions of čl. 64 through the records unit
+65.2 | o | PA | issue a receipt for the submission of st. 1 | at the convicted person's request; ~
+66.1 | o | official of the records unit (referent) | take down the submission of an illiterate convicted person who cannot write one, in a record
+66.2 | p | C | possess files and laws on the regulation of his or her rights
+67.1 | p | C | correspond with members of his or her family without restriction
+67.2 | o | C | give the telephone numbers he or she will call in the admission and observation unit | on admission to the prison
+67.3 | o | T | obtain the telephone numbers the convicted person will call | the person is already serving a prison sentence
+67.4 | x | C | register more than 7 telephone numbers | | count_max=7 | Osuđena...telefonskih brojeva
+67.4 | o | C | name first the numbers of close family, then of wider family, friends, persons who can help in the treatment and the lawyer | | | tako što
+67.5 | o | C | fill in the form for telephone numbers: the number, the name and residence of the person and the relation to the convicted person, for every number
+67.6 | o | PA | deregister the telephone numbers within 24 hours of the convicted person's release | ~ | deadline_hours=24; deadline_from=release
+67.7 | d | RB | the form for telephone numbers is a part of these house rules
+67.8 | o | PA | check the telephone numbers and persons named in the form, by checking whether the persons are in any police or court record | by assessment; ~ | | Nakon...evidencija
+67.8 | p | PA | allow or prohibit telephone calls with a person named in the form | in line with the check; on the basis of a discretionary assessment from the aspect of security; ~ | | te će se
+67.9 | p | C | change one of the registered numbers | after three months; on a written request with reasons | interval_months=3
+67.9 | p | AT; ED | approve a change of a registered number before three months have passed | exceptionally; on a written request with reasons | | a izuzetno
+67.10 | o | C | fill in a new form for a new telephone number | ~
+67.11 | o | PA | deliver the data on telephone numbers to the telecom operator with which the contract was made | | | Zavod...usluge
+67.11 | o | telecom operator (telekom-operater) | update the data regularly | | | i koji će
+67.12 | p | ED | prohibit the convicted person from using the telephone for a time the educator sets (no maximum is named) | the person abused the telephone and the telephone box
+67.13 | c | D | regulate the work of the telephone box by an instruction | on the proposal of the security sector
+68.1 | o | C | send letters through the prison's parcel office, under the supervision of a guard
+68.2 | o | PA | keep a separate record of the items received | ~
+68.3 | o | G | open the letter in the convicted person's presence at the parcel office and hand it over
+68.4 | o | PA | take away, with a record, impermissible things found in the letter | ~
+68.5 | o | PA | book money found in the letter to the convicted person's deposit and issue a written receipt | ~
+69.1 | p | C | receive visits of close family members lasting one hour | | duration_hours_max=1 | Osuđene...jedan sat
+69.1 | p | C | receive visits of other persons | the prison director approves | | a po odobrenju
+69.2 | p | D | approve visits longer than one hour | the family members come from abroad or from other distant cantons, or the convicted person deserves it by good results of treatment | duration_hours_over=1
+69.3 | o | G | supervise visits directly, in a specially furnished room
+69.4 | o | C | behave in an exemplary way | during the visit
+69.5 | o | G | end the visit | the convicted person or the visitor behaves improperly during the visit; the guard is on duty
+70.1 | d | RB | visits are held every day during working hours except 'petka i subote/nedjelja i ponedjeljak' (as printed: Friday and Saturday / Sunday and Monday)
+70.2 | o | PA | receive visits on a state holiday, whatever the day | ~
+71.1 | p | C | be visited, at his or her request, by a lawyer or a proxy who represents the person (the sentence breaks off: 'zastupa u skladu.')
+71.2 | p | C | be visited, at his or her request, by a notary engaged at his or her own cost
+71.3 | x | C | have a visit of čl. 71 of more than two hours | the visitor is a lawyer, a proxy or a notary | duration_hours_max=2
+72 | p | C | be visited by a religious official of his or her faith for up to 2 hours | | duration_hours_max=2
+73.1 | p | C | receive parcels of up to 10 kg by post through the parcel office | | weight_kg_max=10
+73.2 | x | C | receive food and drinks in a parcel of st. 1
+73.3 | p | D | allow convicted persons to receive a parcel with meat and meat products | at the time of religious holidays
+73.4 | x | C | receive a parcel with meat and meat products heavier than 2 kg | the text says the parcel 'of st. 4' (as printed; st. 3 has it) | weight_kg_max=2 | | ! čl. 73 st. 3
+73.5 | p | C | receive up to 800 cigarettes or 1.5 kg of tobacco a month | | cigarettes_per_month_max=800; tobacco_kg_per_month_max=1.5
+74.1 | p | C | receive parcels by post | | | Osuđene...pošte
+74.1 | o | G | inspect the parcel in detail in the convicted person's presence | | | koje stražar
+74.2 | x | any person other than a close family member | send parcels to convicted persons
+74.3 | x | PA | receive a parcel sent by a person who is not on the visiting card (karton posjeta) | ~
+74.4 | p | other persons | send parcels to the convicted person from time to time | the convicted person has no close family members; the director approves; on the proposal of the treatment sector
+74.5 | o | PA | return the parcel to the sender at the convicted person's cost and issue the convicted person a receipt for the things taken away | the parcel came by post; the sender's data are not given on it 'te kada' (as printed: and when) it contains impermissible objects; ~
+74.6 | o | PA | refuse impermissible things and return them to the person who brought the parcel | the parcel came at a visit; ~
+75.1 | p | D | suspend the receipt of parcels temporarily (no maximum is named) | an epidemic and infectious disease appear
+75.2 | o | PA | acquaint convicted persons with the reasons for the suspension in a suitable way | ~
+76.1 | d | RB | the monthly amount of money the convicted person disposes of is the average monthly wage in the Federation for the previous month by the last official figure | | monthly_average_wages_max=1
+76.2 | o | PA | keep the money of st. 1 in order on a separate account (deposit), in line with the law and the regulations on financial operations | ~
+76.3 | x | C | transfer money from the deposit account of one convicted person to another | ~
+76.4 | p | C | send money to persons outside the prison who are on the visiting card, an authorised lawyer, a notary, a health institution in which the person was treated at his or her own cost, or another body to which a payment is needed and for which the person has proper documents
+76.5 | x | any person other than a visitor on the card of regular and extraordinary visits | pay money in for the convicted person at visits
+77.1 | o | PA | recover from the convicted person's money material damage established in line with the law | on the basis of a final and binding decision; ~
+77.2 | o | PA | act on the decision of the competent court establishing the convicted person's monetary obligation to a third person | no limit to a share of the payment for work is named
+78 | p | C | be informed directly of the state of the money on his or her deposit account by the official in charge
+79 | p | PA | form a fund for help to convicted persons from their earnings | ~ | | U Zavodu...zarada
+79 | c | prisoners' councils (osuđenički savjeti) | decide on the distribution of the fund | the fund was formed | | o čijoj
+80.1 | p | C | use the uninterrupted rest laid down by the labour law of the Federation | | | | Zakon o radu Federacije BiH
+80.2 | d | RB | the daily, weekly and annual rest are used in the manner laid down by these house rules
+81.1 | d | RB | the work of convicted persons, rights and duties arising from it and payment are laid down by the rulebooks on workplaces for convicted persons, on payments for their work and on safety at work
+81.2 | d | RB | relations not regulated by the rulebooks of st. 1 are regulated by these house rules
+81.3 | o | PA | end the decision on the convicted person's work | solitary confinement was imposed with final effect, or the person was reclassified into group C on another ground in the prescribed procedure; ~
+82.1 | o | economic unit of the prison (privredna jedinica); other sectors employing convicted persons | deliver their needs for workers
+82.2 | o | assistant directors of the sectors in which convicted persons work | deliver the request of st. 1 in writing
+82.3 | o | assistant directors of the sectors in which convicted persons work | deliver the request to the assistant director for treatment, with the name of the workplace, the number of workers needed and the health and qualifications needed
+82.4 | c | AT | give the decision assigning the convicted person to a workplace | on the basis of the request of st. 1; the convicted person agreed in writing to the work
+83.1 | p | C | object to the decision of čl. 82 st. 4 within 8 days of receiving it | | deadline_days=8; deadline_from=receipt of the decision
+83.2 | d | RB | the objection does not suspend the execution of the decision
+83.3 | o | C | file the objection with the prison director | ~
+83.4 | o | D | decide on the objection within eight days | | deadline_days=8
+83.5 | d | RB | the director's decision on the objection is final and binding
+84.1 | p | C | give notice of the job accepted within the period of the labour law | | | | Zakon o radu
+84.2 | o | PA | issue a decision on the temporary end of work | the convicted person is on sick leave for more than 30 days; the prison doctor's opinion was obtained beforehand; ~ | duration_days_over=30
+84.3 | o | DR | issue a certificate of sick leave to convicted persons sent on sick leave after a medical examination
+84.4 | o | PA | deliver the certificate of sick leave to the work instructors | ~ | | Potvrda...instruktorima
+84.4 | o | WI | deliver the certificate with the monthly work sheet to the economic affairs sector | | | koji će
+84.5 | o | assistant director of the sector in which the convicted person works | deliver the information of st. 2 to the assistant director for treatment
+84.6 | o | PA | consider the convicted person's work again after the treatment ends | ~
+85 | p | C | work outside the prison as the law on the execution of criminal sanctions lays down | | | | L
+86.1 | o | C | improve professionally at work, form working habits and strengthen the sense of responsibility and self-respect (treba) | in line with the treatment planned
+86.2 | o | C | do the assigned jobs diligently and conscientiously and report to the workplace 5 minutes before working hours start | | minutes_before=5
+86.3 | o | PA | hold a roll-call in the pavilions and workshops before convicted persons go to the workplace | ~
+86.4 | o | WI | take convicted persons over after the roll-call and the record and escort them to the workplaces
+86.5 | o | C | keep to the instructions of the instructor and other officials supervising the work and to the regulations on safety at work and fire protection
+86.6 | o | PA | hold a period of training before the convicted person joins the work | ~ | | Prije...obuke
+86.6 | o | C | sign a statement that he or she is trained for the job | after the training | | nakon kojeg
+87 | p | C | use annual rest of at least 18 and at most 30 working days | the person spent at least six months at work in the prison | leave_days_min=18; leave_days_max=30; work_months_min=6
+88 | p | C | receive one day of annual rest for every completed year of work | | leave_days_per_year_of_work=1
+89 | p | C | have the annual rest increased by 3 working days | the person works in the foundry | extra_leave_days=3 | - za rad u livnici
+89 | p | C | have the annual rest increased by 2 days | the person works in another plant of the economic unit | extra_leave_days=2 | - za rad u ostalim
+89 | p | C | have the annual rest increased by 1 day | the person does other jobs | extra_leave_days=1 | - za rad na ostalim
+90.1 | o | C | do the work of keeping the prison clean and enabling normal life and work in it
+90.2 | x | PA | let the work of st. 1 last more than 2 hours a day | ~ | hours_per_day_max=2
+91.1 | o | sectors in which convicted persons work | plan annual rests so that the work is continuous and all working convicted persons can use the annual rest within the calendar year
+91.2 | o | WI | deliver the plan and proposal of annual rests to the assistant director for treatment for a decision
+92.1 | o | PA | keep order and discipline in the life and work of convicted persons | ~
+92.2 | d | RB | order and discipline are laid down by the order on the time of getting up, leaving the rooms, use of free time and the movement of convicted persons, for each pavilion or unit
+92.3 | c | D | issue the order of st. 2
+*93 | d | order of čl. 92 | settles all questions of the life and work of convicted persons, especially getting up by shifts or another criterion, hygiene times, meal times, the manner and conditions of health care, working hours of the canteen and coffee kitchen, of the store and the prisoners' workshops and their use, times of free activities, times in the fresh air, the schedule at weekends and on holidays, the schedule of education, work by shifts, and other questions of importance for work, life, order and discipline
+94 | x | C | cause damage to the property and inventory of the prison or the property of other convicted persons intentionally or by gross negligence (minor disciplinary breach, item 1) | | | 1. namjerno
+94 | x | C | fail to keep up personal and collective hygiene (minor disciplinary breach, item 2) | | | 2. neodržavanje
+94 | x | C | keep the bedroom and bed untidy (minor disciplinary breach, item 3) | | | 3. neurednost
+94 | x | C | incite other convicted persons to commit disciplinary breaches (minor disciplinary breach, item 4) | | | 4. podstrekavanje
+94 | x | C | lie and sleep at a time when it is not allowed (minor disciplinary breach, item 5) | | | 5. ležanje
+94 | x | C | enter bedrooms in footwear (minor disciplinary breach, item 6) | | | 6. ulazak
+94 | x | C | wear clothing and footwear not in line with the order on daily activities (minor disciplinary breach, item 7) | | | 7. nošenje
+94 | x | C | be late for the counting of convicted persons (minor disciplinary breach, item 8) | | | 8. kašnjenje
+94 | x | C | stay in places where it is not allowed (minor disciplinary breach, item 9) | | | 9. boravak
+94 | x | C | move near the wall that surrounds the prison (minor disciplinary breach, item 10) | | | 10. kretanje
+94 | x | C | prepare meals, make coffee or other drinks in the rooms in which convicted persons live (minor disciplinary breach, item 11) | | | 11. pripremanje
+94 | x | C | state untruths in writing or orally that harm officials (minor disciplinary breach, item 12) | | | 12. pismeno
+94 | x | C | commit another breach laid down in these house rules or the instructions and orders of the prison director (minor disciplinary breach, item 13) | | | 13. drugi
+95 | d | RB | the disciplinary procedure against a person serving a prison sentence, long-term or home imprisonment is conducted in line with the law and the rulebook 15/99 on clothing and footwear, disciplinary procedure, solitary confinement and isolation
+96.1 | o | PA | open the disciplinary procedure on the basis of a proposal to open it against the convicted person | ~
+96.2 | c | D; DD; assistant directors (pomoćnici direktora) | open the procedure to establish disciplinary liability
+97.1 | o | PP | submit the proposal on the basis of a disciplinary report | ~
+97.2 | o | O | file a disciplinary report against the convicted person | the official learned of a disciplinary breach and of who committed it
+98 | p | PP | ask that the security sector carry out certain investigative actions, as quickly and briefly as possible | before the proposal to open the disciplinary procedure is submitted
+99.1 | o | SS | inform the person authorised to propose | it does not agree with the proposal for investigative actions
+99.2 | o | PP | decide to submit the request or to reject the disciplinary report | the notice of st. 1 was received
+99.3 | o | PA | enter the actions of this article on the report as an official note | ~
+100.1 | o | PP | include in the proposal to open the disciplinary procedure the name and registry number of the convicted person, a short description of the breach, the evidence to be taken, and the proposal that the person be found guilty and punished in line with the law
+100.2 | o | PP | enclose the report with a short description of the breach, evidence and the educator's opinion | ~
+101 | o | ED | include in the written opinion basic data on the convicted person's behaviour and the course of the treatment so far
+102.1 | o | PP | deliver the proposal to open the disciplinary procedure to the prison's registry | ~ | | | čl. 100
+102.2 | o | RO | deliver the disciplinary file to the president of the disciplinary commission | the proposal was registered and the file formed; ~
+102.3 | o | RU | hand a copy of the request to the convicted person against a delivery slip, which goes to the president of the disciplinary commission
+103.1 | d | RB | the disciplinary procedure runs from the day the proposal to open it is delivered to the convicted person
+103.2 | o | DC | end the disciplinary procedure, which is urgent, within three working days of its opening | ~ | deadline_working_days=3; deadline_from=opening of the procedure
+104 | o | DP | examine first whether the breach is laid down by the law or these house rules, whether investigative actions should be carried out or supplemented, whether all actions were taken within the time limits, and whether there are reasons to reject the proposal | the proposal to open the disciplinary procedure was received
+105.1.t1 | o | DP | reject the proposal by a conclusion (zaključak) | the act is not a disciplinary breach laid down by the law and these house rules
+105.1.t2 | o | DP | reject the proposal by a conclusion (zaključak) | there are circumstances that exclude disciplinary liability
+105.1.t3 | o | DP | reject the proposal by a conclusion (zaključak) | there is no proposal of an authorised person, or it is late
+105.1.t4 | o | DP | reject the proposal by a conclusion (zaključak) | there is not enough evidence in the investigative actions, if they were carried out
+105.2 | o | DP | deliver the conclusion of st. 1 to the person who submitted the proposal | ~
+106.1 | p | PP | object to the conclusion of the president of the disciplinary commission within two working days of its delivery | | deadline_working_days=2; deadline_from=delivery of the conclusion
+106.2 | o | PP | file the objection with the prison director | ~
+106.3 | d | RB | the director's decision on the objection is final
+107.1 | o | DP | form a disciplinary panel of members of the commission and their deputies | the proposal was not rejected by a conclusion
+107.2 | d | disciplinary panel (disciplinsko vijeće) | consists of its president and two members | | count_members=3
+107.3 | d | president of the disciplinary commission | is as a rule the president of the disciplinary panel
+108.1 | o | DP | inform the security sector of the day and time of the session of the commission
+108.2 | o | DP | include in the notice the names of the convicted persons who must be present at the hearing | ~
+109.1 | o | DP | summon to the main hearing the convicted person through the security sector, counsel if the person has one, the person who submitted the request and the educator, and other persons as needed
+109.2 | o | DP | leave enough time between the delivery of the proposal and the main hearing for the convicted person to prepare a defence | ~
+109.3 | o | DC | hold the main hearing in the official room meant for it | ~
+110 | o | DC | hold the main hearing | the person who submitted the proposal was duly informed and is absent; ~ | | - ako pretresu ne prisustvuje uredno obaviješteni podnosilac
+110 | o | DC | hold the main hearing | the convicted person's counsel was duly informed and is absent; ~ | | - ako pretresu ne prisustvuje uredno obaviješteni branilac
+110 | o | DC | hold the main hearing | the educator is absent, was duly summoned and gave a written opinion; ~ | | - ako pretresu ne prisustvuje odgajatelj
+110 | o | DC | hold the main hearing | the convicted person is absent; the person gave a written statement on the circumstances of the breach; objective circumstances prevent the person's presence; ~ | | - ako ne prisustvuje osuđena
+111.1 | o | DC | start the main hearing by reading the proposal to establish disciplinary liability | ~
+111.2 | o | DC | invite the convicted person and counsel to present the defence | ~
+111.3 | o | DC | hear at the main hearing the educator, witnesses, expert witnesses and other persons summoned whose statements are necessary | ~
+112 | o | DC | close the main hearing with the final words of counsel and the convicted person | ~
+113.1 | o | disciplinary panel (disciplinsko vijeće) | deliberate and vote after the main hearing is closed
+113.2 | x | PP; C; counsel of the convicted person | be present at the deliberation and voting
+113.3 | d | RB | the deliberation and voting concern the establishment of guilt and the disciplinary penalty
+113.4 | o | disciplinary panel (disciplinsko vijeće) | decide by a majority of votes | ~
+114.1 | o | DP | call the convicted person and announce the disciplinary penalty imposed | after the deliberation and voting
+114.2 | o | DP | announce the penalty in the form of a decision (rješenje) with reasons
+115.1 | o | disciplinary panel (disciplinsko vijeće) | draw up the announced decision in writing within five days of its announcement | ~ | deadline_days=5; deadline_from=announcement of the decision
+115.2 | o | president of the disciplinary panel (predsjednik disciplinskog vijeća) | inform the prison director and state why the decision was not drawn up | the decision was not drawn up in time
+115.3 | o | disciplinary panel (disciplinsko vijeće) | make enough copies of the decision: for the convicted person, the personal file and, if solitary confinement was imposed, the Federal Ministry of Justice | ~
+116 | o | disciplinary panel (disciplinsko vijeće) | include in the written decision an introduction, operative part, reasons, instruction on legal remedy and the signature of the president of the commission or panel | ~
+117 | o | disciplinary panel (disciplinsko vijeće) | include in the introduction the names of the president, members and record keeper, the name of the person who committed the breach, a short description of the breach and its legal qualification, whether the person was present at the main hearing, and its day | ~
+118 | o | disciplinary panel (disciplinsko vijeće) | include in the operative part the convicted person's name and registry number, the decision finding the person guilty with the kind and amount of the penalty, or the decision releasing the person from liability or refusing the proposal | ~
+119 | o | disciplinary panel (disciplinsko vijeće) | state in the reasons the grounds of every point of the decision, which facts it takes as proved and why, its assessment of contradictory evidence, why it did not accept certain evidence, and everything essential for the decision on the penalty
+120 | p | C | appeal to the prison director within 15 days of the delivery of the decision; the appeal is handed to the educator | | deadline_days=15; deadline_from=delivery of the decision
+121.1 | d | RB | the decision contains no reasons and no instruction on legal remedy | the convicted person waived the right of appeal in the record of the hearing; the person does not ask for a written copy of the decision
+121.2 | o | PA | deliver the decision of st. 1 with the whole disciplinary file to the records for the convicted person's personal file | ~
+121.3 | x | PA | deliver the decision of st. 1 to the convicted person | ~
+122.1 | o | RU | deliver the written decision to the convicted person immediately, at the latest within 24 hours | | deadline_hours=24
+122.2 | o | RO | deliver the decision to the organisational units and officials named in it
+123 | o | RU | keep a record of decisions that became binding and inform the competent sectors so that they are executed
+124.1 | p | C | appeal to the prison director against a decision given in the disciplinary procedure, within the period laid down by law; the appeal is handed in through the records unit
+124.2 | d | RB | an appeal filed in time suspends the execution of the decision
+125.1 | o | C | include in the appeal the number and date of the decision, the ground for contesting it, reasons, the proposal to set aside or alter the decision in full or in part, and a signature (treba)
+125.2 | p | C | contest the decision for an essential breach of the disciplinary procedure, a breach of the law and these house rules, wrongly or incompletely established facts, and the decision on the penalty | ~
+126 | o | RU | deliver the appeal with the disciplinary file to the prison director through the registry
+127 | o | D | reject the appeal as late or not allowed | it was filed after the legal period or by an unauthorised person | | - odbaciti
+127 | o | D | refuse the appeal as unfounded and confirm the first-instance decision | the reasons for contesting the decision do not exist; there is no breach of the law | | - odbiti
+127 | o | D | set aside the first-instance decision and return the case to the disciplinary commission | there is an essential breach of the law and these house rules; the facts are incomplete and wrong | | - ukinuti
+127 | o | D | set aside the first-instance decision in part and return that part to the disciplinary commission | the parts of the decision can be separated without harm to a correct decision | | - djelimično
+127 | o | D | grant the appeal and decide himself or herself | the decisive facts were established correctly; a different decision should have been given | | - uvažiti
+128.1 | o | D | include in the decision all the elements of the disciplinary commission's decision
+128.2 | o | D | include in the reasons an assessment of the claims of the appeal and the decisive facts on which the decision is based | ~
+128.3 | d | RB | the director's decision is final
+128.4 | x | C | bring an administrative dispute against the director's decision on the appeal
+129.1 | p | PA | open the procedure for isolation (mjera usamljenja) | the convicted person's acts are a serious danger to the safety of people and property of the prison; ~
+129.2 | c | T | propose isolation | on the initiative of the educator or the security sector
+129.3 | c | educators at a joint meeting (zajednički sastanak odgajatelja) | adopt or reject the proposal | ~
+130.1 | p | PA | open the procedure for isolation (mjera usamljenja) | the convicted person's acts are a serious danger to the safety of persons and property of the prison; the paragraph repeats čl. 129 st. 1; ~
+130.2 | o | T | deliver the reasoned proposal of isolation to the prison director
+131 | o | D | deliver the proposal of isolation to the Federal Ministry of Justice for consent | the director assesses that all conditions for isolation are met
+132.1 | c | D | give the decision ordering isolation | after the Federal Ministry of Justice gives consent
+132.2 | o | RU | hand the decision to the convicted person | ~
+133.1 | p | C | appeal to the Federal Ministry of Justice within 15 days of receiving the decision ordering isolation | | deadline_days=15; deadline_from=receipt of the decision
+133.2 | d | RB | the appeal suspends the execution of the decision ordering isolation
+133.3 | o | RU | deliver the appeal with the decision to the Federal Ministry of Justice
+134.1 | d | RB | the decision on the appeal against isolation is final | | | Rješenje...konačno
+134.1 | x | C | bring an administrative dispute against the decision on the appeal | isolation was ordered | | protiv njega
+134.2 | d | RB | the final decision is enforceable
+135 | o | PA | begin the execution of the decision imposing a disciplinary penalty once it is final | ~
+136 | o | PA | execute the reprimand by telling the convicted person the decision directly, with a warning not to commit disciplinary breaches and to respect the law, the implementing acts, the house rules and the director's orders, instructions and other acts | ~
+137 | o | PA | execute the public reprimand by displaying a notice on the notice board of the re-education collective | ~
+138.1 | o | ES | execute the disciplinary fine on the basis of the final decision delivered to it
+138.2 | o | T | deliver the final decision to the sector of st. 1
+138.3 | o | ES | act on the decision and pay the money into the account of the federal budget
+139.1 | o | PA | execute solitary confinement and isolation by placing the convicted person in the rooms meant for it | ~
+139.2 | o | PA | have the rooms of st. 1 meet the conditions laid down by the law and the implementing regulations | ~
+140.1 | o | DR | examine the convicted person and give written approval | before solitary confinement and isolation
+140.2 | o | DR | examine these convicted persons every day and keep orderly records | during solitary confinement and isolation | count_per_day_min=1
+141.1 | o | PA | interrupt solitary confinement and isolation immediately, for as long as the harmful effects last | the prison doctor finds that they harm the convicted person's health; ~
+141.2 | c | D | give the decision interrupting isolation | on the basis of the prison doctor's finding and opinion
+142 | o | T; SS | propose to the prison director that isolation be ended | they assess that the reasons for it have ceased
+143.1 | c | D | give a decision on the basis of the proposal to end isolation
+143.2 | d | RB | the director's decision of st. 1 is final
+144 | d | damage (šteta) | is a decrease of the prison's property or the prevention of its increase
+145.1 | o | C | compensate damage caused to the prison | the person caused it intentionally or by gross negligence
+145.2 | o | C | bear the damage jointly (solidarno), whatever the guilt ('bez obzira na krivicu') | the persons took part in a riot; the individual liability of the convicted person cannot be established
+145.3 | o | C | pay the costs of escorting or other costs | the person caused them by escape or in other cases laid down by law
+145.4 | o | PA | pay the money recovered under st. 3 into the federal budget | ~
+146.1 | c | DM | establish whether there is damage and its amount
+146.2 | d | DM | consists of a president and two members | | count_members=3
+146.3 | d | DM | its president and members have deputies
+146.4 | c | D | appoint the commission for damage
+147 | o | DM | start work and establish the person who caused the damage, the ground of liability and the amount | it is established that the convicted person caused damage
+148.1 | o | DM | establish the facts of čl. 147 in the form of a record
+148.2 | o | DM | include in the record the convicted person's name and registry number, the ground of liability and the way the damage was established | ~
+149.1 | c | D | give the decision on recovering the damage on the basis of the commission's record | the damage does not exceed 300 KM; the convicted person does not agree to pay it | amount_max_km=300
+149.2 | o | PA | bring proceedings for damages before the competent court | the damage is individually above 300 KM; the convicted person does not agree to pay | threshold_km=300
+150.1 | p | C | appeal to the Federal Ministry of Justice within 15 days against the director's decision on damages | | deadline_days=15
+150.2 | o | C | hand the appeal to the commission for damage | ~
+151.1 | o | DM | deliver the appeal with the file on the damage to the prison director
+151.2 | o | D | answer the appeal and pass it to the Federal Ministry of Justice
+152.1 | d | RB | the Federal Ministry's decision on the appeal is final and enforceable
+152.2 | p | C | bring an administrative dispute against the decision of st. 1 | ~
+153.1 | o | PA | begin the execution of the decision on damages once it is final and enforceable | ~
+153.2 | o | ES | recover the amount of the damage from all the money on the convicted person's deposit
+154.1 | o | LA | give convicted persons legal aid; the prison director chooses the official, who is trained for it
+154.2 | d | RB | legal aid concerns the exercise of the rights and duties of convicted persons in the prison
+155.1 | p | C | ask for legal aid
+155.2 | o | C | tell the educator in writing of the need for legal aid
+155.3 | o | PA | deliver the questions specified in the request to the authorised official so that the answer is prepared | ~
+156.1 | o | LA | prepare the answer to the questions and set the time of the legal aid
+156.2 | o | ED | be present when legal aid is given
+157.1 | o | LA | keep an orderly record of the legal aid given
+157.2 | d | RB | the record of legal aid is public
+158 | p | C | use the privileges laid down by the law, the implementing acts and the instructions of the competent bodies
+159.1 | p | D | grant leave (dopust) of up to 7 days in a year of the prison sentence | the convicted person uses privileges outside the prison; serious illness or death of a close family member | leave_days_max=7
+159.2 | c | D | approve the privileges of st. 1 on the basis of an agreed written proposal of the treatment sector and the security sector
+159.3 | p | D | grant the leave of st. 1 with an escort and continuous supervision of the security sector | the convicted person does not use privileges outside the prison
+159.4 | o | C | enclose the documents needed with the request for the leave of st. 1
+160 | p | D | grant certain kinds of privileges to convicted persons in the classification groups | for good behaviour and effort at work; it is assessed that it could have a good influence and will be an incentive; it can be assumed objectively that they will not be abused
+161.1 | d | RB | the privileges granted differ in extent depending on the classification group
+161.2 | d | RB | as a rule convicted persons in group A, then B, can use the largest extent of privileges, and then those in group C
+162 | p | C | use the annual rest with the family for 18 to 30 days a year | the person is in classification group A; in line with these house rules | leave_days_min=18; leave_days_max=30 | - godišnji
+162 | p | C | use reward leave (nagradni dopust) of 7 days a year | the person is in classification group A | leave_days_max=7 | - nagradni
+162 | p | C | use a weekend of 4 days a month | the person is in classification group A | leave_days_per_month_max=4 | - vikend
+162 | p | C | use one leave to town of 5 hours a month | the person is in classification group A | duration_hours_max=5; count_per_month_max=1 | - jedan izlaz
+162 | p | C | use the restaurant for 2 hours a month | the person is in classification group A | duration_hours_max=2 | - korištenje
+162 | p | C | have two free visits of 2 hours a month | the person is in classification group A | count_per_month_max=2; duration_hours_max=2 | - dvije slobodne
+162 | p | C | have two extraordinary visits a month | the person is in classification group A | count_per_month_max=2 | - dvije vanredne
+163 | p | C | use the annual rest with the family for 18 to 30 days a year | the person is in classification group B | leave_days_min=18; leave_days_max=30 | - godišnji
+163 | p | C | use a weekend of 3 days a month | the person is in classification group B | leave_days_per_month_max=3 | - vikend
+163 | p | C | use one leave to town of 5 hours a month | the person is in classification group B | duration_hours_max=5; count_per_month_max=1 | - jedan izlaz
+163 | p | C | use the restaurant for 2 hours in a reclassification period of 2 months | the person is in classification group B | duration_hours_max=2; interval_months=2 | - korištenje
+163 | p | C | have one free visit of 2 hours a month | the person is in classification group B | count_per_month_max=1; duration_hours_max=2 | - jedna slobodna
+163 | p | C | have one extraordinary visit a month | the person is in classification group B | count_per_month_max=1 | - jedna vanredna
+164 | x | C | use privileges other than those laid down by the law, the implementing acts and the instructions of the competent bodies | the person is in classification group C
+165.1 | o | D | decide on granting all kinds of privileges once in two months | ~ | interval_months=2
+165.2 | c | D | approve the privileges of st. 1 on the basis of a reasoned and documented proposal of the treatment sector
+165.3 | o | T | see to it that all legal conditions for approving and using privileges are met, and obtain the written opinion of the security sector on the security aspect
+166.1 | o | D | hold a request session (molbeni raport), at which convicted persons can put to the director directly requests on status questions they could not settle in regular procedures
+166.2 | o | AT; assistant directors for security and for health care; ED; heads of units; other employees competent for the person's status question | be present at the request session
+166.3 | o | C | submit the request to the competent educator on a separate form, naming the concrete reason
+167.1 | o | PA | suspend the use of privileges outside the prison in the manner of items a) to g) | the convicted person abused them: was late without justification, committed new offences or is suspected of them by the police, consumed narcotics or alcohol, or brought impermissible things into the prison on return; ~ | | Osuđenim...sljedeći način
+167.1.ta | x | PA | consider the convicted person for privileges outside the prison again within 12 months of the return to the prison | the person did not return on time; the person is suspected of a new offence while using the privilege | period_months_min=12; period_from=return to the prison
+167.1.tb | x | PA | consider the convicted person for privileges outside the prison again before the investigation ends, that is, before the indictment is confirmed or rejected | the person returned on time; the competent bodies suspect the person of a new offence while using the privilege | | osuđena osoba...optužnice.
+167.1.tb | x | PA | consider the convicted person for privileges outside the prison before the criminal proceedings end with final effect | the indictment against the person is confirmed | | U slučaju da protiv...te optužnice.
+167.1.tb | o | PA | consider privileges outside the prison after the rejection of the indictment | the indictment is rejected; ~ | | U slučaju da optužnica
+167.1.tc | x | PA | consider the convicted person for privileges outside the prison again within 12 months of being brought to the prison | the person did not return on time; the police brought the person back | period_months_min=12; period_from=being brought to the prison
+167.1.td | x | PA | consider the convicted person for privileges outside the prison again within 3 months of the return to the prison | the person did not return on time; the person returned alone within 24 hours | period_months_min=3; period_from=return to the prison; deadline_hours=24 | osuđena...u zavod, dok
+167.1.td | x | PA | consider privileges outside the prison within the next 6 months | the person returned alone after 24 hours had passed | period_months_min=6; duration_hours_over=24 | dok osuđenim
+167.1.te | x | PA | consider the convicted person for privileges outside the prison again within 12 months of the return to the prison | the person tried to bring in narcotics or other impermissible things on return | period_months_min=12; period_from=return to the prison
+167.1.tf | x | PA | consider the convicted person for privileges outside the prison again within 6 months of the return to the prison | the person returned under the influence of narcotics (a drug test is obligatory) | period_months_min=6; period_from=return to the prison
+167.1.tg | x | PA | consider the convicted person for privileges outside the prison again within 3 months of the return to the prison | the person returned under the influence of alcohol (an alcohol test is obligatory) | period_months_min=3; period_from=return to the prison
+167.2 | c | T | give the final proposal of the decision on using privileges outside the prison again, on the basis of the evaluation of the treatment | the period of items a) to g), a formal condition only, has expired | | Konačan...tretmana.
+167.2 | o | T | take into account especially the kind and gravity of the abuse, behaviour during the suspension, the length of the sentence and the part not served, the consequences for general security and the assessed risk of future behaviour | the use of privileges outside the prison is considered again | | Pri tome
+168.1 | x | PA | grant a free visit in a separate room with anyone but the wife or non-marital female partner ('suprugom') | ~
+168.2 | o | C | prove the marriage by an extract from the register of marriages not older than 6 months | ~ | document_age_months_max=6
+168.3 | o | C | prove the non-marital union by a certificate of the competent municipal social care body of the convicted person's residence | ~
+168.4 | o | PA | search the convicted person and the visitor before and after the visit of st. 1 | ~
+169.1 | p | C | express by a complaint (pritužba) dissatisfaction with daily events in the prison and the acts and attitude of the director, prison staff and other convicted persons
+169.2.ta | p | C | complain about the attitude, act or decision of an official
+169.2.tb | p | C | complain about the conditions of stay in the prison
+169.3 | c | D | issue the instruction on the procedure of submitting, deciding and recording appeals and complaints of convicted persons
+170.1 | c | D; DD | grant privileges
+170.2 | p | D | authorise the assistant director for treatment to approve all kinds of privileges used inside the prison
+171.1 | d | RB | the powers of the director and the deputy of čl. 170 are laid down by the law and the bylaws on this matter
+171.2 | p | C | complain to the prison director about the approval of all kinds of privileges
+171.3 | o | D | obtain the opinion of the treatment sector and decide on the complaint
+172.1 | d | RB | the limits on receiving parcels and visits are laid down by these house rules
+172.2 | d | RB | the limits on using privileges are laid down by these house rules and by instructions or orders of the competent bodies
+173.1 | p | PA | separate convicted persons from the collective in special rooms for enhanced individual treatment (pojačani individualni tretman) | they continuously disturb the security of the prison and endanger the safety of other convicted persons and property; ~
+173.2 | c | T | decide on ordering and ending enhanced individual treatment | in consultation with the security sector
+173.3 | x | T | let the separation last less than 30 or more than 90 days | ~ | period_days_min=30; period_days_max=90
+173.4 | o | C | serve enhanced individual treatment in the unit for it in pavilion IV or in suitable rooms of pavilion II
+174.1 | p | PA | enable persons under enhanced individual treatment to attend classes, sports and other activities | the security and technical conditions allow it; ~
+174.2 | o | PA | enable persons under enhanced individual treatment to spend at least 2 hours a day in the fresh air | ~ | hours_per_day_min=2
+175.1 | d | free time (slobodno vrijeme) | is the set of activities to which convicted persons can devote themselves by their own will and without force: rest, entertainment, information, education, voluntary sports and free creative work
+175.2 | d | free time (slobodno vrijeme) | does not include time of duty at the workplace, the duty of personal and collective hygiene and other work linked to daily duties under these house rules
+176.1 | d | organised use of free time | means organising convicted persons to join voluntarily in entertainment, educational and sports activities and to show their creative potential in line with their abilities
+176.2 | x | PA | use force to include convicted persons in the organised use of free time | ~
+177.1 | x | PA | limit the inclusion of convicted persons in the organised use of free time on a ground other than a security assessment of the security sector and the treatment sector | ~
+177.2 | o | PA | not allow the convicted person to join, or exclude the person who has joined | the services of st. 1 assess that the person will abuse the activity; ~
+177.3 | d | RB | the ban or exclusion lasts as long as security and other circumstances justify it (no maximum is named)
+178.1 | o | PA | plan the cultural and educational life of convicted persons in free time by a yearly plan and programme | ~
+178.2 | c | D | adopt the plan and programme of st. 1 | on the proposal of the treatment sector
+178.3 | o | D | adopt the programme by 15 January for the current year | ~ | deadline_date=15 January
+*179.1 | o | PA | organise educational life in the prison as primary and secondary education, foreign language courses, sections of cultural and entertainment life, reading of daily and weekly papers by collectives, lectures and library activities | ~
+179.2 | o | ED | control the educational life of convicted persons
+179.3 | o | PA | carry out the education of st. 1 in line with the law, these house rules and the plan and programme of education | ~
+*180 | o | PA | organise entertainment in the prison as films in the cinema room, theatre and music shows, and following television and radio programmes | ~
+181.1 | o | PA | organise sports life in the prison: football, basketball, volleyball, table tennis, athletics and other sports, to strengthen the physical ability of convicted persons and for recreation | ~
+181.2 | d | RB | the manner of organising sports, times of competitions and other matters are set in the yearly plan and programme of the use of free time
+182.1 | o | PA | organise, by inclination, music, drama, folklore, recitation, art, painting, pyrography and handicraft sections, macramé, wood carving and other sections in which there is a justified interest and for which the material conditions can be provided | ~
+182.2 | p | ES | sell on the market products convicted persons make in the sections
+182.3 | o | PA | use the earnings of st. 2 to obtain material, sports equipment and other objects useful to convicted persons in the organised use of free time | ~
+183 | d | RB | the organisation of the sections, their work and working hours are regulated by the yearly plan and programme
+184.1 | o | PA | organise classes for basic education and for vocational education and training, in line with the regulations on primary and secondary education | for younger adult convicted persons who have not finished primary or secondary school; ~
+184.2 | o | PA | organise the classes of st. 1 also for other convicted persons for whom it is useful and needed | ~
+185.1 | o | PA | enrol pupils and hold classes in line with the regulations on primary and secondary education and the curricula | ~
+185.2 | o | PA | take account, in the choice of trade and occupation, of the convicted person's abilities, wishes and inclinations, the length of the sentence, the prison's possibilities for practical classes and other circumstances of importance for the execution of the sentence | ~
+186.1 | p | C | receive a certificate (svjedodžba) of the school finished | after the schooling ends | | Po završetku...školi
+186.1 | x | PA | let the certificate show that the education was acquired in the prison | ~ | | iz koje
+186.2 | o | PA | hand the certificate to the convicted person after the sentence is served, and earlier as needed | ~
+187 | o | C | repay the prison the costs of education that arose until the interruption, in line with the law and these house rules | the person interrupts the education started in the current school year by his or her own fault
+188 | p | PA | issue the convicted person on release a certificate of the time spent at the jobs done while serving the sentence, for use in finding employment | ~
+189.1 | o | PA | form prisoners' councils (osuđenički savjeti), whose aim is to develop the independence and responsibility of convicted persons through a part in their re-education | ~
+189.2 | p | C | take an active part, through the councils, in solving problems of daily life in the prison
+190.1 | d | prisoners' councils (osuđenički savjeti) | work directly and indirectly
+*190.2 | d | prisoners' councils (osuđenički savjeti) | work directly through the conference of the re-education collectives and the conference of all convicted persons in the prison
+*190.3 | d | prisoners' councils (osuđenički savjeti) | work indirectly through the councils of the re-education collectives and the central prisoners' council
+191 | p | C | give proposals and start initiatives through the councils that help to solve daily problems of order, discipline, hygiene, and educational, cultural, sports and other useful activities, to improve the conditions of serving the sentence
+192.1 | o | prisoners' councils (osuđenički savjeti) | elect commissions as their auxiliary bodies | ~
+192.2 | c | D | issue the rules on the work of prisoners' councils, which regulate the constitution and scope of work of the councils of the collectives, the central council and the commissions
+193 | o | PA | execute juvenile imprisonment in the unit of juvenile imprisonment within the closed prison in Zenica | ~
+194 | o | PA | execute juvenile imprisonment in line with the law on children and juveniles in criminal proceedings and the bylaws based on it | ~ | | | M
+195 | d | RB | the law on the execution of criminal sanctions, these house rules and the other implementing regulations and instructions apply accordingly to juvenile imprisonment | the question is not regulated by the regulations of čl. 194; they are not contrary to the law on children and juveniles in criminal proceedings | | | L; M
+196.1 | o | PA | release the convicted person on the day the sentence expires or the day conditional release starts to run | ~
+196.2 | o | PA | release the convicted person on the last working day before | the last day of the sentence falls on a non-working day (Sunday or a state holiday); ~
+196.3 | o | PA | release the convicted person on non-working days too | a fine was replaced by imprisonment; ~
+196.4 | o | PA | inform the court of the release within 8 days | | deadline_days=8
+197 | o | PA | inform immediately of the date of release the internal affairs body in whose area the convicted person's residence or stay is registered, and the defence body in whose military record the person is kept
+198.1 | o | PA | free convicted persons from work three days before release, so that they prepare for it | ~ | days_before_release=3
+198.2 | o | PA | settle in that period all obligations towards the convicted person (payment for work, personal things, savings and others) | | | Zavod...i drugo)
+198.2 | o | PA | take a written statement on whether the person has monetary claims against the prison and on what ground | ~ | | a od osuđene
+198.3 | o | C; O; two witnesses present at the statement | sign the statement, given before the authorised employee | | count_witnesses=2
+199 | o | C | return in time all means of work issued | on release from the prison sentence | | Osuđena...sredstvima rada
+199 | o | C | compensate the prison for the actual value of the means of work | they were not returned | | a ukoliko
+200.1 | o | DR | examine the convicted person before release and enter the data on the state of health in the health record
+200.2 | o | PA | place the convicted person in the nearest health institution for treatment | the person is seriously ill at release and therefore unable to travel; ~
+200.3 | o | PA | bear the costs of treatment for the first month | the convicted person has no means to pay them | period_months=1 | Ako osuđena...snosi Zavod
+200.3 | o | municipality of the convicted person's residence when sent to serve the sentence (općina) | bear the costs of treatment after the first month | the convicted person has no means to pay them | | a nakon toga
+201.1 | p | C | have the costs of transport to the earlier residence or to the residence of close family | the person is released from the prison
+201.2 | o | PA | bear the costs of transport of st. 1
+202 | o | PA | give the convicted person clothing or footwear free of charge | the person released has none and no means to obtain them
+203.1 | o | PA | name the place in which the conditionally released person will stay during conditional release | ~
+203.2 | o | CR | report to the bodies 'of the previous article' on arrival in the place of stay (as printed: čl. 202 names no body, čl. 197 does; no time limit is named) | | | | ! čl. 202; čl. 197
+203.3 | o | CR | inform the bodies 'of the previous article' of a change of the place of stay (as printed: čl. 202 names no body, čl. 197 does) | the place of stay changes | | | ! čl. 202; čl. 197
+204.1 | o | PA | issue a certificate of the sentence served or of conditional release | the person served the prison sentence or was released conditionally; ~
+204.2 | o | D | issue the certificate of st. 1 on the form laid down by the Federal Minister
+205 | o | PA | inform in time the social protection body of the convicted person's residence | the person needs help after release, especially temporary housing and food, necessary treatment, a new environment, settling family matters, finding employment, finishing vocational training or money for the most necessary needs
+206 | o | PA | enable representatives of health and social protection bodies, employment services and other interested organisations to visit convicted persons, to learn of their personal and family problems, take part in solving them and organise the reception needed after release
+207.1 | o | SW | establish contacts with the convicted person's family while the sentence is served | it is possible
+207.2 | o | SW | establish contacts with the centre for social work of the convicted person's residence, to prepare the person for release | from the assignment to a prisoners' collective
+207.3 | o | SW | establish in these contacts the social history of the convicted person's family and any possibility of employment after the sentence
+208 | c | D | lay down by orders and instructions closer provisions on the daily life and work of convicted persons, in line with the law and these house rules
+209.1 | o | PA | keep these house rules available to convicted persons and acquaint all of them with the rules during the stay in the admission and observation unit | ~
+209.2 | o | PA | make enough copies of these house rules available through the prisoners' collectives and library | ~
+210.1 | d | RB | amendments of these house rules are made in the manner and procedure laid down for their adoption
+210.2 | d | RB | the house rules 01-12-2108/01-2 of 28. 6. 2001 cease to apply on the day these house rules enter into force
+211 | d | RB | enters into force on the day the Federal Minister of Justice gives consent

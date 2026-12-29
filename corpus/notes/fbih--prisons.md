@@ -6,7 +6,9 @@ Part of `corpus/notes/fbih.md`, which names the other parts. Sources: `corpus/so
 
 Acts: `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo` (October 2024, S below), `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica` (December 2017, Ze below)
 
-- **Not extracted yet** (norms MH-2959, search MH-2960). L is the law on execution, `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine`; 7/14 the law on juveniles.
+- **Norms** (MH-2959, `scripts/corpus/fbih_prison_house_rules_norms.py`): S 412, Ze 578, every paragraph and item linked. Not searched yet (MH-2960). L is the law on execution, `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine`; 7/14 the law on juveniles.
+- **Reading them.** Both use the addressees and value keys of L's norms, and the same words in S and Ze where the text is the same. `refs` hold only what the text cites, so L's matching article is found by the key or the subject, not by `refs`.
+  Values printed oddly are explained in the norm: S čl. 36 st. 1 (`hours_per_day`, neither a minimum nor a maximum), S čl. 50 st. 13, S čl. 95 item 2, Ze čl. 9 st. 4, 73 st. 4 and 203.
 - **What they are.** Internal acts of a prison's director with the Minister's consent (L čl. 100 st. 2), not in the gazette. Each binds its own prison, so a difference between S and Ze is **no conflict**; it only shows a question to ask of L.
   L leaves much to them: the subjects in čl. 100 st. 1 (among them limits on parcels, visits and privileges), light breaches (93 st. 5), any act the house rules forbid as a serious breach (93 st. 4 item 19), the use of privileges (91), visits of others (87), the 'visina' of the annual rest (79 st. 3).
   A stricter rule is a candidate only where L gives the right or closes the list itself.
@@ -28,6 +30,12 @@ Acts: `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-
   - čl. 35 st. 1 and 57 st. 1: visits and parcels banned in an epidemic, no maximum; čl. 57 until the Minister decides, čl. 35 without him.
   - čl. 50 st. 4: a contact by telephone refused by discretion, no reasons or remedy; st. 12: recording for 'other reasons'; st. 10: no listening in. L 54; European Convention čl. 8.
   - čl. 95: items 1) and 2) give the same case two consequences, 12 months or the end of the investigation. An error for 'se vrati na vrijeme' (Ze čl. 167 b); čl. 50 st. 13 cites a point u) of čl. 72 that does not exist (lint entry).
+  - Found when extracting (MH-2959):
+    - čl. 90: who declares on arrival not to want to work may not use annual rest, leave, free movement or an extraordinary visit; L 89 to 91 have no such ground, and 'dopust' is not limited to that of L 89 st. 1 c, so it seems to cover leave for a death in the family (item d) too. L 91 st. 1 leaves the conditions to the house rules. Work is by the prisoner's choice (čl. 11).
+    - čl. 53 st. 1 and 56 st. 1: the visit of a proxy ('punomoćnik') shares the one visit in seven days, on Fridays and holidays; no rule on a lawyer's visit apart from it. European Convention čl. 6, 8.
+    - čl. 58 st. 5: the director may lower the weight of a parcel by order, no minimum; L 88.
+    - čl. 85 to 87: item c of čl. 82 has free visits only for spouses. The privileges of L 89 st. 1 d to f (illness or death, religious and state holidays) are in no group.
+    - Inside S: čl. 91 st. 2 and 92 are the same rule twice; čl. 53 and 103 both regulate visits, only the first with a limit in number.
 - Zenica:
   - čl. 173 and 174: 'enhanced individual treatment', 30 to 90 days apart in special rooms, decided by the treatment sector, with no consent of the Ministry, no doctor and no appeal. L 99: isolation only by the director with the Ministry's consent, a doctor every day, an appeal, at most a sixth of the sentence and three months without a break. Is it isolation under another name? Čl. 174 st. 2: two hours outdoors; L 71: three.
   - čl. 145 st. 2: damage in a riot is owed jointly 'bez obzira na krivicu'; L 77 st. 1: only for intent or gross negligence. Čl. 187 has education costs repaid; L 77 does not name them.
@@ -45,4 +53,12 @@ Acts: `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-
   - čl. 4 st. 5: a person who reports injuries is not admitted until examined; L 24 and 32 st. 1.
   - čl. 200 st. 3, 201, 202: costs of treatment, travel and clothing on release, which L has not had since 42/11 (notes on L). Čl. 203 st. 2 cites 'organe iz prethodnog člana', which čl. 202 does not name (čl. 197 does), and sets no time; L 116 st. 1: 24 hours. St. 3 has the released person report a move; L 116 st. 2: the prison.
   - čl. 2 st. 2: detention goes on under 'the rules so far' until cantonal ones; the criminal procedure law and 57/03 (MH-2908).
+  - Found when extracting (MH-2959):
+    - čl. 120 has the appeal handed to the educator, čl. 124 st. 1 through the records unit; L 97 st. 5 names neither.
+    - čl. 121: a waiver of appeal in the record leaves the decision without reasons and undelivered (st. 3); L 97 st. 5 counts the 15 days from receipt.
+    - čl. 103 st. 2: the disciplinary procedure ends within three working days; čl. 109 st. 2: enough time for the defence. No consequence of a delay is named.
+    - čl. 44 st. 3: the director decides on recovering treatment costs, no remedy is named; čl. 150 has one for damage (L 77 st. 2).
+    - čl. 81 st. 3: solitary confinement, or a move to group C, also ends the prisoner's work; L 96 st. 2 has two penalties only. No remedy is named.
+    - čl. 162 and 163 give the annual rest with the family as 18 to 30 'dana', čl. 87 as working days; čl. 88 and 89 add days: may the total pass 30 (L 79 st. 1)? Same question as S čl. 61.
+    - čl. 129 st. 1 and 130 st. 1 are one rule twice, as are čl. 20 st. 2 and 4, and čl. 33 and 36 on the canteen's hours.
 - **Same as L, no lead**: admission (S 8 st. 1), privileges after a half, a third or a quarter (S 89, L 90), supervision (S 91, L 89a), appeal in 15 days to the director without an administrative dispute (S 75, Ze 120 and 128; L 97 st. 5 and 6), damage up to 300 KM (Ze 149; L 77 st. 4).
