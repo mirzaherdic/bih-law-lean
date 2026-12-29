@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2912 · norms of the RS laws on pardon 31/25 (98), the register of sexual offenders against children 28/23 (65), amnesty 61/18 (25) and witness protection 48/03 (76): 264, every paragraph and item; leads for MH-2913 in corpus/notes/rs--pardon-amnesty-and-witnesses.md
 - 2026-12-29 · MH-2910 · RS house rules for prison sentences (58/20, 63 articles) and for the correctional home for juveniles (31/12, 118 articles) ingested from the site of the prison in Banja Luka, lost numbers recorded; BIH-3677, 3676, 2161 read again, status unchanged; norms MH-2963, search MH-2964 filed
 - 2026-12-29 · MH-2905 · Ingested four state bylaws on life in prison and detention: house rules (15/20 with 65/20, 19/21, 50/25; 131 articles), discipline (22/23 with 50/23; 48), classification (28/21; 24 and nine forms) and use of force (28/21 with 85/26; 84). Norms MH-2956, MH-2957; candidate search MH-2958.
 - 2026-12-29 · MH-2916 · Extract norms, three state bylaws on personal data: biometric data for identity cards 38 norms, data exchange with the Agency for identification documents 5, records of the Court Police 30; every paragraph and list item linked. Candidate search filed: MH-2969

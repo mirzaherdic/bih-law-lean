@@ -75,11 +75,12 @@ def refs_of(text: str, article: str) -> list[str]:
     return list(dict.fromkeys(r for _, r in sorted(found, key=lambda f: f[0])))
 
 
-def build(source: str, slug: str) -> list[str]:
+def build(source: str, slug: str, texts: Path = HERE / "rs_confiscation_corruption_norms", phrases: dict[str, str] = {}) -> list[str]:
+    """`texts` holds the act's norm file; `phrases` are codes written out in the conditions (rs_clemency_witnesses_norms.py)."""
     folder = RS / slug
     acts = {a["article"]: a["paragraphs"] for a in map(json.loads, open(folder / "articles.jsonl", encoding="utf8"))}
     norms, seen = [], {}
-    for line in (HERE / "rs_confiscation_corruption_norms" / f"{source}.txt").read_text(encoding="utf8").split("\n"):
+    for line in (texts / f"{source}.txt").read_text(encoding="utf8").split("\n"):
         if not line or line.startswith("#"):
             continue
         fields = [x.strip() for x in line.split("|")]
@@ -102,7 +103,7 @@ def build(source: str, slug: str) -> list[str]:
         norms.append({
             "id": base + (f".{seen[base]}" if seen[base] > 1 else ""), "article": key, "modality": MODALITY[mod],
             "addressee": "; ".join(WHO.get(w.strip(), w.strip()) for w in who.split(";")),
-            "action": re.sub(r"^TRY\b", TRY, action), "conditions": [c.strip() for c in conditions.split(";") if c.strip()],
+            "action": re.sub(r"^TRY\b", TRY, action), "conditions": [phrases.get(c.strip(), c.strip()) for c in conditions.split(";") if c.strip()],
             "values": {k.strip(): int(v) if v.strip().isdigit() else v.strip() for k, v in pairs},
             "refs": list(dict.fromkeys([r for r in refs_of(quote, article) if r != key] + [r.strip() for r in more.split(";") if r.strip()])),
             "quote": quote})

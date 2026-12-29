@@ -265,6 +265,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o doprinosima (MH-2323) | `notes/rs--finance.md` |
 | Zakon o registraciji poslovnih subjekata u Republici Srpskoj: norms (MH-81) | `notes/rs--finance.md` |
 | Zakon o zaštiti mentalnog zdravlja (MH-2783) | `notes/rs--health.md` |
+| Pardon, register of sexual offenders against children, amnesty, witness protection: norms (MH-2912) | `notes/rs--pardon-amnesty-and-witnesses.md` |
 | Zakon o Poreznoj upravi, Zakon o porezu na dobit and Zakon o porezu na dohodak: norms (MH-75) | `notes/brcko.md` |
 | Law on obligations applied in the District (MH-2320) | `notes/brcko.md` |
 | Zakon o prekršajima Brčko distrikta BiH (MH-98) | `notes/brcko.md` |

@@ -1,0 +1,77 @@
+# Zakon o zaštiti svjedoka u krivičnom postupku (48/03)
+1 | d | LAW | regulates the measures that protect witnesses under threat and vulnerable witnesses in criminal proceedings conducted by courts or prosecutors in the Republika Srpska | the offence is within the jurisdiction of the courts
+2 | d | LAW | its terms have the meaning of the criminal procedure law and the criminal code of the Republika Srpska | this Law does not provide otherwise | | | Zakon o krivičnom postupku Republike Srpske; Krivični zakon
+3.1 | d | witness under threat (svjedok pod prijetnjom) | is a witness whose personal safety, or whose family's safety, is endangered by taking part in the proceedings, as a result of threats, intimidation or similar acts tied to the testimony
+3.2 | d | family (porodica) | means the persons who can refuse to testify under the criminal procedure law | | | | Zakon o krivičnom postupku Republike Srpske
+3.3 | d | vulnerable witness (ugroženi svjedok) | is a witness seriously traumatised physically or mentally by the circumstances of the offence, or suffering from serious mental disorders that make the witness exceptionally sensitive, and a child and a juvenile
+3.4 | d | protected witness (zaštićeni svjedok) | is a witness heard under čl. 14 to 23
+4 | p | CT | order the witness protection measures of this Law that it considers necessary, several of them at the same time included | | | Суд може...истовремено.
+4 | x | CT | order a more severe witness protection measure | the same purpose can be achieved by a milder measure | | Приликом одлучивања
+5.1 | o | CT; PR; other bodies taking part in the proceedings | instruct, of their own motion, a witness under threat or a vulnerable witness on the protection measures of this Law
+5.2 | p | witness under threat; vulnerable witness | have legal aid (right) | in line with the law
+6 | o | PR | inform the body competent for social welfare that a vulnerable witness is involved in the proceedings, and enable that body's help and psychological support for the witness, the presence of suitable professionals at the questioning or hearing included | during the investigation
+6 | o | CT | inform the body competent for social welfare that a vulnerable witness is involved in the proceedings, and enable that body's help and psychological support for the witness, the presence of suitable professionals at the questioning or hearing included | after the indictment is filed
+7 | p | CT | hear witnesses under threat and vulnerable witnesses as early as possible, and in an order other than the one of the criminal procedure law | at the main trial | | | Zakon o krivičnom postupku Republike Srpske
+8.1 | o | JP | control to a suitable degree the manner of questioning the witness, especially to protect the witness from harassment and confusion | a vulnerable witness is questioned
+8.2 | p | CT | hear a vulnerable witness by putting the questions itself, on behalf of the parties and counsel | in exceptional circumstances; the parties and counsel consent
+9 | o | JP | ensure the protection of a witness under threat and a vulnerable witness | it decides whether there are justified reasons to question the witness by technical devices for the transmission of image and sound, so that the parties and counsel can put questions without being in the same room
+10.1 | p | CT | order that the accused be removed from the courtroom | there is a justified fear that the presence of the accused will affect the witness's ability to testify fully and accurately; of its own motion or on the proposal of the parties or counsel; after the opposing party and counsel are heard
+10.2 | o | CT | enable the accused to follow the testimony by technical devices for the transmission of image and sound, or have the testimony recorded and presented to the accused | the accused is removed from the courtroom; &PAS
+10.3 | o | CO | be present at the hearing of the witness | the accused is removed from the courtroom | | У случају...и бранилац.
+10.3 | o | CT | enable counsel and the accused to consult each other | after the testimony is presented to the accused; before the witness is released; &PAS | | Након што се
+10.4 | p | parties; CO | appeal against the decision of st. 1 removing the accused | | | Против рјешења...жалбу.
+10.4 | o | P24 | decide on the appeal against the decision of st. 1 | | deadline_hours=72; deadline_from=receipt of the appeal | О жалби одлучује | Zakon o krivičnom postupku Republike Srpske čl. 24 st. 5
+11 | o | CT | take into account the need to protect a witness under threat who, or whose family, could be exposed to great personal danger, and a vulnerable witness who could be exposed to considerable mental pain, by appearing at the main trial | it decides whether records of statements given in the investigation can be read and used as evidence at the main trial
+12.1 | p | PJ | order that some or all personal data of the witness stay confidential after the indictment is filed | exceptional circumstances; revealing some or all personal data of the witness or other data would contribute to revealing the witness's identity and seriously endanger a witness under threat; on the proposal of the prosecutor
+12.2 | o | PR | inform the accused and counsel at once that the proposal of st. 1 was submitted
+12.3 | o | PJ | hear the accused and counsel before issuing the decision of st. 1 | it is possible
+12.4 | o | PJ | issue the decision of st. 1 | | deadline_hours=72; deadline_from=receipt of the proposal | Судија ће...пријема приједлога
+12.4 | x | parties | appeal against the decision of st. 1 | the text names no appellant | | а против овог | čl. 12 st. 1
+12.5 | o | CT | hear the accused and counsel at once on receiving the indictment | the judge for preliminary proceedings could not hear them before the decision of st. 1; &PAS
+12.6 | p | CT | revoke the decision of st. 1 | of its own motion or on the proposal of the accused or counsel
+12.7 | o | CT | revoke the decision of st. 1 | the prosecutor proposes it
+12.8 | o | CT | reveal the data covered by the decision of st. 1 as soon as possible, so that the defence can prepare the questioning of the witness | | | Суд је обавезан...става 1. овог члана.
+12.8 | o | CT | reveal the data at the latest when the witness gives the statement at the main trial | &PAS | deadline_from=at the latest when the witness testifies at the main trial | Ови подаци морају
+13.1 | p | CT | decide that personal data of the witness stay confidential for as long as is found necessary, at most 30 years after the decision becomes final | exceptional circumstances; there is a justified fear that revealing some or all personal data would seriously endanger the personal safety of the witness or the witness's family, and that the danger will remain after the testimony; of its own motion or on the proposal of the parties or counsel | period_years_max=30; period_from=finality of the decision
+13.2 | p | CT | decide that the witness's anonymity is preserved, by letting the witness testify behind a screen or use an electronic device changing the voice, the image or both, by technical devices for the transmission of image and sound | after the parties and counsel are heard
+13.3 | p | CT | revoke the decision of st. 1 | of its own motion or on the proposal of the parties or counsel
+14 | p | CT | hear a protected witness under čl. 15 to 23 | exceptional circumstances; there is an obvious danger to the personal safety of the witness or the witness's family; the danger is so serious that there are justified reasons to believe that it cannot be reduced after the testimony, or it is likely to grow because of the testimony
+15.1 | p | JP; member of the panel (član vijeća) | (tač. a) submit a proposal to hear a protected witness | | | судија, односно предсједник или члан вијећа
+15.1 | p | PR | (tač. b) submit a proposal to hear a protected witness | | | Приједлог за саслушање...тужилац
+15.1 | p | SP; AC; CO | (tač. c) submit a proposal to hear a protected witness | | | осумњичени односно оптужени или његов бранилац
+15.2 | o | AP | (tač. a) state in the proposal the data establishing the witness's identity and the proceedings in which the witness will testify | | | податке који утврђују...дати исказ
+15.2 | o | AP | (tač. b) state in the proposal the facts showing that the personal safety of the witness or the witness's family is endangered by taking part in the proceedings | | | чињенице које указују...учешћа у поступку
+15.2 | o | AP | (tač. c) state in the proposal the circumstances on which the witness is to be questioned | | | околности о којима
+15.3 | o | PR; SP; AC; CO | submit the proposal to the court in a sealed envelope, clearly marked on the outside as a proposal to hear a protected witness under čl. 14 to 23
+16.1 | o | PA3 | establish whether the hearing of a protected witness is justified, without delay | a proposal to hear a protected witness was received | deadline_days=15; deadline_from=receipt of the proposal; count_judges=3
+16.2 | o | CT | base its decision on the facts in the proposal to hear the protected witness and on the documentation of the criminal case delivered to the panel
+17.1 | p | parties | appeal against the decision of čl. 16 | the text names no appellant
+17.2 | o | P24 | consider the appeal of st. 1 without delay and decide on it | | deadline_days=15; deadline_from=receipt of the appeal | | Zakon o krivičnom postupku Republike Srpske čl. 24 st. 5
+18 | o | PP | set the date, time and place of the hearing of the protected witness | the decision to hold the hearing is final
+19.1 | o | PA3 | conduct the hearing of a protected witness under the provisions of the criminal procedure law on hearing witnesses | this Law does not provide otherwise | | | Zakon o krivičnom postupku Republike Srpske
+19.2 | o | PA | (tač. a) instruct the witness that the witness is heard as a protected witness | &PAS | | се саслушава као заштићени свједок
+19.2 | o | PA | (tač. b) instruct the witness that the witness's identity will be revealed to nobody but the members of the panel and the record keeper | &PAS | | се његов идентитет неће...записничару
+19.2 | o | PA | (tač. c) instruct the witness that the witness will not appear in person before the panel at any hearing except the hearing of the protected witness | &PAS | | се неће лично...заштићеног свједока
+19.2 | o | PA | (tač. d) instruct the witness that the witness does not have to answer questions that could point to the witness's identity or that of family members | &PAS | | није обавезан
+19.3 | o | PA | hear the witness in detail on the circumstances named by the person who submitted the proposal and on all other relevant facts
+20.1 | x | PA | include data on the identity of the protected witness in the record of the hearing | the text names no actor
+20.2 | o | PA | set the pseudonym used for the witness in the record, during the criminal proceedings and in the court's decisions
+20.3 | o | members of the panel and record keeper (članovi i zapisničar vijeća) | sign the record of the hearing of the protected witness
+20.4 | o | CT | (tač. a) keep the record in a safe place, apart from the other documents of the criminal file | | | чува записник...кривичног предмета
+20.4 | o | CT | (tač. b) return the record to the safe place after its use at the hearing in the criminal proceedings and after the final decision is made | | | враћа записник...правоснажне одлуке
+20.4 | o | CT | (tač. c) archive the record so that only the president of the criminal department has access to it, for as long as is found necessary, at most 30 years after the decision becomes final | | period_years_max=30; period_from=finality of the decision | обезбјеђује архивирање
+21.1 | o | JPA | order that the statement of the protected witness be read aloud from the record of the hearing | at the main trial
+21.2 | p | JPA | order the statement read aloud without the consent of the parties
+21.3 | p | JPA | depart from having the statement read aloud | the prosecutor, the accused and counsel consent; the text names no actor
+21.4 | x | CT | call the witness to testify at any hearing other than the hearing of the protected witness | the text names no actor
+22.1 | p | CT | decide that additional questions be put to the protected witness to clarify the earlier statement | of its own motion or on the proposal of the prosecutor, the accused or counsel | | Суд може...раније дат исказ
+22.1 | p | CT | decide that additional questions be put to the protected witness on data not covered by the earlier statement and relevant to the case | of its own motion or on the proposal of the prosecutor, the accused or counsel | | или питања везана
+22.2 | o | PA | hold an additional hearing of the protected witness at which the additional questions are put | the court decided on additional questions | | Вијеће ће одржати...додатна питања
+22.2 | o | PA | have the answers recorded and read aloud in the way laid down in čl. 21 | &PAS | | а одговори ће се
+23 | x | CT | base a judgment solely on evidence of čl. 11 or čl. 14 to 22
+24.1 | d | data on witness protection measures (podaci vezani za mjere zaštite svjedoka) | are an official secret | they were learned while performing official duties tied to the protection measures
+24.2 | o | CT; PR | warn the persons present at the hearing, or persons who learn such confidential data in their official or professional duties, that revealing them without authority is a criminal offence
+24.3 | x | any authority, court or tribunal | demand that a person performing an official duty tied to witness protection measures deliver any document, or reveal any content, tied to the data of st. 1 | the person learned the data of st. 1; in any proceedings
+25 | o | SC | adopt rules of procedure (poslovnik o radu) that ensure the proper use of the protection measures of this Law and guarantee witnesses other adequate protection or care provided by the laws of the Republika Srpska
+26 | d | LAW | applies accordingly to criminal proceedings under way when it enters into force
+27 | d | LAW | enters into force on 1 July 2003 | | in_force_date=2003-07-01

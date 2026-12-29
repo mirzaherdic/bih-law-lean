@@ -12,6 +12,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/rs--criminal-law.md`: criminal code, criminal procedure, juveniles, misdemeanours, execution of sanctions.
 `corpus/notes/rs--health.md`: persons with mental disorders.
 `corpus/notes/rs--environment.md`: nature protection.
+`corpus/notes/rs--pardon-amnesty-and-witnesses.md`: pardon, amnesty, register of sexual offenders against children, witness protection.
 
 ## Правилник о условима за избор у научно-наставна … звања (MH-484)
 

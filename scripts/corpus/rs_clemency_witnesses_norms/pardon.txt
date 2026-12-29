@@ -1,0 +1,99 @@
+# Zakon o pomilovanju (31/25)
+1 | d | LAW | regulates which institution is competent for granting a pardon, the forms of pardon, the offences for which none can be granted, the handling of a petition for pardon, the powers of the Pardon Commission, the content of the decision on a pardon and other questions of deciding on a petition
+2.1 | c | PRS | grants a pardon to convicted persons
+2.2.1 | d | pardon (pomilovanje) | is granted for criminal sanctions imposed by a court in the Republika Srpska
+2.2.2 | d | pardon (pomilovanje) | is granted for legal consequences of a conviction
+3.1.1 | d | pardon (pomilovanje) | releases a person, by name, fully or partly from execution of the punishment
+3.1.2 | d | pardon (pomilovanje) | replaces, for a person by name, the punishment by a milder one or by a suspended sentence
+3.1.3 | d | pardon (pomilovanje) | orders, for a person by name, the deletion of the conviction
+3.1.4 | d | pardon (pomilovanje) | revokes or shortens, for a person by name, a legal consequence of the conviction or a security measure | except the security measures of čl. 4 st. 2 | | | čl. 4 st. 2
+3.2 | d | pardon (pomilovanje) | does not affect the rights of third persons based on the conviction
+4.1 | x | PRS | grant a pardon for genocide, war crimes and crimes against humanity | &PAS | | Помиловање се не може дати...злочина против човјечности
+4.1 | x | PRS | grant a pardon for sexual intercourse with a child under 15 (čl. 172 of the criminal code), exploiting children for pornography (čl. 175) and inducing a child to prostitution (čl. 180) | &PAS | | нити за кривична дјела...(члан 180) | Krivični zakonik Republike Srpske čl. 172; Krivični zakonik Republike Srpske čl. 175; Krivični zakonik Republike Srpske čl. 180
+4.1 | x | PRS | grant a pardon for the terrorism offences of chapter XXIII of the criminal code | &PAS | | као и за кривична дјела из | Krivični zakonik Republike Srpske glava XXIII
+4.2 | x | PRS | revoke or shorten by pardon the security measures of compulsory psychiatric treatment and custody in a health institution, compulsory psychiatric treatment at liberty, compulsory treatment of addiction, ban on approaching and communicating with a certain person, compulsory psychosocial treatment and removal from the common household | &PAS
+5 | d | LAW | the provisions of the criminal code on the conditions, effect and revocation of a suspended sentence apply | the pardon replaces the punishment by a suspended sentence | | У случају...опозивању | Krivični zakonik Republike Srpske
+5 | x | PRS | order protective supervision or special obligations with the suspended sentence | the pardon replaces the punishment by a suspended sentence; &PAS | | с тим што се
+6.1 | d | deletion of a conviction by pardon (brisanje osude pomilovanjem) | ends the legal consequences of the conviction
+6.2 | x | PRS | delete by pardon a conviction to life imprisonment | &PAS |  | Помиловањем се не може...доживотног затвора
+6.2 | x | PRS | delete by pardon a conviction for an offence committed to the detriment of the sexual integrity of a child | &PAS | | и осуда за кривично дјело
+7.1 | d | pardon procedure (postupak za pomilovanje) | starts with the convicted person's petition for pardon (molba)
+7.2 | p | legal representative; spouse or cohabiting partner; relatives by blood in the direct line; brother; sister; adoptive parent; adopted child of the convicted person | submit the petition | beside the convicted person; as persons who can appeal in favour of the accused under the criminal procedure law | | | Zakon o krivičnom postupku Republike Srpske
+7.3 | d | petition for pardon (molba) | does not postpone the execution of the criminal sanction
+8.1 | p | PET | submit the petition | the court decision is final
+8.2 | x | PRS | grant a pardon to a person sentenced to life imprisonment before that person has served 25 years in prison | &PAS | served_min_years=25
+9.1 | o | PET | submit the petition to the Ministry of Justice | &PAS
+9.2 | o | other body or prison administration (drugi organ ili Ustanova) | deliver the petition to the Ministry of Justice without delay and inform the petitioner of it | the petition was submitted to it
+9.3 | o | CON | send the petition to the Ministry of Justice through the institution where the sentence is served | the person is serving a prison sentence
+9.4 | o | PRI | attach to the petition a report on the convicted person's physical and mental state and conduct, with other data that could matter for handling the petition
+10.1.1 | o | PET | state in the petition (treba) the convicted person's personal data: name and earlier names, parents' names, date and place of birth, residence, citizenship
+10.1.2 | o | PET | state in the petition (treba) data on the convicted person's family circumstances: number of children, especially minors, maintenance duties
+10.1.3 | o | PET | state in the petition (treba) data on the convicted person's work and education, with the source of support if unemployed
+10.1.4 | o | PET | state in the petition (treba) data on the court decision: the court, the number, the date of finality, the factual description of the offence, its name and the article of the law, and the criminal sanction imposed with finality
+10.1.5 | o | PET | state in the petition (treba) data on compensation or reduction of the damage caused by the offence and on confiscation of the material gain from it
+10.1.6 | o | PET | state in the petition (treba) whether the convicted person is serving the sentence, or whether the fine was executed
+10.1.7 | o | PET | state in the petition (treba) data on earlier convictions: for which offences and to which criminal sanction
+10.1.8 | o | PET | state in the petition (treba) whether there are unfulfilled financial obligations to the budget of the Republika Srpska
+10.1.9 | o | PET | include in the petition (treba) medical documentation, recommendations, opinions of relevant institutions or other evidence supporting the reasons
+10.1.10 | o | PET | state in the petition (treba) whether criminal proceedings for another offence are conducted against the convicted person
+10.2.1 | o | PET | include in the petition the reasons
+10.2.2 | o | PET | include in the petition a statement confirming that the data and claims in it are true and accurate
+10.2.3 | o | PET | include in the petition a statement that the convicted person will respect the legal order of the Republika Srpska and of BiH
+10.2.4 | o | PET | include in the petition the date of submission, signature and address of the petitioner
+11.1.1 | o | MJ | reject the petition by a procedural decision (rješenje) | it was submitted by an unauthorised person
+11.1.2 | o | MJ | reject the petition by a procedural decision (rješenje) | it was submitted before the court decision became final
+11.1.3 | o | MJ | reject the petition by a procedural decision (rješenje) | it was submitted before the periods of čl. 8 st. 2 and čl. 13 expired
+11.1.4 | o | MJ | reject the petition by a procedural decision (rješenje) | the criminal sanction was meanwhile executed, served, remitted or barred by limitation
+11.1.5 | o | MJ | reject the petition by a procedural decision (rješenje) | the person entitled to submit the petition withdrew it
+11.1.6 | o | MJ | reject the petition by a procedural decision (rješenje) | the convicted person died
+11.2 | x | PET | appeal against the decision of st. 1 | the text names no appellant | | Против рјешења...није дозвољена жалба
+11.2 | p | PET | start an administrative dispute against the decision of st. 1 before the competent court | the text names no plaintiff | | али се може покренути | čl. 11 st. 1
+12.1 | o | MJ | inform the institution where the person serves the sentence and the court of the first-instance criminal proceedings, and ask them for data that can matter for the report on the petition | the petition is not rejected
+12.2 | o | PCB | deliver without delay the data the Ministry of Justice asked for and data that can matter for the report on the petition | | | Органи из става 1...извјештаја о молби
+12.2 | o | PCB | deliver without delay an explained opinion on the petition, with the reasons for and against the pardon set out separately | | | као и образложено мишљење | čl. 12 st. 1
+13.1 | p | PET | repeat the petition after one year | &PAS | interval_years=1; period_from=the last decision on the petition | Молба се може...одлуке о молби
+13.1 | p | PET | repeat the petition after six months | a prison sentence of at most one year or a milder punishment was imposed; &PAS | interval_months=6; period_from=the last decision on the petition; prison_max_years=1 | а ако је изречена
+13.2 | p | PET | submit a new petition only after three years | life imprisonment was imposed; &PAS | interval_years=3; period_from=the last decision on the petition
+14.1 | o | M | appoint the Pardon Commission | for more efficient handling of petitions
+14.2 | d | PC | has five members: one representative of the Ministry of Justice and four independent members from the relevant professional field | | count_members=5; count_independent=4
+14.3 | d | PC | is appointed for a term of four years | | mandate_years=4
+14.4 | o | PC | elect its president from among its members and adopt rules of procedure (poslovnik o radu) by a majority of votes
+14.5 | d | secretary of the Pardon Commission (sekretar Komisije) | does the professional and administrative work within the powers and for the needs of the Commission
+15.1 | x | PCM | take part in the work of the Commission | a conflict of interest is established that can call into question the objectivity and impartiality of the work: relative by blood in the direct line or in the collateral line to the fourth degree, spouse or cohabiting partner, relative by marriage to the second degree, also when the marriage has ended, or bias on any ground | collateral_degree_max=4; in_law_degree_max=2
+15.2 | o | PCM | submit to the Minister of Justice a reasoned request to establish a conflict of interest | the member learns of circumstances that put the member in a conflict of interest
+15.3 | o | M | replace the member of the Commission by the same procedure by which a member is appointed | a conflict of interest is established; &PAS | | | čl. 14 st. 1
+15.4 | c | M | decides by a procedural decision (rješenje) whether there is a conflict of interest | | | О постојању...министар рјешењем
+15.4 | d | decision on a conflict of interest (rješenje) | is final | | | О постојању...које је коначно
+15.4 | p | any person | start an administrative dispute against the decision on a conflict of interest before the competent court | the text names no plaintiff | | а против којег
+16.1 | o | PC | draw up a report on the petition | | | Комисија саставља извјештај о молби
+16.1.1 | o | PC | state in the report the convicted person's personal data: name and earlier names, parents' names, residence, citizenship, date and place of birth
+16.1.2 | o | PC | state in the report data on the convicted person's family circumstances: number of children, especially minors, maintenance duties
+16.1.3 | o | PC | state in the report data on the convicted person's work and education, with the source of support if unemployed
+16.1.4 | o | PC | state in the report data on the court decision: the court, the number, the date of finality, the criminal sanction imposed with finality, the factual description of the offence, its name and the article of the law
+16.1.5 | o | PC | state in the report data on the execution of the prison sentence and other criminal sanction, for persons not sent to serve the sentence the reasons and the period of postponement, and whether the person is on parole and until when
+16.1.6 | o | PC | state in the report data on the convicted person's conduct: respect for the rules and orders of the institution, relations with other convicted persons and employees, privileges, disciplinary measures and the like
+16.1.7 | o | PC | state in the report data on the convicted person's physical and mental state
+16.1.8 | o | PC | state in the report data on earlier convictions: for which offences, to which criminal sanction, and whether the punishment and other sanction were executed
+16.1.9 | o | PC | state in the report data on compensation or reduction of the damage caused by the offence and on confiscation of the material gain from it
+16.1.10 | o | PC | state in the report whether criminal proceedings for another offence are conducted against the convicted person
+16.1.11 | o | PC | state in the report the explained opinion on the pardon of the institution and of the court of the first-instance criminal proceedings
+16.2 | o | PC | include in the report its reasoned proposal on the petition
+17.1 | p | PCM | receive a fee for work in the Commission (right) | | | Чланови Комисије...у Комисији
+17.1 | x | M | set a member's fee above one third of the average gross salary in the Republika Srpska for the past month | | share_max=1/3 | с тим да висина | čl. 17 st. 3
+17.2 | p | member of the Pardon Commission from the Ministry of Justice (član Komisije iz Ministarstva) | receive the fee (right) | under the rules on salaries and fees of employees of the administration of the Republika Srpska
+17.3 | o | MJ | pay the fee after the session of the Commission is held | the text names no actor (passive), only the Minister as setting the amount | | Накнада се исплаћује...сједнице Комисије
+17.3 | c | M | decides on the amount of the fee of st. 1 by a procedural decision (rješenje) | | | а о висини накнаде
+18 | o | MJ | deliver to the President of the Republic the petition with the report of čl. 16
+19.1.1 | o | PRS | state in the decision on the pardon the form of pardon granted | &PAS
+19.1.2 | o | PRS | state in the decision on the pardon the name, parents' names, citizenship, date and place of birth of the person it concerns | &PAS
+19.1.3 | o | PRS | state in the decision on the pardon data on the court decision: the court, the number and year of finality, the criminal sanction imposed, the name of the offence and the article of the law | &PAS
+19.1.4 | o | PRS | state in the decision on the pardon the opinion of the court of the first-instance criminal proceedings, the opinion of the institution and the proposal of the Commission | &PAS
+19.2 | o | PRS | publish the decision on the pardon in the Službeni glasnik Republike Srpske | &PAS | | Одлука из става 1...Републике Српске“
+19.2 | d | decision on the pardon (odluka o pomilovanju) | enters into force on the day after publication | | days_after_publication=1 | и ступа на снагу
+20.1 | o | PRS | deliver the decision on the pardon to the person it concerns through the Ministry of Justice | &PAS
+20.2 | o | MJ | inform of the decision of st. 1 the petitioner, the court that conducted the first-instance criminal proceedings and the institution
+21.1 | o | PRS | report to the National Assembly on the pardon decisions of the previous calendar year | | interval_years=1
+21.2 | o | PRS | deliver the information of st. 1 by 31 March of the current year for the previous calendar year | &PAS | deadline_date=03-31
+21.3 | o | PRS | state in the information the number and form of the pardons, the legal names of the offences pardoned, the opinions of the court of the first-instance criminal proceedings and of the institution, and the proposal of the Commission | &PAS
+22 | d | LAW | on its entry into force the Zakon o pomilovanju, 34/06, ceases to be in force | | | | Zakon o pomilovanju (34/06)
+23 | d | LAW | enters into force on the eighth day after publication in the Službeni glasnik Republike Srpske | | days_after_publication=8
