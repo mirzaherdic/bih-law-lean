@@ -7,6 +7,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-tuzlanski--education.md`: education and research.
 `corpus/sources/canton-tuzlanski--constitution.md`: the Constitution of the canton.
 `corpus/sources/canton-tuzlanski--spatial-planning.md`: spatial planning, construction and the legalisation of buildings.
+`corpus/sources/canton-tuzlanski--social-protection.md`: social protection and veterans.
 
 ## Tuzlanski kanton: internal affairs laws (MH-170)
 
