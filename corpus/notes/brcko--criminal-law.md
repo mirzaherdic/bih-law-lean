@@ -117,6 +117,17 @@ Parent laws: execution law 31/11 (E), juvenile law 44/11 (J), criminal code (K).
   - R čl. 12 st. 1 (replacement only on the joint proposal of juvenile and victim, or of the representatives, st. 3) next to J čl. 27 st. 3.
   - R čl. 7 st. 1 cites 'tačka 1) i 2)' of čl. 2, whose points are a) to f) (LINT-00499, LINT-00500).
   - D čl. 1 st. 1 names the breaches only in general and sets no duration, no deciding body and no appeal, which J čl. 153 st. 1 asks the rulebook to lay down.
+- **Norms** (MH-2965): complete, 508 (W 136, P 42, O 95, R 231, D 4), written by `scripts/corpus/brcko_judicial_commission_norms.py`; every paragraph and item is read. Conventions: `corpus/conventions/criminal-law.md`.
+  - R čl. 29 st. 6 cites 'stavom 1. i 2.': its refs are st. 4 and 5. References to 'člana 2. stav 1. tačka a)' of R are `čl. 2 tač. a`, as čl. 2 numbers no paragraph.
+  - O čl. 19, 25 and 34 print 'Rješenje … određuje se' for 'Rješenjem'; the norms read a duty of the court.
+  - D čl. 1 st. 1 names no body that imposes the measures: the addressee is the 'vaspitno popravni dom' of the text, with the passive noted.
+- **More leads** seen at extraction, not searched:
+  - W čl. 22 st. 2 (the Commission issues the rulebook on fees) next to W čl. 34 tač. b (its president).
+  - W čl. 25 st. 2 (the Commission interrupts in other cases) next to čl. 24 st. 7 (the president decides); P čl. 5 item 2 and čl. 3 st. 5 set monthly and weekly contacts, W čl. 26 st. 4 an inspection every ten days.
+  - R čl. 14 st. 4 (consent of the representatives of a younger juvenile only) next to R čl. 19 st. 4 (of every juvenile).
+  - R čl. 22 st. 3 limits 'the number of hours' to 90 days, while čl. 19 st. 6 allows 60 hours within 90 days.
+  - R čl. 48 st. 1 has the prosecutor or the judge order that proceedings are not started; čl. 48 st. 3 gives the judge another decision, as do čl. 28, 36 and 44.
+  - R čl. 43 st. 2 sends the final report to the court only; čl. 40 st. 2 and 44 st. 1 speak of the prosecutor too.
 
 ## Zakon o Kancelariji za pravnu pomoć Brčko distrikta BiH: norms (MH-2943)
 

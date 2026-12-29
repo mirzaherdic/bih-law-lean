@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2965 · Norms of five bylaws of the Brčko Judicial Commission on work for the common good and juveniles: 508 (136, 42, 95, 231, 4), every paragraph and item read; conventions and leads noted. Next: MH-2966 (find candidates).
 - 2026-12-29 · MH-2978 · Extracted the norms of the FBiH law on security agencies (78/08, 67/13; 398 norms) and the decree on technical protection (72/15; 219 norms), every paragraph and item linked; candidate search, also against the state data protection law 12/25, filed as MH-3000
 - 2026-12-29 · MH-2973 · Norms of the state rulebook on the official records on foreigners (46/25): 809 norms, every paragraph and list item; the candidate search of both 46/25 rulebooks is MH-2996
 - 2026-12-29 · MH-2967 · Norms of five FBiH bylaws (MH-2908): decrees on educational recommendations (241), the juvenile prison in Orašje (6) and unfounded detention (10; čl. 2 marked as not the text in force), rulebooks on house rules in detention (330) and electronic monitoring (48); every paragraph and list item linked; leads for the search MH-2968 in the notes
