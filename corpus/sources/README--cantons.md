@@ -153,6 +153,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Education laws and bylaws not yet in the corpus (MH-3011) | canton-bosansko-podrinjski--education, canton-posavski--education, canton-tuzlanski--education, canton-unsko-sanski--education, canton-zenicko-dobojski--education |
 | Social protection law and the veterans' supplementary-rights law (MH-3045) | canton-unsko-sanski |
 | Županija Posavska: social protection, families with children, veterans (MH-3046) | canton-posavski |
+| Zeničko-dobojski kanton: social protection and veterans' supplementary rights (MH-3048) | canton-zenicko-dobojski |
 | BPK Goražde: social protection and veterans' supplementary rights (MH-3049) | canton-bosansko-podrinjski--social-protection |
 | Social protection, families with children and veterans of Hercegovačko-neretvanski kanton (MH-3051) | canton-hercegovacko-neretvanski--social-protection |
 | ŽZH: social protection, families with children, veterans (MH-3052) | canton-zapadnohercegovacki--social-protection |

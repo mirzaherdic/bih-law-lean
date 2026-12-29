@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00532",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom",
+  "article": "čl. 147",
+  "quote": "koji koji",
+  "target": "'koji' twice",
+  "word": "koji",
+  "paragraph": 1,
+  "offset": 83,
+  "evidence": "'koji koji' in čl. 147, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00532",
+  "found_in": "MH-3048"
+ }
+]

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3048 · Two Zenica-Doboj laws ingested: social protection (official consolidated text 4/25, 156 articles, compared word by word with 13/07 and its amendments) and veterans' supplementary rights (15/24, 65 articles); 1 lint entry; norms MH-3283, candidates MH-3284, bylaws MH-3285
 - 2026-12-29 · MH-3052 · Ingested ten ŽZH acts: the social protection law 16/01 with its nine amending laws (the end of 8/26 from the bill), the law on families with children 22/22 with 14/23 and 2/25 (the last missing from the ministry's page), its Naputak, six decisions on amounts, and the veterans' law 3/20, all from the Assembly's gazette archive; lint found one repeated word. The decisions of 1/26 were not found. Filed MH-3307 to MH-3311.
 - 2026-12-29 · MH-3056 · Norms of the rest of the RS law on social protection (37/12 to 59/26): 552 added, 578 in all, no unread or ambiguous unit; notes and conventions; search filed.
 - 2026-12-29 · MH-3054 · Ingested the Sarajevo Canton veterans' law (31/22, 8/24, 13/25), the day workshops decree (39/24, 41/25) and the instruction on social protection amounts (20/26); norms: MH-3296, search: MH-3300, further ingests: MH-3297 to MH-3299.

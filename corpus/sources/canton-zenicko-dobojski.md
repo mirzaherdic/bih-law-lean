@@ -369,3 +369,19 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zdk`. File: the Bosnian iss
 | Decree on the Register (čl. 6 st. (5), 25) | due by 4. 9. 2026 | In no issue to 29/26: **check later issues** |
 
 Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 13/26 to 29/26 (fileId 7860 to 7892, even numbers; 29/26 is the last posted). Not ingested: the rulebook on the internal organisation of the Office for the fight against corruption (18/26), a rule of one body.
+
+## Zeničko-dobojski kanton: social protection and veterans' supplementary rights (MH-3048)
+
+Recipe: `scripts/corpus/zdk_social_protection_veterans.py` (SHA-256 in it). Files: the Bosnian issues, text layer, `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`.
+
+| Act | Gazette (fileId) | Status |
+|---|---|---|
+| Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom | 4/25 – prečišćeni tekst (7785; item 166, 24. 3. 2025) | **Ingested**, the Legislative Commission's consolidated text; it numbers the articles anew |
+| The same: 13/07 (7105), 13/11 (7255), 3/15 (7365), 2/16 (7385), 16/22 (7659), 8/24 (7741; 6. 5. 2024, item 312) | | Read and compared with 4/25 word by word (the act's notes); not ingested |
+| Authentic interpretations 14/12 (7293; old čl. 120, 121), 3/17 (7419; 2/16 čl. 1 st. (3), now čl. 102 st. (3)) | | Read; in the act's notes |
+| Zakon o dopunskim pravima branilaca i članova njihovih porodica | 15/24 (7755; item 655, 8. 8. 2024) | **Ingested**, as published; applies from 1. 1. 2025 |
+| The earlier veterans' law | 1/14 | Repealed by 15/24 čl. 64; not ingested |
+| Eleven Government decrees and a decision under the veterans' law | 1/25 (20. 1. 2025) | Not ingested: MH-3285 |
+| Uputstvo on paying and refunding the maternity benefit; Uputstvo on health insurance of uninsured persons | 7/25 (27. 5. 2025); 9/26 (14. 4. 2026) | Not ingested: MH-3285 |
+
+The amendment of 2024, which the inventory could not confirm, is 8/24. Amendment check (2026-12-29): the registers of 2007 to 2012 and 2015 to 2025 (2013 and 2014 have no text layer; 4/25 itself lists what it covers), and the text of the issues of 2025 and 2026 to 29/26, the last posted. The Assembly's programme for 2026 (5/26) plans an amending law on social protection for the fourth quarter: **check later issues**.
