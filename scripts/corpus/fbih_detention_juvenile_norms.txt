@@ -1,0 +1,641 @@
+# Norms of five FBiH bylaws, by hand (MH-2967); format: fbih_detention_juvenile_norms.py
+@ uredba-o-primjeni-odgojnih-preporuka-prema-maloljetnicima
+1 | d | DEC | regulates how educational recommendations are applied to juvenile perpetrators of criminal offences, their kinds and conditions, their aims, the time limits for applying and carrying them out, and the bodies taking part in the procedure
+2.ta | d | DEC | an educational recommendation is a personal apology to the injured party
+2.tb | d | DEC | an educational recommendation is compensation of the damage to the injured party
+2.tc | d | DEC | an educational recommendation is regular attendance at school or regular going to work
+2.td | d | DEC | an educational recommendation is inclusion in work without pay in humanitarian organisations or on tasks of social, local or ecological content
+2.te | d | DEC | an educational recommendation is treatment in a suitable health institution (in hospital or as an outpatient)
+2.tf | d | DEC | an educational recommendation is inclusion in individual or group treatment in educational, psychological and other counselling centres
+3 | d | DEC | educational recommendations are applied on the principles of voluntariness, impartiality, directness, proportionality and respect for civil and human rights, all in the best interest of the juvenile
+4.1.ta | d | DEC | aim of educational recommendations: to divert the juvenile perpetrator from regular criminal proceedings, so as to avoid negative effects on his or her personality and secure proper development
+4.1.tb | d | DEC | aim of educational recommendations: that the juvenile sees the consequences of the act and takes responsibility for it
+4.1.tc | d | DEC | aim of educational recommendations: to influence the juvenile not to commit criminal offences again
+4.2.ta | d | DEC | the aims are achieved by giving the juvenile perpetrator and the injured party the possibility to resolve the case themselves in a dialogue that should lead to mutual understanding | | | | čl. 4 st. 1
+4.2.tb | d | DEC | the aims are achieved by giving the juvenile perpetrator the possibility to put the wrong right: by returning the thing obtained by the offence, paying damage in its value, apologising to the injured party, or performing a certain obligation for the injured party's benefit | | | | čl. 4 st. 1
+4.2.tc | d | DEC | the aims are achieved by the active part of the community in helping the reintegration of the juvenile perpetrator and the injured party and in preventing juvenile delinquency | | | | čl. 4 st. 1
+5.1 | p | PJ | apply educational recommendations | the offence carries a fine or imprisonment of up to three years; the text names no actor (passive): paragraph 2 gives the decision to the prosecutor or the juvenile judge | penalty_years_max=3 | Odgojne preporuke se mogu...do tri godine | čl. 5 st. 2
+5.1 | p | PJ | apply educational recommendations | the offence carries a penalty of more than three years; the conditions of Article 89 paragraph 1 of the law on juveniles (7/14) are met; it is proportionate to the circumstances and gravity of the offence in accordance with Article 9 of that law; the text names no actor (passive): paragraph 2 gives the decision to the prosecutor or the juvenile judge | penalty_years_above=3 | a za krivična djela...članom 9. Zakona | čl. 5 st. 2
+5.2 | p | PJ | order the application of one or more educational recommendations in a particular case | all the conditions of items a) to f) are met | | Tužilac...pod uslovom | čl. 5 st. 2 tač. a; čl. 5 st. 2 tač. b; čl. 5 st. 2 tač. c; čl. 5 st. 2 tač. d; čl. 5 st. 2 tač. e; čl. 5 st. 2 tač. f
+5.2.ta | d | DEC | condition of an educational recommendation: the juvenile admits the criminal offence
+5.2.tb | d | DEC | condition of an educational recommendation: the admission was given freely and voluntarily
+5.2.tc | d | DEC | condition of an educational recommendation: there is enough evidence that the juvenile committed the criminal offence
+5.2.td | d | DEC | condition of an educational recommendation: the juvenile expresses in writing readiness for reconciliation with the injured party
+5.2.te | d | DEC | condition of an educational recommendation: the juvenile consents in writing to its application, a younger juvenile also with the consent of the legal representatives
+5.2.tf | d | DEC | condition of an educational recommendation: the injured party also consents in writing | the law requires the injured party's consent
+6.1 | o | PR | consider whether one or more educational recommendations are possible and justified | before giving an order to start preparatory proceedings against the juvenile; the offence is one of Article 5 paragraph 1
+6.2 | o | PR | state the reasons for the decision not to apply an educational recommendation | the prosecutor does not apply an educational recommendation of paragraph 1
+6.3 | o | JJ | consider whether one or more educational recommendations are possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment, or after the panel decided under Article 105 paragraph 2 of the law on juveniles (7/14); the offence is one of Article 5 paragraph 1
+7.1 | p | PJ | apply educational recommendations other than those of Article 2 a) and b) to the juvenile | the juvenile and the injured party do not accept mediation, or the injured party is unknown; it is in the best interest of the juvenile; the text names no actor (passive)
+7.2 | d | DEC | the application of educational recommendations is always justified when the juvenile appears as a perpetrator for the first time | in accordance with paragraph 1 | | U skladu...krivičnog djela
+7.2 | d | DEC | in the other cases the application of educational recommendations is justified when the best interest of the juvenile justifies it | the juvenile does not appear as a perpetrator for the first time | | a u ostalim slučajevima
+8.1 | o | PJ | deliver the case to the competent guardianship authority, as the body that conducts the mediation, follows the recommendation and reports on its success | the prosecutor or the juvenile judge finds that the conditions are met and that an educational recommendation is possible and justified
+8.2 | o | GAH | designate a professional person to conduct the mediation, to follow the recommendation and to report on its success (the mediator, posrednik)
+9.ta | d | MD | must be a person with work experience and an affinity for work with young people
+9.tb | d | MD | must be trained to conduct the mediation, to follow and to report
+9.tc | d | MD | must be able to assess, analyse and solve problems
+9.td | d | MD | must respect the dignity and the sense of personal worth of the juvenile and the injured party, and know and understand human rights and the needs of the child
+9.te | d | MD | must be a person without a conflict of interest
+10.1 | p | PJ | order that an organisation authorised to conduct mediation conducts the mediation between the juvenile and the injured party | the competent guardianship authority has no trained person of Article 9
+10.2 | o | GAP | follow the mediation and report to the prosecutor or the juvenile judge on the agreement reached and its implementation | the mediation is conducted by an organisation of paragraph 1
+10.3 | d | DEC | the state Law on Mediation Procedure (Službeni glasnik BiH 37/04) applies | mediation is conducted in the cases of Article 2 a) and b); its provisions are not contrary to the law on juveniles (7/14) | | | Zakon o postupku medijacije
+10.4 | d | DEC | the length of the mediation is fixed by the time limits that apply to the mediation before the competent guardianship authority | the recommendations of paragraph 3 are applied | | | čl. 14 st. 6; čl. 19 st. 7
+11.1 | o | PJ | choose and apply the educational recommendation in cooperation with the juvenile's legal representatives and the competent guardianship authority, with their advisory and therapeutic work, and on the assessment of the diagnostic team | the text names no actor (passive)
+11.2 | o | PJ | take into account the juvenile's opinion and overall interests and the interests of the injured party | when choosing and applying an educational recommendation | | Tužilac ili sudija...oštećenog
+11.2 | o | PJ | see to it that educational recommendations do not hinder the juvenile's regular schooling or work | when choosing and applying an educational recommendation | | vodeći računa
+11.3 | o | PJ | enable the juvenile to consult counsel too | as needed; when the educational recommendation is chosen and applied; the text names no actor (passive)
+11.4 | d | DEC | educational recommendations last at most one year | | duration_months_max=12 | Odgojne preporuke mogu trajati najduže jednu godinu
+11.4 | d | DEC | educational recommendations may be imposed in full hours, days and months | | | mogu se izricati
+12.1 | p | PJ | replace the educational recommendation imposed by another one | on the joint proposal of the juvenile and the injured party; carrying out the recommendation is too hard for the juvenile | | Izrečena...za maloljetnika preteško
+12.1 | o | GAP | report to the prosecutor or the juvenile judge that the recommendation is too hard for the juvenile, stating the reasons for its replacement | carrying out the recommendation is too hard for the juvenile | | o čemu stručno lice...odgojne preporuke
+12.1 | o | PJ | carry out the replacement in accordance with the agreement reached by the juvenile and the injured party | the prosecutor or the juvenile judge accepts the proposal; the text names no actor (passive) | | Ako tužilac
+12.2 | p | PJ | revoke the educational recommendation imposed | the agreement reached is not carried out | | Izrečena odgojna preporuka može se ukinuti...ne izvršava
+12.2 | o | MD | report to the prosecutor or the juvenile judge that the agreement is not carried out, stating the opinion of the juvenile and of the injured party on it | the agreement reached is not carried out | | o čemu posrednik...oštećenog
+12.2 | o | PR | give an order to start preparatory proceedings | the agreement reached is not carried out and the recommendation is revoked | | Tužilac u ovom slučaju...postupka
+12.2 | o | JJ | act on the proposal filed to impose a criminal sanction | the agreement reached is not carried out and the recommendation is revoked | | a sudija postupa
+12.3 | p | LR | propose the replacement and the revocation of educational recommendations
+12.4 | x | body conducting the proceedings (sud, tužitelj ili drugi organ koji učestvuje u postupku) | use the juvenile's admission of the criminal offence against him or her in any other later proceedings | the admission was made while an educational recommendation was considered; the text names no actor (passive)
+13 | o | competent cantonal prosecutor's offices and municipal courts (nadležna kantonalna tužilaštva i općinski sudovi) | keep records of the educational recommendations imposed, each within its competence | | | Evidenciju...općinski sudovi
+13 | x | competent cantonal prosecutor's offices and municipal courts (nadležna kantonalna tužilaštva i općinski sudovi) | give data on educational recommendations | except to the competent guardianship authority, the police, the prosecutor's office and the court | | podaci o odgojnim
+14.1 | o | PR | consider whether the recommendation of Article 2 a) (personal apology) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+14.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 a) (personal apology) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+14.3 | o | PJ | inform the juvenile, the legal representatives and the injured party that the case can be resolved by an educational recommendation, of its nature, content, duration and consequences, and of the consequences of refusing cooperation, implementation and fulfilment | after finding that the conditions of paragraphs 1 and 2 exist | | Nakon što utvrde...ispunjenja odgojne preporuke
+14.3 | o | PJ | deliver the notice to the juvenile through the legal representatives, and to the injured party, with the note on the duty to answer | the text names no actor for the delivery (passive) | | Obavijest se dostavlja...uz napomenu
+14.3 | o | JU; IP | deliver a written answer whether they consent to the recommendation of personal apology within eight days from receiving the notice | the notice of this paragraph was received | deadline_days=8; deadline_from=receipt of the notice | da su u obavezi
+14.4 | o | PJ | instruct the juvenile that the written answer should contain, besides the consent to the recommendation, a statement of readiness for reconciliation with the injured party | the text names no actor for the instruction (passive) | | Maloljetnik se poučava...sa oštećenim
+14.4 | d | DEC | the written answer of a younger juvenile should also contain the consent of the legal representatives | besides the conditions named before | | Pored navedenih uslova...zastupnika
+14.4 | o | PJ | deliver with the notice of paragraph 3 a form with the possible answers of the juvenile, the legal representatives and the injured party | | | Tužilac ili sudija uz
+14.5 | o | PJ | decide to refer the case to the competent guardianship authority for the procedure of the juvenile's personal apology to the injured party | after obtaining the consents
+14.6 | o | GA | finish the procedure urgently and at the latest within 45 days from receiving the case | the case was referred for a personal apology | deadline_days=45; deadline_from=receipt of the case from the prosecutor or the juvenile judge
+14.7 | o | PJ | make a note in the file | there are no conditions for the recommendation because one or both sides did not consent
+15.1 | o | MD | first arrange a conversation with the juvenile and a separate one with the injured party, and arrange their joint meeting once both sides have consented | after the guardianship authority received the case | | Nakon prijema...zajednički sastanak
+15.1 | o | MD | deliver to the juvenile and the injured party, with the invitation to the meeting, an information leaflet on the educational recommendation | the text names no actor (passive) | | Maloljetniku i oštećenom se
+15.2 | o | MD | check whether the juvenile received, read and understood the leaflet, and give basic information on the educational recommendation, on mediation and on the difference between mediation and criminal proceedings | at the first conversation with the juvenile, in the introductory part, with the legal representatives present | | Na prvom razgovoru...krivičnog postupka
+15.2 | o | MD | explain to the juvenile the purpose of the recommendation, that preparatory (court) proceedings will then not be started, that he or she must show readiness to take responsibility if choosing this way, and that withdrawal or failure to fulfil the obligation leads to preparatory (court) proceedings | at the first conversation with the juvenile, in the introductory part | | Posrednik pojašnjava
+15.2 | p | JU | withdraw from the educational recommendation at any time and refuse consent to it | | | da u svakom trenutku...obavezan pristati
+15.3 | o | MD | talk with the juvenile about the offence: explain what he or she is charged with, check readiness to take responsibility, let the juvenile speak about it, and invite him or her to explain why it was done, his or her part in it, how likely it is not to happen again, and how he or she experienced it | after the introductory part of the first conversation with the juvenile
+15.4 | o | MD | talk with the juvenile about readiness to apologise: check whether he or she knows the consequences for the injured party, was meanwhile in contact with the injured party, is ready to apologise and knows what the apology should look like | after the conversation about the offence
+15.5 | o | MD | explain to the juvenile that a joint meeting with the injured party follows, that they can talk and put questions to each other, that all said in the first conversation can be repeated there, and that the aim is a written agreement between the juvenile and the injured party | in the closing part of the conversation with the juvenile
+15.6 | o | MD | tell the juvenile that he or she will be informed of the date of the joint conversation with the injured party | after the meeting with the juvenile | | Nakon završenog...sa oštećenim
+15.6 | o | MD | inform the legal representatives of everything, telling them that they need not be present at the next meeting | after the meeting with the juvenile; the text names no actor (passive) | | Zakonskim zastupnicima
+15.6 | p | LR | stay away from the next (joint) meeting | | | da ne moraju biti prisutni sljedećem sastanku
+15.7 | o | MD | make an official note in the file on the conversation with the juvenile
+16.1 | o | MD | check whether the injured party received, read and understood the leaflet, and give basic information on the educational recommendation, on mediation and on the difference between mediation and criminal proceedings | at the first conversation with the injured party, in the introductory part | | Na prvom razgovoru...krivičnog postupka
+16.1 | o | MD | explain to the injured party the purpose of the recommendation and that preparatory (court) proceedings will then not be started | at the first conversation with the injured party, in the introductory part | | Posrednik pojašnjava...(sudski) postupak
+16.1 | p | IP | withdraw from the educational recommendation at any time, refuse consent to it, and state clearly his or her interests and demands | | | da u svakom trenutku...zahtjeve
+16.1 | p | IP | put questions about matters of special interest and talk directly with the juvenile (right) | | | Oštećeni se poučava
+16.2 | o | MD | talk with the injured party about the offence, so that feelings can be expressed: invite the injured party to tell how he or she experienced the event, whether it left traumas, what hurt and frightened most, why it was reported and what was expected afterwards | after the introductory part of the first conversation with the injured party
+16.3 | o | MD | talk with the injured party about readiness to accept the apology offered: check whether there was meanwhile contact with the juvenile and whether the apology will be sufficient satisfaction | after the conversation about the offence | | Posrednik zatim...satisfakcija
+16.3 | p | IP | consult a professional who gives legal aid about possible solutions of the agreement | the injured party is instructed of this; if an agreement is reached | | Oštećeni se poučava
+16.4 | o | MD | explain to the injured party that a joint meeting with the juvenile follows, that they can talk and put questions to each other, that all said in the first conversation can be repeated there, and that the aim is a written agreement between the juvenile and the injured party | in the closing part of the conversation with the injured party
+16.5 | o | MD | inform the injured party of the date of the joint conversation with the juvenile | after the conversation with the injured party
+16.6 | o | MD | make an official note in the file on the conversation with the injured party
+17.1 | o | MD | lead the joint conversation of the juvenile and the injured party in these parts: an introduction that sets rules and limits, a short account of the earlier separate conversations, work on the common problem with the search for and explanation of possible solutions and expectations, and the reaching of a written agreement between the sides
+17.2 | o | MD | let the juvenile state his or her reasons for the personal apology and the injured party the reasons for accepting it | when the agreement is being reached; the text names no actor (passive) | | Maloljetniku se...prihvatanje izvinjenja
+17.2 | o | MD | enter in the record the statement in which the juvenile, in his or her own words and suitably, expresses regret and repentance for the offence and its consequences, and then the injured party's statement accepting the apology | the text names no actor (passive) | | U zapisnik se unosi izjava maloljetnika...prihvata izvinjenje maloljetnika
+17.3 | o | MD; JU; IP; juvenile's legal representatives, if present | sign the record of the agreement on the personal apology
+17.4 | p | MD | interrupt the joint conversation | to continue it at another date, or because an agreement cannot be reached
+18.1 | o | PR | give at the same time an order imposing the recommendation of personal apology and an order not to start preparatory proceedings | the juvenile personally apologised to the injured party and the injured party accepted the apology
+18.2 | o | JJ | give at the same time a decision (rješenje) imposing the recommendation of personal apology and a decision not to act on the prosecutor's proposal to impose the proposed criminal sanction | the juvenile personally apologised to the injured party, who accepted the apology
+18.3 | o | PR | give an order to start preparatory proceedings | during the mediation the injured party for certain reasons did not accept the apology, or the juvenile did not apologise | | Ukoliko tokom...pripremnog postupka
+18.3 | o | JJ | act on the prosecutor's proposal to impose an educational measure or juvenile imprisonment | during the mediation the injured party for certain reasons did not accept the apology, or the juvenile did not apologise | | a sudija postupa
+18.4 | o | PJ | give the decision of paragraphs 1, 2 and 3 within eight days from receiving the notice of the competent guardianship authority | | deadline_days=8; deadline_from=receipt of the notice of the guardianship authority
+19.1 | o | PR | consider whether the recommendation of Article 2 b) (compensation) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+19.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 b) (compensation) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+19.3 | o | PJ | inform the juvenile, the legal representatives and the injured party that the case can be resolved by an educational recommendation, of its nature, content, duration and consequences, and of the consequences of refusing cooperation, implementation and fulfilment | after finding that the conditions of paragraphs 1 and 2 exist | | Nakon što utvrde...ispunjenja odgojne preporuke
+19.3 | o | PJ | deliver the notice to the juvenile through the legal representatives, and to the injured party, with the note on the duty to answer | the text names no actor for the delivery (passive) | | Obavijest se dostavlja...uz napomenu
+19.3 | o | JU; IP | deliver a written answer whether they consent to the recommendation of compensation within eight days from receiving the notice | the notice of this paragraph was received | deadline_days=8; deadline_from=receipt of the notice | da su u obavezi
+19.4 | o | PJ | instruct the juvenile that the written answer should contain, besides the consent to the recommendation, a statement of readiness for reconciliation with the injured party | the text names no actor for the instruction (passive) | | Maloljetnik se poučava...sa oštećenim
+19.4 | d | DEC | the written answer of a younger juvenile should also contain the consent of the legal representatives | besides the conditions named before | | Pored navedenih uslova...zastupnika
+19.4 | o | PJ | deliver with the notice of paragraph 3 a form with the possible answers of the juvenile, the legal representatives and the injured party | | | Tužilac ili sudija uz
+19.5 | o | PJ | decide to refer the case to the competent guardianship authority for the procedure of compensation of the damage to the injured party | after obtaining the consents
+19.6 | d | DEC | the decision of paragraph 5 is given only if considerable material damage was done to the injured party | the juvenile and the legal representatives are able to compensate it, or the juvenile compensates it by personal work | | Odluka iz stava 5....ličnim radom
+19.6 | d | DEC | the personal work by which the juvenile compensates the damage lasts at most 60 hours in a period of three months | the work does not hinder the juvenile's schooling or employment and does not harm his or her reputation and dignity | hours_max=60; period_months=3 | ličnim radom koji može
+19.7 | o | GA | finish the procedure urgently and at the latest within 90 days from receiving the case | the case was referred for compensation of the damage | deadline_days=90; deadline_from=receipt of the case from the prosecutor or the juvenile judge
+19.8 | o | PJ | make a note in the file | there are no conditions for the recommendation because one or both sides did not consent
+20.1 | o | MD | first arrange a conversation with the juvenile, then a separate one with the injured party, and arrange their joint meeting once both sides have consented | after the guardianship authority received the case | | Nakon prijema...zajednički sastanak
+20.1 | o | MD | deliver to the juvenile and the injured party, with the invitation to the meeting, an information leaflet on the educational recommendation | the text names no actor (passive) | | Maloljetniku i oštećenom se
+20.2 | o | MD | check whether the juvenile received, read and understood the leaflet, and give basic information on the educational recommendation, on mediation and on the difference between mediation and criminal proceedings | at the first conversation with the juvenile, in the introductory part, with the legal representatives present | | Na prvom razgovoru...krivičnog postupka
+20.2 | o | MD | explain to the juvenile the purpose of the recommendation, that preparatory (court) proceedings will then not be started, that he or she must show readiness to take responsibility if choosing this way, and that withdrawal or failure to fulfil the obligation leads to preparatory (court) proceedings | at the first conversation with the juvenile, in the introductory part | | Posrednik zatim
+20.2 | p | JU | withdraw from the educational recommendation at any time and refuse consent to it | | | da u svakom trenutku...obavezan pristati
+20.3 | o | MD | talk with the juvenile about the offence and readiness to make good the damage: explain what he or she is charged with, check readiness to take responsibility, let the juvenile speak about it, and invite him or her to explain whether the consequences for the injured party are known, why it was done, his or her part in it, how likely it is not to happen again, and how he or she experienced it | after the introductory part of the first conversation with the juvenile | | Nakon uvodnog...događaj doživio
+20.3 | o | MD | acquaint the juvenile with the amount of damage the injured party stated when reporting the offence, and have the juvenile state whether he or she can return the thing obtained by the offence, otherwise compensate that amount, or is ready to compensate the damage by personal work of a set number of hours in a period of three months | the text names no actor (passive) | period_months=3 | Maloljetnik se zatim
+20.4 | o | MD | explain to the juvenile that a joint meeting with the injured party follows, that they can talk and put questions to each other, that all said in the first conversation can be repeated there, and that the aim is a written agreement between the juvenile and the injured party | in the closing part of the conversation with the juvenile
+20.5 | o | MD | tell the juvenile that he or she will be informed of the date of the joint conversation with the injured party | after the meeting with the juvenile | | Nakon završenog...sa oštećenim
+20.5 | o | MD | inform the legal representatives of everything, telling them that they need not be present at the next meeting | after the meeting with the juvenile; the text names no actor (passive) | | Zakonskim zastupnicima
+20.5 | p | LR | stay away from the next (joint) meeting | | | da ne moraju biti prisutni slijedećem sastanku
+20.6 | o | MD | make an official note in the file on the conversation with the juvenile
+21.1 | o | MD | check whether the injured party received, read and understood the leaflet, and give basic information on the educational recommendation, on mediation and on the difference between mediation and criminal proceedings | at the first conversation with the injured party, in the introductory part | | Na prvom razgovoru...krivičnog postupka
+21.1 | o | MD | explain to the injured party the purpose of the recommendation and that preparatory (court) proceedings will then not be started | at the first conversation with the injured party, in the introductory part | | Posrednik zatim...(sudski) postupak
+21.1 | p | IP | withdraw from the educational recommendation at any time, refuse consent to it, and state clearly his or her interests and demands | | | da u svakom trenutku...zahtjeve
+21.1 | p | IP | put questions about matters of special interest and talk directly with the juvenile (right) | | | Oštećeni se poučava
+21.2 | o | MD | talk with the injured party about the offence, so that feelings can be expressed: invite the injured party to tell how he or she experienced the event, whether it left traumas, what hurt and frightened most, why it was reported and what was expected afterwards | after the introductory part of the first conversation with the injured party
+21.3 | o | MD | talk with the injured party about readiness for compensation: check whether there was meanwhile contact with the juvenile, whether the damage was compensated, and whether the injured party is ready to accept the amount the juvenile is ready to pay within his or her means | after the conversation about the offence | | Posrednik zatim...spreman naknaditi
+21.3 | o | MD | let the injured party state whether he or she still demands the amount first stated or agrees to the amount the juvenile is ready to pay, or to compensation by the juvenile's personal work of a set number of hours in a period of three months | the amount offered differs from the amount stated when the offence was reported; the text names no actor (passive) | period_months=3 | a ukoliko se ponuđeni...tri mjeseca
+21.3 | p | IP | put questions about matters of special interest (right), and consult a professional who gives legal aid about possible solutions of the agreement | the injured party is instructed of this; the consultation if an agreement is reached | | Oštećeni se poučava
+21.4 | o | MD | explain to the injured party that a joint meeting with the juvenile follows, that they can talk and put questions to each other, that all said in the first conversation can be repeated there, and that the aim is a written agreement between the juvenile and the injured party | in the closing part of the conversation with the injured party
+21.5 | o | MD | inform the injured party of the date of the joint conversation with the juvenile | after the conversation with the injured party
+21.6 | o | MD | make an official note in the file on the conversation with the injured party
+22.1 | o | MD | lead the joint conversation of the juvenile and the injured party in these parts: an introduction that sets rules and limits, a short account of the earlier separate conversations, work on the common problem with the search for and explanation of possible solutions and expectations, and the reaching of a written agreement | | | Zajednički razgovor...pisanog sporazuma
+22.1 | o | MD | let the juvenile state his or her reasons for the compensation and the injured party the reasons for accepting it or not, and have both state again the amount the juvenile is ready to pay and the amount the injured party demands | before the agreement is reached; the text names no actor (passive) | | Maloljetniku se prije...da mu se naknadi
+22.1 | p | JU; IP | agree that the damage is made good by returning the thing obtained by the offence, by paying its value in a set amount of money, or by personal work for the injured party's benefit suited to the juvenile's personality, age and abilities | the competent guardianship authority gives its opinion on the personal work | | Maloljetnik i oštećeni mogu...mogućnostima maloljetnika
+22.1 | o | GA | give an opinion on the personal work as compensation | the juvenile and the injured party agree on it | | o čemu mišljenje...organ starateljstva
+22.1 | d | DEC | the purpose of the juvenile's personal work must be primarily the compensation of the damage caused by the offence, its economic effect not being decisive | | | Svrha ličnog rada
+22.2 | o | JU; IP | agree at the same time how the guardianship authority is informed that the damage is settled: the juvenile brings a receipt for the amount paid, or the injured party informs the guardianship authority | they agree on the amount of compensation or the number of hours of the juvenile's personal work | | Ako se maloljetnik...obavijesti organ starateljstva
+22.2 | d | DEC | the juvenile's personal work cannot last longer than three months | the damage is compensated by personal work | duration_months_max=3 | broju sati ličnog rada maloljetnika koji ne može da bude duži od tri mjeseca
+22.2 | o | MD; JU; IP; juvenile's legal representatives, if present | sign the record of the agreement on compensation | | | Zapisnik o postignutom...i oštećeni
+22.2 | o | MD | enter in the record the juvenile's statement of readiness to compensate the injured party in an exactly set amount, or the exact number of hours of personal work in a period of three months | the text names no actor (passive) | period_months=3 | U zapisnik se unosi...tri mjeseca
+22.2 | o | MD | enter in the record the injured party's statement accepting the compensation in the amount named, or the compensation by the juvenile's personal work of a set number of hours in a period of three months | the text names no actor (passive) | period_months=3 | Unosi se i izjava...tri mjeseca
+22.2 | p | MD | interrupt the joint conversation | to continue it at another date, or because an agreement cannot be reached; the text names no actor (passive) | | Zajednički razgovor može
+23 | o | PJ | decide to apply the recommendation of compensation of the damage and deliver the decision to the guardianship authority | after the agreement on compensation was reached | | Nakon postignutog...organu starateljstva
+23 | o | GA | supervise the fulfilment of the obligation and inform the prosecutor or the juvenile judge of it at least once a month | the recommendation of compensation was imposed | interval_months_max=1 | koji nadzire
+24.1 | o | PR | give an order not to start preparatory proceedings | the juvenile compensated the damage to the injured party | | Ako je maloljetnik...pripremnog postupka
+24.1 | o | JJ | give a decision (rješenje) not to act on the prosecutor's proposal to impose the proposed criminal sanction | the juvenile compensated the damage to the injured party | | a sudija rješenje
+24.2 | o | PR | give an order to start preparatory proceedings | the juvenile does not compensate the damage in the time left or does not do the personal work in the set number of hours, or the juvenile or the injured party does not accept the recommendation, or they did not agree on the amount of compensation | | Ako maloljetnik...pripremnog postupka
+24.2 | o | JJ | act on the prosecutor's proposal to impose the proposed criminal sanction | the juvenile does not compensate the damage in the time left or does not do the personal work in the set number of hours, or the juvenile or the injured party does not accept the recommendation, or they did not agree on the amount of compensation | | dok sudija
+24.3 | o | PJ | give the decisions of paragraphs 1 and 2 within eight days from receiving the notice of the competent guardianship authority | | deadline_days=8; deadline_from=receipt of the notice of the guardianship authority
+25.1 | o | PR | consider whether the recommendation of Article 2 c) (school or work) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+25.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 c) (school or work) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+25.3 | o | PJ | summon to the hearing (ročište), besides the juvenile, the legal representatives and a representative of the guardianship authority | the hearing considers whether the recommendation of school or work is possible and justified; the text names no actor (passive)
+26.1 | o | PJ | decide to apply the recommendation by which the juvenile is ordered to attend school regularly or go to work regularly | after considering the recommendation, its justification was established from the report of the guardianship authority, especially where the juvenile tends to leave classes or stay away from work without a reason, or committed the offence while not at school or work; the juvenile and the legal representatives consent
+26.2 | o | PJ | fix in the decision how long the recommendation lasts | the decision of paragraph 1 is given; the text names no actor (passive) | | U odluci...ove preporuke
+26.2 | d | DEC | the recommendation of regular school or work lasts at most one year | | duration_months_max=12 | vrijeme trajanja
+26.3 | o | PJ | acquaint the juvenile that the recommendation may within a certain time be replaced or revoked, and that preparatory proceedings may be started or the prosecutor's proposal to impose a criminal sanction acted on if it is not fulfilled | the text names no actor (passive)
+27 | o | PJ | deliver the decision of Article 26 to the competent guardianship authority | the text names no actor (passive) | | Odluka iz člana 26....organu starateljstva
+27 | o | GA | follow the recommendation in cooperation with the responsible person of the juvenile's school or with the employer, with their advisory work, and report on it to the prosecutor or the juvenile judge at least once a month | the recommendation of regular school or work was imposed | interval_months_max=1 | koji prati
+28.1 | o | GA | submit a report to the prosecutor | the juvenile fully fulfils the recommendation of Article 26 | | Ukoliko maloljetnik...izvještaj tužiocu
+28.1 | o | PR | give an order not to start preparatory proceedings | the juvenile fully fulfils the recommendation of Article 26; on the report of the guardianship authority | | tužiocu koji donosi...pripremnog postupka
+28.1 | p | PR | give the same decision (not to start preparatory proceedings) | the juvenile fulfils the recommendation partly; the prosecutor considers that starting proceedings would not be expedient in view of the nature of the offence and its circumstances, the juvenile's earlier life and personal characteristics and the reasons for not fulfilling the obligation | | Istu odluku
+28.2 | o | PR | give an order to start preparatory proceedings | the juvenile does not fulfil the recommendation, or fulfils it partly but to an extent that justifies starting proceedings; on the opinion of the competent guardianship authority and in cooperation with the responsible person of the school or the employer
+28.3 | o | JJ | give a decision not to accept the proposal to impose a criminal sanction | in accordance with paragraph 1 (the recommendation is fulfilled, or partly and proceedings would not be expedient) | | U skladu...krivične sankcije
+28.3 | o | JJ | act on the prosecutor's proposal to impose a criminal sanction | in accordance with paragraph 2 (the recommendation is not fulfilled) | | dok u skladu
+29.1 | o | PR | consider whether the recommendation of Article 2 d) (work without pay) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+29.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 d) (work without pay) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+29.3 | o | PJ | summon to the hearing (ročište), besides the juvenile, the legal representatives and a representative of the guardianship authority | the hearing considers whether the recommendation of work without pay is possible and justified; the text names no actor (passive)
+30 | o | PJ | consider at the hearing whether the recommendation of work without pay is possible, and establish from the report of the guardianship authority whether it is justified | the hearing was set | | Tužilac ili sudija...primjene iste
+30 | o | PJ | decide to impose the recommendation and order the juvenile to join, without pay, in the work of a humanitarian organisation or tasks of social, local or ecological content | the recommendation is justified, especially where the purpose of the work is primarily to remove the harmful consequence of the offence; the juvenile and the legal representatives consent; the juvenile is aware that it is needed | | a posebno kada
+31 | o | PJ | choose the work or task, after obtaining the opinion of the competent guardianship authority | the recommendation of work without pay is imposed | | Izbor rada...organa starateljstva
+31 | x | PJ | choose work aimed at economic gain, or work that exceeds the juvenile's physical abilities, harms his or her health, reputation and dignity or hinders schooling | the recommendation of work without pay is imposed | | vodeći računa
+32.1 | o | FML | lay down the general criteria for choosing suitable enterprises, institutions or organisations of the public and social sector (legal persons) where the recommendation is carried out | to create the conditions for the recommendation of work without pay
+32.2 | o | GA | choose at local level the legal persons that meet the general criteria, draw up a list of them and conclude separate agreements with them on carrying out the recommendation | the general criteria of paragraph 1 were laid down | | | čl. 32 st. 1; čl. 51 st. 3
+32.3 | o | GA | acquaint the prosecutor and the juvenile judge with the list, which contains a short description of the tasks juveniles can do at those legal persons
+33.1 | o | PJ | deliver the decision on the recommendation of work without pay to the competent guardianship authority | the text names no actor (passive) | | Odluka...organu starateljstva
+33.1 | o | GA | conclude a separate agreement with the legal person to which the juvenile is referred | the recommendation of work without pay was imposed | | koji zaključuje
+33.2 | d | DEC | the agreement, signed by the representatives of the competent guardianship authority and the legal person, regulates how the recommendation is applied and the rights and obligations that follow | with the juvenile's consent
+34.1 | o | PJ | fix in the decision on the recommendation of work without pay that the juvenile may work at most 60 hours in a period of three months | the work does not hinder the juvenile's schooling or employment | hours_max=60; period_months=3
+34.2 | o | PJ | acquaint the juvenile that within the time of paragraph 1 the recommendation may be replaced or revoked, or preparatory proceedings started or the prosecutor's proposal to impose a criminal sanction acted on | the text names no actor (passive)
+35 | o | PJ | deliver the decision on the recommendation of work without pay to the competent guardianship authority | the text names no actor (passive) | | Odluka...organu starateljstva
+35 | o | GA | follow the fulfilment of the recommendation in cooperation with the responsible person of the legal person where the juvenile works, and report on it to the prosecutor or the juvenile judge at least once a month | the recommendation of work without pay was imposed | interval_months_max=1 | koji prati
+36.1 | o | GA | submit the report that the juvenile fulfilled the recommendation | the juvenile fully fulfils the recommendation of Article 30 | | Ako maloljetnik...organ starateljstva
+36.1 | o | PR | give an order not to start preparatory proceedings against the juvenile | the juvenile fully fulfils the recommendation of Article 30; on the report of the guardianship authority | | tužilac donosi...prema maloljetniku
+36.1 | p | PR | give the same decision (not to start preparatory proceedings) | the juvenile fulfils the recommendation partly; the prosecutor finds that starting proceedings would not be expedient in view of the nature of the offence and its circumstances, the juvenile's earlier life and personal characteristics and the reasons for not fulfilling the obligation | | Istu odluku
+36.2 | o | PR | start preparatory proceedings | the juvenile does not fulfil the recommendation imposed, or fulfils it partly but to an extent that justifies starting proceedings; the opinion of the competent guardianship authority is authoritative (mjerodavno) on this
+36.3 | o | JJ | give a decision not to accept the proposal to impose a criminal sanction | in accordance with paragraph 1 (the recommendation is fulfilled, or partly and proceedings would not be expedient) | | U skladu...krivične sankcije
+36.3 | o | JJ | act on the prosecutor's proposal to impose a criminal sanction | in accordance with paragraph 2 (the recommendation is not fulfilled) | | dok u skladu
+37.1 | o | PR | consider whether the recommendation of Article 2 e) (treatment) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+37.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 e) (treatment) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+37.3 | o | PJ | summon to the hearing (ročište), besides the juvenile, the legal representatives and a representative of the guardianship authority | the hearing considers whether the recommendation of treatment is possible and justified; the text names no actor (passive)
+38 | o | PJ | consider at the hearing whether the recommendation of treatment is possible, and establish from the report of the guardianship authority whether it is justified | the hearing was set | | Tužilac ili sudija...primjene iste
+38 | o | PJ | decide to apply the recommendation by which the juvenile is ordered to join a treatment in a suitable health institution (in hospital or as an outpatient) | the recommendation is justified, especially where a neuropsychiatric expert witness finds that the juvenile committed the offence under the influence of alcohol or through the use of narcotics; the juvenile and the legal representatives consent; the juvenile is aware that it is needed | | a posebno kada
+39 | o | PJ | fix in the decision the institution where the recommendation of treatment is applied and how long it lasts | | | Tužilac ili sudija...njenog trajanja
+39 | d | DEC | the recommendation of treatment cannot last longer than one year | | duration_months_max=12 | vrijeme njenog trajanja...jedne godine
+39 | o | PJ | acquaint the juvenile that within that time the recommendation may be replaced or revoked, or preparatory proceedings started or the prosecutor's proposal to impose a criminal sanction acted on | | | odnosno upoznaju
+40.1 | o | PJ | deliver the decision on the recommendation of treatment to the institution, or organisation that deals with overcoming addiction, where it will be applied | the text names no actor (passive)
+40.2 | o | PJ | deliver the decision also to the competent guardianship authority | the text names no actor (passive) | | Odluka...organu starateljstva
+40.2 | o | GA | follow the fulfilment of the recommendation and report on it to the prosecutor or the juvenile judge at least once a month | the recommendation of treatment was imposed | interval_months_max=1 | koji prati
+40.3 | o | institution or organisation applying the treatment (ustanova ili organizacija) | designate an authorised person who follows the recommendation and, as needed, involves the legal representative and the competent guardianship authority
+41.1 | o | AP | draw up, with the legal representative and the guardianship authority, the individual plan on which the recommendation of treatment must be based | the juvenile is acquainted with the plan and consented to it in writing
+41.2 | o | AP | take into account the juvenile's environment, personality, abilities, mental development and the circumstances that led to the offence, and see especially that the least restrictive methods are used | when drawing up the individual plan; the text names no actor (passive)
+42.1 | o | AP; GA; institution or organisation applying the treatment (ustanova ili organizacija) | take special care to protect the juvenile's personal dignity and privacy, so as to keep and strengthen the integrity of his or her personality, proper development and personal responsibility | when the recommendation of treatment is applied; the text names no actor (passive)
+42.2 | p | JU | withdraw the consent to the recommendation of treatment in writing at any time
+42.3 | o | AP; GA | warn the juvenile of the consequences of the end of the recommendation of treatment
+43.1 | o | AP | submit to the competent guardianship authority a report on how the recommendation of treatment is applied, at least once a month and when it ends | | interval_months_max=1
+43.2 | o | GA | submit a final report to the court on the basis of the authorised person's report | after the recommendation of treatment ended; the prosecutor is not named as recipient
+44.1 | o | GA | submit the report that the juvenile fulfilled the recommendation | the juvenile fully fulfils the recommendation imposed (treatment) | | Ako maloljetnik...organ starateljstva
+44.1 | o | PR | give an order not to start preparatory proceedings | the juvenile fully fulfils the recommendation imposed (treatment); on the report of the guardianship authority | | tužilac donosi...pripremnog postupka
+44.1 | p | PR | give the same decision (not to start preparatory proceedings) | the juvenile fulfils the recommendation partly; the prosecutor finds that starting proceedings would not be expedient in view of the nature of the offence and its circumstances, the juvenile's earlier life and personal characteristics and the reasons for not fulfilling the obligation | | Istu odluku
+44.2 | o | PR | start preparatory proceedings | the juvenile does not fulfil the recommendation imposed, or fulfils it partly but to an extent that justifies starting proceedings; the opinion of the competent guardianship authority is authoritative (mjerodavno) on this
+44.3 | o | JJ | give a decision not to accept the proposal to impose a criminal sanction | in accordance with paragraph 1 (the recommendation is fulfilled, or partly and proceedings would not be expedient) | | U skladu...krivične sankcije
+44.3 | o | JJ | act on the prosecutor's proposal to impose a criminal sanction | in accordance with paragraph 2 (the recommendation is not fulfilled) | | dok u skladu
+45.1 | o | PR | consider whether the recommendation of Article 2 f) (counselling centre) is possible and justified | before giving an order to start preparatory proceedings; for criminal offences of Article 89 paragraph 1 of the law on juveniles (7/14)
+45.2 | o | JJ | act in accordance with paragraph 1: consider whether the recommendation of Article 2 f) (counselling centre) is possible and justified | before deciding on the prosecutor's proposal to impose an educational measure or juvenile imprisonment for offences of Article 89 paragraph 1 of the law on juveniles (7/14), or after the panel decided under its Article 105 paragraph 2
+45.3 | o | PJ | summon to the hearing (ročište), besides the juvenile, the legal representatives and a representative of the guardianship authority | the hearing considers whether the recommendation of a counselling centre is possible and justified; the text names no actor (passive)
+46.1 | o | PJ | give a decision ordering the juvenile to join individual or group treatment in educational, psychological and other counselling centres | after considering the recommendation, its justification was established, especially where a neuropsychiatric expert witness finds that the juvenile committed the offence under the influence of alcohol, through the use of narcotics, or because of other mental states or illnesses; the juvenile and the legal representatives consent
+46.2 | p | PJ | order that the juvenile attends special courses of vocational training, to prepare for an examination that tests his or her knowledge | the report of the guardianship authority shows that the juvenile has not enough education; the juvenile expresses readiness for further education; the text names no actor (passive)
+46.3 | o | PJ | fix how long the recommendation lasts, from six months to one year | in the order (naredba) of paragraph 1, which paragraph 1 calls a decision (odluka); the text names no actor (passive) | duration_months_min=6; duration_months_max=12
+46.4 | o | PJ | acquaint the juvenile that the recommendation may within a certain time be replaced or revoked, and that preparatory proceedings may be started or the prosecutor's proposal to impose a criminal sanction acted on if it is not fulfilled | the text names no actor (passive)
+47.1 | o | PJ | deliver the decision of Article 46 to the competent guardianship authority | the text names no actor (passive) | | Odluka...organu starateljstva
+47.1 | o | GA | choose the counselling centre and draw up, with its responsible person, the programme of work with the juvenile and of his or her individual or group treatment, or, with a suitable institution, the programme of the course and the examination | depending on the findings and opinion of the neuropsychiatric expert witness | | koji, zavisno
+47.2 | o | GA | follow the fulfilment of the recommendation in cooperation with the responsible person of the counselling centre or institution, and report on it to the prosecutor or the juvenile judge at least once a month | the recommendation of a counselling centre was imposed | interval_months_max=1
+48.1 | o | GA | submit a report to the prosecutor or the juvenile judge | the juvenile fully fulfils the recommendation of Article 46 | | Ukoliko maloljetnik...ili sudiji
+48.1 | o | PJ | give an order not to start preparatory proceedings | the juvenile fully fulfils the recommendation of Article 46; read literally also the judge, whose decision is in paragraph 3 | | tužiocu ili sudiji...pripremnog postupka
+48.1 | p | PR | give the same decision (not to start preparatory proceedings) | the juvenile fulfils the recommendation partly; the prosecutor finds that starting proceedings would not be expedient in view of the nature of the offence and its circumstances, the juvenile's earlier life and personal characteristics and the reasons for not fulfilling the obligation | | Istu odluku
+48.2 | o | PR | give an order to start preparatory proceedings | the juvenile does not fulfil the recommendation, or fulfils it partly but to an extent that justifies starting proceedings; on the opinion of the competent guardianship authority
+48.3 | o | JJ | give a decision not to accept the proposal to impose a criminal sanction | in accordance with paragraph 1 (the recommendation is fulfilled, or partly and proceedings would not be expedient) | | U skladu...krivične sankcije
+48.3 | o | JJ | act on the prosecutor's proposal to impose a criminal sanction | in accordance with paragraph 2 (the recommendation is not fulfilled) | | dok u skladu
+49 | o | competent federal and cantonal ministries (nadležna federalna i kantonalna ministarstva) | prepare, within their competence, a programme of education of professionals for conducting mediation and applying and carrying out educational recommendations
+50 | o | competent federal and cantonal ministries (nadležna federalna i kantonalna ministarstva) | provide in their budgets for the means to carry out this Decree, especially for the education of professionals and for premises, material and technical conditions
+51.1 | o | competent bodies of the Federation, cantons, cities and municipalities (nadležni organi i tijela) | carry out this Decree, especially those in the fields of social protection, education and health
+51.2 | o | Federal Ministry of Labour and Social Policy (Federalno ministarstvo rada i socijalne politike) | lay down the general criteria of Article 32 paragraph 1 within 60 days from the publication of this Decree | Article 32 paragraph 1 gives this to the Federal Minister | deadline_days=60; deadline_from=publication of the Decree
+51.3 | o | GA | choose, on the basis of a public call, and list the institutions, enterprises and organisations and conclude separate agreements with them within 45 days from the laying down of the criteria | | deadline_days=45; deadline_from=laying down of the general criteria
+52 | d | DEC | the Decree on the application of educational recommendations (Službene novine Federacije BiH 6/09) ceases to be valid | from the start of application of this Decree | | | Uredba o primjeni odgojnih preporuka (6/09)
+53 | d | DEC | enters into force on the eighth day from its publication in Službene novine Federacije BiH | | in_force_days_after_publication=8 | Ova uredba...Federacije BiH"
+53 | d | DEC | applies from 7 February 2015 | the date is before the publication (11 February 2015) | applies_from=2015-02-07 | a primjenjivat
+@ uredba-o-uspostavi-maloljetnickog-zatvora-u-orasju
+1 | d | DEC | regulates the setting up of the serving of juvenile imprisonment within the semi-open prison (KPZ) in Orašje
+2 | o | juvenile sentenced to juvenile imprisonment (maloljetna osoba osuđena na kaznu maloljetničkog zatvora) | serve the sentence in the special Department for juveniles in the semi-open prison (KPZ) in Orašje | the sentence was imposed by a court in the Federation of BiH
+3 | d | DEC | the referral to the special Department for juveniles in the Orašje prison is regulated by the rulebook on the criteria for referring convicted persons to serve a prison sentence of Article 26 paragraph 2 of the Law on the Execution of Criminal Sanctions
+4 | d | DEC | remains in force until a new Law on the Execution of Criminal Sanctions in the Federation of BiH is adopted | | | | Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine
+5 | o | FMJ | regulate by a special decision, within 30 days from the entry into force of this Decree, the transfer of persons sentenced to juvenile imprisonment from the juvenile department of the closed prison (KPZ) in Zenica to that of the semi-open prison in Orašje | | deadline_days=30; deadline_from=entry into force of the Decree
+6 | d | DEC | enters into force on the day after its publication in Službene novine Federacije BiH | | in_force_days_after_publication=1
+@ uredba-o-jedinstvenim-kriterijima-za-naknadu-stete-zbog-neosnovanog-pritvora
+1.1 | d | DEC | regulates uniform criteria for concluding an agreement or a court settlement on the existence of damage and the kind and amount of compensation for unfounded detention or unfounded deprivation of liberty
+1.2 | o | MJ | apply this Decree when concluding the agreement on the existence of damage and the kind and amount of compensation of Article 436 paragraph 2 of the criminal procedure law | | | Ovu uredbu...Federacije Bosne i Hercegovine,
+1.2 | p | FAO | apply this Decree when concluding a court settlement on the existence of damage and the kind and amount of compensation for unfounded detention or deprivation of liberty | court proceedings have been started | | a može je
+2 | d | DEC | the compensation of non-material damage is fixed at 60 KM for one day of unfounded detention or unfounded deprivation of liberty | an agreement or a court settlement is concluded, in its part on non-material damage; NOT THE TEXT IN FORCE: the amendments 7/21 (a supplement) and 85/26 were not found, so the amount and the cases covered may have changed | amount_km_per_day=60
+3.1 | o | MJ; FAO | establish the amount of material damage in each case on objective and credible evidence submitted by the applicant of Article 436 paragraph 2 of the criminal procedure law or by the plaintiff | an agreement or a court settlement is concluded, in its part on material damage
+3.2 | x | MJ; FAO | conclude the agreement or court settlement of paragraph 1 | unless they establish an actual loss in the property of the applicant or plaintiff, in a proven amount of money, that is a direct consequence of the unfounded detention or deprivation of liberty
+4.1 | o | MJ | carry out the agreement within 30 days from its conclusion | an agreement on compensation was concluded | deadline_days=30; deadline_from=conclusion of the agreement
+4.2 | o | FAO | deliver a copy of the court settlement to the Federal Ministry of Finance for payment within 15 days from its conclusion | a court settlement on compensation was concluded | deadline_days=15; deadline_from=conclusion of the court settlement
+4.3 | o | FMF | carry out the court settlement within 15 days from receiving it | the settlement of paragraph 2 was delivered | deadline_days=15; deadline_from=receipt of the court settlement
+5 | d | DEC | enters into force on the day after its publication in Službene novine Federacije BiH | | in_force_days_after_publication=1
+@ pravilnik-o-nacinu-provodjenja-elektronskog-nadzora
+1 | d | RB | regulates how electronic monitoring is carried out over convicted persons sent to house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom), those using privileges outside the prison and those released on conditional release, and other matters important for it
+2 | d | RB | electronic monitoring is carried out in a way that guarantees the convicted person and his or her family respect for human dignity and fundamental human rights and freedoms
+3.1 | c | CT | decides on ordering the execution of house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom), in accordance with Article 23 of the law on the execution of sanctions | after examining the technical possibilities for it
+3.2 | c | PRI | carries out the actions of electronic monitoring in accordance with the law on the execution of sanctions and this Rulebook
+3.3 | c | CRC | carries out the activities connected with electronic monitoring in accordance with the law on the execution of sanctions and this Rulebook | | | Komisija...ovog pravilnika
+3.3 | o | CRC | regulate in more detail in its rules of procedure how supervision over the electronically monitored convicted person is carried out | | | a poslovnikom
+4.1 | c | EXP | puts on and removes the electronic monitoring equipment
+4.2 | d | RB | the competent prison is the one in whose territory are the premises where the convicted person lives and serves house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | | | - koja se nalazi
+4.2 | d | RB | the competent prison is the one from which the convicted person is let out to use privileges outside the prison | | | - iz koje se osuđeno lice pušta na korištenje
+4.2 | d | RB | the competent prison is the one from which the convicted person is released on conditional release | | | - iz koje se osuđeno lice pušta na uvjetni
+5.1 | o | EXP | state in the record that the equipment works and that the other conditions for electronic monitoring are met | when the equipment is put on; the text names no actor (passive) | | | čl. 4 st. 1
+5.2 | o | EXP | state in the record the beginning of the electronic monitoring | all the conditions for electronic monitoring are met; the text names no actor (passive) | | | čl. 4 st. 1
+5.3 | o | EXP | remove the equipment and state in the record the end of the electronic monitoring | on the day the electronic monitoring ends; the text names 'the persons of paragraph 1', which names nobody: read as the expert of Article 4 paragraph 1 | | | čl. 4 st. 1
+6.1 | o | PRI | enter in the main register also the convicted persons serving house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) and open a personal file (lični list) for them | the text names no actor (passive)
+6.2 | o | PRI | call the convicted person to report to the prison before the sentence begins | the personal file is opened for a person serving house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom); the text names no actor (passive)
+6.3 | p | CON | object to the prison director about the data in the personal file (right)
+6.4 | o | PO | enter the objections in the convicted person's personal file and deliver them to the prison director
+6.5 | o | PD | establish whether the objection is justified within eight days from receiving it | an objection to the data in the personal file was filed | deadline_days=8; deadline_from=receipt of the objection | U roku od osam dana...opravdanost prigovora
+6.5 | o | PD | take measures to remove the justified reasons of the objection within a further three days | justified reasons are established | deadline_days=3; deadline_from=end of the eight days | a u daljem roku
+7.1 | x | CON | leave the premises where he or she lives or be absent from them | serving house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom); except as set by the decision of the competent court on which the sentence is carried out or by a decision of the competent prison
+7.2 | d | RB | the premises where the convicted person lives are the house or flat where he or she has permanent residence (prebivalište), whether or not he or she owns it
+7.3 | d | RB | the premises where the convicted person lives are the house or flat where he or she has temporary residence (boravište) | the convicted person has no permanent residence
+7.4 | o | CON | obtain the written consent of the owner or the holder of the tenancy right of the house or flat | the convicted person is not the owner or holder of the tenancy right of the house or flat where house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) was ordered
+7.5 | o | CON | have the consent of paragraph 4 certified by the competent municipal body | the text names no actor (passive)
+8.1 | o | CT | obtain from the competent prison all necessary data on the technical possibility of execution and other data important for it | before ordering house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom)
+8.2 | x | CT | order house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | satisfactory technical and other conditions do not exist
+8.3 | o | CT | acquaint the convicted person beforehand with the rights and duties during execution, the way to exercise the rights, the consequences of irregular or no execution and all other conditions of house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | when calling the convicted person to state whether he or she agrees to it
+9.1 | o | EXP | put on and remove the electronic monitoring equipment at the place and time fixed in the decision which the competent court delivers to the prison | house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) was ordered
+9.2 | o | EXP | inspect the premises where the convicted person lives, in the presence of the convicted person or members of the family | when putting on the equipment
+9.3 | o | EXP | state in the record the beginning of house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | all the conditions for electronic monitoring are met; the text names no actor (passive)
+9.4 | o | EXP | remove the equipment and state in the record the end of house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | on the day it ends
+10.1 | o | PRI | inform the competent court within 24 hours of the activation of the equipment and the beginning of house arrest with electronic monitoring (kućni zatvor sa elektronskim nadzorom) | | deadline_hours=24
+10.2 | o | PRI | inform the competent body of internal affairs in whose area the convicted person has permanent or temporary residence at once of the date of the beginning and of the end of the sentence with electronic monitoring
+11.1 | o | PO | check the reasons for the delay at once after it arises | the convicted person was allowed by a separate decision to be absent from the premises of house arrest and is late in returning
+11.2 | o | PO | make an official note and put it in the convicted person's personal file | the reasons for the delay are justified; after the convicted person's return to the premises is established
+12.1 | p | PD | order that a convicted person using privileges outside the prison is electronically monitored | the director assesses that justified security or other reasons exist
+12.2 | o | EXP | make the technical preparations and put on the equipment three days before the use of privileges outside the prison begins | electronic monitoring was ordered; the text names no actor (passive) | days_before=3 | | čl. 4 st. 1
+13.1 | o | PRI | check the reasons for the delay at once after it arises | the convicted person using privileges outside the prison under electronic monitoring is late in returning to the prison
+13.2 | o | PO | make an official note and put it in the convicted person's personal file | the reasons for the delay are justified; after the convicted person's return to the prison is established
+14 | d | RB | the convicted person is liable to discipline in accordance with the law on the execution of sanctions | he or she breaks the provisions on electronic monitoring
+15.1 | p | CRC | decide that a convicted person released on conditional release is electronically monitored
+15.2 | o | CRC | fix the complete specifications of the electronic monitoring | when deciding on electronic monitoring
+16.1 | o | PD | take the necessary actions so that the electronic monitoring can be carried out | on receiving the Commission's decision on the conditional release of a convicted person who will be electronically monitored
+16.2 | o | EXP | make the technical preparations and put on the equipment three days before the conditional release begins | electronic monitoring was ordered; the text names no actor (passive) | days_before=3 | | čl. 4 st. 1
+17.1 | o | PRI | remove the defects without delay, so that the execution can go on undisturbed | technical problems arise during house arrest, use of privileges outside the prison or conditional release with electronic monitoring
+17.2 | o | PRI | make an official note on the technical difficulty, its removal and other important data, which is part of the convicted person's individual file
+17.3 | o | CON | inform the prison without delay of the technical problems noticed during the monitoring | under electronic monitoring
+18 | d | RB | enters into force on the eighth day from its publication in Službene novine Federacije BiH | | in_force_days_after_publication=8
+@ pravilnik-o-kucnom-redu-u-ustanovama-za-izdrzavanje-mjere-pritvora
+1 | d | RB | regulates the treatment of persons in detention (detainees), especially admission, placement, acquaintance with the house rules, rights, food, health care and hygiene, religious needs, communication with the outside world and counsel, disciplinary offences, visits and parcels, daily rest and time in the open air, work and its pay, order and discipline, and release
+2.1 | d | RB | detention is executed in special detention units or detached departments of the prisons (zavod) in the territory of the Federation of BiH
+2.2 | p | UA | execute detention also in other detention units in the territory of BiH | an agreement on cooperation was signed beforehand between the competent institutions; the text names no actor (passive); inserted by 104/24
+3 | d | RB | the criminal procedure law and the provisions of the law on the execution of criminal sanctions on accommodation, food, health care, use of means of coercion and compensation of damage during detention apply to the treatment of detainees | | | | Zakon o krivičnom postupku Federacije Bosne i Hercegovine; Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine
+4.1 | x | OFF | offend the person and dignity of the detainee | when dealing with detainees
+4.2 | x | UA | apply restrictions to the detainee | except those needed to achieve the purpose of detention, prevent the detainee's flight, prevent the commission of an offence, remove danger to people's life and health and secure the safety of the institution; the text names no actor (passive)
+5.1 | x | UA | place a person in the institution | unless the competent court gave a decision ordering or extending detention and issued an order to the institution to admit the person
+5.2 | d | RB | the court's order alone, or its decision ordering or extending detention alone, is not enough for the detainee to be admitted
+5.3 | x | GU | admit the detainee | an authorised official brings the detainee to the institution without one of the documents of paragraph 1
+5.4 | o | CT | state in the order for admission the data on accomplices and the commission of the offence and other data important for the treatment of the detainee | the court that ordered the detention
+6.1 | x | GU | admit the detainee to the institution before the authorised official who brought him or her secures adequate medical treatment in a health institution outside | on admission the guard finds that the detainee is injured, or the detainee states that a doctor's intervention is urgently needed
+6.1 | o | AO | secure adequate medical treatment for the detainee in a health institution outside the institution | the detainee is injured or states that a doctor's intervention is urgently needed | | ovlaštena službena osoba koja ga je
+6.2 | o | UA | take the medical findings from the detainee, hand them to the institution's doctor and give the detainee a written receipt for them | in the case of paragraph 1; the text names no actor (passive)
+7 | o | UA | issue a written certificate of the detainee's admission with the surname, father's name and name of the detainee, the day and hour of admission, and the names of the authorised official who brought the detainee and of the guard who admitted him or her
+8.1 | o | UA | establish the detainee's identity from the identity card, travel document or another suitable document | on admission; the text names no actor (passive)
+8.2 | d | RB | the authorised official who brought the detainee is the guarantor of the detainee's identity | the detainee has no document from which identity can be established | | Ako pritvorenik...do zavoda
+8.2 | o | GU; AO | make and sign a special official note on the guarantee of the detainee's identity | the detainee has no document from which identity can be established | | o čemu se sačinjava
+9.1 | o | OFF | search the detainee and his or her personal things in detail | on admission; the text names no actor (passive): paragraph 2 gives the search to an authorised official | | | čl. 9 st. 2
+9.2 | x | any person | carry out the search of paragraph 1 | except an authorised official of the same sex
+9.3 | o | OFF | search the personal things in the presence of the detainee | on admission; the text names no actor (passive)
+10.1 | o | UA | secure conditions in which the detainee can acquaint himself or herself with this Rulebook immediately after admission
+10.2 | p | UA | enable the detainee to acquaint himself or herself also with the criminal code, the criminal procedure law and the law on the execution of criminal sanctions | at the detainee's request; the text names no actor (passive) | | | Krivični zakon Federacije Bosne i Hercegovine; Zakon o krivičnom postupku Federacije Bosne i Hercegovine; Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine
+11.1 | o | DOC | carry out a general medical examination of the detainee on the first working day after admission | the text names no actor (passive)
+11.2 | o | DOC | enter the medical findings in the detainee's health record | the text names no actor (passive)
+11.3 | o | UA | secure a bath with warm water for the detainee and, as needed, the washing and disinfection of the clothes and things brought along | after the medical examination; the text names no actor (passive)
+11.4 | c | DOC | decides whether the detainee's clothes and things need to be disinfected
+11.5 | o | UA | treat in accordance with paragraphs 3 and 4 also the objects the detainee receives for use later | the text names no actor (passive)
+12.1 | o | OFF | take from the detainee temporarily all objects that can serve as evidence in the criminal proceedings | on admission; the text names no actor (passive)
+12.2 | o | OFF | give the detainee a receipt for the objects taken and make a special record, which is delivered to the court conducting the criminal proceedings | objects of paragraph 1 were taken; the text names no actor (passive) | | O oduzetim...prethodni postupak
+12.2 | d | RB | the 'court conducting the criminal proceedings' is the judge for preliminary proceedings, the judge for the preliminary hearing, the judge or the president of the panel | | | sudiji za prethodni postupak...sud koji vodi krivični postupak)
+12.2 | o | UA | keep the objects in accordance with the order of the court conducting the criminal proceedings | objects of paragraph 1 were taken; the text names no actor (passive) | | a predmeti čuvaju
+12.3 | p | UA | hand the objects taken to a person the detainee designates | only with the approval of the court conducting the criminal proceedings; the text names no actor (passive)
+13.1 | o | OFF | take from the detainee objects suited to injure the body, attack another person or attempt flight, and money, foreign currency, valuables, knives, scissors, razors, blades, needles, belt, scarf, laces, ties and mobile telephones | on admission; the text names no actor (passive)
+13.2 | o | OFF | issue to the detainee a receipt with the detainee's names, the kind, quantity and other important properties of the things (a number also in letters), the date and hour, the signature of the official who took them, the stamp of the institution and the detainee's signature | things of paragraph 1 were taken; the text names no actor (passive)
+13.3 | o | OFF | give one copy of the receipt to the detainee, deliver one to the depot with the things taken, and keep the original | things of paragraph 1 were taken; the text names no actor (passive)
+14.1 | o | UA | keep the things taken from the detainee in a set room of the institution (depot), secured from spoiling and damage | the text names no actor (passive)
+14.2 | o | UA | keep money and valuables in the safe or another secure place the director designates | the text names no actor (passive)
+14.3 | o | UA | hand over or send by post the things taken under Article 13, especially those that can spoil, to the detainee's family or a person the detainee designates | with the detainee's written consent and at the detainee's expense; the text names no actor (passive)
+15.1 | o | UA | keep a main register of detainees with an accompanying alphabetical register | the text names no actor (passive)
+15.2 | d | RB | the main register consists of the necessary number of sheets in a hard binding
+15.3 | o | UA | enter the detainee in the main register in chronological order, immediately on arrival at the institution | the text names no actor (passive)
+15.4 | o | UA | enter in the main register for each detainee: serial number, surname, father's name and name, date and place of birth, residence, occupation, citizenship, hour and date of admission, the court that ordered detention with the number and date of its decision, the number and date of the decision extending detention, hour and date of release, the court that ended detention with the number and date of its decision, and remarks | the text names no actor (passive)
+15.5 | o | UA | record detainees in the accompanying alphabetical register (index) in chronological order under the initial of the surname | the text names no actor (passive)
+15.6 | o | UA | enter in the alphabetical register: serial number, surname, father's name and name, main register number (serial number, page and year), hour and date of admission and of release, and remarks | the text names no actor (passive)
+15.7 | o | UA | keep the main register and the accompanying register separately for each calendar year | the text names no actor (passive)
+15.8 | o | UA | close the main register at the end of the year (31 December) with an official note written under the last serial number | the text names no actor (passive)
+15.9.ta | d | RB | the closing note contains the total number of detainees entered in the main register | | | | čl. 15 st. 8
+15.9.tb | d | RB | the closing note contains the date and the signature of the official authorised to keep the main register | | | | čl. 15 st. 8
+15.9.tc | d | RB | the closing note contains the stamp of the institution | | | | čl. 15 st. 8
+15.10 | p | UA | keep the records of detainees for several calendar years in one main register or alphabetical register | the text names no actor (passive); paragraph 7 has them kept separately for each year | | | čl. 15 st. 7
+15.11 | o | UA | close the main register and the alphabetical register at the end of each calendar year | one register is used for several calendar years (paragraph 10); the text names no actor
+15.12 | d | RB | the alphabetical register is closed by closing each of its letters separately
+16.1 | o | UA | open for each detainee a separate file in an A-4 folder in which all documents and medical records on the detainee are kept | the text names no actor (passive)
+16.2 | o | UA | treat the file in accordance with the regulations on office work | the text names no actor (passive)
+17.1 | o | UA | place detainees in special rooms of the institution intended only for detainees | the text names no actor (passive)
+17.2 | x | UA | place in the same room detainees of different sex and accomplices in the criminal offence | exception for accomplices: paragraph 3; the text names no actor | | | čl. 17 st. 3
+17.3 | p | UA | place accomplices in the offence in the same room with the detainee | exceptionally, for want of space; only after the indictment is confirmed; with the approval of the court conducting the criminal proceedings; the text names no actor
+17.4 | x | UA | place the detainee in a room with persons serving a sentence of imprisonment | as a rule; the text names no actor (passive)
+17.5 | o | UA | place detainees who are repeat offenders separately from those in detention for the first time and not convicted before | the text names no actor (passive)
+18.1 | o | UA | keep juveniles in detention separately from adults | exception: paragraph 2; the text says that juveniles serve detention separately | | | čl. 18 st. 2
+18.2 | p | UA | place a juvenile in a room with adult detainees | exceptionally, for want of space or if it is assessed that being alone in the room harms the juvenile's mental health; with the approval of the juvenile judge; the text names no actor
+18.3 | c | DIR | designates which detainees may be placed together with the juvenile | in the case of paragraph 2
+19.1 | o | UA | place detainees of impaired physical and mental health in a special room (stacionar) where the medical staff of the institution constantly watches over them | the text names no actor (passive)
+19.2 | c | DIR | decides on placing a detainee in the stacionar | on the doctor's proposal
+19.3 | o | UA | place detainees who suffer from infectious diseases separately from other detainees | the text names no actor (passive) | | Pritvorenici koji...drugih pritvorenika
+19.3 | c | DOC | decides on the separate placement of detainees with infectious diseases | | | o čemu odluku
+19.4 | o | DHW | visit the detainees of paragraphs 1 and 3 every day | | interval_days=1
+20.1 | o | UA | provide every detainee in the room with a separate bed with a covered foam mattress, one pillow, a bedside cabinet and bedding | the text says that the detainee must have them
+20.2 | d | RB | bedding consists of a pillowcase, two sheets and two blankets or more as needed
+20.3 | o | UA | change the sheets and pillowcases every fifteen days, as needed also more often | the text names no actor (passive) | interval_days_max=15
+20.4 | p | DE | use his or her own bedding (right) | | | Pritvorenik ima...svoju posteljinu
+20.4 | o | DE | change his or her own bedding every fifteen days | the detainee uses his or her own bedding; the text names no actor (passive) | interval_days_max=15 | koja se mora
+20.5 | d | RB | own bedding may be exchanged on every working day between 08 and 15 hours | the detainee uses his or her own bedding
+21.1 | p | DE | wear his or her own clothes (right)
+21.2 | o | UA | provide underwear, clothes and footwear | the detainee has none of his or her own
+22.1 | o | DE | clean the room regularly and keep clothes, footwear and other things for personal use tidy
+22.2 | o | UA | provide means for personal hygiene (towel, soap, detergent, toothbrush and toothpaste, sanitary pads for women and so on) | the detainee has no money
+23 | o | UA | provide detained women every day with enough warm water for personal hygiene | the text names no actor (passive) | interval_days=1
+24.1 | o | UA | provide detainees with shaving twice a week and a haircut once a month | | shaving_count_per_week=2; haircut_count_per_month=1
+24.2 | p | DIR | allow the detainee to use his or her own electric shaver | the institution has the technical possibilities for it
+24.3 | o | UA | enable detainees to bathe at least once in seven days | the text names no actor (passive) | interval_days_max=7
+24.4 | p | CT | temporarily deny the detainee shaving and haircuts | it is in the interest of the conduct of the criminal proceedings
+25.1 | o | DE | keep the bed made 'with white bows' (sa bijelim mašnama) from getting up until bedtime | the text names no actor (passive)
+25.2 | p | DE | rest on the bed, which is made without the 'white bow' | on Sundays and state holidays
+25.3 | p | PASG | allow old and frail detainees to rest and sleep on their beds on other days too | on the doctor's proposal; the person who assigns detainees to rooms (Article 30 paragraph 1) decides
+26.1 | o | UA | provide rooms large enough to secure every detainee at least four square metres, or at least ten cubic metres, of space | the text names no actor | area_m2_min=4; volume_m3_min=10
+26.2 | d | RB | the height of the room from floor to ceiling must be from 2.5 to 3 metres | | height_m_min=2.5; height_m_max=3
+26.3 | o | UA | provide rooms with windows large enough to let in fresh air and natural light by which the detainee can read in usual conditions | the text names no actor
+26.4 | d | RB | the artificial lighting of the room must meet the existing technical standards: 50-70 lux with filament bulbs | | lux_min=50; lux_max=70 | Umjetno osvjetljenje...(luxa)
+26.4 | d | RB | the artificial lighting of the room must meet the existing technical standards: 200-250 lux with fluorescent lighting | the unit is printed 'L.' | lux_min=200; lux_max=250 | a fluoroscentno
+27.1 | o | UA | enable the detainee to have unhindered access to a toilet and drinking water at any time | the text names no actor (passive)
+27.2 | o | UA | separate the toilet by a partition wall that secures the detainee full privacy when using it | the toilet is in a room for more than one detainee; the text names no actor (passive)
+28.1 | o | UA | heat the rooms from 1 October to 1 April of the next year | the text names no actor (passive)
+28.2 | p | DIR | depart from the heating period of paragraph 1 | depending on the climatic conditions
+29.1 | o | UA | air the rooms regularly by opening the windows after getting up and before bedtime, as needed also more often | the text names no actor (passive)
+29.2 | o | UA | place detainees who do not smoke separately from those who do | the text names no actor (passive)
+30.1 | c | PASG | assigns detainees to rooms
+30.2 | o | PASG | visit the detainees and all premises they use every day | | interval_days=1
+30.3 | o | DUTY | carry out the visit of paragraph 2 on non-working days
+31.1 | o | DHW | check the hygiene of the rooms (space, equipment, bedding, clothes and footwear) once a week and take suitable measures to remove the defects noticed | | interval_days=7
+31.2 | o | DHW | keep special records of every check of the rooms: who carried it out and when, the state found, and the measures taken or needed
+32 | o | UA | enable detainees to shake the dust out of their blankets in the grounds of the institution once in fifteen days | the text names no actor (passive) | interval_days=15 | Pritvorenicima se...iz ćebadi
+32 | o | DHW | see to it that detainees can shake out their blankets | the text names 'the person of paragraph 1 of Article 31' | | o čemu se brine
+33.1 | o | UA | disinfect the premises, equipment and installations and rid them of insects | as a rule every three months; the text names no actor (passive) | interval_months=3
+33.2 | c | competent services of the canton (nadležne službe kantona) | carry out the extermination of rodents in the institution | in accordance with the regulations on that matter
+34 | o | UA | whitewash the rooms at least once a year, as needed also more often | the text names no actor (passive) | count_per_year_min=1
+35.1 | o | UA | install one television set in every room | as a rule ('trebalo bi'); the text names no actor (passive)
+35.2 | o | UA | arrange the power supply of the television set so that the guard can cut it off from the corridor at any time | the text names no actor
+35.3 | x | UA | have more than one television set in a room | | count_max=1
+35.4 | o | DIR | lay down by a special order how the television set is used
+35.5 | x | DE | use a personal television set or any other device for transmitting and distributing sound and image (transistor radio, camera, video recorder, play station and the like)
+36.1 | p | DE | get food at his or her own expense or have food brought from home (right)
+36.2 | o | DIR | enable the detainee to obtain food and other groceries through the canteen of the institution | the detainee wants to get food at his or her own expense; on the detainee's written request
+36.3 | o | UA | secure hygienic and safe conditions for the receipt of the food | food is brought to the detainee from home every day at the detainee's request
+36.4 | d | RB | food brought at the detainee's expense is brought once a day, in a quantity that matches his or her normal daily needs, at the time the director sets | | count_per_day=1
+36.5 | o | DIR | consult the doctor | there is a dispute over the quantity of food needed
+36.6 | o | UA | keep special records of the receipt of food: date and time, who brought it, its kind and quantity | the text names no actor (passive)
+36.7 | x | DE | receive, obtain and take alcohol and narcotics
+36.8 | o | UA | not hand the alcohol or narcotics to the detainee but return them to the sender or destroy them | they were sent by post or delivered in another way; the text names no actor (passive); narcotics: paragraph 9 | | | čl. 36 st. 9
+36.9 | x | UA | return narcotics to the sender or destroy them before informing the competent body of internal affairs | in the case of paragraph 8; the text names no actor (passive)
+36.10 | c | competent body of internal affairs (nadležni organ unutrašnjih poslova) | decides how the things taken are dealt with | in the case of paragraph 9 (narcotics)
+36.11 | o | person who brought the food (osoba koja je hranu donijela) | be present at the inspection of the food
+37.1 | x | DE | keep in the room groceries of more than five kilograms and groceries that can spoil | | weight_kg_max=5
+37.2 | o | UA | destroy groceries that are no longer fit for use | a doctor or another health worker of the institution finds so at the regular check of the rooms; the text names no actor (passive)
+37.3 | o | DOC; DE; GU | sign the special record made on the destruction of the groceries | in the case of paragraph 2
+38.1 | p | DE | have regular free food in the institution (right) | the detainee does not get food at his or her own expense and has none brought from home
+38.2 | o | UA | provide detainees with three meals a day which in quality and quantity meet the food and hygiene standards and suit their age, health, religious and cultural requirements | the text names no actor (passive) | meals_per_day=3
+38.3 | o | UA | provide adult detainees with food of at least 12,500 'J.' a day (joules as printed; kilojoules seem meant) | adult detainees; the text names no actor (passive) | energy_dzula_per_day_min=12500 | Punoljetnim...12.500 J. dnevno
+38.3 | o | UA | provide juveniles with food of at least 14,500 'J.' a day (joules as printed; kilojoules seem meant) | juvenile detainees; the text names no actor (passive) | energy_dzula_per_day_min=14500 | a maloljetnicima
+38.4 | d | RB | the food should contain the necessary quantities of proteins, fats, vitamins and carbohydrates and consists of bread, meat, stews, vegetables, fruit, spices and other groceries
+39.1 | o | DHW | inspect every day the groceries used for preparing meals | designated by the director | interval_days=1
+39.2 | o | chief duty officer or a person the head of the institution designates (glavni dežurni ili osoba koju odredi rukovodilac zavoda) | taste every dish before it is served and enter an opinion on its quality in the food book
+39.3 | x | UA | serve the food to detainees until a doctor or another health worker of the institution has inspected it | the quality of the food is doubted; the text names no actor (passive) | | Ako se posumnja...zdravstveni radnik zavoda
+39.3 | o | DHW | make a special report on the inspection, which is delivered to the director | the quality of the food is doubted; the text names no actor (passive) | | o čemu se sastavlja
+39.4 | o | persons in charge of preparing food (osobe zadužene za pripremanje hrane) | leave a small quantity of every dish in a special container, so that it can be inspected also after the meal
+39.5 | o | UA | keep the food samples in a special refrigerator for 24 hours | the text names no actor (passive) | duration_hours=24
+40.1 | c | DIR | approves for every seven days in advance the menu for the three daily meals of detainees | on the proposal of the cook, the steward and the doctor or another health worker of the institution | meals_per_day=3; interval_days=7
+40.2 | o | UA | enter in the menu, besides the kind of food, the caloric value of each meal | the text names no actor (passive)
+40.3 | o | UA | have salad on the menu at least three times a week and fruit at least once | the text names no actor | salad_count_per_week_min=3; fruit_count_per_week_min=1
+40.4 | x | UA | change the approved menu | unless the director consents; the text names no actor (passive)
+40.5 | o | UA | display the menu in a visible place that detainees can reach every day | the text names no actor (passive)
+41.ta | o | UA | provide adults with at least 30 grams of fat a day (1020 'J.') | within the caloric value of the meals for adults | fat_grams_per_day_min=30; energy_dzula=1020
+41.tb | o | UA | provide adults with at least 30 grams of sugar a day (436 'J.') | within the caloric value of the meals for adults | sugar_grams_per_day_min=30; energy_dzula=436
+41.tc | o | UA | provide adults daily with stews, vegetables and fruit (on the basis of beans and potatoes) in a quantity that matches a value of 5000 'J.' | within the caloric value of the meals for adults | energy_dzula=5000
+41.td | o | UA | provide adults with at least 130 grams of meat a day (1220 'J.') | within the caloric value of the meals for adults | meat_grams_per_day_min=130; energy_dzula=1220
+41.te | o | UA | provide adults daily with salt, vinegar, pepper, onions, paprika, coffee substitute, tea and other spices in the necessary quantities | within the caloric value of the meals for adults
+41.tf | o | UA | provide bread as needed, depending on the other prepared food, and not less than 600 grams a day | within the caloric value of the meals for adults | bread_grams_per_day_min=600
+42 | o | UA | provide juvenile detainees with food in accordance with Article 41, with a caloric value of not less than 14,500 'J.' a day (joules as printed; kilojoules seem meant) | juvenile detainees; the text names no actor (passive) | energy_dzula_per_day_min=14500
+43 | o | UA | prepare the food on the doctor's proposal | sick detainees and pregnant women who need special food for health reasons; in accordance with this Rulebook and the objective possibilities of the institution; the text names no actor (passive)
+44.1 | o | DOC | visit the kitchen at least once a week and check the hygienic conditions, the preparation of food, the quality and caloric value of the food and the health of the persons who work there | | count_per_week_min=1
+44.1 | o | another health worker of the institution (medicinski tehničar) | visit the kitchen every day and check the hygienic conditions, the preparation of food, the quality and caloric value of the food and the health of the persons who work there | | interval_days=1 | a drugi zdravstveni
+44.2 | o | DHW | enter the observations and findings on the visit in the kitchen control book and report on them to the director | the text names no actor (passive)
+45.1 | o | UA | inform at once the director, the court conducting the criminal proceedings and the president of the court who supervises the execution of detention | the detainee refuses to take food; the text names no actor (passive)
+45.2 | o | UA | place the detainee in the stacionar | the detainee refuses to eat; as a rule; the text names no actor (passive) | | Pritvorenik koji...stacionar
+45.2 | o | DOC | check the detainee every day, enter all important changes of his or her health in the health record and report regularly to the director | the detainee refuses to eat | interval_days=1 | svakodnevno ga
+45.3 | c | expert team of doctors (stručni tim ljekara) | decides on the necessary medical measures without the detainee's consent | the detainee's vital functions are endangered by refusing food
+45.4 | c | DIR | forms the expert team of doctors | with the consent of the court conducting the criminal proceedings
+45.5 | o | UA | report to the court conducting the criminal proceedings and to the president of the competent court on the need for the measures of paragraph 3
+46.1 | o | UA | secure health care and hospital treatment for detainees | the text names no actor (passive)
+46.2 | c | health service of the institution (zdravstvena služba zavoda) | secures the health care of detainees
+46.3 | o | UA | bear the costs of the health services given to the detainee within the institution
+47.1 | o | UA | secure treatment in a health institution outside the institution | as the need arises; the text names no actor (passive)
+47.2 | d | RB | the costs of the treatment outside the institution are costs of the criminal proceedings | in the case of paragraph 1
+48.1 | p | UA | have the same health services given to the detainee in the local health institution | the detainee is dissatisfied with the services of the institution's health service; at the detainee's request and expense; with the approval of the court conducting the criminal proceedings; the text names no actor (passive)
+48.2 | o | DOC | examine the detainee first and make a special note of it | in the case of paragraph 1
+48.3 | p | DHW | be present when the health services of paragraph 1 are given | as needed
+48.4 | d | RB | the costs of the health services of paragraph 1 cover medical services, transport and guarding
+49.1 | c | DOC | refers the detainee for treatment in a health institution outside the institution | with the approval of the court conducting the criminal proceedings
+49.2 | p | DUTY | refer the detainee to the local health institution | in urgent cases, when the detainee's life is endangered and adequate help cannot be given in the institution | | U hitnim...zdravstvenu ustanovu
+49.2 | o | DUTY | act further on the doctor's instructions and inform the director at once | the detainee was referred in an urgent case | | i dalje postupa
+49.3 | o | DIR | inform the court conducting the criminal proceedings on the first working day | the detainee was referred in an urgent case (paragraph 2) | | U slučaju...krivični postupak
+49.3 | c | CT | decides, on the doctor's findings and opinion, whether the detainee stays for treatment in the health institution or is returned to detention | the detainee was referred in an urgent case (paragraph 2) | | koji će, na osnovu
+49.4 | o | GU | guard the detainee during treatment in a health institution outside the institution
+49.5 | p | bodies of internal affairs; CP | help the guard in guarding the detainee | security reasons require it; on the decision of the court | | U slučaju...sudska policija
+49.5 | c | CT | decides on the help of the bodies of internal affairs and the court police to the guard | on the director's proposal; security reasons require it | | o čemu, na prijedlog
+50.1 | p | DE | obtain medicines at his or her own expense or receive them from the family or other persons (right)
+50.2 | o | UA | keep the medicines obtained in the infirmary of the institution | in the case of paragraph 1; the text names no actor (passive) | | U slučaju...ambulanti zavoda
+50.2 | o | DE | use the medicines on a specialist's instruction and under the doctor's control | in the case of paragraph 1 | | i pritvorenik ih
+51.1 | p | DE | obtain orthopaedic aids, prostheses and glasses and have teeth repaired at his or her own expense (right)
+51.2 | o | health service of the institution (zdravstvena služba zavoda) | treat and extract the detainee's sick teeth as part of its health services
+51.3 | p | UA | enable the detainee to have other services that are not part of compulsory health care (spa treatment, physical therapy, massage and so on) | at the detainee's request and expense; on the doctor's recommendation; with the approval of the court conducting the criminal proceedings; the text names no actor (passive)
+52.1 | o | UA | secure the detainee movement in the open air (šetnja) for at least two hours a day, every day of the week | the text names no actor (passive) | hours_per_day_min=2
+52.2 | d | RB | the walk takes place only in a special area within the institution intended for it (šetalište)
+52.3 | p | DE | walk, sit or do the sports the walking area allows | in the walking area
+52.4 | p | DE | talk freely with other detainees | during the walk; in a way that does not disturb order, peace and other rules of discipline
+52.5 | o | GU | supervise the detainees constantly during the walk
+52.6 | o | GU | interrupt the walk and make a special official note of it | the detainees break the rules of discipline during the walk (noise, quarrel, fight, talk with detainees in the rooms, refusal of officials' orders, danger to general safety and so on)
+53.1 | o | UA | take out for the walk together only detainees placed in the same room | as a rule; the text names no actor (passive)
+53.2 | x | UA | let accomplices in the offence, persons of different sex, and those whose joint stay could harm the conduct of the criminal proceedings be together on the walk | detainees from several rooms are taken out together; the text names no actor
+53.3 | o | OFD | make every day at the start of working hours a list of the detainees who may go out for the walk together that day | in the case of paragraph 2
+53.4 | o | GU | keep records of the walk in a special book: date, who was on the walk from when to when, who was not and why, remarks on all important events, and the guard's signature
+53.5 | o | OFD; DUTY (on non-working days) | check the book of the walk every day after the walk and confirm the check by signature | | interval_days=1
+54.1 | p | UA | enable the detainee to stay on the walk longer than two hours | health reasons require it; on the doctor's recommendation; the text names no actor (passive) | hours_per_day_above=2
+54.2 | d | RB | the longer walk is carried out in accordance with Articles 52 and 53 | in the case of paragraph 1
+55.1 | p | members of the detainee's family and other persons | visit the detainee once a week | with the approval of the court conducting the criminal proceedings, under its supervision or that of a person it designates; in accordance with this Rulebook | count_per_week=1
+55.2 | o | DIR | set at least one day a week, and the time on that day, for visits to detainees | with the consent of the president of the cantonal court in whose area the institution is | days_per_week_min=1
+55.3 | o | persons visiting detainees | have the written approval of the court conducting the criminal proceedings
+55.4 | d | RB | the visit takes place in a special room and lasts 15 minutes | | duration_minutes=15
+55.5 | p | CT | approve a longer visit
+55.6 | p | GU | interrupt the visit | the detainee or the visitor uses the visit in a way that could harm the conduct of the criminal proceedings, or by his or her conduct disturbs the discipline and general safety of the institution
+55.7 | o | GU | inform at once the director and the court conducting the criminal proceedings | the visit was interrupted (paragraph 6); the text names no actor (passive)
+56 | o | CT | approve the visit of a consular official of a foreign country to a detainee who is its citizen | in accordance with this Rulebook
+57.1 | p | CT | approve a free visit of the detainee's spouse | after the indictment is confirmed
+57.2 | o | detainee's spouse (bračni drug) | have a marriage certificate not older than six months | when coming for a free visit | document_age_months_max=6
+57.3 | d | RB | the free visit may be approved once a month | | count_per_month_max=1
+57.4 | d | RB | the free visit lasts two hours and takes place in a special room of the institution without the supervision of official staff | | duration_hours=2
+57.5 | o | UA | provide the room for free visits with a bed, clean bedding and a sanitary unit (toilet with warm water for washing) | the text names no actor
+57.6 | x | CT | approve a free visit to spouses | they are accomplices in the offence or both are in detention; the text names no actor (passive)
+57.7 | o | UA | secure the conditions of paragraph 5 within one year from the entry into force of this Rulebook | | deadline_years=1; deadline_from=entry into force of the Rulebook
+58.1 | p | DE | correspond with persons outside the institution | with the knowledge and under the supervision of the court conducting the criminal proceedings
+58.2 | o | UA | hand all documents the detainee sends or receives to the court conducting the criminal proceedings, or a person it authorises, for control | before sending or handing them over
+58.3 | o | UA | deal with the documents the detainee sends or receives in accordance with the decision of the court conducting the criminal proceedings and the regulations on office work
+59.1 | p | CT | prohibit the detainee from sending and receiving letters and other parcels | it is in the interest of the conduct of the criminal proceedings
+59.2 | o | CT | keep the letters and other documents at the court | in the case of paragraph 1; the text names no actor (passive)
+60 | x | CT | prohibit the detainee from sending applications, complaints and appeals | the text names no actor (passive)
+61.1 | o | UA | enable the detainee to obtain at his or her own expense the means for correspondence and for filing applications, appeals and complaints
+61.2 | o | UA | enable the detainee to file an application, appeal, complaint or other submission with the competent body to protect his or her rights | the detainee has no money
+62 | x | DE | use a mobile telephone
+63.1 | p | DE | make a telephone call to a member of the family once in seven days, for up to 5 minutes (right) | with the court's consent: paragraphs 3 and 4 | interval_days=7; duration_minutes_max=5 | | čl. 63 st. 3; čl. 63 st. 4
+63.2 | d | RB | the telephone call is made at the detainee's expense from a public telephone installed within the institution
+63.3 | o | DE | have the written consent of the court conducting the criminal proceedings for each telephone call | before the indictment is confirmed
+63.4 | o | DE | have the standing permission of the court conducting the criminal proceedings for the telephone calls of paragraph 1 | after the indictment is confirmed
+63.5 | p | CT | allow the detainee a telephone call also to a person who is not a member of the family
+63.6 | o | DE | have the written permission of the court conducting the criminal proceedings for each telephone call | the call is to a person who is not a member of the family (paragraph 5)
+63.7 | p | CT | restrict or prohibit the detainee's use of the public telephone | for reasons of security, or when it is assessed that the detainee's calls will hinder the conduct of the criminal proceedings
+63.8 | o | CT | give a separate decision (rješenje) | the use of the telephone is restricted or prohibited (paragraph 7)
+63.9 | p | DE | appeal against that decision to the panel of the court within eight days from receiving it | the text names no appellant | deadline_days=8; deadline_from=receipt of the decision
+63.10 | d | RB | the appeal does not suspend the enforcement of the decision
+63.11 | d | RB | the decision of the panel of the court is final
+63.12 | o | GU | supervise the detainee's telephone call | the text names the guard as supervisor
+63.13 | d | RB | the supervision of the telephone call covers only security | | | Nadzor iz stava 12. ovog člana, obuhvata samo sigurnosni aspekt
+63.13 | x | GU | listen in to the telephone call | | | i staražar ne može
+63.14 | o | GU | interrupt the telephone call and inform the director of it at once | the detainee does not make the call as this Rulebook lays down, or there is a justified suspicion that the call endangers the safety of the institution or hinders the conduct of the criminal proceedings
+63.15 | o | UA | inform the court conducting the criminal proceedings | the telephone call was interrupted (paragraph 14)
+64.1 | p | DE | communicate freely and unhindered with counsel (right) | in accordance with this Rulebook
+64.2 | o | DIR | set at least one day a week, and the time on that day, when counsel visit detainees | with the consent of the president of the competent cantonal court in whose area the institution is | days_per_week_min=1
+64.3 | d | RB | the conversation of counsel and the detainee takes place in a special room within the institution
+64.4 | d | RB | the length of the conversation with counsel is not limited
+64.5 | o | CO | have the written approval of the court conducting the criminal proceedings for each conversation with the detainee
+64.6 | o | GU | supervise the conversation of the detainee and counsel
+64.7 | d | RB | the supervision of the conversation with counsel covers only security | | | Nadzor iz stava 6. ovog člana, obuhvata samo sigurnosni aspekt
+64.7 | x | GU | listen to the conversation of the detainee and counsel | | | i stražar ne može
+65.1 | p | DE | receive money by post or at a visit (right)
+65.2 | o | UA | keep the detainee's money as his or her deposit and enter it in the records of detainees' deposits | the text names no actor (passive)
+65.3 | p | DE | spend money from the deposit on food and objects for personal use (hygiene supplies, books, press, underwear, clothes, footwear) (right)
+65.4 | p | DE | keep the groceries and things of paragraph 3 in the room | in a quantity and size that do not hinder the stay in the room or disturb the house rules
+65.5 | x | DE | take money from the deposit in cash | unless the court conducting the criminal proceedings approves
+65.6 | p | CT | prohibit or restrict the detainee's spending of money from the deposit | the money was obtained by the criminal offence or is connected with it
+65.7 | o | CT | give a separate decision (rješenje) | the spending of money is prohibited or restricted (paragraph 6)
+65.8 | p | DE | appeal against that decision to the panel of the court within eight days from receiving it | the text names no appellant | deadline_days=8; deadline_from=receipt of the decision
+65.9 | d | RB | the appeal does not suspend the enforcement of the decision
+65.10 | d | RB | the decision of the panel of the court is final
+66.1 | p | DE | receive parcels sent by members of the family or other persons (right)
+66.2 | o | UA | set at least one day a week, and the time on that day, for the receipt of parcels | the parcel is brought by a person from the place where the institution is | days_per_week_min=1
+66.3 | p | UA | allow the receipt of a parcel also on another day | a person from outside the place where the institution is brings it; the text names no actor (passive)
+66.4 | o | UA | receive parcels sent by post every day | the text names no actor (passive)
+66.5 | o | DIR | regulate by a special order how parcels are received, checked and handed over | with the consent of the president of the cantonal court in whose area the institution is
+67.1 | p | DE | receive representatives of religious communities to satisfy religious and spiritual needs | with the approval of the court conducting the criminal proceedings; in accordance with this Rulebook
+67.2 | d | RB | the visit of a religious representative takes place in the visiting rooms or, if the institution has one, in a special room arranged only for it
+67.3 | o | GU | supervise the visits of religious representatives
+67.4 | d | RB | the supervision of the visit of a religious representative covers only security | | | Nadzor iz stava 3. ovog člana, obuhvata samo sigurnosni aspekt
+67.4 | x | GU | listen to the conversation of the detainee and the representative of the religious community | | | i stražar ne može
+68.1 | p | DE | perform a religious rite (prayer) in the room | the institution has no special room for religious needs
+68.2 | x | DE | disturb order, discipline and general safety in the institution or offend the religious or national feelings of other detainees | when performing a religious rite in the room (paragraph 1)
+69.1 | o | DE | keep to the house rules and the director's orders
+69.2 | o | DIR | regulate by a special order the daily activities of detainees, especially getting up, washing, tidying the room, meals, rest, work, free time and other activities important for their treatment | with the consent of the president of the competent cantonal court in whose area the institution is
+70.1 | d | RB | a detainee who does not keep to this Rulebook, the director's orders and the orders of authorised employees of the institution commits a disciplinary offence
+70.2.ta | d | RB | physical attacks on other detainees, employees or officials, or insulting them, are disciplinary offences
+70.2.tb | d | RB | making, receiving, bringing in or smuggling objects for attack or flight is a disciplinary offence
+70.2.tc | d | RB | bringing narcotics or alcohol into the institution or receiving them there is a disciplinary offence
+70.2.td | d | RB | preparing, organising, attempting or carrying out flight from the institution, during escort or from an institution for treatment is a disciplinary offence
+70.2.te | d | RB | breaches of the regulations on safety at work, fire protection and the prevention of the consequences of natural disasters are disciplinary offences
+70.2.tf | d | RB | keeping things or objects not allowed by this Rulebook is a disciplinary offence
+70.2.tg | d | RB | intentionally causing material damage to the institution is a disciplinary offence
+70.2.th | d | RB | tattooing oneself or another person is a disciplinary offence
+70.2.ti | d | RB | talking with, calling out to, writing to or in any other way making contact with detainees from another room or persons outside the institution is a disciplinary offence
+70.2.tj | d | RB | improper conduct before other detainees or officials is a disciplinary offence
+70.3 | o | DIR | file a criminal report against the detainee with the competent prosecutor | the detainee commits a more serious disciplinary offence that has the features of a criminal offence
+71.1 | o | DIR | report every disciplinary offence of a detainee to the court conducting the criminal proceedings at once
+71.2 | p | CT | impose on the detainee the disciplinary penalty of restricting visits and contact with the outside world | for a disciplinary offence committed; on the director's proposal
+71.3 | d | RB | the restrictions of paragraph 2 do not cover the detainee's contacts with counsel or with a consular official
+71.4 | o | CT | give a separate decision (rješenje) on imposing the disciplinary penalty
+72.1 | p | DE | appeal against the decision on the disciplinary penalty to the panel of the court within 24 hours | the text names no appellant and no start of the time limit | deadline_hours=24
+72.2 | d | RB | the appeal does not suspend the enforcement of the decision
+72.3 | d | RB | the decision of the panel of the court is final
+73.1 | p | UA | separate the detainee and place him or her in a special room | by his or her conduct the detainee is a danger to the safety of other detainees or officials or seriously disturbs the house rules; the text names no actor (passive)
+73.2 | o | UA | report at once to the director and the court conducting the criminal proceedings | the detainee was separated (paragraph 1); the text names no actor (passive)
+73.3 | d | RB | the separation of the detainee lasts only while the reasons for it exist
+73.4 | x | UA | separate the detainee for longer than 24 hours | unless the court conducting the criminal proceedings approves | duration_hours_max=24
+74.1 | p | UA | place the detainee in a special room arranged so that he or she cannot be injured in it (medicinska samica) | the detainee injures himself or herself; the text names no actor (passive)
+74.2 | p | UA | separate the detainee in another room and tie him or her | the detainee injures himself or herself; the room of paragraph 1 is lacking; the text names no actor (passive)
+74.3 | d | RB | the tying lasts until the reasons for it cease
+74.4 | o | UA | report at once to the director and the court conducting the criminal proceedings | in the cases of paragraphs 1 and 2; the text names no actor (passive)
+74.5 | x | UA | apply the measures of paragraphs 1 and 2 for longer than 24 hours | unless the court conducting the criminal proceedings approves | duration_hours_max=24
+74.6 | o | UA | secure the conditions of paragraph 1 within one year from the entry into force of this Rulebook | | deadline_years=1; deadline_from=entry into force of the Rulebook
+75 | x | UA | apply the measure of tying to younger juveniles, pregnant women and old, sick and frail persons | the text names no actor (passive)
+76 | o | DE | answer for material damage caused under the regulations on compensation of damage
+77.1 | p | UA | allow the detainee to work on tasks that suit his or her mental and physical abilities, inclinations, personal characteristics and professional abilities | at the detainee's request; with the approval of the court conducting the criminal proceedings; the text names no actor (passive)
+77.2 | o | GU | supervise the detainee's work
+77.3 | x | UA | engage the detainee in work | except on the tasks on which convicted persons also work within the institution; the text names no actor
+78 | d | RB | the working time of detainees is fixed in accordance with the labour regulations for workers in enterprises
+79 | o | UA | provide measures of protection at work for detainees that match those in enterprises doing similar work | the text names no actor
+80 | p | DE | be insured against accidents at work and occupational diseases on the same conditions as workers in enterprises (right) | the detainee works
+81.1 | p | DE | receive pay for his or her work (right) | the detainee works
+81.2 | d | RB | the amount of the pay depends on the kind of task, the quantity and quality of the work, the length of working time and the contribution to productivity and economy
+82 | d | RB | the pay for the work is from one quarter to one half of the wage earned on the same and similar tasks in enterprises | | percent_min=25; percent_max=50
+83 | o | DIR | lay down a rulebook on the pay for the work of detained persons | with the consent of the Federal Minister of Justice
+84.1 | x | UA | take the detainee temporarily out of detention | unless on a written order of the court conducting the criminal proceedings; the text names no actor
+84.2 | o | CT | deliver the order for each detainee separately | several persons are taken temporarily out of detention
+84.3 | o | DIR | regulate by a special order the handover of detainees between the guard and the court police or other authorised bodies | in the cases of paragraphs 1 and 2
+85.1 | x | any person | carry out any evidentiary actions towards the detainee within the institution | exception: paragraph 3
+85.2 | o | competent body that carries out evidentiary actions (nadležni organ koji vrši radnje dokazivanja) | take the detainee temporarily out of the institution on the basis of an order of the court conducting the criminal proceedings | certain evidentiary actions towards the detainee are needed during the criminal proceedings
+85.3 | d | RB | paragraph 1 does not cover the taking of things and objects from the detainee on admission under Article 12
+86.1 | p | CT | transfer the detainee from one institution to another | it is in the interest of the conduct of the criminal proceedings or security reasons require it; the text names no actor (passive): paragraph 2 gives the decision to the court | | | čl. 86 st. 2
+86.2 | c | CT | gives the decision on the transfer of the detainee
+86.3 | p | DE | appeal against the decision on the transfer to the panel of the court within three days from receiving it | | deadline_days=3; deadline_from=receipt of the decision
+86.4 | d | RB | the appeal does not suspend the enforcement of the decision
+86.5 | d | RB | the decision of the panel of the court is final
+86.6 | c | CP | carries out the transfer of the detainee
+87 | o | UA | release the detainee on the basis of the competent court's decision ending detention or when the time for which it was ordered expires | the text names no actor
+88 | o | UA | inform the court conducting the criminal proceedings at once | the detainee dies; the text names no actor (passive)
+89 | o | UA | inform at once the court conducting the criminal proceedings and the cantonal ministry competent for internal affairs | the detainee escapes; the text names no actor (passive)
+90.1 | o | OFF | identify the detainee and search the detainee and his or her personal things | on release; the text names no actor (passive)
+90.2 | o | UA | hand over to the detainee all things, money and valuables that were kept in the institution | on release; the text names no actor (passive)
+90.3 | o | authorised employee of the institution (ovlašteni radnik zavoda); DE | confirm the handover and receipt of the things in writing on the back of the receipt the detainee got on admission
+90.4 | o | UA | take a written statement from the detainee whether he or she has any claims against the institution | on release; the text names no actor (passive)
+90.5 | o | DE | return in proper condition the property of the institution issued to him or her | on release
+91 | c | MJ | supervises the implementation of this Rulebook
+92 | d | RB | the Rulebook on house rules for serving detention (Službeni list SRBiH 20/89) and the Instruction on the criteria for approving free visits to detained persons no. 01-133/2001 of 26 April 2001 cease to be valid | from the entry into force of this Rulebook
+93 | d | RB | enters into force on the eighth day from its publication in Službene novine Federacije BiH | | in_force_days_after_publication=8

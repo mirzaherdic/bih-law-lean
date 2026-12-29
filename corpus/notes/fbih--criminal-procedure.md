@@ -208,4 +208,15 @@ Acts: `fbih/uredba-o-primjeni-odgojnih-preporuka-prema-maloljetnicima`, `fbih/ur
 - **Orašje decree** ends when a new law on the execution of sanctions is adopted (čl. 4); an amending law such as 39/24 is not one.
 - **Recommendations decree**: čl. 22 has two unnumbered paragraphs in the Bosnian text and five numbered ones in the Croatian. It applies from 7. 2. 2015,
   before its publication on 11. 2. 2015 (čl. 53).
-- **House rules**: čl. 2 is the text of 104/24, the rest of 2003. Norms: MH-2967; candidate search: MH-2968.
+- **House rules**: čl. 2 is the text of 104/24, the rest of 2003.
+- **Norms** (MH-2967): 635 in all, by hand in `scripts/corpus/fbih_detention_juvenile_norms.txt`; words for the persons: `corpus/conventions/criminal-procedure.md`. Candidate search: MH-2968, whose body has five leads of its own.
+- **Leads met while extracting, not findings.** 7/14 is the law on juveniles, ZKP the criminal procedure law, D the recommendations decree, H the house rules.
+  - D čl. 5 st. 2 d) wants written readiness for reconciliation for every recommendation; čl. 7 st. 1 allows recommendations where mediation is refused or the injured party is unknown. Čl. 12 st. 1 has a replacement proposed jointly with the injured party, also for recommendations c) to f); st. 3 lets the legal representatives propose it.
+  - D čl. 48 st. 1 has 'tužiocu ili sudiji, koji donosi naredbu' not to start proceedings; the judge's decision is in st. 3. Čl. 28, 36, 44 and 48 st. 3 have the judge refuse the proposal ('neprihvatanje'), čl. 18 and 24 not act on it ('nepostupanje'), as 7/14 čl. 106 st. 4.
+  - D čl. 43 st. 2 sends the final report on treatment 'sudu', though the prosecutor may have imposed it (čl. 38). Čl. 32 st. 1 gives the general criteria to the minister, čl. 51 st. 2 to the ministry. Čl. 46 st. 1 decides by 'odluka', st. 3 calls it 'naredba'.
+  - D čl. 11 st. 4 (one year) and čl. 46 st. 3 (six months to one year) agree. The 60 hours in three months of čl. 19 and 34 are not the 120 hours in six months of 7/14 čl. 35 st. 5, which is a special obligation, another measure. 7/14 čl. 26 st. 6 still names the decree 6/09, which D repeals (čl. 52).
+  - Orašje decree čl. 2 puts juvenile imprisonment in a department of a prison for adults; 7/14 čl. 176 st. 1 wants a separate facility without contact with one for adults.
+  - H čl. 18 st. 2 lets a juvenile share a room with adults for want of space, with the judge's approval; 7/14 čl. 103 st. 1 has no exception. H čl. 17 st. 3 (accomplices in one room) next to ZKP čl. 156.
+  - H čl. 57 allows free visits to the spouse with a marriage certificate only; ZKP čl. 158 st. 1 names the extramarital partner too, for visits in general.
+  - H čl. 73 and 74 (separation, tying) name no doctor and no remedy; the court approves only beyond 24 hours. European Convention čl. 3, 13. H čl. 45 st. 3: measures without consent, decided by doctors.
+  - H čl. 15 st. 7 (a register for each year) and st. 10 (one for several years) contradict each other unless st. 10 is an exception, which it does not say. H čl. 41 lists 7,676 'J.' without the bread, čl. 38 st. 3 wants 12,500: no contradiction, bread and spices have no value given.
