@@ -63,7 +63,21 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Print against the English text** of the Covenant (read on Wikisource, not an official copy; the norm's `action` says so): čl. 2 st. 2 leaves out religion; čl. 8 st. 1 (a) 'uz jedini uvjet da pravila budu utvrđena …' for 'subject only to the rules of the organization concerned'; čl. 10 st. 1 'obrazovanje' for the
   establishment of the family; čl. 13 st. 3 is garbled (schools other than public ones, which meet the state's minimum standards); čl. 29 st. 3 'kasnije' for 'any earlier amendment'. In the Optional Protocol čl. 11 st. 3 'uz garanciju' stands where a visit is warranted, by the sense (its English text was not read).
 - **Not shown to bind BiH**: Optional Protocol čl. 10 (complaints between states) and čl. 11 (inquiry) need a declaration, which was not looked for.
-- **Next**: norms of the disability and torture prevention conventions in MH-2939, which files their search. Candidate searches of the Covenant and the first protocols: MH-2991 (labour, unions, strike, health, social security, and the treaties within themselves), MH-2992 (education).
+- **Next**: candidate searches of the Covenant and the first protocols: MH-2991 (labour, unions, strike, health, social security, and the treaties within themselves), MH-2992 (education).
+
+## The disability convention with its protocol and the torture prevention convention: norms (MH-2939)
+
+- **Norms**: all 91 articles and the appendix, 438 norms (295, 51, 92), written by hand in `scripts/corpus/disability_torture_prevention_norms.txt` (change them there and run the `.py` of the same name). The preambles and the ratification decision have none.
+  Lists without a `tač.` form (disability convention čl. 8 st. 2, čl. 23 st. 1, čl. 29) are further norms on the paragraph or article, the printed label at the end of `action`: the right to vote is `#cl-29.2`, the secret ballot `#cl-29.4`, help in voting `#cl-29.6`.
+- **Print against the English text** (the United Nations' PDF of the convention and protocol, authentic English; read 2026-12-29; the norm says so). Rest no finding on these words:
+  - čl. 12: 'pravna i poslovna sposobnost' stands in st. 1 for recognition 'as persons before the law', in st. 2 to 4 for 'legal capacity'; st. 4 'u najkraćem mogućem vremenu' means for the shortest time possible, not as soon as possible; 'uživanje' stands for 'exercise'.
+  - čl. 24 st. 2 (a): 'besplatnog i obaveznog osnovnog i srednjeg obrazovanja'; in English only primary education is 'free and compulsory'. Čl. 24 st. 2 (b) has 'free' for both in both texts.
+  - čl. 13 st. 1 leaves out 'procedural' accommodations; čl. 19 (a) 'po određenom programu' is 'in a particular living arrangement'; čl. 25 (b) 'nastoje pružiti' is 'provide'; čl. 25 (e) lets national law decide on both insurances, the English text only on life insurance; čl. 27 st. 1 (f) leaves out cooperatives;
+    čl. 36 st. 4 'pojednostavit će mogućnost davanja prijedloga' is 'facilitate access to the suggestions'; čl. 16 st. 2 'skrbnicima' is 'caregivers'.
+  - Protocol: čl. 2 (f) names the entry into force of the Convention, the English text that of the Protocol (for BiH the same day); čl. 3 leaves out 'confidentially'; čl. 6 st. 1 'ozbiljno i sistemski' is 'grave or systematic'; čl. 11 'potpisale' is 'ratified'; čl. 13 st. 1 leaves out 'tenth'.
+- **Torture prevention convention**: čl. 5 st. 3 (re-election twice) has the wording after Protocols 1 and 2; an English text found online (University of Minnesota) is the one before them; čl. 1 to 14 were compared with it, and beyond what the protocols changed (čl. 5, 12) no difference that matters was found. BiH's duties are few: čl. 2, 3, 8 st. 2, 9, 15 and the immunities of the appendix.
+- **Not looked for**: a declaration of BiH under čl. 8 of the Protocol (opting out of the inquiry procedure, čl. 6 and 7).
+- **Next**: candidate searches MH-2993 (legal capacity, guardianship, mental disorders, elections, and the treaties within themselves), MH-2994 (education, employment), MH-2995 (torture prevention against the laws on the execution of sanctions).
 
 ## Convention on the Elimination of Discrimination against Women (MH-2873)
 

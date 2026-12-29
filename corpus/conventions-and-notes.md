@@ -142,6 +142,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | An amending treaty kept as an act of its own (MH-2914, CETS 223) | `conventions/human-rights.md` |
 | Rights of the child, torture and racial discrimination (MH-2935, the three UN conventions and four protocols) | `conventions/human-rights.md` |
 | Points inside a point (MH-2935: child čl. 40 st. 2 (b), racial discrimination čl. 5 (d) and (e), sale of children čl. 3 and 7, torture protocol čl. 11 (b)) | `conventions/human-rights.md` |
+| Persons with disabilities and prevention of torture (MH-2939, the disability convention, its Optional Protocol, the European torture prevention convention) | `conventions/human-rights.md` |
 | Bankruptcy and liquidation laws (MH-2321, FBiH and Brčko; scripts/corpus/insolvency_norms.py holds the codes) | `conventions/insolvency.md` |
 | RS Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322; the codes are in WHO of scripts/corpus/rs_insolvency_norms.py) | `conventions/insolvency--rs.md` |
 | Labour laws (MH-69) | `conventions/labour.md` |

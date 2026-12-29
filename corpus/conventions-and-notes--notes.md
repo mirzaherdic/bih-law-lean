@@ -50,6 +50,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | The conventions on the rights of the child, against torture and on racial discrimination, with protocols (MH-2871) | `notes/state--human-rights.md` |
 | Convention 108 on personal data and its protocols (MH-2853) | `notes/state--human-rights.md` |
 | Economic and social rights, persons with disabilities, prevention of torture (MH-2872) | `notes/state--human-rights.md` |
+| The disability convention with its protocol and the torture prevention convention: norms (MH-2939) | `notes/state--human-rights.md` |
 | Convention on the Elimination of Discrimination against Women (MH-2873) | `notes/state--human-rights.md` |
 | Optional Protocol to the convention on discrimination against women (MH-2936) | `notes/state--human-rights.md` |
 | Pravilnik o disciplinskoj i materijalnoj odgovornosti zaposlenih u UIO (MH-1848) | `notes/state--indirect-taxation.md` |
