@@ -31,9 +31,9 @@ Tier 2, searched on 2026-12-29: the bylaws in force that set rights, duties, lim
 | Security measures of psychiatric and addiction treatment | consolidated 20/12 | `akt/de7rPIY4jHM=` | MH-2906 (ingested) |
 | Testing for infections and drugs | 73/13 | `akt/dyvohz4nh78h77bFvJhhc=` | MH-2906 (ingested) |
 | Detainees' money | 35/10 | `akt/XYEBxkIjYh0=` | MH-2906 (ingested) |
-| Costs of criminal procedure (procedure law čl. 192) | Council of Ministers 44/05, am. 62/10, 80/12, 90/24 | amendments: `akt/gLPQQDWTYig=`, `akt/WWOv2A6MsQA=`, `akt/ohz4nh78h77ohz4nh78h77QDQtoXZohz4nh78h77g=`. Base: the archive lists a capture of `http://www.mpr.gov.ba/biblioteka/podzakonski_akti/44_05_BJ_Odluka o troskovima ZKP.pdf`; on 29 December it refused the download each time (HTTP 429, 503), so **the base text was not read** | MH-2907 |
-| DNA samples (procedure law čl. 115) | 35/07 | archive, capture 20080908062436 of `http://www.mpr.gov.ba:80/userfiles/file/Biblioteka/akti/bh/Pravilnik DNK - 35-07.pdf`, 13 articles | MH-2907 |
-| Prisoners' requests and complaints | 42/05 | archive, capture 20081119033234 of `http://www.mpr.gov.ba/userfiles/file/Biblioteka/akti/bh/Pravilnik o upucivanju molbi, zalbi 42-05.pdf` | MH-2907 |
+| Costs of criminal procedure (procedure law čl. 192) | Council of Ministers 44/05, am. 62/10, 80/12, 90/24 | amendments: `akt/gLPQQDWTYig=`, `akt/WWOv2A6MsQA=`, `akt/ohz4nh78h77ohz4nh78h77QDQtoXZohz4nh78h77g=`. Base: archive, capture 20180712211949 of `http://www.mpr.gov.ba:80/biblioteka/podzakonski_akti/44_05_BJ_Odluka o troskovima ZKP.pdf` (refused in MH-2829, read the same day in MH-2907) | MH-2907: ingested |
+| DNA samples (procedure law čl. 115) | 35/07 | archive, capture 20080908062436 of `http://www.mpr.gov.ba:80/userfiles/file/Biblioteka/akti/bh/Pravilnik DNK - 35-07.pdf`, 13 articles | MH-2907: ingested |
+| Prisoners' requests and complaints | 42/05 | archive, capture 20081119033234 of `http://www.mpr.gov.ba/userfiles/file/Biblioteka/akti/bh/Pravilnik o upucivanju molbi, zalbi 42-05.pdf` | MH-2907: ingested |
 | Benefits and annual leave | consolidated 67/09, am. 20/12 | **none for 67/09** (before the free pages), nor for 95/08 and 57/09, which it takes in. The archive has 34/05, 38/06 and 11/08, and the gazette 20/12 (`akt/gM9bq0xpcag=`): not enough to build the text in force | none |
 | House imprisonment with electronic monitoring (execution law čl. 231); criminal records (procedure law čl. 184) | no act by title in the lists | none | none |
 

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2907 · State bylaws on costs of criminal procedure (44/05 with 62/10, 80/12, 90/24), DNA samples (35/07) and prisoners' complaints (42/05) ingested; 44/05 has no rule on the defence's expert after an acquittal (BIH-3857); norms MH-2961, search MH-2962.
 - 2026-12-29 · MH-2917 · Two state rulebooks of 46/25 on data of foreigners ingested (central database, 57 articles; official records, 64 articles), 1 lint entry; extraction MH-2972 and MH-2973 filed
 - 2026-12-29 · MH-2919 · Norms of four Central Election Commission by-laws of 2026: conduct of the general elections (822), complaints (62), ballot (39), Main Counting Centre (175); every paragraph and item read, coverage recorded; new corpus/conventions/elections.md and corpus/notes/state--elections.md (with a table of the cross-references that miss their target); candidate search with BIH-0533 and BIH-2298 filed as MH-2971
 - 2026-12-29 · MH-2909 · House rules of the prisons in Sarajevo (2024, 110 articles) and Zenica (2017, 211 articles) ingested, internal acts not in the gazette; one lint entry; leads in corpus/notes/fbih--prisons.md; norms MH-2959, search MH-2960

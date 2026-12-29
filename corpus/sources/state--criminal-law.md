@@ -137,3 +137,20 @@ State and FBiH bylaws on the misdemeanour record, the register of fines, the for
   Issues whose page lists no act and whose PDF is not conclusive: 16/13; 91/14; 15, 47, 49, 64, 66/15; 27, 50, 73/16; 31, 61, 63, 65/17; 73/18; 18, 31, 47, 49, 51, 57, 58, 67, 71/19; 3, 5, 9, 11, 19, 37, 42, 50/20; 37, 55, 72/21; 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88/22; 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61, 80/25; 1, 5/26.
 - **Not ingested**: fees of the commissioners 6/16, their choice 54/07 and 41/10, the instruction on the register of convicts (41/10), left out by MH-2829 or without a rule on rights; the director's rulebook on the jobs of prisoners (8/25 čl. 22), an internal act the lists do not show.
 - **Not read**: court decisions on these acts.
+
+## Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907)
+
+`scripts/corpus/state_criminal_bylaws.py` (`--offline` uses `raw/`), notes and SHA-256 of each file in `state_criminal_bylaws_notes.json`, edits in `scripts/corpus/amendments/state-odluka-o-naknadi-troskova-….json`. The sources were found by MH-2829 (`several--criminal-bylaws.md`).
+
+| Act | Text | Use |
+|---|---|---|
+| Decision on costs 44/05 (5. 7. 2005) | Ministry of Justice, PDF with a text layer, Wayback Machine capture 20180712211949 of `http://www.mpr.gov.ba:80/biblioteka/podzakonski_akti/44_05_BJ_Odluka%20o%20troskovima%20ZKP.pdf` (the captures to 2026 hold the same file) | **Ingested**, 38 articles |
+| its amendments 62/10, 80/12, 90/24 | act pages `gLPQQDWTYig=`, `WWOv2A6MsQA=`, `ohz4nh78h77ohz4nh78h77QDQtoXZohz4nh78h77g=` | Applied by us, 6 edits |
+| Rulebook on DNA samples 35/07 (14. 5. 2007) | the Ministry's PDF, capture 20080908062436 | **Ingested**, 13 articles |
+| Rulebook on requests and complaints 42/05 (28. 6. 2005) | the Ministry's PDF, capture 20081119033234 | **Ingested**, 21 articles |
+
+- **Act pages against the gazette**: every line of the three amendments was found in the free PDF of its issue. That of 62/10 is in the Latin YU font (`yu_font.decode`).
+- **The base texts are copies**, not gazette pages: 2005 and 2007 have no act pages on sluzbenilist.ba. The copies of 35/07 and 42/05 leave out the enacting words, number, day and signature.
+- **Amendment check**: act lists of Službeni glasnik BiH 2005–2026 (`gazette_toc.py --gazette bih`, words KRIVIČNOG or KAZNENOG POSTUPKA, DEZOKSI, DNK, MOLBI, BIOLOŠK, PODNESAKA): the three amendments and no other act on these subjects.
+  Issues whose page lists no act and whose PDF is not conclusive are those named for MH-2884 above (17, 25/07 to 1, 5/26), the same for this search. 44/05, 35/07 and 42/05 may have been changed in one of them. 1/23 has the forms for certificates that no criminal proceedings are running, which are not a change of these acts.
+- **Access**: www.sluzbenilist.ba now redirects http to https; the archive answered on the first request.

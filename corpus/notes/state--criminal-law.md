@@ -236,3 +236,37 @@ Acts: `state/pravilnik-o-kriterijima-za-upucivanje-osudjenih-lica-na-izdrzavanje
   - čl. 8 st. 1 has a repeated test asked for 'u roku … utvrđen ovim pravilnikom', and no article sets one: the record says at once ('odmah'), čl. 6 st. 4 keeps the sample six days;
   - čl. 3 st. 3 needs consent for HIV and hepatitis C only.
 - Detainees' money, 35/10: point 4 has the director approve every payment, 15/20 (being ingested in MH-2905) the body that conducts the proceedings; point 20 threatens liability though point 1 calls the act recommendations.
+
+## Costs of criminal procedure, DNA samples, prisoners' complaints (MH-2907)
+
+Recipe `scripts/corpus/state_criminal_bylaws.py`; sources: `corpus/sources/state--criminal-law.md` (MH-2907).
+
+- **None of the three is a consolidated text.** 44/05 has 62/10, 80/12 and 90/24 applied by us; 35/07 and 42/05 were never amended. The base texts are the Ministry of Justice's retyped copies.
+- **Points and dates (44/05)**: one point was 3 KM for all fees; since 1 January 2025 it is 3 KM for interpreters (čl. 18) and 4 KM for counsel (čl. 28 to 36), and counsel gets 10 points for each hour of travel (čl. 36 st. 5). 62/10 lives on only as čl. 18 st. 6, which 80/12 wrote anew.
+- **How to cite**: every entry of `paragraphs` is one paragraph, numbered '1.' or not. 'Tačka 1. ovog člana' in čl. 29 and 30 of 44/05 means paragraph 1.
+- **42/05 cites the law of 2005**: 'član 40. Zakona' (čl. 19) is čl. 50 of the consolidated text 22/16. Much of it repeats čl. 90 to 92 of the law, not always in the same words: compare word by word.
+- **35/07 and 42/05 took effect on the day they were adopted**, before publication, and the copies do not give that day.
+
+Leads read at ingest, not searched. Costs (44/05), against the state criminal procedure law:
+
+- čl. 22: the Court 'snosi' the costs of the technical inspection, blood analysis and transport of the body; čl. 185 st. 4 and 188 st. 1 of the law have them advanced and then charged to the convicted person;
+- čl. 19 st. 1 charges the accused with costs caused by own fault, without the share of the flat-rate amount that čl. 187 st. 1 of the law adds;
+- čl. 27 sets only an upper limit of 5.000 KM for the flat-rate amount; čl. 185 st. 3 of the law speaks of 'okvir iznosa';
+- čl. 28 to 37 pay counsel at 4 KM a point, the tariff of the legal aid law (25/19 čl. 11) at 3 KM for the same kind of defence before the same Court;
+- čl. 30 st. 1 has 'u slučaju ukinute presude', as 25/19 čl. 4 st. 1: do the words limit only the appellate panel?
+
+DNA (35/07), against the same law:
+
+- čl. 9 st. 3 keeps the results for dead persons in the laboratory's record; čl. 115 st. 1 of the law puts every analysis in the register at the Ministry of Security;
+- čl. 9 st. 4 keeps the results of persons acquitted or no longer prosecuted until the time bar of the offence, st. 5 orders samples and results not used for identification destroyed: do they fit together, and do they fit the ECHR čl. 8 and the data protection law;
+- čl. 7 st. 2 leaves the time samples are kept to the Ministry of Security, without a limit;
+- čl. 8 st. 1 bars other uses of samples and results; čl. 114 of the law allows the data in other criminal proceedings against the same person;
+- čl. 11 st. 2 cites čl. 8 st. 1 for a record that is in čl. 9.
+
+Complaints (42/05), against the law on execution of sanctions:
+
+- čl. 12: submissions go through the prison's administration 'po pravilu', to the Ministry, the inspector or the ombudsmen only 'u opravdanim okolnostima'; čl. 90 st. 6 and čl. 172 st. 7 of the law let the prisoner turn to them without such a condition ('bez ikakvih ograničenja', on the decisions of st. 5);
+- čl. 5: a letter may be opened under a decision based on a law; čl. 90 st. 2 of the law says no official may open it, without an exception (for detainees see čl. 144 st. 3 of the procedure law);
+- čl. 6: 30 days, or 60 'po mogućnosti', for an answer; čl. 90 st. 5 of the law: without delay;
+- čl. 10: an order is carried out first and complained of later; st. 2 lets the prisoner refuse an order that is a criminal offence, st. 3 makes him carry it out when it is repeated;
+- čl. 3 st. 3 (anonymous submissions are not taken up) and čl. 11 (discipline for urging others to complain from 'dishonourable' motives) against čl. 90 st. 4 of the law and čl. 148 of the criminal code.

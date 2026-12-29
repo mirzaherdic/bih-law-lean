@@ -1,0 +1,22 @@
+[
+ {"op": "insert_paragraph", "by": "62/10 čl. 1", "article": "čl. 18", "after": 2,
+  "text": "3. Za prevođenje složenih naučnih i stručnih tekstova i tekstova sa posebnim pismom (arapsko, kinesko, japansko i dr.), naknada se može povećati najviše do 50%.",
+  "renumber": "Dosadašnji st. 3. i 4. postaju st. 4. i 5."},
+ {"op": "replace", "by": "62/10 čl. 1", "article": "čl. 18", "paragraph": 5, "old": "4. Za tumačenje govora", "new": "5. Za tumačenje govora", "inserts": ["5."]},
+ {"op": "replace", "by": "62/10 čl. 1", "article": "čl. 18", "paragraph": 4, "old": "3. Za tumačenje govora", "new": "4. Za tumačenje govora", "inserts": ["4."]},
+ {"op": "replace_article", "by": "80/12 čl. 1", "article": "čl. 18", "expect": "1. Za prevođenje pismena", "paragraphs": [
+  "Za prijevod pismena sa jednog od jezika u službenoj upotrebi u Bosni i Hercegovini na strani jezik, sudskom tumaču pripada naknada u iznosu:\na) za svako pismeno do 15 redova - 4 boda,\nb) za pismeno preko 15 redova, za svakih narednih 5 redova - 1,5 bodova.",
+  "Za prijevod pismena sa stranog jezika na jedan od jezika u službenoj upotrebi u Bosni i Hercegovini, sudskom tumaču pripada naknada u iznosu:\na) za svako pismeno do 15 redova - 3 boda,\nb) za pismeno preko 15 redova, za svakih narednih 5 redova - 1 bod.",
+  "Za prijevod pismena sa stranog jezika na strani jezik, sudskom tumaču pripada naknada u iznosu:\na) za svako pismeno do 15 redova - 4 boda,\nb) za pismeno preko 15 redova, za svakih narednih 5 redova - 1,5 bodova.",
+  "Za prijevod pismena sa jednog jezika u službenoj upotrebi u Bosni i Hercegovini na drugi jezik u službenoj upotrebi u Bosni i Hercegovini, sudskom tumaču pripada naknada u iznosu:\na) za svako pismeno do 15 redova - 2 boda,\nb) za pismeno preko 15 redova, za svakih narednih 5 redova - 0,5 bodova.",
+  "Naknade iz st. 1., 2., 3. i 4. ovog člana, računaju se po redu prijevoda otkucanog teksta na računaru ili pisaćoj mašini, s tim što se započeti red računa kao cijeli red.",
+  "Za prijevod složenih naučnih i stručnih tekstova i tekstova s posebnim pismom (arapsko, kinesko, japansko i druga pisma) naknada se može povećati najviše do 50%.",
+  "Za prijevod izgovorenog teksta (usmeni simultani prijevod) s jednog od jezika u službenoj upotrebi u Bosni i Hercegovini na strani jezik i obratno, kao i s jednog stranog jezika na drugi strani jezik, sudskom tumaču pripada naknada u iznosu:\na) za prijevod u trajanju do jednog sata - 15 bodova,\nb) za prijevod u trajanju dužem od sat vremena, za svaki naredni sat - 7 bodova.",
+  "Za tumačenje govora gluhonijemih ili samo gluhih, ili samo nijemih lica, tumaču pripada naknada u iznosu:\na) za tumačenje u trajanju do jednog sata- 15 bodova,\nb) za tumačenje u trajanju dužem od sat vremena, za svaki naredni sat -7 bodova.",
+  "Naknade iz st. 7., i 8. ovog člana računaju se po satu prijevoda i tumačenja govora, s tim što se započeti sat računa kao cijeli sat.",
+  "Za tumačenje govora gluhonijemih ili samo gluhih ili samo nijemih lica i ujedno prevođenje sa jednog od stranih jezika na jedan od jezika u službenoj upotrebi u Bosni i Hercegovini, naknada iz stava 8. uvećava se za 50%."]},
+ {"op": "insert_paragraph", "by": "90/24 čl. 1", "article": "čl. 36", "after": 4,
+  "text": "Advokatu čije je sjedište advokatske kancelarija udaljeno od Suda Bosne i Hercegovine ili mjesta gdje se izvršava određena krivično-procesna radnja više od 50 km, za svaki započeti sat putovanja, pripada nagrada za izgubljeno vrijeme u visini od 10 bodova."},
+ {"op": "replace_article", "by": "90/24 čl. 2", "article": "čl. 37", "expect": "Vrijednost boda utvrđuje se",
+  "paragraphs": ["Vrijednost boda za naknade iz člana 18. ove odluke iznosi 3 KM, a za naknade iz čl. 28. do 36. ove odluke iznosi 4 KM."]}
+]

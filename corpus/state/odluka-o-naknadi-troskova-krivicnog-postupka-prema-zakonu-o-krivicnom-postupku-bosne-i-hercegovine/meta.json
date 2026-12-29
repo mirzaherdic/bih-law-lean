@@ -1,0 +1,35 @@
+{
+  "title": "Odluka o naknadi troškova krivičnog postupka prema Zakonu o krivičnom postupku Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 44/05, 62/10, 80/12, 90/24",
+  "source_urls": [
+    "https://web.archive.org/web/20180712211949id_/http://www.mpr.gov.ba:80/biblioteka/podzakonski_akti/44_05_BJ_Odluka%20o%20troskovima%20ZKP.pdf",
+    "https://www.sluzbenilist.ba/page/akt/gLPQQDWTYig=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=62&NivoIzdavanja_FK=1&GodinaIzdanja=2010",
+    "https://www.sluzbenilist.ba/page/akt/WWOv2A6MsQA=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=80&NivoIzdavanja_FK=1&GodinaIzdanja=2012",
+    "https://www.sluzbenilist.ba/page/akt/ohz4nh78h77ohz4nh78h77QDQtoXZohz4nh78h77g=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=90&NivoIzdavanja_FK=1&GodinaIzdanja=2024"
+  ],
+  "fetched_at": "2026-12-29T12:28:57Z",
+  "consolidated": false,
+  "articles": 38,
+  "published": {
+    "issue": "44/05",
+    "date": "2005-07-05",
+    "source": "act list of Službeni glasnik BiH 44/05 on sluzbenilist.ba (gazette_toc.py, MH-2907)"
+  },
+  "notes": [
+    "Decision of the Council of Ministers of BiH under čl. 192 of the Zakon o krivičnom postupku Bosne i Hercegovine (corpus/state/zakon-o-krivicnom-postupku-bosne-i-hercegovine), adopted at the 75th session on 10. 2. 2005, VM broj 89/05; in force on the eighth day after publication (čl. 38).",
+    "62/10 (VM broj 169/10, 24. 6. 2010) took effect on the day it was adopted and added a paragraph to čl. 18. 80/12 (VM broj 148/12, 18. 9. 2012), in force on the eighth day after publication, replaced čl. 18 whole. 90/24 (VM broj 224/24, 12. 11. 2024) is applied from 1. 1. 2025: it added čl. 36 st. 5 and replaced čl. 37. Until 31. 12. 2024 one point was 3 KM for every fee; since then it is 3 KM for čl. 18 and 4 KM for čl. 28 to 36.",
+    "The page of each amending act says 'Ovaj akt nije unešen na bosanskom jeziku' and still carries the Bosnian text; every line of the three was found in the free PDF of its issue (dashes, quotation marks and spaces apart).",
+    "Paragraphs: in čl. 2 and 28 to 34 (except 31 to 33) they are printed '1.', '2.', …, elsewhere without a number; each is one entry. The second sentence of čl. 2 st. 3 is printed on a line of its own ('Organ koji vodi krivični postupak …') and kept in that paragraph, as in čl. 185 st. 4 of the law. The list '1.' to '4.' of čl. 21 belongs to its first paragraph.",
+    "The copy has ']' for 'Ć' in two titles in capitals ('OP]E', 'OŠTE]ENOG'), left over from an old YU font: read as 'OPĆE', 'OŠTEĆENOG'. Its bullets are given as '•'. The title 'Isplata troškova' stands above čl. 24 and is kept as the 'section' of čl. 24 to 26.",
+    "Kept as printed: 'DOVOĐENjE' (title III); 'organ, preduzet će ili druga organizacija' (čl. 24, for 'preduzeće'); paragraphs cited as points ('iz tačke 1. ovog člana', čl. 29 st. 2 and 3, čl. 30 st. 3); 'uplaćeni' (čl. 2 st. 3); 'advokatske kancelarija' (čl. 36 st. 5).",
+    "Text: the Ministry of Justice's PDF (text layer) as kept by the Wayback Machine; mpr.gov.ba does not answer from the runner. It is a retyped copy, not the gazette page: the act lists give the number and date, sluzbenilist.ba has no free text of 44/05. Its text layer was read twice, with pdf_text.py and with pypdf's own extraction, and the letters agree.",
+    "Amendments: the act lists of Službeni glasnik BiH 2005–2026 (gazette_toc.py --gazette bih, read 2026-12-29) show 62/10, 80/12 and 90/24 and no other act that amends or repeals it. Issues whose page lists no act are named in corpus/sources/state--criminal-law.md (MH-2907).",
+    "Amendments applied (edits in scripts/corpus/amendments/state-odluka-o-naknadi-troskova-krivicnog-postupka-prema-zakonu-o-krivicnom-postupku-bosne-i-hercegovine.json): 62/10 čl. 1: insert_paragraph čl. 18; 62/10 čl. 1: replace čl. 18; 62/10 čl. 1: replace čl. 18; 80/12 čl. 1: replace_article čl. 18; 90/24 čl. 1: insert_paragraph čl. 36; 90/24 čl. 2: replace_article čl. 37."
+  ],
+  "paragraphs_by_position": true
+}
