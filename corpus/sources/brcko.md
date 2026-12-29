@@ -5,6 +5,7 @@ Records of the sources of particular acts of Brčko District (`brcko`): one sect
 Parts of this file, split off by subject (`scripts/split_doc.py`); read the one your work needs:
 `corpus/sources/brcko--constitution-and-elections.md`: the Statute, elections, political parties, deputies and immunity.
 `corpus/sources/brcko--criminal-law.md`: criminal code, criminal procedure, execution of sanctions, juveniles, pardon, witnesses, their bylaws.
+`corpus/sources/brcko--social-security.md`: unemployment, social protection, veterans, and their bylaws.
 
 ## Administrative procedure bylaws (MH-58)
 

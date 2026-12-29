@@ -196,3 +196,17 @@ Act: `brcko/zakon-o-preduzecima-brcko-distrikta-bosne-i-hercegovine` (consolidat
     likvidacionom postupku; the eight days to report a change (čl. 19), the data and documents of čl. 157 and 346, and the liquidation entries with the law on registration; the fines of čl. 432 to 438 with the
     limits of the Zakon o prekršajima; bank exceptions (čl. 182, 186) with the Zakon o bankama.
   - **With the entities:** minimum capital (čl. 136, 343), when a supervisory board is mandatory (čl. 202), and the size classes of companies (čl. 32) with the FBiH and RS company and accounting laws.
+
+## Employment and rights during unemployment in Brčko District (MH-3042)
+
+Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms yet (MH-3264). What the text shows on a first reading; leads, not findings:
+
+- **References that look wrong**: čl. 10 st. 3 raises the fee 'iz stava 3 ovog člana', which st. 2 sets; čl. 54 st. 5 speaks of 'prava iz člana 53', the article on the benefit itself (the list of
+  rights is čl. 52). The linter does not see them: the targets exist.
+- **Fine moved**: čl. 78 fined a breach of čl. 30 st. 2, a report the employer 'može' make; since 19/23 it fines a breach of čl. 40 st. 2 (use of funds), so nothing enforces the eight days of čl. 30 st. 2.
+- **Prison**: more than 90 days only interrupts the benefit (čl. 56 st. 1 tač. a, st. 3), but more than three months ends the record (čl. 72 st. 1 tač. k) and with it the benefit (čl. 57 st. 1).
+- **Late claim**: čl. 54 st. 2 to 4 (30 and 90 days; since 19/23 no right only after the whole benefit period has passed).
+- **Funding decisions**: čl. 48 st. 1 excludes an administrative dispute and the law on administrative procedure, st. 2 asks for two instances.
+- **Dismissal**: čl. 18 st. 9 and čl. 15 st. 3 make the decision final and open to an administrative dispute.
+- **Pensions**: čl. 63 needs an entity's pension law and does not say which (`corpus/sources/brcko--social-security.md`); čl. 72 st. 1 tač. h ends the record at 65.
+- **Two transitional rules, two dates**: 'ovog zakona' in čl. 81a is 31/24, in čl. 18a 38/26.

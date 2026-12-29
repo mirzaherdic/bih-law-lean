@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3042 · Brčko law on employment and rights during unemployment ingested (1/23 with 19/23, 31/24, 38/26 applied, 85 articles, no lint entry); the Employment Institute's bylaws found on zzzbrcko.org and filed (MH-3263), extraction MH-3264 and candidate search filed
 - 2026-12-29 · MH-3036 · Ingested four FBiH laws: parent carers 75/21, pensions of members of the armed forces 25/22 (whole law unconstitutional, U-19/22) and 81/23, voluntary pension funds 104/16; no linter errors; follow-ups MH-3243 to MH-3247 and two candidate searches filed
 - 2026-12-29 · MH-3021 · Unsko-sanski kanton, higher and adult education, the University of Bihać, recognition, research: five laws read whole for every technique still open; 13 candidates (BIH-3981 to 3993), certify batches MH-3214 to 3216; two gaps stay candidates (no proof predicate)
 - 2026-12-29 · MH-3033 · Ingested ten acts: the social security agreements with Croatia, Slovenia (with the 2010 amendment, provisionally applied), Montenegro, North Macedonia and Austria and their implementing agreements; five extraction and five search batches filed
