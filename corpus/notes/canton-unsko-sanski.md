@@ -160,3 +160,17 @@ Act: `canton-unsko-sanski/ustav-unsko-sanskog-kantona` (official consolidated te
 - **Čl. V.A.16 st. (4) and (5)** give the same case two results: the Court finds a vital interest, and the act fails (4) or is adopted (5). Printed so in 3/03 and in 1/04; the norms keep both.
 - **Gaps in the text**: čl. VI.6 has no lead-in to its list; chapter X still names the president of the canton (abolished in 2003) and refers to a čl. V.B.9 that no longer exists. Misprints kept: `meta.json`.
 - **Candidate search** done in MH-2338: `documentation/leads/mh-2338-usk-tk-constitutions.md` says what became of each lead.
+
+## Law and decree on the register of officials' property (MH-2922)
+
+Acts: `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu` (in force), `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu-17-22`, `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu-7-21`, `canton-unsko-sanski/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu` (in force), `canton-unsko-sanski/uredba-o-uspostavljanju-i-vodjenju-registra-licnih-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu-20-22`
+
+- **Which version governs**: law 7/21 from 5. 3. 2021, 1/22 from 19. 1. 2022, 10/23 from 13. 6. 2023, 20/24 from 3. 8. 2024; decree 20/22 from 23. 6. 2022, 15/24 from 4. 6. 2024. From 13. 6. 2023
+  to 2. 8. 2024 the law is the version 17/22 with čl. 5 st. (3) of the text in force. Norms: MH-2975 (in force), MH-2976 (earlier versions).
+- **Citing.** Čl. 22a has no st. (4): 20/24 numbers the paragraphs (1), (2), (3), (5), (6), (7). Čl. 28 of the text in force is the transitional article of 20/24; čl. 29 and 30 are the consolidated text's own.
+  Čl. 10 has a first paragraph without a number and a '(2)'. Čl. 4 has no numbered paragraph, though other provisions cite its 'stav (1)'.
+- **Who is a 'nosilac javne funkcije'**: čl. 4 n) says items a) to d); d) meant advisers in 7/21 and means the 'ostali nosioci' since 1/22. Čl. 1 st. (1) also counts the 'ostala imenovana lica' (item g).
+- **The decree follows the law before 20/24**: its čl. 8 st. (1) calls the form a part of the law, its čl. 6 and 17 cite the gifts in čl. 14 and 15.
+- **Leads, not findings**: čl. 1 st. (3) against čl. 11a st. (4) (relatives of the same household, or all); čl. 28 st. (3) against čl. 22a st. (1) b) to e) (fine for no declaration); the law's čl. 9 and 10 against
+  the decree's čl. 26 before 15/24; čl. 19 st. (4) (consent presumed by law) and čl. 20 (publication) against the state law on personal data; the deletion of data after five years (čl. 6 st. (2)) against the check of
+  property 'pet godina nakon završetka funkcije' (čl. 18 st. (5)).

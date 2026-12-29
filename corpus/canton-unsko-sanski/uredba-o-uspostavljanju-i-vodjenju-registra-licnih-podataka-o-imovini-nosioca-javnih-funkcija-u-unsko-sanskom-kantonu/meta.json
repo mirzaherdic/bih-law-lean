@@ -1,0 +1,39 @@
+{
+  "title": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 20/22, 15/24",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=584",
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=653"
+  ],
+  "fetched_at": "2026-12-29T13:35:42Z",
+  "consolidated": false,
+  "articles": 32,
+  "published": {
+    "issue": "20/22",
+    "date": "2022-06-22",
+    "source": "the issue's masthead ('Srijeda 22. juna 2022. … Godina XXVI – Broj 20')"
+  },
+  "source_files": {
+    "20/22": {
+      "name": "unsko-sanski_20-2022.pdf",
+      "sha256": "cb953e4ccdb1363f52c5728d1cf9b6916e77cc972083cdaba2aea35bff716a71"
+    },
+    "15/24": {
+      "name": "unsko-sanski_15-2024.pdf",
+      "sha256": "cb16cb61f2aebf149b864d86d291c2d98686e9858a5c7a21bfe1f1f20a61f3c7"
+    }
+  },
+  "notes": [
+    "No consolidated text: the Government's decree 20/22 (22. 6. 2022, item 918; Broj 03-017-4604/2022, 2. 6. 2022; in force the day after publication, 23. 6. 2022) with the amending decree 15/24 (3. 6. 2024, item 588; Broj 03-02-51-682/2024, 16. 5. 2024; in force the day after publication, 4. 6. 2024) applied. The text before 15/24 is in the folder '…-20-22'.",
+    "Made under čl. 23 of the law (canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o-imovini-nosioca-javnih-funkcija-u-unsko-sanskom-kantonu). It cites the law's articles as they stood in 7/21 and 1/22 and was not changed after 20/24: čl. 8 st. (1) still calls the form a part of the law, which 20/24 čl. 9 ended.",
+    "Amendment check (2026-12-29): the text of every issue of the gazette from 21/24 to 29/26 (ids 659 to 668 and 673 to 739, an unbroken run; ids 669 to 672 are older scans) names no later amendment of the decree. Issues up to 28/26 were also searched in MH-2856. The Assembly's programme of work for 2025 (2/25, id 681) planned a new law on this subject: check again.",
+    "How 15/24 was read: its new čl. 3 and 26 print no title, so '(Registar)' and '(Prekršajni nalog)' are dropped with the old text; čl. 32 is deleted and čl. 33 becomes čl. 32. čl. 14: 'bravama, ili sefovima' as the instruction gives it. Its own čl. 11 (transitional: 'Postupci započeti do dana stupanja na snagu ove Uredbe završit će se u skladu sa odredbama ove Uredbe.') is not in the text.",
+    "Left by 15/24: čl. 11 still speaks of a number in the Register, and čl. 12 st. (2) of the 'registarska rubrika', though the Register is now electronic. The abbreviation 'Ured' is explained in čl. 3 only since 15/24.",
+    "The same issue 20/22 has the Government's decree founding the Office (item 917), not ingested.",
+    "As printed: 'reizbora nosioca javne funkcija' (čl. 9 st. (2)). Correction: the number of čl. 16 st. (4) is printed '( 4)' and written '(4)'.",
+    "Text as extracted (scripts/corpus/usk_officials_property.py): the issue's text layer, running headers and page numbers dropped; the enacting clause, the title and the signature are left out. Lines rejoined where the layout broke a paragraph (11): 'imovini (u daljem tekstu:' / 'Registar) nosioca javnih '; '(ukoliko je primjenjivo),' / 'te svu drugu dokumentacij'; 'oklone iz člana 14. i 15.' / 'Zakona, datum prijema pok'; 'Zakonom (u daljem tekstu:' / 'Obrazac tabele) koji sadr'; 'ijednost, da li se radi o' / 'suvlasništvu i u kolikom '; 'jave imovine iz člana 26.' / 'Zakona, ima tretman prija'; 'sne i Hercegovine“, broj:' / '49/06, 76/11, 89/11), Pra'; 'tava podnosioca prijave o' / 'uočenim nedostacima, a ko'; 'z člana 8.,14., 15. i 17.' / 'Zakona.'; 'u obavezi do juna mjeseca' / '2023. godine uspostaviti '; ' imovini lica iz člana 1.' / 'Zakona.'.",
+    "Edits applied: 15/24 čl. 1: replace_article čl. 3; 15/24 čl. 2: replace_paragraph čl. 4; 15/24 čl. 2: replace_paragraph čl. 4; 15/24 čl. 3: replace čl. 10; 15/24 čl. 4: replace_article čl. 12; 15/24 čl. 5: replace čl. 13; 15/24 čl. 6: replace čl. 14; 15/24 čl. 7: replace čl. 17; 15/24 čl. 8: replace_article čl. 26; 15/24 čl. 9: delete_paragraph čl. 29; 15/24 čl. 10: delete_article čl. 32; 15/24 čl. 10: renumber_article čl. 33."
+  ]
+}

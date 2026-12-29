@@ -98,7 +98,7 @@ class CorpusReadmeSplit(unittest.TestCase):
         self.assertFalse(moved & {h for h, names in self.where.items() if "README.md" in names})
 
     def test_index_names_every_moved_block_and_file(self):
-        tables = [("conventions", indexes.BLOCKS), ("conventions", indexes.EDUCATION_AFFAIRS), ("notes", indexes.NOTES)]
+        tables = [("conventions", indexes.BLOCKS), ("conventions", indexes.EDUCATION_AFFAIRS), ("notes", indexes.NOTES), ("notes", indexes.CANTON_NOTES)]
         rows = [line for folder, index in tables for line in indexes.block_index(ROOT, [], folder, index).splitlines()
                 if line.startswith("| ")]
         listed = set(re.findall(r"`((?:conventions|notes)/[a-z0-9-]+\.md)`", "\n".join(rows)))   # digits: notes/canton-10.md (MH-229)
@@ -172,6 +172,14 @@ class BlockIndex(unittest.TestCase):
         self.assertEqual([("labour (MH-1)" in t, "education-" in t.split("|---|")[1], "internal-affairs (MH-1)" in t) for t in (general, moved)],
                          [(True, False, False), (False, True, True)])
 
+    def test_notes_on_cantonal_acts_have_their_own_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "corpus/notes").mkdir(parents=True)
+            for stem in ("canton-10", "rs"):
+                (Path(tmp) / f"corpus/notes/{stem}.md").write_text(f"## Law of {stem} (MH-1)\n", encoding="utf8")
+            general, moved = (indexes.block_index(Path(tmp), [], "notes", i) for i in (indexes.NOTES, indexes.CANTON_NOTES))
+        self.assertEqual([("| Law of rs (MH-1)" in t, "| Law of canton-10 (MH-1)" in t) for t in (general, moved)], [(True, False), (False, True)])
+
     def test_a_long_opening_is_cut_after_its_issue(self):
         self.assertEqual(indexes.opening("Laws (MH-1: " + "x" * 300 + ")"), "Laws (MH-1 …)")
         self.assertIsNone(indexes.opening("x" * 300 + " (MH-1)"))
@@ -182,7 +190,7 @@ class BlockIndex(unittest.TestCase):
 
 
 def self_and_corpus_docs() -> list[Path]:
-    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, ROOT / indexes.EDUCATION_AFFAIRS, ROOT / indexes.NOTES, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
+    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, ROOT / indexes.EDUCATION_AFFAIRS, ROOT / indexes.NOTES, ROOT / indexes.CANTON_NOTES, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
             *(CORPUS / "conventions").glob("*.md"), *(CORPUS / "notes").glob("*.md")]
 
 

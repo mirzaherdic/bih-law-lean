@@ -229,3 +229,26 @@ Source: the gazette's site, `https://www.sluzbeniglasnikusk.com/files/sl_glasnik
 
 The PDFs of 2004 have fonts without an encoding: the text comes out with the wrong letters until cp1250 is written into the fonts (the recipe does it).
 Amendment check: acts of 2026 (to 29/26) cite '1/04 - prečišćeni tekst i 11/04'. Some cite '5/04 i 11/04' by mistake: 5/04 is the Assembly's rules of procedure.
+
+## Unsko-sanski kanton: law and decree on the register of officials' property (MH-2922)
+
+Recipe: `scripts/corpus/usk_officials_property.py` (the readers of `cantonal_weapons_order.py`). Files: the gazette archive, whole issues with a text layer,
+`https://www.sluzbeniglasnikusk.com/do.php?form=download&id=N`; the full checksums are in each act's `meta.json` (`source_files`).
+
+| Issue | id | SHA-256 | Content | Result |
+|---|---|---|---|---|
+| 7/21 (25. 2. 2021, item 239) | 534 | `e7e7e8a86ba5cad6` | The law, 28 articles | **Ingested** as the version `…-7-21` |
+| 1/22 (18. 1. 2022, item 1) | 563 | `a4863793c5c35b2a` | Amending law, 12 articles | read word for word against 17/22, which holds it |
+| 17/22 (2. 6. 2022, item 759) | 581 | `60724f15927f6b7f` | Official consolidated text, 31 articles (čl. 1 to 29, 11a, 22a) | **Ingested** as the version `…-17-22`; base of the text in force |
+| 10/23 (5. 6. 2023, item 430) | 618 | `a0c641c08c2213c2` | Amending law (čl. 5 st. 3) | applied |
+| 20/24 (26. 7. 2024, item 885) | 658 | `a7f617f68d00b668` | Amending law, 16 articles | applied |
+| 31/25 (items 1856, 1857) | 710 | `d615b7453c065ff6` | FBiH Constitutional Court U-23/24 of 21. 10. 2025: 20/24 is in accordance with the FBiH Constitution | recorded in the law's notes |
+| 20/22 (22. 6. 2022, item 918) | 584 | `cb953e4ccdb1363f` | Decree on the Register, 33 articles | **Ingested** as the version `…-20-22`; base of the text in force |
+| 15/24 (3. 6. 2024, item 588) | 653 | `cb16cb61f2aebf14` | Amending decree, 12 articles | applied |
+
+The days each version applied: the notes in `meta.json`. No folder holds 10/23 alone: it changed one paragraph, which the text in force still has.
+
+Not ingested: the decree founding the Office for the fight against corruption (20/22, item 917). The form of the declaration, by čl. 17 st. (1) a part of the law, is not printed in 7/21 or 17/22.
+
+Amendment check (2026-12-29): every issue from 21/24 to 29/26 (ids 659 to 668 and 673 to 739, numbers without a gap) was searched for the titles; nothing amends either act. ids 669 to 672 are older scans.
+A new law was planned for 2025 (the Assembly's programme, 2/25): **check again**. The archive had no issue after id 739 (29/26).

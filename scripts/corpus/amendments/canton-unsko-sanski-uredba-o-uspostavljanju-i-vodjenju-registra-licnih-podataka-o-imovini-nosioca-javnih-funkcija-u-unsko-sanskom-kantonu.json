@@ -1,0 +1,102 @@
+[
+ {
+  "op": "replace_article",
+  "by": "15/24 čl. 1",
+  "article": "čl. 3",
+  "expect": "(1) Registar predstavlja",
+  "drop_heading": true,
+  "paragraphs": [
+   "(1) Registar predstavlja elektronsku zbirku podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu i dio je jedinstvenog antikorupcionog informacionog sistema kojeg uspostavlja i vodi Ured za borbu protiv korupcije Unsko-sanskog kantona (u daljnjem tekstu: Ured).",
+   "(2) Podaci iz Registra se brišu po službenoj dužnosti nakon isteka roka od pet godina od vremena završetka javne funkcije.",
+   "(3) Podaci iz Registra se objavljuju na internet stranici Ureda."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/24 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 3,
+  "expect": "(3) Prikupljeni",
+  "text": "(3) Prikupljene prijave iz stava (2) ovog člana evidentiraju se u djelovodniku."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/24 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 4,
+  "expect": "(4) U Registar",
+  "text": "(4) U djelovodnik se unose broj i datum prijema prijava iz stava (2) ovog člana i lični podaci o nosiocu javne funkcije i to: ime i prezime, matični broj, prebivalište i/ili boravište."
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 3",
+  "article": "čl. 10",
+  "old": "prijema Obrazaca.",
+  "new": "prijema Obrazaca od strane sekretara.",
+  "paragraph": 4,
+  "added": "od strane sekretara"
+ },
+ {
+  "op": "replace_article",
+  "by": "15/24 čl. 4",
+  "article": "čl. 12",
+  "expect": "(1) Rubrike",
+  "paragraphs": [
+   "(1) Rubrike u djelovodniku popunjavaju se upisivanjem odgovarajućih podataka naznačenih za svaku rubriku posebno. Tekst upisan u djelovodnik ne smije se brisati i ispravljati.",
+   "(2) Izuzetno, manje greške precrtavaju se vodoravnom linijom i stavlja se na njih potpis sekretara Ureda i datum ispravke. Ako se radi o većim greškama, cijeli upis poništava se precrtavanjem registarske rubrike crvenom kosom linijom i tekst se upisuje u prvu slobodnu rubriku."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 5",
+  "article": "čl. 13",
+  "old": "Registar",
+  "new": "djelovodnik",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 6",
+  "article": "čl. 14",
+  "old": "bravama, ",
+  "new": "bravama, ili sefovima ",
+  "added": "ili sefovima"
+ },
+ {
+  "op": "replace",
+  "by": "15/24 čl. 7",
+  "article": "čl. 17",
+  "old": "200",
+  "new": "100",
+  "paragraph": 3
+ },
+ {
+  "op": "replace_article",
+  "by": "15/24 čl. 8",
+  "article": "čl. 26",
+  "expect": "Sekretar Ureda",
+  "drop_heading": true,
+  "paragraphs": [
+   "Sekretar Ureda je ovlašten da izda prekršajni nalog za učinjene prekršaje iz člana 22a. Zakona o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "15/24 čl. 9",
+  "article": "čl. 29",
+  "paragraph": 3,
+  "expect": "(3) Kada je"
+ },
+ {
+  "op": "delete_article",
+  "by": "15/24 čl. 10",
+  "article": "čl. 32",
+  "expect": "(1) Registar se vodi"
+ },
+ {
+  "op": "renumber_article",
+  "by": "15/24 čl. 10",
+  "article": "čl. 33",
+  "to": "čl. 32"
+ }
+]
