@@ -1,0 +1,210 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "13/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 5,
+  "expect": "Žrtva nasilja",
+  "text": "Žrtva nasilja, u smislu ovog Zakona, je svaki član porodice koji je izložen radnjama nasilja u porodici shodno odredbama Zakona o zaštiti od nasilja u porodici i nasilja prema ženama u Federaciji Bosne i Hercegovine"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/26 čl. 2",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "expect": "Stručnu Komisiju"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/26 čl. 3",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "expect": "Iznos",
+  "text": "Iznos najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje, zavisno od broja članova domaćinstva utvrđuje se u procentu od:\n1. 20% od utvrđene osnovice za jednočlano domaćinstvo,\n2. 22 % od utvrđene osnovice za dvočlano domaćinstvo,\n3. 24% od utvrđene osnovice za tročlano domaćinstvo,\n4. 26% od utvrđene osnovice za četveročlano i višečlano domaćinstvo."
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\ng) postupak",
+  "new": "\nh) postupak",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\nf) osiguranje",
+  "new": "\ng) osiguranje",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\ne) smještaj",
+  "new": "\nf) smještaj",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\nd) posebni",
+  "new": "\ne) posebni",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\nc) pomoć",
+  "new": "\nd) pomoć",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\nb) jednokratna",
+  "new": "\nc) jednokratna",
+  "paragraph": 1,
+  "added": "Dosadašnje tačke b), c), d), e), f) i g) postaju tačke c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 90",
+  "old": "\nc) jednokratna",
+  "new": "\nb) novčana naknada za treće i svako sljedeće dijete u porodici;\nc) jednokratna",
+  "paragraph": 1,
+  "added": "b) novčana naknada za treće i svako sljedeće dijete u porodici"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/26 čl. 5",
+  "after": "čl. 101",
+  "article": {
+   "article": "čl. 101a",
+   "section": "1. Osnovna prava porodice s djecom / b) novčana naknada za treće i svako sljedeće dijete u porodici",
+   "paragraphs": [
+    "Pravo na novčanu naknadu za treće i svako sljedeće dijete u porodici ostvaruje se za svako dijete starosti do 6 godina.",
+    "Pravo iz stava 1. ovoga člana pripada porodici koja ima prebivalište u Kantonu najmanje šest mjeseci prije podnošenja zahtjeva za ostvarivanje prava."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/26 čl. 5",
+  "after": "čl. 101a",
+  "article": {
+   "article": "čl. 101b",
+   "section": "1. Osnovna prava porodice s djecom / b) novčana naknada za treće i svako sljedeće dijete u porodici",
+   "paragraphs": [
+    "Zahtjev za ostvarivanje prava iz člana 101a. ovoga Zakona podnosi se nadležnom centru za socijalni rad prema mjestu prebivališta.",
+    "Pravo na dodatak za treće i svako sljedeće dijete u porodici korisniku pripada od prvog dana narednog mjeseca po podnošenju zahtjeva za ostvarivanje prava."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/26 čl. 5",
+  "after": "čl. 101b",
+  "article": {
+   "article": "čl. 101c",
+   "section": "1. Osnovna prava porodice s djecom / b) novčana naknada za treće i svako sljedeće dijete u porodici",
+   "paragraphs": [
+    "Novčana naknada za treće i svako sljedeće dijete u porodici ne može biti niža od 10% prosječne plaće na području Kantona ostvarene u prethodnoj godini i objavljene od nadležnog organa.",
+    "Visina novčane naknade iz stava 1. ovog člana utvrđuje se odlukom Vlade kantona na prijedlog Kantonalnog ministarstva zdravstva i socijalne politike jednom godišnje, a u skladu sa planiranim i osiguranim sredstvima."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/26 čl. 5",
+  "after": "čl. 101c",
+  "article": {
+   "article": "čl. 101d",
+   "section": "1. Osnovna prava porodice s djecom / b) novčana naknada za treće i svako sljedeće dijete u porodici",
+   "paragraphs": [
+    "Ministar resornog ministarstva će u roku od 3 (tri) mjeseca od dana stupanja na snagu ovog Zakona donijeti pravilnik kojim će se bliže urediti kriteriji, postupak ostvarivanja prava i potrebna dokumentacija."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 102",
+  "old": " / b) ",
+  "new": " / c) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 103",
+  "old": " / c) ",
+  "new": " / d) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 104",
+  "old": " / d) ",
+  "new": " / e) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 105",
+  "old": " / e) ",
+  "new": " / f) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 106",
+  "old": " / f) ",
+  "new": " / g) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 107",
+  "old": " / g) ",
+  "new": " / h) ",
+  "field": "section",
+  "added": "Dosadašnji pododjeljci b), c), d), e), f) i g) postaju pododjeljci c), d), e), f), g) i h)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 6",
+  "article": "čl. 123",
+  "old": "- rad ljekarskih i drugih stručnih komisija u prvom i drugom stepenu.",
+  "new": "- novčana naknada za treće i svako sljedeće dijete u porodici.",
+  "paragraph": 1,
+  "added": "novčana naknada za treće i svako sljedeće dijete u porodici"
+ },
+ {
+  "op": "repeal",
+  "by": "13/26 čl. 7",
+  "article": "čl. 129",
+  "expect": [
+   "Novčanom kaznom"
+  ]
+ }
+]

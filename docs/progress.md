@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3045 · Una-Sana Canton: ingested the social protection law (9/26 consolidated, 13/26 applied; 145 articles) and the veterans' supplementary-rights law (31/20 with four amending laws applied; 66 articles), both linted without errors; filed MH-3275 (norms) and a candidate search blocked by it.
 - 2026-12-29 · MH-3011 · Education laws and bylaws of Una-Sana, Posavina, Tuzla, Zenica-Doboj and Goražde surveyed in their gazettes: eight education laws missing from the corpus found (one by title only), one unavailable, 15 ingest issues filed.
 - 2026-12-29 · MH-3041 · RS: ingested the laws on the social card (62/25) and on voluntary pension funds (13/09 to 100/25), and the rulebooks on foster care (27/14) and independent social protection work (90/17); the Pension Reserve Fund law and the scanned rulebooks filed as MH-3268 to MH-3272
 - 2026-12-29 · MH-3043 · Ingested the Brčko laws on social protection (20/20 with 27/25 applied, 120 articles), child protection (consolidated 7/26, applied from 1 May 2026, 48) and parent carers (37/25, 22 and its form). Filed the extraction MH-3265 and the search MH-3266.

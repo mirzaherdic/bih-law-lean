@@ -255,3 +255,27 @@ Not ingested: the decree founding the Office for the fight against corruption (2
 
 Amendment check (2026-12-29): every issue from 21/24 to 29/26 (ids 659 to 668 and 673 to 739, numbers without a gap) was searched for the titles; nothing amends either act. ids 669 to 672 are older scans.
 A new law was planned for 2025 (the Assembly's programme, 2/25): **check again**. The archive had no issue after id 739 (29/26).
+
+## Social protection law and the veterans' supplementary-rights law (MH-3045)
+
+Whole issues of the gazette, `https://www.sluzbeniglasnikusk.com/do.php?form=download&id=N` (no login for the downloads), text layer. Recipe
+`scripts/corpus/usk_social_protection.py`; full SHA-256 there and in each `meta.json`. Fetched 2026-12-29.
+
+| Issue | id | SHA-256 | Holds | Status |
+|---|---|---|---|---|
+| 9/26 (15. 4. 2026, item 395) | 719 | `165ecbdb4b2ce3da` | Social protection law, official consolidated text of 5/00, 7/01, 11/14, 23/18, 15/20, 10/23, 15/25 | **Ingested**, base of the text |
+| 13/26 (22. 5. 2026, items 588, 589) | 723 | `d98f092832f9ee95` | Amending laws: veterans; social protection (applies from 1. 9. 2026) | applied |
+| 31/20 (23. 12. 2020, item 1099) | 526 | `0b549602d2217038` | Veterans' law, which ended the law of 2005 | **Ingested**, base of the text |
+| 9/23 (item 385) | 617 | `6f220f651241a1d3` | Amending law, veterans (čl. 40) | applied |
+| 27/23 (item 1454) | 635 | `d1f51a1d4c899cd3` | Amending law, veterans | applied |
+| 15/25 (12. 6. 2025, items 765, 766) | 694 | `58b1573255670267` | Amending laws: veterans; social protection (in 9/26) | 765 applied |
+| 10/23 (5. 6. 2023, item 429) | 618 | — | Amending law, social protection (in 9/26) | compared with 9/26 |
+| 5/00 (7. 8. 2000) | 327 | `3e93550d148eaa5b` | Social protection law as first published; letters drawn as outlines | date read from the image; text not compared |
+
+The MH-2790 inventory did not find the veterans' law by web search, and a new search here did not either; it was found by its title in the text of the gazette's
+issues. The registers on `vladausk.ba` answer with the site's own HTML page instead of a PDF.
+
+Amendment check (2026-12-29): the text of ids 520 to 739 (to 29/26, 23. 12. 2026) was searched for both titles; the acts above are all. No text: 567, 568, 591 to 597 (no file),
+669 to 672 (scans of 1995). 1/24 (639) and 14/26 (724) are plans printed as scans; their contents pages list nothing else. 11/14, 23/18, 15/20 and 7/01 (id 317) were not compared with 9/26.
+
+Not ingested: the bylaws under both laws (rulebooks and decisions of the Government and the ministers, e.g. in ids 697, 713 and 728).

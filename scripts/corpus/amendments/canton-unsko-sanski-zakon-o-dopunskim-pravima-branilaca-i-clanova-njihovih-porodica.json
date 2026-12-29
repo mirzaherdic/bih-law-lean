@@ -1,0 +1,661 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "9/23 čl. 1",
+  "article": "čl. 40",
+  "paragraph": 3,
+  "expect": "(3) Visina iznosa",
+  "text": "(3) Visina iznosa mjesečne novčane naknade utvrđuje se u iznosu od 5 KM po mjesecu provedenom u Oružanim snagama, s tim što se iznos mjesečne novčane naknade može mijenjati primjenom koeficijenta za obračun kojeg utvrđuje Vlada Unsko-sanskog kantona najmanje jedanput godišnje, na prijedlog Ministarstva za pitanja boraca i ratnih vojnih invalida, u skladu sa raspoloživim sredstvima u Budžetu Unsko-sanskog kantona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/23 čl. 1",
+  "article": "čl. 3",
+  "after": 1,
+  "text": "(2) Dijete poginulog, umrlog i nestalog branioca i nakon prestanka prava na porodičnu invalidninu ima status člana porodice poginulog, umrlog, nestalog branioca i ostvaruje prava na način propisan Zakonom."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 4",
+  "article": "čl. 7",
+  "old": "r) Pravo na jedinstveni nišan za umrle branioce iz člana 2. i poginule i umrle branioce iz člana 3. Zakona,",
+  "new": "r) Pravo na novčanu pomoć za podizanje nišana/nadgobnog spomenika,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 4",
+  "article": "čl. 7",
+  "old": "s) Izgradnja i održavanje spomen obilježja,",
+  "new": "s) Izgradnja i održavanje spomen obilježja, promovisanje vrijednosti odbrambeno-oslobodilačkog rata,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 4",
+  "article": "čl. 7",
+  "old": "j) Prednost pri zapošljavanju, prednost",
+  "new": "j) Prednost pri zapošljavanju i zadržavanje na poslu, prednost",
+  "paragraph": 1,
+  "added": "zadržavanje na poslu"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 7",
+  "article": "čl. 18",
+  "old": "(1) Sportska",
+  "new": "(1) Kantonalna Sportska",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 7",
+  "article": "čl. 18",
+  "old": "(2) Kantonalno branilačko",
+  "new": "(2) Kantonalno ili općinsko/gradsko branilačko",
+  "paragraph": 2
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "27/23 čl. 7",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "expect": "(3) Posebnim propisom"
+ },
+ {
+  "op": "insert_article",
+  "by": "27/23 čl. 9",
+  "after": "čl. 23",
+  "article": {
+   "article": "čl. 23a",
+   "paragraphs": [
+    "(1) Kantonalne službe za zapošljavanje su dužne u programima aktivne politike u oblasti zapošljavanja preduzeti mjere kojima će se osigurati potrebna sredstva radi povoljnijeg sufinansiranja zapošljavanja, samozapošljavanja, obuke i dokvalifikacije lica iz člana 2. Zakona, kao i njihovu djecu te djecu poginulog, umrlog i nestalog branioca, pod uslovom da se nalaze na evidenciji nezaposlenih lica u Kantonu.",
+    "(2) Lica iz člana 2. i 3. Zakona, pod uslovom da su registrovani kao individualni poljoprivredni proizvođači ili imaju prijavljen obrt, imaju prioritet pri dodjeli sredstava za investicije u poljoprivredna domaćinstva (gazdinstva) i obrtnu djelatnost."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "27/23 čl. 10",
+  "article": "čl. 24",
+  "paragraph": 3,
+  "expect": "(3) Dijete poginulog"
+ },
+ {
+  "op": "replace_article",
+  "by": "27/23 čl. 11",
+  "article": "čl. 27",
+  "expect": "(1) Lice iz člana 2.",
+  "paragraphs": [
+   "(1) Pravo na stipendije ostvaruju djeca lica iz člana 2. Zakona, kao i djeca poginulog, umrlog, nestalog branioca i djeca umrlog lica iz člana 2. Zakona, za vrijeme redovnog školovanja na visokoškolskim ustanovama.",
+   "(2) Ministar Ministarstva donosi poseban propis uz prethodnu saglasnost Vlade Unsko-sanskog kantona, kojim se utvrđuju uslovi i način dodjele stipendije."
+  ],
+  "drop_heading": true
+ },
+ {
+  "op": "replace_article",
+  "by": "27/23 čl. 12",
+  "article": "čl. 31",
+  "expect": "(1) Lice iz člana 2.",
+  "paragraphs": [
+   "(1) Lice iz člana 2. i člana 3. Zakona oslobađa se jednom od plaćanja taksa i naknada za dodijeljeno zemljište, građevinsko zemljište površine do 500 m2 na kome pravo raspolaganja ima kanton ili grad/općina.",
+   "(2) Pravo iz stava (1) ovog člana ima lice iz člana 2. i člana 3. Zakona, za vlastite potrebe kada gradi stambeni objekat na građevinskom zemljištu površine do 500 m2, za izgradnju porodične stambene zgrade ili za izgradnju poslovnog prostora površine do 150 m2."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "27/23 čl. 12",
+  "article": "čl. 31",
+  "field": "heading",
+  "text": "(Oslobađanje od obaveze plaćanja taksa i naknada za dodijeljeno građevinsko zemljište)"
+ },
+ {
+  "op": "replace_article",
+  "by": "27/23 čl. 13",
+  "article": "čl. 33",
+  "expect": "(1) Lica iz člana 2.",
+  "paragraphs": [
+   "(1) Lice iz člana 2. i 3. Zakona ima pravo jednom na oslobađanja od plaćanja taksa i naknada iz člana 31. i 32. stav (1) prilikom izgradnje ili legalizacije objekta za vlastite potrebe i to: stambenog objekta površine do 150 m2 ili stambeno-poslovnog objekta površine do 250 m2 ili poslovnog objekta površine do 100 m2.",
+   "(2) Odredbe iz stava (1) ovog člana odnose se i na dogradnju, nadogradnju, rekonstrukciju, promjenu namjene objekta, sanaciju stambenog prostora ili stambeno-poslovnog prostora ili poslovnog prostora, odnosno za kupovinu, izgradnju ili nadogradnju stambene jedinice smještene u objektu kolektivnog stanovanja.",
+   "(3) Prava utvrđena članom 32. stav (2) i (3) mogu jednom ostvariti lica iz člana 2. i 3. Zakona, a prema uslovima i postupku koje propisuje posebnim propisom ministar Ministarstva.",
+   "(4) Član uže porodice umrlog lica iz člana 2. Zakona, može ostvariti pravo iz člana 31. i 32. ukoliko lice iz člana 2. Zakona za života nije ostvarilo to pravo, s tim što pravo može ostvariti samo jedan član porodice.",
+   "(5) Evidencije o korištenju prava na oslobađanja propisana članom 31, 32. i 33. obaveza je Kantona, grada/općine, svako u svojoj nadležnosti i isti su dužni da donesu poseban propis o načinu vođenja evidencija iz svoje nadležnosti, odnosno ministar Ministarstva donosi propis o korištenju prava na predmetna oslobađanja iz nadležnosti Kantona, dok gradovi/općine donose propis iz svoje nadležnosti, kao i da međusobno sarađuju i razmjenjuju podatke u cilju sprečavanja zloupotreba."
+  ],
+  "drop_heading": true
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 14",
+  "article": "čl. 36",
+  "old": "u roku od šest mjeseci",
+  "new": "u roku od 12 mjeseci",
+  "paragraph": 3
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "27/23 čl. 14",
+  "article": "čl. 36",
+  "after": 4,
+  "text": "(5) Izuzetno lice iz člana 2. Zakona, u slučaju smrti roditelja, ima pravo na naknadu troškova dženaze/sahrane na način i pod uslovima propisanim ovim članom i u skladu sa posebnim propisom iz stava (4) ovog člana."
+ },
+ {
+  "op": "replace_article",
+  "by": "27/23 čl. 16",
+  "article": "čl. 38",
+  "expect": "(1) Pravo na izgradnju",
+  "paragraphs": [
+   "(1) Pravo na dodjelu sredstava za izgradnju spomen obilježja ima grad / općina, vjerska zajednica, organizacija / udruženje / savez i ostala pravna lica koja provode projekat izgradnje spomen obilježja, a u skladu sa planiranim sredstvima Ministarstva za te namjene.",
+   "(2) Pod pojmom spomen obilježja podrazumijevaju se spomenici, objekti, predmeti i sve drugo, kojem je svrha očuvanje sjećanja na period odbrambeno-oslobodilačkog rata 92-95.",
+   "(3) Evidenciju o spomen obilježjima dužni su da vode gradski/općinski organi, dok evidenciju o centralnim spomen-obilježjima dužno je da vodi Ministarstvo.",
+   "(4) Uređenje i održavanje spomen-obilježja i šehidskih nišana/nadgrobnih spomenika odbrambeno-oslobodilačkog rata 1992.-1995. na području Kantona obaveza je lokalne zajednice, s tim što su isti dužni obezbijediti i izgraditi prateću infrastrukturu (pristupni put, cesta, elektro mreža, voda i dr.).",
+   "(5) Uređenje i održavanje centralnih spomen obilježja odbrambeno-oslobodilačkog rata 1992.-1995. na području Kantona, obaveza je Kantona, s tim što je Kanton dužan obezbijediti i izgraditi prateću infrastrukturu (pristupni put, cesta, elektro mreža, voda i dr).",
+   "(6) Izgradnja spomen obilježja izvan područja Kantona na prijedlog Ministarstva odobrava Vlada Kantona.",
+   "(7) Pravo iz stava (1) ovog člana može se ostvariti i kod dogradnje, nadogradnje, sanacije i rekonstrukcije izgrađenog spomen-obilježja.",
+   "(8) Realizacija prava iz ovog člana propisuje se posebnim propisom kojeg donosi Vlada Kantona na prijedlog ministra Ministarstva."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "27/23 čl. 17",
+  "after": "čl. 38",
+  "article": {
+   "article": "čl. 38a",
+   "heading": "(Promovisanje vrijednosti odbrambeno-oslobodilačkog rata)",
+   "paragraphs": [
+    "(1) U cilju promovisanja vrijednosti iz perioda odbrambeno-oslobodilačkog rata 1992.-1995., Ministarstvo će provoditi i podržavati aktivnosti u smislu snimanja dokumentarnih filmova, pisanja knjiga, obilježavanja značajnih datuma, događaja i ličnosti i drugih aktivnosti, usmjerenih na očuvanje i promociju vrijednosti odbrambeno-oslobodilačkog rata 1992.-1995.",
+    "(2) Ministar Ministarstva će donijeti poseban propis uz prethodnu saglasnost Vlade Unsko-sanskog kantona, kojim će se utvrditi uslovi i način realizacije aktivnosti iz stava (1) ovog člana."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "27/23 čl. 18",
+  "article": "čl. 39",
+  "paragraph": 2,
+  "expect": "(2) Dijete poginulog"
+ },
+ {
+  "op": "insert_article",
+  "by": "27/23 čl. 19",
+  "after": "čl. 40",
+  "article": {
+   "article": "čl. 40a",
+   "paragraphs": [
+    "(1) Pravo na novčanu naknadu može ostvariti supruga umrlog demobiliziranog branioca pod uslovom da na dan podnošenja zahtjeva nema navršenih 57. godina života, da ima prebivalište na području Kantona, ne ostvaruje mjesečne prihode u iznosu većem od 50% minimalne penzije isplaćene u Federaciji za mjesec decembar 2018. godine i ako je umrli bio pripadnik Oružanih snaga i koji je učestvovao u pripremama za odbranu ili u odbrani Bosne i Hercegovine u periodu od 18. 9. 1991. godine do 22. 4. 1996. godine, najmanje 12 mjeseci.",
+    "(2) Način i postupak ostvarivanja prava na novčanu naknadu propisano odredbama člana 40. Zakona, odnosi se i na suprugu umrlog demobiliziranog branioca prilikom ostvarivanja prava na novčanu naknadu, kao i posebnim propisom utvrđenim stavom (16) člana 40.",
+    "(3) Supruga umrlog lica iz člana 1. stav (2) Zakona može ostvariti pravo na novčanu naknadu u skladu sa odredbama ovog člana, osim u slučaju da to pravo nije omogućeno po drugom pravnom osnovu.",
+    "(4) Visina mjesečne novčane naknade utvrđuje se na način kako je to propisano za demobilizirane branioce."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 20",
+  "article": "čl. 41",
+  "old": "prava iz stava (1) ovog člana.",
+  "new": "prava iz stava (1) ovog člana i propisano uvećanje godišnjeg odmora ne može prelaziti propisani maksimum trajanja godišnjeg odmora.",
+  "paragraph": 3,
+  "added": "i propisano uvećanje godišnjeg odmora ne može prelaziti propisani maksimum trajanja godišnjeg odmora."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "old": ", kao predstavnika kategorije branioca kojoj pripada.",
+  "new": ".",
+  "paragraph": 1
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "expect": "(2) Pravo iz stava (1)"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "old": "(3) Pravo",
+  "new": "(2) Pravo",
+  "paragraph": 2,
+  "added": "Dosadašnji stav (3) postaje stav (2)"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "old": "bez obzira na broj članova.",
+  "new": "bez obzira na broj članova, i jednog udruženja lica iz člana 1. stav (2) Zakona.",
+  "paragraph": 2,
+  "added": "i jednog udruženja lica iz člana 1. stav (2) Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "old": "(4) Pravo",
+  "new": "(3) Pravo",
+  "paragraph": 3,
+  "added": "Dosadašnji stavovi (4) i (5) postaju stavovi (3) i (4)"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 21",
+  "article": "čl. 42",
+  "old": "(5) Izuzetno",
+  "new": "(4) Izuzetno",
+  "paragraph": 4,
+  "added": "Dosadašnji stavovi (4) i (5) postaju stavovi (3) i (4)"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 22",
+  "article": "čl. 45",
+  "old": "djeca do navršenih 18 godina života, odnosno 25 godina života ako",
+  "new": "djeca ako",
+  "paragraph": 3
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 23",
+  "article": "čl. 46",
+  "old": "tačka j), k)",
+  "new": "tačka a), j), k)",
+  "paragraph": 3,
+  "added": "a)"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 23",
+  "article": "čl. 46",
+  "old": "p) i s).",
+  "new": "p) i š).",
+  "paragraph": 3,
+  "added": "„š)“"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 24",
+  "article": "čl. 57",
+  "old": "iz člana 28. Zakona",
+  "new": "iz člana 32. Zakona",
+  "paragraph": 1,
+  "added": "32"
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 1",
+  "article": "čl. 4",
+  "expect": "(1) Član uže porodice",
+  "paragraphs": [
+   "(1) Član uže porodice branioca / demobiliziranog branioca / dobrovoljca / organizatora otpora / veterana / ratnog vojnog invalida / dobitnika ratnog priznanja ili odlikovanja u smislu ovog zakona je: bračni partner, vanbračni partner i djeca, u smislu odredbi Porodičnog zakona Federacije Bosne i Hercegovine („Službene novine Federacije Bosne i Hercegovine”, broj: 35/05 i 32/19), a koji su državljani Bosne i Hercegovine sa prebivalištem na području Unsko-sanskog kantona.",
+   "(2) Član uže porodice umrlog lica iz člana 2. ovog Zakona je: bračni partner ukoliko je živio u zajedničkom domaćinstvu najmanje jednu godinu i ukoliko nije nakon smrti lica iz člana 2. ovog Zakona, stupio u bračnu/vanbračnu zajednicu, i djeca koja su živjela u zajedničkom domaćinstvu, kao i roditelji umrlog lica iz člana 2. ovog Zakona, koji iza sebe nije ostavio potomstvo, a koji je državljanin Bosne i Hercegovine sa prebivalištem na području Unsko-sanskog kantona.",
+   "(3) Pod djetetom lica iz člana 2. ovog Zakona, smatra se dijete rođeno u braku ili izvan braka, usvojenik ili pastorak lica iz člana 2. Zakona, bez obzira na godine života.",
+   "(4) Djetetom umrlog lica iz člana 2. ovog Zakona, smatra se dijete koje je živjelo sa umrlim u zajedničkom domaćinstvu do momenta smrti.",
+   "(5) Pod pojmom zajedničko domaćinstvo smatra se zajednica stanovanja, privređivanja i trošenja ostvarenih prihoda."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/25 čl. 2",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "expect": "(3) Status",
+  "text": "(3) Status iz stava (1) i (2) ovog člana, priznaje se članovima uže porodice umrlog branioca ukoliko su živjeli u zajedničkom domaćinstvu sa umrlim, bračni partner najmanje godinu dana, vanbračni partner, u smislu odredbi Porodičnog zakona Federacije Bosne i Hercegovine, djeca koja su živjela u zajedničkom domaćinstvu do smrti lica iz člana 2. ovog Zakona i roditelji umrlog lica iz člana 2. ovog Zakona, koji iza sebe nije ostavio potomstvo."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 3",
+  "article": "čl. 8",
+  "expect": "Lice iz člana 4.",
+  "paragraphs": [
+   "Lice iz člana 4. i 5. ovog Zakona prema načinu i obimu propisanim ovim Zakonom i propisima donijetim na osnovu zakona, ostvaruje prava utvrđena članom 7, odnosno prava iz člana 9, 11, 22, 23, 23.a, 24, 24.a, 26, 27, 28, 29, 31, 32, 33, 36, 37, 39, 40.a i 43."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 4",
+  "article": "čl. 7",
+  "old": "g) Prednost pri smještaju u penzionerske i gerontološke centre,",
+  "new": "g) Prednost pri smještaju u penzionerske i gerontološke centre, i smještaj u Javnu ustanovu Veteranski dom,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 4",
+  "article": "čl. 7",
+  "old": "novčane pozajmice za otvaranje radnih mjesta,",
+  "new": "novčane pozajmice za otvaranje radnih mjesta, pravo učešća u programima za zapošljavanje,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 4",
+  "article": "čl. 7",
+  "old": "promovisanje vrijednosti odbrambeno-oslobodilačkog rata,",
+  "new": "promovisanje vrijednosti odbrambeno-oslobodilačkog rata, djelatnost Javne ustanove Memorijalni centar Bosanska Krajina,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 5",
+  "article": "*",
+  "old": "prioritet u korištenju usluga",
+  "new": "prednost u korištenju usluga",
+  "field": "part",
+  "count": 10
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 6",
+  "article": "čl. 9",
+  "expect": "(1) Pravo na",
+  "paragraphs": [
+   "(1) Pravo na zdravstvenu zaštitu ostvaruje lice iz člana 2. i članovi njegove uže porodice, i lice iz člana 3. ovog Zakona na način propisan ovim Zakonom, pod uslovom da ne mogu ostvariti status osiguranog lica po propisima iz oblasti zdravstvenog osiguranja po drugom osnovu ili da je ovo pravo već ostvarilo po drugom osnovu.",
+   "(2) Obaveznik uplate doprinosa iz stava (1) ovog člana je Ministarstvo.",
+   "(3) Lica iz člana 2. i 3. ovog Zakona, koji su povratnici u Republiku Srpsku, imaju pravo na zdravstvenu zaštitu u skladu sa Odlukom Vlade Federacije Bosne i Hercegovine o ostvarivanju prava iz bolničke zdravstvene zaštite za povratnike iz Federacije Bosne i Hercegovine u Republiku Srpsku u zdravstvenim ustanovama Federacije Bosne i Hercegovine („Službene novine Federacije Bosne i Hercegovine”, broj: 84/14 i 36/15) i Sporazumom o načinu i postupku korištenja zdravstvene zaštite osiguranih lica na teritoriji Bosne i Hercegovine, van područja entiteta, odnosno Distrikta Brčko kome osigurana lica pripadaju („Službene novine Federacije Bosne i Hercegovine”, broj: 41/01, 7/02 i 14/17).",
+   "(4) Od plaćanja neposrednog učešća osiguranih lica u troškovima korištenja zdravstvene zaštite na području Kantona, dok se od plaćanja premije oslobađa lice iz člana 2. i 3. ovog Zakona, kao i članovi njihove uže porodice koji nisu u radnom odnosu.",
+   "(5) Ostvarivanje prava na prošireni obim prava iz oblasti zdravstvene zaštite, lice iz člana 2. i članovi njegove uže porodice i lice iz člana 3. ovog Zakona, ostvaruju na osnovu propisa iz oblasti zdravstva i propisom kojeg donosi Vlada Unsko-sanskog kantona.",
+   "(6) Propisom iz stava (5) ovog člana utvrđuje se obim prava, postupak, uslovi po kojima se ostvaruju propisana prava, kao i izuzetke u primjeni.",
+   "(7) Ministar Ministarstva donosi pravilnik kojim se utvrđuje način, uslovi i postupak za ostvarivanje prava iz ovog člana, kao i izuzetke u primjeni ovog člana."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 7",
+  "article": "čl. 10",
+  "expect": "Lice iz",
+  "paragraphs": [
+   "Izuzetno od načina ostvarivanja prava na prošireni obim prava propisanim u članu 9. stav (5) ovog Zakona, lice iz člana 2. stav (6), koje ima priznat status ratnog vojnog invalida sa pravom na ortopedski dodatak, može ostvariti pravo na prošireni obim prava putem Ministarstva, na način, pod uslovima i postupkom kojeg odlukom propisuje Vlada Unsko-sanskog kantona, na prijedlog ministra Ministarstva."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 8",
+  "article": "čl. 17",
+  "expect": "(1) Lice",
+  "paragraphs": [
+   "(1) Lice iz člana 2. ovog Zakona ukoliko nema člana porodice koji je po Porodičnom zakonu Federacije Bosne i Hercegovine dužan da ga izdržava ili ukoliko nema sredstava za izdržavanje, ima prednost prilikom smještaja u sve javne ustanove koje obavljaju registrovanu djelatnost, a čiji je osnivač kanton, grad / općina.",
+   "(2) Lice iz stava (1) ovog člana, može ostvariti pravo na subvencioniranje troškova smještaja u penzionerske domove i gerentološke centre u visini do 50% (pedesetprocenata), na način i pod uslovima koje propisuje ministar Ministarstva posebnim propisom.",
+   "(3) Sredstva za subvencioniranje prava propisanih ovim članom obezbijedit će se u budžetu Kantona, a u skladu sa mogućnostima.",
+   "(4) Lice iz člana 2. ovog Zakona, putem Javne ustanove Veteranski dom, može ostvariti pravo na zbrinjavanje stambeno nezbrinutih socijalno ugroženih branilaca, usluge psihosocijalne pomoći i podrške, usluge savjetovanja i pomaganja, psihološke usluge, usluge radne terapije, rekreacijske i rehabilitacijske usluge, kineziološke usluge, fizikalne rehabilitacije i promicanje zdravlja, usluge organizacija edukacija, radionica i tečajeva, sportske rekreacije i poduku, kao i ostalih oblika podrške i usluga branilačkoj kategoriji.",
+   "(5) Uslove, kriterije i postupak za ostvarivanje prava iz ovog člana propisuje pravilnikom ministar Ministarstva, uz prethodnu saglasnost Vlade Kantona."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "15/25 čl. 8",
+  "article": "čl. 17",
+  "field": "heading",
+  "text": "(Prednost pri smještaju u penzionerske, gerontološke centre i Veteranski dom)"
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 9",
+  "article": "čl. 18",
+  "old": "u invalidskom sportu.",
+  "new": "u invalidskom sportu, kao i sufinansiranje rada i redovne registrirane djelatnosti, na način i pod uslovima koje odlukom propisuje ministar Ministarstva.",
+  "paragraph": 1,
+  "added": "kao i sufinansiranje rada i redovne registrirane djelatnosti, na način i pod uslovima koje odlukom propisuje ministar Ministarstva"
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 10",
+  "article": "čl. 22",
+  "expect": "(1) Nezaposleno",
+  "paragraphs": [
+   "(1) Nezaposleno lice iz člana 2. ovog Zakona, kao i član njegove uže porodice i lice iz člana 3. ovog Zakona, koje je nezaposleno, koje se nalazi na evidenciji službe za zapošljavanje ili je zaposleno sa nižom stručnom spremom od one koju posjeduje, kada prvi put zasniva radni odnos u kantonalnim organima uprave, kantonalnim upravnim organizacijama, kantonalnim ustanovama, gradovima / općinama, ostvaruje prednost pri zapošljavanju ukoliko ispunjava opće i posebne uslove za radno mjesto na kojem se vrši zapošljavanje, a u skladu sa propisima iz oblasti radnog zakonodavstva.",
+   "(2) Pravo utvrđeno u stavu (1) ovog člana, ostvaruje se na način da nezaposleno lice iz člana 2. ovog Zakona, kao i član njegove uže porodice, i lice iz člana 3. ovog Zakona, bez obzira na starosnu dob, ima prednost pri zapošljavanju u skladu sa utvrđenim kriterijima po sljedećem redoslijedu i načinu bodovanja, i to:\na) dijete poginulog, umrlog, nestalog branioca bez oba roditelja, za 50% (pedesetprocenata) od ukupnog broja ostvarenih bodova;\nb) dijete poginulog, umrlog, nestalog branioca, za 40% (četrdesetprocenata) od ukupnog broja ostvarenih bodova;\nc) supruga poginulog, umrlog, nestalog branioca, za 35% (tridesetpetprocenata) od ukupnog broja ostvarenih bodova;\nd) demobilizirani branilac, 0,6% (nulazarezšestprocenata) za svaki mjesec učešća u OS RBiH, odnosno do 26% (dvadesetšestprocenata) od ukupnog broja ostvarenih bodova;\ne) ratni vojni invalid, 0,6% (nulazarezšestprocenata) za svaki mjesec učešća u OS RBiH koji se dodaje na ukupan procenat invalidnosti, i to: od X grupe za 1% (jedanprocenat) od ukupnog broja ostvarenih bodova, i dalje po 1% (jedanprocenat) više za svaku narednu grupu invalidnosti, do I grupe, odnosno do 10% (desetprocenata) od ukupnog broja ostvarenih bodova, a zatim se dodaje i broj bodova utvrđen tačkom d);\nf) dobitnik ratnog priznanja ili odlikovanja, 0,6% (nulazarezšestprocenata) za svaki mjesec učešća u OS RBiH koji se dodaje na ukupan procenat za priznanje ili odlikovanje, i to: 5% (petprocenata) od ukupnog broja ostvarenih bodova, a zatim se dodaje i broj bodova utvrđen tačkom d);\ng) član uže porodice umrlog ratnog vojnog invalida, umrlog dobitnika ratnog priznanja ili odlikovanja, umrlog demobiliziranog branioca, 0,5% (nulazarezpetprocenata) za svaki mjesec učešća u OS RBiH, odnosno do 22% (dvadesetdvaprocenta) od ukupno ostvarenog broja bodova;\nh) član uže porodice ratnog vojnog invalida, dobitnika ratnog priznanja ili odlikovanja, demobiliziranog branioca, 0,45% (nulazarezčetrdesetpetprocenata) za svaki mjesec učešća u OS RBiH, odnosno do 2% (dvaprocenta) od ukupno ostvarenog broja bodova.",
+   "(3) Izuzetno, lice iz člana 2. kao i članovi njegove uže porodice i lice iz člana 3. ovog Zakona, ako je zaposleno, a iz radnog odnosa ostvaruje minimalnu platu utvrđenu od strane Vlade Federacije Bosne i Hercegovine ili je zaposlen sa nižom stručnom spremom od one koju posjeduje, može ostvariti pravo na prednost pri zapošljavanju, na način i pod uslovima propisanim ovim članom, uz primjenu kriterija po redoslijedu i načinu bodovanja iz stava (2) ovog člana i propisom iz stava (7) ovog člana.",
+   "(4) Pravo iz stava (1) ovog člana ne može ostvariti lice:\na) ukoliko je radni odnos zasnovan na osnovu ranije ostvarene prednosti pri zapošljavanju,\nb) koje je po prestanku radnog odnosa ostvarilo pravo na otpremninu,\nc) koje je ostvarilo pravo na penziju u skladu sa odredbama Zakona o prijevremenom povoljnijem penzionisanju branilaca odbrambeno-oslobodilačkog rata („Službene novine Federacije BiH“, broj: 41/13, 90/17 i 29/22) i Zakona o penzijskom i invalidskom osiguranju Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj: 13/18 i 93/19 – odluka Ustavnog suda 90/21 i 90/21 od 9. 11. 2021. godine i broj: 19/22, 47/24 i 19/25).",
+   "(5) Pravo utvrđeno u stavu (1) ovog člana ostvaruje se samo jedan put.",
+   "(6) Da bi ostvarilo prednost lice iz stava (1) ovog člana, koje ispunjava uslove za ostvarivanje tog prava, dužno je uz prijavu, odnosno ponudu na javni konkurs ili oglas priložiti dokaze o ispunjavanju uslova traženih javnim konkursom/oglasom, dokaz nadležnog organa o priznatom statusu branioca odnosno člana uže porodice, kao i dokaze o ispunjavanju uslova propisanih ovim članom.",
+   "(7) Vlada Kantona će na prijedlog Ministarstva, donijeti Odluku kojom se utvrđuju uslovi, kriteriji i postupak provođenja prava iz ovog člana.",
+   "(8) Kantonalni organi uprave, gradski organi i općinske službe za upravu i upravne organizacije, javne ustanove i javna preduzeća čiji su osnivač kanton, grad ili općina dužni su prilikom prijema u radni odnos osigurati prednost licima iz stava (1) ovog člana.",
+   "(9) Obaveze iz stava (7) ovog člana imaju i sva privredna društva i javna preduzeća u kojima Kanton ima većinski vlasnički udio.",
+   "(10) Nadležni za provođenje ovog člana dužni su u roku od 60 dana od dana stupanja na snagu ovog Zakona uskladiti svoje akte i propise i donijeti provedbeni propis kojim se regulište prednost pri zapošljavanju, na način da se licu iz stava (1) ovog člana osigura prednost pri zapošljavanju uz primjenu kriterija po redoslijedu i načina bodovanja kako je to propisano stavom (2) ovog člana.",
+   "(11) Lice iz člana 2. Zakona i član njegove uže porodice, kao i lice iz člana 3. Zakona ostvaruje pravo na prednost pri zadržavanju na poslu, pod uslovima i na način propisan ovim članom uz primjenu kriterija po redoslijedu i načinu bodovanja iz stava (2) ovog člana i propisom iz stava (7) ovog člana."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "15/25 čl. 10",
+  "article": "čl. 22",
+  "field": "heading",
+  "text": "(Prednost pri zapošljavanju i zadržavanju na poslu)"
+ },
+ {
+  "op": "insert_article",
+  "by": "15/25 čl. 11",
+  "after": "čl. 24",
+  "article": {
+   "article": "čl. 24a",
+   "heading": "(Pravo učešća u programima za zapošljavanje i održivost zaposlenosti)",
+   "paragraphs": [
+    "Vlada Kantona na prijedlog Ministarstva, može donijeti programe zapošljavanja i održivosti zapošljavanja za branilačke kategorije, kojim se propisuju uslovi, kriteriji i pravila za učešće u ovim programima, broj novozaposlenih i broj zadržanih radnih mjesta, period na koji se vrši zapošljavanje ili podržava zaposlenost, subjekte koji mogu učestvovati u ovim programima, kao i ostala pitanja od značaja za ostvarivanje tog prava, a u skladu sa planiranim sredstvima."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/25 čl. 12",
+  "article": "čl. 33",
+  "after": 5,
+  "text": "(6) Lice iz člana 2. i članovi uže porodice umrlog lica iz člana 2, i lica iz člana 3. ovog Zakona, koji je vlastitim sredstvima izvršio uplate za takse, naknade i priključke iz člana 31, 32. i 33. ovog Zakona, nema pravo na refundaciju uplaćenih sredstava."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/25 čl. 12",
+  "article": "čl. 33",
+  "after": 6,
+  "text": "(7) Ministar Ministarstva donijet će pravilnik kojim će propisati način vršenja kontrole ostvarivanja prava iz člana 31, 32. i 33. ovog Zakona."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/25 čl. 13",
+  "article": "čl. 37",
+  "expect": "(1) Član uže",
+  "paragraphs": [
+   "(1) Lice iz člana 3. Zakona ima pravo na novčanu pomoć prilikom podizanja nišana / nadgrobnog spomenika, ukoliko poginulom, umrlom ili nestalom braniocu nije podignut jedinstveni nišan ili ukoliko ranije nije ostvario pravo na novčanu pomoć/naknadu po istom osnovu.",
+   "(2) Jedan član uže porodice umrlog lica iz člana 2. Zakona ima pravo na novčanu pomoć prilikom podizanja nišana / nadgrobnog spomenika.",
+   "(3) U slučaju da lice iz člana 2. ovog Zakona nije imalo članova porodice, fizičko ili pravno lice koje je snosilo troškove podizanja nišana / nadgrobnog spomenika, ima pravo na novčanu pomoć prilikom podizanja nišana / nadgrobnog spomenika.",
+   "(4) Pravo iz ovog člana ostvaruje se u skladu sa pravilnikom kojeg donosi ministar Ministarstva."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "15/25 čl. 13",
+  "article": "čl. 37",
+  "field": "heading",
+  "text": "(Pravo na novčanu pomoć za podizanje nišana/nadgrobnog spomenika)"
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 14",
+  "article": "čl. 38",
+  "old": "Pravo iz stava (1) ovog",
+  "new": "Pravo iz stava (1) i stava (6) ovog",
+  "paragraph": 7
+ },
+ {
+  "op": "insert_article",
+  "by": "15/25 čl. 15",
+  "after": "čl. 38a",
+  "article": {
+   "article": "čl. 38b",
+   "heading": "(Djelatnost Javne ustanove Memorijalni centar Bosanska Krajina)",
+   "paragraphs": [
+    "(1) Javna ustanova Memorijalni centar Bosanska Krajina, u skladu sa ovim Zakonom, posebnim propisima i planiranim sredstvima, može obavljati sljedeće djelatnosti: izgradnja, uređenje i održavanje centralnih spomen obilježja, obilježja, memorijalnih centara, spomen kompleksa, groblja šehida i poginulih boraca pripadnika Oružanih snaga RBiH i spomen obilježja žrtava genocida, prikupljanje, evidentiranje, preuzimanje i čuvanje muzejskog materijala, obezbjeđenje korištenja, muzejskog materijala u kulturne, naučne, odgojno-obrazovne ustanove i druge svrhe putem njegovog prezentiranja u okviru stalnih ili povremenih izložbi, očuvanje i rekonstrukcija historijskih mjesta i građevina te sličnih mjesta za posjetioce iz perioda odbrambeno-oslobodilačkoga rata 1992-1995, narodno-oslobodilačkoga rata 1941-1945 i antifašizma, ratni turizam iz perioda odbrambeno-oslobodilačkog rata 1992-1995 u kulturne, naučne, odgojno-obrazovne i druge svrhe, turizmom, sufinanciranje pripreme, izdavanja, otkupa, i promocija publikacija, audio i video zapisa, knjiga i naučnih radova iz perioda odbrambeno-oslobodilačkoga rata 1992-1995 i narodno-oslobodilačkoga rata 1941-1945, u skladu sa kriterijima utvrđenim propisima Memorijalnog centra Bosanska Krajina, prikupljanje, evidentiranje, preuzimanje, i čuvanje arhivske građe od posebnog značaja iz perioda odbrambeno-oslobodilačkoga rata 1992-1995 i narodno-oslobodilačkoga rata 1941-1945, bavljenje naučno istraživačkim radom u skladu sa pozitivnim propisima, sufinanciranje izgradnje spomen-obilježja i restauracija postojećih spomen-obilježja iz perioda odbrambeno-oslobodilačkoga rata 1992-1995 i narodno-oslobodilačkoga rata 1941-1945, u skladu sa prioritetima utvrđenim propisima Javne ustanove Memorijalni centar Bosanska Krajina, rad trgovina na malo, suvenira i rukotvorina.",
+    "(2) Odluku o osnivanju Javne ustanova Memorijalni centar Bosanska Krajina, kojom se definiše djelokrug, pravni položaj, ovlaštenje, odgovornost, rukovodna struktura, obaveze i rok za njihovo uspostavljanje, izvore sredstava za rad, donosi Skupština Kantona, na prijedlog Vlade Kantona."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 16",
+  "article": "čl. 39",
+  "old": "licu iz člana 2. i 3. ovog",
+  "new": "licu iz člana 2. i članovima uže porodice umrlog lica iz člana 2, i člana 3. ovog",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 17",
+  "article": "čl. 40",
+  "old": "zapošljavanje najmanje godinu dana prije",
+  "new": "zapošljavanje prije",
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 17",
+  "article": "čl. 40",
+  "old": "decembar 2018. godine",
+  "new": "decembar prethodne godine",
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 17",
+  "article": "čl. 40",
+  "old": "decembar 2018. godine",
+  "new": "decembar prethodne godine",
+  "paragraph": 10
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 17",
+  "article": "čl. 40",
+  "old": "c) kada napuni 57. godina starosti.",
+  "new": "c) kada napuni 57. godina starosti.\n1) Izuzetno od uslova za prestanak prava na novčanu naknadu utvrđenih tačkom b) u slučaju da je korisnik prava na novčanu naknadu zasnovao radni odnos ili započeo ostvarivati prihode po osnovu izdavanja u zakup nekretnina, odnosno ako ostvaruje mjesečne prihode u iznosu većem od iznosa utvrđenog stavom (2) ovog člana, istom neće biti utvrđen prekid prava, već će se privremeno obustaviti isplata prava na novčanu naknadu počev od prvog dana narednog mjeseca po nastaloj promjeni.\n2) Ukoliko se korisnik prava na novčanu naknadu ponovno obrati za korištenje obustavljenog prava, nakon dostavljanja dokaza o ispunjavanju uslova za nastavak korištenja propisanog prava, pravo na novčanu naknadu nastavit će koristiti od prvog dana narednog mjeseca po prijavi promjene, a način odlučivanja o obustavljanju isplate i nastavku korištenja prava na novčanu naknadu propisuje se propisom iz stava (16) ovog člana.",
+  "paragraph": 10
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 18",
+  "article": "čl. 40a",
+  "old": "decembar 2018. godine",
+  "new": "decembar prethodne godine",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 18",
+  "article": "čl. 40a",
+  "old": "Način i postupak",
+  "new": "Način, uslovi i postupak",
+  "paragraph": 2,
+  "added": "uslovi"
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 18",
+  "article": "čl. 40a",
+  "old": "stavom (16) člana 40.",
+  "new": "stavom (16) člana 40, i uz primjenu izuzetka propisanog u članu 40. stav (10) podtačka 1) i 2).",
+  "paragraph": 2,
+  "added": "i uz primjenu izuzetka propisanog u članu 40. stav (10) podtačka 1) i 2)"
+ },
+ {
+  "op": "replace",
+  "by": "15/25 čl. 19",
+  "article": "čl. 55",
+  "old": "sa odlukom kojom se utvrđuje visina, uslovi, način, postupak i kriteriji za dodjelu sredstava.",
+  "new": "sa članom 42. ovog Zakona.",
+  "paragraph": 1,
+  "added": "članom 42. ovog Zakona"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 1",
+  "article": "čl. 4",
+  "old": "vanbračnu zajednicu, i djeca",
+  "new": "vanbračnu zajednicu, vanbračni partner u smislu odredbi Porodičnog zakona Federacije Bosne i Hercegovine i djeca",
+  "paragraph": 2,
+  "added": "vanbračni partner u smislu odredbi Porodičnog zakona Federacije Bosne i Hercegovine"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 2",
+  "article": "čl. 7",
+  "old": "centre, i smještaj u Javnu",
+  "new": "centre, osnivanje i smještaj u Javnu",
+  "paragraph": 1
+ },
+ {
+  "op": "set_title",
+  "by": "13/26 čl. 3",
+  "article": "čl. 17",
+  "field": "heading",
+  "text": "(Prednost pri smještaju u penzionerske i gerontološke centre, osnivanje i smještaj u Javnu ustanovu Veteranski dom)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 3",
+  "article": "čl. 17",
+  "old": "(5) Uslove",
+  "new": "(6) Uslove",
+  "paragraph": 5,
+  "added": "Dosadašnji stavovi (4) i (5) postaju stavovi (5) i (6)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 3",
+  "article": "čl. 17",
+  "old": "(4) Lice",
+  "new": "(5) Lice",
+  "paragraph": 4,
+  "added": "Dosadašnji stavovi (4) i (5) postaju stavovi (5) i (6)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/26 čl. 3",
+  "article": "čl. 17",
+  "after": 3,
+  "text": "(4) Odluku o osnivanju Javne ustanove Veteranski dom, kojom se definiše djelokrug, pravni položaj, ovlaštenje, odgovornost, rukovodeće strukture, obaveze i rok za njihovo uspostavljanje, funkcionisanje, izvori sredstava za rad, donosi Skupština Kantona, na prijedlog Vlade Kantona."
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 4",
+  "article": "čl. 37",
+  "old": "U slučaju da lice",
+  "new": "U slučaju da poginuli, umrli, nestali branioc ili umrlo lice",
+  "paragraph": 3
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 5",
+  "article": "čl. 40",
+  "old": "decembar prethodne godine.",
+  "new": "decembar prethodne godine, s tim da se u prihode ne uračunava naknada za tuđu njegu i pomoć ostvarena u skladu sa odredbama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom („Službene novine Federacije Bosne i Hercegovine“, br. 36/99, 54/04, 39/06, 14/09, 7/14, 45/16 i 40/18).",
+  "paragraph": 2,
+  "added": "s tim da se u prihode ne uračunava naknada za tuđu njegu i pomoć ostvarena u skladu sa odredbama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom („Službene novine Federacije Bosne i Hercegovine“, br. 36/99, 54/04, 39/06, 14/09, 7/14, 45/16 i 40/18)"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 6",
+  "article": "čl. 40a",
+  "old": "najmanje 12 mjeseci.",
+  "new": "najmanje 12 mjeseci, s tim da se u prihode ne uračunava naknada za tuđu njegu i pomoć ostvarena u skladu sa odredbama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom.",
+  "paragraph": 1,
+  "added": "s tim da se u prihode ne uračunava naknada za tuđu njegu i pomoć ostvarena u skladu sa odredbama Zakona o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom."
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 7",
+  "article": "čl. 44",
+  "old": "Lice iz člana 2. i 3. ovog",
+  "new": "Lice iz člana 2. i 3, 4 i 5. ovog",
+  "paragraph": 1,
+  "added": "4 i 5"
+ },
+ {
+  "op": "replace",
+  "by": "13/26 čl. 8",
+  "article": "čl. 45",
+  "old": "djeca ako se nalaze na redovnom školovanju",
+  "new": "djeca",
+  "paragraph": 3
+ }
+]

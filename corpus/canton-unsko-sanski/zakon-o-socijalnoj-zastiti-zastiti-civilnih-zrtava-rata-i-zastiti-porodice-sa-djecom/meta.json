@@ -1,0 +1,47 @@
+{
+  "title": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+    "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=723"
+  ],
+  "fetched_at": "2026-12-29T20:32:19Z",
+  "consolidated": false,
+  "articles": 145,
+  "published": {
+    "issue": "5/00",
+    "date": "2000-08-07",
+    "source": "the issue's masthead ('Godina IV - Broj 5 … 7. august 2000.'), id 327 of the gazette's downloads, read as an image; the text is the consolidated text of 9/26 (15. 4. 2026)"
+  },
+  "source_files": {
+    "9/26": {
+      "name": "unsko-sanski_9-2026.pdf",
+      "sha256": "165ecbdb4b2ce3da4def72764fbac3e693fafaf753ea3e1fe4eeabfc10af21a2"
+    },
+    "13/26": {
+      "name": "unsko-sanski_13-2026.pdf",
+      "sha256": "d98f092832f9ee958514c32cfa52e8fd87bc0c6bef5aec9335fee2a6788b0d46"
+    }
+  },
+  "paragraphs_by_position": true,
+  "repealed": {
+    "čl. 129": {
+      "by": "13/26 čl. 7",
+      "footnote": "Član 129. se briše."
+    }
+  },
+  "notes": [
+    "**Not an official consolidated text**: the official consolidated text (prečišćeni tekst) of 9/26 (item 395, 15. 4. 2026), established by the Assembly's commission on 9. 4. 2026 from 5/00, 7/01, 11/14, 23/18, 15/20, 10/23 and 15/25 with the articles renumbered, with the Zakon o izmjenama i dopunama 13/26 (item 589, 22. 5. 2026) applied.",
+    "**13/26 applies only from 1. 9. 2026** (its čl. 8), though it entered into force on the eighth day after publication (30. 5. 2026, reckoned). Until 31. 8. 2026 the text of 9/26 applied: other percentages in čl. 12, no allowance for the third and further child (čl. 90 b), 101a to 101d), the fine of čl. 129, the commission of čl. 9 st. 2.",
+    "Dates of the versions, reckoned from each act's final article and the masthead: 15/25 (item 766, 12. 6. 2025) from 20. 6. 2025; the consolidated text of 9/26 changes nothing of its own. The law was first published in 5/00 (7. 8. 2000), so periods 'od dana stupanja na snagu ovog Zakona' in the closing articles run from 2000 unless they came with a later amendment. The consolidated text prints three independent articles of 7/01 after its čl. 138 under their own numbers 41, 42 and 43: **these numbers occur twice**, the second time with the section 'Zakon o izmjenama …'. The independent articles of 11/14, 23/18, 15/20, 10/23 and 15/25 are only partly in it.",
+    "Compared by hand with 10/23 (item 429) and 15/25: the quoted amendments are in 9/26, with small differences of wording and spelling and another number for a paragraph of čl. 3. 5/00, 7/01, 11/14, 23/18 and 15/20 were **not** compared with it: 5/00 is drawn in outlines without a text layer.",
+    "How 13/26 was read: čl. 123 'alineja 12.' is the line on the work of medical and other expert commissions; it is the twelfth only because 9/26 prints '- porođaja i njege djeteta' as a line of its own (the end of the line before). čl. 5 inserts the sub-title b) and čl. 101a to 101d and makes the sub-titles b) to g) of čl. 102 to 107 into c) to h). čl. 129 is deleted without renumbering. The new čl. 3 st. 5 is printed without a full stop inside the quotation. Paragraphs have no numbers in this act: st. N is the N-th printed paragraph.",
+    "References the amendments left behind, as printed: čl. 25 and 115 name the commission of čl. 9, whose st. 2 13/26 deleted; čl. 127 and 128 fine breaches by article numbers that the renumbering may have moved.",
+    "To compare in a candidate search: čl. 123, which finances the allowance for women not in employment, with čl. 90, which does not list it; čl. 93, 98, 99 and 107 on maternity pay; čl. 101c st. 1 (at least 10% of the average wage) with st. 2 (the Government sets the amount within planned funds).",
+    "Amendment check (2026-12-29): the extracted text of the canton's gazette from 31/20 to 29/26 (23. 12. 2026; ids 526 to 739 of the download register, no later id has a file) was searched for the law's title; only the acts named here change it. No text for the ids 567, 568 and 591 to 597 (no file: the issue numbers before and after them follow each other) and 669 to 672 (scans of 1995 uploaded again); 1/24 (id 639) and 14/26 (id 724) are scanned plans, whose contents pages list nothing else.",
+    "Text as extracted (scripts/corpus/usk_social_protection.py): the issue's text layer, running headers and page numbers dropped; the enacting clause, the title and the signature are left out. Lines rejoined where the layout broke a paragraph (8): 'ja zbog teških socijalno-' / 'zdravstvenih, ekonomskih '; ' i mišljenja Instituta za' / 'medicinsko vještačenje zd'; 'ite civilnih žrtava rata,' / 'zaštite porodice sa djeco'; 'se ne osiguraju uvjeti za' / 'njihov povratak roditelji'; ' i druga pitanja u vezi s' / 'namjenskim utroškom sreds'; 'ndaciju novčanih sredstva' / 'po podnijetom zahtjevu, i'; 'bračnih drugova koji žele' / 'djecu ostvaruje se u poro'; 'tri godine i teče od dana' / 'dospijeća obaveze utvrđen'.",
+    "Edits applied: 13/26 čl. 1: replace_paragraph čl. 3; 13/26 čl. 2: delete_paragraph čl. 9; 13/26 čl. 3: replace_paragraph čl. 12; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 4: replace čl. 90; 13/26 čl. 5: insert_article čl. 101a; 13/26 čl. 5: insert_article čl. 101b; 13/26 čl. 5: insert_article čl. 101c; 13/26 čl. 5: insert_article čl. 101d; 13/26 čl. 5: replace čl. 102; 13/26 čl. 5: replace čl. 103; 13/26 čl. 5: replace čl. 104; 13/26 čl. 5: replace čl. 105; 13/26 čl. 5: replace čl. 106; 13/26 čl. 5: replace čl. 107; 13/26 čl. 6: replace čl. 123; 13/26 čl. 7: repeal čl. 129."
+  ]
+}
