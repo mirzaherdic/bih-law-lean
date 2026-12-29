@@ -174,6 +174,12 @@ Acts: `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o
 - **Leads, not findings**: čl. 1 st. (3) against čl. 11a st. (4) (relatives of the same household, or all); čl. 28 st. (3) against čl. 22a st. (1) b) to e) (fine for no declaration); the law's čl. 9 and 10 against
   the decree's čl. 26 before 15/24; čl. 19 st. (4) (consent presumed by law) and čl. 20 (publication) against the state law on personal data; the deletion of data after five years (čl. 6 st. (2)) against the check of
   property 'pet godina nakon završetka funkcije' (čl. 18 st. (5)).
+- **Norms of the texts in force** (MH-2975): law 174, decree 109; candidate search: MH-2998; conventions in `corpus/conventions/data-protection.md`; source `scripts/corpus/usk_officials_property_norms.txt`. Čl. 5 st. (3), čl. 7 st. (5) and čl. 29 print dashes: one norm per
+  item on the paragraph. The first paragraph of čl. 10 is `čl. 10`. Čl. 28 st. (2) names no day the 15 days run from.
+- **More leads, not findings** (MH-2975): shares from 1% (law čl. 8 st. (1) d)) against all shares (decree čl. 6 st. (1) d)); data within 15 days (law čl. 19 st. (3)) against the time the Office sets (decree čl. 19 st. (2)); the act on an
+  appointment within 15 days of its adoption (law čl. 6 st. (7)) against 15 days from the appointment (decree čl. 9 st. (1)); the web form (law čl. 16 st. (2)) against two forms signed by hand (decree čl. 8 st. (5)); all gifts entered in
+  the Register (čl. 15 st. (1)) against gifts up to 200 KM not declared (čl. 13 st. (2)); čl. 4 o) defines delay for čl. 11a too, but čl. 22a st. (1) a) has no fine for it; a repeated delay (čl. 22a st. (5), to 6.000 KM) is fined higher
+  than no declaration (to 5.000 KM); the Office's content of the statement (law čl. 17 st. (1)) against the Government's (decree čl. 8 st. (4)).
 
 ## Zakon o pružanju besplatne pravne pomoći (MH-2947)
 
