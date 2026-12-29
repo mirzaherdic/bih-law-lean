@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2925 · Extracted the norms of the public order laws of RS (111) and Brčko (102); every paragraph and item linked, no review record needed; candidate search is MH-2926
 - 2026-12-29 · MH-2920 · Ingested the FBiH law on security agencies as published (78/08) and as amended (67/13), and the decree on technical protection and video surveillance 72/15; norms filed as MH-2978. Decree on transport of cash 76/15 parked
 - 2026-12-29 · MH-2923 · Three acts of Tuzlanski kanton ingested as published: the law on officials' property 22/21 (30 articles and its form), the decree on its register 7/22 (25) and the decree on the protection of schools 15/23 (11); no amendment to 14/26. An act's only form is cited as Obrazac. Norm extraction filed.
 - 2026-12-29 · MH-2921 · Sarajevo law on declaring officials' property (18/19, 12/22) and decree on its Register (25/19, 19/22) ingested, each as published and as amended; norms: MH-2974
