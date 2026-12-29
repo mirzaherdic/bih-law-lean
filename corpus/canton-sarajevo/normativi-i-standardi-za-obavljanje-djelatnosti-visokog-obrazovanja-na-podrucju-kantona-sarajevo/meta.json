@@ -1,0 +1,26 @@
+{
+  "title": "Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 41/26",
+  "published": {
+    "issue": "41/26",
+    "date": "2026-10-15",
+    "source": "the gazette page itself ('Četvrtak, 15. 10. 2026.')"
+  },
+  "source_urls": [
+    "https://unsa.ba/sites/default/files/dodatak/2026-10/Normativi%20i%20standardi%20-%2015.%2010.%202026..pdf"
+  ],
+  "source_files": {
+    "41-26.pdf": "dc46ec1c963943d9111aaf7e8d620624c5079086c0f7a18ae2b012d1a8e0c7ce"
+  },
+  "fetched_at": "2026-12-29T19:41:05Z",
+  "consolidated": false,
+  "articles": 36,
+  "notes": [
+    "Adopted by the Government of Kanton Sarajevo with the Odluka o donošenju normativa i standarda za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, Broj 02-04-40828-5/26 of 1. 10. 2026 (the Norms themselves: Broj 02-04-40828-5.1/26), published on 15. 10. 2026, pp. 12–23. The decision's two articles are not entries here: 'Član 1. Ovom odlukom donose se Normativi i standardi za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo, koji čine sastavni dio ove odluke.' and 'Član 2. Ova odluka stupa na snagu danom donošenja, a objavit će se u \"Službenim novinama Kantona Sarajevo.\"' By that article they are in force from the day of adoption, 1. 10. 2026, two weeks before publication. The Norms have no provision of their own on entry into force; čl. 36 repeals the Standardi i normativi of 17/19 when they enter into force.",
+    "Kept as printed: 'ustavama' and 'ustonavama' for 'ustanovama' (čl. 13), 'raspoložim sredstvima' (čl. 33), 'računarske učinioce' (čl. 28), 'Bosne i Hercegovini' (čl. 3), 'Broj i struktura nenastavnog osoblje' (čl. 20), two paragraphs of čl. 22 that both begin 'Precizan broj bibliotečkog osoblja', and references to 'tabela iz stava (1) ovog člana' where the table stands in st. (3) (čl. 22 st. (6), čl. 23 st. (4)). čl. 23 st. (3) says the number of cleaners is not set 'brojem iz stava (1) ovog člana', which is about IT staff.",
+    "Amendment check (2026-12-29, MH-3009): the act lists of issues 41/26 to 51/26 name no act amending or correcting the Norms.",
+    "Text as read (scripts/corpus/ks_higher_education.py): the PDF of the University of Sarajevo draws every glyph as an outline and has no text layer; the glyphs were identified with a hand-made table (scripts/corpus/outline_glyphs/ks-sluzbene-novine-41-26.json) and the reading compared with renderings of the pages. The six tables (čl. 6, 7, 21, 22, 23, 25) were transcribed by hand from renderings: one line per row, cells joined by ' | ', a merged row number once. Words divided at a line end, joined: vrednovanje, multidisciplinarnom, intelektualnog."
+  ]
+}

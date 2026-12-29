@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 46/23",
+  "published": {
+    "issue": "46/23",
+    "date": "2023-11-02",
+    "source": "the gazette page itself ('Četvrtak, 2. 11. 2023.')"
+  },
+  "source_urls": [
+    "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf"
+  ],
+  "source_files": {
+    "46-23-registers.pdf": "b422c67e80875b553039b2bde4f6228e0687c7d8e673e42ad7980c5aecbff82a"
+  },
+  "fetched_at": "2026-12-29T19:40:43Z",
+  "consolidated": false,
+  "articles": 32,
+  "notes": [
+    "Made by the Minister for Science, Higher Education and Youth of Kanton Sarajevo under čl. 41 st. (5) and 79 st. (3) of the Zakon o visokom obrazovanju (36/22); Broj 27-03-34-29992-12/23 of 25. 10. 2023, in force from 3. 11. 2023 (čl. 32). It repealed the rulebook of 36/14 (čl. 31).",
+    "The form of the Register of institutions (čl. 26 st. (2), 'Prilog 1. - Reg-VŠU') is the entry 'Prilog 1', transcribed from the images printed after the signature: one paragraph per row, cells joined by ' | ', empty cells and cover page left out. The form 'SK-Izvještaj', which čl. 13 st. (10) also calls 'Prilog br.1', is not printed in the gazette pages.",
+    "Kept as printed: čl. 25 st. (1) refers to the data of 'člana 30. stav (1)', which are in čl. 26 st. (1); čl. 8 st. (3) to the bank guarantee 'iz stava (1)', which is in st. (2) c); čl. 9 c) speaks of a merger in the study for founding an institution; 'planiram' (čl. 7), 'visokoškoske' (čl. 12), 'komsiji' (čl. 13), 'eleborata' (čl. 16), 'pravlinikom' (čl. 17, 22), 'imenovinom/resursa', 'raad' (čl. 17), 'relavantnom' (čl. 21, 23), 'odluka nadležnih' (čl. 21); lists that go from p) to r) and from v) to z).",
+    "Amendment check (2026-12-29, MH-3009): the act lists of every issue of Službene novine Kantona Sarajevo from 46/23 to 51/26 (scripts/corpus/gazette_toc.py --gazette ks; the issues whose page lists no act are in corpus/sources/canton-sarajevo--education.md), titles with 'REGISTAR AKREDITOVANIH' and 'POSTUPKU OSNIVANJA': no amendment, correction or repeal.",
+    "Text as extracted (scripts/corpus/ks_higher_education.py): the fonts' ĉ, Ĉ, ţ, Ţ, Ċ and Ď read as č, Č, ž, Ž and đ; running headers, enacting clause, title and signature left out. Titles printed over two lines, moved to the heading: none."
+  ]
+}

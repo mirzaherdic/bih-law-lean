@@ -34,6 +34,9 @@ SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 
 POINTER_HEADING = "## Source records of particular acts"   # last section of SOURCES.md: one paragraph naming INDEX
 INDEX = "sources/README.md"
 INDEX_HEADING = "# Source records of particular acts (index)"
+CANTON_INDEX = "sources/README--cantons.md"   # the sections held only by files of cantons (MH-3011)
+CANTON_INDEX_HEADING = "# Source records of particular acts: cantons (index)"
+INDEXES = (INDEX, CANTON_INDEX)
 INDEX_ROW = re.compile(r"\| (.+?) \| ([a-z0-9-]+(?:, [a-z0-9-]+)*) \|")   # digits: `canton-10` (MH-229)
 RECORDS = ("para", "row")
 
@@ -129,7 +132,7 @@ class CorpusSourcesSplit(unittest.TestCase):
             for name in entry["files"]:
                 allowed.setdefault(name, set()).add((entry["kind"], entry["sha256"]))
         for name, us in self.units.items():
-            if name == INDEX:
+            if name in INDEXES:
                 continue   # test_index_file_holds_the_index_only
             if name == "SOURCES.md":
                 at = us.index(("heading", POINTER_HEADING))
@@ -153,17 +156,21 @@ class CorpusSourcesSplit(unittest.TestCase):
                     continue
                 self.assertIn((kind, sha(text)), allowed.get(name, set()), f"{name}: {text[:80]}")
 
-    def test_index_file_holds_the_index_only(self):
-        us = self.units[INDEX]
-        self.assertEqual(us[0], ("heading", INDEX_HEADING))
-        self.assertEqual([k for k, _ in us[1:3]], ["para", "thead"])
-        for kind, text in us[3:]:
-            self.assertEqual(kind, "row", text[:80])
-            self.assertIsNotNone(INDEX_ROW.fullmatch(text), text)
+    def test_index_files_hold_the_index_only(self):
+        for index, heading in ((INDEX, INDEX_HEADING), (CANTON_INDEX, CANTON_INDEX_HEADING)):
+            us = self.units[index]
+            self.assertEqual(us[0], ("heading", heading))
+            self.assertEqual([k for k, _ in us[1:3]], ["para", "thead"])
+            for kind, text in us[3:]:
+                self.assertEqual(kind, "row", text[:80])
+                m = INDEX_ROW.fullmatch(text)
+                self.assertIsNotNone(m, text)
+                files = m.group(2).split(", ")
+                self.assertEqual(all(f.startswith("canton-") for f in files), index == CANTON_INDEX, text)
 
     def test_index_names_every_moved_section_and_its_files(self):
         rows = {}
-        for line in self.files[INDEX].splitlines():
+        for line in (self.files[INDEX] + self.files[CANTON_INDEX]).splitlines():
             m = INDEX_ROW.fullmatch(line)
             if m:
                 rows.setdefault(m.group(1), []).append(m.group(2).split(", "))
@@ -175,7 +182,7 @@ class CorpusSourcesSplit(unittest.TestCase):
         self.assertLessEqual(set(sections), set(rows))
         moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
         for name, us in self.units.items():
-            if not name.startswith("SOURCES") and name != INDEX:
+            if not name.startswith("SOURCES") and name not in INDEXES:
                 for kind, text in us[2:]:
                     if kind == "heading" and text.startswith("## ") and sha(text) not in moved:
                         self.assertIn(text[3:], rows, f"{name}: section not in the index: {text}")
@@ -183,14 +190,14 @@ class CorpusSourcesSplit(unittest.TestCase):
             self.assertEqual(len(rows[heading]), 1, heading)
             self.assertEqual({f"sources/{f}.md" for f in rows[heading][0]}, set(files), heading)
         listed = {f for found in rows.values() for f in found[0]}
-        self.assertEqual({f"sources/{f}.md" for f in listed}, {n for n in self.files if n.startswith("sources/") and n != INDEX})
+        self.assertEqual({f"sources/{f}.md" for f in listed}, {n for n in self.files if n.startswith("sources/") and n not in INDEXES})
 
     def test_sources_files_are_named_by_legal_order(self):
         # A legal order is a directory of corpus/, or a canton that SOURCES.md's canton table names ("(`canton-…`)"):
         # a search that found no act to ingest is still recorded under its legal order (MH-186).
         cantons = set(re.findall(r"\(`(canton-[a-z0-9-]+)`\)", self.files["SOURCES.md"]))
         for name in self.files:
-            if name.startswith("sources/") and name != INDEX:
+            if name.startswith("sources/") and name not in INDEXES:
                 stem = Path(name).stem.split("--")[0]   # a part is named after its file: `fbih--finance`
                 self.assertTrue((CORPUS / stem).is_dir() or stem in cantons or stem == "several", name)
 

@@ -1,0 +1,34 @@
+{
+  "title": "Pravilnik o stjecanju i korištenju akademskih titula, stručnih i naučnih/umjetničkih zvanja na visokoškolskim ustanovama na području Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 46/23, 3/24, 41/24",
+  "published": {
+    "issue": "46/23",
+    "date": "2023-11-02",
+    "source": "the gazette page itself ('Četvrtak, 2. 11. 2023.')"
+  },
+  "source_urls": [
+    "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20sticanju%20i%20koristenju%20akademskih%20titula.pdf",
+    "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-02/Pravilnik%20o%20dopuni%20Pravilnika%20o%20stjecanju%20i%20koristenju%20akademskih%20titula%202024_0.pdf",
+    "https://unsa.ba/sites/default/files/dodatak/2025-05/nove%20akademske%20titule%20sl%2041_24.pdf"
+  ],
+  "source_files": {
+    "46-23-titles.pdf": "0a5ac0b59a2ba9b635fa01ba1a711149d38695f419d706431d3824c96b2ad59b",
+    "3-24.pdf": "35c8dad5ca1163173d1302d4d0e2235cdd922c972ee2648c05249279365f3c8c",
+    "41-24.pdf": "344ded5316d8a85a0d357decca3c9e1f43c8d3d7807bb1c73f25bf963e18eb45"
+  },
+  "fetched_at": "2026-12-29T19:40:41Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Made by the Minister for Science, Higher Education and Youth of Kanton Sarajevo under čl. 102 st. (2) of the Zakon o visokom obrazovanju (36/22); Broj 27/03-34-29990-5/23 of 26. 10. 2023, in force from 3. 11. 2023 (čl. 15); čl. 4 to 7 applied from 1. 10. 2024 (čl. 14).",
+    "INCOMPLETE: the amending rulebook in 26/24 of 4. 7. 2024 was not found in any open source, so čl. 10 st. (3), which it added (41/24 adds its paragraph after 'stava (3)'), is missing from this text; čl. 10 goes from (2) to (4). Whether 26/24 changed anything else is not known; its title speaks of one addition ('Pravilnik o dopuni'). What was searched: corpus/sources/canton-sarajevo--education.md, MH-3009.",
+    "Amendments applied: 3/24 (25. 1. 2024; Broj 27/03-34-29990-7/23 of 15. 1. 2024: čl. 10 st. (2)), in force the day after publication, and 41/24 (17. 10. 2024; Broj 27/03-34-34885-1/24 of 1. 10. 2024: čl. 10 st. (4)). Both count the unnumbered text of čl. 10 as st. (1); it is printed without a number and stays so.",
+    "The Spisak (the list of titles by institution and study programme, the annex of čl. 10) is not in the corpus: in 46/23 it is mostly images over some 50 pages. The list of 46/23 was changed in 3/24 and 26/24, replaced for use from 1. 10. 2024 by the list of 41/24, and again by the Spisak in 43/25 (30. 10. 2025), corrected in 5/26 (5. 2. 2026), which the Ministry publishes under čl. 11 without amending the rulebook.",
+    "Kept as printed: 'nastavom planu i programu' (čl. 4, 5 and 7; 'nastavnom' in čl. 5 st. (1) and 6), 'stručng', 'sudijskim programom' (čl. 3), 'sadržane se u Spisku' (čl. 10), 'uvedni' (čl. 11), 'studijskih progama' (čl. 14), 'sticanje' beside 'stjecanje', 'Baccalaureus'.",
+    "Amendment check (2026-12-29, MH-3009): the act lists of every issue of Službene novine Kantona Sarajevo from 46/23 to 51/26 (scripts/corpus/gazette_toc.py --gazette ks; the issues whose page lists no act are in corpus/sources/canton-sarajevo--education.md), titles with 'AKADEMSKIH TITULA': 3/24, 26/24, 41/24, 43/25, 5/26 and no repeal.",
+    "Edits applied: 3/24 čl. 1: insert_paragraph čl. 10; 41/24 čl. 1: insert_paragraph čl. 10.",
+    "Text as extracted (scripts/corpus/ks_higher_education.py): the fonts' ĉ, Ĉ, ţ, Ţ, Ċ and Ď read as č, Č, ž, Ž and đ; running headers, enacting clause, title and signature left out. Titles printed over two lines, moved to the heading: čl. 10."
+  ]
+}

@@ -1,4 +1,4 @@
-# Sources: Kanton Sarajevo: kindergartens and the implementing acts on preschools and schools (the education laws themselves are in the main file).
+# Sources: Kanton Sarajevo: kindergartens, implementing acts on preschools, schools and higher education, co-financing of State institutions (the education laws themselves are in the main file).
 
 Part of `corpus/sources/canton-sarajevo.md`, which names the other parts; moved here word for word.
 
@@ -48,7 +48,47 @@ Read on 2026-12-29. Titles and numbers from the inventory `documentation/tier2/m
 - **Amendment check.** Act lists of 2024 to 51/26 (24. 12. 2026), `gazette_toc.py --gazette ks`: no repeal and no further amendment of any act in the table.
 - **Kinds of file.** The Ministry's files are single gazette pages with a text layer in Unicode, in tightly justified columns: a gap of 0.12 of the font size separates words. The forms of 8/25,
   10/25 and 37/25 are images. The Ministry's page also lists the Government's consents to the admission rulebook; they hold no rules.
-- **Education inspection.** 51/25 (25. 12. 2025) publishes 'Zakon o stavljanju van snage Zakona o prosvjetnoj inspekciji': the canton had such a law until then, contrary to MH-2791. Neither text was read.
+- **Education inspection.** 51/25 (25. 12. 2025) publishes 'Zakon o stavljanju van snage Zakona o prosvjetnoj inspekciji': the canton had such a law until then, contrary to MH-2791. Both texts were read in MH-3009 (last section).
 - **Other acts of the Ministry seen in the act lists, not in the corpus**: profile and qualifications of teachers 9/25, 14/25, 48/25, 27/26; EMIS 35/25, 46/25; school boards 46/24, 3/25; register
   of schools 14/25; trips and excursions 34/24, 10/25, 45/25; measures of support 33/24; supervision 43/24; instruction on exclusion from secondary school 2/25; andragogic documentation 12/26;
   preschool documentation 22/16, 27/24, 38/24; food in schools 10/24.
+
+## Kanton Sarajevo: acts on higher education (MH-3009)
+
+Recipe: `scripts/corpus/ks_higher_education.py` (addresses and SHA-256 in FILES). Searched on 2026-12-29.
+
+| Act | Gazette | Source and status |
+|---|---|---|
+| Normativi i standardi za obavljanje djelatnosti visokog obrazovanja | 41/26 (15. 10. 2026), pp. 12–23 | **Ingested.** unsa.ba, `2026-10/Normativi i standardi - 15. 10. 2026..pdf`: glyphs drawn as outlines, no text layer; read with the table `outline_glyphs/ks-sluzbene-novine-41-26.json`, tables by hand |
+| Pravilnik o stjecanju i korištenju akademskih titula … | 46/23, 3/24, 26/24, 41/24 | **Ingested without 26/24.** 46/23 and 41/24 on unsa.ba (46/23 with a text layer for the articles), 3/24 on mon.ks.gov.ba (scan). The lists of titles are left out |
+| Pravilnik o postupku osnivanja … Registar akreditovanih visokoškolskih ustanova … | 46/23 | **Ingested.** unsa.ba, text layer; the form is an image, transcribed |
+| Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa | 48/23, 21/25 | **Ingested as published in 48/23**; 21/25 not found. Text layer in the copy of the International University of Sarajevo (sdo.ius.edu.ba); the Ministry's copy is an image |
+| Zakon o privremenom preuzimanju sufinansiranja institucija kulture i obrazovanja čiji je osnivač BiH | 17/24 (3. 5. 2024) | **Ingested.** mks.ks.gov.ba, scan, transcribed; checked against the bill on skupstina.ks.gov.ba (`2024-08/zakon_preuzimanje_institucija_kulture_hitni_postupak.pdf`) |
+| Zakon o prosvjetnoj inspekciji | 9/00 (27. 4. 2000), pp. 11–12 | **Not ingested: repealed** by the Zakon o stavljanju van snage Zakona o prosvjetnoj inspekciji, 51/25 (25. 12. 2025; Broj 01-02-57282/25), in force on the eighth day from publication, 2. 1. 2026. Both texts were read: 9/00 on mon.ks.gov.ba (`2022-07/Zakon o prosvjetnoj inspekciji.pdf`; the Ministry's list still carries it), a scan, 10 articles; 51/25 on mo.ks.gov.ba (`2026-01/Zakon o stavljanju van snage Zakona o prosvjetnoj inspekciji SNKS 51 25.pdf`) |
+
+**Unavailable: two amending rulebooks.** No agent need look for them again without a new source.
+
+- *Pravilnik o dopuni Pravilnika o stjecanju i korištenju akademskih titula …*, 26/24 of 4. 7. 2024. It added čl. 10 st. (3); 41/24 shows this ('iza stava (3) dodaje se stav (4)').
+- *Pravilnik o izmjeni i dopunama Pravilnika o akreditaciji …*, 21/25 of 29. 5. 2025. Its content is unknown.
+- Searched: the Ministry's list of regulations (`mon.ks.gov.ba/propisi?page=0` … `3`: only 46/23, 3/24, 41/24 and 48/23); the University's list (`unsa.ba/o-univerzitetu/propisi/propisi-kantona-sarajevo`), its pages on both rulebooks
+  and on accreditation (`/o-univerzitetu/kvalitet-na-unsa/evaluacija-i-akreditacija`); a University talk on accreditation of March 2026, which cites 48/23 alone; the document lists of the Faculty of Agriculture and Food Sciences and the Faculty of Philosophy;
+  `propisi.ks.gov.ba` (search by title: no hit); web searches with title and number. `sluzbenilist.ba` and `sllist.ba` give the titles and ask for a login for the text.
+
+**The list of titles (Spisak)**, the annex of the titles rulebook: 46/23 (about 50 pages, mostly images), changed by 3/24, replaced by 41/24 (55 pages, scan) and by 43/25 (30. 10. 2025), corrected in 5/26 (5. 2. 2026). Tables of titles by study programme, not ingested.
+
+**Act lists read** (`gazette_toc.py --gazette ks`, 2004 to 51/26, titles on education, universities, students, science, textbooks, inspection). The page lists no act for: 2005/012; 2006/015; 2007/009; 2008/018; 2009/014, 015, 017; 2010/031; 2013/014; 2014/026 to 053 (for some of them it gives a few acts, not a list that is surely complete);
+2015/005, 027, 036 to 043, 045, 046, 049; 2016/028, 029; 2017/020, 028, 040; 2018/028, 043; 2019/008; 2021/003. The other issues were read. The education laws of 2004 to 2016 in them are in the corpus (preschool 26/08, student organisation 11/10, adult education 40/15, research 26/16)
+or repealed (primary, secondary and higher education laws of 2004 to 2015); no other law in force was found; for the issues named, and the second half of 2014 above all, that is not conclusive. Laws before 2004 are not in any list.
+
+**Found, not ingested** (filed as MH-3176):
+
+| Act | Gazette | Where |
+|---|---|---|
+| Pravilnik o sadržaju i izgledu, načinu vođenja matičnih knjiga i evidencije o izdatim diplomama | 46/23 | unsa.ba `2024-01/Pravilnik maticne knjige i evidencije.pdf`, text layer, 21 pages |
+| Pravilnik o sadržaju javnih isprava koje izdaju visokoškolske ustanove | 46/23, 3/24 | unsa.ba `2024-01/Pravilnik o sadrzaju javnih isprava.pdf`, text layer, 41 pages with forms; 3/24 on mon.ks.gov.ba (`2024-02/Pravilnik o dopunama Pravilnika o sadrzaju javnih isprava 2024_0.pdf`), scan |
+| Pravilnik o priznavanju inostranih visokoškolskih kvalifikacija | 51/17, 20/20 | mon.ks.gov.ba `2022-10/Pravilnik o priznavanju IVK - MONKS.pdf` (scan, 6 pages) and `2022-10/Izmjene pravilnika o IVK.pdf` (text layer) |
+| Pravilnik o registru studentskih organizacija | 47/14 | mon.ks.gov.ba `2022-12/Pravilnik o registru student.org_.KS_.pdf`, Latin YU font |
+| Pravilnik o internim procedurama sufinansiranja institucija iz oblasti kulture i obrazovanja čiji je osnivač BiH | 2026, not a gazette copy | mon.ks.gov.ba `2026-03/`, scan; carries out the law 17/24 |
+| Pravilnik o jedinstvenom informacionom sistemu visokoškolske ustanove | 23/19 | act list only |
+
+Left out as acts of one institution or on one year's money: the University's own-revenue rulebook (7/16, 37/17), decisions on costs and fees, enrolment, the student centre. Collective agreements in higher education (10/24, 27/26) belong to labour.

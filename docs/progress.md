@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3009 · Kanton Sarajevo, higher education: norms 41/26 (outlines read with a glyph table), rulebooks on titles 46/23 (without 26/24), registers 46/23 and accreditation 48/23 (without 21/25), and the co-financing law 17/24; the education inspection law 9/00 found and left out, repealed by 51/25; act lists 2004 to 2026 read; 26/24 and 21/25 unavailable; norms filed as MH-3174 and MH-3175, other rulebooks as MH-3176.
 - 2026-12-29 · MH-3037 · Sources of FBiH pension and social protection bylaws: increased service (26/19, 13/20, 63/25), funeral costs (47/18, 2/25, 21/26) and aid for newborns (36/24) found, ingest MH-3242; 48/22, 52/22 with its amendments, 96/18, 98/18, 91/26, 7/25, 87/26, 24/25 and the veterans' rulebooks not found
 - 2026-12-29 · MH-3034 · Social security agreements with Turkey, Hungary, Belgium, Luxembourg, Switzerland and the Czech Republic ingested with five administrative agreements (eleven acts, 386 articles); no text of the Belgian administrative agreement in a language of BiH; extraction and search filed as MH-3230 to MH-3241.
 - 2026-12-29 · MH-3040 · Ingested the RS laws on the rights of veterans (134/11 to 67/26, applied by hand; the correction 9/12 not found, its effect deduced), on civilian war victims (24/10, official consolidated text) and on victims of war torture (90/18, still applies); lint entry LINT-00505; norms, candidate search and bylaws filed.
