@@ -332,6 +332,17 @@ Act: `canton-hercegovacko-neretvanski/zakon-o-arhivskoj-gradji` (7/04, as publis
 - **Čl. 44 t. 10** speaks of 'predaja' and cites čl. 27 st. 1, which is about 'prodaja'; **čl. 47 st. 2** cites a čl. 38 st. 2 that does not exist. Both are kept as printed, with the doubt in `conditions`.
 - Leads for the candidate search: `documentation/leads/mh-1715-archive-law.md`.
 
+## Zakon o pružanju besplatne pravne pomoći (MH-2947)
+
+Act: `canton-hercegovacko-neretvanski/zakon-o-pruzanju-besplatne-pravne-pomoci` (7/13 with 3/26; 163 norms). Conventions: `corpus/conventions/legal-profession.md`; candidate search: MH-2948.
+
+- **Citing.** The paragraph without a letter in čl. 11 st. (1), between f) and g), is a further norm of st. (1). Čl. 45: the first paragraph has no number (`čl. 45`), the second is `st. 2`. Čl. 28 st. (2) prints dashes: one norm per item.
+- **Dates.** 3/26 (published 29. 1. 2026) in force reckoned on 6. 2. 2026. The law applies from the day the Institute began to work (čl. 51), a date not found. Before 3/26 the income limit was 25% (čl. 13 st. (1)) and only a
+  child without parental care had the right (čl. 11 st. (1) a)).
+- **Leads, not findings**, beside those in MH-2948: the unlettered paragraph of čl. 11 st. (1) gives the right by status but asks for the means test of čl. 13; čl. 31 st. (2) (as printed, the 30 days fall away when the
+  beneficiary has **not** appointed another representative) beside čl. 32 st. (2); čl. 46 st. (3) and (4) (complaint to the director, or to the minister about the director); čl. 26 st. (4) (pay increase of 20%) against the
+  canton's pay rules; čl. 18 st. (1) (eight days to decide) and st. (3) against the FBiH law on administrative procedure.
+
 ## Statut Grada Mostara (MH-2933)
 
 Act: `canton-hercegovacko-neretvanski/statut-grada-mostara` (4/04 with 8/09; 302 norms, three of them on `odluka`)

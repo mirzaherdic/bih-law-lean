@@ -174,3 +174,16 @@ Acts: `canton-unsko-sanski/zakon-o-prijavljivanju-i-postupku-provjere-podataka-o
 - **Leads, not findings**: čl. 1 st. (3) against čl. 11a st. (4) (relatives of the same household, or all); čl. 28 st. (3) against čl. 22a st. (1) b) to e) (fine for no declaration); the law's čl. 9 and 10 against
   the decree's čl. 26 before 15/24; čl. 19 st. (4) (consent presumed by law) and čl. 20 (publication) against the state law on personal data; the deletion of data after five years (čl. 6 st. (2)) against the check of
   property 'pet godina nakon završetka funkcije' (čl. 18 st. (5)).
+
+## Zakon o pružanju besplatne pravne pomoći (MH-2947)
+
+Act: `canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci` (22/12 with 3/16, 7/24; 168 norms). Conventions: `corpus/conventions/legal-profession.md`; candidate search: MH-2948.
+
+- **Citing.** The fourth paragraph of čl. 6 is printed '4)' and has no `st.` form: its norm sits on `čl. 6`. Čl. 26 numbers no paragraph: `st. 1` is the list, `st. 2` the paragraph on defence counsel.
+- **Application.** The law applies from the day the Institute began to work (čl. 48), a date not found; norms carry the amending act and its day only where 3/16 or 7/24 changed them.
+- **Two names for one person.** Čl. 4 f) and 14 st. (1) say 'loše', čl. 2 and 14 st. (2) to (4) 'slabo imovinsko stanje': read as one test.
+- **Leads, not findings**, beside those in MH-2948: čl. 16 st. (3) and (4) (refusal, final, no appeal) against čl. 19 st. (1) and (2) (decision on the request, appeal in eight days); čl. 16 st. (1) a) (refusal when
+  čl. 13 is not met) against čl. 14 (poor means as a ground of its own); čl. 14 st. (3) (an adult family member of means) against st. (2) and (4); čl. 27 st. (2) (the beneficiary pays when
+  the criteria were not met) beside čl. 22; čl. 26 a) (the bar exam and three years, for employees of associations too) against the procedure laws; čl. 36 st. (1) (grounds to refuse a defence) against the
+  criminal procedure law; čl. 37 st. (2) (as printed, the 30 days fall away when the party has **not** appointed another representative) beside čl. 38 st. (2) (counsel stays until relieved); čl. 41 b) (no
+  membership of a political party) against the civil service law.

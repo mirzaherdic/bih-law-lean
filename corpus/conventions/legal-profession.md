@@ -41,6 +41,10 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   `decimal_places_max`, `duration_hours_max`, `duration_years_min`, `break_hours`, `waiting_months`, `absence_weeks_min_exclusive`, `absence_weeks_max_exclusive`,
   `absence_months_min_exclusive`, `term_months_max`, `extension_months_max`, `prison_months_max`, `interval_years`, `in_force` (an ISO date reckoned from the `published`
   day), `delay_months` (application that many months after entry into force).
+- Free legal aid laws of the Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton (MH-2947; the model text of the Kanton Sarajevo law, whose norms MH-2945 extracts) use these addressees: `Cantonal
+  Institute for the Provision of Free Legal Aid (Kantonalni zavod …; nadležni organ)`, also where the text says 'nadležni organ', `director of the Institute (…)`, `legal aid representative (pravni zastupnik)`, `legal aid
+  beneficiary (…)`, `applicant for legal aid (…)`, `person of poor means (…)` (also for 'građanin slabog imovinskog stanja'). A separate decision whose maker the text does not name is the director's. Value keys:
+  `income_limit_percent`, `income_base`, `period_days`, `increase_percent`, `experience_years_min`, `reports_per_year`, `kinship_degree_collateral_max`, `affinity_degree_max`, `term_months_max`, `days_after_publication`.
 - State law on free legal aid and its bylaws (MH-2941, 83/16; table WHO of `scripts/corpus/state_pardon_legal_aid_norms.py`): `Free Legal Aid Office (Ured)`, its `head` and `civil servant`, `applicant for legal aid (podnosilac zahtjeva)` until the aid is
   approved, `legal aid beneficiary (korisnik)` after it, `legal aid provider (pružalac)` for all three kinds of čl. 31 and `legal aid provider that is a lawyer` where only lawyers are meant, `candidate for the list of providers (kandidat)`.
   - A ground of the right by status is a `permission` of the person it names ("has the right to free legal aid by status"), one per item; a form of aid and a kind of proceedings a `definition`; a ground on which aid is refused a `prohibition` to approve it, with an `obligation` to cancel aid already approved.

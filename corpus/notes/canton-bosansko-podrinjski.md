@@ -280,3 +280,14 @@ Act: `canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde` (25
 - Paragraphs by position; lists with skipped letters (čl. 23, 54, 56) are norms on the paragraph with '(item x))'.
 - 'Će održavati popis' (čl. 33 st. 2, 51 st. 2) is read as 'odražavati', which čl. 39 st. 3 prints.
 - **Candidate search done** (MH-2343): BIH-3509 to 3518; pairs dropped in `documentation/leads/mh-2343-zdk-bpk-constitutions.md`. The four paragraphs above still have to be searched once MH-2342 brings their text.
+
+## Zakon o pružanju besplatne pravne pomoći (MH-2947)
+
+Act: `canton-bosansko-podrinjski/zakon-o-pruzanju-besplatne-pravne-pomoci` (2/13; 142 norms). Conventions: `corpus/conventions/legal-profession.md`; candidate search: MH-2948.
+
+- **Citing.** Čl. 6 st. (2) letters its items '1.' to '5.', then 'f)' and 'g)': the first five are further norms of the paragraph, the last two have `tač.` ids. Čl. 37 numbers no paragraph: `st. 1`, `st. 2` by position.
+- **Read through a misprint**, said in the norm: čl. 18 st. (3) and čl. 27 st. (2) cite themselves (st. (1) is meant); čl. 42 st. (2) says 'ovog Zakona' for 'ovog člana'.
+- **Leads, not findings**, beside those in MH-2948: čl. 25 (the representative is the director) against čl. 3 g) (a civil servant), čl. 33 st. (1) (the representative needs the director's approval) and čl. 37 st. 2
+  (work shared with the expert advisers); čl. 29 st. (2) (as printed, the 30 days fall away when the beneficiary has **not** appointed another representative) beside čl. 30 st. (2); čl. 34 st. (1) (money from the
+  municipalities' budgets too); čl. 12 st. (1) (an income limit of its own, 35%) beside st. (3) (income and property as the social protection law sets them); čl. 17 st. (3) (appeal to the Ministry, eight days to decide)
+  against the FBiH law on administrative procedure.

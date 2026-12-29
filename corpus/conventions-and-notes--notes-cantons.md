@@ -35,6 +35,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Laws on the execution of the budget, the whole texts (MH-1861) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o arhivskoj građi (MH-2133) | `notes/canton-bosansko-podrinjski.md` |
 | Ustav Bosansko-podrinjskog kantona Goražde (MH-2312) | `notes/canton-bosansko-podrinjski.md` |
+| Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o gradnji (MH-208) | `notes/canton-hercegovacko-neretvanski.md` |
 | Internal affairs law (MH-206) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o prostornom uređenju (MH-786) | `notes/canton-hercegovacko-neretvanski.md` |
@@ -48,6 +49,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o oružju i municiji (MH-1679) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o ugostiteljskoj djelatnosti (MH-2075) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o arhivskoj građi (MH-2134) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-hercegovacko-neretvanski.md` |
 | Statut Grada Mostara (MH-2933) | `notes/canton-hercegovacko-neretvanski.md` |
 | Health bylaws (MH-522) | `notes/canton-posavski.md` |
 | Zakon o prostornom uređenju i građenju Županije Posavske (MH-163) | `notes/canton-posavski.md` |
@@ -125,6 +127,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj djelatnosti (MH-2133) | `notes/canton-unsko-sanski.md` |
 | Ustav Unsko-sanskog kantona (MH-2311) | `notes/canton-unsko-sanski.md` |
 | Law and decree on the register of officials' property (MH-2922) | `notes/canton-unsko-sanski.md` |
+| Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |
