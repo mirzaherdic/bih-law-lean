@@ -1,0 +1,90 @@
+[
+ {
+  "op": "set_title",
+  "by": "75/09 čl. 1",
+  "article": "čl. 6",
+  "text": "(Pozivanje na imunitet)",
+  "field": "heading"
+ },
+ {
+  "op": "replace_article",
+  "by": "75/09 čl. 1",
+  "article": "čl. 6",
+  "expect": "Ukoliko u toku krivičnog",
+  "paragraphs": [
+   "Ako u toku krivičnog postupka lice iz člana 3. stav 1. ovog Zakona izjavi da je postupak koji predstavlja osnov za pokretanje tog krivičnog postupka izvršen u okviru njegovih dužnosti prema definiciji iz člana 4. ovog Zakona, o ovom pitanju raspravljat će i donijeti odluku nadležni sud.",
+   "Ako u toku parničnog postupka koji se vodi protiv lica iz člana 3. ovog zakona, lice izjavi da je postupak koji predstavlja osnov za pokretanje tog parničnog postupka izvršen u okviru njegovih dužnosti prema definiciji iz člana 4. ovog Zakona, o ovom pitanju raspravljat će i donijeti odluku nadležni sud.",
+   "Lice koje se poziva na imunitet dužno je predočiti dokaze kojima se potvrđuje njegovo svojstvo iz člana 3. ovog Zakona."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "75/09 čl. 2",
+  "article": "čl. 7",
+  "text": "(Nadležni sud)",
+  "field": "heading"
+ },
+ {
+  "op": "replace_article",
+  "by": "75/09 čl. 2",
+  "article": "čl. 7",
+  "expect": "Ukoliko u toku parničnog",
+  "paragraphs": [
+   "Za odlučivanje o imunitetu u krivičnom i parničnom postupku nadležan je sud pred kojim se vodi postupak (u daljnjem tekstu: sud)."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "75/09 čl. 3",
+  "after": "čl. 7",
+  "article": {
+   "article": "čl. 7a",
+   "heading": "(Procedure)",
+   "paragraphs": [
+    "Lice koje ima pravo na imunitet može se na to pravo pozvati na zapisnik u toku postupka kod suda ili pisanim podneskom van ročišta.",
+    "Sud je dužan zatražiti od prisutne suprotne stranke da se izjasni o pravu stranke koja se pozvala na imunitet.",
+    "Izjašnjenje se može podnijeti najkasnije u roku od tri dana.",
+    "Ako suprotna stranka nije prisutna ročištu ili je pravo na imunitet istaknuto pisanim podneskom, sud će od suprotne stranke zatražiti da se o pravu stranke koja se pozvala na imunitet izjasni u roku od tri dana od dana prijema poziva za izjašnjenje."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "75/09 čl. 3",
+  "after": "čl. 7a",
+  "article": {
+   "article": "čl. 7b",
+   "heading": "(Rok)",
+   "paragraphs": [
+    "Lice koje ima pravo na imunitet može se na to pravo pozvati do završetka glavnog pretresa u krivičnom postupku i do zaključivanja glavne rasprave u parničnom postupku."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "75/09 čl. 3",
+  "after": "čl. 7b",
+  "article": {
+   "article": "čl. 7c",
+   "heading": "(Donošenje odluke)",
+   "paragraphs": [
+    "O pravu lica koje se pozvalo na imunitet odluku donosi vijeće od troje sudija u roku od tri dana od dana prijema izjašnjenja suprotne stranke, odnosno isteka roka za izjašnjenje.",
+    "Protiv odluke iz stava 1. ovog člana može se u roku od tri dana od dana prijema izjaviti žalba sudu koji odlučuje u drugom stepenu o odlukama nadležnog suda.",
+    "Drugostepeni sud dužan je donijeti odluku u roku od tri dana.",
+    "Pravosnažna odluka bit će dostavljena Parlamentarnoj skupštini Bosne i Hercegovine, kao i organu u kojem lice obavlja dužnost."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "75/09 čl. 4",
+  "after": "čl. 8",
+  "article": {
+   "article": "čl. 8a",
+   "heading": "(Stavljanje van snage Pravilnika)",
+   "paragraphs": [
+    "Stupanjem na snagu ovog Zakona prestaje važiti Pravilnik o nadležnosti i načinu rada sudova prilikom rješavanja pitanja imuniteta u krivičnom i parničnom postupku (\"Službeni glasnik BiH\", broj 22/08)."
+   ]
+  }
+ }
+]

@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o imunitetu Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 37/03, 75/09",
+  "source_urls": [
+    "https://web.archive.org/web/2016id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Zakon%20o%20imunitetu%20BJ.pdf",
+    "https://web.archive.org/web/2020id_/http://www.mpr.gov.ba/biblioteka/zakoni/bs/Izmjene%20zakona%20o%20imunitetu-bs.pdf"
+  ],
+  "fetched_at": "2026-12-29T10:36:26Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "Law of the Parliamentary Assembly of BiH (PSBiH 96/03, sessions of 10. 9. and 30. 9. 2003), Službeni glasnik BiH 37/03, with the amending law (PSBiH 421/09), 75/09 (22. 9. 2009), applied by hand. čl. 9: in force 'odmah'; the text does not say from which day, so no date of entry into force is given here. 75/09 čl. 5: in force on the eighth day after publication.",
+    "75/09 čl. 1 cites the law as 'br. 32/02 i 37/03': 32/02 is the High Representative's law of the same title, which the Parliament's law followed. It was not read here and is not ingested.",
+    "Text: the Ministry of Justice's library of laws, retyped copies in the Internet Archive, not gazette pages; the gazette gives the texts of 37/03 and 75/09 to subscribers only. The file name of 37/03 ends in 'BJ' and that of 75/09 in '-bs' (Bosnian edition).",
+    "75/09 čl. 4 inserts čl. 8a, which ends the rulebook on the courts' procedure (22/08). It also replaced čl. 6 and 7, on whose old second sentence ('propisuje nadležno ministarstvo') that rulebook rested. The new čl. 8a says 'Stupanjem na snagu ovog Zakona': the amending law is meant.",
+    "Constitutional Court of BiH, U-24/03 of 22. 9. 2004: čl. 6 st. 2, čl. 7 st. 2 and čl. 8 of the text of 37/03 are in conformity with the Constitution (the Court's register of state acts, opci-akti-institucija-bih-bs_1784323904.pdf, ustavnisud.ba). The decision itself was not read. čl. 6 and 7 have since been replaced.",
+    "Amendment check: the act lists of Službeni glasnik BiH 2000-2026 on sluzbenilist.ba (gazette_toc.py --gazette bih --match IMUNITET, read 2026-12-29) name 32/02, 37/03, 22/08 (the rulebook) and 75/09, no later amending or repealing act; 67 issues were not conclusive (listed in corpus/sources/state--courts-and-officials.md, MH-2317).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana').",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-imunitetu-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 75/09 čl. 1: set_title čl. 6; 75/09 čl. 1: replace_article čl. 6; 75/09 čl. 2: set_title čl. 7; 75/09 čl. 2: replace_article čl. 7; 75/09 čl. 3: insert_article čl. 7a; 75/09 čl. 3: insert_article čl. 7b; 75/09 čl. 3: insert_article čl. 7c; 75/09 čl. 4: insert_article čl. 8a."
+  ],
+  "published": {
+    "issue": "37/03",
+    "date": "2003-11-22",
+    "source": "act list of Službeni glasnik BiH 37/03 on sluzbenilist.ba (gazette_toc.py, MH-2868)"
+  },
+  "paragraphs_by_position": true
+}
