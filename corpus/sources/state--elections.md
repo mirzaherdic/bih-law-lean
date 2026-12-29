@@ -1,6 +1,29 @@
-# Sources: Bosnia and Herzegovina (state): elections
+# Sources: Bosnia and Herzegovina (state): elections and the financing of political parties
 
 Part of `corpus/sources/state.md`, which names the other parts.
+
+## Financing of political parties and its by-laws (MH-2867)
+
+`scripts/corpus/state_party_financing.py` (`--offline` uses `raw/`). Full URLs in each `meta.json`.
+
+| Act | Službeni glasnik BiH | Text |
+|---|---|---|
+| Zakon o finansiranju političkih stranaka | 95/12, 41/16 | act pages on sluzbenilist.ba; 41/16 applied by hand |
+| Pravilnik o finansijskim izvještajima političkih stranaka | 19/26 | act page |
+| Pravilnik on the financial reports of independent candidates | 32/26 | act page |
+| Uputstvo on the special campaign account | 31/24, 32/26 | act page of the Commission's 'Prečišćeni tekst' 32/26 |
+| Uputstvo o donošenju programa utroška sredstava političke stranke | 32/26 | act page |
+| Pravilnik on the review, control and audit of parties' reports | 103/08, 5/22, 39/25 | 103/08 from izbori.ba (the gazette lists its title only), 5/22 and 39/25 act pages, applied by hand |
+
+- **The Commission's list of by-laws**: `https://www.izbori.ba/Default.aspx?CategoryID=59&Lang=3&Mod=4` links PDFs of the by-laws since 2006, also replaced ones. The copies of 2022 and
+  2026 that were opened are office scans without a text layer (`g4.py --place` renders them); that of 103/08 has one. The scan of 19/26 supplies the line 'Član 14.', which the act page leaves out.
+- **Unofficial consolidated text** of the audit rulebook (103/08 with 5/22, `…/p_o_a_p_p_k_i_r_fips_03_02_2_68_22-bos.pdf`): 'za internu upotrebu'; used only to check how 5/22 is read.
+- **The act pages are not always complete**: every text but 103/08 was compared word for word with the free PDFs of the issues (95/12, 41/16, 5/22, 39/25, 19/26, 32/26; the PDF of 103/08 needs a login).
+  Corrected from them: five lines missing in čl. 13 of the candidates' rulebook, two forms one row too high in čl. 5 and 9 of 19/26. The issues print three language editions; compare the right one.
+- **Tables**: 19/26 prints its lists of forms as Word tables; the plain HTML reader splits their cells into lines, so the script joins each row.
+- **Not ingested**: the forms themselves (images); the replaced by-laws 61/06, 96/13, 10/18, 89/16, 5/22, 27/22, 31/24; the rulebook on the auditors' identity card (31/24), an internal act.
+  No act of the Joint Committee for Administrative Affairs under čl. 7 st. 6 of the law is named in the lists.
+- **Amendments**: act lists 2008–2026 (`gazette_toc.py --gazette bih`, 2026-12-29); issues not checked are in each `meta.json`.
 
 ## By-laws of the Central Election Commission on candidacy, mandates, indirect elections and media (MH-2866)
 

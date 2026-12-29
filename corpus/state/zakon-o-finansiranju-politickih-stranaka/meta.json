@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o finansiranju političkih stranaka",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 95/12, 41/16",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/FQ7vx2lEXck=",
+    "https://www.sluzbenilist.ba/page/akt/7n7ohz4nh78h77ULX87ic="
+  ],
+  "fetched_at": "2026-12-29T10:42:16Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "Law of the Parliamentary Assembly of BiH (Broj 01,02-1-28/12, 16. novembra 2012.); čl. 21 ended the law of the same title 22/00, 102/09, 54/10. Not an official consolidated text.",
+    "Text: the act page of Službeni glasnik BiH 95/12 on sluzbenilist.ba (free HTML, Bosnian edition). Its amending law 41/16 (act page, the same site) is applied by hand.",
+    "Compared word for word, in both directions, with the Bosnian text in the free PDF of the issue (95/12, 41/16) on sluzbenilist.ba (2026-12-29): nothing differs in either law.",
+    "41/16 read so: in čl. 3 st. 1 tač. g is deleted and item f) keeps its comma; čl. 11, 19 and 20 print their first paragraph without a number, 41/16 calls it 'stav (1)' and adds a paragraph '(2)'; in čl. 9 st. 2 and čl. 19 tač. c 41/16 deletes the words on banks with more than 25% of state capital, so the ban on loans covers every bank.",
+    "41/16 čl. 1 replaces 'članom 10.' by 'članom 7.' in čl. 3 st. 1 tač. e.",
+    "Kept as published: čl. 7 st. 4 'iz stava 3. ovog člana' and 'Centralnoj izbornoj komisiji Bosne i Hercegovini'; čl. 10 st. 1 'Služba ze reviziju'; čl. 8 st. 2 and 3 'iz stava (1) tačke a)', 'tačke i)'.",
+    "Act lists of Službeni glasnik BiH 2008–2026 (gazette_toc.py, titles with 'političkih stranaka', 'političke stranke', 'finansijskih izvještaja', 'izborne kampanje', 'nezavisnih kandidata', 'finansiranj', read 2026-12-29): no act amending the law but 41/16 (issues that list no act and whose PDF was not conclusive: 2013: 016; 2014: 091; 2015: 015 047 049 064 066; 2016: 027 050 073; 2017: 031 061 063 065; 2018: 073; 2019: 018 031 047 049 051 057 058 067 071; 2020: 003 005 009 011 019 037 042 050; 2021: 037 055 072; 2022: 002 007 009 020 032 034 036 048 052 058 061 063 088; 2023: 033 067 069 073 089; 2024: 001 030 045 076; 2025: 019 027 055 061 080; 2026: 001 005).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-zakon-o-finansiranju-politickih-stranaka.json; every inserted text was found in the amending act's page): 41/16 čl. 1: replace čl. 3; 41/16 čl. 1: replace čl. 3; 41/16 čl. 2: replace čl. 9; 41/16 čl. 3: insert_paragraph čl. 11; 41/16 čl. 4: replace čl. 12; 41/16 čl. 4: replace čl. 12; 41/16 čl. 4: replace čl. 12; 41/16 čl. 4: replace čl. 12; 41/16 čl. 4: insert_paragraph čl. 12; 41/16 čl. 5: insert_paragraph čl. 13; 41/16 čl. 6: insert_paragraph čl. 14; 41/16 čl. 7: replace čl. 19; 41/16 čl. 7: replace čl. 19; 41/16 čl. 7: insert_paragraph čl. 19; 41/16 čl. 8: insert_paragraph čl. 20."
+  ],
+  "published": {
+    "issue": "95/12",
+    "date": "2012-11-27",
+    "source": "act list of Službeni glasnik BiH 95/12 on sluzbenilist.ba (gazette_toc.py, MH-2867)"
+  }
+}

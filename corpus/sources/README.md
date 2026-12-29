@@ -401,6 +401,7 @@ Every section of the source records in this directory and the files that hold it
 | By-laws of the Central Election Commission on voting, counting and complaints, 2026 (MH-2864) | `state--elections` |
 | By-laws of the Central Election Commission on election bodies, polling places, voter lists and observers (MH-2865) | `state--election-bodies` |
 | By-laws of the Central Election Commission on candidacy, mandates, indirect elections and media (MH-2866) | `state--elections` |
+| Financing of political parties and its by-laws (MH-2867) | `state--elections` |
 | Immunity law and the law on a vacancy in the Presidency (MH-2868) | `state--constitutional-law` |
 | Statute of the City of Mostar (MH-2868) | `canton-hercegovacko-neretvanski--constitution-and-local-government` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `brcko--constitution-and-elections` |

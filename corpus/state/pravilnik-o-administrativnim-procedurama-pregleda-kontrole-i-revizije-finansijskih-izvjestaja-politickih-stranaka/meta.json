@@ -1,0 +1,31 @@
+{
+  "title": "Pravilnik o administrativnim procedurama pregleda, kontrole i revizije finansijskih izvještaja političkih stranaka",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 103/08, 5/22, 39/25",
+  "source_urls": [
+    "https://www.izbori.ba/Documents/documents/2008/pravilnici/pravilnik_o_administrativnim_procedurama-BOS.pdf",
+    "https://www.sluzbenilist.ba/page/akt/Dzmslad1FLY=",
+    "https://www.sluzbenilist.ba/page/akt/LQjtygbmWmg=",
+    "https://www.izbori.ba/Documents/Revizija/podzakonski_akti/p_o_a_p_p_k_i_r_fips_03_02_2_68_22-bos.pdf"
+  ],
+  "fetched_at": "2026-12-29T10:42:17Z",
+  "consolidated": false,
+  "articles": 23,
+  "notes": [
+    "Rulebook of the Central Election Commission of BiH (80. sjednica, 13. 11. 2008; Broj 01-07-6-3561/08), in force on the day it was adopted (čl. 22). Not an official consolidated text.",
+    "Text: the Commission's own copy on izbori.ba (PDF with a text layer), which its list of by-laws gives as 103/08. The gazette page of 103/08 was not read (sluzbenilist.ba lists the title only). The amending rulebooks 5/22 and 39/25 are read from their act pages on sluzbenilist.ba and applied by hand.",
+    "Compared word for word, in both directions, with the Bosnian text in the free PDF of the issue (5/22, 39/25) on sluzbenilist.ba (2026-12-29): nothing differs in the amending rulebooks.",
+    "Checked: the changes of 5/22 to čl. 2 to 5a, 11, 12, 18 and 19 against the Commission's unofficial consolidated text of 2022 (izbori.ba, a scan 'za internu upotrebu', read from renderings); the same reading.",
+    "5/22 and the text: it quotes 'stav (1)' of čl. 2, which has one unnumbered paragraph; it quotes 'Zakona o finansiranju političkih stranaka' where čl. 12 st. 5 and čl. 18 st. 5 print 'finasiranju političkih stanaka', and its wording is used; its full stop inside the quoted words is not doubled. The chapter it adds is titled 'IIa', without 'POGLAVLJE'. Čl. 15 is deleted.",
+    "Čl. 19 st. 1 (čl. 15 st. 1 of the law) and čl. 20 st. 2 (čl. 13 st. 5) cite the law of 2012; the gazette lists show no change of čl. 3 st. 1, which still names the rulebooks replaced by 19/26.",
+    "Kept as published: 'POGLAVLJE V.' twice; 'političke stranake', 'stanaka', 'predhodni', 'strandardi', 'Obavjest'; čl. 5a st. 4 'istog člana'.",
+    "Act lists of Službeni glasnik BiH 2008–2026 (gazette_toc.py, titles with 'političkih stranaka', 'političke stranke', 'finansijskih izvještaja', 'izborne kampanje', 'nezavisnih kandidata', 'finansiranj', read 2026-12-29): 5/22 and 39/25 as its only amendments (issues that list no act and whose PDF was not conclusive: 2013: 016; 2014: 091; 2015: 015 047 049 064 066; 2016: 027 050 073; 2017: 031 061 063 065; 2018: 073; 2019: 018 031 047 049 051 057 058 067 071; 2020: 003 005 009 011 019 037 042 050; 2021: 037 055 072; 2022: 002 007 009 020 032 034 036 048 052 058 061 063 088; 2023: 033 067 069 073 089; 2024: 001 030 045 076; 2025: 019 027 055 061 080; 2026: 001 005).",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/state-pravilnik-o-administrativnim-procedurama-pregleda-kontrole-i-revizije-finansijskih-izvjestaja-politickih-stranaka.json; every inserted text was found in the amending act's page): 5/22 čl. 1: replace čl. 2; 5/22 čl. 2: replace čl. 3; 5/22 čl. 2: replace čl. 3; 5/22 čl. 2: replace čl. 3; 5/22 čl. 3: replace čl. 4; 5/22 čl. 4: insert_article čl. 5a; 5/22 čl. 5: replace čl. 6; 5/22 čl. 6: replace čl. 8; 5/22 čl. 7: replace čl. 9; 5/22 čl. 8: replace čl. 11; 5/22 čl. 9: replace čl. 12; 5/22 čl. 10: replace_article čl. 15; 5/22 čl. 11: replace čl. 17; 5/22 čl. 12: replace čl. 18; 5/22 čl. 13: replace čl. 19; 5/22 čl. 14: replace čl. 20; 5/22 čl. 14: replace_paragraph čl. 20; 39/25 čl. 1: replace čl. 5a; 39/25 čl. 1: insert_paragraph čl. 5a."
+  ],
+  "published": {
+    "issue": "103/08",
+    "date": "2008-12-29",
+    "source": "act list of Službeni glasnik BiH 103/08 on sluzbenilist.ba (gazette_toc.py, MH-2867)"
+  }
+}
