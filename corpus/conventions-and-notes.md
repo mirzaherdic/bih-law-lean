@@ -88,6 +88,8 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Witness protection laws and the transfer of ICTY cases (MH-2882, the state laws) | `conventions/criminal-procedure.md` |
 | State bylaws on costs, DNA samples and prisoners' submissions (MH-2961: 44/05, 35/07, 42/05; table WHO of scripts/corpus/state_costs_dna_complaints_norms.py) | `conventions/criminal-procedure.md` |
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
+| Laws and decrees on the property of officials (MH-2977; Tuzlanski kanton 22/21, 7/22) | `conventions/data-protection.md` |
+| Decrees on video surveillance and guards in schools (MH-2977; Tuzlanski kanton 15/23) | `conventions/data-protection.md` |
 | By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on polling places, voter lists, observers and its own procedure (MH-2930) | `conventions/elections.md` |
 | Further value keys (MH-2930) | `conventions/elections.md` |

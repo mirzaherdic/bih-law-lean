@@ -4,6 +4,7 @@ Notes on single acts (or a few acts) of this legal order. The general rules are 
 for kinds of act in `corpus/conventions/` (the canton's education laws: `corpus/conventions/education.md`, MH-166).
 Each section names its acts' directories under `corpus/`.
 The Constitution of the canton: `corpus/notes/canton-tuzlanski--constitution.md`.
+Declarations of property by officials and the protection of schools: `corpus/notes/canton-tuzlanski--officials-property-and-school-protection.md`.
 
 ## Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168)
 

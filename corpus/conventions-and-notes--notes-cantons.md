@@ -118,6 +118,8 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj djelatnosti (MH-2134) | `notes/canton-tuzlanski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-tuzlanski.md` |
 | Ustav Tuzlanskog kantona (MH-2311) | `notes/canton-tuzlanski--constitution.md` |
+| Law and decree on officials' property (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
+| Decree on the technical and physical protection of schools (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |

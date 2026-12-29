@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2977 · Norms of the Tuzla law on officials' property 22/21 (168, with its form), its decree on the Register 7/22 (71) and the decree on the protection of schools 15/23 (54); every paragraph and item linked; candidate search filed as MH-2999
 - 2026-12-29 · MH-2945 · Extracted 652 norms of the laws on free legal aid of Kanton Sarajevo (154), Zeničko-dobojski (184, with its two rulebooks 108 and 9) and Tuzlanski (197), full paragraph coverage; check_norms.py accepts forms named with a letter (Obrazac 5a); search: MH-2946
 - 2026-12-29 · MH-2959 · Norms of the house rules of the prisons in Sarajevo (412) and Zenica (578), every paragraph and list item linked; twelve further leads for the search MH-2960 in corpus/notes/fbih--prisons.md.
 - 2026-12-29 · MH-2956 · Extracted the norms of the state house rules for prison and detention (15/20 with 65/20, 19/21, 50/25): 682 norms, every paragraph and list item linked; čl. 83 keeps the extension to detainees in norms of its own. Candidate search: MH-2958.
