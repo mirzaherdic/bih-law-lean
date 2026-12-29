@@ -1,0 +1,44 @@
+# Notes on single acts: Bosnia and Herzegovina (state), by-laws on elections
+
+Part of `corpus/notes/state.md`, which has the election law itself. The conventions for this kind of act are in `corpus/conventions/elections.md`.
+
+## Central Election Commission by-laws on voting, counting and complaints, 2026 (MH-2919)
+
+Acts:
+- `state/pravilnik-o-provodjenju-opcih-izbora-2026-godine-u-bosni-i-hercegovini` ("conduct rulebook")
+- `state/uputstvo-o-procedurama-za-rjesavanje-po-prigovorima-i-zalbama-podnesenim-centralnoj-izbornoj-komisiji-bih-i-izbornim-komisijama-osnovnih-izbornih-jedinica` ("complaints instruction")
+- `state/odluka-o-izgledu-sadrzaju-svojstvima-i-karakteristikama-glasackog-listica-za-sve-nivoe-neposrednih-izbora-u-bosni-i-hercegovini-na-opcim-izborima-2026-godine` ("ballot decision")
+- `state/pravilnik-o-organizaciji-rada-i-utvrdjivanju-rezultata-glasanja-u-glavnom-centru-za-brojanje-za-opce-izbore-2026-godine` ("counting rulebook")
+
+**Norms**: every paragraph and item of the four acts (822, 62, 39 and 175 norms).
+
+- **Two parallel parts of the conduct rulebook**: čl. 3–64 apply to elections with specific election technologies, čl. 65–127 to elections without them
+  (čl. 142). Every norm of these articles carries that condition. A separate act of the Commission settles which part applies; its decision 74/26 finds the technical
+  conditions met for all regular polling places. Two norms from different parts never apply to the same polling station at once.
+- **Ballot packing and delivery**: čl. 15, 17 and 18 (part two) are passive and are given to the supplier, which čl. 9 st. 2 makes provide the ballots;
+  čl. 68 and 69 (part three) are given to the Commission.
+- **Definitions** (čl. 2, 56 terms) and the grounds of invalidity (čl. 88) are further norms on the article.
+- **Counting rulebook čl. 31** prints '(3)' twice. The second one is cited as `čl. 31`; its coverage key is `čl. 31 ¶4`.
+- **Equal votes**: none of the four acts has a rule on them. Lots are in `state/uputstvo-o-dodjeli-i-prestanku-mandata` (equal quotients).
+
+**Cross-references of the conduct rulebook that miss their target**, kept as printed in `refs`:
+
+| Where | Cites | Problem |
+|---|---|---|
+| čl. 9 st. 1, 68 st. 1 | čl. 140 st. 1 tač. a, b | čl. 140 has only numbered points 1–24 |
+| čl. 69 | čl. 68 tač. a al. 4 | does not exist |
+| čl. 71 st. 1, 90 st. 3 | čl. 94 | deleted by 60/26 |
+| čl. 81 st. 4 | tač. d | the parallel article of part two cites tač. e |
+| čl. 85 st. 1 d | itself | circular |
+| čl. 90 st. 1 b, c; 92 st. 2 | each other's items | circular |
+| čl. 92 st. 8 | čl. 32 st. 4, 5 | do not exist |
+| čl. 102 st. 2 | čl. 80 | the actions before opening are in čl. 78 |
+| čl. 103 st. 4 f | čl. 44 | part two; the packing is in čl. 104 |
+| čl. 106 st. 3, 4 | čl. 18 | packing of ballots; čl. 98 fits |
+| čl. 107 st. 1 h | čl. 48 | part two; čl. 108 fits |
+| čl. 109 st. 4, 110 st. 1 | čl. 42 | part two; čl. 104 and 102 fit |
+| čl. 123 | čl. 91 al. 3 | names only the cantonal assemblies, so no time is set for entering the results for the House of Representatives of the FBiH and the National Assembly of the RS |
+| čl. 138 st. 1 | čl. 136 | čl. 137 fits |
+
+In the other acts: ballot decision čl. 3 st. 5 cites čl. 2 st. 3 (none; the colours are in st. 2); complaints instruction čl. 11 st. 3 cites st. 1 where st. 2
+fits, and čl. 12 st. 3 says 'ovog zakona'. Which article "fits" is the extraction's reading, not a correction made by the Commission.

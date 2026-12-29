@@ -14,6 +14,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--registers-and-travel.md`: personal documents, registers, travel documents, citizenship, aliens and the Agency for identification documents.
 `corpus/notes/state--pay.md`: pay in the institutions of BiH: the pay law and the Council of Ministers' bylaws under it.
 `corpus/notes/state--judiciary.md`: the High Judicial and Prosecutorial Council: its law, rules of procedure and rulebook on reports of property and interests..
+`corpus/notes/state--elections.md`: the Central Election Commission's by-laws on voting, counting and complaints.
 `corpus/notes/state--state-aid.md`: state aid: the state law on the state aid system, its bylaws and the decision on de minimis aid.
 
 ## Izborni zakon BiH (MH-243)

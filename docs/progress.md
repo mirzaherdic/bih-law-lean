@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2919 · Norms of four Central Election Commission by-laws of 2026: conduct of the general elections (822), complaints (62), ballot (39), Main Counting Centre (175); every paragraph and item read, coverage recorded; new corpus/conventions/elections.md and corpus/notes/state--elections.md (with a table of the cross-references that miss their target); candidate search with BIH-0533 and BIH-2298 filed as MH-2971
 - 2026-12-29 · MH-2909 · House rules of the prisons in Sarajevo (2024, 110 articles) and Zenica (2017, 211 articles) ingested, internal acts not in the gazette; one lint entry; leads in corpus/notes/fbih--prisons.md; norms MH-2959, search MH-2960
 - 2026-12-29 · MH-2912 · norms of the RS laws on pardon 31/25 (98), the register of sexual offenders against children 28/23 (65), amnesty 61/18 (25) and witness protection 48/03 (76): 264, every paragraph and item; leads for MH-2913 in corpus/notes/rs--pardon-amnesty-and-witnesses.md
 - 2026-12-29 · MH-2910 · RS house rules for prison sentences (58/20, 63 articles) and for the correctional home for juveniles (31/12, 118 articles) ingested from the site of the prison in Banja Luka, lost numbers recorded; BIH-3677, 3676, 2161 read again, status unchanged; norms MH-2963, search MH-2964 filed

@@ -81,6 +81,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Legal assistance and the International Criminal Court (MH-2894, the two state laws) | `conventions/criminal-procedure.md` |
 | Witness protection laws and the transfer of ICTY cases (MH-2882, the state laws) | `conventions/criminal-procedure.md` |
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
+| By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |
 | Electricity laws (MH-1454, the FBiH Zakon o električnoj energiji 60/23) | `conventions/energy-and-communal-services.md` |
 | Value keys of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Lists in electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
