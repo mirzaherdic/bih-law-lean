@@ -40,3 +40,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
   Value keys: `document_age_days_max`, `document_age_months_max`, `absence_months_total_max`, `absence_months_once_max`,
   `presence_days_min`, `reference_period_days`, `reference_period_years`, `bih_employees_per_foreigner_min`, `average_salary_multiple_min`,
   `amount_month_km`, `age_years_min`, `age_years_max`, `residence_years_min`, `retention_years`.
+- Biometric data, passenger data and border video bylaws (MH-2918, state 37/25, 46/25, 6/26, 17/26) use the names of the aliens, asylum and border
+  control laws. A passive duty in 46/25, whose čl. 4 divides the bodies by procedure, is put on `competent authority` with the condition 'the text
+  names no body'; in 6/26 and 17/26 on the Border Police. A rule that data may be used 'isključivo' for a purpose is a `prohibition` of any other use.
+  A provision that waits for technical conditions carries that as a condition, and the postponing paragraph is a `definition`. Value keys:
+  `retention_years`, `retention_years_max`, `retention_hours`, `retention_hours_max`, `retention_from`, `retention` ('permanent'),
+  `available_hours`, `reuse_months_under`, `age_under`, `fingerprints`, `threshold_hours`.

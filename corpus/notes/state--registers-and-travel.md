@@ -274,6 +274,17 @@ Act: `state/okvirni-zakon-o-registraciji-poslovnih-subjekata-u-bosni-i-hercegovi
   - čl. 7 st. 4: the application may be handed in at any registration court; RS čl. 6 st. 1 has it submitted to the Agency.
   - čl. 22: regulations within 60 days of entry into force (st. 2), application at the latest after 180 days (st. 1), alignment within 30 days of the start of application (st. 3).
 
+## Biometric data of foreigners, passenger data, border video surveillance: norms (MH-2918)
+
+Acts: `state/odluka-o-obavezi-davanja-biometrijskih-podataka-stranaca` (37/25), `state/pravilnik-o-registrovanju-biometrijskih-podataka-stranaca` (46/25),
+`state/pravilnik-o-pravilima-vodjenja-koristenja-i-pristupa-podacima-o-putnicima-te-mehanizmima-zastite-i-tehnicke-obrade-podataka-koji-se-obradjuju-i-rokovima-cuvanja-podataka` (6/26),
+`state/pravilnik-o-postavljanju-i-upotrebi-tehnicke-opreme-i-videonadzora` (17/26)
+
+- **Norms**: every article, paragraph and list item. Conventions: `corpus/conventions/border-and-residence.md`.
+- **Open wording**: 46/25 čl. 17 st. 3 ('blokiraju tri godine nakon dodijeljenog statusa') can mean blocking that starts after three years or that lasts three years; čl. 16 names no day
+  from which the 10 years run; čl. 13 st. 2 counts from the expiry of the visa and says nothing of a refused one.
+- **Read beside the parent laws at extraction, not searched**: the leads are in the body of the candidate search, MH-2970.
+
 ## Biometric data for identity cards, exchange with the Agency, records of the Court Police (MH-2916)
 
 Acts: `state/pravilnik-o-nacinu-uzimanja-biometrijskih-podataka-u-postupku-izdavanja-licnih-karata`, `state/uputstvo-o-nacinu-razmjene-podataka-izmedju-agencije-za-identifikacione-dokumente-i-nadleznih-organa`, `state/pravilnik-o-vodjenju-evidencija-i-koristenju-licnih-podataka-u-sudskoj-policiji-bosne-i-hercegovine`
