@@ -70,6 +70,7 @@ GENERATORS = [
               ("BihLaw/Findings/*.lean", "BihLaw/Maintenance/*.lean", "corpus/sources/*.md", "corpus/conventions/*.md",
                "corpus/notes/*.md", "scripts/indexes.py"),
               ("BihLaw/Findings.lean", "BihLaw/Maintenance.lean", "corpus/sources/README.md", "corpus/conventions-and-notes.md",
+               "corpus/conventions-and-notes--education-and-internal-affairs.md",
                "corpus/conventions-and-notes--notes.md")),
     Generator("lint lean", "python3 scripts/lint/gen_lean.py", "python3 scripts/lint/gen_lean.py --check",
               ("findings/lint.json", *TEXTS, "scripts/lint/*.py"),

@@ -12,6 +12,6 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **Konvencija MOR-a 183** čl. 8 st. 1 speaks of the employer directly: dismissal in pregnancy, leave and the period after the return is unlawful unless its ground is unrelated to them, and the
   employer proves that. It is weaker than Charter čl. 8 st. 2 (any ground outside the exceptions) but its burden of proof is stronger. 'Trudničko bolovanje' is maternity leave.
 - **CEDAW** čl. 11 st. 2 a: a ban, with sanctions, on dismissal *because of* pregnancy or maternity leave. Čl. 23 keeps more favourable law.
-- Norms are partial (`norms_partial`): dismissal, leave, benefits, nursing breaks and the scope they need.
+- Norms of the Charter and Convention 183 are partial (`norms_partial`; CEDAW is complete since MH-2873, `corpus/notes/state--human-rights.md`): dismissal, leave, benefits, nursing breaks and the scope they need.
 - **State special laws on public employment** (civil service, police, indirect taxation) are silent on the dismissal of a pregnant woman and send to čl. 34 of the labour law of the institutions, a ban by reason
   (MH-1995). Against the Charter this is no finding: BIH-3316 to 3320, rejected in MH-2364.

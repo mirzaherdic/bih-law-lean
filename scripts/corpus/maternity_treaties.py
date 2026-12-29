@@ -109,8 +109,7 @@ ACTS = {
             "Source: an unofficial Bosnian translation posted by the United Nations Interim Administration Mission in Kosovo (unmik.unmissions.org); "
             "no text printed by a gazette of BiH was found, and the texts of the UN and of the Ministry of Human Rights and Refugees could not be "
             "reached. The authentic texts are those of čl. 30: wording is not to be pressed. Slips are kept ('konvecija', 'eventulnim').",
-            "The line on adoption and entry into force under the title and the closing formula are left out."],
-        "partial": "only the provisions on maternity and work: čl. 4, 11, 12 st. 2, 23 (MH-1970)"},
+            "The line on adoption and entry into force under the title and the closing formula are left out."]},
 }
 
 
@@ -287,7 +286,8 @@ def build(slug: str, offline: bool) -> list[str]:
     meta = {"title": act["title"], "jurisdiction": "state", "rank": "law", "gazette": act["gazette"], "source_urls": [act["url"]],
             "fetched_at": old_meta.get("fetched_at", now) if offline else now, "consolidated": False, "articles": count}
     meta |= {"published": act["published"]} if "published" in act else {}
-    meta |= {"notes": act["notes"], "norms_partial": act["partial"]}
+    meta |= {"notes": act["notes"]}
+    meta |= {"norms_partial": act["partial"]} if "partial" in act else {}
     meta_file.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     (folder / "articles.jsonl").write_text(text, encoding="utf8")
     print(f"corpus/state/{slug}: {len(entries)} entries, {count} articles, {len(problems)} problems")

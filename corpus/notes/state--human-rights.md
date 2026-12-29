@@ -28,3 +28,12 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **CETS 223**: 'st. N' is the Protocol's paragraph; the articles of the amended Convention stand quoted inside it (its čl. 7 holds the new čl. 5, čl. 17 the new čl. 14, čl. 19 the new čl. 15).
 - **Wording**: a translation with slips (list in `meta.json`); compare the English text before a finding rests on one word.
 - **Next**: norms in MH-2914, candidate search against the state law 12/25 in MH-2915. The amendments of 1999 are not extracted: not shown to be in force, and they only name the European Communities in procedural articles.
+
+## Convention on the Elimination of Discrimination against Women (MH-2873)
+
+- **Norms**: all 30 articles (134 norms), written by hand in `scripts/corpus/human_rights_treaties_norms.txt` (change them there and run the `.py` of the same name; the norms on maternity are those of MH-1970).
+- **Weight**: listed in Aneks I of the BiH Constitution; binds by succession, without a reservation, so čl. 29 st. 1 (arbitration, International Court of Justice) applies to BiH. A higher rank does not settle a pair (`docs/method/conflicts.md`).
+- **Addressee**: only the state. Most duties are to take 'odgovarajuće mjere': a domestic law collides only where it treats women worse than men, or lacks what the text orders outright (čl. 9, 15, 16 st. 2). Čl. 23 keeps more favourable law, čl. 4 allows
+  temporary special measures (quotas) and maternity protection.
+- **Reading**: in čl. 14 st. 2 the words 'na osnovu ravnopravnosti muškaraca i žena' stand before 'posebno'; the points' norms do not repeat them, so whether a point asks more than equal treatment is open. Čl. 17 st. 1 prints '35 država članica' for the number of ratifications.
+- **Wording**: an unofficial translation; compare the English or French text before a finding rests on one word, in particular čl. 1 ('u pogledu spola'), čl. 4 st. 1 ('imati za posljedicu'), čl. 16 st. 1 c ('prilikom razvoda') and st. 1 f ('upravljanja imovinom'), čl. 20 st. 1.

@@ -98,7 +98,8 @@ class CorpusReadmeSplit(unittest.TestCase):
         self.assertFalse(moved & {h for h, names in self.where.items() if "README.md" in names})
 
     def test_index_names_every_moved_block_and_file(self):
-        rows = [line for folder in ("conventions", "notes") for line in indexes.block_index(ROOT, [], folder).splitlines()
+        tables = [("conventions", indexes.BLOCKS), ("conventions", indexes.EDUCATION_AFFAIRS), ("notes", indexes.NOTES)]
+        rows = [line for folder, index in tables for line in indexes.block_index(ROOT, [], folder, index).splitlines()
                 if line.startswith("| ")]
         listed = set(re.findall(r"`((?:conventions|notes)/[a-z0-9-]+\.md)`", "\n".join(rows)))   # digits: notes/canton-10.md (MH-229)
         self.assertEqual(listed, {n for n in self.files if n != "README.md"})
@@ -162,6 +163,15 @@ class BlockIndex(unittest.TestCase):
                                 "| Strike laws of the state (MH-2, 9/20 (two) and 1/21; y) | `conventions/labour.md` |",
                                 "| Zakon o radu (MH-4) | `notes/rs.md` |"])
 
+    def test_education_and_internal_affairs_have_their_own_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "corpus/conventions").mkdir(parents=True)
+            for stem in ("education--cantons", "internal-affairs", "labour"):
+                (Path(tmp) / f"corpus/conventions/{stem}.md").write_text(f"- Laws of {stem} (MH-1)\n", encoding="utf8")
+            general, moved = (indexes.block_index(Path(tmp), [], "conventions", i) for i in (indexes.BLOCKS, indexes.EDUCATION_AFFAIRS))
+        self.assertEqual([("labour (MH-1)" in t, "education-" in t.split("|---|")[1], "internal-affairs (MH-1)" in t) for t in (general, moved)],
+                         [(True, False, False), (False, True, True)])
+
     def test_a_long_opening_is_cut_after_its_issue(self):
         self.assertEqual(indexes.opening("Laws (MH-1: " + "x" * 300 + ")"), "Laws (MH-1 …)")
         self.assertIsNone(indexes.opening("x" * 300 + " (MH-1)"))
@@ -172,7 +182,7 @@ class BlockIndex(unittest.TestCase):
 
 
 def self_and_corpus_docs() -> list[Path]:
-    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, ROOT / indexes.NOTES, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
+    return [CORPUS / "README.md", ROOT / indexes.BLOCKS, ROOT / indexes.EDUCATION_AFFAIRS, ROOT / indexes.NOTES, CORPUS / "INDEX.md", CORPUS / "MAINTENANCE.md",
             *(CORPUS / "conventions").glob("*.md"), *(CORPUS / "notes").glob("*.md")]
 
 

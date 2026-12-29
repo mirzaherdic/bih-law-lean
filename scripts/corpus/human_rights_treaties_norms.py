@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Writes norms.jsonl (and coverage.jsonl) of the Covenant on Civil and Political Rights and the European Convention with
-Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071).
+Protocols 1, 4, 7, 12 and 16 (human_rights_treaties.py; MH-2071), and of the Convention on the Elimination of
+Discrimination against Women (maternity_treaties.py; MH-2873).
 
   python3 scripts/corpus/human_rights_treaties_norms.py
 
-The norms are written by hand, after reading each article, in human_rights_treaties_norms.txt: '@ <slug>' starts an act, then one
-line per norm: cite | modality | addressee | action | conditions | values | quote | refs. `cite` is '14.3.a' (čl. 14 st. 3
-tač. a; in an article of one paragraph '25.a' is the item). `<article> | KEEP` leaves the article's norms as they are in
+The norms are written by hand, after reading each article, in human_rights_treaties_norms.txt: '@ <slug>' starts an act ('@ <slug> <issue>'
+names the issue of its review records), then one line per norm: cite | modality | addressee | action | conditions | values | quote | refs. `cite` is '14.3.a' (čl. 14 st. 3
+tač. a; in an article of one paragraph '25.a' is the item). `<cite> | KEEP` leaves the provision's norms as they are in
 norms.jsonl (Covenant čl. 15 and Convention čl. 7, which BIH-2989 rests on). A `o*` modality also writes a `covered` record: the
 action names every item. The quote: empty, the whole provision without its number; '^', its first line without the items;
 '#2' or '#1-2', its sentences; '@b', the item printed 'b.';
@@ -32,6 +33,10 @@ WHO = {
     "JUD": "judges of the European Court of Human Rights", "SJ": "single judge (sudija pojedinac)",
     "T3": "committee of three judges (komitet)", "CHA": "Chamber (vijeće)", "GC": "Grand Chamber (Veliko vijeće)",
     "PCT": "President of the European Court of Human Rights", "COM": "Committee of Ministers (Komitet ministara)",
+    "CDW": "Committee on the Elimination of Discrimination against Women (Komitet)",
+    "MCD": "members of the Committee on the Elimination of Discrimination against Women",
+    "CHD": "chairman of the Committee on the Elimination of Discrimination against Women (predsjednik Komiteta)",
+    "GA": "General Assembly of the United Nations (Generalna skupština)", "SPA": "specialised agencies (specijalizirane agencije)",
     "REQ": "requesting court or tribunal (sud ili tribunal koji traži mišljenje)",
 }
 CONVENTION = "Konvencija za zaštitu ljudskih prava i osnovnih sloboda"
@@ -113,9 +118,11 @@ def norm(slug: str, entry: dict, fields: list[str], n: int) -> dict:
 
 def main() -> int:
     acts: dict[str, list[list[str]]] = {}
+    issues: dict[str, str] = {}
     for line in (HERE / "human_rights_treaties_norms.txt").read_text(encoding="utf-8").splitlines():
         if line.startswith("@ "):
-            rows = acts.setdefault(line[2:].strip(), [])
+            slug, _, issue = line[2:].strip().partition(" ")
+            rows, issues[slug] = acts.setdefault(slug, []), issue or ISSUE
         elif line and not line.startswith("#"):
             fields = [f.strip() for f in line.split("|")]
             if len(fields) > 8:
@@ -129,7 +136,7 @@ def main() -> int:
         out, records, seen = [], [], {}
         for f in rows:
             if f[1] == "KEEP":
-                kept = [x for x in old if re.match(rf"čl\. {f[0]}(?: |$)", json.loads(x)["article"])]
+                kept = [x for x in old if re.match(rf"{re.escape(cite(f[0]))}(?: |$)", json.loads(x)["article"])]
                 if not kept:
                     sys.exit(f"{slug} čl. {f[0]}: nothing to keep")
                 out += kept
@@ -139,7 +146,7 @@ def main() -> int:
             out.append(json.dumps(n, ensure_ascii=False))
             if f[1].endswith("*"):
                 records.append(json.dumps({"provision": n["article"], "status": "covered", "norms": [n["id"]],
-                                           "note": "Read: the action names every item of the list.", "issue": ISSUE}, ensure_ascii=False))
+                                           "note": "Read: the action names every item of the list.", "issue": issues[slug]}, ensure_ascii=False))
         path.write_text("\n".join(out) + "\n", encoding="utf-8")
         if records:
             (act / "coverage.jsonl").write_text("\n".join(records) + "\n", encoding="utf-8")

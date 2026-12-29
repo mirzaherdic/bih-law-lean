@@ -12,15 +12,15 @@ Acts: 1001 (923 with extracted norms). Techniques: 10. Pairs: 10010.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 78 | 116 | 326 | 4 | 0 | 0 | 456 | 541 |
-| finite_case | 14 | 78 | 172 | 245 | 12 | 119 | 321 | 40 | 509 |
-| threshold_grid | 28 | 78 | 187 | 255 | 45 | 173 | 219 | 16 | 548 |
-| dead_rule | 19 | 78 | 60 | 304 | 0 | 0 | 10 | 530 | 461 |
-| impossible_duty | 20 | 78 | 60 | 315 | 0 | 0 | 11 | 517 | 473 |
-| definition_defect | 18 | 0 | 140 | 95 | 0 | 0 | 120 | 628 | 253 |
-| gap | 20 | 78 | 63 | 414 | 0 | 0 | 17 | 409 | 575 |
-| temporal_scope | 21 | 78 | 58 | 471 | 3 | 0 | 34 | 336 | 628 |
-| joint_compliance | 12 | 78 | 179 | 128 | 0 | 40 | 563 | 1 | 397 |
+| semantic | 22 | 78 | 116 | 325 | 4 | 0 | 0 | 456 | 541 |
+| finite_case | 15 | 78 | 171 | 245 | 12 | 119 | 321 | 40 | 509 |
+| threshold_grid | 29 | 78 | 186 | 255 | 45 | 173 | 219 | 16 | 548 |
+| dead_rule | 20 | 78 | 60 | 303 | 0 | 0 | 10 | 530 | 461 |
+| impossible_duty | 21 | 78 | 60 | 314 | 0 | 0 | 11 | 517 | 473 |
+| definition_defect | 19 | 0 | 140 | 95 | 0 | 0 | 119 | 628 | 254 |
+| gap | 21 | 78 | 63 | 413 | 0 | 0 | 17 | 409 | 575 |
+| temporal_scope | 22 | 78 | 58 | 470 | 3 | 0 | 34 | 336 | 628 |
+| joint_compliance | 13 | 78 | 179 | 128 | 0 | 40 | 562 | 1 | 398 |
 | amendment_regression | 4 | 0 | 349 | 3 | 0 | 125 | 488 | 32 | 356 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1001 (923 with extracted norms). Techniques: 10. Pairs: 10010.
 | health | 17 | 8 | 86 | 169 | 4 | 24 | 91 | 171 | 280 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 24 | 57 | 74 | 0 | 8 | 37 | 52 | 163 |
-| other | 86 | 552 | 803 | 1071 | 19 | 208 | 1058 | 1753 | 2512 |
+| other | 95 | 552 | 801 | 1066 | 19 | 208 | 1056 | 1753 | 2514 |
 | pensions | 0 | 0 | 18 | 42 | 0 | 4 | 12 | 14 | 60 |
 | procurement | 0 | 0 | 60 | 141 | 0 | 15 | 33 | 71 | 201 |
 | property | 15 | 0 | 76 | 119 | 4 | 23 | 60 | 93 | 210 |
@@ -60,7 +60,7 @@ Acts: 1001 (923 with extracted norms). Techniques: 10. Pairs: 10010.
 | canton-zenicko-dobojski | 3 | 0 | 27 | 42 | 7 | 16 | 48 | 117 | 72 |
 | fbih | 61 | 160 | 391 | 609 | 13 | 109 | 417 | 720 | 1221 |
 | rs | 14 | 128 | 386 | 518 | 2 | 57 | 179 | 276 | 1046 |
-| state | 45 | 216 | 285 | 568 | 2 | 95 | 475 | 724 | 1114 |
+| state | 54 | 216 | 283 | 563 | 2 | 95 | 473 | 724 | 1116 |
 
 ## Acts with recorded analysis
 
@@ -738,7 +738,7 @@ Acts: 1001 (923 with extracted norms). Techniques: 10. Pairs: 10010.
 | `state/izborni-zakon-bosne-i-hercegovine` | partial | stale | stale | searched | searched | searched | searched | searched | stale | stale |
 | `state/kolektivni-ugovor-za-zaposlene-u-institucijama-bosne-i-hercegovine` | searched | not_applicable | not_applicable | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `state/konvencija-mor-broj-183-o-zastiti-materinstva` | partial | partial | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
-| `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | partial | pending | pending | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
+| `state/konvencija-o-ukidanju-svih-oblika-diskriminacije-zena` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `state/konvencija-za-zastitu-ljudskih-prava-i-osnovnih-sloboda` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `state/krivicni-zakon-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `state/medjunarodni-pakt-o-gradjanskim-i-politickim-pravima` | searched | unsupported | stale | searched | searched | searched | searched | searched | not_applicable | not_applicable |
