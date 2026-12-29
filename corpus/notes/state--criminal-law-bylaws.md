@@ -24,6 +24,15 @@ Four bylaws of the Minister of Justice under the state law on execution of crimi
 - **Discipline**: 22/23 had no čl. 11; 50/23 put one in. Before 31. 3. 2023 the text goes from čl. 10 to 12.
 - **Classification**: the forms are entries 'Obrazac broj 1' to 'Obrazac broj 9' (id `#obrazac-broj-1`), a paragraph for each printed line or row. Forms 7 to 9 have rules of their own (signs of radicalisation, the decision after the assessment, how often the educator talks with the prisoner).
 - **Leads** seen while ingesting, not findings: in the issue MH-2958.
+- **Discipline, classification and force, norms** (MH-2957; `scripts/corpus/state_prison_bylaws_norms.txt`): 168, 270 and 269, every paragraph and item linked. Of the 270, 81 are of the forms; form 9 has a norm for each row and line, because the checker reads it as a table. The privileges of čl. 18 to 22 are one norm
+  per item and group, so the same item can be compared across groups. Item 1) of čl. 13 repeats item 2) and has two norms; h) to j) of čl. 8 st. 5 have no item form and are three norms on the paragraph.
+- **Leads seen at extraction**, beside those in MH-2958 (not searched; L is the law on execution, 22/16):
+  - Discipline: čl. 13 st. 2 and 14 st. 1 (the director's decision starts the procedure) with čl. 20 st. 1 (it runs from the delivery of the summons) and 13 st. 5 (the educator and heads of units may start it); čl. 14 st. 1 (the director 'će' start it on receipt) with st. 2 and čl. 15 (check and rejection);
+    čl. 16 st. 2 (hearing within seven days of the decision) with čl. 18 st. 3 (five days from the summons to name witnesses and counsel); čl. 18 st. 1 (only witnesses present at the act) with L čl. 115 st. 3 and ECHR art. 6; čl. 11 st. 2 ('će se odložiti') with st. 1 and L čl. 115 st. 4 (may).
+  - Classification: čl. 1 st. 3 (no classification for sentences of up to three months) with čl. 17 st. 2 (privileges by group): do these prisoners get none, though L čl. 169 does not leave them out; čl. 9 st. 4 gives no time limit for a sentence of exactly one year (čl. 7 st. 7 has 'godinu dana i manje');
+    čl. 11 st. 4 and 5: groups B1 and C both with an intensive degree of individual work; čl. 15 st. 4 (one mark 'ne zadovoljava' makes the average so) with čl. 16 st. 1 (A2 after A1 twice, whatever the average); čl. 19 to 21 cut the annual rest with the family to two thirds or a half, L čl. 169 st. 1 has no share.
+  - Force: čl. 55 st. 1, like čl. 54, leaves out the danger to the life of others that L čl. 42 st. 1 asks for against a person who escapes while escorted; čl. 71 st. 2 ('će se vršiti', also for refusing an order) with čl. 52 (the mildest means first); čl. 75 st. 4 (restraint ordered by a doctor for health) with čl. 73 (no restraint
+    of the obviously ill); čl. 45 st. 2 to 4 (arms by task) with L čl. 41 st. 1 (no arms inside the prison under any conditions); čl. 81 (training, no interval) with L čl. 41 st. 2 (training in the past six months); čl. 35 rests on a rulebook of SRBiH of 1978 and 1990.
 
 ## Assignment, pay, work for the common good, security measures, testing, detainees' money (MH-2906)
 

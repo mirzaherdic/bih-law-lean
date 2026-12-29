@@ -1,0 +1,712 @@
+# Norms of three state prison bylaws, written by hand after reading each article and form (MH-2957).
+# cite | modality | addressee | action | conditions | values | quote | further refs; format and codes: state_prison_bylaws_norms.py.
+@ state/pravilnik-o-disciplinskom-postupku-uslovima-i-nacinu-izdrzavanja-disciplinske-kazne-upucivanja-u-samicu-i-mjere-usamljenja
+1 | d | RB | regulates in more detail the disciplinary procedure, disciplinary responsibility and the imposing of disciplinary punishments and of the administrative measure of isolation (usamljenje) on detainees and prisoners of the Institution for the Execution of Criminal Sanctions, Detention and Other Measures of BiH (Zavod)
+2 | d | RB | disciplinary offences (disciplinski prestupi): lighter and graver breaches of the rules of order and safety, and breaches of other rules of conduct, contrary to the law, the house rules and the orders of prison officials
+3 | x | DP | physically attack, quarrel with or insult others (disciplinary breach, item 1) | | | Fizički napad
+3 | x | DP | make, use, bring in, keep, receive or smuggle into the prison things or materials expressly banned by the house rules or usable to threaten or attack others, to help escape or as a narcotic (disciplinary breach, item 2) | | | Izrada, korištenje...kao opojno sredstvo
+3 | x | DP | escape, or not return to the prison after the permitted time of leave outside the prison expires (disciplinary breach, item 3) | | | Bjekstvo ili nedolazak
+3 | x | DP | breach the rules on work, hygiene, fire protection and the prevention of the consequences of natural disasters (disciplinary breach, item 4) | | | Kršenje pravila na radu
+3 | x | DP | intentionally damage the property of the prison or of others (disciplinary breach, item 5) | | | Namjerno nanošenje štete
+3 | x | DP | behave improperly before others (disciplinary breach, item 6) | | | Nedolično ponašanje
+3 | x | DP | disregard any house rule or lawful order of prison staff, hinder staff in their work or resist any action of an authorised prison officer (disciplinary breach, item 7) | | | Nepoštivanje bilo kojeg
+3 | x | DP | take hostages (disciplinary breach, item 8) | | | Uzimanje talaca
+3 | x | DP | take part in a riot (disciplinary breach, item 9) | | | Učešće u pobuni
+3 | x | DP | take payment in money or in kind from others, "racketeering" (disciplinary breach, item 10) | | | Uzimanje od drugih lica
+3 | x | DP | make any objects or do private work for oneself or another (disciplinary breach, item 11) | without the order of an official | | Izrada bilo kakvog
+3 | x | DP | stay in a place not permitted, inside or outside the prison (disciplinary breach, item 12) | | | Boravak na nedozvoljenom
+3 | x | DP | offer active or passive resistance to officials (disciplinary breach, item 13) | | | Pružanje aktivnog
+3 | x | DP | disregard or breach the regulations on privileges used outside the prison, or the measures of supervision, bans or restrictions made (disciplinary breach, item 14) | | | Nepoštivanje ili kršenje
+3 | x | DP | plan, organise, attempt or threaten the acts of items 1 to 11 (disciplinary breach, item 15) | | | Planiranje, organizovanje
+3 | x | DP | help or incite others to any of the acts of items 1 to 12 (disciplinary breach, item 16) | | | Pomaganje ili poticanje
+4 | p | DC | impose a reprimand (ukor) | disciplinary breach | | Za disciplinske...sljedeće kazne … Ukor | čl. 5
+4 | p | DC | impose a warning (opomena) | disciplinary breach | | Za disciplinske...sljedeće kazne … Opomena | čl. 6
+4 | p | DC | ban the use of money (zabrana raspolaganja novčanim sredstvima) | disciplinary breach | | Za disciplinske...sljedeće kazne … Zabrana raspolaganja | čl. 7
+4 | p | DC | ban the receipt of parcels (zabrana primanja paketa) | disciplinary breach | | Za disciplinske...sljedeće kazne … Zabrana primanja | čl. 8
+4 | p | DC | withdraw privileges (ukidanje pogodnosti) | disciplinary breach | | Za disciplinske...sljedeće kazne … Ukidanje pogodnosti | čl. 9
+4 | p | DC | impose solitary confinement (upućivanje u samicu) of up to ten days | disciplinary breach | period_days_max=10 | Za disciplinske...sljedeće kazne … Upućivanje u samicu | čl. 10
+5 | o | DC | impose a reprimand (ukor) | the detainee or prisoner needs only to be reprimanded for the offence committed
+6 | o | DC | impose a warning (opomena) | the detainee or prisoner needs only to be warned for the offence committed
+7 | x | DC | ban the use of money in the prison for longer than 30 days | | period_days_max=30 | Zabrana raspolaganja novčanim...30 dana
+7 | x | DC | extend the ban on the use of money to money for medicines, orthopaedic aids, articles of personal hygiene, letters and telephone calls, and legal aid | | | Zabrana raspolaganja novcem ne
+8 | o | DC | impose the ban on receiving parcels as an independent measure | a reprimand cannot achieve the purpose of the disciplinary measure | | Zabrana primanja paketa izriče...disciplinske mjere
+8 | x | DC | ban the receipt of parcels for longer than 30 days | | period_days_max=30 | Zabrana primanja paketa može
+9 | o | DC | impose the withdrawal of privileges as an independent measure | a reprimand, a ban on the use of money or a ban on parcels does not achieve the purpose of the disciplinary punishment
+9 | x | DC | withdraw privileges for longer than 30 days | | period_days_max=30 | Ukidanje pogodnosti...30 dana
+10.1 | d | RB | solitary confinement (upućivanje u samicu): separation of a detainee or prisoner from joint activities with other detainees or prisoners, in free time or for the whole day and night
+10.2 | o | Z | execute the disciplinary punishment of solitary confinement in a separate room (samica)
+10.3 | o | Z | secure that the solitary cell has at least five square metres of floor and a volume of not less than ten cubic metres | | area_m2_min=5; volume_m3_min=10
+10.4 | o | Z | secure that the window of the solitary cell is big enough for the detainee or prisoner to read by natural light | in usual conditions | | Prozor na samici...uobičajenim uslovima
+10.4 | o | Z | secure that artificial light meets the technical standards in force: 50 to 70 lux with a filament bulb, 200 to 250 lux with fluorescent light | | filament_lux_min=50; filament_lux_max=70; fluorescent_lux_min=200; fluorescent_lux_max=250 | Umjetno osvjetljenje
+10.5 | o | Z | heat the solitary cell according to the climate and equip it with a bed with bedding, a table, a chair and a small cupboard | | | Samica mora...ormarićem
+10.5 | o | Z | fix the table, chair and cupboard to the floor or wall of the cell and make the bed with the bedding so that it can be lifted and fastened to the wall | | | Stol, stolica...pričvrstiti za zid
+10.5 | x | DP | use the bed during the day | in solitary confinement; except for the afternoon rest | | tako da se u toku dana
+10.6 | o | Z | equip the solitary cell with a sanitary facility with water (treba)
+10.7 | d | bedding of the solitary cell (posteljina) | has no sheets
+10.8 | d | RB | the afternoon rest in solitary confinement lasts two hours, according to the timetable of daily activities | | duration_hours=2
+10.8 | c | U | sets the timetable of daily activities of detainees and prisoners | | | prema rasporedu
+10.9 | o | Z | fit the door of the solitary cell with a control opening giving a full view of the inside, and with a signal device inside with which the detainee or prisoner calls the guard who secures the cell
+10.10 | p | DP | read books and newspapers and send and receive an unlimited number of letters | in solitary confinement
+10.11 | o | Z | secure the prisoner's regular attendance of classes | during the disciplinary punishment of solitary confinement; the prisoner is in regular schooling in the prison
+10.12 | o | Z | secure the detainee or prisoner two hours a day in the open air | during the disciplinary punishment of solitary confinement | hours_per_day=2
+10.13 | o | Z | secure a medical examination to establish the mental and physical fitness for the measure | before the punishment of solitary confinement is executed
+10.14 | o | Z | postpone the execution of solitary confinement | the medical examination establishes that the detainee or prisoner is not fit for it | | | čl. 10 st. 13
+10.15 | o | E; L | visit the detainee or prisoner in solitary confinement every day | | count_per_day_min=1
+10.16 | o | Z | enter the findings and observations of the doctor and other authorised persons who visit the person in solitary confinement in the book of execution of solitary confinement and of the measure of isolation
+10.17 | o | U | interrupt the execution of solitary confinement | by the written opinion of the doctor, staying longer in the solitary cell endangers the mental and physical health of the convicted person
+11.1 | p | DC | postpone the execution of a disciplinary measure for up to six months (the paragraph names no body) | except a reprimand and a warning; the person does not commit a new disciplinary offence in that time | period_months_max=6 | | LAW čl. 115 st. 4
+11.2 | o | DC | postpone the execution of the measure (the paragraph names no body) | from the conduct of the detainee or prisoner and the nature of the breach it can be expected that the postponement too will achieve the purpose of the punishment | | | LAW čl. 115 st. 4
+11.3 | o | DC | revoke the conditionally postponed measure (the paragraph names no body) | the detainee or prisoner commits a new disciplinary offence during the postponement
+11.4 | o | DC | impose a single punishment (jedinstvena kazna) on the detainee or prisoner (the paragraph names no body) | the conditionally postponed punishment was revoked
+12.1 | c | DC | conducts the disciplinary procedure and imposes disciplinary punishments | | | Disciplinski postupak...vrši Komisija
+12.1 | c | U | appoints the disciplinary commission | | | Komisija koju
+12.2 | d | DC | consists of a president, two members and a secretary without the right to vote, and their deputies | | count_members=3
+13.1 | d | disciplinary procedure (disciplinski postupak) | is started on the basis of a proposal to start the disciplinary procedure
+13.2 | c | U | starts the disciplinary procedure by a decision (odluka)
+13.3 | o | PRO | base the proposal to start the disciplinary procedure on a disciplinary report (disciplinska prijava) | | | Prijedlog za pokretanje...disciplinske prijave
+13.3 | o | every authorised person who learned of the breach and its perpetrator (svako ovlašteno lice) | file the disciplinary report | | | Disciplinsku prijavu
+13.4 | o | PRO | make the proposal to start the disciplinary procedure within seven days of learning that the breach was committed | | deadline_days=7; deadline_from=learning that the disciplinary breach was committed
+13.5 | p | U; E; heads of the organisational units of the prison | start the procedure to establish the disciplinary responsibility of a detainee or prisoner
+13.6 | o | PRO | state in the proposal (treba) the data on the person submitting it, the name of the detainee or prisoner, a short description of the breach, the evidence proposed, and sign it | | | Prijedlog za pokretanje...potpis podnosioca prijedloga
+13.6 | o | PRO | attach to the proposal the disciplinary report, the statement of the person who committed the breach, statements of detainees or prisoners who know of the breach or witnessed it, and of the authorised officials present when it was committed | | | Uz prijedlog
+13.7 | o | L | give a finding | a person was injured as a result of the disciplinary offence
+14.1 | o | U | start the disciplinary procedure by a decision | after receiving the proposal
+14.2 | o | U | establish whether the proposal was submitted by an authorised person, in time and complete (the paragraph names no body)
+14.3 | o | U | return an incomplete proposal to be completed urgently (the paragraph names no body)
+15..a | o | U | reject the proposal by a conclusion (zaključak) (the article names no body) | the act described in the proposal is not a disciplinary offence
+15..b | o | U | reject the proposal by a conclusion (zaključak) (the article names no body) | the proposal was submitted by an unauthorised person
+15..c | o | U | reject the proposal by a conclusion (zaključak) (the article names no body) | the proposal is incomplete and the person who submitted it did not complete it in the time given
+15..d | o | U | reject the proposal by a conclusion (zaključak) (the article names no body) | the proposal is out of time
+16.1 | o | DC | deliver summonses to the public hearing (javna rasprava) to the accused, witnesses and other persons in the procedure (the paragraph names no body) | after the disciplinary procedure is started
+16.2 | o | DC | schedule the public hearing within seven days of the decision to start the disciplinary procedure (the paragraph names no body) | | deadline_days=7; deadline_from=decision to start the disciplinary procedure
+16.3 | o | DC | deliver to the accused, with the summons to the public hearing, the decision to start the disciplinary procedure (the paragraph names no body)
+17 | o | DC | respect the personality of the detainee or prisoner and his or her dignity (the article names no body) | in the disciplinary procedure
+18.1 | p | DP | call as a witness at the public hearing only a person who was present when the breach was committed | accused in the disciplinary procedure
+18.2 | o | DP | explain in writing why the witness is called and why the witness is relevant in the disciplinary procedure | the detainee or prisoner calls a witness
+18.3 | o | DP | state his or her witnesses and legal representative within five days of receiving the summons to the public hearing | | deadline_days=5; deadline_from=receipt of the summons to the public hearing
+19 | p | CO | give the accused detainee or prisoner professional legal aid | the legal representative is a lawyer (advokat)
+20.1 | d | disciplinary procedure (disciplinski postupak) | begins to run on the day the summons to the public hearing is delivered to the detainee or prisoner
+20.2 | o | DC | complete the disciplinary procedure within 30 days of the delivery of the summons to the accused (the paragraph names no body) | | deadline_days=30; deadline_from=delivery of the summons to the accused
+21.1 | o | DC | ask for the opinion of the educator on the accused prisoner (the paragraph names no body) | during the disciplinary procedure and before the public hearing
+21.2 | o | E | deliver the opinion to the disciplinary commission within two days of receiving the request | | deadline_days=2; deadline_from=receipt of the request
+21.3 | o | E | state in the written opinion the basic data on the conduct of the convicted person, the course of the treatment so far and the disciplinary procedures so far
+22.1.a | d | RB | the public hearing is attended, beside the disciplinary commission, by the person submitting the proposal
+22.1.b | d | RB | the public hearing is attended, beside the disciplinary commission, by the accused detainee or prisoner and, if he or she calls one, counsel
+22.1.c | d | RB | the public hearing is attended, beside the disciplinary commission, by the educator of the accused prisoner, or by the head of the Service for Treatment and Education if the educator is prevented
+22.2 | o | DC | hold the public hearing also without the persons of st. 1 | they were duly summoned; they did not justify their absence
+22.3 | o | DC | postpone the procedure for at most three days | counsel of the accused justifies his or her absence | period_days_max=3 | Ako branilac...tri dana
+22.3 | o | DC | conduct the procedure without counsel | counsel does not appear at the newly scheduled hearing either | | Ako se ni
+22.4 | o | DC | remove the accused and continue the hearing | the accused behaves improperly during the public hearing
+23.1 | o | OP | see to the keeping of order
+23.2 | p | OP | warn persons who disturb the work of the body and set the measures needed to keep order | | | S ciljem...red održi
+23.2 | o | OP | make an official note of it in the file | a warning was given or measures to keep order were set | | o čemu se
+23.3 | p | OP | remove a person who disturbs the work or behaves indecently in the action of the procedure | in spite of a warning | | Lice koje i pored...udaljeno
+23.3 | x | OP | remove a person taking part in the action of the procedure who was not warned before | | | Lice koje učestvuje
+23.4 | p | U | start a new disciplinary procedure against a person, beside removing the person (the paragraph names no body) | the person gravely disturbs order or behaves indecently in the action of the procedure
+24.1 | c | PDC | conducts the hearing
+24.2 | o | PDC | open the subject of the hearing and establish who is present | at the start of the hearing | | Rasprava počinje...prisutnih lica
+24.2 | o | PDC | establish whether the persons absent were duly sent the summonses and whether they justified their absence | not all persons are present | | Ako sva lica
+24.3 | o | PDC | give the accused the floor to respond to the accusation | after the proposal to start the procedure is read
+24.4 | o | PDC | give the floor also to the person submitting the proposal
+24.5 | o | DC | hear the witnesses
+24.6 | p | P; CO | put questions to the witness
+24.7 | o | PDC | give the final word to the person submitting the proposal and to the convicted person or his or her counsel | after the evidence is taken
+25.1 | o | DC | keep a record (zapisnik) of the public hearing and record the hearing with an audio device
+25.2 | o | DC | state in the record the composition of the commission, the date and place of the hearing, data on the accused and counsel, the legal qualification of the offence, the evidence taken and the names of the witnesses heard
+25.3 | o | members of the disciplinary commission; its secretary; DP | sign the record, which ends with the conclusion of the hearing
+25.4 | o | DC | deliver the record of the public hearing, with the decision on the disciplinary punishment, to the accused for signature within three days of the hearing (the paragraph names no body) | | deadline_days=3; deadline_from=day of the public hearing
+25.5 | p | DP | ask also for the audio recording of the public hearing
+25.6 | p | DP | make a remark on the record | accused in the disciplinary procedure
+26.1 | o | DC | withdraw to deliberate and vote | after the public hearing is concluded
+26.2 | x | PRO; DP; CO; witness (svjedok) | be present at the deliberation and vote
+26.3 | o | DC | make the decision by a majority of the votes of its members
+27 | o | PDC | call the accused and tell him or her orally the disciplinary punishment imposed | after the deliberation and vote
+28.1 | o | DC | issue to the accused the decision made at the deliberation and vote in the form of a decision (rješenje) within three days of making it | | deadline_days=3; deadline_from=making of the decision
+28.2 | o | PDC | inform the prison director and state the reasons why the decision (rješenje) was not drawn up | the decision was not made in the time set
+*28.3 | o | DC | deliver the decision to the accused, the person submitting the proposal and the file of the detainee or prisoner
+*29 | o | DC | give the decision an introduction, an operative part, reasons, an instruction on the legal remedy and the signature of the president of the commission
+30 | o | DC | state in the introduction of the decision the names of the members of the commission and the secretary, the name of the perpetrator, a short description of the breach, whether the perpetrator was present at the hearing and its day
+31 | o | DC | state in the operative part the name of the detainee or prisoner and the decision declaring him or her guilty of the breach with the kind and amount of the punishment, or the decision releasing him or her from responsibility
+32 | o | DC | give in the reasons of the decision the grounds for every point, the facts taken as proved and why, with an assessment of the credibility of contradictory evidence, why evidence was not accepted, and everything important for the decision on the punishment
+33 | o | DC | give in the instruction on the legal remedy how to appeal to the prison director within three days of receiving the decision | | deadline_days=3; deadline_from=receipt of the decision
+34 | o | registry office of the prison (pisarnica) | deliver the decision on the disciplinary punishment to the educator in charge and the other parties | | | Rješenje o disciplinskoj...u postupku
+34 | o | E | deliver the decision to the prisoner within 24 hours of receiving it | | deadline_hours=24; deadline_from=receipt of the decision by the educator | Vaspitač će rješenje...zatvoreniku
+34 | o | psychologist in the admission and release department (psiholog u prijemno-otpusnom odjeljenju) | deliver the decision to the detainee | | | dok će pritvoreniku
+35 | o | RS | keep the record of when decisions become final and inform the services competent for executing them
+36.1 | p | DP | appeal to the prison director against the decision made in the disciplinary procedure within three days of receiving it, through the register service of the prison | | deadline_days=3; deadline_from=receipt of the decision
+36.2 | d | appeal against the disciplinary decision (žalba) | postpones the execution of the decision | the appeal was filed in time
+37 | o | DP | state in the appeal (treba) the number and date of the decision appealed against, the ground for contesting it and the reasons
+38 | o | RS | deliver the appeal to the prison director through the registry office
+39..a | o | U | reject the appeal by a decision as out of time or inadmissible | the appeal was filed after the legal time limit or by an unauthorised person
+39..b | o | U | refuse the appeal as unfounded and confirm the first-instance decision | the reasons for which the decision is contested do not exist; there is no breach of the law
+39..c | o | U | annul the first-instance decision and return the case to the commission to decide again | there is a substantial breach of the law and this Rulebook; the facts were established incompletely and wrongly in the procedure
+39..d | o | U | uphold the appeal and decide himself or herself | the decisive facts were established correctly in the first-instance decision; a different decision should have been made
+40.1 | o | U | give the decision on the appeal all the elements of the decision of the commission | | | | čl. 29
+40.2 | o | U | give in the reasons of the decision an assessment of the claims of the appeal and the decisive facts on which it is based
+40.3 | d | RB | the decision of the prison director on the appeal is final (konačno)
+40.4 | x | DP | conduct an administrative dispute against the decision of the prison director on the appeal
+41.1 | p | U | order the measure of isolation (usamljenje) for up to 30 days without interruption | the conduct of the detainee or prisoner is a serious danger to the system of execution of detention and imprisonment | period_days_max=30 | Prema pritvoreniku...30 dana | čl. 41 st. 4
+41.1 | p | M | approve an extension of the measure of isolation | in special cases | | U posebnim slučajevima...ministra pravde
+41.1 | x | M | approve an extension of the measure of isolation longer than 30 days | each extension | period_days_max=30 | Nijedno produženje
+41.2 | o | Z | interrupt the measure of isolation | the health of the person is significantly endangered; the doctor orders it
+41.3 | p | U | end the measure of isolation before the time for which it was ordered expires (the paragraph names no body) | it is established during the measure that the reasons for it have ceased
+41.4 | c | U | makes the decision on the measure of isolation
+41.5 | c | doctor of the appropriate speciality (ljekar odgovarajuće specijalnosti) | makes the decision on interrupting the measure of isolation | the health of the person is significantly endangered
+41.6 | p | DP | appeal to the Minister of Justice of BiH against the decision of st. 1 and 4 within three days of receiving it | | deadline_days=3; deadline_from=receipt of the decision | Protiv rješenja...prijema rješenja
+41.6 | d | appeal against the decision on isolation (žalba) | does not postpone the execution of the decision | | | s tim da
+41.7 | d | RB | the decision on the appeal of st. 6 is final (konačno) | | | Rješenje iz...je konačno
+41.7 | x | DP | conduct an administrative dispute against the decision on the appeal of st. 6 | | | i protiv njega
+41.8 | o | Z | execute the measure of isolation in a solitary cell, in the manner and under the conditions laid down for solitary confinement | | | | čl. 10
+42.1 | p | DC | impose exceptionally solitary confinement of at most five days | the person serves juvenile imprisonment; the person is under 23 years of age | period_days_max=5; age_under=23
+42.2 | o | Z | enable the person to attend classes regularly, read professional literature and do schoolwork | the person serves juvenile imprisonment and attends classes; during solitary confinement
+43 | x | U | apply the administrative measure of isolation to a person serving juvenile imprisonment | the person is under 23 years of age | age_under=23
+44.1 | p | U | move the prisoner to a special department of the prison with increased supervision | the reasons for the measure of isolation have not ceased after it was executed
+44.2 | o | P | stay in the special department until the reasons for which he or she was placed there cease
+44.3 | d | RB | increased supervision (pojačani nadzor): observation and more frequent control of the prisoner by night and day | | | Pod pojačanim...i danju
+44.3 | o | Z | carry out the increased supervision so that it does not disturb everyday activities | | | a izvršava se
+44.4 | d | RB | the provisions of čl. 41 st. 4 to 7 on the decision, its interruption, the appeal and its finality apply accordingly to the transfer to the special department | | | | čl. 41 st. 4; čl. 41 st. 5; čl. 41 st. 6; čl. 41 st. 7
+45 | d | RB | the provisions of the law on administrative procedure apply subsidiarily to all questions this Rulebook does not regulate | | | | Zakon o upravnom postupku
+46 | d | RB | disciplinary procedures started before the entry into force of this Rulebook continue and are conducted under this Rulebook
+47 | d | RB | chapters IV and V of the Rulebook on clothing and footwear, food, the disciplinary procedure, solitary confinement and isolation (Službeni glasnik BiH 20/05 and 56/21) cease to apply on the day this Rulebook enters into force | | | | Pravilnik o odjeći i obući, ishrani, disciplinskom postupku, uslovima i načinu izdržavanja disciplinske kazne upućivanja u samicu i mjere usamljenja, pritvorenika i zatvorenika
+48 | d | RB | enters into force on the day it is adopted and is published in Službeni glasnik BiH
+@ state/pravilnik-o-klasifikaciji-i-reklasifikaciji-zatvorenika
+1.1 | d | RB | regulates the classification and reclassification of prisoners in the Institution for the Execution of Criminal Sanctions, Detention and Other Measures of BiH (Zavod)
+1.2 | o | Z | classify and reclassify prisoners into classification and incentive groups, on the basis of which different kinds and extents of privileges can be set and granted | for the successful treatment of prisoners
+1.3 | x | Z | classify and reclassify a prisoner | sentenced to three months of prison or less, or the rest of the sentence not served is not more than three months | prison_max_months=3; remaining_term_months_max=3
+2 | d | RB | terms given in one grammatical gender refer without discrimination to women and men
+3.1 | o | Z | keep the text of this Rulebook available to the prisoner during the whole stay in the prison, in the languages and scripts in official use in BiH | | | | LAW
+3.2 | o | Z | inform the prisoner of the rights and duties during the sentence in a form the prisoner understands, orally or with the help of an interpreter | the prisoner is illiterate, cannot read, is deaf-mute or does not know the language; in accordance with the Law (Zakon)
+4 | d | RB | the results of the examination of the prisoner's personality in the admission department are the basis for planning treatment suited to the prisoner's personality and need of re-education, within the conditions and possibilities of the prison
+5.1 | d | RB | classification (klasifikacija): a method of coordinating the planning and execution of the programme of treatment of the prisoner in the individual case
+5.2 | o | Z | reclassify prisoners on the basis of the success of the programme of treatment and the degree to which the aims of treatment directed at reintegration into society are met
+6..1 | d | RB | classification and incentive group: preparatory (pripremna)
+6..2 | d | RB | classification and incentive group: A2
+6..3 | d | RB | classification and incentive group: A1 (printed 'Al')
+6..4 | d | RB | classification and incentive group: B2
+6..5 | d | RB | classification and incentive group: B1 (printed 'BI')
+6..6 | d | RB | classification and incentive group: C
+7.1 | o | Z | study the prisoner's personality from the psychological, pedagogical, social and security points of view
+7.2 | o | AT | study the prisoner's personality, assess objectively and comprehensively the risk and criminogenic needs and draw up the proposal of the programme of treatment | in accordance with the Law (Zakon) | | Na osnovu...prijedlog programa postupanja
+7.2 | c | U | approves the proposal of the programme of treatment on the official timetable (na zvaničnom rasporedu) | in accordance with the Law (Zakon) | | koji odobrava
+7.3 | o | Z | establish, beside the assessment of risk, the indicators of radicalisation for every prisoner who comes to the admission department, or during the execution of the sanction where the need arises, to which the prison staff can point | | | | čl. 8
+7.4 | x | Z | establish the indicators of radicalisation of čl. 8 | the prisoner is convicted of offences of Chapter XVI, of recruiting, training, inciting or financing terrorism, or of other offences with elements of radicalism and violent extremism | | Izuzetno...člana 8. ovog pravilnika | čl. 7 st. 3; čl. 8
+7.4 | o | AT | apply čl. 9 (additional assessment of risk) at once, beside the actions of st. 1 to 4 (as printed) | the prisoner is convicted of offences of Chapter XVI, of recruiting, training, inciting or financing terrorism, or of other offences with elements of radicalism and violent extremism | | osim radnji...st. (1) - (4) … nego se odmah | čl. 9
+7.5 | o | service for health care (služba za zdravstvenu zaštitu) | assess the state of health and the ability to work of the prisoner | before the prisoner is engaged in work
+7.6 | o | Z | assign prisoners to groups according to the individual plan of serving the sentence | after the expert examination in the admission department | | | čl. 10
+7.7 | x | Z | keep the prisoner in the admission department longer than 15 days | the prisoner serves a sentence of one year or less | period_days_max=15; prison_max_years=1 | Zatvorenici koji izdržavaju...do 15 dana
+7.7 | x | Z | keep the prisoner in the admission department longer than 30 days | the prisoner serves a sentence of more than one year | period_days_max=30; prison_over_years=1 | a zatvorenici koji
+7.8 | o | Z | follow continuously the behaviour of the prisoner and the success of the programme of treatment, and assign the prisoner to a classification and incentive group on the results achieved | while the prisoner is in the preparatory group
+8.1 | d | RB | the procedure of establishing the indicators of radicalisation is a preventive measure to detect radicalisation of prisoners early and to establish whether and when to send a prisoner to the additional assessment of risk
+8.2 | o | AS | establish the indicators of radicalisation by visual assessment of the prisoner, the prisoner's behaviour and the information available, such as the court judgment, social case history, autobiographical data, extract from the criminal record and information collected by other competent bodies
+8.3 | o | AS | use form 7, with the list of indicators or factors that can show that the person is open to influence or that point to changes in behaviour | in establishing the indicators of radicalisation | | | Obrazac broj 7
+8.4.a | o | S | pay special attention to behaviour that can point to indicators of radicalisation: promotion of ideologies (religious, political, ethno-national and others) | staff in contact with prisoners; in the admission department and during the sentence
+8.4.b | o | S | pay special attention to behaviour that can point to indicators of radicalisation: rejection of authority | staff in contact with prisoners; in the admission department and during the sentence
+8.4.c | o | S | pay special attention to behaviour that can point to indicators of radicalisation: a search for identity or a feeling of belonging | staff in contact with prisoners; in the admission department and during the sentence
+8.4.d | o | S | pay special attention to behaviour that can point to indicators of radicalisation: a sudden change of behaviour or dress | staff in contact with prisoners; in the admission department and during the sentence
+8.4.e | o | S | pay special attention to behaviour that can point to indicators of radicalisation: use of violent rhetoric and hate speech with officials or other prisoners | staff in contact with prisoners; in the admission department and during the sentence
+8.4.f | o | S | pay special attention to behaviour that can point to indicators of radicalisation: exclusive thinking | staff in contact with prisoners; in the admission department and during the sentence
+8.4.g | o | S | pay special attention to behaviour that can point to indicators of radicalisation: recruiting other persons | staff in contact with prisoners; in the admission department and during the sentence
+8.5 | c | AS | concludes that the prisoner is to be sent to the additional assessment of risk | after the assessment of the indicators of radicalisation | | Uputiti na dodatnu | čl. 9
+8.5 | c | AS | concludes that the additional assessment of risk is not needed but additional attention is | after the assessment of the indicators of radicalisation | | Nije potrebno...dodatnu pažnju
+8.5 | c | AS | concludes that the additional assessment of risk is not needed | after the assessment of the indicators of radicalisation | | j) Nije...procjenu rizika
+9.1 | o | AT | carry out the additional assessment of risk, an objective and comprehensive assessment of the risk and criminogenic needs on which the proposal of the programme of treatment, classification and reclassification into groups is based | the prisoner is one of čl. 7 st. 4, or indicators of radicalisation of čl. 8 were established | | | čl. 7 st. 4; čl. 8
+9.2 | o | AT | carry out the additional assessment of risk from the psychological, pedagogical, social and security points of view, taking into account the information available, such as the court judgment, social case history, autobiographical data, extract from the criminal record and information collected by other competent bodies
+9.3 | o | AT | use form 8 for the additional assessment of risk | | | | Obrazac broj 8
+9.4 | o | AT | carry out the additional assessment of risk in the admission department within 30 days of admission to serve the sentence | the prisoner serves a sentence of more than one year | deadline_days=30; deadline_from=admission to serve the sentence; prison_over_years=1 | Dodatna procjena rizika za...izdržavanje kazne
+9.4 | o | AT | carry out the additional assessment of risk in the admission department within 15 days of admission to serve the sentence | the prisoner serves a sentence of less than one year | deadline_days=15; deadline_from=admission to serve the sentence; prison_under_years=1 | Izuzetno dodatna
+9.5 | o | AT | carry out the additional assessment of risk every six months | | interval_months=6 | Dodatna procjena...šest mjeseci
+9.5 | o | AT | carry out the additional assessment of risk earlier than after six months | in exceptional cases; a change in the prisoner's behaviour is noticed, or the services of the prison learn something that can affect the assessment made | | a u izuzetnim
+9.6 | o | AT | carry out the additional assessment of risk within 15 days of receiving important new information that can affect the prisoner's position and status | such as new offences discovered and a new trial, a sentence made longer by a new or single sentence, special security reports of the police, notices of the Intelligence and Security Agency, a judgment establishing membership of an organised, criminal or terrorist group, a grave change of mental health, and other circumstances relevant to the assessment of risk and the security classification | deadline_days=15; deadline_from=receipt of the important new information
+9.7 | o | AT | set the total risk of the violent extremist prisoner as low, medium or high | after the additional assessment of risk and needs or its revision | | Nakon obavljenog...ili visok
+9.7 | o | AT | set, depending on the total risk, the additional needs treated by specific treatment programmes and the proposal of the programme of treatment | after the additional assessment of risk and needs or its revision | | U zavisnosti
+9.8 | o | S | follow prisoners during the whole stay in the prison | | | Zavodsko osoblje...u Zavodu
+9.8 | o | S | give (treba), on observations and knowledge collected, the possibility of regular analysis and revision of the classification group, and enable a change of the individual treatment programme and a transfer to another classification group | changed security or other general conditions in the prison | | a na osnovu
+9.9 | o | AT | direct special and additional attention to the deradicalisation, rehabilitation, reintegration and resocialisation of the prisoners, beside the actions of the paragraphs before | assessment of risk of prisoners convicted of offences of Chapter XVI, of recruiting, training, inciting or financing terrorism, or of other offences with elements of radicalism and violent extremism
+10.1 | o | E | make the individual plan of serving the sentence (Individualizirani plan izdržavanja kazne) on the basis of the assessment of risk and the proposal of the programme of treatment | the proposal is approved by the prison director | | | čl. 7; čl. 9; čl. 10 st. 2
+10.2 | o | E | make the individual plan of serving the sentence on form 9 | | | | Obrazac broj 9
+10.3 | o | E | revise the individual plan of serving the sentence as needed and at least every six months (the paragraph names no body) | | interval_months=6
+11.1 | o | Z | assign to the A2 group prisoners who by personality, earlier life, conduct, engagement in work and own part in the programme of treatment are a good example to others and are very likely to be included successfully in society
+11.2 | o | Z | assign to the A1 group prisoners who by personality, earlier life, conduct, engagement in work and own part in the programme are expected to adapt successfully to the sentence and, after the programme, to be included successfully in society | the programme of treatment sets a moderate degree (umjeren stepen) of individual work
+11.3 | o | Z | assign to the B2 group prisoners who by personality, earlier life, conduct, engagement in work and own part in the programme are expected to adapt successfully to the sentence and, after the programme, to be included successfully in society | the programme of treatment sets an increased degree (pojačan stepen) of individual work
+11.4 | o | Z | assign to the B1 group prisoners who by personality, earlier life, conduct, engagement in work and own part in the programme are expected to have some difficulties in adapting, which can be overcome by intervention, so that successful inclusion in society can be expected after the programme | the programme of treatment sets an intensive degree (intenzivan stepen) of individual work
+11.5 | o | Z | assign to the C group prisoners of whom difficult execution of the programme and slow and difficult inclusion in society are expected | an intensive degree of individual work is necessary | | U C klasifikaciono...stepen individualnog rada
+11.5 | o | Z | assign to the C group prisoners punished by solitary confinement | for a graver disciplinary breach | | zatvorenici kojima je zbog...u samicu
+11.5 | o | Z | assign to the C group prisoners who at reclassification got the mark 'not satisfactory' (ne zadovoljava) for any area of the activities followed | | | kao i zatvorenici koji
+12 | o | Z | reclassify prisoners and review their progress at least once a year, depending on the success of the treatment | during the prison sentence | interval_years=1
+13..1 | o | GE | prepare the data, opinion and proposed mark for the influence of treatment work on the change of attitudes, opinions, habits and other orientations of the prisoner | element of reclassification | | Ocjena uticaja...grupni odgajatelj
+13..1 | o | assistant head of the security service (pomoćnik načelnika službe za osiguranje) | prepare the data, opinion and proposed mark for conduct among prisoners: relations with officials and other prisoners, property, personal and collective hygiene, respect of the timetable and of the duties of the house rules | element of reclassification; item 2 repeats the text | | ocjena ponašanja u
+13..2 | o | assistant head of the security service (pomoćnik načelnika službe osiguranja) | prepare the data, opinion and proposed mark for conduct among prisoners: relations with officials and other prisoners, property, personal and collective hygiene, respect of the timetable and of the duties of the house rules, in cooperation with the security staff posted where prisoners stay and work | element of reclassification
+13..3 | o | work instructor (radni instruktor) | prepare the data, opinion and proposed mark for the results of work, work discipline, care of the means of work, use of protection at work and innovations | element of reclassification | | Ocjena rezultata...radni instruktor
+13..3 | x | work instructor (radni instruktor) | set a mark for the results of work | the prisoner does not want to work, there is no possibility of work for the prisoner, or the prisoner did not spend at least two thirds of the classification period at work | share_min=2/3 | osim za zatvorenike
+13..4 | o | educator for cultural and educational work and religious questions (odgajatelj za kulturno - prosvjetni rad i vjerska pitanja) | prepare the data, opinion and proposed mark for engagement in organised cultural, educational, sport and other activities in free time | element of reclassification | | Ocjena angažovanja...vjerska pitanja
+13..4 | x | educator for cultural and educational work and religious questions (odgajatelj za kulturno - prosvjetni rad i vjerska pitanja) | set a mark for engagement in organised activities | the prisoner does not want to take part, or did not take part for at least two thirds of the classification period | share_min=2/3 | osim za zatvorenike
+13..5 | o | GE | prepare the data on disciplinary breaches, reports, procedures and punishments and on special measures for keeping order and safety | element of reclassification
+14.1.1 | o | Z | mark with 1, not satisfactory (ne zadovoljava), a prisoner who shows lack of interest and carelessness and, in spite of the interventions of officials, neither motivation to take part in the programme of treatment nor progress in correcting conduct | for every activity followed | grade=1
+14.1.2 | o | Z | mark with 2, satisfactory (zadovoljava), a prisoner who shows minimal interest and motivation and reaches satisfactory results only with more intensive help and intervention of officials | for every activity followed | grade=2
+14.1.3 | o | Z | mark with 3, good (dobar), a prisoner who shows signs of interest and motivation and reaches average results alone or with occasional interventions of officials, without greater objections from them | for every activity followed | grade=3
+14.1.4 | o | Z | mark with 4, very good (vrlodobar), a prisoner who shows considerable interest and motivation and reaches considerable results without the intervention of officials | for every activity followed | grade=4
+14.1.5 | o | Z | mark with 5, excellent (odličan), a prisoner who stands out in interest, motivation and own initiative and is a good example among prisoners | for every activity followed | grade=5
+14.2 | o | Z | enter the marks of st. 1 in the marking forms 1, 2, 3 and 4, which are part of this Rulebook | | | | čl. 14 st. 1; Obrazac broj 1; Obrazac broj 2; Obrazac broj 3; Obrazac broj 4
+15.1 | o | RT | meet once a month to consider the results of following the prisoners' activities | | interval_months=1
+15.2 | d | RT | consists of the heads of the treatment service and the security service, or authorised prison officers they authorise, the group educators, the educator for cultural and educational work and religious questions and a representative of the economic and instruction service
+15.3 | o | staff of the prison named in čl. 13 items 1 to 5 | propose on the prescribed forms the marks for the areas followed within the segment in their charge | in preparation for the meeting of the team for reclassification | | | čl. 13 tač. 1; čl. 13 tač. 2; čl. 13 tač. 3; čl. 13 tač. 4; čl. 13 tač. 5
+15.4 | o | RT | establish the average mark for the whole segment and calculate from it the total average mark of every prisoner for one month (the paragraph names no body) | | period_months=1 | Na osnovu...jednomjesečni period
+15.4 | o | RT | set the average mark also as not satisfactory (ne zadovoljava) (the paragraph names no body) | the mark for any activity is not satisfactory | | a ukoliko je
+15.5.1 | o | TS | propose reclassification to the C group | after the classification period; average mark up to 2.59 | grade_max=2.59
+15.5.2 | o | TS | propose reclassification to the B1 group | after the classification period; average mark from 2.60 to 3.25 | grade_min=2.60; grade_max=3.25
+15.5.3 | o | TS | propose reclassification to the B2 group | after the classification period; average mark from 3.26 to 3.99 | grade_min=3.26; grade_max=3.99
+15.5.4 | o | TS | propose reclassification to the A1 group | after the classification period; average mark from 4.00 to 4.50 | grade_min=4.00; grade_max=4.50
+15.5.5 | o | TS | propose reclassification to the A2 group | after the classification period; average mark from 4.51 to 5.00 | grade_min=4.51; grade_max=5.00
+15.5 | o | TS | establish the total mark from the periodic monthly marks on the prescribed form and make the final proposals for the reclassification of prisoners | after the classification period expires | | Na osnovu...reklasifikaciju zatvorenika
+15.6 | o | TS | enter the marks of st. 4 and 5 in forms 5 and 6, which are part of this Rulebook (the paragraph names no body) | | | | čl. 15 st. 4; čl. 15 st. 5; Obrazac broj 5; Obrazac broj 6
+15.7 | c | U | decides on the reclassification of prisoners on the proposal of the treatment service
+16.1 | p | U | reclassify a prisoner to the A2 group, whatever the total average mark achieved in that period | the prisoner was before classified twice in a row in the A1 group | count_min=2 | | čl. 15 st. 7
+16.2 | x | U | reclassify a prisoner directly to the A1 group, whatever the total average mark achieved | the prisoner was before classified in the C group | | | čl. 15 st. 7
+17.1 | p | U | grant certain privileges to prisoners assigned to the classification and incentive groups | the conditions of the Law are met; it is assessed that this would stimulate the programme of treatment | | | LAW čl. 168
+17.2 | o | U | set the kind of privilege, the manner of its use and its length by the classification and incentive group of the prisoner
+17.3 | x | U | grant privileges used outside the prison grounds | the prisoner is in the preparatory group
+17.4 | o | U | set the kind of privilege, the manner of its use and its length in accordance with the Law
+18.1.1 | p | U | grant the prisoner the privilege, used inside the prison grounds, to use one's own radio and television set | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.2 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits and parcels more often | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.3 | p | U | grant the prisoner the privilege, used inside the prison grounds, to arrange the living space with personal things | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.4 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the rooms for accommodation and stay left unlocked | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.5 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in common rooms (library, playground, day room and other places for free time) | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.6 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in the fresh air (walk) | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.7 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a reward in things or money | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.8 | p | U | grant the prisoner the privilege, used inside the prison grounds, to bring into the prison a bigger quantity of fruit and other food, up to 8 kg | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | weight_kg_max=8 | | čl. 17 st. 1
+18.1.9 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive certain visits | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.10 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a visit without supervision in the visiting rooms of the prison | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.11 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits without other prisoners present | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.12 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay with the spouse or extramarital partner in a separate room | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.13 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the limits on movement inside the prison reduced | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.1.14 | p | U | grant the prisoner the privilege, used inside the prison grounds, to be transferred to a department with a milder regime of the sentence | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+18.2.1 | p | U | grant the prisoner a stay with the spouse or extramarital partner of up to 5 hours outside the prison premises | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+18.2.2 | p | U | grant the prisoner a meeting of up to 5 hours outside the prison premises with members of the immediate family or a close relative | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); the prisoner has a special relationship or keeps up a constant correspondence with the relative, or the relative cares for or helps the prisoner's family; the person has a good influence on the re-education of the prisoner | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+18.2.3 | p | U | grant the prisoner free movement outside the prison grounds of up to 24 hours after every seven days served (four times a month, in principle on a non-working day) | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=24; interval_days=7; count_per_month_max=4 | | čl. 17 st. 1; LAW čl. 169
+18.2.4 | p | U | grant the prisoner free leave to town of up to five hours once a month | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5; count_per_month_max=1 | | čl. 17 st. 1; LAW čl. 169
+18.2.5 | p | U | grant the prisoner leave (dopust) of up to six days in a year of the prison sentence | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=6 | | čl. 17 st. 1; LAW čl. 169
+18.2.6 | p | U | grant the prisoner leave (dopust) of up to seven days in a year of the prison sentence | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); severe illness or death of a family member, a natural disaster or a severe social case | leave_days_max=7 | | čl. 17 st. 1; LAW čl. 169
+18.2.7 | p | U | grant the prisoner free movement outside the prison grounds of up to two days a year | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); for religious holidays | leave_days_max=2 | | čl. 17 st. 1; LAW čl. 169
+18.2.8 | p | U | grant the prisoner free movement outside the prison grounds of up to one day a year for every state holiday | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=1 | | čl. 17 st. 1; LAW čl. 169
+18.2.9 | p | U | grant the prisoner the whole annual rest with the family | the prisoner is in the classification group A2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | share_max=1 | | čl. 17 st. 1; LAW čl. 169
+19.1.1 | p | U | grant the prisoner the privilege, used inside the prison grounds, to use one's own radio and television set | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.2 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits and parcels more often | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.3 | p | U | grant the prisoner the privilege, used inside the prison grounds, to arrange the living space with personal things | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.4 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the rooms for accommodation and stay left unlocked | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.5 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in common rooms (library, playground, day room and other places for free time) | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.6 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in the fresh air (walk) | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.7 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a reward in things or money | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.8 | p | U | grant the prisoner the privilege, used inside the prison grounds, to bring into the prison a bigger quantity of fruit and other food, up to 8 kg | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | weight_kg_max=8 | | čl. 17 st. 1
+19.1.9 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive certain visits | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.10 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a visit without supervision in the visiting rooms of the prison | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.11 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits without other prisoners present | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.12 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay with the spouse or extramarital partner in a separate room | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.13 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the limits on movement inside the prison reduced | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.1.14 | p | U | grant the prisoner the privilege, used inside the prison grounds, to be transferred to a department with a milder regime of the sentence | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+19.2.1 | p | U | grant the prisoner a stay with the spouse or extramarital partner of up to 5 hours outside the prison premises | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+19.2.2 | p | U | grant the prisoner a meeting of up to 5 hours outside the prison premises with members of the immediate family or a close relative | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); the prisoner has a special relationship or keeps up a constant correspondence with the relative, or the relative cares for or helps the prisoner's family; the person has a good influence on the re-education of the prisoner | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+19.2.3 | p | U | grant the prisoner free movement outside the prison grounds of up to 24 hours after every seven days served (four times a month, in principle on a non-working day) | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=24; interval_days=7; count_per_month_max=4 | | čl. 17 st. 1; LAW čl. 169
+19.2.4 | p | U | grant the prisoner free leave to town of up to five hours once a month | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5; count_per_month_max=1 | | čl. 17 st. 1; LAW čl. 169
+19.2.5 | p | U | grant the prisoner leave (dopust) of up to five days in a year of the prison sentence | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=5 | | čl. 17 st. 1; LAW čl. 169
+19.2.6 | p | U | grant the prisoner leave (dopust) of up to six days in a year of the prison sentence | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); severe illness or death of a family member, a natural disaster or a severe social case | leave_days_max=6 | | čl. 17 st. 1; LAW čl. 169
+19.2.7 | p | U | grant the prisoner free movement outside the prison grounds of up to two days a year | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); for religious holidays | leave_days_max=2 | | čl. 17 st. 1; LAW čl. 169
+19.2.8 | p | U | grant the prisoner free movement outside the prison grounds of up to one day a year for every state holiday | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=1 | | čl. 17 st. 1; LAW čl. 169
+19.2.9 | p | U | grant the prisoner two thirds of the whole annual rest with the family | the prisoner is in the classification group A1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | share_max=2/3 | | čl. 17 st. 1; LAW čl. 169
+20.1.1 | p | U | grant the prisoner the privilege, used inside the prison grounds, to use one's own radio and television set | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.2 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits and parcels more often | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.3 | p | U | grant the prisoner the privilege, used inside the prison grounds, to arrange the living space with personal things | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.4 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the rooms for accommodation and stay left unlocked | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.5 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in common rooms (library, playground, day room and other places for free time) | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.6 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in the fresh air (walk) | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.7 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a reward in things or money | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.8 | p | U | grant the prisoner the privilege, used inside the prison grounds, to bring into the prison a bigger quantity of fruit and other food, up to 8 kg | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | weight_kg_max=8 | | čl. 17 st. 1
+20.1.9 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive certain visits | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.10 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a visit without supervision in the visiting rooms of the prison | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.11 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits without other prisoners present | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.12 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay with the spouse or extramarital partner in a separate room | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.13 | p | U | grant the prisoner the privilege, used inside the prison grounds, to have the limits on movement inside the prison reduced | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.1.14 | p | U | grant the prisoner the privilege, used inside the prison grounds, to be transferred to a department with a milder regime of the sentence | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+20.2.1 | p | U | grant the prisoner a stay with the spouse or extramarital partner of up to 5 hours outside the prison premises | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+20.2.2 | p | U | grant the prisoner a meeting of up to 5 hours outside the prison premises with members of the immediate family or a close relative | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); the prisoner has a special relationship or keeps up a constant correspondence with the relative, or the relative cares for or helps the prisoner's family; the person has a good influence on the re-education of the prisoner | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+20.2.3 | p | U | grant the prisoner free movement outside the prison grounds of up to 24 hours after every ten days served (three times a month, in principle on a non-working day) | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=24; interval_days=10; count_per_month_max=3 | | čl. 17 st. 1; LAW čl. 169
+20.2.4 | p | U | grant the prisoner free leave to town of up to five hours once a month | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5; count_per_month_max=1 | | čl. 17 st. 1; LAW čl. 169
+20.2.5 | p | U | grant the prisoner leave (dopust) of up to four days in a year of the prison sentence | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=4 | | čl. 17 st. 1; LAW čl. 169
+20.2.6 | p | U | grant the prisoner leave (dopust) of up to five days in a year of the prison sentence | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); severe illness or death of a family member, a natural disaster or a severe social case | leave_days_max=5 | | čl. 17 st. 1; LAW čl. 169
+20.2.7 | p | U | grant the prisoner free movement outside the prison grounds of up to two days a year | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); for religious holidays | leave_days_max=2 | | čl. 17 st. 1; LAW čl. 169
+20.2.8 | p | U | grant the prisoner free movement outside the prison grounds of up to one day a year for every state holiday | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=1 | | čl. 17 st. 1; LAW čl. 169
+20.2.9 | p | U | grant the prisoner two thirds of the whole annual rest with the family | the prisoner is in the classification group B2; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | share_max=2/3 | | čl. 17 st. 1; LAW čl. 169
+21.1.1 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits and parcels more often | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.2 | p | U | grant the prisoner the privilege, used inside the prison grounds, to arrange the living space with personal things | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.3 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in common rooms (library, playground, day room and other places for free time) | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.4 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in the fresh air (walk) | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.5 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a reward in things or money | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.6 | p | U | grant the prisoner the privilege, used inside the prison grounds, to bring into the prison a bigger quantity of fruit and other food, up to 8 kg | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | weight_kg_max=8 | | čl. 17 st. 1
+21.1.7 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits without other prisoners present | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.1.8 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay with the spouse or extramarital partner in a separate room | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+21.2.1 | p | U | grant the prisoner a stay with the spouse or extramarital partner of up to 5 hours outside the prison premises | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+21.2.2 | p | U | grant the prisoner a meeting of up to 5 hours outside the prison premises with members of the immediate family or a close relative | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); the prisoner has a special relationship or keeps up a constant correspondence with the relative, or the relative cares for or helps the prisoner's family; the person has a good influence on the re-education of the prisoner | duration_hours_max=5 | | čl. 17 st. 1; LAW čl. 169
+21.2.3 | p | U | grant the prisoner free movement outside the prison grounds of up to 24 hours after every ten days served (three times a month, in principle on a non-working day) | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=24; interval_days=10; count_per_month_max=3 | | čl. 17 st. 1; LAW čl. 169
+21.2.4 | p | U | grant the prisoner free leave to town of up to five hours once a month | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | duration_hours_max=5; count_per_month_max=1 | | čl. 17 st. 1; LAW čl. 169
+21.2.5 | p | U | grant the prisoner leave (dopust) of up to three days in a year of the prison sentence | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=3 | | čl. 17 st. 1; LAW čl. 169
+21.2.6 | p | U | grant the prisoner leave (dopust) of up to four days in a year of the prison sentence | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); severe illness or death of a family member, a natural disaster or a severe social case | leave_days_max=4 | | čl. 17 st. 1; LAW čl. 169
+21.2.7 | p | U | grant the prisoner free movement outside the prison grounds of up to two days a year | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1); for religious holidays | leave_days_max=2 | | čl. 17 st. 1; LAW čl. 169
+21.2.8 | p | U | grant the prisoner free movement outside the prison grounds of up to one day a year for every state holiday | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | leave_days_max=1 | | čl. 17 st. 1; LAW čl. 169
+21.2.9 | p | U | grant the prisoner half of the whole annual rest with the family | the prisoner is in the classification group B1; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) | share_max=1/2 | | čl. 17 st. 1; LAW čl. 169
+22.1.1 | p | U | grant the prisoner the privilege, used inside the prison grounds, to arrange the living space with personal things | the prisoner is in the classification group C; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+22.1.2 | p | U | grant the prisoner the privilege, used inside the prison grounds, to stay longer in common rooms (library, playground, day room and other places for free time) | the prisoner is in the classification group C; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+22.1.3 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive a reward in things or money | the prisoner is in the classification group C; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+22.1.4 | p | U | grant the prisoner the privilege, used inside the prison grounds, to receive visits without other prisoners present | the prisoner is in the classification group C; the conditions of the Law are met; it is assessed that the privilege would stimulate the treatment programme (čl. 17 st. 1) |  | | čl. 17 st. 1
+22.2 | x | U | grant privileges used outside the prison grounds | the prisoner is in the classification group C
+23 | o | Z | enable the prisoner to go on using the privileges until the next reclassification | the prisoner is transferred from one prison to another, or continues the sentence after an approved interruption; the conditions of the Law for granting privileges are met
+24 | d | RB | enters into force on the day it is adopted and is published in Službeni glasnik BiH
+F1 | o | GE | mark for every prisoner the attitude to the house rules, the changes of habits, attitudes and opinions, the own part in carrying out the programme of treatment and the execution of the programme, with the average mark
+F2 | o | assistant head of the security service (pomoćnik načelnika službe osiguranja) | mark for every prisoner, by the shifts 1 to 4, the attitude to officials, to other prisoners and to personal and collective hygiene and the respect of the timetable, with the average mark
+F3 | o | work instructor (radni instruktor) | mark for every prisoner, with the work post, the results of work, work discipline, the attitude to the means of work and protection and the attitude to the instructor, with the average mark
+F4 | o | educator for cultural and educational work and religious questions (odgajatelj za kulturno - prosvjetni rad i vjerska pitanja) | mark for every prisoner the attitude to that educator, to other prisoners and to means and materials and the effect of engagement in free activities, with the average mark
+F5 | o | RT | enter for every prisoner the average marks of the educator, the security service, the economic and instruction service and the educator for cultural and educational work, and the average monthly mark | the form names no body
+F6 | o | TS | enter for every prisoner the classification period, the average marks of the months I to VI, the average mark, the classification and incentive group and the next reclassification | | count_months=6
+F7 | o | AS | state the name, date of birth and register number of the prisoner, who made the assessment and when, and for every indicator whether it is present (yes or no), with a comment | | | #1-7
+F7 | d | RB | indicators of radicalisation, attitudes and beliefs: rejecting the legal order and political system of the state, refusing to respect laws or the house rules (collective bathing and the like), overemphasised religious attitudes, disrespect for other religions | | | #8-12
+F7 | d | RB | indicators of radicalisation, rejection of authority: refusing to follow the orders of officials, not greeting officials | | | #13-14
+F7 | d | RB | indicators of radicalisation, relations with others: disagreement with people outside the own religious group, keeping company with the like-minded, offering money to followers or keeping company with leaders, an unformed identity and being easily led, quoting religious books to prove something | | | #15-19
+F7 | d | RB | indicators of radicalisation, distance from the company kept so far: less contact with it, contact with prisoners known to be extremists | | | #20-21
+F7 | d | RB | indicators of radicalisation, dress and tattoos: trouser legs shortened above the ankle, improvised caps, clothes with motifs and symbols pointing to radicalisation, tattoos and symbols linked to radical groups | | | #22-25
+F7 | d | RB | indicators of radicalisation, food: asking for food to be prepared in a special way, asking to eat apart | | | #26-27
+F7 | d | RB | indicators of radicalisation, dominant emotions: seeing oneself as a victim of the system, anger and frustration, isolation and withdrawal | | | #28-30
+F7 | d | RB | indicators of radicalisation, written materials: books, articles and photographs that show radical groups or the making of weapons, or have content or symbols of a violent and extremist kind | | | #31-34
+F7 | d | RB | indicators of radicalisation, money: the regularity, origin and amount of remittances, buying canteen articles for other prisoners in order to recruit them | | | #35-36
+F7 | d | RB | indicators of radicalisation, attitude to the offence: denying its consequences, not recognising the laws of the state, showing no remorse, glorifying the offence or justifying it on religious or ideological grounds | | | #37-40
+F7 | d | RB | indicators of radicalisation, visits and telephone numbers: visits of friends of the same religious beliefs with specific dress; additional analysis and check of requests for telephone contacts with, and visits of, persons who may point to sympathisers of radical movements | | | #41-43
+F7 | d | RB | indicators of radicalisation, religious rites: performing rites outside the rules of the religious community, disturbing other prisoners who practise rites, refusing to communicate with official members of the religious community | | | #44-46
+F7 | o | AS | decide on the assessment and the indicators established: to send the prisoner to the additional assessment of risk, not to send but pay additional attention, or not to send | | | #47-51 | čl. 8 st. 5
+F8 | o | AT | state the register number and name of the prisoner, who made the assessment and when | | | #1-6
+F8 | o | AT | assess as low, medium or high, answering all the questions, the beliefs and attitudes: rejection of the legal order and democratic norms, propagation of violence, identification with groups or ideologies that commit violence, with the general level of risk and the observations or evidence | | | #7-12
+F8 | o | AT | assess as low, medium or high, answering all the questions, the context and intention: threats and planning of violence against those who think differently, readiness to risk one's own life for the aims, openness to ideological influence, with the general level of risk and the observations or evidence | | | #13-18
+F8 | o | AT | assess as low, medium or high, answering all the questions, the history and abilities: offences with features of terrorism, part in paramilitary training, organisational abilities, misuse of social networks, with the general level of risk and the observations or evidence | | | #19-25
+F8 | o | AT | assess as low, medium or high, answering all the questions, the justification and motivation: gaining status or proving oneself, material gain, search for identity (belonging to a group), moral justification, with the general level of risk and the observations or evidence | | | #26-32
+F8 | o | AT | set the total risk from the four parts as low, medium or high, and state the additional needs and a conclusion | | | #33-40 | čl. 9 st. 7
+F9 | o | E | state in the individual plan of serving the sentence the activities, time limits and notes on their realisation for each of the seven areas, and evaluate the treatment | | | #2 … #5 | čl. 10
+F9 | c | head of the treatment service (načelnik Službe za poslove tretmana) | approves the individual plan of serving the sentence, which the prisoner and the educator sign | | | #14 | čl. 10 st. 1
+F9 | o | E | state in the monthly timetable, for each theme, the week in which it is worked on and the length | | | #17 … #22
+F9 | o | micro team (mikro tim) | mark each area analysed as of high, medium or low success, with a note | | | #46 … #48
+F9 | o | micro team (mikro tim) | set the intensity of the educational work as moderate, increased or intensive, and date and sign the evaluation | | | #57 … #59
+F9.n | o | E | state the name of the prison
+F9.n@2 | o | E | state the date of the individual plan of serving the sentence
+F9.n@3 | d | RB | the form is the individual plan of serving the sentence
+F9.t1 | o | E | plan the activities of the prisoner in the area of work, with a time limit and a note on the realisation
+F9.t2 | o | E | plan the activities of the prisoner in the area of education, with a time limit and a note on the realisation
+F9.t3 | o | E | plan the activities of the prisoner in the area of family relations, with a time limit and a note on the realisation
+F9.t4 | o | E | plan the activities of the prisoner in the area of sections (sekcije), with a time limit and a note on the realisation
+F9.t5 | o | E | plan the activities of the prisoner in the area of individual educational work, with a time limit and a note on the realisation
+F9.t6 | o | E | plan the activities of the prisoner in the area of group work, with a time limit and a note on the realisation
+F9.t7 | o | E | plan the activities of the prisoner in the area of special programmes, with a time limit and a note on the realisation
+F9.n@4 | o | E | evaluate the treatment
+F9.n@5 | o | E | make a monthly timetable of the individual sessions
+F9.n@6 | o | E | state the year of the timetable
+F9.n@7 | d | RB | the educational work has three degrees of intensity: moderate, increased and intensive | | | | čl. 11
+F9.n@8 | o | E | talk with the prisoner at least once a month | the intensity of the educational work is moderate (umjeren) | count_per_month_min=1 | | čl. 11
+F9.n@9 | o | E | talk with the prisoner at least twice a month | the intensity of the educational work is increased (pojačan) | count_per_month_min=2 | | čl. 11
+F9.n@10 | o | E | talk with the prisoner at least three times a month | the intensity of the educational work is intensive (intenzivan) | count_per_month_min=3 | | čl. 11
+F9.t1@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: strengthening social values and a more responsible and constructive approach to life | as the timetable of the month sets
+F9.t2@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: the attitude to the offence committed | as the timetable of the month sets
+F9.t3@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: understanding and accepting one's own responsibility for the offence | as the timetable of the month sets
+F9.t4@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: understanding the harmful consequences of psychoactive substances | as the timetable of the month sets
+F9.t5@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: constructive ways of solving problem situations | as the timetable of the month sets
+F9.t6@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: developing adequate relations with others | as the timetable of the month sets
+F9.t7@2 | o | E | plan and carry out individual sessions with the prisoner on the theme: developing self-confidence and self-respect | as the timetable of the month sets
+F9.t8 | o | E | plan and carry out individual sessions with the prisoner on the theme: developing empathy | as the timetable of the month sets
+F9.t9 | o | E | plan and carry out individual sessions with the prisoner on the theme: strengthening sensitivity to the consequences of behaviour | as the timetable of the month sets
+F9.t10 | o | E | plan and carry out individual sessions with the prisoner on the theme: establishing functional family relations | as the timetable of the month sets
+F9.t11 | o | E | plan and carry out individual sessions with the prisoner on the theme: strengthening tolerance of frustration and unpleasantness | as the timetable of the month sets
+F9.t12 | o | E | plan and carry out individual sessions with the prisoner on the theme: developing social skills (assertiveness, self-control, negotiation and others) | as the timetable of the month sets
+F9.t13 | o | E | plan and carry out individual sessions with the prisoner on the theme: lowering the level of anxiety | as the timetable of the month sets
+F9.t14 | o | E | plan and carry out individual sessions with the prisoner on the theme: help in adapting to the new life situation | as the timetable of the month sets
+F9.t15 | o | E | plan and carry out individual sessions with the prisoner on the theme: strengthening the capacity to modulate affects, to postpone and to control impulses | as the timetable of the month sets
+F9.t16 | o | E | plan and carry out individual sessions with the prisoner on the theme: relations with the surroundings (oneself, family, spouse, other prisoners) | as the timetable of the month sets
+F9.t17 | o | E | plan and carry out individual sessions with the prisoner on the theme: work on specific violent behaviour, developing mechanisms to control anger | as the timetable of the month sets
+F9.t18 | o | E | plan and carry out individual sessions with the prisoner on the theme: re-examining one's own life and taking responsibility for life choices | as the timetable of the month sets
+F9.t19 | o | E | plan and carry out individual sessions with the prisoner on the theme: motivation for constructive use of free time | as the timetable of the month sets
+F9.t20 | o | E | plan and carry out individual sessions with the prisoner on the theme: counselling on parenthood, partner relations and the like | as the timetable of the month sets
+F9.t21 | o | E | plan and carry out individual sessions with the prisoner on the theme: motivational interviewing | as the timetable of the month sets
+F9.n@11 | o | E | sign the monthly timetable of the individual sessions
+F9.n@12 | d | RB | the table evaluates the intensity of the educational work
+F9.n@13 | o | micro team (mikro tim) | state the intensity of the educational work so far
+F9.n@14 | o | micro team (mikro tim) | evaluate as high, medium or low the prisoner's own part in the process of re-education
+F9.n@15 | o | micro team (mikro tim) | evaluate as high, medium or low the degree to which the programme of treatment is realised
+F9.n@16 | o | micro team (mikro tim) | evaluate as high, medium or low the respect of the house rules and other regulations
+F9.n@17 | o | micro team (mikro tim) | evaluate as high, medium or low the influence of the treatment on the attitude to the offence (K.D.) and the victim
+F9.n@18 | o | micro team (mikro tim) | evaluate as high, medium or low the part in the KPR (as printed, the abbreviation is not explained)
+F9.n@19 | o | micro team (mikro tim) | evaluate as high, medium or low the performance of work tasks
+F9.n@20 | o | micro team (mikro tim) | evaluate as high, medium or low the attitude to other prisoners
+F9.n@21 | o | micro team (mikro tim) | evaluate as high, medium or low the total results
+F9.n@22 | o | micro team (mikro tim) | conclude which intensity of educational work is carried out in the next six months | | period_months=6
+@ state/pravilnik-o-nacinu-vrsenja-sluzbe-osiguranja-naoruzanju-i-opremi-i-upotrebi-vatrenog-oruzja-i-drugih-sredstava-prinude
+1 | d | RB | regulates the manner of performing the security service, arms and equipment, and the use of firearms and other means of coercion in the Institutions for the Execution of Criminal Sanctions, Detention and Other Measures of BiH (Zavod)
+2 | d | RB | terms given in one grammatical gender refer without discrimination to women and men
+3 | c | O | performs the security service in the prison on the basis of the Law on the execution of criminal sanctions, this Rulebook, the house rules and the instructions and orders of the prison director and the managing officials who help the director | | | | LAW; Pravilnik o kućnom redu u Zavodu za izvršenje krivičnih sankcija, pritvora i drugih mjera Bosne i Hercegovine
+4 | o | SEC | secure prisoners, secure the prisons and their buildings outside and inside, and take measures to maintain security and respect of the house rules | | | Služba osiguranja...kućnog reda u Zavodima
+4..a | o | SEC | secure the presence of prisoners and detainees and prevent their escape from the prison
+4..b | o | SEC | secure the prison from attacks from outside
+4..c | o | SEC | secure the work sites and rooms where prisoners are, stay and work
+4..d | o | SEC | secure the presence of prisoners at outside work sites
+4..e | o | SEC | secure that the house rules are carried out and respected and discipline kept among prisoners and detainees
+4..f | o | SEC | discover and report breaches of the house rules and of work discipline, prevent and report offences by prisoners and detainees, and file disciplinary reports
+4..g | o | SEC | escort prisoners and detainees and secure their presence when they are outside the prison
+4..h | o | SEC | take measures to prevent self-injury of prisoners and detainees and help the injured
+4..i | o | SEC | take the suitable measures within its competence without delay | a breach of discipline on a larger scale and breaches of the house rules
+4..j | o | SEC | intervene | a fire or another natural disaster in the prison
+4..k | o | SEC | search prisoners and detainees, examine and control their things and the parcels sent to them, and the rooms for accommodation and work, the space for stay in the fresh air, sports grounds and other rooms
+4..l | o | SEC | search persons who visit convicted and detained persons, and other visitors to the prison
+5..a | o | SEC | perform the duty service, outside security, inside security, the escort service and the security of convicted persons at work outside the prison | the prison is of closed type; in line with the categorisation of the prison
+5..b | o | SEC | perform the duty service, the security of the prison, the security of outside work sites and the escort service | the prison is of semi-open type; in line with the categorisation of the prison
+5..c | o | women members of the security service (žene pripadnice službe osiguranja) | perform the inside security | the prison is for women
+6.1 | d | working time of the security service (radno vrijeme) | is on average 40 hours a week, in shifts of 8 hours | | hours_per_week=40; shift_hours=8 | Prosječno radno...8 sati
+6.1 | o | Z | secure that the tasks of the security service are performed every day and without interruption | | | s tim da
+6.2 | p | U | set another working time by a special act and redistribute the working time so that the employee works longer in one period and shorter in another (shift work) | for the continuity of the work of the prison | | Upravnik Zavoda...(smjenski rad)
+6.2 | x | U | let the average weekly working time of the employee at the level of the year exceed 40 hours | working time redistributed | hours_per_week_max=40 | s tim da mu
+6.3 | o | Z | set in the act of the prison director the redistribution of working time, the manner of distribution, the working time of the shifts, the number of employees concerned, their rights and duties connected with it, and other facts relevant to their employment laid down by the labour law of the institutions of BiH | | | | Zakon o radu u institucijama Bosne i Hercegovine
+6.4 | o | Z | adopt individual acts regulating the rights from employment in line with the act of st. 2
+6.5 | o | HS; person authorised by the prison director (lice koje upravnik ovlasti) | set the quarterly timetable of tasks and the persons for each position in the shifts, and submit it to the prison director for approval | by the needs of the service and the working conditions
+6.6 | o | O | answer the call also outside working time | a breach of discipline and the house rules by prisoners on a larger scale, fire, flood or another natural disaster, or another case in which the prison director, the head of the security service or the person authorised orders it
+6.7 | o | O | inform the prison in an adequate manner when leaving the place of residence in free time
+7 | o | Z | secure certain rooms with beds and bedding for the accommodation of authorised prison officers | the prison is of closed type; by needs and possibilities
+8..a | o | O | know the laws, the regulations on the security service and other regulations, and the duties and tasks to which the officer is assigned
+8..b | o | O | hand over and take over duty in time and perform the service without interruption during the shift
+8..c | o | O | keep contact in the manner set with other officers on duty, the officials on duty and the head of the security service, and come to the help of another officer if needed
+8..d | o | O | report in time to the shift chief, the chief officer on duty, the head and the prison director on observations in the service
+8..e | o | O | raise the alarm and intervene | a mass breach of discipline, of the house rules or of work duty by detainees and prisoners, fire, flood or another natural disaster
+8..f | o | O | use a firearm or other means of coercion | in the cases and under the conditions set by the Law and this Rulebook | | | LAW
+8..g | o | O | address the members of the security service, the prison director, authorised officials of the Ministry of Justice and other officials in the prison by title and position | in official relations
+8..h | o | O | guard by conduct on and off duty the officer's own reputation and that of the prison
+8..i | o | O | perform the service with tidy hair and shaved
+8..j | o | O | address prisoners and detainees formally (persirati) | in direct contact
+8..k | o | O | handle and use correctly the arms and equipment given for official use
+8..l | o | O | attend lectures organised for professional education and training
+8..m | o | O | take part in exercises for physical fitness and training in martial arts
+8..n | o | O | take part in firearm target practice
+9..a | x | O | leave the work post or the space set for movement, or leave the persons entrusted for guarding or escort
+9..b | x | O | enter at night the rooms where prisoners and detainees are | except when help must be given to an injured or ill person, when ordered or in other justified cases, after informing another authorised person
+9..c | x | O | talk with passers-by | while performing tasks at the work post
+9..d | x | O | give unauthorised persons data and other information connected with the service and the work of the prison
+9..e | x | O | let an unauthorised person into the prison | without the approval of the superior
+9..f | x | O | do other acts that would harm the correct and efficient performance of the service
+10 | o | O | treat prisoners and detainees humanely, with respect for their human dignity and preserving their physical and mental health, taking care that the order and discipline needed are kept | in performing duties and tasks
+11 | o | O | warn prisoners and detainees of the responsibility for breaches or attempted breaches of the house rules and of work discipline | | | Ovlašteni zavodski...radne discipline
+11 | p | O | use the suitable means of coercion | if needed | | i da u slučaju
+12 | o | O | remove a prisoner from a place to which the prisoner has no access
+13.1 | o | O | send a report to the head of the security service | every breach of discipline or of the house rules by prisoners and detainees
+13.2 | o | O | state in the report (treba) the name of the perpetrator, the time, place, manner and consequences of the breach and the measures the officer took
+14.1 | o | O | secure the place of the event and the traces and objects of interest for the inspection by the competent bodies | a prisoner commits grievous bodily harm, a death occurred, a prisoner attempted self-injury, or there was an accident at a prisoner's work
+14.2 | o | O | inform the superior of the event and of the measures of securing without delay | | | Ovlašteni zavodski...bez odlaganja obavjesti nadređenog
+14.2 | o | O | inform also the nearest police station without delay | the officer is with the prisoner away from the prison | | bez odlaganja...najbližu stanicu policije
+15.1 | o | O | prevent uninvited persons from access to the grounds of the prison or its buildings | on duty
+15.2 | p | O | check the identity of and hold any person who enters the prison grounds without authority, approaches its buildings, or approaches prisoners uninvited when they are outside the prison | on duty
+16.1 | p | O | search prisoners and detainees and the rooms where they stay, and examine the things they use or possess | to keep internal order and discipline
+16.2 | o | O | search the prisoner | on admission to serve the sentence, return from work at an outside work site, escort of prisoners and detainees, placing in the rooms for the disciplinary punishment, return from privileges outside the prison, or hand-over of detainees and prisoners with other law enforcement agencies
+16.3 | p | O | search prisoners and detainees and the rooms where they stay and work at any time | to find things that may not be kept and used
+17.1 | o | O | carry out the search on the order of the superior | the cases of čl. 16 | | Pretres u slučajevima...nadređenog
+17.1 | p | O | carry out the search at the officer's own discretion | only if the circumstances make it necessary to search without delay | | a po vlastitom | čl. 16
+17.2 | o | O | inform the superior at once of every search carried out at the officer's own discretion
+17.3 | o | O | search in the presence of two witnesses | it is presumed that objects can be found that were used or meant for offences or can serve as evidence in proceedings | count_witnesses=2
+17.4 | o | O | search personal things in the presence of the prisoner or detainee
+18.1 | o | woman authorised prison officer or another woman the prison director names (ovlašteni zavodski službenik - žena ili drugo žensko lice) | search women prisoners and detainees
+18.2 | x | any person other than a doctor or authorised medical staff (samo ljekar ili ovlašteno medicinsko osoblje) | search sensitive parts of the body
+18.3 | p | O | ask the visitor to undergo a detailed search, beside the standard search | on the entry of visitors to the prison | | Prilikom ulaska...detaljnom pretresu
+18.3 | o | O | refuse the visitor admission to the prison | the visitor does not want to undergo the search | | Ukoliko se posjetilac...posjetioca
+18.3 | o | Z | keep the security programme balanced with regard to the privacy of visitors or their status, in accordance with the law or other regulations | | | s tim da program
+18.4 | o | O | adapt the search procedure (trebale bi) so that hidden things are found with as little discomfort as possible | the prisoner or detainee is seriously ill, is still recovering from a graver injury or recent operation, or is a person with a disability | | Ukoliko je...skrivene stvari
+18.4 | p | O | carry out part of the search on the advice of medical staff | the prisoner or detainee is seriously ill, is still recovering from a graver injury or recent operation, or is a person with a disability | | s tim da se dio
+19.1 | p | O | search all spaces and areas of the prison at any time in a regular planned search, an extraordinary search or a search based on suspicion, in a systematic manner (treba) | except the search of cells
+19.2 | o | O | search all spaces, ventilators, ceilings, floors, walls, doors, windows, barred openings, pipes, fixed furniture and installations (treba), and call professional civilian staff (firefighters, the water company and others) to examine them where needed and necessary | the cases of st. 1
+20.1 | o | O | carry out a standard search of the prisoner or detainee before and after the walk, and search the yard or common room before it and after the walk of each group | the officer is in charge of supervision and control of the walk or stay in the open air
+20.2 | o | at least two authorised prison officers (najmanje dva ovlaštena zavodska službenika) | escort the prisoner or detainee to the yard, after a standard search in front of the cell; the cell is locked and the prisoners wait in front of it until the whole group is searched | | count_min=2
+20.3 | o | O | keep a record in a separate book of walks: the date, the times, who was not on the walk and why, remarks on all important events, and the officer's own signature | the officer supervises the walk
+20.4 | o | O | carry out a detailed search in the room meant for it | there is information that the prisoner or detainee has an object that could endanger him or her, other prisoners or detainees or the staff | | Ako postoji...za tu svrhu
+20.4 | o | O | make an official note and deliver it to the commander | objects not permitted are found | | U slučaju da se...dostavlja komandiru
+20.4 | o | commander of the security service (komandir) | deliver the official note to the administration of the prison for the start of the disciplinary procedure | objects not permitted are found | | koji istu
+21.1 | o | O | draw up a record (zapisnik) of the search | the cases of čl. 16 st. 2 and čl. 17 st. 3 | | | čl. 16 st. 2; čl. 17 st. 3
+21.2 | o | O | enter in the record the data on things taken that the prisoner may not possess
+21.3 | o | O | issue a certificate of the objects taken
+22.1 | o | SEC | escort prisoners in special vehicles meant for that purpose or in other suitable vehicles
+22.2 | o | ESC | carry out the escort (treba) so that, if possible, the way to the place of hand-over is not interrupted
+22.3 | o | ESC | interrupt the escort (treba) in a place that has a prison or a police agency | the escort must be interrupted for any reason
+23.1 | o | Z | secure the presence of a health worker | escort of prisoners and detainees with a psychiatric illness
+23.2 | o | Z | obtain before the escort the opinion of a doctor on the person's ability to be escorted and to travel | escort of ill or exhausted persons or pregnant women
+23.3 | p | Z | escort the person without the opinion of a doctor obtained before | an ill or exhausted person or a pregnant woman must be sent urgently to a health institution for medical intervention
+24.1 | o | O | check the documents, approvals and orders of superiors needed (treba), so that the procedure is in line with the law, in particular for prisoners escorted to, guarded and secured in hospital | before every taking of a prisoner out of the prison
+24.2 | o | superior for security tasks (pretpostavljeni za poslove osiguranja) | analyse the degree of risk and danger of the prisoner | the prisoner is taken to hospital to stay for treatment or an operation
+24.3 | o | O | provide a safe environment for the prisoner (u principu) | the officer is in charge of guarding and securing the prisoner in hospital
+24.4 | o | O | examine and search the room, the toilet, the floors of the building, the entrances and exits, and remove all things that can be used for attack, self-injury, escape and the like | before the prisoner is placed in the hospital room
+24.5 | p | Z | ask for the support of police agencies or the court police in escorting, guarding and securing the prisoner in hospital and in the safe return to the prison (the paragraph names no body) | in exceptional cases; the prisoner placed in hospital is dangerous or belongs to the group of high-risk prisoners
+25 | o | HS | set the number of authorised prison officers needed for the escort, by the manner and length of the escort, the number and personal characteristics of the persons escorted and other circumstances
+26.1 | o | Z | hand to the escorting officer the referral document, the things taken from the person and food for the person escorted
+26.2 | o | Z | give the escorting officer the necessary information on the personal characteristics of the person escorted, in particular a tendency to cause disorder or escape, and on the means of coercion that may be used against the person | on receipt of the referral document
+26.3 | o | ESC | warn the person escorted of the duty to follow the officer's orders and that every attempt to resist or escape will be overcome by force
+27.1 | d | RB | behaviour and incidents that can point to a security risk during escort and transport: feigned illness, aggressive behaviour with self-injury, requests to stop the vehicle for physiological needs, an attempted attack on an officer, a sudden request for food or drink, a request for a short stop because of tiredness or nausea, and similar behaviour
+27.2 | o | escort service of the prison (sprovodna zavodska služba) | check, before the escort begins, all the security elements and procedures for keeping a safe level of security during the escort to another institution, medical centre or elsewhere, by the plan and standards of risk assessment | the circumstances of st. 1
+28.1 | o | ESC | keep to the direction of movement set | | | Ovlašteni zavodski...pravca kretanja
+28.1 | o | ESC | keep secret and confidential all information on the escort: the direction, the number of prisoners, detainees and officers, the final destination and other important data | | | i držati u tajnosti
+28.2 | o | ESC | treat with increased attention persons in the immediate vicinity of the vehicle | | | Ovlašteni zavodski...blizini vozila
+28.2 | p | leader of the escort group (vođa sprovodne grupe) | change from the planned to the reserve route | if needed; after consulting the commander of the security service | | i vođa sprovodne
+28.3 | o | official responsible for planning the escort (službeno lice odgovorno za planiranje sprovođenja) | check the security regime on the routes and ask the police administration of the route for the information | before the vehicle sets off
+28.4 | o | ESC | have the telephone numbers of the police administrations through whose territory the escort passes | before setting off
+28.5 | x | ESC | leave the vehicle during the escort | under no circumstances
+29 | x | ESC | allow the person escorted to come into contact with members of the public, talk with them or receive anything from them | | | Za vrijeme...šta prima
+29 | p | ESC | forbid the persons escorted to talk with each other | if needed | | Prema potrebi
+30.1 | d | ESC | is responsible for the personal safety of the person escorted
+30.2 | o | ESC | prevent every attack or attempted attack on the person escorted, attempts of third persons to free the person, and self-injury
+30.3 | o | ESC | take measures to catch the person or prevent the escape | the person escorted attempts to escape
+30.4 | o | ESC | pursue the person and apply, to catch the person, the powers of čl. 42 and 40 of the Law | the person escorted escapes | | Ako lice...40. Zakona
+30.4 | o | ESC | inform the nearest police station of the escape at once and give it the data needed on the person | the person escorted escapes | | i da o bjekstvu
+30.5 | p | ESC | use a specially trained service dog | during escort
+31.1 | o | ESC | hand over the person escorted and the person's things, against a certificate, to the body or other legal person named in the referral document
+31.2 | o | ESC | inform the responsible person who takes over the person of all more important events and observations about the person | on hand-over
+31.3 | o | ESC | submit a written report to the head of the security service on the course of the escort and the hand-over of the person and the things | after returning to the prison
+31.4 | o | ESC | state in the report, as a rule (po pravilu), all data on the prisoner's behaviour during the escort, on problems on the way (attempted escape, disobedience, use of transport and communication and the like) and all other important observations
+32.1 | d | RB | arms of the security service in prisons of closed type: firearms with ammunition, chemical weapons and chemical means
+32.2 | d | RB | firearm (vatreno oružje): a pistol, a submachine gun, a rifle (automatic and semi-automatic) and a sniper rifle
+32.3 | d | RB | chemical weapon (hemijsko oružje): a gas pistol; chemical means (hemijska sredstva): dispersers and various sprays for which a certificate was issued
+33.1 | d | RB | equipment of the security service in prisons of closed type: means of communication, motor vehicles and special equipment
+33.2 | d | RB | special equipment in prisons of closed type: rubber truncheons, helmets with a visor, a bulletproof vest, a torch, a protective mask, means of restraint and means of giving help (as printed: an identity-protecting hood, a protective vest with joint protection, short and long intervention shields, a tonfa, a long defensive baton, gloves against stabs and cuts, a protective suit for interventions and riots, a helmet camera)
+34.1 | d | RB | arms of the security service in prisons of semi-open type and semi-open departments: pistols with ammunition and various sprays for which a certificate was issued
+34.2 | d | RB | equipment of the security service in prisons of semi-open type: means of communication and motor vehicles
+34.3 | d | RB | special equipment in prisons of semi-open type: rubber truncheons, means of restraint, means of giving help, a torch and a protective mask
+35 | o | Z | keep firearms, chemical weapons, chemical means and ammunition in a specially secured place under the rulebook on the storage and keeping of weapons (Službeni list SRBiH 31/78 and 28/90) | | | Vatreno oružje...28/90) | Pravilnik o smještaju i čuvanju oružja, vođenja evidencije o prometu oružja i municije i obrascima i sadržaju obrazaca za vođenje te evidencije
+35 | x | Z | give access to firearms, chemical weapons, chemical means and ammunition to persons who are not authorised | | | i dostupna
+36 | o | Z | keep a separate record of the arms and equipment of the prison under the rulebook named in čl. 35 | | | | čl. 35
+37.1 | o | O; Z | keep the arms and special equipment issued to officers or stored in the prison in working order
+37.2 | o | O | report to the superior at once the loss, destruction or damage of arms and special equipment
+38.1 | o | O | compensate the damage | the officer caused the loss, destruction or damage of arms or special equipment intentionally or by gross negligence
+38.2 | c | commission in the prison (komisija u zavodu) | establishes the existence and amount of the damage under the provisions of the labour law of the institutions of BiH on compensation | | | | Zakon o radu u institucijama Bosne i Hercegovine
+39.1 | x | O | carry a firearm off duty
+39.2 | o | O | keep in the prison the firearm issued to the officer | the officer is not on duty
+40 | o | O | hand over in working order the firearm and equipment issued to the officer | the employment ends
+41 | o | Z | check the working order of arms and special equipment at the regular inspection, in exercises and at parades of the security service held at least once every six months, attended by the prison director and the head of the security service | | interval_months=6
+42.1 | o | technical experts of an authorised service and a commission the prison director forms (stručno tehnička lica ovlaštenog servisa i komisija) | carry out every year a technical inspection of the working order of arms and equipment | | interval_years=1
+42.2 | o | commission the prison director forms (komisija iz čl. 42 st. 1) | draw up a record of the technical inspection and deliver one copy to the Ministry of Justice (the paragraph names no body) | | | | čl. 42 st. 1
+43.1 | x | Z | have arms repaired in a workshop that is not registered for it
+43.2 | o | Z | write off arms and parts of the equipment on the proposal of the commission of čl. 42, under the regulations on the property of administrative bodies
+44.1 | d | RB | firearms (vatreno oružje), in the sense of čl. 32 and čl. 34 st. 1: the weapons with which authorised prison officers are armed
+44.2 | d | RB | means of coercion (sredstva prinude): physical force, means of limiting movement (restraint, vezivanje), a rubber truncheon, specially trained dogs, hoses with water, water cannon and chemical means
+45.1 | o | Z | set the kind of arms of the officer by the degree of security and restriction of the prisoners' liberty and by the nature of the tasks
+45.2 | p | O | be armed with pistols, rifles, submachine guns and sniper rifles | in the outside security of a prison of closed type
+45.3 | o | O | be armed with a pistol | in the security of a prison of semi-open type and in escorting prisoners and detainees | | Kad vrše...naoružani pištoljima
+45.3 | p | O | have also a rifle | in the security of a prison of semi-open type and in escorting prisoners and detainees | | Kad vrše...i pritvorenika … a mogu imati
+45.4 | p | O | be armed with the weapons of st. 2 | exceptionally; in escorting a larger group of prisoners
+46.1 | x | O | carry a firearm and a rubber truncheon | on duty among prisoners and detainees inside the prison
+46.2 | o | Z | keep the rubber truncheon in a separate store or in the room of the officer on duty | | | Gumena palica...boravi dežurni
+46.2 | x | O | use the rubber truncheon | except if needed | | i koristit će
+47.1 | o | Z | issue every authorised prison officer with a firearm and equipment by the rules the prison director lays down | | | Svaki ovlašteni...prema pravilima
+47.1 | c | U | lays down the rules on issuing firearms and equipment | with the consent of the Ministry of Justice | | koje propisuje
+47.2 | x | O | give other persons the use of the firearm and equipment issued to the officer
+48..a | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | take away the officer's firearm and equipment | detention was ordered against the officer; the head and the chief officer on duty only in the absence of the prison director
+48..b | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | take away the officer's firearm and equipment | the officer is removed from duty; the head and the chief officer on duty only in the absence of the prison director
+48..c | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | take away the officer's firearm and equipment | the officer is, by the use of alcohol or otherwise, in a state that reduces the ability to perform official tasks; the head and the chief officer on duty only in the absence of the prison director
+48..d | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | take away the officer's firearm and equipment | the officer is for health reasons unable to handle a firearm; the head and the chief officer on duty only in the absence of the prison director
+48..e | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | take away the officer's firearm and equipment | there is a founded suspicion that the firearm can be misused, or the officer exceeded the powers; the head and the chief officer on duty only in the absence of the prison director
+49..a | o | HS | supervise the keeping and maintenance of arms and equipment
+49..b | o | HS | see to the record of arms and equipment
+49..c | o | HS | organise and direct training and target practice
+50 | p | O | use a firearm or other means of coercion against convicted persons and detainees | only in the cases of čl. 40 and 42 of the Law and in the manner set by this Rulebook
+51 | o | O | guard the life of other persons | in using a firearm or other means of coercion
+52 | o | O | use first the means of coercion with the mildest consequences for the person | several means of coercion can be used; its use secures the official task
+53.1 | d | RB | attack (napad) in the sense of čl. 42 st. 1 item 2 of the Law: an unlawful attack made with a firearm, a dangerous tool or another means that can endanger the life of the persons attacked, or made by one or more persons | | | | LAW čl. 42 st. 1
+53.2 | d | RB | attack on a building (napad na objekat) in the sense of čl. 42 st. 1 item 3 of the Law: every act directed at destroying or gravely damaging the building or its parts, or at spoiling, destroying or misusing devices and equipment in it, and an attempt to enter the prison grounds by force | | | | LAW čl. 42 st. 1
+53.3 | x | O | use a firearm | in the cases of st. 1 and 2; unless the attack cannot be repelled by physical force and other means of coercion | | | čl. 53 st. 1; čl. 53 st. 2
+54.1 | o | O | use a firearm in the sense of čl. 42 st. 1 item 4 of the Law | a prisoner, in order to escape, climbs the wall, is on it or has crossed the wall of a prison of closed type | | | LAW čl. 42 st. 1
+54.2 | o | O | aim at a part of the body where no fatal consequence will follow | the case of st. 1
+55.1 | x | O | use a firearm against a prisoner who attempts to escape during escort | unless the prisoner is serving the sentence in a prison of closed type or a closed department
+55.2 | o | Z | state in the order for the escort or guarding of a prisoner outside the prison whether the officer may use a firearm if the person attempts to escape
+55.3 | o | O | warn the person escorted that a firearm may be used | the use of a firearm against the person is permitted in case of escape
+55.4 | d | RB | st. 1 applies also to detainees | founded suspicion of an offence punishable by 15 years of prison or long-term prison | offence_prison_years=15; long_term_prison=alternative
+56..a | x | O | use a firearm under the conditions of čl. 54 | the person escaping is a pregnant woman with visible signs of pregnancy | | | čl. 54
+56..b | x | O | use a firearm under the conditions of čl. 54 | the person escaping is a minor under the educational measure of referral to a correctional institution | | | čl. 54
+56..c | x | O | use a firearm under the conditions of čl. 54 | the person escaping is sentenced to juvenile imprisonment; except in the cases of čl. 42 st. 1 items 1, 2 and 3 of the Law | | | čl. 54; LAW čl. 42 st. 1
+56..d | x | O | use a firearm under the conditions of čl. 54 | the person escaping is punished for a misdemeanour | | | čl. 54
+56..e | x | O | use a firearm under the conditions of čl. 54 | the person escaping is being sent to serve the prison sentence from liberty | | | čl. 54
+56..f | x | O | use a firearm under the conditions of čl. 54 | the person escaping is under the security measure of compulsory psychiatric treatment and keeping in a health institution | | | čl. 54
+57.1 | o | O | try to catch the person while calling "Stop, I will shoot" ("Stoj, pucat ću"), and repeat the call if the person does not stop | the escape of a prisoner or detainee of čl. 54 and 55 | | Ovlašteni zavodski...ponoviti poziv | čl. 54; čl. 55
+57.1 | p | O | use a firearm | the escape of a prisoner or detainee of čl. 54 and 55; the person does not stop at the repeated call either; there is no other possibility to prevent the escape | | pa ako ono | čl. 54; čl. 55
+57.2 | o | O | shoot in the air before shooting at the person escaping | after the second call; if the conditions allow it
+57.3 | p | O | use a firearm already after the first call to stop | at night, in dense fog, on ground without a clear view or in a forest, or the prisoner or detainee is running towards a forest or a building where he or she can hide
+57.4 | x | O | use a firearm | the prisoner or detainee runs towards or hides in a group of people; there is a possibility that one of them or another person outside the group could be hit
+58 | d | RB | shooting in the air to signal, call for help or frighten is not the use of a firearm in the sense of this Rulebook
+59 | o | U; HS; chief officer on duty (glavni dežurni Zavoda) | remove from the scene the officer who used the firearm and protect the officer from other people | a firearm was used with fatal consequences
+60 | p | O | use physical force and a rubber truncheon to overcome the active or passive resistance of a prisoner or detainee | necessary to prevent escape, a physical attack on prison staff, injury to another, self-injury or material damage by the person, an attack on the building the officer secures, or the person's physical resistance to a lawful order of officials or the performance of an official task
+61.1 | o | O | order the violent person orally at once to stop the violence, and inform the commander at once | a prisoner or detainee begins violence (swears at, insults, belittles or physically attacks another, intentionally and violently destroys property, insults others for their ethnic or religious belonging and the like)
+61.2 | o | O | try to calm the prisoner or detainee by talking, taking care not to endanger the officer's own safety and that of the prison | until the commander or other officers arrive; the officer is at the scene
+61.3 | o | O | restrain the prisoner or detainee by physical force, taking care that the resistance and the means of coercion are proportionate | the person does not stop the violence | | Ukoliko zatvorenik...sredstava prinude
+61.3 | o | O | make a report on every use of means of coercion | | | s tim da
+61.4 | o | L | take measures at once towards the prisoner or detainee | after the means of coercion were used
+62.1 | o | O | talk at once with the person who was the object of the violence, secure evidence or other facts and inform the commander at once, after making an official note | the officer learns, from prisoners, detainees, employees or otherwise, that a form of violence is happening in the prison
+62.2 | o | SC | open a file for all the knowledge and take statements or collect other facts and circumstances relevant to it
+62.3 | o | SC | deliver the file to the administration of the prison to assess the start of a disciplinary procedure | on the data collected there are circumstances and facts that violence was committed
+63.1 | d | RB | active resistance (aktivni otpor): the prisoner or detainee resists with a weapon, tool or other object or with physical force and so makes it impossible for the officer to perform an official task
+63.2 | d | RB | incitement to resistance is considered active resistance
+63.3 | d | RB | passive resistance (pasivni otpor): the prisoner or detainee ignores a call or lawful order of the officer by taking a position (lying on the ground, holding on to a fixed object, refusing to walk and the like) that makes the official action impossible
+64.1 | d | RB | use of physical force and the rubber truncheon: a blow with the truncheon, or holds and other skills of defence or attack by which the prisoner or detainee is forced to carry out an order
+64.2 | o | O | stop using physical force and the rubber truncheon as soon as the immediate attack or resistance of the person stops
+65.1 | x | O | hit the prisoner on the head and other sensitive parts of the body | in using a rubber truncheon
+65.2 | x | O | use a rubber truncheon against prisoners and detainees who are obviously ill, old or gravely disabled, and against women whose pregnancy is visible | unless they endanger the life of the officer or another person with a firearm or other dangerous means, seriously endanger the building secured, or the resistance cannot be overcome or order and peace restored in another way
+66.1 | p | O | use a chemical means | to restore order and peace; only if prisoners or detainees gravely disturbed order and peace, there was a mass riot or a fight, several prisoners or detainees refuse obedience and cannot be overcome otherwise, or one or more persons shut or barricade themselves in a room or otherwise prevent access to them
+66.2 | p | O | use hoses with water and water cannon in line with the rules | in the cases of st. 1
+67.1 | x | O | use chemical means, hoses with water and water cannon without the order of the prison director, the person replacing the director or the head of the security service | outside working time the order is given by the official on duty in the prison
+67.2 | p | O | use milder chemical means (a spray for personal protection) on the officer's own initiative | exceptionally from st. 1; in the cases of čl. 65 (as printed, the cases are listed in čl. 66)
+67.3 | x | O | use chemical means in a closed space with a volume under 30 m3 | except a chemical spray for personal protection | volume_m3_under=30 | Nije dozvoljena...ličnu zaštitu
+67.3 | x | O | use in a closed space with a volume over 30 m3 any chemical means other than a chemical bullet or disperser with up to 30 g of chemical matter | | volume_m3_over=30; weight_g_max=30 | U zatvorenim prostorima čija...hemijske materije
+67.3 | x | O | use chemical means against persons deprived of liberty who are near explosive or easily inflammable matter, at a great height or in similar places | their life or the life of others could be endangered there | | Hemiska sredstva...drugih lica
+67.3 | o | O | take account of the weather, of the use of protective means and of securing a first aid team | in using chemical means | | Kod upotrebe
+68.1 | p | O | use specially trained dogs | to find and catch a prisoner or detainee who escaped, secure a space or building, find psychoactive substances, explosives and stolen things in the prison grounds, repel an attack on an officer, another person or a building, or in other cases in which a firearm may be used
+68.2 | o | O | prevent the dog, as far as possible, from inflicting graver injuries on the person against whom it is used
+69 | c | U; person replacing the prison director (lice koje ga zamjenjuje) | orders the use of dogs
+70.1 | p | O | restrain (vezati) the person by a written order or on the officer's own initiative | during the escort of a prisoner or detainee
+70.2 | o | O | restrain the person | during escort; by a written order of the prison director or the head of the security service
+70.3 | p | O | restrain the person escorted on the officer's own initiative, also without a written order | during escort the person resists, attempts to escape or attacks the officer or another person, or the officer presumes that self-injury or suicide of the person can occur
+71.1 | o | O | use the mildest technique of restraint always, and move to stricter ones in proportion to the growth of the aggressiveness and resistance of the person | | | Ovlašteni zavodski...pruža takvo lice
+71.1 | o | O | try to calm the person by words and warn of the possibility of restraint in line with the law or a regulation based on it | before restraint is used | | i prije upotrebe
+71.2 | o | O | restrain the person | attack on an authorised prison officer | | Vezivanje će...situacijama … napad na ovlaštenog
+71.2 | o | O | restrain the person | attack on another individual | | Vezivanje će...situacijama … napad na drugog
+71.2 | o | O | restrain the person | refusal of an order | | Vezivanje će...situacijama … odbijanje naređenja
+71.2 | o | O | restrain the person | attempted escape | | Vezivanje će...situacijama … pokušaj bjekstva
+71.2 | o | O | restrain the person | attempted self-injury | | Vezivanje će...situacijama … pokušaj samopovređivanja
+71.2 | o | O | restrain the person | attempted suicide | | Vezivanje će...situacijama … poušaj samoubistva
+71.2 | o | O | restrain the person | the person is separated from a room or space in which he or she threatens to do one of the acts listed or other acts dangerous to his or her own life or health or to others | | Vezivanje će...situacijama … izdvajanje zatvorenika
+72.1 | x | O | restrain the prisoner or detainee to fixed objects (radiators, beds, bars, fences and the like) | never | | Zatvorenik ili...slični objekti)
+72.1 | x | O | put a bandage or plaster over the person's mouth | never | | niti se pojedincu
+72.2 | o | O | inform the doctor or other medical staff, the prison director or the commander of the security service at once | after the person is restrained and separated in a separate room
+72.3 | o | O | write a report on the use of means of restraint, accurate, concise, clear and tidy, with a detailed and truthful description of the event | | | Ovlašteni zavodski...opis događaja
+72.3 | p | prison inspector (inspektor); ombudsman (ombudsmen); European Committee for the Prevention of Torture (CPT); court (sud) | inspect the report on the use of means of restraint | | | u izvještaj može...ili sud
+72.3 | o | Z | keep the report on the use of means of restraint for the period set by law | | | iz razloga...perioda
+73 | x | O | restrain prisoners or detainees who are obviously ill, old, exhausted or gravely disabled, and women whose pregnancy is visible, whatever the offence | unless they endanger their own life or the life of others with a firearm or other dangerous means
+74.1 | p | O | restrain a prisoner or detainee in the prison | the person's resistance cannot be overcome otherwise, or order cannot be restored otherwise
+74.2 | o | O | inform the superior of the restraint at once | the case of st. 1 | | O vezivanju...obavijestiti nadređenog
+74.2 | o | SUP | inform the head of the security service and the prison director of the restraint at once, outside working time the officer on duty in the prison | the case of st. 1 | | a koji će | čl. 74 st. 1
+74.3 | o | O | end the restraint of st. 1 | the reasons for which it was applied cease
+74.4 | d | RB | restraint (vezivanje) in the sense of čl. 70 to 74: tying the hands (in front or behind the back) and legs with means of restraint, in a manner that does not injure the person | | | | čl. 70; čl. 71; čl. 72; čl. 73
+75.1 | o | O | inform the doctor of the restraint of a prisoner or detainee of čl. 74 st. 1 | | | | čl. 74 st. 1
+75.2 | o | L; U | review regularly the need to go on using the means of restraint
+75.3 | o | L | order that the order of restraint be ended | the doctor finds the health of the person restrained significantly endangered
+75.4 | p | L | order the restraint of a prisoner or detainee | in the interest of the person's health
+75.5 | o | L | examine the prisoner or detainee | the doctor makes the order of restraint | | Kada ljekar...tog lica
+75.5 | o | L | review the order of restraint at least every three hours, with a report each time | the doctor made the order of restraint | interval_hours_max=3 | a naredba će
+76.1 | p | O | separate a prisoner or detainee temporarily and place him or her in a separate room | the person's conduct is a danger to safety, to the person or to others, or seriously disturbs the house rules
+76.2 | o | O | inform the superior at once, outside working time the official on duty in the prison | the case of st. 1
+77.1 | o | O | draw up a written report at once and within 24 hours at the latest, with data on the person, the time and place, the reasons and the manner of use | every use of a firearm and other means of coercion | deadline_hours=24; deadline_from=use of the firearm or means of coercion
+77.2 | o | HS | check the claims of the report at once on receiving it and deliver it to the prison director with an opinion on whether the officer acted correctly
+78.1 | o | U | inform the Ministry of Justice in writing at once of every use of a firearm or another means of coercion | except separation and restraint | | O svakoj...Ministarstvo pravde
+78.1 | c | MP | assesses whether the use was justified | | | koje cijeni
+78.2 | o | U | inform also the court before which the criminal proceedings are conducted (the paragraph names no body) | a firearm or means of coercion of st. 1 was used against a detainee
+79.1 | d | RB | emergency situation (vanredna situacija): a situation that can endanger the health and life of persons who stay in, visit or work in the prison
+79.2 | d | RB | emergency situations include also hostage-taking, a riot, the escape of a prisoner or detainee, an attack from outside, a breach of discipline and the house rules on a larger scale, fire and other natural disasters, a power cut and a break of telephone or information technology links | beside the situations of st. 1
+79.3 | o | O | react in time (treba) with a limited use of means of coercion, so that normal life and lawful work in the prison are not endangered | the situations of st. 1 and 2 | | | čl. 79 st. 1; čl. 79 st. 2
+79.4 | o | O | strive to act humanely (treba), without torture and violence and without endangering the integrity of the prisoner | the situations before and emergency situations
+79.5 | o | O | respect the timetable of tasks set by the head of the security service | | | Ovlašteni zavodski...službe osiguranja
+79.5 | c | HS | manages the emergency situations and controls whether officers act by the orders and instructions or guidelines given | | | koji upravlja
+80 | o | U; person replacing the prison director (lice koje ga zamjenjuje) | inform the nearest police agency at once | a graver disturbance of order and peace or a riot in the prison; outside working time the duty is of the chief officer on duty | | U slučaju...policijsku agenciju
+80 | o | U; person replacing the prison director (lice koje ga zamjenjuje) | ask the police agency for help | a graver disturbance of order and peace or a riot in the prison; the officers are not able to restore order and prevent escape themselves; outside working time the duty is of the chief officer on duty | | i da zatraže...koje čuvaju
+80 | o | U; person replacing the prison director (lice koje ga zamjenjuje) | inform the Ministry of Justice of the case in writing | a graver disturbance of order and peace or a riot in the prison | | s tim da
+81.1 | o | O | attend training in handling firearms and other means of coercion
+81.2 | c | U | adopts the special programme by which the training is organised and carried out | with the consent of the Minister of Justice
+82 | o | Z | acquaint the prisoner or detainee with this Rulebook | on admission to the prison
+83 | d | RB | the Rulebook of the same title (Službeni glasnik BiH 34/05 and 10/14) ceases to apply on the day this Rulebook enters into force
+84 | d | RB | enters into force on the day it is adopted and is published in Službeni glasnik BiH
