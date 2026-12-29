@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-3046 · Ingested the Posavina Canton laws on social protection (5/04 with 7/09, 13/19, 18/25; 178 articles), families with children (9/26; 53) and veterans' supplementary rights (7/09 with four amendments; 40); one lint entry (LINT-00514); follow-ups MH-3277 (bylaws), MH-3278, MH-3279 filed
 - 2026-12-29 · MH-3044 · Ingested three Brčko laws: civilian war victims (24/22), demobilised soldiers (13/26), supplementary rights of families of the fallen and war invalids (26/04 with 3/15; čl. 9, 13, 24a without text since the Appellate Court's judgment 6/15); 2 lint entries (LINT-00510, 00511); extraction MH-3261 and search MH-3262 filed
 - 2026-12-29 · MH-3039 · RS child protection law (114/17 to 45/25), the law on support for the unemployed parent of four or more children (132/22, 1/26) and four rulebooks ingested; MH-3252 to MH-3255 filed
 - 2026-12-29 · MH-3045 · Una-Sana Canton: ingested the social protection law (9/26 consolidated, 13/26 applied; 145 articles) and the veterans' supplementary-rights law (31/20 with four amending laws applied; 66 articles), both linted without errors; filed MH-3275 (norms) and a candidate search blocked by it.

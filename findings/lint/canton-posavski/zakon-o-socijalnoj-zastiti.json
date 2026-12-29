@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00514",
+  "category": "ref_to_deleted",
+  "act": "canton-posavski/zakon-o-socijalnoj-zastiti",
+  "article": "čl. 171",
+  "quote": "članka 20., 26., 48., 49., 65., 68., 70., 74., 78., 79., 90., 94., 98., 118., 128., 134. i 147. ovoga Zakona",
+  "target": "čl. 20",
+  "target_act": "canton-posavski/zakon-o-socijalnoj-zastiti",
+  "target_article": "čl. 20",
+  "target_paragraph": null,
+  "evidence": "canton-posavski/zakon-o-socijalnoj-zastiti čl. 20 reads only '(brisano)'. Deleted by 7/09 čl. 4 (Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonOSocijalnojZastiti.lint_00514",
+  "found_in": "MH-3046"
+ }
+]

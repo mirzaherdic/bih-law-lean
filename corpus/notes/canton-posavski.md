@@ -238,3 +238,29 @@ Acts: `canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci` (6/20; 142 norm
   - čl. 26 st. (1): the exceptions to the official secret against the secrecy rules for defence counsel;
   - čl. 24 st. (3) (three years after the bar exam) and rulebook čl. 17 st. (2) (an expert adviser as representative) against the cantonal civil service law;
   - čl. 44 asks for a form of the statement on inspection; the rulebook joins it with the statement on property. It was made on 25. 1. 2022, the 60 days ran out in August 2020.
+
+## Social protection, families with children, veterans (MH-3046)
+
+Acts: `canton-posavski/zakon-o-socijalnoj-zastiti`, `canton-posavski/zakon-o-zastiti-obitelji-s-djecom`, `canton-posavski/zakon-o-dopunskim-pravima-branitelja-u-zupaniji-posavskoj`. No norms yet (MH-3278).
+
+Readings of the amending laws: `meta.json`, `notes`. Leads for MH-3279, seen while reading, **not findings**:
+
+- **Social protection**:
+  - čl. 18 st. (3): support is never below 100% of the base, while st. (1) makes it a difference and čl. 16 st. (2) gives 80% or 90% for some members;
+  - čl. 23 and 24: who counts as able to support themselves, and the exceptions;
+  - references: čl. 99 st. (1) cites čl. 91 for the care of čl. 92; čl. 139 st. (1) cites čl. 129 and 130 where the professional staff are in čl. 128 and 129; čl. 154 st. (1) cites an approval under čl. 169, a transitional article; čl. 171 cites the deleted čl. 20 (LINT-00514);
+  - čl. 95 st. (3): an 'appeal' to a court against the Ministry's decision, against the law on administrative disputes;
+  - čl. 47 st. (2) bars the disability benefit in placement only for the persons of čl. 56 (children and young adults);
+  - čl. 157 to 160: damages, limitation and who sues.
+- **Families**:
+  - čl. 47 st. (1) fines a legal person for breach of čl. 28 (notice), st. (3) a natural person for breach of čl. 23 (contributions);
+  - čl. 27: 60 days from the start of the leave 'and at the latest' six months after its end; čl. 26: paid from the month of the claim, compare čl. 35 st. (1) to (3) for unemployed mothers;
+  - čl. 12, 16 and 17: allowance up to 18, but it ends without a school certificate by 1 October;
+  - the fines against the limits of the FBiH law on misdemeanours; the benefits against the FBiH laws on social protection and on support to families with children.
+- **Veterans**:
+  - čl. 34 st. 1 has the Government make the rules of 'čl. 20 and 21', deleted by 13/20; today's čl. 20 and 21 are the old 22 and 23;
+  - čl. 25 st. 6 has the Minister make the rulebook 'of st. 4', which st. 5 now names;
+  - čl. 22 st. 4 cites the institution of st. 1, which st. 2 describes;
+  - čl. 9 st. (1) co-finances aids and medicines up to 50%, čl. 13 st. 1 finances or co-finances them; čl. 12 speaks of co-financing in st. 1 and of reimbursement in st. 2 and 3;
+  - čl. 8 st. (6) and (7): a refusal of health insurance is a notice with the character of a 'zaključak'; čl. 19c gives an appeal only for the subsistence benefit;
+  - čl. 2: the end of the war is 23. 12. 1996 in st. 1 and 23. 12. 1995 in st. 4 to 6.

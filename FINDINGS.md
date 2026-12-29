@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **196** · reference to a deleted provision: **48** · repeated word: **71**
+Total: broken reference to another act: **3** · broken internal reference: **196** · reference to a deleted provision: **49** · repeated word: **71**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -47824,6 +47824,12 @@ broken internal reference: 4 · repeated word: 4
 - LINT-00097 (probable, repeated word) čl. 122: “struke struke”. 'struke struke' in čl. 122 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00097`
 - LINT-00098 (probable, repeated word) čl. 177: “povjeri povjeri”. 'povjeri povjeri' in čl. 177, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00098`
 - LINT-00099 (probable, repeated word) čl. 180: “slobodan slobodan”. 'slobodan slobodan' in čl. 180, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOProstornomUredjenjuIGradjenjuZupanijePos.lint_00099`
+
+### corpus/canton-posavski/zakon-o-socijalnoj-zastiti
+
+reference to a deleted provision: 1
+
+- LINT-00514 (probable, reference to a deleted provision) čl. 171: “članka 20., 26., 48., 49., 65., 68., 70., 74., 78., 79., 90., 94., 98., 118., 128., 134. i 147. ovoga Zakona” → čl. 20. canton-posavski/zakon-o-socijalnoj-zastiti čl. 20 reads only '(brisano)'. Deleted by 7/09 čl. 4 (Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOSocijalnojZastiti.lint_00514`
 
 ### corpus/canton-posavski/zakon-o-visokom-obrazovanju
 

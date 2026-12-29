@@ -290,3 +290,27 @@ Recipe: `scripts/corpus/zdk_zp_officials_property.py zp` and `zpu`. Files: whole
 
 The form is ruled tables: the rows and blank cells were read from the rules' positions, and every printed line is compared with the page.
 Norms: MH-2979 (done). Amendment check (2026-12-29): the text of 11/26 to 15/26 (15/26 is the last in the share). Not ingested: the rulebook on the Office for the fight against corruption (12/26), a rule of one body.
+
+## Županija Posavska: social protection, families with children, veterans (MH-3046)
+
+Recipe: `scripts/corpus/zp_social.py` (edits in `scripts/corpus/amendments/canton-posavski-*.json`). Whole issues from the Government's Proton Drive share of the gazette; file names and SHA-256 in each `meta.json`, `source_files`. Read 2026-12-29.
+
+| Act | Base | Amending laws applied | Status |
+|---|---|---|---|
+| Zakon o socijalnoj zaštiti | 5/04 (from p. 155) | 7/09 (p. 640), 13/19 (from p. 702), 18/25 (pp. 1273–1274; in force 7. 1. 2026) | **Ingested**, 178 articles |
+| Zakon o zaštiti obitelji s djecom | 9/26 (from p. 408; in force 23. 7. 2026) | none | **Ingested**, 53 articles |
+| Zakon o dopunskim pravima branitelja u Županiji Posavskoj | 7/09 (p. 634) | 8/14 (p. 563), 13/20 (from p. 869), 11/22 (p. 875), 14/23 (p. 774) | **Ingested**, 40 articles |
+
+- **Amendment check**: the text of every issue in the share (1/96 to 15/26) searched for titles, amending laws, corrections, consolidated texts and citations; nothing else. The Government's programme for 2025 (2/25) planned another amendment of the veterans' law; none is published to 15/26.
+- **Not compared**: page images; the text rests on the PDFs' text layer and the Word files.
+- **Repealed by the 2026 law, not ingested**: maternity pay of employed mothers (7/16, 9/23), child allowance (3/17, 11/22), decisions on unemployed mothers (2/05 to 2/25) and on support (1/25).
+
+**Bylaws under these laws: none ingested yet** (MH-3277). Seen in the text of the issues; titles shortened, not checked whether each still applies:
+
+| Law | Bylaws (issues) |
+|---|---|
+| Social protection | register of institutions 11/26; home care 6/26; health insurance 11/20, 2/26; carer's fee 11/20; share in the costs of placement 13/21, 16/21, 5/25; trainees 6/21, 8/21; homes for the elderly 10/14, 3/25; care for up to ten users 1/19; records of a home 14/24; identity card 5/24; base of the support 1/25; assessment, training, centres 7/04; one-off and other help 2/05 |
+| Families with children | procedure and newborn equipment 12/26; amount of the child allowance and two rulebooks of the Health Insurance Institute 10/26 |
+| Veterans | health insurance 14/20, 6/26; orthopaedic aids 14/20, 15/23; help in case of death 14/20; amount of the subsistence benefit 18/23, 8/26; one-off help 9/09; sale of flats 1/10 |
+
+Norms: MH-3278; candidate search: MH-3279.

@@ -1,0 +1,51 @@
+{
+  "title": "Zakon o socijalnoj zaštiti",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-29T20:42:21Z",
+  "consolidated": false,
+  "articles": 178,
+  "published": {
+    "issue": "5/04",
+    "date": "2004-07-21",
+    "source": "the issue's masthead ('Godina 9 Broj 5 Orašje, 21. srpnja 2004. godine')"
+  },
+  "source_files": {
+    "5/04": {
+      "folder": "2000-2009/2004",
+      "name": "Broj 5-04.doc",
+      "sha256": "6a0555040475cc26f15e6600109f3615e0ba9c644e1182f10b85266ac966d8ff"
+    },
+    "7/09": {
+      "folder": "2000-2009/2009",
+      "name": "Godina 14 NN 7-09.doc",
+      "sha256": "7e71ea1c8de022cf3a0a50e0c82e188d3971be54759e7d07f45f7be5f7144936"
+    },
+    "13/19": {
+      "folder": "2010-2019/2019",
+      "name": "Narodne novine ŽP broj 13_.pdf",
+      "sha256": "b6ca55df3daf8703d482279b0874f95f33a54128fb2cb20004fb14b785a71761"
+    },
+    "18/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 18.pdf",
+      "sha256": "38e1bf9cc699fa448c9eaa5bac8de61b85082e0ddcc52359712090a56b7a681e"
+    }
+  },
+  "notes": [
+    "Source: whole issues of Narodne novine Županije Posavske in the Government's Proton Drive share, read 2026-12-29 (names and SHA-256 in source_files). 5/04 and 7/09 are Word files, the others PDFs with a text layer. Text layer and Word text only, no page images compared.",
+    "Base 5/04 of 21. 7. 2004 (from p. 155; Broj: 01-02-122/04; in force 29. 7. 2004, applied from 1. 9. 2004, čl. 173). Amending laws applied by scripts/corpus/amendments/canton-posavski-zakon-o-socijalnoj-zastiti.json: 7/09 of 22. 9. 2009 (p. 640; in force 30. 9. 2009), 13/19 of 4. 12. 2019 (from p. 702; in force 12. 12. 2019), 18/25 of 30. 12. 2025 (pp. 1273-1274; in force 7. 1. 2026).",
+    "Amendment check (2026-12-29): the text of every issue in the share, 1/96 to 15/26, was searched for the law's title, amending laws, corrections, consolidated texts and citations; nothing beyond the issues named here. Issues after 15/26 were not in the share. No constitutional court judgment on the law was seen in these issues.",
+    "Articles: 173 of the base, with 6a, 61a, 67a, 67b and 103a added. Čl. 20 is deleted (7/09) and kept as '(brisano)'; čl. 171 still cites it.",
+    "Paragraph numbers in čl. 18 st. (3), 19 st. (3) and 36 st. (3) and (4) are ours: the amending laws print none.",
+    "Čl. 67a: the parts numbered 1. to 4. are separate paragraphs; 18/25 calls the last one 'točka 4'. Čl. 69: '(1)' to '(3)' are list items.",
+    "13/19 replaces čl. 105 whole, so its old st. 3 is gone. The addition of 7/09 to čl. 19 st. (3) was superseded by 13/19.",
+    "As printed: two chapters numbered IX; čl. 10 without a comma after its new item 3; čl. 12 'i druge pomoći' stays after the inserted words.",
+    "Edits applied: 27."
+  ]
+}
