@@ -47528,7 +47528,7 @@ Who: an institution registered in education for ten years, such as an adult educ
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **3** · broken internal reference: **212** · reference to a deleted provision: **49** · repeated word: **72**
+Total: broken reference to another act: **3** · broken internal reference: **212** · reference to a deleted provision: **49** · repeated word: **73**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -48093,6 +48093,12 @@ broken internal reference: 1 · reference to a deleted provision: 4 · repeated 
 - LINT-00265 (probable, reference to a deleted provision) čl. 170: “članaka od 122. do 135. ovoga zakona” → čl. 122. canton-zapadnohercegovacki/zakon-o-radu čl. 122 is printed with its heading and no text; the source's footnote on it reads 'Poglavlje „XV. Reprezentativnost sindikata i udruge poslodavaca“ i članci 122. do 135. brišu se.' (repealed by Zakon o izmjenama i dopunama Zakona o radu, Narodne novine Županije Zapadnohercegovačke 23/25, čl. 7; meta.json 'repealed', read in https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonORadu.lint_00265`
 - LINT-00266 (certain, reference to a deleted provision) čl. 170: “članaka od 122. do 135. ovoga zakona” → čl. 135. canton-zapadnohercegovacki/zakon-o-radu čl. 135 is printed with its heading and no text; the source's footnote on it reads 'Poglavlje „XV. Reprezentativnost sindikata i udruge poslodavaca“ i članci 122. do 135. brišu se.' (repealed by Zakon o izmjenama i dopunama Zakona o radu, Narodne novine Županije Zapadnohercegovačke 23/25, čl. 7; meta.json 'repealed', read in https://www.mzrss-zzh.com/propisi/sektor-rada/zakoni-zzh/NN%2011-17%20Zakon%20o%20radu.pdf). Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonORadu.lint_00266`
 - LINT-00267 (probable, repeated word) čl. 156: “za za”. 'za za' in čl. 156 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonORadu.lint_00267`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom
+
+repeated word: 1
+
+- LINT-00544 (certain, repeated word) čl. 96: “u u”. 'u u' in čl. 96, the same word twice in a row. Checked: the issue 16/01 of Narodne novine ŽZH (text layer) prints 'organiziranja slobodnih aktivnosti u u cilju uspješnog'. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOSocijalnojZastitiZastitiCivil.lint_00544`
 
 ### corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima
 

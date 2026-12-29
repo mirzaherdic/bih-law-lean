@@ -1,0 +1,338 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "11/02 čl. 1",
+  "article": "čl. 32",
+  "paragraph": 3,
+  "expect": "Prigodom utvrđivanja",
+  "text": "Prigodom utvrđivanja nove osnovice iz članka 26. ovog Zakona, o promjeni iznosa potpore korisnik se izvješćuje putem isplatnice, a rješenjem ako korisnik to traži."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/02 čl. 3",
+  "article": "čl. 142",
+  "paragraph": 1,
+  "expect": "Mjesečna svota",
+  "text": "Mjesečni iznos obiteljske invalidnine određuje se u postotku od osnovice iz članka 136. ovog Zakona."
+ },
+ {
+  "op": "replace_article",
+  "by": "4/04 čl. 1",
+  "article": "čl. 51",
+  "expect": "Potpora za podmirenje",
+  "paragraphs": [
+   "Jednokratna novčana potpora za podmirenje troškova ukopa može se odobriti za umrle osobe:\n- koje su smještene u domove i ustanove na teret Ministarstva\n- koje su korisnici stalne novčane potpore iz članka 23. ovoga Zakona\n- koje imaju status raseljene osobe-prognanika, a smještene su u prognaničkom naselju “Dubrava” Grude."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "4/04 čl. 2",
+  "article": "čl. 52",
+  "expect": "Pod troškovima",
+  "paragraphs": [
+   "Pravilnik o postupku ostvarivanja prava, visini i načinu isplate troškova ukopa iz članka 51. ovoga Zakona, donosi Ministarstvo."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 1",
+  "article": "čl. 7",
+  "old": "na području Županije.",
+  "new": "na području Županije, osim ako ovim Zakonom ili podzakonskim propisom donesenim na temelju ovog Zakona nije drukčije regulirano.",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 2",
+  "article": "čl. 12",
+  "old": "potreban odgovarajući oblik socijalne zaštite.",
+  "new": "potreban odgovarajući oblik socijalne zaštite.\n10. osobe izložene nasilju u obitelji.",
+  "paragraph": 1
+ },
+ {
+  "op": "insert_article",
+  "by": "21/12 čl. 3",
+  "after": "čl. 18",
+  "article": {
+   "article": "čl. 18a",
+   "paragraphs": [
+    "(1) Osoba izložena nasilju u obitelji, glede članka 12. točka 10. ovog Zakona, je osoba kojoj je nanesena tjelesna, duševna, seksualna ili ekonomska šteta ili patnja, kao i prijetnja takvim djelima, a koja se zbog tih okolnosti nađe u stanju socijalne potrebe.",
+    "(2) Osobe iz stavka (1) ovog članka smještene u sigurne kuće imaju pravo na snošenje dijela troškova smještaja u iznosu određenom Odlukom Vlade Županije."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "21/12 čl. 4",
+  "article": "čl. 23",
+  "old": "2) osoba starija od 65 godina /muškarac/, odnosno 60 godina /žena/,",
+  "new": "2) osoba starija od 65 godina života,",
+  "paragraph": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/12 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 4,
+  "expect": "Stručnu komisiju",
+  "text": "(4) Stručne komisije iz stavka (3) ovog članka u prvostupanjskom i drugostupanjskom postupku osniva Ministarstvo."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "21/12 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "expect": "Dvije ili više općina"
+ },
+ {
+  "op": "repeal",
+  "by": "13/14 čl. 1",
+  "article": "čl. 33",
+  "through": "čl. 40"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "9/22 čl. 1",
+  "article": "čl. 20",
+  "after": 1,
+  "text": "(2) Pravilnik o načinu i postupku ostvarivanja obveznog zdravstvenog osiguranja korisnika prava iz socijalne zaštite donosi Ministarstvo."
+ },
+ {
+  "op": "replace",
+  "by": "9/22 čl. 2",
+  "article": "*",
+  "field": "section",
+  "old": "c) SMJEŠTAJ U DRUGU OBITELJ",
+  "new": "c) UDOMITELJSTVO",
+  "count": 10
+ },
+ {
+  "op": "replace_article",
+  "by": "9/22 čl. 3",
+  "article": "čl. 60",
+  "expect": "Smještaj u udomiteljsku",
+  "paragraphs": [
+   "(1) Udomiteljstvo je oblik zaštite izvan vlastite obitelji kojim se djetetu ili odrasloj osobi u skladu sa Zakonom o udomiteljstvu u Federaciji Bosne i Hercegovine osigurava odgovarajući obiteljski smještaj i zaštita u udomiteljskoj obitelji.",
+   "(2) Pravo na smještaj u udomiteljsku obitelj ostvaruje se pod uvjetima, na način i po postupku utvrđenim Zakonom o udomiteljstvu u Federaciji Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "9/22 čl. 4",
+  "article": "čl. 61",
+  "expect": "Pravo na smještaj",
+  "paragraphs": [
+   "(1) Za rješavanje o priznavanju prava i uključivanje na smještaj u udomiteljsku obitelj, kao i zaključivanje ugovora o udomiteljstvu, mjesno je nadležan centar za socijalni rad prebivališta udomljenika.",
+   "(2) Rješenje o priznavanju prava na smještaj i upućivanju u udomiteljsku obitelj donosi se uz prethodno pribavljenu suglasnost Ministarstva u pogledu udomiteljske naknade i naknade za izdržavanje udomljenika.",
+   "(3) Centar za socijalni rad podatke o donošenju rješenja o ispunjavanju uvjeta za obavljanje udomiteljstva odnosno zaključivanju ugovora o udomiteljstvu za područje svoje mjesne nadležnosti dostavlja Ministarstvu i Federalnom ministarstvu rada i socijalne politike u roku od osam dana od dana donošenja rješenja odnosno zaključenja ugovora u skladu s ovim zakonom.",
+   "(4) O žalbi na rješenje kojim se rješava o pravu na smještaj i upućivanju u udomiteljsku obitelj odlučuje Ministarstvo."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "9/22 čl. 5",
+  "article": "čl. 62",
+  "expect": "Član obitelji",
+  "paragraphs": [
+   "(1) Udomiteljska naknada i naknada za izdržavanje udomljenika određuju se sukladno Zakonu o udomiteljstvu u Federaciji Bosne i Hercegovine.",
+   "(2) Troškove udomiteljske naknade i naknade za izdržavanje udomljenika plaća osoba koja je smještena u udomiteljsku obitelj, roditelj, usvojitelj ili srodnik koji je po odredbama Obiteljskog zakona Federacije Bosne i Hercegovine dužan izdržavati tu osobu ili druga pravna ili fizička osoba koja je preuzela obvezu plaćanja troškova.",
+   "(3) Sredstva za financiranje naknada iz stavka (1) ovoga članka osiguravaju se u Proračunu Županije Zapadnohercegovačke ukoliko je rješenjem o priznavanju prava i upućivanju na smještaj u udomiteljsku obitelj određeno da Ministarstvo potpuno ili djelomično snosi plaćanje udomiteljske naknade i naknade za izdržavanje udomljenika."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "9/22 čl. 6",
+  "article": "čl. 63",
+  "through": "čl. 69"
+ },
+ {
+  "op": "replace",
+  "by": "9/22 čl. 9",
+  "article": "čl. 195",
+  "old": "\n- smjesti osobu u drugu obitelj koja u smislu članka 63. ovog Zakona nije podobna da primi dijete na smještaj,",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "repeal",
+  "by": "9/22 čl. 10",
+  "article": "čl. 196",
+  "through": "čl. 196"
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 1",
+  "old": "\n- zaštita obitelji sa djecom,",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 1",
+  "old": " i zaštite obitelji sa djecom",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 2",
+  "old": " i zaštite obitelji sa djecom",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 3",
+  "old": " i zaštite obitelji sa djecom",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 4",
+  "old": " i zaštite obitelji sa djecom",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "delete_title",
+  "by": "22/22 čl. 2",
+  "article": "čl. 168",
+  "through": "čl. 192",
+  "field": "part",
+  "expect": "IV. ZAŠTITA OBITELJI SA DJECOM"
+ },
+ {
+  "op": "delete_title",
+  "by": "22/22 čl. 3",
+  "article": "čl. 168",
+  "through": "čl. 189",
+  "field": "section",
+  "expect": "1. POJAM I CILJ INSTITUTA ZAŠTITE OBITELJI SA DJECOM"
+ },
+ {
+  "op": "repeal",
+  "by": "22/22 čl. 4",
+  "article": "čl. 168",
+  "through": "čl. 189"
+ },
+ {
+  "op": "delete_title",
+  "by": "22/22 čl. 5",
+  "article": "čl. 190",
+  "through": "čl. 192",
+  "field": "section",
+  "expect": "2. DJEČJI TJEDAN"
+ },
+ {
+  "op": "repeal",
+  "by": "22/22 čl. 6",
+  "article": "čl. 190",
+  "through": "čl. 192"
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 7",
+  "article": "čl. 193",
+  "old": " I ZAŠTITE OBITELJI SA DJECOM",
+  "new": "",
+  "field": "part"
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 8",
+  "article": "čl. 193",
+  "old": " i zaštite obitelji sa djecom",
+  "new": "",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "8/26 čl. 1",
+  "article": "čl. 9",
+  "old": "Ministarstvo zdravstva rada i socijalne skrbi",
+  "new": "Ministarstvo zdravstva, rada, obitelji i socijalne politike",
+  "paragraph": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "8/26 čl. 2",
+  "article": "čl. 83",
+  "expect": "Ustanove se upisuju",
+  "paragraphs": [
+   "(1) Ustanova se osniva aktom o osnivanju ustanove.",
+   "(2) Osnivač ustanove iz članka 80. stavka (2) ovoga Zakona dužan je od Ministarstva zahtjevom zatražiti ocjenu sukladnosti akta o osnivanju sa zakonom u pogledu općih uvjeta za osnivanje reguliranih zakonom koji uređuje osnivanje i ustroj ustanova, te u pogledu vrste djelatnosti ustanove reguliranih ovim Zakonom.",
+   "(3) Osnivač ustanove može imenovati privremenog ravnatelja ustanove koji je ovlašten obaviti pripreme za početak rada ustanove, podnijeti zahtjev za ocjenu sukladnosti akta o osnivanju sa zakonom i podnijeti prijavu za upis u sudski registar.",
+   "(4) Uz zahtjev iz stavka (3) ovoga članka se prilaže original ili ovjerena preslika akta o osnivanju ustanove i odluke o imenovanju ukoliko je imenovan privremeni ravnatelj ustanove.",
+   "(5) Ministarstvo je dužno donijeti rješenje o ocjeni sukladnosti akta o osnivanju ustanove sa zakonom u roku od 30 dana od dana prijema urednog zahtjeva.",
+   "(6) Protiv rješenja kojim se utvrđuje da akt o osnivanju nije sukladan zakonu, osnivač može pokrenuti upravni spor pred nadležnim sudom.",
+   "(7) Na temelju akta o osnivanju i rješenja iz stavka (6) ovoga članka ustanova se upisuje u sudski registar."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "8/26 čl. 3",
+  "article": "čl. 84",
+  "expect": "Ministarstvo rješenjem",
+  "paragraphs": [
+   "(1) Ustanova može početi obavljati djelatnost nakon što Ministarstvo rješenjem utvrdi da su ispunjeni svi uvjeti za obavljanje djelatnosti.",
+   "(2) Opći uvjeti za obavljanje djelatnosti su:\na) da su utvrđeni osnovni zadaci, dugoročni ciljevi, plan i program rada ustanove,\nb) da je osiguran odgovarajući prostor i oprema za uspješan rad ustanove,\nc) da su osigurani potrebni stručni i drugi radnici ovisno o djelatnosti ustanove,\nd) da je utvrđen način financiranja i materijalna sredstva potrebna za rad ustanove,\ne) da je ustanova upisana u sudski registar i registar poreznih obveznika.",
+   "(3) Posebni uvjeti prostora, opreme i kadra za obavljanje djelatnosti utvrđuju se Pravilnikom koji donosi ministar zdravstva, rada, obitelji i socijalne politike (u daljnjem tekstu: ministar).",
+   "(4) Osnivač/privremeni ravnatelj ustanove Ministarstvu podnosi zahtjev za donošenje rješenja o ispunjavanju uvjeta za obavljanje djelatnosti ustanove.",
+   "(5) Uz zahtjev iz stavka (4) ovoga članka prilažu se dokazi o ispunjavanju općih uvjeta za obavljanje djelatnosti, i to original ili ovjerena preslika sljedećih dokumenata:\na) Akt o osnivanju ustanove i Statut ustanove,\nb) Zemljišnoknjižni izvadak kao dokaz vlasništva ili ugovor o zakupu poslovnog prostora zaključen na razdoblje koje ne može biti kraće od pet godina,\nc) Pravilnik o unutarnjem ustrojstvu i sistematizaciji radnih mjesta i popis kadra koji će biti uposlen s preslikama dokaza o stručnoj spremi.\nd) Izvadak iz sudskog registra i ID broj ustanove.",
+   "(6) U svrhu utvrđivanja ispunjavanja općih i posebnih uvjeta za obavljanje djelatnosti ustanove Ministarstvo imenuje tročlano Povjerenstvo koje obavlja očevid na licu mjesta i kroz Zapisnik konstatira utvrđeno činjenično stanje u pogledu prostora i opreme, te izrađuje Nalaz i mišljenje na temelju kojega se donosi Rješenje iz stavka (1) ovoga članka.",
+   "(7) Protiv rješenja iz stavka (1) ovoga članka nije dopuštena žalba, ali se može voditi upravni spor."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "8/26 čl. 4",
+  "article": "čl. 85",
+  "expect": "Kad se utvrdi",
+  "paragraphs": [
+   "(1) Ako se pri provedbi inspekcijskog nadzora utvrdi da ustanova ne zadovoljava propisane uvjete za obavljanje djelatnosti, određuje se rok u kojem je ustanova dužna otkloniti nedostatke.",
+   "(2) Ukoliko ustanova ne otkloni nedostatke u utvrđenom roku, županijski inspektor socijalne zaštite donosi rješenje o zabrani obavljanja djelatnosti socijalne skrbi.",
+   "(3) Županijski inspektor socijalne zaštite koji je donio rješenje iz stavka (2) ovoga članka dužan je o tome bez odlaganja obavijestiti Ministarstvo, te dostaviti isto Ministarstvu odmah po nastupanju izvršnosti."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/26 čl. 5",
+  "article": "čl. 88",
+  "after": 1,
+  "text": "(2) Na temelju izvršnog rješenja iz članka 85. stavak (2) ovoga Zakona, kao i temeljem prestanka rada ustanove iz stavka (1) ovoga članka Ministarstvo će donijeti rješenje kojim utvrđuje prestanak rada ustanove i izvršiti brisanje ustanove iz evidencije ustanova socijalne skrbi."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/26 čl. 5",
+  "article": "čl. 88",
+  "after": 2,
+  "text": "(3) Pravomoćno rješenje iz stavka (2) ovoga članka Ministarstvo dostavlja u sudski registar."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/26 čl. 6",
+  "article": "čl. 194",
+  "after": 1,
+  "text": "(2) Inspekcijski nadzor nad primjenom i izvršavanjem ovoga Zakona, drugih propisa te općih i pojedinačnih akata, kao i nad radom ustanove socijalne skrbi obavlja županijski inspektor socijalne zaštite."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/26 čl. 7",
+  "article": "čl. 195",
+  "after": 2,
+  "text": "(3) Novčanom kaznom od 5.000,00 do 10.000,00 KM kaznit će se za prekršaj ustanova ako počne obavljati djelatnost prije ishođenja rješenja iz članka 84. stavak (1) ovoga Zakona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/26 čl. 7",
+  "article": "čl. 195",
+  "after": 3,
+  "text": "(4) Novčanom kaznom od 500,00 do 5.000,00 KM kazniti će se i odgovorna osoba u ustanovi za prekršaj iz stavka (3) ovoga članka."
+ }
+]

@@ -6,6 +6,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-zapadnohercegovacki--education.md`: education and textbooks.
 `corpus/sources/canton-zapadnohercegovacki--health-and-planning.md`: health care, health institutions, spatial planning.
 `corpus/sources/canton-zapadnohercegovacki--police.md`: internal affairs and police pay.
+`corpus/sources/canton-zapadnohercegovacki--social-protection.md`: social protection, families with children, veterans.
 
 ## ŽZH: education, health (MH-211, MH-213)
 

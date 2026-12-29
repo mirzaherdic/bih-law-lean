@@ -96,6 +96,8 @@ GAZETTE_CHECKED = {
     ("rs/zakon-o-lovstvu", "čl. 23", "са са"):
         "the gazette page of Službeni glasnik Republike Srpske 63/24 prints 'у складу са са прописима' (text layer of the "
         "copy on lovcirs.com; the FAOLEX copy, bih234729, has the same; MH-2834)",
+    ("canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom", "čl. 96", "u u"):
+        "the issue 16/01 of Narodne novine ŽZH (text layer) prints 'organiziranja slobodnih aktivnosti u u cilju uspješnog'",
     ("canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-sa-djecom", "čl. 53", "овог овог"):
         "the gazette page of Službene novine Bosansko-podrinjskog kantona Goražde 8/22 (page 1944) prints 'тења права из члана 51. овог "
         "овог / Закона' (text layer of the issue on bpkg.gov.ba, read in MH-3049)",

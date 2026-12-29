@@ -5434,5 +5434,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOSocijalnojZastitiZastitiCiviln.lint_00531",
   "found_in": "MH-3049"
+ },
+ {
+  "id": "LINT-00544",
+  "category": "repeated_word",
+  "act": "canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-obitelji-sa-djecom",
+  "article": "čl. 96",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 238,
+  "evidence": "'u u' in čl. 96, the same word twice in a row. Checked: the issue 16/01 of Narodne novine ŽZH (text layer) prints 'organiziranja slobodnih aktivnosti u u cilju uspješnog'.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOSocijalnojZastitiZastitiCivil.lint_00544",
+  "found_in": "MH-3052"
  }
 ]
