@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2928 · Norms of four Central Election Commission by-laws: indirect elections (189), mandates (64), dormant mandates (35), declarations of assets (86); every paragraph and item read. Cross-references that miss their target listed in the notes. Doubts of BIH-0533 and BIH-2298 updated: no by-law settles a tied vote in a majority election. Candidate search filed as MH-2981.
 - 2026-12-29 · MH-2911 · Five bylaws of the Brčko Judicial Commission ingested (139 articles): work for the common good and its commissioners, special obligations, educational recommendations and discipline of juveniles. No amendment found; the gazette is not searchable. Extraction MH-2965 and candidate search MH-2966 filed.
 - 2026-12-29 · MH-2918 · Norms of four state bylaws on biometric data of foreigners (37/25, 46/25), passenger data (6/26) and border video surveillance (17/26): 231 norms, every paragraph and list item; candidate search filed as MH-2970
 - 2026-12-29 · MH-2908 · Ingested five FBiH bylaws: decrees on educational recommendations (11/15, 53 articles), the juvenile prison in Orašje (11/18, 6) and compensation for unfounded detention (6/13, 70/13, 5; 7/21 and 85/26 not found, so not the text in force), house rules in detention (57/03 with 104/24, found on a gazette page, 93), electronic monitoring (11/12, 18). Linter: no errors. Filed MH-2967 (norms) and MH-2968 (candidate search).

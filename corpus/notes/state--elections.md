@@ -68,3 +68,37 @@ Cross-references that miss their target or look wrong, kept as printed in `refs`
 | portal instruction čl. 12 st. 4 | st. 5 of the same article | the change of status is in st. 3 |
 
 Which provision fits is the extraction's reading, not a correction made by the Commission.
+
+## Central Election Commission by-laws on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928)
+
+Acts:
+- `state/uputstvo-o-postupku-provodjenja-posrednih-izbora-za-organe-vlasti-u-bosni-i-hercegovini-obuhvacenih-izbornim-zakonom-bosne-i-hercegovine` ("indirect-election instruction")
+- `state/uputstvo-o-dodjeli-i-prestanku-mandata` ("mandates instruction")
+- `state/uputstvo-o-stavljanju-mandata-u-mirovanje-i-aktiviranju-mandata-u-mirovanju` ("dormancy instruction")
+- `state/uputstvo-o-izgledu-i-nacinu-ispunjavanja-obrasca-izjave-o-imovinskom-stanju` ("asset declaration instruction")
+
+**Norms**: every paragraph and item of the four acts (189, 64, 35 and 86 norms).
+
+- **Passive rules** of the indirect-election instruction: the delivery of the election material is given to the bodies that conduct the election (to the municipal council or assembly in čl. 76
+  and 98), a candidate list to the body čl. 5, 24 and 84 name or else to the nominator. This is the extraction's reading.
+- **Delegates per canton** (čl. 21 st. 3): the ten items add up to 80, that is 23 Bosniaks, 23 Croats, 23 Serbs and 11 Others, as in čl. 10.10 of the election law.
+- **Repeat of an annulled election**: čl. 17, 55, 78 and 100 (st. 3) count the three days from the finality of the annulment; čl. 36 st. 2 (House of Peoples of the Federation) orders the repeat within
+  three days without waiting for it.
+- **Equal votes**: čl. 3 of the mandates instruction has a lot for identical quotients and for the seats kept for the constituent peoples and the Others. None of the four acts has a rule on
+  an equal number of votes in a majority election (BIH-0533, BIH-2298).
+- **Asset declaration čl. 7**: one norm per column of each table; the points 1) and 2) after item b) of st. 2 are further norms on that item.
+
+**Cross-references that miss their target**, kept as printed in `refs` (the last column is the extraction's reading, not a correction made by the Commission):
+
+| Where | Cites | Problem |
+|---|---|---|
+| Indirect-election and mandates instructions | election law čl. 2.9 st. 1 | the consolidated text has no numbered paragraph there |
+| Indirect-election čl. 20, 40, 58, 67, 81, 103; mandates čl. 15 | čl. 2.9 tač. 10 (certificates), tač. 12 (publication) | the consolidated text has these in tač. 12 and 14 |
+| Indirect-election čl. 66 st. 2; mandates čl. 14 | čl. 2.9 tač. 9 (results), tač. 14 (end of a mandate) | tač. 11 and 16 |
+| Indirect-election čl. 2; mandates čl. 3 | čl. 9.12 st. 2, st. 3 | čl. 9.12 has no paragraphs |
+| Indirect-election čl. 41 | čl. 11.12 st. 2 for the right to nominate | st. 1; st. 2 is on the number of candidates |
+| Indirect-election čl. 83 | '17a' | 1.7a; the norm's `refs` has čl. 1.7a |
+| Indirect-election čl. 38 st. 3 | the notice of st. 1 | the notice is in st. 2 |
+| Indirect-election čl. 83, 84 with 103a u, v | GG 1, GG 2 | čl. 83 has GG 1 for the names and čl. 84 GG 2 for the list; čl. 103a has them the other way round |
+| Indirect-election čl. 103a k | VN RS 3 | described as the ballot for the House of Peoples of the Federation; čl. 51 has it for the Council of Peoples of RS |
+| Asset declaration čl. 4; mandates čl. 15 st. 3 | čl. 15.8 st. 1 and 2 for the time limits | st. 1 is on the end of the mandate, st. 2 on the instruction; the time at its start is in čl. 15.7 st. 1 |

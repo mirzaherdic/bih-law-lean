@@ -84,6 +84,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Data protection laws (MH-1424, MH-106; the state Zakon o zaštiti ličnih podataka 12/25) | `conventions/data-protection.md` |
 | By-laws of the Central Election Commission on voting, counting and complaints (MH-2919) | `conventions/elections.md` |
 | By-laws of the Central Election Commission on candidacy, the order on the ballot and media (MH-2927) | `conventions/elections.md` |
+| By-laws of the Central Election Commission on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928) | `conventions/elections.md` |
 | Electricity laws (MH-1454, the FBiH Zakon o električnoj energiji 60/23) | `conventions/energy-and-communal-services.md` |
 | Value keys of electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |
 | Lists in electricity laws (MH-1454) | `conventions/energy-and-communal-services.md` |

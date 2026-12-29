@@ -23,3 +23,11 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index: `cor
 - A rule that frees a party from collecting signatures, or says that it does not, is a `definition` with the mandate or the signatures already held as a condition, as in čl. 4.5 of the election law.
   A fee has one norm per kind of applicant and body, with `amount_km`.
 - Further value keys: `document_age_max_days`, `period_months`, `period_days`, `period_minutes`, `silence_hours`, `minutes_min` (as in the election law), `period_start_days_before`, `length_min_characters`.
+- By-laws of the Central Election Commission on mandates, indirect elections, dormant mandates and declarations of assets (MH-2928) use, besides the addressees above and those of the
+  election law (`person elected to a legislative body`, `elected member of a body of government`, `candidate replacing a person with a dormant mandate`): `nominator of the list`,
+  `bodies competent for conducting the election` (organi nadležni za provođenje izbora), `president or chair of the competent body of government`,
+  `Elections Section of the Central Election Commission of BiH` (Odsjek za izbore), `elected official` (izabrani zvaničnik, declaration of assets).
+- An instruction that repeats one procedure for each body: every norm has the condition `election of … to …` naming the body, unless its action already names it, and parallel articles have
+  the same wording, so that a search can pair them.
+- More value keys: `effect_day` (takes effect on the N-th day), `canton` (its number), `count_bosniak`, `count_croat`, `count_serb`, `count_others` (seats per group; `count` is the sum).
+- References to the election law are kept as the by-law prints them, also where the number does not fit the consolidated text in `corpus/` (`corpus/notes/state--elections.md`).
