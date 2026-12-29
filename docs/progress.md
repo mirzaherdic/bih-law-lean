@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-29 · MH-2891 · Extracted the state and FBiH misdemeanour bylaws (record 43/18 with forms, request forms 5/10 and 105/14, ne bis in idem instruction 66/21): 191 norms, coverage complete. Candidate search filed as MH-2949
 - 2026-12-29 · MH-2886 · Laws on free legal aid ingested: Sarajevo (1/12 with 26/14, 40/17, 19/23), Zeničko-dobojski (1/14, with its two rulebooks of 2/14 and their 13 forms), Tuzlanski (17/23); lint: no error. Sarajevo's rulebook 47/12 is unavailable and Tuzlanski's two rulebooks were not found. Norms: MH-2945, then the candidate search with Zapadnohercegovački.
 - 2026-12-29 · MH-2868 · Ingested the state Zakon o imunitetu BiH (37/03 with 75/09, 13 articles) and the Statut Grada Mostara (4/04 with 8/09, 58 articles; the change 15/10 not found). The law on a vacancy in the Presidency (21/00) is on record in English only and was not ingested; the changes of the rules of the Constitutional Court of FBiH (26/23, 37/24, 98/25) were again not found. Extraction: MH-2933.
 - 2026-12-29 · MH-2871 · Ingested the UN conventions on the rights of the child, against torture and on racial discrimination (UNMIK Bosnian translations) and four protocols (Međunarodni ugovori 5/02, 8/08, 2/18): 203 articles, no norms yet. Filed MH-2935 (norms) and MH-2936 (Optional Protocol to the women's convention).

@@ -187,7 +187,8 @@ Acts: `fbih/krivicni-zakon-federacije-bosne-i-hercegovine`
 
 Act: `fbih/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka` (105/14)
 
-- **Not extracted yet.** In force on 3. 1. 2015 (reckoned). Sources, and the FBiH acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
+- **Extracted** (MH-2891): 16 norms; every paragraph and item linked, no review record. Conventions: `corpus/conventions/misdemeanours.md`, same issue; the norms are written in `scripts/corpus/misdemeanour_bylaws_norms.txt`.
+- In force on 3. 1. 2015 (reckoned). Sources, and the FBiH acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
 - **Leads, not findings** (read at ingest, not searched):
   - 105/14 čl. 3 c) asks for a foreigner's passport number only; the FBiH law's čl. 62 st. 1 item 3 also for the state that issued it and the date of birth;
   - gap: FBiH čl. 99 st. 5 and čl. 102 st. 3 call for acts the act lists of 2014 to 2026 do not show; the acts of 2007 rest on the law 31/06, ended by čl. 113.

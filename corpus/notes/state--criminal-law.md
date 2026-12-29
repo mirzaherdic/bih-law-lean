@@ -7,7 +7,8 @@ Part of `corpus/notes/state.md`, which names the other parts.
 Acts: `state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-prekrsajne-evidencije` (43/18), `state/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka` (5/10), `state/uputstvo-za-postupanje-u-krivicnim-i-prekrsajnim-predmetima-u-situacijama-kada-postoji-mogucnost-povrede-nacela-ne-bis-in-idem` (66/21)
 
 - The FBiH rulebook 105/14: `corpus/notes/fbih--criminal-law.md`, same issue.
-- **Not extracted yet.** Sources, and the acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
+- **Extracted** (MH-2891): 43/18 131 norms (20 of them on forms 1 to 8), 5/10 17, 66/21 27; every paragraph and item linked, no review record. Conventions: `corpus/conventions/misdemeanours.md`, same issue; the norms are written in `scripts/corpus/misdemeanour_bylaws_norms.txt`.
+- Sources, and the acts left out: `corpus/sources/state--criminal-law.md`, the section of this issue.
 - **In force** (reckoned): 43/18 on 4. 7. 2018, 66/21 on 6. 11. 2021; 5/10 by its čl. 6 on its adoption, 4. 1. 2010, before its publication on 25. 1. 2010.
 - **Leads, not findings** (read at ingest, not searched):
   - BIH-3035 (who adopts the state rulebook): 43/18 was adopted by the Minister under čl. 37 of the law, and can now be cited;

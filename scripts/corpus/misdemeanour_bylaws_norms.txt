@@ -1,0 +1,197 @@
+# Norms of the state and FBiH misdemeanour bylaws, written by hand after reading each article and form (MH-2891).
+# Format and codes: scripts/corpus/misdemeanour_bylaws_norms.py.
+@ state/pravilnik-o-sadrzaju-i-nacinu-vodjenja-prekrsajne-evidencije
+1 | d | RB | what the Rulebook covers: the bodies competent to enter data in the record of misdemeanours and sanctions imposed, the procedure of entering and processing data, the right of access, and the bodies competent to give data from the record |  |  |  | ZOP
+2.1.a | d | RB | record of misdemeanours and sanctions imposed (electronic record): the electronic record at the level of BiH with data on misdemeanours, fines, other sanctions, costs and other data, entered and processed by the competent bodies and courts and technically run and maintained by the Agency for Identification Documents, Registers and Data Exchange of BiH
+2.1.b | d | RB | competent bodies for entering and processing data: the four kinds of bodies of points 1) to 4) |  |  | Nadležni organi za unos i obradu podataka u elektronsku evidenciju podataka su:
+2.1.1 | d | RB | competent bodies include police bodies of all levels of government in BiH |  |  |  | čl. 2 st. 1 tač. b
+2.1.2 | d | RB | competent bodies include institutions and administrative bodies of all levels of government in BiH |  |  |  | čl. 2 st. 1 tač. b
+2.1.3 | d | RB | competent bodies include legal persons with public powers competent, directly or indirectly, to impose misdemeanour sanctions |  |  |  | čl. 2 st. 1 tač. b
+2.1.4 | d | RB | competent bodies include the courts in BiH competent for first-instance and second-instance misdemeanour proceedings |  |  | nadležni sudovi...prekršajnih postupaka. | čl. 2 st. 1 tač. b
+2.1.c | d | RB | address of residence of a natural person: the address in the record of permanent and temporary residence of citizens of BiH that the Agency technically runs and maintains
+2.1.d | d | RB | address of the seat of a legal person: the place of the registered activity entered in the court register, where a domestic legal person or the representative office of a foreign one carries on that activity in BiH
+2.1.e | d | RB | punished person (kažnjeni): a person found responsible for a misdemeanour by a final misdemeanour order (konačan) or a final decision (pravosnažno rješenje)
+2.1.f | d | RB | agreement on the sanction: the written agreement with the details of the sanction agreed by the authorized body and the defendant, which the authorized body submits to the court for approval with the request to open proceedings
+2.2 | d | RB | expressions in one grammatical gender refer to men and women without discrimination
+3.1 | d | RB | the electronic record contains data on all natural, legal and responsible persons on whom misdemeanour sanctions were imposed | the misdemeanour was committed in the territory of BiH
+3.2 | o | AG | set up, with the competent bodies, the operational and technical solutions by which the electronic record is kept |  |  | Elektronska evidencija podataka vodi se...nadležnim organima
+3.2 | o | AG | inform the Ministry of Justice of BiH in good time of changes to the technical solutions | technical solutions change |  | o izmjenama tehničkih rješenja...Bosne i Hercegovine
+3.3 | o | CA | enter and process data on the basis of issued misdemeanour orders and decisions imposing a fine or a protective measure, data on deprivation of liberty for non-payment or on replacement of the fine by work for the common good or for the local community, and data on their enforcement | PASSIVE
+3.4 | o | CA | link in the electronic record the number of the court's decision with the unique number of the misdemeanour order entered by the authorized official | the defendant who received a misdemeanour order asks for a court decision;PASSIVE |  | Ako okrivljeni...elektronsku evidenciju podataka.
+3.4 | d | RB | the numbers are linked to follow and control the collection of the misdemeanour order or the realisation of the request to open proceedings |  |  | Povezivanje broja...prekršajnog postupka.
+3.5 | p | AB | keep its own misdemeanour record on domestic and foreign natural and legal persons and prescribe its content and keeping | in accordance with the ZOP and the ZZLP |  |  | ZOP;ZZLP
+4.1.a | o | CA | enter in the electronic record, for a natural person: the unique personal number (JMBG) | PASSIVE
+4.1.b | o | CA | enter in the electronic record, for a natural person: first name, first name of one parent and surname | PASSIVE
+4.1.c | o | CA | enter in the electronic record, for a natural person: maiden name | PASSIVE
+4.1.d | o | CA | enter in the electronic record, for a natural person: sex | PASSIVE
+4.1.e | o | CA | enter in the electronic record, for a natural person: date, place and state of birth | PASSIVE
+4.1.f | o | CA | enter in the electronic record, for a natural person: address of residence, municipality and state | PASSIVE
+4.1.g | o | CA | enter in the electronic record, for a natural person: citizenship | PASSIVE
+4.1.h | o | CA | enter in the electronic record, for a natural person: place of employment and capacity | PASSIVE
+4.1.i | o | CA | enter in the electronic record, for a natural person: passport number | the person is a foreigner;PASSIVE
+4.1.j | o | CA | enter in the electronic record, for a natural person: name of the competent body or court that imposed the sanction | PASSIVE
+4.1.k | o | CA | enter in the electronic record, for a natural person: number and date of the decision, or unique number and date of issue of the misdemeanour order | PASSIVE
+4.1.l | o | CA | enter in the electronic record, for a natural person: date of sending the decision or the misdemeanour order | PASSIVE
+4.1.m | o | CA | enter in the electronic record, for a natural person: date and manner of service of the decision or the misdemeanour order | PASSIVE
+4.1.n | o | CA | enter in the electronic record, for a natural person: date on which the decision became final, or the misdemeanour order final and enforceable | PASSIVE
+4.1.o | o | CA | enter in the electronic record, for a natural person: name of the misdemeanour | PASSIVE
+4.1.p | o | CA | enter in the electronic record, for a natural person: place, date and time of the misdemeanour | PASSIVE
+4.1.r | o | CA | enter in the electronic record, for a natural person: the regulation and provisions applied | PASSIVE
+4.1.s | o | CA | enter in the electronic record, for a natural person: the sanctions and measures imposed | PASSIVE
+4.1.t | o | CA | enter in the electronic record, for a natural person: the agreement on the sanction | PASSIVE
+4.1.u | o | CA | enter in the electronic record, for a natural person: amount of the damage and of the costs of the proceedings | PASSIVE
+4.1.v | o | CA | enter in the electronic record, for a natural person: later changes of the data (effect of regular and extraordinary legal remedies) | PASSIVE
+4.1.z | o | CA | enter in the electronic record, for a natural person: data on the enforcement of the fine and the protective measure | PASSIVE
+4.1.x | o | CA | enter in the electronic record, for a natural person: number of the budget organisation | PASSIVE
+4.1.y | o | CA | enter in the electronic record, for a natural person: release from paying the second half of the fine because responsibility was accepted and half of the fine was paid in time | PASSIVE
+4.1.q | o | CA | enter in the electronic record, for a natural person: data on the costs of the proceedings paid | PASSIVE
+4.1.w | o | CA | enter in the electronic record, for a natural person: data on the deletion of sanctions and measures | PASSIVE
+4.2.a | o | CA | enter in the electronic record, for a legal person: the name | PASSIVE
+4.2.b | o | CA | enter in the electronic record, for a legal person: the seat (address, municipality and state) | PASSIVE
+4.2.c | o | CA | enter in the electronic record, for a legal person: the unique identification number | PASSIVE
+4.2.d | o | CA | enter in the electronic record, for a legal person: the name, seat and number in the register or other record of the state of the seat and, where it has a representative office in BiH, the number of entry in the Register of representative offices of foreign persons in BiH | the legal person is foreign;PASSIVE
+4.2.e | o | CA | enter in the electronic record, for a legal person: name of the competent body or court that imposed the sanction | PASSIVE
+4.2.f | o | CA | enter in the electronic record, for a legal person: number and date of the decision, or unique number and date of the misdemeanour order | PASSIVE
+4.2.g | o | CA | enter in the electronic record, for a legal person: date on which the decision became final, or the misdemeanour order final and enforceable | PASSIVE
+4.2.h | o | CA | enter in the electronic record, for a legal person: manner and date of service of the decision or the misdemeanour order | PASSIVE
+4.2.i | o | CA | enter in the electronic record, for a legal person: date of sending the decision or the misdemeanour order | PASSIVE
+4.2.j | o | CA | enter in the electronic record, for a legal person: name of the misdemeanour | PASSIVE
+4.2.k | o | CA | enter in the electronic record, for a legal person: place, date and time of the misdemeanour | PASSIVE
+4.2.l | o | CA | enter in the electronic record, for a legal person: the regulation and provisions applied | PASSIVE
+4.2.m | o | CA | enter in the electronic record, for a legal person: the sanctions and measures imposed | PASSIVE
+4.2.n | o | CA | enter in the electronic record, for a legal person: the agreement on the sanction | PASSIVE
+4.2.o | o | CA | enter in the electronic record, for a legal person: amount of the damage and of the costs of the proceedings | PASSIVE
+4.2.p | o | CA | enter in the electronic record, for a legal person: later changes of the data (effect of regular and extraordinary legal remedies) | PASSIVE
+4.2.r | o | CA | enter in the electronic record, for a legal person: data on the enforcement of the fine and the protective measure | PASSIVE
+4.2.s | o | CA | enter in the electronic record, for a legal person: number of the budget organisation | PASSIVE
+4.2.t | o | CA | enter in the electronic record, for a legal person: release from paying the second half of the fine because responsibility was accepted and half of the fine was paid in time | PASSIVE
+4.2.u | o | CA | enter in the electronic record, for a legal person: data on the costs of the proceedings paid | PASSIVE
+4.2.v | o | CA | enter in the electronic record, for a legal person: data on the deletion of sanctions and measures | PASSIVE
+5.1 | o | AB | enter the data on the sanctions imposed, through its authorized official | it issued the misdemeanour order |  | Unos podataka...izdao prekršajni nalog
+5.1 | o | CT | enter the data on the sanctions imposed, through its authorized official | it made the decision on the misdemeanour |  | Unos podataka o izrečenim prekršajnim sankcijama vrši … ovlašteno službeno lice suda koji je donio rješenje o prekršaju.
+5.2 | o | CT | enter in the misdemeanour record that the authorized body opened proceedings by a request; the court that makes the decision on the request enters it | the authorized body opened proceedings against the defendant by submitting a request to open proceedings
+5.3 | o | CT | enter in the misdemeanour record the approved agreement on the sanction | the authorized body submitted the agreement with the request to open proceedings
+5.4 | o | body competent to enforce the protective measure (organ nadležan za izvršenje mjere) | enter the data on the enforcement of the protective measure
+5.5 | o | CT | enter the data on deprivation of liberty for non-payment and on replacement of the fine by work for the common good or for the local community
+5.6 | o | AB | deliver the data without delay to another body designated by the higher body, to be entered in the misdemeanour record | it cannot enter the data electronically |  | Ukoliko nadležni organ … nema mogućnost elektronskim putem unijeti podatak u prekršajnu evidenciju, dužan je bez odgađanja te podatke dostaviti drugom organu određenom od višeg organa … radi unosa podataka u prekršajnu evidenciju.
+5.6 | o | CT | deliver the data without delay to another court designated by the president of the next higher court, to be entered in the misdemeanour record | it cannot enter the data electronically |  | sud nema mogućnost elektronskim putem unijeti podatak u prekršajnu evidenciju, dužan je bez odgađanja te podatke dostaviti … drugom sudu...prekršajnu evidenciju.
+5.6 | c | higher body (viši organ) | designate the other body that enters the data for a body that cannot enter them electronically |  |  | drugom organu određenom od višeg organa
+5.6 | c | president of the next higher court (predsjednik neposrednog višeg suda) | designate the other court that enters the data for a court that cannot enter them electronically |  |  | drugom sudu određenom od predsjednika neposrednog višeg suda
+6.1 | o | CA | identify the data on sanctions by the unique number of the misdemeanour order approved by the Ministry of Justice of BiH, or by the unique number of the court's decision | PASSIVE
+6.2 | o | CA | print the unique number also on the payment slip served on the party, in the field 'Poziv na broj' | a fine is imposed;PASSIVE |  |  | čl. 6 st. 1
+6.3 | o | CA | record as a debt in the electronic record all unpaid fines and costs of proceedings still being enforced | in accordance with čl. 40 st. 2 of the ZOP;PASSIVE |  |  | ZOP čl. 40 st. 2
+6.4 | o | CA | record in the electronic record the data on payments of fines to the accounts of public revenue | PASSIVE |  | Podaci o uplatama...elektronskoj evidenciji podataka.
+6.4 | o | AB | enter the data on the payment in the electronic record | exceptionally;the party submits proof that the payment was made to the payment account |  | Izuzetno...u elektronsku evidenciju podataka.
+6.5 | d | RB | the added fee of čl. 31 st. 2 of the ZOP is set automatically in the electronic record |  |  |  | ZOP čl. 31 st. 2
+6.6 | d | RB | the limitation periods for enforcing protective measures (čl. 23 and 25 of the ZOP) are computed automatically in the electronic record |  |  |  | ZOP čl. 23;ZOP čl. 25
+7 | p | CA | access without hindrance the data in the electronic record through the single information system of the Agency | it is a competent body of čl. 2 st. 1 tač. b;the text names no purpose or proceeding |  |  | čl. 2 st. 1 tač. b
+8.1 | c | RN | give data from the misdemeanour record on punished natural persons | only if justified reasons exist |  | Organi unutrašnjih poslova nadležni po mjestu prebivališta za fizička lica … podatke iz prekršajne evidencije za kažnjena fizička … lica mogu dati samo ako za to postoje opravdani razlozi
+8.1 | c | RL | give data from the misdemeanour record on punished legal persons | only if justified reasons exist |  | nadležni registarski sud za pravna lica podatke iz prekršajne evidencije za kažnjena … pravna lica mogu dati samo ako za to postoje opravdani razlozi
+8.1 | x | RK | give data on punished natural and legal persons unless justified reasons exist, in the three cases of points a) to c) |  |  | podatke iz prekršajne evidencije...i to: | ZOP čl. 39 st. 1
+8.1.a | p | RK | give data to another court, the competent prosecutor's office and the bodies of čl. 39 st. 2 of the ZOP | justified reasons exist |  |  | ZOP čl. 39 st. 2
+8.1.b | p | RK | give data at the reasoned request of a competent authority or a person of čl. 39 st. 3 of the ZOP | justified reasons exist;the request states reasons |  |  | ZOP čl. 39 st. 3
+8.1.c | p | RK | give citizens data on whether they were punished for misdemeanours | justified reasons exist;at the citizen's personal request |  |  | ZOP čl. 39 st. 6
+8.2 | o | RN | issue certificates on whether natural persons were punished for misdemeanours | at the written request of the natural person;on the basis of čl. 162 of the ZUP |  |  | čl. 8 st. 1;ZUP čl. 162
+8.3 | d | RB | the forms annexed to the Rulebook are its integral part |  |  | U prilogu...kako slijedi:
+8.3.a | d | RB | form 1: request of a natural person for data from the misdemeanour record |  | form_number=1 |  | Obrazac broj 1
+8.3.b | d | RB | form 2: request of a legal person for data from the misdemeanour record |  | form_number=2 |  | Obrazac broj 2
+8.3.c | d | RB | form 3: certificate of the competent body on the data in the misdemeanour record for a natural person |  | form_number=3 |  | Obrazac broj 3
+8.3.d | d | RB | form 4: certificate of the competent court on the data in the misdemeanour record for a legal person |  | form_number=4 |  | Obrazac broj 4
+8.3.e | d | RB | form 5: request of a court, prosecutor's office or body of čl. 39 st. 2 of the ZOP for data on a natural person |  | form_number=5 |  | Obrazac broj 5;ZOP čl. 39 st. 2
+8.3.f | d | RB | form 6: request of a court, prosecutor's office or body of čl. 39 st. 2 of the ZOP for data on a legal person |  | form_number=6 |  | Obrazac broj 6;ZOP čl. 39 st. 2
+8.3.g | d | RB | form 7: data from the misdemeanour record for a natural person |  | form_number=7 |  | Obrazac broj 7
+8.3.h | d | RB | form 8: data from the misdemeanour record for a legal person |  | form_number=8 |  | Obrazac broj 8
+8.4 | x | RK | state in the certificates data on a deleted sanction | the sanction was deleted
+8.5 | x | RK | give data on a deleted decision on a penalty to anyone but the competent court or prosecutor's office in connection with misdemeanour proceedings against that person | the decision on the penalty was deleted |  |  | ZOP čl. 39 st. 4
+9.1 | o | AG | draw up once a year a report on the uncollected fines that can be collected for three years, and deliver it to the Ministry of Justice of BiH, the Federal Ministry of Justice, the Ministry of Justice of Republika Srpska and the Judicial Commission of the Brčko District, so that they are collected and do not become time-barred and deleted |  | reports_per_year=1
+9.1 | d | RB | uncollected fines have a collection period (rok naplativosti) of three years from the day the fine was entered in the electronic record | stated as a description of the fines of the yearly report | deadline_years=3, deadline_from=entry of the fine in the electronic record | novčanim kaznama...elektronsku evidenciju podataka
+9.2 | d | RB | sanctions are deleted from the misdemeanour record automatically, in the manner and within the periods of čl. 37 st. 2 and 3 and čl. 38 of the ZOP | the text cites čl. 37 st. 2 and 3 as printed; the bars to deletion are in čl. 37 st. 4 |  |  | ZOP čl. 37 st. 2;ZOP čl. 37 st. 3;ZOP čl. 38
+10 | o | AG | protect the data entered in the misdemeanour record, in accordance with the regulations on the matter
+11.1 | d | RB | the misdemeanour record and the acts on the basis of which its data are entered are an official secret
+11.2 | o | CA | ensure the secrecy of the data when processing them, in accordance with the ZZLP; the duty binds the body and its authorized officials | it is a competent body of čl. 2 st. 1 tač. b, printed as čl. 2 st. 2 tač. b |  |  | čl. 2 st. 1 tač. b;ZZLP
+12 | o | RK | keep permanently the data on misdemeanour sanctions kept under the earlier regulations | PASSIVE
+13 | d | RB | the Rulebook on the content and keeping of the misdemeanour record 25/09 ceases to apply when this Rulebook enters into force
+14 | d | RB | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8
+F1 | o | natural person asking for data (podnosilac zahtjeva) | state in the request on form 1 the name and address, the date, the body asked, first name, surname, maiden name, personal number, sex, name of one parent, date, place and state of birth, citizenship, residence, place of employment and capacity, and for foreigners the passport number, and sign it |  | form_number=1 | #1-18 … #22 | čl. 8 st. 3 tač. a
+F1 | o | natural person asking for data (podnosilac zahtjeva) | state what the data are needed for and explain the legal basis of the request |  | form_number=1 | #19-20 | čl. 8 st. 1 tač. c
+F1 | o | natural person asking for data (podnosilac zahtjeva) | fill in the form legibly in block letters or by typewriter |  | form_number=1 | #23
+F2 | o | legal person asking for data (podnosilac zahtjeva) | state in the request on form 2 the name and seat, the number and date, the court asked, the name, seat and unique identification number of the legal person, with the signature of its authorized person |  | form_number=2 | #1-13 … #17 | čl. 8 st. 3 tač. b
+F2 | o | legal person asking for data (podnosilac zahtjeva) | state what the data are needed for and explain the legal basis of the request |  | form_number=2 | #14-15 | čl. 8 st. 1 tač. b
+F2 | o | legal person asking for data (podnosilac zahtjeva) | fill in the form legibly in block letters or by typewriter |  | form_number=2 | #18
+F3 | o | RN | issue the certificate for a natural person on form 3, on the basis of čl. 162 of the ZUP, with the person's name, maiden name, name of one parent, personal number, sex, birth, residence, citizenship, place of employment and capacity and passport number for foreigners, and with seal and signature | at the person's request | form_number=3 | #1-16 … #30-32 | čl. 8 st. 2;čl. 8 st. 3 tač. c;ZUP čl. 162
+F3 | o | RN | state in the certificate that the person was not punished or was punished and, for each penalty: number and date of the decision or misdemeanour order, date it became final (and enforceable), body or court that imposed the sanction, name, place, date and time of the misdemeanour, provisions applied, sanctions and measures (amount of the single fine; kind, duration and start of the protective measure), damage and costs, other sanctions |  | form_number=3 | #17-29 | čl. 8 st. 4
+F4 | o | RL | issue the certificate for a legal person on form 4, on the basis of čl. 8 of this Rulebook, with the name, seat and unique identification number of the legal person, and with seal and signature | at request | form_number=4 | #1-13 … #27-29 | čl. 8;čl. 8 st. 3 tač. d
+F4 | o | RL | state in the certificate that the legal person was not punished or was punished and, for each penalty: number and date of the decision or misdemeanour order, date it became final (and enforceable), body or court that imposed the sanction, name, place, date and time of the misdemeanour, provisions applied, sanctions and measures (amount of the single fine; kind, duration and start of the protective measure), damage and costs, other sanctions |  | form_number=4 | #14-26 | čl. 8 st. 4
+F5 | o | court, prosecutor's office or body of čl. 39 st. 2 of the ZOP asking for data | state in the request on form 5 its name and seat, the number and date, the body asked and its seat, and the natural person's name, maiden name, personal number, sex, name of one parent, birth, citizenship, place of employment and capacity, residence and passport number for foreigners, with seal and signature |  | form_number=5 | #1-21 … #24-26 | čl. 8 st. 3 tač. e;ZOP čl. 39 st. 2
+F5 | o | court, prosecutor's office or body of čl. 39 st. 2 of the ZOP asking for data | state what the data are needed for and explain the legal basis of the request |  | form_number=5 | #22-23 | čl. 8 st. 1 tač. a
+F6 | o | court, prosecutor's office or body of čl. 39 st. 2 of the ZOP asking for data | state in the request on form 6 its name and seat, the number and date, the court asked and its seat, and the name, unique identification number and seat of the legal person, with seal and signature |  | form_number=6 | #1-17 … #20-22 | čl. 8 st. 3 tač. f;ZOP čl. 39 st. 2
+F6 | o | court, prosecutor's office or body of čl. 39 st. 2 of the ZOP asking for data | state what the data are needed for and explain the legal basis of the request |  | form_number=6 | #18-19 | čl. 8 st. 1 tač. a
+F7 | o | RN | give the data on a natural person on form 7, on the basis of čl. 39 st. 3 of the ZOP, with the person's name, maiden name, personal number, sex, name of one parent, birth, citizenship, place of employment and capacity, passport number for foreigners and residence, and with seal and signature |  | form_number=7 | #1-17 … #31-32 | čl. 8 st. 3 tač. g;ZOP čl. 39 st. 3
+F7 | o | RN | state for the natural person: number and date of the decision or misdemeanour order, date it became final (and enforceable), body or court that imposed the sanction, name, place, date and time of the misdemeanour, provisions applied, sanctions and measures (amount of the single fine; kind, duration and start of the protective measure), damage and costs, other sanctions, deletion of the sanction |  | form_number=7 | #18-29
+F7 | x | RN | give data on deleted sanctions to anyone but the competent court or prosecutor's office | the sanction was deleted | form_number=7 | #30 | čl. 8 st. 5;ZOP čl. 39 st. 4
+F8 | o | RL | give the data on a legal person on form 8, on the basis of čl. 39 st. 2 of the ZOP, with the name, unique identification number and seat of the legal person, and with seal and signature |  | form_number=8 | #1-13 … #27-28 | čl. 8 st. 3 tač. h;ZOP čl. 39 st. 2
+F8 | o | RL | state for the legal person: number and date of the decision or misdemeanour order, date it became final (and enforceable), body or court that imposed the sanction, name, place, date and time of the misdemeanour, provisions applied, sanctions and measures (amount of the single fine; kind, duration and start of the protective measure), damage and costs, other sanctions, deletion of the sanction |  | form_number=8 | #14-25
+F8 | x | RL | give data on deleted sanctions to anyone but the competent court or prosecutor's office | the sanction was deleted | form_number=8 | #26 | čl. 8 st. 5;ZOP čl. 39 st. 4
+@ state/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka
+1 | d | RB | what the Rulebook covers: the form of the request to open misdemeanour proceedings
+2.1 | o | AB | print the form in two copies on white A4 paper | PASSIVE | copies=2
+3.1 | d | RB | the form contains the data of points a) to h), in accordance with čl. 35 st. 1 of the ZOP |  |  | U skladu...slijedeće podatke: | ZOP čl. 35 st. 1
+3.1.a | o | AB | state in the request the name of the authorized body that submits it |  |  |  | ZOP čl. 35 st. 1
+3.1.b | o | AB | state in the request the misdemeanour and the title and article of the regulation that lays it down |  |  |  | ZOP čl. 35 st. 1
+3.1.c | o | AB | state in the request the defendant's name and, if known, permanent address, unique personal number and place of employment, and for foreigners also the passport number | the defendant is a natural person |  |  | ZOP čl. 35 st. 1
+3.1.d | o | AB | state in the request the defendant's name, seat and unique identification number | the defendant is a legal person |  |  | ZOP čl. 35 st. 1
+3.1.e | o | AB | state in the request the facts that determine the legal qualification, the place, date and time and other circumstances needed |  |  |  | ZOP čl. 35 st. 1
+3.1.f | o | AB | state in the request the estimated compensation and other costs |  |  |  | ZOP čl. 35 st. 1
+3.1.g | o | AB | state in the request the proposed evidence |  |  |  | ZOP čl. 35 st. 1
+3.1.h | o | AB | put on the request the signature of its authorized representative |  |  |  | ZOP čl. 35 st. 1
+4.1 | o | AB | fill in the form legibly in block letters or by typewriter | PASSIVE
+4.2 | o | AB | deliver one copy of the request to the competent court and the other to the defendant, in person or by post
+4.3 | o | AB | deliver the enclosures in accordance with the ZOP together with the copy of the request |  |  |  | čl. 4 st. 2;ZOP
+5 | d | RB | the form of the request is an integral part of the Rulebook
+6 | d | RB | enters into force on the day it is adopted |  |  | stupa na snagu danom donošenja
+6 | o | Minister of Justice of BiH | publish the Rulebook in the Službeni glasnik BiH | PASSIVE |  | objavit će se u "Službenom glasniku BiH"
+@ fbih/pravilnik-o-obrascu-zahtjeva-za-pokretanje-prekrsajnog-postupka
+1 | d | RB | what the Rulebook covers: the form of the request to open misdemeanour proceedings
+2 | o | AB | print the form in two copies on white A4 paper | PASSIVE | copies=2
+3 | d | RB | the form contains the data of points a) to h), in accordance with čl. 62 st. 1 of the ZOP |  |  | U skladu...slijedeće podatke: | ZOP čl. 62 st. 1
+3..a | o | AB | state in the request the name of the authorized body that submits it |  |  |  | ZOP čl. 62 st. 1
+3..b | o | AB | state in the request the misdemeanour and the title and article of the regulation that lays it down |  |  |  | ZOP čl. 62 st. 1
+3..c | o | AB | state in the request the defendant's name and, if known, permanent address, unique personal number and place of employment, and for foreigners also the passport number | the defendant is a natural person |  |  | ZOP čl. 62 st. 1
+3..d | o | AB | state in the request the defendant's name, seat and unique identification number | the defendant is a legal person |  |  | ZOP čl. 62 st. 1
+3..e | o | AB | state in the request the facts that determine the legal qualification, the place, date and time and other circumstances needed |  |  |  | ZOP čl. 62 st. 1
+3..f | o | AB | state in the request the estimated compensation and other costs |  |  |  | ZOP čl. 62 st. 1
+3..g | o | AB | state in the request the proposed evidence |  |  |  | ZOP čl. 62 st. 1
+3..h | o | AB | put on the request the signature of its authorized representative |  |  |  | ZOP čl. 62 st. 1
+4.1 | o | AB | fill in the form legibly in block letters or by typewriter | PASSIVE
+4.2 | o | AB | deliver one copy of the request to the competent court and the other to the defendant, in person or by post
+4.3 | o | AB | deliver the enclosures in accordance with the ZOP together with the copy of the request |  |  |  | čl. 4 st. 2;ZOP
+5 | d | RB | the form of the request is in the annex of the Rulebook and is its integral part
+6 | d | RB | enters into force on the eighth day from publication in the Službene novine Federacije BiH |  | days_after_publication=8
+@ state/uputstvo-za-postupanje-u-krivicnim-i-prekrsajnim-predmetima-u-situacijama-kada-postoji-mogucnost-povrede-nacela-ne-bis-in-idem
+1.1 | d | IN | what the Instruction covers: how the organisational units of the Indirect Taxation Authority act and cooperate when opening proceedings for an unlawful act with elements of a misdemeanour and of a criminal offence in indirect taxation, so as to apply ne bis in idem
+1.2 | d | IN | aim: to avoid a breach of ne bis in idem and ensure timely action of all organisational units of the Indirect Taxation Authority when an act is assessed to have elements of a misdemeanour and of a criminal offence in indirect taxation
+2 | d | IN | words in one gender refer to both genders without discrimination
+3 | d | IN | ne bis in idem: no one may be tried again for an act for which they were already tried and a final court decision was made
+4 | d | IN | applies to the Sector for Business Services, the Customs Sector, the Tax Sector and the Law Enforcement Sector of the Indirect Taxation Authority, in misdemeanour proceedings and when reporting the perpetrator of a criminal offence
+5.1 | o | UN | notify in writing the law enforcement section of the competent regional centre before opening misdemeanour proceedings | the unlawful act has features both of a criminal offence and of a misdemeanour;all actions within the basic competence of the unit are finished and the facts established
+5.2 | o | UN | deliver the written notice within 15 days of the discovery of the misdemeanour | the unlawful act has features both of a criminal offence and of a misdemeanour | deadline_days=15, deadline_from=discovery of the misdemeanour |  | čl. 5 st. 1
+5.3 | x | UN | open misdemeanour proceedings before the law enforcement section of the competent regional centre delivers its answer to the notice | it submitted the notice;the text sets no time limit for the answer |  |  | čl. 5 st. 1
+6.1 | o | UN | state in the notice the name of the unit, the place, number and date, data on the offender, data on the misdemeanour (time, place, acts that are its essential elements and other relevant data) and data on the evidence and other documents enclosed |  |  | Obavještenje sadrži...uz obavijest.
+6.1 | o | person who drew up the notice (lice koje je sačinilo obavještenje) | sign the notice |  |  | Obavještenje potpisuje lice koje ga je sačinilo
+6.1 | o | UN | deliver the notice with a cover letter of the head of the section (šef Odsjeka) | PASSIVE |  | dostavlja se uz popratni akt šefa Odsjeka
+6.2 | o | SE | return the notice to be completed, setting a period of 10 days | the notice does not comply with st. 1 | deadline_days=10 | Ukoliko podnosilac...rokom od 10 dana | čl. 6 st. 1
+6.2 | o | organisational unit competent for misdemeanour proceedings (nadležna organizaciona jedinica) | complete the returned notice within the period of 10 days | the notice was returned to it to be completed | deadline_days=10 | vratiti obavještenje...dužna da postupi | čl. 6 st. 1
+6.3 | d | IN | the form of the notice is annexed to the Instruction and is its integral part
+7.1 | o | SE | take all necessary actions, among them: analyse the notice and the documents, consult the official who delivered the notice, make further checks of available databases and in the field, and inspect other necessary documents | it received the notice
+7.2 | o | SE | deliver a written notice of its assessment to the submitter of the notice | it assesses that the unlawful act has no features of a criminal offence
+7.3 | o | SE | notify the competent prosecutor's office in accordance with the Zakon o krivičnom postupku Bosne i Hercegovine | it assesses that the unlawful act has features of a criminal offence |  |  | Zakon o krivičnom postupku Bosne i Hercegovine
+7.4 | o | SE | notify the submitter of the notice that the competent prosecutor's office was notified of grounds for suspicion that a criminal offence was committed | the competent prosecutor's office was notified |  |  | čl. 7 st. 3
+8 | o | SO | inform the prosecutor that the conditions for opening misdemeanour proceedings are met and that they will not be opened until the prosecutor decides, taking into account the limitation periods for opening and conducting misdemeanour proceedings in the case | besides the notice of čl. 5 st. 3, as printed |  |  | čl. 5 st. 3
+8 | x | UN | open misdemeanour proceedings before the prosecutor decides | stated as content of the information given to the prosecutor;the limitation periods for opening and conducting misdemeanour proceedings are taken into account;PASSIVE |  | prekršajni postupak neće pokretati...konkretnom slučaju
+9.1 | o | SO | deliver at once the notice of the prosecutor's decision to the authorized official who discovered the misdemeanour | it received the prosecutor's order not to conduct an investigation or to discontinue it
+9.2 | o | UN | open misdemeanour proceedings by issuing a misdemeanour order or submitting a request to open proceedings | it discovered the misdemeanour;the prosecutor ordered that no investigation be conducted or that it be discontinued (st. 1) |  |  | čl. 9 st. 1
+10 | o | UN | take the measures of čl. 5 before the misdemeanour proceedings end | after the request to open proceedings was submitted, or after a misdemeanour order was issued and a court decision asked for, it is established that the same event has features of a criminal offence too |  | U slučaju...iz člana 5. ovog Uputstva | čl. 5
+10 | o | UN | notify the court conducting the misdemeanour proceedings, so that actions in them are postponed until the prosecutor decides | after the request to open proceedings was submitted, or after a misdemeanour order was issued and a court decision asked for, it is established that the same event has features of a criminal offence too |  | U slučaju...krivičnog djela … će o tome obavijestiti...odluke tužioca
+11 | o | UN | open misdemeanour proceedings in the manner laid down by the misdemeanour legislation in BiH | it establishes that the event has the statutory features of a misdemeanour only and not of a criminal offence
+12 | d | IN | the Instruction of the same title no. 01-02-2-1438/16 of 10. 8. 2016, published in 64/16, ceases to apply when this Instruction enters into force
+13 | d | IN | enters into force on the eighth day from publication in the Službeni glasnik BiH |  | days_after_publication=8

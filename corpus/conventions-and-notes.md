@@ -140,6 +140,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | State customs misdemeanours (MH-2203, state/zakon-o-carinskim-prekrsajima-bosne-i-hercegovine) | `conventions/misdemeanours.md` |
 | Laws on public assembly of Republika Srpska and the Brčko District (MH-2332) | `conventions/misdemeanours.md` |
 | Misdemeanour laws of Brčko and Republika Srpska (MH-100, brcko/zakon-o-prekrsajima-brcko-distrikta-bih, rs/zakon-o-prekrsajima-republike-srpske) | `conventions/misdemeanours.md` |
+| Bylaws on the misdemeanour record, the form of the request to open proceedings and ne bis in idem (MH-2891, state 43/18, 5/10, 66/21 and FBiH 105/14) | `conventions/misdemeanours.md` |
 | Pension and disability insurance laws (MH-131) | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in corpus/; no FBiH one is ingested) | `conventions/pensions.md` |
 | Plant health laws (MH-1662, the state Zakon o zaštiti zdravlja bilja 23/03) | `conventions/plant-health.md` |
